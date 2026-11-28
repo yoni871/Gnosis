@@ -1,0 +1,485 @@
+{
+  "id": "category-1-chronicles-ark-brought-to-jerusalem",
+  "title": "Ark Brought to Jerusalem",
+  "category": "category",
+  "orphan": true,
+  "era": "1-chronicles",
+  "status": "in-review",
+  "primaryScripture": {
+    "book": "1 Chronicles",
+    "bookId": "1-chronicles",
+    "startChapter": 15,
+    "startVerse": 1,
+    "endChapter": 16,
+    "endVerse": 43
+  },
+  "fullRange": {
+    "book": "1 Chronicles",
+    "bookId": "1-chronicles",
+    "startChapter": 13,
+    "startVerse": 1,
+    "endChapter": 16,
+    "endVerse": 43
+  },
+  "date": {
+    "type": "unknown",
+    "label": "Undated 1 Chronicles narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "locations": [],
+  "topics": [],
+  "claims": [
+    {
+      "id": "clm-1ch-05-001",
+      "claim": "David consults the captains of thousands and hundreds and every leader, and proposes to all the congregation of Israel to bring again the ark of God, \"for we enquired not at it in the days of Saul\"; the whole congregation agrees, \"for the thing was right in the eyes of all the people.\"",
+      "evidence": "Stored KJV text of 1 Chr 13:1–4, read in full [^source-mechon-mamre-1-chronicles-masoretic-text]; the BiblicalTraining article \"Ark of the Covenant\" records the ark's neglect under Saul [^source-biblicaltraining-ark-of-the-covenant].",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-05-002",
+      "claim": "David gathers all Israel \"from Shihor of Egypt even unto the entering of Hemath\" and goes up to Baalah, that is, Kirjathjearim, to bring up thence \"the ark of God the LORD, that dwelleth between the cherubims, whose name is called on it.\"",
+      "evidence": "Stored KJV text of 1 Chr 13:5–6, read in full [^source-mechon-mamre-1-chronicles-masoretic-text]; the BiblicalTraining article \"David\" places Kiriath Jearim about eight miles west of Jerusalem [^source-biblicaltraining-david].",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-05-003",
+      "claim": "The ark is carried in a new cart out of the house of Abinadab, Uzza and Ahio driving the cart, while David and all Israel play before God with all their might, with singing, harps, psalteries, timbrels, cymbals, and trumpets (13:7: \"And they carried the ark of God in a new cart out of the house of Abinadab: and Uzza and Ahio drave the cart\").",
+      "evidence": "Stored KJV text of 1 Chr 13:7–8, read in full [^source-mechon-mamre-1-chronicles-masoretic-text]; the BiblicalTraining article \"Music and Musical Instruments\" identifies the instruments named [^source-biblicaltraining-music-and-musical-instruments].",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-05-004",
+      "claim": "At the threshingfloor of Chidon the oxen stumble, Uzza puts forth his hand to hold the ark, and the anger of the LORD is kindled against him, \"because he put his hand to the ark: and there he died before God\"; David is displeased, \"because the LORD had made a breach upon Uzza: wherefore that place is called Perezuzza to this day.\"",
+      "evidence": "Stored KJV text of 1 Chr 13:9–11, read in full [^source-mechon-mamre-1-chronicles-masoretic-text]; the place name is \"Perezuzza\" in the stored text, against \"Perez-uzzah\" in 2 Samuel 6:8 (JPS 1917) [^source-mechon-mamre-2-samuel-masoretic-text].",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-05-005",
+      "claim": "David is afraid of God that day, saying, \"How shall I bring the ark of God home to me?\"; he carries the ark aside into the house of Obededom the Gittite, where it remains three months, \"And the LORD blessed the house of Obededom, and all that he had.\"",
+      "evidence": "Stored KJV text of 1 Chr 13:12–14, read in full [^source-mechon-mamre-1-chronicles-masoretic-text].",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-05-006",
+      "claim": "Hiram king of Tyre sends messengers to David, with cedar timber, masons, and carpenters, to build him a house; David perceives \"that the LORD had confirmed him king over Israel, for his kingdom was lifted up on high, because of his people Israel.\"",
+      "evidence": "Stored KJV text of 1 Chr 14:1–2, read in full [^source-mechon-mamre-1-chronicles-masoretic-text]; the BiblicalTraining article \"Jerusalem\" records Hiram's gift of cedar and craftsmen [^source-biblicaltraining-jerusalem]; the Bible Odyssey article \"First Temple\" records the same Phoenician building tradition behind Solomon's temple [^source-bible-odyssey-first-temple].",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-05-007",
+      "claim": "David takes more wives at Jerusalem and begets thirteen sons and daughters, named in the text, with Solomon named fourth after Shammua, Shobab, and Nathan.",
+      "evidence": "Stored KJV text of 1 Chr 14:3–7, read in full [^source-mechon-mamre-1-chronicles-masoretic-text].",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-05-008",
+      "claim": "The Philistines hear David is anointed king over all Israel and come up to seek him, spreading themselves in the valley of Rephaim; David enquires of God, goes up, and smites them at Baal-perazim — \"God hath broken in upon mine enemies by mine hand like the breaking forth of waters\" — and their gods are left there and burned with fire at David's command.",
+      "evidence": "Stored KJV text of 1 Chr 14:8–12, read in full [^source-mechon-mamre-1-chronicles-masoretic-text]; the BiblicalTraining article \"Philistines\" sets the battles in the valley of Rephaim southwest of Jerusalem and notes the burning of the captured gods [^source-biblicaltraining-philistines].",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-05-009",
+      "claim": "The Philistines spread themselves abroad in the valley again; David enquires again, and God tells him to come upon them over against the mulberry trees and to attack when he hears a sound of going in the tops of the trees, \"for God is gone forth before thee to smite the host of the Philistines\"; David smites them \"from Gibeon even to Gazer,\" and his fame goes out into all lands.",
+      "evidence": "Stored KJV text of 1 Chr 14:13–17, read in full [^source-mechon-mamre-1-chronicles-masoretic-text]; the BiblicalTraining article \"Philistines\" sets the second battle in the same valley [^source-biblicaltraining-philistines]; 2 Samuel 5:25 (JPS 1917) gives the pursuit's ends as Geba and Gezer, against Gibeon and Gazer here [^source-mechon-mamre-2-samuel-masoretic-text].",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-05-010",
+      "claim": "David makes houses in the city of David, prepares a place for the ark of God, and pitches a tent for it; then he states the rule, \"None ought to carry the ark of God but the Levites: for them hath the LORD chosen to carry the ark of God, and to minister unto him for ever,\" and gathers all Israel to Jerusalem to bring up the ark.",
+      "evidence": "Stored KJV text of 1 Chr 15:1–3, read in full [^source-mechon-mamre-1-chronicles-masoretic-text]; the BiblicalTraining article \"Levites\" gives the Levites' charge to bear the ark [^source-biblicaltraining-levites].",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-05-011",
+      "claim": "David assembles the children of Aaron and the Levites by clan, each with its chief and its number: Kohath, Uriel, 120; Merari, Asaiah, 220; Gershom, Joel, 130; Elizaphan, Shemaiah, 200; Hebron, Eliel, 80; Uzziel, Amminadab, 112 — 862 in all (the dossier's own addition; the text states the six figures, not the total).",
+      "evidence": "Stored KJV text of 1 Chr 15:4–10, read in full [^source-mechon-mamre-1-chronicles-masoretic-text]; the BiblicalTraining article \"Levites\" gives the three houses and their duties [^source-biblicaltraining-levites].",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-05-012",
+      "claim": "David calls Zadok and Abiathar the priests and the six chiefs and tells them to sanctify themselves and their brethren, because \"ye did it not at the first, the LORD our God made a breach upon us, for that we sought him not after the due order\"; the priests and Levites sanctify themselves, and the Levites bear the ark upon their shoulders with the staves, \"as Moses commanded according to the word of the LORD.\"",
+      "evidence": "Stored KJV text of 1 Chr 15:11–15, read in full [^source-mechon-mamre-1-chronicles-masoretic-text]; the carrying rule is Numbers 4:15 and Numbers 7:9, on which see 1CCL-05-030.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-05-013",
+      "claim": "David appoints singers with psalteries, harps, and cymbals, \"sounding, by lifting up the voice with joy\": Heman son of Joel, Asaph son of Berechiah, and Ethan son of Kushaiah sound the cymbals of brass; their brethren of the second degree play psalteries \"on Alamoth\" and harps \"on the Sheminith to excel\"; Chenaniah, chief of the Levites, is for song, \"he instructed about the song, because he was skilful.\"",
+      "evidence": "Stored KJV text of 1 Chr 15:16–22, read in full [^source-mechon-mamre-1-chronicles-masoretic-text]; the BiblicalTraining articles \"Singers\" and \"Asaph\" trace the singers from this appointment to the temple guilds [^source-biblicaltraining-singers] [^source-biblicaltraining-asaph]; the BiblicalTraining article \"Music and Musical Instruments\" identifies the instruments [^source-biblicaltraining-music-and-musical-instruments].",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-05-014",
+      "claim": "The meaning of the terms \"Alamoth\" (15:20) and \"Sheminith\" (15:21) is unknown: they appear here and in psalm headings (Ps 46; Pss 6, 12), and their meaning has been uncertain since the Septuagint — they may be musical directions, instruments, or keys, but the text gives no gloss and no identification is established.",
+      "evidence": "The BiblicalTraining article \"Music and Musical Instruments\" states the uncertainty and the range of proposals [^source-biblicaltraining-music-and-musical-instruments]; the stored KJV text of 1 Chr 15:20–21 gives the terms without a gloss [^source-mechon-mamre-1-chronicles-masoretic-text].",
+      "assessment": "unknown"
+    },
+    {
+      "id": "clm-1ch-05-015",
+      "claim": "Berechiah and Elkanah are doorkeepers for the ark; seven priests — Shebaniah, Jehoshaphat, Nethaneel, Amasai, Zechariah, Benaiah, and Eliezer — blow trumpets before the ark of God; Obededom and Jehiah are doorkeepers for the ark.",
+      "evidence": "Stored KJV text of 1 Chr 15:23–24, read in full [^source-mechon-mamre-1-chronicles-masoretic-text].",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-05-016",
+      "claim": "David, the elders of Israel, and the captains over thousands go to bring up the ark of the covenant of the LORD out of the house of Obededom with joy; when God helps the Levites that bear the ark, they offer seven bullocks and seven rams; David is clothed with a robe of fine linen, \"David also had upon him an ephod of linen\"; all Israel brings up the ark \"with shouting, and with sound of the cornet, and with trumpets, and with cymbals, making a noise with psalteries and harps.\"",
+      "evidence": "Stored KJV text of 1 Chr 15:25–28, read in full [^source-mechon-mamre-1-chronicles-masoretic-text]; 2 Samuel 6:13 (JPS 1917) gives a different offering after six paces — see 1CCL-05-028 [^source-mechon-mamre-2-samuel-masoretic-text].",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-05-017",
+      "claim": "As the ark comes to the city of David, Michal, the daughter of Saul, looking out at a window, sees king David dancing and playing, \"and she despised him in her heart\" — and Chronicles records no word of hers and no consequence; the rebuke and the childlessness of 2 Samuel 6:20–23 are Samuel's, not Chronicles'.",
+      "evidence": "Stored KJV text of 1 Chr 15:29, read in full [^source-mechon-mamre-1-chronicles-masoretic-text]; 2 Samuel 6:20–23 (JPS 1917) [^source-mechon-mamre-2-samuel-masoretic-text].",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-05-018",
+      "claim": "They bring the ark of God and set it in the midst of the tent David pitched for it, and offer burnt sacrifices and peace offerings before God; David blesses the people in the name of the LORD and deals to every one of Israel, man and woman, \"a loaf of bread, and a good piece of flesh, and a flagon of wine.\"",
+      "evidence": "Stored KJV text of 1 Chr 16:1–3, read in full [^source-mechon-mamre-1-chronicles-masoretic-text]; 2 Samuel 6:19 (JPS 1917) distributes bread and cakes — see 1CCL-05-028 [^source-mechon-mamre-2-samuel-masoretic-text].",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-05-019",
+      "claim": "David appoints Levites to minister before the ark, \"to record, and to thank and praise the LORD God of Israel\": Asaph the chief, and next to him Zechariah, Jeiel, Shemiramoth, Jehiel, Mattithiah, Eliab, Benaiah, and Obededom, with psalteries and harps, Asaph sounding the cymbals; Benaiah and Jahaziel the priests with trumpets continually before the ark of the covenant of God.",
+      "evidence": "Stored KJV text of 1 Chr 16:4–6, read in full [^source-mechon-mamre-1-chronicles-masoretic-text]; the BiblicalTraining article \"Asaph\" treats Asaph's appointment as the origin of the temple music [^source-biblicaltraining-asaph].",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-05-020",
+      "claim": "\"Then on that day David delivered first this psalm to thank the LORD into the hand of Asaph and his brethren\" — the psalm is given on the day of the bringing-up, and \"first\" marks it as the beginning of the ministry before the ark.",
+      "evidence": "Stored KJV text of 1 Chr 16:7, read in full [^source-mechon-mamre-1-chronicles-masoretic-text]; the BiblicalTraining article \"Asaph\" reads the verse as the start of the daily ministry [^source-biblicaltraining-asaph].",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-05-021",
+      "claim": "The first part of the psalm (15 verses) is drawn from Psalm 105:1–15, with the Chronicler's edits: \"O ye seed of Abraham His servant\" (Ps 105:6, JPS 1917) becomes \"O ye seed of Israel his servant\" (16:13); \"He hath remembered His covenant for ever\" (Ps 105:8, JPS 1917) becomes the command \"Be ye mindful always of his covenant\" (16:15); \"Touch not Mine anointed ones\" (Ps 105:15, JPS 1917) becomes \"Touch not mine anointed\" (16:22).",
+      "evidence": "Stored KJV text of 1 Chr 16:8–22, read in full [^source-mechon-mamre-1-chronicles-masoretic-text]; Psalm 105 (45 verses) read in full in Hebrew and JPS 1917 at Mechon Mamre [^source-mechon-mamre-psalms-masoretic-text].",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-05-022",
+      "claim": "The second part of the psalm (11 verses) is drawn from Psalm 96:1–13, the whole psalm (13 verses): \"Ascribe unto the LORD\" (Ps 96:7–8, JPS 1917) becomes \"Give unto the LORD\" (16:28–29); \"things of nought\" (Ps 96:5, JPS 1917) becomes \"idols\" (16:26); \"strength and beauty are in His sanctuary\" (Ps 96:6, JPS 1917) becomes \"strength and gladness are in his place\" (16:27); \"come into His courts\" (Ps 96:8, JPS 1917) becomes \"come before him\" (16:29); \"The LORD reigneth\" (Ps 96:10, JPS 1917) is moved to 16:31 after the stability clause; the psalm's two judgement lines (Ps 96:10, 13, JPS 1917) are left out.",
+      "evidence": "Stored KJV text of 1 Chr 16:23–33, read in full [^source-mechon-mamre-1-chronicles-masoretic-text]; Psalm 96 (13 verses) read in full in Hebrew and JPS 1917 at Mechon Mamre [^source-mechon-mamre-psalms-masoretic-text].",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-05-023",
+      "claim": "The third part of the psalm (3 verses) is drawn from Psalm 106:1, 47–48: 16:34 repeats Ps 106:1 whole, \"O give thanks unto the LORD; for he is good; for his mercy endureth for ever\"; 16:35 reshapes Ps 106:47 (JPS 1917), \"Save us, O LORD our God, and gather us from among the nations,\" into \"Save us, O God of our salvation, and gather us together, and deliver us from the heathen\"; 16:36 turns the invitation of Ps 106:48 (JPS 1917), \"let all the people say: 'Amen.'\" into narrative, \"And all the people said, Amen, and praised the LORD,\" dropping the closing \"Hallelujah.\"",
+      "evidence": "Stored KJV text of 1 Chr 16:34–36, read in full [^source-mechon-mamre-1-chronicles-masoretic-text]; Psalm 106 (48 verses) read in full in Hebrew and JPS 1917 at Mechon Mamre [^source-mechon-mamre-psalms-masoretic-text].",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-05-024",
+      "claim": "The verse prays for gathering \"from the heathen\" in David's mouth at the ark's arrival — language of the dispersion, centuries before any exile. Whether the verse shows the psalm as composed after the exile, or is a prophetic prayer in David's mouth, is debated; the wording is established, the composition inference is not.",
+      "evidence": "Stored KJV text of 1 Chr 16:35, read in full [^source-mechon-mamre-1-chronicles-masoretic-text]; the BiblicalTraining article \"Asaph\" notes the prayer sits awkwardly in David's mouth [^source-biblicaltraining-asaph].",
+      "assessment": "debated"
+    },
+    {
+      "id": "clm-1ch-05-025",
+      "claim": "David leaves Asaph and his brethren before the ark of the covenant of the LORD, \"to minister before the ark continually, as every day's work required,\" with Obededom and his brethren, threescore and eight, and Obededom son of Jeduthun and Hosah as porters.",
+      "evidence": "Stored KJV text of 1 Chr 16:37–38, read in full [^source-mechon-mamre-1-chronicles-masoretic-text].",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-05-026",
+      "claim": "Zadok the priest and his brethren remain before the tabernacle of the LORD in the high place at Gibeon, to offer burnt offerings upon the altar continually morning and evening, \"according to all that is written in the law of the LORD\"; with them Heman and Jeduthun, and the rest chosen by name, to give thanks, \"because his mercy endureth for ever,\" with trumpets and cymbals and musical instruments of God; the sons of Jeduthun are porters.",
+      "evidence": "Stored KJV text of 1 Chr 16:39–42, read in full [^source-mechon-mamre-1-chronicles-masoretic-text]; the BiblicalTraining article \"Asaph\" notes the two centres — the ark in Jerusalem and the tabernacle at Gibeon [^source-biblicaltraining-asaph].",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-05-027",
+      "claim": "\"And all the people departed every man to his house: and David returned to bless his house.\" The chapter closes with the people dispersing and the king returning to his own house — the ark's bringing is done, and the narrative moves on to the house of cedar (ch. 17, S06).",
+      "evidence": "Stored KJV text of 1 Chr 16:43, read in full [^source-mechon-mamre-1-chronicles-masoretic-text].",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-05-028",
+      "claim": "The accounts of Samuel and Chronicles differ in the details of the same events, and the differences are the finding: the threshing floor is \"Chidon\" here and \"Nacon\" in 2 Samuel 6:6 (JPS 1917); the second attempt's offering is seven bullocks and seven rams here (15:26) against an ox and a fatling after six paces in 2 Samuel 6:13 (JPS 1917); the distribution is bread, flesh, and wine here (16:3) against bread and cakes in 2 Samuel 6:19 (JPS 1917); Michal's despising ends the scene here (15:29) while Samuel adds the rebuke and the childlessness (2 Sam 6:20–23, JPS 1917); 2 Samuel 6:1 (JPS 1917) numbers thirty thousand chosen men, which Chronicles does not. The two accounts agree on the shape — failure, fear, three months, success — and differ on the details.",
+      "evidence": "Stored KJV text of 1 Chr 13:9–11, 15:26, 15:29, 16:3, read in full [^source-mechon-mamre-1-chronicles-masoretic-text]; 2 Samuel 6 read in full in Hebrew and JPS 1917 at Mechon Mamre [^source-mechon-mamre-2-samuel-masoretic-text].",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-05-029",
+      "claim": "Obed-edom is called \"the Gittite\" (13:13) yet is listed among the Levite porters (15:18, 21, 24; 16:38). Whether he is a Levite of Kohath who lived at Gath, a man marked by his birthplace rather than his tribe, or a figure the Chronicler has fitted into the Levitical roster, is unresolved; the text's own tension is the finding, and the dossier does not harmonise it.",
+      "evidence": "Stored KJV text of 1 Chr 13:13, 15:18, 21, 24, 16:38, read in full [^source-mechon-mamre-1-chronicles-masoretic-text].",
+      "assessment": "debated"
+    },
+    {
+      "id": "clm-1ch-05-030",
+      "claim": "The due order of 1 Chr 15:2, 13 rests on the Law's carrying rule: the sons of Kohath carry the holy things on their shoulders and do not touch them, lest they die (Num 4:5–6, 15), and the Kohathites are given no wagons, because the service of the sanctuary belongs to them and they bear it upon their shoulders (Num 7:6–9).",
+      "evidence": "Stored KJV text of 1 Chr 15:2, 13, read in full [^source-mechon-mamre-1-chronicles-masoretic-text]; the BiblicalTraining article \"Levites\" gives the Kohathite charge [^source-biblicaltraining-levites]. The Numbers wording itself was not re-read in this dossier — the claim rests on the Law's rule as the article states it and on David's own citation of the due order, and is capped at probable.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-1ch-05-031",
+      "claim": "David's statement that \"we enquired not at it in the days of Saul\" (13:3) stands against one verse in which Saul calls for the ark during a battle with the Philistines (1 Sam 14:18, Hebrew); the Greek translation reads \"ephod\" there, and many interpreters prefer that reading. The tension is carried, not resolved, and the claim is capped at probable.",
+      "evidence": "Stored KJV text of 1 Chr 13:3, read in full [^source-mechon-mamre-1-chronicles-masoretic-text]; the BiblicalTraining article \"Ark of the Covenant\" records the Hebrew/Greek difference and the preference for \"ephod\" [^source-biblicaltraining-ark-of-the-covenant].",
+      "assessment": "probable"
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-1ch-05-001",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 6,
+      "startVerse": 1,
+      "endChapter": 6,
+      "endVerse": 23,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Targets 2 Samuel 6:1–11 and 6:12–23: the parallel account of both attempts to bring up the ark, from the gathering and the new cart to the breach at the threshing floor, the three months at Obed-edom's house, and the second bringing-up with dancing and music. The two accounts agree on the shape and differ on the details — the number of men, the name of the threshing floor, the offering, the distribution, and Michal's end — and the differences are part of the record."
+    },
+    {
+      "id": "conn-1ch-05-002",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 5,
+      "startVerse": 17,
+      "endChapter": 5,
+      "endVerse": 25,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Targets 2 Samuel 5:17–25: the parallel account of the two Philistine battles in the valley of Rephaim, with the enquiry of God, the mulberry trees, and the pursuit — ending at Geba and Gezer, against Gibeon and Gazer in Chronicles."
+    },
+    {
+      "id": "conn-1ch-05-003",
+      "book": "Psalms",
+      "bookId": "psalms",
+      "startChapter": 105,
+      "startVerse": 1,
+      "endChapter": 105,
+      "endVerse": 15,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Targets Psalm 105:1–15: the source of the first part of the psalm of 1 Chronicles 16:8–22. The Chronicles version turns the psalm's statement into a command, addresses the hearers directly, and changes the plural anointed ones into the singular anointed."
+    },
+    {
+      "id": "conn-1ch-05-004",
+      "book": "Psalms",
+      "bookId": "psalms",
+      "startChapter": 96,
+      "startVerse": 1,
+      "endChapter": 96,
+      "endVerse": 13,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Targets Psalm 96:1–13: the source of the second part of the psalm of 1 Chronicles 16:23–33. All thirteen verses of the psalm feed eleven Chronicles verses; the new song is dropped, the courts become his presence, the judgement lines are left out, and the Lord reigns is moved to follow the stability clause."
+    },
+    {
+      "id": "conn-1ch-05-005",
+      "book": "Psalms",
+      "bookId": "psalms",
+      "startChapter": 106,
+      "startVerse": 1,
+      "endChapter": 106,
+      "endVerse": 48,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Targets Psalm 106:1 and Psalm 106:47–48: the source of the third part of the psalm of 1 Chronicles 16:34–36. The first verse is used whole and unchanged; the prayer for gathering is reshaped; the closing invitation to say Amen becomes a narrated Amen, and the Hallelujah is dropped."
+    },
+    {
+      "id": "conn-1ch-05-006",
+      "book": "Numbers",
+      "bookId": "numbers",
+      "startChapter": 4,
+      "startVerse": 1,
+      "endChapter": 4,
+      "endVerse": 20,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets Numbers 4:5–6 and 4:15: the Kohathites cover the holy things and carry them on their shoulders, and do not touch them, lest they die — the Law behind the due order of 1 Chronicles 15:2, 13."
+    },
+    {
+      "id": "conn-1ch-05-007",
+      "book": "Numbers",
+      "bookId": "numbers",
+      "startChapter": 7,
+      "startVerse": 1,
+      "endChapter": 7,
+      "endVerse": 9,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets Numbers 7:6–9: the Kohathites are given no wagons, because the service of the sanctuary belongs to them and they bear it upon their shoulders — the Law behind the shoulder-borne ark of 1 Chronicles 15:15."
+    },
+    {
+      "id": "conn-1ch-05-008",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 10,
+      "startVerse": 8,
+      "endChapter": 10,
+      "endVerse": 8,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The Levites are separated to bear the ark of the covenant of the LORD and to stand before him to minister — the Law behind David's rule that none but the Levites ought to carry the ark."
+    },
+    {
+      "id": "conn-1ch-05-009",
+      "book": "1 Samuel",
+      "bookId": "1-samuel",
+      "startChapter": 6,
+      "startVerse": 1,
+      "endChapter": 6,
+      "endVerse": 21,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Targets 1 Samuel 6:1–21: the ark's return from Philistia on a new cart drawn by two cows, its stay at Beth Shemesh, and its lodging at Kiriath-jearim in the house of Abinadab — the cart and the house the first attempt of 1 Chronicles 13 takes up."
+    },
+    {
+      "id": "conn-1ch-05-010",
+      "book": "1 Samuel",
+      "bookId": "1-samuel",
+      "startChapter": 7,
+      "startVerse": 1,
+      "endChapter": 7,
+      "endVerse": 2,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets 1 Samuel 7:1–2: the ark is brought to the house of Abinadab at Kiriath-jearim, and Eleazar his son is sanctified to keep it — the lodging from which David fetches it in 1 Chronicles 13:5–6."
+    },
+    {
+      "id": "conn-1ch-05-011",
+      "book": "Exodus",
+      "bookId": "exodus",
+      "startChapter": 25,
+      "startVerse": 10,
+      "endChapter": 25,
+      "endVerse": 22,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets Exodus 25:10–22: the making of the ark, the mercy seat, and the cherubim — the chest that dwells between the cherubim, whose name is called on it, and the reason the ark is carried on staves and not touched."
+    },
+    {
+      "id": "conn-1ch-05-012",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 6,
+      "startVerse": 31,
+      "endChapter": 6,
+      "endVerse": 32,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets 1 Chronicles 6:31–32: David appoints the singers for the service of song in the house of the LORD \"after that the ark had rest\" — the singers of chapter 15 in their later, settled form."
+    },
+    {
+      "id": "conn-1ch-05-013",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 9,
+      "startVerse": 33,
+      "endChapter": 9,
+      "endVerse": 33,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets 1 Chronicles 9:33: the singers, chief of the fathers of the Levites, who abide in the chambers and are free from other service, \"for they were employed in that work day and night\" — the continual ministry begun in 1 Chronicles 16:4–6, 37."
+    },
+    {
+      "id": "conn-1ch-05-014",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 23,
+      "startVerse": 3,
+      "endChapter": 23,
+      "endVerse": 5,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets 1 Chronicles 23:3–5: of the Levites numbered, four thousand praise the LORD with the instruments David made — the music of chapter 15 grown into the temple's standing service, in the range of S09."
+    },
+    {
+      "id": "conn-1ch-05-015",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 25,
+      "startVerse": 1,
+      "endChapter": 25,
+      "endVerse": 7,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets 1 Chronicles 25:1–7: David and the captains separate for the service the sons of Asaph, Heman, and Jeduthun, who prophesy with harps, psalteries, and cymbals, two hundred fourscore and eight in number — the three singers of chapter 15 as heads of the temple guilds."
+    },
+    {
+      "id": "conn-1ch-05-016",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 17,
+      "startVerse": 1,
+      "endChapter": 17,
+      "endVerse": 15,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "Targets 1 Chronicles 17:1–15: Nathan's oracle, which follows at once in the next chapter — David in his house of cedar, the ark in a tent, and the promise that the LORD will build David a house. The oracle belongs to S06; the connection is the ark's tent, which the oracle takes up."
+    },
+    {
+      "id": "conn-1ch-05-017",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 22,
+      "startVerse": 1,
+      "endChapter": 22,
+      "endVerse": 1,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets 1 Chronicles 22:1: \"This is the house of the LORD God, and this is the altar of the burnt offering for Israel\" — the temple site on the threshingfloor of Ornan, where the two sanctuaries of chapter 16 will at last be joined."
+    },
+    {
+      "id": "conn-1ch-05-018",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 8,
+      "startVerse": 1,
+      "endChapter": 8,
+      "endVerse": 11,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Targets 1 Kings 8:1–11: the ark is carried from the city of David into the temple by the priests and Levites, and the cloud fills the house — the completion of the journey that begins in these chapters, when the tent gives way to the house."
+    },
+    {
+      "id": "conn-1ch-05-019",
+      "book": "Psalms",
+      "bookId": "psalms",
+      "startChapter": 132,
+      "startVerse": 7,
+      "endChapter": 132,
+      "endVerse": 8,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Targets Psalm 132:7–8: \"We will go into his tabernacles: we will worship at his footstool. Arise, O LORD, into thy rest; thou, and the ark of thy strength\" — the psalmic counterpart to the ark's entry into Jerusalem and its rest in the tent."
+    },
+    {
+      "id": "conn-1ch-05-020",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 5,
+      "startVerse": 12,
+      "endChapter": 5,
+      "endVerse": 14,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets 2 Chronicles 5:12–14: the Levites who are singers — Asaph, Heman, and Jeduthun with their sons and brethren, arrayed in white linen with cymbals, psalteries, and harps — stand at the dedication of the temple, and the cloud fills the house — the singers of chapter 15 at the ark's final resting place."
+    }
+  ],
+  "relatedEvents": [],
+  "sources": [
+    "source-mechon-mamre-1-chronicles-masoretic-text",
+    "source-biblicaltraining-asaph",
+    "source-biblicaltraining-singers",
+    "source-biblicaltraining-music-and-musical-instruments",
+    "source-biblicaltraining-levites",
+    "source-mechon-mamre-psalms-masoretic-text",
+    "source-biblicaltraining-ark-of-the-covenant",
+    "source-biblicaltraining-david",
+    "source-biblicaltraining-philistines",
+    "source-biblicaltraining-jerusalem",
+    "source-bible-odyssey-first-temple",
+    "source-mechon-mamre-2-samuel-masoretic-text"
+  ],
+  "review": {
+    "author": "Gnosis 1 Chronicles research handoff (AI-assisted)",
+    "reviewer": "Author-side preflight only; independent Muse QA pending",
+    "lastReviewed": "2026-11-28",
+    "checklistVersion": "standards-1.1-section-14",
+    "notes": "Proposed unpublished 1 Chronicles category; independent QA pending. Fifth 1 Chronicles category; no shared-file change (the \"1-chronicles\" era-enum append rode with S01). S05 sources[] carries twelve entries (all verified in the live registry): 1CNN-S05-01 stored KJV 1 Chr 13-16 -> source-mechon-mamre-1-chronicles-masoretic-text; 1CNN-S05-02 Asaph -> source-biblicaltraining-asaph; 1CNN-S05-03 Singers -> source-biblicaltraining-singers; 1CNN-S05-04 Music and Musical Instruments -> source-biblicaltraining-music-and-musical-instruments; 1CNN-S05-05 Levites -> source-biblicaltraining-levites; 1CNN-S05-06/07/08 Mechon Mamre Psalms 105/96/106, Hebrew + JPS 1917 read in full -> source-mechon-mamre-psalms-masoretic-text; source-biblicaltraining-ark-of-the-covenant; source-biblicaltraining-david; source-biblicaltraining-philistines; source-biblicaltraining-jerusalem; source-bible-odyssey-first-temple; source-mechon-mamre-2-samuel-masoretic-text. Five are newly cited by this category (Asaph, Singers, Music and Musical Instruments, Levites, Mechon Mamre Psalms); the other seven were already cited by published categories (Ark of the Covenant, David, Philistines, Jerusalem, First Temple and Mechon Mamre 2 Samuel by published 1 Samuel, 2 Samuel and 1 Kings categories; Mechon Mamre 1 Chronicles by S01-S04). Excluded from sources[] by the section-location rule: 1CNN-S05-09 (\"Psalms, Book of\", needs-checking, not opened, zero dependent claims) and 1CNN-S05-10 (\"Tyre\", needs-checking, not opened, zero dependent claims). primaryScripture is NARROWED to 15:1-16:43 (span 1); fullRange is 13:1-16:43. Claim 1CCL-05-014 (Alamoth/Sheminith) is unknown; 1CCL-05-024 (16:35 exile prayer) and 1CCL-05-029 (Obed-edom) are debated; 1CCL-05-030 (carrying law) and 1CCL-05-031 (13:3 against 1 Sam 14:18) are probable. 1CCL-05-009 is established (notes-alignment fix: only 1CCO-05-002 is capped at probable on the Geba/Gezer wording). The Mechon Mamre Hebrew for 1 Chr 13-16 was not read in full (Hebrew-read gap recorded in the Mechon Mamre 1 Chronicles registry entry); no claim, evidence, or prose in this category cites it. The Psalms Hebrew (Ps 105/96/106) and the 2 Samuel 6 Hebrew + JPS 1917 were read in full and are cited where the dossier cites them. Connection book names follow the published convention: the dossier's \"Psalm\" target book is the canonical \"Psalms\" (bookId \"psalms\", 30 prior connections); note text stays verbatim. Evidence footnote keys: the S05 dossier is the first in the lane whose §9 evidence cells carry [^...] markers; they are mapped provisional -> registry ID (the same treatment the S01-S04 builds apply to MD footnote keys), so no provisional ID survives into the built files outside review.notes — no published category carries [^...] markers in evidence. No licensed-translation text anywhere in this category. No editorialOverride."
+  }
+}
