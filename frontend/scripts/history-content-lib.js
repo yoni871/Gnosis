@@ -876,6 +876,12 @@ const TITLE_COLLISION_ALLOWLIST = new Set([
     // article. The id check still applies. (Flagged C1 deviation: one
     // allowlist line in the shared gate lib, added by the S03 category PR.)
     "source-bible-odyssey-first-temple",
+    // 1 Chronicles S06: "The Davidic Covenant" is the opening phrase of the
+    // published 2 Samuel category title "The Davidic Covenant and the
+    // Consolidation of the Kingdom" (2-samuel-the-davidic-covenant-and-the-
+    // consolidation-of-the-kingdom) — not a citation of the Grisanti article.
+    // The id check still applies.
+    "source-grisanti-davidic-covenant",
 ]);
 
 // A non-published title is a leak signal only as a whole phrase on word
