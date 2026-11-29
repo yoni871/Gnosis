@@ -1,0 +1,650 @@
+{
+  "id": "category-1-chronicles-davids-wars-and-the-kingdom-established",
+  "title": "David's Wars and the Kingdom Established",
+  "category": "category",
+  "orphan": true,
+  "era": "1-chronicles",
+  "status": "in-review",
+  "primaryScripture": {
+    "book": "1 Chronicles",
+    "bookId": "1-chronicles",
+    "startChapter": 18,
+    "startVerse": 1,
+    "endChapter": 20,
+    "endVerse": 8
+  },
+  "fullRange": {
+    "book": "1 Chronicles",
+    "bookId": "1-chronicles",
+    "startChapter": 18,
+    "startVerse": 1,
+    "endChapter": 20,
+    "endVerse": 8
+  },
+  "date": {
+    "type": "unknown",
+    "label": "Undated 1 Chronicles narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "locations": [],
+  "topics": [],
+  "claims": [
+    {
+      "id": "clm-1ch-07-001",
+      "claim": "David smote the Philistines, subdued them, and took Gath and her towns out of the hand of the Philistines.",
+      "evidence": "The stored KJV reads \"David smote the Philistines, and subdued them, and took Gath and her towns out of the hand of the Philistines\"; the Hebrew agrees. The Gath article records that most scholars identify Gath with Tell es-Safi.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-002",
+      "claim": "Samuel's parallel names the place Metheg-ammah; Chronicles names Gath and her towns. The two are probably the same taking, described differently.",
+      "evidence": "The stored KJV of 2 Samuel 8:1 reads \"David took Methegammah out of the hand of the Philistines\". The Gath article records that Metheg-ammah is often understood as a description of Gath as a leading Philistine city; the 2 Samuel S03 dossier records the identification as probable (S2CL-03-013).",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-1ch-07-003",
+      "claim": "David smote Moab, and the Moabites became his servants and brought gifts (tribute).",
+      "evidence": "The stored KJV reads \"And he smote Moab; and the Moabites became David's servants, and brought gifts\"; the Hebrew agrees. The MOAB entry places Moab east of the Jordan and the Dead Sea, its highland extending south to the Zered River.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-004",
+      "claim": "Samuel's account of the Moabite campaign includes a measuring with a line — two lines to put to death and one full line to keep alive — which Chronicles omits entirely.",
+      "evidence": "The stored KJV of 2 Samuel 8:2 reads \"And he smote Moab, and measured them with a line, casting them down to the ground; even with two lines measured he to put to death, and with one full line to keep alive\"; Chronicles 18:2 has no measuring. The 2 Samuel S03 dossier records the measuring as established for Samuel (S2CL-03-014); the David article reports the same measuring and adds that the text gives no reason for it.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-005",
+      "claim": "David smote Hadarezer king of Zobah unto Hamath, as he went to stablish his dominion by the river Euphrates.",
+      "evidence": "The stored KJV reads \"And David smote Hadarezer king of Zobah unto Hamath, as he went to stablish his dominion by the river Euphrates\". The Hebrew reads the king's name *Hădadezer* (הֲדַדְעֶזֶר); the JPS 1917 renders \"Hadadezer king of Zobah\". The Damascus article places Zobah among the Aramean kingdoms to the north of Damascus.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-006",
+      "claim": "From Hadarezer David took a thousand chariots, seven thousand horsemen and twenty thousand footmen; he houghed all the chariot horses but reserved a hundred chariots.",
+      "evidence": "The stored KJV reads \"And David took from him a thousand chariots, and seven thousand horsemen, and twenty thousand footmen: David also houghed all the chariot horses, but reserved of them an hundred chariots\"; the Hebrew agrees with these figures.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-007",
+      "claim": "Samuel's Hebrew gives different figures for the same capture: a thousand and seven hundred horsemen and twenty thousand footmen, with no chariot figure; the stored KJV of 2 Samuel 8:4 supplies \"a thousand chariots\".",
+      "evidence": "The stored KJV of 2 Samuel 8:4 reads \"And David took from him a thousand chariots, and seven hundred horsemen, and twenty thousand footmen\"; the Hebrew reads \"a thousand and seven hundred horsemen\" with no chariot figure, and the JPS 1917 renders \"a thousand and seven hundred horsemen\". The 2 Samuel S03 dossier records this as a KJV-vs-Hebrew translation difference (S2CL-03-015). The difference itself is the finding; no reconciliation is asserted.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-008",
+      "claim": "When the Syrians of Damascus came to help Hadarezer, David slew twenty-two thousand of them, put garrisons in Syriadamascus, and the Syrians became his servants and brought gifts; \"Thus the LORD preserved David whithersoever he went\".",
+      "evidence": "The stored KJV reads \"David slew of the Syrians two and twenty thousand men\" (18:5) and \"Then David put garrisons in Syriadamascus; and the Syrians became David's servants, and brought gifts. Thus the LORD preserved David whithersoever he went\" (18:6); the Hebrew agrees. The Damascus article records the same defeat, garrisons and tribute, and notes that the Bible does not refer to Damascus again until the time of David.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-009",
+      "claim": "David took the shields of gold that were on the servants of Hadarezer and brought them to Jerusalem.",
+      "evidence": "The stored KJV reads \"And David took the shields of gold that were on the servants of Hadarezer, and brought them to Jerusalem\"; the Hebrew agrees, and the stored KJV of 2 Samuel 8:7 reads identically.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-010",
+      "claim": "From Tibhath and Chun, cities of Hadarezer, David brought very much brass, wherewith Solomon made the brasen sea, the pillars and the vessels of brass.",
+      "evidence": "The stored KJV reads \"Likewise from Tibhath, and from Chun, cities of Hadarezer, brought David very much brass, wherewith Solomon made the brasen sea, and the pillars, and the vessels of brass\"; the Hebrew reads the cities *Tibhath* and *Cun* (מִטִּבְחַת וּמִכּוּן). Only Chronicles adds the temple note; the David article records the same bronze as supplying Solomon's temple.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-011",
+      "claim": "Samuel names the brass cities Betah and Berothai and gives no temple-brass note.",
+      "evidence": "The stored KJV of 2 Samuel 8:8 reads \"And from Betah, and from Berothai, cities of Hadadezer, king David took exceeding much brass\"; the Hebrew reads *Betah* and *Berothai* (מִבֶּטַח וּמִבֵּרֹתַי), against Chronicles' *Tibhath* and *Cun*. The difference in names and the absence of the temple note in Samuel are the finding.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-012",
+      "claim": "Tou king of Hamath, hearing how David had smitten all the host of Hadarezer, sent his son Hadoram to David to enquire of his welfare and to congratulate him, with vessels of gold, silver and brass.",
+      "evidence": "The stored KJV reads \"Now when Tou king of Hamath heard how David had smitten all the host of Hadarezer king of Zobah; He sent Hadoram his son to king David, to enquire of his welfare, and to congratulate him, because he had fought against Hadarezer, and smitten him; (for Hadarezer had war with Tou;) and with him all manner of vessels of gold and silver and brass\"; the Hebrew reads Tou (תֹּעוּ) and Hadoram (הֲדוֹרָם).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-013",
+      "claim": "Samuel names the king of Hamath Toi and his son Joram.",
+      "evidence": "The stored KJV of 2 Samuel 8:9–10 reads \"When Toi king of Hamath heard that David had smitten all the host of Hadadezer\" and \"Then Toi sent Joram his son unto king David, to salute him, and to bless him\"; the Hebrew reads Toi (תֹּעִי) and Joram (יוֹרָם). The name differences (Tou against Toi, Hadoram against Joram) are the finding.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-014",
+      "claim": "David dedicated all these to the LORD, with the silver and gold he brought from all these nations: from Edom, Moab, the children of Ammon, the Philistines and Amalek.",
+      "evidence": "The stored KJV reads \"Them also king David dedicated unto the LORD, with the silver and the gold that he brought from all these nations; from Edom, and from Moab, and from the children of Ammon, and from the Philistines, and from Amalek\"; the Hebrew agrees. The dedicated spoil reappears in the temple arrangements at 1 Chronicles 26:26–28.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-015",
+      "claim": "Abishai son of Zeruiah slew eighteen thousand Edomites in the valley of salt; David put garrisons in Edom, all the Edomites became his servants, and \"Thus the LORD preserved David whithersoever he went\".",
+      "evidence": "The stored KJV reads \"Moreover Abishai the son of Zeruiah slew of the Edomites in the valley of salt eighteen thousand\" (18:12) and \"And he put garrisons in Edom; and all the Edomites became David's servants. Thus the LORD preserved David whithersoever he went\" (18:13); the Hebrew agrees. The Edom article records the Edomite kingdom as flourishing in the thirteenth to eighth centuries BC.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-016",
+      "claim": "The Valley of Salt victory is credited differently in the three witnesses: Samuel credits David and names Arameans, Chronicles credits Abishai and names Edomites, and the heading of Psalm 60 credits Joab and gives twelve thousand men against eighteen thousand in both narratives.",
+      "evidence": "The stored KJV of 2 Samuel 8:13 reads \"And David gat him a name when he returned from smiting of the Syrians in the valley of salt, being eighteen thousand men\"; the Hebrew there reads \"the Arameans\" (אֶת-אֲרָם) against Chronicles' \"the Edomites\" (אֶת-אֱדוֹם). The Joab article records that the heading of Psalm 60 credits Joab with the Valley of Salt victory. The 2 Samuel S03 dossier records the Samuel side (S2CL-03-018). Who won the battle and which number is right are debated; the differences themselves are established, and no harmonisation is asserted here (see §8).",
+      "assessment": "debated"
+    },
+    {
+      "id": "clm-1ch-07-017",
+      "claim": "David reigned over all Israel and executed judgment and justice among all his people.",
+      "evidence": "The stored KJV reads \"So David reigned over all Israel, and executed judgment and justice among all his people\"; the Hebrew agrees. The 2 Samuel S03 dossier records the same reign statement as established (S2CL-03-019).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-018",
+      "claim": "David's court: Joab son of Zeruiah over the host; Jehoshaphat son of Ahilud recorder; Zadok son of Ahitub and Abimelech son of Abiathar priests; Shavsha scribe; Benaiah son of Jehoiada over the Cherethites and the Pelethites; the sons of David chief about the king.",
+      "evidence": "The stored KJV reads \"And Joab the son of Zeruiah was over the host; and Jehoshaphat the son of Ahilud, recorder. And Zadok the son of Ahitub, and Abimelech the son of Abiathar, were the priests; and Shavsha was scribe; And Benaiah the son of Jehoiada was over the Cherethites and the Pelethites; and the sons of David were chief about the king\"; the Hebrew agrees. The Kerethites article records the guard as a royal body under Benaiah, distinct from the tribal militia and Joab's army.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-019",
+      "claim": "Samuel names the second priest Ahimelech son of Abiathar and the scribe Seraiah, against Chronicles' Abimelech and Shavsha.",
+      "evidence": "The stored KJV of 2 Samuel 8:17 reads \"And Zadok the son of Ahitub, and Ahimelech the son of Abiathar, were the priests; and Seraiah was the scribe\"; the Hebrew reads Ahimelech (אֲחִימֶלֶךְ) against Chronicles' Abimelech (אֲבִימֶלֶךְ), and Seraiah (שְׂרָיָה) against Shavsha (שַׁוְשָׁא). The name differences are the finding; which form is original is not asserted.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-020",
+      "claim": "Chronicles says the sons of David \"were chief about the king\"; Samuel's Hebrew says they were *kōhănîm* (priests), which the stored KJV renders \"chief rulers\" and the JPS 1917 renders \"chief ministers\".",
+      "evidence": "The stored KJV of 2 Samuel 8:18 reads \"and David's sons were chief rulers\"; the Hebrew there is *kōhănîm* (כֹּהֲנִים), and the JPS 1917 renders \"chief ministers\", while Chronicles' Hebrew is *hārî'shōnîm lĕyad hammelekh* (הָרִאשֹׁנִים לְיַד הַמֶּלֶךְ), \"chief about the king\". The 2 Samuel S03 dossier records the difference as probable with no reading preferred (S2CL-03-022); this dossier follows it.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-1ch-07-021",
+      "claim": "After this, Nahash king of the children of Ammon died and his son Hanun reigned in his stead; David sent messengers to comfort Hanun because his father had shewed kindness to David. The text never says what the kindness was.",
+      "evidence": "The stored KJV reads \"Now it came to pass after this, that Nahash the king of the children of Ammon died, and his son reigned in his stead\" (19:1) and \"And David said, I will shew kindness unto Hanun the son of Nahash, because his father shewed kindness to me\" (19:2); the Hebrew agrees. The Hanun article records that Nahash's kindness to David is undescribed, and that the suggestion it belongs to David's fugitive years is an inference, not a statement in the text. The 2 Samuel S04 dossier records the same (S2CL-04-001).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-022",
+      "claim": "The princes of the children of Ammon persuaded Hanun that David's servants had come to search, overthrow and spy out the land, not to honour his father.",
+      "evidence": "The stored KJV reads \"But the princes of the children of Ammon said to Hanun, Thinkest thou that David doth honour thy father, that he hath sent comforters unto thee? are not his servants come unto thee for to search, and to overthrow, and to spy out the land?\"; the Hebrew agrees. The 2 Samuel S04 dossier records the same suspicion in Samuel (S2CL-04-002).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-023",
+      "claim": "Hanun took David's servants, shaved them, cut off their garments in the midst hard by their buttocks, and sent them away.",
+      "evidence": "The stored KJV reads \"Wherefore Hanun took David's servants, and shaved them, and cut off their garments in the midst hard by their buttocks, and sent them away\"; the Hebrew reads \"shaved them\" (וַיְגַלְּחֵם) with no \"half\". The Hanun article records the insult and its force as a public humiliation.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-024",
+      "claim": "Samuel's account specifies that Hanun shaved off one half of the envoys' beards; Chronicles does not.",
+      "evidence": "The stored KJV of 2 Samuel 10:4 reads \"Wherefore Hanun took David's servants, and shaved off the one half of their beards, and cut off their garments in the middle, even to their buttocks, and sent them away\"; the Hebrew reads \"the half of their beards\" (אֶת-חֲצִי זְקָנָם). The Hanun article follows Samuel's \"half of each envoy's beard\". The difference is the finding.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-025",
+      "claim": "David sent to meet the shamed men and told them to tarry at Jericho until their beards were grown, and then return.",
+      "evidence": "The stored KJV reads \"Then there went certain, and told David how the men were served. And he sent to meet them: for the men were greatly ashamed. And the king said, Tarry at Jericho until your beards be grown, and then return\"; the Hebrew agrees. The 2 Samuel S04 dossier records the same in Samuel (S2CL-04-003).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-026",
+      "claim": "When the Ammonites saw they had made themselves odious to David, Hanun and the Ammonites sent a thousand talents of silver to hire chariots and horsemen out of Mesopotamia, Syriamaachah and Zobah.",
+      "evidence": "The stored KJV reads \"And when the children of Ammon saw that they had made themselves odious to David, Hanun and the children of Ammon sent a thousand talents of silver to hire them chariots and horsemen out of Mesopotamia, and out of Syriamaachah, and out of Zobah\"; the Hebrew agrees. The Hanun article reckons a thousand talents of silver at about 37 tons (34 metric tons); the Talent article reckons a talent at about 75 lb (34 kg).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-027",
+      "claim": "Samuel's account of the hiring gives no payment figure and no chariots: twenty thousand footmen of Beth-rehob and Zobah, a thousand men of Maacah, and twelve thousand men of Tob.",
+      "evidence": "The stored KJV of 2 Samuel 10:6 reads \"And when the children of Ammon saw that they stank before David, the children of Ammon sent and hired the Syrians of Bethrehob, and the Syrians of Zoba, twenty thousand footmen, and of king Maacah a thousand men, and of Ishtob twelve thousand men\"; the Hebrew agrees. The 2 Samuel S04 dossier records the Samuel side (S2CL-04-004). The differences — the payment, the chariots, the places named — are the finding.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-028",
+      "claim": "They hired thirty-two thousand chariots, with the king of Maachah and his people, who came and pitched before Medeba; and the Ammonites gathered from their cities and came to battle.",
+      "evidence": "The stored KJV reads \"So they hired thirty and two thousand chariots, and the king of Maachah and his people; who came and pitched before Medeba. And the children of Ammon gathered themselves together from their cities, and came to battle\"; the Hebrew agrees. The Hanun article records the same hiring and the camp before Medeba.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-029",
+      "claim": "When David heard, he sent Joab and all the host of the mighty men; the Ammonites came out and put the battle in array before the gate of the city, and the kings that had come were by themselves in the field.",
+      "evidence": "The stored KJV reads \"And when David heard of it, he sent Joab, and all the host of the mighty men\" (19:8) and \"And the children of Ammon came out, and put the battle in array before the gate of the city: and the kings that were come were by themselves in the field\" (19:9); the Hebrew agrees. The Joab article records the same deployment.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-030",
+      "claim": "Joab, seeing the battle set against him before and behind, chose the choice of Israel against the Syrians and gave the rest to Abishai against the Ammonites, with the pact that each would help the other if his front proved too strong.",
+      "evidence": "The stored KJV reads \"Now when Joab saw that the battle was set against him before and behind, he chose out of all the choice of Israel, and put them in array against the Syrians. And the rest of the people he delivered unto the hand of Abishai his brother, and they set themselves in array against the children of Ammon. And he said, If the Syrians be too strong for me, then thou shalt help me: but if the children of Ammon be too strong for thee, then I will help thee\" (19:10–12); the Hebrew agrees. The 2 Samuel S04 dossier records the same division in Samuel (S2CL-04-005).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-031",
+      "claim": "Joab's charge before the battle: \"Be of good courage, and let us behave ourselves valiantly for our people, and for the cities of our God: and let the LORD do that which is good in his sight.\"",
+      "evidence": "The stored KJV reads exactly as quoted; the Hebrew agrees. The Joab article records the same charge as Joab's words before the double battle.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-032",
+      "claim": "Joab and the people with him drew near to the Syrians, and the Syrians fled before him; when the Ammonites saw the Syrians fled, they likewise fled before Abishai and entered the city; then Joab came to Jerusalem.",
+      "evidence": "The stored KJV reads \"So Joab and the people that were with him drew nigh before the Syrians unto the battle; and they fled before him. And when the children of Ammon saw that the Syrians were fled, they likewise fled before Abishai his brother, and entered into the city. Then Joab came to Jerusalem\"; the Hebrew agrees. The 2 Samuel S04 dossier records the same first battle in Samuel (S2CL-04-006 is the second battle; the first is S2CL-04-005).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-033",
+      "claim": "When the Syrians saw they were put to the worse before Israel, they sent messengers and drew forth the Syrians beyond the river, and Shophach the captain of Hadarezer's host went before them.",
+      "evidence": "The stored KJV reads \"And when the Syrians saw that they were put to the worse before Israel, they sent messengers, and drew forth the Syrians that were beyond the river: and Shophach the captain of the host of Hadarezer went before them\"; the Hebrew reads the captain's name *Shophak* (שׁוֹפַךְ). The Hanun article records the same regrouping under Shobak, called Shophak in Chronicles.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-034",
+      "claim": "Samuel names the captain Shobach and the gathering place Helam; Chronicles names no place for the second battle.",
+      "evidence": "The stored KJV of 2 Samuel 10:16 reads \"And Hadarezer sent, and brought out the Syrians that were beyond the river: and they came to Helam; and Shobach the captain of the host of Hadarezer went before them\"; the Hebrew reads Shobach (שׁוֹבַךְ) and Helam (חֵילָם). The name difference and the absence of a place name in Chronicles are the finding.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-035",
+      "claim": "It was told David; he gathered all Israel, passed over Jordan, came upon them, and set the battle in array against them.",
+      "evidence": "The stored KJV reads \"And it was told David; and he gathered all Israel, and passed over Jordan, and came upon them, and set the battle in array against them. So when David had put the battle in array against the Syrians, they fought with him\"; the Hebrew agrees. The 2 Samuel S04 dossier records the same crossing in Samuel (S2CL-04-006).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-036",
+      "claim": "The Syrians fled before Israel, and David slew seven thousand men which fought in chariots and forty thousand footmen, and killed Shophach the captain of the host.",
+      "evidence": "The stored KJV reads \"But the Syrians fled before Israel; and David slew of the Syrians seven thousand men which fought in chariots, and forty thousand footmen, and killed Shophach the captain of the host\"; the Hebrew reads \"seven thousand chariots\" (שִׁבְעַת אֲלָפִים רֶכֶב) and \"forty thousand footmen\" (וְאַרְבָּעִים אֶלֶף אִישׁ רַגְלִי).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-037",
+      "claim": "Samuel's account gives seven hundred chariots and forty thousand horsemen for the same battle. The difference is commonly explained as arising in the copying of numbers.",
+      "evidence": "The stored KJV of 2 Samuel 10:18 reads \"And the Syrians fled before Israel; and David slew the men of seven hundred chariots of the Syrians, and forty thousand horsemen, and smote Shobach the captain of their host, who died there\"; the Hebrew reads \"seven hundred chariots\" (שְׁבַע מֵאוֹת רֶכֶב) and \"forty thousand horsemen\" (וְאַרְבָּעִים אֶלֶף פָּרָשִׁים), and the JPS 1917 renders \"seven hundred drivers of chariots\". The Hanun article records that the casualty figures differ between the two accounts, usually explained as arising in the copying of numbers. The difference is established; the copying explanation is the standard one, recorded as probable (see §8).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-038",
+      "claim": "When the servants of Hadarezer saw they were put to the worse before Israel, they made peace with David and became his servants, and the Syrians would help the Ammonites no more.",
+      "evidence": "The stored KJV reads \"And when the servants of Hadarezer saw that they were put to the worse before Israel, they made peace with David, and became his servants: neither would the Syrians help the children of Ammon any more\"; the Hebrew agrees. The 2 Samuel S04 dossier records the same peace in Samuel (S2CL-04-006).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-039",
+      "claim": "After the year was expired, at the time that kings go out to battle, Joab led forth the power of the army, wasted the country of the Ammonites, and came and besieged Rabbah; but David tarried at Jerusalem; and Joab smote Rabbah and destroyed it.",
+      "evidence": "The stored KJV reads \"And it came to pass, that after the year was expired, at the time that kings go out to battle, Joab led forth the power of the army, and wasted the country of the children of Ammon, and came and besieged Rabbah. But David tarried at Jerusalem. And Joab smote Rabbah, and destroyed it\"; the Hebrew agrees. The Rabbah article records the same siege and the city's position 22 miles east of the Jordan. Samuel's account spreads this campaign across 2 Samuel 11–12 with the Bathsheba and Uriah episode inside; Chronicles gives the campaign in three verses with no such episode, and none is imported here (see §3, §8).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-040",
+      "claim": "David took the crown of their king from off his head, found it to weigh a talent of gold, with precious stones in it, set it upon his own head, and brought also exceeding much spoil out of the city.",
+      "evidence": "The stored KJV reads \"And David took the crown of their king from off his head, and found it to weigh a talent of gold, and there were precious stones in it; and it was set upon David's head: and he brought also exceeding much spoil out of the city\"; the Hebrew agrees. The Talent article reckons a talent at about 75 lb (34 kg); the Rabbah article records the same crown and its weight.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-041",
+      "claim": "The Hebrew *malkām* can mean \"their king\" or be read as Milkom, the Ammonite god, so the crown may have come from an image of the god rather than from the king's head; the weight may favour the god-image reading, and there is no consensus.",
+      "evidence": "The Hebrew reads *malkām* (מַלְכָּם), and the JPS 1917 renders the verse \"the crown of Malcam\". The Rabbah article records that the Hebrew \"their king\" can also be read as Molek (Milkom), that some think the crown came from an image of the god, and that the weight may favour that view; the Hanun article records the same ambiguity. The 2 Samuel S04 dossier records the question as debated (S2CL-04-028).",
+      "assessment": "debated"
+    },
+    {
+      "id": "clm-1ch-07-042",
+      "claim": "David brought out the people that were in Rabbah and cut them with saws, harrows of iron and axes; even so dealt David with all the cities of the Ammonites; then David and all the people returned to Jerusalem.",
+      "evidence": "The stored KJV reads \"And he brought out the people that were in it, and cut them with saws, and with harrows of iron, and with axes. Even so dealt David with all the cities of the children of Ammon. And David and all the people returned to Jerusalem\"; the Hebrew agrees, and the JPS 1917 agrees with the older reading. The Rabbah, Hanun and Ammonites articles all record that the older translations read the verse as putting the people to death, while most modern versions read it as forced labour, and that the verse is textually difficult and debated. The 2 Samuel S04 dossier records the same for 2 Samuel 12:31 (S2CL-04-028). One textual difference is uncontested: Samuel adds \"and made them pass through the brick-kiln\", which Chronicles does not mention (stored KJV, 2 Samuel 12:31).",
+      "assessment": "debated"
+    },
+    {
+      "id": "clm-1ch-07-043",
+      "claim": "After this there arose war at Gezer with the Philistines, at which time Sibbechai the Hushathite slew Sippai, that was of the children of the giant, and they were subdued.",
+      "evidence": "The stored KJV reads \"And it came to pass after this, that there arose war at Gezer with the Philistines; at which time Sibbechai the Hushathite slew Sippai, that was of the children of the giant: and they were subdued\"; the Hebrew reads Sippai (סִפַּי) and Gezer (גֶּזֶר). The Giants article records the same battle among the four descendants of Rapha.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-044",
+      "claim": "Samuel places the first giant battle at Gob and names the victim Saph, and names four champions in all, where Chronicles names three: the Ishbi-benob episode — David waxing faint, Abishai's rescue, and the oath that David go out no more to battle — is absent from Chronicles.",
+      "evidence": "The stored KJV of 2 Samuel 21:15–18 reads \"Moreover the Philistines had yet war again with Israel; and David went down, and his servants with him, and fought against the Philistines: and David waxed faint. And Ishbibenob, which was of the sons of the giant, the weight of whose spear weighed three hundred shekels of brass in weight, he being girded with a new sword, thought to have slain David. But Abishai the son of Zeruiah succoured him, and smote the Philistine, and killed him. Then the men of David sware unto him, saying, Thou shalt go no more out with us to battle, that thou quench not the light of Israel. And it came to pass after this, that there was again a battle with the Philistines at Gob: then Sibbechai the Hushathite slew Saph, which was of the sons of the giant\"; the Hebrew reads Gob (גּוֹב) and Saph (סַף). The Rapha article records that \"Chronicles names only three of the four\". The 2 Samuel S08 dossier records the Samuel side (S2CL-08-014, 015). The differences and the omission are the finding.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-045",
+      "claim": "There was war again with the Philistines, and Elhanan the son of Jair slew Lahmi the brother of Goliath the Gittite, whose spear staff was like a weaver's beam.",
+      "evidence": "The stored KJV reads \"And there was war again with the Philistines; and Elhanan the son of Jair slew Lahmi the brother of Goliath the Gittite, whose spear staff was like a weaver's beam\"; the Hebrew reads \"Lahmi the brother of Goliath\" (אֶת-לַחְמִי אֲחִי גָּלְיָת הַגִּתִּי). The Giants article records the same reading.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-046",
+      "claim": "Chronicles' reading resolves the apparent contradiction in 2 Samuel 21:19, whose Hebrew says Elhanan slew \"Goliath the Gittite\" while the stored KJV of that verse reads \"the brother of Goliath the Gittite\", following Chronicles.",
+      "evidence": "The stored KJV of 2 Samuel 21:19 reads \"where Elhanan the son of Jaareoregim, a Bethlehemite, slew the brother of Goliath the Gittite, the staff of whose spear was like a weaver's beam\"; the Hebrew reads \"Goliath the Gittite\" (אֵת גָּלְיָת הַגִּתִּי), and the JPS 1917 renders \"Goliath the Gittite\". The Goliath article records the three explanations — copying in Samuel with Chronicles preserving the original sense, a second man named Goliath, or Elhanan as another name for David (little support) — and notes that many critical scholars hold 2 Samuel 21:19 preserves an older tradition in which Elhanan killed Goliath; the Giants article records the same division. The 2 Samuel S08 dossier records the Hebrew reading as established and the explanation as probable (S2CL-08-016, 017). This dossier states the Chronicles reading as a textual finding and does not choose between the explanations (see §8).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-047",
+      "claim": "Yet again there was war at Gath, where a man of great stature with twenty-four fingers and toes, six on each hand and six on each foot, son of the giant, defied Israel, and Jonathan son of Shimea, David's brother, slew him.",
+      "evidence": "The stored KJV reads \"And yet again there was war at Gath, where was a man of great stature, whose fingers and toes were four and twenty, six on each hand, and six on each foot and he also was the son of the giant\" (20:6) and \"But when he defied Israel, Jonathan the son of Shimea David's brother slew him\" (20:7); the Hebrew agrees, reading Jonathan son of Shimea (שִׁמְעָא) against Samuel's Shimeah (שִׁמְעָה). The stored KJV of 2 Samuel 21:20–21 reads \"that had on every hand six fingers, and on every foot six toes, four and twenty in number; and he also was born to the giant. And when he defied Israel, Jonathan the son of Shimeah the brother of David slew him\". The Giants article records the six-fingered man as polydactyly, a known human condition. The 2 Samuel S08 dossier records the same battle in Samuel (S2CL-08-018).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-048",
+      "claim": "\"These were born unto the giant in Gath; and they fell by the hand of David, and by the hand of his servants.\"",
+      "evidence": "The stored KJV reads exactly as quoted; the Hebrew agrees. The stored KJV of 2 Samuel 21:22 reads \"These four were born to the giant in Gath, and fell by the hand of David, and by the hand of his servants\" — Chronicles names three where Samuel names four (see 1CCL-07-044).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-07-049",
+      "claim": "The \"giant\" of 20:4–8 is Hebrew *hārāpâ*, \"the Rapha\", and whether Rapha was an individual ancestor of the champions or a collective name connected with the Rephaim is debated.",
+      "evidence": "The Hebrew reads *hārāpâ* (הָרָפָא), \"the Rapha\", with the definite article. The Rapha article records that Rapha was the forebear of the four Philistine champions and that the individual-ancestor reading against the collective name connected with the Rephaim is debated; the Giants article records the same debate. The 2 Samuel S08 dossier records the question as debated (S2CL-08-019).",
+      "assessment": "debated"
+    },
+    {
+      "id": "clm-1ch-07-050",
+      "claim": "The conventional setting of the wars is the reign of David, c. 1010–970 BC; this is traditional, not established, and the category's date is `unknown`.",
+      "evidence": "The David article gives the conventional dating of the reign as c. 1010–970 BC; the 2 Samuel S03 dossier records it as traditional (S2CL-03-012). The text itself gives no absolute date; its own markers are \"after this\" (18:1; 19:1) and \"after the year was expired, at the time that kings go out to battle\" (20:1).",
+      "assessment": "traditional"
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-1ch-07-001",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 8,
+      "startVerse": 1,
+      "endChapter": 8,
+      "endVerse": 18,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Samuel's summary of the same wars — the Philistines, Moab, Zobah, Damascus, Edom and the court list — told with different figures and names in places; the two accounts are read side by side, not merged."
+    },
+    {
+      "id": "conn-1ch-07-002",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 10,
+      "startVerse": 1,
+      "endChapter": 10,
+      "endVerse": 19,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Samuel's telling of the Ammonite war — the insulted embassy, the hired Arameans, the double battle, the regrouping at Helam and the peace — the same war Chronicles tells in chapter 19."
+    },
+    {
+      "id": "conn-1ch-07-003",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 12,
+      "startVerse": 26,
+      "endChapter": 12,
+      "endVerse": 31,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Samuel's telling of the fall of Rabbah: Joab takes the royal city and the city of waters, David takes the city and the crown, and the people are put under saws and harrows; Chronicles tells the same fall in three verses."
+    },
+    {
+      "id": "conn-1ch-07-004",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 21,
+      "startVerse": 15,
+      "endChapter": 21,
+      "endVerse": 22,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Samuel's four battles with the descendants of the giant, including the Ishbi-benob episode and the Elhanan crux; Chronicles tells three of the four."
+    },
+    {
+      "id": "conn-1ch-07-005",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 11,
+      "startVerse": 1,
+      "endChapter": 11,
+      "endVerse": 1,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The same campaign opening — \"at the time when kings go forth to battle\" — as the Rabbah campaign in Chronicles, whose account leaves out the story Samuel tells next."
+    },
+    {
+      "id": "conn-1ch-07-006",
+      "book": "1 Samuel",
+      "bookId": "1-samuel",
+      "startChapter": 17,
+      "startVerse": 4,
+      "endChapter": 17,
+      "endVerse": 51,
+      "type": "background",
+      "confidence": "probable",
+      "note": "David's combat with Goliath of Gath, the deed against which Elhanan's slaying of Lahmi the brother of Goliath is measured."
+    },
+    {
+      "id": "conn-1ch-07-007",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 14,
+      "startVerse": 8,
+      "endChapter": 14,
+      "endVerse": 17,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The earlier Philistine wars in Chronicles — Baal-perazim and the second battle to Gezer — before the taking of Gath."
+    },
+    {
+      "id": "conn-1ch-07-008",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 5,
+      "startVerse": 17,
+      "endChapter": 5,
+      "endVerse": 25,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The earlier Philistine wars in Samuel — Baal-perazim, the mulberry trees, the pursuit to Gezer — the campaigns the taking of Gath completes."
+    },
+    {
+      "id": "conn-1ch-07-009",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 17,
+      "startVerse": 10,
+      "endChapter": 17,
+      "endVerse": 10,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "The promise given before the wars — \"I will subdue all thine enemies\" — which the campaigns of the next three chapters fulfil in the narrative's order."
+    },
+    {
+      "id": "conn-1ch-07-010",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 22,
+      "startVerse": 8,
+      "endChapter": 22,
+      "endVerse": 10,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The wars as the reason David may not build the house: he has shed blood abundantly and made great wars, so the building falls to Solomon, a man of rest."
+    },
+    {
+      "id": "conn-1ch-07-011",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 26,
+      "startVerse": 26,
+      "endChapter": 26,
+      "endVerse": 28,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The spoils of the wars, dedicated by Samuel, Saul, Abner and Joab, kept for the maintenance of the house of the LORD."
+    },
+    {
+      "id": "conn-1ch-07-012",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 23,
+      "startVerse": 24,
+      "endChapter": 23,
+      "endVerse": 24,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Elhanan son of Dodo of Bethlehem among the Thirty — the mighty-men list names an Elhanan with a different patronymic from the son of Jair in the giant battle."
+    },
+    {
+      "id": "conn-1ch-07-013",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 11,
+      "startVerse": 26,
+      "endChapter": 11,
+      "endVerse": 26,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Chronicles' own mighty-men list names Elhanan son of Dodo of Bethlehem — the same name, a different father, from the Elhanan son of Jair who slew Lahmi."
+    },
+    {
+      "id": "conn-1ch-07-014",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 2,
+      "startVerse": 10,
+      "endChapter": 2,
+      "endVerse": 21,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The Rephaim, the Emim and the Zamzummim — the ancient peoples of great size from whom the giants of Gath descend, in the text's own genealogy of the land. Targets Deut 2:10–11, 20–21."
+    },
+    {
+      "id": "conn-1ch-07-015",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 3,
+      "startVerse": 11,
+      "endChapter": 3,
+      "endVerse": 11,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The bed of Og king of Bashan, nine cubits long and four wide, kept at Rabbah — the city Joab besieges."
+    },
+    {
+      "id": "conn-1ch-07-016",
+      "book": "Joshua",
+      "bookId": "joshua",
+      "startChapter": 11,
+      "startVerse": 21,
+      "endChapter": 11,
+      "endVerse": 22,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The Anakim cut off from the hill country, left only in Gaza, Gath and Ashdod — the remnant from which the giants of Gath come."
+    },
+    {
+      "id": "conn-1ch-07-017",
+      "book": "Genesis",
+      "bookId": "genesis",
+      "startChapter": 14,
+      "startVerse": 5,
+      "endChapter": 14,
+      "endVerse": 5,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The Rephaim smitten at Ashteroth Karnaim in the days of Abraham — the earliest mention of the people the giants belong to."
+    },
+    {
+      "id": "conn-1ch-07-018",
+      "book": "Psalms",
+      "bookId": "psalms",
+      "startChapter": 60,
+      "startVerse": 1,
+      "endChapter": 60,
+      "endVerse": 12,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The psalm whose heading links it to the war with Aram-naharaim and Aram-zobah and to Joab's victory in the valley of salt — the same victory the narratives credit to David and to Abishai, with twelve thousand men against eighteen thousand."
+    },
+    {
+      "id": "conn-1ch-07-019",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 11,
+      "startVerse": 23,
+      "endChapter": 11,
+      "endVerse": 25,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Rezon, an officer of Hadarezer who fled after the defeat, seizes Damascus and founds its kingdom — the Aramean power that outlives David's victory."
+    },
+    {
+      "id": "conn-1ch-07-020",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 17,
+      "startVerse": 27,
+      "endChapter": 17,
+      "endVerse": 29,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Shobi son of Nahash of Rabbah brings beds, basins and food to David at Mahanaim — the Ammonite king's son on David's side after the war."
+    },
+    {
+      "id": "conn-1ch-07-021",
+      "book": "Amos",
+      "bookId": "amos",
+      "startChapter": 1,
+      "startVerse": 13,
+      "endChapter": 1,
+      "endVerse": 15,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "The oracle against Ammon: fire on the wall of Rabbah, the king and his princes into exile."
+    },
+    {
+      "id": "conn-1ch-07-022",
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "startChapter": 49,
+      "startVerse": 1,
+      "endChapter": 49,
+      "endVerse": 6,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "The oracle against the Ammonites and Rabbah: the city desolate, then restored — the end of the kingdom David subdued."
+    },
+    {
+      "id": "conn-1ch-07-023",
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "startChapter": 25,
+      "startVerse": 1,
+      "endChapter": 25,
+      "endVerse": 7,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "The oracle against Ammon for rejoicing over Israel's ruin: the Ammonites given to the men of the east."
+    },
+    {
+      "id": "conn-1ch-07-024",
+      "book": "Genesis",
+      "bookId": "genesis",
+      "startChapter": 15,
+      "startVerse": 18,
+      "endChapter": 15,
+      "endVerse": 18,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "The promise of the land from the river of Egypt to the great river Euphrates — the boundary David's wars reach at Hadarezer's defeat."
+    }
+  ],
+  "relatedEvents": [],
+  "sources": [
+    "source-mechon-mamre-1-chronicles-masoretic-text",
+    "source-biblicaltraining-hanun",
+    "source-biblicaltraining-ammonites",
+    "source-biblicaltraining-rabbah",
+    "source-biblicaltraining-giants",
+    "source-biblicaltraining-goliath",
+    "source-biblicaltraining-rapha",
+    "source-biblicaltraining-joab",
+    "source-biblicaltraining-gath",
+    "source-biblicaltraining-damascus",
+    "source-biblicaltraining-talent",
+    "source-biblicaltraining-kerethites",
+    "source-biblicaltraining-david",
+    "source-moab-encyclopaedia-judaica",
+    "source-wikipedia-edom"
+  ],
+  "review": {
+    "author": "Gnosis 1 Chronicles research handoff (AI-assisted)",
+    "reviewer": "Author-side preflight only; independent Muse QA pending",
+    "lastReviewed": "2026-11-28",
+    "checklistVersion": "standards-1.1-section-14",
+    "notes": "Proposed unpublished 1 Chronicles category; independent QA pending. Seventh 1 Chronicles category; no shared-file change (the \"1-chronicles\" era-enum append rode with S01). S07 sources[] carries fifteen entries (all verified in the live registry): 1CNN-S07 Mechon Mamre 1 Chr 18-20 and 2 Sam 8, 10, 21, Hebrew + JPS 1917 read in full -> source-mechon-mamre-1-chronicles-masoretic-text; source-biblicaltraining-hanun; source-biblicaltraining-ammonites; source-biblicaltraining-rabbah; source-biblicaltraining-giants; source-biblicaltraining-goliath; source-biblicaltraining-rapha; source-biblicaltraining-joab; source-biblicaltraining-gath; source-biblicaltraining-damascus; source-biblicaltraining-talent; source-biblicaltraining-kerethites; source-biblicaltraining-david; source-moab-encyclopaedia-judaica; source-wikipedia-edom. Zero are newly cited by this category: every one of the fifteen was already cited by a published category on base (Mechon Mamre 1 Chronicles 6 prior files; Hanun 1; Ammonites 2; Rabbah 1; Giants 1; Goliath 2; Rapha 1; Joab 3; Gath 3; Damascus 1; Talent 1; Kerethites 2; David 13; MOAB 3; Edom 2 — counts from category + event + book JSONs on base; dev-opt-in source count is arbiter and agrees: 405->405). Excluded from sources[] by the section-location rule: source-biblicaltraining-philistines, source-mesha-stele and source-bible-odyssey-syria (all §12-table-only: no §9 Source IDs cell, no appendix footnote key). The BiblicalTraining \"Hadadezer\" article was read in full live in this dossier (146 lines) but is NOT cited as a source under the dossier's single-provisional-ID scheme; its unique points are recorded in the Dossier notes for a later worker, and its name appears in claim/evidence text only where the dossier itself uses it. The §12 Needs-checking section is explicitly empty: no needs-checking source is cited in this dossier. No §9 cell or appendix footnote separately requires source-mechon-mamre-2-samuel-masoretic-text: all 50 §9 rows cite the single provisional ID 1CNN-S07, which maps to the Mechon Mamre 1 Chronicles entry per the dispatch; the 2 Sam 8/10/21 reads are part of that ID's verification basis. primaryScripture is the full range 18:1-20:8 (span 2, exactly three chapters); fullRange is 18:1-20:8. The proposal's \"18:1-20:21\" is a typo (chapter 20 has 8 verses); the dossier corrects it throughout and the build uses 20:8. D-S07-1 applied: quotation restorations \"And he smote Moab; ...\" (18:2), \"Moreover Abishai the son of Zeruiah slew...\" (18:12) x2, \"And David gat him a name...\" (2 Sam 8:13) x2. Claim 1CCL-07-050 (the conventional dating c. 1010-970 BC) is traditional; the category's date is unknown. The Mechon Mamre Hebrew for 1 Chr 18-20 was read in full (Hebrew + JPS 1917); the chs. 7-9, 13-16 Hebrew-read gap does not apply to S07. Connection book names follow the published convention: the dossier's \"Psalm 60\" target is the canonical \"Psalms\" (bookId \"psalms\"); note text stays verbatim. Connection 1CCO-07-014 (Deuteronomy 2:10-21) is the encompassing range with the exact \"Targets Deut 2:10-11, 20-21.\" sentence, per the 1 Kings S08 rule as applied in the dossier itself. Dossier-form cross-references in evidence (S2CL-03/04/08-NNN) are kept verbatim per the S02/S03/S05/S06 precedent; the 2 Samuel S04 reuse explicitly excludes the Bathsheba and Uriah material (2 Sam 11-12), which is absent from Chronicles and is not imported (1CCL-07-039). JPS 1917 is quoted only where the dossier attributes it as JPS in the same line (1CCL-07-007, 020, 037, 041, 046). No licensed-translation text anywhere in this category. No editorialOverride."
+  }
+}
