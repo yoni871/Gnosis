@@ -1,0 +1,469 @@
+{
+  "id": "category-1-chronicles-covenant-with-david",
+  "title": "Covenant with David",
+  "category": "category",
+  "orphan": true,
+  "era": "1-chronicles",
+  "status": "in-review",
+  "primaryScripture": {
+    "book": "1 Chronicles",
+    "bookId": "1-chronicles",
+    "startChapter": 17,
+    "startVerse": 1,
+    "endChapter": 17,
+    "endVerse": 27
+  },
+  "fullRange": {
+    "book": "1 Chronicles",
+    "bookId": "1-chronicles",
+    "startChapter": 17,
+    "startVerse": 1,
+    "endChapter": 17,
+    "endVerse": 27
+  },
+  "date": {
+    "type": "unknown",
+    "label": "Undated 1 Chronicles narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "locations": [],
+  "topics": [],
+  "claims": [
+    {
+      "id": "clm-1ch-06-001",
+      "claim": "David sits in his house, and says to Nathan the prophet, \"Lo, I dwell in an house of cedars, but the ark of the covenant of the LORD remaineth under curtains.\" The cedar house is the palace Hiram of Tyre built with timber, masons, and carpenters (14:1); the ark stands in the tent David pitched for it (15:1; 16:1).",
+      "evidence": "Stored KJV read in full; Hebrew + JPS 1917 read in full, Mechon Mamre (source-mechon-mamre-1-chronicles-masoretic-text).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-06-002",
+      "claim": "Nathan first answers, \"Do all that is in thine heart; for God is with thee.\" \"And it came to pass the same night, that the word of God came to Nathan, saying,\" — the prophet's first word is corrected the same night.",
+      "evidence": "Stored KJV read in full; Hebrew + JPS 1917 read in full, Mechon Mamre; BiblicalTraining, \"Nathan,\" read in full (lines 0–177).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-06-003",
+      "claim": "The LORD refuses the building: \"Thou shalt not build me an house to dwell in: For I have not dwelt in an house since the day that I brought up Israel unto this day; but have gone from tent to tent, and from one tabernacle to another.\" No judge was ever asked, \"Why have ye not built me an house of cedars?\"",
+      "evidence": "Stored KJV read in full; Hebrew + JPS 1917 read in full, Mechon Mamre.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-06-004",
+      "claim": "The oracle rehearses God's acts: \"I took thee from the sheepcote, even from following the sheep, that thou shouldest be ruler over my people Israel: And I have been with thee whithersoever thou hast walked, and have cut off all thine enemies from before thee, and have made thee a name like the name of the great men that are in the earth.\"",
+      "evidence": "Stored KJV read in full; Hebrew + JPS 1917 read in full, Mechon Mamre.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-06-005",
+      "claim": "Israel will be planted and moved no more: \"neither shall the children of wickedness waste them any more, as at the beginning,\" and \"since the time that I commanded judges to be over my people Israel. Moreover I will subdue all thine enemies.\"",
+      "evidence": "Stored KJV read in full; Hebrew + JPS 1917 read in full, Mechon Mamre.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-06-006",
+      "claim": "The turn on the word house: \"Furthermore I tell thee that the LORD will build thee an house.\" David offers God a house of timber; God answers with a house of sons — a dynasty.",
+      "evidence": "Stored KJV read in full; Hebrew + JPS 1917 read in full, Mechon Mamre; BiblicalTraining, \"Nathan,\" read in full (the dynasty sense of house here is the article's gloss, paraphrased in the claim).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-06-007",
+      "claim": "\"And it shall come to pass, when thy days be expired that thou must go to be with thy fathers, that I will raise up thy seed after thee, which shall be of thy sons; and I will establish his kingdom.\" The seed is unnamed in this chapter and is \"of thy sons\" — one among many.",
+      "evidence": "Stored KJV read in full; Hebrew + JPS 1917 read in full, Mechon Mamre.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-06-008",
+      "claim": "\"He shall build me an house, and I will stablish his throne for ever.\" The son builds the house David may not build; the throne stands for ever.",
+      "evidence": "Stored KJV read in full; Hebrew + JPS 1917 read in full, Mechon Mamre.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-06-009",
+      "claim": "\"I will be his father, and he shall be my son: and I will not take my mercy away from him, as I took it from him that was before thee.\" The Hebrew word for mercy is *hesed*, loyal, covenant-keeping kindness.",
+      "evidence": "Stored KJV read in full; Hebrew + JPS 1917 read in full, Mechon Mamre (Hebrew *vehasdi*).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-06-010",
+      "claim": "Chronicles omits the chastening clause. Samuel's oracle says, \"If he commit iniquity, I will chasten him with the rod of men, and with the stripes of the children of men,\" before adding, \"But my mercy shall not depart away from him, as I took it from Saul, whom I put away before thee.\" In Chronicles the mercy of 17:13 stands without the rod, and the predecessor is unnamed (\"him that was before thee\").",
+      "evidence": "Stored KJV 1 Chr 17 and stored KJV 2 Sam 7 (29 vv, 0 diffs) set side by side; Hebrew + JPS 1917 read in full for both chapters, Mechon Mamre.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-06-011",
+      "claim": "\"But I will settle him in mine house and in my kingdom for ever: and his throne shall be established for evermore.\" Samuel says instead, \"And thine house and thy kingdom shall be established for ever before thee: thy throne shall be established for ever.\" The son is settled in God's house and kingdom, not David's; the before thee is gone.",
+      "evidence": "Stored KJV 1 Chr 17 and stored KJV 2 Sam 7 set side by side; Hebrew + JPS 1917 read in full for both chapters, Mechon Mamre.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-06-012",
+      "claim": "\"According to all these words, and according to all this vision, so did Nathan speak unto David.\" The report verse is word-for-word identical to 2 Samuel 7:17.",
+      "evidence": "Stored KJV read in full; Hebrew + JPS 1917 read in full, Mechon Mamre; stored KJV 2 Sam 7:17.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-06-013",
+      "claim": "David sits before the LORD and says, \"Who am I, O LORD God, and what is mine house, that thou hast brought me hitherto?\"",
+      "evidence": "Stored KJV read in full; Hebrew + JPS 1917 read in full, Mechon Mamre.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-06-014",
+      "claim": "The line is difficult and the renderings differ. The KJV of 17:17 reads, \"...thou hast also spoken of thy servant's house for a great while to come, and hast regarded me according to the estate of a man of high degree, O LORD God.\" The JPS 1917 English renders the same Hebrew, \"and hast regarded me after the manner of a man of high degree, O LORD God\" (JPS 1917, explicitly attributed). The Hebrew reads *ketor ha-adam hamma'alah*; Samuel's parallel line reads differently again — \"And is this the manner of man, O Lord GOD?\" (2 Sam 7:19; Hebrew *torat ha-adam*). The sense is debated, not settled here.",
+      "evidence": "Stored KJV read in full; Hebrew + JPS 1917 read in full for both chapters, Mechon Mamre; stored KJV 2 Sam 7:19.",
+      "assessment": "debated"
+    },
+    {
+      "id": "clm-1ch-06-015",
+      "claim": "\"What can David speak more to thee for the honour of thy servant? for thou knowest thy servant. O LORD, for thy servant's sake, and according to thine own heart, hast thou done all this greatness, in making known all these great things.\"",
+      "evidence": "Stored KJV read in full; Hebrew + JPS 1917 read in full, Mechon Mamre.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-06-016",
+      "claim": "\"O LORD, there is none like thee, neither is there any God beside thee, according to all that we have heard with our ears.\"",
+      "evidence": "Stored KJV read in full; Hebrew + JPS 1917 read in full, Mechon Mamre.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-06-017",
+      "claim": "\"And what one nation in the earth is like thy people Israel, whom God went to redeem to be his own people, to make thee a name of greatness and terribleness, by driving out nations from before thy people, whom thou hast redeemed out of Egypt? For thy people Israel didst thou make thine own people for ever; and thou, LORD, becamest their God.\"",
+      "evidence": "Stored KJV read in full; Hebrew + JPS 1917 read in full, Mechon Mamre.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-06-018",
+      "claim": "\"Therefore now, LORD, let the thing that thou hast spoken concerning thy servant and concerning his house be established for ever, and do as thou hast said. Let it even be established, that thy name may be magnified for ever, saying, The LORD of hosts is the God of Israel, even a God to Israel: and let the house of David thy servant be established before thee.\"",
+      "evidence": "Stored KJV read in full; Hebrew + JPS 1917 read in full, Mechon Mamre.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-06-019",
+      "claim": "The prayer is grounded in the promise: \"For thou, O my God, hast told thy servant that thou wilt build him an house: therefore thy servant hath found in his heart to pray before thee. And now, LORD, thou art God, and hast promised this goodness unto thy servant: Now therefore let it please thee to bless the house of thy servant, that it may be before thee for ever: for thou blessest, O LORD, and it shall be blessed for ever.\"",
+      "evidence": "Stored KJV read in full; Hebrew + JPS 1917 read in full, Mechon Mamre.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-06-020",
+      "claim": "The refusal differs in form: Chronicles states it — \"Thou shalt not build me an house to dwell in\" — while Samuel asks it — \"Shalt thou build me an house for me to dwell in?\"",
+      "evidence": "Stored KJV 1 Chr 17 and stored KJV 2 Sam 7 set side by side.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-06-021",
+      "claim": "Chronicles asks whether God spoke \"to any of the judges of Israel... Why have ye not built me an house of cedars?\"; Samuel asks whether he spoke \"with any of the tribes of Israel... Why build ye not me an house of cedar?\" Judges against tribes; house of cedars against house of cedar.",
+      "evidence": "Stored KJV 1 Chr 17 and stored KJV 2 Sam 7 set side by side.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-06-022",
+      "claim": "Chronicles: \"I will raise up thy seed after thee, which shall be of thy sons\"; Samuel: \"I will set up thy seed after thee, which shall proceed out of thy bowels.\" Raise up against set up; of thy sons against out of thy bowels.",
+      "evidence": "Stored KJV 1 Chr 17 and stored KJV 2 Sam 7 set side by side.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-06-023",
+      "claim": "Chronicles: \"He shall build me an house, and I will stablish his throne for ever\"; Samuel: \"He shall build an house for my name, and I will stablish the throne of his kingdom for ever.\" Chronicles omits for my name and says his throne where Samuel says the throne of his kingdom.",
+      "evidence": "Stored KJV 1 Chr 17 and stored KJV 2 Sam 7 set side by side.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-06-024",
+      "claim": "Chronicles omits the rest clause of 2 Samuel 7:1 (\"the LORD had given him rest round about from all his enemies\") and supplies subduing instead: \"Moreover I will subdue all thine enemies. Furthermore I tell thee that the LORD will build thee an house.\" Samuel says, \"and have caused thee to rest from all thine enemies. Also the LORD telleth thee that he will make thee an house.\" Subdue against rest; will build against will make.",
+      "evidence": "Stored KJV 1 Chr 17 and stored KJV 2 Sam 7 set side by side.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-06-025",
+      "claim": "The Hebrew word for covenant, *berit*, does not occur anywhere in 1 Chronicles 17 — nor in 2 Samuel 7. The promise is called a covenant only in later exposition (2 Sam 23:5; Ps 89; Ps 132). The chapter is the Davidic covenant by reception, not by its own vocabulary.",
+      "evidence": "Hebrew text read in full, Mechon Mamre; Grisanti, \"The Davidic Covenant\" (TMSJ 10.2, 1999), pp. 233–237 read in this dossier; reuse `S2CL-03-008` (established).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-06-026",
+      "claim": "The promise is best read as a royal grant: a gift of dynasty bestowed for loyal service already shown, with the obligation falling on the giver and the father-son language serving as the judicial basis of the gift. The grant reading is a scholarly thesis, contested on structure, language, and unconditionality; the text itself states the promise without naming its legal form.",
+      "evidence": "Weinfeld, \"The Covenant of Grant\" (JAOS 90.2, 1970), read in full by the 2 Samuel S03 worker; Grisanti, \"The Davidic Covenant,\" pp. 233–237 read in this dossier; reuse `S2CL-03-009` (probable) and `S2CL-03-010` (debated).",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-1ch-06-027",
+      "claim": "Chronicles' oracle states no condition, yet the same book attaches one in the charge: \"Moreover I will establish his kingdom for ever, if he be constant to do my commandments and my judgments, as at this day\" (28:7). The book holds both the unconditional oracle and the conditional charge, and neither cancels the other. Whether they conflict is debated.",
+      "evidence": "Stored KJV ch. 17 and ch. 28 read in full in the read record; Bible Odyssey, \"Covenant in the Hebrew Bible,\" read in full; reuse `S2CL-03-011` (probable).",
+      "assessment": "debated"
+    },
+    {
+      "id": "clm-1ch-06-028",
+      "claim": "The house in three dwellings: the ark's tent — David \"prepared a place for the ark of God, and pitched for it a tent\" (15:1), and the ark was set \"in the midst of the tent that David had pitched for it\" (16:1); the tabernacle at Gibeon — Zadok and the priests served \"before the tabernacle of the LORD in the high place that was at Gibeon\" (16:39), where the tabernacle Moses made \"were at that season in the high place at Gibeon\" (21:29); and the house to be built (17:12), whose site is fixed later (22:1).",
+      "evidence": "Stored KJV chs. 15, 16, 17, 21, 22 read in full in the read record.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-06-029",
+      "claim": "The phrase for ever sounds seven times in the chapter: 17:12, 14 (twice, once in the form for evermore), 22, 23, 24, 27. The promise's duration is its refrain.",
+      "evidence": "Stored KJV ch. 17 read in full; count verified by script from the stored text.",
+      "assessment": "established"
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-1ch-06-001",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 7,
+      "startVerse": 1,
+      "endChapter": 7,
+      "endVerse": 29,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Nathan brings David the same oracle in Samuel's telling: the cedar house, the ark under curtains, the refusal, the promise of a house, the seed who builds, and the prayer. The two tellings agree on the shape and differ in the wording at almost every joint — above all in the chastening of the son, which Samuel states and Chronicles omits. Targets 2 Samuel 7:1–3, 4–17, 18–29."
+    },
+    {
+      "id": "conn-1ch-06-002",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 23,
+      "startVerse": 5,
+      "endChapter": 23,
+      "endVerse": 5,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "In his last words David looks back on the promise and names it what the oracle itself never calls it: an everlasting covenant, ordered in all things and sure. The name the promise carries in the tradition comes from here, not from the oracle. Targets 2 Samuel 23:5."
+    },
+    {
+      "id": "conn-1ch-06-003",
+      "book": "Psalms",
+      "bookId": "psalms",
+      "startChapter": 89,
+      "startVerse": 1,
+      "endChapter": 89,
+      "endVerse": 52,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "The psalm first praises the covenant with David and then laments that God seems to have rejected his anointed and cast his throne to the ground. The promise and its apparent failure are held together in one song, and the lament is part of the promise's reception, not a refutation of it. Targets Psalm 89:3–4, 28–37, 38–51."
+    },
+    {
+      "id": "conn-1ch-06-004",
+      "book": "Psalms",
+      "bookId": "psalms",
+      "startChapter": 132,
+      "startVerse": 1,
+      "endChapter": 132,
+      "endVerse": 18,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "The psalm recalls the oath sworn to David and states the condition the oracle leaves out: if his children keep the covenant, their children shall sit on his throne for evermore. The oath and the condition stand side by side in the tradition. Targets Psalm 132:11–12."
+    },
+    {
+      "id": "conn-1ch-06-005",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 22,
+      "startVerse": 8,
+      "endChapter": 22,
+      "endVerse": 10,
+      "type": "background",
+      "confidence": "probable",
+      "note": "David tells Solomon why he may not build: he has shed blood abundantly and made great wars, so the house falls to a son who shall be a man of rest. Here, for the first time, the unnamed seed of the oracle is named Solomon, and the builder is fixed. Targets 1 Chronicles 22:8–10."
+    },
+    {
+      "id": "conn-1ch-06-006",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 28,
+      "startVerse": 2,
+      "endChapter": 28,
+      "endVerse": 7,
+      "type": "background",
+      "confidence": "probable",
+      "note": "In the assembly David repeats the promise with Solomon's name attached and adds the condition the oracle never states: the kingdom shall be established for ever, if he be constant to do the commandments. The same book holds the unconditional oracle and the conditional charge. Targets 1 Chronicles 28:6–7."
+    },
+    {
+      "id": "conn-1ch-06-007",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 2,
+      "startVerse": 4,
+      "endChapter": 2,
+      "endVerse": 4,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "David's deathbed charge states the dynasty conditionally: if his children take heed to their way, there shall not fail a man on the throne of Israel. The condition stands against the oracle's unconditional wording, and the book of Kings carries the tension forward. Targets 1 Kings 2:4."
+    },
+    {
+      "id": "conn-1ch-06-008",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 16,
+      "startVerse": 1,
+      "endChapter": 16,
+      "endVerse": 1,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The ark was brought and set in the midst of the tent that David had pitched for it. This is the tent of the oracle's opening verse — the ark under curtains while David sits in cedar. Targets 1 Chronicles 16:1."
+    },
+    {
+      "id": "conn-1ch-06-009",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 16,
+      "startVerse": 39,
+      "endChapter": 16,
+      "endVerse": 39,
+      "type": "background",
+      "confidence": "probable",
+      "note": "While the ark stood in David's tent, Zadok and the priests served before the tabernacle of the LORD in the high place at Gibeon. The book keeps two sanctuaries through David's reign: the ark in a tent, the altar at Gibeon. Targets 1 Chronicles 16:39."
+    },
+    {
+      "id": "conn-1ch-06-010",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 22,
+      "startVerse": 1,
+      "endChapter": 22,
+      "endVerse": 1,
+      "type": "background",
+      "confidence": "probable",
+      "note": "After the plague stays its hand at Ornan's threshing-floor, David names the place: this is the house of the LORD God, and this is the altar of the burnt offering for Israel. The house the oracle promised, unnamed as to place, finds its site here. Targets 1 Chronicles 22:1."
+    },
+    {
+      "id": "conn-1ch-06-011",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 8,
+      "startVerse": 15,
+      "endChapter": 8,
+      "endVerse": 21,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "At the dedication of the temple Solomon recalls the promise in his own words: the LORD spoke it with his mouth and has fulfilled it with his hand, and the son sits on the throne of David his father and has built a house for the name of the LORD. The oracle's seed is read inside the story as Solomon. Targets 1 Kings 8:15–20."
+    },
+    {
+      "id": "conn-1ch-06-012",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 6,
+      "startVerse": 4,
+      "endChapter": 6,
+      "endVerse": 11,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "The Chronicler tells the dedication in his own voice, and Solomon again traces the house to the promise spoken to David: his father meant to build it, the LORD chose the son to build it instead, and the son has built it and sits on the throne. Targets 2 Chronicles 6:7–10."
+    },
+    {
+      "id": "conn-1ch-06-013",
+      "book": "Genesis",
+      "bookId": "genesis",
+      "startChapter": 49,
+      "startVerse": 8,
+      "endChapter": 49,
+      "endVerse": 12,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "The blessing of Judah speaks of a sceptre that shall not depart from Judah, nor a lawgiver from between his feet. The promise of a throne for ever to a son of Judah stands in the line of that blessing, and the oracle's seed belongs to the tribe the blessing names. Targets Genesis 49:8–10."
+    },
+    {
+      "id": "conn-1ch-06-014",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 12,
+      "startVerse": 1,
+      "endChapter": 12,
+      "endVerse": 14,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The law of the chosen place says the LORD will choose a place out of all the tribes to put his name there, and there Israel shall bring its offerings. The house the seed shall build is the house of that place, chosen by God and not by David. Targets Deuteronomy 12:5, 11."
+    },
+    {
+      "id": "conn-1ch-06-015",
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "startChapter": 33,
+      "startVerse": 14,
+      "endChapter": 33,
+      "endVerse": 26,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "After the throne has fallen, the prophet says the LORD will raise up a righteous Branch for David, and that the covenant with David stands as surely as the covenant with day and night. The promise outlives the kingdom that first carried it. Targets Jeremiah 33:15, 17, 20–21."
+    },
+    {
+      "id": "conn-1ch-06-016",
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "startChapter": 9,
+      "startVerse": 6,
+      "endChapter": 9,
+      "endVerse": 7,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "A child is born, the government shall be upon his shoulder, and of the increase of his government and peace there shall be no end, upon the throne of David. The oracle's throne for ever is carried forward into the prophet's hope. Targets Isaiah 9:6–7."
+    },
+    {
+      "id": "conn-1ch-06-017",
+      "book": "Luke",
+      "bookId": "luke",
+      "startChapter": 1,
+      "startVerse": 32,
+      "endChapter": 1,
+      "endVerse": 33,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "Gabriel tells Mary that her son shall be great, that the Lord God shall give unto him the throne of his father David, and that he shall reign over the house of Jacob for ever. The promise of a throne for ever is read as reaching its goal in him. Targets Luke 1:32–33."
+    },
+    {
+      "id": "conn-1ch-06-018",
+      "book": "Hebrews",
+      "bookId": "hebrews",
+      "startChapter": 1,
+      "startVerse": 5,
+      "endChapter": 1,
+      "endVerse": 5,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "The words of the oracle — I will be to him a Father, and he shall be to me a Son — are applied to the Son of God, to whom the angels are told to give worship. The father-son language of the promise is taken up as the Son's own. Targets Hebrews 1:5."
+    },
+    {
+      "id": "conn-1ch-06-019",
+      "book": "Exodus",
+      "bookId": "exodus",
+      "startChapter": 25,
+      "startVerse": 8,
+      "endChapter": 25,
+      "endVerse": 9,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Let them make me a sanctuary, that I may dwell among them, according to the pattern shown on the mountain. The tent and the tabernacle the oracle looks back on were made to a pattern, and the house to come is the third dwelling in that line. Targets Exodus 25:8–9."
+    },
+    {
+      "id": "conn-1ch-06-020",
+      "book": "Psalms",
+      "bookId": "psalms",
+      "startChapter": 2,
+      "startVerse": 7,
+      "endChapter": 2,
+      "endVerse": 7,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Thou art my Son; this day have I begotten thee. The father-son words of the oracle echo in the psalm of the anointed king, where sonship and inheritance run together. Targets Psalm 2:7."
+    }
+  ],
+  "relatedEvents": [],
+  "sources": [
+    "source-mechon-mamre-1-chronicles-masoretic-text",
+    "source-mechon-mamre-2-samuel-masoretic-text",
+    "source-grisanti-davidic-covenant",
+    "source-biblicaltraining-nathan",
+    "source-bible-odyssey-covenant",
+    "source-weinfeld-covenant-grant",
+    "source-biblicaltraining-ark-of-the-covenant",
+    "source-bible-odyssey-first-temple"
+  ],
+  "review": {
+    "author": "Gnosis 1 Chronicles research handoff (AI-assisted)",
+    "reviewer": "Author-side preflight only; independent Muse QA pending",
+    "lastReviewed": "2026-11-28",
+    "checklistVersion": "standards-1.1-section-14",
+    "notes": "Proposed unpublished 1 Chronicles category; independent QA pending. Sixth 1 Chronicles category; no shared-file change (the \"1-chronicles\" era-enum append rode with S01). S06 sources[] carries eight entries (all verified in the live registry): 1CNN-S06 Mechon Mamre 1 Chr 17, Hebrew + JPS 1917 read in full -> source-mechon-mamre-1-chronicles-masoretic-text; 1CNN-S06-2SAM7 Mechon Mamre 2 Sam 7, Hebrew + JPS 1917 read in full -> source-mechon-mamre-2-samuel-masoretic-text; 1CNN-S06-GRISANTI Grisanti, \"The Davidic Covenant,\" pp. 233-237 read in part -> source-grisanti-davidic-covenant; source-biblicaltraining-nathan; source-bible-odyssey-covenant; source-weinfeld-covenant-grant; source-biblicaltraining-ark-of-the-covenant; source-bible-odyssey-first-temple. One is newly cited by this category (Grisanti); the other seven were already cited by published categories (Nathan and Bible Odyssey Covenant by published 1 Kings and 2 Samuel categories; Weinfeld by published 2 Samuel; Ark of the Covenant and First Temple by S05 and published 1 Kings and 2 Samuel categories; Mechon Mamre 1 Chronicles by S01-S05; Mechon Mamre 2 Samuel by S05 and published 2 Samuel categories). Excluded from sources[] by the section-location rule: 1CNN-S06-SCHNITTJER (needs-checking, PDF 429'd, not read, zero dependent claims) and S03-S02 Knoppers (folded into source-knoppers-ancient-near-eastern-royal-grants (not independently verified); zero §9 dependents, no appendix footnote key; §2 prose, §12 row, dossier notes only). primaryScripture is the full range 17:1-27 (span 0, single chapter); fullRange is 17:1-27. Claim 1CCL-06-014 (17:17, the difficult line) and 1CCL-06-027 (conditional/unconditional tension) are debated; 1CCL-06-026 (royal grant) is probable. D-S06-1 applied: 1CCO-06-001 note carries \"Targets 2 Samuel 7:1-3, 4-17, 18-29.\" D-S06-2 applied: 1CCO-06-015 note carries \"Targets Jeremiah 33:15, 17, 20-21.\" The Mechon Mamre Hebrew for 1 Chr 17 was read in full (96 lines, Hebrew + JPS 1917); the chs. 7-9, 13-16 Hebrew-read gap does not apply to S06. Connection book names follow the published convention: the dossier's \"Psalm\" target book is the canonical \"Psalms\" (bookId \"psalms\"); note text stays verbatim. Evidence: the one parenthetical provisional citation in §9 (claim 001, \"(1CNN-S06)\") is mapped to the registry ID, the same treatment the S01-S05 builds apply to MD footnote keys, so no provisional ID survives into the built files outside review.notes. Dossier-form cross-references in evidence (S2CL-03-008/009/010/011) are kept verbatim per the S02/S03/S05 precedent. Observation: 1CCO-06-011's Target column is 1 Kings 8:15-21 while its note's Targets sentence reads 8:15-20; built verbatim from the Target column with the note unchanged. No licensed-translation text anywhere in this category. No editorialOverride."
+  }
+}
