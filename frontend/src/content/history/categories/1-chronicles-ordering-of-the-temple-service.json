@@ -1,0 +1,714 @@
+{
+  "id": "category-1-chronicles-ordering-of-the-temple-service",
+  "title": "Ordering of the Temple Service",
+  "category": "category",
+  "orphan": true,
+  "era": "1-chronicles",
+  "status": "in-review",
+  "primaryScripture": {
+    "book": "1 Chronicles",
+    "bookId": "1-chronicles",
+    "startChapter": 23,
+    "startVerse": 1,
+    "endChapter": 24,
+    "endVerse": 19
+  },
+  "fullRange": {
+    "book": "1 Chronicles",
+    "bookId": "1-chronicles",
+    "startChapter": 23,
+    "startVerse": 1,
+    "endChapter": 27,
+    "endVerse": 34
+  },
+  "date": {
+    "type": "unknown",
+    "label": "Undated 1 Chronicles narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "locations": [],
+  "topics": [],
+  "claims": [
+    {
+      "id": "clm-1ch-09-001",
+      "claim": "When David was old and full of days, he made Solomon his son king over Israel.",
+      "evidence": "Stored KJV read in full (chs. 23–27); the verse opens the ordering and the succession is S10's, not this category's.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-002",
+      "claim": "David gathered together all the princes of Israel, with the priests and the Levites.",
+      "evidence": "Stored KJV read in full (chs. 23–27).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-003",
+      "claim": "The Levites were numbered from the age of thirty years and upward, and their number by their polls, man by man, was thirty and eight thousand.",
+      "evidence": "Stored KJV read in full (chs. 23–27); BiblicalTraining, \"Levites,\" read in full (lines 153–154): a count of Levite men thirty years old and older came to 38,000.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-004",
+      "claim": "Of the 38,000, twenty and four thousand were to set forward the work of the house of the LORD, six thousand were officers and judges, four thousand were porters, and four thousand praised the LORD \"with the instruments which I made, said David, to praise therewith.\"",
+      "evidence": "Stored KJV read in full (chs. 23–27); BiblicalTraining, \"Levites,\" read in full (lines 153–154), which gives the same fourfold division in its own summary.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-005",
+      "claim": "David divided them into courses among the sons of Levi, namely, Gershon, Kohath, and Merari.",
+      "evidence": "Stored KJV read in full (chs. 23–27).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-006",
+      "claim": "Of the Gershonites were Laadan and Shimei. The sons of Laadan: Jehiel the chief, Zetham, and Joel, three. The sons of Shimei: Shelomith, Haziel, and Haran, three, the chief of the fathers of Laadan; and Jahath, Zina, and Jeush, and Beriah — Jahath the chief, Zizah the second, and Jeush and Beriah, who had not many sons, in one reckoning according to their father's house. The stored text spells the second son \"Zina\" (v. 10) and \"Zizah\" (v. 11).",
+      "evidence": "Stored KJV read in full (chs. 23–27); see §3 on the two spellings.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-007",
+      "claim": "The sons of Kohath: Amram, Izhar, Hebron, and Uzziel, four. The sons of Amram: Aaron and Moses. Aaron was separated, that he should sanctify the most holy things, he and his sons for ever, to burn incense before the LORD, to minister unto him, and to bless in his name for ever.",
+      "evidence": "Stored KJV read in full (chs. 23–27).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-008",
+      "claim": "Concerning Moses the man of God, his sons were named of the tribe of Levi. The sons of Moses were Gershom and Eliezer. Of the sons of Gershom, Shebuel was the chief. The sons of Eliezer were Rehabiah the chief; Eliezer had none other sons, but the sons of Rehabiah were very many.",
+      "evidence": "Stored KJV read in full (chs. 23–27).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-009",
+      "claim": "Of the sons of Izhar, Shelomith the chief. Of the sons of Hebron, Jeriah the first, Amariah the second, Jahaziel the third, and Jekameam the fourth. Of the sons of Uzziel, Micah the first, and Jesiah the second. The stored text spells the name \"Micah\" here (BibleHub \"Michah\" Class B edition variant).",
+      "evidence": "Stored KJV read in full (chs. 23–27); KJV verification report (23:20, Class B).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-010",
+      "claim": "The sons of Merari: Mahli and Mushi. The sons of Mahli: Eleazar and Kish. Eleazar died, and had no sons, but daughters, and their brethren the sons of Kish took them. The sons of Mushi: Mahli, and Eder, and Jeremoth, three.",
+      "evidence": "Stored KJV read in full (chs. 23–27).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-011",
+      "claim": "These were the sons of Levi after the house of their fathers, the chief of the fathers, as they were counted by number of names by their polls, that did the work for the service of the house of the LORD, from the age of twenty years and upward. The text gives this second numbering alongside the thirty-year numbering of 23:3, and attributes it to \"the last words of David\"",
+      "evidence": "Stored KJV read in full (chs. 23–27).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-012",
+      "claim": "The age of service was lowered from thirty to twenty because the Levites would no longer need to carry the tabernacle: the Law had set the age at thirty in one passage and twenty-five in another (Num 4:3; 8:24), and David's last instructions counted Levites from twenty.",
+      "evidence": "BiblicalTraining, \"Course of Priests and Levites,\" read in full (lines 26–31); BiblicalTraining, \"Levites,\" read in full (lines 78–82).",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-1ch-09-013",
+      "claim": "For David said, \"The LORD God of Israel hath given rest unto his people, that they may dwell in Jerusalem for ever: ... And also unto the Levites; they shall no more carry the tabernacle, nor any vessels of it for the service thereof.\"",
+      "evidence": "Stored KJV read in full (chs. 23–27).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-014",
+      "claim": "The Levites' office was to wait on the sons of Aaron for the service of the house of the LORD — in the courts, and in the chambers, and in the purifying of all holy things, and the work of the service of the house of God; for the shewbread, the fine flour for meat offering, the unleavened cakes, that which is baked in the pan and that which is fried, and for all manner of measure and size; to stand every morning to thank and praise the LORD, and likewise at even; to offer all burnt sacrifices unto the LORD in the sabbaths, in the new moons, and on the set feasts, by number, according to the order commanded unto them, continually before the LORD; and to keep the charge of the tabernacle of the congregation, the charge of the holy place, and the charge of the sons of Aaron their brethren.",
+      "evidence": "Stored KJV read in full (chs. 23–27); BiblicalTraining, \"Levites,\" read in full (lines 155–156), which lists the same duties in its own summary.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-015",
+      "claim": "These are the divisions of the sons of Aaron: Nadab, and Abihu, Eleazar, and Ithamar. But Nadab and Abihu died before their father, and had no children: therefore Eleazar and Ithamar executed the priest's office.",
+      "evidence": "Stored KJV read in full (chs. 23–27); BiblicalTraining, \"Course of Priests and Levites,\" read in full (lines 19–20): Nadab and Abihu died without children, so the priesthood continued through Eleazar and Ithamar.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-016",
+      "claim": "David distributed them, both Zadok of the sons of Eleazar, and Ahimelech of the sons of Ithamar, according to their offices in their service. The text here names Ahimelech, agreeing with 2 Samuel 8:17; at 1 Chronicles 18:16 the same office is held by \"Abimelech the son of Abiathar\" The Chronicler uses both forms; the difference is flagged, not harmonised.",
+      "evidence": "Stored KJV read in full (chs. 23–27); see §3.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-017",
+      "claim": "There were more chief men found of the sons of Eleazar than of the sons of Ithamar; and thus were they divided. Among the sons of Eleazar there were sixteen chief men of the house of their fathers, and eight among the sons of Ithamar according to the house of their fathers.",
+      "evidence": "Stored KJV read in full (chs. 23–27); BiblicalTraining, \"Course of Priests and Levites,\" read in full (lines 35–38): because Eleazar's descendants had more family heads, they received sixteen divisions and Ithamar's descendants eight.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-018",
+      "claim": "Thus were they divided by lot, one sort with another; for the governors of the sanctuary, and governors of the house of God, were of the sons of Eleazar, and of the sons of Ithamar.",
+      "evidence": "Stored KJV read in full (chs. 23–27); BiblicalTraining, \"Course of Priests and Levites,\" read in full (lines 37–38): the order of service was settled by casting lots, so that neither line was favoured.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-019",
+      "claim": "Shemaiah the son of Nethaneel the scribe, one of the Levites, wrote them before the king, and the princes, and Zadok the priest, and Ahimelech the son of Abiathar, and before the chief of the fathers of the priests and Levites: \"one principal household being taken for Eleazar, and one taken for Ithamar.\"",
+      "evidence": "Stored KJV read in full (chs. 23–27); BiblicalTraining, \"Course of Priests and Levites,\" read in full (lines 35–39): a Levite scribe named Shemaiah son of Nethanel recorded the results, and families were drawn alternately from the two lines.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-020",
+      "claim": "The first lot came forth to Jehoiarib, the second to Jedaiah, the third to Harim, the fourth to Seorim, the fifth to Malchijah, the sixth to Mijamin, the seventh to Hakkoz, the eighth to Abijah, the ninth to Jeshuah, the tenth to Shecaniah, the eleventh to Eliashib, the twelfth to Jakim, the thirteenth to Huppah, the fourteenth to Jeshebeab, the fifteenth to Bilgah, the sixteenth to Immer, the seventeenth to Hezir, the eighteenth to Aphses, the nineteenth to Pethahiah, the twentieth to Jehezekel, the one and twentieth to Jachin, the two and twentieth to Gamul, the three and twentieth to Delaiah, the four and twentieth to Maaziah. The stored text spells the ninth \"Jeshuah\" (BibleHub \"Jeshua\" Class B) and the eighteenth \"Aphses\" (the Course article's modern rendering \"Happizzez\" is not the stored reading).",
+      "evidence": "Stored KJV read in full (chs. 23–27); KJV verification report (24:11, Class B); BiblicalTraining, \"Course of Priests and Levites,\" read in full (lines 41–42), for the order of the lots.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-021",
+      "claim": "These were the orderings of them in their service to come into the house of the LORD, according to their manner, under Aaron their father, as the LORD God of Israel had commanded him.",
+      "evidence": "Stored KJV read in full (chs. 23–27); BiblicalTraining, \"Course of Priests and Levites,\" read in full (lines 43–44).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-022",
+      "claim": "The rest of the sons of Levi were these: of the sons of Amram, Shubael, and of the sons of Shubael, Jehdeiah; concerning Rehabiah, of the sons of Rehabiah, the first was Isshiah; of the Izharites, Shelomoth, and of the sons of Shelomoth, Jahath; and the sons of Hebron, Jeriah the first, Amariah the second, Jahaziel the third, Jekameam the fourth (as in 23:19); of the sons of Uzziel, Michah, and of the sons of Michah, Shamir; the brother of Michah was Isshiah, and of the sons of Isshiah, Zechariah. The stored text spells the name \"Michah\" here against \"Micah\" at 23:20.",
+      "evidence": "Stored KJV read in full (chs. 23–27); see §3.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-023",
+      "claim": "The sons of Merari were Mahli and Mushi. The sons of Merari by Jaaziah: Beno, and Shoham, and Zaccur, and Ibri. Of Mahli came Eleazar, who had no sons. Concerning Kish: the son of Kish was Jerahmeel. The sons also of Mushi: Mahli, and Eder, and Jerimoth. \"These were the sons of the Levites after the house of their fathers.\" The Jaaziah line appears only here; ch. 23 names no Jaaziah among Merari's sons.",
+      "evidence": "Stored KJV read in full (chs. 23–27); see §3.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-024",
+      "claim": "These likewise cast lots over against their brethren the sons of Aaron in the presence of David the king, and Zadok, and Ahimelech, and the chief of the fathers of the priests and Levites, even the principal fathers over against their younger brethren.",
+      "evidence": "Stored KJV read in full (chs. 23–27); BiblicalTraining, \"Course of Priests and Levites,\" read in full (lines 48–49): the remaining Levites also cast lots for their places, in the same manner as the priests, with the oldest and youngest families treated alike.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-025",
+      "claim": "Moreover David and the captains of the host separated to the service of the sons of Asaph, and of Heman, and of Jeduthun, \"who should prophesy with harps, with psalteries, and with cymbals\"",
+      "evidence": "Stored KJV read in full (chs. 23–27).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-026",
+      "claim": "The singers' music is presented as prophecy: they \"prophesy with harps,\" and Heman is \"the king's seer in the words of God\" Some of the singers are highly esteemed as prophets in Chronicles (cf. 2 Chr 20:14). How far this reaches toward the prophetic office is not settled by these chapters.",
+      "evidence": "Stored KJV read in full (chs. 23–27); Bible Odyssey, \"Priests and Levites,\" read in full (lines 31–33): some of the singers are highly esteemed as prophets.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-1ch-09-027",
+      "claim": "Of the sons of Asaph: Zaccur, and Joseph, and Nethaniah, and Asarelah, the sons of Asaph under the hands of Asaph, which prophesied according to the order of the king.",
+      "evidence": "Stored KJV read in full (chs. 23–27).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-028",
+      "claim": "Of Jeduthun: the sons of Jeduthun; Gedaliah, and Zeri, and Jeshaiah, Hashabiah, and Mattithiah, six, under the hands of their father Jeduthun, who prophesied with a harp, to give thanks and to praise the LORD. The text says \"six\" but names five; the tenth lot falls to Shimei (25:17), who is probably the sixth Jeduthunite, though the text never says so. The lot list spells Zeri as \"Izri\" (25:11).",
+      "evidence": "Stored KJV read in full (chs. 23–27); see §3.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-1ch-09-029",
+      "claim": "Of Heman: the sons of Heman: Bukkiah, Mattaniah, Uzziel, Shebuel, and Jerimoth, Hananiah, Hanani, Eliathah, Giddalti, and Romamtiezer, Joshbekashah, Mallothi, Hothir, and Mahazioth — fourteen sons. (The stored text reads \"Of Heman: the sons of Heman:\" with a colon where BibleHub has a semicolon, Class C.)",
+      "evidence": "Stored KJV read in full (chs. 23–27); KJV verification report (25:4, Class C).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-030",
+      "claim": "All these were the sons of Heman the king's seer in the words of God, to lift up the horn. And God gave to Heman fourteen sons and three daughters.",
+      "evidence": "Stored KJV read in full (chs. 23–27).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-031",
+      "claim": "All these were under the hands of their father for song in the house of the LORD, with cymbals, psalteries, and harps, for the service of the house of God, according to the king's order to Asaph, Jeduthun, and Heman.",
+      "evidence": "Stored KJV read in full (chs. 23–27).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-032",
+      "claim": "So the number of them, with their brethren that were instructed in the songs of the LORD, even all that were cunning, was two hundred fourscore and eight.",
+      "evidence": "Stored KJV read in full (chs. 23–27); BiblicalTraining, \"Levites,\" read in full (lines 160–162): 288 men were trained and skilled in music for the LORD.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-033",
+      "claim": "And they cast lots, ward against ward, as well the small as the great, the teacher as the scholar.",
+      "evidence": "Stored KJV read in full (chs. 23–27); BiblicalTraining, \"Course of Priests and Levites,\" read in full (lines 52–53): the 288 trained singers were arranged in twenty-four groups of twelve, again assigned by lot.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-034",
+      "claim": "The first lot came forth for Asaph to Joseph, the second to Gedaliah, the third to Zaccur, the fourth to Izri, the fifth to Nethaniah, the sixth to Bukkiah, the seventh to Jesharelah, the eighth to Jeshaiah, the ninth to Mattaniah, the tenth to Shimei, the eleventh to Azareel, the twelfth to Hashabiah, the thirteenth to Shubael, the fourteenth to Mattithiah, the fifteenth to Jeremoth, the sixteenth to Hananiah, the seventeenth to Joshbekashah, the eighteenth to Hanani, the nineteenth to Mallothi, the twentieth to Eliathah, the one and twentieth to Hothir, the two and twentieth to Giddalti, the three and twentieth to Mahazioth, the four and twentieth to Romamtiezer — each, \"he, his sons, and his brethren, were twelve\" (vv. 10–31; v. 9 reads \"who with his brethren and sons were twelve\"). Twenty-four courses of twelve make the 288 of 25:7.",
+      "evidence": "Stored KJV read in full (chs. 23–27); BiblicalTraining, \"Course of Priests and Levites,\" read in full (lines 52–53).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-035",
+      "claim": "Concerning the divisions of the porters: of the Korhites was Meshelemiah the son of Kore, of the sons of Asaph. And the sons of Meshelemiah were Zechariah the firstborn, Jediael the second, Zebadiah the third, Jathniel the fourth, Elam the fifth, Jehohanan the sixth, Elioenai the seventh.",
+      "evidence": "Stored KJV read in full (chs. 23–27).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-036",
+      "claim": "Moreover the sons of Obed-edom were Shemaiah the firstborn, Jehozabad the second, Joah the third, and Sacar the fourth, and Nethaneel the fifth, Ammiel the sixth, Issachar the seventh, Peulthai the eighth: \"for God blessed him.\" Also unto Shemaiah his son were sons born, that ruled throughout the house of their father: for they were mighty men of valour. The sons of Shemaiah: Othni, and Rephael, and Obed, Elzabad, whose brethren were strong men, Elihu, and Semachiah. All these of the sons of Obed-edom: they and their sons and their brethren, able men for strength for the service, were threescore and two of Obed-edom. Whether this Obed-edom is the man who housed the ark (13:13–14; 15:18, 25) is not stated in the text and is not established here.",
+      "evidence": "Stored KJV read in full (chs. 23–27); see §8.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-037",
+      "claim": "And Meshelemiah had sons and brethren, strong men, eighteen.",
+      "evidence": "Stored KJV read in full (chs. 23–27).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-038",
+      "claim": "Also Hosah, of the children of Merari, had sons; Simri the chief, (for though he was not the firstborn, yet his father made him the chief;) Hilkiah the second, Tebaliah the third, Zechariah the fourth: all the sons and brethren of Hosah were thirteen.",
+      "evidence": "Stored KJV read in full (chs. 23–27).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-039",
+      "claim": "Among these were the divisions of the porters, even among the chief men, having wards one against another, to minister in the house of the LORD.",
+      "evidence": "Stored KJV read in full (chs. 23–27).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-040",
+      "claim": "And they cast lots, as well the small as the great, according to the house of their fathers, for every gate. And the lot eastward fell to Shelemiah. Then for Zechariah his son, a wise counsellor, they cast lots; and his lot came out northward. To Obed-edom southward; and to his sons the house of Asuppim. To Shuppim and Hosah the lot came forth westward, with the gate Shallecheth, by the causeway of the going up, ward against ward. (The stored text reads \"counsellor\" at 26:14; BibleHub has the 1611 spelling \"counseller\" Class B.)",
+      "evidence": "Stored KJV read in full (chs. 23–27); KJV verification report (26:14, Class B); BiblicalTraining, \"Course of Priests and Levites,\" read in full (lines 53–54): the porters were organised by families and assigned by lot to the gates on each side of the temple.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-041",
+      "claim": "Eastward were six Levites, northward four a day, southward four a day, and toward Asuppim two and two. At Parbar westward, four at the causeway, and two at Parbar. These are the divisions of the porters among the sons of Kore, and among the sons of Merari.",
+      "evidence": "Stored KJV read in full (chs. 23–27).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-042",
+      "claim": "And of the Levites, Ahijah was over the treasures of the house of God, and over the treasures of the dedicated things. As concerning the sons of Laadan; the sons of the Gershonite Laadan, chief fathers, even of Laadan the Gershonite, were Jehieli. The sons of Jehieli; Zetham, and Joel his brother, which were over the treasures of the house of the LORD.",
+      "evidence": "Stored KJV read in full (chs. 23–27).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-043",
+      "claim": "Of the Amramites, and the Izharites, the Hebronites, and the Uzzielites: and Shebuel the son of Gershom, the son of Moses, was ruler of the treasures.",
+      "evidence": "Stored KJV read in full (chs. 23–27).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-044",
+      "claim": "And his brethren by Eliezer: Rehabiah his son, and Jeshaiah his son, and Joram his son, and Zichri his son, and Shelomith his son. Which Shelomith and his brethren were over all the treasures of the dedicated things, which David the king, and the chief fathers, the captains over thousands and hundreds, and the captains of the host, had dedicated. \"Out of the spoils won in battles did they dedicate to maintain the house of the LORD.\" And all that Samuel the seer, and Saul the son of Kish, and Abner the son of Ner, and Joab the son of Zeruiah, had dedicated; and whosoever had dedicated any thing, it was under the hand of Shelomith, and of his brethren.",
+      "evidence": "Stored KJV read in full (chs. 23–27); Bible Odyssey, \"Priests and Levites,\" read in full (lines 32–33): the Levites are temple treasurers (1 Chr 26:20–28).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-045",
+      "claim": "Of the Izharites, Chenaniah and his sons were for the outward business over Israel, for officers and judges.",
+      "evidence": "Stored KJV read in full (chs. 23–27); Bible Odyssey, \"Priests and Levites,\" read in full (lines 34–36): outside the temple, the Levites are appointed as administrators and officers, judges, and warriors watching over both sides of the Jordan River.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-046",
+      "claim": "And of the Hebronites, Hashabiah and his brethren, men of valour, a thousand and seven hundred, were officers among them of Israel on this side Jordan westward in all the business of the LORD, and in the service of the king.",
+      "evidence": "Stored KJV read in full (chs. 23–27).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-047",
+      "claim": "Among the Hebronites was Jerijah the chief, even among the Hebronites, according to the generations of his fathers. In the fortieth year of the reign of David they were sought for, and there were found among them mighty men of valour at Jazer of Gilead. And his brethren, men of valour, were two thousand and seven hundred chief fathers, whom king David made rulers over the Reubenites, the Gadites, and the half tribe of Manasseh, for every matter pertaining to God, and affairs of the king.",
+      "evidence": "Stored KJV read in full (chs. 23–27).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-048",
+      "claim": "Now the children of Israel after their number, to wit, the chief fathers and captains of thousands and hundreds, and their officers that served the king in any matter of the courses, which came in and went out month by month throughout all the months of the year, of every course were twenty and four thousand.",
+      "evidence": "Stored KJV read in full (chs. 23–27); BiblicalTraining, \"Course of Priests and Levites,\" read in full (lines 55–56): David's administration of the army followed a parallel pattern, with twelve military divisions of 24,000 men, each on duty for one month of the year.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-049",
+      "claim": "Over the first course for the first month was Jashobeam the son of Zabdiel: and in his course were twenty and four thousand. Of the children of Perez was the chief of all the captains of the host for the first month. And over the course of the second month was Dodai an Ahohite, and of his course was Mikloth also the ruler: in his course likewise were twenty and four thousand. The third captain of the host for the third month was Benaiah the son of Jehoiada, a chief priest: and in his course were twenty and four thousand. This is that Benaiah, who was mighty among the thirty, and above the thirty: and in his course was Ammizabad his son. The fourth captain for the fourth month was Asahel the brother of Joab, and Zebadiah his son after him: and in his course were twenty and four thousand.",
+      "evidence": "Stored KJV read in full (chs. 23–27); see §3 on \"a chief priest\" (27:5).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-050",
+      "claim": "The fifth captain for the fifth month was Shamhuth the Izrahite: and in his course were twenty and four thousand. The sixth captain for the sixth month was Ira the son of Ikkesh the Tekoite: and in his course were twenty and four thousand. The seventh captain for the seventh month was Helez the Pelonite, of the children of Ephraim: and in his course were twenty and four thousand. The eighth captain for the eighth month was Sibbecai the Hushathite, of the Zarhites: and in his course were twenty and four thousand. The ninth captain for the ninth month was Abiezer the Anetothite, of the Benjamites: and in his course were twenty and four thousand. The tenth captain for the tenth month was Maharai the Netophathite, of the Zarhites: and in his course were twenty and four thousand. The eleventh captain for the eleventh month was Benaiah the Pirathonite, of the children of Ephraim: and in his course were twenty and four thousand. The twelfth captain for the twelfth month was Heldai the Netophathite, of Othniel: and in his course were twenty and four thousand.",
+      "evidence": "Stored KJV read in full (chs. 23–27).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-051",
+      "claim": "Furthermore over the tribes of Israel: the ruler of the Reubenites was Eliezer the son of Zichri; of the Simeonites, Shephatiah the son of Maachah; of the Levites, Hashabiah the son of Kemuel; of the Aaronites, Zadok; of Judah, Elihu, one of the brethren of David; of Issachar, Omri the son of Michael; of Zebulun, Ishmaiah the son of Obadiah; of Naphtali, Jerimoth the son of Azriel; of the children of Ephraim, Hoshea the son of Azaziah; of the half tribe of Manasseh, Joel the son of Pedaiah; of the half tribe of Manasseh in Gilead, Iddo the son of Zechariah; of Benjamin, Jaasiel the son of Abner; of Dan, Azareel the son of Jeroham. These were the princes of the tribes of Israel. Gad and Asher have no prince listed, and the text gives no reason.",
+      "evidence": "Stored KJV read in full (chs. 23–27); see §3.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-052",
+      "claim": "But David took not the number of them from twenty years old and under: \"because the LORD had said he would increase Israel like to the stars of the heavens.\" Joab the son of Zeruiah began to number, but he finished not, because there fell wrath for it against Israel; \"neither was the number put in the account of the chronicles of king David.\"",
+      "evidence": "Stored KJV read in full (chs. 23–27); BiblicalTraining, \"Joab,\" verified (registry), not re-read in this dossier — cited only for the census objection already established in the 1 Kings S01 dossier; the claim rests on the stored text.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-053",
+      "claim": "And over the king's treasures was Azmaveth the son of Adiel: and over the storehouses in the fields, in the cities, and in the villages, and in the castles, was Jehonathan the son of Uzziah: and over them that did the work of the field for tillage of the ground was Ezri the son of Chelub: and over the vineyards was Shimei the Ramathite: over the increase of the vineyards for the wine cellars was Zabdi the Shiphmite: and over the olive trees and the sycomore trees that were in the low plains was Baalhanan the Gederite: and over the cellars of oil was Joash: and over the herds that fed in Sharon was Shitrai the Sharonite: and over the herds that were in the valleys was Shaphat the son of Adlai: over the camels also was Obil the Ishmaelite: and over the asses was Jehdeiah the Meronothite: and over the flocks was Jaziz the Hagerite. \"All these were the rulers of the substance which was king David's.\"",
+      "evidence": "Stored KJV read in full (chs. 23–27).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-054",
+      "claim": "Also Jonathan David's uncle was a counsellor, a wise man, and a scribe: and Jehiel the son of Hachmoni was with the king's sons: and Ahithophel was the king's counsellor: and Hushai the Archite was the king's companion: and after Ahithophel was Jehoiada the son of Benaiah, and Abiathar: and the general of the king's army was Joab. (The stored text reads \"counsellor\" at 27:32–33; BibleHub has the 1611 spelling \"counseller\" Class B.)",
+      "evidence": "Stored KJV read in full (chs. 23–27); KJV verification report (27:32, 27:33, Class B).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-09-055",
+      "claim": "The course of Abijah, the eighth lot of 24:7–18, was still in force in the first century: Zacharias, the father of John the Baptist, served with the division of Abia (Luke 1:5, 8), and the system was revived after the exile and kept the old names.",
+      "evidence": "BiblicalTraining, \"Course of Priests and Levites,\" read in full (lines 2–6, 81–87, 91–95): the system was still in force in the first century, when Zacharias served with the division of Abia; after the exile the returning families were redistributed into twenty-four divisions that kept the old names.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-1ch-09-056",
+      "claim": "The five chapters are one ordering act: the old king's last act, from \"he made Solomon his son king over Israel\" (23:1) to the naming of the general of the king's army (27:34), ordering the worship of the house and the kingdom beside it together before the final charge of ch. 28.",
+      "evidence": "Stored KJV read in full (chs. 23–27); proposal (S09 as one ordering act, the old king's last act).",
+      "assessment": "probable"
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-1ch-09-001",
+      "book": "Numbers",
+      "bookId": "numbers",
+      "startChapter": 3,
+      "startVerse": 5,
+      "endChapter": 3,
+      "endVerse": 10,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The LORD tells Moses to bring the tribe of Levi near and give them to Aaron the priest, to minister unto him and to keep the charge of the tabernacle. The appointment is the ground of the whole ordering: the Levites belong to Aaron's house before David numbers them."
+    },
+    {
+      "id": "conn-1ch-09-002",
+      "book": "Numbers",
+      "bookId": "numbers",
+      "startChapter": 4,
+      "startVerse": 3,
+      "endChapter": 4,
+      "endVerse": 3,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The sons of Kohath are numbered from thirty years old and upward, all that enter into the host, to do the work in the tabernacle of the congregation. The thirty-year rule is the age David's first numbering follows."
+    },
+    {
+      "id": "conn-1ch-09-003",
+      "book": "Numbers",
+      "bookId": "numbers",
+      "startChapter": 8,
+      "startVerse": 23,
+      "endChapter": 8,
+      "endVerse": 26,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The Levites enter upon the service from twenty and five years old, and from the age of fifty years they shall cease waiting upon the service thereof, though they may still minister with their brethren. The Law itself gives two ages, and David's ordering stands between them."
+    },
+    {
+      "id": "conn-1ch-09-004",
+      "book": "Exodus",
+      "bookId": "exodus",
+      "startChapter": 28,
+      "startVerse": 1,
+      "endChapter": 28,
+      "endVerse": 1,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Aaron and his sons — Nadab, Abihu, Eleazar, and Ithamar — are taken from among the children of Israel to minister in the priest's office. Only Aaron's line holds the priesthood, and the division of the courses runs inside that line alone."
+    },
+    {
+      "id": "conn-1ch-09-005",
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "startChapter": 10,
+      "startVerse": 1,
+      "endChapter": 10,
+      "endVerse": 2,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Nadab and Abihu, the sons of Aaron, take their censers, put strange fire before the LORD, and are devoured by fire from before the LORD. Their death without children is why the priesthood continues through Eleazar and Ithamar alone."
+    },
+    {
+      "id": "conn-1ch-09-006",
+      "book": "Numbers",
+      "bookId": "numbers",
+      "startChapter": 18,
+      "startVerse": 1,
+      "endChapter": 18,
+      "endVerse": 7,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The priests alone shall bear the iniquity of the sanctuary and keep the charge of the altar and within the vail; the Levites are joined to them to minister, but a stranger who comes nigh shall be put to death. The line the chapter draws is the line David's ordering keeps."
+    },
+    {
+      "id": "conn-1ch-09-007",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 6,
+      "startVerse": 31,
+      "endChapter": 6,
+      "endVerse": 33,
+      "type": "background",
+      "confidence": "probable",
+      "note": "These are they whom David set over the service of song in the house of the LORD, after that the ark had rest, and they ministered with singing before the tabernacle until Solomon built the house. The singers of chapter 25 are the same men, now ordered into courses."
+    },
+    {
+      "id": "conn-1ch-09-008",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 15,
+      "startVerse": 16,
+      "endChapter": 15,
+      "endVerse": 24,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "David speaks to the chief of the Levites to appoint their brethren to be the singers with instruments of musick, psalteries and harps and cymbals, sounding aloud with joy, for the bringing up of the ark. The singing ordered here began on the road to Jerusalem."
+    },
+    {
+      "id": "conn-1ch-09-009",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 16,
+      "startVerse": 4,
+      "endChapter": 16,
+      "endVerse": 7,
+      "type": "background",
+      "confidence": "probable",
+      "note": "David appoints certain of the Levites to minister before the ark of the LORD, to record, and to thank and praise the LORD God of Israel, with Asaph as chief. The daily praise before the ark is the service the singers' courses now carry on."
+    },
+    {
+      "id": "conn-1ch-09-010",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 16,
+      "startVerse": 39,
+      "endChapter": 16,
+      "endVerse": 40,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Zadok the priest and his brethren are left before the tabernacle of the LORD in the high place at Gibeon, to offer burnt offerings morning and evening continually. For a time Israel's worship has two centres, and the Levites' charge spans them both."
+    },
+    {
+      "id": "conn-1ch-09-011",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 6,
+      "startVerse": 12,
+      "endChapter": 6,
+      "endVerse": 19,
+      "type": "background",
+      "confidence": "probable",
+      "note": "David brings up the ark of God from the house of Obed-edom into the city of David with gladness, dancing before the LORD with all his might, and sets it in the tent he pitched for it. The ark's coming to Jerusalem is the beginning of the service ordered here."
+    },
+    {
+      "id": "conn-1ch-09-012",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 9,
+      "startVerse": 17,
+      "endChapter": 9,
+      "endVerse": 34,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets vv. 17–19 and 33: the porters keep the gates of the house, and the singers are over the chambers, employed in their work day and night. The returnee lists show the same offices — porters at the gates, singers day and night — still standing after the exile."
+    },
+    {
+      "id": "conn-1ch-09-013",
+      "book": "Joshua",
+      "bookId": "joshua",
+      "startChapter": 21,
+      "startVerse": 1,
+      "endChapter": 21,
+      "endVerse": 42,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The children of Israel give the Levites cities to dwell in, with their suburbs, out of the inheritance of the tribes — forty-eight cities in all, given by lot. The tribe that serves at the centre lives scattered through the land, and the courses are the times its men come up to serve."
+    },
+    {
+      "id": "conn-1ch-09-014",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 31,
+      "startVerse": 24,
+      "endChapter": 31,
+      "endVerse": 26,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Moses commands the Levites which bare the ark of the covenant to take the book of the law and put it in the side of the ark, for a witness against Israel. The Levites who carry the ark also keep the book beside it — bearers, guardians, and teachers together."
+    },
+    {
+      "id": "conn-1ch-09-015",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 21,
+      "startVerse": 5,
+      "endChapter": 21,
+      "endVerse": 6,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Joab gives up the sum of the number of the people: all Israel a thousand thousand and an hundred thousand, and Judah four hundred threescore and ten thousand — but Levi and Benjamin counted he not among them, for the king's word was abominable to Joab. The unfinished numbering of chapter 27 looks back to this count."
+    },
+    {
+      "id": "conn-1ch-09-016",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 22,
+      "startVerse": 1,
+      "endChapter": 22,
+      "endVerse": 19,
+      "type": "background",
+      "confidence": "probable",
+      "note": "David says, \"This is the house of the LORD God, and this is the altar of the burnt offering for Israel.\" He gathers iron, brass, and cedar without weight, and charges Solomon to build, since a son shall be born to him who shall be a man of rest. The ordering of the service follows the gathering of the materials."
+    },
+    {
+      "id": "conn-1ch-09-017",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 28,
+      "startVerse": 11,
+      "endChapter": 28,
+      "endVerse": 21,
+      "type": "background",
+      "confidence": "probable",
+      "note": "David gives Solomon the pattern of the porch, the houses, the treasuries, and the chambers, and the courses of the priests and the Levites for all the service of the house. The ordering made here is the pattern the next chapter sets in stone."
+    },
+    {
+      "id": "conn-1ch-09-018",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 8,
+      "startVerse": 14,
+      "endChapter": 8,
+      "endVerse": 14,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Solomon appoints, according to the order of David his father, the courses of the priests to their service, and the Levites to their charges, to praise and minister before the priests, and the porters by their courses at every gate. The ordering is carried out as David ordered it."
+    },
+    {
+      "id": "conn-1ch-09-019",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 31,
+      "startVerse": 2,
+      "endChapter": 31,
+      "endVerse": 2,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Hezekiah appoints the courses of the priests and the Levites after their courses, every man according to his service, to offer burnt offerings and peace offerings, to minister, and to give thanks and to praise in the gates of the tents of the LORD. A later king restores what David ordered."
+    },
+    {
+      "id": "conn-1ch-09-020",
+      "book": "Ezra",
+      "bookId": "ezra",
+      "startChapter": 6,
+      "startVerse": 18,
+      "endChapter": 6,
+      "endVerse": 18,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The priests are set in their divisions, and the Levites in their courses, for the service of God which is at Jerusalem, as it is written in the book of Moses. The system outlives the exile and is set up again at the second temple."
+    },
+    {
+      "id": "conn-1ch-09-021",
+      "book": "Luke",
+      "bookId": "luke",
+      "startChapter": 1,
+      "startVerse": 5,
+      "endChapter": 1,
+      "endVerse": 8,
+      "type": "background",
+      "confidence": "probable",
+      "note": "There is a priest named Zacharias, of the course of Abia, and his wife Elisabeth is of the daughters of Aaron; and while he executes the priest's office before God in the order of his course, the angel appears to him. The eighth course is still serving, in its turn, centuries later."
+    },
+    {
+      "id": "conn-1ch-09-022",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 8,
+      "startVerse": 17,
+      "endChapter": 8,
+      "endVerse": 17,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Zadok the son of Ahitub and Ahimelech the son of Abiathar are the priests, and Seraiah is the scribe, in David's administration. The priest named here agrees with the Ahimelech of the ordering, against the Abimelech of the earlier list."
+    },
+    {
+      "id": "conn-1ch-09-023",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 16,
+      "startVerse": 23,
+      "endChapter": 16,
+      "endVerse": 23,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The counsel of Ahithophel, which he counselled in those days, is as if a man had enquired at the oracle of God — so is all the counsel of Ahithophel both with David and with Absalom. The counsellor named at the end of the ordering is the man whose word carried the weight of an oracle."
+    },
+    {
+      "id": "conn-1ch-09-024",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 15,
+      "startVerse": 32,
+      "endChapter": 15,
+      "endVerse": 37,
+      "type": "background",
+      "confidence": "probable",
+      "note": "David meets Hushai the Archite on the Mount of Olives, with his coat rent and earth on his head, and sends him back to Jerusalem to defeat the counsel of Ahithophel. The king's companion named at the end of the ordering is the friend who stayed when the counsel turned."
+    },
+    {
+      "id": "conn-1ch-09-025",
+      "book": "Psalms",
+      "bookId": "psalms",
+      "startChapter": 73,
+      "startVerse": 1,
+      "endChapter": 73,
+      "endVerse": 28,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "A Psalm of Asaph: \"Truly God is good to Israel, even to such as are of a clean heart\" — and the psalmist's feet were almost gone, until he went into the sanctuary of God and understood their end. The singer's psalm is sung from inside the sanctuary his courses serve."
+    },
+    {
+      "id": "conn-1ch-09-026",
+      "book": "Psalms",
+      "bookId": "psalms",
+      "startChapter": 88,
+      "startVerse": 1,
+      "endChapter": 88,
+      "endVerse": 18,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "A Song or Psalm for the sons of Korah, to the chief Musician upon Mahalath Leannoth, Maschil of Heman the Ezrahite: \"O LORD God of my salvation, I have cried day and night before thee.\" The psalm headed for Heman is the singer's cry from the house he serves."
+    },
+    {
+      "id": "conn-1ch-09-027",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 5,
+      "startVerse": 11,
+      "endChapter": 5,
+      "endVerse": 14,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "When the priests are come out of the holy place, the Levites who are the singers, Asaph, Heman, and Jeduthun, with their sons and brethren, stand at the east end of the altar with cymbals and psalteries and harps, and the house is filled with a cloud, for the glory of the LORD fills the house of God. The ordered singers are in their place when the ark enters."
+    }
+  ],
+  "relatedEvents": [],
+  "sources": [
+    "source-mechon-mamre-1-chronicles-masoretic-text",
+    "source-bible-odyssey-priests-and-levites",
+    "source-biblicaltraining-course-of-priests-and-levites",
+    "source-biblicaltraining-levites",
+    "source-bible-odyssey-first-temple",
+    "source-biblicaltraining-solomons-temple",
+    "source-biblicaltraining-joab"
+  ],
+  "review": {
+    "author": "Gnosis 1 Chronicles research handoff (AI-assisted)",
+    "reviewer": "Author-side preflight only; independent Muse QA pending",
+    "lastReviewed": "2026-11-29",
+    "checklistVersion": "standards-1.1-section-14",
+    "notes": "Proposed unpublished 1 Chronicles category; independent QA pending. Ninth 1 Chronicles category; no shared-file change (the \"1-chronicles\" era-enum append rode with S01). S09 sources[] carries seven entries (all verified in the live registry): 1CNN-S09-01 stored KJV text of 1 Chr 23-27, read in full -> source-mechon-mamre-1-chronicles-masoretic-text; 1CNN-S09-02 Bible Odyssey \"Priests and Levites\", read in full -> source-bible-odyssey-priests-and-levites; 1CNN-S09-03 BiblicalTraining \"Course of Priests and Levites\", read in full -> source-biblicaltraining-course-of-priests-and-levites; 1CNN-S09-04 BiblicalTraining \"Levites\", read in full -> source-biblicaltraining-levites; source-bible-odyssey-first-temple; source-biblicaltraining-solomons-temple; source-biblicaltraining-joab. Newly cited by this category: two (source-bible-odyssey-priests-and-levites and source-biblicaltraining-course-of-priests-and-levites — 0 prior files on base under either basis). The other five were already cited by a published category on base (Mechon Mamre 1 Chronicles 8 prior files; Levites 1; First Temple 9 union / 7 sources[]-field; Solomon's Temple 7; Joab 5 union / 4 sources[]-field — counts from category + event + book JSONs on base for the union basis and from quoted sources[] IDs in category + event JSONs for the sources[]-field basis; dev-opt-in source count is arbiter). Excluded from sources[] by the section-location rule: source-biblicaltraining-ark-of-the-covenant (0x in §9 cells and 0x in appendix footnotes — §5 prose and §12-table only), source-oracc-saa-07-212 (§5 only, zero dependents), source-kisilevitz-lipschits-tel-moza-bar-2020 (§6 only, zero dependents), and 1CNN-S09-05 (Mechon Mamre chs. 23-27, needs-checking, 429'd, not read; zero §9 dependents; the S09 NC exclusion). The chs. 23-29 Hebrew gap APPLIES to S09: the Mechon Mamre Hebrew for 1 Chr 23-27 was not read in full, so no Hebrew or JPS 1917 reading for chs. 23-27 is cited anywhere in the built files — the §9 evidence cells and §11 notes carry zero \"Hebrew\"/\"JPS\" mentions (verified), and the built MD carries exactly one \"Hebrew\" hit, the Course article's word gloss (\"The Hebrew word behind 'division' means to divide or to apportion\", footnoted to 1CNN-S09-03), not a citation of the Mechon Mamre Hebrew text (S03 precedent). JPS 1917: zero hits anywhere in the built files. Two §9 rows do not cite 1CNN-S09-01 (012 cites 1CNN-S09-03 + 1CNN-S09-04; 055 cites 1CNN-S09-03 alone); they are still covered by the other cited sources. primaryScripture is NARROWED to 23:1-24:19 (span 1, two chapters) per the dossier §1 proposal; fullRange is 23:1-27:34 (span 4, five chapters). D-S09-1 applied (HIGH, the only assessment change in Step 5): claim 1CCL-09-028 is probable, not established (Jeduthun \"six\" vs five named; Shimei the probable sixth, 25:17). D-S09-2 applied (HIGH): claim 1CCL-09-055's Passage cell is \"1 Chr 24:10; Luke 1:5, 8\" (the Luke segment is a cross-reference, not 1 Chr coverage). D-S09-3 applied (LOW): the quotation restorations (\"And to stand every morning...\" 23:30; \"And all that Samuel the seer, ... had dedicated\" 26:28) live in §3/§8 dossier prose and are verified there; they are correctly absent from the built files. D-S09-4 applied (LOW): connection 1CCO-09-016's note carries the restored \"...for Israel.\" He gathers iron, brass, and cedar without weight, ...\" sentence verbatim. Connection book names follow the published convention: the dossier's \"Psalm 73\" and \"Psalm 88\" targets are the canonical \"Psalms\" (bookId \"psalms\") in the structured fields; note text stays verbatim. Connection 1CCO-09-012 (1 Chronicles 9:17-34) is the encompassing range with the exact sub-ranges named in the note (\"Targets vv. 17-19 and 33\"); no sentence appended, per the S07 rule. Dossier-form cross-references in evidence are kept verbatim per the S02/S03/S05/S06/S07/S08 precedent. No licensed-translation wording anywhere in this category; the case-sensitive sweep of both built files is clean (0 hits). 1 Chronicles has 0 Class A stored-text errors; the chs. 23-27 diffs are Class B/C edition variants (23:20 Micah/Michah; 24:11 Jeshuah/Jeshua; 25:4 colon/semicolon; 26:14, 27:32, 27:33 counsellor/counseller) and need no handling. No editorialOverride."
+  }
+}
