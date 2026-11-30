@@ -105,7 +105,7 @@
     },
     {
       "id": "clm-1ch-02-013",
-      "claim": "The sons of Levi were Gershon, Kohath, and Merari; and the sons of Kohath were Amram, Izhar, and Hebron, and Uzziel. (MT 5:27–28; see the seam note in §3.)",
+      "claim": "The sons of Levi were Gershon, Kohath, and Merari; and the sons of Kohath were Amram, Izhar, and Hebron, and Uzziel. (MT 5:27–28.)",
       "evidence": "Stored KJV read in full; Hebrew + JPS 1917 read in full, Mechon Mamre.",
       "assessment": "established"
     },
@@ -135,7 +135,7 @@
     },
     {
       "id": "clm-1ch-02-018",
-      "claim": "The sons of Kohath: Amminadab his son, Korah his son, Assir his son, Elkanah his son, and Ebiasaph his son, and Assir his son, Tahath his son, Uriel his son, Uzziah his son, and Shaul his son. (MT 6:7–9.) The name Amminadab in this position, where 6:2 names Izhar, is unresolved (see §8).",
+      "claim": "The sons of Kohath: Amminadab his son, Korah his son, Assir his son, Elkanah his son, and Ebiasaph his son, and Assir his son, Tahath his son, Uriel his son, Uzziah his son, and Shaul his son. (MT 6:7–9.) The name Amminadab in this position, where 6:2 names Izhar, is unresolved.",
       "evidence": "Stored KJV read in full; Hebrew + JPS 1917 read in full, Mechon Mamre.",
       "assessment": "established"
     },
@@ -207,7 +207,7 @@
     },
     {
       "id": "clm-1ch-02-030",
-      "claim": "To the sons of Aaron they gave the cities of Judah, namely, Hebron, the city of refuge, and Libnah with her suburbs, and Jattir, and Eshtemoa, with their suburbs, and Hilen with her suburbs, Debir with her suburbs, and Ashan with her suburbs, and Bethshemesh with her suburbs; and out of Benjamin, Geba with her suburbs, and Alemeth with her suburbs, and Anathoth with her suburbs. \"All their cities throughout their families were thirteen cities.\" (MT 6:42–45.) Eleven cities are named while the total is stated as thirteen (see §5).",
+      "claim": "To the sons of Aaron they gave the cities of Judah, namely, Hebron, the city of refuge, and Libnah with her suburbs, and Jattir, and Eshtemoa, with their suburbs, and Hilen with her suburbs, Debir with her suburbs, and Ashan with her suburbs, and Bethshemesh with her suburbs; and out of Benjamin, Geba with her suburbs, and Alemeth with her suburbs, and Anathoth with her suburbs. \"All their cities throughout their families were thirteen cities.\" (MT 6:42–45.) Eleven cities are named while the total is stated as thirteen.",
       "evidence": "Stored KJV read in full; Hebrew + JPS 1917 read in full, Mechon Mamre (JPS: \"the city of refuge, Hebron; Libnah also\").",
       "assessment": "established"
     },
@@ -513,6 +513,6 @@
     "reviewer": "Author-side preflight only; independent Muse QA pending",
     "lastReviewed": "2026-11-27",
     "checklistVersion": "standards-1.1-section-14",
-    "notes": "Proposed unpublished 1 Chronicles category; independent QA pending. Second 1 Chronicles category; no shared-file change (the \"1-chronicles\" era-enum append rode with S01). S02 sources[] carries nine entries (all verified in the live registry): 1CNN-S02 Mechon Mamre -> source-mechon-mamre-1-chronicles-masoretic-text; 1CNN-S02-02 BT \"Vashni\" -> source-biblicaltraining-vashni; source-biblicaltraining-assyria; source-biblicaltraining-samuel; source-biblicaltraining-numbers; source-biblicaltraining-ramoth-gilead; source-biblicaltraining-heshbon; source-biblicaltraining-solomons-temple; source-bible-odyssey-sibling-rivalries. One is newly cited by this category (Vashni); the other eight were already cited by published categories. Excluded from sources[] by the section-location rule: 1CNN-S02-NC (BT \"Book of Numbers\" remainder, needs-checking, lines 140-333 not read after a 429, no §9 row and no appendix footnote). primaryScripture is the full range 5:1-6:81 (span 1, no narrowing); fullRange is 5:1-6:81. Claim 1CCL-02-020 is probable: the stored text names Samuel's firstborn \"Vashni\" while 1 Samuel names Joel; the copyist-loss reading is followed as probable, not adopted into the claim text. Ancient World prose is 1498 words, two under the 1500 cap, built verbatim from the dossier. No licensed-translation text anywhere in this category. No editorialOverride."
+    "notes": "1 Chronicles category, in-review (unpublished); independent QA PASS, no defects (PR #381, merged as ad173beef3e2cca128427d3b91cb345aa45ceede). Second 1 Chronicles category; no shared-file change (the \"1-chronicles\" era-enum append rode with S01). S02 sources[] carries nine entries (all verified in the live registry): 1CNN-S02 Mechon Mamre -> source-mechon-mamre-1-chronicles-masoretic-text; 1CNN-S02-02 BT \"Vashni\" -> source-biblicaltraining-vashni; source-biblicaltraining-assyria; source-biblicaltraining-samuel; source-biblicaltraining-numbers; source-biblicaltraining-ramoth-gilead; source-biblicaltraining-heshbon; source-biblicaltraining-solomons-temple; source-bible-odyssey-sibling-rivalries. One is newly cited by this category (Vashni); the other eight were already cited on base (seven by published categories; Mechon Mamre 1 Chronicles by S01, still in-review). Excluded from sources[] by the section-location rule: 1CNN-S02-NC (BT \"Book of Numbers\" remainder, needs-checking, lines 140-333 not read after a 429, no §9 row and no appendix footnote). primaryScripture is the full range 5:1-6:81 (span 1, no narrowing); fullRange is 5:1-6:81. Claim 1CCL-02-020 is probable: the stored text names Samuel's firstborn \"Vashni\" while 1 Samuel names Joel; the copyist-loss reading is followed as probable, not adopted into the claim text. Ancient World prose is 1498 words, two under the 1500 cap, built verbatim from the dossier. No licensed-translation text anywhere in this category. No editorialOverride."
   }
 }
