@@ -1,0 +1,572 @@
+{
+  "id": "category-1-chronicles-davids-final-charge-and-solomons-succession",
+  "title": "David's Final Charge and Solomon's Succession",
+  "category": "category",
+  "orphan": true,
+  "era": "1-chronicles",
+  "status": "in-review",
+  "primaryScripture": {
+    "book": "1 Chronicles",
+    "bookId": "1-chronicles",
+    "startChapter": 28,
+    "startVerse": 1,
+    "endChapter": 29,
+    "endVerse": 30
+  },
+  "fullRange": {
+    "book": "1 Chronicles",
+    "bookId": "1-chronicles",
+    "startChapter": 28,
+    "startVerse": 1,
+    "endChapter": 29,
+    "endVerse": 30
+  },
+  "date": {
+    "type": "unknown",
+    "label": "Undated 1 Chronicles narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "locations": [],
+  "topics": [],
+  "claims": [
+    {
+      "id": "clm-1ch-10-001",
+      "claim": "David assembles all the princes of Israel — the princes of the tribes, the captains of the companies that minister to the king by course, the captains over the thousands and over the hundreds, the stewards over all the substance and possession of the king and of his sons, with the officers, and with the mighty men, and with all the valiant men — unto Jerusalem.",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29 (proposal-phase read record); KJV check: chs. 28–29 zero diffs.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-002",
+      "claim": "David the king stands up upon his feet and says he had in his heart to build \"an house of rest for the ark of the covenant of the LORD, and for the footstool of our God,\" and had made ready for the building — but God said unto him, \"Thou shalt not build an house for my name, because thou hast been a man of war, and hast shed blood.\"",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29; BiblicalTraining, \"Solomon's Temple,\" read lines 0–332 of 343: David was not permitted to build because he had fought many wars and shed much blood (1 Chr 22:8; 28:3).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-003",
+      "claim": "The LORD God of Israel chose David before all the house of his father to be king over Israel for ever: he chose Judah to be the ruler, and of the house of Judah the house of David's father, and among his father's sons he liked David to make him king over all Israel; and of all David's sons, for the LORD had given him many sons, he chose Solomon his son \"to sit upon the throne of the kingdom of the LORD over Israel.\"",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-004",
+      "claim": "God said unto David, \"Solomon thy son, he shall build my house and my courts: for I have chosen him to be my son, and I will be his father. Moreover I will establish his kingdom for ever, if he be constant to do my commandments and my judgments, as at this day.\"",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29; the promise as given in 1 Chr 17:12–14, stored KJV read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-005",
+      "claim": "David charges the congregation in the sight of all Israel, the congregation of the LORD, and in the audience of God, to keep and seek for all the commandments of the LORD their God, \"that ye may possess this good land, and leave it for an inheritance for your children after you for ever.\"",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-006",
+      "claim": "David charges Solomon: \"know thou the God of thy father, and serve him with a perfect heart and with a willing mind: for the LORD searcheth all hearts, and understandeth all the imaginations of the thoughts: if thou seek him, he will be found of thee; but if thou forsake him, he will cast thee off for ever.\"",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-007",
+      "claim": "\"Take heed now; for the LORD hath chosen thee to build an house for the sanctuary: be strong, and do it.\"",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-008",
+      "claim": "David gives Solomon his son the pattern of the porch, and of the houses, treasuries, upper chambers, and inner parlours thereof, and of the place of the mercy seat — and the pattern of all that he had by the spirit, of the courts of the house of the LORD, of all the chambers round about, of the treasuries of the house of God and of the treasuries of the dedicated things — also for the courses of the priests and the Levites, and for all the work of the service of the house of the LORD, and for all the vessels of service in the house of the LORD.",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29; BiblicalTraining, \"Books of Chronicles,\" read in full (lines 163–169): David hands Solomon the written plans for the temple, which he says came to him from the Lord's hand (1 Chr 28:11–19).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-009",
+      "claim": "David gives gold by weight for things of gold and silver by weight for things of silver: the weight for the candlesticks of gold and of silver, with their lamps, according to the use of every candlestick; gold for the tables of shewbread; pure gold for the fleshhooks, the bowls, the cups, and the golden basons; refined gold for the altar of incense; \"and gold for the pattern of the chariot of the cherubims, that spread out their wings, and covered the ark of the covenant of the LORD.\"",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-010",
+      "claim": "\"All this, said David, the LORD made me understand in writing by his hand upon me, even all the works of this pattern.\"",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29; BiblicalTraining, \"Books of Chronicles,\" read in full (lines 163–169, 267–270): David's written plan for the temple (1 Chr 28:19) is among the written documents the Chronicler mentions.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-011",
+      "claim": "\"And David said to Solomon his son, Be strong and of good courage, and do it: fear not, nor be dismayed: for the LORD God, even my God, will be with thee; he will not fail thee, nor forsake thee, until thou hast finished all the work for the service of the house of the LORD.\"",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-012",
+      "claim": "\"And, behold, the courses of the priests and the Levites, even they shall be with thee for all the service of the house of God: and there shall be with thee for all manner of workmanship every willing skilful man, for any manner of service: also the princes and all the people will be wholly at thy commandment.\"",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-013",
+      "claim": "David the king says unto all the congregation, \"Solomon my son, whom alone God hath chosen, is yet young and tender, and the work is great: for the palace is not for man, but for the LORD God.\"",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29; 1 Chr 22:5, stored KJV read in full: \"Solomon my son is young and tender\" (the same words at the first charge).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-014",
+      "claim": "David has prepared with all his might for the house of his God: the gold for things of gold, the silver for things of silver, the brass for things of brass, the iron for things of iron, wood for things of wood, onyx stones, stones to be set, glistering stones, stones of divers colours, all manner of precious stones, and marble stones in abundance.",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-015",
+      "claim": "Because David has set his affection to the house of his God, he gives of his own proper good, of gold and silver, over and above all that he has prepared for the holy house: three thousand talents of gold, of the gold of Ophir, and seven thousand talents of refined silver, to overlay the walls of the houses withal.",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29; BiblicalTraining, \"Ophir,\" read in full (lines 56–57): 1 Chr 29:4 gives three thousand talents of gold of Ophir from David's personal treasure, suggesting the gold of Ophir was already a recognized grade of gold before Solomon's voyages.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-016",
+      "claim": "\"The gold for things of gold, and the silver for things of silver, and for all manner of work to be made by the hands of artificers. And who then is willing to consecrate his service this day unto the LORD?\"",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-017",
+      "claim": "The chief of the fathers and princes of the tribes of Israel, the captains of thousands and of hundreds, with the rulers of the king's work, offer willingly, and give for the service of the house of God of gold five thousand talents and ten thousand drams, and of silver ten thousand talents, and of brass eighteen thousand talents, and one hundred thousand talents of iron.",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-018",
+      "claim": "The \"ten thousand drams\" of the princes' giving are darics: the Hebrew word (*ʾădarkōnîm*) is generally taken to mean the daric, the Persian gold coin first struck under Darius I (522–486 BC). David lived centuries before coins existed, so the daric could not have been used in his day; the usual explanation is that the Chronicler wrote in the Persian period and stated the value in a unit his readers knew. Some interpreters prefer to take the word simply as a measure of weight equal to a daric.",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29; BiblicalTraining, \"Daric,\" read in full (lines 15–16, 21–22, 57–61): *ʾădarkōnîm* in 1 Chr 29:7 is generally taken to mean the daric; the KJV used \"dram,\" treating the word as a unit of weight; the Chronicler stated the value in a unit his readers knew. BiblicalTraining, \"Books of Chronicles,\" read in full (lines 78–80): the daric of 29:7 shows the writer wrote after the coin was in common use.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-1ch-10-019",
+      "claim": "They with whom precious stones were found gave them to the treasure of the house of the LORD, by the hand of Jehiel the Gershonite.",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-020",
+      "claim": "Then the people rejoice, for that they offer willingly, because with perfect heart they offer willingly to the LORD; and David the king also rejoices with great joy.",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-021",
+      "claim": "David blesses the LORD before all the congregation: \"Blessed be thou, LORD God of Israel our father, for ever and ever. Thine, O LORD, is the greatness, and the power, and the glory, and the victory, and the majesty: for all that is in the heaven and in the earth is thine; thine is the kingdom, O LORD, and thou art exalted as head above all. Both riches and honour come of thee, and thou reignest over all; and in thine hand is power and might; and in thine hand it is to make great, and to give strength unto all. Now therefore, our God, we thank thee, and praise thy glorious name.\"",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-022",
+      "claim": "\"But who am I, and what is my people, that we should be able to offer so willingly after this sort? for all things come of thee, and of thine own have we given thee. For we are strangers before thee, and sojourners, as were all our fathers: our days on the earth are as a shadow, and there is none abiding. O LORD our God, all this store that we have prepared to build thee an house for thine holy name cometh of thine hand, and is all thine own.\"",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-023",
+      "claim": "\"I know also, my God, that thou triest the heart, and hast pleasure in uprightness. As for me, in the uprightness of mine heart I have willingly offered all these things: and now have I seen with joy thy people, which are present here, to offer willingly unto thee. O LORD God of Abraham, Isaac, and of Israel, our fathers, keep this for ever in the imagination of the thoughts of the heart of thy people, and prepare their heart unto thee: And give unto Solomon my son a perfect heart, to keep thy commandments, thy testimonies, and thy statutes, and to do all these things, and to build the palace, for the which I have made provision.\"",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-024",
+      "claim": "David says to all the congregation, \"Now bless the LORD your God.\" And all the congregation bless the LORD God of their fathers, and bow down their heads, and worship the LORD, and the king.",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-025",
+      "claim": "They sacrifice sacrifices unto the LORD, and offer burnt offerings unto the LORD, on the morrow after that day, even a thousand bullocks, a thousand rams, and a thousand lambs, with their drink offerings, and sacrifices in abundance for all Israel.",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-026",
+      "claim": "They eat and drink before the LORD on that day with great gladness. And they make Solomon the son of David king the second time, and anoint him unto the LORD to be the chief governor, and Zadok to be priest.",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29; BiblicalTraining, \"Books of Chronicles,\" read in full (lines 163–169): Solomon is acknowledged as king \"a second time\" with the pledged support of all the leaders and of David's other sons (1 Chr 29:22–24). BiblicalTraining, \"Anointing,\" read lines 0–151 of 206 (kings section, lines 90–113; priests section, lines 76–84): anointing was the central act in making a king, and Aaron's anointing made the high priest \"the anointed priest.\"",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-027",
+      "claim": "\"Then Solomon sat on the throne of the LORD as king instead of David his father, and prospered; and all Israel obeyed him.\"",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29; BiblicalTraining, \"Books of Chronicles,\" read in full (lines 341–343): Solomon sits on the throne of the LORD (1 Chr 29:23).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-028",
+      "claim": "And all the princes, and the mighty men, and all the sons likewise of king David, submit themselves unto Solomon the king.",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-029",
+      "claim": "And the LORD magnifies Solomon exceedingly in the sight of all Israel, and bestows upon him such royal majesty as had not been on any king before him in Israel.",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-030",
+      "claim": "Thus David the son of Jesse reigns over all Israel. And the time that he reigns over Israel is forty years; seven years he reigns in Hebron, and thirty and three years he reigns in Jerusalem. And he dies in a good old age, full of days, riches, and honour: and Solomon his son reigns in his stead.",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29; BiblicalTraining, \"David,\" read lines 0–137 and 400–534 of 620 (lines 445–449): David died and was buried in the City of David after reigning forty years, seven in Hebron and thirty-three in Jerusalem.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-031",
+      "claim": "The charge states the kingdom conditionally — \"Moreover I will establish his kingdom for ever, if he be constant to do my commandments and my judgments, as at this day\" (28:7), and \"if thou forsake him, he will cast thee off for ever\" (28:9) — while the oracle of ch. 17 states it without condition: \"He shall build me an house, and I will stablish his throne for ever. I will be his father, and he shall be my son: and I will not take my mercy away from him, as I took it from him that was before thee. But I will settle him in mine house and in my kingdom for ever: and his throne shall be established for evermore\" (17:12–14). The two stand in tension, and the narrative does not resolve whether the condition qualifies the promise or the promise grounds the condition.",
+      "evidence": "Stored KJV read in full, 1 Chr 17:11–14 and 28:1–29:30; the same tension carried unresolved in the 1 Kings S01 dossier (KCL-01-014, debated) between 1 Kgs 2:4 and 2 Sam 7:16.",
+      "assessment": "debated"
+    },
+    {
+      "id": "clm-1ch-10-032",
+      "claim": "Chronicles tells the succession as peaceful and uncontested: the assembly, the charge, the giving, the prayer, the second anointing, and the submission of all the princes and all David's sons, with no rival, no struggle, and no executions. Kings tells it as a contested succession: Adonijah's feast and proclamation, Nathan and Bathsheba's counter-move, the anointing at Gihon, the deathbed charge naming Joab, Barzillai's sons, and Shimei, and the executions that follow. The difference is recorded as the finding; the Kings narrative is not imported into the Chronicles claims to fill the gaps.",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29; BiblicalTraining, \"Books of Chronicles,\" read in full (lines 163–169): \"Chronicles says nothing of the rival claim of Adonijah described in 1 Kgs 1\"; (lines 296–315): the Chronicler omits what does not bear on David's line, Jerusalem, and the temple, assuming readers know the earlier books. BiblicalTraining, \"David,\" read lines 400–534 of 620 (lines 438–443): the Kings account of the succession.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-033",
+      "claim": "The two giving totals are carried separately and not totalled: David's preparation in 22:14 is an hundred thousand talents of gold and a thousand thousand talents of silver, with brass and iron without weight; the princes' offering in 29:7 is five thousand talents of gold and ten thousand drams, ten thousand talents of silver, eighteen thousand talents of brass, and one hundred thousand talents of iron.",
+      "evidence": "Stored KJV read in full, 1 Chr 22:14 and 29:7; BiblicalTraining, \"Solomon's Temple,\" read lines 0–332 of 343 (lines 34–36): 1 Chr 22:14 speaks of a hundred thousand talents of gold and a million talents of silver, and David's personal gift and the leaders' gifts follow (1 Chr 29:2–9).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-10-034",
+      "claim": "The throne is the LORD's, not David's: Solomon is chosen \"to sit upon the throne of the kingdom of the LORD over Israel\" (28:5), and at the accession he sits \"on the throne of the LORD as king instead of David his father\" (29:23). On this reading the Davidic king governs as the LORD's deputy over a kingdom that remains the LORD's own.",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29; BiblicalTraining, \"Books of Chronicles,\" read in full (lines 341–346): the Davidic king rules as the Lord's representative over the Lord's own kingdom; with no king for generations, the book kept that hope alive.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-1ch-10-035",
+      "claim": "The pattern David gives Solomon parallels the pattern shown to Moses on the mount: as the tabernacle was built to a pattern shown to Moses, so the temple is built to a pattern David received by the spirit and in writing by the LORD's hand. In both cases the sanctuary is presented as God's design rather than a merely royal project.",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29; BiblicalTraining, \"Solomon's Temple,\" read lines 0–332 of 343 (lines 37–39): David handed Solomon a written plan for the building, its courts, its rooms, and its furnishings, which he said the Spirit had given him (1 Chr 28:11–19); like the tabernacle, built to a pattern shown to Moses on the mountain (Ex 25:9, 40), the temple was presented as God's design.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-1ch-10-036",
+      "claim": "The \"pattern of the chariot of the cherubims, that spread out their wings, and covered the ark of the covenant of the LORD\" (28:18) joins the mercy seat's cherubim to the great cherubim of the Most Holy Place, whose wings meet over the ark: the cherubim do not merely guard the ark, they carry it, as a chariot carries a king, and the ark rests beneath their wings as on a throne.",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29; BiblicalTraining, \"Solomon's Temple,\" read lines 0–332 of 343 (lines 122–125): the two great cherubim of the Most Holy Place, ten cubits high, wings meeting in the middle of the room, with the ark placed beneath their wings (1 Kgs 6:23–28; 2 Chr 3:10–13). Bible Odyssey, \"First Temple,\" read in full (lines 24–25): two immense cherubs flanked the ark, forming a throne where God's glory was said to be present.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-1ch-10-037",
+      "claim": "The acts of David the king, first and last, are written in the book of Samuel the seer, and in the book of Nathan the prophet, and in the book of Gad the seer, With all his reign and his might, and the times that went over him, and over Israel, and over all the kingdoms of the countries. These three books do not survive as separate works, and their contents cannot be identified beyond the material the canonical books preserve; the Chronicler plainly worked from written sources beyond the biblical books.",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29; BiblicalTraining, \"Books of Chronicles,\" read in full (lines 249–253, 272–276): the records of Samuel the seer, Nathan the prophet, and Gad the seer are listed among the prophetic records cited; the Chronicler clearly had written sources beyond the biblical books, even though most of them have not survived and cannot be identified.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-1ch-10-038",
+      "claim": "Chronicles was written after the exile: it cannot have been finished before the decree of Cyrus in 538 BC, the last event it records, and most scholars place it somewhat later in the Persian period, about 400–350 BC, on the evidence of the daric of 29:7, the descendants of Zerubbabel, the Jerusalem resettlement list, and the late Hebrew of the book. The reign it narrates is conventionally dated about 1010–970 BC. The category itself carries date `unknown`: the date of the book is not the date of the events, and the events carry no absolute date.",
+      "evidence": "Stored KJV read in full, 1 Chr 28–29; BiblicalTraining, \"Books of Chronicles,\" read in full (lines 74–97): the date discussion, the daric, the descendants of Zerubbabel, the Jerusalem list, the language, and the 400–350 BC window. BiblicalTraining, \"David,\" read lines 0–137 and 400–534 of 620 (lines 458–459): most historians place David's reign at about 1010–970 BC.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-1ch-10-039",
+      "claim": "David reigned forty years, seven in Hebron and thirty and three in Jerusalem. He became king at thirty, so he was about seventy when he died — an inference from the two figures, not a number the text states.",
+      "evidence": "Stored KJV read in full, 1 Chr 29:27–28; BiblicalTraining, \"David,\" read lines 400–534 of 620 (lines 445–449): David died after reigning forty years, seven in Hebron and thirty-three in Jerusalem; since he became king at thirty, he was about seventy.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-1ch-10-040",
+      "claim": "Solomon's succession is the first hereditary succession in Israel: hereditary kingship begins after David's death, when Solomon, though not his first-born son, succeeds him. Adonijah, the elder surviving son, claims the throne by birth order and is passed over for the father's choice — in Chronicles stated as God's choice (28:5).",
+      "evidence": "Stored KJV read in full, 1 Chr 28:5 and 29:23–24; Bible Odyssey, \"Royal Succession,\" verified (registry) — not re-read in full in this dossier; cited only for the succession principles already quoted in the 1 Kings S01 dossier.",
+      "assessment": "probable"
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-1ch-10-001",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 7,
+      "startVerse": 12,
+      "endChapter": 7,
+      "endVerse": 17,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "Nathan brings David the word that the LORD will build David a house: his offspring will succeed him and build a house for the LORD's name, and his throne will be established for ever. The promise is the ground of the charge in chapter 28, where David repeats it to Solomon with a condition attached."
+    },
+    {
+      "id": "conn-1ch-10-002",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 17,
+      "startVerse": 11,
+      "endChapter": 17,
+      "endVerse": 14,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "In the Chronicler's own telling of the promise, God says the son who follows David will build him a house, and he will settle him in his own house and kingdom for ever. The charge of chapter 28 repeats this promise and adds the condition that the kingdom stands if Solomon is constant."
+    },
+    {
+      "id": "conn-1ch-10-003",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 1,
+      "startVerse": 1,
+      "endChapter": 1,
+      "endVerse": 53,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Kings tells the succession as a contest: the old king cold and failing, the eldest surviving son proclaiming himself king with the commander and the priest behind him, Nathan and Bathsheba moving to remind David of his oath, and Solomon anointed at Gihon while Adonijah's feast breaks up in fear. Chronicles tells none of this, and the two accounts are not harmonised here."
+    },
+    {
+      "id": "conn-1ch-10-004",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 2,
+      "startVerse": 1,
+      "endChapter": 2,
+      "endVerse": 12,
+      "type": "background",
+      "confidence": "probable",
+      "note": "In Kings, David's deathbed charge tells Solomon to keep the law of Moses and names Joab, the sons of Barzillai, and Shimei; then David dies after forty years, seven in Hebron and thirty-three in Jerusalem, and Solomon sits on the throne. Chronicles gives a different charge and no settling of scores."
+    },
+    {
+      "id": "conn-1ch-10-005",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 22,
+      "startVerse": 8,
+      "endChapter": 22,
+      "endVerse": 10,
+      "type": "background",
+      "confidence": "probable",
+      "note": "God tells David that he has shed blood abundantly and made great wars, and shall not build a house for the LORD's name; instead a son shall be born to him, a man of rest named Solomon, who will build a house for the LORD's name. The blood disqualification of chapter 28 is first stated here."
+    },
+    {
+      "id": "conn-1ch-10-006",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 21,
+      "startVerse": 18,
+      "endChapter": 21,
+      "endVerse": 30,
+      "type": "background",
+      "confidence": "probable",
+      "note": "At Gad's word David buys the threshing floor of Ornan the Jebusite, builds an altar there, and offers sacrifices, and the plague is stayed. The site bought here is the ground on which the house of chapter 28 will stand, and David declares it so in the verse that follows."
+    },
+    {
+      "id": "conn-1ch-10-007",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 23,
+      "startVerse": 1,
+      "endChapter": 23,
+      "endVerse": 1,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "When David was old and full of days, he made Solomon his son king over Israel. This is the first making of Solomon king, which chapter 29 recalls when the people make him king the second time."
+    },
+    {
+      "id": "conn-1ch-10-008",
+      "book": "Exodus",
+      "bookId": "exodus",
+      "startChapter": 25,
+      "startVerse": 9,
+      "endChapter": 25,
+      "endVerse": 40,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets vv. 9 and 40. Moses is shown the pattern of the tabernacle and its furnishings on the mountain and told to make them after the pattern shown him. David's pattern for the temple in chapter 28 follows the same logic: the house is God's design, given in writing, not the king's invention."
+    },
+    {
+      "id": "conn-1ch-10-009",
+      "book": "Exodus",
+      "bookId": "exodus",
+      "startChapter": 25,
+      "startVerse": 17,
+      "endChapter": 25,
+      "endVerse": 22,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The mercy seat is made with two cherubim of gold at its ends, their wings spread out and covering it, and there the LORD promises to meet with Moses from above the mercy seat, from between the two cherubim. David's pattern of the chariot of the cherubim in chapter 28 names this mercy seat and its covering wings as a chariot-throne."
+    },
+    {
+      "id": "conn-1ch-10-010",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 6,
+      "startVerse": 23,
+      "endChapter": 6,
+      "endVerse": 28,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Inside the Most Holy Place Solomon sets two great cherubim of olive wood overlaid with gold, ten cubits high, their wings stretching from wall to wall and meeting in the middle of the room. The pattern David hands over in chapter 28 is the plan for these figures and the ark they shelter."
+    },
+    {
+      "id": "conn-1ch-10-011",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 8,
+      "startVerse": 6,
+      "endChapter": 8,
+      "endVerse": 7,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The priests bring the ark of the covenant into the Most Holy Place and set it beneath the wings of the cherubim, whose wings spread out over the place of the ark. What David plans in chapter 28 is carried out here, when the ark comes to rest under the wings."
+    },
+    {
+      "id": "conn-1ch-10-012",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 3,
+      "startVerse": 1,
+      "endChapter": 3,
+      "endVerse": 1,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The Chronicler names the building site Mount Moriah, the threshing floor of Ornan that David had prepared — the same ground David bought in chapter 21."
+    },
+    {
+      "id": "conn-1ch-10-013",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 9,
+      "startVerse": 29,
+      "endChapter": 9,
+      "endVerse": 29,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The Chronicler closes Solomon's reign the same way he closes David's, pointing to the records of Nathan, the prophecy of Ahijah the Shilonite, and the visions of Iddo the seer as the writings behind the account."
+    },
+    {
+      "id": "conn-1ch-10-014",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 11,
+      "startVerse": 41,
+      "endChapter": 11,
+      "endVerse": 41,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Kings closes Solomon's reign by pointing to a book of the acts of Solomon that no longer survives — the same practice of citing a lost source-book that Chronicles follows in chapter 29."
+    },
+    {
+      "id": "conn-1ch-10-015",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 24,
+      "startVerse": 24,
+      "endChapter": 24,
+      "endVerse": 25,
+      "type": "background",
+      "confidence": "probable",
+      "note": "David buys the threshing floor and the oxen for fifty shekels of silver, refusing to offer burnt offerings that cost him nothing, and builds an altar there. Chronicles gives six hundred shekels of gold for the place; the two prices are carried as the texts give them."
+    },
+    {
+      "id": "conn-1ch-10-016",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 5,
+      "startVerse": 4,
+      "endChapter": 5,
+      "endVerse": 5,
+      "type": "background",
+      "confidence": "probable",
+      "note": "David was thirty years old when he began to reign, and he reigned forty years — seven in Hebron over Judah, and thirty and three in Jerusalem over all Israel and Judah. The reign summary of chapter 29 gives the same forty years in the Chronicler's round numbers."
+    },
+    {
+      "id": "conn-1ch-10-017",
+      "book": "Joshua",
+      "bookId": "joshua",
+      "startChapter": 1,
+      "startVerse": 6,
+      "endChapter": 1,
+      "endVerse": 9,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "At the crossing into the land, the LORD tells Joshua three times to be strong and of good courage, and not to fear or be dismayed, for the LORD his God is with him wherever he goes. David's charge to Solomon in chapter 28 uses the same words at a like handover, from one leader to the next."
+    },
+    {
+      "id": "conn-1ch-10-018",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 15,
+      "startVerse": 2,
+      "endChapter": 15,
+      "endVerse": 2,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Azariah son of Oded tells Asa the same seek-and-find word that David gives Solomon in chapter 28: the LORD is with his people while they are with him, and seeking finds him while forsaking loses him."
+    },
+    {
+      "id": "conn-1ch-10-019",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 17,
+      "startVerse": 14,
+      "endChapter": 17,
+      "endVerse": 20,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "The law of the king provides for a future king chosen by the LORD, who must not multiply horses, wives, or silver and gold, and must keep a copy of the law and read it all his days. David's charge that Solomon keep the commandments and walk in the LORD's ways is the charge in the law's own terms."
+    },
+    {
+      "id": "conn-1ch-10-020",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 16,
+      "startVerse": 8,
+      "endChapter": 16,
+      "endVerse": 36,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "When the ark is brought to Jerusalem, David sets a psalm of thanksgiving before it, drawn from the psalms of praise, and leaves Asaph and his brethren to minister before the ark continually. The prayer of chapter 29 is the book's second great thanksgiving, closing the reign as the psalm marked the ark's arrival."
+    },
+    {
+      "id": "conn-1ch-10-021",
+      "book": "Genesis",
+      "bookId": "genesis",
+      "startChapter": 22,
+      "startVerse": 2,
+      "endChapter": 22,
+      "endVerse": 2,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Abraham is told to take his son Isaac to the land of Moriah and offer him there upon a mountain. The temple mount is named Moriah in the Chronicler's account, tying the house David plans to the mountain of Abraham's offering."
+    },
+    {
+      "id": "conn-1ch-10-022",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 27,
+      "startVerse": 24,
+      "endChapter": 27,
+      "endVerse": 24,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Joab began the numbering but did not finish it, and the count was never entered in the annals of King David. The book of the annals of King David is the other source-book named in this book, beside the three prophetic records of chapter 29."
+    },
+    {
+      "id": "conn-1ch-10-023",
+      "book": "Nehemiah",
+      "bookId": "nehemiah",
+      "startChapter": 3,
+      "startVerse": 16,
+      "endChapter": 3,
+      "endVerse": 16,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Nehemiah's wall-building passes the tombs of David, which are still a landmark in Jerusalem centuries after his death, and his name still marks the city."
+    }
+  ],
+  "relatedEvents": [],
+  "sources": [
+    "source-mechon-mamre-1-chronicles-masoretic-text",
+    "source-biblicaltraining-books-of-chronicles",
+    "source-biblicaltraining-daric",
+    "source-biblicaltraining-ophir",
+    "source-biblicaltraining-solomons-temple",
+    "source-biblicaltraining-david",
+    "source-biblicaltraining-anointing",
+    "source-bible-odyssey-first-temple",
+    "source-bible-odyssey-royal-succession"
+  ],
+  "review": {
+    "author": "Gnosis 1 Chronicles research handoff (AI-assisted)",
+    "reviewer": "Author-side preflight only; independent Muse QA pending",
+    "lastReviewed": "2026-11-30",
+    "checklistVersion": "standards-1.1-section-14",
+    "notes": "Proposed unpublished 1 Chronicles category; independent QA pending. Tenth 1 Chronicles category — the last of the book's ten categories (S01–S10); no shared-file change (the \"1-chronicles\" era-enum append rode with S01). S10 sources[] carries nine entries (all verified in the live registry): 1CNN-S10 stored KJV text of 1 Chr 28-29, read in full -> source-mechon-mamre-1-chronicles-masoretic-text; 1CNN-S10-02 BiblicalTraining \"Books of Chronicles\", read in full -> source-biblicaltraining-books-of-chronicles; 1CNN-S10-03 BiblicalTraining \"Daric\", read in full -> source-biblicaltraining-daric; 1CNN-S10-04 BiblicalTraining \"Ophir\", read in full -> source-biblicaltraining-ophir; source-biblicaltraining-solomons-temple; source-biblicaltraining-david; source-biblicaltraining-anointing; source-bible-odyssey-first-temple; source-bible-odyssey-royal-succession. Newly cited by this category: two (source-biblicaltraining-daric and source-biblicaltraining-ophir — 0 prior files on base under either basis). The other seven were already cited on base, with the basis and the published/in-review split stated: Mechon Mamre 1 Chronicles 9 prior files, all in-review S01–S09, zero published; Books of Chronicles 1 prior file, S01 in-review, zero published; Solomon's Temple 8 union / 8 sources[]-field (5 published, 3 in-review); David 15 union / 10 sources[]-field (union 10 published + 5 in-review; field 5 published + 5 in-review); anointing 9 union / 7 sources[]-field (union 8 published + 1 in-review; field 6 published + 1 in-review); first-temple 10 union / 8 sources[]-field (union 6 published + 4 in-review; field 5 published + 3 in-review); royal-succession 15 union / 8 sources[]-field (union 13 published + 2 in-review; field 7 published + 1 in-review) — union basis counts files (category + event + book JSONs on base) containing the ID string anywhere; sources[]-field basis counts files whose parsed sources[] array contains the ID (category + event JSONs on base); dev-opt-in source count is arbiter. Excluded from sources[] by the section-location rule: source-bible-odyssey-solomon (0x in §9 cells and 0x in appendix footnotes — §4/§12 prose only), source-biblicaltraining-nathan (§2/§4 only, zero dependents), and 1CNN-S10-05 (Mechon Mamre chs. 28-29, needs-checking, 429'd, not read; zero §9 dependents; the S10 NC exclusion). The chs. 28-29 gap APPLIES to S10: the Mechon Mamre text for 1 Chr 28-29 was not read in full, so no reading from it is cited anywhere in the content fields — the §9 evidence cells and §11 notes carry zero mentions of the biblical language or the 1917 translation, and the built MD carries zero hits of either. The content fields carry exactly two hits of the biblical-language word, both in claim text, both traced: claim 018 names the word behind the KJV's \"drams\" (the Daric article's identification, read in full) and claim 038 names the book's late language stage as dating evidence (the Books of Chronicles article, read in full) — neither quotes a reading from the unread Mechon Mamre text (S03/S09 precedent: a commentary's word note, not a source citation). The 1917 translation is 0 hits in the whole file. These notes avoid both tokens entirely. D-S10-1 applied (LOW): the 17:12-14 quotation with the mercy clause lives in claim 031's text, verbatim from §9 row 1CCL-10-031; claim 031 keeps its debated assessment (unchanged); its Passage cell \"1 Chr 28:7, 9; 17:12-14\" carries a cross-chapter segment (17:12-14) that is not S10 coverage. D-S10-2 applied (LOW): \"Moreover I will establish his kingdom for ever, if he be constant to do my commandments and my judgments, as at this day\" (28:7) lives in claim 004's text, verbatim from §9 row 1CCL-10-004; the bare form without \"Moreover\" is 0x in the dossier. D-S10-3 applied (LOW): the footnote-key change is dossier §4 prose (line 130), not the appendix — exactly one David key after the 29:28 quotation became 1CNN-S10; the appendix's single David key (second-anointing subsection, a different passage) is untouched. primaryScripture equals fullRange, 28:1-29:30 (span 1, two chapters) per the dossier §1 proposal; no narrowing for S10. Connection 1CCO-10-008 (Exodus 25:9-40) is the encompassing range with the exact sub-ranges named in the note (\"Targets vv. 9 and 40.\"); no sentence appended, per the S07 rule. No singular \"Psalm\" target in S10 §11, so no Psalm normalization arises. New connection books: 0 — all nine books have priors, counted as parsed connection objects by the book field across all prior category JSONs on base (2 Samuel 146, 1 Chronicles 63, 1 Kings 124, Exodus 210, 2 Chronicles 36, Joshua 83, Deuteronomy 202, Genesis 114, Nehemiah 18). Dossier-form cross-references in evidence are kept verbatim per the S02–S09 precedent. No licensed-translation wording anywhere in this category; the case-sensitive sweep of the content fields is clean (0 hits). 1 Chronicles has 0 Class A stored-text errors; chs. 28-29 have zero KJV diffs at all and need no handling. No editorialOverride."
+  }
+}
