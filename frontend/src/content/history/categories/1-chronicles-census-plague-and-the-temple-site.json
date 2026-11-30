@@ -1,0 +1,420 @@
+{
+  "id": "category-1-chronicles-census-plague-and-the-temple-site",
+  "title": "The Census, the Plague, and the Temple Site",
+  "category": "category",
+  "orphan": true,
+  "era": "1-chronicles",
+  "status": "in-review",
+  "primaryScripture": {
+    "book": "1 Chronicles",
+    "bookId": "1-chronicles",
+    "startChapter": 21,
+    "startVerse": 1,
+    "endChapter": 22,
+    "endVerse": 19
+  },
+  "fullRange": {
+    "book": "1 Chronicles",
+    "bookId": "1-chronicles",
+    "startChapter": 21,
+    "startVerse": 1,
+    "endChapter": 22,
+    "endVerse": 19
+  },
+  "date": {
+    "type": "unknown",
+    "label": "Undated 1 Chronicles narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "locations": [],
+  "topics": [],
+  "claims": [
+    {
+      "id": "clm-1ch-08-001",
+      "claim": "Satan stood up against Israel and provoked David to number Israel.",
+      "evidence": "Stored KJV read in full (read record, ch. 21); Mechon Mamre, 1 Chronicles 21, Hebrew with JPS 1917, read in full live 2026-11-27: the Hebrew *śāṭān* stands without the definite article.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-002",
+      "claim": "The two accounts name different instigators for the same census: Chronicles names Satan, while Samuel names the anger of the LORD (2 Sam 24:1, JPS 1917: \"And again the anger of the LORD was kindled against Israel, and He moved David against them, saying: 'Go, number Israel and Judah.'\"). The difference itself is the finding; three scholarly positions are recorded in §8 and no resolution is imposed.",
+      "evidence": "Stored KJV read in full; Mechon Mamre, 2 Samuel 24, Hebrew with JPS 1917, read in full live 2026-11-27; BiblicalTraining, \"David,\" read in part (lines 409–414): the two statements describe the same event from different angles; Heiser, \"Think These Biblical Passages Contradict? Not So Fast,\" read in full: the *satan* as divinely-appointed adversary, and the many-interpreters personal-Satan reading.",
+      "assessment": "debated"
+    },
+    {
+      "id": "clm-1ch-08-003",
+      "claim": "David orders Joab and the rulers of the people to number Israel from Beersheba even to Dan and bring the number to him, that he may know it.",
+      "evidence": "Stored KJV read in full (read record, ch. 21); Mechon Mamre, 1 Chronicles 21, Hebrew with JPS 1917, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-004",
+      "claim": "Joab protests: the LORD make his people an hundred times so many more as they be; are they not all the king's servants? — \"why will he be a cause of trespass to Israel?\"",
+      "evidence": "Stored KJV read in full (read record, ch. 21); Mechon Mamre, 1 Chronicles 21, Hebrew with JPS 1917, read in full. Joab's census objection is also on file in the 1 Kings S01 dossier (BiblicalTraining, \"Joab,\" read in full there).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-005",
+      "claim": "The king's word prevailed against Joab; Joab departed, went throughout all Israel, and came to Jerusalem. Chronicles gives no duration for the count; Samuel gives nine months and twenty days (2 Sam 24:8, JPS 1917), which is flagged and not imported.",
+      "evidence": "Stored KJV read in full (read record, ch. 21); Mechon Mamre, 1 Chronicles 21 and 2 Samuel 24, Hebrew with JPS 1917, read in full live 2026-11-27.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-006",
+      "claim": "The count returned is a thousand thousand and an hundred thousand men that drew sword of Israel, and four hundred threescore and ten thousand men that drew sword of Judah.",
+      "evidence": "Stored KJV read in full (read record, ch. 21); Mechon Mamre, 1 Chronicles 21, Hebrew with JPS 1917, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-007",
+      "claim": "The census totals differ between the accounts: Chronicles gives 1,100,000 of Israel and 470,000 of Judah, while Samuel gives eight hundred thousand valiant men of Israel and five hundred thousand men of Judah (2 Sam 24:9, JPS 1917). The difference is a textual fact; no reconciliation is offered.",
+      "evidence": "Stored KJV read in full; Mechon Mamre, 1 Chronicles 21 and 2 Samuel 24, Hebrew with JPS 1917, read in full live 2026-11-27; BiblicalTraining, \"David,\" read in part (lines 412–413): \"The totals differ between the two accounts.\"",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-008",
+      "claim": "Proposed explanations for the differing totals — that the two counts included different groups, and the wider debate over the meaning of *'elep* in census figures — are scholarly suggestions, not established.",
+      "evidence": "BiblicalTraining, \"David,\" read in part (lines 412–413): the totals differ, \"perhaps because the two counts included different groups\"; the *'elep* debate is on file in the already-registered Adair article (not re-read in this dossier).",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-1ch-08-009",
+      "claim": "Levi and Benjamin counted Joab not among them, \"for the king's word was abominable to Joab.\" The text attributes the omission to Joab's disgust at the order and gives no further reason, including none for Benjamin in particular.",
+      "evidence": "Stored KJV read in full (read record, ch. 21); Mechon Mamre, 1 Chronicles 21, Hebrew with JPS 1917, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-010",
+      "claim": "God was displeased with this thing and smote Israel; David confesses, \"I have sinned greatly, because I have done this thing\" and asks the LORD to do away the iniquity of his servant, \"for I have done very foolishly.\"",
+      "evidence": "Stored KJV read in full (read record, ch. 21); Mechon Mamre, 1 Chronicles 21, Hebrew with JPS 1917, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-011",
+      "claim": "The LORD speaks to Gad, David's seer, offering David three things to choose: three years' famine, three months to be destroyed before his foes, or three days of the sword of the LORD, \"even the pestilence, in the land, and the angel of the LORD destroying throughout all the coasts of Israel. Now therefore advise thyself what word I shall bring again to him that sent me.\"",
+      "evidence": "Stored KJV read in full (read record, ch. 21); Mechon Mamre, 1 Chronicles 21, Hebrew with JPS 1917, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-012",
+      "claim": "The famine term differs between the accounts: Chronicles offers three years' famine, while the Hebrew of 2 Samuel 24:13 asks, \"Shall seven years of famine come unto thee in thy land?\" (JPS 1917). The Greek of Samuel follows Chronicles with three. The three readings are recorded; none is chosen.",
+      "evidence": "Stored KJV read in full; Mechon Mamre, 1 Chronicles 21 and 2 Samuel 24, Hebrew with JPS 1917, read in full live 2026-11-27; BiblicalTraining, \"David,\" read in part (lines 416–417): \"The Hebrew text of 2 Samuel has seven years of famine. The NIV follows the Greek and Chronicles.\"",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-013",
+      "claim": "David, in a great strait, chooses to fall into the hand of the LORD — \"for very great are his mercies: but let me not fall into the hand of man.\"",
+      "evidence": "Stored KJV read in full (read record, ch. 21); Mechon Mamre, 1 Chronicles 21, Hebrew with JPS 1917, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-014",
+      "claim": "The LORD sends pestilence upon Israel and seventy thousand men fall; God sends an angel to destroy Jerusalem, beholds, repents him of the evil, and says to the angel that destroyed, \"It is enough, stay now thine hand\" and the angel stands by the threshingfloor of Ornan the Jebusite.",
+      "evidence": "Stored KJV read in full (read record, ch. 21); Mechon Mamre, 1 Chronicles 21, Hebrew with JPS 1917, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-015",
+      "claim": "David lifts up his eyes and sees the angel of the LORD stand between the earth and the heaven, \"having a drawn sword in his hand stretched out over Jerusalem\"; David and the elders, clothed in sackcloth, fall upon their faces, and David pleads that the LORD's hand be on him and on his father's house, \"but not on thy people, that they should be plagued.\"",
+      "evidence": "Stored KJV read in full (read record, ch. 21); Mechon Mamre, 1 Chronicles 21, Hebrew with JPS 1917, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-016",
+      "claim": "The angel of the LORD commands Gad to say to David that David should go up and set up an altar unto the LORD in the threshingfloor of Ornan the Jebusite; David goes up at the saying of Gad, spoken in the name of the LORD.",
+      "evidence": "Stored KJV read in full (read record, ch. 21); Mechon Mamre, 1 Chronicles 21, Hebrew with JPS 1917, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-017",
+      "claim": "Ornan turns back and sees the angel, and his four sons with him hide themselves; Ornan is threshing wheat. As David comes to Ornan, Ornan looks, sees David, goes out of the threshingfloor, and bows himself to David with his face to the ground.",
+      "evidence": "Stored KJV read in full (read record, ch. 21); Mechon Mamre, 1 Chronicles 21, Hebrew with JPS 1917, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-018",
+      "claim": "David asks for the place of the threshingfloor for the full price, that the plague may be stayed; Ornan offers it all free — the oxen for burnt offerings, the threshing instruments for wood, and the wheat for the meat offering: \"I give it all.\" David refuses: \"I will verily buy it for the full price: for I will not take that which is thine for the LORD, nor offer burnt offerings without cost.\"",
+      "evidence": "Stored KJV read in full (read record, ch. 21); Mechon Mamre, 1 Chronicles 21, Hebrew with JPS 1917, read in full; BiblicalTraining, \"Threshing Floor,\" read in full (lines 96–101): Ornan offers the floor free with oxen and sledges, and David refuses to offer what costs him nothing.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-019",
+      "claim": "The purchase prices differ: Chronicles gives six hundred shekels of gold by weight for \"the place\", while Samuel gives fifty shekels of silver for the threshing-floor and the oxen (2 Sam 24:24, JPS 1917: \"So David bought the threshing-floor and the oxen for fifty shekels of silver\"). Both figures are recorded; neither is used to correct the other.",
+      "evidence": "Stored KJV read in full; Mechon Mamre, 1 Chronicles 21 and 2 Samuel 24, Hebrew with JPS 1917, read in full live 2026-11-27; BiblicalTraining, \"Threshing Floor,\" read in full (lines 99–101); BiblicalTraining, \"David,\" read in part (lines 422–423).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-020",
+      "claim": "The standing scholarly suggestion is that the larger sum — six hundred shekels of gold — covers the whole surrounding area, keyed to Chronicles' wording \"the place\" against Samuel's \"the threshing-floor and the oxen\". This is a suggestion, not a resolution.",
+      "evidence": "BiblicalTraining, \"Threshing Floor,\" read in full (lines 100–101): \"many interpreters take the larger sum to cover the whole surrounding area\"; BiblicalTraining, \"David,\" read in part (lines 422–423): the six hundred shekels of gold for the site may refer to a larger area.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-1ch-08-021",
+      "claim": "David builds the altar, offers burnt offerings and peace offerings, and calls upon the LORD, who answers him from heaven by fire upon the altar of burnt offering; the LORD commands the angel, who puts up his sword again into the sheath; when David sees that the LORD has answered him in the threshingfloor of Ornan, he sacrifices there. The fire from heaven has no parallel in Samuel.",
+      "evidence": "Stored KJV read in full (read record, ch. 21); Mechon Mamre, 1 Chronicles 21 and 2 Samuel 24, Hebrew with JPS 1917, read in full live 2026-11-27 (2 Sam 24:25 has no fire: the LORD is entreated for the land and the plague is stayed).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-022",
+      "claim": "The tabernacle of the LORD, which Moses made in the wilderness, and the altar of the burnt offering, were at that season in the high place at Gibeon; but David could not go before it to enquire of God, \"for he was afraid because of the sword of the angel of the LORD.\" This is the text's own explanation for why the altar stays at Ornan's floor.",
+      "evidence": "Stored KJV read in full (read record, ch. 21); Mechon Mamre, 1 Chronicles 21, Hebrew with JPS 1917, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-023",
+      "claim": "David declares, \"This is the house of the LORD God, and this is the altar of the burnt offering for Israel\" — spoken of the threshingfloor before any stone of the house is laid.",
+      "evidence": "Stored KJV read in full (read record, ch. 22); Mechon Mamre, 1 Chronicles 22, Hebrew with JPS 1917, read in full live 2026-11-27.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-024",
+      "claim": "The site is identified in 2 Chronicles 3:1 as Mount Moriah, and the temple article links that naming with the \"region of Moriah\" of Genesis 22:2, where Abraham was told to offer Isaac. The link is the article's; whether the Chronicler intended the association is not decided here.",
+      "evidence": "BiblicalTraining, \"Solomon's Temple,\" read in part (lines 26–27): \"Second Chronicles 3:1 identifies the place as Mount Moriah, the only time outside Genesis that the name appears. This links the temple site with the 'region of Moriah' where Abraham was told to offer Isaac.\"",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-1ch-08-025",
+      "claim": "David commands to gather together the strangers in the land of Israel and sets masons to hew wrought stones to build the house of God; he prepares iron in abundance for the nails and joinings and brass in abundance without weight; cedar trees in abundance come, for the Zidonians and they of Tyre brought much cedar wood to David.",
+      "evidence": "Stored KJV read in full (read record, ch. 22); Mechon Mamre, 1 Chronicles 22, Hebrew with JPS 1917, read in full; BiblicalTraining, \"Solomon's Temple,\" read in part (lines 34–36): David amassed enormous resources for the project.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-026",
+      "claim": "David prepares abundantly before his death because Solomon his son is young and tender, and the house to be builded for the LORD \"must be exceeding magnifical, of fame and of glory throughout all countries\"",
+      "evidence": "Stored KJV read in full (read record, ch. 22); Mechon Mamre, 1 Chronicles 22, Hebrew with JPS 1917, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-027",
+      "claim": "David charges Solomon to build the house; it was in David's mind to build it himself, but the word of the LORD came to him: \"Thou hast shed blood abundantly, and hast made great wars: thou shalt not build an house unto my name, because thou hast shed much blood upon the earth in my sight.\" Kings gives a different stated reason (wars on every side, 1 Kgs 5:3); the two reasons stand side by side and neither corrects the other.",
+      "evidence": "Stored KJV read in full (read record, ch. 22); Mechon Mamre, 1 Chronicles 22, Hebrew with JPS 1917, read in full; BiblicalTraining, \"Solomon's Temple,\" read in part (lines 16–18): David was not permitted to build because he had fought many wars and shed much blood, and had been occupied with enemies on every side.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-028",
+      "claim": "A son shall be born to David, a man of rest, whose name shall be Solomon, to whom the LORD will give peace and quietness in his days; he shall build a house for the LORD's name, and shall be the LORD's son, and the LORD will establish the throne of his kingdom over Israel for ever.",
+      "evidence": "Stored KJV read in full (read record, ch. 22); Mechon Mamre, 1 Chronicles 22, Hebrew with JPS 1917, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-029",
+      "claim": "David blesses Solomon and charges him: the LORD give him wisdom and understanding and charge concerning Israel, that he keep the law of the LORD his God; then shall he prosper, if he takes heed to fulfil the statutes and judgments the LORD charged Moses with: \"be strong, and of good courage; dread not, nor be dismayed.\"",
+      "evidence": "Stored KJV read in full (read record, ch. 22); Mechon Mamre, 1 Chronicles 22, Hebrew with JPS 1917, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-030",
+      "claim": "In his trouble David has prepared for the house an hundred thousand talents of gold and a thousand thousand talents of silver, and brass and iron without weight, with timber and stone; workmen are with Solomon in abundance, and of the gold, the silver, the brass, and the iron \"there is no number.\" The figures are carried as the text gives them; no modern weight is asserted and no conversion is made.",
+      "evidence": "Stored KJV read in full (read record, ch. 22); Mechon Mamre, 1 Chronicles 22, Hebrew with JPS 1917, read in full; BiblicalTraining, \"Solomon's Temple,\" read in part (lines 34–36): 1 Chronicles 22:14 speaks of a hundred thousand talents of gold and a million talents of silver, with bronze and iron beyond weighing.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-031",
+      "claim": "David commands all the princes of Israel to help Solomon: the LORD is with them and has given them rest on every side, the land is subdued before the LORD and before his people; they are to set their heart and soul to seek the LORD their God, \"arise therefore, and build ye the sanctuary of the LORD God, to bring the ark of the covenant of the LORD, and the holy vessels of God, into the house that is to be built to the name of the LORD.\"",
+      "evidence": "Stored KJV read in full (read record, ch. 22); Mechon Mamre, 1 Chronicles 22, Hebrew with JPS 1917, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-1ch-08-032",
+      "claim": "The owner of the threshingfloor is named Ornan in Chronicles and Araunah in Samuel; the two names are variant forms for the same Jebusite owner whose floor the angel stood beside and whose ground David bought. Why the forms differ is not explained by either text.",
+      "evidence": "Stored KJV read in full; Mechon Mamre, 1 Chronicles 21 and 2 Samuel 24, Hebrew with JPS 1917, read in full live 2026-11-27; BiblicalTraining, \"David,\" read in part (lines 419–420): the angel stopped at the threshing floor of Araunah the Jebusite, \"called Ornan in Chronicles.\"",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-1ch-08-033",
+      "claim": "The text gives no motive for the numbering beyond 21:1 and no stated reason why the numbering was wrong. The standing suggestion — that it reflected trust in military strength rather than in the LORD — is drawn from Joab's protest and David's confession, not stated by the text.",
+      "evidence": "BiblicalTraining, \"David,\" read in part (lines 409–414): \"Scripture does not say exactly why the census was wrong. Joab's protest and David's own confession suggest that it reflected trust in military strength rather than in the Lord.\"",
+      "assessment": "debated"
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-1ch-08-001",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 24,
+      "startVerse": 1,
+      "endChapter": 24,
+      "endVerse": 25,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "The parallel account of the same census, plague, and purchase: the LORD's anger moves David, Joab protests, the count is taken, three punishments are offered, seventy thousand die, the angel is stayed at the threshingfloor of Araunah, and David buys the floor for fifty shekels of silver. Targets the whole chapter, the one passage that tells this story a second time. The two tellings differ on the instigator, the totals, the years of famine, and the price, and Samuel has no fire from heaven and no preparations for the house."
+    },
+    {
+      "id": "conn-1ch-08-002",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 3,
+      "startVerse": 1,
+      "endChapter": 3,
+      "endVerse": 1,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Solomon begins to build the house of the LORD at Jerusalem on Mount Moriah, in the place David had prepared in the threshingfloor of Ornan the Jebusite. Targets v. 1, the single verse that names the hill and ties the finished house to the ground David bought. It is the verse that turns the declaration of 22:1 into a building."
+    },
+    {
+      "id": "conn-1ch-08-003",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 17,
+      "startVerse": 11,
+      "endChapter": 17,
+      "endVerse": 14,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "Nathan brings David the word that a son of his shall build a house for the LORD's name, that the LORD will be his father and he shall be the LORD's son, and that his throne shall be established for ever. Targets vv. 11–14, the oracle's promise of the builder-son. The charge to Solomon in chapter 22 is the delivery of that promise to the son it names."
+    },
+    {
+      "id": "conn-1ch-08-004",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 7,
+      "startVerse": 12,
+      "endChapter": 7,
+      "endVerse": 16,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "Nathan's promise in Samuel's wording: David's offspring shall succeed him and build a house for the LORD's name, and his throne shall be established for ever. Targets vv. 12–16, the oracle as Samuel gives it. The promise is the same one Chronicles carries, and the blood disqualification of chapter 22 is the Chronicler's own addition to it."
+    },
+    {
+      "id": "conn-1ch-08-005",
+      "book": "Numbers",
+      "bookId": "numbers",
+      "startChapter": 1,
+      "startVerse": 47,
+      "endChapter": 1,
+      "endVerse": 49,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The Levites were not numbered among the children of Israel by their fathers' tribe, for the LORD had spoken to Moses that the tribe of Levi should not be numbered nor taken in the sum among them. Targets vv. 47–49, the exemption itself. The standing law behind the exemption is the background of Joab leaving Levi uncounted in the census."
+    },
+    {
+      "id": "conn-1ch-08-006",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 28,
+      "startVerse": 2,
+      "endChapter": 28,
+      "endVerse": 7,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Before the whole assembly David restates that he had it in his heart to build a house of rest for the ark, that God said he should not build because he was a man of war who had shed blood, and that God chose Solomon to build the house and the courts. Targets vv. 2–7, the public restatement of the charge first given in chapter 22. The disqualification is repeated at the handoff, not left as a private word."
+    },
+    {
+      "id": "conn-1ch-08-007",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 29,
+      "startVerse": 1,
+      "endChapter": 29,
+      "endVerse": 9,
+      "type": "background",
+      "confidence": "probable",
+      "note": "David gives from his own treasure, three thousand talents of gold from Ophir and seven thousand talents of refined silver, and the princes give willingly for the work — five thousand talents of gold and ten thousand drams, ten thousand talents of silver, eighteen thousand talents of brass, and one hundred thousand talents of iron. Targets vv. 1–9, the second giving. It stands beside the stockpile of chapter 22 as a separate gift, and the two totals are never added together."
+    },
+    {
+      "id": "conn-1ch-08-008",
+      "book": "Genesis",
+      "bookId": "genesis",
+      "startChapter": 22,
+      "startVerse": 2,
+      "endChapter": 22,
+      "endVerse": 2,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Abraham is told to take Isaac to the land of Moriah and offer him there upon one of the mountains. Targets v. 2, the naming of Moriah. It is the only other naming of the name outside the temple's own chapter, and the temple article links the two: the hill where the house stands carries the name of the hill where the offering was commanded."
+    },
+    {
+      "id": "conn-1ch-08-009",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 16,
+      "startVerse": 39,
+      "endChapter": 16,
+      "endVerse": 40,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "Zadok the priest and his brethren are left before the tabernacle of the LORD in the high place at Gibeon, to offer burnt offerings upon the altar continually. Targets vv. 39–40, the double ministry. The ark in Jerusalem and the tabernacle at Gibeon are the two sanctuaries whose division chapter 21 states as the reason David sacrifices at Ornan's floor instead."
+    },
+    {
+      "id": "conn-1ch-08-010",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 13,
+      "startVerse": 9,
+      "endChapter": 13,
+      "endVerse": 14,
+      "type": "background",
+      "confidence": "probable",
+      "note": "As the ark is brought up on a cart, the oxen stumble at the threshingfloor of Chidon, and Uzzah puts forth his hand to the ark and dies there, so that David is afraid of God and leaves the ark aside for three months. Targets vv. 9–14, the breach at the threshingfloor. It is the earlier threshingfloor where judgment fell, and the fear David shows there returns at the sight of the angel's sword."
+    },
+    {
+      "id": "conn-1ch-08-011",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 9,
+      "startVerse": 20,
+      "endChapter": 9,
+      "endVerse": 22,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Of the peoples left in the land Solomon made bondservants for his building work, while of the children of Israel he made no bondmen, but they were men of war, his servants, princes, captains, and rulers. Targets vv. 20–22, the division between the remaining peoples and Israel. The strangers David gathers for the building work in chapter 22 are the workforce Solomon's levy will later draw on."
+    },
+    {
+      "id": "conn-1ch-08-012",
+      "book": "Psalms",
+      "bookId": "psalms",
+      "startChapter": 30,
+      "startVerse": 1,
+      "endChapter": 30,
+      "endVerse": 12,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "The psalm is headed as a song at the dedication of the house of David, and it moves from weeping that endures for a night to joy in the morning, from sackcloth loosed to gladness. Targets the heading and the psalm as a whole, the dedication song of David's house. The heading is the traditional tie between the psalm and the house David prepared; the psalm itself does not name the site."
+    },
+    {
+      "id": "conn-1ch-08-013",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 5,
+      "startVerse": 3,
+      "endChapter": 5,
+      "endVerse": 3,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Solomon tells Hiram that David his father could not build a house unto the name of the LORD his God because wars were about him on every side until the LORD put his enemies under the soles of his feet. Targets v. 3, the single verse that states the reason. It is the other stated reason for the same refusal, beside the shed blood of chapter 22."
+    },
+    {
+      "id": "conn-1ch-08-014",
+      "book": "Job",
+      "bookId": "job",
+      "startChapter": 1,
+      "startVerse": 6,
+      "endChapter": 1,
+      "endVerse": 12,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "The adversary comes among the sons of God to present himself before the LORD, and the LORD allows him to put forth his hand against all that Job has, but not against Job himself. Targets vv. 6–12, the adversary acting only within what is allowed. It is the parallel the David article draws for the adversary of chapter 21: the tempter acts, but only within God's sovereign purposes."
+    }
+  ],
+  "relatedEvents": [],
+  "sources": [
+    "source-mechon-mamre-1-chronicles-masoretic-text",
+    "source-heiser-biblical-passages-contradict",
+    "source-biblicaltraining-threshing-floor",
+    "source-biblicaltraining-solomons-temple",
+    "source-biblicaltraining-david",
+    "source-mechon-mamre-2-samuel-masoretic-text",
+    "source-adair-numbers-census"
+  ],
+  "review": {
+    "author": "Gnosis 1 Chronicles research handoff (AI-assisted)",
+    "reviewer": "Author-side preflight only; independent Muse QA pending",
+    "lastReviewed": "2026-11-29",
+    "checklistVersion": "standards-1.1-section-14",
+    "notes": "Proposed unpublished 1 Chronicles category; independent QA pending. Eighth 1 Chronicles category; no shared-file change (the \"1-chronicles\" era-enum append rode with S01). S08 sources[] carries seven entries (all verified in the live registry): 1CNN-S08-01 Mechon Mamre 1 Chr 21-22, Hebrew + JPS 1917 read in full -> source-mechon-mamre-1-chronicles-masoretic-text; 1CNN-S08 Heiser, \"Think These Biblical Passages Contradict? Not So Fast,\" read in full -> source-heiser-biblical-passages-contradict; source-biblicaltraining-threshing-floor; source-biblicaltraining-solomons-temple; source-biblicaltraining-david; source-mechon-mamre-2-samuel-masoretic-text; source-adair-numbers-census. Newly cited by this category: one (Heiser — 0 prior files on base). The other six were already cited by a published category on base (Mechon Mamre 1 Chronicles 7 prior files; threshing-floor 2; Solomon's Temple 6; David 14; Mechon Mamre 2 Samuel 12; Adair 2 — counts from category + event + book JSONs on base; dev-opt-in source count is arbiter). Excluded from sources[] by the section-location rule: source-bible-odyssey-first-temple (9x in the dossier overall but 0x in §9 cells and 0x in appendix footnotes — §12-table/prose only), source-biblicaltraining-joab (§12 only; not re-read in S08, rate-limited 429; no §9 claim rests on it alone), and source-freemon-bubonic-plague-book-of-samuel (§4/§6 only, zero dependents; no diagnosis asserted). The §12 Needs-checking section is explicitly empty: no needs-checking source is cited in this dossier. Four §9 rows do not cite 1CNN-S08-01 (008 cites David + Adair; 020 cites threshing-floor + David; 024 cites Solomon's Temple alone; 033 cites David alone); they are still covered by the other cited sources. primaryScripture is the full range 21:1-22:19 (span 1, two chapters); fullRange is 21:1-22:19. D-S08-1 applied: quotation restorations \"And Satan stood up against Israel\" (21:1) and \"Behold, a son shall be born to thee, ...\" (22:9). D-S08-2 applied: JPS \"saying: 'Go, number Israel and Judah.'\" x3. D-S08-3 applied: JPS \"So the LORD was entreated for the land, and the plague was stayed from Israel\" (2 Sam 24:25). D-S08-4 applied: 21:12 closing sentence x2 and the line-140 ellipsis. D-S08-5 applied: darics restored in connection 1CCO-08-007. D-S08-6 applied: 22:10 closing clause (\"...and I will establish the throne of his kingdom over Israel for ever\"); the 22:8 quotation on the same line is untouched. Moriah wording stands (O-2): attributed article wording, no edit. The numbering law (Exodus 30:11-16) was not verified in this dossier and no conclusion is drawn from it; the Freemon bubonic-plague hypothesis is registered, not re-read, with no claim resting on it. The Mechon Mamre Hebrew for 1 Chr 21-22 was read in full (Hebrew + JPS 1917); the chs. 7-9, 13-16 Hebrew-read gap does not apply to S08. Connection book names follow the published convention: the dossier's \"Psalm 30\" target is the canonical \"Psalms\" (bookId \"psalms\"), expanded to the explicit verse range 30:1-12 per the dossier §11 header count; note text stays verbatim. Connection 1CCO-08-007 (1 Chronicles 29:1-9) carries the D-S08-5 darics restoration verbatim. Dossier-form cross-references in evidence are kept verbatim per the S02/S03/S05/S06/S07 precedent. JPS 1917 is quoted only where the dossier attributes it as JPS in the same line (1CCL-08-002, 005, 007, 012, 019, 021 and §5). Licensed-marker note: claim 1CCL-08-012's evidence quotes the David article naming the translation (\"The NIV follows the Greek and Chronicles\"); the token NAMES the translation and no NIV Scripture wording is quoted — published precedent is 1-samuel-birth-and-rise-of-samuel.json claim clm-1sa-01-007 (\"the NIV renders it ...\" in claim text). The evidence is built verbatim; the single \"NIV\" token in the built JSON is the translation named, not licensed text quoted. No licensed-translation text anywhere in this category. No editorialOverride."
+  }
+}
