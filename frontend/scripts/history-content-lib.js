@@ -882,6 +882,13 @@ const TITLE_COLLISION_ALLOWLIST = new Set([
     // consolidation-of-the-kingdom) — not a citation of the Grisanti article.
     // The id check still applies.
     "source-grisanti-davidic-covenant",
+    // 1 Chronicles S09: "Priests and Levites" is a subsection heading in the
+    // published Numbers category numbers-korah-and-priesthood.md
+    // ("### Priests and Levites in biblical traditions") — not a citation of
+    // the Bible Odyssey article. The id check still applies. (Flagged C1
+    // deviation: one allowlist line in the shared gate lib, added by the
+    // S09 category PR.)
+    "source-bible-odyssey-priests-and-levites",
 ]);
 
 // A non-published title is a leak signal only as a whole phrase on word
