@@ -6,6 +6,10 @@ const { hasDistinctStrongSecrets } = require("./utils/secretStrength");
 // are distinct. Encoding cannot prove random generation; that needs private
 // operator evidence. The message never names or reveals either value.
 if (!hasDistinctStrongSecrets(process.env.JWT_SECRET, process.env.RATE_LIMIT_KEY_SECRET)) {
+    // TEMPORARY (Item #3): Preview-only startup diagnostic. Logs field
+    // names and pass/fail per check, never secret values; remove after the
+    // outage is resolved. The generic error below is unchanged.
+    require("./utils/secretDiagnostics").logSecretValidationResults();
     console.error("Server configuration error: required server configuration is missing.");
     process.exit(1);
 }

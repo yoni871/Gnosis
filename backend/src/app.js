@@ -10,6 +10,10 @@ const cors = require("cors");
 require("./config/emailConfig").requireEmailConfig();
 if (!require("./utils/secretStrength").hasDistinctStrongSecrets(
     process.env.JWT_SECRET, process.env.RATE_LIMIT_KEY_SECRET)) {
+    // TEMPORARY (Item #3): Preview-only startup diagnostic. Logs field
+    // names and pass/fail per check, never secret values; remove after the
+    // outage is resolved. The generic error below is unchanged.
+    require("./utils/secretDiagnostics").logSecretValidationResults();
     throw new Error("Server configuration error: required server configuration is missing.");
 }
 
