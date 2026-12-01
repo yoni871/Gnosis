@@ -724,6 +724,61 @@
       "source": "/biblical-history/2-kings",
       "destination": "/biblical-history/2-kings-elijahs-departure-and-elishas-succession",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-chronicles/1-chronicles-genealogies-from-adam-to-judah",
+      "destination": "/biblical-history/1-chronicles-genealogies-from-adam-to-judah",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-chronicles/1-chronicles-transjordan-tribes-and-levi",
+      "destination": "/biblical-history/1-chronicles-transjordan-tribes-and-levi",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-chronicles/1-chronicles-northern-tribes-benjamin-and-the-return",
+      "destination": "/biblical-history/1-chronicles-northern-tribes-benjamin-and-the-return",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-chronicles/1-chronicles-sauls-death-and-davids-anointing",
+      "destination": "/biblical-history/1-chronicles-sauls-death-and-davids-anointing",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-chronicles/1-chronicles-ark-brought-to-jerusalem",
+      "destination": "/biblical-history/1-chronicles-ark-brought-to-jerusalem",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-chronicles/1-chronicles-covenant-with-david",
+      "destination": "/biblical-history/1-chronicles-covenant-with-david",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-chronicles/1-chronicles-davids-wars-and-the-kingdom-established",
+      "destination": "/biblical-history/1-chronicles-davids-wars-and-the-kingdom-established",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-chronicles/1-chronicles-census-plague-and-the-temple-site",
+      "destination": "/biblical-history/1-chronicles-census-plague-and-the-temple-site",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-chronicles/1-chronicles-ordering-of-the-temple-service",
+      "destination": "/biblical-history/1-chronicles-ordering-of-the-temple-service",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-chronicles/1-chronicles-davids-final-charge-and-solomons-succession",
+      "destination": "/biblical-history/1-chronicles-davids-final-charge-and-solomons-succession",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-chronicles",
+      "destination": "/biblical-history/1-chronicles-genealogies-from-adam-to-judah",
+      "permanent": true
     }
   ],
   "rewrites": [
