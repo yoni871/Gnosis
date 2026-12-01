@@ -225,7 +225,7 @@
     },
     {
       "id": "clm-1ch-01-033",
-      "claim": "\"And the sons of Jeconiah; Assir, Salathiel his son, Malchiram also, and Pedaiah, and Shenazar, Jecamiah, Hoshama, and Nedabiah.\" Whether \"Assir\" is a son's name or the epithet \"the captive\" for Jeconiah is unresolved (see §8).",
+      "claim": "\"And the sons of Jeconiah; Assir, Salathiel his son, Malchiram also, and Pedaiah, and Shenazar, Jecamiah, Hoshama, and Nedabiah.\" Whether \"Assir\" is a son's name or the epithet \"the captive\" for Jeconiah is unresolved.",
       "evidence": "Stored KJV text, 1 Chr 3:17–18, read in full; Mechon Mamre, 1 Chronicles 3, read in full live 2026-11-27.",
       "assessment": "established"
     },
@@ -303,7 +303,7 @@
     },
     {
       "id": "clm-1ch-01-046",
-      "claim": "The Simeonite princes go \"And they went to the entrance of Gedor, even unto the east side of the valley, to seek pasture for their flocks. And they found fat pasture and good, and the land was wide, and quiet, and peaceable; for they of Ham had dwelt there of old. And these written by name came in the days of Hezekiah king of Judah, and smote their tents, and the habitations that were found there, and destroyed them utterly unto this day, and dwelt in their rooms: because there was pasture there for their flocks.\" The Hebrew behind \"the habitations\" is the name of a people, the Meunim (see §5).",
+      "claim": "The Simeonite princes go \"And they went to the entrance of Gedor, even unto the east side of the valley, to seek pasture for their flocks. And they found fat pasture and good, and the land was wide, and quiet, and peaceable; for they of Ham had dwelt there of old. And these written by name came in the days of Hezekiah king of Judah, and smote their tents, and the habitations that were found there, and destroyed them utterly unto this day, and dwelt in their rooms: because there was pasture there for their flocks.\" The Hebrew behind \"the habitations\" is the name of a people, the Meunim.",
       "evidence": "Stored KJV text, 1 Chr 4:39–41, read in full; Mechon Mamre, 1 Chronicles 4, read in full live 2026-11-27; BiblicalTraining, \"Hezekiah,\" read in part (lines 0–158 of 365): Hezekiah reigned twenty-nine years, and Sennacherib's invasion of 701 BC is fixed by the Assyrian records.",
       "assessment": "established"
     },
@@ -343,7 +343,7 @@
       "endVerse": 26,
       "type": "background",
       "confidence": "probable",
-      "note": "Targets Genesis 11:10–26. The line of Shem runs from Arphaxad through Eber, Peleg, Reu, Serug, Nahor, and Terah to Abram, the same narrowing Chronicles gives in bare names before Abram becomes Abraham."
+      "note": "Targets Genesis 11:10–26. The line of Shem runs from Arphaxad through Salah, Eber, Peleg, Reu, Serug, Nahor, and Terah to Abram, the same narrowing Chronicles gives in bare names before Abram becomes Abraham."
     },
     {
       "id": "conn-1ch-01-003",
@@ -604,6 +604,6 @@
     "reviewer": "Author-side preflight only; independent Muse QA pending",
     "lastReviewed": "2026-11-27",
     "checklistVersion": "standards-1.1-section-14",
-    "notes": "Proposed unpublished 1 Chronicles category; independent QA pending. First 1 Chronicles category: the \"1-chronicles\" era-enum append rides with this PR (2 Kings S01 precedent), one line in frontend/src/utils/historyContent.js. S01 sources[] carries ten entries (all verified in the live registry): 1CNN-S01-01 Mechon Mamre -> source-mechon-mamre-1-chronicles-masoretic-text; 1CNN-S01-02 BT \"Books of Chronicles\" -> source-biblicaltraining-books-of-chronicles; 1CNN-S01-03 BT \"Nations\" -> source-biblicaltraining-nations; 1CNN-S01-04 BT \"David\" -> source-biblicaltraining-david; 1CNN-S01-05 BT \"Tamar\" -> source-biblicaltraining-tamar; 1CNN-S01-06 BT \"Hezekiah\" -> source-biblicaltraining-hezekiah; 1CNN-S01-07 KJV spot-checks -> source-biblegateway-biblehub-kjv-spot-checks; source-callender-genealogies-bible; source-bible-odyssey-sibling-rivalries; source-bible-odyssey-royal-succession. Four are newly cited by this category (Mechon Mamre 1 Chronicles, Books of Chronicles, Nations, KJV spot-checks); the other six were already cited by published categories. Excluded from sources[] by the section-location rule: 1CNN-S01-08 (BT \"Solomon\", needs-checking, no §9 row and no appendix footnote) and source-biblicaltraining-tekoa (cited only in §10 as a shared-research pointer) and source-etcsl-sumerian-king-list (cited only in §5 prose). primaryScripture is narrowed to 1:1-3:24 per the approved proposal (span 2); fullRange is 1:1-4:43. Claim 1CCL-01-048 is capped at probable: it rests in part on source-bible-odyssey-royal-succession, which was not re-read in full in this dossier. Claims 1CCL-01-032 and 1CCL-01-034 are debated (Zedekiah's and Zerubbabel's parentage differ between Chronicles and Kings/Ezra/Haggai/Matthew; not harmonised). No licensed-translation text anywhere in this category. No editorialOverride."
+    "notes": "1 Chronicles category, in-review (unpublished); independent QA PASS, no defects (PR #380, merged as 928804cb8553585a8f7bd2ac28a5d12ea1ead018). First 1 Chronicles category: the \"1-chronicles\" era-enum append rides with this PR (2 Kings S01 precedent), one line in frontend/src/utils/historyContent.js. S01 sources[] carries ten entries (all verified in the live registry): 1CNN-S01-01 Mechon Mamre -> source-mechon-mamre-1-chronicles-masoretic-text; 1CNN-S01-02 BT \"Books of Chronicles\" -> source-biblicaltraining-books-of-chronicles; 1CNN-S01-03 BT \"Nations\" -> source-biblicaltraining-nations; 1CNN-S01-04 BT \"David\" -> source-biblicaltraining-david; 1CNN-S01-05 BT \"Tamar\" -> source-biblicaltraining-tamar; 1CNN-S01-06 BT \"Hezekiah\" -> source-biblicaltraining-hezekiah; 1CNN-S01-07 KJV spot-checks -> source-biblegateway-biblehub-kjv-spot-checks; source-callender-genealogies-bible; source-bible-odyssey-sibling-rivalries; source-bible-odyssey-royal-succession. Four are newly cited by this category (Mechon Mamre 1 Chronicles, Books of Chronicles, Nations, KJV spot-checks); the other six were already cited by published categories. Excluded from sources[] by the section-location rule: 1CNN-S01-08 (BT \"Solomon\", needs-checking, no §9 row and no appendix footnote) and source-biblicaltraining-tekoa (cited only in §10 as a shared-research pointer) and source-etcsl-sumerian-king-list (cited only in §5 prose). primaryScripture is narrowed to 1:1-3:24 per the approved proposal (span 2); fullRange is 1:1-4:43. Claim 1CCL-01-048 is capped at probable: it rests in part on source-bible-odyssey-royal-succession, which was not re-read in full in this dossier. Claims 1CCL-01-032 and 1CCL-01-034 are debated (Zedekiah's and Zerubbabel's parentage differ between Chronicles and Kings/Ezra/Haggai/Matthew; not harmonised). No licensed-translation text anywhere in this category. No editorialOverride."
   }
 }

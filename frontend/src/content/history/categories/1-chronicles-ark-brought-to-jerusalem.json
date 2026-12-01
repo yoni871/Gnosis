@@ -93,7 +93,7 @@
     },
     {
       "id": "clm-1ch-05-011",
-      "claim": "David assembles the children of Aaron and the Levites by clan, each with its chief and its number: Kohath, Uriel, 120; Merari, Asaiah, 220; Gershom, Joel, 130; Elizaphan, Shemaiah, 200; Hebron, Eliel, 80; Uzziel, Amminadab, 112 — 862 in all (the dossier's own addition; the text states the six figures, not the total).",
+      "claim": "David assembles the children of Aaron and the Levites by clan, each with its chief and its number: Kohath, Uriel, 120; Merari, Asaiah, 220; Gershom, Joel, 130; Elizaphan, Shemaiah, 200; Hebron, Eliel, 80; Uzziel, Amminadab, 112 — 862 in all (the six figures added together; the text states the six figures, not the total).",
       "evidence": "Stored KJV text of 1 Chr 15:4–10, read in full [^source-mechon-mamre-1-chronicles-masoretic-text]; the BiblicalTraining article \"Levites\" gives the three houses and their duties [^source-biblicaltraining-levites].",
       "assessment": "established"
     },
@@ -201,7 +201,7 @@
     },
     {
       "id": "clm-1ch-05-029",
-      "claim": "Obed-edom is called \"the Gittite\" (13:13) yet is listed among the Levite porters (15:18, 21, 24; 16:38). Whether he is a Levite of Kohath who lived at Gath, a man marked by his birthplace rather than his tribe, or a figure the Chronicler has fitted into the Levitical roster, is unresolved; the text's own tension is the finding, and the dossier does not harmonise it.",
+      "claim": "Obed-edom is called \"the Gittite\" (13:13) yet is listed among the Levite porters (15:18, 21, 24; 16:38). Whether he is a Levite of Kohath who lived at Gath, a man marked by his birthplace rather than his tribe, or a figure the Chronicler has fitted into the Levitical roster, is unresolved; the text's own tension is the finding, and it is not harmonised here.",
       "evidence": "Stored KJV text of 1 Chr 13:13, 15:18, 21, 24, 16:38, read in full [^source-mechon-mamre-1-chronicles-masoretic-text].",
       "assessment": "debated"
     },
@@ -253,7 +253,7 @@
       "endVerse": 15,
       "type": "direct-account",
       "confidence": "probable",
-      "note": "Targets Psalm 105:1–15: the source of the first part of the psalm of 1 Chronicles 16:8–22. The Chronicles version turns the psalm's statement into a command, addresses the hearers directly, and changes the plural anointed ones into the singular anointed."
+      "note": "Targets Psalm 105:1–15: the source of the first part of the psalm of 1 Chronicles 16:8–22. The Chronicles version turns the psalm's statement into a command, addresses the hearers directly, and changes the plural anointed ones of the Hebrew into the singular anointed."
     },
     {
       "id": "conn-1ch-05-004",
@@ -277,7 +277,7 @@
       "endVerse": 48,
       "type": "direct-account",
       "confidence": "probable",
-      "note": "Targets Psalm 106:1 and Psalm 106:47–48: the source of the third part of the psalm of 1 Chronicles 16:34–36. The first verse is used whole and unchanged; the prayer for gathering is reshaped; the closing invitation to say Amen becomes a narrated Amen, and the Hallelujah is dropped."
+      "note": "Targets Psalm 106:1 and Psalm 106:47–48: the source of the third part of the psalm of 1 Chronicles 16:34–36. The first verse is used nearly whole, its opening 'Praise ye the LORD' dropped; the prayer for gathering is reshaped; the closing invitation to say Amen becomes a narrated Amen, and the Hallelujah is dropped."
     },
     {
       "id": "conn-1ch-05-006",
@@ -289,7 +289,7 @@
       "endVerse": 20,
       "type": "background",
       "confidence": "probable",
-      "note": "Targets Numbers 4:5–6 and 4:15: the Kohathites cover the holy things and carry them on their shoulders, and do not touch them, lest they die — the Law behind the due order of 1 Chronicles 15:2, 13."
+      "note": "Targets Numbers 4:5–6 and 4:15: Aaron and his sons cover the holy things, and the Kohathites carry them on their shoulders and do not touch them, lest they die — the Law behind the due order of 1 Chronicles 15:2, 13."
     },
     {
       "id": "conn-1ch-05-007",
@@ -325,7 +325,7 @@
       "endVerse": 21,
       "type": "direct-account",
       "confidence": "probable",
-      "note": "Targets 1 Samuel 6:1–21: the ark's return from Philistia on a new cart drawn by two cows, its stay at Beth Shemesh, and its lodging at Kiriath-jearim in the house of Abinadab — the cart and the house the first attempt of 1 Chronicles 13 takes up."
+      "note": "Targets 1 Samuel 6:1–21: the ark's return from Philistia on a new cart drawn by two cows, its stay at Beth Shemesh, and its lodging at Kiriath-jearim in the house of Abinadab (1 Samuel 7:1–2) — the cart and the house the first attempt of 1 Chronicles 13 takes up."
     },
     {
       "id": "conn-1ch-05-010",
@@ -349,7 +349,7 @@
       "endVerse": 22,
       "type": "background",
       "confidence": "probable",
-      "note": "Targets Exodus 25:10–22: the making of the ark, the mercy seat, and the cherubim — the chest that dwells between the cherubim, whose name is called on it, and the reason the ark is carried on staves and not touched."
+      "note": "Targets Exodus 25:10–22: the making of the ark, the mercy seat, and the cherubim — the chest above which the LORD dwells between the cherubim, whose name is called on it, and the reason the ark is carried on staves and not touched."
     },
     {
       "id": "conn-1ch-05-012",
@@ -480,6 +480,6 @@
     "reviewer": "Author-side preflight only; independent Muse QA pending",
     "lastReviewed": "2026-11-28",
     "checklistVersion": "standards-1.1-section-14",
-    "notes": "Proposed unpublished 1 Chronicles category; independent QA pending. Fifth 1 Chronicles category; no shared-file change (the \"1-chronicles\" era-enum append rode with S01). S05 sources[] carries twelve entries (all verified in the live registry): 1CNN-S05-01 stored KJV 1 Chr 13-16 -> source-mechon-mamre-1-chronicles-masoretic-text; 1CNN-S05-02 Asaph -> source-biblicaltraining-asaph; 1CNN-S05-03 Singers -> source-biblicaltraining-singers; 1CNN-S05-04 Music and Musical Instruments -> source-biblicaltraining-music-and-musical-instruments; 1CNN-S05-05 Levites -> source-biblicaltraining-levites; 1CNN-S05-06/07/08 Mechon Mamre Psalms 105/96/106, Hebrew + JPS 1917 read in full -> source-mechon-mamre-psalms-masoretic-text; source-biblicaltraining-ark-of-the-covenant; source-biblicaltraining-david; source-biblicaltraining-philistines; source-biblicaltraining-jerusalem; source-bible-odyssey-first-temple; source-mechon-mamre-2-samuel-masoretic-text. Five are newly cited by this category (Asaph, Singers, Music and Musical Instruments, Levites, Mechon Mamre Psalms); the other seven were already cited by published categories (Ark of the Covenant, David, Philistines, Jerusalem, First Temple and Mechon Mamre 2 Samuel by published 1 Samuel, 2 Samuel and 1 Kings categories; Mechon Mamre 1 Chronicles by S01-S04). Excluded from sources[] by the section-location rule: 1CNN-S05-09 (\"Psalms, Book of\", needs-checking, not opened, zero dependent claims) and 1CNN-S05-10 (\"Tyre\", needs-checking, not opened, zero dependent claims). primaryScripture is NARROWED to 15:1-16:43 (span 1); fullRange is 13:1-16:43. Claim 1CCL-05-014 (Alamoth/Sheminith) is unknown; 1CCL-05-024 (16:35 exile prayer) and 1CCL-05-029 (Obed-edom) are debated; 1CCL-05-030 (carrying law) and 1CCL-05-031 (13:3 against 1 Sam 14:18) are probable. 1CCL-05-009 is established (notes-alignment fix: only 1CCO-05-002 is capped at probable on the Geba/Gezer wording). The Mechon Mamre Hebrew for 1 Chr 13-16 was not read in full (Hebrew-read gap recorded in the Mechon Mamre 1 Chronicles registry entry); no claim, evidence, or prose in this category cites it. The Psalms Hebrew (Ps 105/96/106) and the 2 Samuel 6 Hebrew + JPS 1917 were read in full and are cited where the dossier cites them. Connection book names follow the published convention: the dossier's \"Psalm\" target book is the canonical \"Psalms\" (bookId \"psalms\", 30 prior connections); note text stays verbatim. Evidence footnote keys: the S05 dossier is the first in the lane whose §9 evidence cells carry [^...] markers; they are mapped provisional -> registry ID (the same treatment the S01-S04 builds apply to MD footnote keys), so no provisional ID survives into the built files outside review.notes — no published category carries [^...] markers in evidence. No licensed-translation text anywhere in this category. No editorialOverride."
+    "notes": "1 Chronicles category, in-review (unpublished); independent QA PASS, no defects (PR #384, merged as 4190cb6ed7815f1c3d0a7a89755758db664acafe). Fifth 1 Chronicles category; no shared-file change (the \"1-chronicles\" era-enum append rode with S01). S05 sources[] carries twelve entries (all verified in the live registry): 1CNN-S05-01 stored KJV 1 Chr 13-16 -> source-mechon-mamre-1-chronicles-masoretic-text; 1CNN-S05-02 Asaph -> source-biblicaltraining-asaph; 1CNN-S05-03 Singers -> source-biblicaltraining-singers; 1CNN-S05-04 Music and Musical Instruments -> source-biblicaltraining-music-and-musical-instruments; 1CNN-S05-05 Levites -> source-biblicaltraining-levites; 1CNN-S05-06/07/08 Mechon Mamre Psalms 105/96/106, Hebrew + JPS 1917 read in full -> source-mechon-mamre-psalms-masoretic-text; source-biblicaltraining-ark-of-the-covenant; source-biblicaltraining-david; source-biblicaltraining-philistines; source-biblicaltraining-jerusalem; source-bible-odyssey-first-temple; source-mechon-mamre-2-samuel-masoretic-text. Five are newly cited by this category (Asaph, Singers, Music and Musical Instruments, Levites, Mechon Mamre Psalms); the other seven were already cited on base (six by published 1 Samuel, 2 Samuel and 1 Kings categories; Mechon Mamre 1 Chronicles by S01-S04, still in-review). Excluded from sources[] by the section-location rule: 1CNN-S05-09 (\"Psalms, Book of\", needs-checking, not opened, zero dependent claims) and 1CNN-S05-10 (\"Tyre\", needs-checking, not opened, zero dependent claims). primaryScripture is NARROWED to 15:1-16:43 (span 1); fullRange is 13:1-16:43. Claim 1CCL-05-014 (Alamoth/Sheminith) is unknown; 1CCL-05-024 (16:35 exile prayer) and 1CCL-05-029 (Obed-edom) are debated; 1CCL-05-030 (carrying law) and 1CCL-05-031 (13:3 against 1 Sam 14:18) are probable. 1CCL-05-009 is established. 1CCO-05-002's probable confidence is a deliberate cap on the Geba/Gezer wording (the 2 Samuel 5 wording was not re-read in full live); the other connections are probable by the lane default, not by a cap on that wording. The Mechon Mamre Hebrew for 1 Chr 13-16 was not read in full (Hebrew-read gap recorded in the Mechon Mamre 1 Chronicles registry entry); no claim, evidence, or prose in this category cites it. The Psalms Hebrew (Ps 105/96/106) and the 2 Samuel 6 Hebrew + JPS 1917 were read in full and are cited where the dossier cites them. Connection book names follow the published convention: the dossier's \"Psalm\" target book is the canonical \"Psalms\" (bookId \"psalms\", 67 prior connections); note text stays verbatim. Evidence footnote keys: the S05 dossier is the first in the lane whose §9 evidence cells carry footnote markers; they are mapped provisional -> registry ID (the same treatment the S01-S04 builds apply to MD footnote keys), so no provisional ID survives into the built files outside review.notes — no published category carries footnote markers in evidence. No licensed-translation text anywhere in this category. No editorialOverride."
   }
 }
