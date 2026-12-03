@@ -1,0 +1,517 @@
+{
+  "id": "category-2-chronicles-solomons-glory-and-the-queen-of-sheba",
+  "title": "Solomon's Glory and the Queen of Sheba",
+  "category": "category",
+  "orphan": true,
+  "era": "2-chronicles",
+  "status": "in-review",
+  "primaryScripture": {
+    "book": "2 Chronicles",
+    "bookId": "2-chronicles",
+    "startChapter": 8,
+    "startVerse": 1,
+    "endChapter": 9,
+    "endVerse": 31
+  },
+  "fullRange": {
+    "book": "2 Chronicles",
+    "bookId": "2-chronicles",
+    "startChapter": 8,
+    "startVerse": 1,
+    "endChapter": 9,
+    "endVerse": 31
+  },
+  "date": {
+    "type": "unknown",
+    "label": "Undated 2 Chronicles narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "locations": [],
+  "topics": [],
+  "claims": [
+    {
+      "id": "clm-2ch-02-001",
+      "claim": "At the end of twenty years, wherein Solomon had built the house of the LORD and his own house, the building is complete and the reign's second movement begins.",
+      "evidence": "Stored KJV text, 2 Chr 8:1, read in full; Mechon Mamre, 2 Chronicles 8 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-002",
+      "claim": "The cities which Huram had restored to Solomon, Solomon built them, and caused the children of Israel to dwell there. The Hebrew verb is \"gave\" (JPS: \"the cities which Huram had given to Solomon\"); the KJV's \"restored\" reads the gift as a return.",
+      "evidence": "Stored KJV text, 2 Chr 8:2, read in full; Mechon Mamre, 2 Chronicles 8 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (JPS: \"given\")",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-003",
+      "claim": "Solomon went to Hamathzobah, and prevailed against it.",
+      "evidence": "Stored KJV text, 2 Chr 8:3, read in full; Mechon Mamre, 2 Chronicles 8 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-004",
+      "claim": "He built Tadmor in the wilderness, and all the store cities, which he built in Hamath. The Hebrew of 1 Kings 9:18 can be read as Tamar, a site in the southern wilderness; Chronicles reads Tadmor, the oasis later known as Palmyra.",
+      "evidence": "Mechon Mamre, 2 Chronicles 8 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Solomon,\" on the Tadmor/Tamar variant.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-005",
+      "claim": "Also he built Beth-horon the upper, and Beth-horon the nether, fenced cities, with walls, gates, and bars.",
+      "evidence": "Stored KJV text, 2 Chr 8:5, read in full; Mechon Mamre, 2 Chronicles 8 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-006",
+      "claim": "And Baalath, and all the store cities that Solomon had, and all the chariot cities, and the cities of the horsemen, and all that Solomon desired to build in Jerusalem, and in Lebanon, and throughout all the land of his dominion. The JPS reads \"for his pleasure\" for the Hebrew word for desire.",
+      "evidence": "Stored KJV text, 2 Chr 8:6, read in full; Mechon Mamre, 2 Chronicles 8 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (JPS: \"for his pleasure\")",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-007",
+      "claim": "As for all the people left of the Hittites, Amorites, Perizzites, Hivites, and Jebusites, which were not of Israel — of their children, left after them in the land, whom the children of Israel consumed not — them did Solomon make to pay tribute until this day.",
+      "evidence": "Stored KJV text, 2 Chr 8:7–8, read in full; Mechon Mamre, 2 Chronicles 8 (Hebrew with JPS 1917 English), read in full live 2026-11-30; the 1 Chronicles S02 dossier on the peoples of the land.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-008",
+      "claim": "But of the children of Israel did Solomon make no servants for his work; but they were men of war, and chief of his captains, and captains of his chariots and horsemen.",
+      "evidence": "Stored KJV text, 2 Chr 8:9, read in full; Mechon Mamre, 2 Chronicles 8 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Solomon,\" read in full in the 1 Kings S04 dossier (the two kinds of labour distinguished).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-009",
+      "claim": "And these were the chief of king Solomon's officers, even two hundred and fifty, that bare rule over the people. Kings counts 550 chief officers (1 Kgs 9:23); the foremen are 3,600 in Chronicles against 3,300 in Kings, and the totals come to 3,850 in both books, so the accounts seem to divide the same body of supervisors differently.",
+      "evidence": "Stored KJV text, 2 Chr 8:10, read in full; Mechon Mamre, 2 Chronicles 8 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Solomon,\" on the supervisor figures.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-010",
+      "claim": "And Solomon brought up the daughter of Pharaoh out of the city of David unto the house that he had built for her: for he said, My wife shall not dwell in the house of David king of Israel, because the places are holy, whereunto the ark of the LORD hath come.",
+      "evidence": "Stored KJV text, 2 Chr 8:11, read in full; Mechon Mamre, 2 Chronicles 8 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-011",
+      "claim": "Then Solomon offered burnt offerings unto the LORD on the altar of the LORD, which he had built before the porch, even after a certain rate every day, offering according to the commandment of Moses, on the sabbaths, and on the new moons, and on the solemn feasts, three times in the year, even in the feast of unleavened bread, and in the feast of weeks, and in the feast of tabernacles.",
+      "evidence": "Stored KJV text, 2 Chr 8:12–13, read in full; Mechon Mamre, 2 Chronicles 8 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Festivals,\" on the three pilgrimage feasts.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-012",
+      "claim": "And he appointed, according to the order of David his father, the courses of the priests to their service, and the Levites to their charges, to praise and minister before the priests, as the duty of every day required: the porters also by their courses at every gate: for so had David the man of God commanded.",
+      "evidence": "Stored KJV text, 2 Chr 8:14, read in full; Mechon Mamre, 2 Chronicles 8 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Course of Priests and Levites,\" on the divisions by lot; reuse: 1CCL-09-005, 1CCL-09-017, 1CCL-09-021, 1CCL-09-024 (established).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-013",
+      "claim": "And they departed not from the commandment of the king unto the priests and Levites concerning any matter, or concerning the treasures.",
+      "evidence": "Stored KJV text, 2 Chr 8:15, read in full; Mechon Mamre, 2 Chronicles 8 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-014",
+      "claim": "Now all the work of Solomon was prepared unto the day of the foundation of the house of the LORD, and until it was finished. So the house of the LORD was perfected.",
+      "evidence": "Stored KJV text, 2 Chr 8:16, read in full; Mechon Mamre, 2 Chronicles 8 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-015",
+      "claim": "Then went Solomon to Eziongeber, and to Eloth, at the sea side in the land of Edom. And Huram sent him by the hands of his servants ships, and servants that had knowledge of the sea; and they went with the servants of Solomon to Ophir, and took thence four hundred and fifty talents of gold, and brought them to king Solomon. Kings gives 420 talents (1 Kgs 9:28); the difference is flagged, not harmonised.",
+      "evidence": "Stored KJV text, 2 Chr 8:17–18, read in full; Mechon Mamre, 2 Chronicles 8 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Solomon,\" on the fleet and the 420 talents; BiblicalTraining, \"Ships,\" on the Phoenician crews.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-016",
+      "claim": "And when the queen of Sheba heard of the fame of Solomon, she came to prove Solomon with hard questions at Jerusalem, with a very great company, and camels that bare spices, and gold in abundance, and precious stones: and when she was come to Solomon, she communed with him of all that was in her heart. The Hebrew word for the hard questions also means \"riddles.\"",
+      "evidence": "Stored KJV text, 2 Chr 9:1, read in full; Mechon Mamre, 2 Chronicles 9 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Queen of Sheba,\" on the riddles and the caravan.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-017",
+      "claim": "And Solomon told her all her questions: and there was nothing hid from Solomon which he told her not.",
+      "evidence": "Stored KJV text, 2 Chr 9:2, read in full; Mechon Mamre, 2 Chronicles 9 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-018",
+      "claim": "And when the queen of Sheba had seen the wisdom of Solomon, and the house that he had built, and the meat of his table, and the sitting of his servants, and the attendance of his ministers, and their apparel; his cupbearers also, and their apparel; and his ascent by which he went up into the house of the LORD; there was no more spirit in her. The Hebrew word can mean an ascent (a stairway) or a burnt offering.",
+      "evidence": "Stored KJV text, 2 Chr 9:3–4, read in full; Mechon Mamre, 2 Chronicles 9 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Queen of Sheba,\" on the ascent/burnt-offering ambiguity.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-019",
+      "claim": "And she said to the king, It was a true report which I heard in mine own land of thine acts, and of thy wisdom: Howbeit I believed not their words, until I came, and mine eyes had seen it: and, behold, the one half of the greatness of thy wisdom was not told me: for thou exceedest the fame that I heard.",
+      "evidence": "Stored KJV text, 2 Chr 9:5–6, read in full; Mechon Mamre, 2 Chronicles 9 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-020",
+      "claim": "Happy are thy men, and happy are these thy servants, which stand continually before thee, and hear thy wisdom.",
+      "evidence": "Stored KJV text, 2 Chr 9:7, read in full; Mechon Mamre, 2 Chronicles 9 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-021",
+      "claim": "Blessed be the LORD thy God, which delighted in thee to set thee on his throne, to be king for the LORD thy God: because thy God loved Israel, to establish them for ever, therefore made he thee king over them, to do judgment and justice. Kings says God placed Solomon \"on the throne of Israel\"; Chronicles says \"on his throne, to be king for the LORD thy God.\"",
+      "evidence": "Stored KJV text, 2 Chr 9:8, read in full; Mechon Mamre, 2 Chronicles 9 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Queen of Sheba,\" on the Chronicler's wording of the blessing.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-022",
+      "claim": "And she gave the king an hundred and twenty talents of gold, and of spices great abundance, and precious stones: neither was there any such spice as the queen of Sheba gave king Solomon.",
+      "evidence": "Stored KJV text, 2 Chr 9:9, read in full; Mechon Mamre, 2 Chronicles 9 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Queen of Sheba,\" on the 120 talents (about 4 metric tons).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-023",
+      "claim": "And the servants also of Huram, and the servants of Solomon, which brought gold from Ophir, brought algum trees and precious stones. And the king made of the algum trees terraces to the house of the LORD, and to the king's palace, and harps and psalteries for singers: and there were none such seen before in the land of Judah. The JPS renders the wood \"sandal-wood\" and the work \"paths\"; the wood's identity is uncertain.",
+      "evidence": "Stored KJV text, 2 Chr 9:10–11, read in full; Mechon Mamre, 2 Chronicles 9 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (JPS: \"sandal-wood,\" \"paths\"); BiblicalTraining, \"Solomon,\" on the almugwood; BiblicalTraining, \"Singers,\" on the singers' instruments.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-024",
+      "claim": "And king Solomon gave to the queen of Sheba all her desire, whatsoever she asked, beside that which she had brought unto the king. So she turned, and went away to her own land, she and her servants. Kings measures the return gift against Solomon's royal bounty; Chronicles measures it against what she had brought.",
+      "evidence": "Stored KJV text, 2 Chr 9:12, read in full; Mechon Mamre, 2 Chronicles 9 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Queen of Sheba,\" on the two wordings of the return gift.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-025",
+      "claim": "Now the weight of gold that came to Solomon in one year was six hundred and threescore and six talents of gold; beside that which chapmen and merchants brought. And all the kings of Arabia and governors of the country brought gold and silver to Solomon. The figure is reported, not interpreted; at about 34 kilograms to the talent it is roughly 22 metric tons in one year.",
+      "evidence": "Stored KJV text, 2 Chr 9:13–14, read in full; Mechon Mamre, 2 Chronicles 9 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Talent,\" on the 666 talents and the talent's weight.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-026",
+      "claim": "And king Solomon made two hundred targets of beaten gold: six hundred shekels of beaten gold went to one target. And three hundred shields made he of beaten gold: three hundred shekels of gold went to one shield. And the king put them in the house of the forest of Lebanon.",
+      "evidence": "Stored KJV text, 2 Chr 9:15–16, read in full; Mechon Mamre, 2 Chronicles 9 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-027",
+      "claim": "Moreover the king made a great throne of ivory, and overlaid it with pure gold. And there were six steps to the throne, with a footstool of gold, which were fastened to the throne, and stays on each side of the sitting place, and two lions standing by the stays: and twelve lions stood there on the one side and on the other upon the six steps. There was not the like made in any kingdom.",
+      "evidence": "Stored KJV text, 2 Chr 9:17–19, read in full; Mechon Mamre, 2 Chronicles 9 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-028",
+      "claim": "And all the drinking vessels of king Solomon were of gold, and all the vessels of the house of the forest of Lebanon were of pure gold: none were of silver; it was not any thing accounted of in the days of Solomon.",
+      "evidence": "Stored KJV text, 2 Chr 9:20, read in full; Mechon Mamre, 2 Chronicles 9 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-029",
+      "claim": "For the king's ships went to Tarshish with the servants of Huram: every three years once came the ships of Tarshish bringing gold, and silver, ivory, and apes, and peacocks. \"Ships of Tarshish\" is best read as a class of large seagoing merchant vessel, not a destination: the ships sailed from a Red Sea port and cannot have been going to a Mediterranean Tarshish; whether the Chronicler uses the phrase literally as a destination is disputed.",
+      "evidence": "Stored KJV text, 2 Chr 9:21, read in full; Mechon Mamre, 2 Chronicles 9 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Tarshish,\" on the ships of Tarshish; BiblicalTraining, \"Ships,\" on the three-year cycle and the seasonal winds.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-02-030",
+      "claim": "And king Solomon passed all the kings of the earth in riches and wisdom. And all the kings of the earth sought the presence of Solomon, to hear his wisdom, that God had put in his heart. And they brought every man his present, vessels of silver, and vessels of gold, and raiment, harness, and spices, horses, and mules, a rate year by year.",
+      "evidence": "Stored KJV text, 2 Chr 9:22–24, read in full; Mechon Mamre, 2 Chronicles 9 (Hebrew with JPS 1917 English), read in full live 2026-11-30; Bible Odyssey, \"Solomon,\" on the visit embedded in the wealth descriptions.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-031",
+      "claim": "And Solomon had four thousand stalls for horses and chariots, and twelve thousand horsemen; whom he bestowed in the chariot cities, and with the king at Jerusalem. Kings counts 40,000 stalls (1 Kgs 4:26); the horsemen agree exactly at 12,000 in both. The difference is flagged, not harmonised.",
+      "evidence": "Stored KJV text, 2 Chr 9:25, read in full; Mechon Mamre, 2 Chronicles 9 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-032",
+      "claim": "And he reigned over all the kings from the river even unto the land of the Philistines, and to the border of Egypt.",
+      "evidence": "Stored KJV text, 2 Chr 9:26, read in full; Mechon Mamre, 2 Chronicles 9 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-033",
+      "claim": "And the king made silver in Jerusalem as stones, and cedar trees made he as the sycomore trees that are in the low plains in abundance.",
+      "evidence": "Stored KJV text, 2 Chr 9:27, read in full; Mechon Mamre, 2 Chronicles 9 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-034",
+      "claim": "And they brought unto Solomon horses out of Egypt, and out of all lands. This breaches the king law's limit on horses from Egypt (Deut 17:16).",
+      "evidence": "Stored KJV text, 2 Chr 9:28, read in full; Mechon Mamre, 2 Chronicles 9 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Solomon,\" on the horses from Egypt and Kue; reuse: `clm-deu-05-023` (established — Solomon breached the three limits).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-035",
+      "claim": "Now the rest of the acts of Solomon, first and last, are they not written in the book of Nathan the prophet, and in the prophecy of Ahijah the Shilonite, and in the visions of Iddo the seer against Jeroboam the son of Nebat? The book names its own sources, as 1 Chronicles 29:29 did for the acts of David.",
+      "evidence": "Stored KJV text, 2 Chr 9:29, read in full; Mechon Mamre, 2 Chronicles 9 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (JPS: \"Jedo the seer\"); BiblicalTraining, \"Nathan,\" on Nathan as the court prophet who carried the dynastic promise.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-036",
+      "claim": "And Solomon reigned in Jerusalem over all Israel forty years. And Solomon slept with his fathers, and he was buried in the city of David his father: and Rehoboam his son reigned in his stead.",
+      "evidence": "Stored KJV text, 2 Chr 9:30–31, read in full; Mechon Mamre, 2 Chronicles 9 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-02-037",
+      "claim": "Date: unknown. The text gives no absolute date. Solomon is conventionally dated to a forty-year reign about 970–930 BC, with his death most commonly reckoned about 931 or 930 BC; these are conventional scholarly datings, not dates the text gives.",
+      "evidence": "BiblicalTraining, \"Solomon,\" on the conventional dating (about 970–930 BC; death about 931 or 930 BC).",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-02-038",
+      "claim": "Sheba's location is debated: Arabia (Saba, in modern Yemen, capital Marib) is the general identification, and the African coast is argued; no inscription names a queen, and the Sabaean ruler lists name kings only.",
+      "evidence": "BiblicalTraining, \"Queen of Sheba,\" on Saba, Marib, and the trade purpose; Bible Odyssey, \"Queen of Sheba,\" on the unresolved location and the ruler lists.",
+      "assessment": "debated"
+    },
+    {
+      "id": "clm-2ch-02-039",
+      "claim": "The location of Ophir is unknown: southern Arabia, the coast of East Africa, and India have all been proposed, and none is proved.",
+      "evidence": "BiblicalTraining, \"Solomon,\" on the three proposed regions; BiblicalTraining, \"Ophir,\" on the same three regions and the Tell Qasile potsherd.",
+      "assessment": "unknown"
+    },
+    {
+      "id": "clm-2ch-02-040",
+      "claim": "There is no fall of Solomon anywhere in these chapters: no foreign wives, no idolatry, no Ahijah tearing the kingdom, and no sentence of rending. The absence is the Chronicler's, and the reign is told from the building of the house to the naming of the sources without 1 Kings 11.",
+      "evidence": "Stored KJV text, 2 Chr 8:1–9:31, read in full (chs. 8–9); Mechon Mamre, 2 Chronicles 8–9 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (chs. 8–9 contain no fall narrative)",
+      "assessment": "established"
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-2ch-02-001",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 9,
+      "startVerse": 10,
+      "endChapter": 9,
+      "endVerse": 28,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Kings tells the same building, levy, and voyage: the twenty years, the cities given to Hiram, Pharaoh's daughter moved, the three yearly offerings, and the ships at Ezion-geber bringing 420 talents of gold from Ophir, where Chronicles counts 450."
+    },
+    {
+      "id": "conn-2ch-02-002",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 10,
+      "startVerse": 1,
+      "endChapter": 10,
+      "endVerse": 13,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Kings tells the same visit: the queen of Sheba comes with hard questions, sees the wisdom and the court, blesses the LORD who set Solomon on the throne, gives 120 talents of gold, and returns to her own land. The two accounts differ in wording, not in substance."
+    },
+    {
+      "id": "conn-2ch-02-003",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 10,
+      "startVerse": 14,
+      "endChapter": 10,
+      "endVerse": 29,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Kings tells the same wealth: 666 talents of gold in one year, the targets and shields of beaten gold, the ivory throne with its six steps and twelve lions, the Tarshish fleet, and the horses brought out of Egypt."
+    },
+    {
+      "id": "conn-2ch-02-004",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 4,
+      "startVerse": 26,
+      "endChapter": 4,
+      "endVerse": 26,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Kings counts 40,000 stalls of horses for Solomon's chariots, where Chronicles counts 4,000 stalls; the 12,000 horsemen agree exactly in both accounts. The difference is flagged in both records, not reconciled."
+    },
+    {
+      "id": "conn-2ch-02-005",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 9,
+      "startVerse": 28,
+      "endChapter": 9,
+      "endVerse": 28,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Kings gives 420 talents of gold from Ophir, where Chronicles gives 450; the ships, the seamen with knowledge of the sea, and the destination are the same in both accounts."
+    },
+    {
+      "id": "conn-2ch-02-006",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 17,
+      "startVerse": 14,
+      "endChapter": 17,
+      "endVerse": 20,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "The law of the king says the king must not multiply horses or cause the people to return to Egypt for horses, must not multiply wives that his heart turn not away, and must not greatly multiply silver and gold. Solomon's horses from Egypt and his gold stand against these limits."
+    },
+    {
+      "id": "conn-2ch-02-007",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 22,
+      "startVerse": 9,
+      "endChapter": 22,
+      "endVerse": 10,
+      "type": "background",
+      "confidence": "probable",
+      "note": "God tells David that a son named Solomon will be born to him, a man of rest, who will build a house for the LORD's name. The Chronicler's account supplies the naming and the rest behind the reign whose height these chapters display."
+    },
+    {
+      "id": "conn-2ch-02-008",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 24,
+      "startVerse": 1,
+      "endChapter": 24,
+      "endVerse": 19,
+      "type": "background",
+      "confidence": "probable",
+      "note": "David divides the sons of Aaron into their courses by lot, sixteen divisions of Eleazar and eight of Ithamar, with their orderings for service in the house of the LORD. The courses Solomon appoints follow this order of David his father."
+    },
+    {
+      "id": "conn-2ch-02-009",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 29,
+      "startVerse": 29,
+      "endChapter": 29,
+      "endVerse": 29,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The acts of David are written in the book of Samuel the seer, the book of Nathan the prophet, and the book of Gad the seer. The Chronicler names his sources for David's reign as he names Nathan, Ahijah, and Iddo for Solomon's."
+    },
+    {
+      "id": "conn-2ch-02-010",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 11,
+      "startVerse": 41,
+      "endChapter": 11,
+      "endVerse": 43,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Kings closes Solomon's reign the same way: the rest of his acts in the book of the acts of Solomon, forty years in Jerusalem, burial in the city of David, and Rehoboam his son reigning in his stead. In Kings the close follows the fall; in Chronicles it does not."
+    },
+    {
+      "id": "conn-2ch-02-011",
+      "book": "Psalms",
+      "bookId": "psalms",
+      "startChapter": 72,
+      "startVerse": 10,
+      "endChapter": 72,
+      "endVerse": 15,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "The kings of Tarshish and of the isles shall bring presents, and the kings of Sheba and Seba shall offer gifts, and gold of Sheba shall be given to the king. The psalm pictures the tribute the queen of Sheba brings. Targets Psalm 72:10 and 72:15."
+    },
+    {
+      "id": "conn-2ch-02-012",
+      "book": "Matthew",
+      "bookId": "matthew",
+      "startChapter": 12,
+      "startVerse": 42,
+      "endChapter": 12,
+      "endVerse": 42,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "The queen of the south shall rise up in the judgment with this generation, and shall condemn it, for she came from the uttermost parts of the earth to hear the wisdom of Solomon, and a greater than Solomon is here. Jesus cites the visit as the measure of a Gentile's eagerness to hear wisdom."
+    },
+    {
+      "id": "conn-2ch-02-013",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 1,
+      "startVerse": 7,
+      "endChapter": 1,
+      "endVerse": 12,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "At Gibeon God appears to Solomon by night and invites him to ask what he will give him; Solomon asks for wisdom and knowledge to judge the people, and riches, wealth, and honour are given besides. The wisdom the queen comes to test is the wisdom given here."
+    },
+    {
+      "id": "conn-2ch-02-014",
+      "book": "Genesis",
+      "bookId": "genesis",
+      "startChapter": 10,
+      "startVerse": 7,
+      "endChapter": 10,
+      "endVerse": 7,
+      "type": "background",
+      "confidence": "probable",
+      "note": "In the Table of Nations, Sheba is named among the sons of Raamah, son of Cush. The genealogy places Sheba in the world of the nations the queen comes from, without fixing her kingdom's site."
+    },
+    {
+      "id": "conn-2ch-02-015",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 12,
+      "startVerse": 9,
+      "endChapter": 12,
+      "endVerse": 10,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "In the fifth year of Rehoboam, Shishak king of Egypt comes up against Jerusalem and takes the treasures of the house of the LORD and of the king's house, including the shields of gold Solomon made, and Rehoboam makes shields of brass in their stead. The glory displayed here leaves Jerusalem within a generation."
+    },
+    {
+      "id": "conn-2ch-02-016",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 7,
+      "startVerse": 1,
+      "endChapter": 7,
+      "endVerse": 6,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The LORD names the seven nations of the land — Hittites, Girgashites, Amorites, Canaanites, Perizzites, Hivites, and Jebusites — and forbids marriages with them, for they will turn Israel's sons away to serve other gods. The remnant peoples Solomon makes tribute are the peoples of this list."
+    },
+    {
+      "id": "conn-2ch-02-017",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 5,
+      "startVerse": 1,
+      "endChapter": 5,
+      "endVerse": 12,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Hiram king of Tyre sends servants to Solomon, and the two kings make a league together: Hiram furnishes cedar and fir from Lebanon, and Solomon gives food for Hiram's household year by year. The alliance behind the cities and the ships is made here."
+    },
+    {
+      "id": "conn-2ch-02-018",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 28,
+      "startVerse": 11,
+      "endChapter": 28,
+      "endVerse": 21,
+      "type": "background",
+      "confidence": "probable",
+      "note": "David gives Solomon the pattern of the porch, the houses, the treasuries, and the chambers, and the pattern of the courses of the priests and Levites, and charges him to be strong and do the work. The courses Solomon appoints carry out the pattern his father gave him."
+    }
+  ],
+  "relatedEvents": [],
+  "sources": [
+    "source-mechon-mamre-2-chronicles-masoretic-text",
+    "source-biblicaltraining-solomon",
+    "source-biblicaltraining-festivals",
+    "source-biblicaltraining-course-of-priests-and-levites",
+    "source-biblicaltraining-ships",
+    "source-biblicaltraining-queen-of-sheba",
+    "source-biblicaltraining-singers",
+    "source-biblicaltraining-talent",
+    "source-biblicaltraining-tarshish",
+    "source-bible-odyssey-solomon",
+    "source-biblicaltraining-nathan",
+    "source-bible-odyssey-queen-of-sheba",
+    "source-biblicaltraining-ophir",
+    "source-biblicaltraining-levites"
+  ],
+  "review": {
+    "author": "Gnosis 2 Chronicles research handoff (AI-assisted)",
+    "reviewer": "Author-side preflight only; independent Muse QA pending",
+    "lastReviewed": "2026-12-03",
+    "checklistVersion": "standards-1.1-section-14",
+    "notes": "Proposed unpublished 2 Chronicles category; independent QA pending. Second 2 Chronicles category (S01 merged as 54df23a; the \"2-chronicles\" era-enum append already rides on main, so this PR adds no shared-file change). S02 sources[] carries fourteen entries (all verified in the live registry, 489): 2CNN-S02-01 Mechon Mamre 2 Chronicles -> source-mechon-mamre-2-chronicles-masoretic-text (stored-KJV primary-text fold precedent, as S01); 2CNN-S02-02 BiblicalTraining \"Tarshish\" -> source-biblicaltraining-tarshish; 2CNN-S02-03 BiblicalTraining \"Ships\" -> source-biblicaltraining-ships; source-biblicaltraining-solomon; source-biblicaltraining-festivals; source-biblicaltraining-course-of-priests-and-levites; source-biblicaltraining-queen-of-sheba; source-biblicaltraining-singers; source-biblicaltraining-talent; source-bible-odyssey-solomon; source-biblicaltraining-nathan; source-bible-odyssey-queen-of-sheba; source-biblicaltraining-ophir; source-biblicaltraining-levites. Two are newly cited by this category (Tarshish and Ships, 0 priors each); the other twelve were already cited on base (sources[]-field == union counts; Mechon Mamre 2 Chronicles 1 prior, in-review S01; Solomon 3, 2 published + 1 in-review S01; Festivals 1 published; Course of Priests and Levites 1 published; Queen of Sheba 1 published; Singers 2, 1 published + 1 in-review S01; Talent 2 published; Solomon (Bible Odyssey) 3 published; Nathan 3 published; Queen of Sheba (Bible Odyssey) 1 published; Ophir 1 published; Levites 2 published). Excluded from sources[] by the section-location rule: 2CNN-S02-04 (Josephus, Antiquities) and 2CNN-S02-05 (Kebra Nagast) — both needs-checking, §5 prose only, no §9 claim rests on either — and source-biblicaltraining-music-and-musical-instruments, source-biblicaltraining-jerusalem, source-bible-odyssey-royal-succession, source-biblicaltraining-weights-and-measures, source-biblicaltraining-solomons-temple (cited only in §4/§5/§10 prose or the shared record, never in a §9 row or an appendix footnote). primaryScripture = fullRange = 8:1-9:31 per the approved proposal (span 1). Claims 2CCL-02-029 and 037 are probable (029 Tarshish ships — D-S02-1 assessment change, established -> probable, applied in the accepted dossier; 037 date unknown); 038 is debated (Sheba's location); 039 is unknown (Ophir's location). Claim 040 records the absence of the fall of Solomon (no 1 Kings 11 anywhere in these chapters). Kings/Chronicles number differences flagged, not harmonised: 450 vs 420 talents from Ophir (8:18); 4,000 vs 40,000 stalls (9:25, horsemen agree at 12,000); 250 vs 550 officers (8:10, foremen 3,600 vs 3,300, totals 3,850 in both). No Class A stored-text error sits in chs. 8-9 (the three are 3:1, 17:4, 18:21); none is quoted anywhere in this category. No MT/KJV seam sits in this range (KJV 2:1 = MT 1:18 is S01's; KJV 14:1 = MT 13:23 is S04's). No licensed-translation text anywhere in this category. No editorialOverride. A \"see §\" pointer in claim text is acceptable per QA's S01 judgment (dossier verbatim; 8 published claims carry the class; a lane-wide strip belongs at publication readiness) — this category carries none in any case."
+  }
+}
