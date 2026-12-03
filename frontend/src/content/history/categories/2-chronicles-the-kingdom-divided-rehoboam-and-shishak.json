@@ -1,0 +1,461 @@
+{
+  "id": "category-2-chronicles-the-kingdom-divided-rehoboam-and-shishak",
+  "title": "The Kingdom Divided: Rehoboam and Shishak",
+  "category": "category",
+  "orphan": true,
+  "era": "2-chronicles",
+  "status": "in-review",
+  "primaryScripture": {
+    "book": "2 Chronicles",
+    "bookId": "2-chronicles",
+    "startChapter": 10,
+    "startVerse": 1,
+    "endChapter": 12,
+    "endVerse": 16
+  },
+  "fullRange": {
+    "book": "2 Chronicles",
+    "bookId": "2-chronicles",
+    "startChapter": 10,
+    "startVerse": 1,
+    "endChapter": 12,
+    "endVerse": 16
+  },
+  "date": {
+    "type": "unknown",
+    "label": "Undated 2 Chronicles narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "locations": [],
+  "topics": [],
+  "claims": [
+    {
+      "id": "clm-2ch-03-001",
+      "claim": "Rehoboam goes to Shechem, for to Shechem were all Israel come to make him king.",
+      "evidence": "Stored KJV text, 2 Chr 10:1, read in full; Mechon Mamre, 2 Chronicles 10 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-002",
+      "claim": "Jeroboam son of Nebat, who was in Egypt, whither he had fled from the presence of Solomon the king, hears and returns out of Egypt; they send and call him, and Jeroboam and all Israel come and speak to Rehoboam. The Hebrew reads \"returned\" from Egypt.",
+      "evidence": "Stored KJV text, 2 Chr 10:2–3, read in full; Mechon Mamre, 2 Chronicles 10 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (JPS: \"that Jeroboam returned out of Egypt\"); BiblicalTraining, \"Jeroboam,\" read in full: the parallel in 2 Chr 10:2 says he \"returned\" from Egypt.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-003",
+      "claim": "The assembly's demand: \"Thy father made our yoke grievous: now therefore ease thou somewhat the grievous servitude of thy father, and his heavy yoke that he put upon us, and we will serve thee.\"",
+      "evidence": "Stored KJV text, 2 Chr 10:4, read in full; Mechon Mamre, 2 Chronicles 10 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Rehoboam,\" read in full: the demand to lighten the harsh labour and heavy yoke, promising service in return.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-004",
+      "claim": "Rehoboam bids them come again unto him after three days, and the people depart.",
+      "evidence": "Stored KJV text, 2 Chr 10:5, read in full; Mechon Mamre, 2 Chronicles 10 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-005",
+      "claim": "King Rehoboam takes counsel with the old men that had stood before Solomon his father while he yet lived. They answer: \"If thou be kind to this people, and please them, and speak good words to them, they will be thy servants for ever.\"",
+      "evidence": "Stored KJV text, 2 Chr 10:6–7, read in full; Mechon Mamre, 2 Chronicles 10 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Rehoboam,\" read in full: the elders advise that if he would serve the people and answer them kindly, they would be his servants permanently.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-006",
+      "claim": "He forsakes the counsel which the old men gave him and takes counsel with the young men that were brought up with him, that stood before him, asking what advice they give for returning answer to the people.",
+      "evidence": "Stored KJV text, 2 Chr 10:8–9, read in full; Mechon Mamre, 2 Chronicles 10 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Rehoboam,\" read in full: he turns to the young men who had grown up with him and now serve him.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-007",
+      "claim": "The young men answer: \"My little finger shall be thicker than my father's loins. For whereas my father put a heavy yoke upon you, I will put more to your yoke: my father chastised you with whips, but I will chastise you with scorpions.\"",
+      "evidence": "Stored KJV text, 2 Chr 10:10–11, read in full; Mechon Mamre, 2 Chronicles 10 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Rehoboam,\" read in full: the \"scorpions\" were probably whips weighted or barbed with metal.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-008",
+      "claim": "Jeroboam and all the people come to Rehoboam on the third day, as the king bade. The king answers them roughly, forsaking the counsel of the old men and answering after the advice of the young men: \"My father made your yoke heavy, but I will add thereto: my father chastised you with whips, but I will chastise you with scorpions.\"",
+      "evidence": "Stored KJV text, 2 Chr 10:12–14, read in full; Mechon Mamre, 2 Chronicles 10 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Rehoboam,\" read in full: on the third day Rehoboam follows the second counsel.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-009",
+      "claim": "The king hearkens not unto the people, \"for the cause was of God, that the LORD might perform his word, which he spake by the hand of Ahijah the Shilonite to Jeroboam the son of Nebat.\" The Chronicler attributes the division to God fulfilling Ahijah's word and gives no account of Solomon's sin here.",
+      "evidence": "Stored KJV text, 2 Chr 10:15, read in full; Mechon Mamre, 2 Chronicles 10 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Rehoboam,\" read in full: the narrator adds that this turn of events was from the LORD, fulfilling the word given through Ahijah. reuse: 1 Kings S05 dossier, the division claims.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-010",
+      "claim": "All Israel answers the king: \"What portion have we in David? and we have none inheritance in the son of Jesse: every man to your tents, O Israel: and now, David, see to thine own house.\" So all Israel go to their tents.",
+      "evidence": "Stored KJV text, 2 Chr 10:16, read in full; Mechon Mamre, 2 Chronicles 10 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Rehoboam,\" read in full: the northern tribes answer with a cry of separation; they reject the house of David, not kingship as such.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-011",
+      "claim": "As for the children of Israel that dwell in the cities of Judah, Rehoboam reigns over them.",
+      "evidence": "Stored KJV text, 2 Chr 10:17, read in full; Mechon Mamre, 2 Chronicles 10 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-012",
+      "claim": "King Rehoboam sends Hadoram that is over the tribute; the children of Israel stone him with stones, that he dies. But king Rehoboam makes speed to get him up to his chariot, to flee to Jerusalem.",
+      "evidence": "Stored KJV text, 2 Chr 10:18, read in full; Mechon Mamre, 2 Chronicles 10 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Rehoboam,\" read in full: Rehoboam sends Adoniram, the official over forced labour (called Adoram and Hadoram in some texts); the crowd stones him, and Rehoboam escapes in his chariot to Jerusalem.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-013",
+      "claim": "\"And Israel rebelled against the house of David unto this day.\"",
+      "evidence": "Stored KJV text, 2 Chr 10:19, read in full; Mechon Mamre, 2 Chronicles 10 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-014",
+      "claim": "When Rehoboam is come to Jerusalem, he gathers of the house of Judah and Benjamin a hundred and fourscore thousand chosen men, which are warriors, to fight against Israel, to bring the kingdom again to Rehoboam. But the word of the LORD comes to Shemaiah the man of God: \"Ye shall not go up, nor fight against your brethren: return every man to his house: for this thing is done of me.\" And they obey the words of the LORD and return from going against Jeroboam.",
+      "evidence": "Stored KJV text, 2 Chr 11:1–4, read in full; Mechon Mamre, 2 Chronicles 11 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Rehoboam,\" read in full: he musters 180,000 fighting men; the word of the LORD comes to Shemaiah, the man of God, instructing the king and the people not to fight against their fellow Israelites, \"for this is my doing\"; they obey and go home.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-015",
+      "claim": "Rehoboam dwells in Jerusalem and builds cities for defence in Judah: Bethlehem, Etam, Tekoa, Bethzur, Shoco, Adullam, Gath, Mareshah, Ziph, Adoraim, Lachish, Azekah, Zorah, Aijalon, and Hebron, \"which are in Judah and in Benjamin fenced cities\" — fifteen in all.",
+      "evidence": "Stored KJV text, 2 Chr 11:5–10, read in full; Mechon Mamre, 2 Chronicles 11 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Rehoboam,\" read in full: he fortifies fifteen towns, naming the same fifteen.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-016",
+      "claim": "He fortifies the strong holds, puts captains in them, and store of victual, and of oil and wine; in every several city he puts shields and spears, and makes them exceeding strong, having Judah and Benjamin on his side.",
+      "evidence": "Stored KJV text, 2 Chr 11:11–12, read in full; Mechon Mamre, 2 Chronicles 11 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Rehoboam,\" read in full: he places commanders in them and stocks them with food, oil, wine, shields, and spears.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-017",
+      "claim": "The priests and the Levites that are in all Israel resort to him out of all their coasts. The Levites leave their suburbs and their possession and come to Judah and Jerusalem, \"for Jeroboam and his sons had cast them off from executing the priest's office unto the LORD.\"",
+      "evidence": "Stored KJV text, 2 Chr 11:13–14, read in full; Mechon Mamre, 2 Chronicles 11 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Rehoboam,\" read in full: the priests and Levites of the north abandon their pasturelands and property and come to Judah and Jerusalem. reuse: 1 Chronicles S02 dossier, `1CCL-02-026` and `1CCL-02-029`–`034` (the Levites' service and their cities with suburbs).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-018",
+      "claim": "Jeroboam \"ordained him priests for the high places, and for the devils, and for the calves which he had made.\" The Hebrew for \"devils\" is *se'irim*, goat-demons (JPS 1917: \"the satyrs\").",
+      "evidence": "Stored KJV text, 2 Chr 11:15, read in full; Mechon Mamre, 2 Chronicles 11 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jeroboam,\" read in full: Chronicles mentions goat idols alongside the calves.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-019",
+      "claim": "After them, out of all the tribes of Israel, such as set their hearts to seek the LORD God of Israel come to Jerusalem, to sacrifice unto the LORD God of their fathers. So they strengthen the kingdom of Judah and make Rehoboam the son of Solomon strong, three years: \"for three years they walked in the way of David and Solomon.\"",
+      "evidence": "Stored KJV text, 2 Chr 11:16–17, read in full; Mechon Mamre, 2 Chronicles 11 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Rehoboam,\" read in full: others from every tribe who are determined to seek the LORD follow them; they strengthen the kingdom and support Rehoboam for three years, during which he and the nation walk in the ways of David and Solomon.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-020",
+      "claim": "Rehoboam takes Mahalath the daughter of Jerimoth the son of David to wife, and Abihail the daughter of Eliab the son of Jesse, which bear him Jeush, Shamariah, and Zaham. After her he takes Maachah the daughter of Absalom, which bears him Abijah, Attai, Ziza, and Shelomith.",
+      "evidence": "Stored KJV text, 2 Chr 11:18–20, read in full; Mechon Mamre, 2 Chronicles 11 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Rehoboam,\" read in full: Mahalath is doubly related to David's family; Maakah is described as the daughter (perhaps the granddaughter) of Absalom, and her sons are Abijah, Attai, Ziza, and Shelomith.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-021",
+      "claim": "Rehoboam loves Maachah the daughter of Absalom above all his wives and his concubines: \"for he took eighteen wives, and threescore concubines; and begat twenty and eight sons, and threescore daughters.\"",
+      "evidence": "Stored KJV text, 2 Chr 11:21, read in full; Mechon Mamre, 2 Chronicles 11 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Rehoboam,\" read in full: eighteen wives and sixty concubines, with twenty-eight sons and sixty daughters.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-022",
+      "claim": "Rehoboam makes Abijah the son of Maachah the chief, to be ruler among his brethren, for he thinks to make him king. He deals wisely, dispersing all his children throughout all the countries of Judah and Benjamin, unto every fenced city, giving them victual in abundance. \"And he desired many wives.\"",
+      "evidence": "Stored KJV text, 2 Chr 11:22–23, read in full; Mechon Mamre, 2 Chronicles 11 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Rehoboam,\" read in full: he names Abijah chief prince among his brothers, clearly intending him as heir, and \"acts wisely\" in scattering his other sons through the fortified towns.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-023",
+      "claim": "\"And it came to pass, when Rehoboam had established the kingdom, and had strengthened himself, he forsook the law of the LORD, and all Israel with him.\"",
+      "evidence": "Stored KJV text, 2 Chr 12:1, read in full; Mechon Mamre, 2 Chronicles 12 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Rehoboam,\" read in full: after Rehoboam's position is secure and he has become strong, he and all Israel with him abandon the law of the LORD.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-024",
+      "claim": "In the fifth year of king Rehoboam, Shishak king of Egypt comes up against Jerusalem, because they have transgressed against the LORD, with twelve hundred chariots and threescore thousand horsemen, and people without number out of Egypt — \"the Lubims, the Sukkiims, and the Ethiopians.\" He takes the fenced cities which pertain to Judah, and comes to Jerusalem. The Lubims and Sukkiims have no parallel in Kings.",
+      "evidence": "Stored KJV text, 2 Chr 12:2–4, read in full; Mechon Mamre, 2 Chronicles 12 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (JPS: \"the Lubim, the Sukkiim, and the Ethiopians\"); BiblicalTraining, \"Rehoboam,\" read in full: Chronicles credits him with 1,200 chariots, 60,000 horsemen, and countless troops of Libyans, Sukkites, and Cushites; he captures the fortified cities of Judah and comes as far as Jerusalem.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-025",
+      "claim": "Shishak is Sheshonq I, founder of Egypt's Twenty-second Dynasty, a ruler of Libyan descent who reunited Egypt after a period of weakness, usually dated about 945–924 BC; his campaign is usually dated to c. 925 BC, and his own record of it survives on the Bubastite Portal at Karnak, listing about 150 places, including Megiddo, Taanach, Beth Shan, Rehob, Mahanaim, and Penuel.",
+      "evidence": "BiblicalTraining, \"Rehoboam,\" read in full: Shishak is Sheshonq I, founder of Egypt's Twenty-second Dynasty, a ruler of Libyan descent; his reign is usually dated about 945–924 BC. Biblical Archaeology, \"Shishak's Campaign (c. 925 BCE),\" read in full: Shoshenq, the Libyan-born founder of the 22nd Dynasty, ruled c. 945–924 BCE, and the campaign is usually dated to c. 925 BCE; the Bubastite Portal lists about 150 names.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-03-026",
+      "claim": "Shemaiah the prophet comes to Rehoboam and the princes of Judah gathered together to Jerusalem because of Shishak: \"Thus saith the LORD, Ye have forsaken me, and therefore have I also left you in the hand of Shishak.\"",
+      "evidence": "Stored KJV text, 2 Chr 12:5, read in full; Mechon Mamre, 2 Chronicles 12 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Rehoboam,\" read in full: Shemaiah tells the king and the leaders that because they have abandoned the LORD, he is abandoning them to Shishak.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-027",
+      "claim": "The princes of Israel and the king humble themselves, saying, \"The LORD is righteous.\" When the LORD sees that they humble themselves, the word of the LORD comes to Shemaiah: \"They have humbled themselves; therefore I will not destroy them, but I will grant them some deliverance; and my wrath shall not be poured out upon Jerusalem by the hand of Shishak.\"",
+      "evidence": "Stored KJV text, 2 Chr 12:6–7, read in full; Mechon Mamre, 2 Chronicles 12 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Rehoboam,\" read in full: the leaders and the king humble themselves and confess, \"The LORD is just\"; the LORD promises not to destroy them.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-028",
+      "claim": "\"Nevertheless they shall be his servants; that they may know my service, and the service of the kingdoms of the countries.\"",
+      "evidence": "Stored KJV text, 2 Chr 12:8, read in full; Mechon Mamre, 2 Chronicles 12 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Rehoboam,\" read in full: they would become subject to Shishak, \"so that they may learn the difference between serving me and serving the kings of other lands.\"",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-029",
+      "claim": "Shishak king of Egypt comes up against Jerusalem and takes away the treasures of the house of the LORD and the treasures of the king's house — \"he took all\" — and carries away the shields of gold which Solomon had made. Instead of them Rehoboam makes shields of brass, committing them to the chief of the guard that keeps the entrance of the king's house; when the king enters into the house of the LORD, the guard fetches them and brings them again into the guard chamber.",
+      "evidence": "Stored KJV text, 2 Chr 12:9–11, read in full; Mechon Mamre, 2 Chronicles 12 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Rehoboam,\" read in full: Shishak carries off the treasures of the temple and the royal palace, including the gold shields Solomon had made; Rehoboam replaces them with bronze shields, carried in procession and returned to the guardroom.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-030",
+      "claim": "\"And when he humbled himself, the wrath of the LORD turned from him, that he would not destroy him altogether: and also in Judah things went well.\"",
+      "evidence": "Stored KJV text, 2 Chr 12:12, read in full; Mechon Mamre, 2 Chronicles 12 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Rehoboam,\" read in full: because Rehoboam humbles himself, the LORD's anger turns away and he is not totally destroyed; \"there was some good in Judah.\"",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-031",
+      "claim": "King Rehoboam strengthens himself in Jerusalem and reigns: he is one and forty years old when he begins to reign, and reigns seventeen years in Jerusalem, \"the city which the LORD had chosen out of all the tribes of Israel, to put his name there.\" His mother's name is Naamah an Ammonitess.",
+      "evidence": "Stored KJV text, 2 Chr 12:13, read in full; Mechon Mamre, 2 Chronicles 12 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Rehoboam,\" read in full: Rehoboam's mother is Naamah, an Ammonite; he comes to the throne at forty-one and reigns seventeen years in Jerusalem, about 931–913 BC.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-032",
+      "claim": "\"And he did evil, because he prepared not his heart to seek the LORD.\"",
+      "evidence": "Stored KJV text, 2 Chr 12:14, read in full; Mechon Mamre, 2 Chronicles 12 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Rehoboam,\" read in full: the closing verdict is that he did evil because he had not set his heart on seeking the LORD.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-033",
+      "claim": "The acts of Rehoboam, first and last, are written in the book of Shemaiah the prophet, and of Iddo the seer concerning genealogies. \"And there were wars between Rehoboam and Jeroboam continually.\"",
+      "evidence": "Stored KJV text, 2 Chr 12:15, read in full; Mechon Mamre, 2 Chronicles 12 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Rehoboam,\" read in full: Chronicles cites the records of Shemaiah the prophet and of Iddo the seer; the two kingdoms never make peace, and there is continual warfare between Rehoboam and Jeroboam.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-034",
+      "claim": "Rehoboam sleeps with his fathers, is buried in the city of David, and Abijah his son reigns in his stead.",
+      "evidence": "Stored KJV text, 2 Chr 12:16, read in full; Mechon Mamre, 2 Chronicles 12 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Rehoboam,\" read in full: Rehoboam dies after seventeen years on the throne and is buried with his ancestors in the City of David; his son Abijah succeeds him.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-03-035",
+      "claim": "The dating of the fenced-city list is debated: some scholars have dated the list to a later king such as Hezekiah or Josiah, but many accept the Chronicler's placement of it in Rehoboam's reign. The list is carried as the text places it.",
+      "evidence": "BiblicalTraining, \"Rehoboam,\" read in full: some scholars have dated the list to a later king such as Hezekiah or Josiah, but many accept the Chronicler's placement of it in Rehoboam's reign.",
+      "assessment": "debated"
+    },
+    {
+      "id": "clm-2ch-03-036",
+      "claim": "Whether the Karnak list proves that Sheshonq attacked Jerusalem itself is debated: Jerusalem does not appear in the surviving list, which fits the biblical report that the city submitted and paid tribute rather than being taken by storm — but the absence is explained in different ways (a break in the list, tribute paid instead of conquest, or the city not being a main target).",
+      "evidence": "Biblical Archaeology, \"Shishak's Campaign (c. 925 BCE),\" read in full: Jerusalem's absence from the preserved list is explained as a break in the list, tribute paid instead of conquest, or the city not being a main target. BiblicalTraining, \"Rehoboam,\" read in full: Jerusalem does not appear in the surviving list, which fits the biblical report that the city submitted and paid tribute rather than being taken by storm. The Levin study posing the question was not read in full in this dossier (needs-checking, source-levin-sheshonq-jerusalem-bar).",
+      "assessment": "debated"
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-2ch-03-001",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 11,
+      "startVerse": 29,
+      "endChapter": 11,
+      "endVerse": 39,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "Ahijah of Shiloh meets Jeroboam alone in the field, tears his new cloak into twelve pieces, and gives him ten, as the sign that the LORD will take most of the kingdom from Solomon's line and give ten tribes to Jeroboam, leaving one tribe to David's descendants for David's sake and for Jerusalem's sake. The word performed at Shechem is the word spoken here."
+    },
+    {
+      "id": "conn-2ch-03-002",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 12,
+      "startVerse": 1,
+      "endChapter": 12,
+      "endVerse": 24,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Kings tells the same assembly at Shechem: the yoke, the two counsels, the rough answer, the break, the stoning of Adoram, and Shemaiah's prohibition of the war. The two accounts agree on the substance and differ in framing: Kings traces the division to Solomon's turning to other gods, while Chronicles attributes it to God performing Ahijah's word."
+    },
+    {
+      "id": "conn-2ch-03-003",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 14,
+      "startVerse": 25,
+      "endChapter": 14,
+      "endVerse": 28,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "In the fifth year of Rehoboam, Shishak king of Egypt comes up against Jerusalem and takes the treasures of the house of the LORD and of the king's house, with the shields of gold Solomon had made, and Rehoboam makes brasen shields in their stead. Kings records the episode with notable restraint; Chronicles adds the army's numbers, the fenced cities taken, and the humbling."
+    },
+    {
+      "id": "conn-2ch-03-004",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 20,
+      "startVerse": 1,
+      "endChapter": 20,
+      "endVerse": 1,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Sheba son of Bichri blows the trumpet and cries, \"We have no part in David, neither have we inheritance in the son of Jesse: every man to his tents, O Israel.\" The secession cry at Shechem echoes his words, and the echo is the text's own."
+    },
+    {
+      "id": "conn-2ch-03-005",
+      "book": "Joshua",
+      "bookId": "joshua",
+      "startChapter": 24,
+      "startVerse": 1,
+      "endChapter": 24,
+      "endVerse": 27,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Joshua gathers all the tribes of Israel to Shechem, where the people renew the covenant and set up a great stone under the oak by the sanctuary of the LORD. The assembly that makes Rehoboam king meets at the same old tribal centre, and holding the gathering there signals that the northern tribes regard their allegiance as something to be granted on terms."
+    },
+    {
+      "id": "conn-2ch-03-006",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 12,
+      "startVerse": 25,
+      "endChapter": 12,
+      "endVerse": 33,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "Jeroboam builds Shechem and Penuel, then makes two calves of gold, sets one in Bethel and one in Dan, makes priests of the lowest of the people who are not Levites, and ordains a feast in the eighth month. The northern cult built here is the reason the priests and Levites leave the north for Judah."
+    },
+    {
+      "id": "conn-2ch-03-007",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 6,
+      "startVerse": 54,
+      "endChapter": 6,
+      "endVerse": 81,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The children of Israel give the Levites cities with their suburbs: Hebron, Libnah, Jattir, Eshtemoa, and the rest, by lot out of Judah, Simeon, Benjamin, Ephraim, and the other tribes. The suburbs and possession the Levites leave behind in the north are the cities given here."
+    },
+    {
+      "id": "conn-2ch-03-008",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 12,
+      "startVerse": 5,
+      "endChapter": 12,
+      "endVerse": 14,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The LORD's people are to seek the place the LORD shall choose to put his name there, and bring their offerings to that one place, not offering burnt offerings in every place they see. The one place of worship is the standard against which Jeroboam's high places and rival priesthood are measured."
+    },
+    {
+      "id": "conn-2ch-03-009",
+      "book": "Exodus",
+      "bookId": "exodus",
+      "startChapter": 32,
+      "startVerse": 4,
+      "endChapter": 32,
+      "endVerse": 8,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Targets Exodus 32:4 and 32:8. Aaron fashions the golden calf and the people say, \"These be thy gods, O Israel, which brought thee up out of the land of Egypt.\" Jeroboam's calves are presented with the same words, and the wilderness calf stands behind the northern shrines as the oldest sin of the same kind."
+    },
+    {
+      "id": "conn-2ch-03-010",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 7,
+      "startVerse": 12,
+      "endChapter": 7,
+      "endVerse": 16,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "Nathan brings David the word that the LORD will build David a house: his offspring will succeed him and build a house for the LORD's name, and his throne will be established for ever. The promise is the ground on which the house of David keeps one tribe and Jerusalem after the division."
+    },
+    {
+      "id": "conn-2ch-03-011",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 9,
+      "startVerse": 15,
+      "endChapter": 9,
+      "endVerse": 16,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Solomon makes two hundred targets of beaten gold and three hundred shields of beaten gold and puts them in the house of the forest of Lebanon. The shields Shishak carries away are the shields made here, and the brass shields that replace them are the visible remainder of Solomon's gold."
+    },
+    {
+      "id": "conn-2ch-03-012",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 13,
+      "startVerse": 4,
+      "endChapter": 13,
+      "endVerse": 12,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "Abijah stands on mount Zemaraim and denounces Jeroboam for rebelling against David's house, driving out the LORD's priests, and worshipping golden calves, while Judah keeps the true priesthood and the temple service. The speech looks back on the division and states Judah's case for it."
+    },
+    {
+      "id": "conn-2ch-03-013",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 14,
+      "startVerse": 21,
+      "endChapter": 14,
+      "endVerse": 24,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Rehoboam son of Solomon reigns in Judah — forty-one years old, seventeen years in Jerusalem, his mother Naamah an Ammonitess — and Judah does evil in the sight of the LORD, building high places, images, and groves on every high hill and under every green tree. Kings tells the southern decline in the same breath as the invasion; Chronicles focuses the verdict on the king's unprepared heart."
+    },
+    {
+      "id": "conn-2ch-03-014",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 11,
+      "startVerse": 40,
+      "endChapter": 11,
+      "endVerse": 40,
+      "type": "background",
+      "confidence": "probable",
+      "note": "When Solomon seeks to kill Jeroboam, Jeroboam arises and flees into Egypt, unto Shishak king of Egypt, and is in Egypt until the death of Solomon. The refuge Shishak gives Jeroboam is the background of his return at Shechem, and of the invasion that follows five years later."
+    },
+    {
+      "id": "conn-2ch-03-015",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 9,
+      "startVerse": 29,
+      "endChapter": 9,
+      "endVerse": 29,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The rest of the acts of Solomon are written in the book of Nathan the prophet, and in the prophecy of Ahijah the Shilonite, and in the visions of Iddo the seer. The book names its sources for Solomon's reign, as it names Shemaiah and Iddo for Rehoboam's."
+    },
+    {
+      "id": "conn-2ch-03-016",
+      "book": "Judges",
+      "bookId": "judges",
+      "startChapter": 9,
+      "startVerse": 1,
+      "endChapter": 9,
+      "endVerse": 6,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "Abimelech son of Jerubbaal goes to Shechem to his mother's brethren and is made king by the men of Shechem, by the plain of the pillar. Shechem has made kings before, and the assembly that gathers there to make Rehoboam king meets in a place with a history of choosing rulers."
+    }
+  ],
+  "relatedEvents": [],
+  "sources": [
+    "source-mechon-mamre-2-chronicles-masoretic-text",
+    "source-biblicaltraining-jeroboam",
+    "source-biblicaltraining-rehoboam",
+    "source-biblical-archaeology-shishak-campaign",
+    "source-wikipedia-shechem",
+    "source-richelle-cult-centralization-kings"
+  ],
+  "review": {
+    "author": "Gnosis 2 Chronicles research handoff (AI-assisted)",
+    "reviewer": "Author-side preflight only; independent Muse QA pending",
+    "lastReviewed": "2026-12-03",
+    "checklistVersion": "standards-1.1-section-14",
+    "notes": "Proposed unpublished 2 Chronicles category; independent QA pending. Third 2 Chronicles category (S01 merged as 54df23a; S02 merged as 74e0346; the \"2-chronicles\" era-enum append already rides on main, so this PR adds no shared-file change). S03 sources[] carries six entries (all verified in the live registry, 489): 2CNN-S03-01 Mechon Mamre 2 Chronicles -> source-mechon-mamre-2-chronicles-masoretic-text (stored-KJV primary-text fold precedent, as S01/S02); 2CNN-S03-02 Biblical Archaeology \"Shishak's Campaign (c. 925 BCE)\" -> source-biblical-archaeology-shishak-campaign; source-biblicaltraining-jeroboam; source-biblicaltraining-rehoboam; source-wikipedia-shechem; source-richelle-cult-centralization-kings. One is newly cited by this category (biblical-archaeology-shishak-campaign, 0 priors); the others were already cited on base (sources[]-field == union counts; mechon-mamre-2-chronicles-masoretic-text 2 (0 published + 2 in-review); biblicaltraining-jeroboam 1 published; biblicaltraining-rehoboam 1 published; biblical-archaeology-shishak-campaign 0 published; wikipedia-shechem 2 published; richelle-cult-centralization-kings 2 published). Excluded from sources[] by the section-location rule: 2CNN-S03-03 (Levin, \"Did Pharaoh Sheshonq Attack Jerusalem?\", needs-checking — claim 036 debated, also rests on two verified sources) and source-bible-odyssey-golden-calf, source-bible-odyssey-priests-and-levites, source-bible-odyssey-royal-succession, source-biblicaltraining-anointing, source-biblicaltraining-books-of-chronicles, source-biblicaltraining-levites, source-biblicaltraining-shiloh, source-shechem-tell-balata-archaeological-overview (cited only in §2/§4/§5/§6/§8 prose, §10, or §12, never in a §9 row or an appendix footnote). primaryScripture = fullRange = 10:1-12:16 per the approved proposal (span 2). Claim 2CCL-03-025 is probable (Shishak is Sheshonq I); 035 and 036 are debated (fenced-city list dating; whether the Karnak list proves an attack on Jerusalem). Assessment note: the Dev 2 dispatch brief swapped the 025/035 assessments; the dossier governs (§9 table, §8 text, and the second-reader report all agree 025 probable, 035 debated) and the build follows the dossier. Kings/Chronicles differences flagged, not harmonised: Jeroboam \"returned\" from Egypt (Chronicles 10:2) against the Kings vocalisation \"remained\" (1 Kgs 12:2); \"for the cause was of God\" (10:15) with no Solomon-blame in Chronicles against Solomon's turning as the cause in Kings (1 Kgs 11:9-13); Hadoram over the tribute (10:18) against Adoram / Adoniram in Kings; the Lubims and Sukkiims and the army's numbers (12:3, 1,200 chariots and 60,000 horsemen) in Chronicles only, Kings giving no numbers; the closing verdict on the unprepared heart (12:14) against Kings' catalogue of high places, images, and groves (1 Kgs 14:22-24). No fall of Solomon imported (\"1 Kings 11\" appears nowhere in this category's content). No Class A stored-text error sits in chs. 10-12 (the three are 3:1, 17:4, 18:21); none is quoted anywhere in this category. No MT/KJV seam sits in this range (KJV 2:1 = MT 1:18 is S01's; KJV 14:1 = MT 13:23 is S04's). No licensed-translation text anywhere in this category. No editorialOverride. A \"see §\" pointer in claim text is acceptable per QA's S01 judgment (dossier verbatim; 8 published claims carry the class; a lane-wide strip belongs at publication readiness) — this category carries none in any case. Evidence notes: claim 036's evidence names the Levin study by its registry ID (source-levin-sheshonq-jerusalem-bar, not-independently-verified, disclosed as not read in full) — the provisional ID is renamed, not dropped, and the source stays out of sources[]. Claim 020's evidence carries the Rehoboam article's \"Maakah\" spelling verbatim (article tail, per the S01/S02 precedent); the claim text and §4 use the KJV \"Maachah\". Second-reader D-S03 items verified applied in the accepted dossier: D-S03-1 (HIGH, NIV sentence removed from §13 — \"waist\" 0x in the dossier), D-S03-2 (LOW, Appendix uses the stored-KJV town spellings \"Bethzur, Shoco\"), D-S03-3 (LOW, §4 uses the KJV forms \"Shamariah\" / \"Maachah\"); the two modern town spellings survive only in internal §4/§6 prose, which never reaches the built files."
+  }
+}
