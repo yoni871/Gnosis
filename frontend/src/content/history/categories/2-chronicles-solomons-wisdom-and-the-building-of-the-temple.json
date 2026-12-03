@@ -1,0 +1,692 @@
+{
+  "id": "category-2-chronicles-solomons-wisdom-and-the-building-of-the-temple",
+  "title": "Solomon's Wisdom and the Building of the Temple",
+  "category": "category",
+  "orphan": true,
+  "era": "2-chronicles",
+  "status": "in-review",
+  "primaryScripture": {
+    "book": "2 Chronicles",
+    "bookId": "2-chronicles",
+    "startChapter": 5,
+    "startVerse": 1,
+    "endChapter": 7,
+    "endVerse": 22
+  },
+  "fullRange": {
+    "book": "2 Chronicles",
+    "bookId": "2-chronicles",
+    "startChapter": 1,
+    "startVerse": 1,
+    "endChapter": 7,
+    "endVerse": 22
+  },
+  "date": {
+    "type": "unknown",
+    "label": "Undated 2 Chronicles narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "locations": [],
+  "topics": [],
+  "claims": [
+    {
+      "id": "clm-2ch-01-001",
+      "claim": "Solomon the son of David is strengthened in his kingdom; the LORD his God is with him and magnifies him exceedingly. He speaks to all Israel — the captains of thousands and of hundreds, the judges, and every governor, the chief of the fathers.",
+      "evidence": "Stored KJV text, 2 Chr 1:1–2, read in full; Mechon Mamre, 2 Chronicles 1 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-002",
+      "claim": "Solomon and all the congregation go to the high place at Gibeon, for there is the tabernacle of the congregation which Moses made in the wilderness — but the ark of God David had brought up from Kirjath-jearim to the tent he pitched for it at Jerusalem. The brazen altar Bezalel son of Uri, son of Hur, made stands before the tabernacle, and Solomon and the congregation seek unto it.",
+      "evidence": "Stored KJV text, 2 Chr 1:3–5, read in full; Mechon Mamre, 2 Chronicles 1 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Books of Chronicles,\" read in part (the tabernacle at Gibeon, the ark at Jerusalem).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-003",
+      "claim": "Solomon goes up to the brazen altar before the LORD at the tabernacle and offers a thousand burnt offerings upon it. In that night God appears to Solomon and says, \"Ask what I shall give thee.\"",
+      "evidence": "Stored KJV text, 2 Chr 1:6–7, read in full; Mechon Mamre, 2 Chronicles 1 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-004",
+      "claim": "Solomon answers that God showed great mercy to David his father and made him reign in his stead, and asks that the promise to David be established, for he is made king over a people like the dust of the earth in multitude. He asks: \"Give me now wisdom and knowledge, that I may go out and come in before this people: for who can judge this thy people, that is so great?\"",
+      "evidence": "Stored KJV text, 2 Chr 1:8–10, read in full; Mechon Mamre, 2 Chronicles 1 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-005",
+      "claim": "God answers that because Solomon asked wisdom and knowledge and not riches, wealth, honour, the life of his enemies, or long life, wisdom and knowledge are granted him — and riches, wealth, and honour besides, such as none of the kings before him had, nor shall any after him have the like.",
+      "evidence": "Stored KJV text, 2 Chr 1:11–12, read in full; Mechon Mamre, 2 Chronicles 1 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-006",
+      "claim": "Solomon comes from the high place at Gibeon to Jerusalem, from before the tabernacle of the congregation, and reigns over Israel.",
+      "evidence": "Stored KJV text, 2 Chr 1:13, read in full; Mechon Mamre, 2 Chronicles 1 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (MT 1:13; JPS: \"So Solomon came [from his journey] to the high place that was at Gibeon\")",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-007",
+      "claim": "Solomon gathers chariots and horsemen: 1,400 chariots and 12,000 horsemen, placed in the chariot cities and with the king at Jerusalem.",
+      "evidence": "Stored KJV text, 2 Chr 1:14, read in full; Mechon Mamre, 2 Chronicles 1 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-008",
+      "claim": "The king makes silver and gold at Jerusalem as plenteous as stones, and cedar trees as the sycomore trees in the vale for abundance.",
+      "evidence": "Stored KJV text, 2 Chr 1:15, read in full; Mechon Mamre, 2 Chronicles 1 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-009",
+      "claim": "Solomon has horses brought out of Egypt, and linen yarn; the king's merchants receive the linen yarn at a price. A chariot is fetched up for 600 shekels of silver and a horse for 150, and so horses are brought out for all the kings of the Hittites and for the kings of Syria by their means. The JPS 1917 reads the same verse with a place-name, \"out of Keve, the king's merchants buying them of the men of Keve at a price\" (Hebrew *miqve*); whether the word is a commodity or a place is a translator's question and is not decided here.",
+      "evidence": "Stored KJV text, 2 Chr 1:16–17, read in full; Mechon Mamre, 2 Chronicles 1 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (JPS 1:16 reads \"Keve\"); (\"linen yarn\").",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-01-010",
+      "claim": "Solomon determines to build an house for the name of the LORD and an house for his kingdom. In MT numbering this verse is 1:18, the last verse of MT ch. 1; in KJV numbering it is the first verse of ch. 2.",
+      "evidence": "Stored KJV text, 2 Chr 2:1, read in full; Mechon Mamre, 2 Chronicles 2 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (MT 1:18: \"Now Solomon purposed to build a house for the name of the LORD, and a house for his kingdom\"); KJV verification report (the MT/KJV seam).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-011",
+      "claim": "Solomon tells out 70,000 men to bear burdens, 80,000 to hew in the mountain, and 3,600 to oversee them.",
+      "evidence": "Stored KJV text, 2 Chr 2:2, read in full; Mechon Mamre, 2 Chronicles 2 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-012",
+      "claim": "Solomon sends to Huram king of Tyre: as he dealt with David his father and sent him cedars, so let him deal with Solomon. The house is built for the name of the LORD his God, to dedicate it to him, for sweet incense, the continual shewbread, and the burnt offerings morning and evening, on the sabbaths, new moons, and solemn feasts — an ordinance for ever to Israel. The house is great, for great is God above all gods; yet who is able to build him a house, seeing the heaven and heaven of heavens cannot contain him?",
+      "evidence": "Stored KJV text, 2 Chr 2:3–6, read in full; Mechon Mamre, 2 Chronicles 2 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-013",
+      "claim": "Solomon asks Huram to send a man cunning to work in gold, silver, brass, iron, purple, crimson, and blue, who can skill to grave with the cunning men David provided in Judah and Jerusalem; and cedar, fir, and algum trees out of Lebanon, his servants working with Huram's, to prepare timber in abundance, for the house shall be wonderful great.",
+      "evidence": "Stored KJV text, 2 Chr 2:7–9, read in full; Mechon Mamre, 2 Chronicles 2 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-014",
+      "claim": "Solomon will give Huram's hewers 20,000 measures of beaten wheat, 20,000 measures of barley, 20,000 baths of wine, and 20,000 baths of oil. Kings records wheat and oil only (1 Kgs 5:11); the barley and wine are the Chronicler's addition, flagged not harmonised.",
+      "evidence": "Stored KJV text, 2 Chr 2:10, read in full; Mechon Mamre, 2 Chronicles 2 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Solomon's Temple,\" read in full (the Chronicler's account also lists barley and wine).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-015",
+      "claim": "Huram king of Tyre answers in writing: because the LORD has loved his people, he has made Solomon king over them. Blessed be the LORD God of Israel, who made heaven and earth, who has given David a wise son, endued with prudence and understanding, to build a house for the LORD and a house for his kingdom.",
+      "evidence": "Stored KJV text, 2 Chr 2:11–12, read in full; Mechon Mamre, 2 Chronicles 2 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-016",
+      "claim": "Huram sends a cunning man, endued with understanding, of Huram his father's — the son of a woman of the daughters of Dan, his father a man of Tyre, skilful to work in gold, silver, brass, iron, stone, timber, purple, blue, fine linen, and crimson, to grave any manner of graving and find out every device, with Solomon's cunning men and the cunning men of David. Kings calls his mother a widow of Naphtali (1 Kgs 7:14); interpreters have suggested she was of Danite descent but lived in Naphtali, or was widowed from a Naphtalite husband before marrying the Tyrian. No harmonisation is adopted here.",
+      "evidence": "Stored KJV text, 2 Chr 2:13–14, read in full; Mechon Mamre, 2 Chronicles 2 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Solomon's Temple,\" read in full (the two descriptions and the suggested explanations).",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-01-017",
+      "claim": "Huram asks that Solomon send the wheat, barley, oil, and wine, and promises his men will cut wood out of Lebanon as much as Solomon needs and bring it in floats by sea to Joppa, and Solomon shall carry it up to Jerusalem. Kings does not name Joppa as the port.",
+      "evidence": "Stored KJV text, 2 Chr 2:15–16, read in full; Mechon Mamre, 2 Chronicles 2 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Solomon's Temple,\" read in full (2 Chr 2:16 names Joppa as the port).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-018",
+      "claim": "Solomon numbers all the strangers in the land of Israel, after the numbering David his father had numbered them: 153,600. He sets 70,000 of them to be bearers of burdens, 80,000 to be hewers in the mountain, and 3,600 overseers to set the people a work — the same figures as 2:2, now filled from the strangers.",
+      "evidence": "Stored KJV text, 2 Chr 2:17–18, read in full; Mechon Mamre, 2 Chronicles 2 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-019",
+      "claim": "Solomon begins to build the house of the LORD at Jerusalem in mount Moriah, where the LORD appeared unto David his father, in the place David had prepared in the threshingfloor of Ornan the Jebusite. He begins in the second day of the second month, in the fourth year of his reign. The corrected KJV reading is \"where the LORD appeared\"; the stored text misrenders the divine name here (Class A error — see §3), and the Hebrew carries no divine name at the verb, the KJV supplying it (JPS brackets \"[the LORD]\").",
+      "evidence": "Stored KJV text, 2 Chr 3:1–2, read in full; Mechon Mamre, 2 Chronicles 3 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (JPS 3:1: \"where [the LORD] appeared unto David his father\"); KJV verification report (Class A at 3:1; Hebrew *'asher nir'ah le-David 'avihu*).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-020",
+      "claim": "The length by cubits after the first measure is sixty, the breadth twenty. The porch in front is twenty cubits long by the breadth of the house, and 120 high, overlaid within with pure gold. The 120-cubit height would make the porch a tower far taller than the rest of the building; some ancient translations read twenty cubits, and many interpreters think a copying error has entered the text at this point. The figure is recorded as the text gives it; the explanation is not established.",
+      "evidence": "Stored KJV text, 2 Chr 3:3–4, read in full; Mechon Mamre, 2 Chronicles 3 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Solomon's Temple,\" read in full (the 120-cubit porch and the copyist-error reading).",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-01-021",
+      "claim": "The greater house is ceiled with fir tree, overlaid with fine gold, with palm trees and chains set thereon; the house is garnished with precious stones for beauty, the gold being gold of Parvaim. Beams, posts, walls, and doors are overlaid with gold, and cherubim are graved on the walls.",
+      "evidence": "Stored KJV text, 2 Chr 3:5–7, read in full; Mechon Mamre, 2 Chronicles 3 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-022",
+      "claim": "The most holy house is twenty cubits long by the breadth of the house and twenty cubits broad, overlaid with fine gold amounting to 600 talents. The weight of the nails is fifty shekels of gold, and the upper chambers are overlaid with gold.",
+      "evidence": "Stored KJV text, 2 Chr 3:8–9, read in full; Mechon Mamre, 2 Chronicles 3 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-023",
+      "claim": "In the most holy house Solomon makes two cherubim of image work, overlaid with gold. Their wings are twenty cubits long: one wing of the one cherub is five cubits, reaching to the wall, and the other wing five cubits, reaching to the wing of the other cherub, and so on the other side. The wings spread forth twenty cubits; they stand on their feet, and their faces are inward.",
+      "evidence": "Stored KJV text, 2 Chr 3:10–13, read in full; Mechon Mamre, 2 Chronicles 3 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-024",
+      "claim": "Solomon makes the veil of blue, purple, and crimson, and fine linen, with cherubim wrought thereon.",
+      "evidence": "Stored KJV text, 2 Chr 3:14, read in full; Mechon Mamre, 2 Chronicles 3 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Solomon's Temple,\" read in full (the curtain recalling the tabernacle's, Ex 26:31–33).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-025",
+      "claim": "Before the house Solomon makes two pillars of thirty-five cubits high, the chapiter on each five cubits; he makes chains, as in the oracle, and puts them on the heads of the pillars, and makes a hundred pomegranates and puts them on the chains. He rears the pillars before the temple, one on the right hand and the other on the left, calling the right hand Jachin and the left Boaz. Kings gives the pillars as eighteen cubits high (1 Kgs 7:15); the difference is recorded, not harmonised.",
+      "evidence": "Stored KJV text, 2 Chr 3:15–17, read in full; Mechon Mamre, 2 Chronicles 3 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Solomon's Temple,\" read in full (the pillars, Jachin \"he establishes\" and Boaz \"in him is strength\").",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-026",
+      "claim": "Solomon makes an altar of brass, twenty cubits long, twenty broad, and ten high.",
+      "evidence": "Stored KJV text, 2 Chr 4:1, read in full; Mechon Mamre, 2 Chronicles 4 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-027",
+      "claim": "He makes a molten sea of ten cubits from brim to brim, round in compass, five cubits high, a line of thirty cubits compassing it round about. Under it is the similitude of oxen, ten in a cubit, two rows cast with it. It stands upon twelve oxen, three toward each quarter, hinder parts inward, the sea set above upon them. Its thickness is a handbreadth, its brim like a cup with flowers of lilies; it receives and holds three thousand baths. 1 Kings 7:26 gives two thousand baths; interpreters have explained the difference in various ways, such as different units of measure or a copyist's error. No explanation is adopted here.",
+      "evidence": "Stored KJV text, 2 Chr 4:2–5, read in full; Mechon Mamre, 2 Chronicles 4 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Solomon's Temple,\" read in full (the two capacities and the suggested explanations).",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-01-028",
+      "claim": "He makes ten lavers, five on the right hand and five on the left, to wash in them the things offered for the burnt offering; the sea is for the priests to wash in.",
+      "evidence": "Stored KJV text, 2 Chr 4:6, read in full; Mechon Mamre, 2 Chronicles 4 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-029",
+      "claim": "He makes ten candlesticks of gold according to their form, five on the right hand and five on the left; ten tables, five on the right side and five on the left; and a hundred basons of gold. Kings mentions a single table, perhaps the principal one.",
+      "evidence": "Stored KJV text, 2 Chr 4:7–8, read in full; Mechon Mamre, 2 Chronicles 4 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Solomon's Temple,\" read in full (ten tables in Chronicles, a single table in Kings).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-030",
+      "claim": "He makes the court of the priests and the great court, with doors overlaid with brass, and sets the sea on the right side of the east end, over against the south.",
+      "evidence": "Stored KJV text, 2 Chr 4:9–10, read in full; Mechon Mamre, 2 Chronicles 4 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-031",
+      "claim": "Huram makes the pots, shovels, and basons, and finishes the work for king Solomon for the house of God: the two pillars, pommels, chapiters, two wreaths, four hundred pomegranates in two rows on each wreath, bases and lavers upon the bases, one sea and twelve oxen under it. The pots, shovels, fleshhooks, and all their instruments Huram his father makes for the house of the LORD of bright brass.",
+      "evidence": "Stored KJV text, 2 Chr 4:11–16, read in full; Mechon Mamre, 2 Chronicles 4 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-032",
+      "claim": "In the plain of Jordan the king casts them, in the clay ground between Succoth and Zeredathah. Solomon makes all these vessels in great abundance, for the weight of the brass cannot be found out.",
+      "evidence": "Stored KJV text, 2 Chr 4:17–18, read in full; Mechon Mamre, 2 Chronicles 4 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Solomon's Temple,\" read in full (cast in clay moulds in the Jordan plain, where suitable clay was available).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-033",
+      "claim": "Solomon makes all the vessels for the house of God: the golden altar, the tables whereon the shewbread is set, the candlesticks with their lamps to burn after the manner before the oracle, of pure gold, the flowers, lamps, and tongs of perfect gold, the snuffers, basons, spoons, and censers of pure gold; the entry of the house, the inner doors for the most holy place and the doors of the temple, are of gold.",
+      "evidence": "Stored KJV text, 2 Chr 4:19–22, read in full; Mechon Mamre, 2 Chronicles 4 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-034",
+      "claim": "All the work Solomon made for the house of the LORD is finished; he brings in the things David his father had dedicated — the silver, gold, and all the instruments — among the treasures of the house of God.",
+      "evidence": "Stored KJV text, 2 Chr 5:1, read in full; Mechon Mamre, 2 Chronicles 5 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-035",
+      "claim": "Solomon assembles the elders of Israel, all the heads of the tribes, and the chief of the fathers to Jerusalem, to bring up the ark of the covenant of the LORD out of the city of David, which is Zion. All the men of Israel assemble to the king in the feast of the seventh month.",
+      "evidence": "Stored KJV text, 2 Chr 5:2–3, read in full; Mechon Mamre, 2 Chronicles 5 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Solomon's Temple,\" read in full (the seventh month, at the time of the Festival of Tabernacles).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-036",
+      "claim": "The elders come; the Levites take up the ark. They bring up the ark, the tabernacle of the congregation, and all the holy vessels in the tabernacle, the priests and Levites bringing them up. King Solomon and all the congregation sacrifice sheep and oxen before the ark, which cannot be told nor numbered for multitude.",
+      "evidence": "Stored KJV text, 2 Chr 5:4–6, read in full; Mechon Mamre, 2 Chronicles 5 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-037",
+      "claim": "The priests bring the ark into the oracle, into the most holy place, under the wings of the cherubim, which spread over the place of the ark and cover the ark and the staves. The staves are drawn out, their ends seen from the ark before the oracle but not without — \"And there it is unto this day.\"",
+      "evidence": "Stored KJV text, 2 Chr 5:7–9, read in full; Mechon Mamre, 2 Chronicles 5 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-038",
+      "claim": "There is nothing in the ark save the two tables which Moses put therein at Horeb, when the LORD made a covenant with the children of Israel when they came out of Egypt. Whether the book of the law was deposited beside the ark or within it is not settled: 1 Kgs 8:9 says the ark contained only the tables, while Heb 9:4 attests other things once inside it. The claim asserts only what the ark contained at the dedication, as this text states it.",
+      "evidence": "Stored KJV text, 2 Chr 5:10, read in full; Mechon Mamre, 2 Chronicles 5 (Hebrew with JPS 1917 English), read in full live 2026-11-30; reuse: the ark's contents (`clm-deu-09-014`, debated) and 1 Kings S03 (`KCL-03-032`, debated).",
+      "assessment": "debated"
+    },
+    {
+      "id": "clm-2ch-01-039",
+      "claim": "When the priests come out of the holy place — all the priests present sanctified, not waiting by course — the Levites who are singers, all of Asaph, of Heman, of Jeduthun, with their sons and brethren, arrayed in white linen, with cymbals, psalteries, and harps, stand at the east end of the altar, with 120 priests sounding trumpets.",
+      "evidence": "Stored KJV text, 2 Chr 5:11–12, read in full; Mechon Mamre, 2 Chronicles 5 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Singers,\" read in full (the dedication scene, 2 Chr 5:12–14) and \"Asaph,\" read in full (the three families at the dedication; whether Asaph himself was alive cannot be determined).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-040",
+      "claim": "As the trumpeters and singers are as one, making one sound in praising and thanking the LORD — \"For he is good; for his mercy endureth for ever\" — the house is filled with a cloud, so that the priests cannot stand to minister, for the glory of the LORD has filled the house of God.",
+      "evidence": "Stored KJV text, 2 Chr 5:13–14, read in full; Mechon Mamre, 2 Chronicles 5 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Solomon's Temple,\" read in full (the cloud filling the temple, echoing Ex 40:34–35; Chronicles adds the fire, 2 Chr 7:1–3).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-041",
+      "claim": "Solomon says the LORD has said he would dwell in the thick darkness; he has built a house of habitation, a place for God to dwell in for ever.",
+      "evidence": "Stored KJV text, 2 Chr 6:1–2, read in full; Mechon Mamre, 2 Chronicles 6 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-042",
+      "claim": "The king turns and blesses all the congregation, recounting the election: since the day Israel came out of Egypt God chose no city to build a house in, nor any man to be prince — but chose Jerusalem for his name and David over his people Israel.",
+      "evidence": "Stored KJV text, 2 Chr 6:3–6, read in full; Mechon Mamre, 2 Chronicles 6 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-043",
+      "claim": "It was in David's heart to build a house for the name of the LORD; God said he did well, but his son out of his loins should build. The LORD has established his word: Solomon sits on the throne of Israel and has built the house, and has set there the ark, wherein is the covenant the LORD made with the children of Israel.",
+      "evidence": "Stored KJV text, 2 Chr 6:7–11, read in full; Mechon Mamre, 2 Chronicles 6 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Solomon,\" read in part (God told David Solomon would succeed him and build the temple, 1 Chr 22:6–10; 28:5–7).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-044",
+      "claim": "Solomon stands before the altar in the presence of all the congregation and spreads forth his hands. He has made a brasen scaffold, five cubits long, five broad, three high, set in the midst of the court; upon it he stands, kneels upon his knees, and spreads his hands toward heaven. Kings has no scaffold (1 Kgs 8:22).",
+      "evidence": "Stored KJV text, 2 Chr 6:12–13, read in full; Mechon Mamre, 2 Chronicles 6 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Solomon's Temple,\" read in full (the bronze platform, 2 Chr 6:12–13; 1 Kgs 8:22, 54).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-045",
+      "claim": "Solomon prays: O LORD God of Israel, there is no God like thee in heaven or in earth, keeping covenant and showing mercy to servants who walk before thee with all their hearts; thou hast kept with David my father what thou promised, spoken with thy mouth and fulfilled with thine hand, as it is this day. Keep now what thou promised — \"There shall not fail thee a man in my sight to sit upon the throne of Israel; yet so that thy children take heed to their way to walk in my law, as thou hast walked before me\" — and let thy word be verified.",
+      "evidence": "Stored KJV text, 2 Chr 6:14–17, read in full; Mechon Mamre, 2 Chronicles 6 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-046",
+      "claim": "\"But will God in very deed dwell with men on the earth? behold, heaven and the heaven of heavens cannot contain thee; how much less this house which I have built!\"",
+      "evidence": "Stored KJV text, 2 Chr 6:18, read in full; Mechon Mamre, 2 Chronicles 6 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-047",
+      "claim": "Have respect to the prayer of thy servant, that thine eyes may be open upon this house day and night, upon the place whereof thou hast said thou wouldest put thy name there; hearken to the prayer made toward this place; hear from thy dwelling place, even from heaven, and when thou hearest, forgive.",
+      "evidence": "Stored KJV text, 2 Chr 6:19–21, read in full; Mechon Mamre, 2 Chronicles 6 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-048",
+      "claim": "If a man sin against his neighbour, and an oath be laid upon him, and the oath come before thine altar in this house, hear from heaven and judge thy servants, requiting the wicked by recompensing his way upon his own head and justifying the righteous by giving him according to his righteousness.",
+      "evidence": "Stored KJV text, 2 Chr 6:22–23, read in full; Mechon Mamre, 2 Chronicles 6 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-049",
+      "claim": "If Israel be put to the worse before the enemy because they have sinned, and shall return and confess thy name and pray and make supplication before thee in this house, hear from the heavens, forgive the sin of thy people Israel, and bring them again unto the land given to them and their fathers.",
+      "evidence": "Stored KJV text, 2 Chr 6:24–25, read in full; Mechon Mamre, 2 Chronicles 6 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-050",
+      "claim": "When the heaven is shut up and there is no rain because they have sinned, yet if they pray toward this place, confess thy name, and turn from their sin when thou dost afflict them, hear from heaven, forgive the sin of thy servants and people, teach them the good way wherein they should walk, and send rain upon thy land.",
+      "evidence": "Stored KJV text, 2 Chr 6:26–27, read in full; Mechon Mamre, 2 Chronicles 6 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-051",
+      "claim": "If there be dearth, pestilence, blasting, mildew, locusts, or caterpillers, if enemies besiege them, whatsoever sore or sickness — when any man or all Israel, every one knowing his own sore and grief, spreads forth his hands in this house — hear from heaven thy dwelling place, forgive, and render unto every man according to all his ways, whose heart thou knowest, for thou only knowest the hearts of the children of men, that they may fear thee and walk in thy ways so long as they live in the land given to their fathers.",
+      "evidence": "Stored KJV text, 2 Chr 6:28–31, read in full; Mechon Mamre, 2 Chronicles 6 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-052",
+      "claim": "Concerning the stranger, not of Israel, come from a far country for God's great name, mighty hand, and stretched-out arm, praying in this house: hear from the heavens, even from thy dwelling place, and do according to all that the stranger calls to thee for, that all people of the earth may know thy name and fear thee, as does Israel, and may know that this house is called by thy name.",
+      "evidence": "Stored KJV text, 2 Chr 6:32–33, read in full; Mechon Mamre, 2 Chronicles 6 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-053",
+      "claim": "If thy people go out to war against their enemies by the way thou shalt send them, and pray toward this city which thou hast chosen and the house built for thy name, hear from the heavens their prayer and supplication and maintain their cause.",
+      "evidence": "Stored KJV text, 2 Chr 6:34–35, read in full; Mechon Mamre, 2 Chronicles 6 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-054",
+      "claim": "If they sin against thee — \"for there is no man which sinneth not\" — and thou be angry and deliver them before their enemies, and they carry them away captives to a land far off or near, yet if they bethink themselves in the land of captivity, turn and pray, \"We have sinned, we have done amiss, and have dealt wickedly,\" and return with all heart and soul, praying toward their land, the city, and the house, hear from the heavens, maintain their cause, and forgive thy people which have sinned against thee.",
+      "evidence": "Stored KJV text, 2 Chr 6:36–39, read in full; Mechon Mamre, 2 Chronicles 6 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-055",
+      "claim": "\"Now, my God, let, I beseech thee, thine eyes be open, and let thine ears be attent unto the prayer that is made in this place.\" Arise, O LORD God, into thy resting place, thou and the ark of thy strength; let thy priests be clothed with salvation and thy saints rejoice in goodness. Turn not away the face of thine anointed; remember the mercies of David thy servant.",
+      "evidence": "Stored KJV text, 2 Chr 6:40–42, read in full; Mechon Mamre, 2 Chronicles 6 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-056",
+      "claim": "When Solomon has made an end of praying, fire comes down from heaven and consumes the burnt offering and the sacrifices, and the glory of the LORD fills the house. The priests cannot enter, because the glory has filled the LORD's house. All the children of Israel see the fire and the glory, bow with their faces to the ground upon the pavement, worship, and praise the LORD: \"For he is good; for his mercy endureth for ever.\"",
+      "evidence": "Stored KJV text, 2 Chr 7:1–3, read in full; Mechon Mamre, 2 Chronicles 7 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (JPS 7:2 reads \"the LORD'S house\")",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-057",
+      "claim": "The king and all the people offer sacrifices before the LORD: 22,000 oxen and 120,000 sheep. The priests wait on their offices; the Levites with the instruments of music of the LORD which David made, to praise the LORD because his mercy endureth for ever; the priests sound trumpets before them, and all Israel stands. Solomon hallows the middle of the court, for there he offers burnt offerings and the fat of the peace offerings, because the brasen altar cannot receive the burnt offerings, meat offerings, and fat.",
+      "evidence": "Stored KJV text, 2 Chr 7:4–7, read in full; Mechon Mamre, 2 Chronicles 7 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Solomon's Temple,\" read in full (the dedication sacrifices; the altar too small, the middle of the courtyard consecrated).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-058",
+      "claim": "Solomon keeps the feast seven days, and all Israel with him, a very great congregation, from the entering in of Hamath unto the river of Egypt. On the eighth day they make a solemn assembly — seven days for the dedication of the altar, seven days for the feast. On the twenty-third day of the seventh month he sends the people away to their tents, glad and merry in heart for the goodness the LORD showed to David, to Solomon, and to Israel.",
+      "evidence": "Stored KJV text, 2 Chr 7:8–10, read in full; Mechon Mamre, 2 Chronicles 7 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-059",
+      "claim": "Thus Solomon finishes the house of the LORD and the king's house, and all that came into his heart to make in the house of the LORD and in his own house he prosperously effects.",
+      "evidence": "Stored KJV text, 2 Chr 7:11, read in full; Mechon Mamre, 2 Chronicles 7 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-060",
+      "claim": "The LORD appears to Solomon by night and says: \"I have heard thy prayer, and have chosen this place to myself for an house of sacrifice.\" If he shuts up heaven that there be no rain, commands the locusts to devour the land, or sends pestilence among his people —",
+      "evidence": "Stored KJV text, 2 Chr 7:12–13, read in full; Mechon Mamre, 2 Chronicles 7 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-061",
+      "claim": "\"If my people, which are called by my name, shall humble themselves, and pray, and seek my face, and turn from their wicked ways; then will I hear from heaven, and will forgive their sin, and will heal their land.\"",
+      "evidence": "Stored KJV text, 2 Chr 7:14, read in full; Mechon Mamre, 2 Chronicles 7 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-062",
+      "claim": "\"Now mine eyes shall be open, and mine ears attent unto the prayer that is made in this place. For now have I chosen and sanctified this house, that my name may be there for ever: and mine eyes and mine heart shall be there perpetually.\"",
+      "evidence": "Stored KJV text, 2 Chr 7:15–16, read in full; Mechon Mamre, 2 Chronicles 7 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-063",
+      "claim": "As for Solomon, if he walks before God as David his father walked, doing all commanded and observing the statutes and judgments, the throne of his kingdom will be established, according as God covenanted with David: \"There shall not fail thee a man to be ruler in Israel.\"",
+      "evidence": "Stored KJV text, 2 Chr 7:17–18, read in full; Mechon Mamre, 2 Chronicles 7 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-01-064",
+      "claim": "But if they turn away, forsake the statutes and commandments, and go and serve other gods and worship them, God will pluck them up by the roots out of the land, and this house, sanctified for his name, he will cast out of his sight and make a proverb and a byword among all nations. The house, which is high, shall be an astonishment to every passer-by — \"Why hath the LORD done thus unto this land, and unto this house?\" — and it shall be answered: because they forsook the LORD God of their fathers, who brought them out of Egypt, and laid hold on other gods, worshipped them, and served them; therefore has he brought all this evil upon them.",
+      "evidence": "Stored KJV text, 2 Chr 7:19–22, read in full; Mechon Mamre, 2 Chronicles 7 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-2ch-01-001",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 3,
+      "startVerse": 4,
+      "endChapter": 3,
+      "endVerse": 15,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "At Gibeon the LORD appears to Solomon in a dream by night and invites him to ask what he will. Solomon asks for a discerning heart to govern, and God gives wisdom and riches besides. Chronicles tells the same night with its own wording, asking for wisdom and knowledge."
+    },
+    {
+      "id": "conn-2ch-01-002",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 5,
+      "startVerse": 1,
+      "endChapter": 5,
+      "endVerse": 18,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Hiram king of Tyre sends servants to Solomon, and Solomon sends back the request for cedar and for workmen, with the levy of thirty thousand and the seventy thousand carriers, eighty thousand hewers, and three thousand three hundred overseers. Chronicles counts the overseers as three thousand six hundred and adds the numbering of the strangers."
+    },
+    {
+      "id": "conn-2ch-01-003",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 6,
+      "startVerse": 1,
+      "endChapter": 6,
+      "endVerse": 38,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "The house is built in the four hundred and eightieth year after the exodus, in the fourth year of Solomon's reign, sixty cubits long, twenty wide, and thirty high, finished in the eleventh year after seven years of building. Chronicles gives the same fourth year without the four hundred and eightieth, and adds the porch height of one hundred and twenty cubits."
+    },
+    {
+      "id": "conn-2ch-01-004",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 7,
+      "startVerse": 13,
+      "endChapter": 7,
+      "endVerse": 51,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Hiram the brass-worker, son of a widow of Naphtali, casts the two pillars, the Sea of two thousand baths, the ten bases and lavers, and the gold vessels. Chronicles names his mother from Dan, counts the Sea at three thousand baths, and gives the pillars as thirty-five cubits high."
+    },
+    {
+      "id": "conn-2ch-01-005",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 8,
+      "startVerse": 1,
+      "endChapter": 8,
+      "endVerse": 11,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "The ark is brought up from the city of David in the seventh month, set under the wings of the cherubim, containing nothing but the two tables, and the cloud fills the house so the priests cannot stand to minister. Chronicles tells the same bringing with the singers and the one hundred and twenty trumpets added."
+    },
+    {
+      "id": "conn-2ch-01-006",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 8,
+      "startVerse": 12,
+      "endChapter": 8,
+      "endVerse": 53,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Solomon blesses the assembly and prays the long prayer of dedication: the God no heaven can contain, the seven cases of oath, defeat, drought, dearth, stranger, war, and exile, each ending with hearing from heaven and forgiveness. Chronicles gives the prayer with the bronze scaffold added and the same seven cases."
+    },
+    {
+      "id": "conn-2ch-01-007",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 8,
+      "startVerse": 54,
+      "endChapter": 8,
+      "endVerse": 66,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Solomon rises from kneeling, blesses the people, and keeps the feast fourteen days, then sends the people away rejoicing. Chronicles keeps the feast seven days with an eighth-day assembly and sends the people away on the twenty-third day of the seventh month, with the fire from heaven added before the sacrifices."
+    },
+    {
+      "id": "conn-2ch-01-008",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 9,
+      "startVerse": 1,
+      "endChapter": 9,
+      "endVerse": 9,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "The LORD appears to Solomon a second time by night, saying he has consecrated the house and put his name there forever, but warning that if they turn to other gods, Israel will be cut off and the house will become a byword among the nations. Chronicles gives the same answer with the promise of 7:14 at its centre."
+    },
+    {
+      "id": "conn-2ch-01-009",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 16,
+      "startVerse": 39,
+      "endChapter": 16,
+      "endVerse": 40,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Zadok the priest and his brethren minister before the tabernacle of the LORD at the high place in Gibeon, offering burnt offerings morning and evening. The tabernacle Solomon visits in chapter 1 is the same one, still at Gibeon while the ark rests in Jerusalem."
+    },
+    {
+      "id": "conn-2ch-01-010",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 22,
+      "startVerse": 9,
+      "endChapter": 22,
+      "endVerse": 10,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "God tells David that a son named Solomon will be born to him, a man of rest, who will build a house for the LORD's name. The name and the rest are the reason the building belongs to the son and not to the father."
+    },
+    {
+      "id": "conn-2ch-01-011",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 28,
+      "startVerse": 11,
+      "endChapter": 28,
+      "endVerse": 19,
+      "type": "background",
+      "confidence": "probable",
+      "note": "David gives Solomon the pattern of the porch, the houses, the treasuries, the upper chambers, and the inner parlours, with the pattern of the chariot of the cherubim, all in writing by the hand of the LORD upon him. The house Solomon builds follows a plan given, not invented."
+    },
+    {
+      "id": "conn-2ch-01-012",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 29,
+      "startVerse": 1,
+      "endChapter": 29,
+      "endVerse": 9,
+      "type": "background",
+      "confidence": "probable",
+      "note": "David gives from his own treasure three thousand talents of gold of Ophir and seven thousand talents of refined silver, and the leaders give willingly for the house of God. The dedicated things Solomon brings into the treasuries at the finishing come from this giving."
+    },
+    {
+      "id": "conn-2ch-01-013",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 7,
+      "startVerse": 12,
+      "endChapter": 7,
+      "endVerse": 13,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "Nathan brings David the word that his seed after him will build a house for the LORD's name, and the LORD will establish the throne of his kingdom forever. The promise is the ground on which Solomon builds, and the prayer and the night answer both quote it back."
+    },
+    {
+      "id": "conn-2ch-01-014",
+      "book": "Exodus",
+      "bookId": "exodus",
+      "startChapter": 25,
+      "startVerse": 40,
+      "endChapter": 25,
+      "endVerse": 40,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Moses is told to make the tabernacle after the pattern shown to him on the mountain. The temple, like the tabernacle, is presented as God's design rather than merely a royal project, and David's written plan carries the same pattern language into the building."
+    },
+    {
+      "id": "conn-2ch-01-015",
+      "book": "Exodus",
+      "bookId": "exodus",
+      "startChapter": 40,
+      "startVerse": 34,
+      "endChapter": 40,
+      "endVerse": 35,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "When the tabernacle is finished, the cloud covers it and the glory of the LORD fills it, so that Moses cannot enter. At the dedication the same filling keeps the priests from standing to minister, and Chronicles adds the fire from heaven consuming the offerings."
+    },
+    {
+      "id": "conn-2ch-01-016",
+      "book": "Genesis",
+      "bookId": "genesis",
+      "startChapter": 22,
+      "startVerse": 2,
+      "endChapter": 22,
+      "endVerse": 2,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Abraham is told to go into the land of Moriah and offer Isaac on one of the mountains there. The temple stands on Mount Moriah, the only place outside Genesis where the name appears, and the site carries the memory of the offering into the house."
+    },
+    {
+      "id": "conn-2ch-01-017",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 12,
+      "startVerse": 5,
+      "endChapter": 12,
+      "endVerse": 11,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "Israel is to seek the place the LORD will choose out of all the tribes to put his name there, and there bring the offerings and rejoice. The temple is understood as that chosen place, and the prayer returns to the name put there again and again."
+    },
+    {
+      "id": "conn-2ch-01-018",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 36,
+      "startVerse": 17,
+      "endChapter": 36,
+      "endVerse": 21,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "The Chaldeans burn the house of God, break down the wall of Jerusalem, and carry the people to Babylon, to fulfil the word of the LORD by Jeremiah until the land has enjoyed her sabbaths, seventy years. The threat spoken at the dedication is carried out at the book's ending."
+    },
+    {
+      "id": "conn-2ch-01-019",
+      "book": "Psalms",
+      "bookId": "psalms",
+      "startChapter": 132,
+      "startVerse": 8,
+      "endChapter": 132,
+      "endVerse": 10,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Arise, O LORD, into thy rest, thou and the ark of thy strength; let thy priests be clothed with righteousness and thy saints shout for joy; turn not away the face of thine anointed. The close of Solomon's prayer takes up the same words, resting place, ark of strength, priests clothed, and anointed."
+    },
+    {
+      "id": "conn-2ch-01-020",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 15,
+      "startVerse": 16,
+      "endChapter": 15,
+      "endVerse": 24,
+      "type": "background",
+      "confidence": "probable",
+      "note": "David tells the chief of the Levites to appoint their brethren as singers with psalteries, harps, and cymbals, and Heman, Asaph, and Ethan sound the cymbals while priests blow trumpets before the ark. The singers and trumpeters at the dedication are the same companies in their appointed places."
+    },
+    {
+      "id": "conn-2ch-01-021",
+      "book": "Numbers",
+      "bookId": "numbers",
+      "startChapter": 4,
+      "startVerse": 15,
+      "endChapter": 4,
+      "endVerse": 15,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The sons of Kohath are to bear the holy things, but they must not touch them lest they die, and Aaron and his sons are to cover them first. The carrying law stands behind the Levites taking up the ark and the priests setting it under the cherubim."
+    }
+  ],
+  "relatedEvents": [],
+  "sources": [
+    "source-mechon-mamre-2-chronicles-masoretic-text",
+    "source-biblicaltraining-books-of-chronicles",
+    "source-biblicaltraining-solomons-temple",
+    "source-biblicaltraining-singers",
+    "source-biblicaltraining-asaph",
+    "source-biblicaltraining-solomon",
+    "source-pritchard-hebrew-inscriptions-gibeon-1959",
+    "source-bible-odyssey-first-temple",
+    "source-kisilevitz-lipschits-tel-moza-bar-2020"
+  ],
+  "review": {
+    "author": "Gnosis 2 Chronicles research handoff (AI-assisted)",
+    "reviewer": "Author-side preflight only; independent Muse QA pending",
+    "lastReviewed": "2026-12-02",
+    "checklistVersion": "standards-1.1-section-14",
+    "notes": "Proposed unpublished 2 Chronicles category; independent QA pending. First 2 Chronicles category: the \"2-chronicles\" era-enum append rides with this PR (1 Kings S01 precedent), one line in frontend/src/utils/historyContent.js. S01 sources[] carries nine entries (all verified in the live registry): 2CNN-S01-01 stored KJV text folds into source-mechon-mamre-2-chronicles-masoretic-text (stored-KJV primary-text fold precedent); 2CNN-S01-02 Mechon Mamre 2 Chronicles -> source-mechon-mamre-2-chronicles-masoretic-text; source-biblicaltraining-books-of-chronicles; source-biblicaltraining-solomons-temple; source-biblicaltraining-singers; source-biblicaltraining-asaph; source-biblicaltraining-solomon; source-pritchard-hebrew-inscriptions-gibeon-1959; source-bible-odyssey-first-temple; source-kisilevitz-lipschits-tel-moza-bar-2020. One is newly cited by this category (Mechon Mamre 2 Chronicles, 0 priors); the other eight were already cited by published categories (Books of Chronicles 2, Solomon's Temple 9, Singers 1, Asaph 1, Solomon 2, First Temple 9, Pritchard Gibeon 4, Tel Moza 1; sources[]-field counts, all published). Excluded from sources[] by the section-location rule: 2CNN-S01-03 (BT \"Hiram\"), 2CNN-S01-04 (BT \"Jachin and Boaz\"), 2CNN-S01-05 (BT \"Moriah\") — all needs-checking, no §9 row and no appendix footnote — and source-bible-odyssey-solomon, source-biblicaltraining-ark-of-the-covenant, source-bible-odyssey-priests-and-levites, source-biblicaltraining-course-of-priests-and-levites, source-biblicaltraining-gibeonites (cited only in §4/§5/§6/§7 prose). primaryScripture is narrowed to 5:1-7:22 per the approved proposal (span 2); fullRange is 1:1-7:22. Claims 2CCL-01-009, 016, 020, 027 are capped at probable (miqve commodity-or-place; Huram-abi's mother Dan-or-Naphtali; the 120-cubit porch; the Sea at 3,000 vs 2,000 baths — none harmonised). Claim 2CCL-01-038 is debated (the ark's contents, 5:10 vs Heb 9:4; carries clm-deu-09-014 and KCL-03-032). Class A stored-text error at 3:1: the stored reading is never quoted anywhere in this category; claim 2CCL-01-019 uses the corrected KJV reading \"where the LORD appeared\" (JPS brackets \"[the LORD]\"). MT/KJV seam: KJV 2:1 = MT 1:18 (claim 2CCL-01-010). No licensed-translation text anywhere in this category. No editorialOverride."
+  }
+}
