@@ -779,6 +779,71 @@
       "source": "/biblical-history/1-chronicles",
       "destination": "/biblical-history/1-chronicles-genealogies-from-adam-to-judah",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-chronicles/2-chronicles-solomons-wisdom-and-the-building-of-the-temple",
+      "destination": "/biblical-history/2-chronicles-solomons-wisdom-and-the-building-of-the-temple",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-chronicles/2-chronicles-solomons-glory-and-the-queen-of-sheba",
+      "destination": "/biblical-history/2-chronicles-solomons-glory-and-the-queen-of-sheba",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-chronicles/2-chronicles-the-kingdom-divided-rehoboam-and-shishak",
+      "destination": "/biblical-history/2-chronicles-the-kingdom-divided-rehoboam-and-shishak",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-chronicles/2-chronicles-abijahs-war-and-asas-reign",
+      "destination": "/biblical-history/2-chronicles-abijahs-war-and-asas-reign",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-chronicles/2-chronicles-jehoshaphat-and-the-battle-that-was-gods",
+      "destination": "/biblical-history/2-chronicles-jehoshaphat-and-the-battle-that-was-gods",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-chronicles/2-chronicles-jehoram-ahaziah-and-athaliah",
+      "destination": "/biblical-history/2-chronicles-jehoram-ahaziah-and-athaliah",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-chronicles/2-chronicles-joash-and-the-repair-of-the-temple",
+      "destination": "/biblical-history/2-chronicles-joash-and-the-repair-of-the-temple",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-chronicles/2-chronicles-amaziah-uzziah-and-jotham",
+      "destination": "/biblical-history/2-chronicles-amaziah-uzziah-and-jotham",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-chronicles/2-chronicles-ahaz-and-the-near-destruction-of-judah",
+      "destination": "/biblical-history/2-chronicles-ahaz-and-the-near-destruction-of-judah",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-chronicles/2-chronicles-hezekiahs-reform-and-the-assyrian-crisis",
+      "destination": "/biblical-history/2-chronicles-hezekiahs-reform-and-the-assyrian-crisis",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-chronicles/2-chronicles-manassehs-repentance-and-amon",
+      "destination": "/biblical-history/2-chronicles-manassehs-repentance-and-amon",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-chronicles/2-chronicles-josiahs-reform-and-the-fall-of-jerusalem",
+      "destination": "/biblical-history/2-chronicles-josiahs-reform-and-the-fall-of-jerusalem",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-chronicles",
+      "destination": "/biblical-history/2-chronicles-solomons-wisdom-and-the-building-of-the-temple",
+      "permanent": true
     }
   ],
   "rewrites": [
