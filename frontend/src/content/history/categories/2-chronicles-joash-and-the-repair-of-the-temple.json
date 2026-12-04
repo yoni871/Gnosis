@@ -1,0 +1,447 @@
+{
+  "id": "category-2-chronicles-joash-and-the-repair-of-the-temple",
+  "title": "Joash and the Repair of the Temple",
+  "category": "category",
+  "orphan": true,
+  "era": "2-chronicles",
+  "status": "in-review",
+  "primaryScripture": {
+    "book": "2 Chronicles",
+    "bookId": "2-chronicles",
+    "startChapter": 23,
+    "startVerse": 1,
+    "endChapter": 24,
+    "endVerse": 27
+  },
+  "fullRange": {
+    "book": "2 Chronicles",
+    "bookId": "2-chronicles",
+    "startChapter": 23,
+    "startVerse": 1,
+    "endChapter": 24,
+    "endVerse": 27
+  },
+  "date": {
+    "type": "unknown",
+    "label": "Undated 2 Chronicles narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "locations": [],
+  "topics": [],
+  "claims": [
+    {
+      "id": "clm-2ch-07-001",
+      "claim": "In the seventh year Jehoiada strengthens himself and takes the captains of hundreds — Azariah the son of Jeroham, Ishmael the son of Jehohanan, Azariah the son of Obed, Maaseiah the son of Adaiah, and Elishaphat the son of Zichri — into covenant with him.",
+      "evidence": "Stored KJV text, 2 Chr 23:1, read in full; Mechon Mamre, 2 Chronicles 23 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Athaliah,\" read in full (lines 79–83): Chronicles names five of the commanders who joined him.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-002",
+      "claim": "They go about in Judah and gather the Levites out of all the cities of Judah, and the chief of the fathers of Israel, and they come to Jerusalem.",
+      "evidence": "Stored KJV text, 2 Chr 23:2, read in full; Mechon Mamre, 2 Chronicles 23 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Athaliah,\" read in full (lines 79–83): Chronicles stresses the role of the Levites and the heads of families gathered from the towns of Judah.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-003",
+      "claim": "All the congregation makes a covenant with the king in the house of God. And he says unto them, \"Behold, the king's son shall reign, as the LORD hath said of the sons of David.\"",
+      "evidence": "Stored KJV text, 2 Chr 23:3, read in full; Mechon Mamre, 2 Chronicles 23 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-004",
+      "claim": "The warrant Jehoiada states for the coup is the LORD's word concerning the sons of David; the passage the text points to is the promise of 2 Sam 7:12–16, that the LORD will build David a house, his offspring will succeed him, and his throne will be established for ever. The verse names no passage, so the identification is probable, not established.",
+      "evidence": "Stored KJV text, 2 Chr 23:3, read in full; Mechon Mamre, 2 Chronicles 23 (Hebrew with JPS 1917 English), read in full live 2026-11-30; reuse: `conn-rut-04-011` (prophetic-reference, probable); Grisanti, \"The Davidic Covenant,\" pp. 233–237 (registry, verified): the Davidic covenant is a covenant of grant.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-07-005",
+      "claim": "Jehoiada orders the sabbath courses: a third part of the priests and Levites entering on the sabbath shall be porters of the doors; a third part at the king's house; a third part at the gate of the foundation; all the people in the courts of the house of the LORD. None shall come into the house save the priests and they that minister of the Levites, for they are holy; all the people shall keep the watch of the LORD. The Levites shall compass the king round about, every man with his weapons in his hand, and whosoever else comes into the house shall be put to death.",
+      "evidence": "Stored KJV text, 2 Chr 23:4–7, read in full; Mechon Mamre, 2 Chronicles 23 (Hebrew with JPS 1917 English), read in full live 2026-11-30; Keil and Delitzsch, \"2 Chronicles Chapter 23,\" read in full: the sabbath courses, the gate of the foundation, and the exclusion of the people from the sanctuary.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-006",
+      "claim": "The Levites and all Judah do according to all things Jehoiada the priest has commanded, taking every man his men that are to come in on the sabbath with them that are to go out on the sabbath — \"for Jehoiada the priest dismissed not the courses.\"",
+      "evidence": "Stored KJV text, 2 Chr 23:8, read in full; Mechon Mamre, 2 Chronicles 23 (Hebrew with JPS 1917 English), read in full live 2026-11-30; Keil and Delitzsch, \"2 Chronicles Chapter 23,\" read in full: the courses are the divisions which, according to the arrangement made by David (1 Chr 24–26), had charge of the temple service.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-007",
+      "claim": "Jehoiada the priest delivers to the captains of hundreds spears, bucklers, and shields that had been king David's, which are in the house of God. The text does not say how they came there.",
+      "evidence": "Stored KJV text, 2 Chr 23:9, read in full; Mechon Mamre, 2 Chronicles 23 (Hebrew with JPS 1917 English), read in full live 2026-11-30; Keil and Delitzsch, \"2 Chronicles Chapter 23,\" read in full: the spears and shields had been presented to the temple by David as offerings.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-008",
+      "claim": "He sets all the people, every man having his weapon in his hand, from the right side of the temple to the left side of the temple, along by the altar and the temple, by the king round about.",
+      "evidence": "Stored KJV text, 2 Chr 23:10, read in full; Mechon Mamre, 2 Chronicles 23 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-009",
+      "claim": "They bring out the king's son, and put upon him the crown, and give him the testimony, and make him king. And Jehoiada and his sons anoint him, and say, \"God save the king.\" What the testimony is, the verse does not say, and this claim does not define it.",
+      "evidence": "Stored KJV text, 2 Chr 23:11, read in full; Mechon Mamre, 2 Chronicles 23 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Athaliah,\" read in full (lines 85–88): Jehoiada brought him out, put the crown on him, presented him with a copy of the covenant, and anointed him.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-010",
+      "claim": "When Athaliah hears the noise of the people running and praising the king, she comes to the people into the house of the LORD, and looks, and behold, the king stands at his pillar at the entering in, and the princes and the trumpets by the king; and all the people of the land rejoice, and sound with trumpets, also the singers with instruments of musick, and such as teach to sing praise. Then Athaliah rents her clothes, and says, \"Treason, Treason.\"",
+      "evidence": "Stored KJV text, 2 Chr 23:12–13, read in full; Mechon Mamre, 2 Chronicles 23 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Athaliah,\" read in full (lines 90–91): Athaliah went to the temple and found the young king standing by the pillar, as the custom was, surrounded by officers and trumpeters while the people rejoiced.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-011",
+      "claim": "Jehoiada the priest brings out the captains of hundreds set over the host and says unto them, \"Have her forth of the ranges: and whoso followeth her, let him be slain with the sword. For the priest said, Slay her not in the house of the LORD.\" So they lay hands on her; and when she is come to the entering of the horse gate by the king's house, they slay her there.",
+      "evidence": "Stored KJV text, 2 Chr 23:14–15, read in full; Mechon Mamre, 2 Chronicles 23 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Athaliah,\" read in full (lines 92–94): Athaliah is seized where the horses enter the palace grounds, near the Horse Gate, and slain there.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-012",
+      "claim": "Jehoiada makes a covenant between him, and between all the people, and between the king, that they should be the LORD'S people — the KJV reading (stored \"the LORD's people\" is a Class D capitalisation variant; see §3).",
+      "evidence": "Stored KJV text, 2 Chr 23:16, read in full; Mechon Mamre, 2 Chronicles 23 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (JPS: \"the LORD'S people\"); KJV verification report (Class D, 23:16).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-013",
+      "claim": "Then all the people go to the house of Baal, and break it down, and break his altars and his images in pieces, and slay Mattan the priest of Baal before the altars.",
+      "evidence": "Stored KJV text, 2 Chr 23:17, read in full; Mechon Mamre, 2 Chronicles 23 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Baal,\" read in full (2 Kings S05 dossier, lines 161–167): when the priest Jehoiada overthrew her, the people tore down Baal's temple in Jerusalem, smashed its altars and idols, and killed Mattan the priest of Baal in front of the altars; BiblicalTraining, \"Athaliah,\" read in full (lines 62–63): a Baal sanctuary with its own priesthood had flourished in the capital.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-014",
+      "claim": "Jehoiada appoints the offices of the house of the LORD by the hand of the priests the Levites, whom David had distributed in the house of the LORD, to offer the burnt offerings of the LORD, as it is written in the law of Moses, with rejoicing and with singing, \"as it was ordained by David.\" And he sets the porters at the gates of the house of the LORD, that none which is unclean in any thing should enter in.",
+      "evidence": "Stored KJV text, 2 Chr 23:18–19, read in full; Mechon Mamre, 2 Chronicles 23 (Hebrew with JPS 1917 English), read in full live 2026-11-30; Keil and Delitzsch, \"2 Chronicles Chapter 23,\" read in full: Jehoiada reintroduced the old arrangement of public worship as David had settled it, it having fallen into decay under Athaliah.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-015",
+      "claim": "He takes the captains of hundreds, and the nobles, and the governors of the people, and all the people of the land, and brings down the king from the house of the LORD; and they come through the high gate into the king's house, and set the king upon the throne of the kingdom. And all the people of the land rejoice: and the city is quiet, after that they have slain Athaliah with the sword.",
+      "evidence": "Stored KJV text, 2 Chr 23:20–21, read in full; Mechon Mamre, 2 Chronicles 23 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Athaliah,\" read in full (lines 96–98): the Baal temple was destroyed, the king was escorted to the palace and seated on the throne, and the people rejoiced and the city was calm.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-016",
+      "claim": "Joash is seven years old when he begins to reign, and he reigns forty years in Jerusalem. His mother's name is Zibiah of Beersheba.",
+      "evidence": "Stored KJV text, 2 Chr 24:1, read in full; Mechon Mamre, 2 Chronicles 24 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-017",
+      "claim": "Joash does that which is right in the sight of the LORD all the days of Jehoiada the priest. And Jehoiada takes for him two wives; and he begets sons and daughters.",
+      "evidence": "Stored KJV text, 2 Chr 24:2–3, read in full; Mechon Mamre, 2 Chronicles 24 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-018",
+      "claim": "It comes to pass after this that Joash is minded to repair the house of the LORD. He gathers together the priests and the Levites, and says to them, \"Go out unto the cities of Judah, and gather of all Israel money to repair the house of your God from year to year, and see that ye hasten the matter. Howbeit the Levites hastened it not.\" The text gives no reason for the delay.",
+      "evidence": "Stored KJV text, 2 Chr 24:4–5, read in full; Mechon Mamre, 2 Chronicles 24 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-019",
+      "claim": "The king calls for Jehoiada the chief, and says unto him, \"Why hast thou not required of the Levites to bring in out of Judah and out of Jerusalem the collection, according to the commandment of Moses the servant of the LORD, and of the congregation of Israel, for the tabernacle of witness?\"",
+      "evidence": "Stored KJV text, 2 Chr 24:6, read in full; Mechon Mamre, 2 Chronicles 24 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (JPS: \"the tax of Moses... for the tent of the testimony\")",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-020",
+      "claim": "\"For the sons of Athaliah, that wicked woman, had broken up the house of God; and also all the dedicated things of the house of the LORD did they bestow upon Baalim.\" This is the Chronicler's charge; Kings never states it. Who the \"sons\" are — her actual sons or her partisans — is not settled by the text.",
+      "evidence": "Stored KJV text, 2 Chr 24:7, read in full; Mechon Mamre, 2 Chronicles 24 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Athaliah,\" read in full (lines 64–67): the \"sons\" may be her actual sons or her partisans and followers, in a common Hebrew use of the word.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-021",
+      "claim": "At the king's commandment they make a chest, and set it without at the gate of the house of the LORD. And they make a proclamation through Judah and Jerusalem, to bring in to the LORD the collection that Moses the servant of God laid upon Israel in the wilderness. And all the princes and all the people rejoice, and bring in, and cast into the chest, until they have made an end.",
+      "evidence": "Stored KJV text, 2 Chr 24:8–10, read in full; Mechon Mamre, 2 Chronicles 24 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jerusalem,\" lines 194–200 read live (2 Kings S05 dossier): Joash repairs the temple using a collection chest.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-022",
+      "claim": "At what time the chest is brought unto the king's office by the hand of the Levites, and when they see that there is much money, the king's scribe and the high priest's officer come and empty the chest, and take it, and carry it to his place again. Thus they do day by day, and gather money in abundance.",
+      "evidence": "Stored KJV text, 2 Chr 24:11, read in full; Mechon Mamre, 2 Chronicles 24 (Hebrew with JPS 1917 English), read in full live 2026-11-30; Keil and Delitzsch, \"2 Chronicles Chapter 24,\" read in full: \"every time when there was much money in the chest,\" not literally every day.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-023",
+      "claim": "The king and Jehoiada give it to such as do the work of the service of the house of the LORD, and hire masons and carpenters to repair the house of the LORD, and also such as work iron and brass to mend the house of the LORD. So the workmen work, and the work is perfected by them, and they set the house of God in his state, and strengthen it.",
+      "evidence": "Stored KJV text, 2 Chr 24:12–13, read in full; Mechon Mamre, 2 Chronicles 24 (Hebrew with JPS 1917 English), read in full live 2026-11-30; Bible Odyssey, \"First Temple,\" read in full (2 Kings S05 dossier, 65 lines): the extensive renovations to the temple during the reign of Joash are viewed in a positive light by the biblical writers.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-024",
+      "claim": "When they have finished it, they bring the rest of the money before the king and Jehoiada, whereof are made vessels for the house of the LORD, even vessels to minister, and to offer withal, and spoons, and vessels of gold and silver. And they offer burnt offerings in the house of the LORD continually all the days of Jehoiada. Kings states the opposite for the money brought in: no vessels of gold or silver are made of it (2 Kgs 12:13). The difference is flagged, not harmonised.",
+      "evidence": "Stored KJV text, 2 Chr 24:14, read in full; Mechon Mamre, 2 Chronicles 24 (Hebrew with JPS 1917 English), read in full live 2026-11-30; Keil and Delitzsch, \"2 Chronicles Chapter 24,\" read in full: the vessels of the service, altar vessels, bowls, and vessels of gold and silver.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-025",
+      "claim": "Jehoiada waxes old, and is full of days when he dies; a hundred and thirty years old is he when he dies. And they bury him in the city of David among the kings, \"because he had done good in Israel, both toward God, and toward his house.\" He is the only non-king so buried in the book.",
+      "evidence": "Stored KJV text, 2 Chr 24:15–16, read in full; Mechon Mamre, 2 Chronicles 24 (Hebrew with JPS 1917 English), read in full live 2026-11-30; Keil and Delitzsch, \"2 Chronicles Chapter 24,\" read in full: with the death of the grey-haired high priest came a turning point in the reign of Joash.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-026",
+      "claim": "After the death of Jehoiada come the princes of Judah, and make obeisance to the king. Then the king hearkens unto them. And they leave the house of the LORD God of their fathers, and serve groves and idols: and wrath comes upon Judah and Jerusalem for this their trespass.",
+      "evidence": "Stored KJV text, 2 Chr 24:17–18, read in full; Mechon Mamre, 2 Chronicles 24 (Hebrew with JPS 1917 English), read in full live 2026-11-30; Keil and Delitzsch, \"2 Chronicles Chapter 24,\" read in full: the princes besought the king to allow them to worship the Asherahs and idols, and the king did not venture to deny their request.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-027",
+      "claim": "Yet he sends prophets to them, to bring them again unto the LORD; and they testify against them: but they will not give ear.",
+      "evidence": "Stored KJV text, 2 Chr 24:19, read in full; Mechon Mamre, 2 Chronicles 24 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-028",
+      "claim": "The Spirit of God comes upon Zechariah the son of Jehoiada the priest, which stands above the people, and says unto them, \"Thus saith God, Why transgress ye the commandments of the LORD, that ye cannot prosper? because ye have forsaken the LORD, he hath also forsaken you.\" And they conspire against him, and stone him with stones at the commandment of the king in the court of the house of the LORD. Thus Joash the king remembers not the kindness which Jehoiada his father has done to him, but slays his son. And when he dies, he says, \"The LORD look upon it, and require it.\" Matthew 23:35 names the murdered prophet \"Zacharias son of Barachias\"; the difference in the father's name is flagged, not resolved.",
+      "evidence": "Stored KJV text, 2 Chr 24:20–22, read in full; Mechon Mamre, 2 Chronicles 24 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (JPS: \"the spirit of God clothed Zechariah\"); Keil and Delitzsch, \"2 Chronicles Chapter 24,\" read in full: the clothing idiom (cf. Judg 6:34; 1 Chr 12:18), \"above the people\" as the inner, higher-lying court, and *darash* as to seek or require a crime, i.e., to punish it.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-029",
+      "claim": "At the end of the year the host of Syria comes up against him: and they come to Judah and Jerusalem, and destroy all the princes of the people from among the people, and send all the spoil of them unto the king of Damascus. For the army of the Syrians comes with a small company of men, and the LORD delivers a very great host into their hand, because they have forsaken the LORD God of their fathers. So they execute judgment against Joash. Chronicles narrates no payment to Hazael; Kings narrates the payment and no invasion (2 Kgs 12:17–18).",
+      "evidence": "Stored KJV text, 2 Chr 24:23–24, read in full; Mechon Mamre, 2 Chronicles 24 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Hazael,\" lines 0–177 read live (2 Kings S04 dossier): Hazael's wars with Israel and Judah; Keil and Delitzsch, \"2 Chronicles Chapter 24,\" read in full: the Syrians destroyed the princes as the originators of the defection, and the spoil includes the treasures Joash gave to buy their withdrawal.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-030",
+      "claim": "When they are departed from him (for they leave him in great diseases), his own servants conspire against him for the blood of the sons of Jehoiada the priest, and slay him on his bed, and he dies: and they bury him in the city of David, but they bury him not in the sepulchres of the kings. And these are they that conspire against him; Zabad the son of Shimeath an Ammonitess, and Jehozabad the son of Shimrith a Moabitess. Kings names the conspirators Jozachar the son of Shimeath and Jehozabad the son of Shomer, and places the murder in the house of Millo (2 Kgs 12:20–21). The differences are flagged, not harmonised.",
+      "evidence": "Stored KJV text, 2 Chr 24:25–26, read in full; Mechon Mamre, 2 Chronicles 24 (Hebrew with JPS 1917 English), read in full live 2026-11-30; Bloch, \"Blood Vengeance in Ancient Near Eastern Context,\" read in full (registry, verified): shed blood defiles the land until it is answered (cf. Num 35:33).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-07-031",
+      "claim": "Now concerning his sons, and the greatness of the burdens laid upon him, and the repairing of the house of God, behold, they are written in the story of the book of the kings. And Amaziah his son reigns in his stead. The \"story of the book of the kings\" (JPS 1917: \"the commentary of the book of the kings\"; Hebrew *midrash sefer hamelakhim*) is the book's own source claim, not modern bibliography. What the \"burdens\" are is not stated by the text.",
+      "evidence": "Stored KJV text, 2 Chr 24:27, read in full; Mechon Mamre, 2 Chronicles 24 (Hebrew with JPS 1917 English), read in full live 2026-11-30; Keil and Delitzsch, \"2 Chronicles Chapter 24,\" read in full: the readings surveyed for *hamassa* (the Moses tax, a tribute, prophetic threatenings) and the *midrash* of the book of Kings.",
+      "assessment": "established"
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-2ch-07-001",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 7,
+      "startVerse": 12,
+      "endChapter": 7,
+      "endVerse": 17,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "Nathan brings David the word that the LORD will build David a house: his offspring will succeed him and build a house for the LORD's name, and his throne will be established for ever. The promise is the ground on which the king's son is shown to the congregation in the temple, and the warrant Jehoiada states when he says the king's son shall reign as the LORD has said concerning the sons of David."
+    },
+    {
+      "id": "conn-2ch-07-002",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 8,
+      "startVerse": 19,
+      "endChapter": 8,
+      "endVerse": 19,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Yet the LORD would not destroy Judah for David his servant's sake, as he promised him to give him alway a light, and to his children. The verse is the narrator's own reason why Judah survives a king who married into Ahab's house, and the hidden child is that light kept burning through Athaliah's six years."
+    },
+    {
+      "id": "conn-2ch-07-003",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 21,
+      "startVerse": 7,
+      "endChapter": 21,
+      "endVerse": 7,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Howbeit the LORD would not destroy the house of David, because of the covenant he made with David, and as he promised to give a light to him and to his sons for ever. The Chronicler states the same reason in his own words, and the hidden child is the light the promise keeps alive while the line is one boy in the temple."
+    },
+    {
+      "id": "conn-2ch-07-004",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 22,
+      "startVerse": 10,
+      "endChapter": 22,
+      "endVerse": 12,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Athaliah destroys all the seed royal of the house of Judah; Jehoshabeath steals Joash from among the king's sons that are slain and hides him with his nurse; he is hid in the house of God six years while Athaliah reigns over the land. Targets 22:11 (the theft and the hiding) and 22:12 (the six years). The seventh year opens where the six years end."
+    },
+    {
+      "id": "conn-2ch-07-005",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 11,
+      "startVerse": 4,
+      "endChapter": 11,
+      "endVerse": 20,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Kings tells the same coup in seventeen verses: the covenant with the captains, the sabbath watches, the crowning with the crown and the testimony, Athaliah's cry of treason, her slaying by the way the horses come into the king's house, the double covenant, the breaking of Baal's house, and the city quiet. Targets 11:4 (the covenant), 11:9–12 (the crowning), 11:13–16 (Athaliah slain), and 11:17–20 (the covenant and the quiet). Chronicles names the five captains, gathers the Levites, and states the congregation's covenant; the two accounts are carried side by side, not harmonised."
+    },
+    {
+      "id": "conn-2ch-07-006",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 12,
+      "startVerse": 4,
+      "endChapter": 12,
+      "endVerse": 21,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Kings tells the same reign in eighteen verses: the breaches unrepaired for twenty-three years, Jehoiada's chest beside the altar, the money counted and paid to the workmen who deal faithfully, the temple gold sent to Hazael, and the conspiracy that slays Joash in the house of Millo. Targets 12:4–16 (the repair), 12:17–18 (Hazael and the gold), and 12:19–21 (the conspiracy). Chronicles tells the Moses collection, the vessels made of the rest of the money, Jehoiada's death and burial, the apostasy, Zechariah's murder, and the Syrian invasion instead; where the accounts differ — the vessels, the names, the place of the murder — the difference is carried as it stands."
+    },
+    {
+      "id": "conn-2ch-07-007",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 24,
+      "startVerse": 1,
+      "endChapter": 24,
+      "endVerse": 19,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "David divides the sons of Aaron into courses by lot, to serve in the house of the LORD in their order. The courses are the ordering Jehoiada keeps undismissed on the sabbath of the crowning, and the offices he restores \"as it was ordained by David.\""
+    },
+    {
+      "id": "conn-2ch-07-008",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 26,
+      "startVerse": 1,
+      "endChapter": 26,
+      "endVerse": 19,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "David sets the porters in their courses by lot at the gates of the house of the LORD. The porters Jehoiada sets at the gates, that none unclean should enter in, stand in the ordering David made."
+    },
+    {
+      "id": "conn-2ch-07-009",
+      "book": "Exodus",
+      "bookId": "exodus",
+      "startChapter": 30,
+      "startVerse": 11,
+      "endChapter": 30,
+      "endVerse": 16,
+      "type": "background",
+      "confidence": "probable",
+      "note": "When the children of Israel are numbered, every man gives half a shekel as an offering to the LORD, to make an atonement for their souls, and the money is appointed for the service of the tabernacle of the congregation. The passage is the background of the collection the king requires \"according to the commandment of Moses... for the tabernacle of witness,\" and of the proclamation to bring in the collection Moses laid upon Israel in the wilderness."
+    },
+    {
+      "id": "conn-2ch-07-010",
+      "book": "Exodus",
+      "bookId": "exodus",
+      "startChapter": 25,
+      "startVerse": 16,
+      "endChapter": 25,
+      "endVerse": 16,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Moses is told to put into the ark the testimony which the LORD shall give him. The same word is used for what the king receives with the crown at his coronation, but neither verse says what the object is, and this connection does not identify it."
+    },
+    {
+      "id": "conn-2ch-07-011",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 8,
+      "startVerse": 7,
+      "endChapter": 8,
+      "endVerse": 7,
+      "type": "background",
+      "confidence": "probable",
+      "note": "David takes the shields of gold that were on the servants of Hadadezer king of Zobah and brings them to Jerusalem. The passage is the proposed background for the spears and shields of David kept in the temple that arm Jehoiada's guard; the text of chapter 23 does not say these are the same objects, and the chain is not asserted beyond it."
+    },
+    {
+      "id": "conn-2ch-07-012",
+      "book": "Numbers",
+      "bookId": "numbers",
+      "startChapter": 35,
+      "startVerse": 33,
+      "endChapter": 35,
+      "endVerse": 33,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Shed blood defiles the land, and no atonement can be made for it except by the blood of the one who shed it. The principle stands behind the servants' conspiracy \"for the blood of the sons of Jehoiada the priest,\" and behind the prophet's dying words that the LORD look upon it and require it."
+    },
+    {
+      "id": "conn-2ch-07-013",
+      "book": "Matthew",
+      "bookId": "matthew",
+      "startChapter": 23,
+      "startVerse": 35,
+      "endChapter": 23,
+      "endVerse": 35,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "Jesus names the murdered prophet \"Zacharias son of Barachias,\" slain between the temple and the altar, whose blood shall come upon that generation. Chronicles names him Zechariah son of Jehoiada, stoned in the court of the house of the LORD at the commandment of the king. The two namings are carried as they stand; the difference is not resolved here."
+    },
+    {
+      "id": "conn-2ch-07-014",
+      "book": "Luke",
+      "bookId": "luke",
+      "startChapter": 11,
+      "startVerse": 51,
+      "endChapter": 11,
+      "endVerse": 51,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "\"From the blood of Abel unto the blood of Zacharias, which perished between the altar and the temple.\" The verse counts the murdered prophet as the last in the canon's order, from the first murder to the last. The naming differs from Chronicles, where he is Zechariah son of Jehoiada; the difference is not resolved here."
+    },
+    {
+      "id": "conn-2ch-07-015",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 29,
+      "startVerse": 3,
+      "endChapter": 29,
+      "endVerse": 3,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "In the first year of his reign, in the first month, Hezekiah opens the doors of the house of the LORD and repairs them. The next repair of the house in the book, a century after Joash's, opens with the same act — the doors opened and the house mended — and the king who orders it is the one who also removes the high places Joash left standing."
+    },
+    {
+      "id": "conn-2ch-07-016",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 34,
+      "startVerse": 8,
+      "endChapter": 34,
+      "endVerse": 13,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "In the eighteenth year of Josiah the temple is repaired: the money is brought in, the overseers are set over the work, the workmen are paid, and the Levites serve as scribes, officers, and porters. The repair follows the same pattern as Joash's — money, oversight, workmen — and is followed by the finding of the book, where Joash's repair was followed by apostasy."
+    },
+    {
+      "id": "conn-2ch-07-017",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 22,
+      "startVerse": 7,
+      "endChapter": 22,
+      "endVerse": 7,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "At Josiah's repair of the temple there is no reckoning made with the workmen of the money delivered into their hand, because they dealt faithfully — the same verdict as at Joash's repair, where the workmen likewise 'dealt faithfully.' The two honest repairs are joined by that shared verdict, a century apart."
+    }
+  ],
+  "relatedEvents": [],
+  "sources": [
+    "source-mechon-mamre-2-chronicles-masoretic-text",
+    "source-biblicaltraining-athaliah",
+    "source-grisanti-davidic-covenant",
+    "source-keil-delitzsch-2-chronicles",
+    "source-biblicaltraining-baal",
+    "source-biblicaltraining-jerusalem",
+    "source-bible-odyssey-first-temple",
+    "source-biblicaltraining-hazael",
+    "source-bloch-blood-vengeance",
+    "source-biblicaltraining-solomons-temple"
+  ],
+  "review": {
+    "author": "Gnosis 2 Chronicles research handoff (AI-assisted)",
+    "reviewer": "Author-side preflight only; independent Muse QA pending",
+    "lastReviewed": "2026-12-03",
+    "checklistVersion": "standards-1.1-section-14",
+    "notes": "Proposed unpublished 2 Chronicles category; independent QA pending. Seventh 2 Chronicles category (S01 merged as 54df23a; S02 merged as 74e0346; S03 merged as adde63d; S04 merged as 50c50ea; S05 merged as 5c4aafb; S06 merged as 3c26e2e; the \"2-chronicles\" era-enum append already rides on main, so this PR adds no shared-file change). S07 sources[] carries ten entries (all verified in the live registry, 489): 2CNN-S07-01 Mechon Mamre 2 Chronicles -> source-mechon-mamre-2-chronicles-masoretic-text (stored-KJV primary-text fold precedent, as S01–S06); 2CNN-S07-02 BiblicalTraining \"Athaliah\" -> source-biblicaltraining-athaliah; 2CNN-S07-03 Keil and Delitzsch 2 Chronicles chs. 23–24 -> source-keil-delitzsch-2-chronicles; source-bible-odyssey-first-temple; source-biblicaltraining-baal; source-biblicaltraining-hazael; source-biblicaltraining-jerusalem; source-biblicaltraining-solomons-temple (in via the appendix footnote in \"The house that hid the king\", S01/S05/S06 precedent — it is not §9-cited); source-bloch-blood-vengeance; source-grisanti-davidic-covenant. Newly cited by this category (biblicaltraining-athaliah, 0 priors); the others were already cited on base (sources[]-field counts; mechon-mamre-2-chronicles-masoretic-text 6 (0 published + 6 in-review); biblicaltraining-athaliah 0 published; grisanti-davidic-covenant 1 published; keil-delitzsch-2-chronicles 2 (0 published + 2 in-review); biblicaltraining-baal 3 published; biblicaltraining-jerusalem 7 published; bible-odyssey-first-temple 10 (9 published + 1 in-review); biblicaltraining-hazael 1 published; bloch-blood-vengeance 1 published; biblicaltraining-solomons-temple 10 (9 published + 1 in-review)). Excluded from sources[]: 2CNN-S07-04 (Dillard, 2 Chronicles, WBC 15) and 2CNN-S07-05 (Thiele, The Mysterious Numbers of the Hebrew Kings) — needs-checking, not opened, no claim rests on either. Excluded by the section-location rule (cited only in §2/§4/§5/§6/§8 prose, §10, or §12, never in a §9 row or an appendix footnote): source-bible-odyssey-syria, source-biblicaltraining-course-of-priests-and-levites, source-biblicaltraining-damascus, source-biblicaltraining-jehu, source-biblicaltraining-levites, source-bible-odyssey-anointing, source-bible-odyssey-royal-succession, source-weinfeld-covenant-grant, source-biblicaltraining-bathsheba, source-biblicaltraining-covenant, source-biblicaltraining-books-of-chronicles. primaryScripture is the full range 23:1–24:27 (span 1); the whole arc is one crisis and no shorter passage represents it. narrativeOrder is 135 (integration step; the S07 pre-flight report says 136, which is an off-by-one error — the approved proposal gives S06 = 134, S07 = 135, S08 = 136). Claim 004 carries a cross-book passage segment (2 Sam 7:12–16) — cross-reference, not category coverage; coverage counts only the 2 Chr 23:3 segment. Kings/Chronicles differences flagged, not harmonised: the vessels of gold and silver made from the leftover money (24:14) against Kings' statement that none were made (2 Kgs 12:13); the sons of Athaliah breaking up the house of God (24:7), which Kings never states. No fall of Solomon imported (\"1 Kings 11\" appears nowhere in this category's content). Class A stored readings at 3:1, 17:4, and 18:21 sit outside this category's range (chs. 23–24 carry no Class A error — ch. 23 one Class D diff at 23:16, ch. 24 zero diffs); no stored reading is quoted anywhere in this category. The stored \"the LORD's people\" (23:16) is a Class D capitalisation variant; the KJV reading \"the LORD'S people\" is what is quoted as verse text (claim 012). Evidence notes: the S07 dossier writes evidence cells in the S03/S04 form; claims 012, 019, and 028 carry JPS parentheticals after \"Mechon Mamre\", moved to after the Mechon Mamre read clause in the built form (S05 precedent). Second-reader D-S07 items verified applied in the accepted dossier: D-S07-1 (LOW, the \"only priest who makes a king\" sentence narrowed at §4 and in the appendix; Ancient World 1497 → 1485), D-S07-2 (LOW, the Millo citation widened to 2 Kgs 12:20–21 at both sites), D-S07-3 (LOW, the two repairs joined by the shared verdict, not the same words; the connection note's second sentence likewise fixed), D-S07-4 (LOW, the 24:13 quotation now carries \"the house of God\" in full). Claim texts carrying \"see\" pointers (acceptable per QA's S01 judgment; carried verbatim, not stripped): clm-2ch-07-012 (\"see §3\"). No licensed-translation text anywhere in this category. No editorialOverride."
+  }
+}
