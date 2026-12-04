@@ -1,0 +1,748 @@
+{
+  "id": "category-2-chronicles-jehoshaphat-and-the-battle-that-was-gods",
+  "title": "Jehoshaphat and the Battle That Was God's",
+  "category": "category",
+  "orphan": true,
+  "era": "2-chronicles",
+  "status": "in-review",
+  "primaryScripture": {
+    "book": "2 Chronicles",
+    "bookId": "2-chronicles",
+    "startChapter": 18,
+    "startVerse": 1,
+    "endChapter": 20,
+    "endVerse": 37
+  },
+  "fullRange": {
+    "book": "2 Chronicles",
+    "bookId": "2-chronicles",
+    "startChapter": 17,
+    "startVerse": 1,
+    "endChapter": 20,
+    "endVerse": 37
+  },
+  "date": {
+    "type": "unknown",
+    "label": "Undated 2 Chronicles narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "locations": [],
+  "topics": [],
+  "claims": [
+    {
+      "id": "clm-2ch-05-001",
+      "claim": "Jehoshaphat son of Asa reigns in his stead and strengthens himself against Israel. He places forces in all the fenced cities of Judah and sets garrisons in the land of Judah and in the cities of Ephraim, which Asa his father had taken.",
+      "evidence": "Stored KJV text, 2 Chr 17:1–2, read in full; Mechon Mamre, 2 Chronicles 17 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: his first recorded act was to strengthen Judah against the north, stationing troops in the fortified cities and placing garrisons in the towns of Ephraim that Asa had captured.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-002",
+      "claim": "The LORD is with Jehoshaphat, because he walks in the first ways of his father David and seeks not unto Baalim — but seeks the LORD God of his father (the corrected KJV reading of 17:4; the stored text misrenders the divine name, see §3) — and walks in his commandments, and not after the doings of Israel.",
+      "evidence": "Stored KJV text, 2 Chr 17:3–4, read in full; Mechon Mamre, 2 Chronicles 17 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (JPS: \"but sought to the God of his father\"); BiblicalTraining, \"Jehoshaphat,\" read in full: he followed the early example of David, did not consult the Baals, and sought the God of his father rather than the practices of Israel.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-003",
+      "claim": "Therefore the LORD establishes the kingdom in his hand; all Judah brings Jehoshaphat presents, and he has riches and honour in abundance. His heart is lifted up in the ways of the LORD; moreover he takes away the high places and groves out of Judah.",
+      "evidence": "Stored KJV text, 2 Chr 17:5–6, read in full; Mechon Mamre, 2 Chronicles 17 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: \"His heart was devoted to the ways of the Lord,\" and he removed the high places and the Asherah poles from Judah.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-004",
+      "claim": "In the third year of his reign Jehoshaphat sends his princes — Benhail, Obadiah, Zechariah, Nethaneel, and Michaiah — to teach in the cities of Judah. With them he sends nine Levites — Shemaiah, Nethaniah, Zebadiah, Asahel, Shemiramoth, Jehonathan, Adonijah, Tobijah, and Tobadonijah — and with them Elishama and Jehoram, priests. They teach in Judah, having the book of the law of the LORD with them, and go about throughout all the cities of Judah, and teach the people.",
+      "evidence": "Stored KJV text, 2 Chr 17:7–9, read in full; Mechon Mamre, 2 Chronicles 17 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: the delegation was made up of five officials, nine Levites, and two priests, carrying the Book of the Law of the Lord from town to town. BiblicalTraining, \"Levites,\" read in full: Jehoshaphat sent Levites and priests with his officials through the towns of Judah to teach from the Book of the Law.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-005",
+      "claim": "The teaching mission is the only teaching mission in Kings and Chronicles: no other king sends teachers through the cities with the book of the law in their hands.",
+      "evidence": "Stored KJV text, 2 Chr 17:7–9, read in full; Mechon Mamre, 2 Chronicles 17 (Hebrew with JPS 1917 English), read in full live 2026-11-30; The proposal records the mission as the only one in Kings/Chronicles; no other such mission is recorded in the two books.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-05-006",
+      "claim": "The fear of the LORD falls upon all the kingdoms of the lands round about Judah, so that they make no war against Jehoshaphat.",
+      "evidence": "Stored KJV text, 2 Chr 17:10, read in full; Mechon Mamre, 2 Chronicles 17 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: the fear of the Lord fell on the kingdoms around Judah, so that they did not go to war against Jehoshaphat.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-007",
+      "claim": "Some of the Philistines bring Jehoshaphat presents and tribute silver, and the Arabians bring him flocks — 7,700 rams and 7,700 he-goats.",
+      "evidence": "Stored KJV text, 2 Chr 17:11, read in full; Mechon Mamre, 2 Chronicles 17 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: some Philistines brought gifts and silver as tribute, and the Arabs brought 7,700 rams and 7,700 goats.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-008",
+      "claim": "Jehoshaphat waxes great exceedingly; he builds in Judah castles and cities of store. He has much business in the cities of Judah, and the men of war, mighty men of valour, are in Jerusalem.",
+      "evidence": "Stored KJV text, 2 Chr 17:12–13, read in full; Mechon Mamre, 2 Chronicles 17 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: he built forts and store cities and kept large supplies in the towns of Judah.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-009",
+      "claim": "The numbers by the house of their fathers: of Judah, Adnah the chief with 300,000 mighty men of valour; Jehohanan with 280,000; Amasiah son of Zichri, who willingly offered himself unto the LORD, with 200,000; of Benjamin, Eliada with 200,000 armed men with bow and shield; Jehozabad with 180,000 ready prepared for the war — 1,160,000 in all. These wait on the king, beside those whom he put in the fenced cities throughout all Judah.",
+      "evidence": "Stored KJV text, 2 Chr 17:14–19, read in full; Mechon Mamre, 2 Chronicles 17 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: Chronicles lists five commanders with very large forces under each — Adnah, Jehohanan, Amasiah, Eliada, and Jehozabad — the totals more than a million men.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-010",
+      "claim": "The army figures may count military units or clan contingents rather than individual men: the Hebrew word usually translated \"thousand\" (*'elep*) can also denote a military unit, which would give much smaller figures.",
+      "evidence": "Stored KJV text, 2 Chr 17:14–18, read in full; Mechon Mamre, 2 Chronicles 17 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: one common proposal is that *'elep* can denote a military unit or clan contingent, which would give much smaller figures.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-05-011",
+      "claim": "Jehoshaphat has riches and honour in abundance, and joins affinity with Ahab. The affinity is sealed by marriage: his son Jehoram marries Athaliah, the daughter of Ahab and Jezebel and granddaughter of Omri.",
+      "evidence": "Stored KJV text, 2 Chr 18:1, read in full; Mechon Mamre, 2 Chronicles 18 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: the alliance was sealed by marriage — his son Jehoram married Athaliah, the daughter of Ahab and Jezebel (2 Chr 18:1; 2 Kgs 8:18, 26).",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-05-012",
+      "claim": "After certain years Jehoshaphat goes down to Ahab to Samaria. Ahab kills sheep and oxen for him in abundance, and persuades him to go up with him to Ramoth-gilead. Ahab asks, \"Wilt thou go with me to Ramothgilead?\" and Jehoshaphat answers, \"I am as thou art, and my people as thy people; and we will be with thee in the war.\"",
+      "evidence": "Stored KJV text, 2 Chr 18:2–3, read in full; Mechon Mamre, 2 Chronicles 18 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: some years after the marriage, Jehoshaphat visited Ahab in Samaria, was honoured with a great feast, and was asked to join a campaign to recover Ramoth Gilead.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-013",
+      "claim": "Jehoshaphat says unto the king of Israel, \"Enquire, I pray thee, at the word of the LORD to day\" (the stored spelling \"Enquire\" is the KJV reading; Blue Letter Bible sides with the stored text).",
+      "evidence": "Stored KJV text, 2 Chr 18:4, read in full; Mechon Mamre, 2 Chronicles 18 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-014",
+      "claim": "The king of Israel gathers together of prophets 400 men, who say, \"Go up; for God will deliver it into the king's hand.\"",
+      "evidence": "Stored KJV text, 2 Chr 18:5, read in full; Mechon Mamre, 2 Chronicles 18 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Micaiah,\" read in full: Ahab gathered about four hundred prophets, and they answered with one voice that the Lord would give the city into the king's hand.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-015",
+      "claim": "The 400 are court prophets — a body of professional prophets attached to the king, speaking with one mouth. Their leader, Zedekiah son of Chenaanah, acts the promise out with iron horns (\"With these thou shalt push Syria until they be consumed\"), recalling the blessing of Joseph, whose horns would push the people together to the ends of the earth (Deut 33:17).",
+      "evidence": "Stored KJV text, 2 Chr 18:5–6; 18:10–11, read in full; Mechon Mamre, 2 Chronicles 18 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Micaiah,\" read in full: the four hundred are court prophets, and Zedekiah acted out the promise with iron horns, recalling Deut 33:17.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-05-016",
+      "claim": "Jehoshaphat asks, \"Is there not here a prophet of the LORD besides, that we might enquire of him?\" Ahab names Micaiah son of Imla (Kings spells the father \"Imlah\"): \"but I hate him; for he never prophesied good unto me, but always evil.\" Jehoshaphat answers, \"Let not the king say so,\" and the king calls for an officer to fetch Micaiah quickly.",
+      "evidence": "Stored KJV text, 2 Chr 18:6–8, read in full; Mechon Mamre, 2 Chronicles 18 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Micaiah,\" read in full: Ahab named Micaiah son of Imlah but added, \"I hate him because he never prophesies anything good about me, but always bad.\"",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-017",
+      "claim": "The king of Israel and Jehoshaphat king of Judah sit either of them on his throne, clothed in their robes, in a void place at the entering in of the gate of Samaria, and all the prophets prophesy before them.",
+      "evidence": "Stored KJV text, 2 Chr 18:9, read in full; Mechon Mamre, 2 Chronicles 18 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Micaiah,\" read in full: the two kings sat in their royal robes on thrones at the threshing floor by the gate of Samaria, with the prophets prophesying before them.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-018",
+      "claim": "The messenger urges Micaiah to speak like the rest, \"let thy word therefore, I pray thee, be like one of theirs, and speak thou good.\" Micaiah swears, \"As the LORD liveth, even what my God saith, that will I speak.\" At first he echoes the prophets — \"Go ye up, and prosper, and they shall be delivered into your hand.\"",
+      "evidence": "Stored KJV text, 2 Chr 18:12–14, read in full; Mechon Mamre, 2 Chronicles 18 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Micaiah,\" read in full: the messenger urged Micaiah to agree with the others, and Micaiah replied that he could tell the king only what the Lord told him; at first he repeated the court prophets' promise of victory.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-019",
+      "claim": "Ahab adjures Micaiah to say nothing but the truth in the name of the LORD. Micaiah says, \"I did see all Israel scattered upon the mountains, as sheep that have no shepherd: and the LORD said, These have no master; let them return therefore every man to his house in peace.\" Ahab says to Jehoshaphat, \"Did I not tell thee that he would not prophesy good unto me, but evil?\" The shepherd is the image for the king, so the vision means the army will lose its king and break up; the phrase echoes Moses' prayer for a leader (Num 27:17).",
+      "evidence": "Stored KJV text, 2 Chr 18:15–17, read in full; Mechon Mamre, 2 Chronicles 18 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Micaiah,\" read in full: the shepherd was a common image for a king, so the vision meant that Israel's army would lose its king and break up, echoing Num 27:17.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-020",
+      "claim": "Micaiah reports the vision: \"I saw the LORD sitting upon his throne, and all the host of heaven standing on his right hand and on his left.\" The LORD asks who shall entice Ahab to go up and fall at Ramoth-gilead. A spirit comes forward and offers to be a lying spirit in the mouth of all his prophets, and the LORD said, \"Thou shalt entice him, and thou shalt also prevail: go out, and do even so\" (the corrected KJV reading of 18:21; the stored text misrenders the divine name, see §3). Micaiah concludes, \"the LORD hath put a lying spirit in the mouth of these thy prophets, and the LORD hath spoken evil against thee.\"",
+      "evidence": "Stored KJV text, 2 Chr 18:18–22, read in full; Mechon Mamre, 2 Chronicles 18 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (JPS 18:21: \"And He said\"); BiblicalTraining, \"Micaiah,\" read in full: the LORD asked who would entice Ahab to attack Ramoth Gilead and die there; a spirit offered to be a deceiving spirit in the mouths of all Ahab's prophets, and the Lord sent it out.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-021",
+      "claim": "Why the LORD sends a lying spirit is not resolved by this dossier: the scene is mapped, not the theodicy. The readings on record — judgment on a king who rejected the word, royal-court language for God's sovereign control, and the open warning Ahab receives through Micaiah — are carried together without choosing between them (see §8).",
+      "evidence": "Stored KJV text, 2 Chr 18:19–22, read in full; Mechon Mamre, 2 Chronicles 18 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Micaiah,\" read in full: interpreters answer the question in several ways that can be held together. BiblicalTraining, \"False Prophets,\" read in part (lines 0–155 of 242): the deceiving spirit acts only with the LORD's permission to bring judgment on Ahab.",
+      "assessment": "debated"
+    },
+    {
+      "id": "clm-2ch-05-022",
+      "claim": "Zedekiah son of Chenaanah comes near, smites Micaiah upon the cheek, and asks, \"Which way went the Spirit of the LORD from me to speak unto thee?\" Micaiah answers, \"Behold, thou shalt see on that day when thou shalt go into an inner chamber to hide thyself.\" The king of Israel orders Micaiah carried back to Amon the governor of the city and to Joash the king's son.",
+      "evidence": "Stored KJV text, 2 Chr 18:23–25, read in full; Mechon Mamre, 2 Chronicles 18 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Micaiah,\" read in full: Zedekiah slapped Micaiah in the face, and Micaiah answered that Zedekiah would find out on the day he went to hide in an inner room.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-023",
+      "claim": "Micaiah is put in prison and fed with bread of affliction and with water of affliction, until Ahab returns in peace. Micaiah answers, \"If thou certainly return in peace, then hath not the LORD spoken by me,\" and says, \"Hearken, all ye people.\" This is the Law's fulfilment test: if what a prophet proclaims in the LORD's name does not take place, the LORD has not spoken it (Deut 18:21–22).",
+      "evidence": "Stored KJV text, 2 Chr 18:26–27, read in full; Mechon Mamre, 2 Chronicles 18 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Micaiah,\" read in full: Micaiah's last word staked his standing as a prophet on the outcome — the test the Law gave for telling a true prophet from a false one (Deut 18:21–22). reuse: 1 Kings S11, `KCL-11-014` (established) and `KCL-11-028` (probable).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-024",
+      "claim": "The king of Israel and Jehoshaphat king of Judah go up to Ramoth-gilead. Ahab disguises himself and enters the battle, while Jehoshaphat puts on his robes. The text records the arrangement without explaining it.",
+      "evidence": "Stored KJV text, 2 Chr 18:28–30, read in full; Mechon Mamre, 2 Chronicles 18 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Micaiah,\" read in full: some interpreters see the disguise as a deliberate attempt to draw danger away from Ahab; the text records the arrangement without explaining it.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-025",
+      "claim": "The king of Syria has commanded his chariot captains to fight none but the king of Israel. When they see Jehoshaphat they take him for the king of Israel and compass him about — but Jehoshaphat cries out, and the LORD helps him, and God moves them to depart from him. When they perceive it is not the king of Israel, they turn back from pursuing him.",
+      "evidence": "Stored KJV text, 2 Chr 18:31–32, read in full; Mechon Mamre, 2 Chronicles 18 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: the king of Aram had ordered his chariot commanders to fight no one but the king of Israel; Chronicles adds that the Lord helped Jehoshaphat and drew the attackers away from him.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-026",
+      "claim": "A certain man draws a bow at a venture and smites the king of Israel between the joints of the harness. Ahab stays himself up in his chariot against the Syrians until the even, and about the time of the sun going down he dies.",
+      "evidence": "Stored KJV text, 2 Chr 18:33–34, read in full; Mechon Mamre, 2 Chronicles 18 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Micaiah,\" read in full: an Aramean soldier drew his bow at random and struck Ahab between the sections of his armor; the king was propped up in his chariot and died at evening, and the army scattered as Micaiah had seen.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-027",
+      "claim": "Jehoshaphat returns to his house in peace to Jerusalem. Jehu son of Hanani the seer goes out to meet him and says, \"Shouldest thou help the ungodly, and love them that hate the LORD? therefore is wrath upon thee from before the LORD. Nevertheless there are good things found in thee, in that thou hast taken away the groves out of the land, and hast prepared thine heart to seek God.\" The rebuke and the mitigation stand together.",
+      "evidence": "Stored KJV text, 2 Chr 19:1–3, read in full; Mechon Mamre, 2 Chronicles 19 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: Jehu announced that the Lord's wrath was on the king, and also acknowledged that there was good in him, since he had removed the Asherah poles and set his heart on seeking God. BiblicalTraining, \"Jehu,\" read in full: Jehu's ministry lasted more than thirty years, from Baasha (c. 886 BC) to Ramoth Gilead (c. 853 BC).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-028",
+      "claim": "Jehoshaphat dwells at Jerusalem, and goes out again through the people from Beersheba to mount Ephraim, and brings them back unto the LORD God of their fathers.",
+      "evidence": "Stored KJV text, 2 Chr 19:4, read in full; Mechon Mamre, 2 Chronicles 19 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: after the rebuke, Jehoshaphat went out again among the people from Beersheba in the south to the hill country of Ephraim in the north, and turned them back to the Lord.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-029",
+      "claim": "He sets judges in the land throughout all the fenced cities of Judah, city by city, and says to them, \"Take heed what ye do: for ye judge not for man, but for the LORD, who is with you in the judgment. Wherefore now let the fear of the LORD be upon you; take heed and do it: for there is no iniquity with the LORD our God, nor respect of persons, nor taking of gifts.\"",
+      "evidence": "Stored KJV text, 2 Chr 19:5–7, read in full; Mechon Mamre, 2 Chronicles 19 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: the charge draws on the Law's own instructions for judges (Deut 1:16–17; 16:18–20). BiblicalTraining, \"Levites,\" read in full: Jehoshaphat appointed Levites, priests, and family heads to judge disputes in Jerusalem.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-030",
+      "claim": "Moreover in Jerusalem Jehoshaphat sets of the Levites, the priests, and the chief of the fathers of Israel, for the judgment of the LORD and for controversies, when they return to Jerusalem. He charges them to do it in the fear of the LORD, faithfully, and with a perfect heart, and to warn their brethren in their cities — between blood and blood, between law and commandment, statutes and judgments — that they trespass not against the LORD, lest wrath come upon them and their brethren.",
+      "evidence": "Stored KJV text, 2 Chr 19:8–10, read in full; Mechon Mamre, 2 Chronicles 19 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: in Jerusalem he set up a central court of Levites, priests, and heads of Israelite families to decide disputes; Deuteronomy had already provided for difficult cases to be brought to the priests and the judge at the central sanctuary (Deut 17:8–13).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-031",
+      "claim": "Amariah the chief priest is over them in all matters of the LORD, and Zebadiah son of Ishmael, ruler of the house of Judah, for all the king's matters; the Levites are officers before them. \"Deal courageously, and the LORD shall be with the good.\"",
+      "evidence": "Stored KJV text, 2 Chr 19:11, read in full; Mechon Mamre, 2 Chronicles 19 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: Amariah the chief priest was over every matter concerning the Lord, and Zebadiah son of Ishmael over every matter concerning the king, with Levites serving the court as officials.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-032",
+      "claim": "It comes to pass after this that the children of Moab and the children of Ammon, and with them other beside the Ammonites, come against Jehoshaphat to battle. Messengers tell him a great multitude comes from beyond the sea on this side Syria, and they are in Hazazon-tamar, which is Engedi.",
+      "evidence": "Stored KJV text, 2 Chr 20:1–2, read in full; Mechon Mamre, 2 Chronicles 20 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: messengers reported that a vast army was coming from Edom, from the other side of the Dead Sea, and had already reached Hazazon Tamar, that is, En Gedi, on the western shore of the Dead Sea. BiblicalTraining, \"Ammonites,\" read in part (lines 0–146 of 257): in the reign of Jehoshaphat the Moabites and Ammonites, together with some of the Meunites, invaded Judah and reached En Gedi.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-033",
+      "claim": "The third party of the coalition is a textual question: the traditional Hebrew text repeats \"Ammonites\" (\"and with them other beside the Ammonites\"), while the Greek translation reads \"Meunites,\" and most modern versions follow the Greek.",
+      "evidence": "Stored KJV text, 2 Chr 20:1, read in full; Mechon Mamre, 2 Chronicles 20 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Ammonites,\" read in part (lines 0–146 of 257): at one point in 2 Chr 20:1 the traditional Hebrew text repeats \"Ammonites,\" while the Greek translation reads \"Meunites\"; most modern versions follow the Greek.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-05-034",
+      "claim": "Jehoshaphat fears, sets himself to seek the LORD, and proclaims a fast throughout all Judah. Judah gathers together to ask help of the LORD; even out of all the cities of Judah they come to seek the LORD.",
+      "evidence": "Stored KJV text, 2 Chr 20:3–4, read in full; Mechon Mamre, 2 Chronicles 20 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: alarmed, Jehoshaphat resolved to inquire of the Lord and proclaimed a fast throughout Judah, and people came from every town to seek help.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-035",
+      "claim": "Jehoshaphat stands in the congregation of Judah and Jerusalem, in the house of the LORD, before the new court, and prays: God rules over all the kingdoms of the heathen; he drove out the inhabitants of the land before Israel and gave it to the seed of Abraham his friend for ever; they built a sanctuary for his name, and Solomon's prayer promised the LORD would hear when they cried in affliction before the house; Ammon, Moab, and mount Seir — whom Israel was not let invade coming out of Egypt — now come to cast Judah out of its possession. \"O our God, wilt thou not judge them? for we have no might against this great company that cometh against us; neither know we what to do: but our eyes are upon thee.\" All Judah stands before the LORD, with their little ones, their wives, and their children.",
+      "evidence": "Stored KJV text, 2 Chr 20:5–13, read in full; Mechon Mamre, 2 Chronicles 20 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: his prayer appealed to God's rule over all the nations, to the gift of the land to Abraham's descendants, and to Solomon's prayer at the dedication of the temple (2 Chr 6:28–30); he recalled that Israel had been forbidden to invade Ammon, Moab, and Mount Seir (Deut 2:4–19), and ended with the confession of helplessness.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-036",
+      "claim": "Then upon Jahaziel son of Zechariah, son of Benaiah, son of Jeiel, son of Mattaniah, a Levite of the sons of Asaph, comes the Spirit of the LORD in the midst of the congregation. He says, \"Be not afraid nor dismayed by reason of this great multitude; for the battle is not yours, but God's. To morrow go ye down against them: behold, they come up by the cliff of Ziz; and ye shall find them at the end of the brook, before the wilderness of Jeruel. Ye shall not need to fight in this battle: set yourselves, stand ye still, and see the salvation of the LORD with you, O Judah and Jerusalem.\"",
+      "evidence": "Stored KJV text, 2 Chr 20:14–17, read in full; Mechon Mamre, 2 Chronicles 20 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: the Spirit of the Lord came on Jahaziel son of Zechariah, a Levite descended from Asaph, who told the people not to be afraid, \"For the battle is not yours, but God's,\" and directed them to the Pass of Ziz at the end of the gorge in the Desert of Jeruel. BiblicalTraining, \"Asaph,\" read in part (lines 0–189 of 195): in Jehoshaphat's reign the Spirit came on Jahaziel, \"a Levite and descendant of Asaph,\" who assured the king that the battle belonged to God.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-037",
+      "claim": "Jehoshaphat bows his head with his face to the ground, and all Judah and the inhabitants of Jerusalem fall before the LORD, worshipping the LORD. The Levites, of the children of the Kohathites and of the children of the Korhites, stand up to praise the LORD God of Israel with a loud voice on high.",
+      "evidence": "Stored KJV text, 2 Chr 20:18–19, read in full; Mechon Mamre, 2 Chronicles 20 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: the king and the people bowed in worship, and Levites of the Kohathite and Korahite clans praised the Lord with a loud voice. BiblicalTraining, \"Singers,\" read in full: Levites of the Kohathite and Korahite clans led this praise.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-038",
+      "claim": "They rise early in the morning and go forth into the wilderness of Tekoa. Jehoshaphat stands and says, \"Hear me, O Judah, and ye inhabitants of Jerusalem; Believe in the LORD your God, so shall ye be established; believe his prophets, so shall ye prosper.\"",
+      "evidence": "Stored KJV text, 2 Chr 20:20, read in full; Mechon Mamre, 2 Chronicles 20 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: early the next morning the army set out for the Desert of Tekoa, and Jehoshaphat urged them, \"Have faith in the Lord your God and you will be upheld; have faith in his prophets and you will be successful.\"",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-039",
+      "claim": "Tekoa stands at the eastern edge of the settled highlands: the ancient town is identified with Khirbet Tequʿ, an extensive ruin about 5–6 miles south of Bethlehem on a broad hilltop roughly 2,700 feet above sea level, overlooking the routes climbing from En Gedi and the Dead Sea shore toward Bethlehem and Jerusalem.",
+      "evidence": "Stored KJV text, 2 Chr 20:20, read in full; Mechon Mamre, 2 Chronicles 20 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Tekoa,\" read in full: the ancient town is identified with Khirbet Tequʿ, about 5–6 miles south of Bethlehem, on a hilltop roughly 2,700 feet above sea level; its position made it a natural outpost overlooking the routes from En Gedi toward Bethlehem and Jerusalem.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-05-040",
+      "claim": "When Jehoshaphat has consulted with the people, he appoints singers unto the LORD, to praise the beauty of holiness as they go out before the army, and to say, \"Praise the LORD; for his mercy endureth for ever.\" When they begin to sing and to praise, the LORD sets ambushments against the children of Ammon, Moab, and mount Seir, which are come against Judah, and they are smitten.",
+      "evidence": "Stored KJV text, 2 Chr 20:21–22, read in full; Mechon Mamre, 2 Chronicles 20 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Singers,\" read in full: Jehoshaphat appointed men to sing to the Lord as they went out ahead of the troops, and the Lord defeated the enemy as they began to sing. BiblicalTraining, \"Jehoshaphat,\" read in full: he appointed singers to go ahead of the army, praising the Lord with the words \"Give thanks to the Lord, for his love endures forever,\" and as they began to sing, the Lord set ambushes against the invaders.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-041",
+      "claim": "The children of Ammon and Moab stand up against the inhabitants of mount Seir, utterly to slay and destroy them; when they have made an end of the inhabitants of Seir, every one helps to destroy another. When Judah comes toward the watch tower in the wilderness, they look unto the multitude, and behold, they are dead bodies fallen to the earth, and none escapes.",
+      "evidence": "Stored KJV text, 2 Chr 20:23–24, read in full; Mechon Mamre, 2 Chronicles 20 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: the Ammonites and Moabites turned on the men from Mount Seir and destroyed them, and then attacked one another; when Judah reached the place overlooking the desert, they saw only dead bodies.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-042",
+      "claim": "Jehoshaphat and his people come to take the spoil, and find among them in abundance both riches with the dead bodies, and precious jewels, which they strip off for themselves, more than they can carry away; they are three days in gathering the spoil, it is so much. On the fourth day they assemble in the valley of Berachah, for there they bless the LORD; therefore the name of the place is called the valley of Berachah, unto this day.",
+      "evidence": "Stored KJV text, 2 Chr 20:25–26, read in full; Mechon Mamre, 2 Chronicles 20 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: gathering the plunder took three days, and on the fourth day the people assembled in a valley they named Berakah, meaning \"praise\" or \"blessing.\" BiblicalTraining, \"Tekoa,\" read in full: the people gathered afterward in the Valley of Berakah, \"blessing,\" to praise God.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-043",
+      "claim": "They return, every man of Judah and Jerusalem, Jehoshaphat in the forefront, to go again to Jerusalem with joy, for the LORD has made them rejoice over their enemies. They come to Jerusalem with psalteries and harps and trumpets unto the house of the LORD. The fear of God is on all the kingdoms of those countries, when they hear that the LORD fought against the enemies of Israel. So the realm of Jehoshaphat is quiet, for his God gives him rest round about.",
+      "evidence": "Stored KJV text, 2 Chr 20:27–30, read in full; Mechon Mamre, 2 Chronicles 20 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: they returned to Jerusalem and the temple with harps, lyres, and trumpets; the fear of God came on the surrounding kingdoms when they heard how the Lord had fought for Israel, and Jehoshaphat's kingdom was at peace.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-044",
+      "claim": "Jehoshaphat reigns over Judah: he is thirty-five years old when he begins to reign, and reigns twenty-five years in Jerusalem; his mother's name is Azubah daughter of Shilhi. He walks in the way of Asa his father, departing not from it, doing that which is right in the sight of the LORD. Howbeit the high places are not taken away, for as yet the people have not prepared their hearts unto the God of their fathers.",
+      "evidence": "Stored KJV text, 2 Chr 20:31–33, read in full; Mechon Mamre, 2 Chronicles 20 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: he was thirty-five years old when he became king and reigned twenty-five years in Jerusalem; his mother was Azubah, the daughter of Shilhi.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-045",
+      "claim": "The high places are taken away (17:6) and yet not taken away (20:33). The two statements stand in the same reign without reconciliation in the text; the readings on record are that Jehoshaphat destroyed the shrines devoted to other gods while local altars used in the worship of the LORD remained, or that he removed them and the people returned to them (see §8).",
+      "evidence": "Stored KJV text, 2 Chr 17:6; 20:33, read in full; Mechon Mamre, 2 Chronicles 17–20 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: the two statements about high places are usually reconciled in one of two ways — the shrines of other gods destroyed while local altars of the LORD remained, or the high places removed and then restored by the people.",
+      "assessment": "debated"
+    },
+    {
+      "id": "clm-2ch-05-046",
+      "claim": "The rest of the acts of Jehoshaphat, first and last, are written in the book of Jehu son of Hanani, who is mentioned in the book of the kings of Israel. This is the book's own source claim for the reign; the work itself has not survived.",
+      "evidence": "Stored KJV text, 2 Chr 20:34, read in full; Mechon Mamre, 2 Chronicles 20 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehu,\" read in full: the Chronicler refers readers to \"the annals of Jehu son of Hanani, which are recorded in the book of the kings of Israel\" for the rest of Jehoshaphat's reign; the work itself has not survived.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-05-047",
+      "claim": "After this Jehoshaphat king of Judah joins himself with Ahaziah king of Israel, who does very wickedly. He joins himself with him to make ships to go to Tarshish, and they make the ships in Eziongaber (the stored spelling; the other witness reads \"Eziongeber\"). Then Eliezer son of Dodavah of Mareshah prophesies against Jehoshaphat, saying, \"Because thou hast joined thyself with Ahaziah, the LORD hath broken thy works.\" The ships are broken, and they are not able to go to Tarshish. Kings tells the venture with different details (1 Kgs 22:48–49: Jehoshaphat refuses a second joint venture); the difference is flagged, not harmonised (see §5).",
+      "evidence": "Stored KJV text, 2 Chr 20:35–37, read in full; Mechon Mamre, 2 Chronicles 20 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: Chronicles says Jehoshaphat made an alliance with Ahaziah to build the ships, and Eliezer son of Dodavahu of Mareshah announced that the Lord would destroy what they had made because of the alliance; Kings says Jehoshaphat built the fleet and refused a second venture. reuse: 1 Kings S11, `KCL-11-023` (established).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-05-048",
+      "claim": "Date: unknown. The text gives no absolute date. On the most widely used reconstruction Jehoshaphat reigned from about 873 to 848 BC, sole ruler for most of that period, with a short co-regency with Asa at the start and another with Jehoram near the end; other chronologies differ by a few years.",
+      "evidence": "Stored KJV text, 2 Chr 17:1; 20:31, read in full; Mechon Mamre, 2 Chronicles 17–20 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jehoshaphat,\" read in full: on the widely used reconstruction Jehoshaphat reigned from about 873 to 848 BC; other chronologies differ by a few years. reuse: 1 Kings S11, `KCL-11-025` (conventional datings).",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-05-049",
+      "claim": "Ramoth-gilead is the fortress Ahab dies trying to retake, and the battle is usually dated to about 853 BC or shortly after — the year of Qarqar, when Ahab and the king of Damascus fought side by side against Shalmaneser III. The site most scholars now favour is Tell er-Rumeith, a small mound near Ramtha in northern Jordan, where excavations in the 1960s uncovered an Iron Age fortress destroyed and rebuilt several times in the ninth and eighth centuries BC.",
+      "evidence": "Stored KJV text, 2 Chr 18:1–3, read in full; Mechon Mamre, 2 Chronicles 18 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Micaiah,\" read in full: the battle at Ramoth Gilead is usually dated to 853 BC or shortly after, once the alliance against Assyria had broken up. BiblicalTraining, \"Ramoth-gilead,\" read in full: most scholars now favour Tell er-Rumeith; excavations led by Paul Lapp in the 1960s uncovered an Iron Age fortress destroyed and rebuilt several times during the ninth and eighth centuries BC. reuse: 1 Kings S11, `KCL-11-026` (established) and `KCL-11-027` (probable).",
+      "assessment": "probable"
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-2ch-05-001",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 22,
+      "startVerse": 1,
+      "endChapter": 22,
+      "endVerse": 40,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Targets 1 Kings 22:5–28 (the inquiry, the 400 prophets, and Micaiah) and 22:29–37 (the battle and Ahab's death). Kings tells the same Ramoth-gilead campaign: the visit, the enquiry, the iron horns, the two oracles, the slap, the prison, the disguise, the random bow, and the death at sunset. Kings closes with the return to Samaria and the dogs licking up the king's blood, which Chronicles does not include."
+    },
+    {
+      "id": "conn-2ch-05-002",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 22,
+      "startVerse": 41,
+      "endChapter": 22,
+      "endVerse": 50,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Targets 1 Kings 22:41–44 (the reign summary: thirty-five years old, twenty-five years, Azubah daughter of Shilhi) and 22:48–49 (the ships to Ophir, broken at Ezion-geber, and the refused second venture). Kings summarises Jehoshaphat's reign in ten verses where Chronicles gives four chapters, and tells the ships with different details."
+    },
+    {
+      "id": "conn-2ch-05-003",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 3,
+      "startVerse": 1,
+      "endChapter": 3,
+      "endVerse": 27,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "Targets 2 Kings 3:7–14 (Jehoshaphat joins Joram against Moab, and Elisha is found) and 3:16–24 (the water in the valley and the rout of Moab). After Ahab's death, Mesha of Moab rebels, and Jehoshaphat again answers \"I am as thou art\" to a king of Israel — the same words he used to Ahab — and again it is Jehoshaphat who asks for a prophet of the LORD. The campaign belongs to the 2 Kings record, not to this category."
+    },
+    {
+      "id": "conn-2ch-05-004",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 20,
+      "startVerse": 1,
+      "endChapter": 20,
+      "endVerse": 43,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "Targets 1 Kings 20:1–21 (the siege of Samaria and the noon rout) and 20:26–34 (Aphek and the \"brother\" covenant). The two Syrian wars are the record of Ahab as a war-king before Jehoshaphat ever visits him, and the three years without war that follow them are the breathing space in which the Ramoth-gilead campaign is planned."
+    },
+    {
+      "id": "conn-2ch-05-005",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 6,
+      "startVerse": 8,
+      "endChapter": 8,
+      "endVerse": 15,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "Targets 2 Kings 6:8–23 (Elisha and the Syrian bands) and 8:7–15 (Hazael's anointing). The Aramean wars in Elisha's days carry on the struggle for the lands east of the Jordan that Ramoth-gilead was fought over, and Hazael is the Aramean king whose wars frame the next generation."
+    },
+    {
+      "id": "conn-2ch-05-006",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 18,
+      "startVerse": 1,
+      "endChapter": 20,
+      "endVerse": 8,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "Targets 1 Chronicles 18:2 (David smites Moab, and the Moabites bring gifts) and 18:12–13 (Abishai slays the Edomites in the valley of salt, and David puts garrisons in Edom). David's wars are the background of Jehoshaphat's reign: the Moab, Edom, and Aram that David subdued and garrisoned are the peoples Jehoshaphat faces as neighbours, tributaries, and invaders."
+    },
+    {
+      "id": "conn-2ch-05-007",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 8,
+      "startVerse": 16,
+      "endChapter": 8,
+      "endVerse": 18,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Targets 2 Kings 8:18. Jehoram son of Jehoshaphat walks in the ways of the kings of Israel, as the house of Ahab had done, for he has married a daughter of Ahab. The marriage that sealed Jehoshaphat's affinity with Ahab is named here, in the next reign."
+    },
+    {
+      "id": "conn-2ch-05-008",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 9,
+      "startVerse": 26,
+      "endChapter": 9,
+      "endVerse": 28,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "Targets 1 Kings 9:26–28. Solomon builds a navy of ships at Ezion-geber, on the shore of the Red Sea, and sends them to Ophir for gold. Jehoshaphat's ships at the same port are an attempt to revive Solomon's trade, and they break as Solomon's did not."
+    },
+    {
+      "id": "conn-2ch-05-009",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 4,
+      "startVerse": 41,
+      "endChapter": 4,
+      "endVerse": 43,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets Deuteronomy 4:41–43. Moses sets apart three towns east of the Jordan as places where a person who killed someone accidentally could flee: Bezer for the Reubenites, Ramoth in Gilead for the Gadites, and Golan in Bashan for the Manassites. The fortress Ahab dies for was first a city of refuge."
+    },
+    {
+      "id": "conn-2ch-05-010",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 17,
+      "startVerse": 8,
+      "endChapter": 17,
+      "endVerse": 13,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets Deuteronomy 17:8–13. Cases too hard for the local courts — between blood and blood, plea and plea, stroke and stroke — are to be brought to the priests and the judge at the place the LORD chooses, and their sentence is to be obeyed. Jehoshaphat's Jerusalem court gives that provision its lasting structure."
+    },
+    {
+      "id": "conn-2ch-05-011",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 18,
+      "startVerse": 20,
+      "endChapter": 18,
+      "endVerse": 22,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets Deuteronomy 18:20–22. A prophet who presumes to speak in the LORD's name what he has not commanded must die, and if what a prophet proclaims does not take place, that is the thing which the LORD has not spoken. Micaiah stakes himself on exactly this test, and the four hundred fail it."
+    },
+    {
+      "id": "conn-2ch-05-012",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 33,
+      "startVerse": 17,
+      "endChapter": 33,
+      "endVerse": 17,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets Deuteronomy 33:17. Joseph's horns are the horns of a wild ox, with which he shall push the peoples together to the ends of the earth. Zedekiah's iron horns act out that blessing as a promise of victory over Syria."
+    },
+    {
+      "id": "conn-2ch-05-013",
+      "book": "Numbers",
+      "bookId": "numbers",
+      "startChapter": 27,
+      "startVerse": 17,
+      "endChapter": 27,
+      "endVerse": 17,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets Numbers 27:17. Moses prays that the LORD set a man over the congregation who may go out and come in before them, \"that the congregation of the LORD be not as sheep which have no shepherd.\" Micaiah's vision of Israel scattered as sheep without a shepherd echoes that prayer."
+    },
+    {
+      "id": "conn-2ch-05-014",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 25,
+      "startVerse": 1,
+      "endChapter": 25,
+      "endVerse": 3,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets 1 Chronicles 25:1–3. David sets apart the sons of Asaph, Heman, and Jeduthun for the ministry of prophesying with harps, lyres, and cymbals. Jahaziel, a Levite of the sons of Asaph, speaks by the Spirit in the congregation in the same tradition: the singer as prophet."
+    },
+    {
+      "id": "conn-2ch-05-015",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 5,
+      "startVerse": 12,
+      "endChapter": 5,
+      "endVerse": 14,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Targets 2 Chronicles 5:12–14. At the dedication of Solomon's temple the Levitical musicians stand east of the altar and praise the LORD with the words \"for he is good; for his mercy endureth for ever,\" and the cloud of the LORD's glory fills the temple. The singers before the army at Tekoa carry the same refrain into battle."
+    },
+    {
+      "id": "conn-2ch-05-016",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 6,
+      "startVerse": 28,
+      "endChapter": 6,
+      "endVerse": 30,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets 2 Chronicles 6:28–30. Solomon's prayer at the dedication asks that when famine, pestilence, or the sword comes, and the people pray toward the house, the LORD hear from heaven and forgive. Jehoshaphat's prayer in the temple appeals to that promise directly."
+    },
+    {
+      "id": "conn-2ch-05-017",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 2,
+      "startVerse": 4,
+      "endChapter": 2,
+      "endVerse": 19,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets Deuteronomy 2:4–5, 2:9, and 2:19. Israel is told not to meddle with the children of Esau in Seir, not to distress Moab, and not to distress the children of Ammon, for the LORD has given each of them their land. Jehoshaphat's prayer recalls that restraint and says these peoples now repay it by coming to cast Judah out."
+    },
+    {
+      "id": "conn-2ch-05-018",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 15,
+      "startVerse": 3,
+      "endChapter": 15,
+      "endVerse": 3,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets 2 Chronicles 15:3. Azariah son of Oded tells Asa that Israel was for a long season without the true God, \"and without a teaching priest, and without law.\" Jehoshaphat's teaching mission answers the need that verse names."
+    },
+    {
+      "id": "conn-2ch-05-019",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 16,
+      "startVerse": 7,
+      "endChapter": 16,
+      "endVerse": 10,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets 2 Chronicles 16:7–10. Hanani the seer rebukes Asa for relying on the king of Syria and not on the LORD, and Asa puts him in prison. Jehu son of Hanani rebukes Jehoshaphat for the same sin a generation later, and his father is the seer Asa imprisoned."
+    },
+    {
+      "id": "conn-2ch-05-020",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 1,
+      "startVerse": 16,
+      "endChapter": 1,
+      "endVerse": 17,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets Deuteronomy 1:16–17. Moses charges the judges to hear the causes between brethren, judge righteously between every man and his brother, not respect persons in judgment, and hear the small as well as the great, for the judgment is God's. Jehoshaphat's charge to his judges is the same charge in the king's own words."
+    },
+    {
+      "id": "conn-2ch-05-021",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 16,
+      "startVerse": 18,
+      "endChapter": 16,
+      "endVerse": 20,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets Deuteronomy 16:18–20. Judges and officers are to be made in all the gates; they shall not wrest judgment, nor respect persons, nor take a gift, for a gift blinds the eyes of the wise. The three prohibitions of Jehoshaphat's charge — no iniquity, no respect of persons, no taking of gifts — are these three in one verse."
+    },
+    {
+      "id": "conn-2ch-05-022",
+      "book": "Joel",
+      "bookId": "joel",
+      "startChapter": 3,
+      "startVerse": 2,
+      "endChapter": 3,
+      "endVerse": 12,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Targets Joel 3:2 and 3:12. The prophet speaks of the valley of Jehoshaphat as the place where the LORD will gather the nations and enter into judgment with them, and plays on the meaning of the name, \"the LORD judges.\" Some interpreters connect it with the king's victory in the valley of Berachah; whether the prophet had a particular site in mind is uncertain."
+    },
+    {
+      "id": "conn-2ch-05-023",
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "startChapter": 6,
+      "startVerse": 1,
+      "endChapter": 6,
+      "endVerse": 3,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Targets Isaiah 6:1–3. Isaiah sees the LORD sitting upon a throne, high and lifted up, with the seraphim above it crying, \"Holy, holy, holy, is the LORD of hosts.\" Micaiah's vision of the LORD enthroned among the host of heaven belongs with this scene, and with the one in Job."
+    },
+    {
+      "id": "conn-2ch-05-024",
+      "book": "Job",
+      "bookId": "job",
+      "startChapter": 1,
+      "startVerse": 6,
+      "endChapter": 1,
+      "endVerse": 12,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Targets Job 1:6–12. The sons of God come to present themselves before the LORD, and the accuser comes also among them, and the LORD asks him whence he comes. The heavenly court of Micaiah's vision — the LORD enthroned, the host standing on either hand, a spirit coming forward with a proposal — is the same courtroom shape."
+    },
+    {
+      "id": "conn-2ch-05-025",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 11,
+      "startVerse": 5,
+      "endChapter": 11,
+      "endVerse": 6,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets 2 Chronicles 11:5–6. Rehoboam builds Bethlehem, Etam, and Tekoa for defence, among the fortified cities of Judah. Tekoa guarded the eastern approaches to Jerusalem long before Jehoshaphat marched out to its wilderness."
+    },
+    {
+      "id": "conn-2ch-05-026",
+      "book": "Amos",
+      "bookId": "amos",
+      "startChapter": 1,
+      "startVerse": 1,
+      "endChapter": 1,
+      "endVerse": 1,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets Amos 1:1. The words of Amos, \"who was among the herdmen of Tekoa,\" in the days of Uzziah king of Judah and Jeroboam son of Joash king of Israel, two years before the earthquake. The town Jehoshaphat marches from is the home of the prophet Amos a century later."
+    },
+    {
+      "id": "conn-2ch-05-027",
+      "book": "Exodus",
+      "bookId": "exodus",
+      "startChapter": 15,
+      "startVerse": 1,
+      "endChapter": 15,
+      "endVerse": 21,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Targets Exodus 15:1–21. Moses and the children of Israel sing unto the LORD after the crossing of the sea, and Miriam takes a timbrel and leads the women in the dance. The song after deliverance is the pattern Jehoshaphat's singers follow — except that here the song comes before the victory, and the singing is the fighting."
+    },
+    {
+      "id": "conn-2ch-05-028",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 10,
+      "startVerse": 1,
+      "endChapter": 10,
+      "endVerse": 19,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "Targets 2 Samuel 10:1–5 (the embassy to Hanun insulted) and 10:6–14 (the double battle, Joab against the Arameans and Abishai against the Ammonites). The Ammonite war under David is the last time Ammon and Aram were fought together before Jehoshaphat's day, and the hiring of Aramean troops there is the pattern of the coalitions that follow."
+    },
+    {
+      "id": "conn-2ch-05-029",
+      "book": "Genesis",
+      "bookId": "genesis",
+      "startChapter": 19,
+      "startVerse": 30,
+      "endChapter": 19,
+      "endVerse": 38,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets Genesis 19:30–38. Lot's daughters conceive by their father in the cave near Zoar: the elder bears Moab, and the younger bears Ben-ammi, \"the father of the children of Ammon.\" Moab and Ammon are brother nations, and both are kin to Israel through Lot, Abraham's nephew."
+    },
+    {
+      "id": "conn-2ch-05-030",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 22,
+      "startVerse": 9,
+      "endChapter": 22,
+      "endVerse": 9,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "Targets 2 Chronicles 22:9. Ahaziah is found hiding in Samaria and put to death, and he is buried because he is the son of Jehoshaphat, \"who sought the LORD with all his heart.\" The grandson is honoured with burial for the grandfather's sake, the same grandfather Jehu rebuked."
+    },
+    {
+      "id": "conn-2ch-05-031",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 21,
+      "startVerse": 1,
+      "endChapter": 21,
+      "endVerse": 3,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "Targets 2 Chronicles 21:1–3. Jehoshaphat sleeps with his fathers and is buried with his fathers in the city of David, and Jehoram his son reigns in his stead, having received the kingdom as the firstborn, while his brothers receive gifts of silver, gold, and fortified cities. The succession the alliance was meant to secure ends in fratricide."
+    },
+    {
+      "id": "conn-2ch-05-032",
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "startChapter": 6,
+      "startVerse": 1,
+      "endChapter": 6,
+      "endVerse": 1,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets Jeremiah 6:1. \"Blow the trumpet in Tekoa, and set up a sign of fire in Bethhaccerem: for evil appeareth out of the north.\" A century and a half after Jehoshaphat, Tekoa is still the signal station on the eastern approaches, where the trumpet warns the countryside."
+    },
+    {
+      "id": "conn-2ch-05-033",
+      "book": "Psalms",
+      "bookId": "psalms",
+      "startChapter": 136,
+      "startVerse": 1,
+      "endChapter": 136,
+      "endVerse": 1,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Targets Psalm 136:1. \"O give thanks unto the LORD; for he is good: for his mercy endureth for ever.\" The psalm repeats that refrain after every line, and the singers before Jehoshaphat's army carry the same words — \"Praise the LORD; for his mercy endureth for ever\" — into the wilderness of Tekoa."
+    }
+  ],
+  "relatedEvents": [],
+  "sources": [
+    "source-mechon-mamre-2-chronicles-masoretic-text",
+    "source-biblicaltraining-jehoshaphat",
+    "source-biblicaltraining-levites",
+    "source-biblicaltraining-micaiah",
+    "source-biblicaltraining-jehu",
+    "source-biblicaltraining-ammonites",
+    "source-biblicaltraining-asaph",
+    "source-biblicaltraining-singers",
+    "source-biblicaltraining-tekoa",
+    "source-biblicaltraining-ramoth-gilead",
+    "source-mesha-stele"
+  ],
+  "review": {
+    "author": "Gnosis 2 Chronicles research handoff (AI-assisted)",
+    "reviewer": "Author-side preflight only; independent Muse QA pending",
+    "lastReviewed": "2026-12-03",
+    "checklistVersion": "standards-1.1-section-14",
+    "notes": "Proposed unpublished 2 Chronicles category; independent QA pending. Fifth 2 Chronicles category (S01 merged as 54df23a; S02 merged as 74e0346; S03 merged as adde63d; S04 merged as 50c50ea; the \"2-chronicles\" era-enum append already rides on main, so this PR adds no shared-file change). S05 sources[] carries eleven entries (all verified in the live registry, 489): 2CNN-S05-01 Mechon Mamre 2 Chronicles -> source-mechon-mamre-2-chronicles-masoretic-text (stored-KJV primary-text fold precedent, as S01–S04); source-biblicaltraining-jehoshaphat; source-biblicaltraining-levites; source-biblicaltraining-micaiah; source-biblicaltraining-jehu; source-biblicaltraining-ammonites; source-biblicaltraining-asaph; source-biblicaltraining-singers; source-biblicaltraining-tekoa; source-biblicaltraining-ramoth-gilead; source-mesha-stele (in via the appendix footnote in \"The valley of Berachah\", S01 precedent — it is not §9-cited). None is newly cited; the others were already cited on base (sources[]-field == union counts; mechon-mamre-2-chronicles-masoretic-text 4 (0 published + 4 in-review); biblicaltraining-jehoshaphat 1 published; biblicaltraining-levites 3 (2 published + 1 in-review); biblicaltraining-micaiah 1 published; biblicaltraining-jehu 1 published; biblicaltraining-ammonites 3 published; biblicaltraining-asaph 2 (1 published + 1 in-review); biblicaltraining-singers 3 (1 published + 2 in-review); biblicaltraining-tekoa 1 published; biblicaltraining-ramoth-gilead 3 published; mesha-stele 3 published). Excluded from sources[]: 2CNN-S05-02 (Dillard, 2 Chronicles, WBC 15) — needs-checking, not read, no claim rests on it. source-biblicaltraining-false-prophets — not-independently-verified in the registry; cited in the §9 Source IDs of claims 021 (debated) and 023 (established), but neither claim rests on it alone: 021 is debated and 023 is established on the primary text and the Micaiah article (the §10 cap sentence was aligned to this at Step 5, D-S05-6). Excluded by the section-location rule (cited only in §2/§4/§5/§6/§8 prose, §10, or §12, never in a §9 row or an appendix footnote): source-bible-odyssey-royal-succession. primaryScripture is narrowed to 18:1–20:37 per the approved proposal (span 2); chapter 17 (the teaching mission, the tribute, the army) sits in the range but outside the primary window. Claim 045's passage spans 2 Chr 17:6 and 20:33 and claim 048's spans 2 Chr 17:1 and 20:31 (cross-chapter comparisons within the range); claim 015's passage is 2 Chr 18:5–6 and 18:10–11. Connections 005 (2 Kings 6:8–8:15) and 006 (1 Chronicles 18:1–20:8) are multi-chapter targets; their notes already name the exact sub-ranges, so they are built verbatim with no appended sentence (S07 rule). Kings/Chronicles differences flagged, not harmonised: the divine name in the prophets' promise (Kings 22:6 reads Adonai where Chronicles 18:5 reads \"God will deliver it\"); the LORD's help of Jehoshaphat at 18:31, added by the Chronicler against Kings' plain account; Kings' close (the washing of the chariot, the dogs licking the blood) omitted by Chronicles; Imla against Imlah (18:7); the ships told with different details (2 Chr 20:35–37 against 1 Kgs 22:48–49 — the stages harmonisation is flagged, not adopted); the high places taken away (17:6) and not taken away (20:33) carried as the text gives them (claim 045, debated). No fall of Solomon imported (\"1 Kings 11\" appears nowhere in this category's content). Class A stored readings at 17:4 and 18:21 sit inside this category's range; the dossier uses the corrected KJV readings throughout (claims 002 and 020 carry the JPS confirmations verbatim after the Mechon Mamre clause), and no stored reading is quoted anywhere in this category (the 3:1 reading is outside the range and also never quoted). Evidence notes: the S05 dossier writes evidence cells with the tail after a period (\"; stored KJV read in full. BiblicalTraining, ...\"), normalised to the S01–S04 built form with \"; \" before the tail; \"Reuse:\" normalised to \"reuse:\" in evidence tails (claims 023, 047, 048, 049) per the S03 precedent; claim 036's evidence carries the Asaph article's wording verbatim (the D-S05-3 Evidence-cell occurrence — the cleared class, not re-flagged; the §4 prose site was fixed at Step 5 to the stored KJV wording). Second-reader D-S05 items verified applied in the accepted dossier: D-S05-1 (HIGH, the Deut 33:17 sites now carry the KJV wording \"push the people together to the ends of the earth\" in §4 and claim 015), D-S05-2 (HIGH, the 1 Chr 25:7 site now reads \"instructed in the songs of the LORD\"), D-S05-3 (HIGH, the §4 2 Chr 20:14 site now reads \"a Levite of the sons of Asaph\"; the claim 036 Evidence-cell occurrence is the cleared class and stays), D-S05-4 (LOW, the Appendix Overview now quotes the stored word order \"had the book of the law of the LORD with them\"), D-S05-5 (LOW, the internal \"dossier\" clause is gone from the Appendix — Ancient World 1360 → 1355), D-S05-6 (LOW, the §10 cap sentence now matches §12 and claim 023's assessment). Five claim texts carry \"see §\" pointers (002 and 020 → §3; 021 and 045 → §8; 047 → §5), dossier verbatim — acceptable per QA's S01 judgment, not a defect; a lane-wide strip belongs at publication readiness. No licensed-translation text anywhere in this category. No editorialOverride."
+  }
+}
