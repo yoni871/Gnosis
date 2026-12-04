@@ -1,28 +1,25 @@
-// Tests for the same-origin /api proxies added by the D1 fix
-// (frontend/api/bible/*, books, translations, commentaries, search, notes,
-// bookmarks, highlights, original-language, reading-state).
+// Tests for the consolidated same-origin /api proxy
+// (frontend/api/[...path].js), which replaces the 14 per-prefix route
+// files added by PR #406 with a single catch-all so the frontend Preview
+// deployment fits Vercel's Hobby-plan limit of 12 Serverless Functions
+// (7 auth + this 1 = 8).
 //
 // Mirrors frontend/src/server/apiAuthProxy.test.js: the browser calls the
-// frontend's own /api/* (same origin) and each function forwards the
+// frontend's own /api/* (same origin) and the function forwards the
 // request to the Express API via the shared helper in
 // frontend/api/auth/_proxy.js. Every forwarding assertion pins the exact
 // upstream URL so a routing regression (Vercel 404, trailing slash,
 // dropped query string) fails loudly here instead of in the browser.
+//
+// The auth-delegation tests prove the defensive guard: if this catch-all
+// ever sees an /api/auth/* request (Vercel routes those to the more
+// specific frontend/api/auth/[...path].js instead), it delegates to the
+// auth handler, so the behaviour is byte-identical to the auth function.
+import { readdirSync, statSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { dirname, join, relative, sep } from 'node:path';
 import { afterEach, beforeEach, describe, expect, test, vi } from 'vitest';
-import bibleHandler from '../../api/bible/[...path].js';
-import booksHandler from '../../api/books.js';
-import booksCatchAllHandler from '../../api/books/[...path].js';
-import translationsHandler from '../../api/translations.js';
-import commentariesHandler from '../../api/commentaries.js';
-import searchHandler from '../../api/search/[...path].js';
-import notesHandler from '../../api/notes.js';
-import notesCatchAllHandler from '../../api/notes/[...path].js';
-import bookmarksHandler from '../../api/bookmarks.js';
-import bookmarksCatchAllHandler from '../../api/bookmarks/[...path].js';
-import highlightsHandler from '../../api/highlights.js';
-import highlightsCatchAllHandler from '../../api/highlights/[...path].js';
-import originalLanguageHandler from '../../api/original-language/[...path].js';
-import readingStateHandler from '../../api/reading-state.js';
+import catchAllHandler from '../../api/[...path].js';
 import { subPathFor } from '../../api/auth/_proxy.js';
 
 function mockReq({ url, method = 'GET', headers = {}, body = '' }) {
@@ -66,42 +63,44 @@ afterEach(() => {
     vi.unstubAllEnvs();
 });
 
-// One forwarding case per route file (all 14), each pinning the exact
-// upstream URL — including bare paths with no trailing slash and query
-// strings carried through.
+// One forwarding case per route the 14 deleted files served (all 14),
+// each pinning the exact upstream URL — including bare paths with no
+// trailing slash and query strings carried through. The handler is the
+// catch-all for every case now; the expected URLs are unchanged from
+// the per-prefix files.
 const FORWARD_CASES = [
-    // [name, handler, method, url, expected upstream URL, body]
-    ['bible chapter', bibleHandler, 'GET', '/api/bible/Genesis/1/ESV', 'https://api.example.invalid/api/bible/Genesis/1/ESV', ''],
-    ['books list (bare)', booksHandler, 'GET', '/api/books', 'https://api.example.invalid/api/books', ''],
-    ['book chapters', booksCatchAllHandler, 'GET', '/api/books/Genesis/chapters', 'https://api.example.invalid/api/books/Genesis/chapters', ''],
-    ['chapter commentaries with query', booksCatchAllHandler, 'GET', '/api/books/Genesis/chapters/1/commentaries?commentaryId=abc', 'https://api.example.invalid/api/books/Genesis/chapters/1/commentaries?commentaryId=abc', ''],
-    ['translations (bare)', translationsHandler, 'GET', '/api/translations', 'https://api.example.invalid/api/translations', ''],
-    ['commentaries (bare)', commentariesHandler, 'GET', '/api/commentaries', 'https://api.example.invalid/api/commentaries', ''],
-    ['search with query', searchHandler, 'GET', '/api/search/bible?q=grace', 'https://api.example.invalid/api/search/bible?q=grace', ''],
-    ['notes list with query', notesHandler, 'GET', '/api/notes?limit=20', 'https://api.example.invalid/api/notes?limit=20', ''],
-    ['notes create', notesHandler, 'POST', '/api/notes', 'https://api.example.invalid/api/notes', '{"text":"a note"}'],
-    ['notes update', notesCatchAllHandler, 'PATCH', '/api/notes/42', 'https://api.example.invalid/api/notes/42', '{"text":"edited"}'],
-    ['notes delete', notesCatchAllHandler, 'DELETE', '/api/notes/42', 'https://api.example.invalid/api/notes/42', ''],
-    ['bookmarks create', bookmarksHandler, 'POST', '/api/bookmarks', 'https://api.example.invalid/api/bookmarks', '{"bookId":"Genesis"}'],
-    ['bookmarks update', bookmarksCatchAllHandler, 'PUT', '/api/bookmarks/7', 'https://api.example.invalid/api/bookmarks/7', '{"chapter":1}'],
-    ['bookmarks delete', bookmarksCatchAllHandler, 'DELETE', '/api/bookmarks/7', 'https://api.example.invalid/api/bookmarks/7', ''],
-    ['highlights list', highlightsHandler, 'GET', '/api/highlights?limit=50', 'https://api.example.invalid/api/highlights?limit=50', ''],
-    ['highlights create', highlightsHandler, 'POST', '/api/highlights', 'https://api.example.invalid/api/highlights', '{"passage":"Genesis 1:1"}'],
-    ['highlights passage delete', highlightsCatchAllHandler, 'DELETE', '/api/highlights/passage', 'https://api.example.invalid/api/highlights/passage', ''],
-    ['original-language chapter with query', originalLanguageHandler, 'GET', '/api/original-language/Genesis/1?startVerse=1&endVerse=3', 'https://api.example.invalid/api/original-language/Genesis/1?startVerse=1&endVerse=3', ''],
-    ['original-language word', originalLanguageHandler, 'GET', '/api/original-language/words/123', 'https://api.example.invalid/api/original-language/words/123', ''],
-    ['original-language lemma occurrences', originalLanguageHandler, 'GET', '/api/original-language/lemmas/H1234/occurrences?match=exact&limit=10&offset=0', 'https://api.example.invalid/api/original-language/lemmas/H1234/occurrences?match=exact&limit=10&offset=0', ''],
-    ['reading-state read', readingStateHandler, 'GET', '/api/reading-state', 'https://api.example.invalid/api/reading-state', ''],
-    ['reading-state write', readingStateHandler, 'PUT', '/api/reading-state', 'https://api.example.invalid/api/reading-state', '{"bookId":"Genesis","chapter":1}'],
+    // [name, method, url, expected upstream URL, body]
+    ['bible chapter', 'GET', '/api/bible/Genesis/1/ESV', 'https://api.example.invalid/api/bible/Genesis/1/ESV', ''],
+    ['books list (bare)', 'GET', '/api/books', 'https://api.example.invalid/api/books', ''],
+    ['book chapters', 'GET', '/api/books/Genesis/chapters', 'https://api.example.invalid/api/books/Genesis/chapters', ''],
+    ['chapter commentaries with query', 'GET', '/api/books/Genesis/chapters/1/commentaries?commentaryId=abc', 'https://api.example.invalid/api/books/Genesis/chapters/1/commentaries?commentaryId=abc', ''],
+    ['translations (bare)', 'GET', '/api/translations', 'https://api.example.invalid/api/translations', ''],
+    ['commentaries (bare)', 'GET', '/api/commentaries', 'https://api.example.invalid/api/commentaries', ''],
+    ['search with query', 'GET', '/api/search/bible?q=grace', 'https://api.example.invalid/api/search/bible?q=grace', ''],
+    ['notes list with query', 'GET', '/api/notes?limit=20', 'https://api.example.invalid/api/notes?limit=20', ''],
+    ['notes create', 'POST', '/api/notes', 'https://api.example.invalid/api/notes', '{"text":"a note"}'],
+    ['notes update', 'PATCH', '/api/notes/42', 'https://api.example.invalid/api/notes/42', '{"text":"edited"}'],
+    ['notes delete', 'DELETE', '/api/notes/42', 'https://api.example.invalid/api/notes/42', ''],
+    ['bookmarks create', 'POST', '/api/bookmarks', 'https://api.example.invalid/api/bookmarks', '{"bookId":"Genesis"}'],
+    ['bookmarks update', 'PUT', '/api/bookmarks/7', 'https://api.example.invalid/api/bookmarks/7', '{"chapter":1}'],
+    ['bookmarks delete', 'DELETE', '/api/bookmarks/7', 'https://api.example.invalid/api/bookmarks/7', ''],
+    ['highlights list', 'GET', '/api/highlights?limit=50', 'https://api.example.invalid/api/highlights?limit=50', ''],
+    ['highlights create', 'POST', '/api/highlights', 'https://api.example.invalid/api/highlights', '{"passage":"Genesis 1:1"}'],
+    ['highlights passage delete', 'DELETE', '/api/highlights/passage', 'https://api.example.invalid/api/highlights/passage', ''],
+    ['original-language chapter with query', 'GET', '/api/original-language/Genesis/1?startVerse=1&endVerse=3', 'https://api.example.invalid/api/original-language/Genesis/1?startVerse=1&endVerse=3', ''],
+    ['original-language word', 'GET', '/api/original-language/words/123', 'https://api.example.invalid/api/original-language/words/123', ''],
+    ['original-language lemma occurrences', 'GET', '/api/original-language/lemmas/H1234/occurrences?match=exact&limit=10&offset=0', 'https://api.example.invalid/api/original-language/lemmas/H1234/occurrences?match=exact&limit=10&offset=0', ''],
+    ['reading-state read', 'GET', '/api/reading-state', 'https://api.example.invalid/api/reading-state', ''],
+    ['reading-state write', 'PUT', '/api/reading-state', 'https://api.example.invalid/api/reading-state', '{"bookId":"Genesis","chapter":1}'],
 ];
 
-describe.each(FORWARD_CASES)('%s forwards to the right upstream URL', (_name, handler, method, url, expected, body) => {
+describe.each(FORWARD_CASES)('%s forwards to the right upstream URL', (_name, method, url, expected, body) => {
     test('forwards method, headers, query, and body', async () => {
         const fetchMock = vi.fn().mockResolvedValue(upstreamResponse({ ok: true }));
         vi.stubGlobal('fetch', fetchMock);
 
         const res = mockRes();
-        await handler(mockReq({ url, method, headers: { 'content-type': 'application/json', authorization: 'Bearer <redacted>' }, body }), res);
+        await catchAllHandler(mockReq({ url, method, headers: { 'content-type': 'application/json', authorization: 'Bearer <redacted>' }, body }), res);
 
         expect(fetchMock).toHaveBeenCalledTimes(1);
         expect(fetchMock.mock.calls[0][0]).toBe(expected);
@@ -124,7 +123,7 @@ test('GNOSIS_API_BASE_URL takes precedence over VITE_API_URL', async () => {
     const fetchMock = vi.fn().mockResolvedValue(upstreamResponse({ ok: true }));
     vi.stubGlobal('fetch', fetchMock);
 
-    await bibleHandler(mockReq({ url: '/api/bible/Genesis/1/ESV' }), mockRes());
+    await catchAllHandler(mockReq({ url: '/api/bible/Genesis/1/ESV' }), mockRes());
     expect(fetchMock.mock.calls[0][0]).toBe('https://backend.example.invalid/api/bible/Genesis/1/ESV');
 });
 
@@ -132,7 +131,7 @@ test('hop-by-hop headers and Host are not forwarded upstream', async () => {
     const fetchMock = vi.fn().mockResolvedValue(upstreamResponse({ ok: true }));
     vi.stubGlobal('fetch', fetchMock);
 
-    await bibleHandler(mockReq({
+    await catchAllHandler(mockReq({
         url: '/api/bible/Genesis/1/ESV',
         headers: {
             connection: 'keep-alive',
@@ -157,7 +156,7 @@ test('upstream status, headers, and body pass through unchanged', async () => {
     vi.stubGlobal('fetch', fetchMock);
 
     const res = mockRes();
-    await booksHandler(mockReq({ url: '/api/books' }), res);
+    await catchAllHandler(mockReq({ url: '/api/books' }), res);
     expect(res.statusCode).toBe(200);
     expect(res.headers['cache-control']).toBe('public, max-age=3600');
     expect(JSON.parse(res.body.toString())).toEqual([{ book: 'Genesis' }]);
@@ -174,11 +173,102 @@ test('multiple Set-Cookie headers pass through intact', async () => {
     vi.stubGlobal('fetch', vi.fn().mockResolvedValue(upstream));
 
     const res = mockRes();
-    await bibleHandler(mockReq({ url: '/api/bible/Genesis/1/ESV' }), res);
+    await catchAllHandler(mockReq({ url: '/api/bible/Genesis/1/ESV' }), res);
     expect(res.headers['Set-Cookie']).toEqual([
         'gnosisRefresh=abc; Path=/api/auth; HttpOnly; SameSite=Strict',
         'other=1; Path=/',
     ]);
+});
+
+describe('auth delegation (defensive guard)', () => {
+    test('login via the catch-all forwards to the auth endpoint with its body', async () => {
+        const fetchMock = vi.fn().mockResolvedValue(upstreamResponse({ token: 'new-access' }));
+        vi.stubGlobal('fetch', fetchMock);
+
+        const body = JSON.stringify({ email: 'reader@example.invalid', password: 'synthetic-password' });
+        await catchAllHandler(mockReq({
+            url: '/api/auth/login',
+            method: 'POST',
+            headers: { 'content-type': 'application/json', 'x-gnosis-session': '1' },
+            body,
+        }), mockRes());
+
+        expect(fetchMock.mock.calls[0][0]).toBe('https://api.example.invalid/api/auth/login');
+        expect(fetchMock.mock.calls[0][1].body.toString()).toBe(body);
+        expect(fetchMock.mock.calls[0][1].headers['content-type']).toBe('application/json');
+    });
+
+    test('profile via the catch-all forwards the bearer <redacted> with no body', async () => {
+        const fetchMock = vi.fn().mockResolvedValue(upstreamResponse({ id: 12 }));
+        vi.stubGlobal('fetch', fetchMock);
+
+        const res = mockRes();
+        await catchAllHandler(mockReq({
+            url: '/api/auth/profile',
+            method: 'GET',
+            headers: { authorization: 'Bearer <redacted>' },
+        }), res);
+
+        expect(fetchMock.mock.calls[0][0]).toBe('https://api.example.invalid/api/auth/profile');
+        expect(fetchMock.mock.calls[0][1].method).toBe('GET');
+        expect(fetchMock.mock.calls[0][1].headers.authorization).toBe('Bearer <redacted>');
+        expect(fetchMock.mock.calls[0][1].body).toBeUndefined();
+        expect(res.statusCode).toBe(200);
+    });
+
+    test('MFA status via the catch-all forwards to the MFA endpoint', async () => {
+        const fetchMock = vi.fn().mockResolvedValue(upstreamResponse({ enrolled: false }));
+        vi.stubGlobal('fetch', fetchMock);
+
+        await catchAllHandler(mockReq({
+            url: '/api/auth/mfa/status',
+            method: 'GET',
+            headers: { authorization: 'Bearer <redacted>' },
+        }), mockRes());
+
+        expect(fetchMock.mock.calls[0][0]).toBe('https://api.example.invalid/api/auth/mfa/status');
+    });
+
+    test('refresh via the catch-all forwards the cookie and passes the Set-Cookie through', async () => {
+        const fetchMock = vi.fn().mockResolvedValue(upstreamResponse(
+            { token: 'renewed' },
+            { headers: { 'Set-Cookie': 'gnosisRefresh=abc; Path=/api/auth; HttpOnly; Secure; SameSite=Strict' } },
+        ));
+        vi.stubGlobal('fetch', fetchMock);
+
+        const res = mockRes();
+        await catchAllHandler(mockReq({
+            url: '/api/auth/refresh',
+            method: 'POST',
+            headers: {
+                cookie: 'gnosisRefresh=abc',
+                'x-gnosis-session': '1',
+                origin: 'https://frontend.example.invalid',
+                'x-forwarded-for': '203.0.113.7',
+                'content-type': 'application/json',
+            },
+            body: '{}',
+        }), res);
+
+        expect(fetchMock.mock.calls[0][0]).toBe('https://api.example.invalid/api/auth/refresh');
+        const init = fetchMock.mock.calls[0][1];
+        expect(init.headers.cookie).toBe('gnosisRefresh=abc');
+        expect(init.headers['x-gnosis-session']).toBe('1');
+        expect(res.statusCode).toBe(200);
+        expect(JSON.parse(res.body.toString())).toEqual({ token: 'renewed' });
+        expect(res.headers['Set-Cookie']).toEqual([
+            'gnosisRefresh=abc; Path=/api/auth; HttpOnly; Secure; SameSite=Strict',
+        ]);
+    });
+
+    test('an unreachable auth backend via the catch-all returns the auth 502 message', async () => {
+        vi.stubGlobal('fetch', vi.fn().mockRejectedValue(new Error('connect ECONNREFUSED')));
+
+        const res = mockRes();
+        await catchAllHandler(mockReq({ url: '/api/auth/refresh', method: 'POST', body: '{}' }), res);
+        expect(res.statusCode).toBe(502);
+        expect(JSON.parse(res.body.toString())).toEqual({ error: 'Authentication service unavailable.' });
+    });
 });
 
 test('a path escaping /api/bible is not proxied', async () => {
@@ -186,10 +276,21 @@ test('a path escaping /api/bible is not proxied', async () => {
     vi.stubGlobal('fetch', fetchMock);
 
     const res = mockRes();
-    await bibleHandler(mockReq({ url: '/api/bible/../../auth/login' }), res);
+    await catchAllHandler(mockReq({ url: '/api/bible/../../auth/login' }), res);
     expect(fetchMock).not.toHaveBeenCalled();
     expect(res.statusCode).toBe(502);
     expect(JSON.parse(res.body.toString())).toEqual({ error: 'Service unavailable.' });
+});
+
+test('a path escaping /api/auth is not proxied', async () => {
+    const fetchMock = vi.fn();
+    vi.stubGlobal('fetch', fetchMock);
+
+    const res = mockRes();
+    await catchAllHandler(mockReq({ url: '/api/auth/../bible/Genesis/1/ESV' }), res);
+    expect(fetchMock).not.toHaveBeenCalled();
+    expect(res.statusCode).toBe(502);
+    expect(JSON.parse(res.body.toString())).toEqual({ error: 'Authentication service unavailable.' });
 });
 
 test('no backend origin configured returns 502 without calling fetch', async () => {
@@ -198,7 +299,7 @@ test('no backend origin configured returns 502 without calling fetch', async () 
     vi.stubGlobal('fetch', fetchMock);
 
     const res = mockRes();
-    await bibleHandler(mockReq({ url: '/api/bible/Genesis/1/ESV' }), res);
+    await catchAllHandler(mockReq({ url: '/api/bible/Genesis/1/ESV' }), res);
     expect(fetchMock).not.toHaveBeenCalled();
     expect(res.statusCode).toBe(502);
     expect(JSON.parse(res.body.toString())).toEqual({ error: 'Service unavailable.' });
@@ -208,9 +309,31 @@ test('an unreachable backend returns JSON 502, not a plain-text page', async () 
     vi.stubGlobal('fetch', vi.fn().mockRejectedValue(new Error('connect ECONNREFUSED')));
 
     const res = mockRes();
-    await bibleHandler(mockReq({ url: '/api/bible/Genesis/1/ESV' }), res);
+    await catchAllHandler(mockReq({ url: '/api/bible/Genesis/1/ESV' }), res);
     expect(res.statusCode).toBe(502);
     expect(JSON.parse(res.body.toString())).toEqual({ error: 'Service unavailable.' });
+});
+
+test('an unknown /api prefix returns the backend JSON 404 without calling fetch', async () => {
+    const fetchMock = vi.fn();
+    vi.stubGlobal('fetch', fetchMock);
+
+    const res = mockRes();
+    await catchAllHandler(mockReq({ url: '/api/unknown' }), res);
+    expect(fetchMock).not.toHaveBeenCalled();
+    expect(res.statusCode).toBe(404);
+    expect(JSON.parse(res.body.toString())).toEqual({ error: 'Not found.', code: 'NOT_FOUND' });
+});
+
+test('bare /api returns the backend JSON 404 without calling fetch', async () => {
+    const fetchMock = vi.fn();
+    vi.stubGlobal('fetch', fetchMock);
+
+    const res = mockRes();
+    await catchAllHandler(mockReq({ url: '/api' }), res);
+    expect(fetchMock).not.toHaveBeenCalled();
+    expect(res.statusCode).toBe(404);
+    expect(JSON.parse(res.body.toString())).toEqual({ error: 'Not found.', code: 'NOT_FOUND' });
 });
 
 describe('subPathFor', () => {
@@ -219,7 +342,7 @@ describe('subPathFor', () => {
         expect(subPathFor('books', '/api/books/Genesis/chapters')).toBe('Genesis/chapters');
     });
 
-    test('returns null for a bare path (handled by the bare route file)', () => {
+    test('returns null for a bare path (handled by the empty sub-path)', () => {
         expect(subPathFor('books', '/api/books')).toBeNull();
     });
 
@@ -229,5 +352,44 @@ describe('subPathFor', () => {
 
     test('returns null for a traversal attempt', () => {
         expect(subPathFor('bible', '/api/bible/../../auth/login')).toBeNull();
+    });
+});
+
+describe('Serverless Function count (Hobby-plan limit: 12)', () => {
+    function listFunctionFiles(dir, root = dir, out = []) {
+        for (const entry of readdirSync(dir)) {
+            const full = join(dir, entry);
+            if (statSync(full).isDirectory()) {
+                listFunctionFiles(full, root, out);
+            } else if (entry.endsWith('.js') && !entry.startsWith('_')) {
+                out.push(relative(root, full).split(sep).join('/'));
+            }
+        }
+        return out.sort();
+    }
+
+    test('frontend/api holds at most 12 Serverless Functions', () => {
+        // Resolve frontend/api from this test file's own path. Do NOT use
+        // `new URL('../../api', import.meta.url)`: under the repo's vitest
+        // config (jsdom) Vite rewrites that pattern so the base becomes
+        // the dev-server origin (http://localhost:3000), and
+        // fileURLToPath then throws "The URL must be of scheme file"
+        // (CI, "Frontend tests and build", PR #412). Bare import.meta.url
+        // is a file: URL, so dirname() navigation works in both the
+        // standalone proxy-suite run and the full-suite run.
+        const apiDir = join(dirname(fileURLToPath(import.meta.url)), '..', '..', 'api');
+        const functions = listFunctionFiles(apiDir);
+        // The exact expected set: the 7 auth functions plus this catch-all.
+        expect(functions).toEqual([
+            '[...path].js',
+            'auth/[...path].js',
+            'auth/mfa/disable.js',
+            'auth/mfa/enroll.js',
+            'auth/mfa/enroll/confirm.js',
+            'auth/mfa/recovery-codes/regenerate.js',
+            'auth/mfa/status.js',
+            'auth/mfa/verify.js',
+        ]);
+        expect(functions.length).toBeLessThanOrEqual(12);
     });
 });
