@@ -1,0 +1,621 @@
+{
+  "id": "category-2-chronicles-abijahs-war-and-asas-reign",
+  "title": "Abijah's War and Asa's Reign",
+  "category": "category",
+  "orphan": true,
+  "era": "2-chronicles",
+  "status": "in-review",
+  "primaryScripture": {
+    "book": "2 Chronicles",
+    "bookId": "2-chronicles",
+    "startChapter": 14,
+    "startVerse": 1,
+    "endChapter": 16,
+    "endVerse": 14
+  },
+  "fullRange": {
+    "book": "2 Chronicles",
+    "bookId": "2-chronicles",
+    "startChapter": 13,
+    "startVerse": 1,
+    "endChapter": 16,
+    "endVerse": 14
+  },
+  "date": {
+    "type": "unknown",
+    "label": "Undated 2 Chronicles narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "locations": [],
+  "topics": [],
+  "claims": [
+    {
+      "id": "clm-2ch-04-001",
+      "claim": "In the eighteenth year of king Jeroboam, Abijah begins to reign over Judah; he reigns three years in Jerusalem. His mother's name is Michaiah, the daughter of Uriel of Gibeah. There is war between Abijah and Jeroboam.",
+      "evidence": "Stored KJV text, 2 Chr 13:1–2, read in full; Mechon Mamre, 2 Chronicles 13 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-002",
+      "claim": "Abijah sets the battle in array with 400,000 chosen men, valiant men of war; Jeroboam sets the battle against him with 800,000 chosen men, mighty men of valour. These are the Chronicler's own numbers: Kings has no parallel for Abijah's war and gives no figures for it.",
+      "evidence": "Stored KJV text, 2 Chr 13:3, read in full; Mechon Mamre, 2 Chronicles 13 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-003",
+      "claim": "Abijah stands upon mount Zemaraim, in mount Ephraim, and says: \"Ought ye not to know that the LORD God of Israel gave the kingdom over Israel to David for ever, even to him and to his sons by a covenant of salt?\" The Hebrew phrase is *bĕrît melaḥ*; the full phrase occurs only here and in Numbers 18:19, and in both places the context stresses permanence.",
+      "evidence": "Stored KJV text, 2 Chr 13:4–5, read in full; Mechon Mamre, 2 Chronicles 13 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Covenant of Salt,\" read in full: the phrase occurs twice, Num 18:19 and 2 Chr 13:5, and \"in both places where the full expression appears the context stresses permanence.\"",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-004",
+      "claim": "Jeroboam son of Nebat, the servant of Solomon son of David, has rebelled against his lord; vain men, the children of Belial, gathered to him and strengthened themselves against Rehoboam when he was young and tenderhearted. Judah's enemies are a great multitude, and with them are golden calves, which Jeroboam made for gods.",
+      "evidence": "Stored KJV text, 2 Chr 13:6–8, read in full; Mechon Mamre, 2 Chronicles 13 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jeroboam,\" read in part (lines 0–147 of 290): the calves at Bethel and Dan, \"Here are your gods, Israel, who brought you up out of Egypt.\"",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-005",
+      "claim": "The north has cast out the priests of the LORD, the sons of Aaron, and the Levites, and has made priests after the manner of the nations of other lands, so that whoever comes to consecrate himself with a young bullock and seven rams may be a priest of them that are no gods.",
+      "evidence": "Stored KJV text, 2 Chr 13:9, read in full; Mechon Mamre, 2 Chronicles 13 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jeroboam,\" read in part (lines 0–147 of 290): Jeroboam \"appointed priests from all sorts of people who were not Levites,\" and the priests and Levites moved to Judah because Jeroboam had rejected them.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-006",
+      "claim": "As for Judah, the LORD is their God, and they have not forsaken him; the priests who minister unto the LORD are the sons of Aaron, and the Levites wait upon their business. They burn burnt sacrifices and sweet incense every morning and every evening, set the shewbread in order upon the pure table, and light the candlestick of gold with its lamps every evening, for they keep the charge of the LORD their God.",
+      "evidence": "Stored KJV text, 2 Chr 13:10–11, read in full; Mechon Mamre, 2 Chronicles 13 (Hebrew with JPS 1917 English), read in full live 2026-11-30; Bible Odyssey, \"Priests and Levites,\" verified (registry); not re-read in this dossier — cited only for the priest/Levite distinction already on file.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-007",
+      "claim": "\"God himself is with us for our captain, and his priests with sounding trumpets to cry alarm against you. O children of Israel, fight ye not against the LORD God of your fathers; for ye shall not prosper.\"",
+      "evidence": "Stored KJV text, 2 Chr 13:12, read in full; Mechon Mamre, 2 Chronicles 13 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-008",
+      "claim": "Jeroboam causes an ambush to come about behind Judah, so the battle is before and behind. Judah cries unto the LORD, the priests sound the trumpets, and the men of Judah give a shout; as they shout, God smites Jeroboam and all Israel before Abijah and Judah, and the children of Israel flee, delivered into Judah's hand.",
+      "evidence": "Stored KJV text, 2 Chr 13:13–16, read in full; Mechon Mamre, 2 Chronicles 13 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-009",
+      "claim": "Abijah and his people slay them with a great slaughter: 500,000 chosen men fall slain. The children of Israel are brought under at that time, and the children of Judah prevail, \"because they relied upon the LORD God of their fathers.\" The 500,000 is the Chronicler's own number, with no Kings parallel.",
+      "evidence": "Stored KJV text, 2 Chr 13:17–18, read in full; Mechon Mamre, 2 Chronicles 13 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-010",
+      "claim": "Abijah pursues Jeroboam and takes cities from him: Bethel with the towns thereof, Jeshanah with the towns thereof, and Ephrain with the towns thereof. The KJV and the JPS 1917 both read \"Ephrain\" here.",
+      "evidence": "Stored KJV text, 2 Chr 13:19, read in full; Mechon Mamre, 2 Chronicles 13 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (JPS 13:19 reads \"Ephrain\")",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-011",
+      "claim": "Jeroboam does not recover strength again in the days of Abijah, \"and the LORD struck him, and he died.\" This sits in tension with Kings, which dates Asa's accession to Jeroboam's twentieth year (1 Kgs 15:9) — Jeroboam in fact outlived Abijah. Whether the verse reports a death in Abijah's days, a stroke from which he never recovered, or a theological verdict rather than a dated event, the text does not say.",
+      "evidence": "Stored KJV text, 2 Chr 13:20, read in full; Mechon Mamre, 2 Chronicles 13 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jeroboam,\" read in part (lines 0–147 of 290): \"Jeroboam in fact outlived Abijah. Abijah's son Asa came to the throne of Judah in Jeroboam's twentieth year.\"",
+      "assessment": "debated"
+    },
+    {
+      "id": "clm-2ch-04-012",
+      "claim": "Abijah waxes mighty, marries fourteen wives, and begets twenty-two sons and sixteen daughters. The rest of his acts, his ways, and his sayings are written in the story of the prophet Iddo (Hebrew *midrash*). Iddo is the book's own named source for this reign, as for Solomon (9:29) and Rehoboam (12:15).",
+      "evidence": "Stored KJV text, 2 Chr 13:21–22, read in full; Mechon Mamre, 2 Chronicles 13 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (JPS 13:22: \"written in the story of the prophet Iddo\")",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-013",
+      "claim": "Abijah sleeps with his fathers and is buried in the city of David; Asa his son reigns in his stead. In his days the land is quiet ten years. In the Masoretic numbering this verse is 13:23 (MT ch. 13 = 23 verses, ch. 14 = 14); the KJV numbering used here puts it at 14:1.",
+      "evidence": "Stored KJV text, 2 Chr 14:1, read in full; Mechon Mamre, 2 Chronicles 14 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (ch. 13 has 23 verses, ch. 14 has 14, confirming the seam); KJV verification report (the 14:1 = MT 13:23 seam, verified against Mechon Mamre and Sefaria).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-014",
+      "claim": "Asa does that which is good and right in the eyes of the LORD his God: he takes away the altars of the strange gods, and the high places, and breaks down the images, and cuts down the groves; he commands Judah to seek the LORD God of their fathers, and to do the law and the commandment; he takes away the high places and the images out of all the cities of Judah, and the kingdom is quiet before him.",
+      "evidence": "Stored KJV text, 2 Chr 14:2–5, read in full; Mechon Mamre, 2 Chronicles 14 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-015",
+      "claim": "Asa builds fenced cities in Judah, for the land has rest and he has no war in those years, because the LORD has given him rest. He bids Judah build the cities with walls and towers, gates and bars, while the land is yet before them, because they have sought the LORD their God; so they build and prosper.",
+      "evidence": "Stored KJV text, 2 Chr 14:6–7, read in full; Mechon Mamre, 2 Chronicles 14 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-016",
+      "claim": "Asa has an army of 300,000 men out of Judah bearing targets and spears, and 280,000 out of Benjamin bearing shields and drawing bows — all mighty men of valour. These are the text's numbers, carried as given.",
+      "evidence": "Stored KJV text, 2 Chr 14:8, read in full; Mechon Mamre, 2 Chronicles 14 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-017",
+      "claim": "Zerah the Ethiopian comes out against them with a host of a thousand thousand and 300 chariots, and comes unto Mareshah. Asa goes out against him, and they set the battle in array in the valley of Zephathah at Mareshah.",
+      "evidence": "Stored KJV text, 2 Chr 14:9–10, read in full; Mechon Mamre, 2 Chronicles 14 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (JPS 14:8, MT numbering; KJV 14:9: \"Zerah the Ethiopian with an army of a thousand thousand, and three hundred chariots\"); BiblicalTraining, \"Mareshah,\" read in full: Zerah \"came as far as Mareshah, and Asa drew up his forces against him in the Valley of Zephathah near the town.\"",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-018",
+      "claim": "Who Zerah the Ethiopian was is not settled: the traditional view identified him with Usarkon I or Usarkon II of Egypt's Twenty-second Dynasty, but most scholars do not identify Zerah with Usarkon II, and more recent scholars consider he may have been a military commander under Osorkon I rather than a Pharaoh; Albright suggested a governor of a Cushite colony established by Shishak. The text calls him Zerah the Cushite and gives no other identification.",
+      "evidence": "Stored KJV text, 2 Chr 14:9, read in full; Mechon Mamre, 2 Chronicles 14 (Hebrew with JPS 1917 English), read in full live 2026-11-30; Wikipedia, \"Zerah,\" read in full: the Osorkon discussion, \"most scholars do not identify Zerah with Usarkon II,\" the commander-under-Osorkon-I proposal, and Albright's Cushite-colony suggestion; BiblicalTraining, \"Mareshah,\" read in full: \"Some connect him with Egypt's Twenty-second Dynasty, while others see him as the leader of a Cushite group settled in the south near Gerar.\"",
+      "assessment": "debated"
+    },
+    {
+      "id": "clm-2ch-04-019",
+      "claim": "Asa cries unto the LORD his God: \"LORD, it is nothing with thee to help, whether with many, or with them that have no power: help us, O LORD our God; for we rest on thee, and in thy name we go against this multitude. O LORD, thou art our God; let not man prevail against thee.\"",
+      "evidence": "Stored KJV text, 2 Chr 14:11, read in full; Mechon Mamre, 2 Chronicles 14 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-020",
+      "claim": "The LORD smites the Ethiopians before Asa and before Judah, and they flee. Asa pursues them unto Gerar; they are overthrown and cannot recover themselves, destroyed before the LORD and before his host, and Judah carries away very much spoil. They smite all the cities round about Gerar, for the fear of the LORD comes upon them, and spoil them; they smite also the tents of cattle, and carry away sheep and camels in abundance, and return to Jerusalem.",
+      "evidence": "Stored KJV text, 2 Chr 14:12–15, read in full; Mechon Mamre, 2 Chronicles 14 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Mareshah,\" read in full: the pursuit \"as far as Gerar, far to the southwest,\" and the plunder from the towns around it.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-021",
+      "claim": "The Spirit of God comes upon Azariah the son of Oded, and he goes out to meet Asa and all Judah and Benjamin: \"The LORD is with you, while ye be with him; and if ye seek him, he will be found of you; but if ye forsake him, he will forsake you.\" This seek/forsake formula is the book's refrain, first stated at 7:14.",
+      "evidence": "Stored KJV text, 2 Chr 15:1–2, read in full; Mechon Mamre, 2 Chronicles 15 (Hebrew with JPS 1917 English), read in full live 2026-11-30; Keil & Delitzsch, Commentary on 2 Chronicles 15, read in part (lines 0–120 of 183): the formula generalised from the victory, with the parallels at 2 Chr 12:5 and 24:20.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-022",
+      "claim": "For a long season Israel has been without the true God, and without a teaching priest, and without law; but when they in their trouble turn unto the LORD God of Israel and seek him, he is found of them. In those times there is no peace to him that goes out nor to him that comes in, but great vexations upon all the inhabitants of the countries; nation is destroyed of nation, and city of city, for God vexes them with all adversity.",
+      "evidence": "Stored KJV text, 2 Chr 15:3–6, read in full; Mechon Mamre, 2 Chronicles 15 (Hebrew with JPS 1917 English), read in full live 2026-11-30; Keil & Delitzsch, Commentary on 2 Chronicles 15, read in part (lines 0–120 of 183): the picture of a people forsaken by God, with peace and security gone and civil war prevailing.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-023",
+      "claim": "What Azariah's picture refers to is not settled: some take it for the ten tribes at that time, others for the past (the defection under Rehoboam and Abijah, or the judges' period), others for the future (the later idolatrous kings, the exile). The present-ten-tribes reading is decidedly erroneous; between past and future it is more difficult to decide, and the verse contains no verb, so the words may refer to past or future alike — a truth with force at all times.",
+      "evidence": "Stored KJV text, 2 Chr 15:3–6, read in full; Mechon Mamre, 2 Chronicles 15 (Hebrew with JPS 1917 English), read in full live 2026-11-30; Keil & Delitzsch, Commentary on 2 Chronicles 15, read in part (lines 0–120 of 183): the three views, the rejection of the present-ten-tribes reading, and the timeless reading (\"truths which have force at all times\").",
+      "assessment": "debated"
+    },
+    {
+      "id": "clm-2ch-04-024",
+      "claim": "\"Be ye strong therefore, and let not your hands be weak: for your work shall be rewarded.\"",
+      "evidence": "Stored KJV text, 2 Chr 15:7, read in full; Mechon Mamre, 2 Chronicles 15 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-025",
+      "claim": "When Asa hears these words and the prophecy of Oded the prophet, he takes courage, puts away the abominable idols out of all the land of Judah and Benjamin and out of the cities he has taken from mount Ephraim, and renews the altar of the LORD that is before the porch. The naming is surprising — the prophet is Azariah son of Oded at 15:1, but \"Oded the prophet\" here — and the older identification of Oded with Iddo has no tenable foundation.",
+      "evidence": "Stored KJV text, 2 Chr 15:8, read in full; Mechon Mamre, 2 Chronicles 15 (Hebrew with JPS 1917 English), read in full live 2026-11-30; Keil & Delitzsch, Commentary on 2 Chronicles 15, read in part (lines 0–120 of 183): the \"Oded the prophet\" puzzle, the gloss and hiatus proposals, and \"the conjecture... that Oded was the same person as Iddo... has no tenable foundation.\"",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-026",
+      "claim": "Asa gathers all Judah and Benjamin and the strangers with them out of Ephraim and Manasseh and out of Simeon — for they fall to him out of Israel in abundance, when they see that the LORD his God is with him. They gather at Jerusalem in the third month, in the fifteenth year of Asa's reign, and offer to the LORD of the spoil they have brought, 700 oxen and 7,000 sheep.",
+      "evidence": "Stored KJV text, 2 Chr 15:9–11, read in full; Mechon Mamre, 2 Chronicles 15 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-027",
+      "claim": "They enter into a covenant to seek the LORD God of their fathers with all their heart and with all their soul, that whoever would not seek the LORD God of Israel should be put to death, whether small or great, whether man or woman. They swear unto the LORD with a loud voice, with shouting, and with trumpets and cornets; all Judah rejoices at the oath, for they have sworn with all their heart and sought him with their whole desire, and he is found of them, and the LORD gives them rest round about.",
+      "evidence": "Stored KJV text, 2 Chr 15:12–15, read in full; Mechon Mamre, 2 Chronicles 15 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-028",
+      "claim": "Asa removes Maachah his mother from being queen, because she has made an idol in a grove; he cuts down her idol, stamps it, and burns it at the brook Kidron. The JPS 1917 renders the idol \"an abominable image for an Asherah\"; Asherah and Ashtoreth are distinct in the Hebrew text. Kings records the same removal at 1 Kings 15:13.",
+      "evidence": "Stored KJV text, 2 Chr 15:16, read in full; Mechon Mamre, 2 Chronicles 15 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (JPS 15:16: \"an abominable image for an Asherah\"); BiblicalTraining, \"Ashtoreth,\" verified (registry); not re-read in this dossier — cited only for the Asherah/Ashtoreth distinction already on file in the 1 Kings S06 dossier.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-029",
+      "claim": "\"But the high places were not taken away out of Israel: nevertheless the heart of Asa was perfect all his days.\" The text holds the unremoved high places together with the perfect heart in a single verse, without reconciling them.",
+      "evidence": "Stored KJV text, 2 Chr 15:17, read in full; Mechon Mamre, 2 Chronicles 15 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-030",
+      "claim": "Asa brings into the house of God the things his father dedicated and that he himself dedicated — silver, and gold, and vessels.",
+      "evidence": "Stored KJV text, 2 Chr 15:18, read in full; Mechon Mamre, 2 Chronicles 15 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-031",
+      "claim": "\"There was no more war unto the five and thirtieth year of the reign of Asa\" (15:19), yet \"in the six and thirtieth year of the reign of Asa Baasha king of Israel came up against Judah, and built Ramah\" (16:1) — and Kings dates Baasha's reign to Asa's 3rd–26th years (1 Kgs 15:33; 16:8). The three readings on record are the division-reckoning (35th/36th year of the kingdom = 15th/16th of Asa), the copyist's error (lamed/yod interchanged: 15/16 read as 35/36), and a different calculation in the Chronicler's documents. None is adopted here; the tension is recorded, not resolved.",
+      "evidence": "Stored KJV text, 2 Chr 15:19; 2 Chr 16:1, read in full; Mechon Mamre, 2 Chronicles 15–16 (Hebrew with JPS 1917 English), read in full live 2026-11-30; Keil & Delitzsch, Commentary on 2 Chronicles 16, read in full: the irreconcilability with 1 Kgs 16:8–10, the division-reckoning, and the lamed/yod copyist's error; BibleHub, Commentaries on 2 Chronicles 16:1, read in part (lines 0–130 of 170): the three readings and the \"different calculation\" proposal.",
+      "assessment": "debated"
+    },
+    {
+      "id": "clm-2ch-04-032",
+      "claim": "Asa brings out silver and gold from the treasures of the house of the LORD and of the king's house and sends to Benhadad king of Syria, who dwells at Damascus: \"There is a league between me and thee, as there was between my father and thy father: behold, I have sent thee silver and gold; go, break thy league with Baasha king of Israel, that he may depart from me.\"",
+      "evidence": "Stored KJV text, 2 Chr 16:2–3, read in full; Mechon Mamre, 2 Chronicles 16 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Damascus,\" verified (registry); not re-read in this dossier — cited only for Aram/Damascus background already on file.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-033",
+      "claim": "Benhadad hearkens to Asa and sends the captains of his armies against the cities of Israel; they smite Ijon, Dan, and Abelmaim, and all the store cities of Naphtali. Kings names the third city Abel-beth-maachah, with \"all Cinneroth, with all the land of Naphtali\" (1 Kgs 15:20); Chronicles names it Abelmaim, \"Abel in the Water,\" with the store cities.",
+      "evidence": "Stored KJV text, 2 Chr 16:4, read in full; Mechon Mamre, 2 Chronicles 16 (Hebrew with JPS 1917 English), read in full live 2026-11-30; Keil & Delitzsch, Commentary on 2 Chronicles 16, read in full: \"Abel-maim, i.e., Abel in the Water, is only another name for Abel-Beth-Maachah (Kings),\" and the store-cities rendering of Kinnereth.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-034",
+      "claim": "When Baasha hears it, he leaves off building Ramah and lets his work cease. Asa takes all Judah, and they carry away the stones of Ramah and its timber, wherewith Baasha was building, and build therewith Geba and Mizpah.",
+      "evidence": "Stored KJV text, 2 Chr 16:5–6, read in full; Mechon Mamre, 2 Chronicles 16 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Mizpah,\" verified (registry); not re-read in this dossier — cited only for the Ramah-stones-to-Geba-and-Mizpah statement already quoted in the 1 Kings S06 dossier.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-035",
+      "claim": "At that time Hanani the seer comes to Asa king of Judah: \"Because thou hast relied on the king of Syria, and not relied on the LORD thy God, therefore is the host of the king of Syria escaped out of thine hand. Were not the Ethiopians and the Lubims a huge host, with very many chariots and horsemen? yet, because thou didst rely on the LORD, he delivered them into thine hand.\" Hanani is met with only here; his son Jehu son of Hanani announced Baasha's ruin (1 Kgs 16:1) and reappears under Jehoshaphat (2 Chr 19:2).",
+      "evidence": "Stored KJV text, 2 Chr 16:7–8, read in full; Mechon Mamre, 2 Chronicles 16 (Hebrew with JPS 1917 English), read in full live 2026-11-30; Keil & Delitzsch, Commentary on 2 Chronicles 16, read in full: \"The prophet Hanani is met with only here. Jehu, the son of Hanani... was without doubt his son.\"",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-036",
+      "claim": "\"For the eyes of the LORD run to and fro throughout the whole earth, to shew himself strong in the behalf of them whose heart is perfect toward him. Herein thou hast done foolishly: therefore from henceforth thou shalt have wars.\" The sentence announces no definite war, only the general idea that Asa's policy will bring wars, not peace.",
+      "evidence": "Stored KJV text, 2 Chr 16:9, read in full; Mechon Mamre, 2 Chronicles 16 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (JPS 16:9: \"the eyes of the LORD run to and fro throughout the whole earth, to show Himself strong in the behalf of them whose heart is whole toward Him\"); Keil & Delitzsch, Commentary on 2 Chronicles 16, read in full: the verse announces wars \"in indefinite universality,\" not a definite war.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-037",
+      "claim": "Asa is wroth with the seer and puts him in a prison house, for he is in a rage with him because of this thing; and Asa oppresses some of the people at the same time. The \"prison house\" is the house of the stocks, an instrument by which the body was forced into an unnatural twisted position.",
+      "evidence": "Stored KJV text, 2 Chr 16:10, read in full; Mechon Mamre, 2 Chronicles 16 (Hebrew with JPS 1917 English), read in full live 2026-11-30; Keil & Delitzsch, Commentary on 2 Chronicles 16, read in full: the house of stocks, and the oppression as the king's violent suppression of the discontent Hanani's speech caused.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-038",
+      "claim": "The acts of Asa, first and last, are written in the book of the kings of Judah and Israel.",
+      "evidence": "Stored KJV text, 2 Chr 16:11, read in full; Mechon Mamre, 2 Chronicles 16 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-039",
+      "claim": "In the thirty-ninth year of his reign Asa is diseased in his feet, until his disease is exceeding great; yet in his disease he seeks not to the LORD, but to the physicians. The censure falls on the seeking, not on the medicine: the verb is the book's own word for seeking the LORD, here used of seeking help from physicians as one seeks an oracle.",
+      "evidence": "Stored KJV text, 2 Chr 16:12, read in full; Mechon Mamre, 2 Chronicles 16 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (JPS 16:12: \"he sought not to the LORD, but to the physicians\"); Keil & Delitzsch, Commentary on 2 Chronicles 16, read in full: \"it is not the mere inquiring of the physicians which is here censured, but only the godless manner in which Asa trusted in the physicians.\"",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-040",
+      "claim": "Asa sleeps with his fathers and dies in the one and fortieth year of his reign. They bury him in his own sepulchres, which he has made for himself in the city of David, and lay him in the bed filled with sweet odours and divers kinds of spices prepared by the apothecaries' art; and they make a very great burning for him. The burning is of spices at a royal funeral, not a burning of the corpse: the Israelites buried their dead and did not burn them.",
+      "evidence": "Stored KJV text, 2 Chr 16:13–14, read in full; Mechon Mamre, 2 Chronicles 16 (Hebrew with JPS 1917 English), read in full live 2026-11-30; Keil & Delitzsch, Commentary on 2 Chronicles 16, read in full: the burial in his own tomb, the spiced bed, and the spice-burning custom at royal funerals (cf. 2 Chr 21:19; Jer 34:5).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-04-041",
+      "claim": "Bethel, one of the three cities Abijah takes, is usually placed at the village of Beitin, north of Jerusalem, though some scholars have proposed other sites. The identification is probable, not established.",
+      "evidence": "Stored KJV text, 2 Chr 13:19, read in full; Mechon Mamre, 2 Chronicles 13 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jeroboam,\" read in part (lines 0–147 of 290): \"The location of Bethel is usually placed at the village of Beitin, north of Jerusalem, though some scholars have proposed other sites.\"",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-04-042",
+      "claim": "Ramah, which Baasha fortifies to shut the road to Jerusalem, is the modern er-Ram, situated on a commanding hill about five miles north of Jerusalem, between Bethel and Jerusalem. The identification is probable, not established.",
+      "evidence": "Stored KJV text, 2 Chr 16:1, read in full; Mechon Mamre, 2 Chronicles 16 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BibleHub, Commentaries on 2 Chronicles 16:1, read in part (lines 0–130 of 170): \"Er-Râm, about five miles north of Jerusalem,\" and \"about five or six Roman miles\" from each of Bethel and Jerusalem.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-04-043",
+      "claim": "Mareshah, where Zerah comes and where the battle is set in the valley of Zephathah, stood in the Shephelah, and its ruins lie at Tel Maresha (formerly Tell Sandahannah), about a mile south of Beit Guvrin; the identification is now generally accepted.",
+      "evidence": "Stored KJV text, 2 Chr 14:9–10, read in full; Mechon Mamre, 2 Chronicles 14 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Mareshah,\" read in full: the site, the Shephelah setting, and the settled identification.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-04-044",
+      "claim": "The accounts differ on Abijah's mother and on his name, and the difference is not resolved: Chronicles names her Michaiah, daughter of Uriel of Gibeah, at 13:2, but Maachah, daughter of Absalom, at 11:20; Kings names Maachah, daughter of Abishalom, as the mother of both Abijam and Asa (1 Kgs 15:2, 10). Kings calls the king Abijam; Chronicles calls him Abijah.",
+      "evidence": "Stored KJV text, 2 Chr 13:2; 1 Kgs 15:2, read in full; Mechon Mamre, 2 Chronicles 13 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jeroboam,\" read in part (lines 0–147 of 290): Abijah \"called Abijam in some translations of Kings.\"",
+      "assessment": "debated"
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-2ch-04-001",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 15,
+      "startVerse": 1,
+      "endChapter": 15,
+      "endVerse": 8,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "The Kings account of Abijah, called Abijam, with the three-year reign, the war with Jeroboam, and the mother's name Maachah. Targets 1 Kings 15:1–8."
+    },
+    {
+      "id": "conn-2ch-04-002",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 15,
+      "startVerse": 9,
+      "endChapter": 15,
+      "endVerse": 24,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "The Kings account of Asa, with the reforms, the removal of Maachah, the high places left standing, the league with Ben-Hadad, and the diseased feet. Targets 1 Kings 15:11–14, 15:17–22, 15:23."
+    },
+    {
+      "id": "conn-2ch-04-003",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 11,
+      "startVerse": 13,
+      "endChapter": 11,
+      "endVerse": 17,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The priests and Levites leave the north for Judah because Jeroboam has rejected them, which is why Judah can claim a true priesthood against the north's cast-out priests. Targets 2 Chronicles 11:13–15."
+    },
+    {
+      "id": "conn-2ch-04-004",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 12,
+      "startVerse": 26,
+      "endChapter": 12,
+      "endVerse": 33,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Jeroboam sets up the golden calves at Bethel and Dan and makes priests from among all the people, the background to the calves and the cast-out priests in Abijah's speech. Targets 1 Kings 12:28–31."
+    },
+    {
+      "id": "conn-2ch-04-005",
+      "book": "Numbers",
+      "bookId": "numbers",
+      "startChapter": 18,
+      "startVerse": 19,
+      "endChapter": 18,
+      "endVerse": 19,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The other occurrence of the covenant of salt: the priestly perquisite given to Aaron and his sons by a covenant of salt for ever, the legal parallel to the Davidic grant in Abijah's speech."
+    },
+    {
+      "id": "conn-2ch-04-006",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 7,
+      "startVerse": 12,
+      "endChapter": 7,
+      "endVerse": 16,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "Nathan's promise that David's house and kingdom shall be established for ever, the grant Abijah invokes when he speaks of a covenant of salt."
+    },
+    {
+      "id": "conn-2ch-04-007",
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "startChapter": 2,
+      "startVerse": 13,
+      "endChapter": 2,
+      "endVerse": 13,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Every offering is seasoned with salt, \"the salt of the covenant of thy God,\" the ritual ground of the covenant-of-salt language in the speech."
+    },
+    {
+      "id": "conn-2ch-04-008",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 12,
+      "startVerse": 1,
+      "endChapter": 12,
+      "endVerse": 12,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "Shishak comes up against Jerusalem and takes the treasures of the house of the LORD, the invasion that leaves Judah weakened in the generation before Abijah's war. Targets 2 Chronicles 12:5–9."
+    },
+    {
+      "id": "conn-2ch-04-009",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 7,
+      "startVerse": 14,
+      "endChapter": 7,
+      "endVerse": 14,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "The first statement of the seek/forsake formula: if my people humble themselves and pray and seek my face, I will hear and heal their land."
+    },
+    {
+      "id": "conn-2ch-04-010",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 12,
+      "startVerse": 5,
+      "endChapter": 12,
+      "endVerse": 5,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Shemaiah tells Rehoboam that as they have forsaken the LORD, so he has left them in Shishak's hand, an earlier instance of the same formula."
+    },
+    {
+      "id": "conn-2ch-04-011",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 24,
+      "startVerse": 20,
+      "endChapter": 24,
+      "endVerse": 20,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Zechariah tells Joash that because they have forsaken the LORD, he has forsaken them, the formula's return in a later reign."
+    },
+    {
+      "id": "conn-2ch-04-012",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 28,
+      "startVerse": 9,
+      "endChapter": 28,
+      "endVerse": 9,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "David charges Solomon to serve God with a perfect heart: if thou seek him, he will be found of thee, but if thou forsake him, he will cast thee off for ever."
+    },
+    {
+      "id": "conn-2ch-04-013",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 4,
+      "startVerse": 29,
+      "endChapter": 4,
+      "endVerse": 31,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "If thou seek the LORD thy God from thence, thou shalt find him, if thou seek him with all thy heart and with all thy soul, the Deuteronomic ground of the seeking promise. Targets Deuteronomy 4:29–30."
+    },
+    {
+      "id": "conn-2ch-04-014",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 15,
+      "startVerse": 16,
+      "endChapter": 15,
+      "endVerse": 16,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "\"There was war between Asa and Baasha king of Israel all their days,\" the Kings statement of unbroken war that sits beside Chronicles' \"no more war unto the five and thirtieth year.\""
+    },
+    {
+      "id": "conn-2ch-04-015",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 11,
+      "startVerse": 5,
+      "endChapter": 11,
+      "endVerse": 12,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "Rehoboam builds fenced cities in Judah, the earlier fortification programme that Asa's fenced cities continue. Targets 2 Chronicles 11:5–12."
+    },
+    {
+      "id": "conn-2ch-04-016",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 20,
+      "startVerse": 35,
+      "endChapter": 20,
+      "endVerse": 37,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Eliezer the son of Dodavah of Mareshah prophesies against Jehoshaphat's alliance with Ahaziah, the town of Mareshah named again in a later reign."
+    },
+    {
+      "id": "conn-2ch-04-017",
+      "book": "Joshua",
+      "bookId": "joshua",
+      "startChapter": 15,
+      "startVerse": 44,
+      "endChapter": 15,
+      "endVerse": 44,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Mareshah appears in the town list of Judah, in the lowland, with Keilah and Achzib."
+    },
+    {
+      "id": "conn-2ch-04-018",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 16,
+      "startVerse": 1,
+      "endChapter": 16,
+      "endVerse": 4,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "The word of the LORD comes to Jehu the son of Hanani against Baasha, the same prophet's father who rebukes Asa in this category."
+    },
+    {
+      "id": "conn-2ch-04-019",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 19,
+      "startVerse": 2,
+      "endChapter": 19,
+      "endVerse": 2,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Jehu the son of Hanani goes out to meet Jehoshaphat and rebukes him for helping the wicked, the seer's son carrying his father's office into the next reign."
+    },
+    {
+      "id": "conn-2ch-04-020",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 12,
+      "startVerse": 3,
+      "endChapter": 12,
+      "endVerse": 3,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "Shishak comes with 1,200 chariots and 60,000 horsemen, and with him a people without number, the Lubims, the Sukkiims, and the Ethiopians — the same peoples Hanani recalls to Asa."
+    },
+    {
+      "id": "conn-2ch-04-021",
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "startChapter": 41,
+      "startVerse": 9,
+      "endChapter": 41,
+      "endVerse": 9,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The pit that Ishmael fills with the slain is the cistern Asa the king made for fear of Baasha, at Mizpah, the afterlife of the city built from Ramah's stones."
+    },
+    {
+      "id": "conn-2ch-04-022",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 17,
+      "startVerse": 2,
+      "endChapter": 17,
+      "endVerse": 2,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "Jehoshaphat places forces in all the fenced cities of Judah and in the cities of Ephraim which Asa his father had taken, the capture of 13:19 remembered a generation later."
+    },
+    {
+      "id": "conn-2ch-04-023",
+      "book": "Exodus",
+      "bookId": "exodus",
+      "startChapter": 30,
+      "startVerse": 23,
+      "endChapter": 30,
+      "endVerse": 25,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The holy anointing oil of sweet spices, the apothecaries' art by which the spices of Asa's burial bed are prepared."
+    },
+    {
+      "id": "conn-2ch-04-024",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 21,
+      "startVerse": 19,
+      "endChapter": 21,
+      "endVerse": 19,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Jehoram dies of sore diseases and his people make no burning for him like the burning of his fathers, the contrast that shows what Asa's \"very great burning\" meant."
+    },
+    {
+      "id": "conn-2ch-04-025",
+      "book": "Zechariah",
+      "bookId": "zechariah",
+      "startChapter": 4,
+      "startVerse": 10,
+      "endChapter": 4,
+      "endVerse": 10,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "The eyes of the LORD, which run to and fro through the whole earth, the same searching eyes Hanani invokes against Asa."
+    }
+  ],
+  "relatedEvents": [],
+  "sources": [
+    "source-mechon-mamre-2-chronicles-masoretic-text",
+    "source-biblicaltraining-covenant-of-salt",
+    "source-biblicaltraining-jeroboam",
+    "source-bible-odyssey-priests-and-levites",
+    "source-biblicaltraining-mareshah",
+    "source-keil-delitzsch-2-chronicles",
+    "source-biblicaltraining-ashtoreth",
+    "source-biblehub-commentaries-2-chronicles-16-1",
+    "source-biblicaltraining-damascus",
+    "source-biblicaltraining-mizpah"
+  ],
+  "review": {
+    "author": "Gnosis 2 Chronicles research handoff (AI-assisted)",
+    "reviewer": "Author-side preflight only; independent Muse QA pending",
+    "lastReviewed": "2026-12-03",
+    "checklistVersion": "standards-1.1-section-14",
+    "notes": "Proposed unpublished 2 Chronicles category; independent QA pending. Fourth 2 Chronicles category (S01 merged as 54df23a; S02 merged as 74e0346; S03 merged as adde63d; the \"2-chronicles\" era-enum append already rides on main, so this PR adds no shared-file change). S04 sources[] carries ten entries (all verified in the live registry, 489): 2CNN-S04-01 Mechon Mamre 2 Chronicles -> source-mechon-mamre-2-chronicles-masoretic-text (stored-KJV primary-text fold precedent, as S01–S03); 2CNN-S04-02 BiblicalTraining \"Covenant of Salt\" -> source-biblicaltraining-covenant-of-salt; 2CNN-S04-03 BiblicalTraining \"Mareshah\" -> source-biblicaltraining-mareshah; 2CNN-S04-04 and 2CNN-S04-05 (Keil & Delitzsch on 2 Chronicles 16 and 15) both fold into the shared source-keil-delitzsch-2-chronicles (same-work collapse precedent; the registry entry's verified scope covers ch. 15 lines 0–120 and ch. 16 in full); 2CNN-S04-06 BibleHub \"Commentaries on 2 Chronicles 16:1\" -> source-biblehub-commentaries-2-chronicles-16-1; source-biblicaltraining-jeroboam; source-bible-odyssey-priests-and-levites; source-biblicaltraining-ashtoreth; source-biblicaltraining-damascus; source-biblicaltraining-mizpah. Newly cited by this category (biblicaltraining-covenant-of-salt, biblicaltraining-mareshah, keil-delitzsch-2-chronicles, biblehub-commentaries-2-chronicles-16-1, 0 priors); the others were already cited on base (sources[]-field == union counts; mechon-mamre-2-chronicles-masoretic-text 3 (0 published + 3 in-review); biblicaltraining-covenant-of-salt 0 published; biblicaltraining-jeroboam 2 (1 published + 1 in-review); bible-odyssey-priests-and-levites 1 published; biblicaltraining-mareshah 0 published; keil-delitzsch-2-chronicles 0 published; biblicaltraining-ashtoreth 5 published; biblehub-commentaries-2-chronicles-16-1 0 published; biblicaltraining-damascus 2 published; biblicaltraining-mizpah 3 published). Excluded from sources[]: 2CNN-S04-07 (Wikipedia \"Zerah\") — reclassified needs-checking at Step 5 per the second-reader §4 call (a full live read is necessary but not sufficient for a tertiary, editable source) and with NO registry entry (the registry build must NOT register it); claim 018 is debated and also rests on the verified Mareshah article + the primary text, so the reclassification costs nothing. 2CNN-S04-08 (BiblicalTraining \"Asa\") and 2CNN-S04-09 (BiblicalTraining \"Zerah\") were not read in this dossier and no claim rests on either. Excluded by the section-location rule (cited only in §2/§4/§5/§6/§8 prose, §10, or §12, never in a §9 row or an appendix footnote): source-biblicaltraining-books-of-chronicles, source-biblicaltraining-bathsheba, source-bible-odyssey-royal-succession, source-biblicaltraining-levites, source-jfb-commentary, source-debir-bethel, source-wikipedia-bethel. The S04 appendix carries no footnote keys, so sources[] is determined by the §9 Source IDs column alone. primaryScripture is narrowed to 14:1–16:14 per the approved proposal (span 2); chapter 13 (Abijah's war and speech) sits in the range but outside the primary window. Claim 013 carries the MT/KJV seam (KJV 14:1 = MT 13:23; MT ch. 13 = 23 verses, ch. 14 = 14). Claim 044's passage spans 2 Chr 13:2 and 1 Kgs 15:2 (a cross-book comparison); coverage counts only the 2 Chronicles segment. Kings/Chronicles differences flagged, not harmonised: Kings calls the king Abijam, Chronicles Abijah (claim 044, debated, also covers the mother-name difference — Michaiah daughter of Uriel at 13:2 against Maachah daughter of Absalom at 11:20 and Maachah daughter of Abishalom in Kings); Kings has no Abijah war, no Zerah invasion, no Azariah speech, no covenant renewal, and no Hanani rebuke; the numbers (400,000 against 800,000; 500,000 slain; 300,000 and 280,000; a thousand thousand with 300 chariots) are the Chronicler's own with no Kings parallel and are carried as the text's numbers without softening; Abelmaim (16:4) against Abel-beth-maachah in Kings (1 Kgs 15:20); \"the high places were not taken away out of Israel\" (15:17) against Kings' plain \"the high places were not removed\"; the 35th/36th-year crux (15:19 against 16:1, against 1 Kgs 15:16/17/33 and 16:8) is recorded, not resolved (claim 031, debated); Jeroboam's death (13:20) sits in tension with Kings (1 Kgs 15:9) (claim 011, debated). No fall of Solomon imported (\"1 Kings 11\" appears nowhere in this category's content). No Class A stored-text error sits in chs. 13–16 (the three are 3:1, 17:4, 18:21); none is quoted anywhere in this category. Evidence notes: claim 013's evidence carries the KJV verification report tail for the seam; claims 010/012/017/028/036/039 carry JPS reading notes verbatim after the Mechon Mamre clause (claim 017 cites JPS 14:8, MT numbering, per D-S04-2); claim 018's evidence names Wikipedia \"Zerah\" verbatim (the text contains no provisional ID, so nothing is renamed) and the NC status is recorded here, not in sources[]. Second-reader D-S04 items verified applied in the accepted dossier: D-S04-1 (HIGH, the \"Twenty years after the battle\" interval is gone from the Appendix — Ancient World 1466 → 1459), D-S04-2 (LOW, claim 017 cites JPS 14:8 with MT numbering), D-S04-3 (LOW, connection 015's note targets 2 Chr 11:5–12, not 11:8), D-S04-4 (LOW, §4 frames Hazael's oppression as later, \"would later oppress\"), D-S04-5 (LOW, dossier-notes typo fixed to 2CNN-S04-08–S04-09). No licensed-translation text anywhere in this category. No editorialOverride. A \"see §\" pointer in claim text is acceptable per QA's S01 judgment (dossier verbatim; 8 published claims carry the class; a lane-wide strip belongs at publication readiness) — this category carries none in any case."
+  }
+}
