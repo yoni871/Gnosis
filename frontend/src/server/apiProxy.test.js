@@ -17,7 +17,7 @@
 // auth handler, so the behaviour is byte-identical to the auth function.
 import { readdirSync, statSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { join, relative, sep } from 'node:path';
+import { dirname, join, relative, sep } from 'node:path';
 import { afterEach, beforeEach, describe, expect, test, vi } from 'vitest';
 import catchAllHandler from '../../api/[...path].js';
 import { subPathFor } from '../../api/auth/_proxy.js';
@@ -369,7 +369,15 @@ describe('Serverless Function count (Hobby-plan limit: 12)', () => {
     }
 
     test('frontend/api holds at most 12 Serverless Functions', () => {
-        const apiDir = fileURLToPath(new URL('../../api', import.meta.url));
+        // Resolve frontend/api from this test file's own path. Do NOT use
+        // `new URL('../../api', import.meta.url)`: under the repo's vitest
+        // config (jsdom) Vite rewrites that pattern so the base becomes
+        // the dev-server origin (http://localhost:3000), and
+        // fileURLToPath then throws "The URL must be of scheme file"
+        // (CI, "Frontend tests and build", PR #412). Bare import.meta.url
+        // is a file: URL, so dirname() navigation works in both the
+        // standalone proxy-suite run and the full-suite run.
+        const apiDir = join(dirname(fileURLToPath(import.meta.url)), '..', '..', 'api');
         const functions = listFunctionFiles(apiDir);
         // The exact expected set: the 7 auth functions plus this catch-all.
         expect(functions).toEqual([
