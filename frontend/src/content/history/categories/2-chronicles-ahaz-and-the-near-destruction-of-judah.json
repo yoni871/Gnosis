@@ -1,0 +1,508 @@
+{
+  "id": "category-2-chronicles-ahaz-and-the-near-destruction-of-judah",
+  "title": "Ahaz and the Near-Destruction of Judah",
+  "category": "category",
+  "orphan": true,
+  "era": "2-chronicles",
+  "status": "in-review",
+  "primaryScripture": {
+    "book": "2 Chronicles",
+    "bookId": "2-chronicles",
+    "startChapter": 28,
+    "startVerse": 1,
+    "endChapter": 28,
+    "endVerse": 27
+  },
+  "fullRange": {
+    "book": "2 Chronicles",
+    "bookId": "2-chronicles",
+    "startChapter": 28,
+    "startVerse": 1,
+    "endChapter": 28,
+    "endVerse": 27
+  },
+  "date": {
+    "type": "unknown",
+    "label": "Undated 2 Chronicles narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "locations": [],
+  "topics": [],
+  "claims": [
+    {
+      "id": "clm-2ch-09-001",
+      "claim": "Ahaz is twenty years old when he begins to reign, and reigns sixteen years in Jerusalem; \"but he did not that which was right in the sight of the LORD, like David his father.\"",
+      "evidence": "Stored KJV text, 2 Chr 28:1, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-09-002",
+      "claim": "He walks in the ways of the kings of Israel, and makes molten images for the Baalim. The Hebrew is *bəʿālîm*, the plural of the title \"Lord,\" used for the many local forms of Baal or loosely for the foreign gods Israel kept turning to.",
+      "evidence": "Stored KJV text, 2 Chr 28:2, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Baal,\" read in full in this dossier (lines 19–22: the plural *bəʿālîm* and its senses).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-09-003",
+      "claim": "He burns incense in the valley of the son of Hinnom, and burns his children in the fire, \"after the abominations of the heathen whom the LORD had cast out before the children of Israel.\" Jeremiah condemns the burning of children as offerings to Baal and links the high places of Baal in the valley of Ben Hinnom with sacrifices of sons and daughters to Molek; the texts associate the two cults closely without saying they were the same god.",
+      "evidence": "Stored KJV text, 2 Chr 28:3, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Baal,\" read in full in this dossier (lines 105–107: Jer 19:5; 32:35, Hinnom and Molek).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-09-004",
+      "claim": "He sacrifices and burns incense in the high places, and on the hills, and under every green tree. The JPS 1917 renders the last phrase \"under every leafy tree.\"",
+      "evidence": "Stored KJV text, 2 Chr 28:4, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-09-005",
+      "claim": "Wherefore the LORD his God delivers him into the hand of the king of Syria — Hebrew *melekh 'Aram*, \"the king of Aram\" (JPS 1917: \"the king of Aram\") — and they smite him, carry away a great multitude of captives, and bring them to Damascus. He is also delivered into the hand of the king of Israel, who smites him with a great slaughter. The Chronicler uses the Aramaic-influenced spelling *darmeśeq* for Damascus.",
+      "evidence": "Stored KJV text, 2 Chr 28:5, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Damascus,\" read in full in this dossier (lines 11–12: the *darmeśeq* form in Chronicles at 28:5 and 28:23; lines 152–156: Rezin and Pekah march against Jerusalem, and the Arameans defeat Ahaz and carry captives to Damascus).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-09-006",
+      "claim": "Pekah the son of Remaliah slays in Judah 120,000 in one day, \"which were all valiant men; because they had forsaken the LORD God of their fathers.\" The number is carried as the text's number; Kings gives no headcount for the slaughter.",
+      "evidence": "Stored KJV text, 2 Chr 28:6, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-09-007",
+      "claim": "Zichri, a mighty man of Ephraim, slays Maaseiah the king's son, Azrikam the governor of the house, and Elkanah that was next to the king.",
+      "evidence": "Stored KJV text, 2 Chr 28:7, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-09-008",
+      "claim": "The children of Israel carry away captive of their brethren 200,000, women, sons, and daughters, take also much spoil, and bring the spoil to Samaria. The number is carried as the text's number; it is the largest captive number in the book.",
+      "evidence": "Stored KJV text, 2 Chr 28:8, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Samaria,\" read in full in this dossier (lines 72–74: in Pekah's reign an Israelite army brought captives from Judah to Samaria, and Oded persuaded the leaders to clothe them and send them home).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-09-009",
+      "claim": "A prophet of the LORD is there, whose name is Oded; he goes out before the host that comes to Samaria and says that because the LORD God of their fathers was wroth with Judah he delivered them into their hand, but they have slain them \"in a rage that reacheth up unto heaven\"; that they purpose to keep the children of Judah and Jerusalem for bondmen and bondwomen, \"but are there not with you, even with you, sins against the LORD your God?\"; and commands them to deliver the captives again, \"for the fierce wrath of the LORD is upon you.\"",
+      "evidence": "Stored KJV text, 2 Chr 28:9–11, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-09-010",
+      "claim": "Certain of the heads of the children of Ephraim — Azariah the son of Johanan, Berechiah the son of Meshillemoth, Jehizkiah the son of Shallum, and Amasa the son of Hadlai — stand up against them that come from the war and say: ye shall not bring in the captives here, for whereas they have offended against the LORD already, the army intends to add more to their sins and trespass; \"for our trespass is great, and there is fierce wrath against Israel.\"",
+      "evidence": "Stored KJV text, 2 Chr 28:12–13, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-09-011",
+      "claim": "The armed men leave the captives and the spoil before the princes and all the congregation.",
+      "evidence": "Stored KJV text, 2 Chr 28:14, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-09-012",
+      "claim": "The men expressed by name rise up, take the captives, and with the spoil clothe all that are naked among them, array them, shoe them, give them to eat and to drink, anoint them, carry all the feeble of them upon asses, and bring them to Jericho, the city of palm trees, to their brethren; then they return to Samaria.",
+      "evidence": "Stored KJV text, 2 Chr 28:15, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Samaria,\" read in full in this dossier (lines 72–74: Oded persuaded the leaders to clothe the captives and send them home).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-09-013",
+      "claim": "\"At that time did king Ahaz send unto the kings of Assyria to help him.\" Both the KJV and the JPS 1917 read the plural, \"the kings of Assyria,\" where vv. 20–21 name one king; the text gives no reason for the plural.",
+      "evidence": "Stored KJV text, 2 Chr 28:16, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-09-014",
+      "claim": "\"For again the Edomites had come and smitten Judah, and carried away captives.\"",
+      "evidence": "Stored KJV text, 2 Chr 28:17, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-09-015",
+      "claim": "The Philistines invade the cities of the low country and of the south of Judah, and take Bethshemesh, Ajalon, Gederoth, Shocho with the villages thereof, Timnah with the villages thereof, and Gimzo with the villages thereof — \"and they dwelt there.\" The JPS 1917 reads \"Soco\" for Shocho, \"the Lowland\" for the low country, and \"the South\" for the south.",
+      "evidence": "Stored KJV text, 2 Chr 28:18, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-09-016",
+      "claim": "\"For the LORD brought Judah low because of Ahaz king of Israel; for he made Judah naked, and transgressed sore against the LORD.\" The Chronicler calls the Judahite king \"king of Israel,\" as at 21:2; the usage is flagged, not corrected (see 2CCL-09-028). The JPS 1917 renders the second clause \"for he had cast away restraint in Judah, and acted treacherously against the LORD.\"",
+      "evidence": "Stored KJV text, 2 Chr 28:19, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-09-017",
+      "claim": "\"And Tilgathpilneser king of Assyria came unto him, and distressed him, but strengthened him not.\" The KJV spells the name \"Tilgathpilneser,\" the JPS 1917 \"Tillegath-pilneser,\" and Kings \"Tiglathpileser\" (2 Kgs 15:29; 16:7); three spellings, one king — Tiglath-pileser III (745–727 BC), whom the Bible also calls Pul (see 2CCL-09-026).",
+      "evidence": "Stored KJV text, 2 Chr 28:20, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Assyria,\" read in full in this dossier (lines 127–129: Tiglath-pileser III, called both Tiglath-pileser and Pul; 1 Chr 5:26 treats the two names as one king).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-09-018",
+      "claim": "Ahaz takes away a portion out of the house of the LORD, and out of the house of the king, and of the princes, and gives it unto the king of Assyria — \"but he helped him not.\" The JPS 1917 renders the verb \"stripped.\" The payment is the third in the temple-treasure thread, after Asa's to Ben-hadad (1 Kgs 15:18–19) and Joash's to Hazael (2 Kgs 12:17–18).",
+      "evidence": "Stored KJV text, 2 Chr 28:21, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Assyria,\" read in full in this dossier (lines 143–144: Ahaz sent temple and palace silver and gold to Tiglath-pileser, declaring himself his servant and vassal; Chronicles adds that the Assyrian gave him trouble rather than help); reuse: `2KCO-05-009` (background, probable, 2 Kings S05 dossier).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-09-019",
+      "claim": "\"And in the time of his distress did he trespass yet more against the LORD: this is that king Ahaz\" (JPS 1917: \"this same king Ahaz\").",
+      "evidence": "Stored KJV text, 2 Chr 28:22, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-09-020",
+      "claim": "He sacrifices unto the gods of Damascus, which smote him, saying, \"Because the gods of the kings of Syria help them, therefore will I sacrifice to them, that they may help me. But they were the ruin of him, and of all Israel.\" The Damascus article notes the same point: the Chronicler adds that he offered sacrifices to the gods of Damascus, thinking that they had helped the kings of Aram.",
+      "evidence": "Stored KJV text, 2 Chr 28:23, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Damascus,\" read in full in this dossier (lines 159–163: Ahaz sent silver and gold to Tiglath-pileser, declaring himself his servant; the Chronicler adds that he offered sacrifices to the gods of Damascus, thinking they had helped the kings of Aram).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-09-021",
+      "claim": "Ahaz gathers together the vessels of the house of God, cuts in pieces the vessels of the house of God, shuts up the doors of the house of the LORD, and makes altars in every corner of Jerusalem.",
+      "evidence": "Stored KJV text, 2 Chr 28:24, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-09-022",
+      "claim": "In every several city of Judah he makes high places to burn incense unto other gods, \"and provoked to anger the LORD God of his fathers.\"",
+      "evidence": "Stored KJV text, 2 Chr 28:25, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-09-023",
+      "claim": "\"Now the rest of his acts and of all his ways, first and last, behold, they are written in the book of the kings of Judah and Israel.\" The book cites its source by title; this is the book's own source claim, not modern bibliography.",
+      "evidence": "Stored KJV text, 2 Chr 28:26, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-09-024",
+      "claim": "Ahaz sleeps with his fathers, and they bury him in the city, even in Jerusalem — \"but they brought him not into the sepulchres of the kings of Israel: and Hezekiah his son reigned in his stead.\" The exclusion repeats the burials of Jehoram (21:20) and Joash (24:25).",
+      "evidence": "Stored KJV text, 2 Chr 28:27, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-09-025",
+      "claim": "Kings says Rezin and Pekah besieged Jerusalem and \"could not overcome him\" (2 Kgs 16:5); Chronicles narrates the devastation — the captives carried to Damascus, the slaughter in the field, the 120,000 slain in one day — without narrating a siege of Jerusalem at all. The two accounts differ in what each carries; the difference is the finding, and the Kings diplomacy (2 Kgs 16:5–9) is not imported into the Chronicles claims to fill the gaps.",
+      "evidence": "Stored KJV text, 2 Chr 28:5–6, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30; reuse: `2KCL-06-031` (established, 2 Kings S06 dossier: the siege and Elath).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-09-026",
+      "claim": "\"Tilgathpilneser\" (2 Chr 28:20) and \"Tiglathpileser\" (2 Kgs 15:29; 16:7) are the same king, Tiglath-pileser III (745–727 BC), whom the Bible also calls Pul; 1 Chronicles 5:26 treats the two names as one king, and a Babylonian king list confirms that he reigned in Babylon under the name Pulu. The spelling difference is flagged, not harmonised.",
+      "evidence": "Stored KJV text, 2 Chr 28:20, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Assyria,\" read in full in this dossier (lines 127–129: the two names, one king; lines 253–254: the kings table lists Tiglath-pileser III with the biblical contacts Menahem, Pekah, Hoshea, Ahaz); reuse: `2KCL-06-028`, `2KCL-06-032` (established, 2 Kings S06 dossier).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-09-027",
+      "claim": "Date: unknown. The text gives no absolute date. The chapter's own time markers are Ahaz's age of twenty with sixteen years in Jerusalem (28:1), the single day of the slaughter (28:6), and the \"at that time\" of the appeal (28:16). Conventional scholarly datings — Tiglath-pileser III 745–727 BC, the tribute of 738 BC, the campaigns of 734–732 BC, the fall of Damascus in 732 BC — are reconstructions used by the articles cited, not dates the text gives.",
+      "evidence": "Stored KJV text, 2 Chr 28:1–27, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Assyria,\" read in full in this dossier (lines 127–138, 146–151, 253–254: Tiglath-pileser III 745–727 BC; tribute in 738 BC; campaigns of 734–732 BC); BiblicalTraining, \"Damascus,\" read in full in this dossier (lines 152–161: the siege of 733–732 BC); reuse: `2KCL-06-036` (probable, 2 Kings S06 dossier: date unknown with the same reconstruction caveat).",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-09-028",
+      "claim": "The Chronicler calls Judahite kings \"king of Israel\": Jehoshaphat at 21:2 (\"sons of Jehoshaphat king of Israel\"), Ahaz at 28:19 (\"Ahaz king of Israel\"), and the burial formula at 28:27 (\"the sepulchres of the kings of Israel\"). The usage is flagged, not corrected; the text gives no gloss on it, and none is supplied here.",
+      "evidence": "Stored KJV text, 2 Chr 21:2; 28:19, 27, read in full; Mechon Mamre, 2 Chronicles 28 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-2ch-09-001",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 16,
+      "startVerse": 1,
+      "endChapter": 16,
+      "endVerse": 20,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Kings tells Ahaz's reign in twenty verses: the same verdict and sixteen years, the son passed through the fire, the siege of Jerusalem that could not overcome him, the servant-and-son message to Assyria, the present of silver and gold, the journey to Damascus and the copied altar, the brasen altar moved aside, and burial in the city of David. Targets the whole chapter, the one passage that tells this reign a second time. The two tellings agree on the verdict and the years and differ on the siege, the altar, and the burial."
+    },
+    {
+      "id": "conn-2ch-09-002",
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "startChapter": 7,
+      "startVerse": 1,
+      "endChapter": 7,
+      "endVerse": 9,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "In the same crisis Rezin and Pekah march against Jerusalem, and Isaiah tells Ahaz to take heed and be quiet and fear not, calling the two kings two tails of smoking firebrands; the word is that the counsel against Judah shall not stand. Targets vv. 1–4, the invasion and the word, and vv. 7–9, the promise that it shall not come to pass. Ahaz refuses the counsel and sends to Assyria instead."
+    },
+    {
+      "id": "conn-2ch-09-003",
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "startChapter": 8,
+      "startVerse": 4,
+      "endChapter": 8,
+      "endVerse": 8,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "Before the child can cry \"my father, and my mother,\" the riches of Damascus and the spoil of Samaria shall be taken away before the king of Assyria, and the waters of the river, strong and many, even the king of Assyria, shall come up over Judah and reach even to the neck. Targets vv. 4 and 7–8. The prophet dates the fall of the two capitals by a child's first words."
+    },
+    {
+      "id": "conn-2ch-09-004",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 15,
+      "startVerse": 29,
+      "endChapter": 15,
+      "endVerse": 29,
+      "type": "background",
+      "confidence": "probable",
+      "note": "In the days of Pekah, Tiglath-pileser takes Ijon, Abel-beth-maachah, Janoah, Kedesh, Hazor, Gilead, and Galilee, all the land of Naphtali, and carries them captive to Assyria — the same king's stripping of Israel in the same years as the devastation of Judah."
+    },
+    {
+      "id": "conn-2ch-09-005",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 15,
+      "startVerse": 19,
+      "endChapter": 15,
+      "endVerse": 20,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Menahem gives Pul a thousand talents of silver, raised by fifty shekels from every wealthy man, that the king's hand might be with him to confirm the kingdom in his hand. The first payment to Assyria; the temple-treasure payments begin with Asa's to Ben-hadad, and Ahaz continues them with the temple's silver and gold."
+    },
+    {
+      "id": "conn-2ch-09-006",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 5,
+      "startVerse": 26,
+      "endChapter": 5,
+      "endVerse": 26,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The God of Israel stirs up Pul king of Assyria and Tilgath-pilneser king of Assyria, who carry away the Reubenites, the Gadites, and the half tribe of Manasseh. The Chronicler's own witness that Pul and Tilgath-pilneser are two names for one king."
+    },
+    {
+      "id": "conn-2ch-09-007",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 21,
+      "startVerse": 2,
+      "endChapter": 21,
+      "endVerse": 2,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Jehoshaphat's sons are called the sons of Jehoshaphat king of Israel. The Chronicler's usage that returns for Ahaz: the Judahite king called king of Israel, carried here without comment and without correction."
+    },
+    {
+      "id": "conn-2ch-09-008",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 29,
+      "startVerse": 3,
+      "endChapter": 29,
+      "endVerse": 3,
+      "type": "background",
+      "confidence": "probable",
+      "note": "In the first year of his reign, in the first month, Hezekiah opens the doors of the house of the LORD and repairs them. The doors Ahaz shut are the doors his son opens, and the reform begins where the apostasy ended."
+    },
+    {
+      "id": "conn-2ch-09-009",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 29,
+      "startVerse": 19,
+      "endChapter": 29,
+      "endVerse": 19,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The Levites report to Hezekiah that all the vessels which Ahaz in his reign cast away in his transgression have been prepared and sanctified, and stand before the altar of the LORD. The vessels cut in pieces in chapter 28 are gathered again in chapter 29."
+    },
+    {
+      "id": "conn-2ch-09-010",
+      "book": "Luke",
+      "bookId": "luke",
+      "startChapter": 10,
+      "startVerse": 30,
+      "endChapter": 10,
+      "endVerse": 37,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "A man goes down from Jerusalem to Jericho and falls among thieves; a Samaritan binds his wounds, sets him on his own beast, and brings him to an inn and pays for his care. Targets vv. 30 and 33–34. The road the returned captives travel, carried on asses to Jericho, is the same road the parable walks, and the parable's helper is a man of the city to which the captives were carried."
+    },
+    {
+      "id": "conn-2ch-09-011",
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "startChapter": 18,
+      "startVerse": 21,
+      "endChapter": 18,
+      "endVerse": 21,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The law forbids giving seed to Molech and profaning the name of God. The passing of children through the fire that Ahaz practises in the valley of Hinnom is forbidden here before it is narrated there."
+    },
+    {
+      "id": "conn-2ch-09-012",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 23,
+      "startVerse": 10,
+      "endChapter": 23,
+      "endVerse": 10,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Josiah defiles Topheth in the valley of the children of Hinnom, that no man might make his son or his daughter to pass through the fire to Molech. The same valley and the same rite, ended by the reformer a century after Ahaz practises them."
+    },
+    {
+      "id": "conn-2ch-09-013",
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "startChapter": 7,
+      "startVerse": 31,
+      "endChapter": 7,
+      "endVerse": 31,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "Jeremiah condemns the high places of Tophet in the valley of the son of Hinnom, where sons and daughters are burnt in the fire, which the LORD commanded not, neither came it into his heart. The prophet's word against the rite Ahaz practises."
+    },
+    {
+      "id": "conn-2ch-09-014",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 12,
+      "startVerse": 31,
+      "endChapter": 12,
+      "endVerse": 31,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The law forbids doing to the LORD what the nations did for their gods, for even their sons and their daughters they have burnt in the fire to their gods. The abomination of the valley is stated as law before it is stated as history."
+    },
+    {
+      "id": "conn-2ch-09-015",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 24,
+      "startVerse": 23,
+      "endChapter": 24,
+      "endVerse": 24,
+      "type": "background",
+      "confidence": "probable",
+      "note": "A small company of Syrians defeats a very great host of Judah, because Judah had forsaken the LORD God of their fathers, and the Syrians destroy all the princes of the people. The same reversal a generation before Ahaz: an invading army as the instrument of judgment, and the same reason given for the defeat."
+    },
+    {
+      "id": "conn-2ch-09-016",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 16,
+      "startVerse": 7,
+      "endChapter": 16,
+      "endVerse": 9,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Hanani rebukes Asa for relying on the king of Syria and not relying on the LORD his God, and speaks of the eyes of the LORD running to and fro throughout the whole earth. The same reliance on a foreign king that Ahaz repeats with Assyria, rebuked a generation in advance."
+    },
+    {
+      "id": "conn-2ch-09-017",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 15,
+      "startVerse": 18,
+      "endChapter": 15,
+      "endVerse": 19,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Asa takes the silver and gold left in the treasures of the house of the LORD and the king's house and sends it to Ben-hadad king of Syria, asking him to break his treaty with Baasha. The first payment of temple treasure to buy off a foreign king, in the thread Ahaz continues."
+    },
+    {
+      "id": "conn-2ch-09-018",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 18,
+      "startVerse": 15,
+      "endChapter": 18,
+      "endVerse": 16,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Hezekiah gives Sennacherib all the silver found in the house of the LORD and in the treasures of the king's house, and cuts off the gold from the doors and pillars of the temple. The same thread one reign later: the treasure leaves the house again to buy off Assyria."
+    },
+    {
+      "id": "conn-2ch-09-019",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 21,
+      "startVerse": 20,
+      "endChapter": 21,
+      "endVerse": 20,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Jehoram departs without being desired, is buried in the city of David, but not in the sepulchres of the kings. The same burial exclusion Ahaz receives, the first of the three in the book."
+    },
+    {
+      "id": "conn-2ch-09-020",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 24,
+      "startVerse": 25,
+      "endChapter": 24,
+      "endVerse": 25,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Joash is buried in the city of David, but not in the sepulchres of the kings. The same exclusion, the second of the three, before Ahaz's."
+    },
+    {
+      "id": "conn-2ch-09-021",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 7,
+      "startVerse": 14,
+      "endChapter": 7,
+      "endVerse": 14,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "If my people, which are called by my name, shall humble themselves, and pray, and seek my face, and turn from their wicked ways, then will I hear from heaven, and will forgive their sin, and will heal their land. The promise Ahaz never takes up, and the mercy the Ephraimite heads enact in his place."
+    },
+    {
+      "id": "conn-2ch-09-022",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 15,
+      "startVerse": 2,
+      "endChapter": 15,
+      "endVerse": 2,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Azariah son of Oded tells Asa that the LORD is with his people while they are with him, and if they seek him he will be found, but if they forsake him he will forsake them. The seek-and-forsake word under which Ahaz's reign falls."
+    },
+    {
+      "id": "conn-2ch-09-023",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 7,
+      "startVerse": 12,
+      "endChapter": 7,
+      "endVerse": 16,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "Nathan brings David the word that his offspring will succeed him and build a house for the LORD's name, and his throne will be established for ever. The promise that holds while the kingdom is brought low, and that Hezekiah inherits after Ahaz."
+    },
+    {
+      "id": "conn-2ch-09-024",
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "startChapter": 7,
+      "startVerse": 14,
+      "endChapter": 7,
+      "endVerse": 14,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "The sign given to the house of David in Ahaz's own crisis: Behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel. The sign follows the counsel Ahaz refuses, in the chapter the crisis opens."
+    }
+  ],
+  "relatedEvents": [],
+  "sources": [
+    "source-mechon-mamre-2-chronicles-masoretic-text",
+    "source-biblicaltraining-baal",
+    "source-biblicaltraining-damascus",
+    "source-biblicaltraining-samaria",
+    "source-biblicaltraining-assyria"
+  ],
+  "review": {
+    "author": "Gnosis 2 Chronicles research handoff (AI-assisted)",
+    "reviewer": "Author-side preflight only; independent Muse QA pending",
+    "lastReviewed": "2026-12-03",
+    "checklistVersion": "standards-1.1-section-14",
+    "notes": "Proposed unpublished 2 Chronicles category; independent QA pending. Ninth 2 Chronicles category (S01 merged as 54df23a; S02 merged as 74e0346; S03 merged as adde63d; S04 merged as 50c50ea; S05 merged as 5c4aafb; S06 merged as 3c26e2e; the \"2-chronicles\" era-enum append already rides on main, so this PR adds no shared-file change). S09 sources[] carries five entries (all verified in the live registry, 489): 2CNN-S09-01 Mechon Mamre 2 Chronicles -> source-mechon-mamre-2-chronicles-masoretic-text (stored-KJV primary-text fold precedent, as S01–S08); source-biblicaltraining-assyria; source-biblicaltraining-damascus; source-biblicaltraining-baal; source-biblicaltraining-samaria. None is newly cited; the others were already cited on base (sources[]-field counts; mechon-mamre-2-chronicles-masoretic-text 8 (0 published + 8 in-review); biblicaltraining-baal 4 (3 published + 1 in-review); biblicaltraining-damascus 3 (2 published + 1 in-review); biblicaltraining-samaria 4 published; biblicaltraining-assyria 2 published). Excluded from sources[] by the section-location rule (cited only in §2/§4/§8/§10 prose or §12, never in a §9 row or an appendix footnote): source-biblicaltraining-philistines, source-wikipedia-edom, source-biblicaltraining-jerusalem, source-biblicaltraining-hezekiah, source-biblicaltraining-books-of-chronicles, source-bible-odyssey-syria, source-bible-odyssey-royal-succession. No needs-checking source exists in this dossier; no prose-only footnote key exists. primaryScripture is the full range 28:1–27 (span 0); the whole arc is one nadir and no shorter passage represents it. narrativeOrder is 137 (integration step; the approved proposal gives S07 = 135, S08 = 136, S09 = 137). Claim 025's passage starts with the cross-book segment (2 Kgs 16:5; 2 Chr 28:5–6) — the first in the lane; coverage counts only the 2 Chr 28:5–6 segment. Claim 026's Kings segments (2 Kgs 15:29; 16:7) are not coverage. Claim 028's out-of-range 2 Chr segment (21:2) is the disclosed \"king of Israel\" usage. Evidence notes: claims 026 and 027 carry article-first evidence cells in the dossier (BT Assyria + 2 Kings S06 reuse claims) with no read prefix; the built form supplies the prefix from the §3 read record (ch. 28 read in full in Hebrew with JPS 1917 English, Mechon Mamre, and in the stored KJV text, live 2026-11-30) and carries the article/reuse notes as the tail. Claim 028's evidence carries both reads in the other order (stored KJV first, then Hebrew + JPS); the built form keeps the stored range as stated (2 Chr 21:2; 28:19, 27). Kings/Chronicles differences flagged, not harmonised: the siege of Jerusalem (2 Kgs 16:5, \"could not overcome him\") against the devastation without a siege (claim 025); the spelling Tilgathpilneser against Tiglathpileser (claim 026); the burial — Kings in the city of David, Chronicles in Jerusalem but not in the sepulchres of the kings (claims 024, 028). No fall of Solomon imported (\"1 Kings 11\" appears nowhere in this category's content). Class A stored readings at 3:1, 17:4, and 18:21 sit outside this category's range (ch. 28 has zero KJV diffs); no stored reading is quoted anywhere in this category. The one probable claim (027, date unknown) is capped because it cites scholarly reconstructions, not because it rests on an unverified source. Second-reader D-S09 items verified applied in the accepted dossier: D-S09-1 (HIGH, the NIV wording of Isa 7:4 is gone from §4 and the appendix — the dossier now quotes the KJV wording), D-S09-2 (LOW, the temple-treasure thread corrected to Asa 1st, Joash 2nd, Ahaz 3rd, Hezekiah 4th), D-S09-3 (LOW, \"Aijalon\" corrected to the stored \"Ajalon\" at all sites), D-S09-4 (LOW, the interval to Samaria's fall now stated as \"in the years just after Ahaz's reign\"), D-S09-5 (LOW, the §12 JPS list extended with the 28:15, 28:17–18, and 28:22 readings). Claim texts carrying \"see\" pointers (acceptable per QA's S01 judgment; carried verbatim, not stripped): clm-2ch-09-016 (\"see 2CCL-09-028\"); clm-2ch-09-017 (\"see 2CCL-09-026\"). No licensed-translation text anywhere in this category. No editorialOverride."
+  }
+}
