@@ -91,7 +91,7 @@ describe("listBooks", () => {
         expect(rest).toHaveLength(65);
         expect(rest.every((book) => book.eventCount === 0 && !book.hasEvents)).toBe(true);
     });
-    it("reports four categories for Genesis, seven for Exodus, seven for Leviticus, nine for Numbers, ten for Deuteronomy, twelve for Joshua, twelve for Judges, four for Ruth, eleven for 1 Samuel, nine for 2 Samuel, eleven for 1 Kings, eleven for 2 Kings, ten for 1 Chronicles, and zero for every other book", () => {
+    it("reports four categories for Genesis, seven for Exodus, seven for Leviticus, nine for Numbers, ten for Deuteronomy, twelve for Joshua, twelve for Judges, four for Ruth, eleven for 1 Samuel, nine for 2 Samuel, eleven for 1 Kings, eleven for 2 Kings, ten for 1 Chronicles, twelve for 2 Chronicles, and zero for every other book", () => {
         const books = listBooks();
         const genesis = books.find((book) => book.id === "genesis");
         expect(genesis.categoryCount).toBe(4);
@@ -132,8 +132,11 @@ describe("listBooks", () => {
         const firstChronicles = books.find((book) => book.id === "1-chronicles");
         expect(firstChronicles.categoryCount).toBe(10);
         expect(firstChronicles.hasCategories).toBe(true);
-        const rest = books.filter((book) => book.id !== "genesis" && book.id !== "exodus" && book.id !== "leviticus" && book.id !== "numbers" && book.id !== "deuteronomy" && book.id !== "joshua" && book.id !== "judges" && book.id !== "ruth" && book.id !== "1-samuel" && book.id !== "2-samuel" && book.id !== "1-kings" && book.id !== "2-kings" && book.id !== "1-chronicles");
-        expect(rest).toHaveLength(53);
+        const secondChronicles = books.find((book) => book.id === "2-chronicles");
+        expect(secondChronicles.categoryCount).toBe(12);
+        expect(secondChronicles.hasCategories).toBe(true);
+        const rest = books.filter((book) => book.id !== "genesis" && book.id !== "exodus" && book.id !== "leviticus" && book.id !== "numbers" && book.id !== "deuteronomy" && book.id !== "joshua" && book.id !== "judges" && book.id !== "ruth" && book.id !== "1-samuel" && book.id !== "2-samuel" && book.id !== "1-kings" && book.id !== "2-kings" && book.id !== "1-chronicles" && book.id !== "2-chronicles");
+        expect(rest).toHaveLength(52);
         expect(rest.every((book) => book.categoryCount === 0 && !book.hasCategories)).toBe(true);
     });
 });
@@ -528,10 +531,12 @@ describe("category lookups in a production build (twenty-seven categories publis
 });
 
 // Fixture-based category tests. The generated category directory now
-// holds the thirty-seven published categories (four Genesis, seven Exodus, seven Leviticus, nine Numbers, ten Deuteronomy),
-// and Exodus itself is a real category-only book — but the positive
-// paths below still run against fixture records, so the loader's sort
-// and the service's lookups are exercised on records the test controls.
+// holds the 129 published categories (four Genesis, seven Exodus, seven Leviticus, nine Numbers, ten Deuteronomy,
+// twelve Joshua, twelve Judges, four Ruth, eleven 1 Samuel, nine 2 Samuel, eleven 1 Kings, eleven 2 Kings,
+// ten 1 Chronicles, twelve 2 Chronicles), and Exodus itself is a real
+// category-only book — but the positive paths below still run against
+// fixture records, so the loader's sort and the service's lookups are
+// exercised on records the test controls.
 // This block
 // writes fixture records into the generated directory, re-imports the
 // service fresh so its eager globs pick them up, and deletes every
@@ -539,14 +544,13 @@ describe("category lookups in a production build (twenty-seven categories publis
 // never touched, so no other test file can observe the fixtures except
 // through the fixture book below.
 //
-// The fixture book is 2 Chronicles, and it carries ONLY category entries —
-// never an event entry. That keeps 2 Chronicles event-less (no first
-// published event, still a Coming Soon chip, still redirecting to the
-// homepage), so the selector, index, and event-page tests are
-// unaffected even if they import the service while the fixtures exist.
-// 2 Chronicles is used (not Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, or 1 Chronicles) because the fixture's beforeAll deletes
-// the book file and afterAll never restores it — now that the real
-// books/joshua.json, books/judges.json, books/ruth.json, books/1-samuel.json, books/2-samuel.json, books/1-kings.json, books/2-kings.json, and books/1-chronicles.json exist they must not be deleted.
+// The fixture book id is `fixture-book`, which is not a real book: no
+// source `books/fixture-book.json` can ever exist, so beforeAll's delete
+// and afterAll's delete can never touch real generated content, and no
+// rotation is needed when the next book publishes. It carries ONLY
+// category entries — never an event entry — so no test that reads book
+// ids or counts can observe it: `listBooks()` iterates the static
+// 66-book list, and `fixture-book` is not one of them.
 // True event+category interleaving in one book is therefore NOT covered
 // here: the sort is one comparator over the unified entries array, and
 // it is covered for events (Genesis, above) and for categories (below),
@@ -603,8 +607,8 @@ describe("category fixtures (generated-content globs)", () => {
         "",
     ].join("\n");
     const fixtureBook = {
-        id: "2-chronicles",
-        title: "2 Chronicles",
+        id: "fixture-book",
+        title: "Fixture Book",
         testament: "OT",
         introduction: "Fixture book: categories only, no events.",
         entries: [
@@ -618,7 +622,7 @@ describe("category fixtures (generated-content globs)", () => {
         path.join(categoriesDir, "category-primeval-origins.json"),
         path.join(categoriesDir, "category-patriarchal-era.json"),
         path.join(categoriesDir, "primeval-origins.md"),
-        path.join(generatedDir, "books", "2-chronicles.json"),
+        path.join(generatedDir, "books", "fixture-book.json"),
     ];
 
     let svc;
@@ -651,7 +655,7 @@ describe("category fixtures (generated-content globs)", () => {
         expect(svc.getCategory("category-no-such")).toBeNull();
     });
     it("lists the fixture book's categories in narrative order, not file order", () => {
-        const categories = svc.listCategoriesForBook("2-chronicles");
+        const categories = svc.listCategoriesForBook("fixture-book");
         expect(categories.map((category) => category.id)).toEqual([
             "category-primeval-origins",
             "category-patriarchal-era",
@@ -670,15 +674,15 @@ describe("category fixtures (generated-content globs)", () => {
         ]);
     });
     it("listBookEntries tags each entry with its kind and narrative order", () => {
-        const entries = svc.listBookEntries("2-chronicles");
+        const entries = svc.listBookEntries("fixture-book");
         expect(entries).toHaveLength(2);
         expect(entries[0]).toMatchObject({ id: "category-primeval-origins", kind: "category", narrativeOrder: 1 });
         expect(entries[1]).toMatchObject({ id: "category-patriarchal-era", kind: "category", narrativeOrder: 2 });
-        expect(svc.buildBookTimeline("2-chronicles")).toEqual(entries);
+        expect(svc.buildBookTimeline("fixture-book")).toEqual(entries);
     });
     it("finds the books carrying a fixture category", () => {
         const books = svc.getBooksForCategory("category-primeval-origins");
-        expect(books.map((book) => book.id)).toEqual(["2-chronicles"]);
+        expect(books.map((book) => book.id)).toEqual(["fixture-book"]);
         expect(svc.getBooksForCategory("category-no-such")).toEqual([]);
     });
     it("loads a fixture category's sections with continuous footnote numbering", async () => {
