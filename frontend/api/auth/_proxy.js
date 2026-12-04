@@ -7,6 +7,12 @@
 // any of those protections. No endpoint, cookie attribute, or auth behaviour
 // changes — only the route the browser uses to reach the API.
 //
+// Generalized by the D1 proxy fix to also forward the non-auth endpoints
+// (Bible, books, translations, and the other frontend services): the
+// forwarding core is now prefix-parameterized (handleProxy / subPathFor),
+// and handleAuthProxy is a thin wrapper preserving the exact auth
+// behaviour, including its 502 message.
+//
 // The destination is a fixed, configured backend origin (never derived from
 // the request), so this is not an open proxy: a caller cannot make the
 // function fetch an arbitrary host.
@@ -51,21 +57,27 @@ export function backendBaseUrl() {
 // The sub-path after /api/auth/ (path only, no query string), or null when
 // the URL is not under /api/auth/ or is a traversal attempt.
 export function authSubPath(requestUrl) {
+    return subPathFor("auth", requestUrl);
+}
+
+// The sub-path after /api/<prefix>/ (path only, no query string), or null
+// when the URL is not under the prefix or is a traversal attempt.
+export function subPathFor(prefix, requestUrl) {
     let url;
     try {
         url = new URL(requestUrl, "http://localhost");
     } catch {
         return null;
     }
-    const prefix = "/api/auth/";
-    if (!url.pathname.startsWith(prefix)) {
+    const fullPrefix = `/api/${prefix}/`;
+    if (!url.pathname.startsWith(fullPrefix)) {
         return null;
     }
-    const sub = url.pathname.slice(prefix.length);
+    const sub = url.pathname.slice(fullPrefix.length);
     if (!sub) {
         return null;
     }
-    // Reject path traversal so the proxied path can never escape /api/auth/.
+    // Reject path traversal so the proxied path can never escape /api/<prefix>/.
     if (sub.split("/").includes("..")) {
         return null;
     }
@@ -86,9 +98,25 @@ function sendJson(res, status, body) {
 // failures here return JSON, never a plain-text page, so the browser's
 // response.json() never throws a parse error on a proxy failure.
 export async function handleAuthProxy(req, res, subPath) {
+    return handleProxy(req, res, "auth", subPath, "Authentication service unavailable.");
+}
+
+// Forward one request to the backend endpoint at /api/<prefix>/<subPath>
+// (or /api/<prefix> when subPath is empty, for bare endpoints such as
+// /api/books). Same forwarding behaviour as the auth proxy: method, body,
+// and headers forwarded (minus hop-by-hop, Host, Content-Length); query
+// string forwarded; 15s timeout; redirects never followed; Set-Cookie
+// passed through via getSetCookie(); all failures return JSON
+// { error: unavailableMessage }, never a plain-text page.
+export async function handleProxy(req, res, prefix, subPath, unavailableMessage) {
     const base = backendBaseUrl();
-    if (!base || !subPath) {
-        sendJson(res, 502, { error: "Authentication service unavailable." });
+    // subPath == null (not under the prefix, or a traversal attempt) is a
+    // 502; an empty-string subPath is legitimate (bare endpoints such as
+    // /api/books), so the guard must NOT reject it. The auth wrapper never
+    // passes an empty subPath (authSubPath returns null for it), so auth
+    // behaviour is unchanged.
+    if (!base || subPath == null) {
+        sendJson(res, 502, { error: unavailableMessage });
         return;
     }
 
@@ -98,7 +126,9 @@ export async function handleAuthProxy(req, res, subPath) {
     } catch {
         // No query string to forward.
     }
-    const target = `${base}/api/auth/${subPath}${query}`;
+    const target = subPath
+        ? `${base}/api/${prefix}/${subPath}${query}`
+        : `${base}/api/${prefix}${query}`;
 
     const chunks = [];
     for await (const chunk of req) {
@@ -132,7 +162,7 @@ export async function handleAuthProxy(req, res, subPath) {
             redirect: "manual",
         });
     } catch {
-        sendJson(res, 502, { error: "Authentication service unavailable." });
+        sendJson(res, 502, { error: unavailableMessage });
         return;
     }
 
