@@ -1,0 +1,80 @@
+{
+  "entries": [
+    {
+      "bookNote": "2 Chronicles 1–7 examines Solomon's Wisdom and the Building of the Temple as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-2-chronicles-solomons-wisdom-and-the-building-of-the-temple",
+      "kind": "category",
+      "narrativeOrder": 129
+    },
+    {
+      "bookNote": "2 Chronicles 8–9 examines Solomon's Glory and the Queen of Sheba as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-2-chronicles-solomons-glory-and-the-queen-of-sheba",
+      "kind": "category",
+      "narrativeOrder": 130
+    },
+    {
+      "bookNote": "2 Chronicles 10–12 examines The Kingdom Divided: Rehoboam and Shishak as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-2-chronicles-the-kingdom-divided-rehoboam-and-shishak",
+      "kind": "category",
+      "narrativeOrder": 131
+    },
+    {
+      "bookNote": "2 Chronicles 13–16 examines Abijah's War and Asa's Reign as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-2-chronicles-abijahs-war-and-asas-reign",
+      "kind": "category",
+      "narrativeOrder": 132
+    },
+    {
+      "bookNote": "2 Chronicles 17–20 examines Jehoshaphat and the Battle That Was God's as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-2-chronicles-jehoshaphat-and-the-battle-that-was-gods",
+      "kind": "category",
+      "narrativeOrder": 133
+    },
+    {
+      "bookNote": "2 Chronicles 21–22 examines Jehoram, Ahaziah, and Athaliah as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-2-chronicles-jehoram-ahaziah-and-athaliah",
+      "kind": "category",
+      "narrativeOrder": 134
+    },
+    {
+      "bookNote": "2 Chronicles 23–24 examines Joash and the Repair of the Temple as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-2-chronicles-joash-and-the-repair-of-the-temple",
+      "kind": "category",
+      "narrativeOrder": 135
+    },
+    {
+      "bookNote": "2 Chronicles 25–27 examines Amaziah, Uzziah, and Jotham as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-2-chronicles-amaziah-uzziah-and-jotham",
+      "kind": "category",
+      "narrativeOrder": 136
+    },
+    {
+      "bookNote": "2 Chronicles 28 examines Ahaz and the Near-Destruction of Judah as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-2-chronicles-ahaz-and-the-near-destruction-of-judah",
+      "kind": "category",
+      "narrativeOrder": 137
+    },
+    {
+      "bookNote": "2 Chronicles 29–32 examines Hezekiah's Reform and the Assyrian Crisis as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-2-chronicles-hezekiahs-reform-and-the-assyrian-crisis",
+      "kind": "category",
+      "narrativeOrder": 138
+    },
+    {
+      "bookNote": "2 Chronicles 33 examines Manasseh's Repentance and Amon as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-2-chronicles-manassehs-repentance-and-amon",
+      "kind": "category",
+      "narrativeOrder": 139
+    },
+    {
+      "bookNote": "2 Chronicles 34–36 examines Josiah's Reform and the Fall of Jerusalem as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-2-chronicles-josiahs-reform-and-the-fall-of-jerusalem",
+      "kind": "category",
+      "narrativeOrder": 140
+    }
+  ],
+  "id": "2-chronicles",
+  "introduction": "2 Chronicles records Solomon's wisdom and the building of the temple, and Solomon's glory and the Queen of Sheba; the kingdom divided under Rehoboam, and Abijah's war and Asa's reign; Jehoshaphat and the battle that was God's, and Jehoram, Ahaziah, and Athaliah; Joash and the repair of the temple, and Amaziah, Uzziah, and Jotham; Ahaz and the near-destruction of Judah, and Hezekiah's reform and the Assyrian crisis; Manasseh's repentance and Amon, and Josiah's reform and the fall of Jerusalem. These twelve studies follow the book's major historical incidents; they do not claim twelve independently dated historical events. Archaeology, historical reconstruction, and later interpretation are distinguished from biblical testimony.",
+  "testament": "OT",
+  "title": "2 Chronicles"
+}
