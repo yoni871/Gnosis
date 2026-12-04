@@ -1,0 +1,574 @@
+{
+  "id": "category-2-chronicles-josiahs-reform-and-the-fall-of-jerusalem",
+  "title": "Josiah's Reform and the Fall of Jerusalem",
+  "category": "category",
+  "orphan": true,
+  "era": "2-chronicles",
+  "status": "in-review",
+  "primaryScripture": {
+    "book": "2 Chronicles",
+    "bookId": "2-chronicles",
+    "startChapter": 34,
+    "startVerse": 1,
+    "endChapter": 36,
+    "endVerse": 23
+  },
+  "fullRange": {
+    "book": "2 Chronicles",
+    "bookId": "2-chronicles",
+    "startChapter": 34,
+    "startVerse": 1,
+    "endChapter": 36,
+    "endVerse": 23
+  },
+  "date": {
+    "type": "unknown",
+    "label": "Undated 2 Chronicles narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "locations": [],
+  "topics": [],
+  "claims": [
+    {
+      "id": "clm-2ch-12-001",
+      "claim": "Josiah is eight years old when he begins to reign, and reigns thirty-one years in Jerusalem. He does that which is right in the sight of the LORD, walks in the ways of David his father, and declines neither to the right hand, nor to the left.",
+      "evidence": "Stored KJV text, 2 Chr 34:1–2, read in full; Mechon Mamre, 2 Chronicles 34 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-002",
+      "claim": "In the eighth year of his reign, while he is yet young, Josiah begins to seek after the God of David his father; and in the twelfth year he begins to purge Judah and Jerusalem from the high places, and the groves, and the carved images, and the molten images.",
+      "evidence": "Stored KJV text, 2 Chr 34:3, read in full; Mechon Mamre, 2 Chronicles 34 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Josiah,\" read in full: in his eighth year, when he was about sixteen, Josiah \"began to seek the God of his father David,\" and in his twelfth year, at about twenty, he began to purge Judah and Jerusalem.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-003",
+      "claim": "They break down the altars of Baalim in his presence; the images on high above them he cuts down; the groves, the carved images, and the molten images he breaks in pieces, makes dust of them, and strews it upon the graves of them that had sacrificed unto them. He burns the bones of the priests upon their altars, and cleanses Judah and Jerusalem.",
+      "evidence": "Stored KJV text, 2 Chr 34:4–5, read in full; Mechon Mamre, 2 Chronicles 34 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-004",
+      "claim": "And so Josiah does in the cities of Manasseh, and Ephraim, and Simeon, even unto Naphtali; and when he has broken down the altars and the groves, beaten the graven images into powder, and cut down all the idols throughout all the land of Israel, he returns to Jerusalem.",
+      "evidence": "Stored KJV text, 2 Chr 34:6–7, read in full; Mechon Mamre, 2 Chronicles 34 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Josiah,\" read in full: he extended this work into the towns of Manasseh, Ephraim, and Simeon, and as far north as Naphtali.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-005",
+      "claim": "In the eighteenth year of his reign, when he has purged the land and the house, Josiah sends Shaphan son of Azaliah, Maaseiah the governor of the city, and Joah son of Joahaz the recorder, to repair the house of the LORD his God.",
+      "evidence": "Stored KJV text, 2 Chr 34:8, read in full; Mechon Mamre, 2 Chronicles 34 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Shaphan,\" read in full: Chronicles adds that Maaseiah, the ruler of the city, and Joah son of Joahaz, the recorder, went with Shaphan on this errand.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-006",
+      "claim": "They come to Hilkiah the high priest and deliver the money brought into the house of God, which the Levites that kept the doors had gathered of the hand of Manasseh and Ephraim, and of all the remnant of Israel, and of all Judah and Benjamin. The money is put in the hand of the workmen that have the oversight of the house of the LORD, to repair and amend the house — to buy hewn stone and timber for couplings, and to floor the houses which the kings of Judah had destroyed.",
+      "evidence": "Stored KJV text, 2 Chr 34:9–11, read in full; Mechon Mamre, 2 Chronicles 34 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Josiah,\" read in full: Chronicles adds that the money had been gathered from Manasseh, Ephraim, and the rest of Israel as well as from Judah and Benjamin.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-007",
+      "claim": "The men do the work faithfully. The overseers are Jahath and Obadiah, Levites of the sons of Merari, and Zechariah and Meshullam, of the sons of the Kohathites, to set it forward; and other Levites, all that can skill of instruments of music. They are over the bearers of burdens, and overseers of all that work in any manner of service; and of the Levites there are scribes, and officers, and porters.",
+      "evidence": "Stored KJV text, 2 Chr 34:12–13, read in full; Mechon Mamre, 2 Chronicles 34 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-008",
+      "claim": "When they bring out the money brought into the house of the LORD, Hilkiah the priest finds a book of the law of the LORD given by Moses. Hilkiah tells Shaphan the scribe, \"I have found the book of the law in the house of the LORD,\" and delivers the book to Shaphan. Shaphan carries the book to the king, reports that all committed to the servants is done and the money delivered to the overseers and the workmen, tells the king, \"Hilkiah the priest hath given me a book,\" and reads it before the king.",
+      "evidence": "Stored KJV text, 2 Chr 34:14–18, read in full; Mechon Mamre, 2 Chronicles 34 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Josiah,\" read in full: during this work Hilkiah reported, \"I have found the Book of the Law in the temple of the Lord\"; Chronicles identifies it as \"the Book of the Law of the Lord that had been given through Moses.\"",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-009",
+      "claim": "The book Hilkiah finds is identified by most interpreters, ancient and modern, with Deuteronomy or with a major part of it, because its effects match that book's emphases: the curses, the one place, the Passover, the ban on the heavenly bodies and on mediums. The text itself presents the book as the law given through Moses and long neglected. Whether the scroll held all of Deuteronomy, part of it, or more than Deuteronomy remains an open question.",
+      "evidence": "Stored KJV text, 2 Chr 34:14, read in full; Mechon Mamre, 2 Chronicles 34 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Josiah,\" read in full: the identification goes back at least to Jerome; some older interpreters held that the scroll contained the entire Pentateuch; since de Wette, many critical scholars have dated Deuteronomy to the seventh century BC; Scripture presents the book as the law given through Moses and long neglected, and that is the view taken here.",
+      "assessment": "debated"
+    },
+    {
+      "id": "clm-2ch-12-010",
+      "claim": "When the king has heard the words of the law, he rends his clothes. He commands Hilkiah, Ahikam son of Shaphan, Abdon son of Micah, Shaphan the scribe, and Asaiah a servant of the king's: \"Go, enquire of the LORD for me, and for them that are left in Israel and in Judah, concerning the words of the book that is found: for great is the wrath of the LORD that is poured out upon us, because our fathers have not kept the word of the LORD, to do after all that is written in this book.\" The stored \"enquire\" is a Class B variant, accepted, not an error.",
+      "evidence": "Stored KJV text, 2 Chr 34:19–21, read in full; Mechon Mamre, 2 Chronicles 34 (Hebrew with JPS 1917 English), read in full live 2026-11-30; KJV verification report (34:21 Class B; BLB sides with the stored text). Kings calls the third delegate Achbor son of Michaiah (2 Kgs 22:12) — flagged, not harmonised; see `2KCL-10-005`.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-011",
+      "claim": "Hilkiah and they whom the king has appointed go to Huldah the prophetess, the wife of Shallum son of Tikvath son of Hasrah, keeper of the wardrobe — she dwells in Jerusalem in the college — and they speak to her to that effect.",
+      "evidence": "Stored KJV text, 2 Chr 34:22, read in full; Mechon Mamre, 2 Chronicles 34 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Huldah,\" read in full: Huldah was married to Shallum, keeper of the wardrobe; she dwelt in Jerusalem in the second quarter (JPS), the *mišneh*, connected by most scholars with the expansion onto the western hill.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-012",
+      "claim": "Huldah answers: \"Thus saith the LORD God of Israel, Tell ye the man that sent you to me, Thus saith the LORD, Behold, I will bring evil upon this place, and upon the inhabitants thereof, even all the curses that are written in the book which they have read before the king of Judah: because they have forsaken me, and have burned incense unto other gods, that they might provoke me to anger with all the works of their hands; therefore my wrath shall be poured out upon this place, and shall not be quenched.\"",
+      "evidence": "Stored KJV text, 2 Chr 34:23–25, read in full; Mechon Mamre, 2 Chronicles 34 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Huldah,\" read in full: the first part of her message concerned Jerusalem and its people — the LORD would bring on that place all the disaster written in the book, because they had forsaken him and burned incense to other gods.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-013",
+      "claim": "\"And as for the king of Judah, who sent you to enquire of the LORD, so shall ye say unto him, Thus saith the LORD God of Israel concerning the words which thou hast heard; because thine heart was tender, and thou didst humble thyself before God, when thou heardest his words against this place, and against the inhabitants thereof, and humbledst thyself before me, and didst rend thy clothes, and weep before me; I have even heard thee also, saith the LORD. Behold, I will gather thee to thy fathers, and thou shalt be gathered to thy grave in peace, neither shall thine eyes see all the evil that I will bring upon this place, and upon the inhabitants of the same.\" So they bring the king word again. The promise stands in tension with 35:20–24, where Josiah is wounded at Megiddo; the tension is flagged in §3 and §8, not resolved.",
+      "evidence": "Stored KJV text, 2 Chr 34:26–28, read in full; Mechon Mamre, 2 Chronicles 34 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Huldah,\" read in full: the second part was addressed to \"the king of Judah\" himself — because his heart was responsive and he had humbled himself, he would be gathered to his ancestors and buried in peace, and his eyes would not see the disaster.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-014",
+      "claim": "The king sends and gathers together all the elders of Judah and Jerusalem, goes up into the house of the LORD with all the men of Judah, the inhabitants of Jerusalem, the priests, the Levites, and all the people, great and small, and reads in their ears all the words of the book of the covenant found in the house of the LORD. The king stands in his place and makes a covenant before the LORD, to walk after the LORD, and to keep his commandments, his testimonies, and his statutes, with all his heart and with all his soul, to perform the words of the covenant written in this book. He causes all that are present in Jerusalem and Benjamin to stand to it; and the inhabitants of Jerusalem do according to the covenant of God, the God of their fathers. Josiah takes away all the abominations out of all the countries that pertain to the children of Israel, and makes all that are present in Israel to serve, even to serve the LORD their God. \"And all his days they departed not from following the LORD, the God of their fathers.\"",
+      "evidence": "Stored KJV text, 2 Chr 34:29–33, read in full; Mechon Mamre, 2 Chronicles 34 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Josiah,\" read in full: the ceremony stands in a line of covenant renewals in Israel's history, such as those under Joshua (Josh 24) and under Jehoiada at the accession of Joash (2 Kgs 11:17); what set Josiah's apart was that it was based on a written text read aloud to the whole assembly.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-015",
+      "claim": "Moreover Josiah keeps a passover unto the LORD in Jerusalem; they kill the passover on the fourteenth day of the first month. He sets the priests in their charges, and encourages them to the service of the house of the LORD.",
+      "evidence": "Stored KJV text, 2 Chr 35:1–2, read in full; Mechon Mamre, 2 Chronicles 35 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Josiah,\" read in full: the festival was held on the fourteenth day of the first month, the date prescribed in the Law; Hezekiah's earlier Passover had been held a month late.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-016",
+      "claim": "Josiah says unto the Levites that taught all Israel, which were holy unto the LORD, \"Put the holy ark in the house which Solomon the son of David king of Israel did build; it shall not be a burden upon your shoulders: serve now the LORD your God, and his people Israel, and prepare yourselves by the houses of your fathers, after your courses, according to the writing of David king of Israel, and according to the writing of Solomon his son. And stand in the holy place according to the divisions of the families of the fathers of your brethren the people, and after the division of the families of the Levites. So kill the passover, and sanctify yourselves, and prepare your brethren, that they may do according to the word of the LORD by the hand of Moses.\" This is the ark's last mention in the book.",
+      "evidence": "Stored KJV text, 2 Chr 35:3–6, read in full; Mechon Mamre, 2 Chronicles 35 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Josiah,\" read in full: Josiah told the Levites to place the sacred ark in the temple and no longer carry it on their shoulders, and to organise themselves by their family divisions as David and Solomon had arranged. reuse: `1CCL-09-001`–`056` (the ordering of the temple service, 1 Chronicles S09 dossier) for the courses of David and Solomon.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-017",
+      "claim": "Josiah gives to the people, of the flock, lambs and kids, all for the passover offerings, for all that are present, to the number of thirty thousand, and three thousand bullocks: these are of the king's substance. His princes give willingly: Hilkiah and Zechariah and Jehiel, rulers of the house of God, give unto the priests for the passover offerings two thousand and six hundred small cattle, and three hundred oxen. Conaniah also, and Shemaiah and Nethaneel, his brethren, and Hashabiah and Jeiel and Jozabad, chief of the Levites, give unto the Levites for passover offerings five thousand small cattle, and five hundred oxen.",
+      "evidence": "Stored KJV text, 2 Chr 35:7–9, read in full; Mechon Mamre, 2 Chronicles 35 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Josiah,\" read in full: the king himself provided thirty thousand sheep and goats and three thousand cattle for the people, and his officials, the leading priests, and the heads of the Levites added large numbers of animals of their own.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-018",
+      "claim": "So the service is prepared, and the priests stand in their place, and the Levites in their courses, according to the king's commandment. They kill the passover, and the priests sprinkle the blood from their hands, and the Levites flay them. They remove the burnt offerings, that they may give according to the divisions of the families of the people, to offer unto the LORD, as it is written in the book of Moses; and so they do with the oxen. They roast the passover with fire according to the ordinance; but the other holy offerings they sod in pots, and in caldrons, and in pans, and divide them speedily among all the people. Afterward they make ready for themselves, and for the priests, because the priests the sons of Aaron are busied in offering of burnt offerings and the fat until night. The singers the sons of Asaph are in their place, according to the commandment of David, and Asaph, and Heman, and Jeduthun the king's seer; and the porters wait at every gate; they may not depart from their service, for their brethren the Levites prepare for them. So all the service of the LORD is prepared the same day, to keep the passover, and to offer burnt offerings upon the altar of the LORD, according to the commandment of king Josiah. And the children of Israel that are present keep the passover at that time, and the feast of unleavened bread seven days.",
+      "evidence": "Stored KJV text, 2 Chr 35:10–17, read in full; Mechon Mamre, 2 Chronicles 35 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-019",
+      "claim": "\"And there was no passover like to that kept in Israel from the days of Samuel the prophet; neither did all the kings of Israel keep such a passover as Josiah kept, and the priests, and the Levites, and all Judah and Israel that were present, and the inhabitants of Jerusalem. In the eighteenth year of the reign of Josiah was this passover kept.\" Kings says \"from the days of the judges that judged Israel\" (2 Kgs 23:22) — the two measures are carried, not harmonised.",
+      "evidence": "Stored KJV text, 2 Chr 35:18–19, read in full; Mechon Mamre, 2 Chronicles 35 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Josiah,\" read in full: Chronicles concludes that no Passover like it had been celebrated since the days of the prophet Samuel; Kings says briefly that no Passover like it had been kept since the days of the judges.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-020",
+      "claim": "After all this, when Josiah has prepared the temple, Necho king of Egypt comes up to fight against Charchemish by Euphrates; and Josiah goes out against him. The stored spelling is \"Charchemish\" (Class B; BibleHub and Blue Letter Bible read \"Carchemish\"); the dossier quotes the stored spelling.",
+      "evidence": "Stored KJV text, 2 Chr 35:20, read in full; Mechon Mamre, 2 Chronicles 35 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (JPS: \"Carchemish\"); KJV verification report (35:20 Class B).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-021",
+      "claim": "On the widely used scholarly reconstruction, Josiah's death at Megiddo falls in the summer of 609 BC: the Babylonian Chronicles record the Egyptian campaign of that year, and counting back his thirty-one years of reign places his accession about 640 BC. The text itself gives no absolute date, and this dossier records no absolute date; the 609 BC dating is the reconstruction's, not the text's.",
+      "evidence": "Stored KJV text, 2 Chr 35:20–24, read in full; Mechon Mamre, 2 Chronicles 35 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Josiah,\" read in full: the Babylonian Chronicles allow Josiah's death to be dated with unusual confidence to the summer of 609 BC; counting back his thirty-one years places his accession about 640 BC.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-12-022",
+      "claim": "Necho sends ambassadors to Josiah, saying, \"What have I to do with thee, thou king of Judah? I come not against thee this day, but against the house wherewith I have war: for God commanded me to make haste: forbear thee from meddling with God, who is with me, that he destroy thee not.\"",
+      "evidence": "Stored KJV text, 2 Chr 35:21, read in full; Mechon Mamre, 2 Chronicles 35 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Josiah,\" read in full: Necho sent messengers to say that he had no quarrel with the king of Judah, that God had told him to hurry, and that Josiah should stop opposing God, who was with him.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-023",
+      "claim": "Nevertheless Josiah will not turn his face from him, but disguises himself, that he might fight with him, and hearkens not unto the words of Necho from the mouth of God, and comes to fight in the valley of Megiddo. And the archers shoot at king Josiah; and the king says to his servants, \"Have me away; for I am sore wounded.\" His servants take him out of that chariot, and put him in the second chariot that he has; and they bring him to Jerusalem, and he dies, and is buried in one of the sepulchres of his fathers. And all Judah and Jerusalem mourn for Josiah.",
+      "evidence": "Stored KJV text, 2 Chr 35:22–24, read in full; Mechon Mamre, 2 Chronicles 35 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Josiah,\" read in full: Josiah disguised himself and engaged Necho in battle on the plain of Megiddo; archers shot the king; they moved him from his chariot to another one and brought him to Jerusalem, where he died.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-024",
+      "claim": "\"And Jeremiah lamented for Josiah: and all the singing men and the singing women spake of Josiah in their lamentations to this day, and made them an ordinance in Israel: and, behold, they are written in the lamentations.\" The collection in which these laments were written has not survived, and it is not the biblical book of Lamentations, which mourns the fall of Jerusalem.",
+      "evidence": "Stored KJV text, 2 Chr 35:25, read in full; Mechon Mamre, 2 Chronicles 35 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Josiah,\" read in full: Jeremiah composed laments for him, and men and women singers continued to commemorate him in their laments; this became a custom in Israel, and the laments were written down in a collection that has not survived; this collection is not the biblical book of Lamentations.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-025",
+      "claim": "Now the rest of the acts of Josiah, and his goodness, according to that which is written in the law of the LORD, and his deeds, first and last, behold, they are written in the book of the kings of Israel and Judah.",
+      "evidence": "Stored KJV text, 2 Chr 35:26–27, read in full; Mechon Mamre, 2 Chronicles 35 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-026",
+      "claim": "Then the people of the land take Jehoahaz the son of Josiah, and make him king in his father's stead in Jerusalem. Jehoahaz is twenty and three years old when he begins to reign, and he reigns three months in Jerusalem. And the king of Egypt puts him down at Jerusalem, and condemns the land in an hundred talents of silver and a talent of gold. And the king of Egypt makes Eliakim his brother king over Judah and Jerusalem, and turns his name to Jehoiakim. And Necho takes Jehoahaz his brother, and carries him to Egypt.",
+      "evidence": "Stored KJV text, 2 Chr 36:1–4, read in full; Mechon Mamre, 2 Chronicles 36 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Josiah,\" read in full: after Josiah's death the people of the land made his son Jehoahaz king; three months later Necho deposed him, took him to Egypt, where he died, and placed his brother Eliakim on the throne under the name Jehoiakim; Necho also laid a heavy tribute on Judah.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-027",
+      "claim": "Jehoiakim is twenty and five years old when he begins to reign, and he reigns eleven years in Jerusalem; and he does that which is evil in the sight of the LORD his God. Against him comes up Nebuchadnezzar king of Babylon, and binds him in fetters, to carry him to Babylon. Nebuchadnezzar also carries of the vessels of the house of the LORD to Babylon, and puts them in his temple at Babylon. Now the rest of the acts of Jehoiakim, and his abominations which he did, and that which was found in him, behold, they are written in the book of the kings of Israel and Judah; and Jehoiachin his son reigns in his stead.",
+      "evidence": "Stored KJV text, 2 Chr 36:5–8, read in full; Mechon Mamre, 2 Chronicles 36 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-028",
+      "claim": "Jehoiachin is eight years old when he begins to reign, and he reigns three months and ten days in Jerusalem; and he does that which is evil in the sight of the LORD. And when the year is expired, king Nebuchadnezzar sends, and brings him to Babylon, with the goodly vessels of the house of the LORD, and makes Zedekiah his brother king over Judah and Jerusalem. Kings reads eighteen years old (2 Kgs 24:8) and \"three months,\" and calls Zedekiah Jehoiachin's father's brother (2 Kgs 24:17): all three differences are flagged, not harmonised.",
+      "evidence": "Stored KJV text, 2 Chr 36:9–10, read in full; Mechon Mamre, 2 Chronicles 36 (Hebrew with JPS 1917 English), read in full live 2026-11-30; reuse: `2KCL-11-006` (established, 2 Kings S11 dossier) — Jehoiachin is eighteen years old in Kings, three months; `2KCL-11-012` (established) — the king of Babylon makes Mattaniah, Jehoiachin's father's brother, king and changes his name to Zedekiah.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-029",
+      "claim": "Zedekiah is one and twenty years old when he begins to reign, and reigns eleven years in Jerusalem. And he does that which is evil in the sight of the LORD his God, and humbles not himself before Jeremiah the prophet speaking from the mouth of the LORD. And he also rebels against king Nebuchadnezzar, who has made him swear by God; but he stiffens his neck, and hardens his heart from turning unto the LORD God of Israel.",
+      "evidence": "Stored KJV text, 2 Chr 36:11–13, read in full; Mechon Mamre, 2 Chronicles 36 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-030",
+      "claim": "Moreover all the chief of the priests, and the people, transgress very much after all the abominations of the heathen; and pollute the house of the LORD which he has hallowed in Jerusalem. And the LORD God of their fathers sends to them by his messengers, rising up betimes, and sending; because he has compassion on his people, and on his dwelling place. But they mock the messengers of God, and despise his words, and misuse his prophets, until the wrath of the LORD arises against his people, \"till there was no remedy.\"",
+      "evidence": "Stored KJV text, 2 Chr 36:14–16, read in full; Mechon Mamre, 2 Chronicles 36 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-031",
+      "claim": "Therefore he brings upon them the king of the Chaldees, who slays their young men with the sword in the house of their sanctuary, and has no compassion upon young man or maiden, old man, or him that stoops for age: he gives them all into his hand. And all the vessels of the house of God, great and small, and the treasures of the house of the LORD, and the treasures of the king, and of his princes; all these he brings to Babylon. And they burn the house of God, and break down the wall of Jerusalem, and burn all the palaces thereof with fire, and destroy all the goodly vessels thereof. And them that have escaped from the sword he carries away to Babylon; where they are servants to him and his sons \"until the reign of the kingdom of Persia.\"",
+      "evidence": "Stored KJV text, 2 Chr 36:17–20, read in full; Mechon Mamre, 2 Chronicles 36 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-032",
+      "claim": "To fulfil the word of the LORD by the mouth of Jeremiah, until the land has enjoyed her sabbaths: for as long as she lies desolate she keeps sabbath, \"to fulfil threescore and ten years.\"",
+      "evidence": "Stored KJV text, 2 Chr 36:21, read in full; Mechon Mamre, 2 Chronicles 36 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (JPS: \"until the land had been paid her sabbaths\")",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-033",
+      "claim": "Now in the first year of Cyrus king of Persia, that the word of the LORD spoken by the mouth of Jeremiah might be accomplished, the LORD stirs up the spirit of Cyrus king of Persia, that he makes a proclamation throughout all his kingdom, and puts it also in writing, saying, \"Thus saith Cyrus king of Persia, All the kingdoms of the earth hath the LORD God of heaven given me; and he hath charged me to build him an house in Jerusalem, which is in Judah. Who is there among you of all his people? The LORD his God be with him, and let him go up.\" The words are repeated in Ezra 1:1–3 in nearly the same words.",
+      "evidence": "Stored KJV text, 2 Chr 36:22–23, read in full; Mechon Mamre, 2 Chronicles 36 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-12-034",
+      "claim": "Outside the Bible, the Babylonian Chronicle (ABC 5 / BM 21946) records the first capture: in Nebuchadnezzar's seventh year, in the month of Chislev, the king of Babylon laid siege to \"the city of Judah\"; on the second day of Adar he conquered the city, took the king prisoner, installed a king of his own choice, received rich tribute, and sent it to Babylon. The sequence matches Chronicles — siege, surrender, replacement, tribute — and dates the first capture to March 597 BCE. The chronicle breaks off before the final destruction, so the second siege has no extra-biblical record.",
+      "evidence": "Stored KJV text, 2 Chr 36:9–10, read in full; Mechon Mamre, 2 Chronicles 36 (Hebrew with JPS 1917 English), read in full live 2026-11-30; Babylonian Chronicle BM 21946, not-independently-verified in the registry (see §12); reuse: `2KCL-11-031` (probable, 2 Kings S11 dossier), which records the same corroboration on the same terms.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-12-035",
+      "claim": "Babylonian administrative tablets found in Babylon list oil rations for \"Jehoiachin, king of Judah\" and his sons — an outside echo, in kind, of the daily allowance given him in Babylon (2 Kgs 25:27–30).",
+      "evidence": "Stored KJV text, 2 Chr 36:10, read in full; Mechon Mamre, 2 Chronicles 36 (Hebrew with JPS 1917 English), read in full live 2026-11-30; Babylonian ration tablets, not-independently-verified in the registry (see §12); reuse: `2KCL-11-032` (probable, 2 Kings S11 dossier), which records the same echo on the same terms.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-12-036",
+      "claim": "The Cyrus Cylinder (BM 90920), a clay foundation inscription from Babylon after the Persian conquest in 539 BCE, records Cyrus's policy of returning deported peoples to their settlements and restoring gods to their sanctuaries. The policy fits the edict of 36:22–23 in general terms. The Cylinder never names the Jews, Judah, or Jerusalem, so it does not confirm the biblical account directly.",
+      "evidence": "Stored KJV text, 2 Chr 36:22–23, read in full; Mechon Mamre, 2 Chronicles 36 (Hebrew with JPS 1917 English), read in full live 2026-11-30; British Museum, \"The Cyrus Cylinder\" (BM 90920), needs-checking in this dossier (see §12): the collection page did not render its description text on fetch, and the Finkel-translation passage is from the search-result rendering of the record.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-12-037",
+      "claim": "The book's ending is compressed: the four last kings get thirteen verses (36:1–13) and the fall ten (36:14–23) — the siege, the famine, the flight, the blinding, and Gedaliah, which Kings tells at length (2 Kgs 25:1–26), are not narrated here at all. The compression is the Chronicler's choice; the dossiers must not expand it from Kings.",
+      "evidence": "Stored KJV text, 2 Chr 36:1–23, read in full; Mechon Mamre, 2 Chronicles 36 (Hebrew with JPS 1917 English), read in full live 2026-11-30; reuse: `2KCL-11-015`–`027` (established, 2 Kings S11 dossier) for the fuller Kings telling that Chronicles compresses.",
+      "assessment": "probable"
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-2ch-12-001",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 22,
+      "startVerse": 1,
+      "endChapter": 23,
+      "endVerse": 30,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Kings tells the same reign: the finding of the book, Huldah's oracle, the covenant, the purge, the Passover, and the death at Megiddo. Chronicles traces the reform from Josiah's youth and gives most of its space to the Passover; Kings groups the reform around the covenant. Targets 2 Kgs 22:3–20; 23:1–25; 23:29–30."
+    },
+    {
+      "id": "conn-2ch-12-002",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 28,
+      "startVerse": 15,
+      "endChapter": 28,
+      "endVerse": 68,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The long series of covenant curses on disobedience — the curses Huldah names when she says the LORD will bring \"all the curses that are written in the book.\" On the identification of the found book with Deuteronomy, these are the curses that alarm the king. Targets Deut 28:15–68."
+    },
+    {
+      "id": "conn-2ch-12-003",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 12,
+      "startVerse": 5,
+      "endChapter": 12,
+      "endVerse": 14,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The command to seek the one place the LORD shall choose and offer there — the law behind the reform's centralisation, the purge of the high places, and the Passover kept at the one sanctuary in Jerusalem. Targets Deut 12:5–14."
+    },
+    {
+      "id": "conn-2ch-12-004",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 16,
+      "startVerse": 1,
+      "endChapter": 16,
+      "endVerse": 8,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The Passover at the central sanctuary: keep the Passover in the place the LORD shall choose, roast it, eat unleavened bread seven days. Josiah's Passover is kept on the fourteenth day of the first month at Jerusalem, in the terms this law sets. Targets Deut 16:1–8."
+    },
+    {
+      "id": "conn-2ch-12-005",
+      "book": "Exodus",
+      "bookId": "exodus",
+      "startChapter": 12,
+      "startVerse": 1,
+      "endChapter": 12,
+      "endVerse": 14,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The Passover ordinance: the lamb on the fourteenth day of the first month, the blood, the unleavened bread. The Passover of chapter 35 is kept \"according to the ordinance,\" and the seven days of unleavened bread follow it. Targets Ex 12:1–14."
+    },
+    {
+      "id": "conn-2ch-12-006",
+      "book": "Numbers",
+      "bookId": "numbers",
+      "startChapter": 28,
+      "startVerse": 16,
+      "endChapter": 28,
+      "endVerse": 25,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The appointed offerings for the Passover and the seven days of unleavened bread — the burnt offerings the priests and Levites divide among the families of the people in chapter 35. Targets Num 28:16–25."
+    },
+    {
+      "id": "conn-2ch-12-007",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 30,
+      "startVerse": 1,
+      "endChapter": 30,
+      "endVerse": 27,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Hezekiah's Passover, the reform Josiah's resumes: letters to Ephraim and Manasseh, the Passover kept in the second month because the priests had not sanctified themselves in time, the unclean pardoned, and the verdict that since the time of Solomon there was not the like in Jerusalem. Targets 2 Chr 30:2–3; 30:18–20; 30:26."
+    },
+    {
+      "id": "conn-2ch-12-008",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 29,
+      "startVerse": 1,
+      "endChapter": 31,
+      "endVerse": 21,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "Hezekiah's reform — the cleansing of the house, the Passover, the courses — is the reform Josiah's resumes and extends a century later, in the same house, with the same Levites and the same courses. Targets 2 Chr 29:3–5; 30:1–27; 31:1."
+    },
+    {
+      "id": "conn-2ch-12-009",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 13,
+      "startVerse": 1,
+      "endChapter": 13,
+      "endVerse": 2,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "The unnamed man of God from Judah cries against Jeroboam's altar at Bethel and names the king who will defile it: \"Behold, a child shall be born unto the house of David, Josiah by name.\" The purge Josiah carries into the north fulfils the word spoken three centuries before. Targets 1 Kgs 13:1–2."
+    },
+    {
+      "id": "conn-2ch-12-010",
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "startChapter": 1,
+      "startVerse": 1,
+      "endChapter": 1,
+      "endVerse": 3,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "Jeremiah is called in the thirteenth year of Josiah — five years before the book is found — and prophesies through the reigns that follow. He is the prophet of the fall, and it is he who laments Josiah and who speaks the word of the seventy years. Targets Jer 1:1–3."
+    },
+    {
+      "id": "conn-2ch-12-011",
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "startChapter": 22,
+      "startVerse": 10,
+      "endChapter": 22,
+      "endVerse": 12,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "\"Weep ye not for the dead, neither bemoan him: but weep sore for him that goeth away: for he shall return no more, nor see his native country.\" The word is against Shallum — Jehoahaz — carried to Egypt, who shall never return. Targets Jer 22:10–12."
+    },
+    {
+      "id": "conn-2ch-12-012",
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "startChapter": 22,
+      "startVerse": 13,
+      "endChapter": 22,
+      "endVerse": 17,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "The word against Jehoiakim, who builds his house by unrighteousness and will be buried \"with the burial of an ass.\" Jeremiah holds Josiah up to his son as the model king and judges the son by the father. Targets Jer 22:13–17."
+    },
+    {
+      "id": "conn-2ch-12-013",
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "startChapter": 25,
+      "startVerse": 11,
+      "endChapter": 25,
+      "endVerse": 12,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "\"And this whole land shall be a desolation, and an astonishment; and these nations shall serve the king of Babylon seventy years. And it shall come to pass, when seventy years are accomplished, that I will punish the king of Babylon.\" The seventy years of chapter 36 are this word. Targets Jer 25:11–12."
+    },
+    {
+      "id": "conn-2ch-12-014",
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "startChapter": 29,
+      "startVerse": 10,
+      "endChapter": 29,
+      "endVerse": 10,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "\"For thus saith the LORD, That after seventy years be accomplished at Babylon I will visit you, and perform my good word toward you, in causing you to return to this place.\" The visitation after the seventy years is the edict of Cyrus. Targets Jer 29:10."
+    },
+    {
+      "id": "conn-2ch-12-015",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 25,
+      "startVerse": 1,
+      "endChapter": 25,
+      "endVerse": 21,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "The fuller telling of the fall in Kings: the siege, the famine, the flight by night, Zedekiah's sons slain before his eyes and his eyes put out, Nebuzaradan's burning of the house, and the breaking down of the walls. Chronicles compresses all of it into ten verses and narrates none of the siege. Targets 2 Kgs 25:1–21."
+    },
+    {
+      "id": "conn-2ch-12-016",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 24,
+      "startVerse": 8,
+      "endChapter": 24,
+      "endVerse": 8,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Kings reads eighteen years old for Jehoiachin where Chronicles reads eight. The two ages are carried side by side; the difference is the finding, not a problem to be solved here. Targets 2 Kgs 24:8."
+    },
+    {
+      "id": "conn-2ch-12-017",
+      "book": "Ezra",
+      "bookId": "ezra",
+      "startChapter": 1,
+      "startVerse": 1,
+      "endChapter": 1,
+      "endVerse": 3,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "The edict of Cyrus in nearly the same words: \"The LORD God of heaven hath given me all the kingdoms of the earth; and he hath charged me to build him an house at Jerusalem, which is in Judah. Who is there among you of all his people? his God be with him, and let him go up to Jerusalem …\" The book ends where Ezra begins. Targets Ezra 1:1–3."
+    },
+    {
+      "id": "conn-2ch-12-018",
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "startChapter": 44,
+      "startVerse": 28,
+      "endChapter": 45,
+      "endVerse": 1,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "\"That saith of Cyrus, He is my shepherd, and shall perform all my pleasure: even saying to Jerusalem, Thou shalt be built; and to the temple, Thy foundation shall be laid\" — and \"Thus saith the LORD to his anointed, to Cyrus, whose right hand I have holden.\" The Persian king is named before he is born. Targets Isa 44:28; 45:1."
+    },
+    {
+      "id": "conn-2ch-12-019",
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "startChapter": 26,
+      "startVerse": 34,
+      "endChapter": 26,
+      "endVerse": 35,
+      "type": "background",
+      "confidence": "probable",
+      "note": "\"Then shall the land enjoy her sabbaths, as long as it lieth desolate, and ye be in your enemies' land; even then shall the land rest, and enjoy her sabbaths.\" The desolation of chapter 36 is the land keeping the sabbaths it was owed. Targets Lev 26:34–35."
+    },
+    {
+      "id": "conn-2ch-12-020",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 7,
+      "startVerse": 14,
+      "endChapter": 7,
+      "endVerse": 22,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "The dedication's condition and threat: if the people humble themselves, the LORD will hear and heal the land; if they forsake his statutes, the house will be cast out and made a proverb. The threat is the book's own outline of its ending, and the fall of chapter 36 is its fulfilment. Targets 2 Chr 7:14; 7:19–22."
+    },
+    {
+      "id": "conn-2ch-12-021",
+      "book": "Zechariah",
+      "bookId": "zechariah",
+      "startChapter": 12,
+      "startVerse": 11,
+      "endChapter": 12,
+      "endVerse": 11,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "\"In that day shall there be a great mourning in Jerusalem, as the mourning of Hadadrimmon in the valley of Megiddon.\" Many interpreters, from Jerome onward, have read the mourning of Hadadrimmon as the national grief over Josiah; others connect it with a pagan mourning rite. Targets Zech 12:11."
+    },
+    {
+      "id": "conn-2ch-12-022",
+      "book": "Lamentations",
+      "bookId": "lamentations",
+      "startChapter": 4,
+      "startVerse": 20,
+      "endChapter": 4,
+      "endVerse": 20,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "\"The breath of our nostrils, the anointed of the LORD, was taken in their pits, of whom we said, Under his shadow we shall live among the heathen.\" The verse has sometimes been applied to Josiah; most interpreters refer it to Zedekiah, captured as he fled the city. The disagreement is carried, not settled. Targets Lam 4:20."
+    },
+    {
+      "id": "conn-2ch-12-023",
+      "book": "Psalms",
+      "bookId": "psalms",
+      "startChapter": 137,
+      "startVerse": 1,
+      "endChapter": 137,
+      "endVerse": 4,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "\"By the rivers of Babylon, there we sat down, yea, we wept, when we remembered Zion.\" The captivity's own song, from the far side of the fall chapter 36 narrates — the exiles weeping for the city that was burnt. Targets Ps 137:1–4."
+    },
+    {
+      "id": "conn-2ch-12-024",
+      "book": "Daniel",
+      "bookId": "daniel",
+      "startChapter": 1,
+      "startVerse": 1,
+      "endChapter": 1,
+      "endVerse": 2,
+      "type": "background",
+      "confidence": "probable",
+      "note": "\"In the third year of the reign of Jehoiakim king of Judah came Nebuchadnezzar king of Babylon unto Jerusalem, and besieged it. And the Lord gave Jehoiakim king of Judah into his hand, with part of the vessels of the house of God: which he carried into the land of Shinar to the house of his god.\" The vessels go to Babylon in Daniel's telling as in Chronicles'. Targets Dan 1:1–2."
+    },
+    {
+      "id": "conn-2ch-12-025",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 17,
+      "startVerse": 18,
+      "endChapter": 17,
+      "endVerse": 20,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The king shall write him a copy of the law, and read therein all the days of his life, that he may learn to fear the LORD and keep all the words of the law. Josiah is the king measured by this law — and the book that is found and read aloud is the law the king is commanded to keep. Targets Deut 17:18–20."
+    }
+  ],
+  "relatedEvents": [],
+  "sources": [
+    "source-mechon-mamre-2-chronicles-masoretic-text",
+    "source-biblicaltraining-josiah",
+    "source-biblicaltraining-shaphan",
+    "source-biblicaltraining-huldah",
+    "source-bible-odyssey-passover"
+  ],
+  "review": {
+    "author": "Gnosis 2 Chronicles research handoff (AI-assisted)",
+    "reviewer": "Author-side preflight only; independent Muse QA pending",
+    "lastReviewed": "2026-12-03",
+    "checklistVersion": "standards-1.1-section-14",
+    "notes": "Proposed unpublished 2 Chronicles category; independent QA pending. Twelfth 2 Chronicles category (S01 merged as 54df23a; S02 merged as 74e0346; S03 merged as adde63d; S04 merged as 50c50ea; S05 merged as 5c4aafb; S06 merged as 3c26e2e; S07+S08+S09 batch merged as 7d1b36a; the \"2-chronicles\" era-enum append already rides on main, so this PR adds no shared-file change). S12 sources[] carries five entries (all verified in the live registry, 489): 2CNN-S12-01 Mechon Mamre 2 Chronicles -> source-mechon-mamre-2-chronicles-masoretic-text (stored-KJV primary-text fold precedent, as S01–S11); 2CNN-S12-02 BiblicalTraining \"Josiah\" -> source-biblicaltraining-josiah; 2CNN-S12-03 BiblicalTraining \"Huldah\" -> source-biblicaltraining-huldah; 2CNN-S12-04 BiblicalTraining \"Shaphan\" -> source-biblicaltraining-shaphan; source-bible-odyssey-passover (in via the appendix footnote, S01/S05/S06 precedent — it is not §9-cited). Newly cited by this category (biblicaltraining-josiah, biblicaltraining-shaphan, biblicaltraining-huldah, 0 priors); the others were already cited on base (sources[]-field counts; mechon-mamre-2-chronicles-masoretic-text 11 (0 published + 11 in-review); biblicaltraining-josiah 0 published; biblicaltraining-shaphan 0 published; biblicaltraining-huldah 0 published; bible-odyssey-passover 2 published). Excluded from sources[]: 2CNN-S12-05 (the Cyrus Cylinder, British Museum BM 90920) — needs-checking; the collection page did not render its description text on fetch, so the provisional ID is stripped from the appendix footnote, and no claim rests on it alone. The two NIV registry sources cited in §9 — source-babylonian-chronicle (claim 034) and source-babylonian-ration-tablets (claim 035) — are not-independently-verified in the registry and stay out of sources[]; they remain MD footnote keys, and the dependent claims are capped at probable and rest on the primary text (two-halves discipline). Excluded by the section-location rule (cited only in §2/§4/§5/§6/§8 prose, §10, or §12, never in a §9 row or an appendix footnote): the §12 already-registered sources first-temple, solomons-temple, ark-of-the-covenant, books-of-chronicles, jerusalem, assyria, royal-succession, richelle, feasts-festivals, festivals, levites, priests-and-levites, singers, asaph, music, weights-and-measures, rhyder, kaplan, encyclopedia, steymans, bible-odyssey-deuteronomy, covenant, oracc-nebuchadnezzar-011. primaryScripture is the full range 34:1–36:23 (span 2, within the validator's ≤3-chapter limit); the whole arc is one ending and no shorter passage represents it. narrativeOrder is 140 (integration step; the approved proposal gives S11 = 139, S12 = 140). Claim 036's evidence names the Cyrus Cylinder in prose (British Museum BM 90920, needs-checking in this dossier) — the NC provisional ID is stripped, and the claim is capped probable and rests on the primary text. Claims 034 and 035 name the Babylonian Chronicle and the ration tablets in prose with the same cap and the same discipline. No cross-book or out-of-range segments in §9 — the first in the lane; the standard single-chapter parser covers it. Kings/Chronicles differences flagged, not harmonised: Jehoiachin eight (Chronicles) against eighteen (Kings); \"three months and ten days\" against \"three months\"; Abdon son of Micah against Achbor son of Michaiah; \"from the days of Samuel the prophet\" against \"from the days of the judges\"; three commissioners against Shaphan alone. No fall of Solomon imported (\"1 Kings 11\" appears nowhere in this category's content). Class A stored readings at 3:1, 17:4, and 18:21 sit outside this category's range (chs. 34–36 carry three Class B diffs only: \"enquire\" at 34:21 and 34:26, \"Charchemish\" at 35:20 — quoted as stored); no stored reading is quoted anywhere in this category. The five probable claims (021, 034, 035, 036, 037) are correctly capped: 021 rests on the found-book identification, 034/035/036 on not-independently-verified or needs-checking sources, 037 on the thirteen-verses count. The one debated claim (009, the identification of the found book) is unresolved in the dossier. Second-reader D-S12 items verified applied in the accepted dossier: D-S12-1 (HIGH, the four last kings now take thirteen verses and the fall ten — \"thirteen verses\" throughout, appendix heading \"Four kings and the fall\"), D-S12-2 (HIGH, the Cyrus edict is now \"in nearly the same words\", never \"identical to\" or \"in the same words\"; connection 017's target is Ezra 1:1–3), D-S12-3 (LOW, the Ezra quotation in connection 017 ends with the Unicode ellipsis). No claim text carries a \"see\" pointer in this category. No licensed-translation text anywhere in this category. No editorialOverride."
+  }
+}

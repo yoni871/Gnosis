@@ -1,0 +1,383 @@
+{
+  "id": "category-2-chronicles-manassehs-repentance-and-amon",
+  "title": "Manasseh's Repentance and Amon",
+  "category": "category",
+  "orphan": true,
+  "era": "2-chronicles",
+  "status": "in-review",
+  "primaryScripture": {
+    "book": "2 Chronicles",
+    "bookId": "2-chronicles",
+    "startChapter": 33,
+    "startVerse": 1,
+    "endChapter": 33,
+    "endVerse": 25
+  },
+  "fullRange": {
+    "book": "2 Chronicles",
+    "bookId": "2-chronicles",
+    "startChapter": 33,
+    "startVerse": 1,
+    "endChapter": 33,
+    "endVerse": 25
+  },
+  "date": {
+    "type": "unknown",
+    "label": "Undated 2 Chronicles narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "locations": [],
+  "topics": [],
+  "claims": [
+    {
+      "id": "clm-2ch-11-001",
+      "claim": "Manasseh is twelve years old when he begins to reign, and he reigns fifty and five years in Jerusalem — the longest reign in the book.",
+      "evidence": "Stored KJV text, 2 Chr 33:1, read in full; Mechon Mamre, 2 Chronicles 33 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-11-002",
+      "claim": "He does that which is evil in the sight of the LORD, \"like unto the abominations of the heathen, whom the LORD had cast out before the children of Israel.\"",
+      "evidence": "Stored KJV text, 2 Chr 33:2, read in full; Mechon Mamre, 2 Chronicles 33 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-11-003",
+      "claim": "He builds again the high places which Hezekiah his father had broken down, rears up altars for Baalim, makes groves (Hebrew *asherot*), and worships all the host of heaven and serves them.",
+      "evidence": "Stored KJV text, 2 Chr 33:3, read in full; Mechon Mamre, 2 Chronicles 33 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Baal,\" read in full (lines 169–171): \"His son Manasseh reversed it, setting up altars to Baal and an Asherah pole 'as Ahab king of Israel had done'\"; BiblicalTraining, \"Hezekiah,\" read in part (lines 98–102): the high places removed; reuse `2KCL-08-003` (established): Hezekiah removes the high places.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-11-004",
+      "claim": "He builds altars in the house of the LORD — \"whereof the LORD had said, In Jerusalem shall my name be for ever\" — and altars for all the host of heaven in the two courts of the house of the LORD.",
+      "evidence": "Stored KJV text, 2 Chr 33:4–5, read in full; Mechon Mamre, 2 Chronicles 33 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-11-005",
+      "claim": "He causes his children to pass through the fire in the valley of the son of Hinnom; he observes times, uses enchantments, uses witchcraft, and deals with a familiar spirit and with wizards: \"he wrought much evil in the sight of the LORD, to provoke him to anger.\" The catalogue runs down the list the law forbids (Deut 18:10–11).",
+      "evidence": "Stored KJV text, 2 Chr 33:6, read in full; Mechon Mamre, 2 Chronicles 33 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Baal,\" read in full (lines 105–107): Jeremiah links high places of Baal in the Valley of Ben Hinnom with sacrifices of sons and daughters to Molek; reuse `clm-deu-05-029`–`036` (established): the law's divination catalogue.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-11-006",
+      "claim": "He sets a carved image, the idol which he had made (Hebrew *pesel hassemel*, JPS \"the graven image of the idol\"), in the house of God, of which God said to David and to Solomon his son, \"In this house, and in Jerusalem, which I have chosen before all the tribes of Israel, will I put my name for ever: neither will I any more remove the foot of Israel from out of the land which I have appointed for your fathers; so that they will take heed to do all that I have commanded them, according to the whole law and the statutes and the ordinances by the hand of Moses.\"",
+      "evidence": "Stored KJV text, 2 Chr 33:7–8, read in full; Mechon Mamre, 2 Chronicles 33 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-11-007",
+      "claim": "\"So Manasseh made Judah and the inhabitants of Jerusalem to err, and to do worse than the heathen, whom the LORD had destroyed before the children of Israel.\"",
+      "evidence": "Stored KJV text, 2 Chr 33:9, read in full; Mechon Mamre, 2 Chronicles 33 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-11-008",
+      "claim": "\"And the LORD spake to Manasseh, and to his people: but they would not hearken.\" The speakers are not named and the word itself is not given; only the refusal is recorded.",
+      "evidence": "Stored KJV text, 2 Chr 33:10, read in full; Mechon Mamre, 2 Chronicles 33 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-11-009",
+      "claim": "\"Wherefore the LORD brought upon them the captains of the host of the king of Assyria, which took Manasseh among the thorns, and bound him with fetters, and carried him to Babylon.\" The Hebrew is *bachochim* — JPS reads \"with hooks\": the KJV's \"among the thorns\" and the JPS's \"with hooks\" are two renderings of the same word.",
+      "evidence": "Stored KJV text, 2 Chr 33:11, read in full; Mechon Mamre, 2 Chronicles 33 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (JPS 33:11 confirms \"with hooks\"); BiblicalTraining, \"Assyria,\" read in full (lines 219–221): \"Second Chronicles 33:11 records that Assyrian commanders took Manasseh to Babylon in fetters, after which he humbled himself before the Lord and was restored.\"",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-11-010",
+      "claim": "Assyrian records name Manasseh: Esarhaddon's inscriptions list him among twenty-two western kings who supplied building materials for the palace at Nineveh, and he appears again in Ashurbanipal's records as a loyal vassal. The Chronicler names no Assyrian king; the link of the captivity to the revolt of Ashurbanipal's brother Shamash-shum-ukin, king of Babylon, in 652–648 BC is a scholarly suggestion, not the text's statement.",
+      "evidence": "Stored KJV text, 2 Chr 33:11, read in full; Mechon Mamre, 2 Chronicles 33 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Assyria,\" read in full (lines 211–212, 219–222).",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-11-011",
+      "claim": "\"And when he was in affliction, he besought the LORD his God, and humbled himself greatly before the God of his fathers.\"",
+      "evidence": "Stored KJV text, 2 Chr 33:12, read in full; Mechon Mamre, 2 Chronicles 33 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-11-012",
+      "claim": "\"And prayed unto him: and he was intreated of him, and heard his supplication, and brought him again to Jerusalem into his kingdom. Then Manasseh knew that the LORD he was God.\"",
+      "evidence": "Stored KJV text, 2 Chr 33:13, read in full; Mechon Mamre, 2 Chronicles 33 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-11-013",
+      "claim": "\"Now after this he built a wall without the city of David, on the west side of Gihon, in the valley, even to the entering in at the fish gate, and compassed about Ophel, and raised it up a very great height, and put captains of war in all the fenced cities of Judah.\"",
+      "evidence": "Stored KJV text, 2 Chr 33:14, read in full; Mechon Mamre, 2 Chronicles 33 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Jerusalem,\" read in part (lines 244–245): \"After his return he removed foreign altars and built a high outer wall west of the Gihon and around the Ophel.\"",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-11-014",
+      "claim": "He takes away the strange gods and the idol out of the house of the LORD, and all the altars he had built in the mount of the house of the LORD and in Jerusalem, and casts them out of the city. He repairs the altar of the LORD, sacrifices peace offerings and thank offerings thereon, and commands Judah to serve the LORD God of Israel.",
+      "evidence": "Stored KJV text, 2 Chr 33:15–16, read in full; Mechon Mamre, 2 Chronicles 33 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-11-015",
+      "claim": "\"Nevertheless the people did sacrifice still in the high places, yet unto the LORD their God only.\"",
+      "evidence": "Stored KJV text, 2 Chr 33:17, read in full; Mechon Mamre, 2 Chronicles 33 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-11-016",
+      "claim": "\"Now the rest of the acts of Manasseh, and his prayer unto his God, and the words of the seers that spake to him in the name of the LORD God of Israel, behold, they are written in the book of the kings of Israel. His prayer also, and how God was intreated of him, and all his sins, and his trespass, and the places wherein he built high places, and set up groves and graven images, before he was humbled: behold, they are written among the sayings of the seers.\" The Hebrew reads the singular *chatta'to* (JPS \"all his sin\"); the stored KJV plural \"all his sins\" is the genuine KJV reading, verified against Bible Gateway — BibleHub and Blue Letter Bible read \"sin\" — and is not corrected here.",
+      "evidence": "Stored KJV text, 2 Chr 33:18–19, read in full; Mechon Mamre, 2 Chronicles 33 (Hebrew with JPS 1917 English), read in full live 2026-11-30 (JPS 33:19: \"all his sin and his transgression\"); KJV verification report (33:19: Bible Gateway's KJV reads \"sins,\" exactly as the stored text does).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-11-017",
+      "claim": "\"So Manasseh slept with his fathers, and they buried him in his own house: and Amon his son reigned in his stead.\" He is not buried in the city of David with his fathers. Kings says he was buried \"in the garden of his own house, in the garden of Uzza\" (2 Kgs 21:18); the two burial notices differ and are not harmonised.",
+      "evidence": "Stored KJV text, 2 Chr 33:20, read in full; Mechon Mamre, 2 Chronicles 33 (Hebrew with JPS 1917 English), read in full live 2026-11-30; reuse `2KCL-09-012` (established): buried in the garden of Uzza, not in the city of David.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-11-018",
+      "claim": "Amon is two and twenty years old when he begins to reign, and reigns two years in Jerusalem. \"But he did that which was evil in the sight of the LORD, as did Manasseh his father: for Amon sacrificed unto all the carved images which Manasseh his father had made, and served them.\"",
+      "evidence": "Stored KJV text, 2 Chr 33:21–22, read in full; Mechon Mamre, 2 Chronicles 33 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-11-019",
+      "claim": "\"And humbled not himself before the LORD, as Manasseh his father had humbled himself; but Amon trespassed more and more.\" The contrast is stated by the text itself: the son would not do what the father did.",
+      "evidence": "Stored KJV text, 2 Chr 33:23, read in full; Mechon Mamre, 2 Chronicles 33 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-11-020",
+      "claim": "His servants conspire against him and slay him in his own house. \"But the people of the land slew all them that had conspired against king Amon; and the people of the land made Josiah his son king in his stead.\"",
+      "evidence": "Stored KJV text, 2 Chr 33:24–25, read in full; Mechon Mamre, 2 Chronicles 33 (Hebrew with JPS 1917 English), read in full live 2026-11-30; reuse `2KCL-09-014` (established): the same events in Kings, with the people of the land acting twice in one verse.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-11-021",
+      "claim": "The whole captivity and repentance — the Assyrian captains, the fetters, Babylon, the affliction, the prayer, the restoration — is Chronicles-only: 2 Kings 21 has no captivity, no prayer, and no restoration, and the Kings account moves straight from the sentence to the innocent blood and the burial. The two accounts are parallel tellings of one reign and are not harmonised.",
+      "evidence": "Stored KJV text, 2 Chr 33:11–13, read in full; Mechon Mamre, 2 Chronicles 33 (Hebrew with JPS 1917 English), read in full live 2026-11-30; reuse `2KCL-09-001`–`014` (established): the Kings account as established in the 2 Kings S09 dossier contains no captivity or repentance.",
+      "assessment": "established"
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-2ch-11-001",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 21,
+      "startVerse": 1,
+      "endChapter": 21,
+      "endVerse": 9,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Targets 2 Kings 21:1–9. The Kings account of the same reign's apostasy: the high places rebuilt, the altars for Baal, the grove, the host of heaven worshipped, the son passed through the fire. Kings names the mother Hephzibah, which Chronicles does not, and adds \"as did Ahab king of Israel,\" which Chronicles omits."
+    },
+    {
+      "id": "conn-2ch-11-002",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 21,
+      "startVerse": 10,
+      "endChapter": 21,
+      "endVerse": 15,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "Targets 2 Kings 21:10–15. The LORD speaks by his servants the prophets, and the sentence falls: the line of Samaria, the plummet of the house of Ahab, Jerusalem wiped as a dish. Chronicles records no sentence; the judgement the Chronicler leaves unstated is spoken here."
+    },
+    {
+      "id": "conn-2ch-11-003",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 21,
+      "startVerse": 16,
+      "endChapter": 21,
+      "endVerse": 18,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets 2 Kings 21:16–18. Manasseh sheds innocent blood till he fills Jerusalem from one end to another, and is buried in the garden of his own house, in the garden of Uzza. Chronicles says nothing of the blood and buries him only \"in his own house.\""
+    },
+    {
+      "id": "conn-2ch-11-004",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 21,
+      "startVerse": 19,
+      "endChapter": 21,
+      "endVerse": 26,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "Targets 2 Kings 21:19–26. Amon's two years in Kings: the same evil, the same idols, the same servants' conspiracy, the same people of the land making Josiah king. Kings names the mother Meshullemeth, which Chronicles does not, and buries Amon in the garden of Uzza."
+    },
+    {
+      "id": "conn-2ch-11-005",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 29,
+      "startVerse": 1,
+      "endChapter": 31,
+      "endVerse": 21,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "Targets 2 Chronicles 29:3, 29:15–17, 30:1–27, 31:1. Hezekiah's reform is the work Manasseh undoes: the doors opened in the first month, the temple cleansed in sixteen days, the Passover kept in the second month, the high places smashed when the feast ends. The reform is the measure of the reversal."
+    },
+    {
+      "id": "conn-2ch-11-006",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 18,
+      "startVerse": 10,
+      "endChapter": 18,
+      "endVerse": 12,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets Deuteronomy 18:10–12. The law forbids making a son or daughter pass through the fire, divination, observing times, enchantments, and consulting familiar spirits or wizards, calling these things abominations. The chapter's catalogue runs down the same list the law forbids."
+    },
+    {
+      "id": "conn-2ch-11-007",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 7,
+      "startVerse": 14,
+      "endChapter": 7,
+      "endVerse": 14,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets 2 Chronicles 7:14. \"If my people, which are called by my name, shall humble themselves, and pray, and seek my face, and turn from their wicked ways; then will I hear from heaven, and will forgive their sin, and will heal their land.\" Manasseh's prayer follows the pattern the dedication promise set out."
+    },
+    {
+      "id": "conn-2ch-11-008",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 15,
+      "startVerse": 2,
+      "endChapter": 15,
+      "endVerse": 2,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets 2 Chronicles 15:2. \"The LORD is with you, while ye be with him; and if ye seek him, he will be found of you; but if ye forsake him, he will forsake you.\" Manasseh seeks and is found; Amon forsakes, and the book's formula holds for both."
+    },
+    {
+      "id": "conn-2ch-11-009",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 12,
+      "startVerse": 6,
+      "endChapter": 12,
+      "endVerse": 7,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets 2 Chronicles 12:6–7. Rehoboam and the princes humble themselves and say, \"The LORD is righteous,\" and the LORD grants \"some deliverance.\" The earlier humbling that saved the city is the pattern Manasseh's humbling repeats a century later."
+    },
+    {
+      "id": "conn-2ch-11-010",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 32,
+      "startVerse": 30,
+      "endChapter": 32,
+      "endVerse": 30,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "Targets 2 Chronicles 32:30. Hezekiah stopped the upper watercourse of Gihon and brought it down to the west side of the city of David — the same Gihon by which Manasseh builds his outer wall after his return."
+    },
+    {
+      "id": "conn-2ch-11-011",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 28,
+      "startVerse": 2,
+      "endChapter": 28,
+      "endVerse": 4,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets 2 Chronicles 28:2–4. Ahaz, Manasseh's grandfather, makes his children pass through the fire in the valley of Hinnom and sacrifices in the high places. The acts Manasseh repeats are the acts of his own grandfather's reign."
+    },
+    {
+      "id": "conn-2ch-11-012",
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "startChapter": 16,
+      "startVerse": 30,
+      "endChapter": 16,
+      "endVerse": 33,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets 1 Kings 16:30–33. Ahab does evil above all before him, rears an altar for Baal in Samaria, and makes a grove. Kings measures Manasseh by that reign — \"as did Ahab king of Israel\" — and Chronicles omits the comparison."
+    },
+    {
+      "id": "conn-2ch-11-013",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 23,
+      "startVerse": 26,
+      "endChapter": 23,
+      "endVerse": 27,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "Targets 2 Kings 23:26–27. \"Notwithstanding the LORD turned not from the fierceness of his great wrath, wherewith his anger was kindled against Judah, because of all the provocations that Manasseh had provoked him withal.\" The sentence stands after Josiah's reform, unturned."
+    },
+    {
+      "id": "conn-2ch-11-014",
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "startChapter": 7,
+      "startVerse": 30,
+      "endChapter": 7,
+      "endVerse": 31,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets Jeremiah 7:30–31. The children of Judah build the high places of Tophet in the valley of the son of Hinnom, to burn their sons and their daughters in the fire — the same valley, the same fire, named as the place of the offence."
+    },
+    {
+      "id": "conn-2ch-11-015",
+      "book": "Psalms",
+      "bookId": "psalms",
+      "startChapter": 106,
+      "startVerse": 37,
+      "endChapter": 106,
+      "endVerse": 38,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets Psalm 106:37–38. \"Yea, they sacrificed their sons and their daughters unto devils, and shed innocent blood, even the blood of their sons and of their daughters... and the land was polluted with blood.\" The psalm names together the two counts the chapter lays on Manasseh."
+    },
+    {
+      "id": "conn-2ch-11-016",
+      "book": "Jonah",
+      "bookId": "jonah",
+      "startChapter": 3,
+      "startVerse": 5,
+      "endChapter": 3,
+      "endVerse": 10,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets Jonah 3:5–10. The people of Nineveh believe God, proclaim a fast, put on sackcloth, and turn from their evil way, and God repents of the evil he said he would do unto them. The only other repentance in the Assyrian orbit is a city's, where Manasseh's is a king's."
+    },
+    {
+      "id": "conn-2ch-11-017",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 36,
+      "startVerse": 1,
+      "endChapter": 36,
+      "endVerse": 1,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets 2 Chronicles 36:1. After Josiah dies, \"the people of the land took Jehoahaz the son of Josiah, and made him king in his father's stead in Jerusalem.\" The same body acts as kingmaker again, a generation after it made Josiah king."
+    }
+  ],
+  "relatedEvents": [],
+  "sources": [
+    "source-mechon-mamre-2-chronicles-masoretic-text",
+    "source-biblicaltraining-baal",
+    "source-biblicaltraining-hezekiah",
+    "source-biblicaltraining-assyria",
+    "source-biblicaltraining-jerusalem",
+    "source-ketef-hinnom-waaler"
+  ],
+  "review": {
+    "author": "Gnosis 2 Chronicles research handoff (AI-assisted)",
+    "reviewer": "Author-side preflight only; independent Muse QA pending",
+    "lastReviewed": "2026-12-03",
+    "checklistVersion": "standards-1.1-section-14",
+    "notes": "Proposed unpublished 2 Chronicles category; independent QA pending. Eleventh 2 Chronicles category (S01 merged as 54df23a; S02 merged as 74e0346; S03 merged as adde63d; S04 merged as 50c50ea; S05 merged as 5c4aafb; S06 merged as 3c26e2e; S07+S08+S09 batch merged as 7d1b36a; the \"2-chronicles\" era-enum append already rides on main, so this PR adds no shared-file change). S11 sources[] carries six entries (all verified in the live registry, 489): 2CNN-S11-01 Mechon Mamre 2 Chronicles -> source-mechon-mamre-2-chronicles-masoretic-text (stored-KJV primary-text fold precedent, as S01–S10); source-biblicaltraining-baal; source-biblicaltraining-hezekiah; source-biblicaltraining-assyria; source-biblicaltraining-jerusalem; source-ketef-hinnom-waaler (in via the appendix footnote, S01/S05/S06 precedent — it is not §9-cited). None is newly cited; the others were already cited on base (sources[]-field counts; mechon-mamre-2-chronicles-masoretic-text 10 (0 published + 10 in-review); biblicaltraining-baal 5 (3 published + 2 in-review); biblicaltraining-hezekiah 3 (2 published + 1 in-review); biblicaltraining-assyria 3 (2 published + 1 in-review); biblicaltraining-jerusalem 8 (7 published + 1 in-review); ketef-hinnom-waaler 1 published). Excluded from sources[]: 2CNN-S11-02 (the Prayer of Manasseh, later tradition) — needs-checking, not read in this dossier, discussed only in §5 as a later tradition supplying the prayer the chapter never quotes; no claim rests on it. Excluded by the section-location rule (cited only in §2/§4/§5/§6/§8 prose, §10, or §12, never in a §9 row or an appendix footnote): source-bible-odyssey-first-temple, source-biblicaltraining-solomons-temple. primaryScripture is the full range 33:1–25 (span 0); the whole arc is one reign and no shorter passage represents it. narrativeOrder is 139 (integration step; the approved proposal gives S10 = 138, S11 = 139). Claim 021's passage ends with a whole-chapter cross-book segment (\"2 Kgs 21\", no verses) — the first in the lane; only the 2 Chr 33:11–13 segment counts toward coverage. Claim 010's passage carries a parenthetical label (\"2 Chr 33:11 (Assyrian-record context)\") — the built passage is \"2 Chr 33:11\". Evidence notes: claim 010 carries an article-first evidence cell (the Assyria article) with no read prefix; the built form supplies the prefix from the §3 read record (ch. 33 read in full in Hebrew with JPS 1917 English, Mechon Mamre, and in the stored KJV text, live 2026-11-30) and carries the Assyria citation as the tail. Claims 009 and 016 carry JPS parentheticals in new forms after \"Mechon Mamre\" — (JPS 33:11 confirms \"with hooks\") and (JPS 33:19: \"all his sin and his transgression\") — carried verbatim after the Mechon Mamre read clause (S05/S07 precedent). Claim 021 carries a (ch. 33) range parenthetical after \"Mechon Mamre\", dropped (S09 precedent). The Jerusalem article contradicts itself on the wall's side: only the \"west\" line is carried (consistent with 33:14), never the \"east\" line. Ch. 33:19 stored \"all his sins\" is the genuine KJV reading (verified against Bible Gateway) — never emended to \"sin\". Kings/Chronicles differences flagged, not harmonised: the captivity and repentance are Chronicles-only — 2 Kings 21 has no captivity, no prayer, and no restoration (claim 021); the burial — Manasseh buried in his own house, not in the city of David. No fall of Solomon imported (\"1 Kings 11\" appears nowhere in this category's content). Class A stored readings at 3:1, 17:4, and 18:21 sit outside this category's range (ch. 33 carries no Class A error); no stored reading is quoted anywhere in this category. The one probable claim (010, the Assyrian-record context) is capped because it rests on Assyrian records as reported in the article, not on the text's statement. Second-reader D-S11 items verified applied in the accepted dossier: D-S11-1 (LOW, the Deut 18:10–11 quotation now ends with a full stop after \"witch\"). No claim text carries a \"see\" pointer in this category. No licensed-translation text anywhere in this category. No editorialOverride."
+  }
+}

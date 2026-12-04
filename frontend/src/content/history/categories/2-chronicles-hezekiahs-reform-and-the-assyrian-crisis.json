@@ -1,0 +1,598 @@
+{
+  "id": "category-2-chronicles-hezekiahs-reform-and-the-assyrian-crisis",
+  "title": "Hezekiah's Reform and the Assyrian Crisis",
+  "category": "category",
+  "orphan": true,
+  "era": "2-chronicles",
+  "status": "in-review",
+  "primaryScripture": {
+    "book": "2 Chronicles",
+    "bookId": "2-chronicles",
+    "startChapter": 29,
+    "startVerse": 1,
+    "endChapter": 31,
+    "endVerse": 21
+  },
+  "fullRange": {
+    "book": "2 Chronicles",
+    "bookId": "2-chronicles",
+    "startChapter": 29,
+    "startVerse": 1,
+    "endChapter": 32,
+    "endVerse": 33
+  },
+  "date": {
+    "type": "unknown",
+    "label": "Undated 2 Chronicles narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "locations": [],
+  "topics": [],
+  "claims": [
+    {
+      "id": "clm-2ch-10-001",
+      "claim": "Hezekiah begins to reign when he is five and twenty years old, and reigns nine and twenty years in Jerusalem; his mother's name is Abijah, the daughter of Zechariah. He does that which is right in the sight of the LORD, \"according to all that David his father had done.\"",
+      "evidence": "Stored KJV text, 2 Chr 29:1–2, read in full; Mechon Mamre, 2 Chronicles 29 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-002",
+      "claim": "He, in the first year of his reign, in the first month, opens the doors of the house of the LORD, and repairs them.",
+      "evidence": "Stored KJV text, 2 Chr 29:3, read in full; Mechon Mamre, 2 Chronicles 29 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-003",
+      "claim": "He brings in the priests and the Levites and gathers them into the east street, and charges them: \"sanctify now yourselves, and sanctify the house of the LORD God of your fathers, and carry forth the filthiness out of the holy place.\"",
+      "evidence": "Stored KJV text, 2 Chr 29:4–5, read in full; Mechon Mamre, 2 Chronicles 29 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-004",
+      "claim": "The confession: the fathers have trespassed, forsaken him, turned away their faces from the habitation of the LORD and turned their backs; they have shut up the doors of the porch, put out the lamps, and have not burned incense nor offered burnt offerings in the holy place. Wherefore the wrath of the LORD is upon Judah and Jerusalem, \"and he hath delivered them to trouble, to astonishment, and to hissing, as ye see with your eyes. For, lo, our fathers have fallen by the sword, and our sons and our daughters and our wives are in captivity for this.\"",
+      "evidence": "Stored KJV text, 2 Chr 29:6–9, read in full; Mechon Mamre, 2 Chronicles 29 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-005",
+      "claim": "It is in the king's heart to make a covenant with the LORD God of Israel, that his fierce wrath may turn away. \"My sons, be not now negligent: for the LORD hath chosen you to stand before him, to serve him, and that ye should minister unto him, and burn incense.\"",
+      "evidence": "Stored KJV text, 2 Chr 29:10–11, read in full; Mechon Mamre, 2 Chronicles 29 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-006",
+      "claim": "The Levites arise, fourteen men named by family: Mahath son of Amasai and Joel son of Azariah of the Kohathites; Kish son of Abdi and Azariah son of Jehalelel of Merari; Joah son of Zimmah and Eden son of Joah of the Gershonites; Shimri and Jeiel of Elizaphan; Zechariah and Mattaniah of Asaph; Jehiel and Shimei of Heman; Shemaiah and Uzziel of Jeduthun.",
+      "evidence": "Stored KJV text, 2 Chr 29:12–14, read in full; Mechon Mamre, 2 Chronicles 29 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-007",
+      "claim": "They gather their brethren, sanctify themselves, and come, \"according to the commandment of the king, by the words of the LORD, to cleanse the house of the LORD.\" The priests go into the inner part to cleanse it and bring out all the uncleanness into the court; the Levites take it out abroad into the brook Kidron. They begin on the first day of the first month to sanctify, come to the porch on the eighth day, sanctify the house in eight days, and make an end on the sixteenth day of the first month — sixteen days.",
+      "evidence": "Stored KJV text, 2 Chr 29:15–17, read in full; Mechon Mamre, 2 Chronicles 29 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-008",
+      "claim": "They report to the king: \"We have cleansed all the house of the LORD, and the altar of burnt offering, with all the vessels thereof, and the shewbread table, with all the vessels thereof. Moreover all the vessels, which king Ahaz in his reign did cast away in his transgression, have we prepared and sanctified, and, behold, they are before the altar of the LORD.\"",
+      "evidence": "Stored KJV text, 2 Chr 29:18–19, read in full; Mechon Mamre, 2 Chronicles 29 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-009",
+      "claim": "Hezekiah rises early, gathers the rulers of the city, and goes up to the house of the LORD. They bring seven bullocks, seven rams, seven lambs, and seven he-goats for a sin offering \"for the kingdom, and for the sanctuary, and for Judah\"; the priests kill them, sprinkle the blood on the altar, and lay hands on the he-goats, making reconciliation with their blood \"to make an atonement for all Israel: for the king commanded that the burnt offering and the sin offering should be made for all Israel.\"",
+      "evidence": "Stored KJV text, 2 Chr 29:20–24, read in full; Mechon Mamre, 2 Chronicles 29 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-010",
+      "claim": "He sets the Levites in the house of the LORD with cymbals, psalteries, and harps, \"according to the commandment of David, and of Gad the king's seer, and Nathan the prophet: for so was the commandment of the LORD by his prophets.\" The Levites stand with the instruments of David and the priests with the trumpets; when the burnt offering begins, the song of the LORD begins also, and all the congregation worships until the burnt offering is finished.",
+      "evidence": "Stored KJV text, 2 Chr 29:25–28, read in full; Mechon Mamre, 2 Chronicles 29 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-011",
+      "claim": "When they have made an end of offering, the king and all present bow and worship. Hezekiah and the princes command the Levites to sing praise unto the LORD \"with the words of David, and of Asaph the seer,\" and they sing praises with gladness and bow their heads and worship.",
+      "evidence": "Stored KJV text, 2 Chr 29:29–30, read in full; Mechon Mamre, 2 Chronicles 29 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-012",
+      "claim": "Hezekiah answers: \"Now ye have consecrated yourselves unto the LORD, come near and bring sacrifices and thank offerings into the house of the LORD.\" The congregation brings sacrifices and thank offerings; the burnt offerings number threescore and ten bullocks, a hundred rams, and two hundred lambs, and the consecrated things are six hundred oxen and three thousand sheep.",
+      "evidence": "Stored KJV text, 2 Chr 29:31–33, read in full; Mechon Mamre, 2 Chronicles 29 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-013",
+      "claim": "The priests are too few to flay all the burnt offerings, so their brethren the Levites help them until the work is ended and the other priests have sanctified themselves: \"for the Levites were more upright in heart to sanctify themselves than the priests.\" The burnt offerings are in abundance, with the fat of the peace offerings and the drink offerings, and the service of the house of the LORD is set in order. \"And Hezekiah rejoiced, and all the people, that God had prepared the people: for the thing was done suddenly.\"",
+      "evidence": "Stored KJV text, 2 Chr 29:34–36, read in full; Mechon Mamre, 2 Chronicles 29 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-014",
+      "claim": "Hezekiah sends to all Israel and Judah, and writes letters also to Ephraim and Manasseh, that they should come to the house of the LORD at Jerusalem to keep the passover. The king takes counsel with his princes and all the congregation to keep the passover in the second month, \"for they could not keep it at that time, because the priests had not sanctified themselves sufficiently, neither had the people gathered themselves together to Jerusalem.\" They establish a decree to make proclamation throughout all Israel, from Beersheba even to Dan, \"for they had not done it of a long time in such sort as it was written.\"",
+      "evidence": "Stored KJV text, 2 Chr 30:1–5, read in full; Mechon Mamre, 2 Chronicles 30 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-015",
+      "claim": "The posts go with the letters: \"Ye children of Israel, turn again unto the LORD God of Abraham, Isaac, and Israel, and he will return to the remnant of you, that are escaped out of the hand of the kings of Assyria.\" They are not to be stiffnecked as their fathers were, but to yield themselves unto the LORD and enter his sanctuary; \"for if ye turn again unto the LORD, your brethren and your children shall find compassion before them that lead them captive, so that they shall come again into this land: for the LORD your God is gracious and merciful, and will not turn away his face from you, if ye return unto him.\"",
+      "evidence": "Stored KJV text, 2 Chr 30:6–9, read in full; Mechon Mamre, 2 Chronicles 30 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-016",
+      "claim": "The posts pass from city to city through Ephraim and Manasseh even unto Zebulun, but they laugh them to scorn and mock them. Nevertheless divers of Asher and Manasseh and of Zebulun humble themselves and come to Jerusalem. Also in Judah the hand of God is to give them one heart to do the commandment of the king and of the princes, by the word of the LORD.",
+      "evidence": "Stored KJV text, 2 Chr 30:10–12, read in full; Mechon Mamre, 2 Chronicles 30 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-017",
+      "claim": "Much people assemble at Jerusalem to keep the feast of unleavened bread in the second month, a very great congregation. They arise and take away the altars in Jerusalem and all the altars for incense, and cast them into the brook Kidron.",
+      "evidence": "Stored KJV text, 2 Chr 30:13–14, read in full; Mechon Mamre, 2 Chronicles 30 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-018",
+      "claim": "They kill the passover on the fourteenth day of the second month; the priests and the Levites are ashamed, sanctify themselves, and bring in the burnt offerings. They stand in their place after their manner, \"according to the law of Moses the man of God\"; the priests sprinkle the blood received of the hand of the Levites. For many in the congregation are not sanctified, so the Levites have the charge of killing the passovers for every one that is not clean, to sanctify them unto the LORD.",
+      "evidence": "Stored KJV text, 2 Chr 30:15–17, read in full; Mechon Mamre, 2 Chronicles 30 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-019",
+      "claim": "A multitude of the people, many of Ephraim, Manasseh, Issachar, and Zebulun, have not cleansed themselves, yet eat the passover otherwise than it is written. But Hezekiah prays for them: \"The good LORD pardon every one that prepareth his heart to seek God, the LORD God of his fathers, though he be not cleansed according to the purification of the sanctuary.\" And the LORD hearkens to Hezekiah, and heals the people. The tension with the law is stated by the text itself and is noted here, not resolved.",
+      "evidence": "Stored KJV text, 2 Chr 30:18–20, read in full; Mechon Mamre, 2 Chronicles 30 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-020",
+      "claim": "The children of Israel present at Jerusalem keep the feast of unleavened bread seven days with great gladness; the Levites and the priests praise the LORD day by day, singing with loud instruments. Hezekiah speaks comfortably unto all the Levites that teach the good knowledge of the LORD, and they eat throughout the feast seven days, offering peace offerings and making confession. The whole assembly takes counsel to keep other seven days, and they keep other seven days with gladness.",
+      "evidence": "Stored KJV text, 2 Chr 30:21–23, read in full; Mechon Mamre, 2 Chronicles 30 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-021",
+      "claim": "Hezekiah gives to the congregation a thousand bullocks and seven thousand sheep; the princes give a thousand bullocks and ten thousand sheep; a great number of priests sanctify themselves. All the congregation of Judah rejoices, with the priests and the Levites, and all the congregation that came out of Israel, and the strangers that came out of the land of Israel and that dwell in Judah. \"So there was great joy in Jerusalem: for since the time of Solomon the son of David king of Israel there was not the like in Jerusalem.\" Then the priests the Levites arise and bless the people; their voice is heard, and their prayer comes up to his holy dwelling place, even unto heaven.",
+      "evidence": "Stored KJV text, 2 Chr 30:24–27, read in full; Mechon Mamre, 2 Chronicles 30 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-022",
+      "claim": "When all this is finished, all Israel that are present go out to the cities of Judah and break the images in pieces, cut down the groves, and throw down the high places and the altars out of all Judah and Benjamin, in Ephraim also and Manasseh, \"until they had utterly destroyed them all.\" Then all the children of Israel return, every man to his possession, into their own cities.",
+      "evidence": "Stored KJV text, 2 Chr 31:1, read in full; Mechon Mamre, 2 Chronicles 31 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-023",
+      "claim": "Hezekiah appoints the courses of the priests and the Levites after their courses, every man according to his service, the priests and Levites for burnt offerings and for peace offerings, to minister, and to give thanks, and to praise in the gates of the tents of the LORD. He appoints also the king's portion of his substance for the burnt offerings — morning and evening, sabbaths, new moons, and set feasts — \"as it is written in the law of the LORD.\"",
+      "evidence": "Stored KJV text, 2 Chr 31:2–3, read in full; Mechon Mamre, 2 Chronicles 31 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-024",
+      "claim": "He commands the people that dwell in Jerusalem to give the portion of the priests and the Levites, that they might be encouraged in the law of the LORD. As soon as the commandment comes abroad, the children of Israel bring in abundance the firstfruits of corn, wine, oil, and honey, and of all the increase of the field, and the tithe of all things abundantly. The children of Israel and Judah that dwell in the cities of Judah also bring the tithe of oxen and sheep and the tithe of holy things, and lay them by heaps. In the third month they begin to lay the foundation of the heaps, and finish them in the seventh month.",
+      "evidence": "Stored KJV text, 2 Chr 31:4–7, read in full; Mechon Mamre, 2 Chronicles 31 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-025",
+      "claim": "When Hezekiah and the princes come and see the heaps, they bless the LORD and his people Israel. Hezekiah questions the priests and the Levites concerning the heaps, and Azariah the chief priest of the house of Zadok answers: \"Since the people began to bring the offerings into the house of the LORD, we have had enough to eat, and have left plenty: for the LORD hath blessed his people; and that which is left is this great store.\"",
+      "evidence": "Stored KJV text, 2 Chr 31:8–10, read in full; Mechon Mamre, 2 Chronicles 31 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-026",
+      "claim": "Hezekiah commands to prepare chambers in the house of the LORD, and they prepare them, and bring in the offerings and the tithes and the dedicated things faithfully. Over them Cononiah the Levite is ruler, and Shimei his brother is the next; Jehiel, Azaziah, Nahath, Asahel, Jerimoth, Jozabad, Eliel, Ismachiah, Mahath, and Benaiah are overseers under them, at the commandment of Hezekiah the king and Azariah the ruler of the house of God.",
+      "evidence": "Stored KJV text, 2 Chr 31:11–13, read in full; Mechon Mamre, 2 Chronicles 31 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-027",
+      "claim": "Kore son of Imnah the Levite, the porter toward the east, is over the freewill offerings of God, to distribute the oblations of the LORD and the most holy things. Next to him are Eden, Miniamin, Jeshua, Shemaiah, Amariah, and Shecaniah, in the cities of the priests, in their set office, to give to their brethren by courses, as well to the great as to the small — beside the genealogy of males from three years old and upward, every one that enters into the house of the LORD, his daily portion; the genealogy of the priests by their fathers' houses and the Levites from twenty years old and upward; the genealogy of all their little ones, their wives, sons, and daughters, through all the congregation; and the sons of Aaron the priests in the fields of the suburbs of their cities, in every several city, the men expressed by name, to give portions to all the males among the priests and to all reckoned by genealogies among the Levites.",
+      "evidence": "Stored KJV text, 2 Chr 31:14–19, read in full; Mechon Mamre, 2 Chronicles 31 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-028",
+      "claim": "\"And thus did Hezekiah throughout all Judah, and wrought that which was good and right and truth before the LORD his God. And in every work that he began in the service of the house of God, and in the law, and in the commandments, to seek his God, he did it with all his heart, and prospered.\"",
+      "evidence": "Stored KJV text, 2 Chr 31:20–21, read in full; Mechon Mamre, 2 Chronicles 31 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-029",
+      "claim": "The verdict on Hezekiah — \"good and right and truth... he did it with all his heart, and prospered\" — stands beside the verdict on Josiah — he \"did that which was right in the sight of the LORD... and declined neither to the right hand, nor to the left\" — and the superlative of 2 Kgs 18:5 (\"after him was none like him among all the kings of Judah, nor any that were before him\") stands against the superlative of 2 Kgs 23:25 for Josiah. Both superlatives stand in the text; the pair is flagged and not ranked. The Hezekiah article reads the difference as one of emphasis — Hezekiah's trust against Josiah's wholehearted obedience to the Law — which is the article's interpretation, not a resolution.",
+      "evidence": "Stored KJV text, 2 Chr 31:20–21; 34:2, read in full; Mechon Mamre, 2 Chronicles 31 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Hezekiah,\" read in full in this dossier.",
+      "assessment": "debated"
+    },
+    {
+      "id": "clm-2ch-10-030",
+      "claim": "\"After these things, and the establishment thereof,\" Sennacherib king of Assyria comes, enters into Judah, encamps against the fenced cities, and thinks to win them for himself.",
+      "evidence": "Stored KJV text, 2 Chr 32:1, read in full; Mechon Mamre, 2 Chronicles 32 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-031",
+      "claim": "When Hezekiah sees that Sennacherib is come and purposed to fight against Jerusalem, he takes counsel with his princes and his mighty men to stop the waters of the fountains without the city, and they help him. Much people gather and stop all the fountains and the brook that runs through the midst of the land, saying, \"Why should the kings of Assyria come, and find much water?\"",
+      "evidence": "Stored KJV text, 2 Chr 32:2–4, read in full; Mechon Mamre, 2 Chronicles 32 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-032",
+      "claim": "He strengthens himself, builds up all the wall that is broken, raises it up to the towers, builds another wall without, repairs Millo in the city of David, and makes darts and shields in abundance. He sets captains of war over the people, gathers them in the street of the gate of the city, and speaks comfortably to them.",
+      "evidence": "Stored KJV text, 2 Chr 32:5–6, read in full; Mechon Mamre, 2 Chronicles 32 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-033",
+      "claim": "\"Be strong and courageous, be not afraid nor dismayed for the king of Assyria, nor for all the multitude that is with him: for there be more with us than with him: with him is an arm of flesh; but with us is the LORD our God to help us, and to fight our battles.\" And the people rest themselves upon the words of Hezekiah king of Judah.",
+      "evidence": "Stored KJV text, 2 Chr 32:7–8, read in full; Mechon Mamre, 2 Chronicles 32 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-034",
+      "claim": "After this Sennacherib sends his servants to Jerusalem — he himself lays siege against Lachish, with all his power with him — unto Hezekiah and all Judah at Jerusalem: \"Thus saith Sennacherib king of Assyria, Whereon do ye trust, that ye abide in the siege in Jerusalem? Doth not Hezekiah persuade you to give over yourselves to die by famine and by thirst, saying, The LORD our God shall deliver us out of the hand of the king of Assyria? Hath not the same Hezekiah taken away his high places and his altars, and commanded Judah and Jerusalem, saying, Ye shall worship before one altar, and burn incense upon it?\"",
+      "evidence": "Stored KJV text, 2 Chr 32:9–12, read in full; Mechon Mamre, 2 Chronicles 32 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-035",
+      "claim": "\"Know ye not what I and my fathers have done unto all the people of other lands? were the gods of the nations of those lands any ways able to deliver their lands out of mine hand? Who was there among all the gods of those nations that my fathers utterly destroyed, that could deliver his people out of mine hand, that your God should be able to deliver you out of mine hand? Now therefore let not Hezekiah deceive you, nor persuade you on this manner, neither yet believe him: for no god of any nation or kingdom was able to deliver his people out of mine hand, and out of the hand of my fathers: how much less shall your God deliver you out of mine hand?\"",
+      "evidence": "Stored KJV text, 2 Chr 32:13–15, read in full; Mechon Mamre, 2 Chronicles 32 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-036",
+      "claim": "His servants speak yet more against the LORD God and against his servant Hezekiah. He writes also letters to rail on the LORD God of Israel: \"As the gods of the nations of other lands have not delivered their people out of mine hand, so shall not the God of Hezekiah deliver his people out of mine hand.\" Then they cry with a loud voice in the Jews' speech unto the people of Jerusalem on the wall, to affright them and trouble them, that they might take the city. And they speak against the God of Jerusalem, as against the gods of the people of the earth, \"which were the work of the hands of man.\"",
+      "evidence": "Stored KJV text, 2 Chr 32:16–19, read in full; Mechon Mamre, 2 Chronicles 32 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-037",
+      "claim": "\"And for this cause Hezekiah the king, and the prophet Isaiah the son of Amoz, prayed and cried to heaven.\" And the LORD sends an angel, which cuts off all the mighty men of valour, and the leaders and captains in the camp of the king of Assyria. So he returns with shame of face to his own land; and when he comes into the house of his god, they that come forth of his own bowels slay him there with the sword. Chronicles gives the angel and not the count: the 185,000 of 2 Kgs 19:35 is the Kings account's number and is NOT imported here — it is flagged, not harmonised.",
+      "evidence": "Stored KJV text, 2 Chr 32:20–21, read in full; Mechon Mamre, 2 Chronicles 32 (Hebrew with JPS 1917 English), read in full live 2026-11-30; the 185,000 figure is the Kings account (2 Kgs 19:35), read in full in the 2 Kings S08 dossier.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-038",
+      "claim": "\"Thus the LORD saved Hezekiah and the inhabitants of Jerusalem from the hand of Sennacherib the king of Assyria, and from the hand of all other, and guided them on every side.\" And many bring gifts unto the LORD to Jerusalem, and presents to Hezekiah king of Judah, \"so that he was magnified in the sight of all nations from thenceforth.\"",
+      "evidence": "Stored KJV text, 2 Chr 32:22–23, read in full; Mechon Mamre, 2 Chronicles 32 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-039",
+      "claim": "In those days Hezekiah is sick to the death, and prays unto the LORD; and he speaks unto him, and gives him a sign. \"But Hezekiah rendered not again according to the benefit done unto him; for his heart was lifted up: therefore there was wrath upon him, and upon Judah and Jerusalem. Notwithstanding Hezekiah humbled himself for the pride of his heart, both he and the inhabitants of Jerusalem, so that the wrath of the LORD came not upon them in the days of Hezekiah.\" Chronicles names no sign; the shadow on the dial of Ahaz (2 Kgs 20:8–11) is the Kings account's sign and is NOT imported here — it is flagged, not harmonised.",
+      "evidence": "Stored KJV text, 2 Chr 32:24–26, read in full; Mechon Mamre, 2 Chronicles 32 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-040",
+      "claim": "Hezekiah has exceeding much riches and honour, and makes himself treasuries for silver and gold, precious stones, spices, shields, and all manner of pleasant jewels; storehouses for the increase of corn, wine, and oil; stalls for all manner of beasts, and cotes for flocks. Moreover he provides him cities, and possessions of flocks and herds in abundance: \"for God had given him substance very much.\"",
+      "evidence": "Stored KJV text, 2 Chr 32:27–29, read in full; Mechon Mamre, 2 Chronicles 32 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-041",
+      "claim": "\"This same Hezekiah also stopped the upper watercourse of Gihon, and brought it straight down to the west side of the city of David. And Hezekiah prospered in all his works.\"",
+      "evidence": "Stored KJV text, 2 Chr 32:30, read in full; Mechon Mamre, 2 Chronicles 32 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-042",
+      "claim": "The water tunnel under the City of David, running from the Gihon Spring to the Pool of Siloam, is generally identified with the work of 32:30. It winds through the rock for about 1,750 feet; an inscription found in it in 1880 describes the moment when the two teams of tunnellers met, and gives the length as 1,200 cubits. The inscription names no king; on the basis of its script, the biblical references, and radiometric dating, most scholars attribute it to Hezekiah, though a few have argued for a somewhat earlier date.",
+      "evidence": "Stored KJV text, 2 Chr 32:30, read in full; Mechon Mamre, 2 Chronicles 32 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Hezekiah,\" read in full in this dossier; BiblicalTraining, \"Sennacherib,\" read in full in this dossier.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-10-043",
+      "claim": "Howbeit in the business of the ambassadors of the princes of Babylon, who send unto him to enquire of the wonder that is done in the land, \"God left him, to try him, that he might know all that was in his heart.\" The tension — the God who saves in 32:22 is the God who leaves in 32:31 — is recorded here, not resolved. (Stored \"enquire\" is the KJV reading; see §3.)",
+      "evidence": "Stored KJV text, 2 Chr 32:31, read in full; Mechon Mamre, 2 Chronicles 32 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-044",
+      "claim": "\"Now the rest of the acts of Hezekiah, and his goodness, behold, they are written in the vision of Isaiah the prophet, the son of Amoz, and in the book of the kings of Judah and Israel.\" And Hezekiah sleeps with his fathers, and they bury him \"in the chiefest of the sepulchres of the sons of David: and all Judah and the inhabitants of Jerusalem did him honour at his death. And Manasseh his son reigned in his stead.\"",
+      "evidence": "Stored KJV text, 2 Chr 32:32–33, read in full; Mechon Mamre, 2 Chronicles 32 (Hebrew with JPS 1917 English), read in full live 2026-11-30",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-045",
+      "claim": "The tribute is distinctive to Kings: 2 Kings 18:14–16 records the payment of three hundred talents of silver and thirty talents of gold at Lachish, and neither Isaiah 36 (22 verses) nor 2 Chronicles 32 (33 verses) tells the invasion with any tribute payment. Confirmed at dossier stage against the stored KJV text of both chapters, read in full; the Sennacherib article likewise records that Isaiah 36–37 repeats the invasion \"without the report of Hezekiah's tribute.\" Why the tribute is absent from the other accounts is not settled here.",
+      "evidence": "Stored KJV text, 2 Chr 32:1–23, read in full; Mechon Mamre, 2 Chronicles 32 (Hebrew with JPS 1917 English), read in full live 2026-11-30; Stored KJV text of Isaiah 36 read in full; BiblicalTraining, \"Sennacherib,\" read in full in this dossier.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-10-046",
+      "claim": "Decommissioned cult installations from this period have been found at three Judean sites: a gate shrine at Lachish whose altars had their horns broken off, a large horned altar at Beersheba found reused as building stone, and a shrine at Arad that went out of use in the late 8th century BC. Whether these finds are Hezekiah's reform, a projection of Josiah's reform, or a *de facto* centralisation after the Assyrian campaign is debated, and the finds cannot be tied to Hezekiah with certainty.",
+      "evidence": "Stored KJV text, 2 Chr 31:1, read in full; Mechon Mamre, 2 Chronicles 31 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Hezekiah,\" read in full in this dossier; Kleiman, \"Hezekiah's Reform: The Archeological Evidence,\" read in part in the 2 Kings S08 dossier (footnotes and summary; main text did not render) — corroboration only, no claim rests on it alone.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-10-047",
+      "claim": "Sennacherib made the capture of Lachish the subject of a series of carved stone reliefs in his palace at Nineveh, now in the British Museum, showing the siege ramps, battering rams, archers, the surrender, and families led away into exile. Excavations at Tel Lachish uncovered the destruction of the city (Level III) and the remains of the Assyrian siege ramp — the only Assyrian siege ramp so far excavated anywhere — together with a counter-ramp built by the defenders inside the walls.",
+      "evidence": "Stored KJV text, 2 Chr 32:9, read in full; Mechon Mamre, 2 Chronicles 32 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Sennacherib,\" read in full in this dossier; BiblicalTraining, \"Lachish,\" read in full in the 2 Kings S08 dossier (not re-read in this dossier) — the dependent claim is capped at probable.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-10-048",
+      "claim": "Sennacherib's annals and the biblical account agree on the revolt, the Egyptian intervention, the capture of Judah's fortified towns, the base at Lachish, the confinement of Hezekiah in Jerusalem (\"like a bird in a cage\"), and a heavy tribute; the gold, 30 talents, is the same in both. The silver differs (300 talents in Kings, 800 in the annals); the annals place the tribute after the siege, Kings before the demand for surrender; and the annals say nothing of a disaster and do not claim that Jerusalem fell. The annals themselves were not read in Akkadian; this claim rests on the articles' reporting of them.",
+      "evidence": "Stored KJV text, 2 Chr 32:1–23, read in full; Mechon Mamre, 2 Chronicles 32 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Sennacherib,\" read in full in this dossier; BiblicalTraining, \"Hezekiah,\" read in full in this dossier.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-10-049",
+      "claim": "The accession of Hezekiah is dated two ways by the Kings evidence: the synchronisms with Hoshea and the fall of Samaria point to an accession around 729–727 BC, while the fourteenth year of the invasion, fixed by Assyrian records in 701 BC, points to an accession around 715 BC. Proposed resolutions — a co-regency with Ahaz, different ways of counting regnal years, a miscopied numeral — are debated, and the later dating (sole reign 716/715–687/686 BC) is the more widely held. The question is not resolved here. Chronicles itself gives no synchronism with Hoshea and no fourteenth year.",
+      "evidence": "Stored KJV text, 2 Chr 29:1, read in full; Mechon Mamre, 2 Chronicles 29 (Hebrew with JPS 1917 English), read in full live 2026-11-30; BiblicalTraining, \"Hezekiah,\" read in full in this dossier; BiblicalTraining, \"Sennacherib,\" read in full in this dossier.",
+      "assessment": "debated"
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-2ch-10-001",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 18,
+      "startVerse": 1,
+      "endChapter": 20,
+      "endVerse": 21,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "The same reign told in Kings: the reform in a single verse, the tribute paid at Lachish, the field commander at the conduit, the prayer and the oracle, the angel's stroke, the sickness and the sign, and the envoys from Babylon. Targets: the reform of 18:1–8, the tribute of 18:13–16, the demand of 18:17–37, the prayer and oracle of 19:1–34, the deliverance of 19:35–37, the sickness of 20:1–11, and the envoys of 20:12–21. The two accounts agree on the shape of the reign and differ in what each chooses to carry."
+    },
+    {
+      "id": "conn-2ch-10-002",
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "startChapter": 36,
+      "startVerse": 1,
+      "endChapter": 39,
+      "endVerse": 8,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "The invasion, the demand, the prayer, and the deliverance are told a second time, almost word for word, in the book of Isaiah, with the sickness and the envoys after them. Targets: the invasion and demand of 36:1–37:13, the prayer and oracle of 37:14–35, the deliverance of 37:36–38, the sickness and the poem of 38:1–22, and the envoys of 39:1–8. The tribute is absent here too, and Isaiah alone preserves the poem Hezekiah wrote after his recovery."
+    },
+    {
+      "id": "conn-2ch-10-003",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 18,
+      "startVerse": 4,
+      "endChapter": 18,
+      "endVerse": 4,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Hezekiah removes the high places, breaks the images, cuts down the groves, and breaks in pieces the brasen serpent that Moses had made, which the people had been burning incense to and calling Nehushtan. Targets: the breaking of the brasen serpent, the one act of the reform Chronicles never names."
+    },
+    {
+      "id": "conn-2ch-10-004",
+      "book": "Numbers",
+      "bookId": "numbers",
+      "startChapter": 9,
+      "startVerse": 1,
+      "endChapter": 9,
+      "endVerse": 14,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The law provides that those unclean by a dead body, or away on a journey, keep the Passover on the fourteenth day of the second month. Targets: the second-month provision of 9:9–11, which the king's counsel applies to the whole nation when the priests are too few and the people not yet gathered."
+    },
+    {
+      "id": "conn-2ch-10-005",
+      "book": "Exodus",
+      "bookId": "exodus",
+      "startChapter": 12,
+      "startVerse": 1,
+      "endChapter": 12,
+      "endVerse": 28,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The Passover ordinance: the lamb kept on the fourteenth day of the first month, the blood, the unleavened bread, and the night of the deliverance from Egypt. Targets: the ordinance of the first month, against which the second-month Passover of chapter 30 is measured."
+    },
+    {
+      "id": "conn-2ch-10-006",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 28,
+      "startVerse": 24,
+      "endChapter": 28,
+      "endVerse": 25,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Ahaz cuts in pieces the vessels of the house of God, shuts up the doors of the house of the LORD, and makes altars in every corner of Jerusalem and high places in every city. Targets: the shut doors and the cut vessels, the acts the reform of chapter 29 undoes point for point."
+    },
+    {
+      "id": "conn-2ch-10-007",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 25,
+      "startVerse": 1,
+      "endChapter": 25,
+      "endVerse": 31,
+      "type": "background",
+      "confidence": "probable",
+      "note": "David sets apart Asaph, Heman, and Jeduthun to prophesy with harps, psalteries, and cymbals, and their sons are numbered by courses for the service of song. Targets: the singers and their instruments, the order behind the music of 29:25–30, which is set \"according to the commandment of David.\""
+    },
+    {
+      "id": "conn-2ch-10-008",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 7,
+      "startVerse": 12,
+      "endChapter": 7,
+      "endVerse": 16,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "Nathan brings David the word that his house and kingdom shall be established for ever before him and his throne established for ever. Targets: the promise of an enduring house, which the oracle invokes when it defends the city for David's sake."
+    },
+    {
+      "id": "conn-2ch-10-009",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 7,
+      "startVerse": 8,
+      "endChapter": 7,
+      "endVerse": 10,
+      "type": "background",
+      "confidence": "probable",
+      "note": "At Solomon's dedication the whole assembly keeps the feast seven days, and on the twenty-third day of the seventh month the king sends the people away to their tents, joyful for the goodness the LORD has shown. Targets: the seven days of the feast at the dedication, the measure behind \"for since the time of Solomon the son of David king of Israel there was not the like in Jerusalem.\""
+    },
+    {
+      "id": "conn-2ch-10-010",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 23,
+      "startVerse": 25,
+      "endChapter": 23,
+      "endVerse": 25,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Josiah is praised as a king like whom there was none before him and none like him after, in words that match the praise given to Hezekiah in 18:5. Targets: the verdict on Josiah, set beside the verdict on Hezekiah; both superlatives stand, and the pair is carried without ranking the two kings."
+    },
+    {
+      "id": "conn-2ch-10-011",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 34,
+      "startVerse": 1,
+      "endChapter": 35,
+      "endVerse": 19,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Josiah purges the high places and the images, repairs the house, finds the book of the law, and keeps a Passover of which the text says there was no passover like it in Israel from the days of Samuel. Targets: the purge of 34:3–7, the found book of 34:14–21, and the Passover of 35:1–19, the second great Passover of the book, which makes the same kind of claim for its own day."
+    },
+    {
+      "id": "conn-2ch-10-012",
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "startChapter": 10,
+      "startVerse": 5,
+      "endChapter": 10,
+      "endVerse": 19,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "Assyria is called the rod of the LORD's anger and the staff of his indignation, a tool that will itself be punished for its arrogance. Targets: the oracle against Assyria, which gives the prophetic frame for the invasion — Assyria as the instrument of a purpose formed of ancient times, turned back when its work is done."
+    },
+    {
+      "id": "conn-2ch-10-013",
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "startChapter": 22,
+      "startVerse": 9,
+      "endChapter": 22,
+      "endVerse": 11,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Isaiah describes the city's preparations: houses torn down to strengthen the wall and a reservoir built between the two walls, and rebukes the city because it did not look to the One who made it. Targets: the wall and the reservoir, the same preparations the histories describe for the siege."
+    },
+    {
+      "id": "conn-2ch-10-014",
+      "book": "Micah",
+      "bookId": "micah",
+      "startChapter": 1,
+      "startVerse": 10,
+      "endChapter": 1,
+      "endVerse": 16,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Micah laments over the towns of the Shephelah, the low hill country west of Judah's heartland, in a series of wordplays on their names. Targets: the lament over the Shephelah towns, commonly read against the background of Sennacherib's invasion, when those towns fell one by one."
+    },
+    {
+      "id": "conn-2ch-10-015",
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "startChapter": 26,
+      "startVerse": 17,
+      "endChapter": 26,
+      "endVerse": 19,
+      "type": "background",
+      "confidence": "probable",
+      "note": "When Jeremiah is threatened with death for prophesying against the temple, elders of the land recall that Micah foretold the ruin of Jerusalem in Hezekiah's days, and that Hezekiah feared the LORD and sought his favour, and the LORD relented. Targets: the elders' recollection, which shows how Hezekiah's reign was remembered a century later."
+    },
+    {
+      "id": "conn-2ch-10-016",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 24,
+      "startVerse": 13,
+      "endChapter": 24,
+      "endVerse": 13,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "Nebuchadnezzar carries out the treasures of the house of the LORD and cuts in pieces the vessels of gold Solomon made in the temple, \"as the LORD had said.\" Targets: the cutting up of the gold vessels, which fulfils the word spoken to Hezekiah — all that is in his house shall be carried into Babylon."
+    },
+    {
+      "id": "conn-2ch-10-017",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 33,
+      "startVerse": 3,
+      "endChapter": 33,
+      "endVerse": 3,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Manasseh, Hezekiah's son, builds again the high places his father broke down, rears altars for Baalim, and makes groves and worships all the host of heaven. Targets: the rebuilding of the high places, the direct reversal of the reform, stated in a single verse at the head of the next reign."
+    },
+    {
+      "id": "conn-2ch-10-018",
+      "book": "Psalms",
+      "bookId": "psalms",
+      "startChapter": 46,
+      "startVerse": 1,
+      "endChapter": 46,
+      "endVerse": 11,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "God is the refuge and strength of the city, a very present help in trouble; the psalm pictures the nations raging and the earth moved, and God in the midst of the city, breaking the bow and cutting the spear. Targets: the whole psalm, which many interpreters connect with the deliverance of Jerusalem in these years."
+    },
+    {
+      "id": "conn-2ch-10-019",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 20,
+      "startVerse": 21,
+      "endChapter": 20,
+      "endVerse": 22,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Jehoshaphat appoints singers unto the LORD to go out before the army, praising the beauty of holiness, and when they begin to sing the LORD sets ambushments against the enemies. Targets: the singers going before the army, the earlier picture of music as the vanguard of deliverance, beside the song that begins with the burnt offering in chapter 29."
+    },
+    {
+      "id": "conn-2ch-10-020",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 18,
+      "startVerse": 1,
+      "endChapter": 18,
+      "endVerse": 8,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The priests and the Levites have no part nor inheritance with Israel; the LORD is their inheritance, and they eat the offerings of the LORD made by fire. Targets: the portion of the priests and the Levites, the law behind the command to give their portion and the distribution by courses in chapter 31."
+    },
+    {
+      "id": "conn-2ch-10-021",
+      "book": "Nehemiah",
+      "bookId": "nehemiah",
+      "startChapter": 3,
+      "startVerse": 8,
+      "endChapter": 3,
+      "endVerse": 8,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The wall is repaired as far as the Broad Wall, the thick stretch of Hezekiah's western expansion uncovered in the Jewish Quarter. Targets: the single verse naming the Broad Wall, commonly identified with the wall of Hezekiah's time."
+    }
+  ],
+  "relatedEvents": [],
+  "sources": [
+    "source-mechon-mamre-2-chronicles-masoretic-text",
+    "source-biblicaltraining-hezekiah",
+    "source-biblicaltraining-sennacherib",
+    "source-kleiman-hezekiah-reform-archaeology",
+    "source-biblicaltraining-lachish"
+  ],
+  "review": {
+    "author": "Gnosis 2 Chronicles research handoff (AI-assisted)",
+    "reviewer": "Author-side preflight only; independent Muse QA pending",
+    "lastReviewed": "2026-12-03",
+    "checklistVersion": "standards-1.1-section-14",
+    "notes": "Proposed unpublished 2 Chronicles category; independent QA pending. Tenth 2 Chronicles category (S01 merged as 54df23a; S02 merged as 74e0346; S03 merged as adde63d; S04 merged as 50c50ea; S05 merged as 5c4aafb; S06 merged as 3c26e2e; S07+S08+S09 batch merged as 7d1b36a; the \"2-chronicles\" era-enum append already rides on main, so this PR adds no shared-file change). S10 sources[] carries five entries (all verified in the live registry, 489): 2CNN-S10-01 Mechon Mamre 2 Chronicles -> source-mechon-mamre-2-chronicles-masoretic-text (stored-KJV primary-text fold precedent, as S01–S09); 2CNN-S10-02 BiblicalTraining \"Hezekiah\" -> source-biblicaltraining-hezekiah; 2CNN-S10-03 BiblicalTraining \"Sennacherib\" -> source-biblicaltraining-sennacherib; source-biblicaltraining-lachish; source-kleiman-hezekiah-reform-archaeology. None is newly cited; the others were already cited on base (sources[]-field counts; mechon-mamre-2-chronicles-masoretic-text 9 (0 published + 9 in-review); biblicaltraining-hezekiah 2 published; biblicaltraining-sennacherib 1 published; kleiman-hezekiah-reform-archaeology 2 published; biblicaltraining-lachish 2 (1 published + 1 in-review)). Excluded from sources[]: 2CNN-S10-04 (Herodotus, Histories 2.141, the mice at Pelusium) — needs-checking, read only as cited in the Hezekiah and Sennacherib articles, no claim rests on it. Excluded by the section-location rule (cited only in §2/§4/§5/§6/§8 prose, §10, or §12, never in a §9 row or an appendix footnote): source-biblicaltraining-assyria, source-bible-odyssey-first-temple, source-bible-odyssey-passover. primaryScripture is NARROWED to 29:1–31:21 (span 2): the reform is the passage, and ch. 32 (the Assyrian crisis) is in the category but outside the window; the validator's ≤3-chapter limit is met. narrativeOrder is 138 (integration step; the approved proposal gives S09 = 137, S10 = 138). Claim 029's passage carries an out-of-range segment (2 Chr 34:2) and cross-book segments (2 Kgs 18:5; 2 Kgs 23:25) — coverage counts only the 2 Chr 31:20–21 segment; the stored range keeps the 2 Chr segments as stated (S09 028 precedent). Evidence notes: claims 042, 046, 047, 048, and 049 carry article-first evidence cells in the dossier with no read prefix; the built form supplies the prefix from the §3 read record (chs. 29–32 read in full in Hebrew with JPS 1917 English, Mechon Mamre, and in the stored KJV text, live 2026-11-30) and carries the article notes as the tail. Claim 045's evidence is stored-KJV-text-first; the built form supplies the same prefix and keeps the Isaiah 36 stored-KJV read in the tail, dropping the redundant \"and 2 Chronicles 32\" (the prefix already states the 2 Chr 32 read). Claim 045 was not re-checked at build time — the Isaiah 36 half was re-checked at pre-flight against kjv.xlsx and the live Preview API, both PASS. Kings/Chronicles differences flagged, not harmonised: the tribute at Lachish (2 Kgs 18:14–16) is distinctive to Kings — neither Isaiah 36 nor 2 Chronicles 32 tells the invasion with any tribute payment (claim 045); the annals' silver figure (800 talents) against Kings' 300 (claim 048). No fall of Solomon imported (\"1 Kings 11\" occurs once in §10 as a shared-record cross-reference, 0 times in this category's §9 claims and appendix prose). Class A stored readings at 3:1, 17:4, and 18:21 sit outside this category's range (ch. 32's only KJV diff is the Class B \"enquire\"/\"inquire\" at 32:31, stored as the correct KJV reading and quoted as stored); no stored reading is quoted anywhere in this category. The four probable claims (042, 046, 047, 048) are correctly capped: each rests on article reporting or archaeology not re-read as a primary source in this dossier. The two debated claims (029, the paired superlatives, flagged not ranked; 049, the accession dating) are unresolved in the dossier. Second-reader D-S10 items verified applied in the accepted dossier: D-S10-1 (LOW, the §3 record for 29:8 now exists at dossier line 94), D-S10-2 (LOW, the Nineveh bullet now names no place for the slaying in Chronicles, 32:21, and cites the parallel account 2 Kgs 19:36–37). Claim texts carrying \"see\" pointers (acceptable per QA's S01 judgment; carried verbatim, not stripped): clm-2ch-10-043 (\"see §3\"). No licensed-translation text anywhere in this category. No editorialOverride."
+  }
+}
