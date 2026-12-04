@@ -1,0 +1,562 @@
+{
+  "id": "category-2-chronicles-amaziah-uzziah-and-jotham",
+  "title": "Amaziah, Uzziah, and Jotham",
+  "category": "category",
+  "orphan": true,
+  "era": "2-chronicles",
+  "status": "in-review",
+  "primaryScripture": {
+    "book": "2 Chronicles",
+    "bookId": "2-chronicles",
+    "startChapter": 25,
+    "startVerse": 1,
+    "endChapter": 27,
+    "endVerse": 9
+  },
+  "fullRange": {
+    "book": "2 Chronicles",
+    "bookId": "2-chronicles",
+    "startChapter": 25,
+    "startVerse": 1,
+    "endChapter": 27,
+    "endVerse": 9
+  },
+  "date": {
+    "type": "unknown",
+    "label": "Undated 2 Chronicles narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "locations": [],
+  "topics": [],
+  "claims": [
+    {
+      "id": "clm-2ch-08-001",
+      "claim": "Amaziah was twenty-five years old when he began to reign, and reigned twenty-nine years in Jerusalem. His mother's name was Jehoaddan of Jerusalem.",
+      "evidence": "Stored KJV text, 2 Chr 25:1, read in full; KJV check zero diffs in ch. 25",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-002",
+      "claim": "Amaziah \"did that which was right in the sight of the LORD, but not with a perfect heart.\"",
+      "evidence": "Stored KJV text, 2 Chr 25:2, read in full; KJV check zero diffs in ch. 25",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-003",
+      "claim": "When the kingdom was established to him, Amaziah slew his servants that had killed the king his father.",
+      "evidence": "Stored KJV text, 2 Chr 25:3, read in full; KJV check zero diffs in ch. 25",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-004",
+      "claim": "He slew not their children, \"but did as it is written in the law in the book of Moses, where the LORD commanded, saying, The fathers shall not die for the children, neither shall the children die for the fathers, but every man shall die for his own sin\" — the rule of Deut 24:16 quoted as the reason for the restraint.",
+      "evidence": "Stored KJV text, 2 Chr 25:4, read in full; KJV check zero diffs in ch. 25; BiblicalTraining, \"Amaziah,\" read in full: in the ancient Near East it was common for a new ruler to wipe out the families of his enemies, so the narrators present Amaziah's obedience to this command as worth recording.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-005",
+      "claim": "Amaziah gathered Judah together, made captains over thousands and over hundreds according to the houses of their fathers throughout Judah and Benjamin, and numbered them from twenty years old and above: three hundred thousand choice men, able to go forth to war, that could handle spear and shield.",
+      "evidence": "Stored KJV text, 2 Chr 25:5, read in full; KJV check zero diffs in ch. 25",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-006",
+      "claim": "He hired also a hundred thousand mighty men of valour out of Israel for a hundred talents of silver.",
+      "evidence": "Stored KJV text, 2 Chr 25:6, read in full; KJV check zero diffs in ch. 25; BiblicalTraining, \"Amaziah,\" read in full (the hire and the sum).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-007",
+      "claim": "A man of God came to Amaziah, saying, \"O king, let not the army of Israel go with thee; for the LORD is not with Israel, to wit, with all the children of Ephraim.\" If he went, God would make him fall before the enemy, \"for God hath power to help, and to cast down.\"",
+      "evidence": "Stored KJV text, 2 Chr 25:7–8, read in full; KJV check zero diffs in ch. 25; BiblicalTraining, \"Amaziah,\" read in full: the northern kingdom was committed to the calf worship begun by Jeroboam I, and the prophet told Amaziah that victory depended on God, not on the size of the army.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-008",
+      "claim": "Amaziah asked the man of God, \"But what shall we do for the hundred talents which I have given to the army of Israel?\" The man of God answered, \"The LORD is able to give thee much more than this.\"",
+      "evidence": "Stored KJV text, 2 Chr 25:9, read in full; KJV check zero diffs in ch. 25",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-009",
+      "claim": "Amaziah separated the army that had come to him out of Ephraim, to go home again; their anger was greatly kindled against Judah, and they returned home in great anger.",
+      "evidence": "Stored KJV text, 2 Chr 25:10, read in full; KJV check zero diffs in ch. 25",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-010",
+      "claim": "Amaziah strengthened himself, led forth his people to the valley of salt, and smote ten thousand of the children of Seir. Another ten thousand left alive the children of Judah carried captive to the top of the rock and cast them down from the top of the rock, so that they were all broken in pieces.",
+      "evidence": "Stored KJV text, 2 Chr 25:11–12, read in full; KJV check zero diffs in ch. 25; BiblicalTraining, \"Amaziah,\" read in full: the valley was probably in the Arabah, where David's forces had also once defeated Edom; Sela's location is debated (Petra or es-Sela near Bozrah).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-011",
+      "claim": "The soldiers of the army which Amaziah sent back, that they should not go with him to battle, fell upon the cities of Judah, from Samaria even unto Bethhoron, smote three thousand of them, and took much spoil.",
+      "evidence": "Stored KJV text, 2 Chr 25:13, read in full; KJV check zero diffs in ch. 25; BiblicalTraining, \"Amaziah,\" read in full (the raid, Samaria to Beth Horon, three thousand slain).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-012",
+      "claim": "After Amaziah came from the slaughter of the Edomites, he brought the gods of the children of Seir, set them up to be his gods, bowed down himself before them, and burned incense unto them. The anger of the LORD was kindled against him, and a prophet was sent who said, \"Why hast thou sought after the gods of the people, which could not deliver their own people out of thine hand?\"",
+      "evidence": "Stored KJV text, 2 Chr 25:14–15, read in full; KJV check zero diffs in ch. 25; BiblicalTraining, \"Amaziah,\" read in full: Kings does not record this episode; it is part of the Chronicler's added material.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-013",
+      "claim": "As the prophet talked with him, the king said, \"Art thou made of the king's counsel? forbear; why shouldest thou be smitten?\" The prophet forbore, and said, \"I know that God hath determined to destroy thee, because thou hast done this, and hast not hearkened unto my counsel.\"",
+      "evidence": "Stored KJV text, 2 Chr 25:16, read in full; KJV check zero diffs in ch. 25",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-014",
+      "claim": "Amaziah king of Judah took advice and sent to Joash, the son of Jehoahaz, the son of Jehu, king of Israel, saying, \"Come, let us see one another in the face.\"",
+      "evidence": "Stored KJV text, 2 Chr 25:17, read in full; KJV check zero diffs in ch. 25",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-015",
+      "claim": "Joash king of Israel sent to Amaziah, saying, \"The thistle that was in Lebanon sent to the cedar that was in Lebanon, saying, Give thy daughter to my son to wife: and there passed by a wild beast that was in Lebanon, and trode down the thistle.\" He warned him that his heart lifted him up to boast over Edom, to abide at home, lest he fall, he and Judah with him.",
+      "evidence": "Stored KJV text, 2 Chr 25:18–19, read in full; KJV check zero diffs in ch. 25; BiblicalTraining, \"Amaziah,\" read in full (the fable and its point: Amaziah was overrating himself).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-016",
+      "claim": "Amaziah would not hear, \"for it came of God, that he might deliver them into the hand of their enemies, because they sought after the gods of Edom.\"",
+      "evidence": "Stored KJV text, 2 Chr 25:20, read in full; KJV check zero diffs in ch. 25",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-017",
+      "claim": "Joash the king of Israel went up, and they saw one another in the face, both he and Amaziah king of Judah, at Bethshemesh, which belongeth to Judah. Judah was put to the worse before Israel, and they fled every man to his tent.",
+      "evidence": "Stored KJV text, 2 Chr 25:21–22, read in full; KJV check zero diffs in ch. 25; BiblicalTraining, \"Beth Shemesh,\" read in full: the two armies met \"at Beth Shemesh in Judah\"; Judah was routed, and Jehoash captured Amaziah there.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-018",
+      "claim": "Joash took Amaziah at Bethshemesh, brought him to Jerusalem, broke down the wall of Jerusalem from the gate of Ephraim to the corner gate, four hundred cubits, took all the gold and the silver and all the vessels found in the house of God with Obededom, and the treasures of the king's house, the hostages also, and returned to Samaria.",
+      "evidence": "Stored KJV text, 2 Chr 25:23–24, read in full; KJV check zero diffs in ch. 25; BiblicalTraining, \"Beth Shemesh,\" read in full: 400 cubits (about 600 feet, or 180 m) of wall broken, the gold, silver, and temple vessels carried off with hostages.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-019",
+      "claim": "Amaziah the son of Joash king of Judah lived after the death of Joash son of Jehoahaz king of Israel fifteen years.",
+      "evidence": "Stored KJV text, 2 Chr 25:25, read in full; KJV check zero diffs in ch. 25",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-020",
+      "claim": "The rest of the acts of Amaziah, first and last, are written in the book of the kings of Judah and Israel.",
+      "evidence": "Stored KJV text, 2 Chr 25:26, read in full; KJV check zero diffs in ch. 25",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-021",
+      "claim": "After the time that Amaziah turned away from following the LORD they made a conspiracy against him in Jerusalem; he fled to Lachish, but they sent to Lachish after him and slew him there. They brought him upon horses and buried him with his fathers in the city of Judah. The Kings parallel reads \"the city of David\" (2 Kgs 14:20); the difference is flagged, not harmonised — most Hebrew manuscripts of 2 Chr 25:28 read \"the City of Judah,\" while a number of ancient witnesses read \"the City of David,\" and the place meant is almost certainly the same.",
+      "evidence": "Stored KJV text, 2 Chr 25:27–28, read in full; KJV check zero diffs in ch. 25; BiblicalTraining, \"Amaziah,\" read in full (Lachish; the \"City of Judah\" / \"City of David\" manuscript note). BiblicalTraining, \"Lachish,\" read in full (Amaziah fled to Lachish and was killed there; his body was brought back to Jerusalem on horses).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-022",
+      "claim": "All the people of Judah took Uzziah, who was sixteen years old, and made him king in the room of his father Amaziah. He built Eloth and restored it to Judah. Sixteen years old was Uzziah when he began to reign, and he reigned fifty and two years in Jerusalem. His mother's name was Jecoliah of Jerusalem.",
+      "evidence": "Stored KJV text, 2 Chr 26:1–3, read in full; KJV check zero diffs in ch. 26; BiblicalTraining, \"Uzziah,\" read in full: Elath lay at the head of the Gulf of Aqaba, near Ezion Geber; holding it gave Judah access to the Red Sea trade routes.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-023",
+      "claim": "Uzziah did that which was right in the sight of the LORD, according to all that his father Amaziah did. He sought God in the days of Zechariah, who had understanding in the visions of God, and as long as he sought the LORD, God made him to prosper. This Zechariah is otherwise unknown — not the prophet Zechariah, who lived after the exile, nor Zechariah son of Jehoiada, who was killed under Joash (24:20–22).",
+      "evidence": "Stored KJV text, 2 Chr 26:4–5, read in full; KJV check zero diffs in ch. 26; BiblicalTraining, \"Uzziah,\" read in full (the Zechariah identification note).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-024",
+      "claim": "Uzziah went forth and warred against the Philistines, broke down the wall of Gath, of Jabneh, and of Ashdod, and built cities about Ashdod and among the Philistines. God helped him against the Philistines, against the Arabians that dwelt in Gurbaal, and the Mehunims.",
+      "evidence": "Stored KJV text, 2 Chr 26:6–7, read in full; KJV check zero diffs in ch. 26; BiblicalTraining, \"Uzziah,\" read in full (Gath a major Philistine city; Jabneh the same as Jabneel; Gur Baal's location unknown; the Meunites a desert-fringe people, also in 2 Chr 20:1 and 1 Chr 4:41). BiblicalTraining, \"Philistines\" and \"Gath\" (registry, verified; not re-read in this dossier) for the Philistine background.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-08-025",
+      "claim": "The Ammonites gave gifts to Uzziah, and his name spread abroad even to the entering in of Egypt, for he strengthened himself exceedingly.",
+      "evidence": "Stored KJV text, 2 Chr 26:8, read in full; KJV check zero diffs in ch. 26; BiblicalTraining, \"Ammonites,\" read in full: in the eighth century Uzziah received tribute from the Ammonites and became famous as far as Egypt.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-026",
+      "claim": "Uzziah built towers in Jerusalem at the corner gate, at the valley gate, and at the turning of the wall, and fortified them. He built towers in the desert and digged many wells, for he had much cattle, both in the low country and in the plains; husbandmen also, and vine dressers in the mountains and in Carmel: \"for he loved husbandry.\"",
+      "evidence": "Stored KJV text, 2 Chr 26:9–10, read in full; KJV check zero diffs in ch. 26; BiblicalTraining, \"Uzziah,\" read in full (the towers, cisterns, royal estates, and the deliberate policy of developing Judah's economy, especially in the south and west).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-027",
+      "claim": "Uzziah had a host of fighting men that went out to war by bands, mustered by Jeiel the scribe and Maaseiah the ruler under Hananiah, one of the king's captains. The whole number of the chief of the fathers of the mighty men of valour was two thousand and six hundred, and under their hand was an army of three hundred thousand and seven thousand and five hundred, that made war with mighty power.",
+      "evidence": "Stored KJV text, 2 Chr 26:11–13, read in full; KJV check zero diffs in ch. 26; BiblicalTraining, \"Uzziah,\" read in full (the divisions, the muster, 2,600 heads of families, 307,500 trained soldiers).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-028",
+      "claim": "Uzziah prepared for the host shields, spears, helmets, habergeons, bows, and slings to cast stones. He made in Jerusalem engines, invented by cunning men, to be on the towers and upon the bulwarks, to shoot arrows and great stones withal. His name spread far abroad, \"for he was marvellously helped, till he was strong.\" The engines are the only siege-engines in Kings or Chronicles; whether they were catapults or protective wooden structures on the battlements is debated, not established.",
+      "evidence": "Stored KJV text, 2 Chr 26:14–15, read in full; KJV check zero diffs in ch. 26; BiblicalTraining, \"Uzziah,\" read in full (the engines debate: little evidence catapults existed this early; many scholars now read protective wooden structures, with Assyrian reliefs showing shielded upper works).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-029",
+      "claim": "\"But when he was strong, his heart was lifted up to his destruction: for he transgressed against the LORD his God, and went into the temple of the LORD to burn incense upon the altar of incense.\"",
+      "evidence": "Stored KJV text, 2 Chr 26:16, read in full; KJV check zero diffs in ch. 26; BiblicalTraining, \"Uzziah,\" read in full: \"after Uzziah became powerful, his pride led to his downfall.\"",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-030",
+      "claim": "Azariah the priest went in after him, and with him fourscore priests of the LORD, valiant men, and they withstood Uzziah, saying, \"It appertaineth not unto thee, Uzziah, to burn incense unto the LORD, but to the priests the sons of Aaron, that are consecrated to burn incense: go out of the sanctuary; for thou hast trespassed; neither shall it be for thine honour from the LORD God.\" The burning of incense belonged to the priests descended from Aaron (Exod 30:7–8; Num 16:39–40).",
+      "evidence": "Stored KJV text, 2 Chr 26:17–18, read in full; KJV check zero diffs in ch. 26; BiblicalTraining, \"Uzziah,\" read in full (Azariah with eighty priests; the Law gave the daily burning of incense to Aaron's descendants). Bible Odyssey, \"Priests and Levites\" (registry, verified; not re-read in this dossier) for the priesthood background.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-08-031",
+      "claim": "Uzziah was wroth, censer in hand, and while he was wroth with the priests, the leprosy even rose up in his forehead before the priests in the house of the LORD, from beside the incense altar. Azariah the chief priest and all the priests looked upon him, and behold, he was leprous in his forehead; they thrust him out, and he himself hasted to go out, because the LORD had smitten him. The disease is *ṣāraʿat*, which covers a range of skin conditions and is not limited to the disease now called leprosy (Hansen's disease).",
+      "evidence": "Stored KJV text, 2 Chr 26:19–20, read in full; KJV check zero diffs in ch. 26; BiblicalTraining, \"Uzziah,\" read in full (the skin disease broke out on his forehead; *ṣāraʿat* covers a range of skin conditions). Baden and Moss, \"Tsaraat\" (registry, verified; not re-read in this dossier) for the range of the term.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-2ch-08-032",
+      "claim": "Uzziah the king was a leper unto the day of his death, dwelt in a several house, being a leper, for he was cut off from the house of the LORD; and Jotham his son was over the king's house, judging the people of the land.",
+      "evidence": "Stored KJV text, 2 Chr 26:21, read in full; KJV check zero diffs in ch. 26; BiblicalTraining, \"Jotham,\" read in full: Uzziah kept the title of king, but Jotham acted as head of government and judge in his place — the clearest co-regency recorded in the Old Testament.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-033",
+      "claim": "\"Now the rest of the acts of Uzziah, first and last, did Isaiah the prophet, the son of Amoz, write.\" Isaiah is the book's named source for Uzziah's reign — the book's own source claim, not modern bibliography.",
+      "evidence": "Stored KJV text, 2 Chr 26:22, read in full; KJV check zero diffs in ch. 26",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-034",
+      "claim": "Uzziah slept with his fathers, and they buried him with his fathers in the field of the burial which belonged to the kings, \"for they said, He is a leper: and Jotham his son reigned in his stead.\"",
+      "evidence": "Stored KJV text, 2 Chr 26:23, read in full; KJV check zero diffs in ch. 26",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-035",
+      "claim": "Jotham was twenty and five years old when he began to reign, and reigned sixteen years in Jerusalem. His mother's name was Jerushah, the daughter of Zadok.",
+      "evidence": "Stored KJV text, 2 Chr 27:1, read in full; KJV check zero diffs in ch. 27; BiblicalTraining, \"Jotham,\" read in full (son of Uzziah and Jerusha daughter of Zadok).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-036",
+      "claim": "Jotham \"did that which was right in the sight of the LORD, according to all that his father Uzziah did: howbeit he entered not into the temple of the LORD. And the people did yet corruptly.\"",
+      "evidence": "Stored KJV text, 2 Chr 27:2, read in full; KJV check zero diffs in ch. 27; BiblicalTraining, \"Jotham,\" read in full: unlike Uzziah he did not enter the temple; the high places were not removed, and the people went on offering sacrifices there.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-037",
+      "claim": "Jotham built the high gate of the house of the LORD, and on the wall of Ophel he built much. He built cities in the mountains of Judah, and in the forests he built castles and towers.",
+      "evidence": "Stored KJV text, 2 Chr 27:3–4, read in full; KJV check zero diffs in ch. 27; BiblicalTraining, \"Jotham,\" read in full: Kings records only the Upper Gate; Chronicles adds the work on Ophel, the towns in the hill country, and the forts and towers in the wooded areas.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-038",
+      "claim": "Jotham fought with the king of the Ammonites and prevailed against them. The children of Ammon gave him the same year a hundred talents of silver, ten thousand measures of wheat, and ten thousand of barley; so much did they pay him both the second year and the third. A hundred talents of silver is about 3.4 metric tons, and the cor was a large dry measure of about 220 litres, so this was a very heavy annual payment.",
+      "evidence": "Stored KJV text, 2 Chr 27:5, read in full; KJV check zero diffs in ch. 27; BiblicalTraining, \"Jotham,\" read in full (the tribute, the conversions, the three years; the text does not say why the payments stopped after three years). BiblicalTraining, \"Ammonites,\" read in full (Jotham defeated the Ammonite king; three years of payment).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-039",
+      "claim": "\"So Jotham became mighty, because he prepared his ways before the LORD his God.\"",
+      "evidence": "Stored KJV text, 2 Chr 27:6, read in full; KJV check zero diffs in ch. 27; BiblicalTraining, \"Jotham,\" read in full: the Chronicler explains Jotham's success by his faithfulness.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-040",
+      "claim": "The rest of the acts of Jotham, and all his wars, and his ways, are written in the book of the kings of Israel and Judah.",
+      "evidence": "Stored KJV text, 2 Chr 27:7, read in full; KJV check zero diffs in ch. 27",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-041",
+      "claim": "Jotham was five and twenty years old when he began to reign, and reigned sixteen years in Jerusalem. He slept with his fathers, and they buried him in the city of David, and Ahaz his son reigned in his stead.",
+      "evidence": "Stored KJV text, 2 Chr 27:8–9, read in full; KJV check zero diffs in ch. 27",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-2ch-08-042",
+      "claim": "The reign lengths — Amaziah twenty-nine years, Uzziah fifty-two, Jotham sixteen — fit together only if some reigns overlapped. The most widely used reconstruction, by Edwin Thiele, counts Uzziah's reign from c. 792 BC and Jotham's from the start of his co-regency with his leprous father, about 750 BC, with Uzziah dying about 740 BC; other schemes (Albright c. 783–742 BC; Tadmor, later) differ. No absolute date is asserted.",
+      "evidence": "Stored KJV text, 2 Chr 25:25; 26:1, 3; 27:1, read in full; BiblicalTraining, \"Amaziah,\" \"Uzziah,\" and \"Jotham,\" read in full (the Thiele reconstruction, the Albright and Tadmor alternatives, and the agreement that all major reconstructions place Uzziah in the first half and middle of the 8th century BC).",
+      "assessment": "debated"
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-2ch-08-001",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 24,
+      "startVerse": 16,
+      "endChapter": 24,
+      "endVerse": 16,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The law the Chronicler quotes when Amaziah spares the children of his father's murderers: fathers shall not die for the children, nor children for the fathers, but every man for his own sin. The quotation is the text's own explanation of the king's restraint."
+    },
+    {
+      "id": "conn-2ch-08-002",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 14,
+      "startVerse": 1,
+      "endChapter": 14,
+      "endVerse": 7,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "The parallel account of Amaziah's reign in Kings: the same ages and years, the same justice toward his father's murderers, the same victory in Edom — and the capture of Sela, renamed Joktheel, where Chronicles tells of the prisoners cast from the rock."
+    },
+    {
+      "id": "conn-2ch-08-003",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 14,
+      "startVerse": 8,
+      "endChapter": 14,
+      "endVerse": 14,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "The parallel account of the war with Jehoash: the same challenge, the same thistle-and-cedar fable, the same meeting at Beth-shemesh, the same broken wall of four hundred cubits, and the same treasures and hostages carried to Samaria."
+    },
+    {
+      "id": "conn-2ch-08-004",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 14,
+      "startVerse": 17,
+      "endChapter": 14,
+      "endVerse": 20,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "The parallel account of Amaziah's last years: the same fifteen years after Jehoash's death, the same conspiracy, the same flight to Lachish and death there — but Kings buries him \"in the city of David,\" where Chronicles reads \"in the city of Judah.\""
+    },
+    {
+      "id": "conn-2ch-08-005",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 8,
+      "startVerse": 20,
+      "endChapter": 8,
+      "endVerse": 22,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Edom revolted from under the hand of Judah in the days of Jehoram and set up a king of its own. Amaziah's campaign in the Valley of Salt is the attempt to reverse that loss after roughly half a century of Edomite independence."
+    },
+    {
+      "id": "conn-2ch-08-006",
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "startChapter": 8,
+      "startVerse": 13,
+      "endChapter": 8,
+      "endVerse": 13,
+      "type": "background",
+      "confidence": "probable",
+      "note": "David smote the Edomites in the Valley of Salt before Amaziah ever marched there. The earlier victory is the background of Amaziah's campaign in the same valley."
+    },
+    {
+      "id": "conn-2ch-08-007",
+      "book": "Judges",
+      "bookId": "judges",
+      "startChapter": 9,
+      "startVerse": 8,
+      "endChapter": 9,
+      "endVerse": 15,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Jotham son of Gideon tells the trees' fable on Mount Gerizim: the olive, the fig, and the vine refuse to rule, and only the thornbush accepts. It is the only other fable in the Old Testament, and the closest literary kin to the thistle and the cedar."
+    },
+    {
+      "id": "conn-2ch-08-008",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 15,
+      "startVerse": 1,
+      "endChapter": 15,
+      "endVerse": 7,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "The parallel account of Uzziah, called Azariah: the same fifty-two years, the same good verdict, the same leprosy unto the day of his death — stated without a cause, where Chronicles tells of the temple, the priests, and the forehead."
+    },
+    {
+      "id": "conn-2ch-08-009",
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "startChapter": 6,
+      "startVerse": 1,
+      "endChapter": 6,
+      "endVerse": 1,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "Isaiah receives his vision of the Lord \"in the year that king Uzziah died.\" The death that closes chapter 26 is the year that opens the prophet's ministry."
+    },
+    {
+      "id": "conn-2ch-08-010",
+      "book": "Amos",
+      "bookId": "amos",
+      "startChapter": 1,
+      "startVerse": 1,
+      "endChapter": 1,
+      "endVerse": 1,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "The words of Amos, \"in the days of Uzziah king of Judah, and in the days of Jeroboam the son of Joash king of Israel, two years before the earthquake.\" The prophet's ministry falls in Uzziah's reign, in the prosperous years before the pride."
+    },
+    {
+      "id": "conn-2ch-08-011",
+      "book": "Zechariah",
+      "bookId": "zechariah",
+      "startChapter": 14,
+      "startVerse": 5,
+      "endChapter": 14,
+      "endVerse": 5,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The earthquake \"in the days of Uzziah king of Judah\" is remembered here as the measure of a great shaking. Scripture does not connect it with the temple episode, and the connection is a later tradition."
+    },
+    {
+      "id": "conn-2ch-08-012",
+      "book": "Exodus",
+      "bookId": "exodus",
+      "startChapter": 30,
+      "startVerse": 7,
+      "endChapter": 30,
+      "endVerse": 8,
+      "type": "background",
+      "confidence": "probable",
+      "note": "The law gives the daily burning of incense on the golden altar to Aaron the priest and his sons. The rule is the reason the priests tell Uzziah that burning incense does not belong to him."
+    },
+    {
+      "id": "conn-2ch-08-013",
+      "book": "Numbers",
+      "bookId": "numbers",
+      "startChapter": 16,
+      "startVerse": 39,
+      "endChapter": 16,
+      "endVerse": 40,
+      "type": "background",
+      "confidence": "probable",
+      "note": "After Korah's rebellion the bronze censers of those who presumed to offer incense were hammered into a covering for the altar, as a warning that no one except a descendant of Aaron should come to burn incense. The warning stands behind the priests' withstanding of Uzziah."
+    },
+    {
+      "id": "conn-2ch-08-014",
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "startChapter": 13,
+      "startVerse": 45,
+      "endChapter": 13,
+      "endVerse": 46,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Under the law a person with the skin disease must dwell alone, outside the camp. The rule is the background of Uzziah's separate house, cut off from the house of the LORD until his death."
+    },
+    {
+      "id": "conn-2ch-08-015",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 15,
+      "startVerse": 32,
+      "endChapter": 15,
+      "endVerse": 38,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "The parallel account of Jotham: the same twenty-five years and sixteen years, the same good verdict, the same high gate — and the note that toward the end of his life the LORD began to send Rezin of Aram and Pekah of Israel against Judah."
+    },
+    {
+      "id": "conn-2ch-08-016",
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "startChapter": 1,
+      "startVerse": 1,
+      "endChapter": 1,
+      "endVerse": 1,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "The vision of Isaiah, \"in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah.\" Jotham's reign is one of the four reigns the prophet's book names at its head."
+    },
+    {
+      "id": "conn-2ch-08-017",
+      "book": "Hosea",
+      "bookId": "hosea",
+      "startChapter": 1,
+      "startVerse": 1,
+      "endChapter": 1,
+      "endVerse": 1,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "The word of the LORD that came to Hosea \"in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah, and in the days of Jeroboam the son of Joash, king of Israel.\" Jotham's reign is named in the prophet's heading."
+    },
+    {
+      "id": "conn-2ch-08-018",
+      "book": "Micah",
+      "bookId": "micah",
+      "startChapter": 1,
+      "startVerse": 1,
+      "endChapter": 1,
+      "endVerse": 1,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "The word of the LORD that came to Micah \"in the days of Jotham, Ahaz, and Hezekiah, kings of Judah.\" Jotham's reign opens the prophet's heading."
+    },
+    {
+      "id": "conn-2ch-08-019",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 20,
+      "startVerse": 1,
+      "endChapter": 20,
+      "endVerse": 2,
+      "type": "background",
+      "confidence": "probable",
+      "note": "In Jehoshaphat's reign the Moabites and Ammonites, with some of the Meunites, invaded Judah and reached En-gedi. The same desert-fringe people Uzziah later defeats had once marched on Jerusalem itself."
+    },
+    {
+      "id": "conn-2ch-08-020",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 21,
+      "startVerse": 16,
+      "endChapter": 21,
+      "endVerse": 17,
+      "type": "background",
+      "confidence": "probable",
+      "note": "In Jehoram's reign the Philistines and the Arabians stirred up against Judah, broke in, and carried off the royal household. Uzziah's victories over the same peoples reverse that humiliation."
+    },
+    {
+      "id": "conn-2ch-08-021",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 24,
+      "startVerse": 25,
+      "endChapter": 24,
+      "endVerse": 27,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Joash is murdered on his bed by his own servants, for the blood of the sons of Jehoiada, and Amaziah his son reigns in his stead. The murder is the deed Amaziah avenges when his kingdom is established to him."
+    }
+  ],
+  "relatedEvents": [],
+  "sources": [
+    "source-mechon-mamre-2-chronicles-masoretic-text",
+    "source-biblicaltraining-amaziah",
+    "source-biblicaltraining-beth-shemesh",
+    "source-biblicaltraining-lachish",
+    "source-biblicaltraining-uzziah",
+    "source-biblicaltraining-philistines",
+    "source-biblicaltraining-gath",
+    "source-biblicaltraining-ammonites",
+    "source-bible-odyssey-priests-and-levites",
+    "source-baden-moss-tsaraat",
+    "source-biblicaltraining-jotham"
+  ],
+  "review": {
+    "author": "Gnosis 2 Chronicles research handoff (AI-assisted)",
+    "reviewer": "Author-side preflight only; independent Muse QA pending",
+    "lastReviewed": "2026-12-03",
+    "checklistVersion": "standards-1.1-section-14",
+    "notes": "Proposed unpublished 2 Chronicles category; independent QA pending. Eighth 2 Chronicles category (S01 merged as 54df23a; S02 merged as 74e0346; S03 merged as adde63d; S04 merged as 50c50ea; S05 merged as 5c4aafb; S06 merged as 3c26e2e; the \"2-chronicles\" era-enum append already rides on main, so this PR adds no shared-file change). S08 sources[] carries eleven entries (all verified in the live registry, 489): 2CNN-S08-01 primary text -> source-mechon-mamre-2-chronicles-masoretic-text (stored-KJV primary-text fold precedent, as S01–S07); 2CNN-S08-02 BiblicalTraining \"Amaziah\" -> source-biblicaltraining-amaziah; 2CNN-S08-03 BiblicalTraining \"Uzziah\" -> source-biblicaltraining-uzziah; 2CNN-S08-04 BiblicalTraining \"Jotham\" -> source-biblicaltraining-jotham; 2CNN-S08-05 BiblicalTraining \"Ammonites\" -> source-biblicaltraining-ammonites; 2CNN-S08-06 BiblicalTraining \"Beth Shemesh\" -> source-biblicaltraining-beth-shemesh; 2CNN-S08-07 BiblicalTraining \"Lachish\" -> source-biblicaltraining-lachish; source-biblicaltraining-philistines; source-biblicaltraining-gath; source-bible-odyssey-priests-and-levites; source-baden-moss-tsaraat. Newly cited by this category (biblicaltraining-amaziah, biblicaltraining-uzziah, biblicaltraining-jotham, 0 priors); the others were already cited on base (sources[]-field counts; mechon-mamre-2-chronicles-masoretic-text 7 (0 published + 7 in-review); biblicaltraining-amaziah 0 published; biblicaltraining-beth-shemesh 1 published; biblicaltraining-lachish 1 published; biblicaltraining-uzziah 0 published; biblicaltraining-philistines 5 published; biblicaltraining-gath 2 published; biblicaltraining-ammonites 4 (3 published + 1 in-review); bible-odyssey-priests-and-levites 2 (1 published + 1 in-review); baden-moss-tsaraat 1 published; biblicaltraining-jotham 0 published). Excluded from sources[]: 2CNN-S08-08 (Josephus, Antiquities 9) and 2CNN-S08-09 (the unprovenanced Ahaz seal impression) — needs-checking, not opened, no claim rests on either. Excluded by the section-location rule (cited only in §2/§4/§5/§6/§8 prose, §10, or §12, never in a §9 row or an appendix footnote): source-biblicaltraining-carmel, source-biblicaltraining-samaria, source-mesha-stele, source-wikipedia-edom, source-bible-odyssey-royal-succession, source-biblicaltraining-golden-calf, source-wikipedia-shechem, source-biblicaltraining-shechem-tell-balata. primaryScripture is the full range 25:1–27:9 (span 2, within the validator's ≤2 limit); the whole arc is one crisis and no shorter passage represents it. narrativeOrder is 136 (integration step; the approved proposal gives S06 = 134, S07 = 135, S08 = 136). EVIDENCE FORM — DEVIATION FROM THE PRE-FLIGHT §6 RECOMMENDATION, WITH EVIDENCE: the S08 dossier documents no Mechon Mamre / Hebrew-with-JPS read anywhere — \"Mechon\" occurs 0 times in the dossier and \"JPS\" once, in the §13 licensing boilerplate only; §3's header records only the stored-KJV read (read record 2026-11-27) with a zero-diffs KJV check, and §12 2CNN-S08-01 is the stored KJV text, read 2026-11-27. The pre-flight §6 statement that the MM read is documented in §3/§12 is not borne out by the dossier text, so the built evidence claims no Mechon Mamre read: it carries only what the dossier documents — the stored-KJV read and the per-chapter zero-diffs KJV check, with the article notes as tails. The MM registry entry remains in sources[] via the stored-KJV primary-text fold (S05 precedent): the provisional 2CNN-S08-01 is the primary text, read in full in the stored KJV text 2026-11-27. Claim 042's passage (2 Chr 25:25; 26:1, 3; 27:1) is multi-chapter but entirely in-range; the parser tracks the book prefix across ;-segments and the chapter across comma-parts, and the dossier gives no KJV-check clause for this claim, so the built evidence carries none. The three probable claims (024, 030, 031) are correctly capped: each cites a verified source for background not re-read in this dossier (philistines and gath; priests-and-levites; baden-moss-tsaraat). The debated claim (042) is the chronology reconstruction (Thiele vs Albright vs Tadmor). Kings/Chronicles differences flagged, not harmonised: Amaziah's idolatry after Edom (25:14–15) is the Chronicler's added material, which Kings does not record; Kings records only the Upper Gate while Chronicles adds the work on Ophel and the hill-country towns (27:3–4). No fall of Solomon imported (\"1 Kings 11\" appears nowhere in this category's content). Class A stored readings at 3:1, 17:4, and 18:21 sit outside this category's range (chs. 25–27 carry no Class A error — zero KJV diffs in all three chapters); no stored reading is quoted anywhere in this category. Second-reader D-S08 items verified applied in the accepted dossier: D-S08-1 (HIGH, Uzziah's 52 years now called the second-longest reign in Judah's history), D-S08-2 (HIGH, the NIV wording of 1 Chr 5:17 is gone from §10 — the dossier now carries the stored KJV wording), D-S08-3 (LOW, the 25:9 quotation now carries the ellipsis at both sites), D-S08-4 (LOW, the army figure spelled out in full, stored 26:13; Overview 446 → 452), D-S08-5 (LOW, the distance dropped from claim 021's evidence; the \"about 30 miles\" figure left as stated). No claim text carries a \"see\" pointer in this category. No licensed-translation text anywhere in this category. No editorialOverride."
+  }
+}
