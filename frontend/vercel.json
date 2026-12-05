@@ -844,6 +844,51 @@
       "source": "/biblical-history/2-chronicles",
       "destination": "/biblical-history/2-chronicles-solomons-wisdom-and-the-building-of-the-temple",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezra/ezra-cyruss-decree-and-the-return-of-the-temple-vessels",
+      "destination": "/biblical-history/ezra-cyruss-decree-and-the-return-of-the-temple-vessels",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezra/ezra-the-returnees-and-the-rebuilding-community",
+      "destination": "/biblical-history/ezra-the-returnees-and-the-rebuilding-community",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezra/ezra-the-altar-the-feast-and-the-temple-foundation",
+      "destination": "/biblical-history/ezra-the-altar-the-feast-and-the-temple-foundation",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezra/ezra-opposition-and-persian-royal-correspondence",
+      "destination": "/biblical-history/ezra-opposition-and-persian-royal-correspondence",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezra/ezra-the-temple-restored-under-darius",
+      "destination": "/biblical-history/ezra-the-temple-restored-under-darius",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezra/ezra-ezras-commission-under-artaxerxes",
+      "destination": "/biblical-history/ezra-ezras-commission-under-artaxerxes",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezra/ezra-ezras-caravan-from-babylon",
+      "destination": "/biblical-history/ezra-ezras-caravan-from-babylon",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezra/ezra-the-marriage-crisis-and-covenant-response",
+      "destination": "/biblical-history/ezra-the-marriage-crisis-and-covenant-response",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezra",
+      "destination": "/biblical-history/ezra-cyruss-decree-and-the-return-of-the-temple-vessels",
+      "permanent": true
     }
   ],
   "rewrites": [

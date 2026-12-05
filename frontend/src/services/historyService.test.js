@@ -91,7 +91,7 @@ describe("listBooks", () => {
         expect(rest).toHaveLength(65);
         expect(rest.every((book) => book.eventCount === 0 && !book.hasEvents)).toBe(true);
     });
-    it("reports four categories for Genesis, seven for Exodus, seven for Leviticus, nine for Numbers, ten for Deuteronomy, twelve for Joshua, twelve for Judges, four for Ruth, eleven for 1 Samuel, nine for 2 Samuel, eleven for 1 Kings, eleven for 2 Kings, ten for 1 Chronicles, twelve for 2 Chronicles, and zero for every other book", () => {
+    it("reports four categories for Genesis, seven for Exodus, seven for Leviticus, nine for Numbers, ten for Deuteronomy, twelve for Joshua, twelve for Judges, four for Ruth, eleven for 1 Samuel, nine for 2 Samuel, eleven for 1 Kings, eleven for 2 Kings, ten for 1 Chronicles, twelve for 2 Chronicles, eight for Ezra, and zero for every other book", () => {
         const books = listBooks();
         const genesis = books.find((book) => book.id === "genesis");
         expect(genesis.categoryCount).toBe(4);
@@ -135,8 +135,11 @@ describe("listBooks", () => {
         const secondChronicles = books.find((book) => book.id === "2-chronicles");
         expect(secondChronicles.categoryCount).toBe(12);
         expect(secondChronicles.hasCategories).toBe(true);
-        const rest = books.filter((book) => book.id !== "genesis" && book.id !== "exodus" && book.id !== "leviticus" && book.id !== "numbers" && book.id !== "deuteronomy" && book.id !== "joshua" && book.id !== "judges" && book.id !== "ruth" && book.id !== "1-samuel" && book.id !== "2-samuel" && book.id !== "1-kings" && book.id !== "2-kings" && book.id !== "1-chronicles" && book.id !== "2-chronicles");
-        expect(rest).toHaveLength(52);
+        const ezra = books.find((book) => book.id === "ezra");
+        expect(ezra.categoryCount).toBe(8);
+        expect(ezra.hasCategories).toBe(true);
+        const rest = books.filter((book) => book.id !== "genesis" && book.id !== "exodus" && book.id !== "leviticus" && book.id !== "numbers" && book.id !== "deuteronomy" && book.id !== "joshua" && book.id !== "judges" && book.id !== "ruth" && book.id !== "1-samuel" && book.id !== "2-samuel" && book.id !== "1-kings" && book.id !== "2-kings" && book.id !== "1-chronicles" && book.id !== "2-chronicles" && book.id !== "ezra");
+        expect(rest).toHaveLength(51);
         expect(rest.every((book) => book.categoryCount === 0 && !book.hasCategories)).toBe(true);
     });
 });
