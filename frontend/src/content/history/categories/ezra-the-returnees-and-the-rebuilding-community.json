@@ -1,0 +1,189 @@
+{
+  "id": "category-ezra-the-returnees-and-the-rebuilding-community",
+  "title": "The Returnees and the Rebuilding Community",
+  "category": "category",
+  "orphan": true,
+  "era": "ezra",
+  "status": "in-review",
+  "primaryScripture": {
+    "book": "Ezra",
+    "bookId": "ezra",
+    "startChapter": 2,
+    "startVerse": 1,
+    "endChapter": 2,
+    "endVerse": 70
+  },
+  "fullRange": {
+    "book": "Ezra",
+    "bookId": "ezra",
+    "startChapter": 2,
+    "startVerse": 1,
+    "endChapter": 2,
+    "endVerse": 70
+  },
+  "date": {
+    "type": "unknown",
+    "label": "Undated Ezra narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "locations": [],
+  "topics": [],
+  "claims": [
+    {
+      "id": "clm-ezra-02-001",
+      "claim": "The children of the province who went up out of the captivity — those whom Nebuchadnezzar king of Babylon had carried away unto Babylon — came again unto Jerusalem and Judah, every one unto his city.",
+      "evidence": "Stored KJV text, Ezra 2:1, read in full. The provincial setting is the Persian administration of Judah within Beyond the River.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-02-002",
+      "claim": "The returning company comes with Zerubbabel: Jeshua, Nehemiah, Seraiah, Reelaiah, Mordecai, Bilshan, Mizpar, Bigvai, Rehum, and Baanah. The list that follows is introduced as \"... The number of the men of the people of Israel:\"",
+      "evidence": "Stored KJV text, Ezra 2:2, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-02-003",
+      "claim": "Eighteen family groups of the people of Israel are counted: Parosh 2,172; Shephatiah 372; Arah 775; Pahathmoab, of the children of Jeshua and Joab, 2,812; Elam 1,254; Zattu 945; Zaccai 760; Bani 642; Bebai 623; Azgad 1,222; Adonikam 666; Bigvai 2,056; Adin 454; Ater of Hezekiah 98; Bezai 323; Jorah 112; Hashum 223; Gibbar 95.",
+      "evidence": "Stored KJV text, Ezra 2:3–20, read in full; every figure re-added from the stored text in this dossier.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-02-004",
+      "claim": "Fifteen town groups are counted: Bethlehem 123; Netophah 56; Anathoth 128; Azmaveth 42; Kirjatharim, Chephirah, and Beeroth 743; Ramah and Gaba 621; Michmas 122; Bethel and Ai 223; Nebo 52; Magbish 156; the other Elam 1,254; Harim 320; Lod, Hadid, and Ono 725; Jericho 345; Senaah 3,630.",
+      "evidence": "Stored KJV text, Ezra 2:21–35, read in full; every figure re-added from the stored text in this dossier.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-02-005",
+      "claim": "Four priestly houses are counted: the children of Jedaiah, of the house of Jeshua, 973; Immer 1,052; Pashur 1,247; Harim 1,017.",
+      "evidence": "Stored KJV text, Ezra 2:36–39, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-02-006",
+      "claim": "The Levites, the children of Jeshua and Kadmiel, of the children of Hodaviah, number 74. The singers, the children of Asaph, number 128. The children of the porters — Shallum, Ater, Talmon, Akkub, Hatita, and Shobai — number 139 in all.",
+      "evidence": "Stored KJV text, Ezra 2:40–42, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-02-007",
+      "claim": "The Nethinims are listed family by family, from Ziha through Hatipha, and then the children of Solomon's servants, from Sotai through Ami — all by name and without numbers. The single combined total is given at 2:58: \"All the Nethinims, and the children of Solomon's servants, were three hundred ninety and two.\"",
+      "evidence": "Stored KJV text, Ezra 2:43–58, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-02-008",
+      "claim": "Some who went up from Telmelah, Telharsa, Cherub, Addan, and Immer could not show their father's house, and their seed, whether they were of Israel. The children of Delaiah, the children of Tobiah, and the children of Nekoda number 652. \"Tobiah\" here is a family name, not the opponent of Nehemiah's day, who is not named anywhere in Ezra.",
+      "evidence": "Stored KJV text, Ezra 2:59–60, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-02-009",
+      "claim": "Of the children of the priests, the children of Habaiah, Koz, and Barzillai — Barzillai having taken a wife of the daughters of Barzillai the Gileadite and been called after their name — sought their register among those reckoned by genealogy, but were not found, and were therefore, as polluted, put from the priesthood. The Tirshatha's ruling follows: \"And the Tirshatha said unto them, that they should not eat of the most holy things, till there stood up a priest with Urim and with Thummim.\"",
+      "evidence": "Stored KJV text, Ezra 2:61–63, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-02-010",
+      "claim": "\"The whole congregation together was forty and two thousand three hundred and threescore,\" that is, 42,360. This is the biblical total as the text states it, not a verified demographic census. The figures listed in 2:3–58 add to 29,166, and with the 652 of 2:60 the subtotal is 29,818 — far short of the stated total. The 29,818 subtotal is documented in Segal's text-critical study of the list; the Ezra 2 and Nehemiah 7 lists differ in names and numbers throughout.",
+      "evidence": "Stored KJV text, Ezra 2:64, read in full; figures of 2:3–58 and 2:60 re-added from the stored text in this dossier. Segal, \"Reconstructing the List of Returnees,\" full text available, documents \"mt Ezra 2:3–60—29,818.\" The structure article notes the numerical and textual differences between the Ezra 2 and Nehemiah 7 lists in general terms.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-02-011",
+      "claim": "Beside the congregation are their servants and their maids, 7,337, and among them 200 singing men and singing women.",
+      "evidence": "Stored KJV text, Ezra 2:65, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-02-012",
+      "claim": "Their horses number 736; their mules, 245; their camels, 435; their asses, 6,720.",
+      "evidence": "Stored KJV text, Ezra 2:66–67, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-02-013",
+      "claim": "Some of the chief of the fathers, when they come to the house of the LORD at Jerusalem, offer freely for the house of God to set it up in his place. They give after their ability unto the treasure of the work 61,000 drams of gold, 5,000 pound of silver, and 100 priests' garments.",
+      "evidence": "Stored KJV text, Ezra 2:68–69, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-02-014",
+      "claim": "The priests, and the Levites, and some of the people, and the singers, and the porters, and the Nethinims, dwell in their cities, and all Israel in their cities. This is the settled community that the prophet Haggai will address in the second year of Darius.",
+      "evidence": "Stored KJV text, Ezra 2:70, read in full. Haggai 1–2 addresses this same settled community in Darius's second year.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-02-015",
+      "claim": "No precise population figure for Persian-period Judah can be established from this list. The stated total of 42,360 is the text's own figure, the listed subtotals do not equal it, and the archaeology of the towns named is read in opposite directions: Finkelstein argues from the town list for a later, Hellenistic setting, while other work stresses demographic continuity in parts of Judah. The demographic reading of the list is therefore debated, and no independent population number is drawn from it here.",
+      "evidence": "Stored KJV text, Ezra 2:1–70, read in full. Finkelstein, \"Archaeology and the List of Returnees,\" author's abstract inspected; full paper not accessed. The structure article notes the numerical and textual differences in the lists in general terms. The Cambridge volume excerpt presents the archaeological debate and the continuity models without a single quantitative consensus.",
+      "assessment": "debated"
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-ezra-02-001",
+      "book": "Nehemiah",
+      "bookId": "nehemiah",
+      "startChapter": 7,
+      "startVerse": 6,
+      "endChapter": 7,
+      "endVerse": 73,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "The parallel list of the same returning company, with many of the same family and town names and differing figures throughout. The two lists are variant traditions of one returnee register, not two independent censuses of two different returns. One concrete instance of the numerical difference: Nehemiah 7:67 gives 245 singers, where Ezra 2:65 gives 200 singing men and singing women. No figure from the parallel is imported into Ezra's account."
+    },
+    {
+      "id": "conn-ezra-02-002",
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "startChapter": 23,
+      "startVerse": 1,
+      "endChapter": 26,
+      "endVerse": 32,
+      "type": "background",
+      "confidence": "probable",
+      "note": "Targets 1 Chronicles 23:1–32 (the Levites numbered and their duties assigned), 24:1–31 (the priests set in their courses), 25:1–31 (the singers, including the sons of Asaph, set apart for music), and 26:1–32 (the porters set at the gates). Chronicles describes David's ordering of the temple service; Ezra names the men who returned to perform it. The comparison is one of function, not of identity, and nothing here proves the officeholders are the same men."
+    },
+    {
+      "id": "conn-ezra-02-003",
+      "book": "Numbers",
+      "bookId": "numbers",
+      "startChapter": 18,
+      "startVerse": 1,
+      "endChapter": 18,
+      "endVerse": 32,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Targets Numbers 18:1–32 (the duties and portions of priests and Levites). This passage supplies the legal framework within which the exclusion of the unregistered priests makes sense: priesthood turns on descent and fitness, judged by the register and, in the last resort, by Urim and Thummim. Ezra 2 does not quote this passage, and the ruling itself belongs to Ezra alone."
+    },
+    {
+      "id": "conn-ezra-02-004",
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "startChapter": 21,
+      "startVerse": 1,
+      "endChapter": 21,
+      "endVerse": 24,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Targets Leviticus 21:1–24 (the qualifications for priestly service). This passage supplies the legal framework within which the exclusion of the unregistered priests makes sense: priesthood turns on descent and fitness, judged by the register and, in the last resort, by Urim and Thummim. Ezra 2 does not quote this passage, and the ruling itself belongs to Ezra alone."
+    }
+  ],
+  "relatedEvents": [],
+  "sources": [
+    "source-mechon-mamre-ezra-masoretic-text",
+    "source-segal-reconstructing-list-returnees",
+    "source-iranica-babylonia-i",
+    "source-iranica-bible-i"
+  ],
+  "review": {
+    "author": "Gnosis Ezra research handoff (AI-assisted)",
+    "reviewer": "Author-side preflight only; independent Muse QA pending",
+    "lastReviewed": "2026-12-05",
+    "checklistVersion": "standards-1.1-section-14",
+    "notes": "Ezra category; first Ezra batch (E01–E03, one commit per category, narrative order). Registry PR #416 merged as c9633d0 (registry 502); this category's sources[] resolve against that registry. E02 sources[] carries 4 entries (all verified in the live registry, 502): ENN-S02-01 -> source-mechon-mamre-ezra-masoretic-text; ENN-S02-02 -> source-segal-reconstructing-list-returnees; ENN-S02-03 -> source-iranica-babylonia-i; ENN-S02-04 -> source-iranica-bible-i. Newly cited by this category (source-segal-reconstructing-list-returnees 0 priors); the others were already cited on base or by an earlier batch member (sources[]-field counts: source-mechon-mamre-ezra-masoretic-text 1 (0 published + 1 in-review); source-iranica-babylonia-i 1 (0 published + 1 in-review); source-iranica-bible-i 1 (0 published + 1 in-review)). New connection books: none. Excluded from sources[] (prose-only, cited only in §2/§4/§5/§6/§8 prose, §10, or §12, never in a §9 row or an appendix footnote): none. Excluded from sources[] (needs-checking in this dossier): ENN-S02-05, ENN-S02-06, ENN-S02-07. primaryScripture is the full range 2:1–2:70 (span 0, within the validator's ≤3-chapter limit); narrativeOrder is 142 (integration step; 2 Chronicles ends at 140). Capped claims: 015 debated. Second-reader items verified applied in the accepted dossier: D-SR-E02-1 (LOW, F5-13 'sacred lots') verified applied: the Appendix now reads 'Urim and Thummim were the means by which ... the high priest inquired', with no 'sacred lots' assertion. D-SR-E02-2 (LOW, F5-11) verified applied: the Nehemiah 245 figure in the Appendix now carries [^ENN-S02-02] (Segal) alongside the Ezra 200. D-SR-E02-3 (LOW, F5-07) verified applied: the Dossier notes now use the hedged form 'No Class A stored-text error for Ezra 2 is recorded in the verification report'. Coverage 2:1–2:70 checked by the WP-2 verifier (derive + assert PROBLEMS: 0). No licensed-translation text anywhere in this category. No editorialOverride."
+  }
+}

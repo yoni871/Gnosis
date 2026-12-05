@@ -889,6 +889,15 @@ const TITLE_COLLISION_ALLOWLIST = new Set([
     // deviation: one allowlist line in the shared gate lib, added by the
     // S09 category PR.)
     "source-bible-odyssey-priests-and-levites",
+    // Ezra E01: "Cyrus Cylinder" is ordinary published prose — the published
+    // 2 Chronicles category 2-chronicles-josiahs-reform-and-the-fall-of-
+    // jerusalem.md uses the phrase "The Cyrus Cylinder, a clay barrel
+    // inscribed in Akkadian cuneiform after the Persian conquest of Babylon
+    // in 539 BCE" — not a citation of the Livius Cyrus Cylinder source (the
+    // footnote there is the Mechon Mamre entry). The id check still applies.
+    // (Flagged C1 deviation: one allowlist line in the shared gate lib,
+    // added by the E01 category PR.)
+    "source-cyrus-cylinder-livius",
 ]);
 
 // A non-published title is a leak signal only as a whole phrase on word
