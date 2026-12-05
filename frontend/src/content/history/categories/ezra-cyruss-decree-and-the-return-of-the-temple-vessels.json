@@ -1,0 +1,156 @@
+{
+  "id": "category-ezra-cyruss-decree-and-the-return-of-the-temple-vessels",
+  "title": "Cyrus's Decree and the Return of the Temple Vessels",
+  "category": "category",
+  "orphan": true,
+  "era": "ezra",
+  "status": "in-review",
+  "primaryScripture": {
+    "book": "Ezra",
+    "bookId": "ezra",
+    "startChapter": 1,
+    "startVerse": 1,
+    "endChapter": 1,
+    "endVerse": 11
+  },
+  "fullRange": {
+    "book": "Ezra",
+    "bookId": "ezra",
+    "startChapter": 1,
+    "startVerse": 1,
+    "endChapter": 1,
+    "endVerse": 11
+  },
+  "date": {
+    "type": "unknown",
+    "label": "Undated Ezra narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "locations": [],
+  "topics": [],
+  "claims": [
+    {
+      "id": "clm-ezra-01-001",
+      "claim": "Now in the first year of Cyrus king of Persia, the word of the LORD by the mouth of Jeremiah is fulfilled, and the LORD stirs up the spirit of Cyrus king of Persia, so that he makes a proclamation throughout all his kingdom and puts it also in writing. Cyrus took Babylon in 539 BCE, documented in the Nabonidus Chronicle, and the first year named here is his first year of rule over Babylon, not the start of his kingship in Persia.",
+      "evidence": "Stored KJV text, Ezra 1:1, read in full; Nabonidus Chronicle (ABC 7), translation and Iranica background inspected.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-01-002",
+      "claim": "Cyrus king of Persia says: \"The LORD God of heaven hath given me all the kingdoms of the earth; and he hath charged me to build him an house at Jerusalem, which is in Judah.\" The Cyrus Cylinder independently presents Cyrus as the chosen of Marduk and a restorer of sanctuaries in a Babylonian setting — a parallel royal presentation, not a Judean decree: the Cylinder names neither Judah, nor Jerusalem, nor the Judean exiles, nor a permission to rebuild their temple.",
+      "evidence": "Stored KJV text, Ezra 1:2, read in full; Cyrus Cylinder, Livius translation inspected (Judah/Jerusalem/Jew/Judean 0×; Marduk 10×).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-01-003",
+      "claim": "\"Who is there among you of all his people? his God be with him, and let him go up to Jerusalem, which is in Judah, and build the house of the LORD God of Israel, (he is the God,) which is in Jerusalem.\" Whoever among the LORD's people wills to go is invited up to Jerusalem to build the house of the LORD God of Israel.",
+      "evidence": "Stored KJV text, Ezra 1:3, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-01-004",
+      "claim": "\"And whosoever remaineth in any place where he sojourneth, let the men of his place help him with silver, and with gold, and with goods, and with beasts, beside the freewill offering for the house of God that is in Jerusalem.\" Those who remain where they sojourn are to be helped by the men of their place with silver, gold, goods, and beasts, beside the freewill offering.",
+      "evidence": "Stored KJV text, Ezra 1:4, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-01-005",
+      "claim": "\"Then rose up the chief of the fathers of Judah and Benjamin, and the priests, and the Levites, with all them whose spirit God had raised, to go up to build the house of the LORD which is in Jerusalem.\" And all they that were about them strengthened their hands with vessels of silver, with gold, with goods, and with beasts, and with precious things, beside all that was willingly offered.",
+      "evidence": "Stored KJV text, Ezra 1:5–6, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-01-006",
+      "claim": "\"Also Cyrus the king brought forth the vessels of the house of the LORD, which Nebuchadnezzar had brought forth out of Jerusalem, and had put them in the house of his gods;\" Cyrus brings out the vessels Nebuchadnezzar had carried from Jerusalem and put in the house of his gods.",
+      "evidence": "Stored KJV text, Ezra 1:7, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-01-007",
+      "claim": "\"Even those did Cyrus king of Persia bring forth by the hand of Mithredath the treasurer, and numbered them unto Sheshbazzar, the prince of Judah.\" Mithredath the treasurer counts the vessels over to Sheshbazzar, the prince of Judah. Whether Sheshbazzar is the same person as Zerubbabel, named among the returning leaders in Ezra 2:2 and as a builder in 3:2, is unresolved: the names and functions differ in Ezra 1–5, and proposed harmonisations exist.",
+      "evidence": "Stored KJV text, Ezra 1:8, read in full; Iranica \"Bible i\" relevant section inspected for the historicity positions on the identification.",
+      "assessment": "debated"
+    },
+    {
+      "id": "clm-ezra-01-008",
+      "claim": "\"And this is the number of them: thirty chargers of gold, a thousand chargers of silver, nine and twenty knives, Thirty basons of gold, silver basons of a second sort four hundred and ten, and other vessels a thousand.\" The itemised list is thirty chargers of gold, a thousand chargers of silver, nine and twenty knives, thirty basons of gold, four hundred and ten silver basons of a second sort, and a thousand other vessels — which sums to 2,499, not to the total stated in the next verse.",
+      "evidence": "Stored KJV text, Ezra 1:9–10, read in full; arithmetic re-derived from the stored text (1:9 = 1,059; 1:10 = 1,440; total 2,499).",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-01-009",
+      "claim": "\"All the vessels of gold and of silver were five thousand and four hundred. All these did Sheshbazzar bring up with them of the captivity that were brought up from Babylon unto Jerusalem.\" The verse states the total of all the vessels of gold and of silver as five thousand and four hundred (5,400), and Sheshbazzar brings them all up with those of the captivity who were brought up from Babylon to Jerusalem. The list of 1:9–10 is not presented as adding to 5,400.",
+      "evidence": "Stored KJV text, Ezra 1:11, read in full.",
+      "assessment": "established"
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-ezra-01-001",
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "startChapter": 36,
+      "startVerse": 22,
+      "endChapter": 36,
+      "endVerse": 23,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "In the first year of Cyrus king of Persia, that the word of the LORD by the mouth of Jeremiah might be accomplished, the LORD stirs up the spirit of Cyrus, who makes a proclamation throughout all his kingdom and puts it in writing, charging the building of a house at Jerusalem and inviting whoever among his people wills to go up. The Chronicler tells the same proclamation with overlapping wording; the textual relationship between the two tellings, and which came first, is debated."
+    },
+    {
+      "id": "conn-ezra-01-002",
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "startChapter": 25,
+      "startVerse": 11,
+      "endChapter": 29,
+      "endVerse": 10,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "Targets Jeremiah 25:11–12 (the seventy years of Babylonian dominance, after which the king of Babylon is punished) and Jeremiah 29:10 (after seventy years are accomplished at Babylon, the LORD will visit his people and bring them back). Ezra opens with the word by the mouth of Jeremiah fulfilled; the seventy years are to be read carefully, not as a mathematical proof of a specific chronology."
+    },
+    {
+      "id": "conn-ezra-01-003",
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "startChapter": 44,
+      "startVerse": 28,
+      "endChapter": 45,
+      "endVerse": 13,
+      "type": "prophetic-reference",
+      "confidence": "probable",
+      "note": "Targets Isaiah 44:28 (Cyrus named as the LORD's shepherd, who shall say to Jerusalem that it shall be built and to the temple that its foundation shall be laid) and Isaiah 45:1–13 (Cyrus, the LORD's anointed, held by the right hand to subdue nations, charged with building the city and letting the captives go). A theological prophetic connection, naming Cyrus before his coming — not independent archival confirmation of the decree."
+    },
+    {
+      "id": "conn-ezra-01-004",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 24,
+      "startVerse": 13,
+      "endChapter": 25,
+      "endVerse": 17,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "Targets 2 Kings 24:13 (Nebuchadnezzar carries out all the treasures of the house of the LORD) and 2 Kings 25:13–17 (at the fall, the Chaldeans break up the pillars of brass, the bases, and the brazen sea, and carry the brass to Babylon). The vessels Cyrus restores are the vessels Kings says were carried off; the inventories in the two books are not one-to-one, and neither is used to correct the other."
+    }
+  ],
+  "relatedEvents": [],
+  "sources": [
+    "source-mechon-mamre-ezra-masoretic-text",
+    "source-nabonidus-chronicle-livius",
+    "source-cyrus-cylinder-livius",
+    "source-iranica-bible-i",
+    "source-iranica-babylonia-i",
+    "source-met-cyrus-cylinder-exhibition",
+    "source-mfah-cyrus-cylinder-exhibition"
+  ],
+  "review": {
+    "author": "Gnosis Ezra research handoff (AI-assisted)",
+    "reviewer": "Author-side preflight only; independent Muse QA pending",
+    "lastReviewed": "2026-12-05",
+    "checklistVersion": "standards-1.1-section-14",
+    "notes": "Ezra category; first Ezra batch (E01–E03, one commit per category, narrative order). Registry PR #416 merged as c9633d0 (registry 502); this category's sources[] resolve against that registry. E01 sources[] carries 7 entries (all verified in the live registry, 502): ENN-S01-01 -> source-mechon-mamre-ezra-masoretic-text; ENN-S01-02 -> source-nabonidus-chronicle-livius; ENN-S01-03 -> source-cyrus-cylinder-livius; ENN-S01-05 -> source-iranica-bible-i; ENN-S01-06 -> source-iranica-babylonia-i; ENN-S01-07 -> source-met-cyrus-cylinder-exhibition; ENN-S01-08 -> source-mfah-cyrus-cylinder-exhibition. Newly cited by this category (source-mechon-mamre-ezra-masoretic-text 0 priors + source-nabonidus-chronicle-livius 0 priors + source-cyrus-cylinder-livius 0 priors + source-iranica-bible-i 0 priors + source-iranica-babylonia-i 0 priors + source-met-cyrus-cylinder-exhibition 0 priors + source-mfah-cyrus-cylinder-exhibition 0 priors); New connection books: none. Excluded from sources[] (prose-only, cited only in §2/§4/§5/§6/§8 prose, §10, or §12, never in a §9 row or an appendix footnote): ENN-S01-04 (source-joachimsen-yehudite-imaginations). Excluded from sources[] (needs-checking in this dossier): none in §9/appendix; the dossier's NC sources stay out of sources[]. primaryScripture is the full range 1:1–1:11 (span 0, within the validator's ≤3-chapter limit); narrativeOrder is 141 (integration step; 2 Chronicles ends at 140). Capped claims: 007 debated. Second-reader items verified applied in the accepted dossier: D-SR-E01-1 (LOW, F5-10 'the one excavated object') verified applied in the accepted dossier: §6 and the Appendix now read 'an excavated object', never 'the one excavated object'. Coverage 1:1–1:11 checked by the WP-2 verifier (derive + assert PROBLEMS: 0). No licensed-translation text anywhere in this category. No editorialOverride."
+  }
+}
