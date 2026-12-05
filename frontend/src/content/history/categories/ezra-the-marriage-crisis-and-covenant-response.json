@@ -1,0 +1,271 @@
+{
+  "id": "category-ezra-the-marriage-crisis-and-covenant-response",
+  "title": "The Marriage Crisis and Covenant Response",
+  "category": "category",
+  "orphan": true,
+  "era": "ezra",
+  "status": "in-review",
+  "primaryScripture": {
+    "book": "Ezra",
+    "bookId": "ezra",
+    "startChapter": 9,
+    "startVerse": 1,
+    "endChapter": 10,
+    "endVerse": 44
+  },
+  "fullRange": {
+    "book": "Ezra",
+    "bookId": "ezra",
+    "startChapter": 9,
+    "startVerse": 1,
+    "endChapter": 10,
+    "endVerse": 44
+  },
+  "date": {
+    "type": "unknown",
+    "label": "Undated Ezra narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "locations": [],
+  "topics": [],
+  "claims": [
+    {
+      "id": "clm-ezra-08-001",
+      "claim": "The princes come to Ezra and report that the people of Israel, the priests, and the Levites have not separated themselves from the people of the lands, doing according to their abominations, even of the Canaanites, the Hittites, the Perizzites, the Jebusites, the Ammonites, the Moabites, the Egyptians, and the Amorites. They have taken of their daughters for themselves and for their sons, so that the holy seed have mingled themselves with the people of those lands, and the hand of the princes and rulers has been chief in this trespass.",
+      "evidence": "Stored KJV text, Ezra 9:1–10:44, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-08-002",
+      "claim": "When Ezra hears this, he rents his garment and his mantle, plucks off the hair of his head and of his beard, and sits down astonied. Then every one that trembles at the words of the God of Israel assembles to him, because of the transgression of those that had been carried away, and he sits astonied until the evening sacrifice.",
+      "evidence": "Stored KJV text, Ezra 9:1–10:44, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-08-003",
+      "claim": "At the evening sacrifice Ezra arises from his heaviness, having rent his garment and his mantle, falls upon his knees, and spreads out his hands unto the LORD his God, and says, \"O my God, I am ashamed and blush to lift up my face to thee, my God: for our iniquities are increased over our head, and our trespass is grown up unto the heavens.\"",
+      "evidence": "Stored KJV text, Ezra 9:1–10:44, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-08-004",
+      "claim": "Since the days of their fathers the people have been in a great trespass unto this day, and for their iniquities they, their kings, and their priests have been delivered into the hand of the kings of the lands, to the sword, to captivity, and to a spoil, and to confusion of face, as it is this day.",
+      "evidence": "Stored KJV text, Ezra 9:1–10:44, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-08-005",
+      "claim": "For a little space grace has been showed from the LORD their God, to leave them a remnant to escape, and to give them a nail in his holy place, that their God may lighten their eyes and give them a little reviving in their bondage. Though they were bondmen, God has not forsaken them in their bondage, but has extended mercy unto them in the sight of the kings of Persia, to give them a reviving, to set up the house of their God, to repair the desolations thereof, and to give them a wall in Judah and in Jerusalem.",
+      "evidence": "Stored KJV text, Ezra 9:1–10:44, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-08-006",
+      "claim": "Ezra asks what they shall say after this, for they have forsaken the commandments which God commanded by his servants the prophets, saying the land they go to possess is an unclean land with the filthiness of the people of the lands, with their abominations, which have filled it from one end to another with their uncleanness. The command quoted is: \"Now therefore give not your daughters unto their sons, neither take their daughters unto your sons, nor seek their peace or their wealth for ever: that ye may be strong, and eat the good of the land, and leave it for an inheritance to your children for ever.\" The prayer presents this as the prophets' word; it names no single source passage for the quotation.",
+      "evidence": "Stored KJV text, Ezra 9:1–10:44, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-08-007",
+      "claim": "After all that has come upon them for their evil deeds and their great trespass, seeing that God has punished them less than their iniquities deserve and has given them such deliverance as this, Ezra asks whether they should again break the commandments and join in affinity with the people of these abominations, and whether God would not be angry with them till he had consumed them, so that there should be no remnant nor escaping. He closes: \"O LORD God of Israel, thou art righteous: for we remain yet escaped, as it is this day: behold, we are before thee in our trespasses: for we cannot stand before thee because of this.\"",
+      "evidence": "Stored KJV text, Ezra 9:1–10:44, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-08-008",
+      "claim": "When Ezra has prayed and confessed, weeping and casting himself down before the house of God, there assembles unto him out of Israel a very great congregation of men and women and children, for the people weep very sore. Women and children are named in this assembled congregation; they are not named in the list of 10:18–44, which names men only.",
+      "evidence": "Stored KJV text, Ezra 9:1–10:44, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-08-009",
+      "claim": "Shecaniah son of Jehiel, one of the sons of Elam, answers that they have trespassed against their God and have taken strange wives of the people of the land, yet now there is hope in Israel concerning this thing. He proposes that they make a covenant with their God to put away all the wives, and such as are born of them, according to the counsel of Ezra and of those that tremble at the commandment of their God, and let it be done according to the law. He charges Ezra: \"Arise; for this matter belongeth unto thee: we also will be with thee: be of good courage, and do it.\" The proposal covers the wives and the children born of them.",
+      "evidence": "Stored KJV text, Ezra 9:1–10:44, read in full; the proposal's scope (wives and children) is discussed in the marriage-dissolution study, full text read.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-08-010",
+      "claim": "Ezra rises and makes the chief priests, the Levites, and all Israel swear that they should do according to this word, and they swear. Then Ezra rises up from before the house of God and goes into the chamber of Johanan son of Eliashib, and when he comes there he eats no bread and drinks no water, for he mourns because of the transgression of them that had been carried away.",
+      "evidence": "Stored KJV text, Ezra 9:1–10:44, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-08-011",
+      "claim": "They make proclamation throughout Judah and Jerusalem unto all the children of the captivity, that they should gather themselves together unto Jerusalem, and that whosoever will not come within three days, according to the counsel of the princes and the elders, will have all his substance forfeited and himself separated from the congregation of those that had been carried away.",
+      "evidence": "Stored KJV text, Ezra 9:1–10:44, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-08-012",
+      "claim": "All the men of Judah and Benjamin gather themselves together unto Jerusalem within three days. It is the ninth month, on the twentieth day of the month, and all the people sit in the street of the house of God, trembling because of this matter, and for the great rain.",
+      "evidence": "Stored KJV text, Ezra 9:1–10:44, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-08-013",
+      "claim": "Ezra the priest stands and says they have transgressed and have taken strange wives, to increase the trespass of Israel, and charges them to make confession unto the LORD God of their fathers, do his pleasure, and separate themselves from the people of the land and from the strange wives. Then all the congregation answers with a loud voice, \"As thou hast said, so must we do.\"",
+      "evidence": "Stored KJV text, Ezra 9:1–10:44, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-08-014",
+      "claim": "The congregation agrees, but says the people are many, it is a time of much rain, they are not able to stand without, and this is not a work of one day or two, for many have transgressed in this thing. They propose that the rulers of all the congregation stand, and that all who have taken strange wives in their cities come at appointed times, with the elders of every city and the judges thereof, until the fierce wrath of their God for this matter be turned from them. The assembly accepts the need for an inquiry rather than resolving every case at once in the open.",
+      "evidence": "Stored KJV text, Ezra 9:1–10:44, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-08-015",
+      "claim": "Only Jonathan son of Asahel and Jahaziah son of Tikvah are employed about this matter, and Meshullam and Shabbethai the Levite help them. The verse names four men in connection with the inquiry and states nothing further about their stance.",
+      "evidence": "Stored KJV text, Ezra 9:1–10:44, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-08-016",
+      "claim": "The children of the captivity do so. Ezra the priest, with certain chief of the fathers, after the house of their fathers, and all of them by their names, are separated, and sit down in the first day of the tenth month to examine the matter. They make an end with all the men that have taken strange wives by the first day of the first month. What the text says is completed by that date is the examination of the cases, not the separations themselves.",
+      "evidence": "Stored KJV text, Ezra 9:1–10:44, read in full; the examination-against-separation distinction is discussed in the marriage-dissolution study, full text read.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-08-017",
+      "claim": "Among the sons of the priests there are found that have taken strange wives: of the sons of Jeshua son of Jozadak and his brethren, Maaseiah, Eliezer, Jarib, and Gedaliah. They give their hands that they would put away their wives, and being guilty, they offer a ram of the flock for their trespass. What is recorded is a promise to put away, with a guilt offering — not a completed separation.",
+      "evidence": "Stored KJV text, Ezra 9:1–10:44, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-08-018",
+      "claim": "Of the sons of Immer: Hanani and Zebadiah. Of the sons of Harim: Maaseiah, Elijah, Shemaiah, Jehiel, and Uzziah. Of the sons of Pashur: Elioenai, Maaseiah, Ishmael, Nethaneel, Jozabad, and Elasah. Thirteen priests in these three houses are named as having taken strange wives; no pledge or offering is recorded for them.",
+      "evidence": "Stored KJV text, Ezra 9:1–10:44, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-08-019",
+      "claim": "Of the Levites: Jozabad, Shimei, and Kelaiah (the same is Kelita), Pethahiah, Judah, and Eliezer. Of the singers also: Eliashib. And of the porters: Shallum, Telem, and Uri. The list reaches beyond the priests to the Levites and to the temple's singers and gatekeepers.",
+      "evidence": "Stored KJV text, Ezra 9:1–10:44, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-08-020",
+      "claim": "Moreover of Israel: of the sons of Parosh, Ramiah, Jeziah, Malchiah, Miamin, Eleazar, Malchijah, and Benaiah; of the sons of Elam, Mattaniah, Zechariah, Jehiel, Abdi, Jeremoth, and Eliah; of the sons of Zattu, Elioenai, Eliashib, Mattaniah, Jeremoth, Zabad, and Aziza; of the sons of Bebai, Jehohanan, Hananiah, Zabbai, and Athlai; of the sons of Bani, Meshullam, Malluch, Adaiah, Jashub, Sheal, and Ramoth; of the sons of Pahathmoab, Adna, Chelal, Benaiah, Maaseiah, Mattaniah, Bezaleel, Binnui, and Manasseh. Thirty-seven men in these six houses are named as having taken strange wives.",
+      "evidence": "Stored KJV text, Ezra 9:1–10:44, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-08-021",
+      "claim": "Of the sons of Harim: Eliezer, Ishijah, Malchiah, Shemaiah, Shimeon, Benjamin, Malluch, and Shemariah. Of the sons of Hashum: Mattenai, Mattathah, Zabad, Eliphelet, Jeremai, Manasseh, and Shimei. Fifteen men in these two houses are named as having taken strange wives.",
+      "evidence": "Stored KJV text, Ezra 9:1–10:44, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-08-022",
+      "claim": "Of the sons of Bani: Maadai, Amram, and Uel, Benaiah, Bedeiah, Chelluh, Vaniah, Meremoth, Eliashib, Mattaniah, Mattenai, and Jaasau, and Bani, and Binnui, Shimei, and Shelemiah, and Nathan, and Adaiah, Machnadebai, Shashai, Sharai, Azareel, and Shelemiah, Shemariah, Shallum, Amariah, and Joseph. Of the sons of Nebo: Jeiel, Mattithiah, Zabad, Zebina, Jadau, and Joel, Benaiah. Thirty-four men in these two houses — twenty-seven of Bani and seven of Nebo — are named as having taken strange wives.",
+      "evidence": "Stored KJV text, Ezra 9:1–10:44, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-08-023",
+      "claim": "\"All these had taken strange wives: and some of them had wives by whom they had children.\" The verse sums the list — 113 men named in 10:18–44 — and adds that some of them had wives by whom they had children. That is what the KJV text as printed says; discussion of the verse's wording in other manuscripts and translations belongs to those witnesses, not to the KJV text.",
+      "evidence": "Stored KJV text, Ezra 9:1–10:44, read in full.",
+      "assessment": "established"
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-ezra-08-001",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 7,
+      "startVerse": 1,
+      "endChapter": 7,
+      "endVerse": 4,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "Targets Deuteronomy 7:1–4 (the seven nations and the warning that intermarriage will turn Israel's sons to other gods). The Torah's prohibition concerns the Canaanite peoples and the danger of turning to other gods; Ezra's list of eight peoples is wider, adding Ammonites, Moabites, and Egyptians and dropping the Girgashites and the Hivites. The extension is an interpretive move within Ezra, described here, not endorsed as a universal prescription."
+    },
+    {
+      "id": "conn-ezra-08-002",
+      "book": "Exodus",
+      "bookId": "exodus",
+      "startChapter": 34,
+      "startVerse": 11,
+      "endChapter": 34,
+      "endVerse": 16,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "Targets Exodus 34:11–16 (the covenant warning against marriage with the inhabitants of the land). The Torah's prohibition concerns the Canaanite peoples and the danger of turning to other gods; Ezra's list of eight peoples is wider, adding Ammonites, Moabites, and Egyptians and dropping the Girgashites and the Hivites. The extension is an interpretive move within Ezra, described here, not endorsed as a universal prescription."
+    },
+    {
+      "id": "conn-ezra-08-003",
+      "book": "Daniel",
+      "bookId": "daniel",
+      "startChapter": 9,
+      "startVerse": 4,
+      "endChapter": 9,
+      "endVerse": 19,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Targets Daniel 9:4–19 (Daniel's confession of the sins of the people, their kings, and their princes, recalling the exile as judgment and pleading for mercy on the city and the sanctuary). The modes are parallel — first-person plural confession, the sweep from the fathers to the present day, the appeal to mercy — but the prayers are not the same prayer and the events are not the same event."
+    },
+    {
+      "id": "conn-ezra-08-004",
+      "book": "Nehemiah",
+      "bookId": "nehemiah",
+      "startChapter": 9,
+      "startVerse": 1,
+      "endChapter": 9,
+      "endVerse": 38,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Targets Nehemiah 9 (the Levites' confession of Israel's history from Abraham to the present bondage). The modes are parallel — first-person plural confession, the sweep from the fathers to the present day, the appeal to mercy — but the prayers are not the same prayer and the events are not the same event."
+    },
+    {
+      "id": "conn-ezra-08-005",
+      "book": "Ruth",
+      "bookId": "ruth",
+      "startChapter": 1,
+      "startVerse": 1,
+      "endChapter": 4,
+      "endVerse": 22,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Targets Ruth 1 (Ruth cleaves to Naomi and comes to Bethlehem), Ruth 2–3 (Boaz receives her and she gleans in his fields), and Ruth 4 (the marriage at the gate and the line of David). A Moabite woman — one of the peoples named in Ezra's list — is welcomed into Israel and becomes the ancestress of David. The contrast with Ezra's separations is the narrative counterpoint inside the same canon, carried here without harmonising the two books."
+    },
+    {
+      "id": "conn-ezra-08-006",
+      "book": "Nehemiah",
+      "bookId": "nehemiah",
+      "startChapter": 13,
+      "startVerse": 23,
+      "endChapter": 13,
+      "endVerse": 31,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "In a later reform Nehemiah contends with Jews who have married wives of Ashdod, Ammon, and Moab, whose children speak the language of Ashdod, and makes them swear not to give their daughters to foreign sons or take foreign daughters for their sons. The parallel is real — foreign wives, children, an oath, and the same anxiety about the community's boundary — but the two reforms are not automatically the same event, and their chronology and policy details differ."
+    },
+    {
+      "id": "conn-ezra-08-007",
+      "book": "Malachi",
+      "bookId": "malachi",
+      "startChapter": 2,
+      "startVerse": 10,
+      "endChapter": 2,
+      "endVerse": 16,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Malachi discusses community fidelity, treachery against the wife of one's youth, and the LORD's hatred of putting away. The passage is a related discussion of marriage and faithfulness, but its focus differs from Ezra's: Malachi condemns the putting away of wives and must not be read as celebrating divorce."
+    }
+  ],
+  "relatedEvents": [],
+  "sources": [
+    "source-mechon-mamre-ezra-masoretic-text",
+    "source-venter-dissolving-marriages"
+  ],
+  "review": {
+    "author": "Gnosis Ezra research handoff (AI-assisted)",
+    "reviewer": "Author-side preflight only; independent Muse QA pending",
+    "lastReviewed": "2026-12-05",
+    "checklistVersion": "standards-1.1-section-14",
+    "notes": "Ezra category; third Ezra batch (E07–E08, one commit per category, narrative order). Registry PR #416 merged as c9633d0 (registry 502); batch base PR #418 merged as b87ae1c; this category's sources[] resolve against that registry. E08 sources[] carries 2 entries (all verified in the live registry, 502): ENN-S08-01 -> source-mechon-mamre-ezra-masoretic-text; ENN-S08-02 -> source-venter-dissolving-marriages. Newly cited by this category (source-venter-dissolving-marriages 0 priors); the others were already cited on base or by an earlier batch member (sources[]-field counts: source-mechon-mamre-ezra-masoretic-text 7 (0 published + 7 in-review)). New connection books: none. Excluded from sources[] (prose-only, cited only in §2/§4/§5/§6/§8 prose, §10, or §12, never in a §9 row or an appendix footnote): none. Excluded from sources[] (needs-checking in this dossier): none in §9/appendix; the dossier's NC sources stay out of sources[]. primaryScripture is the full range 9:1–10:44 (span 1, within the validator's ≤3-chapter limit); narrativeOrder is 148 (integration step; 2 Chronicles ends at 140). Second-reader items verified applied in the accepted dossier: D-SR-E08-1 (LOW, F5-07 'drops the Hivites') verified applied in the accepted dossier: 'and the Hivites' added at all three sites (§3, §11 ECO-08-001 note, Appendix 'Eight peoples' paragraph). Coverage 9:1–10:44 checked by the WP-2 verifier (derive + assert PROBLEMS: 0). No licensed-translation text anywhere in this category. No editorialOverride."
+  }
+}
