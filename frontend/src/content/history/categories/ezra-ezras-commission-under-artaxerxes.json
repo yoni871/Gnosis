@@ -1,0 +1,166 @@
+{
+  "id": "category-ezra-ezras-commission-under-artaxerxes",
+  "title": "Ezra's Commission under Artaxerxes",
+  "category": "category",
+  "orphan": true,
+  "era": "ezra",
+  "status": "in-review",
+  "primaryScripture": {
+    "book": "Ezra",
+    "bookId": "ezra",
+    "startChapter": 7,
+    "startVerse": 1,
+    "endChapter": 7,
+    "endVerse": 28
+  },
+  "fullRange": {
+    "book": "Ezra",
+    "bookId": "ezra",
+    "startChapter": 7,
+    "startVerse": 1,
+    "endChapter": 7,
+    "endVerse": 28
+  },
+  "date": {
+    "type": "unknown",
+    "label": "Undated Ezra narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "locations": [],
+  "topics": [],
+  "claims": [
+    {
+      "id": "clm-ezra-06-001",
+      "claim": "Ezra is introduced as the son of Seraiah, traced through sixteen names — Seraiah, Azariah, Hilkiah, Shallum, Zadok, Ahitub, Amariah, Azariah, Meraioth, Zerahiah, Uzzi, Bukki, Abishua, Phinehas, Eleazar — to Aaron the chief priest, in the reign of Artaxerxes king of Persia.",
+      "evidence": "Stored KJV text, Ezra 7:1–28, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-06-002",
+      "claim": "This Ezra went up from Babylon; and he was a ready scribe in the law of Moses, which the LORD God of Israel had given: and the king granted him all his request, according to the hand of the LORD his God upon him.",
+      "evidence": "Stored KJV text, Ezra 7:1–28, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-06-003",
+      "claim": "There went up some of the children of Israel, and of the priests, and the Levites, and the singers, and the porters, and the Nethinims, unto Jerusalem, in the seventh year of Artaxerxes the king. He came to Jerusalem in the fifth month, which was in the seventh year of the king. Upon the first day of the first month he began to go up from Babylon, and on the first day of the fifth month he came to Jerusalem, according to the good hand of his God upon him.",
+      "evidence": "Stored KJV text, Ezra 7:1–28, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-06-004",
+      "claim": "Ezra had prepared his heart to seek the law of the LORD, and to do it, and to teach in Israel statutes and judgments.",
+      "evidence": "Stored KJV text, Ezra 7:1–28, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-06-005",
+      "claim": "This is the copy of the letter that the king Artaxerxes gave unto Ezra the priest, the scribe, even a scribe of the words of the commandments of the LORD, and of his statutes to Israel. The letter that follows (7:12–26) is preserved in Aramaic, the book's second Aramaic section after 4:8–6:18.",
+      "evidence": "Stored KJV text, Ezra 7:1–28, read in full. USCCB Ezra 4 notes inspected; the Aramaic division is cited at 4:8.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-06-006",
+      "claim": "The letter opens: \"Artaxerxes, king of kings, unto Ezra the priest, a scribe of the law of the God of heaven, perfect peace, and at such a time.\" The king makes a decree, that all they of the people of Israel, and of his priests and Levites, in his realm, which are minded of their own freewill to go up to Jerusalem, go with Ezra.",
+      "evidence": "Stored KJV text, Ezra 7:1–28, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-06-007",
+      "claim": "Ezra is sent of the king, and of his seven counsellors, to enquire concerning Judah and Jerusalem, according to the law of his God which is in his hand; and to carry the silver and gold, which the king and his counsellors have freely offered unto the God of Israel, whose habitation is in Jerusalem, and all the silver and gold that he can find in all the province of Babylon, with the freewill offering of the people, and of the priests, offering willingly for the house of their God which is in Jerusalem.",
+      "evidence": "Stored KJV text, Ezra 7:1–28, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-06-008",
+      "claim": "That he may buy speedily with this money bullocks, rams, lambs, with their meat offerings and their drink offerings, and offer them upon the altar of the house of their God which is in Jerusalem. Whatsoever shall seem good to him, and to his brethren, to do with the rest of the silver and the gold, that they do after the will of their God. The vessels also that are given for the service of the house of their God, those he delivers before the God of Jerusalem.",
+      "evidence": "Stored KJV text, Ezra 7:1–28, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-06-009",
+      "claim": "Whatsoever more shall be needful for the house of his God, which he shall have occasion to bestow, he bestows out of the king's treasure house. The king makes a decree to all the treasurers which are beyond the river, that whatsoever Ezra the priest, the scribe of the law of the God of heaven, shall require of them, it be done speedily, unto an hundred talents of silver, and to an hundred measures of wheat, and to an hundred baths of wine, and to an hundred baths of oil, and salt without prescribing how much. Whatsoever is commanded by the God of heaven, let it be diligently done for the house of the God of heaven: for why should there be wrath against the realm of the king and his sons?",
+      "evidence": "Stored KJV text, Ezra 7:1–28, read in full. Iranica \"Babylonia i\": the provincial administration of Beyond the River, with its treasurers and stores, is the independently grounded context for the decree.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-06-010",
+      "claim": "Also we certify you, that touching any of the priests and Levites, singers, porters, Nethinims, or ministers of this house of God, it shall not be lawful to impose toll, tribute, or custom, upon them.",
+      "evidence": "Stored KJV text, Ezra 7:1–28, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-06-011",
+      "claim": "Ezra, after the wisdom of his God, that is in his hand, is to set magistrates and judges, which may judge all the people that are beyond the river, all such as know the laws of his God; and teach those that know them not. Whosoever will not do the law of his God, and the law of the king, let judgment be executed speedily upon him, whether it be unto death, or to banishment, or to confiscation of goods, or to imprisonment.",
+      "evidence": "Stored KJV text, Ezra 7:1–28, read in full. Iranica \"Babylonia i\": the provincial administration of Beyond the River is the independently grounded context for the judicial commission.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-06-012",
+      "claim": "Blessed be the LORD God of their fathers, which hath put such a thing as this in the king's heart, to beautify the house of the LORD which is in Jerusalem: and hath extended mercy unto Ezra before the king, and his counsellors, and before all the king's mighty princes. And Ezra was strengthened as the hand of the LORD his God was upon him, and he gathered together out of Israel chief men to go up with him.",
+      "evidence": "Stored KJV text, Ezra 7:1–28, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-06-013",
+      "claim": "The narrative places Ezra's arrival in the seventh year of Artaxerxes: the company goes up in the seventh year of Artaxerxes the king, and he comes to Jerusalem in the fifth month, which is in the seventh year of the king. The text names the king only as Artaxerxes, and gives no absolute year; the identification of the king is kept separate from what the text states.",
+      "evidence": "Stored KJV text, Ezra 7:1–28, read in full. The king's name is cited from 7:1 and 7:7, not from 7:8, which says only \"the seventh year of the king.\"",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-06-014",
+      "claim": "The widely used identification of the king is Artaxerxes I, which would place the seventh year about 458 BCE. Artaxerxes II alternatives are debated, as is the sequencing of Ezra and Nehemiah. The Artaxerxes I reading is a probable interpretation, not a fact the text states.",
+      "evidence": "Stored KJV text, Ezra 7:1–28, read in full. Iranica \"Bible i\": \"most probably Artaxerxes I is meant, i.e., 458 b.c.\" Oxford Bibliographies, \"Ezra-Nehemiah\": overview/abstract inspected; the Artaxerxes I against Artaxerxes II dating problem is framed directly; full chapter paywalled.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-ezra-06-015",
+      "claim": "The royal letter empowers Ezra as judge and instructor over the people beyond the river: to set magistrates and judges, to judge all such as know the laws of his God, and to teach those that know them not. The letter's formulae resemble imperial administration, but no separate archival copy of the letter has been recovered, and its exact authenticity remains unverified.",
+      "evidence": "Stored KJV text, Ezra 7:1–28, read in full. Joachimsen, \"Yehudite Imaginations,\" full article inspected, especially §3: the literary and rhetorical composition of the Persian correspondence. Joachimsen §§3.1–3.2: the letters distinguished by addressee and occasion, and the rhetoric of imperial loyalty. Iranica \"Babylonia i\": the provincial administration context.",
+      "assessment": "probable"
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-ezra-06-001",
+      "book": "Nehemiah",
+      "bookId": "nehemiah",
+      "startChapter": 8,
+      "startVerse": 1,
+      "endChapter": 8,
+      "endVerse": 8,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Targets Nehemiah 8:1–8. In a later narrative context, Ezra the scribe stands before the people and reads the book of the law of Moses, while the Levites cause the people to understand the reading. The figure is the same — Ezra as law teacher — but the scene is a later one, not the commission of this chapter."
+    },
+    {
+      "id": "conn-ezra-06-002",
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "startChapter": 31,
+      "startVerse": 9,
+      "endChapter": 31,
+      "endVerse": 13,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Targets Deuteronomy 31:9–13. Moses writes the law, gives it to the priests and the elders, and commands that it be read before all Israel at the appointed season, that the people may hear it, learn it, and observe it. The letter's charge to Ezra to teach those who do not know the laws stands in that tradition of public instruction in the Law."
+    }
+  ],
+  "relatedEvents": [],
+  "sources": [
+    "source-mechon-mamre-ezra-masoretic-text",
+    "source-joachimsen-yehudite-imaginations",
+    "source-iranica-bible-i",
+    "source-iranica-babylonia-i",
+    "source-usccb-ezra-4"
+  ],
+  "review": {
+    "author": "Gnosis Ezra research handoff (AI-assisted)",
+    "reviewer": "Author-side preflight only; independent Muse QA pending",
+    "lastReviewed": "2026-12-05",
+    "checklistVersion": "standards-1.1-section-14",
+    "notes": "Ezra category; second Ezra batch (E04–E06, one commit per category, narrative order). Registry PR #416 merged as c9633d0 (registry 502); batch base PR #417 merged as 1432585; this category's sources[] resolve against that registry. E06 sources[] carries 5 entries (all verified in the live registry, 502): ENN-S06-01 -> source-mechon-mamre-ezra-masoretic-text; ENN-S06-02 -> source-joachimsen-yehudite-imaginations; ENN-S06-03 -> source-iranica-bible-i; ENN-S06-04 -> source-iranica-babylonia-i; ENN-S06-05 -> source-joachimsen-yehudite-imaginations; ENN-S06-06 -> source-usccb-ezra-4. Newly cited by this category (none); the others were already cited on base or by an earlier batch member (sources[]-field counts: source-mechon-mamre-ezra-masoretic-text 5 (0 published + 5 in-review); source-joachimsen-yehudite-imaginations 2 (0 published + 2 in-review); source-iranica-bible-i 5 (0 published + 5 in-review); source-iranica-babylonia-i 4 (0 published + 4 in-review); source-usccb-ezra-4 1 (0 published + 1 in-review)). New connection books: none. Excluded from sources[] (prose-only, cited only in §2/§4/§5/§6/§8 prose, §10, or §12, never in a §9 row or an appendix footnote): none. Excluded from sources[] (needs-checking in this dossier): ENN-S06-07. primaryScripture is the full range 7:1–7:28 (span 0, within the validator's ≤3-chapter limit); narrativeOrder is 146 (integration step; 2 Chronicles ends at 140). Capped claims: 014 probable, 015 probable. Second-reader items verified applied in the accepted dossier: D-SR-E06-1 (LOW, F5-07 'Class A overstatement') verified applied in the accepted dossier: the Dossier notes now use the hedged form 'No Class A stored-text error for Ezra 7 is recorded in the verification report'. Coverage 7:1–7:28 checked by the WP-2 verifier (derive + assert PROBLEMS: 0). No licensed-translation text anywhere in this category. No editorialOverride."
+  }
+}

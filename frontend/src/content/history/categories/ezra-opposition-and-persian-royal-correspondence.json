@@ -1,0 +1,136 @@
+{
+  "id": "category-ezra-opposition-and-persian-royal-correspondence",
+  "title": "Opposition and Persian Royal Correspondence",
+  "category": "category",
+  "orphan": true,
+  "era": "ezra",
+  "status": "in-review",
+  "primaryScripture": {
+    "book": "Ezra",
+    "bookId": "ezra",
+    "startChapter": 4,
+    "startVerse": 1,
+    "endChapter": 4,
+    "endVerse": 24
+  },
+  "fullRange": {
+    "book": "Ezra",
+    "bookId": "ezra",
+    "startChapter": 4,
+    "startVerse": 1,
+    "endChapter": 4,
+    "endVerse": 24
+  },
+  "date": {
+    "type": "unknown",
+    "label": "Undated Ezra narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "locations": [],
+  "topics": [],
+  "claims": [
+    {
+      "id": "clm-ezra-04-001",
+      "claim": "The adversaries of Judah and Benjamin hear that the children of the captivity are building the Temple unto the LORD God of Israel, and they come to Zerubbabel and to the chief of the fathers, saying, \"Let us build with you: for we seek your God, as ye do; and we do sacrifice unto him since the days of Esarhaddon king of Assur, which brought us up hither.\" Zerubbabel, Jeshua, and the rest of the chief of the fathers of Israel refuse them, saying, \"Ye have nothing to do with us to build an house unto our God; but we ourselves together will build unto the LORD God of Israel, as king Cyrus the king of Persia hath commanded us.\"",
+      "evidence": "Stored KJV text, Ezra 4:1–24, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-04-002",
+      "claim": "Then the people of the land weaken the hands of the people of Judah, and trouble them in building, and hire counsellors against them, to frustrate their purpose, all the days of Cyrus king of Persia, even until the reign of Darius king of Persia.",
+      "evidence": "Stored KJV text, Ezra 4:1–24, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-04-003",
+      "claim": "In the reign of Ahasuerus, in the beginning of his reign, an accusation is written against the inhabitants of Judah and Jerusalem; and in the days of Artaxerxes, Bishlam, Mithredath, Tabeel, and the rest of their companions write unto Artaxerxes king of Persia, and the writing of the letter is written in the Syrian tongue, and interpreted in the Syrian tongue. On the standard identifications Ahasuerus is Xerxes I (486–465 BCE) and Artaxerxes is Artaxerxes I (465–424 BCE), both reigning after Darius I, so the correspondence that opens here is a forward-looking thematic interlude inside the chapter, not a continuation of the Cyrus and Darius sequence; alternative reconstructions exist and are not adopted as a baseline.",
+      "evidence": "Stored KJV text, Ezra 4:1–24, read in full. The standard king identifications and the forward-flash reading follow the research dossier's chronological reading; the chapter notes mark the literary-chronology question.",
+      "assessment": "debated"
+    },
+    {
+      "id": "clm-ezra-04-004",
+      "claim": "Rehum the chancellor and Shimshai the scribe write a letter against Jerusalem to Artaxerxes the king, with the rest of their companions: the Dinaites, the Apharsathchites, the Tarpelites, the Apharsites, the Archevites, the Babylonians, the Susanchites, the Dehavites, and the Elamites, and the rest of the nations whom the great and noble Asnapper brought over, and set in the cities of Samaria, and the rest that are on this side the river. The Aramaic section of the book begins at 4:8; verse 7 is Hebrew.",
+      "evidence": "Stored KJV text, Ezra 4:1–24, read in full. The Aramaic division is marked at 4:8 in the chapter notes. The provincial setting, the land on this side of the river, is the Persian administrative district.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-04-005",
+      "claim": "\"This is the copy of the letter that they sent unto him, even unto Artaxerxes the king; Thy servants the men on this side the river, and at such a time.\" The letter is preserved in Ezra's own terms: no independent matching archive for this correspondence has been recovered, and the letter is known here as the book transmits it.",
+      "evidence": "Stored KJV text, Ezra 4:1–24, read in full. The study of the Persian correspondence distinguishes this letter from the Tatnai letter of chapter 5.",
+      "assessment": "probable"
+    },
+    {
+      "id": "clm-ezra-04-006",
+      "claim": "The letter charges that the Jews which came up from the king are come unto Jerusalem, building the rebellious and the bad city, and have set up the walls thereof, and joined the foundations; that if this city be builded, and the walls set up again, then will they not pay toll, tribute, and custom, and so the king shall endamage the revenue of the kings; and that search in the book of the records of the king's fathers will show this city to be rebellious and hurtful unto kings and provinces, moving sedition of old time, for which cause it was destroyed — so that if this city be builded again, the king shall have no portion on this side the river. The charge concerns especially the city and its walls, not merely the Temple.",
+      "evidence": "Stored KJV text, Ezra 4:1–24, read in full. The letter's argument from taxes and from the records is the rhetoric of imperial loyalty in provincial correspondence.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-04-007",
+      "claim": "Then the king sends an answer unto Rehum the chancellor, and to Shimshai the scribe, and to the rest of their companions that dwell in Samaria, and unto the rest beyond the river: \"Peace, and at such a time.\" The king says, \"The letter which ye sent unto us hath been plainly read before me.\" The answer, like the letter, is preserved in Ezra's own terms.",
+      "evidence": "Stored KJV text, Ezra 4:1–24, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-04-008",
+      "claim": "The king commands, and search is made, and it is found that this city of old time hath made insurrection against kings, and that rebellion and sedition have been made therein; and that there have been mighty kings also over Jerusalem, which have ruled over all countries beyond the river, and toll, tribute, and custom was paid unto them. The king orders, \"Give ye now commandment to cause these men to cease, and that this city be not builded, until another commandment shall be given from me\" and warns, \"Take heed now that ye fail not to do this: why should damage grow to the hurt of the kings?\"",
+      "evidence": "Stored KJV text, Ezra 4:1–24, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-04-009",
+      "claim": "When the copy of king Artaxerxes' letter is read before Rehum, and Shimshai the scribe, and their companions, they go up in haste to Jerusalem unto the Jews, and make them to cease by force and power.",
+      "evidence": "Stored KJV text, Ezra 4:1–24, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-04-010",
+      "claim": "Then the work of the house of God which is at Jerusalem ceases, and so it ceases unto the second year of the reign of Darius king of Persia. The verse returns the narrative to the Temple project and to the Darius sequence, from which chapter 5 resumes.",
+      "evidence": "Stored KJV text, Ezra 4:1–24, read in full.",
+      "assessment": "established"
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-ezra-04-001",
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "startChapter": 17,
+      "startVerse": 24,
+      "endChapter": 17,
+      "endVerse": 41,
+      "type": "historical-setting",
+      "confidence": "probable",
+      "note": "Targets 2 Kings 17:24–41. The king of Assyria brings peoples from Babylon, Cuthah, Ava, Hamath, and Sepharvaim and places them in the cities of Samaria, and they are taught to fear the LORD of the land. The adversaries' claim to have sacrificed to the God of Israel since the days of Esarhaddon stands against this resettlement tradition, but the peoples named in the two passages are not the same list, and the later identity of the group is not proven by either passage."
+    },
+    {
+      "id": "conn-ezra-04-002",
+      "book": "Nehemiah",
+      "bookId": "nehemiah",
+      "startChapter": 4,
+      "startVerse": 1,
+      "endChapter": 6,
+      "endVerse": 14,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "Targets Nehemiah 4:1–8 (the mocking and plotting against the wall-builders) and 6:1–14 (the attempts to draw Nehemiah away and to frighten him). The opposition to rebuilding in Nehemiah is the nearest parallel in Scripture to the opposition in this chapter, but the two are different episodes in different times, with different people and different work, and must not be read as one event."
+    }
+  ],
+  "relatedEvents": [],
+  "sources": [
+    "source-mechon-mamre-ezra-masoretic-text",
+    "source-joachimsen-yehudite-imaginations",
+    "source-usccb-ezra-4",
+    "source-iranica-babylonia-i",
+    "source-iranica-bible-i"
+  ],
+  "review": {
+    "author": "Gnosis Ezra research handoff (AI-assisted)",
+    "reviewer": "Author-side preflight only; independent Muse QA pending",
+    "lastReviewed": "2026-12-05",
+    "checklistVersion": "standards-1.1-section-14",
+    "notes": "Ezra category; second Ezra batch (E04–E06, one commit per category, narrative order). Registry PR #416 merged as c9633d0 (registry 502); batch base PR #417 merged as 1432585; this category's sources[] resolve against that registry. E04 sources[] carries 5 entries (all verified in the live registry, 502): ENN-S04-01 -> source-mechon-mamre-ezra-masoretic-text; ENN-S04-02 -> source-joachimsen-yehudite-imaginations; ENN-S04-03 -> source-usccb-ezra-4; ENN-S04-04 -> source-joachimsen-yehudite-imaginations; ENN-S04-05 -> source-iranica-babylonia-i; ENN-S04-06 -> source-iranica-bible-i. Newly cited by this category (source-joachimsen-yehudite-imaginations 0 priors + source-usccb-ezra-4 0 priors); the others were already cited on base or by an earlier batch member (sources[]-field counts: source-mechon-mamre-ezra-masoretic-text 3 (0 published + 3 in-review); source-iranica-babylonia-i 2 (0 published + 2 in-review); source-iranica-bible-i 3 (0 published + 3 in-review)). New connection books: none. Excluded from sources[] (prose-only, cited only in §2/§4/§5/§6/§8 prose, §10, or §12, never in a §9 row or an appendix footnote): none. Excluded from sources[] (needs-checking in this dossier): none in §9/appendix; the dossier's NC sources stay out of sources[]. primaryScripture is the full range 4:1–4:24 (span 0, within the validator's ≤3-chapter limit); narrativeOrder is 144 (integration step; 2 Chronicles ends at 140). Capped claims: 003 debated, 005 probable. Second-reader items verified applied in the accepted dossier: D-SR-E04-1 (LOW, F5-07 'the king's answer') verified applied in the accepted dossier: §7 now reads 'the letter warns that the king shall have no portion on this side the river (4:16)', not 'the king's answer speaks of ...'. Coverage 4:1–4:24 checked by the WP-2 verifier (derive + assert PROBLEMS: 0). No licensed-translation text anywhere in this category. No editorialOverride."
+  }
+}
