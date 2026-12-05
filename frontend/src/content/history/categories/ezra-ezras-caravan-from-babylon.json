@@ -1,0 +1,165 @@
+{
+  "id": "category-ezra-ezras-caravan-from-babylon",
+  "title": "Ezra's Caravan from Babylon",
+  "category": "category",
+  "orphan": true,
+  "era": "ezra",
+  "status": "in-review",
+  "primaryScripture": {
+    "book": "Ezra",
+    "bookId": "ezra",
+    "startChapter": 8,
+    "startVerse": 1,
+    "endChapter": 8,
+    "endVerse": 36
+  },
+  "fullRange": {
+    "book": "Ezra",
+    "bookId": "ezra",
+    "startChapter": 8,
+    "startVerse": 1,
+    "endChapter": 8,
+    "endVerse": 36
+  },
+  "date": {
+    "type": "unknown",
+    "label": "Undated Ezra narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "locations": [],
+  "topics": [],
+  "claims": [
+    {
+      "id": "clm-ezra-07-001",
+      "claim": "These are now the chief of their fathers, and this is the genealogy of them that went up with Ezra from Babylon, in the reign of Artaxerxes the king.",
+      "evidence": "Stored KJV text, Ezra 8:1–36, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-07-002",
+      "claim": "Of the sons of Phinehas, Gershom; of the sons of Ithamar, Daniel; of the sons of David, Hattush. No numbers are given for these three lines.",
+      "evidence": "Stored KJV text, Ezra 8:1–36, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-07-003",
+      "claim": "Twelve household groups are named with their heads and counted in males: Pharosh 150, Pahathmoab 200, Shechaniah 300, Adin 50, Elam 70, Shephatiah fourscore, Joab 218, Shelomith an hundred and threescore, Bebai 28, Azgad an hundred and ten, the last sons of Adonikam threescore, and Bigvai 70. The numbered groups add to 1,496 males.",
+      "evidence": "Stored KJV text, Ezra 8:1–36, read in full; the figures add to 1,496 as stated.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-07-004",
+      "claim": "Ezra gathers them together to the river that runneth to Ahava, and there they abide in tents three days. He views the people and the priests, and finds there none of the sons of Levi.",
+      "evidence": "Stored KJV text, Ezra 8:1–36, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-07-005",
+      "claim": "Ezra sends for Eliezer, Ariel, Shemaiah, Elnathan, Jarib, Elnathan, Nathan, Zechariah, and Meshullam, chief men, and for Joiarib and Elnathan, men of understanding, and sends them with commandment to Iddo the chief at the place Casiphia, telling them what to say to Iddo and to his brethren the Nethinims at the place Casiphia, that they should bring ministers for the house of God.",
+      "evidence": "Stored KJV text, Ezra 8:1–36, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-07-006",
+      "claim": "By the good hand of God upon them they bring a man of understanding, of the sons of Mahli, the son of Levi, the son of Israel; and Sherebiah, with his sons and his brethren, eighteen; and Hashabiah, and with him Jeshaiah of the sons of Merari, his brethren and their sons, twenty.",
+      "evidence": "Stored KJV text, Ezra 8:1–36, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-07-007",
+      "claim": "Also of the Nethinims, whom David and the princes had appointed for the service of the Levites, two hundred and twenty Nethinims: all of them were expressed by name.",
+      "evidence": "Stored KJV text, Ezra 8:1–36, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-07-008",
+      "claim": "Ezra proclaims a fast there, at the river of Ahava, that they might afflict themselves before God, to seek of him a right way for them, for their little ones, and for all their substance. He is ashamed to require of the king a band of soldiers and horsemen to help them against the enemy in the way, because they had spoken to the king, saying, The hand of our God is upon all them for good that seek him; but his power and his wrath is against all them that forsake him. They fast and beseech God for this, and he is intreated of them. No soldiers accompany the caravan.",
+      "evidence": "Stored KJV text, Ezra 8:1–36, read in full. The word \"soldier\" occurs only here in Ezra, naming an escort Ezra did not ask for.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-07-009",
+      "claim": "Ezra separates twelve of the chief of the priests, Sherebiah, Hashabiah, and ten of their brethren with them.",
+      "evidence": "Stored KJV text, Ezra 8:1–36, read in full. The twelve are two named priests and ten of their brethren.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-07-010",
+      "claim": "Ezra weighs to them the silver, the gold, and the vessels, the offering of the house of God, which the king, his counsellors, his lords, and all Israel present had offered: six hundred and fifty talents of silver, and silver vessels an hundred talents, and of gold an hundred talents; also twenty basons of gold, of a thousand drams; and two vessels of fine copper, precious as gold.",
+      "evidence": "Stored KJV text, Ezra 8:1–36, read in full. The 650 talents of silver belong to this chapter's weighed treasure, not to the royal letter of chapter 7, which caps the king's support at a hundred talents of silver.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-07-011",
+      "claim": "Ezra says to them, Ye are holy unto the LORD; the vessels are holy also; and the silver and the gold are a freewill offering unto the LORD God of their fathers. They are to watch and keep them until they weigh them before the chief of the priests and the Levites, and chief of the fathers of Israel, at Jerusalem, in the chambers of the house of the LORD. The priests and the Levites take the weight of the silver, the gold, and the vessels, to bring them to Jerusalem to the house of God.",
+      "evidence": "Stored KJV text, Ezra 8:1–36, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-07-012",
+      "claim": "They depart from the river of Ahava on the twelfth day of the first month, to go unto Jerusalem, and the hand of God is upon them, and he delivers them from the hand of the enemy, and of such as lay in wait by the way. They come to Jerusalem and abide there three days.",
+      "evidence": "Stored KJV text, Ezra 8:1–36, read in full. The fifth-month arrival is stated in the preceding chapter, which says the coming to Jerusalem fell on the first day of the fifth month.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-07-013",
+      "claim": "On the fourth day the silver and the gold and the vessels are weighed in the house of God by the hand of Meremoth the son of Uriah the priest; and with him is Eleazar the son of Phinehas; and with them are Jozabad the son of Jeshua, and Noadiah the son of Binnui, Levites; by number and by weight of every one, and all the weight is written at that time.",
+      "evidence": "Stored KJV text, Ezra 8:1–36, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-07-014",
+      "claim": "The children of those that had been carried away, which were come out of the captivity, offer burnt offerings unto the God of Israel, twelve bullocks for all Israel, ninety and six rams, seventy and seven lambs, twelve he goats for a sin offering: all this is a burnt offering unto the LORD.",
+      "evidence": "Stored KJV text, Ezra 8:1–36, read in full.",
+      "assessment": "established"
+    },
+    {
+      "id": "clm-ezra-07-015",
+      "claim": "They deliver the king's commissions unto the king's lieutenants, and to the governors on this side the river: and they further the people, and the house of God.",
+      "evidence": "Stored KJV text, Ezra 8:1–36, read in full; the provincial administration of Beyond the River and the documentary presentation of the royal commissions are treated in the cited sources.",
+      "assessment": "established"
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-ezra-07-001",
+      "book": "Psalms",
+      "bookId": "psalms",
+      "startChapter": 121,
+      "startVerse": 1,
+      "endChapter": 121,
+      "endVerse": 8,
+      "type": "thematic",
+      "confidence": "probable",
+      "note": "The psalm is a song of trust for those who travel, speaking of the LORD who keeps the traveller by day and by night and guards the going out and the coming in. Ezra's fast at Ahava and his refusal of a royal escort rest on the same trust: the caravan looks for protection to the hand of God rather than to a band of soldiers and horsemen, and the journey is told as deliverance from the enemy and from ambush. The psalm is not quoted in Ezra, and the link is one of posture, not of citation."
+    },
+    {
+      "id": "conn-ezra-07-002",
+      "book": "Ezra",
+      "bookId": "ezra",
+      "startChapter": 7,
+      "startVerse": 15,
+      "endChapter": 7,
+      "endVerse": 20,
+      "type": "direct-account",
+      "confidence": "probable",
+      "note": "The royal letter provides the silver and gold the king and his counsellors offered, and all the silver and gold found in the province of Babylon, with the freewill offering of the people and the priests, for the house of God at Jerusalem; it directs the purchase of offerings for the altar and the delivery of the vessels before the God of Jerusalem. Chapter 8 is the carrying-out of that provision: the same silver, gold, and vessels are weighed at Ahava, carried to Jerusalem, and weighed again in the house of God, and the commissions are delivered to the provincial officials."
+    }
+  ],
+  "relatedEvents": [],
+  "sources": [
+    "source-mechon-mamre-ezra-masoretic-text",
+    "source-joachimsen-yehudite-imaginations",
+    "source-iranica-bible-i",
+    "source-iranica-babylonia-i"
+  ],
+  "review": {
+    "author": "Gnosis Ezra research handoff (AI-assisted)",
+    "reviewer": "Author-side preflight only; independent Muse QA pending",
+    "lastReviewed": "2026-12-05",
+    "checklistVersion": "standards-1.1-section-14",
+    "notes": "Ezra category; third Ezra batch (E07–E08, one commit per category, narrative order). Registry PR #416 merged as c9633d0 (registry 502); batch base PR #418 merged as b87ae1c; this category's sources[] resolve against that registry. E07 sources[] carries 4 entries (all verified in the live registry, 502): ENN-S07-01 -> source-mechon-mamre-ezra-masoretic-text; ENN-S07-02 -> source-joachimsen-yehudite-imaginations; ENN-S07-03 -> source-iranica-bible-i; ENN-S07-04 -> source-iranica-babylonia-i; ENN-S07-05 -> source-iranica-bible-i; ENN-S07-06 -> source-iranica-bible-i. Newly cited by this category (none); the others were already cited on base or by an earlier batch member (sources[]-field counts: source-mechon-mamre-ezra-masoretic-text 6 (0 published + 6 in-review); source-joachimsen-yehudite-imaginations 3 (0 published + 3 in-review); source-iranica-bible-i 6 (0 published + 6 in-review); source-iranica-babylonia-i 5 (0 published + 5 in-review)). New connection books: none. Excluded from sources[] (prose-only, cited only in §2/§4/§5/§6/§8 prose, §10, or §12, never in a §9 row or an appendix footnote): none. Excluded from sources[] (needs-checking in this dossier): none in §9/appendix; the dossier's NC sources stay out of sources[]. primaryScripture is the full range 8:1–8:36 (span 0, within the validator's ≤3-chapter limit); narrativeOrder is 147 (integration step; 2 Chronicles ends at 140). Second-reader items verified applied in the accepted dossier: D-SR-E07-1 (LOW, F5-07 'Shared with nothing else') verified applied in the accepted dossier: §10 now reads 'Shared with Nehemiah's lists of Levites — their appearances are in Ezra 8:18–19 and 8:24, and in Nehemiah's lists of Levites.' Coverage 8:1–8:36 checked by the WP-2 verifier (derive + assert PROBLEMS: 0). No licensed-translation text anywhere in this category. No editorialOverride."
+  }
+}
