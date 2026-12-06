@@ -1,0 +1,233 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "\"The words of Nehemiah the son of Hachaliah. And it came to pass in the month Chisleu, in the twentieth year, as I was in Shushan the palace,\" Nehemiah son of Hachaliah is in Shushan the palace in the month Chisleu, in the twentieth year. The king is not named in this verse; \"twentieth year\" is of Artaxerxes only by the link to 2:1.",
+      "evidence": "Stored KJV text, Neh 1:1, read in full.",
+      "id": "clm-neh-01-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Hanani, one of Nehemiah's brethren, comes with certain men of Judah, and Nehemiah asks them concerning the Jews that had escaped, which were left of the captivity, and concerning Jerusalem. They report: \"The remnant that are left of the captivity there in the province are in great affliction and reproach: the wall of Jerusalem also is broken down, and the gates thereof are burned with fire.\" Hanani is called a brother, not a son of Hachaliah; the report gives no date for the damage.",
+      "evidence": "Stored KJV text, Neh 1:2–3, read in full.",
+      "id": "clm-neh-01-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "Nehemiah weeps, mourns certain days, fasts, and prays before the God of heaven a corporate confession: \"both I and my father's house have sinned\" (1:6); \"We have dealt very corruptly against thee, and have not kept the commandments, nor the statutes, nor the judgments, which thou commandedst thy servant Moses\" (1:7); he recalls the word commanded to Moses, \"If ye transgress, I will scatter you abroad among the nations\" (1:8), and \"if ye turn unto me, and keep my commandments, and do them; though there were of you cast out unto the uttermost part of the heaven, yet will I gather them from thence, and will bring them unto the place that I have chosen to set my name there\" (1:9); he appeals to redemption, \"whom thou hast redeemed by thy great power, and by thy strong hand\" (1:10), and asks God to \"grant him mercy in the sight of this man. For I was the king's cupbearer\" (1:11). \"This man\" is the king (2:1–6); the prayer's Torah echoes are literary, not externally sourced.",
+      "evidence": "Stored KJV text, Neh 1:4–11, read in full.",
+      "id": "clm-neh-01-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"For I was the king's cupbearer.\" Nehemiah was the king's cupbearer. The office explains his access to the king (2:1–6); no extrabiblical document names Nehemiah in the office.",
+      "evidence": "Stored KJV text, Neh 1:11, read in full.",
+      "id": "clm-neh-01-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Shushan is Susa, an Achaemenid royal city, and the royal cupbearer was a high-trust court office; Iranica states the post under Artaxerxes I was held by Nehemiah. The Iranica statement itself rests on Nehemiah 2:1 — it is a scholarly identification, not independent attestation of Nehemiah.",
+      "evidence": "Stored KJV text, Neh 1:1, 11; Iranica, \"Courts and Courtiers i\", full page read.",
+      "id": "clm-neh-01-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The twentieth year of Artaxerxes is 445/444 BCE on the Artaxerxes I identification (reigned 465–424 BCE); Chisleu (Kislev) and Nisan both fall in that twentieth year. The 445 vs 444 variant turns on regnal-year reckoning; the same-year reading of Kislev and Nisan fits an autumn-based regnal count [D].",
+      "evidence": "Stored KJV text, Neh 1:1; 2:1; BiblicalTraining \"Artaxerxes\" (full page read) for the regnal frame; BiblicalTraining \"Nehemiah\" (excerpt level) for the Kislev/Nisan same-year reading.",
+      "id": "clm-neh-01-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "In Nisan of the twentieth year of Artaxerxes the king, wine is before the king, and Nehemiah takes up the wine and gives it to him, having not been beforetime sad in his presence. The king asks why his countenance is sad, and Nehemiah, very sore afraid, answers, \"Let the king live for ever: why should not my countenance be sad, when the city, the place of my fathers' sepulchres, lieth waste, and the gates thereof are consumed with fire?\" Asked for what he makes request, he prays silently to the God of heaven and asks to be sent \"unto Judah, unto the city of my fathers' sepulchres, that I may build it.\" The king asks, the queen also sitting by him, how long the journey shall be and when he will return; it pleases the king to send him, and Nehemiah sets him a time. The queen is unnamed; the time set is not stated; no journey duration is given.",
+      "evidence": "Stored KJV text, Neh 2:1–6, read in full.",
+      "id": "clm-neh-01-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Nehemiah requests and receives letters to the governors beyond the river, that they may convey him over till he comes into Judah, and a letter unto Asaph the keeper of the king's forest, that he may give him timber to make beams for the gates of the palace which appertained to the house, and for the wall of the city, and for the house that he shall enter into; the king grants him, according to the good hand of his God upon him. He delivers the letters to the governors beyond the river, escorted by captains of the army and horsemen. \"beyond the river\" is the satrapy Eber-Nari; the letters and escort are known only from this narrative.",
+      "evidence": "Stored KJV text, Neh 2:7–9, read in full; Bible.org treatment (excerpt level) for the satrapy and provincial frame.",
+      "id": "clm-neh-01-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"When Sanballat the Horonite, and Tobiah the servant, the Ammonite, heard of it, it grieved them exceedingly that there was come a man to seek the welfare of the children of Israel.\" Neither man is given a title here; \"the servant\" (Heb. *'ebed*) may be derogatory. Geshem does not appear until 2:19.",
+      "evidence": "Stored KJV text, Neh 2:10, read in full; USCCB Nehemiah 2 notes (full page read) for the *'ebed* reading.",
+      "id": "clm-neh-01-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Sanballat is independently attested as a Samarian governing figure a generation later: the Elephantine petition of 407 BCE (17th year of Darius II) names Delaiah and Shelemiah, sons of Sanballat, governor of Samaria. The Wadi Daliyeh papyri likewise name a later Sanballat as governor of Samaria. This attests the family and office, not that the Sanballat of Nehemiah 2:10 already held the governorship in 445/444 BCE. (Elephantine year convention: 407 BCE throughout this dossier; the Iranica variant is noted in §4.)",
+      "evidence": "Elephantine petition, 407 BCE (IL Archive full page inspected; Posen entry read); Wadi Daliyeh papyri described via secondary sources; BiblicalTraining \"Sanballat\" (full page read).",
+      "id": "clm-neh-01-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Ezra's commission (seventh year of Artaxerxes, ~458 BCE on the common Artaxerxes I identification) precedes Nehemiah's twentieth-year mission by about 13 years, as the books present the sequence. The ~458 BCE date is a probable reconstruction [D]; the Artaxerxes I identification is debated, and the reverse order (Ezra 398 BCE under Artaxerxes II) and the intermediate position (Ezra 438 or 428 BCE) are live alternatives.",
+      "evidence": "Ezra 7:7–9 (stored KJV Ezra text, cross-checked); Ezra research dossier, read in full; Yamauchi and Wright treatments (excerpt level) for the three positions; BAR treatment (full article read) for the reverse-order alternative.",
+      "id": "clm-neh-01-011"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 30,
+      "endVerse": 5,
+      "id": "conn-neh-01-001",
+      "note": "The scattering and the regathering of Israel: the dispersion threatened in Deuteronomy 28:64 and Leviticus 26:33, and the return promised in Deuteronomy 30:1–5, frame the book's opening as the fulfilment of the covenant's own arc. Targets: Deuteronomy 28:64 and 30:1–5.",
+      "startChapter": 28,
+      "startVerse": 64,
+      "type": "thematic"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 26,
+      "endVerse": 33,
+      "id": "conn-neh-01-002",
+      "note": "The scattering and the regathering of Israel: the dispersion threatened in Deuteronomy 28:64 and Leviticus 26:33, and the return promised in Deuteronomy 30:1–5, frame the book's opening as the fulfilment of the covenant's own arc. Targets: Leviticus 26:33.",
+      "startChapter": 26,
+      "startVerse": 33,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 19,
+      "id": "conn-neh-01-003",
+      "note": "Daniel's prayer of confession, in the first year of Darius the Mede, follows the same pattern Nehemiah follows: the appeal to the Lord's covenant mercy after the desolation of Jerusalem. The two prayers share structure and language, not wording.",
+      "startChapter": 9,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 15,
+      "id": "conn-neh-01-004",
+      "note": "Ezra's prayer of confession before God, on the day the people separated from foreign wives, follows the same pattern Nehemiah follows: the appeal to the Lord's covenant mercy after the desolation of Jerusalem. The two prayers share structure and language, not wording.",
+      "startChapter": 9,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Nehemiah",
+      "bookId": "nehemiah",
+      "confidence": "probable",
+      "endChapter": 13,
+      "endVerse": 31,
+      "id": "conn-neh-01-005",
+      "note": "Nehemiah's second term (Nehemiah 13) is the closing movement of the same governorship; the book's opening prayer is answered across the whole of the book, not only in the first commission.",
+      "startChapter": 13,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 2,
+      "id": "conn-neh-01-006",
+      "note": "Esther is set in the Persian court at Susa under Ahasuerus, and the narrative of Nehemiah's commission is set in the same court under Artaxerxes; the two books give the two faces of Jewish life in the Persian period — court and province.",
+      "startChapter": 1,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 28,
+      "id": "conn-neh-01-007",
+      "note": "Ezra's commission under Artaxerxes, seven years earlier in the traditional order, is the parallel royal commission that precedes Nehemiah's: a Jewish leader sent to Jerusalem with the king's authority and a royal letter.",
+      "startChapter": 7,
+      "startVerse": 11,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 10,
+      "id": "conn-neh-01-008",
+      "note": "Ezra's arrival in Jerusalem in the seventh year of Artaxerxes, in the traditional order, is the counterpart arrival to Nehemiah's in the twentieth year: the two arrivals frame the restoration's two movements — teaching and rebuilding.",
+      "startChapter": 7,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 32,
+      "id": "conn-neh-01-009",
+      "note": "Ezra's journey from the river Ahava to Jerusalem, completed in safety, is the counterpart journey to Nehemiah's journey from Susa to Jerusalem: the two journeys frame the restoration's two movements — teaching and rebuilding.",
+      "startChapter": 8,
+      "startVerse": 31,
+      "type": "historical-setting"
+    }
+  ],
+  "date": {
+    "type": "unknown",
+    "label": "Undated Nehemiah narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "era": "nehemiah",
+  "fullRange": {
+    "book": "Nehemiah",
+    "bookId": "nehemiah",
+    "startChapter": 1,
+    "startVerse": 1,
+    "endChapter": 2,
+    "endVerse": 10
+  },
+  "id": "category-nehemiah-nehemiahs-prayer-and-the-kings-commission",
+  "locations": [],
+  "primaryScripture": {
+    "book": "Nehemiah",
+    "bookId": "nehemiah",
+    "startChapter": 1,
+    "startVerse": 1,
+    "endChapter": 2,
+    "endVerse": 10
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-05",
+    "notes": "Category N01 (narrativeOrder 149) built from the accepted dossier 01_nehemiahs_prayer_and_the_kings_commission.md (post-Step-5). 11 claims (7 established / 4 probable), 9 connection objects from 8 §11 rows, coverage Nehemiah 1:1–2:10 (21 verses). Sources[] 12, in §12 order; newly cited by this category: 10 (Mechon Mamre Nehemiah and Posen already cited on base). Second-reader items applied at Step 5: L-N01-1 (465–424 BCE), L-N01-2 (footnote key for NNN-S01-12 dropped at N01:45), L-N01-3 (Deuteronomy 28:64 / 30:1–5 gloss corrections in the NCO-01-001 note), L-N01-4 (§12 status moves for NNN-S01-03, NNN-S01-05, NNN-S01-13, NNN-S01-14). Excluded from sources[] (needs-checking in this dossier): NNN-S01-08 (cited in §9 for NCL-01-010 and in the appendix; the footnote key is stripped from the built MD, the Wadi Daliyeh sentence keeps its disclosure). Excluded from sources[] (internal Gnosis rows, no registry entry): NNN-S01-09 (cited in §9 for NCL-01-011 and in the appendix; key stripped). Excluded from sources[] (prose-only, cited in neither §9 nor an appendix footnote): NNN-S01-12. The built MD rewords one internal reference to the Ezra dossiers (appendix line 41) as 'as in Ezra'. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-nehemiah-masoretic-text",
+    "source-iranica-courts-and-courtiers-i",
+    "source-biblicaltraining-nehemiah",
+    "source-usccb-nehemiah-2",
+    "source-bible-org-temporal-ordering-ezra",
+    "source-posen-elephantine-petition",
+    "source-biblicaltraining-sanballat",
+    "source-mechon-mamre-ezra-masoretic-text",
+    "source-biblicaltraining-artaxerxes",
+    "source-yamauchi-reverse-order-ezra-nehemiah",
+    "source-wright-date-of-ezras-coming",
+    "source-willette-nehemiah-man-behind-the-wall"
+  ],
+  "status": "in-review",
+  "title": "Nehemiah's Prayer and the King's Commission",
+  "topics": [],
+  "orphan": true
+}

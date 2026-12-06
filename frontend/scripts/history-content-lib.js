@@ -898,6 +898,13 @@ const TITLE_COLLISION_ALLOWLIST = new Set([
     // (Flagged C1 deviation: one allowlist line in the shared gate lib,
     // added by the E01 category PR.)
     "source-cyrus-cylinder-livius",
+    // Nehemiah N01–N03: "Nehemiah 4" is ordinary published prose — the
+    // published Ezra category ezra-opposition-and-persian-royal-
+    // correspondence.json uses the phrase "Nehemiah 4:1–8" in a connection
+    // note — not a citation of the Wikipedia Nehemiah 4 source. The id
+    // check still applies. (Flagged C1 deviation: one allowlist line in
+    // the shared gate lib, added by the N01 commit of the N01–N03 batch.)
+    "source-wikipedia-nehemiah-4",
 ]);
 
 // A non-published title is a leak signal only as a whole phrase on word
