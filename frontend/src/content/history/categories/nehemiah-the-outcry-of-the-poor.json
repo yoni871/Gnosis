@@ -1,0 +1,220 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "\"And there was a great cry of the people and of their wives against their brethren the Jews.\" The outcry is **internal** — the people against their Jewish brethren — not against the foreign opponents of chapter 4. The wives are named as part of the crying company.",
+      "evidence": "Stored KJV text, Neh 5:1, read in full.",
+      "id": "clm-neh-04-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Some said, \"We, our sons, and our daughters, are many: therefore we take up corn for them, that we may eat, and live\"; others said, \"We have mortgaged our lands, vineyards, and houses, that we might buy corn, because of the dearth.\" The cause of the dearth is not stated; it is not attributed to drought, to the labour draft, or to any other cause as fact [N].",
+      "evidence": "Stored KJV text, Neh 5:2–3, read in full.",
+      "id": "clm-neh-04-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"There were also that said, We have borrowed money for the king's tribute, and that upon our lands and vineyards.\" The \"king's tribute\" is the Persian imperial tax; the satrapal tribute system is independently attested in general terms (cf. Ezra 4:13; 7:24) [C]. No figure for Yehud's tribute is given in the text, and none is supplied here — the 350 talents of Herodotus's fifth satrapy is not assigned to Yehud alone. Herodotus, *Histories* 3.89–97, was not read in this task and is not cited as a source for this claim.",
+      "evidence": "Stored KJV text, Neh 5:4, read in full; Ezra 4:13; 7:24 for the tribute frame.",
+      "id": "clm-neh-04-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Yet now our flesh is as the flesh of our brethren, our children as their children: and, lo, we bring into bondage our sons and our daughters to be servants, and some of our daughters are brought unto bondage already: neither is it in our power to redeem them; for other men have our lands and vineyards.\" Children were already in bondage (\"some of our daughters are brought unto bondage already\"); the parents' inability to redeem them follows from the loss of the land. The verse does not name the creditors; they are identified as the nobles and rulers in 5:7.",
+      "evidence": "Stored KJV text, Neh 5:5, read in full.",
+      "id": "clm-neh-04-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"And I was very angry when I heard their cry and these words. Then I consulted with myself, and I rebuked the nobles, and the rulers, and said unto them, Ye exact usury, every one of his brother. And I set a great assembly against them.\" The charge is laid on the nobles and rulers specifically; the \"great assembly\" is the public forum for the rebuke. \"Usury\" here is interest exacted from a brother, forbidden by Torah.",
+      "evidence": "Stored KJV text, Neh 5:6–7, read in full.",
+      "id": "clm-neh-04-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"We after our ability have redeemed our brethren the Jews, which were sold unto the heathen; and will ye even sell your brethren? or shall they be sold unto us? Then held they their peace, and found nothing to answer.\" The community had redeemed Judeans sold to the heathen; who those redeemed persons were, and where, is not stated, and no outside record names them [N]. The nobles' silence is the verse's own report of their response.",
+      "evidence": "Stored KJV text, Neh 5:8, read in full.",
+      "id": "clm-neh-04-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"It is not good that ye do: ought ye not to walk in the fear of our God because of the reproach of the heathen our enemies? I likewise, and my brethren, and my servants, might exact of them money and corn: I pray you, let us leave off this usury.\" Two motives are given: the fear of God and the reproach of the heathen enemies. Nehemiah includes his own household in the renunciation; whether his household had actually lent at interest turns on the reading of the participle in 5:10 (\"we are those who have lent,\" Keil and Delitzsch) against the KJV \"might exact\" [D].",
+      "evidence": "Stored KJV text, Neh 5:9–10, read in full; the participle reading as reported in the Nehemiah 5:11 commentaries.",
+      "id": "clm-neh-04-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "\"Restore, I pray you, to them, even this day, their lands, their vineyards, their oliveyards, and their houses, also the hundredth part of the money, and of the corn, the wine, and the oil, that ye exact of them.\" The \"hundredth part\" is the interest; the common reading is one per cent per month, twelve per cent in the year, corresponding to the Latin *centesima usura* [D]. Whether the demand is refund of interest already paid or remission of interest still owing is debated: Keil and Delitzsch argue remission from the reply in 5:12; other commentators read full restitution [D]. The demand is immediate (\"even this day\") and covers land, houses, and interest together.",
+      "evidence": "Stored KJV text, Neh 5:11, read in full; the common reading and the refund-against-remission debate as reported in the Nehemiah 5:11 commentaries.",
+      "id": "clm-neh-04-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "The creditors said, \"We will restore them, and will require nothing of them; so will we do as thou sayest\"; Nehemiah called the priests and took an oath of them to do according to this promise; he shook his lap and said, \"So God shake out every man from his house, and from his labour, that performeth not this promise, even thus be he shaken out, and emptied\"; all the congregation said Amen and praised the LORD; \"And the people did according to this promise.\" The priests administer the oath; the text does not say the priests were themselves among the creditors [N]. The shaking of the lap is a symbolic curse on breach, and the verse records performance (\"the people did according to this promise\").",
+      "evidence": "Stored KJV text, Neh 5:12–13, read in full.",
+      "id": "clm-neh-04-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "\"Moreover from the time that I was appointed to be their governor in the land of Judah, from the twentieth year even unto the two and thirtieth year of Artaxerxes the king, that is, twelve years, I and my brethren have not eaten the bread of the governor.\" Twelve years, twentieth to thirty-second year of Artaxerxes I: 445/444–433/432 BCE on the common chronology. The identification of the king as Artaxerxes I (465–424 BCE) is the standard one, fixed in part by the Elephantine evidence for Sanballat; the text itself names only \"Artaxerxes the king\" [D]. The passage is a retrospective over the whole term, not necessarily an event of the same weeks as the outcry [D].",
+      "evidence": "Stored KJV text, Neh 5:14, read in full; Artaxerxes I dates and the Elephantine fix as reported in the Artaxerxes article and the petition pages.",
+      "id": "clm-neh-04-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"But the former governors that had been before me were chargeable unto the people, and had taken of them bread and wine, beside forty shekels of silver; yea, even their servants bare rule over the people: but so did not I, because of the fear of God.\" The former governors are unnamed, and the period the forty shekels of silver covered is not stated — it is not specified per day, per year, or per household [N]. The contrast is the chapter's own: the former governors' exaction and their servants' rule, against Nehemiah's refusal \"because of the fear of God.\"",
+      "evidence": "Stored KJV text, Neh 5:15, read in full.",
+      "id": "clm-neh-04-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "Nehemiah \"continued in the work of this wall, neither bought we any land: and all my servants were gathered thither unto the work\"; \"there were at my table an hundred and fifty of the Jews and rulers, beside those that came unto us from among the heathen that are about us\"; \"that which was prepared for me daily was one ox and six choice sheep; also fowls were prepared for me, and once in ten days store of all sorts of wine: yet for all this required not I the bread of the governor, because the bondage was heavy upon this people\"; and he prayed, \"Think upon me, my God, for good, according to all that I have done for this people.\" The daily provision is exactly as stated: one ox, six choice sheep, fowls, and wine every ten days; the table is 150 Jews and rulers plus visitors from the surrounding nations. No outside document corroborates the figures [N]. \"Think upon me, my God, for good\" is the first occurrence of the memoir refrain, which recurs at Neh 13:14, 22, 31 in its \"Remember me\" form.",
+      "evidence": "Stored KJV text, Neh 5:16–19, read in full.",
+      "id": "clm-neh-04-012"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 22,
+      "endVerse": 25,
+      "id": "conn-neh-04-001",
+      "note": "\"If thou lend money to any of my people that is poor by thee, thou shalt not be to him as an usurer, neither shalt thou lay upon him usury.\" The prohibition is the law the nobles are charged with breaking in 5:7; the verse does not name the law, and the connection is by the shared term and subject.",
+      "startChapter": 22,
+      "startVerse": 25,
+      "type": "background"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 37,
+      "id": "conn-neh-04-002",
+      "note": "The poor brother is to be supported, and \"thou shalt not give him thy money upon usury, nor lend him thy victuals for increase.\" The closest legal parallel to Nehemiah's charge, covering both money and food (corn, wine, oil in Neh 5:11).",
+      "startChapter": 25,
+      "startVerse": 35,
+      "type": "background"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 23,
+      "endVerse": 20,
+      "id": "conn-neh-04-003",
+      "note": "Deuteronomy 23:19–20 forbids interest \"unto thy brother\" (money, victuals, anything lent upon usury); Deuteronomy 15 sets the seventh-year release of debts and the release of the Hebrew servant after six years. Nehemiah 10:31 later records the community's covenant to leave the seventh year and \"the exaction of every debt.\" The laws frame the reform; the chapter does not cite them by name.",
+      "startChapter": 15,
+      "startVerse": 1,
+      "type": "background"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 43,
+      "id": "conn-neh-04-004",
+      "note": "Leviticus limits the service of a poor brother who sells himself — \"thou shalt not compel him to serve as a bondservant\" — and Exodus 21:2 sets release in the seventh year. The chapter's complaint is that children were already in bondage with no power of redemption; the laws show what the practice violated. The chapter does not apply these laws by citation.",
+      "startChapter": 25,
+      "startVerse": 39,
+      "type": "background"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 21,
+      "endVerse": 6,
+      "id": "conn-neh-04-005",
+      "note": "Leviticus limits the service of a poor brother who sells himself — \"thou shalt not compel him to serve as a bondservant\" — and Exodus 21:2 sets release in the seventh year. The chapter's complaint is that children were already in bondage with no power of redemption; the laws show what the practice violated. The chapter does not apply these laws by citation.",
+      "startChapter": 21,
+      "startVerse": 2,
+      "type": "background"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 34,
+      "endVerse": 17,
+      "id": "conn-neh-04-006",
+      "note": "The nearest parallel to a promised release broken. Zedekiah proclaims liberty for Hebrew servants, the people enter a covenant, then take the servants back into bondage, and Jeremiah pronounces judgment. Nehemiah's shaking of the lap (5:13) is a curse on breach of the same kind of promise; the difference is that in Nehemiah 5 the people \"did according to this promise.\" The parallel is structural, not a shared event.",
+      "startChapter": 34,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Nehemiah",
+      "bookId": "nehemiah",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 31,
+      "id": "conn-neh-04-007",
+      "note": "Later covenant echo. The covenant of Nehemiah 10 records the community's agreement to leave the seventh year and the exaction of every debt — the same debt-exaction issue settled in chapter 5. Chapter 10 is the later, communal form of the chapter 5 reform; chapter 10's terms must not be read back into chapter 5.",
+      "startChapter": 10,
+      "startVerse": 31,
+      "type": "thematic"
+    },
+    {
+      "book": "Nehemiah",
+      "bookId": "nehemiah",
+      "confidence": "probable",
+      "endChapter": 13,
+      "endVerse": 31,
+      "id": "conn-neh-04-008",
+      "note": "Memoir refrain. The same prayer closes Nehemiah's reforms in chapter 13 (\"Remember me, O my God, concerning this,\" 13:14; \"remember me, O my God, concerning this also, and spare me,\" 13:22; \"Remember me, O my God, for good,\" 13:31). 5:19 (\"Think upon me, my God, for good\") is the first occurrence; the refrain marks the Nehemiah memoir's first-person voice.",
+      "startChapter": 13,
+      "startVerse": 14,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "type": "unknown",
+    "label": "Undated Nehemiah narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "era": "nehemiah",
+  "fullRange": {
+    "book": "Nehemiah",
+    "bookId": "nehemiah",
+    "startChapter": 5,
+    "startVerse": 1,
+    "endChapter": 5,
+    "endVerse": 19
+  },
+  "id": "category-nehemiah-the-outcry-of-the-poor",
+  "locations": [],
+  "primaryScripture": {
+    "book": "Nehemiah",
+    "bookId": "nehemiah",
+    "startChapter": 5,
+    "startVerse": 1,
+    "endChapter": 5,
+    "endVerse": 19
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-05",
+    "notes": "Category N04 (narrativeOrder 152) built from the accepted dossier 04_the_outcry_of_the_poor.md (post-Step-5, Dev 1 preverify fixes applied by Dev 2 and re-verified READY). 12 claims (10 established / 1 probable / 1 debated), 8 connection objects from 7 §11 rows, coverage Nehemiah 5:1–19 (19 verses). Sources[] 5, in §12 order; newly cited by this category: 3 (Mechon Mamre Nehemiah, BibleTraining Artaxerxes, BibleHub commentaries Nehemiah 5:11). Second-reader items applied at Step 5: L-N04-1 (Deuteronomy 23:19–20, two sites), L-N04-2 ('Think upon me' to 'Remember me' form, seven sites). Pre-build fixes (Dev 1 N04–N06 preverify, applied by Dev 2): Fix 2 (three claim-text internal IDs dropped from §9), Fix 3 (five appendix 'dossier' lines reworded). Excluded from sources[] (needs-checking in this dossier): NNN-S04-07 (Murashu archive; appendix footnote key stripped, sentence kept), NNN-S04-08 (BibleHub question pages; cited in neither §9 nor the appendix). Excluded from sources[] (prose-only, cited in neither §9 nor an appendix footnote): NNN-S04-04 (Iranica Judeo-Persian Communities II). No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-nehemiah-masoretic-text",
+    "source-mechon-mamre-ezra-masoretic-text",
+    "source-posen-elephantine-petition",
+    "source-biblicaltraining-artaxerxes",
+    "source-biblehub-commentaries-nehemiah-5-11"
+  ],
+  "status": "in-review",
+  "title": "The Outcry of the Poor",
+  "topics": [],
+  "orphan": true
+}
