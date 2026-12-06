@@ -1,0 +1,252 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "\"So the king and Haman came to banquet with Esther the queen.\" On the second day at the banquet of wine, the king asks Esther again, \"What is thy petition, queen Esther? and it shall be granted thee: and what is thy request? and it shall be performed, even to the half of the kingdom.\" Third occurrence of the \"half of the kingdom\" offer (5:3, 5:6, 7:2).",
+      "evidence": "Stored KJV text, Esther 7:1–2, read in full.",
+      "id": "clm-est-07-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Esther petitions, \"let my life be given me at my petition, and my people at my request\" — the first time she names her people and herself as one of them.",
+      "evidence": "Stored KJV text, Esther 7:3, read in full. Contrast Esther 2:10 (\"Esther had not shewed her people nor her kindred\") and 2:20 (\"Esther had not yet shewed her kindred nor her people\"). The concealment ends in the petition itself.",
+      "id": "clm-est-07-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"For we are sold, I and my people, to be destroyed, to be slain, and to perish. But if we had been sold for bondmen and bondwomen, I had held my tongue, although the enemy could not countervail the king's damage.\"",
+      "evidence": "Stored KJV text, Esther 7:4, read in full. The enslavement/destruction distinction is the verse's own: enslavement she would have endured in silence; destruction she cannot. The sale is presented as loss to the king as well.",
+      "id": "clm-est-07-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "The king asks, \"Who is he, and where is he, that durst presume in his heart to do so?\"",
+      "evidence": "Stored KJV text, Esther 7:5, read in full. The narrative does not explain how the king, who gave Haman the ring and the people (3:10–11), asks this; no explanation is supplied.",
+      "id": "clm-est-07-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The adversary and enemy is this wicked Haman. Then Haman was afraid before the king and the queen.\"",
+      "evidence": "Stored KJV text, Esther 7:6, read in full. The naming is direct; Haman's fear is reported before any sentence is pronounced.",
+      "id": "clm-est-07-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "The king rises \"from the banquet of wine in his wrath\" into the palace garden; Haman \"stood up to make request for his life to Esther the queen; for he saw that there was evil determined against him by the king.\"",
+      "evidence": "Stored KJV text, Esther 7:7, read in full. The interval of the king's withdrawal is unstated; no dialogue in it is supplied. Haman's reading of the king's intent is the verse's stated reason for his plea.",
+      "id": "clm-est-07-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "Haman \"was fallen upon the bed whereon Esther was. Then said the king, Will he force the queen also before me in the house? As the word went out of the king's mouth, they covered Haman's face.\"",
+      "evidence": "Stored KJV text, Esther 7:8, read in full. \"Will he force the queen also\" is the king's interpretation of what he sees, not a stated act by Haman; no assault is presented as having occurred. \"They\" who covered his face are not identified.",
+      "id": "clm-est-07-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Harbonah, one of the chamberlains, reports the gallows fifty cubits high \"which Haman had made for Mordecai, who had spoken good for the king,\" standing in Haman's house; the king says, \"Hang him thereon.\"",
+      "evidence": "Stored KJV text, Esther 7:9, read in full. Harbonah is the Harbona of 1:10 — same man, spelling variant. \"spoken good for the king\" recalls 2:22–23.",
+      "id": "clm-est-07-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"So they hanged Haman on the gallows that he had prepared for Mordecai. Then was the king's wrath pacified.\"",
+      "evidence": "Stored KJV text, Esther 7:10, read in full. The reversal is complete: the gallows built for Mordecai (5:14) takes Haman. No place, time of day, or witnesses are named.",
+      "id": "clm-est-07-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The manner of death on the fifty-cubit structure is not stated by the KJV wording; impalement on a stake is a plausible Persian-period reading but a scholarly proposal, not the text's statement.",
+      "evidence": "Stored KJV text, Esther 7:9–10, read in full; the KJV \"hanged\" does not by itself settle rope-hanging vs impalement vs fastening to a pole. Herodotus regularly presents impalement as a Persian punishment and Darius I's Behistun inscription records impalement of rebel leaders — setting context only, not event evidence.",
+      "id": "clm-est-07-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The fifty-cubit height (5:14; 7:9) is a text-stated figure, about 75 feet / 23 m on the usual cubit; it is not an independently measured structure.",
+      "evidence": "Stored KJV text, Esther 7:9, read in full; the fifty cubits is stated at Esther 5:14 and repeated at 7:9. No excavated structure is identified with it; a \"24-metre pole unearthed at Susa\" claim found in secondary material was not verified and is not adopted.",
+      "id": "clm-est-07-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "No extrabiblical source attests any event in Esther 7 — the second banquet, the petition, Haman's exposure, or his hanging.",
+      "evidence": "Negative finding, honestly bounded: no independent document, inscription, or Greek source naming Haman or these events was found in the sources checked for this range. All event-level claims in this chapter rest on the stored text alone.",
+      "id": "clm-est-07-012"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 6,
+      "id": "conn-est-07-001",
+      "note": "Targets Esther 5:3 and 5:6, where the king makes the same offer at the first banquet and at the banquet of wine: \"it shall be even given thee to the half of the kingdom.\" The offer is repeated a third time at the second banquet (Esther 7:2), and this time Esther answers it with her petition. The repetition is the book's own pattern; the offer is a royal offer-form, not a literal grant of half the empire.",
+      "startChapter": 5,
+      "startVerse": 3,
+      "type": "direct-account"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 20,
+      "id": "conn-est-07-002",
+      "note": "Targets Esther 2:10 (\"Esther had not shewed her people nor her kindred\") and Esther 2:20 (\"Esther had not yet shewed her kindred nor her people\"). In Esther 7:3 she names her people and herself as one of them for the first time. The concealment ends in the petition itself.",
+      "startChapter": 2,
+      "startVerse": 10,
+      "type": "direct-account"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 13,
+      "id": "conn-est-07-003",
+      "note": "Targets Esther 3:8–9 (Haman's \"certain people\" and the offer of ten thousand talents of silver) and Esther 3:13 (the decree \"to destroy, to kill, and to cause to perish\"). Esther's \"we are sold, I and my people, to be destroyed, to be slain, and to perish\" (7:4) names what Haman devised. The enslavement/destruction distinction of 7:4 has no counterpart in chapter 3.",
+      "startChapter": 3,
+      "startVerse": 8,
+      "type": "direct-account"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 11,
+      "id": "conn-est-07-004",
+      "note": "Targets Esther 3:10–11, where the king gave Haman the ring and the people \"to do with them as it seemeth good to thee.\" The king's question in 7:5 — who durst presume to do so — sits against that grant. The narrative does not explain the gap; no explanation is supplied.",
+      "startChapter": 3,
+      "startVerse": 10,
+      "type": "direct-account"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 10,
+      "id": "conn-est-07-005",
+      "note": "Targets Esther 1:10, where Harbona is named among the seven chamberlains that served in the presence of Ahasuerus the king. Harbonah, one of the chamberlains, speaks in Esther 7:9 — the same man, spelling variant within the book. The chamberlains who serve in the king's presence in chapter 1 are the attendants of the court in chapter 7.",
+      "startChapter": 1,
+      "startVerse": 10,
+      "type": "direct-account"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 14,
+      "id": "conn-est-07-006",
+      "note": "Targets Esther 5:14, where Zeresh and Haman's friends counsel a gallows fifty cubits high for Mordecai, and Haman causes it to be made. Harbonah names that gallows in 7:9, and Haman is hanged thereon in 7:10. The reversal is the chapter's close.",
+      "startChapter": 5,
+      "startVerse": 14,
+      "type": "direct-account"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 23,
+      "id": "conn-est-07-007",
+      "note": "Targets Esther 2:22–23, where Mordecai tells Esther of the plot of Bigthan and Teresh, and it is written in the book of the chronicles before the king. Harbonah's \"who had spoken good for the king\" (7:9) recalls that service, for which nothing had been done for Mordecai (6:3) until chapter 6.",
+      "startChapter": 2,
+      "startVerse": 22,
+      "type": "direct-account"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 11,
+      "id": "conn-est-07-008",
+      "note": "Targets Esther 6:10–11, where Haman must take the apparel and the horse and do to Mordecai the Jew all that he had spoken, arraying him and proclaiming before him through the street of the city. In chapter 7 the man who devised the honours is hanged on the gallows he devised for Mordecai. The two reversals frame chapters 6–7.",
+      "startChapter": 6,
+      "startVerse": 10,
+      "type": "direct-account"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 25,
+      "id": "conn-est-07-009",
+      "note": "Targets Esther 8:7, where the king himself summarises the hanging (\"him they have hanged upon the gallows, because he laid his hand upon the Jews\"), and Esther 9:25, where the device \"should return upon his own head\" is stated. Later summaries within the book, not independent sources.",
+      "startChapter": 8,
+      "startVerse": 7,
+      "type": "direct-account"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 16,
+      "id": "conn-est-07-010",
+      "note": "Targets Psalms 7:15 (\"He made a pit, and digged it, and is fallen into the ditch which he made\") and Psalms 7:16 (\"His mischief shall return upon his own head\"), and Proverbs 26:27 (\"Whoso diggeth a pit shall fall therein\"). The trap returning on its maker is a thematic parallel to the gallows reversal; neither the Psalms passage nor the proverb is a source for the chapter.",
+      "startChapter": 7,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 26,
+      "endVerse": 27,
+      "id": "conn-est-07-011",
+      "note": "Targets Psalms 7:15 (\"He made a pit, and digged it, and is fallen into the ditch which he made\") and Psalms 7:16 (\"His mischief shall return upon his own head\"), and Proverbs 26:27 (\"Whoso diggeth a pit shall fall therein\"). The trap returning on its maker is a thematic parallel to the gallows reversal; neither the Psalms passage nor the proverb is a source for the chapter.",
+      "startChapter": 26,
+      "startVerse": 27,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "type": "unknown",
+    "label": "Undated Esther narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "era": "esther",
+  "fullRange": {
+    "book": "Esther",
+    "bookId": "esther",
+    "startChapter": 7,
+    "startVerse": 1,
+    "endChapter": 7,
+    "endVerse": 10
+  },
+  "id": "category-esther-haman-exposed-and-hanged",
+  "locations": [],
+  "primaryScripture": {
+    "book": "Esther",
+    "bookId": "esther",
+    "startChapter": 7,
+    "startVerse": 1,
+    "endChapter": 7,
+    "endVerse": 10
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-06",
+    "notes": "Category E07 (narrativeOrder 165) built from the accepted dossier 07_haman_exposed_and_hanged.md (post-Step-5). 12 claims (9 established / 3 probable), 11 connection objects from 10 §11 rows, coverage Esther 7:1–10 (10 verses). Sources[] 1, in §12 order; newly cited by this category: 0 (Mechon Mamre Esther already cited on base by E01–E03). Second-reader items applied at Step 5: C-E07-1 (the offer of half the kingdom, exact phrase attributed to 5:6 and 7:2 only), D-E07-1 (Haman. The verse's capitalisation), D-E07-2 (CL-10 residue removed; 2:10 and 2:20 quoted verbatim with their distinct wordings). ECL-07-010 (manner of death) and ECL-07-011 (fifty-cubit figure) are probable and cite needs-checking sources only as corroboration. Excluded from sources[] (needs-checking in this dossier): ENN-S07-03 (BiblicalTraining; cited in §9 for ECL-07-010 and in the appendix; key stripped), ENN-S07-04 (Ligonier; cited in §9 for ECL-07-010 and in the appendix; key stripped) and ENN-S07-05 (World History Encyclopedia; cited in §9 for ECL-07-011 and in the appendix; key stripped). Excluded from sources[] (B2 other-book KJV wordings, no registry entry): ENN-S07-02 (cited in neither §9 nor the appendix). No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-esther-masoretic-text"
+  ],
+  "status": "in-review",
+  "title": "Haman Exposed and Hanged",
+  "topics": [],
+  "orphan": true
+}
