@@ -1,0 +1,279 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "probable",
+      "claim": "The rulers of the people dwelt at Jerusalem, and the rest of the people cast lots to bring one of ten to dwell in Jerusalem the holy city, and nine parts to dwell in other cities. The people blessed all the men that willingly offered themselves to dwell at Jerusalem. This executes the plan stated in Nehemiah 7:4–5, where the city was large and great but the people were few therein and the houses were not built. No independent census corroborates the mechanism or the proportion.",
+      "evidence": "Stored KJV text, Neh 11:1–2, read in full; Neh 7:4–5 for the plan; Keil and Delitzsch on Neh 11:1–2 as the execution of the 7:4–5 resolution after the seventh-month services (excerpt-level access, not independently verified).",
+      "id": "clm-neh-09-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jerusalem's residents are listed by group — children of Judah, children of Benjamin, priests, Levites, porters, and Nethinims — with named heads and overseers: Joel son of Zichri and Judah son of Senuah, second over the city; Seraiah son of Hilkiah, ruler of the house of God; Zabdiel, overseer of the priests' brethren; Uzzi son of Bani, overseer of the Levites. Group totals as placed: sons of Perez 468 (11:6); nine hundred twenty and eight (11:8); priests' brethren that did the work of the house 822, chiefs of the fathers 242, mighty men of valour 128 (11:12–14); Levites in the holy city 284 (11:18); porters 172 (11:19). The 928 in 11:8 is attached in the text to Gabbai and Sallai, and its exact scope is unresolved by the verse alone.",
+      "evidence": "Stored KJV text, Neh 11:3–24, read in full.",
+      "id": "clm-neh-09-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "Levites and singers are organised for temple service: Shabbethai and Jozabad, of the chief of the Levites, had the oversight of the outward business of the house of God; Mattaniah son of Micha was the principal to begin the thanksgiving in prayer, with Bakbukiah the second; Uzzi son of Bani was overseer of the Levites at Jerusalem, and the singers of the sons of Asaph were over the business of the house of God. \"For it was the king's commandment concerning them, that a certain portion should be for the singers, due for every day.\" A royal daily provision for temple singers is consistent with Persian-period royal temple support, but the text names no king and no such commandment survives independently.",
+      "evidence": "Stored KJV text, Neh 11:16–17, 22–23, read in full.",
+      "id": "clm-neh-09-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "Pethahiah the son of Meshezabeel, of the children of Zerah the son of Judah, \"was at the king's hand in all matters concerning the people.\" A Judean intermediary at the royal court fits Persian provincial administration, but the king and the matters are unnamed.",
+      "evidence": "Stored KJV text, Neh 11:24, read in full.",
+      "id": "clm-neh-09-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The Judahite villages from Beersheba to the valley of Hinnom — Kirjatharba, Dibon, Jekabzeel, Jeshua, Moladah, Bethphelet, Hazarshual, Beersheba, Ziklag, Mekonah, Enrimmon, Zareah, Jarmuth, Zanoah, Adullam, Lachish, Azekah — and the Benjaminite settlements from Geba — Michmash, Aija, Bethel, Anathoth, Nob, Ananiah, Hazor, Ramah, Gittaim, Hadid, Zeboim, Neballat, Lod, and Ono, the valley of craftsmen — describe the resettled territory. The geography overlaps Joshua 15 and 18–19 and 1 Chronicles 9; whether the list is a Persian-period settlement record, an inherited list, or a mixture is debated. It is not presented as an excavated settlement map.",
+      "evidence": "Stored KJV text, Neh 11:25–36, read in full.",
+      "id": "clm-neh-09-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "The priests and the Levites that went up with Zerubbabel the son of Shealtiel, and Jeshua, are listed by name — Seraiah, Jeremiah, Ezra, Amariah, Malluch, Hattush, Shechaniah, Rehum, Meremoth, Iddo, Ginnetho, Abijah, Miamin, Maadiah, Bilgah, Shemaiah, Joiarib, Jedaiah, Sallu, Amok, Hilkiah, Jedaiah — \"These were the chief of the priests and of their brethren in the days of Jeshua.\" The Levites of that generation are Jeshua, Binnui, Kadmiel, Sherebiah, Judah, and Mattaniah, with Bakbukiah and Unni over against them in the watches. The list parallels Ezra 2:1–2, 36–42 in part; the lists are not identical and are not harmonised silently.",
+      "evidence": "Stored KJV text, Neh 12:1–9, read in full; Ezra 2:1–2, 36–42 for the parallel.",
+      "id": "clm-neh-09-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "The high-priestly line runs Jeshua, Joiakim, Eliashib, Joiada, Jonathan, Jaddua (12:10–11), and the Levites in the days of Eliashib, Joiada, and Johanan, and Jaddua, were recorded chief of the fathers, with the priests, \"to the reign of Darius the Persian\" (12:22). \"Darius the Persian\" is Darius II (423–404 BCE) or Darius III (336–330 BCE) — contested. \"Jonathan\" (12:11) and \"Johanan\" (12:22–23) are usually taken as the same man; the text does not state this. The list is not used to prove a late date for the book.",
+      "evidence": "Stored KJV text, Neh 12:10–11, 22–23, read in full; BiblicalTraining \"Jaddua\" excerpt for the Darius II / Darius III positions and the Jonathan/Johanan identification (excerpt-level access, not independently verified).",
+      "id": "clm-neh-09-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Johanan the high priest is independently attested at Jerusalem in the 407 BCE Elephantine petition, which reports an earlier unanswered letter to Johanan the high priest in Jerusalem. This attests a high priest of that name in Darius II's reign; it does not date Nehemiah 12's compilation or prove Jaddua's dates.",
+      "evidence": "Elephantine temple-rebuilding petition (TAD A4.7 / Cowley 30), dated 25 November 407 BCE; Iranica \"Judeo-Persian Communities ii\" for the petition and the Johanan letter.",
+      "id": "clm-neh-09-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "The wall was dedicated with purification — the priests and the Levites purified themselves, and purified the people, and the gates, and the wall — and with two great companies of them that gave thanks processing on the wall in opposite directions, with trumpets, cymbals, psalteries, harps, and the musical instruments of David the man of God, meeting in the house of God. Ezra the scribe led the first company (12:36); Nehemiah followed the second (12:38). That day they offered great sacrifices and rejoiced, \"so that the joy of Jerusalem was heard even afar off.\" The gate sequence is reported as the text gives it: Dung Gate, Fountain Gate, Water Gate eastward; tower of the furnaces, broad wall, gate of Ephraim, old gate, Fish Gate, tower of Hananeel, tower of Meah, Sheep Gate, prison gate. The Horse Gate is not named in the procession (it occurs only at Nehemiah 3:28). No excavated wall route is claimed. Whether the \"Ezra\" of 12:33 is Ezra the scribe of 12:36 is unresolved in the text.",
+      "evidence": "Stored KJV text, Neh 12:27–43, read in full.",
+      "id": "clm-neh-09-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "At that time men were appointed over the chambers for the treasures, for the offerings, for the firstfruits, and for the tithes, to gather into them out of the fields of the cities the portions of the law for the priests and Levites. The singers and the porters kept the ward of their God and the ward of the purification, according to the commandment of David and of Solomon his son. All Israel in the days of Zerubbabel, and in the days of Nehemiah, gave the portions of the singers and the porters, every day his portion. Temple store-chambers and fixed portions fit Persian-period temple economies; these specific appointments have no independent record.",
+      "evidence": "Stored KJV text, Neh 12:44–47, read in full.",
+      "id": "clm-neh-09-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "In the days of Joiakim the priests, the chief of the fathers, are recorded house by house: of Seraiah, Meraiah; of Jeremiah, Hananiah; of Ezra, Meshullam; of Amariah, Jehohanan; of Melicu, Jonathan; of Shebaniah, Joseph; of Harim, Adna; of Meraioth, Helkai; of Iddo, Zechariah; of Ginnethon, Meshullam; of Abijah, Zichri; of Miniamin, of Moadiah, Piltai; of Bilgah, Shammua; of Shemaiah, Jehonathan; of Joiarib, Mattenai; of Jedaiah, Uzzi; of Sallai, Kallai; of Amok, Eber; of Hilkiah, Hashabiah; of Jedaiah, Nethaneel. The list is the text's own register of the priestly chiefs in the days of Joiakim; the \"Ezra\" of 12:13 is recorded as a priestly house-head and is not identified here with Ezra the scribe.",
+      "evidence": "Stored KJV text, Neh 12:12–21, read in full.",
+      "id": "clm-neh-09-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The chief of the Levites were Hashabiah, Sherebiah, and Jeshua the son of Kadmiel, with their brethren over against them, to praise and to give thanks, according to the commandment of David the man of God, ward over against ward. Mattaniah, and Bakbukiah, Obadiah, Meshullam, Talmon, Akkub, were porters keeping the ward at the thresholds of the gates. \"These were in the days of Joiakim the son of Jeshua, the son of Jozadak, and in the days of Nehemiah the governor, and of Ezra the priest, the scribe.\" The dating note is the text's own; what it implies for the chronology of Ezra's arrival against Nehemiah's governorship — the thirteen-year gap — is a problem carried forward and is not settled here.",
+      "evidence": "Stored KJV text, Neh 12:24–26, read in full.",
+      "id": "clm-neh-09-012"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Nehemiah",
+      "bookId": "nehemiah",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 5,
+      "id": "conn-neh-09-001",
+      "note": "The city was large and great, but the people were few therein and the houses were not built, and Nehemiah resolves to gather the people by genealogy. The lot of chapter 11 executes that plan: one of ten is brought by lot to dwell in Jerusalem the holy city, and the volunteers who offer themselves are blessed.",
+      "startChapter": 7,
+      "startVerse": 4,
+      "type": "direct-account"
+    },
+    {
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 34,
+      "id": "conn-neh-09-002",
+      "note": "Targets 1 Chronicles 9:1–34, the parallel list of the dwellers at Jerusalem by group — priests, Levites, porters, and the chief of the fathers. The two lists share the same shape, but the names and numbers differ, and neither is used to correct the other.",
+      "startChapter": 9,
+      "startVerse": 1,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Joshua",
+      "bookId": "joshua",
+      "confidence": "probable",
+      "endChapter": 18,
+      "endVerse": 28,
+      "id": "conn-neh-09-003",
+      "note": "Targets Joshua 15:21–62 (the cities of Judah) and Joshua 18:21–28 (the cities of Benjamin). The village lists of Nehemiah 11:25–36 overlap this geography — Kirjatharba, Beersheba, Lachish, Azekah, Michmash, Bethel, Ramah, Lod, and Ono among them. Whether the Nehemiah list is a Persian-period record, an inherited list, or a mixture is debated.",
+      "startChapter": 15,
+      "startVerse": 21,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 58,
+      "id": "conn-neh-09-004",
+      "note": "Targets Ezra 2:42–58 (the porters, the Nethinims, and the children of Solomon's servants) and Nehemiah 7:45–60 (the same groups in the census). The Nethinims dwell in Ophel under Ziha and Gispa (11:21), and the porters keep the ward at the thresholds of the gates (12:25): continuity of temple-service office, not proof of identical individuals.",
+      "startChapter": 2,
+      "startVerse": 42,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Nehemiah",
+      "bookId": "nehemiah",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 60,
+      "id": "conn-neh-09-005",
+      "note": "Targets Ezra 2:42–58 (the porters, the Nethinims, and the children of Solomon's servants) and Nehemiah 7:45–60 (the same groups in the census). The Nethinims dwell in Ophel under Ziha and Gispa (11:21), and the porters keep the ward at the thresholds of the gates (12:25): continuity of temple-service office, not proof of identical individuals.",
+      "startChapter": 7,
+      "startVerse": 45,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 42,
+      "id": "conn-neh-09-006",
+      "note": "Targets Ezra 2:1–2 (the return with Zerubbabel and Jeshua) and Ezra 2:36–42 (the priests, Levites, singers, and porters of the return). Nehemiah 12:1–9 lists the priests and Levites who came up with Zerubbabel and Jeshua, chief in the days of Jeshua; the lists differ in detail and are not harmonised.",
+      "startChapter": 2,
+      "startVerse": 1,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 2,
+      "id": "conn-neh-09-007",
+      "note": "Targets Ezra 3:2 (Jeshua son of Jozadak with Zerubbabel), Haggai 1:1 (Joshua the son of Josedech, the high priest), and Zechariah 3:1 (Joshua the high priest). The same founding high priest stands at the head of the line Nehemiah 12:10–11 extends to Jaddua; the extension is Nehemiah 12 only.",
+      "startChapter": 3,
+      "startVerse": 2,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Haggai",
+      "bookId": "haggai",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 1,
+      "id": "conn-neh-09-008",
+      "note": "Targets Ezra 3:2 (Jeshua son of Jozadak with Zerubbabel), Haggai 1:1 (Joshua the son of Josedech, the high priest), and Zechariah 3:1 (Joshua the high priest). The same founding high priest stands at the head of the line Nehemiah 12:10–11 extends to Jaddua; the extension is Nehemiah 12 only.",
+      "startChapter": 1,
+      "startVerse": 1,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Zechariah",
+      "bookId": "zechariah",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 1,
+      "id": "conn-neh-09-009",
+      "note": "Targets Ezra 3:2 (Jeshua son of Jozadak with Zerubbabel), Haggai 1:1 (Joshua the son of Josedech, the high priest), and Zechariah 3:1 (Joshua the high priest). The same founding high priest stands at the head of the line Nehemiah 12:10–11 extends to Jaddua; the extension is Nehemiah 12 only.",
+      "startChapter": 3,
+      "startVerse": 1,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 22,
+      "id": "conn-neh-09-010",
+      "note": "Targets Ezra 3:10–13 (the foundation laid with trumpets, cymbals, and praise) and Ezra 6:16–22 (the temple dedicated with joy and sacrifice). The dedication ceremonies share music, praise, and sacrifice with the dedication of the wall; the occasions and the structures differ.",
+      "startChapter": 3,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "confidence": "probable",
+      "endChapter": 26,
+      "endVerse": 32,
+      "id": "conn-neh-09-011",
+      "note": "Targets 1 Chronicles 23–26 (the Davidic organisation of Levites, singers, and porters), 2 Chronicles 5:11–14 (the temple dedication with music), and Nehemiah 10:32–39 (the covenant ordinances for temple support). The text appeals to the commandment of David and of Solomon his son for the Levite, singer, and porter order and for the daily portions; thematic and institutional background, not proof the same personnel served.",
+      "startChapter": 23,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 14,
+      "id": "conn-neh-09-012",
+      "note": "Targets 1 Chronicles 23–26 (the Davidic organisation of Levites, singers, and porters), 2 Chronicles 5:11–14 (the temple dedication with music), and Nehemiah 10:32–39 (the covenant ordinances for temple support). The text appeals to the commandment of David and of Solomon his son for the Levite, singer, and porter order and for the daily portions; thematic and institutional background, not proof the same personnel served.",
+      "startChapter": 5,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Nehemiah",
+      "bookId": "nehemiah",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 39,
+      "id": "conn-neh-09-013",
+      "note": "Targets 1 Chronicles 23–26 (the Davidic organisation of Levites, singers, and porters), 2 Chronicles 5:11–14 (the temple dedication with music), and Nehemiah 10:32–39 (the covenant ordinances for temple support). The text appeals to the commandment of David and of Solomon his son for the Levite, singer, and porter order and for the daily portions; thematic and institutional background, not proof the same personnel served.",
+      "startChapter": 10,
+      "startVerse": 32,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "type": "unknown",
+    "label": "Undated Nehemiah narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "era": "nehemiah",
+  "fullRange": {
+    "book": "Nehemiah",
+    "bookId": "nehemiah",
+    "startChapter": 11,
+    "startVerse": 1,
+    "endChapter": 12,
+    "endVerse": 47
+  },
+  "id": "category-nehemiah-repopulating-jerusalem-and-dedicating-the-wall",
+  "locations": [],
+  "primaryScripture": {
+    "book": "Nehemiah",
+    "bookId": "nehemiah",
+    "startChapter": 11,
+    "startVerse": 1,
+    "endChapter": 12,
+    "endVerse": 47
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-05",
+    "notes": "Category N09 (narrativeOrder 157) built from the accepted dossier 09_repopulating_jerusalem_and_dedicating_the_wall.md (post-Step-5 + Dev 1 preverify fixes). 12 claims (8 established / 3 probable / 1 debated), 13 connection objects from 8 §11 rows, coverage Nehemiah 11:1–12:47 (83 verses). Sources[] 4, in §12 order; newly cited by this category: 1 (Encyclopaedia Iranica Judeo-Persian Communities II). Second-reader items applied at Step 5: D-N09-1 (porters ranges corrected to Ezra 2:42–58 / Nehemiah 7:45–60 in the NCO-09-004 target and note), D-N09-2 (the 'most historians' assertion dropped from §8). Excluded from sources[] (needs-checking in this dossier): NNN-S09-04, NNN-S09-05, NNN-S09-06, NNN-S09-07 (S09-04/05 cited in §9; S09-07 in the appendix, key stripped; S09-06 cited in neither §9 nor the appendix). Excluded from sources[] (internal Gnosis rows, no registry entry): NNN-S09-10 (cited in neither §9 nor the appendix). Excluded from sources[] (prose-only, cited in neither §9 nor an appendix footnote): NNN-S09-08, NNN-S09-11. Connections derived from §11 by the fixed §11-driven builder (build_conns_from_s11.py). No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-nehemiah-masoretic-text",
+    "source-posen-elephantine-petition",
+    "source-iranica-judeo-persian-communities-ii",
+    "source-mechon-mamre-ezra-masoretic-text"
+  ],
+  "status": "in-review",
+  "title": "Repopulating Jerusalem and Dedicating the Wall",
+  "topics": [],
+  "orphan": true
+}
