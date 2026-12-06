@@ -1,0 +1,327 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "Nehemiah gathers the nobles, the rulers, and the people to be reckoned by genealogy and finds a register of those \"which came up at the first\": \"And my God put into mine heart to gather together the nobles, and the rulers, and the people, that they might be reckoned by genealogy. And I found a register of the genealogy of them which came up at the first, and found written therein,\" The list that follows is presented as a found document about the first return, not a fresh count of Nehemiah's contemporaries.",
+      "evidence": "Stored KJV text, Neh 7:5, read in full.",
+      "id": "clm-neh-06-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "The returnees are \"the children of the province, that went up out of the captivity, of those that had been carried away, whom Nebuchadnezzar the king of Babylon had carried away, and came again to Jerusalem and to Judah, every one unto his city,\" and they came with twelve named leaders headed by Zerubbabel and Jeshua: Zerubbabel, Jeshua, Nehemiah, Azariah, Raamiah, Nahamani, Mordecai, Bilshan, Mispereth, Bigvai, Nehum, Baanah. Ezra 2:2 names eleven leaders; Seraiah, Reelaiah, Mizpar, and Rehum appear as Azariah, Raamiah, Mispereth, and Nehum, and Nahamani is added in Nehemiah.",
+      "evidence": "Stored KJV text, Neh 7:6–7, read in full; Ezra 2:2 read in full.",
+      "id": "clm-neh-06-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "The lay families and towns number 25,406 in total (added from the stored text: Parosh 2,172; Shephatiah 372; Arah 652; Pahathmoab 2,818; Elam 1,254; Zattu 845; Zaccai 760; Binnui 648; Bebai 628; Azgad 2,322; Adonikam 667; Bigvai 2,067; Adin 655; Ater of Hezekiah 98; Hashum 328; Bezai 324; Hariph 112; Gibeon 95; Bethlehem and Netophah 188; Anathoth 128; Bethazmaveth 42; Kirjathjearim, Chephirah, and Beeroth 743; Ramah and Gaba 621; Michmas 122; Bethel and Ai 123; the other Nebo 52; the other Elam 1,254; Harim 320; Jericho 345; Lod, Hadid, and Ono 721; Senaah 3,930). Ezra 2:3–35 gives 24,144. Fifteen entries differ numerically from Ezra; Magbish (Ezra 2:30, 156) is absent from Nehemiah altogether.",
+      "evidence": "Stored KJV text, Neh 7:8–38, read in full; arithmetic re-derived in this build with a word-number parser; Ezra 2:3–35 read in full; roster table cross-checked.",
+      "id": "clm-neh-06-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "The priests number 4,289 (Jedaiah 973; Immer 1,052; Pashur 1,247; Harim 1,017), identical to Ezra 2:36–39; the Levites number 74, identical to Ezra 2:40; the singers, the children of Asaph, number 148 (Ezra 2:41 gives 128); the porters number 138 (Ezra 2:42 gives 139). The priestly figures agree exactly; the singers and porters differ by +20 and −1.",
+      "evidence": "Stored KJV text, Neh 7:39–45, read in full; Ezra 2:36–42 read in full.",
+      "id": "clm-neh-06-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "The Nethinims and the children of Solomon's servants together number 392, as in Ezra 2:58: \"All the Nethinims, and the children of Solomon's servants, were three hundred ninety and two.\" The total agrees; individual family-name spellings differ (Hasupha/Hashupha, Siaha/Sia, Paseah/Phaseah, Peruda/Perida, Ami/Amon, and others).",
+      "evidence": "Stored KJV text, Neh 7:46–60, read in full; Ezra 2:43–58 read in full.",
+      "id": "clm-neh-06-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "Those unable to prove descent — the children of Delaiah, Tobiah, and Nekoda, 642 — went up from Telmelah, Telharesha, Cherub, Addon, and Immer but \"could not shew their father's house, nor their seed, whether they were of Israel.\" Of the priests, the children of Habaiah, Koz, and Barzillai — Barzillai having taken a daughter of Barzillai the Gileadite to wife and been called after their name — sought their register, but it was not found, \"therefore were they, as polluted, put from the priesthood.\" The Tirshatha said they should not eat of the most holy things \"till there stood up a priest with Urim and Thummim.\" Ezra 2:59–63 parallels it with 652 for the lay group. The Tirshatha is the governor's Persian title, identified with Nehemiah in 8:9.",
+      "evidence": "Stored KJV text, Neh 7:61–65, read in full; Ezra 2:59–63 read in full; Tirshatha title per the Tirshatha article.",
+      "id": "clm-neh-06-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The whole congregation together was forty and two thousand three hundred and threescore\" (42,360), \"Beside their manservants and their maidservants, of whom there were seven thousand three hundred thirty and seven: and they had two hundred forty and five singing men and singing women.\" The listed figures (31,089: lay 25,406; priests 4,289; Levites/singers/porters 360; Nethinims and Solomon's servants 392; unproven lay 642) fall 11,271 short of the stated total. Both lists state 42,360 and 7,337; Ezra 2:65 gives 200 singers against Nehemiah's 245. The gap is a textual fact; every explanation of it is [D].",
+      "evidence": "Stored KJV text, Neh 7:66–67, read in full; arithmetic re-derived in this build; Ezra 2:64–65 read in full; roster table cross-checked.",
+      "id": "clm-neh-06-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Their horses, seven hundred thirty and six: their mules, two hundred forty and five: Their camels, four hundred thirty and five: six thousand seven hundred and twenty asses\" — 736 horses, 245 mules, 435 camels, 6,720 asses, identical to Ezra 2:66–67. Exact agreement across both lists.",
+      "evidence": "Stored KJV text, Neh 7:68–69, read in full; Ezra 2:66–67 read in full.",
+      "id": "clm-neh-06-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "The contributions total 41,000 drams of gold, 4,200 pound of silver, 597 priests' garments, and 50 basons: the Tirshatha 1,000 drams of gold, 50 basons, 530 priests' garments (no silver); some of the chief of the fathers 20,000 drams of gold and 2,200 pound of silver; the rest of the people 20,000 drams of gold, 2,000 pound of silver, and 67 priests' garments. Ezra 2:69 must not be substituted (61,000 drams of gold, 5,000 pound of silver, 100 priests' garments, one gift). The alternative reading of 7:70 (30 garments and 500 minas of silver where the KJV has 530 garments and no silver) is a textual variant [D], recorded and not adopted; the KJV figures govern.",
+      "evidence": "Stored KJV text, Neh 7:70–72, read in full; arithmetic re-derived in this build; Ezra 2:69 read in full; variant per the Bible Gateway comparison.",
+      "id": "clm-neh-06-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"So the priests, and the Levites, and the porters, and the singers, and some of the people, and the Nethinims, and all Israel, dwelt in their cities; and when the seventh month came, the children of Israel were in their cities.\" Ezra 2:70 gives the same settlement notice without the seventh-month clause. The seventh month sets up the law-reading of Nehemiah 8:1–2.",
+      "evidence": "Stored KJV text, Neh 7:73, read in full; Ezra 2:70 read in full.",
+      "id": "clm-neh-06-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "The Ezra 2 // Nehemiah 7 differences are textual, not evidence of two different returns. Both lists introduce the same first return (Ezra 2:1–2; Neh 7:6–7) and agree on the grand total (42,360); the differences are in copied entries. Whether by scribal slips, different scopes, or later composition is contested [D]. No single explanation is presented as settled.",
+      "evidence": "Stored KJV text, Neh 7:5–73 and Ezra 2:1–70, read in full; Segal and Finkelstein positions as surveyed in the research for this chapter.",
+      "id": "clm-neh-06-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "Finkelstein's argument that the list's towns fit a late Hellenistic (Hasmonaean) context, and Segal's text-critical reconstruction of a common original, are debated positions, not conclusions. Finkelstein's article was read in full for pages 1–4 only (pages 5–10 not read); Segal's article was inspected at abstract/listing level only (full article not read, paywalled). Other research disputes reductive Persian-period demographic models [D]. Both positions are reported; neither is adopted.",
+      "evidence": "Finkelstein PEQ 140 (2008), pp. 1–4 read; Segal Textus 32 (2023), abstract/listing inspected.",
+      "id": "clm-neh-06-012"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 2,
+      "id": "conn-neh-06-001",
+      "note": "Targets Ezra 2:1–2, where the children of the province who went up out of the captivity are introduced, coming with Zerubbabel, Jeshua, Nehemiah, Seraiah, Reelaiah, Mordecai, Bilshan, Mizpar, Bigvai, Rehum, and Baanah. The same first return, the same leaders, with the name differences of the two lists: Seraiah, Reelaiah, Mizpar, and Rehum appear as Azariah, Raamiah, Mispereth, and Nehum, and Nahamani is added in Nehemiah.",
+      "startChapter": 2,
+      "startVerse": 1,
+      "type": "direct-account"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 35,
+      "id": "conn-neh-06-002",
+      "note": "Targets Ezra 2:3–35, the lay families and towns of the Ezra list, 24,144 in all against Nehemiah's 25,406. Fifteen entries differ numerically, Magbish is absent from Nehemiah, and the two lists agree on the rest. The comparison is entry by entry from the stored texts; the differences are in copied entries, not evidence of two returns.",
+      "startChapter": 2,
+      "startVerse": 3,
+      "type": "direct-account"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 42,
+      "id": "conn-neh-06-003",
+      "note": "Targets Ezra 2:36–42 (priests 4,289, Levites 74, singers 128, porters 139). The priestly figures agree exactly and the Levites agree; the singers and porters differ by +20 and −1.",
+      "startChapter": 2,
+      "startVerse": 36,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Numbers",
+      "bookId": "numbers",
+      "confidence": "probable",
+      "endChapter": 18,
+      "endVerse": 32,
+      "id": "conn-neh-06-004",
+      "note": "Targets Numbers 18 (the priests' and Levites' service and portions).",
+      "startChapter": 18,
+      "startVerse": 1,
+      "type": "historical-setting"
+    },
+    {
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "confidence": "probable",
+      "endChapter": 26,
+      "endVerse": 32,
+      "id": "conn-neh-06-005",
+      "note": "Targets 1 Chronicles 23–26 (the divisions of the Levites, singers, and porters). The Chronicles material is thematic background to the offices, not proof of the same officeholders.",
+      "startChapter": 23,
+      "startVerse": 1,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 58,
+      "id": "conn-neh-06-006",
+      "note": "Targets Ezra 2:43–58 (the Nethinims and the children of Solomon's servants, 392 in all). The total of 392 agrees in both lists; the family-name spellings differ entry by entry.",
+      "startChapter": 2,
+      "startVerse": 43,
+      "type": "historical-setting"
+    },
+    {
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 2,
+      "id": "conn-neh-06-007",
+      "note": "Targets 1 Chronicles 9:2 (the first inhabitants in their possessions, the priests, the Levites, and the Nethinims). The total of 392 agrees in both lists; the family-name spellings differ entry by entry. 1 Chronicles 9 is thematic background only.",
+      "startChapter": 9,
+      "startVerse": 2,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 63,
+      "id": "conn-neh-06-008",
+      "note": "Targets Ezra 2:59–63 (the same unproven priests — Habaiah, Koz, and Barzillai — put from the priesthood, with the same Tirshatha ruling). The ruling defers the case till a priest stands with Urim and Thummim; the chapter never records the answer.",
+      "startChapter": 2,
+      "startVerse": 59,
+      "type": "direct-account"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 28,
+      "endVerse": 30,
+      "id": "conn-neh-06-009",
+      "note": "Targets Exodus 28:30 (the Urim and Thummim as the priestly means of decision). The ruling defers the case till a priest stands with Urim and Thummim; the chapter never records the answer.",
+      "startChapter": 28,
+      "startVerse": 30,
+      "type": "direct-account"
+    },
+    {
+      "book": "Numbers",
+      "bookId": "numbers",
+      "confidence": "probable",
+      "endChapter": 27,
+      "endVerse": 21,
+      "id": "conn-neh-06-010",
+      "note": "Targets Numbers 27:21 (the Urim and Thummim as the priestly means of decision). The ruling defers the case till a priest stands with Urim and Thummim; the chapter never records the answer.",
+      "startChapter": 27,
+      "startVerse": 21,
+      "type": "direct-account"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 65,
+      "id": "conn-neh-06-011",
+      "note": "Targets Ezra 2:64–65, where the whole congregation together is forty and two thousand three hundred and threescore, beside 7,337 servants, with 200 singing men and singing women. Both lists state the same grand total and the same servants; the singers differ, 200 against Nehemiah's 245.",
+      "startChapter": 2,
+      "startVerse": 64,
+      "type": "direct-account"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 67,
+      "id": "conn-neh-06-012",
+      "note": "Targets Ezra 2:66–67: 736 horses, 245 mules, 435 camels, 6,720 asses. The animal figures agree exactly across both lists, figure for figure.",
+      "startChapter": 2,
+      "startVerse": 66,
+      "type": "direct-account"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 69,
+      "id": "conn-neh-06-013",
+      "note": "Targets Ezra 2:68–69 (one gift: 61,000 drams of gold, 5,000 pound of silver, 100 priests' garments). Nehemiah's account itemises three gifts with different figures — 41,000 drams of gold, 4,200 pound of silver, 597 priests' garments, 50 basons — and the two accounts must not be merged.",
+      "startChapter": 2,
+      "startVerse": 68,
+      "type": "historical-setting"
+    },
+    {
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "confidence": "probable",
+      "endChapter": 29,
+      "endVerse": 9,
+      "id": "conn-neh-06-014",
+      "note": "Targets 1 Chronicles 29:6–9 (the chief of the fathers and the princes giving willingly for the service of the house of God). Nehemiah's account itemises three gifts with different figures — 41,000 drams of gold, 4,200 pound of silver, 597 priests' garments, 50 basons — and the two accounts must not be merged. 1 Chronicles 29 is thematic freewill-giving background.",
+      "startChapter": 29,
+      "startVerse": 6,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 70,
+      "id": "conn-neh-06-015",
+      "note": "Targets Ezra 2:70 (the same settlement notice, without the seventh-month clause). The settlement notice closes the register and opens the seventh month; the thinly peopled city of 7:4 is answered by the casting of lots in chapter 11.",
+      "startChapter": 2,
+      "startVerse": 70,
+      "type": "direct-account"
+    },
+    {
+      "book": "Nehemiah",
+      "bookId": "nehemiah",
+      "confidence": "probable",
+      "endChapter": 11,
+      "endVerse": 3,
+      "id": "conn-neh-06-016",
+      "note": "Targets Nehemiah 8:1–2 (the people gather in the seventh month and ask Ezra to bring the book of the law) and Nehemiah 11:1–3 (the later repopulation of Jerusalem by lot). The settlement notice closes the register and opens the seventh month; the thinly peopled city of 7:4 is answered by the casting of lots in chapter 11.",
+      "startChapter": 8,
+      "startVerse": 1,
+      "type": "direct-account"
+    },
+    {
+      "book": "Nehemiah",
+      "bookId": "nehemiah",
+      "confidence": "probable",
+      "endChapter": 11,
+      "endVerse": 2,
+      "id": "conn-neh-06-017",
+      "note": "Targets Nehemiah 11:1–2, where the rulers dwell at Jerusalem and the rest of the people cast lots to bring one of ten to dwell in the holy city. The problem of the large city with few people, stated at 7:4, is addressed by the lot in chapter 11.",
+      "startChapter": 11,
+      "startVerse": 1,
+      "type": "direct-account"
+    }
+  ],
+  "date": {
+    "type": "unknown",
+    "label": "Undated Nehemiah narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "era": "nehemiah",
+  "fullRange": {
+    "book": "Nehemiah",
+    "bookId": "nehemiah",
+    "startChapter": 7,
+    "startVerse": 5,
+    "endChapter": 7,
+    "endVerse": 73
+  },
+  "id": "category-nehemiah-the-census-of-the-returnees",
+  "locations": [],
+  "primaryScripture": {
+    "book": "Nehemiah",
+    "bookId": "nehemiah",
+    "startChapter": 7,
+    "startVerse": 5,
+    "endChapter": 7,
+    "endVerse": 73
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-05",
+    "notes": "Category N06 (narrativeOrder 154) built from the accepted dossier 06_the_census_of_the_returnees.md (post-Step-5, Dev 1 preverify fixes applied by Dev 2 and re-verified READY). 12 claims (10 established / 2 debated), 17 connection objects from 10 §11 rows, coverage Nehemiah 7:5–73 (69 verses). Sources[] 4, in §12 order; newly cited by this category: 2 (Finkelstein Archaeology and the List of Returnees, mybiblehistory Ezra 2 roster). No second-reader items for this dossier at Step 5. Pre-build fixes (Dev 1 N04–N06 preverify, applied by Dev 2): Fix 3 (four appendix 'dossier' lines reworded). Excluded from sources[] (needs-checking in this dossier): NNN-S06-09 (BibleTraining Tirshatha), NNN-S06-10 (Segal Reconstructing the List of Returnees), NNN-S06-11 (Harvard Old Readings in 1 Esdras), NNN-S06-12 (Bible Gateway), NNN-S06-13 (popular summaries) — appendix footnote keys stripped where used, sentences kept. Excluded from sources[] (internal Gnosis rows, no registry entry): NNN-S06-03 (Gnosis Ezra research dossier; appendix footnote key stripped), NNN-S06-04 (Gnosis Ezra dossiers). Excluded from sources[] (prose-only, cited in neither §9 nor an appendix footnote): NNN-S06-07 (Elephantine petition), NNN-S06-08 (Iranica Judeo-Persian Communities II). No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-nehemiah-masoretic-text",
+    "source-mechon-mamre-ezra-masoretic-text",
+    "source-finkelstein-archaeology-list-of-returnees",
+    "source-mybiblehistory-ezra-2-roster"
+  ],
+  "status": "in-review",
+  "title": "The Census of the Returnees",
+  "topics": [],
+  "orphan": true
+}
