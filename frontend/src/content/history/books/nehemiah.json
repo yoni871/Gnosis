@@ -1,0 +1,68 @@
+{
+  "entries": [
+    {
+      "bookNote": "Nehemiah 1–2 examines Nehemiah's Prayer and the King's Commission as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-nehemiah-nehemiahs-prayer-and-the-kings-commission",
+      "kind": "category",
+      "narrativeOrder": 149
+    },
+    {
+      "bookNote": "Nehemiah 2–3 examines The Night Survey and the Builders of the Wall as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-nehemiah-the-night-survey-and-the-builders-of-the-wall",
+      "kind": "category",
+      "narrativeOrder": 150
+    },
+    {
+      "bookNote": "Nehemiah 4 examines Opposition to the Rebuilding as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-nehemiah-opposition-to-the-rebuilding",
+      "kind": "category",
+      "narrativeOrder": 151
+    },
+    {
+      "bookNote": "Nehemiah 5 examines The Outcry of the Poor as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-nehemiah-the-outcry-of-the-poor",
+      "kind": "category",
+      "narrativeOrder": 152
+    },
+    {
+      "bookNote": "Nehemiah 6–7 examines Plots Against Nehemiah and the Wall Completed as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-nehemiah-plots-against-nehemiah-and-the-wall-completed",
+      "kind": "category",
+      "narrativeOrder": 153
+    },
+    {
+      "bookNote": "Nehemiah 7 examines The Census of the Returnees as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-nehemiah-the-census-of-the-returnees",
+      "kind": "category",
+      "narrativeOrder": 154
+    },
+    {
+      "bookNote": "Nehemiah 8 examines Ezra Reads the Law as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-nehemiah-ezra-reads-the-law",
+      "kind": "category",
+      "narrativeOrder": 155
+    },
+    {
+      "bookNote": "Nehemiah 9–10 examines Confession and the Covenant as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-nehemiah-confession-and-the-covenant",
+      "kind": "category",
+      "narrativeOrder": 156
+    },
+    {
+      "bookNote": "Nehemiah 11–12 examines Repopulating Jerusalem and Dedicating the Wall as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-nehemiah-repopulating-jerusalem-and-dedicating-the-wall",
+      "kind": "category",
+      "narrativeOrder": 157
+    },
+    {
+      "bookNote": "Nehemiah 13 examines Nehemiah's Second Term and Final Reforms as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-nehemiah-nehemiahs-second-term-and-final-reforms",
+      "kind": "category",
+      "narrativeOrder": 158
+    }
+  ],
+  "id": "nehemiah",
+  "introduction": "Nehemiah records Nehemiah's prayer and the king's commission, and the night survey and the builders of the wall; opposition to the rebuilding, and the outcry of the poor; plots against Nehemiah and the wall completed, and the census of the returnees; Ezra reads the law, and confession and the covenant; repopulating Jerusalem and dedicating the wall, and Nehemiah's second term and final reforms. These ten studies follow the book's major historical incidents; they do not claim ten independently dated historical events. Archaeology, historical reconstruction, and later interpretation are distinguished from biblical testimony.",
+  "testament": "OT",
+  "title": "Nehemiah"
+}
