@@ -106,7 +106,7 @@
       "endChapter": 2,
       "endVerse": 42,
       "id": "conn-neh-06-003",
-      "note": "Targets Ezra 2:36–42 (priests 4,289, Levites 74, singers 128, porters 139). The priestly figures agree exactly and the Levites agree; the singers and porters differ by +20 and −1.",
+      "note": "Targets Ezra 2:36–42 (priests 4,289, Levites 74, singers 128, porters 139), Numbers 18 (the priests' and Levites' service and portions), and 1 Chronicles 23–26 (the divisions of the Levites, singers, and porters). The priestly figures agree exactly and the Levites agree; the singers and porters differ by +20 and −1. The Chronicles material is thematic background to the offices, not proof of the same officeholders.",
       "startChapter": 2,
       "startVerse": 36,
       "type": "historical-setting"
@@ -118,7 +118,7 @@
       "endChapter": 18,
       "endVerse": 32,
       "id": "conn-neh-06-004",
-      "note": "Targets Numbers 18 (the priests' and Levites' service and portions).",
+      "note": "Targets Ezra 2:36–42 (priests 4,289, Levites 74, singers 128, porters 139), Numbers 18 (the priests' and Levites' service and portions), and 1 Chronicles 23–26 (the divisions of the Levites, singers, and porters). The priestly figures agree exactly and the Levites agree; the singers and porters differ by +20 and −1. The Chronicles material is thematic background to the offices, not proof of the same officeholders.",
       "startChapter": 18,
       "startVerse": 1,
       "type": "historical-setting"
@@ -130,7 +130,7 @@
       "endChapter": 26,
       "endVerse": 32,
       "id": "conn-neh-06-005",
-      "note": "Targets 1 Chronicles 23–26 (the divisions of the Levites, singers, and porters). The Chronicles material is thematic background to the offices, not proof of the same officeholders.",
+      "note": "Targets Ezra 2:36–42 (priests 4,289, Levites 74, singers 128, porters 139), Numbers 18 (the priests' and Levites' service and portions), and 1 Chronicles 23–26 (the divisions of the Levites, singers, and porters). The priestly figures agree exactly and the Levites agree; the singers and porters differ by +20 and −1. The Chronicles material is thematic background to the offices, not proof of the same officeholders.",
       "startChapter": 23,
       "startVerse": 1,
       "type": "historical-setting"
@@ -142,7 +142,7 @@
       "endChapter": 2,
       "endVerse": 58,
       "id": "conn-neh-06-006",
-      "note": "Targets Ezra 2:43–58 (the Nethinims and the children of Solomon's servants, 392 in all). The total of 392 agrees in both lists; the family-name spellings differ entry by entry.",
+      "note": "Targets Ezra 2:43–58 (the Nethinims and the children of Solomon's servants, 392 in all) and 1 Chronicles 9:2 (the first inhabitants in their possessions, the priests, the Levites, and the Nethinims). The total of 392 agrees in both lists; the family-name spellings differ entry by entry. 1 Chronicles 9 is thematic background only.",
       "startChapter": 2,
       "startVerse": 43,
       "type": "historical-setting"
@@ -154,7 +154,7 @@
       "endChapter": 9,
       "endVerse": 2,
       "id": "conn-neh-06-007",
-      "note": "Targets 1 Chronicles 9:2 (the first inhabitants in their possessions, the priests, the Levites, and the Nethinims). The total of 392 agrees in both lists; the family-name spellings differ entry by entry. 1 Chronicles 9 is thematic background only.",
+      "note": "Targets Ezra 2:43–58 (the Nethinims and the children of Solomon's servants, 392 in all) and 1 Chronicles 9:2 (the first inhabitants in their possessions, the priests, the Levites, and the Nethinims). The total of 392 agrees in both lists; the family-name spellings differ entry by entry. 1 Chronicles 9 is thematic background only.",
       "startChapter": 9,
       "startVerse": 2,
       "type": "historical-setting"
@@ -166,7 +166,7 @@
       "endChapter": 2,
       "endVerse": 63,
       "id": "conn-neh-06-008",
-      "note": "Targets Ezra 2:59–63 (the same unproven priests — Habaiah, Koz, and Barzillai — put from the priesthood, with the same Tirshatha ruling). The ruling defers the case till a priest stands with Urim and Thummim; the chapter never records the answer.",
+      "note": "Targets Ezra 2:59–63 (the same unproven priests — Habaiah, Koz, and Barzillai — put from the priesthood, with the same Tirshatha ruling) and Exodus 28:30 and Numbers 27:21 (the Urim and Thummim as the priestly means of decision). The ruling defers the case till a priest stands with Urim and Thummim; the chapter never records the answer.",
       "startChapter": 2,
       "startVerse": 59,
       "type": "direct-account"
@@ -178,7 +178,7 @@
       "endChapter": 28,
       "endVerse": 30,
       "id": "conn-neh-06-009",
-      "note": "Targets Exodus 28:30 (the Urim and Thummim as the priestly means of decision). The ruling defers the case till a priest stands with Urim and Thummim; the chapter never records the answer.",
+      "note": "Targets Ezra 2:59–63 (the same unproven priests — Habaiah, Koz, and Barzillai — put from the priesthood, with the same Tirshatha ruling) and Exodus 28:30 and Numbers 27:21 (the Urim and Thummim as the priestly means of decision). The ruling defers the case till a priest stands with Urim and Thummim; the chapter never records the answer.",
       "startChapter": 28,
       "startVerse": 30,
       "type": "direct-account"
@@ -190,7 +190,7 @@
       "endChapter": 27,
       "endVerse": 21,
       "id": "conn-neh-06-010",
-      "note": "Targets Numbers 27:21 (the Urim and Thummim as the priestly means of decision). The ruling defers the case till a priest stands with Urim and Thummim; the chapter never records the answer.",
+      "note": "Targets Ezra 2:59–63 (the same unproven priests — Habaiah, Koz, and Barzillai — put from the priesthood, with the same Tirshatha ruling) and Exodus 28:30 and Numbers 27:21 (the Urim and Thummim as the priestly means of decision). The ruling defers the case till a priest stands with Urim and Thummim; the chapter never records the answer.",
       "startChapter": 27,
       "startVerse": 21,
       "type": "direct-account"
@@ -226,7 +226,7 @@
       "endChapter": 2,
       "endVerse": 69,
       "id": "conn-neh-06-013",
-      "note": "Targets Ezra 2:68–69 (one gift: 61,000 drams of gold, 5,000 pound of silver, 100 priests' garments). Nehemiah's account itemises three gifts with different figures — 41,000 drams of gold, 4,200 pound of silver, 597 priests' garments, 50 basons — and the two accounts must not be merged.",
+      "note": "Targets Ezra 2:68–69 (one gift: 61,000 drams of gold, 5,000 pound of silver, 100 priests' garments) and 1 Chronicles 29:6–9 (the chief of the fathers and the princes giving willingly for the service of the house of God). Nehemiah's account itemises three gifts with different figures — 41,000 drams of gold, 4,200 pound of silver, 597 priests' garments, 50 basons — and the two accounts must not be merged. 1 Chronicles 29 is thematic freewill-giving background.",
       "startChapter": 2,
       "startVerse": 68,
       "type": "historical-setting"
@@ -238,7 +238,7 @@
       "endChapter": 29,
       "endVerse": 9,
       "id": "conn-neh-06-014",
-      "note": "Targets 1 Chronicles 29:6–9 (the chief of the fathers and the princes giving willingly for the service of the house of God). Nehemiah's account itemises three gifts with different figures — 41,000 drams of gold, 4,200 pound of silver, 597 priests' garments, 50 basons — and the two accounts must not be merged. 1 Chronicles 29 is thematic freewill-giving background.",
+      "note": "Targets Ezra 2:68–69 (one gift: 61,000 drams of gold, 5,000 pound of silver, 100 priests' garments) and 1 Chronicles 29:6–9 (the chief of the fathers and the princes giving willingly for the service of the house of God). Nehemiah's account itemises three gifts with different figures — 41,000 drams of gold, 4,200 pound of silver, 597 priests' garments, 50 basons — and the two accounts must not be merged. 1 Chronicles 29 is thematic freewill-giving background.",
       "startChapter": 29,
       "startVerse": 6,
       "type": "historical-setting"
@@ -250,7 +250,7 @@
       "endChapter": 2,
       "endVerse": 70,
       "id": "conn-neh-06-015",
-      "note": "Targets Ezra 2:70 (the same settlement notice, without the seventh-month clause). The settlement notice closes the register and opens the seventh month; the thinly peopled city of 7:4 is answered by the casting of lots in chapter 11.",
+      "note": "Targets Ezra 2:70 (the same settlement notice, without the seventh-month clause), Nehemiah 8:1–2 (the people gather in the seventh month and ask Ezra to bring the book of the law), and Nehemiah 11:1–3 (the later repopulation of Jerusalem by lot). The settlement notice closes the register and opens the seventh month; the thinly peopled city of 7:4 is answered by the casting of lots in chapter 11.",
       "startChapter": 2,
       "startVerse": 70,
       "type": "direct-account"
@@ -262,7 +262,7 @@
       "endChapter": 11,
       "endVerse": 3,
       "id": "conn-neh-06-016",
-      "note": "Targets Nehemiah 8:1–2 (the people gather in the seventh month and ask Ezra to bring the book of the law) and Nehemiah 11:1–3 (the later repopulation of Jerusalem by lot). The settlement notice closes the register and opens the seventh month; the thinly peopled city of 7:4 is answered by the casting of lots in chapter 11.",
+      "note": "Targets Ezra 2:70 (the same settlement notice, without the seventh-month clause), Nehemiah 8:1–2 (the people gather in the seventh month and ask Ezra to bring the book of the law), and Nehemiah 11:1–3 (the later repopulation of Jerusalem by lot). The settlement notice closes the register and opens the seventh month; the thinly peopled city of 7:4 is answered by the casting of lots in chapter 11.",
       "startChapter": 8,
       "startVerse": 1,
       "type": "direct-account"
@@ -311,7 +311,7 @@
     "author": "Gnosis Biblical History",
     "checklistVersion": "1.0",
     "lastReviewed": "2026-12-05",
-    "notes": "Category N06 (narrativeOrder 154) built from the accepted dossier 06_the_census_of_the_returnees.md (post-Step-5, Dev 1 preverify fixes applied by Dev 2 and re-verified READY). 12 claims (10 established / 2 debated), 17 connection objects from 10 §11 rows, coverage Nehemiah 7:5–73 (69 verses). Sources[] 4, in §12 order; newly cited by this category: 2 (Finkelstein Archaeology and the List of Returnees, mybiblehistory Ezra 2 roster). No second-reader items for this dossier at Step 5. Pre-build fixes (Dev 1 N04–N06 preverify, applied by Dev 2): Fix 3 (four appendix 'dossier' lines reworded). Excluded from sources[] (needs-checking in this dossier): NNN-S06-09 (BibleTraining Tirshatha), NNN-S06-10 (Segal Reconstructing the List of Returnees), NNN-S06-11 (Harvard Old Readings in 1 Esdras), NNN-S06-12 (Bible Gateway), NNN-S06-13 (popular summaries) — appendix footnote keys stripped where used, sentences kept. Excluded from sources[] (internal Gnosis rows, no registry entry): NNN-S06-03 (Gnosis Ezra research dossier; appendix footnote key stripped), NNN-S06-04 (Gnosis Ezra dossiers). Excluded from sources[] (prose-only, cited in neither §9 nor an appendix footnote): NNN-S06-07 (Elephantine petition), NNN-S06-08 (Iranica Judeo-Persian Communities II). No editorialOverride.",
+    "notes": "Category N06 (narrativeOrder 154) built from the accepted dossier 06_the_census_of_the_returnees.md (post-Step-5, Dev 1 preverify fixes applied by Dev 2 and re-verified READY). 12 claims (10 established / 2 debated), 17 connection objects from 10 §11 rows, coverage Nehemiah 7:5–73 (69 verses). Sources[] 4, in §12 order; newly cited by this category: 2 (Finkelstein Archaeology and the List of Returnees, mybiblehistory Ezra 2 roster). No second-reader items for this dossier at Step 5. Pre-build fixes (Dev 1 N04–N06 preverify, applied by Dev 2): Fix 3 (four appendix 'dossier' lines reworded). Excluded from sources[] (needs-checking in this dossier): NNN-S06-09 (BibleTraining Tirshatha), NNN-S06-10 (Segal Reconstructing the List of Returnees), NNN-S06-11 (Harvard Old Readings in 1 Esdras), NNN-S06-12 (Bible Gateway), NNN-S06-13 (popular summaries) — appendix footnote keys stripped where used, sentences kept. Excluded from sources[] (internal Gnosis rows, no registry entry): NNN-S06-03 (Gnosis Ezra research dossier; appendix footnote key stripped), NNN-S06-04 (Gnosis Ezra dossiers). Excluded from sources[] (prose-only, cited in neither §9 nor an appendix footnote): NNN-S06-07 (Elephantine petition), NNN-S06-08 (Iranica Judeo-Persian Communities II). No editorialOverride. Connections rebuilt from the dossier §11 table (fix-forward on the PR #427 QA FAIL: notes verbatim from §11; ranges already §11-correct).",
     "reviewer": "Author-side preflight only; independent Muse QA pending"
   },
   "sources": [
