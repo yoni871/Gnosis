@@ -1,0 +1,68 @@
+{
+  "entries": [
+    {
+      "bookNote": "Esther 1 examines Vashti Deposed as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-esther-vashti-deposed",
+      "kind": "category",
+      "narrativeOrder": 159
+    },
+    {
+      "bookNote": "Esther 2 examines Esther Chosen Queen as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-esther-esther-chosen-queen",
+      "kind": "category",
+      "narrativeOrder": 160
+    },
+    {
+      "bookNote": "Esther 3 examines Haman's Decree Against the Jews as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-esther-hamans-decree-against-the-jews",
+      "kind": "category",
+      "narrativeOrder": 161
+    },
+    {
+      "bookNote": "Esther 4 examines Esther Resolves to Go to the King as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-esther-esther-resolves-to-go-to-the-king",
+      "kind": "category",
+      "narrativeOrder": 162
+    },
+    {
+      "bookNote": "Esther 5 examines The First Banquet and the Gallows as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-esther-the-first-banquet-and-the-gallows",
+      "kind": "category",
+      "narrativeOrder": 163
+    },
+    {
+      "bookNote": "Esther 6 examines Mordecai Honoured as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-esther-mordecai-honoured",
+      "kind": "category",
+      "narrativeOrder": 164
+    },
+    {
+      "bookNote": "Esther 7 examines Haman Exposed and Hanged as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-esther-haman-exposed-and-hanged",
+      "kind": "category",
+      "narrativeOrder": 165
+    },
+    {
+      "bookNote": "Esther 8 examines The Counter-Decree as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-esther-the-counter-decree",
+      "kind": "category",
+      "narrativeOrder": 166
+    },
+    {
+      "bookNote": "Esther 9 examines The Jews Defend Themselves and Purim Is Instituted as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-esther-the-jews-defend-themselves-and-purim-is-instituted",
+      "kind": "category",
+      "narrativeOrder": 167
+    },
+    {
+      "bookNote": "Esther 10 examines Mordecai's Greatness as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-esther-mordecais-greatness",
+      "kind": "category",
+      "narrativeOrder": 168
+    }
+  ],
+  "id": "esther",
+  "introduction": "Esther records Vashti deposed, and Esther chosen queen; Haman's decree against the Jews, and Esther resolves to go to the king; the first banquet and the gallows, and Mordecai honoured; Haman exposed and hanged, and the counter-decree; the Jews defend themselves and Purim is instituted, and Mordecai's greatness. These ten studies follow the book's major historical incidents; they do not claim ten independently dated historical events. Archaeology, historical reconstruction, and later interpretation are distinguished from biblical testimony.",
+  "testament": "OT",
+  "title": "Esther"
+}
