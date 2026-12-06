@@ -1,0 +1,296 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "After the king's wrath was appeased and he remembered Vashti and what was decreed against her, his servants proposed that fair young virgins be sought for the king, gathered by officers in all the provinces unto Shushan the palace, \"unto the custody of Hege the king's chamberlain, keeper of the women\", and that the maiden who pleased the king be queen instead of Vashti; \"the thing pleased the king; and he did so.\" The king's remembering of Vashti is stated without any move to restore her; the decree of 1:19 stands.",
+      "evidence": "Stored KJV text, Esth 2:1–4, read in full.",
+      "id": "clm-est-02-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "In Shushan the palace there was a certain Jew, Mordecai, \"the son of Jair, the son of Shimei, the son of Kish, a Benjamite; Who had been carried away from Jerusalem with the captivity which had been carried away with Jeconiah king of Judah, whom Nebuchadnezzar the king of Babylon had carried away.\" The relative clause creates a chronological problem if it attaches to Mordecai: Jeconiah's captivity was 597 BCE, and Mordecai would be at least 118 years old in the seventh year (~479 BCE) — well over a hundred. The standard resolution attaches the clause to Kish (Keil and Delitzsch; Pulpit Commentary), the most grammatical reading — but it is a resolution, not a settled fact, and the ambiguity stays visible [D].",
+      "evidence": "Stored KJV text, Esth 2:5–6, read in full; Keil and Delitzsch, Biblical Commentary on the Old Testament, Esther (search-result excerpts inspected); Pulpit Commentary, Esther (search-result excerpts inspected).",
+      "id": "clm-est-02-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "Mordecai \"brought up Hadassah, that is, Esther, his uncle's daughter: for she had neither father nor mother, and the maid was fair and beautiful; whom Mordecai, when her father and mother were dead, took for his own daughter.\" Esther is an orphan raised by her cousin Mordecai; her father's name, Abihail, is given at 2:15.",
+      "evidence": "Stored KJV text, Esth 2:7, read in full.",
+      "id": "clm-est-02-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "When the king's commandment and decree was heard and many maidens were gathered to Shushan, \"Esther was brought also unto the king's house, to the custody of Hegai, keeper of the women.\" \"Hege\" (2:3) against \"Hegai\" (2:8, 15) is a spelling variant within the chapter; the text does not say Esther went willingly or unwillingly.",
+      "evidence": "Stored KJV text, Esth 2:8, read in full.",
+      "id": "clm-est-02-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"the maiden pleased him, and she obtained kindness of him; and he speedily gave her her things for purification, with such things as belonged to her, and seven maidens, which were meet to be given her, out of the king's house: and he preferred her and her maids unto the best place of the house of the women.\" Seven maidens are assigned to Esther from the king's house.",
+      "evidence": "Stored KJV text, Esth 2:9, read in full.",
+      "id": "clm-est-02-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Esther had not shewed her people nor her kindred: for Mordecai had charged her that she should not shew it.\" The concealment is Mordecai's charge, stated without evaluation.",
+      "evidence": "Stored KJV text, Esth 2:10, read in full.",
+      "id": "clm-est-02-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"And Mordecai walked every day before the court of the women's house, to know how Esther did, and what should become of her.\" Mordecai's daily walk is at the court of the women's house, distinct from his later seat in the king's gate (2:19, 21).",
+      "evidence": "Stored KJV text, Esth 2:11, read in full.",
+      "id": "clm-est-02-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Every maid's turn came after twelve months \"according to the manner of the women, (for so were the days of their purifications accomplished, to wit, six months with oil of myrrh, and six months with sweet odours, and with other things for the purifying of the women;)\" The regimen is the book's own account; Josephus gives six months only, for 400 virgins. No extrabiblical source corroborates the twelve months.",
+      "evidence": "Stored KJV text, Esth 2:12, read in full; Josephus, Antiquities 11.6 (excerpt level; Ant. 11.6.13 read in full).",
+      "id": "clm-est-02-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "Each maiden went in the evening and returned on the morrow \"into the second house of the women, to the custody of Shaashgaz, the king's chamberlain, which kept the concubines: she came in unto the king no more, except the king delighted in her, and that she were called by name.\" Two houses are distinguished: the house of the women (Hegai) and the second house (Shaashgaz, keeper of the concubines).",
+      "evidence": "Stored KJV text, Esth 2:13–14, read in full.",
+      "id": "clm-est-02-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "When Esther's turn came — \"the daughter of Abihail the uncle of Mordecai, who had taken her for his daughter\" — \"she required nothing but what Hegai the king's chamberlain, the keeper of the women, appointed. And Esther obtained favour in the sight of all them that looked upon her.\" Esther takes nothing beyond Hegai's appointment, in contrast to the other maidens who took \"whatsoever she desired\" (2:13).",
+      "evidence": "Stored KJV text, Esth 2:15, read in full.",
+      "id": "clm-est-02-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"So Esther was taken unto king Ahasuerus into his house royal in the tenth month, which is the month Tebeth, in the seventh year of his reign. And the king loved Esther above all the women, and she obtained grace and favour in his sight more than all the virgins; so that he set the royal crown upon her head, and made her queen instead of Vashti.\" Tebeth is the tenth month; the seventh year is the book's own regnal dating. Josephus places the wedding in the twelfth month Adar.",
+      "evidence": "Stored KJV text, Esth 2:16–17, read in full; Josephus, Antiquities 11.6 (excerpt level; Ant. 11.6.13 read in full).",
+      "id": "clm-est-02-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Then the king made a great feast unto all his princes and his servants, even Esther's feast; and he made a release to the provinces, and gave gifts, according to the state of the king.\" \"a release to the provinces\" is usually read as a remission of taxes or tribute [D]; the text does not specify what was released.",
+      "evidence": "Stored KJV text, Esth 2:18, read in full.",
+      "id": "clm-est-02-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"And when the virgins were gathered together the second time, then Mordecai sat in the king's gate.\" The second gathering's timing and purpose relative to the crowning are unstated; the verse states only that Mordecai sat in the king's gate.",
+      "evidence": "Stored KJV text, Esth 2:19, read in full.",
+      "id": "clm-est-02-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Esther had not yet shewed her kindred nor her people; as Mordecai had charged her: for Esther did the commandment of Mordecai, like as when she was brought up with him.\" The concealment continues after the crowning; the verse stresses obedience, not a change of policy.",
+      "evidence": "Stored KJV text, Esth 2:20, read in full.",
+      "id": "clm-est-02-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "While Mordecai sat in the king's gate, Bigthan and Teresh, two chamberlains \"of those which kept the door, were wroth, and sought to lay hand on the king Ahasuerus\"; Mordecai told Esther, \"and Esther certified the king thereof in Mordecai's name\"; inquisition found it out, \"therefore they were both hanged on a tree: and it was written in the book of the chronicles before the king.\" The record in the royal chronicles matches the practice of entering benefactors' names on a special list (Herodotus 8.85, 90; Josephus, Antiquities 11.6.4, as cited in the Iranica article). The plotters' motive beyond being \"wroth\" is not stated.",
+      "evidence": "Stored KJV text, Esth 2:21–23, read in full; Encyclopaedia Iranica, \"Courts and Courtiers i\", full page read.",
+      "id": "clm-est-02-015"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "No extrabiblical source attests Esther, Mordecai, Vashti, Hegai, Shaashgaz, Bigthan, or Teresh. No inscription, tablet, or Greek source checked in this task names any of them. All event-level claims in chapters 1–2 rest on the stored text alone.",
+      "evidence": "The negative finding of the research: no source checked in this task names any of them; stored KJV text, Esth 2:1–23, read in full.",
+      "id": "clm-est-02-016"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Josephus's retelling of Esther 2 differs from the KJV text at checkable points: 400 virgins, six months of purification, a wedding feast in the twelfth month Adar of the seventh year, Esther found in Babylon, and Esther of royal descent. None of these details is adopted; they are recorded as a competing retelling under a different king (Artaxerxes, son of Xerxes) [D].",
+      "evidence": "Josephus, Antiquities 11.6 (excerpt level; Ant. 11.6.13 read in full); stored KJV text, Esth 2:1–23, read in full.",
+      "id": "clm-est-02-017"
+    }
+  ],
+  "connections": [
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "probable",
+      "endChapter": 24,
+      "endVerse": 16,
+      "id": "conn-est-02-001",
+      "note": "Targets 2 Kings 24:12–16 (Jehoiachin the king of Judah went out to the king of Babylon, and was carried away with the princes and mighty men) and Jeremiah 24:1 (the captivity of Jeconiah). The anchor date of the Mordecai genealogy problem (597 BCE). The connection fixes the captivity, not Mordecai's age.",
+      "startChapter": 24,
+      "startVerse": 12,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 24,
+      "endVerse": 1,
+      "id": "conn-est-02-002",
+      "note": "Targets 2 Kings 24:12–16 (Jehoiachin the king of Judah went out to the king of Babylon, and was carried away with the princes and mighty men) and Jeremiah 24:1 (the captivity of Jeconiah). The anchor date of the Mordecai genealogy problem (597 BCE). The connection fixes the captivity, not Mordecai's age.",
+      "startChapter": 24,
+      "startVerse": 1,
+      "type": "historical-setting"
+    },
+    {
+      "book": "1 Samuel",
+      "bookId": "1-samuel",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 2,
+      "id": "conn-est-02-003",
+      "note": "Targets 1 Samuel 9:1–2 (Kish, a Benjamite, the father of Saul) and 2 Samuel 16:5 (Shimei son of Gera, the Benjamite who cursed David). The genealogy echoes Saul's line; the text claims no royal descent for Esther — Josephus's royal-descent claim is his.",
+      "startChapter": 9,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "confidence": "probable",
+      "endChapter": 16,
+      "endVerse": 5,
+      "id": "conn-est-02-004",
+      "note": "Targets 1 Samuel 9:1–2 (Kish, a Benjamite, the father of Saul) and 2 Samuel 16:5 (Shimei son of Gera, the Benjamite who cursed David). The genealogy echoes Saul's line; the text claims no royal descent for Esther — Josephus's royal-descent claim is his.",
+      "startChapter": 16,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Ruth",
+      "bookId": "ruth",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 11,
+      "id": "conn-est-02-005",
+      "note": "Targets Ruth 1:16 (\"thy people shall be my people\") and Ruth 2:10–11 (Ruth, a stranger, received for what she has done for her mother-in-law). Ruth declares her people and is received; Esther conceals hers at Mordecai's charge. A foreign woman's integration is the shared theme; the two women take opposite courses, and the contrast is the point.",
+      "startChapter": 1,
+      "startVerse": 16,
+      "type": "thematic"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 4,
+      "id": "conn-est-02-006",
+      "note": "Targets Esther 7:3–4 (\"let my life be given me at my petition, and my people at my request\"). The disclosure Esther withheld in chapter 2 is made at the second banquet. Direct internal link; the concealment of chapters 1–2 is resolved here.",
+      "startChapter": 7,
+      "startVerse": 3,
+      "type": "direct-account"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 3,
+      "id": "conn-est-02-007",
+      "note": "Targets Esther 6:1–3. \"it was found written, that Mordecai had told of Bigthana and Teresh\" (6:2) — the record of 2:23 is read back to the king, who asks, \"What honour and dignity hath been done to Mordecai for this?\" The record is kept in \"the book of records of the chronicles\" (6:1); the exact phrase \"book of the chronicles\" is at 2:23 and 10:2. The name appears as Bigthana at 6:2 against Bigthan at 2:21.",
+      "startChapter": 6,
+      "startVerse": 1,
+      "type": "direct-account"
+    },
+    {
+      "book": "Nehemiah",
+      "bookId": "nehemiah",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 6,
+      "id": "conn-est-02-008",
+      "note": "Targets Nehemiah 1:11 and 2:1–6 (Nehemiah the cupbearer, who takes up the wine and gives it to the king, and asks to be sent to Judah). Nehemiah the cupbearer and Esther the queen are both Jews with personal access to the Persian king at Susa; the Nehemiah report already links Nehemiah 1–2 with Esther 1–2 and 4:11–5:2. Different court, reign, and genre — parallel motif only.",
+      "startChapter": 1,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 41,
+      "endVerse": 45,
+      "id": "conn-est-02-009",
+      "note": "Targets Genesis 41:37–45 (Joseph, a Hebrew, raised to favour at Pharaoh's court, given a wife and a name). The pattern of a Jew rising at a foreign court recurs with Mordecai and Esther. Parallel in kind, not in event; no claim that Esther's story copies Joseph's.",
+      "startChapter": 41,
+      "startVerse": 37,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 49,
+      "id": "conn-est-02-010",
+      "note": "Targets Daniel 1:19–20 (Daniel and his companions found none like them before the king) and Daniel 2:48–49 (Daniel made ruler over the province of Babylon, and setting Shadrach, Meshach, and Abednego over its affairs). Daniel and his companions find favour before Nebuchadnezzar and are set over the affairs of Babylon; the same motif in the Babylonian court. Parallel in kind, not in event.",
+      "startChapter": 1,
+      "startVerse": 19,
+      "type": "thematic"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 3,
+      "id": "conn-est-02-011",
+      "note": "Targets Esther 3:2–3 (the king's servants at the gate bow and reverence Haman, and ask Mordecai why he transgresses the king's commandment). The seat in the king's gate established here is where Mordecai will refuse to bow to Haman; the gate of chapter 2 becomes the scene of the chapter 3 conflict.",
+      "startChapter": 3,
+      "startVerse": 2,
+      "type": "direct-account"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 45,
+      "endVerse": 8,
+      "id": "conn-est-02-012",
+      "note": "Targets Psalms 45:8 (\"All thy garments smell of myrrh, and aloes, and cassia, out of the ivory palaces\"). A royal wedding song sharing the myrrh imagery of the purification. Thematic parallel only, not a source for the chapter.",
+      "startChapter": 45,
+      "startVerse": 8,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "type": "unknown",
+    "label": "Undated Esther narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "era": "esther",
+  "fullRange": {
+    "book": "Esther",
+    "bookId": "esther",
+    "startChapter": 2,
+    "startVerse": 1,
+    "endChapter": 2,
+    "endVerse": 23
+  },
+  "id": "category-esther-esther-chosen-queen",
+  "locations": [],
+  "primaryScripture": {
+    "book": "Esther",
+    "bookId": "esther",
+    "startChapter": 2,
+    "startVerse": 1,
+    "endChapter": 2,
+    "endVerse": 23
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-06",
+    "notes": "Category E02 (narrativeOrder 160) built from the accepted dossier 02_esther_chosen_queen.md (post-Step-5). 17 claims (14 established / 1 probable / 1 debated / 1 unknown), 12 connection objects from 10 §11 rows, coverage Esther 2:1–23 (23 verses). Sources[] 3, in §12 order; newly cited by this category: 0 (all three already cited: Mechon Mamre Esther by E01, Iranica and Josephus on base). Second-reader items applied at Step 5: L-E02-1 (1 Samuel 9:1 to 9:1–2), L-E02-2 (Nehemiah/Esther link order), L-B2-1 (package-wide B2 accounting). The Mordecai genealogy ambiguity is kept visible per the EM decision on Item 2: the Kish resolution is the standard grammatical reading, never presented as settled (ECL-02-002, debated). ECL-02-016 is unknown (a negative attestation finding, not a proof of non-existence). Excluded from sources[] (needs-checking in this dossier): ENN-S02-05 (Keil and Delitzsch; cited in §9 for ECL-02-002 and in the appendix; key stripped), ENN-S02-06 (Pulpit Commentary; cited in §9 for ECL-02-002 and in the appendix; key stripped), ENN-S02-08 (William Smith Amestris; cited in neither §9 nor the appendix). Excluded from sources[] (B2 other-book KJV wordings, no registry entry): ENN-S02-02 (cited in the appendix only; key stripped). Excluded from sources[] (internal Gnosis row, no registry entry): ENN-S02-07 (cited in §2 only, not in §9 or the appendix). No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-esther-masoretic-text",
+    "source-iranica-courts-and-courtiers-i",
+    "source-josephus-antiquities"
+  ],
+  "status": "in-review",
+  "title": "Esther Chosen Queen",
+  "topics": [],
+  "orphan": true
+}
