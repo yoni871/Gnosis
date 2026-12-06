@@ -1,0 +1,254 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "\"After these things did king Ahasuerus promote Haman the son of Hammedatha the Agagite, and advanced him, and set his seat above all the princes that were with him.\" The king promotes Haman, advances him, and sets his seat above all the princes that were with him. No reason for the promotion is given.",
+      "evidence": "Stored KJV text, Esth 3:1, read in full.",
+      "id": "clm-est-03-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "Haman is named in this chapter as Haman the son of Hammedatha the Agagite, and the Agagite label is the book's own genealogy claim linking him to Agag, king of Amalek (1 Sam 15). The link is contested [D]: the most widely held reading takes it as descent from Agag's royal line, but a place or clan reading and the Septuagint's Bougaean reading show it is disputed, and no extrabiblical source attests Haman or his descent. Haman is never presented as an independently attested Amalekite.",
+      "evidence": "Stored KJV text, Esth 3:1, 10, for the label; the Agagite label occurs in the book five times (3:1, 3:10, 8:3, 8:5, 9:24). The Agag/Amalek link is the book's claim [D]; the contested readings are as reported in the BiblicalTraining articles (excerpt level).",
+      "id": "clm-est-03-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "All the king's servants in the king's gate bowed and reverenced Haman, for the king had so commanded; but Mordecai bowed not, nor did him reverence. Asked daily why he transgressed the king's commandment, he hearkened not, and the servants told Haman \"to see whether Mordecai's matters would stand: for he had told them that he was a Jew.\" The text gives no reason for the refusal in this chapter beyond that he was a Jew; no reason is imported as the text's claim.",
+      "evidence": "Stored KJV text, Esth 3:2–4, read in full.",
+      "id": "clm-est-03-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "When Haman saw that Mordecai bowed not, nor did him reverence, he was full of wrath; and \"he thought scorn to lay hands on Mordecai alone; for they had shewed him the people of Mordecai: wherefore Haman sought to destroy all the Jews that were throughout the whole kingdom of Ahasuerus, even the people of Mordecai.\" The escalation from one man to a whole people is the chapter's turn; Haman's motive as stated is wrath at the refusal, and the people's identity is supplied by \"they had shewed him the people of Mordecai\".",
+      "evidence": "Stored KJV text, Esth 3:5–6, read in full.",
+      "id": "clm-est-03-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "\"In the first month, that is, the month Nisan, in the twelfth year of king Ahasuerus, they cast Pur, that is, the lot, before Haman from day to day, and from month to month, to the twelfth month, that is, the month Adar.\" Pur is an Akkadian loanword, glossed in the verse itself; lot-casting to fix a favourable day matches known ancient Near Eastern practice. The verse names the month (Adar); the day (the thirteenth) comes from the decree in 3:13.",
+      "evidence": "Stored KJV text, Esth 3:7, read in full; the loanword and the lot-casting practice as reported in the BiblicalTraining articles (excerpt level).",
+      "id": "clm-est-03-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "Haman said to the king, \"There is a certain people scattered abroad and dispersed among the people in all the provinces of thy kingdom; and their laws are diverse from all people; neither keep they the king's laws: therefore it is not for the king's profit to suffer them.\" This is Haman's characterisation of the Jews, spoken to the king; it is recorded as his speech, not endorsed as a factual description of the Jews.",
+      "evidence": "Stored KJV text, Esth 3:8, read in full.",
+      "id": "clm-est-03-006"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Haman offers to pay ten thousand talents of silver to the hands of those that have the charge of the business, to bring it into the king's treasuries, if it be written that the Jews may be destroyed. The sum is vast on any talent standard — by Herodotus's revenue figure it would exceed two-thirds of one year's imperial revenue — but the talent standard is not stated and the figure is not independently corroborated.",
+      "evidence": "Stored KJV text, Esth 3:9, read in full; the revenue comparison as reported in the BibleHub commentaries (excerpt level).",
+      "id": "clm-est-03-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"And the king took his ring from his hand, and gave it unto Haman the son of Hammedatha the Agagite, the Jews' enemy.\" And the king said, \"The silver is given to thee, the people also, to do with them as it seemeth good to thee.\" The king gives Haman his ring and the people, and declines the silver as stated; the ring is the instrument of royal authorization. The king's motive is not given, and no payment of the ten thousand talents is recorded.",
+      "evidence": "Stored KJV text, Esth 3:10–11, read in full; the ring as the instrument of royal authorization is context from the commentary material (excerpt level).",
+      "id": "clm-est-03-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Then were the king's scribes called on the thirteenth day of the first month, and there was written according to all that Haman had commanded unto the king's lieutenants, and to the governors that were over every province, and to the rulers of every people of every province according to the writing thereof, and to every people after their language; in the name of king Ahasuerus was it written, and sealed with the king's ring.\" Multilingual provincial letters and sealing in the king's name fit Persian administrative practice; the particular letter is known only from this narrative.",
+      "evidence": "Stored KJV text, Esth 3:12, read in full; the Persian administrative frame as reported in the commentary material (excerpt level).",
+      "id": "clm-est-03-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"And the letters were sent by posts into all the king's provinces, to destroy, to kill, and to cause to perish, all Jews, both young and old, little children and women, in one day, even upon the thirteenth day of the twelfth month, which is the month Adar, and to take the spoil of them for a prey.\" The decree's scope is every Jew in every province, every age and sex, in one day, with spoil as prey; the date is about eleven months after the decree was written.",
+      "evidence": "Stored KJV text, Esth 3:13, read in full.",
+      "id": "clm-est-03-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The copy of the writing for a commandment to be given in every province was published unto all people, that they should be ready against that day.\" \"The posts went out, being hastened by the king's commandment, and the decree was given in Shushan the palace. And the king and Haman sat down to drink; but the city Shushan was perplexed.\" Publication in every province and the hastened posts are the text's own account of promulgation; the closing contrast — the king and Haman drinking, the city perplexed — is the chapter's final note.",
+      "evidence": "Stored KJV text, Esth 3:14–15, read in full.",
+      "id": "clm-est-03-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "No extrabiblical source attests Haman, the decree, or the events of Esther 3; all event-level claims for this chapter rest on the stored text alone. The twelfth year of Ahasuerus is about 474 BCE on the common identification of Ahasuerus with Xerxes I (486–465 BCE). That identification is a reconstruction [D], not a statement of the text: the stored text gives no BCE synchronism and no outside king-list; the regnal years it gives (1:3; 2:16; 3:7) do not by themselves identify Ahasuerus with Xerxes.",
+      "evidence": "Stored KJV text for the events; the Xerxes identification and the 474 BCE date are the common reconstruction [D], not a statement of the text.",
+      "id": "clm-est-03-012"
+    }
+  ],
+  "connections": [
+    {
+      "book": "1 Samuel",
+      "bookId": "1-samuel",
+      "confidence": "probable",
+      "endChapter": 15,
+      "endVerse": 33,
+      "id": "conn-est-03-001",
+      "note": "Targets 1 Samuel 15:8–9 (Saul spares Agag, king of the Amalekites) and 15:32–33 (Samuel puts Agag to death). The book's own genealogy claim for Haman the Agagite [D]: the link is the book's claim, not an independently attested descent, and the Amalek background stays background only.",
+      "startChapter": 15,
+      "startVerse": 8,
+      "type": "background"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 17,
+      "endVerse": 16,
+      "id": "conn-est-03-002",
+      "note": "Targets Exodus 17:8–16 (Amalek fought Israel at Rephidim; the LORD's war with Amalek from generation to generation) and Deuteronomy 25:17–19 (the command to remember Amalek and blot out his remembrance). The background the Agagite label invokes; the book never names Amalek, and Haman is never presented as an independently attested Amalekite.",
+      "startChapter": 17,
+      "startVerse": 8,
+      "type": "background"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 19,
+      "id": "conn-est-03-003",
+      "note": "Targets Exodus 17:8–16 (Amalek fought Israel at Rephidim; the LORD's war with Amalek from generation to generation) and Deuteronomy 25:17–19 (the command to remember Amalek and blot out his remembrance). The background the Agagite label invokes; the book never names Amalek, and Haman is never presented as an independently attested Amalekite.",
+      "startChapter": 25,
+      "startVerse": 17,
+      "type": "background"
+    },
+    {
+      "book": "Numbers",
+      "bookId": "numbers",
+      "confidence": "probable",
+      "endChapter": 24,
+      "endVerse": 7,
+      "id": "conn-est-03-004",
+      "note": "Targets Numbers 24:7 (\"his king shall be higher than Agag\") in Balaam's oracle. Agag may have been a traditional name or title among Amalekite kings, which complicates a simple one-man descent reading [D].",
+      "startChapter": 24,
+      "startVerse": 7,
+      "type": "background"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 18,
+      "id": "conn-est-03-005",
+      "note": "Targets Daniel 3:12, 16–18 (Shadrach, Meshach, and Abednego refuse to bow to Nebuchadnezzar's image). Parallel motif only — different occasion, different command, different consequence stated; Mordecai's reason is not given in Esther 3.",
+      "startChapter": 3,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 26,
+      "id": "conn-est-03-006",
+      "note": "Targets Esther 9:24–26 (Haman \"had cast Pur, that is, the lot, to consume them, and to destroy them\"; \"they called these days Purim after the name of Pur\"). Direct internal link; the festival is named from the lot of this chapter.",
+      "startChapter": 9,
+      "startVerse": 24,
+      "type": "direct-account"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 23,
+      "id": "conn-est-03-007",
+      "note": "Targets Ezra 4:6 (an accusation against the Jews written to Ahasuerus) and 4:7–23 (a letter to Artaxerxes halting Jerusalem's building). Different episode, same letter-writing machinery; the two accusations must not be conflated.",
+      "startChapter": 4,
+      "startVerse": 6,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 41,
+      "endVerse": 42,
+      "id": "conn-est-03-008",
+      "note": "Targets Genesis 41:42 (Pharaoh takes his ring from his hand and puts it on Joseph's hand). Parallel motif — the ring confers the king's authority on a minister; different king, different occasion.",
+      "startChapter": 41,
+      "startVerse": 42,
+      "type": "thematic"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 10,
+      "id": "conn-est-03-009",
+      "note": "Targets Esther 8:2 (the king's ring, which he had taken from Haman, given to Mordecai) and 8:8, 10 (the counter-decree written in the king's name and sealed with the king's ring). Direct internal reversal of this chapter's authorization.",
+      "startChapter": 8,
+      "startVerse": 2,
+      "type": "direct-account"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 15,
+      "id": "conn-est-03-010",
+      "note": "Targets Daniel 6:8 and 6:12, which carry the exact phrase \"according to the law of the Medes and Persians, which altereth not\", and Daniel 6:15, which states the same principle in its own words (\"That no decree nor statute which the king establisheth may be changed\"). Parallel motif for a sealed royal decree; Esther 3 itself does not state its decree cannot be altered — that logic is stated at 1:19 and 8:8.",
+      "startChapter": 6,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 22,
+      "id": "conn-est-03-011",
+      "note": "Targets Esther 1:19 (a royal commandment written among the laws of the Persians and the Medes, \"that it be not altered\") and 1:22 (letters to every province in its own writing and language). The same promulgation machinery as chapter 3, an earlier episode in the same book.",
+      "startChapter": 1,
+      "startVerse": 19,
+      "type": "direct-account"
+    }
+  ],
+  "date": {
+    "type": "unknown",
+    "label": "Undated Esther narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "era": "esther",
+  "fullRange": {
+    "book": "Esther",
+    "bookId": "esther",
+    "startChapter": 3,
+    "startVerse": 1,
+    "endChapter": 3,
+    "endVerse": 15
+  },
+  "id": "category-esther-hamans-decree-against-the-jews",
+  "locations": [],
+  "primaryScripture": {
+    "book": "Esther",
+    "bookId": "esther",
+    "startChapter": 3,
+    "startVerse": 1,
+    "endChapter": 3,
+    "endVerse": 15
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-06",
+    "notes": "Category E03 (narrativeOrder 161) built from the accepted dossier 03_hamans_decree_against_the_jews.md (post-Step-5). 12 claims (8 established / 3 probable / 1 debated), 11 connection objects from 10 §11 rows, coverage Esther 3:1–15 (15 verses). Sources[] 3, in §12 order; newly cited by this category: 0 (all three already cited: Mechon Mamre Esther by E01, Josephus and Iranica on base). Second-reader items applied at Step 5: L-E03-1 (ECO-03-008 note reworded to the king's ring, which he had taken from Haman, given to Mordecai), L-B2-1 (package-wide B2 accounting). ECL-03-008 and ECL-03-009 are established claims citing needs-checking sources (ENN-S03-06, ENN-S03-07); both are pre-accepted in data/esther/consolidation.json nc_accepted — the NC sources corroborate only, and each claim's core rests on stored KJV text quoted verbatim. The Agag/Amalek link is the book's own genealogy claim [D] per the EM decision on Item 5; the Exodus 17 / Deuteronomy 25 / 1 Samuel 15 background stays background only (ECL-03-002, debated). Excluded from sources[] (needs-checking in this dossier): ENN-S03-05 (BiblicalTraining; cited in §9 for ECL-03-002 and ECL-03-005 and in the appendix; key stripped), ENN-S03-06 (BibleHub; cited in §9 for ECL-03-007, ECL-03-008 and ECL-03-009 and in the appendix; key stripped), ENN-S03-07 (Bible Gateway; cited in §9 for ECL-03-008 and ECL-03-009; not in the appendix). Excluded from sources[] (B2 other-book KJV wordings, no registry entry): ENN-S03-02 (cited in neither §9 nor the appendix). No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-esther-masoretic-text",
+    "source-josephus-antiquities",
+    "source-iranica-courts-and-courtiers-i"
+  ],
+  "status": "in-review",
+  "title": "Haman's Decree Against the Jews",
+  "topics": [],
+  "orphan": true
+}
