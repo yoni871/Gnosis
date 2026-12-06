@@ -632,9 +632,9 @@
     "author": "Flavius Josephus",
     "title": "Antiquities of the Jews",
     "publisher": "Whiston translation (public domain); c. 93/94 CE",
-    "pagesOrSection": "Book I, ch. 3 (Ant. I.3.2-6, I.3.9); Book IV, ch. 8 §§1–14, §48; Book XI, ch. 5 §§7–8 (Ant. 11.5.7–8)",
+    "pagesOrSection": "Book I, ch. 3 (Ant. I.3.2-6, I.3.9); Book IV, ch. 8 §§1–14, §48; Book XI, ch. 5 §§7–8 (Ant. 11.5.7–8); Book XI, ch. 6 §13 (Ant. 11.6.13; rest of 11.6 excerpt-level)",
     "verification": "verified",
-    "verificationDetail": "Ant. I.3.2-6, I.3.9 read 2026-11-16 via secondary hosts quoting Whiston verbatim (ldolphin.org; tasc-creationscience.org; jasoncolavito.com for I.3.6) — the Whiston text itself, not a modern translation; prefer Perseus/Gutenberg for the canonical citation before publication. Four-stories ark, raven, Apobaterion, Berossus/Nicolaus citations confirmed. Ant. 1.3.1–9 (§§73–108) also read directly in full 2026-11-16 for the Great Flood event (Gen 7:1–8:19) (Whiston text); the 1.3.3 flood-date variant (clm-gf-050: 1656 vs. 2656 years from Adam) rests on this read. Book II, chs. 2–8 read in full 2026-11-17 (penelope.uchicago.edu/josephus/ant-2.html; ch. 7 also on Perseus) for the Joseph and Israel in Egypt category (Gen 37–50) (Whiston tr.). Exodus scope read 2026-11-18 (Whiston): Ant. 2.9–16 (OP/PL/PA — the oppression, the plagues, the Passover and the Red Sea); Ant. 3.1–4 (WI — Marah, manna, rock, Amalek, Jethro); Ant. 3.75–150 (TA — the calf omitted entirely §§75–101; the tabernacle §§102–150); Ant. 3.1, 3.6, 3.7.7, 3.102–150, 3.274–299 (BU). Deuteronomy scope read 2026-11-20 (Whiston translation): Ant. 4.8 §§1–14 read in part (Cat 2, SermonIndex; §§15–49 not read) and read in full (Cat 5, worthychristianbooks.com; §§15–47 via browser.find excerpts only — claims resting on them capped at Probable); Ant. 4.8.48 read in full, with footnote 1 (Cat 10, Perseus). Ant. 4.5.3 (Cat 1) and Ant. 4.8.23 (Cat 6) were not read directly. Book XI, ch. 5 §§7–8 read 2026-12-05 (Perseus, Whiston tr.) for the Nehemiah lane (N05): Ant. 11.5.7 preserves the 52-day completion; Ant. 11.5.8 gives the two-years-and-four-months span; the discrepancy stays [D]. The 11.5.8 figure must never be cited as from 11.5.7.",
+    "verificationDetail": "Ant. I.3.2-6, I.3.9 read 2026-11-16 via secondary hosts quoting Whiston verbatim (ldolphin.org; tasc-creationscience.org; jasoncolavito.com for I.3.6) — the Whiston text itself, not a modern translation; prefer Perseus/Gutenberg for the canonical citation before publication. Four-stories ark, raven, Apobaterion, Berossus/Nicolaus citations confirmed. Ant. 1.3.1–9 (§§73–108) also read directly in full 2026-11-16 for the Great Flood event (Gen 7:1–8:19) (Whiston text); the 1.3.3 flood-date variant (clm-gf-050: 1656 vs. 2656 years from Adam) rests on this read. Book II, chs. 2–8 read in full 2026-11-17 (penelope.uchicago.edu/josephus/ant-2.html; ch. 7 also on Perseus) for the Joseph and Israel in Egypt category (Gen 37–50) (Whiston tr.). Exodus scope read 2026-11-18 (Whiston): Ant. 2.9–16 (OP/PL/PA — the oppression, the plagues, the Passover and the Red Sea); Ant. 3.1–4 (WI — Marah, manna, rock, Amalek, Jethro); Ant. 3.75–150 (TA — the calf omitted entirely §§75–101; the tabernacle §§102–150); Ant. 3.1, 3.6, 3.7.7, 3.102–150, 3.274–299 (BU). Deuteronomy scope read 2026-11-20 (Whiston translation): Ant. 4.8 §§1–14 read in part (Cat 2, SermonIndex; §§15–49 not read) and read in full (Cat 5, worthychristianbooks.com; §§15–47 via browser.find excerpts only — claims resting on them capped at Probable); Ant. 4.8.48 read in full, with footnote 1 (Cat 10, Perseus). Ant. 4.5.3 (Cat 1) and Ant. 4.8.23 (Cat 6) were not read directly. Book XI, ch. 5 §§7–8 read 2026-12-05 (Perseus, Whiston tr.) for the Nehemiah lane (N05): Ant. 11.5.7 preserves the 52-day completion; Ant. 11.5.8 gives the two-years-and-four-months span; the discrepancy stays [D]. The 11.5.8 figure must never be cited as from 11.5.7. Book XI, ch. 6 §13 read 2026-12-06 (Perseus, Whiston tr.) for the Esther lane: Ant. 11.6.13 (the rest-days wording; Shushan feasting on the fourteenth day and that which followed it; about three hundred; the Haman decree set for the 14th; Purim's observance, 'Phurim'); the rest of 11.6 excerpt-level. A later retelling under Artaxerxes, not a correction of the stored text; none of its differing details is adopted (400 virgins, six months, Adar wedding, Esther found in Babylon, royal descent; the Haman decree set for the 14th, against the stored text's 13th at 3:13).",
     "licenseNote": "Public domain; original summary and citation only."
   },
   "source-charles-jubilees": {
@@ -5520,5 +5520,38 @@
     "url": "https://mybiblehistory.com/passages/ezra-2-roster",
     "verification": "verified",
     "verificationDetail": "Verified (2026-12-05): full page read. Entry-by-entry Ezra/Nehemiah/1 Esdras comparison table; used only as a cross-check on the independent verse-by-verse tabulation in §5. The site's 1 Esdras column was not verified and is not used. Cited in N06 §9: NCL-06-003, NCL-06-007."
+  },
+  "source-mechon-mamre-esther-masoretic-text": {
+    "id": "source-mechon-mamre-esther-masoretic-text",
+    "author": "Mechon Mamre (Masoretic text; JPS 1917 English)",
+    "title": "Hebrew Bible: Esther (Masoretic text with JPS 1917 English)",
+    "publisher": "Mechon Mamre (mechon-mamre.org)",
+    "year": "n.d. (accessed 2026-12-06)",
+    "pagesOrSection": "Stored KJV text of Esther 1–10 read in full (167 verses). E01: ch. 1 (22 vv); E02: ch. 2 (23 vv); E03: ch. 3 (15 vv); E04: ch. 4 (17 vv); E05: ch. 5 (14 vv); E06: ch. 6 (14 vv); E07: ch. 7 (10 vv); E08: ch. 8 (17 vv); E09: ch. 9 (32 vv); E10: ch. 10 (3 vv). The Hebrew (Mechon Mamre) was not read in this lane.",
+    "url": "https://www.mechon-mamre.org/p/pt/pt33.htm",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-06): Stored KJV text of Esther 1–10 read in full from the Gnosis Preview Bible API (167 verses; per-chapter 22/23/15/17/14/14/10/17/32/3) and checked against the KJV verification run 2026-12-06 (kjv.xlsx, sheet \"KJV\"): 167 verses compared, 167 identical, 0 diffs in 0 of 10 chapters — Class A 0, Class B 0, Class C 0, Class D 0. There are ZERO Class A stored-text errors in Esther; no database fix is proposed. No Mechon Mamre (Hebrew) check was required and none was done: there are zero diffs, hence zero divine-name candidates, and no MT/KJV numbering correspondence for Esther was verified — do not cite the Hebrew for Esther until read. Per-dossier reads: E01 ch. 1 (22 vv); E02 ch. 2 (23 vv); E03 ch. 3 (15 vv); E04 ch. 4 (17 vv); E05 ch. 5 (14 vv); E06 ch. 6 (14 vv); E07 ch. 7 (10 vv); E08 ch. 8 (17 vv); E09 ch. 9 (32 vv); E10 ch. 10 (3 vv). Total 167. 131 of the 134 claims cite this entry as primary text; ECL-05-012 and ECL-06-012 rest on the Ezra wordings (see the Mechon Mamre Ezra entry) and ECL-09-018 rests on Josephus Antiquities 11.6.13 and 2 Maccabees 15."
+  },
+  "source-usccb-2-maccabees-15": {
+    "id": "source-usccb-2-maccabees-15",
+    "author": "United States Conference of Catholic Bishops",
+    "title": "2 Maccabees 15 (text and notes)",
+    "publisher": "bible.usccb.org",
+    "year": "n.d. (accessed 2026-12-06)",
+    "pagesOrSection": "2 Maccabees 15, full chapter",
+    "url": "https://bible.usccb.org/bible/2maccabees/15",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-06): full chapter read. 2 Maccabees 15:36 places the battle on the day before Mordecai's Day, which the note identifies as Purim, kept on the fourteenth and fifteenth days of Adar. Apocrypha, not canon; attests the festival's later observance, not the events of Esther 9. Cited in E09 §9: ECL-09-017, ECL-09-018."
+  },
+  "source-myjewishlearning-reading-the-megillah": {
+    "id": "source-myjewishlearning-reading-the-megillah",
+    "author": "My Jewish Learning",
+    "title": "Reading the Megillah; Purim in the Community",
+    "publisher": "myjewishlearning.com",
+    "year": "n.d. (accessed 2026-12-06)",
+    "pagesOrSection": "Megillah article read in full; Purim in the Community excerpt inspected",
+    "url": "https://www.myjewishlearning.com/article/reading-the-megillah/",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-06): the 'Reading the Megillah' article read in full; the 'Purim in the Community' excerpt inspected. The walled-cities rule as the sages' conclusion (Mishnah Megillah 1:1) and the Fast of Esther as later tradition. Contemporary Jewish practice, not ancient evidence. Cited in E09 §9: ECL-09-012."
   }
 }
