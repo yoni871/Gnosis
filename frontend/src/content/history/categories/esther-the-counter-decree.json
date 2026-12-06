@@ -1,0 +1,270 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "\"On that day did the king Ahasuerus give the house of Haman the Jews' enemy unto Esther the queen. And Mordecai came before the king; for Esther had told what he was unto her.\"",
+      "evidence": "Stored KJV text, Esther 8:1, read in full. \"On that day\" ties the transfer to the day of Haman's hanging (7:10). Mordecai now comes before the king because Esther has told the king what he was to her.",
+      "id": "clm-est-08-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"And the king took off his ring, which he had taken from Haman, and gave it unto Mordecai. And Esther set Mordecai over the house of Haman.\"",
+      "evidence": "Stored KJV text, Esther 8:2, read in full. The ring travels king to Haman (3:10), back from Haman, and now to Mordecai; the house passes to Esther, then under Mordecai by her appointment.",
+      "id": "clm-est-08-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "Esther speaks yet again before the king, falls at his feet, and besought him \"with tears to put away the mischief of Haman the Agagite, and his device that he had devised against the Jews.\"",
+      "evidence": "Stored KJV text, Esther 8:3, read in full. The house and the ring do not end the danger; the letters of chapter 3 still stand, which is why a second supplication is needed.",
+      "id": "clm-est-08-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Then the king held out the golden sceptre toward Esther. So Esther arose, and stood before the king\"",
+      "evidence": "Stored KJV text, Esther 8:4, read in full. The sceptre is held out again, as in 5:2 and as the law of 4:11 required for one who came uncalled.",
+      "id": "clm-est-08-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "Esther asks, \"let it be written to reverse the letters devised by Haman the son of Hammedatha the Agagite, which he wrote to destroy the Jews which are in all the king's provinces\"",
+      "evidence": "Stored KJV text, Esther 8:5, read in full. She asks for reversal in terms; the king's answer (8:8) refuses the form while granting the substance by a counter-decree.",
+      "id": "clm-est-08-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"For how can I endure to see the evil that shall come unto my people? or how can I endure to see the destruction of my kindred?\"",
+      "evidence": "Stored KJV text, Esther 8:6, read in full. The double \"how can I endure\" is the stated ground of the request — the evil to come upon her people and kindred.",
+      "id": "clm-est-08-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "The king says, \"Behold, I have given Esther the house of Haman, and him they have hanged upon the gallows, because he laid his hand upon the Jews.\"",
+      "evidence": "Stored KJV text, Esther 8:7, read in full. The king recites what is done as though it answered the petition; it does not address the standing letters, which 8:8 then handles.",
+      "id": "clm-est-08-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Write ye also for the Jews, as it liketh you, in the king's name, and seal it with the king's ring: for the writing which is written in the king's name, and sealed with the king's ring, may no man reverse.\"",
+      "evidence": "Stored KJV text, Esther 8:8, read in full. The unalterable-law principle (1:19; Daniel 6:8, 15) now constrains the king himself; the counter-decree works around the first decree rather than revoking it. Drafting is delegated — \"as it liketh you\".",
+      "id": "clm-est-08-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "The scribes are called in Sivan, the 23rd day; the writing goes to the 127 provinces \"from India unto Ethiopia,\" to every province according to its writing and every people after their language, \"and to the Jews according to their writing, and according to their language.\"",
+      "evidence": "Stored KJV text, Esther 8:9, read in full. No regnal year is stated for Sivan 23rd; none is supplied. The Jews are addressed in their own writing for the first time in the book (contrast 3:12).",
+      "id": "clm-est-08-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The letters are written in the king's name, sealed with the king's ring, and sent \"by posts on horseback, and riders on mules, camels, and young dromedaries\"; the posts \"went out, being hastened and pressed on by the king's commandment.\"",
+      "evidence": "Stored KJV text, Esther 8:10, 8:14, read in full. The relay fits the Persian mounted relay described by Herodotus (8.98) and documented in the Persepolis tablets — setting fit only, not confirmation that this decree was sent.",
+      "id": "clm-est-08-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "The king grants the Jews in every city \"to gather themselves together, and to stand for their life, to destroy, to slay, and to cause to perish, all the power of the people and province that would assault them, both little ones and women, and to take the spoil of them for a prey\"",
+      "evidence": "Stored KJV text, Esther 8:11, read in full. \"little ones and women\" mirrors 3:13 with the direction reversed. \"that would assault them\" is the verse's own limiting phrase. The spoil clause is carried over from 3:13, where the same words already grant it.",
+      "id": "clm-est-08-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "The grant is for one day in all the provinces, \"upon the thirteenth day of the twelfth month, which is the month Adar,\" and the copy is published unto all people, \"that the Jews should be ready against that day to avenge themselves on their enemies.\"",
+      "evidence": "Stored KJV text, Esther 8:12–13, read in full. Same 13th day of Adar as 3:13; same publication formula as 3:14 (\"ready against that day\"). The mirror structure against 3:12–13 is exact.",
+      "id": "clm-est-08-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"And Mordecai went out from the presence of the king in royal apparel of blue and white, and with a great crown of gold, and with a garment of fine linen and purple: and the city of Shushan rejoiced and was glad.\"",
+      "evidence": "Stored KJV text, Esther 8:15, read in full. 8:15 reuses the royal apparel of 6:11, now worn in earnest; the great crown of gold is placed on Mordecai himself here, where 6:11 puts no crown on Mordecai. Contrast 3:15 (Shushan perplexed).",
+      "id": "clm-est-08-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The Jews had light, and gladness, and joy, and honour\"; in every province and city the Jews had \"joy and gladness, a feast and a good day. And many of the people of the land became Jews; for the fear of the Jews fell upon them.\"",
+      "evidence": "Stored KJV text, Esther 8:16–17, read in full. The conversions are recorded as the verse states them, with no further detail; no judgement on their sincerity is supplied.",
+      "id": "clm-est-08-014"
+    },
+    {
+      "assessment": "probable",
+      "claim": "No extrabiblical source attests any event in Esther 8 — the transfer of Haman's house, the ring's transfer, the counter-decree, Mordecai's procession, or the conversions of 8:17.",
+      "evidence": "Negative finding, honestly bounded: no independent document, inscription, or Greek source for these events was found in the sources checked for this range. Sealed writs, the ring, and the courier relay are setting context only; they do not corroborate this decree.",
+      "id": "clm-est-08-015"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 19,
+      "id": "conn-est-08-001",
+      "note": "Targets Esther 1:19, where Memucan's counsel is that the commandment be \"written among the laws of the Persians and the Medes, that it be not altered,\" and that principle is what 8:8 states as the reason the letters cannot be reversed. The counter-decree works around the first decree rather than revoking it.",
+      "startChapter": 1,
+      "startVerse": 19,
+      "type": "direct-account"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 15,
+      "id": "conn-est-08-002",
+      "note": "Targets Daniel 6:8, which gives the formula as \"according to the law of the Medes and Persians, which altereth not\" (the same phrase at Daniel 6:12), and Daniel 6:15, which states the same principle in its own words: \"That no decree nor statute which the king establisheth may be changed.\" The same principle, now binding the king himself; Daniel is a different reign and episode — parallel principle, not the same decree.",
+      "startChapter": 6,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 15,
+      "id": "conn-est-08-003",
+      "note": "Targets Esther 3:12–15, the first decree: scribes called, letters written in the king's name and sealed with the king's ring, sent by posts into all the king's provinces, published unto all people, the decree given in Shushan the palace. The counter-decree answers it point by point — same scribes called, same provinces (127 stated at 1:1, 8:9, 9:30, not in 3:12–15), same writing and language formula, same posts, same publication, same day (13th Adar) — with the verbs of destruction reversed and the spoil clause carried over from 3:13. It does not revoke the first decree.",
+      "startChapter": 3,
+      "startVerse": 12,
+      "type": "direct-account"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 10,
+      "id": "conn-est-08-004",
+      "note": "Targets Esther 3:10, where the king \"took his ring from his hand, and gave it unto Haman\". The ring is taken from Haman and given to Mordecai (8:2), and the counter-decree is sealed with it (8:8, 8:10). The seal, not the holder, carries the authority.",
+      "startChapter": 3,
+      "startVerse": 10,
+      "type": "direct-account"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 41,
+      "endVerse": 42,
+      "id": "conn-est-08-005",
+      "note": "Targets Genesis 41:42, where Pharaoh takes off his ring and puts it on Joseph's hand when he sets him over Egypt. Parallel motif of a foreign king's ring conferring authority on a Jew; different king, reign, and office — motif only, not a source.",
+      "startChapter": 41,
+      "startVerse": 42,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 49,
+      "id": "conn-est-08-006",
+      "note": "Targets Daniel 2:48–49, where the king makes Daniel ruler over the whole province of Babylon and chief of the governors over all the wise men of Babylon, and Daniel sets his companions over the affairs of the province while sitting in the gate of the king. Parallel motif to Mordecai's elevation; different court and reign.",
+      "startChapter": 2,
+      "startVerse": 48,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 29,
+      "id": "conn-est-08-007",
+      "note": "Targets Daniel 5:29, where Belshazzar clothes Daniel in scarlet, puts a chain of gold about his neck, and proclaims him third ruler in the kingdom. Parallel motif to Mordecai's royal apparel and crown of gold (8:15); different court and occasion.",
+      "startChapter": 5,
+      "startVerse": 29,
+      "type": "thematic"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 11,
+      "id": "conn-est-08-008",
+      "note": "Targets Esther 6:11, where Haman arrays Mordecai in the royal apparel and leads him on horseback through the street of the city, proclaiming before him. 8:15 reuses the royal apparel of 6:11, now worn in earnest: Mordecai goes out from the king's presence in royal apparel of blue and white, with a great crown of gold, and with a garment of fine linen and purple. Note the great crown of gold is placed on Mordecai himself here — 6:11 puts no crown on Mordecai, the crown royal of 6:8 being set upon the horse's head. Do not present 8:15 as an unrelated new elevation, and do not collapse the crown into the 6:11 honours either.",
+      "startChapter": 6,
+      "startVerse": 11,
+      "type": "direct-account"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 2,
+      "id": "conn-est-08-009",
+      "note": "Targets Esther 4:11, the law of uncalled approach (death for the comer who is not called, except the one to whom the king holds out the golden sceptre), and Esther 5:2, where the king holds out the golden sceptre to Esther at her first approach. The gesture is repeated in 8:4 for her second supplication.",
+      "startChapter": 4,
+      "startVerse": 11,
+      "type": "direct-account"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 16,
+      "id": "conn-est-08-010",
+      "note": "Targets Esther 9:10 (\"but on the spoil laid they not their hand\"), Esther 9:15 (\"but on the prey they laid not their hand\"), and Esther 9:16 (\"but they laid not their hands on the prey\"). The counter-decree grants the Jews \"to take the spoil of them for a prey\" (8:11); chapter 9 records three times that they did not take it. The grant and the refusal are both text-stated; do not present the spoil as taken.",
+      "startChapter": 9,
+      "startVerse": 10,
+      "type": "direct-account"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 12,
+      "id": "conn-est-08-011",
+      "note": "Targets Esther 1:1, 1:22, and 3:12. 1:1 reads \"from India even unto Ethiopia, over an hundred and seven and twenty provinces\"; 8:9 reads \"from India unto Ethiopia, an hundred twenty and seven provinces\". The letter formula is quoted from 1:22 only — \"into every province according to the writing thereof, and to every people after their language\" — and it varies: into... to at 1:22, of... to at 3:12, unto... unto at 8:9. The counter-decree extends the formula to the Jews in their own writing for the first time.",
+      "startChapter": 1,
+      "startVerse": 1,
+      "type": "direct-account"
+    }
+  ],
+  "date": {
+    "type": "unknown",
+    "label": "Undated Esther narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "era": "esther",
+  "fullRange": {
+    "book": "Esther",
+    "bookId": "esther",
+    "startChapter": 8,
+    "startVerse": 1,
+    "endChapter": 8,
+    "endVerse": 17
+  },
+  "id": "category-esther-the-counter-decree",
+  "locations": [],
+  "primaryScripture": {
+    "book": "Esther",
+    "bookId": "esther",
+    "startChapter": 8,
+    "startVerse": 1,
+    "endChapter": 8,
+    "endVerse": 17
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-06",
+    "notes": "Category E08 (narrativeOrder 166) built from the accepted dossier 08_the_counter-decree.md (post-Step-5). 15 claims (13 established / 2 probable), 11 connection objects from 11 §11 rows, coverage Esther 8:1–17 (17 verses). Sources[] 1, in §12 order; newly cited by this category: 0 (Mechon Mamre Esther already cited on base by E01–E03). Second-reader items applied at Step 5: D-E08-1 (full-form list corrected to 3:1, 3:10, and 8:5), D-E08-4 (from India even unto Ethiopia as 8:9's full form), D-E08-2 (two missing full stops), D-E08-3 (dossier-notes Agagite citations). ECL-08-008 cites ENN-S08-02 (B2 other-book KJV wordings: Genesis 41:42, Daniel 2:48–49, 5:29, 6:8/6:12/6:15, Psalms 7:15, Proverbs 26:27); no single-book Mechon Mamre entry exists for those wordings (no MM Daniel/Genesis/Proverbs entries in the registry), so no registry citation is invented for it and its appendix key is stripped. Excluded from sources[] (needs-checking in this dossier): ENN-S08-03 (Herodotus; cited in §9 for ECL-08-010 and in the appendix; key stripped), ENN-S08-04 (Livius; cited in §9 for ECL-08-010 and in the appendix; key stripped), ENN-S08-05 (Persepolis Fortification Archive; cited in the appendix only; key stripped) and ENN-S08-06 (BibleHub; cited in neither §9 nor the appendix). No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-esther-masoretic-text"
+  ],
+  "status": "in-review",
+  "title": "The Counter-Decree",
+  "topics": [],
+  "orphan": true
+}
