@@ -889,6 +889,61 @@
       "source": "/biblical-history/ezra",
       "destination": "/biblical-history/ezra-cyruss-decree-and-the-return-of-the-temple-vessels",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/nehemiah/nehemiah-nehemiahs-prayer-and-the-kings-commission",
+      "destination": "/biblical-history/nehemiah-nehemiahs-prayer-and-the-kings-commission",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nehemiah/nehemiah-the-night-survey-and-the-builders-of-the-wall",
+      "destination": "/biblical-history/nehemiah-the-night-survey-and-the-builders-of-the-wall",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nehemiah/nehemiah-opposition-to-the-rebuilding",
+      "destination": "/biblical-history/nehemiah-opposition-to-the-rebuilding",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nehemiah/nehemiah-the-outcry-of-the-poor",
+      "destination": "/biblical-history/nehemiah-the-outcry-of-the-poor",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nehemiah/nehemiah-plots-against-nehemiah-and-the-wall-completed",
+      "destination": "/biblical-history/nehemiah-plots-against-nehemiah-and-the-wall-completed",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nehemiah/nehemiah-the-census-of-the-returnees",
+      "destination": "/biblical-history/nehemiah-the-census-of-the-returnees",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nehemiah/nehemiah-ezra-reads-the-law",
+      "destination": "/biblical-history/nehemiah-ezra-reads-the-law",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nehemiah/nehemiah-confession-and-the-covenant",
+      "destination": "/biblical-history/nehemiah-confession-and-the-covenant",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nehemiah/nehemiah-repopulating-jerusalem-and-dedicating-the-wall",
+      "destination": "/biblical-history/nehemiah-repopulating-jerusalem-and-dedicating-the-wall",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nehemiah/nehemiah-nehemiahs-second-term-and-final-reforms",
+      "destination": "/biblical-history/nehemiah-nehemiahs-second-term-and-final-reforms",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nehemiah",
+      "destination": "/biblical-history/nehemiah-nehemiahs-prayer-and-the-kings-commission",
+      "permanent": true
     }
   ],
   "rewrites": [
