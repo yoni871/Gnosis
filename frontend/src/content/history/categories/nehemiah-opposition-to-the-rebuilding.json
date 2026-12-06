@@ -82,7 +82,7 @@
       "endChapter": 2,
       "endVerse": 19,
       "id": "conn-neh-03-001",
-      "note": "The opposition that Nehemiah met on his arrival (Nehemiah 2:10–19) is the opening of the conflict that is carried through Nehemiah 4: Sanballat and Tobiah oppose the work from the first day.",
+      "note": "The mockery of 4:1–3 continues the scorn first shown when Nehemiah arrived (2:10, when it grieved Sanballat and Tobiah exceedingly that a man had come to seek the welfare of the children of Israel) and when he announced the plan (2:19, \"will ye rebel against the king?\"). The same three opponents, escalating from scorn to a campaign against the work itself.",
       "startChapter": 2,
       "startVerse": 10,
       "type": "direct-account"
@@ -92,23 +92,23 @@
       "bookId": "nehemiah",
       "confidence": "probable",
       "endChapter": 6,
-      "endVerse": 19,
+      "endVerse": 14,
       "id": "conn-neh-03-002",
-      "note": "The plot to lure Nehemiah away from the wall (Nehemiah 6) is the culmination of the opposition that begins here: the open mockery of Nehemiah 4 becomes the covert plot of Nehemiah 6.",
+      "note": "The same opponents, later phase. After the attack plot fails, Sanballat and Geshem try to lure Nehemiah to the plain of Ono (6:2), send the open letter citing Gashmu (6:6), and hire Shemaiah to frighten him (6:10–13). The episodes must not be merged: chapter 4 is a threatened attack on the builders; chapter 6 is a series of plots against Nehemiah personally.",
       "startChapter": 6,
       "startVerse": 1,
       "type": "direct-account"
     },
     {
-      "book": "Nehemiah",
-      "bookId": "nehemiah",
+      "book": "Ezra",
+      "bookId": "ezra",
       "confidence": "probable",
-      "endChapter": 13,
-      "endVerse": 31,
+      "endChapter": 4,
+      "endVerse": 24,
       "id": "conn-neh-03-003",
-      "note": "Nehemiah's second term (Nehemiah 13) is the closing movement of the same governorship: the opposition that is met here is met again at the end of the book, and the book's answer is the same — prayer and the work of the hands.",
-      "startChapter": 13,
-      "startVerse": 6,
+      "note": "Parallel motif, different episode. Ezra 4's opposition is to the Temple project under Zerubbabel and Jeshua, by adversaries who offer to build, by hired counsellors, and by letters to Ahasuerus and Artaxerxes; Nehemiah 4's is to the walls under Nehemiah, by Sanballat, Tobiah, and the surrounding peoples. Sanballat and Tobiah are not named in Ezra 4 — a full-chapter search of the stored Ezra text finds Sanballat 0× in all of Ezra and Tobiah 0× in Ezra 4. The two oppositions must not be conflated.",
+      "startChapter": 4,
+      "startVerse": 1,
       "type": "historical-setting"
     },
     {
@@ -118,7 +118,7 @@
       "endChapter": 14,
       "endVerse": 14,
       "id": "conn-neh-03-004",
-      "note": "The Lord shall fight for you (Exodus 14:14) and The Lord your God which goeth before you, he shall fight for you (Deuteronomy 1:30) are the words Nehemiah's appeal echoes: the God who fought for Israel at the sea fights for the builders at the wall.",
+      "note": "Targets Exodus 14:14 (\"The LORD shall fight for you\") and Deuteronomy 1:30 (\"the LORD your God... shall fight for you\"). The same assurance Nehemiah gives the rallying builders in 4:20 (\"our God shall fight for us\"). The parallel is one of language and theology, not of a shared event.",
       "startChapter": 14,
       "startVerse": 14,
       "type": "thematic"
@@ -130,7 +130,7 @@
       "endChapter": 1,
       "endVerse": 30,
       "id": "conn-neh-03-005",
-      "note": "The Lord shall fight for you (Exodus 14:14) and The Lord your God which goeth before you, he shall fight for you (Deuteronomy 1:30) are the words Nehemiah's appeal echoes: the God who fought for Israel at the sea fights for the builders at the wall.",
+      "note": "Targets Exodus 14:14 (\"The LORD shall fight for you\") and Deuteronomy 1:30 (\"the LORD your God... shall fight for you\"). The same assurance Nehemiah gives the rallying builders in 4:20 (\"our God shall fight for us\"). The parallel is one of language and theology, not of a shared event.",
       "startChapter": 1,
       "startVerse": 30,
       "type": "thematic"
@@ -142,7 +142,7 @@
       "endChapter": 7,
       "endVerse": 21,
       "id": "conn-neh-03-006",
-      "note": "The great and terrible God (Deuteronomy 7:21; Nehemiah 1:5; Nehemiah 9:32) is the God to whom Nehemiah appeals in prayer: the same title opens Nehemiah's prayer, frames the covenant history, and is invoked here against the enemy. Targets: Deuteronomy 7:21.",
+      "note": "Targets Deuteronomy 7:21 (the LORD \"a mighty God and terrible\" in the context of fighting enemies) and Nehemiah 1:5 (\"great and terrible\") and 9:32 (\"the great, the mighty, and the terrible God\") in the book's own prayer language. \"Great and terrible\" in Nehemiah's speech at 4:14 links his call to fight to the book's prayers.",
       "startChapter": 7,
       "startVerse": 21,
       "type": "thematic"
@@ -154,7 +154,7 @@
       "endChapter": 9,
       "endVerse": 32,
       "id": "conn-neh-03-007",
-      "note": "The great and terrible God (Deuteronomy 7:21; Nehemiah 1:5; Nehemiah 9:32) is the God to whom Nehemiah appeals in prayer: the same title opens Nehemiah's prayer, frames the covenant history, and is invoked here against the enemy. Targets: Nehemiah 1:5 and 9:32.",
+      "note": "Targets Deuteronomy 7:21 (the LORD \"a mighty God and terrible\" in the context of fighting enemies) and Nehemiah 1:5 (\"great and terrible\") and 9:32 (\"the great, the mighty, and the terrible God\") in the book's own prayer language. \"Great and terrible\" in Nehemiah's speech at 4:14 links his call to fight to the book's prayers.",
       "startChapter": 1,
       "startVerse": 5,
       "type": "thematic"
@@ -166,7 +166,7 @@
       "endChapter": 3,
       "endVerse": 32,
       "id": "conn-neh-03-008",
-      "note": "The builders at work on the wall (Nehemiah 3) are the builders who are mocked here, and the psalm's word stands over their work: Except the Lord build the house, they labour in vain that build it (Psalms 127:1). The mockery is answered not by the builders' strength but by the Lord's building.",
+      "note": "The work defended. Nehemiah 3 names the builders and the sections each repaired; chapter 4 is the defence of that work. Psalm 127:1 (\"Except the LORD build the house, they labour in vain that build it... except the LORD keep the city, the watchman waketh but in vain\") is a thematic parallel to the chapter's pairing of building, watching, and prayer — not a source for the chapter.",
       "startChapter": 3,
       "startVerse": 1,
       "type": "thematic"
@@ -178,7 +178,7 @@
       "endChapter": 127,
       "endVerse": 1,
       "id": "conn-neh-03-009",
-      "note": "The builders at work on the wall (Nehemiah 3) are the builders who are mocked here, and the psalm's word stands over their work: Except the Lord build the house, they labour in vain that build it (Psalms 127:1). The mockery is answered not by the builders' strength but by the Lord's building.",
+      "note": "The work defended. Nehemiah 3 names the builders and the sections each repaired; chapter 4 is the defence of that work. Psalm 127:1 (\"Except the LORD build the house, they labour in vain that build it... except the LORD keep the city, the watchman waketh but in vain\") is a thematic parallel to the chapter's pairing of building, watching, and prayer — not a source for the chapter.",
       "startChapter": 127,
       "startVerse": 1,
       "type": "thematic"
@@ -215,7 +215,7 @@
     "author": "Gnosis Biblical History",
     "checklistVersion": "1.0",
     "lastReviewed": "2026-12-05",
-    "notes": "Category N03 (narrativeOrder 151) built from the accepted dossier 03_opposition_to_the_rebuilding.md (post-Step-5). 12 claims (11 established / 1 probable), 9 connection objects from 6 §11 rows, coverage Nehemiah 4:1–23 (23 verses). Sources[] 7, in §12 order; newly cited by this category: 2 (BibleTraining Tobiah, Wikipedia Nehemiah 4). Second-reader items applied at Step 5: H-N03-1 (Josephus citation corrected to Ant. 11.302–347 in NCL-03-012), L-N03-1 (Nehemiah 1:5 / 9:32 attributions), L-N03-2 ('great and terrible' rewording in the NCO-03-005 note). Excluded from sources[] (needs-checking in this dossier): NNN-S03-11, NNN-S03-12, NNN-S03-13, NNN-S03-14, NNN-S03-15, NNN-S03-16 (S03-11 cited in §9 for NCL-03-012; S03-14 cited in §9 for NCL-03-005; S03-13 in the appendix only, key stripped; S03-12 / S03-15 / S03-16 cited in neither §9 nor the appendix). Excluded from sources[] (prose-only, cited in neither §9 nor an appendix footnote): NNN-S03-03, NNN-S03-04, NNN-S03-09, NNN-S03-10 (S03-10 is an internal Gnosis row, no registry entry). No editorialOverride.",
+    "notes": "Category N03 (narrativeOrder 151) built from the accepted dossier 03_opposition_to_the_rebuilding.md (post-Step-5). 12 claims (11 established / 1 probable), 9 connection objects from 6 §11 rows, coverage Nehemiah 4:1–23 (23 verses). Sources[] 7, in §12 order; newly cited by this category: 2 (BibleTraining Tobiah, Wikipedia Nehemiah 4). Second-reader items applied at Step 5: H-N03-1 (Josephus citation corrected to Ant. 11.302–347 in NCL-03-012), L-N03-1 (Nehemiah 1:5 / 9:32 attributions), L-N03-2 ('great and terrible' rewording in the NCO-03-005 note). Excluded from sources[] (needs-checking in this dossier): NNN-S03-11, NNN-S03-12, NNN-S03-13, NNN-S03-14, NNN-S03-15, NNN-S03-16 (S03-11 cited in §9 for NCL-03-012; S03-14 cited in §9 for NCL-03-005; S03-13 in the appendix only, key stripped; S03-12 / S03-15 / S03-16 cited in neither §9 nor the appendix). Excluded from sources[] (prose-only, cited in neither §9 nor an appendix footnote): NNN-S03-03, NNN-S03-04, NNN-S03-09, NNN-S03-10 (S03-10 is an internal Gnosis row, no registry entry). No editorialOverride. Connections rebuilt from the dossier §11 table (fix-forward on the PR #427 QA FAIL: ranges and notes verbatim from §11).",
     "reviewer": "Author-side preflight only; independent Muse QA pending"
   },
   "sources": [
