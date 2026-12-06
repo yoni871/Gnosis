@@ -1,0 +1,156 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "\"And the king Ahasuerus laid a tribute upon the land, and upon the isles of the sea.\" No amount, date, or cause is given. The verse is the book's closing royal note; it is not dated, and no Herodotean figure is assigned to it.",
+      "evidence": "Stored KJV text, Esth 10:1, read in full.",
+      "id": "clm-est-10-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"And all the acts of his power and of his might, and the declaration of the greatness of Mordecai, whereunto the king advanced him, are they not written in the book of the chronicles of the kings of Media and Persia?\" The chronicles book is cited as the source for the king's acts and Mordecai's greatness; no independent copy of such an entry is known. The book of 9:32 (\"it was written in the book\") is recorded separately and is not part of this link.",
+      "evidence": "Stored KJV text, Esth 10:2, read in full.",
+      "id": "clm-est-10-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"For Mordecai the Jew was next unto king Ahasuerus, and great among the Jews, and accepted of the multitude of his brethren, seeking the wealth of his people, and speaking peace to all his seed.\" \"accepted of the multitude\" is qualified praise — the multitude, not all — and is not smoothed into unanimity. The verse is the book's final characterisation of Mordecai and its last word; no death notice for Mordecai or Esther follows.",
+      "evidence": "Stored KJV text, Esth 10:3, read in full.",
+      "id": "clm-est-10-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "A land-and-isles tribute is contextually consistent with Achaemenid fiscal practice: Herodotus (Histories 3.89–97) records fixed tribute districts including island and coastal peoples, and the Behistun inscription lists \"the countries by the Sea\" among the subject lands. General context only; no amount or district in 10:1 is corroborated, and no figure from Herodotus may be assigned to this verse.",
+      "evidence": "Stored KJV text, Esth 10:1 (\"the king Ahasuerus laid a tribute upon the land, and upon the isles of the sea\"). Herodotus tribute list as summarised in secondary material; the Behistun list as summarised in secondary material (search-result excerpts inspected).",
+      "id": "clm-est-10-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "The chronicles book of 10:2 is the same book named in 2:23 (\"it was written in the book of the chronicles before the king\") and read aloud in 6:1 (\"the book of records of the chronicles\"). The book of the chronicles is referenced three times (2:23; 6:1; 10:2) — the exact phrase at 2:23 and 10:2; 6:1 reads \"the book of records of the chronicles\". Internal link within the book; the three references are to one book as the book presents it. Persian royal annals are attested as a genre, but no surviving chronicle names Mordecai.",
+      "evidence": "Stored KJV text, Esth 2:23; 6:1; 10:2, read in full.",
+      "id": "clm-est-10-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "No extrabiblical source checked in this task attests Mordecai's elevation to second place, the tribute of 10:1 as Ahasuerus's act, or any chronicle entry on Mordecai. Negative finding, honestly bounded: the sources checked are the stored text, the Nehemiah research report, Herodotus, Behistun, and the Persepolis Fortification Archive as summarised in secondary material. The Mordecai name parallels sometimes cited from Persepolis tablets were not verified in this task and are not claimed here.",
+      "evidence": "Stored KJV text; the sources checked as listed.",
+      "id": "clm-est-10-006"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 24,
+      "id": "conn-est-10-001",
+      "note": "Targets Ezra 4:13 (\"toll, tribute, and custom\" as the king's revenue) and Ezra 7:24 (temple servants exempt from \"toll, tribute, or custom\"). The same fiscal world surrounds the tribute of 10:1; Esther gives no amount and names no satrapy, so no figure from Ezra may be imported.",
+      "startChapter": 4,
+      "startVerse": 13,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 1,
+      "id": "conn-est-10-002",
+      "note": "Targets Esther 2:23 (the conspiracy \"written in the book of the chronicles before the king\") and Esther 6:1 (the king commanding \"the book of records of the chronicles\" to be read). The book of the chronicles is referenced three times (2:23; 6:1; 10:2) — the exact phrase at 2:23 and 10:2; 6:1 reads \"the book of records of the chronicles\". Direct internal link; the book is the book's own cited source, and no surviving chronicle names Mordecai.",
+      "startChapter": 2,
+      "startVerse": 23,
+      "type": "direct-account"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 19,
+      "id": "conn-est-10-003",
+      "note": "Targets Esther 1:3 (the feast of \"the power of Persia and Media\"), Esther 1:14 (the seven princes \"of Persia and Media\"), and Esther 1:19 (the laws \"of the Persians and the Medes\"). The closing citation of 10:2 — \"the book of the chronicles of the kings of Media and Persia\" — returns the book to the dual-kingdom frame it opened with.",
+      "startChapter": 1,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 2,
+      "id": "conn-est-10-004",
+      "note": "Targets Esther 8:2 (the king taking off his ring, which he had taken from Haman, and giving it unto Mordecai). The ring is the act behind the rank of 10:3, \"next unto king Ahasuerus\"; the rank is the act's consequence as the book presents it.",
+      "startChapter": 8,
+      "startVerse": 2,
+      "type": "direct-account"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 41,
+      "endVerse": 43,
+      "id": "conn-est-10-005",
+      "note": "Targets Genesis 41:40–43 (Pharaoh setting Joseph over Egypt — \"only in the throne will I be greater than thou\" — with ring, fine linen, gold chain, and a proclamation before him). The nearest scriptural parallel to Mordecai's elevation, including the ring and the public honour. Parallel of pattern, not of a shared event; Joseph is not a source for Mordecai.",
+      "startChapter": 41,
+      "startVerse": 40,
+      "type": "thematic"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 4,
+      "id": "conn-est-10-006",
+      "note": "Targets Esther 9:4 (\"Mordecai was great in the king's house, and his fame went out throughout all the provinces: for this man Mordecai waxed greater and greater\"). The rise of chapter 9 is completed in 10:3 — \"great among the Jews, and accepted of the multitude of his brethren\" — and 10:3 adds the qualification \"of the multitude\".",
+      "startChapter": 9,
+      "startVerse": 4,
+      "type": "direct-account"
+    }
+  ],
+  "date": {
+    "type": "unknown",
+    "label": "Undated Esther narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "era": "esther",
+  "fullRange": {
+    "book": "Esther",
+    "bookId": "esther",
+    "startChapter": 10,
+    "startVerse": 1,
+    "endChapter": 10,
+    "endVerse": 3
+  },
+  "id": "category-esther-mordecais-greatness",
+  "locations": [],
+  "primaryScripture": {
+    "book": "Esther",
+    "bookId": "esther",
+    "startChapter": 10,
+    "startVerse": 1,
+    "endChapter": 10,
+    "endVerse": 3
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-06",
+    "notes": "Category E10 (narrativeOrder 168) built from the accepted dossier 10_mordecais_greatness.md (post-Step-5). 6 claims (4 established / 2 probable), 6 connection objects from 6 §11 rows, coverage Esther 10:1–3 (3 verses). Sources[] 1, in §12 order; newly cited by this category: 0 (Mechon Mamre Esther already cited on base by E01–E09). Second-reader items applied at Step 5: CL-01 (the chronicles book referenced three times — 2:23; 6:1; 10:2 — exact phrase at 2:23 and 10:2, 6:1 reading the book of records of the chronicles), CL-23 (B2 gets a §12 entry with the corrected accounting), CL-30/CL-31 (excerpt-level-only items stay excerpt-level; no access label upgraded). EM Item 8 applied: it was written in the book (9:32) and the book of the chronicles (10:2) recorded separately; the link stays unresolved and open. ECL-10-006 cites an internal Gnosis row (ENN-S10-03, the Nehemiah research report) descriptively; no registry citation invented for it. Excluded from sources[] (needs-checking in this dossier): ENN-S10-04 (Herodotus; cited in §9 for ECL-10-004 and ECL-10-006 and in the appendix; key stripped), ENN-S10-05 (Behistun; cited in §9 for ECL-10-004 and ECL-10-006 and in the appendix; key stripped) and ENN-S10-06 (Achaemenica; cited in §9 for ECL-10-006 and in the appendix; key stripped). Excluded from sources[] (B2 other-book KJV wordings, no registry entry): ENN-S10-02 (Ezra/Nehemiah/Genesis wordings across three books; cited in the appendix; key stripped — the E08 D-2 precedent). Excluded from sources[] (internal Gnosis row, no registry entry): ENN-S10-03 (cited in §9 for ECL-10-006; never in the appendix). No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-esther-masoretic-text"
+  ],
+  "status": "in-review",
+  "title": "Mordecai's Greatness",
+  "topics": [],
+  "orphan": true
+}
