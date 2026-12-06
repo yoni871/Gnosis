@@ -1,0 +1,266 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "\"Now it came to pass in the days of Ahasuerus, (this is Ahasuerus which reigned, from India even unto Ethiopia, over an hundred and seven and twenty provinces:)\" Ahasuerus reigned from India even unto Ethiopia, over 127 provinces. The king is named only as Ahasuerus; no BCE date is given.",
+      "evidence": "Stored KJV text, Esth 1:1, read in full.",
+      "id": "clm-est-01-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Ahasuerus sat on the throne of his kingdom \"in Shushan the palace.\" Shushan is Susa, the Achaemenid administrative capital; \"the palace\" is the royal quarter, distinct from the surrounding city.",
+      "evidence": "Stored KJV text, Esth 1:2, read in full; Encyclopaedia Iranica, \"Courts and Courtiers i\", full page read.",
+      "id": "clm-est-01-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "In the third year of his reign the king made a feast for all his princes and his servants — \"the power of Persia and Media, the nobles and princes of the provinces, being before him\" — and showed \"the riches of his glorious kingdom and the honour of his excellent majesty many days, even an hundred and fourscore days.\" The stated purpose is display of riches.",
+      "evidence": "Stored KJV text, Esth 1:3–4, read in full.",
+      "id": "clm-est-01-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "After the 180 days, a seven-day feast for all the people present in Shushan the palace, \"both unto great and small,\" in the court of the garden of the king's palace; hangings of white, green, and blue on silver rings and marble pillars; beds of gold and silver; drink in diverse vessels of gold; royal wine in abundance; \"the drinking was according to the law; none did compel\". The \"law\" of drinking is the king's own appointment for the feast, not a cited statute.",
+      "evidence": "Stored KJV text, Esth 1:5–8, read in full.",
+      "id": "clm-est-01-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Also Vashti the queen made a feast for the women in the royal house which belonged to king Ahasuerus.\" The women's feast is separate from the king's; no guest list is given.",
+      "evidence": "Stored KJV text, Esth 1:9, read in full.",
+      "id": "clm-est-01-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "On the seventh day, when the king's heart \"was merry with wine,\" he commanded the seven chamberlains — Mehuman, Biztha, Harbona, Bigtha, Abagtha, Zethar, and Carcas — to bring Vashti with the crown royal to show her beauty, \"for she was fair to look on\"; \"But the queen Vashti refused to come at the king's commandment by his chamberlains: therefore was the king very wroth, and his anger burned in him.\" No reason for the refusal is stated; none is to be supplied. Josephus's supplied reason (Persian law forbidding wives to be seen by strangers) is his addition, not the text's.",
+      "evidence": "Stored KJV text, Esth 1:10–12, read in full; Josephus, Antiquities 11.6 (excerpt level; Ant. 11.6.13 read in full).",
+      "id": "clm-est-01-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "The king consulted \"the wise men, which knew the times\"; nearest him were the seven princes of Persia and Media — Carshena, Shethar, Admatha, Tarshish, Meres, Marsena, and Memucan — \"which saw the king's face, and which sat the first in the kingdom\"; he asked what should be done to Vashti \"according to law\". The seven princes are distinct from the seven chamberlains of 1:10.",
+      "evidence": "Stored KJV text, Esth 1:13–15, read in full.",
+      "id": "clm-est-01-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Memucan answered before the king and the princes that Vashti had done wrong not to the king only but to all the princes and all the people in all the provinces; the deed would come abroad to all women, who would despise their husbands, and the ladies of Persia and Media would answer the princes likewise: \"Thus shall there arise too much contempt and wrath.\" Memucan's prediction about all women is his argument, not a narrated outcome.",
+      "evidence": "Stored KJV text, Esth 1:16–18, read in full.",
+      "id": "clm-est-01-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "Memucan's counsel — a royal commandment \"written among the laws of the Persians and the Medes, that it be not altered, That Vashti come no more before king Ahasuerus; and let the king give her royal estate unto another that is better than she.\" The unalterable-law claim is the book's own; no Persian-period source checked in this task attests it as a legal principle.",
+      "evidence": "Stored KJV text, Esth 1:19, read in full. Cf. Dan 6:8, 15.",
+      "id": "clm-est-01-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "When the decree is published throughout the empire, \"all the wives shall give to their husbands honour, both to great and small\"; \"the saying pleased the king and the princes; and the king did according to the word of Memucan\". The universal honour of wives is the decree's stated aim, not a recorded result.",
+      "evidence": "Stored KJV text, Esth 1:20–21, read in full.",
+      "id": "clm-est-01-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "Letters were sent \"into all the king's provinces, into every province according to the writing thereof, and to every people after their language, that every man should bear rule in his own house, and that it should be published according to the language of every people.\" The multilingual letters fit an empire administered in many languages, with interpreters maintained at Susa.",
+      "evidence": "Stored KJV text, Esth 1:22, read in full; Encyclopaedia Iranica, \"Courts and Courtiers i\", full page read.",
+      "id": "clm-est-01-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "Ahasuerus is Xerxes I (486–465 BCE). The common identification, resting on the Hebrew form of the name and the regnal-year fit; the text names only \"Ahasuerus.\" Josephus instead places the story under Artaxerxes, son of Xerxes. The third year is ~483 BCE only on the Xerxes identification [D].",
+      "evidence": "The identification is the common view, not the text's statement; Josephus, Antiquities 11.6, places the story under Artaxerxes. Stored KJV text, Esth 1:1, read in full.",
+      "id": "clm-est-01-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "The 180-day feast was a military council preparing the invasion of Greece (480 BCE). Herodotus (7.8) records Xerxes summoning an assembly of the noblest Persians to declare the expedition against Athens. The feast's stated purpose in Esther is display (1:4); the council reading is a proposal, not a fact [D].",
+      "evidence": "Herodotus, Histories 7.8 (excerpt-level inspection only); stored KJV text, Esth 1:3–4, read in full.",
+      "id": "clm-est-01-013"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The 127 provinces of Esther 1:1 and the 20 satrapies of Herodotus 3.89 are different counts and must not be conflated. Herodotus 3.89: Darius divided his dominions into twenty governments, called by the Persians satrapies, each joining several peoples for tribute. Esther's 127 is a province count from a different source.",
+      "evidence": "Stored KJV text, Esth 1:1, read in full; Herodotus, Histories 3.89 (excerpt-level inspection only).",
+      "id": "clm-est-01-014"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The seven princes \"which saw the king's face\" reflect restricted access to the Achaemenid king: beside his mother and principal wife, only representatives of the six noblest Persian clans had the right of unannounced access. The article cites Esther 1:14 directly. Contextual fit only; the particular seven princes are known from this text alone.",
+      "evidence": "Encyclopaedia Iranica, \"Courts and Courtiers i\", full page read; stored KJV text, Esth 1:14, read in full.",
+      "id": "clm-est-01-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "Vashti is Amestris, the wife of Xerxes known to Herodotus. Herodotus names Amestris as Xerxes' wife (7.61, 114; 9.108–113); no source outside Esther names Vashti. The identification is debated [D] and unattested; it is not asserted here.",
+      "evidence": "William Smith, Dictionary of Greek and Roman Biography and Mythology, \"Amastris\" (search-result excerpt inspected); stored KJV text, Esth 1:1, read in full (Ahasuerus named; Vashti introduced at 1:9).",
+      "id": "clm-est-01-016"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 8,
+      "id": "conn-est-01-001",
+      "note": "Targets Daniel 6:8 (\"according to the law of the Medes and Persians, which altereth not\"). Memucan invokes the same formula at Esther 1:19. The motif is shared between the two books, both presenting it as the books' own claim, not as independently attested Persian law.",
+      "startChapter": 6,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 6,
+      "id": "conn-est-01-002",
+      "note": "Targets Ezra 4:6 (\"in the reign of Ahasuerus, in the beginning of his reign, wrote they unto him an accusation against the inhabitants of Judah and Jerusalem\"). The canon's Persian sequence uses the same name; the two passages describe different events under the same named king.",
+      "startChapter": 4,
+      "startVerse": 6,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 30,
+      "id": "conn-est-01-003",
+      "note": "Targets Esther 8:9 and 9:30. The 127-province count recurs at 8:9 and 9:30; the phrase \"from India unto Ethiopia\" recurs only at 8:9. The book is consistent with itself on the empire's extent.",
+      "startChapter": 8,
+      "startVerse": 9,
+      "type": "direct-account"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 9,
+      "id": "conn-est-01-004",
+      "note": "Targets Esther 3:12 and 8:9. The letter formula of 1:22 — \"into every province according to the writing thereof, and to every people after their language\" — recurs in 3:12 (verbatim in its tail) and 8:9 (with \"unto every people\"). The same administrative formula serves both decrees.",
+      "startChapter": 3,
+      "startVerse": 12,
+      "type": "direct-account"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 8,
+      "id": "conn-est-01-005",
+      "note": "Targets Esther 8:8 (\"the writing which is written in the king's name, and sealed with the king's ring, may no man reverse\"). The sealed writing develops the unalterable-law motif of 1:19 — and is the reason the Jews' deliverance must come by a second decree rather than a repeal.",
+      "startChapter": 8,
+      "startVerse": 8,
+      "type": "direct-account"
+    },
+    {
+      "book": "Nehemiah",
+      "bookId": "nehemiah",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 2,
+      "id": "conn-est-01-006",
+      "note": "Targets Nehemiah 1:1–2 (Nehemiah \"in Shushan the palace\" when Hanani brings news) and Daniel 8:2 (the vision set \"at Shushan in the palace\"). Same place, different books and occasions; the Nehemiah report already links Esther 1–2 with Nehemiah 1–2.",
+      "startChapter": 1,
+      "startVerse": 1,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 2,
+      "id": "conn-est-01-007",
+      "note": "Targets Nehemiah 1:1–2 (Nehemiah \"in Shushan the palace\" when Hanani brings news) and Daniel 8:2 (the vision set \"at Shushan in the palace\"). Same place, different books and occasions; the Nehemiah report already links Esther 1–2 with Nehemiah 1–2.",
+      "startChapter": 8,
+      "startVerse": 2,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 14,
+      "id": "conn-est-01-008",
+      "note": "Targets Ezra 7:14 (\"thou art sent of the king, and of his seven counsellors... according to the law of thy God which is in thine hand\"). A parallel seven at a Persian court; different king, different seven — parallel court structure, not the same men.",
+      "startChapter": 7,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 2,
+      "id": "conn-est-01-009",
+      "note": "Targets Esther 4:11–5:2 (Esther entering the king's presence uncalled, at the risk of her life, to plead for her people). Vashti is summoned by the king and refuses; Esther is unsummoned and risks death (\"there is one law of his to put him to death\") to approach. The contrast is textual and deliberate; neither woman's choice is to be moralised beyond the text.",
+      "startChapter": 4,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 1,
+      "id": "conn-est-01-010",
+      "note": "Targets Daniel 6:1 (Darius sets \"an hundred and twenty princes\" over the kingdom) against Ahasuerus's 127 provinces. Different king, different unit (princes against provinces). Not a parallel count — the numbers must not be harmonised.",
+      "startChapter": 6,
+      "startVerse": 1,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "type": "unknown",
+    "label": "Undated Esther narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "era": "esther",
+  "fullRange": {
+    "book": "Esther",
+    "bookId": "esther",
+    "startChapter": 1,
+    "startVerse": 1,
+    "endChapter": 1,
+    "endVerse": 22
+  },
+  "id": "category-esther-vashti-deposed",
+  "locations": [],
+  "primaryScripture": {
+    "book": "Esther",
+    "bookId": "esther",
+    "startChapter": 1,
+    "startVerse": 1,
+    "endChapter": 1,
+    "endVerse": 22
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-06",
+    "notes": "Category E01 (narrativeOrder 159) built from the accepted dossier 01_vashti_deposed.md (post-Step-5). 16 claims (11 established / 2 probable / 3 debated), 10 connection objects from 9 §11 rows, coverage Esther 1:1–22 (22 verses). Sources[] 3, in §12 order; newly cited by this category: 1 (Mechon Mamre Esther; Iranica Courts and Courtiers I and Josephus Antiquities already cited on base). Second-reader items applied at Step 5: H-E01-1 (the Herodotus Histories 7.8 §11 row was deleted at Step 5 and the Daniel 6:1 row renumbered ECO-01-010 to ECO-01-009; the row's content is preserved in ECL-01-013 and the prose), L-E01-1 (Nehemiah 1:1 to 1:1–2), L-E01-2 (William Smith Amestris scope widened), L-B2-1 (package-wide B2 accounting). Excluded from sources[] (needs-checking in this dossier): ENN-S01-04 (Herodotus; cited in §9 for ECL-01-013 and ECL-01-014 and in the appendix; key stripped) and ENN-S01-06 (William Smith Amestris; cited in §9 for ECL-01-016 and in the appendix; key stripped). Excluded from sources[] (B2 other-book KJV wordings, no registry entry): ENN-S01-02 (cited in §9 for ECL-01-009, which rests on stored Esther text; the Daniel 6:8, 15 wording is cited only as Cf., carried descriptively; key stripped). Excluded from sources[] (internal Gnosis row, no registry entry): ENN-S01-07 (cited in §2 only, not in §9 or the appendix). No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-esther-masoretic-text",
+    "source-iranica-courts-and-courtiers-i",
+    "source-josephus-antiquities"
+  ],
+  "status": "in-review",
+  "title": "Vashti Deposed",
+  "topics": [],
+  "orphan": true
+}
