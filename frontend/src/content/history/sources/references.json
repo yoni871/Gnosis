@@ -632,9 +632,9 @@
     "author": "Flavius Josephus",
     "title": "Antiquities of the Jews",
     "publisher": "Whiston translation (public domain); c. 93/94 CE",
-    "pagesOrSection": "Book I, ch. 3 (Ant. I.3.2-6, I.3.9); Book IV, ch. 8 §§1–14, §48",
+    "pagesOrSection": "Book I, ch. 3 (Ant. I.3.2-6, I.3.9); Book IV, ch. 8 §§1–14, §48; Book XI, ch. 5 §§7–8 (Ant. 11.5.7–8)",
     "verification": "verified",
-    "verificationDetail": "Ant. I.3.2-6, I.3.9 read 2026-11-16 via secondary hosts quoting Whiston verbatim (ldolphin.org; tasc-creationscience.org; jasoncolavito.com for I.3.6) — the Whiston text itself, not a modern translation; prefer Perseus/Gutenberg for the canonical citation before publication. Four-stories ark, raven, Apobaterion, Berossus/Nicolaus citations confirmed. Ant. 1.3.1–9 (§§73–108) also read directly in full 2026-11-16 for the Great Flood event (Gen 7:1–8:19) (Whiston text); the 1.3.3 flood-date variant (clm-gf-050: 1656 vs. 2656 years from Adam) rests on this read. Book II, chs. 2–8 read in full 2026-11-17 (penelope.uchicago.edu/josephus/ant-2.html; ch. 7 also on Perseus) for the Joseph and Israel in Egypt category (Gen 37–50) (Whiston tr.). Exodus scope read 2026-11-18 (Whiston): Ant. 2.9–16 (OP/PL/PA — the oppression, the plagues, the Passover and the Red Sea); Ant. 3.1–4 (WI — Marah, manna, rock, Amalek, Jethro); Ant. 3.75–150 (TA — the calf omitted entirely §§75–101; the tabernacle §§102–150); Ant. 3.1, 3.6, 3.7.7, 3.102–150, 3.274–299 (BU). Deuteronomy scope read 2026-11-20 (Whiston translation): Ant. 4.8 §§1–14 read in part (Cat 2, SermonIndex; §§15–49 not read) and read in full (Cat 5, worthychristianbooks.com; §§15–47 via browser.find excerpts only — claims resting on them capped at Probable); Ant. 4.8.48 read in full, with footnote 1 (Cat 10, Perseus). Ant. 4.5.3 (Cat 1) and Ant. 4.8.23 (Cat 6) were not read directly.",
+    "verificationDetail": "Ant. I.3.2-6, I.3.9 read 2026-11-16 via secondary hosts quoting Whiston verbatim (ldolphin.org; tasc-creationscience.org; jasoncolavito.com for I.3.6) — the Whiston text itself, not a modern translation; prefer Perseus/Gutenberg for the canonical citation before publication. Four-stories ark, raven, Apobaterion, Berossus/Nicolaus citations confirmed. Ant. 1.3.1–9 (§§73–108) also read directly in full 2026-11-16 for the Great Flood event (Gen 7:1–8:19) (Whiston text); the 1.3.3 flood-date variant (clm-gf-050: 1656 vs. 2656 years from Adam) rests on this read. Book II, chs. 2–8 read in full 2026-11-17 (penelope.uchicago.edu/josephus/ant-2.html; ch. 7 also on Perseus) for the Joseph and Israel in Egypt category (Gen 37–50) (Whiston tr.). Exodus scope read 2026-11-18 (Whiston): Ant. 2.9–16 (OP/PL/PA — the oppression, the plagues, the Passover and the Red Sea); Ant. 3.1–4 (WI — Marah, manna, rock, Amalek, Jethro); Ant. 3.75–150 (TA — the calf omitted entirely §§75–101; the tabernacle §§102–150); Ant. 3.1, 3.6, 3.7.7, 3.102–150, 3.274–299 (BU). Deuteronomy scope read 2026-11-20 (Whiston translation): Ant. 4.8 §§1–14 read in part (Cat 2, SermonIndex; §§15–49 not read) and read in full (Cat 5, worthychristianbooks.com; §§15–47 via browser.find excerpts only — claims resting on them capped at Probable); Ant. 4.8.48 read in full, with footnote 1 (Cat 10, Perseus). Ant. 4.5.3 (Cat 1) and Ant. 4.8.23 (Cat 6) were not read directly. Book XI, ch. 5 §§7–8 read 2026-12-05 (Perseus, Whiston tr.) for the Nehemiah lane (N05): Ant. 11.5.7 preserves the 52-day completion; Ant. 11.5.8 gives the two-years-and-four-months span; the discrepancy stays [D]. The 11.5.8 figure must never be cited as from 11.5.7.",
     "licenseNote": "Public domain; original summary and citation only."
   },
   "source-charles-jubilees": {
@@ -5307,7 +5307,7 @@
     "pagesOrSection": "Dated description + excerpt/translation; full description",
     "url": "https://www.posenlibrary.com/entry/request-about-rebuilding-elephantine-temple",
     "verification": "verified",
-    "verificationDetail": "Verified (2026-12-04): dated source description and excerpt/translation checked; full description accessible. Posen full text access is restricted. Supports a Judean community in Egypt petitioning the governor of Judah in 407 BCE under Darius II, as later comparative material only; supports the date 407 BCE and the Darius II setting and governor correspondence. Cited in S05 §9: ECL-05-013 (both rows). Secondary URL: https://archiveofletters.com/letters/elephantine-petition-to-bagohi/",
+    "verificationDetail": "Verified (2026-12-04): dated source description and excerpt/translation checked; full description accessible. Posen full text access is restricted. Supports a Judean community in Egypt petitioning the governor of Judah in 407 BCE under Darius II, as later comparative material only; supports the date 407 BCE and the Darius II setting and governor correspondence. Cited in S05 §9: ECL-05-013 (both rows). Secondary URL: https://archiveofletters.com/letters/elephantine-petition-to-bagohi/; IL Archive translation: https://ilarchive.com/en/artifacts/elephantine-temple-petition",
     "licenseNote": "Original paraphrase and citation only; do not reproduce copyrighted text without checking rights."
   },
   "source-venter-dissolving-marriages": {
@@ -5321,5 +5321,204 @@
     "verification": "verified",
     "verificationDetail": "Verified (2026-12-04): full text available/rendered (733 lines), per the Ezra dossier verification report CL-06. Supports the interpretive debate on marriage dissolution and the contrasting inclusive/exclusive traditions, and the absence of independent corroboration for the proceedings. Cited in S08 §9: ECL-08-009, ECL-08-016.",
     "licenseNote": "Open access (SciELO). Cite only; do not reproduce at length."
+  },
+  "source-mechon-mamre-nehemiah-masoretic-text": {
+    "id": "source-mechon-mamre-nehemiah-masoretic-text",
+    "author": "Mechon Mamre (Masoretic text; JPS 1917 English)",
+    "title": "Hebrew Bible: Nehemiah (Masoretic text with JPS 1917 English)",
+    "publisher": "Mechon Mamre (mechon-mamre.org)",
+    "year": "n.d. (accessed 2026-12-05)",
+    "pagesOrSection": "Stored KJV text of Nehemiah 1–13 read in full (406 verses). S01: ch. 1 + 2:1–10 (21 vv); S02: ch. 2:11–20 + ch. 3 (42 vv); S03: ch. 4 (23 vv); S04: ch. 5 (19 vv); S05: ch. 6 + 7:1–4 (23 vv); S06: ch. 7:5–73 (69 vv); S07: ch. 8 (18 vv); S08: chs. 9–10 (77 vv); S09: chs. 11–12 (83 vv); S10: ch. 13 (31 vv). The Hebrew (Mechon Mamre) was not read in this lane.",
+    "url": "https://www.mechon-mamre.org/p/pt/pt35.htm",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-05): Stored KJV text of Nehemiah 1–13 read in full from the live Preview Bible API (406 verses; per-chapter 11/20/32/23/19/19/73/18/38/39/36/47/31) and checked against the KJV verification run 2026-12-05: 406 verses compared, 401 identical, 5 diffs in 5 of 13 chapters — Class A 0, Class B 1, Class C 0, Class D 0. Class B (name spelling, no meaning change): 7:30 Gaba/Geba (BLB: BibleHub). Class D (capitalisation only; the stored text carries the correct all-caps divine-name rendering and BibleHub/BLB render 'Lord'): 1:11, 3:5, 4:14, 8:10 (BLB: BibleHub on all four). BLB witness tally: stored 0, BibleHub 5, neither 0. The stored text matches kjv.xlsx exactly on all 406 verses. There are ZERO Class A stored-text errors in Nehemiah; no database fix is proposed. No Mechon Mamre (Hebrew) check was required and none was done: there are zero divine-name candidates among the diffs, and no MT/KJV numbering correspondence for Nehemiah was verified — do not cite the Hebrew for Nehemiah until read. Per-dossier reads: S01 ch. 1 + 2:1–10 (21 vv); S02 ch. 2:11–20 + ch. 3 (42 vv); S03 ch. 4 (23 vv); S04 ch. 5 (19 vv); S05 ch. 6 + 7:1–4 (23 vv); S06 ch. 7:5–73 (69 vv); S07 ch. 8 (18 vv); S08 chs. 9–10 (77 vv); S09 chs. 11–12 (83 vv); S10 ch. 13 (31 vv). Total 406. 114 of the 115 claims cite this entry as primary text; NCL-09-008 rests on the Elephantine petition and Iranica instead."
+  },
+  "source-iranica-courts-and-courtiers-i": {
+    "id": "source-iranica-courts-and-courtiers-i",
+    "author": "Encyclopaedia Iranica",
+    "title": "Courts and Courtiers i. In the Median and Achaemenid periods",
+    "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+    "year": "n.d. (accessed 2026-12-05)",
+    "pagesOrSection": "Full page",
+    "url": "https://www.iranicaonline.org/articles/courts-and-courtiers-i",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-05): full page read. Susa as administrative capital; seasonal movement of the court; the royal cupbearer was a high-trust court office, held under Artaxerxes I by Nehemiah (stated on the basis of Neh 2:1). Does not independently attest Nehemiah. Cited in N01 §9: NCL-01-005."
+  },
+  "source-biblicaltraining-nehemiah": {
+    "id": "source-biblicaltraining-nehemiah",
+    "author": "BiblicalTraining Library",
+    "title": "Nehemiah",
+    "publisher": "biblicaltraining.org/library/nehemiah",
+    "year": "n.d. (accessed 2026-12-05)",
+    "pagesOrSection": "Full page read (second-reader pass, 2026-12-05/06)",
+    "url": "https://www.biblicaltraining.org/library/nehemiah",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-05): full page read in the second-reader pass (2026-12-05/06). The Kislev/Nisan same-year reading, the 445/444 BCE variant, Artaxerxes I 465–424 BC, and the Elephantine 407 BCE frame confirmed — all carried as reconstruction [D]; the Johanan generational fit (Johanan as grandson of Eliashib, Neh 12:10–11, 22) confirmed as a supporting note, not proof. No §9 claim rests load-bearing evidence on it. Cited in N01 §9: NCL-01-006 (capped at probable); N02 §9: NCL-02-005 (supporting note only)."
+  },
+  "source-usccb-nehemiah-2": {
+    "id": "source-usccb-nehemiah-2",
+    "author": "United States Conference of Catholic Bishops",
+    "title": "Nehemiah chapter 2 (text and notes)",
+    "publisher": "bible.usccb.org",
+    "year": "n.d. (accessed 2026-12-05)",
+    "pagesOrSection": "Nehemiah 2, full page",
+    "url": "https://bible.usccb.org/bible/nehemiah/2?1",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-05): full page read. Sanballat as governor of Samaria per Elephantine 407 BCE and Wadi Daliyeh; Tobiah's 'ebed title; Geshem as Kedarite ruler; night-survey route proposals (King's Pool unidentified). Notes are secondary commentary, not primary evidence. The N03 row notes the Elephantine date as 408–407 BCE (the Iranica-side variant; the dossiers use 407 BCE). Cited in N01 §9: NCL-01-009; N02 §9: NCL-02-010, NCL-02-011; N03 §9: NCL-03-012. N05 and N09 cite the same page in prose/background (no §9 dependent there)."
+  },
+  "source-bible-org-temporal-ordering-ezra": {
+    "id": "source-bible-org-temporal-ordering-ezra",
+    "author": "Bible.org",
+    "title": "Temporal Ordering in Ezra, Part II; 21. The Restoration From The Exile",
+    "publisher": "bible.org",
+    "year": "n.d. (accessed 2026-12-05)",
+    "pagesOrSection": "Pages read (second-reader pass, 2026-12-05/06)",
+    "url": "https://bible.org/node/2570",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-05): read in the second-reader pass (2026-12-05/06) as far as the cited points require ('Temporal Ordering' Part II, head of page + find for the cited terms; '21. The Restoration From The Exile' through the cited points); the satrapy Beyond the River and the pelek provincial subdivision citations confirmed. No §9 claim rests load-bearing evidence on it. Cited in N01 §9: NCL-01-008 (established on the stored text alone, satrapy gloss as context); N02 §9: NCL-02-010 (capped at probable). Secondary URL: https://bible.org/seriespage/21-restoration-exile"
+  },
+  "source-biblicaltraining-sanballat": {
+    "id": "source-biblicaltraining-sanballat",
+    "author": "BiblicalTraining Library",
+    "title": "Sanballat",
+    "publisher": "biblicaltraining.org/library/sanballat",
+    "year": "n.d. (accessed 2026-12-05)",
+    "pagesOrSection": "Full page",
+    "url": "https://www.biblicaltraining.org/library/sanballat",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-05): full page read. Sanballat's name (Akkadian Sin-uballit), the three readings of 'the Horonite,' the Elephantine petition (Cowley 30, 407 BCE, sons Delaiah and Shelemiah), the Wadi Daliyeh papyri and Cross's Sanballat-dynasty reconstruction, Josephus's Gerizim account and its open questions. A reference-library article, not a primary edition. Cited in N01 §9: NCL-01-010; N03 §9: NCL-03-005, NCL-03-012; N05 §9: NCL-05-003, NCL-05-006. N10 cites it in prose/background (no §9 dependent there)."
+  },
+  "source-biblicaltraining-artaxerxes": {
+    "id": "source-biblicaltraining-artaxerxes",
+    "author": "BiblicalTraining Library",
+    "title": "Artaxerxes",
+    "publisher": "biblicaltraining.org/library/artaxerxes",
+    "year": "n.d. (accessed 2026-12-05)",
+    "pagesOrSection": "Full page",
+    "url": "https://www.biblicaltraining.org/library/artaxerxes",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-05): full page read. Artaxerxes I (465–424 BCE); the twentieth year as 445 BC (444 BC by another reckoning); Nehemiah as governor from the twentieth to the thirty-second year, twelve years, returning in the thirty-second year (433/432 BCE); the Elephantine letter of 407 BCE as the outside evidence fixing Nehemiah's mission to Artaxerxes I rather than Artaxerxes II. Cited in N01 §9: NCL-01-006; N04 §9: NCL-04-010; N05 §9: NCL-05-008; N07 §9: NCL-07-009; N10 §9: NCL-10-003. N02 and N03 cite it in prose/background (no §9 dependent there)."
+  },
+  "source-iranica-judeo-persian-communities-ii": {
+    "id": "source-iranica-judeo-persian-communities-ii",
+    "author": "Encyclopaedia Iranica",
+    "title": "Judeo-Persian Communities ii. Achaemenid Period",
+    "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+    "year": "n.d. (accessed 2026-12-05)",
+    "pagesOrSection": "Full article text inspected (relevant sections)",
+    "url": "https://www.iranicaonline.org/articles/judeo-persian-communities-ii-achaemenid-period/",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-05): full article text inspected, relevant sections. Artaxerxes I (r. 465–424 BCE); Nehemiah cupbearer then governor, term ending ca. 433 BCE; Bagohi as next known governor of Judah; the Elephantine petition dated 20 Marheshvan, year 17 of Darius II, given here as 408 BCE — the variant to the dossiers' 407 BCE convention (C18), noted once at the first Elephantine citation in each dossier. The article's interpretive claims are scholarly argument, not primary proof. Cited in N02 §9: NCL-02-005; N09 §9: NCL-09-008. The other eight dossiers cite it in prose/background (no §9 dependent there)."
+  },
+  "source-yamauchi-reverse-order-ezra-nehemiah": {
+    "id": "source-yamauchi-reverse-order-ezra-nehemiah",
+    "author": "Edwin M. Yamauchi",
+    "title": "The Reverse Order of Ezra/Nehemiah Reconsidered (Themelios); The Archaeological Background of Nehemiah (Bibliotheca Sacra 137, 1980)",
+    "publisher": "thegospelcoalition.org; gospelstudies.org.uk",
+    "year": "n.d. (article); 1980 (Bibliotheca Sacra)",
+    "pagesOrSection": "Themelios article read in full (second-reader pass, 2026-12-05/06); Bibliotheca Sacra article via search-result excerpts (N07)",
+    "url": "https://www.thegospelcoalition.org/themelios/article/the-reverse-order-of-ezra-nehemiah-reconsidered/",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-05): the Themelios article read in full in the second-reader pass (2026-12-05/06); the three positions confirmed exactly as NCL-01-011 states them (traditional 458/445; reverse 398; intermediate 438 or 428, twenty-seventh or thirty-seventh year), with the high-priest argument, the Elephantine/Sanballat argument, and the 1 Esd 9:49 gloss argument. The Bibliotheca Sacra article ('The Archaeological Background of Nehemiah,' 137, Oct–Dec 1980, 291–298) was consulted only via search-result excerpts in N07 (article summary and extended passages on the same three positions). Cited only for the three positions in NCL-01-011 and NCL-07-009, capped at probable; no page numbers are cited. Secondary URL: https://www.gospelstudies.org.uk/biblicalstudies/pdf/bsac/1980_291_yamauchi.pdf"
+  },
+  "source-wright-date-of-ezras-coming": {
+    "id": "source-wright-date-of-ezras-coming",
+    "author": "J. Stafford Wright",
+    "title": "The Date of Ezra's Coming to Jerusalem",
+    "publisher": "mail.biblicalstudies.org.uk",
+    "year": "n.d. (accessed 2026-12-05)",
+    "pagesOrSection": "Full article read (second-reader pass, 2026-12-05/06); search-result excerpts (N07)",
+    "url": "https://mail.biblicalstudies.org.uk/article_ezra_wright.html",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-05): full article read in the second-reader pass (2026-12-05/06); the traditional-order case from the Elephantine evidence, the 458/445 BCE dates, and the 398 BCE alternative confirmed. Cited only for the traditional-order case from the Elephantine evidence and the 458/445 BCE dates in NCL-01-011 and NCL-07-009, capped at probable. The N07 row records excerpt-level access only, and its wording about Sanballat as an old man whose sons effectively ran Samaria uses the Iranica variant year (408 BCE); the dossiers state 407 BCE."
+  },
+  "source-willette-nehemiah-man-behind-the-wall": {
+    "id": "source-willette-nehemiah-man-behind-the-wall",
+    "author": "Dorothy Willette",
+    "title": "Nehemiah—The Man Behind the Wall",
+    "publisher": "Biblical Archaeology Review / Bible History Daily",
+    "year": "n.d. (accessed 2026-12-05)",
+    "pagesOrSection": "Full article",
+    "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/people-in-the-bible/nehemiah-the-man-behind-the-wall/",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-05): full article read. Nehemiah as cupbearer at Susa; return in 445 BCE as governor of Yehud; the Nehemiah Memoir (Neh 1–7, 11–13) as first-person record; 52-day completion (6:15). Also states there is 'no consensus about the relative chronologies' and that Nehemiah's return 'probably preceded Ezra's by a couple years' — an alternative to the books' sequence, carried as an open [D] question. Cited in N01 §9: NCL-01-011; N05 §9: NCL-05-008. N07 cites it in prose/background (no §9 dependent there)."
+  },
+  "source-biblicaltraining-geshem": {
+    "id": "source-biblicaltraining-geshem",
+    "author": "BiblicalTraining Library",
+    "title": "Geshem",
+    "publisher": "biblicaltraining.org/library/geshem",
+    "year": "n.d. (accessed 2026-12-05)",
+    "pagesOrSection": "Full page",
+    "url": "https://www.biblicaltraining.org/library/geshem",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-05): full page read. Geshem's name (Hebrew gesem; gashmu at Neh 6:6, rendered 'Gashmu' in the KJV), the Tell el-Maskhuta silver bowl ('Qaynu son of Gashmu, king of Kedar'), the Dedan inscription ('Gashm son of Shahr'), and the identification of Geshem with Gashmu of Kedar as widely accepted but not certain. Also that the Arabs of Neh 4:7 were probably Geshem's people — an inference, not text. Cited in N02 §9: NCL-02-004; N03 §9: NCL-03-005; N05 §9: NCL-05-003."
+  },
+  "source-lopukhin-explanatory-bible-nehemiah-3": {
+    "id": "source-lopukhin-explanatory-bible-nehemiah-3",
+    "author": "Explanatory Bible (Lopukhin)",
+    "title": "Nehemiah chapter 3",
+    "publisher": "Royal Archives (royalarchives.org)",
+    "year": "n.d. (accessed 2026-12-05)",
+    "pagesOrSection": "Full page read as far as the cited wording requires (second-reader pass, 2026-12-05/06)",
+    "url": "https://royalarchives.org/alexander_lopukhin/explanatory_bible/nehemiah/chapter_3/",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-05): full page (Nehemiah chapter 3) read in the second-reader pass (2026-12-05/06) as far as the cited wording requires (head of page, lines 0–122 of 228); the two quoted phrases confirmed verbatim in substance ('are not everywhere definite'; 'can be indicated only provisionally'). Cited only for the provisional-topography wording in NCL-02-011, capped at probable. An older commentary."
+  },
+  "source-biblicaltraining-tobiah": {
+    "id": "source-biblicaltraining-tobiah",
+    "author": "BiblicalTraining Library",
+    "title": "Tobiah",
+    "publisher": "biblicaltraining.org/library/tobiah",
+    "year": "n.d. (accessed 2026-12-05)",
+    "pagesOrSection": "Full page",
+    "url": "https://www.biblicaltraining.org/library/tobiah",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-05): full page read. Tobiah's name ('Yahweh is good'), 'ebed as a title of office, marriage ties (Neh 6:18), the temple room (Neh 13:4–9), the Tobiad family as plausibly but not provably descended from the Ammonite. Cited in N03 §9: NCL-03-005; N05 §9: NCL-05-010. N10 cites it in prose/background (no §9 dependent there)."
+  },
+  "source-wikipedia-nehemiah-4": {
+    "id": "source-wikipedia-nehemiah-4",
+    "author": "Wikipedia contributors",
+    "title": "Nehemiah 4",
+    "publisher": "Wikipedia",
+    "year": "n.d. (accessed 2026-12-05)",
+    "pagesOrSection": "Full page",
+    "url": "https://en.wikipedia.org/wiki/Nehemiah_4",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-05): full page read. Versification difference (English 4:1–6 = Hebrew 3:33–38; English 4:7–23 = Hebrew 4:1–17); 'half thereof' as half the contemplated height; the fox debate (Williamson). Not relied on for one point: the article's summary line places the Ashdodites 'in the east'; Ashdod is west (C29). Cited in N03 §9: NCL-03-002, NCL-03-004.",
+    "licenseNote": "CC BY-SA 4.0; summarised and paraphrased; factual content only."
+  },
+  "source-biblehub-commentaries-nehemiah-5-11": {
+    "id": "source-biblehub-commentaries-nehemiah-5-11",
+    "author": "BibleHub commentaries on Nehemiah 5:11",
+    "title": "Nehemiah 5:11 commentaries (Ellicott / Expositor's Bible; Barnes; Cambridge Bible for Schools and Colleges; Keil and Delitzsch)",
+    "publisher": "biblehub.com/commentaries/nehemiah/5-11.htm",
+    "year": "n.d. (accessed 2026-12-05)",
+    "pagesOrSection": "Full page",
+    "url": "https://biblehub.com/commentaries/nehemiah/5-11.htm",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-05): full page read. The 'hundredth part' as one per cent per month, twelve per cent in the year (the Roman centesima); Keil and Delitzsch's argument that 5:11 demands remission of interest owing rather than refund of interest already paid, from the reply in 5:12; the interest ban (Exod 22:25; Lev 25:36). Nineteenth-century commentaries; their readings are scholarly arguments, not primary proofs. Cited in N04 §9: NCL-04-007, NCL-04-008."
+  },
+  "source-finkelstein-archaeology-list-of-returnees": {
+    "id": "source-finkelstein-archaeology-list-of-returnees",
+    "author": "Israel Finkelstein",
+    "title": "Archaeology and the List of Returnees in the Books of Ezra and Nehemiah",
+    "publisher": "Palestine Exploration Quarterly 140(1) (2008), 7–16",
+    "year": "2008",
+    "pagesOrSection": "Pages 1–4 read in full; pages 5–10 not read",
+    "url": "https://doi.org/10.1179/003103208x269105",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-05; pp. 1–4 only): pages 1–4 read in full (thesis; Jerusalem, Gibeon, Bethel, Hadid, Jericho, Lod, Bethlehem survey); remainder (pp. 5–10) not read. The late Hellenistic (Hasmonaean) dating argument is a debated position, not a conclusion; the argument that the list's towns fit a late Hellenistic context is a debated position, not consensus. Pages 5–10 not read; nothing in the dossiers rests on them. Cited in N06 §9: NCL-06-011, NCL-06-012. Secondary URL (author-hosted PDF of the article): https://israelfinkelstein.wordpress.com/wp-content/uploads/2013/07/list-of-returnees-peq-2008.pdf"
+  },
+  "source-mybiblehistory-ezra-2-roster": {
+    "id": "source-mybiblehistory-ezra-2-roster",
+    "author": "(Comparative table)",
+    "title": "Ezra 2:3–35; Nehemiah 7:8–38; 1 Esdras 5:9–23",
+    "publisher": "mybiblehistory.com",
+    "year": "n.d. (accessed 2026-12-05)",
+    "pagesOrSection": "Full page",
+    "url": "https://mybiblehistory.com/passages/ezra-2-roster",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-05): full page read. Entry-by-entry Ezra/Nehemiah/1 Esdras comparison table; used only as a cross-check on the independent verse-by-verse tabulation in §5. The site's 1 Esdras column was not verified and is not used. Cited in N06 §9: NCL-06-003, NCL-06-007."
   }
 }
