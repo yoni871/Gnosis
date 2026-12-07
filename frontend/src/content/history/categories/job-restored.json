@@ -1,0 +1,300 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "After the LORD had spoken these words unto Job, he says to Eliphaz the Temanite: \"My wrath is kindled against thee, and against thy two friends: for ye have not spoken of me the thing that is right, as my servant Job hath.\" The verdict is the LORD's own, addressed to Eliphaz by name and extended to \"thy two friends\". The standard is speaking \"of me the thing that is right\" — the verdict is on speech about God, not on the friends' conduct. Job is vindicated by comparison (\"as my servant Job hath\"), not declared sinless.",
+      "evidence": "Stored KJV text, Job 42:7, read in full.",
+      "id": "clm-job-10-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD prescribes the remedy: the friends must take seven bullocks and seven rams, go to Job, and offer a burnt offering for themselves; Job shall pray for them, \"for him will I accept: lest I deal with you after your folly, in that ye have not spoken of me the thing which is right, like my servant Job.\" The remedy is sacrifice plus Job's intercession; the friends' folly is named again. Job's role as intercessor is the LORD's appointment, not Job's claim. The number seven (bullocks and rams) is exact.",
+      "evidence": "Stored KJV text, Job 42:8, read in full. Note the stored wording is \"the thing which is right\" here, against \"the thing that is right\" in 42:7.",
+      "id": "clm-job-10-002"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "Elihu is not named, judged, or addressed in the LORD's verdict or in the friends' obedience; the epilogue is silent about him.",
+      "evidence": "Full read of Job 42:7–17: the name \"Elihu\" does not occur in the epilogue, and no verdict on his speeches is given. The silence is a fact of the text; what it means (approval, irrelevance, later addition) is not settled here.",
+      "id": "clm-job-10-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"So Eliphaz the Temanite and Bildad the Shuhite and Zophar the Naamathite went, and did according as the LORD commanded them: the LORD also accepted Job.\" The friends obey; the LORD accepts Job (his prayer, by the context of 42:8). The verse closes the friends' arc: they came to comfort (2:11) and end by being prayed for by the man they condemned.",
+      "evidence": "Stored KJV text, Job 42:9, read in full.",
+      "id": "clm-job-10-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"And the LORD turned the captivity of Job, when he prayed for his friends: also the LORD gave Job twice as much as he had before.\" The turning is tied to Job's prayer for his friends — the restoration follows intercession, not complaint. \"Twice as much\" is the narrator's summary; the itemised doubling is in 42:12.",
+      "evidence": "Stored KJV text, Job 42:10, read in full.",
+      "id": "clm-job-10-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD blesses Job's latter end more than his beginning: he has 14,000 sheep, 6,000 camels, 1,000 yoke of oxen, and 1,000 she asses. \"So the LORD blessed the latter end of Job more than his beginning: for he had fourteen thousand sheep, and six thousand camels, and a thousand yoke of oxen, and a thousand she asses.\" The numbers are exactly double the numbers of 1:3 (7,000; 3,000; 500; 500). The doubling is exact for livestock; it is not exact for children.",
+      "evidence": "Stored KJV text, Job 42:12, read in full; arithmetic against Job 1:3, verified by parsing the extract.",
+      "id": "clm-job-10-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job has seven sons and three daughters — the same number as in 1:2, not double. \"He had also seven sons and three daughters.\" The children are restored in number, not doubled: seven sons and three daughters before (1:2) and after (42:13). The asymmetry with the livestock (exactly doubled) is in the text and must be stated, not smoothed over. The book does not explain it.",
+      "evidence": "Stored KJV text, Job 42:13, read in full; arithmetic against Job 1:2, verified by parsing the extract.",
+      "id": "clm-job-10-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "The daughters are named Jemima, Kezia, and Kerenhappuch, and \"in all the land were no women found so fair as the daughters of Job: and their father gave them inheritance among their brethren.\" The daughters are the only children named in the book; the sons are never named. The inheritance among their brethren is stated as a fact; the book does not comment on its legal significance. No legal-historical explanation is to be imported.",
+      "evidence": "Stored KJV text, Job 42:14–15, read in full.",
+      "id": "clm-job-10-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"After this lived Job an hundred and forty years, and saw his sons, and his sons' sons, even four generations.\" The 140 years are after the restoration (\"After this lived Job an hundred and forty years\") — they are not Job's total lifespan, and the book gives no total. Four generations are named as seen, not as a lifespan claim.",
+      "evidence": "Stored KJV text, Job 42:16, read in full.",
+      "id": "clm-job-10-009"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "The epilogue never revisits the heavenly council, never gives a reason for Job's suffering, and never mentions Satan, the hedge, or the wager; the book ends with Job's death: \"So Job died, being old and full of days\" (42:17).",
+      "evidence": "Full read of Job 42:7–17: none of those terms or topics occurs. The book's frame closes without resolving the prologue's question. The final verse is a bare death notice; no moral or theological summary the text does not give is to be supplied.",
+      "id": "clm-job-10-010"
+    }
+  ],
+  "connections": [
+    {
+      "book": "James",
+      "bookId": "james",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 11,
+      "id": "conn-job-10-001",
+      "note": "Targets James 5:11 (\"Ye have heard of the patience of Job, and have seen the end of the Lord; that the Lord is very pitiful, and of tender mercy\"). The New Testament's only naming of Job outside the Gospels' orbit: Job is remembered for endurance (\"patience\") and for \"the end of the Lord\". James does not cite 42:7 or the friends' verdict; it commends endurance and God's pity and mercy. James 5:11 is not presented as a commentary on 42:7.",
+      "startChapter": 5,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "probable",
+      "endChapter": 14,
+      "endVerse": 20,
+      "id": "conn-job-10-002",
+      "note": "Targets Ezekiel 14:14, 20 (\"Though these three men, Noah, Daniel, and Job, were in it, they should deliver but their own souls by their righteousness, saith the Lord GOD\"). Job is named alongside Noah and Daniel as a righteous man who delivers only his own soul — the same \"servant\" standing 42:7–8 asserts, now as a byword for righteousness. Ezekiel's point is that even these three cannot save others; it is not a retelling of Job 42, and it says nothing about the friends or the restoration.",
+      "startChapter": 14,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 18,
+      "endVerse": 27,
+      "id": "conn-job-10-003",
+      "note": "Targets Genesis 18:27 (\"Behold now, I have taken upon me to speak unto the LORD, which am but dust and ashes\"). Shared \"dust and ashes\" idiom: Abraham uses it of himself before the LORD; Job repents \"in dust and ashes\" (42:6). Same phrase, different act — Abraham's is self-abasement before interceding for Sodom; Job's is repentance after God's speeches. The idiom links the passages; it does not make Job's repentance Abraham's intercession.",
+      "startChapter": 18,
+      "startVerse": 27,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 126,
+      "endVerse": 1,
+      "id": "conn-job-10-004",
+      "note": "Targets Psalms 126:1 (\"When the LORD turned again the captivity of Zion, we were like them that dream\"), Deuteronomy 30:3 (\"That then the LORD thy God will turn thy captivity, and have compassion upon thee\"), and Jeremiah 30:18 (\"Behold, I will bring again the captivity of Jacob's tents\"). Shared idiom \"turn (again) the captivity\": Job's turning is personal and tied to prayer for friends; the other passages use it of Israel and Zion's restoration from exile. Same Hebrew idiom, different referent (a man against a people). Job 42:10 is not presented as an exile text, and no national-restoration meaning is imported into Job.",
+      "startChapter": 126,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 30,
+      "endVerse": 3,
+      "id": "conn-job-10-005",
+      "note": "Targets Psalms 126:1 (\"When the LORD turned again the captivity of Zion, we were like them that dream\"), Deuteronomy 30:3 (\"That then the LORD thy God will turn thy captivity, and have compassion upon thee\"), and Jeremiah 30:18 (\"Behold, I will bring again the captivity of Jacob's tents\"). Shared idiom \"turn (again) the captivity\": Job's turning is personal and tied to prayer for friends; the other passages use it of Israel and Zion's restoration from exile. Same Hebrew idiom, different referent (a man against a people). Job 42:10 is not presented as an exile text, and no national-restoration meaning is imported into Job.",
+      "startChapter": 30,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 30,
+      "endVerse": 18,
+      "id": "conn-job-10-006",
+      "note": "Targets Psalms 126:1 (\"When the LORD turned again the captivity of Zion, we were like them that dream\"), Deuteronomy 30:3 (\"That then the LORD thy God will turn thy captivity, and have compassion upon thee\"), and Jeremiah 30:18 (\"Behold, I will bring again the captivity of Jacob's tents\"). Shared idiom \"turn (again) the captivity\": Job's turning is personal and tied to prayer for friends; the other passages use it of Israel and Zion's restoration from exile. Same Hebrew idiom, different referent (a man against a people). Job 42:10 is not presented as an exile text, and no national-restoration meaning is imported into Job.",
+      "startChapter": 30,
+      "startVerse": 18,
+      "type": "thematic"
+    },
+    {
+      "book": "Joel",
+      "bookId": "joel",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 25,
+      "id": "conn-job-10-007",
+      "note": "Targets Joel 2:25 (\"I will restore to you the years that the locust hath eaten\"), Isaiah 61:7 (\"For your shame ye shall have double; and for confusion they shall rejoice in their portion: therefore in their land they shall possess the double\"), and Zechariah 9:12 (\"I will render double unto thee\"). Shared restoration-and-double theme: God restores loss and gives double. Joel's restoration is of years eaten by locusts for a people; Isaiah 61:7 and Zechariah 9:12 promise \"double\" to shamed Israel. Job's double is itemised livestock, not years or land, and his children are not doubled. None of these is cited as if it explained Job's doubling.",
+      "startChapter": 2,
+      "startVerse": 25,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 61,
+      "endVerse": 7,
+      "id": "conn-job-10-008",
+      "note": "Targets Joel 2:25 (\"I will restore to you the years that the locust hath eaten\"), Isaiah 61:7 (\"For your shame ye shall have double; and for confusion they shall rejoice in their portion: therefore in their land they shall possess the double\"), and Zechariah 9:12 (\"I will render double unto thee\"). Shared restoration-and-double theme: God restores loss and gives double. Joel's restoration is of years eaten by locusts for a people; Isaiah 61:7 and Zechariah 9:12 promise \"double\" to shamed Israel. Job's double is itemised livestock, not years or land, and his children are not doubled. None of these is cited as if it explained Job's doubling.",
+      "startChapter": 61,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Zechariah",
+      "bookId": "zechariah",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 12,
+      "id": "conn-job-10-009",
+      "note": "Targets Joel 2:25 (\"I will restore to you the years that the locust hath eaten\"), Isaiah 61:7 (\"For your shame ye shall have double; and for confusion they shall rejoice in their portion: therefore in their land they shall possess the double\"), and Zechariah 9:12 (\"I will render double unto thee\"). Shared restoration-and-double theme: God restores loss and gives double. Joel's restoration is of years eaten by locusts for a people; Isaiah 61:7 and Zechariah 9:12 promise \"double\" to shamed Israel. Job's double is itemised livestock, not years or land, and his children are not doubled. None of these is cited as if it explained Job's doubling.",
+      "startChapter": 9,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 22,
+      "endVerse": 17,
+      "id": "conn-job-10-010",
+      "note": "Targets Genesis 22:17 (\"in multiplying I will multiply thy seed as the stars of the heaven, and as the sand which is upon the sea shore\"), Psalms 128:6 (\"Yea, thou shalt see thy children's children, and peace upon Israel\"), and Proverbs 17:6 (\"Children's children are the crown of old men\"). Shared blessing theme: seed multiplied, children's children seen. Genesis 22:17 is a patriarchal promise of innumerable seed; Psalm 128:6 and Proverbs 17:6 are general wisdom about grandchildren as blessing. None addresses daughters' inheritance, which is Job 42:15's distinctive point; none is used to normalise it.",
+      "startChapter": 22,
+      "startVerse": 17,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 128,
+      "endVerse": 6,
+      "id": "conn-job-10-011",
+      "note": "Targets Genesis 22:17 (\"in multiplying I will multiply thy seed as the stars of the heaven, and as the sand which is upon the sea shore\"), Psalms 128:6 (\"Yea, thou shalt see thy children's children, and peace upon Israel\"), and Proverbs 17:6 (\"Children's children are the crown of old men\"). Shared blessing theme: seed multiplied, children's children seen. Genesis 22:17 is a patriarchal promise of innumerable seed; Psalm 128:6 and Proverbs 17:6 are general wisdom about grandchildren as blessing. None addresses daughters' inheritance, which is Job 42:15's distinctive point; none is used to normalise it.",
+      "startChapter": 128,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 17,
+      "endVerse": 6,
+      "id": "conn-job-10-012",
+      "note": "Targets Genesis 22:17 (\"in multiplying I will multiply thy seed as the stars of the heaven, and as the sand which is upon the sea shore\"), Psalms 128:6 (\"Yea, thou shalt see thy children's children, and peace upon Israel\"), and Proverbs 17:6 (\"Children's children are the crown of old men\"). Shared blessing theme: seed multiplied, children's children seen. Genesis 22:17 is a patriarchal promise of innumerable seed; Psalm 128:6 and Proverbs 17:6 are general wisdom about grandchildren as blessing. None addresses daughters' inheritance, which is Job 42:15's distinctive point; none is used to normalise it.",
+      "startChapter": 17,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 90,
+      "endVerse": 10,
+      "id": "conn-job-10-013",
+      "note": "Targets Psalms 90:10 (\"The days of our years are threescore years and ten; and if by reason of strength they be fourscore years\") and Genesis 12:2 (\"I will make of thee a great nation, and I will bless thee\"). Contrast candidate: Psalm 90:10 sets a human lifespan of seventy or eighty years; Job lives 140 years after the restoration — far beyond it. Psalm 90 is a prayer about human frailty, not a lifespan cap; Job's 140 years are not presented as contradicting it, and no total age for Job is computed from it.",
+      "startChapter": 90,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 2,
+      "id": "conn-job-10-014",
+      "note": "Targets Psalms 90:10 (\"The days of our years are threescore years and ten; and if by reason of strength they be fourscore years\") and Genesis 12:2 (\"I will make of thee a great nation, and I will bless thee\"). Contrast candidate: Psalm 90:10 sets a human lifespan of seventy or eighty years; Job lives 140 years after the restoration — far beyond it. Psalm 90 is a prayer about human frailty, not a lifespan cap; Job's 140 years are not presented as contradicting it, and no total age for Job is computed from it.",
+      "startChapter": 12,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 19,
+      "id": "conn-job-10-015",
+      "note": "Targets Genesis 3:19 (\"for dust thou art, and unto dust shalt thou return\") and Psalms 103:14 (\"For he knoweth our frame; he remembereth that we are dust\"). Shared dust and frame theme closing the book's arc: the man who repented \"in dust and ashes\" (42:6) dies \"old and full of days\". The connection is thematic (dust to death), not verbal in 42:17 itself, which says nothing about dust. It is presented as a thematic close, not as a cross-reference the text makes.",
+      "startChapter": 3,
+      "startVerse": 19,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 103,
+      "endVerse": 14,
+      "id": "conn-job-10-016",
+      "note": "Targets Genesis 3:19 (\"for dust thou art, and unto dust shalt thou return\") and Psalms 103:14 (\"For he knoweth our frame; he remembereth that we are dust\"). Shared dust and frame theme closing the book's arc: the man who repented \"in dust and ashes\" (42:6) dies \"old and full of days\". The connection is thematic (dust to death), not verbal in 42:17 itself, which says nothing about dust. It is presented as a thematic close, not as a cross-reference the text makes.",
+      "startChapter": 103,
+      "startVerse": 14,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "type": "unknown",
+    "label": "Undated Job narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "era": "job",
+  "fullRange": {
+    "book": "Job",
+    "bookId": "job",
+    "startChapter": 42,
+    "startVerse": 7,
+    "endChapter": 42,
+    "endVerse": 17
+  },
+  "id": "category-job-restored",
+  "locations": [],
+  "primaryScripture": {
+    "book": "Job",
+    "bookId": "job",
+    "startChapter": 42,
+    "startVerse": 7,
+    "endChapter": 42,
+    "endVerse": 17
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-07",
+    "notes": "Category J10 (narrativeOrder 178) built from the accepted dossier 10_job_restored.md (post-Step-5). 10 claims (8 established / 2 unknown), 16 connection objects from 8 §11 rows, coverage Job 42:7–17 (11 verses; §9 anchoring 10/11 — verse 11 is carried by JCL-10-010's whole-range passage and quoted in full in §3; all 11 verses covered, no verse left without a covering claim). primaryScripture is the full range Job 42:7–17 (span 1 chapter), the dossier-proposed representative passage (line 10 + Dossier notes); no narrow primaryScripture confirmation is needed — Dev 2 already confirmed the full-range choice in the J07–J09 build report D-2 flag. Sources[] 1, in §12 order; newly cited by this category: 0 (Mechon Mamre Job already cited by J01). JCL-10-003 and JCL-10-010 are unknown (absence claims — the epilogue's silence about Elihu, and the epilogue never revisiting the heavenly council; the parsed full reads are recorded in the evidence cells, and the assessments follow the mapping rule rather than upgrading an absence to established). The 42:8 wording is quoted as stored ('the thing which is right' in 42:8, against 'that' in 42:7 — the research row's 'that' for 42:8 was corrected by the dossier worker). The 42:10 'twice as much' is quoted lowercase as stored. JCL-10-001 and JCL-10-002 cite NC JNN-S10-03 (Matthew Henry on Job 42:7 via OpenBible, excerpt level) but rest on stored KJV JNN-S10-01 — pre-accepted in data/job/consolidation.json (2 of the 13 nc_accepted entries, Esther ECL-03-008 dependence pattern: the NC source supports only subordinate commentary). No new nc_accepted entry is needed. JNN-S10-04 (Guzik) is cited in the appendix only; no claim rests on it. Excluded from sources[] (needs-checking in this dossier): JNN-S10-03 and JNN-S10-04 (keys stripped). Excluded from sources[] (B2 other-book KJV wordings, no registry entry): JNN-S10-02 (appendix only; key stripped). The dossier §12 'Already-registered: None' reflects the 523-entry snapshot the dossier checked (pre-Job-registry); the B1 row folds into the Mechon Mamre Job registry entry created by the Job registry (PR #442), per the lane rule. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-job-masoretic-text"
+  ],
+  "status": "in-review",
+  "title": "Job Restored",
+  "topics": [],
+  "orphan": true
+}
