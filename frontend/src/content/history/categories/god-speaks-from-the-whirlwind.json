@@ -1,0 +1,396 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "\"Then the LORD answered Job out of the whirlwind, and said,\" The LORD speaks directly, in person, without intermediary. The whirlwind is the medium; the text does not identify it with Elihu's storm in chapter 37.",
+      "evidence": "Stored KJV text, Job 38:1, read in full.",
+      "id": "clm-job-09-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD's opening charge: \"Who is this that darkeneth counsel by words without knowledge? Gird up now thy loins like a man; for I will demand of thee, and answer thou me.\" The charge is against words without knowledge; it is addressed to Job. The challenge is a demand for answer, not a condemnation of Job's integrity.",
+      "evidence": "Stored KJV text, Job 38:2–3, read in full.",
+      "id": "clm-job-09-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD's first questions are about creation's foundations: where was Job when the earth was laid, who laid its measures, who laid the corner stone, when the morning stars sang together and all the sons of God shouted for joy? \"Where wast thou when I laid the foundations of the earth? declare, if thou hast understanding.\" The questions are rhetorical and unanswerable by Job; the \"sons of God\" here are the same phrase as 1:6.",
+      "evidence": "Stored KJV text, Job 38:4–7, read in full.",
+      "id": "clm-job-09-003"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "The divine speeches give no reason for Job's suffering, name no sin of Job, and mention no heavenly council, accuser, or hedge.",
+      "evidence": "Full read of Job 38:1–42:6; parsed search of chapters 38–42: \"Satan\" 0×, \"accuser\" 0×, \"hedge\" 0×. The speeches answer Job's demand for a hearing (13:22; 23:3–7; 31:35) with a display of divine power and wisdom, not with the information Job asked for.",
+      "id": "clm-job-09-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD asks who shut up the sea with doors, set bars and doors, and said \"Hitherto shalt thou come, but no further: and here shall thy proud waves be stayed?\" The sea is presented as a bounded, mastered force.",
+      "evidence": "Stored KJV text, Job 38:8–11, read in full.",
+      "id": "clm-job-09-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD asks whether Job has commanded the morning or caused the dayspring to know its place, that it might take hold of the ends of the earth and shake the wicked out of it. \"Hast thou commanded the morning since thy days; and caused the dayspring to know his place; That it might take hold of the ends of the earth, that the wicked might be shaken out of it?\" The morning's power over the wicked is the LORD's, not Job's.",
+      "evidence": "Stored KJV text, Job 38:12–15, read in full.",
+      "id": "clm-job-09-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD asks whether Job has entered the springs of the sea, walked in the search of the depth, seen the gates of death and of the shadow of death, perceived the breadth of the earth, or known the way to the dwelling of light and darkness. The questions move through sea, death, earth, light and darkness — the boundaries of the created order.",
+      "evidence": "Stored KJV text, Job 38:16–21, read in full.",
+      "id": "clm-job-09-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD asks whether Job has entered the treasures of snow and hail, seen the way light is parted and the east wind scattered, divided a watercourse for rain and a way for lightning, caused rain on a land where no man is, or begotten the rain, the dew, the ice and the frost. The questions cover weather and the provision of rain on uninhabited land — God's care extends beyond human use. The \"treasures\" of snow and hail (38:22) are stored for \"the time of trouble, against the day of battle and war\" (38:23).",
+      "evidence": "Stored KJV text, Job 38:22–30, read in full.",
+      "id": "clm-job-09-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD asks whether Job can bind the sweet influences of Pleiades or loose the bands of Orion, bring forth Mazzaroth in his season, guide Arcturus with his sons, or know the ordinances of heaven and set their dominion in the earth. \"Canst thou bind the sweet influences of Pleiades, or loose the bands of Orion? Canst thou bring forth Mazzaroth in his season? or canst thou guide Arcturus with his sons? Knowest thou the ordinances of heaven? canst thou set the dominion thereof in the earth?\" The constellations named are the same as in Job's own hymn (9:9) — the LORD takes up Job's language.",
+      "evidence": "Stored KJV text, Job 38:31–33, read in full.",
+      "id": "clm-job-09-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The LORD asks whether Job can lift his voice to the clouds, send lightnings that say \"Here we are\", put wisdom in the inward parts, number the clouds, or stay the bottles of heaven. \"Who hath put wisdom in the inward parts? or who hath given understanding to the heart?\" (38:36) — wisdom's origin is God's, answering the wisdom poem's question (28:12, 28:20) by implication, not by quotation.",
+      "evidence": "Stored KJV text, Job 38:34–38, read in full.",
+      "id": "clm-job-09-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "The LORD asks whether Job provides prey for the lion, satisfies the raven's young, knows the time of the wild goats' birth, looses the wild ass, gave the horse his strength, gave the hawk his flight, or commands the eagle — a survey of wild creatures living outside human control and provision [D]. The point is provision and freedom apart from man: God feeds and frees creatures Job cannot control. The \"unicorn\" (39:9–12) and the \"peacocks\" (39:13) are KJV translation choices; the underlying animals are disputed [D].",
+      "evidence": "T (survey); D (identification). Stored KJV text, Job 38:39–41 and 39:1–30, read in full.",
+      "id": "clm-job-09-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "The LORD describes Behemoth, \"which I made with thee; he eateth grass as an ox… his strength is in his loins… He moveth his tail like a cedar: the sinews of his stones are wrapped together. His bones are as strong pieces of brass; his bones are like bars of iron. He is the chief of the ways of God: he that made him can make his sword to approach unto him. … Behold, he drinketh up a river, and hasteth not: he trusteth that he can draw up Jordan into his mouth. He taketh it with his eyes: his nose pierceth through snares.\" The description is given as the text gives it; what Behemoth is — which known animal, if any — is disputed [D], and no identification is given here.",
+      "evidence": "T (description); D (identification). Stored KJV text, Job 40:15–24, read in full. \"Behold now behemoth\" is the only KJV occurrence of the word in the book.",
+      "id": "clm-job-09-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job's first answer: \"Behold, I am vile; what shall I answer thee? I will lay mine hand upon my mouth. Once have I spoken; but I will not answer: yea, twice; but I will proceed no further.\" Job's answer is silence and self-abasement, not yet repentance — the word \"repent\" does not occur here. \"Once have I spoken; but I will not answer: yea, twice\" refers to his earlier speeches.",
+      "evidence": "Stored KJV text, Job 40:3–5, read in full.",
+      "id": "clm-job-09-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD's second speech opens with a challenge to Job's justice: \"Wilt thou also disannul my judgment? wilt thou condemn me, that thou mayest be righteous? Hast thou an arm like God? or canst thou thunder with a voice like him?\" \"Then answered the LORD unto Job out of the whirlwind, and said, Gird up thy loins now like a man: I will demand of thee, and declare thou unto me. Wilt thou also disannul my judgment? wilt thou condemn me, that thou mayest be righteous?\" (40:6–8). The charge is that Job's insistence on his own righteousness has put God's judgment on trial. The LORD then challenges Job to do God's work (40:9–14).",
+      "evidence": "Stored KJV text, Job 40:6–14, read in full.",
+      "id": "clm-job-09-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "Job answers: \"I know that thou canst do every thing, and that no thought can be withholden from thee… I have heard of thee by the hearing of the ear: but now mine eye seeth thee. Wherefore I abhor myself, and repent in dust and ashes.\" The words are the text's own; what Job repents of is disputed [D] — the readings on record are repentance of his words and charges against God, repentance of his ignorance (\"words without knowledge\", 38:2), a change of stance toward his suffering rather than a confession of sin, and the \"abhor\" taking \"myself\" as object against the dust and ashes as its object. The verse names no sin.",
+      "evidence": "T (words); D (sense). Stored KJV text, Job 42:1–6, read in full.",
+      "id": "clm-job-09-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "The LORD describes Leviathan: \"Canst thou draw out leviathan with an hook?… None is so fierce that dare stir him up… His scales are his pride, shut up together as with a close seal… Out of his mouth go burning lamps, and sparks of fire leap out… He maketh the deep to boil like a pot… Upon earth there is not his like, who is made without fear. He beholdeth all high things: he is a king over all the children of pride.\" The description is given as the text gives it; what Leviathan is — which known animal, if any — is disputed [D], and no identification is given here. The KJV word \"leviathan\" occurs in only four verses in the whole Bible (Job 41:1; Psalms 74:14; Psalms 104:26; Isaiah 27:1).",
+      "evidence": "T (description); D (identification). Stored KJV text, Job 41:1–34, read in full.",
+      "id": "clm-job-09-016"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The Behemoth and Leviathan passages are presented as part of the LORD's challenge to Job, not as a separate discourse; they follow the challenge of 40:9–14 and precede Job's final answer (42:1–6). The two creature descriptions are the LORD's evidence for the challenge \"Hast thou an arm like God? …\" (40:9) — they show creatures Job cannot master.",
+      "evidence": "Stored KJV text, Job 40:15–24 and 41:1–34, read in full; the passages' placement between 40:9–14 and 42:1–6.",
+      "id": "clm-job-09-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The LORD's provision for the lion and the raven is presented as God's care for creatures that cry to him, without human mediation. \"Wilt thou hunt the prey for the lion? or fill the appetite of the young lions… Who provideth for the raven his food? when his young ones cry unto God, they wander for lack of meat\" (38:39–41). The ravens' young cry unto God — a detail that answers Job's own unanswered cries by contrast.",
+      "evidence": "Stored KJV text, Job 38:39–41, read in full.",
+      "id": "clm-job-09-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"None is so fierce that dare stir him up: who then is able to stand before me? Who hath prevented me, that I should repay him? whatsoever is under the whole heaven is mine.\" The LORD's claim of universal ownership and precedence. The verse is part of the Leviathan description; its force is that no creature, and by implication no man, can stand before God or claim a debt from him.",
+      "evidence": "Stored KJV text, Job 41:10–11, read in full.",
+      "id": "clm-job-09-019"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The divine speeches answer Job's demand for a hearing with a display of the created order rather than with the information Job requested; the speeches' structure (creation survey, then wild creatures, then Behemoth and Leviathan) is a deliberate rhetorical design. The structure is presented as observed (two speeches, 38:1–40:5 and 40:6–42:6, with Job's brief answers between) and the \"display rather than explanation\" point as the speeches' evident character; the rival reading — that the display itself is the answer — is acknowledged and not settled here.",
+      "evidence": "The design claim rests on the arrangement of the speeches, not on any single verse. Stored KJV text, Job 38:1–42:6, read in full.",
+      "id": "clm-job-09-020"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Nahum",
+      "bookId": "nahum",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 3,
+      "id": "conn-job-09-001",
+      "note": "Targets Nahum 1:3 (\"the LORD hath his way in the whirlwind and in the storm, and the clouds are the dust of his feet\"). Shared theophany image: the LORD's way and voice in the whirlwind. Nahum presents the whirlwind as the LORD's path in judgment on Nineveh; Job presents it as the medium of direct address to Job. Same image, different function; the two are not merged into one whirlwind-theophany doctrine.",
+      "startChapter": 1,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 4,
+      "id": "conn-job-09-002",
+      "note": "Targets Ezekiel 1:4 (\"behold, a whirlwind came out of the north, a great cloud, and a fire infolding itself\") and Exodus 19:16, 18 (thunders, lightnings, thick cloud, mount smoking). Storm phenomena attend divine appearance in each. Ezekiel's whirlwind brings a vision of living creatures and the glory of the LORD; Sinai's brings law and terror at a distance (\"stood afar off\", Exodus 20:18); Job's brings interrogation. The phenomena overlap; the encounters differ.",
+      "startChapter": 1,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 20,
+      "endVerse": 18,
+      "id": "conn-job-09-003",
+      "note": "Targets Ezekiel 1:4 (\"behold, a whirlwind came out of the north, a great cloud, and a fire infolding itself\") and Exodus 19:16, 18 (thunders, lightnings, thick cloud, mount smoking). Storm phenomena attend divine appearance in each. Ezekiel's whirlwind brings a vision of living creatures and the glory of the LORD; Sinai's brings law and terror at a distance (\"stood afar off\", Exodus 20:18); Job's brings interrogation. The phenomena overlap; the encounters differ.",
+      "startChapter": 19,
+      "startVerse": 16,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "confidence": "probable",
+      "endChapter": 19,
+      "endVerse": 12,
+      "id": "conn-job-09-004",
+      "note": "Targets 1 Kings 19:11–12 (\"a great and strong wind rent the mountains… but the LORD was not in the wind… after the fire a still small voice\"). Contrast, not a parallel: at Horeb the LORD is explicitly not in wind, earthquake, or fire; in Job he speaks out of the whirlwind. The contrast is the point — 1 Kings 19 is not cited as if it supported a storm-theophany in Job.",
+      "startChapter": 19,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 74,
+      "endVerse": 14,
+      "id": "conn-job-09-005",
+      "note": "Targets Psalms 74:14 (\"Thou brakest the heads of leviathan in pieces, and gavest him to be meat to the people inhabiting the wilderness\"). Same named creature; opposite posture: in Job 41 Leviathan is uncatchable by man and only God can approach him; in Psalm 74 God has already broken Leviathan's heads. Psalm 74's Leviathan is multi-headed (\"heads\") and defeated; Job 41's is single, undefeated by man, and described as made without fear. The two portraits are not conflated.",
+      "startChapter": 74,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 104,
+      "endVerse": 27,
+      "id": "conn-job-09-006",
+      "note": "Targets Psalms 104:26 (\"There go the ships: there is that leviathan, whom thou hast made to play therein\"). Same named creature, strikingly different tone: Psalm 104's Leviathan plays in the sea God made; Job 41's is terrible, fire-breathing, king over the proud. Psalm 104 presents Leviathan as part of a good creation God provides for (compare 104:27, \"These wait all upon thee\"); Job 41 presents him as a limit on human power. Both call him God's creature; neither identifies him with a named animal.",
+      "startChapter": 104,
+      "startVerse": 26,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 27,
+      "endVerse": 1,
+      "id": "conn-job-09-007",
+      "note": "Targets Isaiah 27:1 (\"the LORD with his sore and great and strong sword shall punish leviathan the piercing serpent, even leviathan that crooked serpent; and he shall slay the dragon that is in the sea\"). Same named creature, described as piercing and crooked serpent and dragon, slain by the LORD's sword in \"that day\". Isaiah's Leviathan is an enemy to be punished; Job 41's is a creature God displays, not one he is said to slay — indeed only its Maker \"can make his sword to approach\" Behemoth (40:19), and no sword is said to approach Leviathan. Isaiah's slaying is not imported into Job 41.",
+      "startChapter": 27,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 26,
+      "endVerse": 13,
+      "id": "conn-job-09-008",
+      "note": "Targets Job 26:12–13, earlier in the same book (\"He divideth the sea with his power, and by his understanding he smiteth through the proud. By his spirit he hath garnished the heavens; his hand hath formed the crooked serpent\"). Job himself earlier speaks of God smiting through the proud and forming \"the crooked serpent\" — the same serpent language Isaiah 27:1 uses of Leviathan. Job 26 does not name Leviathan; the link is by shared \"crooked serpent\" wording. It serves the book's internal coherence, not as proof of identity.",
+      "startChapter": 26,
+      "startVerse": 12,
+      "type": "direct-account"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 24,
+      "id": "conn-job-09-009",
+      "note": "Targets Genesis 1:24 (\"Let the earth bring forth the living creature after his kind, cattle, and creeping thing, and beast of the earth after his kind\") and Psalms 50:10 (\"For every beast of the forest is mine, and the cattle upon a thousand hills\"). Shared creation claim: land beasts are God's making and God's possession. Genesis 1 gives kinds and blessing, not a chief beast; Psalm 50 claims ownership of all beasts. Neither names Behemoth (Behemoth occurs nowhere else in the stored KJV). Neither is used to identify Behemoth.",
+      "startChapter": 1,
+      "startVerse": 24,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 50,
+      "endVerse": 10,
+      "id": "conn-job-09-010",
+      "note": "Targets Genesis 1:24 (\"Let the earth bring forth the living creature after his kind, cattle, and creeping thing, and beast of the earth after his kind\") and Psalms 50:10 (\"For every beast of the forest is mine, and the cattle upon a thousand hills\"). Shared creation claim: land beasts are God's making and God's possession. Genesis 1 gives kinds and blessing, not a chief beast; Psalm 50 claims ownership of all beasts. Neither names Behemoth (Behemoth occurs nowhere else in the stored KJV). Neither is used to identify Behemoth.",
+      "startChapter": 50,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 104,
+      "endVerse": 9,
+      "id": "conn-job-09-011",
+      "note": "Targets Psalms 104:5–9 (creation psalm: \"Who laid the foundations of the earth, that it should not be removed for ever\"; \"Thou coveredst it with the deep as with a garment: the waters stood above the mountains. At thy rebuke they fled; at the voice of thy thunder they hasted away. They go up by the mountains; they go down by the valleys unto the place which thou hast founded for them. Thou hast set a bound that they may not pass over; that they turn not again to cover the earth\") and Jeremiah 5:22 (\"which have placed the sand for the bound of the sea by a perpetual decree, that it cannot pass it\"). Shared creation theme: God sets the sea's bound. Jeremiah 5:22 is the closer verbal parallel (\"bound of the sea\"); the Psalm 104:6–9 wording is quoted as stored.",
+      "startChapter": 104,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 22,
+      "id": "conn-job-09-012",
+      "note": "Targets Psalms 104:5–9 (creation psalm: \"Who laid the foundations of the earth, that it should not be removed for ever\"; \"Thou coveredst it with the deep as with a garment: the waters stood above the mountains. At thy rebuke they fled; at the voice of thy thunder they hasted away. They go up by the mountains; they go down by the valleys unto the place which thou hast founded for them. Thou hast set a bound that they may not pass over; that they turn not again to cover the earth\") and Jeremiah 5:22 (\"which have placed the sand for the bound of the sea by a perpetual decree, that it cannot pass it\"). Shared creation theme: God sets the sea's bound. Jeremiah 5:22 is the closer verbal parallel (\"bound of the sea\"); the Psalm 104:6–9 wording is quoted as stored.",
+      "startChapter": 5,
+      "startVerse": 22,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 147,
+      "endVerse": 9,
+      "id": "conn-job-09-013",
+      "note": "Targets Psalms 104:21, 27 (\"The young lions roar after their prey, and seek their meat from God… These wait all upon thee; that thou mayest give them their meat in due season\") and Psalms 147:9 (\"He giveth to the beast his food, and to the young ravens which cry\"). Direct thematic parallel, near-verbal for the raven: Job 38:41 \"Who provideth for the raven his food? when his young ones cry unto God\" beside Psalm 147:9 \"the young ravens which cry\". The Psalms state provision as praise; Job 38–39 states it as a question exposing Job's ignorance. Same provision, different rhetorical use.",
+      "startChapter": 104,
+      "startVerse": 21,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 89,
+      "endVerse": 9,
+      "id": "conn-job-09-014",
+      "note": "Targets Psalms 89:9 (\"Thou rulest the raging of the sea: when the waves thereof arise, thou stillest them\") and Psalms 74:13 (\"Thou didst divide the sea by thy strength: thou brakest the heads of the dragons in the waters\"). Shared claim of divine mastery over the sea (and, in Psalm 74:13, over sea-dragons beside Leviathan in 74:14). Psalm 74 ties sea-mastery to victory over dragons; Job 38 ties it to creation order without a historical enemy. The Exodus reading is not imported into Job 38.",
+      "startChapter": 74,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 33,
+      "endVerse": 20,
+      "id": "conn-job-09-015",
+      "note": "Targets Exodus 33:20 (\"Thou canst not see my face: for there shall no man see me, and live\"), Isaiah 6:5 (\"for mine eyes have seen the King, the LORD of hosts\"), and Numbers 12:8 (\"With him will I speak mouth to mouth… and the similitude of the LORD shall he behold\"). Candidate \"seeing God\" parallels, with a tension to record, not resolve: Exodus 33:20 says no man can see God and live, yet Job says \"mine eye seeth thee\" and Isaiah says \"mine eyes have seen the King\". The texts do not define \"seeing\" the same way (face, similitude, King in vision, eye seeing after hearing); they are not harmonised into a single doctrine of theophany, and Job is not said to have seen God's face.",
+      "startChapter": 33,
+      "startVerse": 20,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 5,
+      "id": "conn-job-09-016",
+      "note": "Targets Exodus 33:20 (\"Thou canst not see my face: for there shall no man see me, and live\"), Isaiah 6:5 (\"for mine eyes have seen the King, the LORD of hosts\"), and Numbers 12:8 (\"With him will I speak mouth to mouth… and the similitude of the LORD shall he behold\"). Candidate \"seeing God\" parallels, with a tension to record, not resolve: Exodus 33:20 says no man can see God and live, yet Job says \"mine eye seeth thee\" and Isaiah says \"mine eyes have seen the King\". The texts do not define \"seeing\" the same way (face, similitude, King in vision, eye seeing after hearing); they are not harmonised into a single doctrine of theophany, and Job is not said to have seen God's face.",
+      "startChapter": 6,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Numbers",
+      "bookId": "numbers",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 8,
+      "id": "conn-job-09-017",
+      "note": "Targets Exodus 33:20 (\"Thou canst not see my face: for there shall no man see me, and live\"), Isaiah 6:5 (\"for mine eyes have seen the King, the LORD of hosts\"), and Numbers 12:8 (\"With him will I speak mouth to mouth… and the similitude of the LORD shall he behold\"). Candidate \"seeing God\" parallels, with a tension to record, not resolve: Exodus 33:20 says no man can see God and live, yet Job says \"mine eye seeth thee\" and Isaiah says \"mine eyes have seen the King\". The texts do not define \"seeing\" the same way (face, similitude, King in vision, eye seeing after hearing); they are not harmonised into a single doctrine of theophany, and Job is not said to have seen God's face.",
+      "startChapter": 12,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 18,
+      "endVerse": 27,
+      "id": "conn-job-09-018",
+      "note": "Targets Psalms 18:27 (\"For thou wilt save the afflicted people; but wilt bring down high looks\") and 1 Samuel 2:6–8 (\"The LORD killeth, and maketh alive\"; \"He raiseth up the poor out of the dust, and lifteth up the beggar from the dunghill, to set them among princes\"). Shared theme: God abases the proud and raises the lowly. In Job 40 the abasing of the proud is set as a task Job cannot perform (the condition for God's confession in 40:14); in 1 Samuel 2:6–8 it is something the LORD himself does. The contrast is the point.",
+      "startChapter": 18,
+      "startVerse": 27,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Samuel",
+      "bookId": "1-samuel",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 8,
+      "id": "conn-job-09-019",
+      "note": "Targets Psalms 18:27 (\"For thou wilt save the afflicted people; but wilt bring down high looks\") and 1 Samuel 2:6–8 (\"The LORD killeth, and maketh alive\"; \"He raiseth up the poor out of the dust, and lifteth up the beggar from the dunghill, to set them among princes\"). Shared theme: God abases the proud and raises the lowly. In Job 40 the abasing of the proud is set as a task Job cannot perform (the condition for God's confession in 40:14); in 1 Samuel 2:6–8 it is something the LORD himself does. The contrast is the point.",
+      "startChapter": 2,
+      "startVerse": 6,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "type": "unknown",
+    "label": "Undated Job narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "era": "job",
+  "fullRange": {
+    "book": "Job",
+    "bookId": "job",
+    "startChapter": 38,
+    "startVerse": 1,
+    "endChapter": 42,
+    "endVerse": 6
+  },
+  "id": "category-god-speaks-from-the-whirlwind",
+  "locations": [],
+  "primaryScripture": {
+    "book": "Job",
+    "bookId": "job",
+    "startChapter": 38,
+    "startVerse": 1,
+    "endChapter": 39,
+    "endVerse": 30
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-07",
+    "notes": "Category J09 (narrativeOrder 177) built from the accepted dossier 09_god_speaks_from_the_whirlwind.md (post-Step-5). 20 claims (11 established / 4 probable / 4 debated / 1 unknown), 19 connection objects from 13 §11 rows, coverage Job 38:1–42:6 (135 verses; §9 anchoring 135/135). primaryScripture is Job 38:1–39:30 (the opening of the first whirlwind speech; span 2 chapters), the dossier-proposed representative passage. Confirmed at build time per the J03 D-2 pattern (dossier line 10 + Dossier notes). Sources[] 1, in §12 order; newly cited by this category: 0 (Mechon Mamre Job already cited by J01). V-01 applied (JCL-09-011): evidence 'T (survey); D (identification)', [D] carried into the claim text ('the underlying animals are disputed [D]'), assessment debated — do not upgrade. JCL-09-012 and -016 are debated (T description with D identification — Behemoth and Leviathan presented as creatures, no identification); JCL-09-015 is debated (T words with D sense — Job 42:6, four readings on record; the verse names no sin); JCL-09-020 is probable (the structural reading of the divine speeches, rival reading acknowledged). JCL-09-004 is unknown (the absence claim — the parsed search is recorded in the evidence cell, and the assessment follows the mapping rule rather than upgrading an absence to established). JCO-09-007's note says only 'earlier in the same book' (the research row mislabelled Job 26:12–13 as 'earlier category J07'; the wrong label is not repeated). Psalms 104:6–9 and Psalms 18:27 were re-verified verbatim against kjv.xlsx by the dossier worker (39 checks, 0 failures) and are cited as stored. Excluded from sources[] (needs-checking in this dossier): JNN-S09-03 (Mackie; cited in §9 for JCL-09-020 — probable — and in the appendix; key stripped), JNN-S09-04 (Garrett; same; key stripped), JNN-S09-05 (Graham; cited in §9 for JCL-09-015 — debated — and in the appendix; key stripped), JNN-S09-06 (uasvbible; same; key stripped), JNN-S09-07 (Oxford essay; cited in §9 for JCL-09-012 and -016 — both debated — and in the appendix; key stripped), JNN-S09-08 (Creationist; same; key stripped), JNN-S09-09 (Guzik), JNN-S09-10 (Working Preacher) and JNN-S09-11 (Ortlund), each cited in neither §9 nor the appendix. Excluded from sources[] (B2 other-book KJV wordings, no registry entry): JNN-S09-02 (appendix only; key stripped). No established claim in this batch cites a needs-checking source. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-job-masoretic-text"
+  ],
+  "status": "in-review",
+  "title": "God Speaks from the Whirlwind",
+  "topics": [],
+  "orphan": true
+}
