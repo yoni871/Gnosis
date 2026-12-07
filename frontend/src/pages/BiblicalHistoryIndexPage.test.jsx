@@ -33,8 +33,8 @@ describe("BiblicalHistoryIndexPage", () => {
         await user.click(screen.getByRole("button", { name: /Browse Books/ }));
         expect(screen.getByRole("button", { name: /Close Books/ })).toHaveAttribute("aria-expanded", "true");
         expect(within(screen.getByRole("tabpanel")).getAllByRole("listitem")).toHaveLength(39);
-        // Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Ezra, and Nehemiah have published entries.
-        expect(screen.getAllByText("Coming Soon")).toHaveLength(23);
+        // Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Ezra, Nehemiah, and Esther have published entries.
+        expect(screen.getAllByText("Coming Soon")).toHaveLength(22);
         expect(screen.queryByText("Upcoming")).toBeNull();
         expect(screen.getByText(/Scroll for more books/)).toBeInTheDocument();
         await user.keyboard("{Escape}");
