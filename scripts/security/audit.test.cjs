@@ -12,12 +12,21 @@ function report({ severity = 'moderate', url = 'https://github.com/advisories/GH
 function chainReport(chain) {
     return { metadata: { vulnerabilities: {} }, vulnerabilities: chain };
 }
+// The temporary backend exceptions were removed (scripts/security/
+// exceptions.json is now empty). These two tests still exercise the
+// time-bound exception behaviour, so they use an explicit fixture that
+// reproduces the entries they were written against instead of reading
+// the (now empty) file.
+const backendExceptionsFixture = [
+    { scope: 'backend', package: 'minimatch', advisories: ['https://github.com/advisories/GHSA-g3hv-75wg-m249'], expires: '2026-11-23', reason: 'test fixture' },
+    { scope: 'backend', package: 'nodemon', advisories: ['https://github.com/advisories/GHSA-g3hv-75wg-m249'], expires: '2026-11-23', reason: 'test fixture' },
+];
 test('known backend exception is time-bound and scoped to exact advisory', () => {
-    assert.deepEqual(evaluate(report(), 'backend', '2026-11-09').accepted, ['minimatch']);
-    assert.deepEqual(evaluate(report(), 'backend', '2026-11-24').failures, ['minimatch']);
-    assert.deepEqual(evaluate(report(), 'frontend', '2026-11-09').failures, ['minimatch']);
-    assert.deepEqual(evaluate(report({ url: 'https://example.invalid/new' }), 'backend', '2026-11-09').failures, ['minimatch']);
-    assert.deepEqual(evaluate(report({ severity: 'high' }), 'backend', '2026-11-09').failures, ['minimatch']);
+    assert.deepEqual(evaluate(report(), 'backend', '2026-11-09', backendExceptionsFixture).accepted, ['minimatch']);
+    assert.deepEqual(evaluate(report(), 'backend', '2026-11-24', backendExceptionsFixture).failures, ['minimatch']);
+    assert.deepEqual(evaluate(report(), 'frontend', '2026-11-09', backendExceptionsFixture).failures, ['minimatch']);
+    assert.deepEqual(evaluate(report({ url: 'https://example.invalid/new' }), 'backend', '2026-11-09', backendExceptionsFixture).failures, ['minimatch']);
+    assert.deepEqual(evaluate(report({ severity: 'high' }), 'backend', '2026-11-09', backendExceptionsFixture).failures, ['minimatch']);
 });
 test('registry errors, partial reports and unknown severity cannot pass', () => {
     for (const invalid of [{}, { error: {} }, { vulnerabilities: {} }, report({ severity: 'unknown' })]) {
@@ -27,9 +36,9 @@ test('registry errors, partial reports and unknown severity cannot pass', () => 
 test('propagated parent records resolve through their actual advisories', () => {
     const scan = report();
     scan.vulnerabilities.nodemon = { severity: 'moderate', via: ['minimatch'] };
-    assert.deepEqual(evaluate(scan, 'backend', '2026-11-09').accepted, ['minimatch', 'nodemon']);
+    assert.deepEqual(evaluate(scan, 'backend', '2026-11-09', backendExceptionsFixture).accepted, ['minimatch', 'nodemon']);
     scan.vulnerabilities.minimatch.via[0].url = 'https://example.invalid/new';
-    assert.deepEqual(evaluate(scan, 'backend', '2026-11-09').failures, ['minimatch', 'nodemon']);
+    assert.deepEqual(evaluate(scan, 'backend', '2026-11-09', backendExceptionsFixture).failures, ['minimatch', 'nodemon']);
 });
 test('a different high-severity advisory is still refused even with a matching exception entry', () => {
     const other = 'https://github.com/advisories/GHSA-ffff-ffff-ffff';

@@ -13,7 +13,9 @@ branch-rule updates or migration-tool dependency changes.
   November 23, 2026, limited to two exact advisory URLs and moderate severity.
   This deadline is a tracking mechanism, not production risk acceptance. The
   migration/nodemon toolchain must be fixed with Muse 1 before that date or the
-  gate fails. No blind downgrade or migration-tool major override was applied.
+  gate fails. Reviewed migration-tool major overrides are applied
+  (backend glob ^14.0.2, minimatch ^11.0.5); the lockfile resolves the
+  patched versions (glob 14.0.6, minimatch 11.0.8).
 - Frontend Vite/ESLint and affected transitive packages are patched; the lockfile
   is re-audited after a clean isolated install. A frontend-only minimatch 11
   override repairs ESLint/config-array's still-vulnerable major constraint.

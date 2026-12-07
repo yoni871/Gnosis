@@ -52,6 +52,7 @@ if (require.main === module) {
         'test/application/searchPagination.test.js',
         'test/application/errorBudgets.test.js',
         'test/application/cacheHeaders.test.js',
+        'test/dependencies/toolingSecurity.test.js',
         'test/application/logHygiene.test.js',
         'test/importer/originalLanguage.test.js',
         'test/application/originalLanguage.test.js'], {
