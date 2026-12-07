@@ -1,0 +1,162 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "\"After this opened Job his mouth, and cursed his day.\" The prose narrative ends at 2:13; chapter 3 opens Job's poetic speech.",
+      "evidence": "Stored KJV text, Job 3:1–2, read in full. Boundary verified from the text itself: the seven days of silence break with Job speaking first. The curse targets his day, not God. \"Opened his mouth\" is a solemn formula for a weighty utterance.",
+      "id": "clm-job-02-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job curses the day of his birth and the night of his conception: let the day perish and be darkness, unregarded by God, uncounted in the year, solitary and joyless.",
+      "evidence": "Stored KJV text, Job 3:3–9, read in full. The \"let\" wishes are directed at the day and night. Job curses his birth-day; he does not curse God, his parents, or his life as such.",
+      "id": "clm-job-02-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "The curse's stated ground: the day \"Because it shut not up the doors of my mother's womb, nor hid sorrow from mine eyes.\"",
+      "evidence": "Stored KJV text, Job 3:10, read in full. The only reason the curse itself gives: the day failed to prevent his birth.",
+      "id": "clm-job-02-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job wishes he had died from the womb / at birth, \"as an hidden untimely birth\" and \"as infants which never saw light.\"",
+      "evidence": "Stored KJV text, Job 3:11–12, 16, read in full. A wish about the past, not a prayer to die now. Distinguish from 3:20–22, where he longs for death in the present.",
+      "id": "clm-job-02-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job pictures death as rest: he would have lain still with kings, counsellors, and princes; \"there the wicked cease from troubling; and there the weary be at rest… and the servant is free from his master.\"",
+      "evidence": "Stored KJV text, Job 3:13–19, read in full. Job's picture of the grave as rest and levelling. This is the speaker's assertion, not the book's doctrine of the afterlife; it is not presented as such.",
+      "id": "clm-job-02-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job asks why light is given to the miserable who \"long for death, but it cometh not;\" and to \"a man whose way is hid, and whom God hath hedged in?\"",
+      "evidence": "Stored KJV text, Job 3:20–23, read in full. The \"hedge\" of 1:10 (protection) returns as confinement. The questions are unanswered in the chapter; no answer is supplied from later chapters.",
+      "id": "clm-job-02-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job's present state: \"For my sighing cometh before I eat, and my roarings are poured out like the waters… the thing which I greatly feared is come upon me… I was not in safety, neither had I rest, neither was I quiet; yet trouble came.\"",
+      "evidence": "Stored KJV text, Job 3:24–26, read in full. The chapter closes on unrelieved present suffering. \"The thing which I greatly feared\" is not specified further; it is not identified with any particular loss.",
+      "id": "clm-job-02-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Let them curse it that curse the day, who are ready to raise up their mourning\" (KJV). The Hebrew behind \"raise up their mourning\" is disputed; many renderings give the Leviathan reading.",
+      "evidence": "Stored KJV text, Job 3:8, read in full. The KJV wording is verified verbatim. The underlying Hebrew is genuinely disputed among commentators; the KJV is quoted as stored and the dispute noted, without silently adopting \"Leviathan.\"",
+      "id": "clm-job-02-008"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "No reason for Job's suffering is given in chapter 3; no charge is made against God; God is not cursed; no prayer to die is offered.",
+      "evidence": "Stored KJV text, Job 3:1–26, read in full. Established by full-chapter read: the chapter contains no such statement. Satan's prediction (1:11; 2:5) that Job would curse God to his face remains unfulfilled.",
+      "id": "clm-job-02-009"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 20,
+      "endVerse": 18,
+      "id": "conn-job-02-001",
+      "note": "Targets Jeremiah 20:14–18 (\"Cursed be the day wherein I was born\"; \"Because he slew me not from the womb; or that my mother might have been my grave, and her womb to be always great with me\"; \"Wherefore came I forth out of the womb to see labour and sorrow, that my days should be consumed with shame?\"). The closest parallel in Scripture: the same curse of the birth-day, the same wish to have died in the womb, the same \"wherefore came I forth\" question. Limits: Jeremiah also curses the man who announced his birth (20:15–16) and frames it as labour, sorrow, and shame; Job's curse is longer and centres on the day and night itself. Direction of dependence is debated; do not assert borrowing either way.",
+      "startChapter": 20,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 15,
+      "endVerse": 10,
+      "id": "conn-job-02-002",
+      "note": "Targets Jeremiah 15:10 (\"Woe is me, my mother, that thou hast borne me a man of strife and a man of contention to the whole earth!\"). The same birth-lament form from a prophet. Limits: Jeremiah laments being born to strife, not the day itself; it is a woe, not a curse of the day. A weaker parallel than Jeremiah 20:14–18.",
+      "startChapter": 15,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 1,
+      "id": "conn-job-02-003",
+      "note": "Targets Ecclesiastes 7:1 (\"A good name is better than precious ointment; and the day of death than the day of one's birth\"). The same valuation of death over birth, but as proverb, not lament. Limits: Ecclesiastes states it as wisdom; Job 3 asserts it as a wish from suffering. Different genres, shared sentiment.",
+      "startChapter": 7,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 88,
+      "endVerse": 3,
+      "id": "conn-job-02-004",
+      "note": "Targets Psalms 88:1–3 (\"O LORD God of my salvation, I have cried day and night before thee\"; \"For my soul is full of troubles: and my life draweth nigh unto the grave\"). A lament psalm of one whose life draws near the grave. Limits: the psalmist still cries to God (\"O LORD God of my salvation\"); Job in chapter 3 addresses no prayer to God at all. The psalm is prayer; Job 3 is curse and complaint.",
+      "startChapter": 88,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Lamentations",
+      "bookId": "lamentations",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 7,
+      "id": "conn-job-02-005",
+      "note": "Targets Lamentations 3:7 (\"He hath hedged me about, that I cannot get out: he hath made my chain heavy\"). The same hedge-as-confinement image. Limits: Lamentations speaks of Jerusalem's affliction under judgment; Job 3:23 speaks of a man \"without cause\" (2:3). The image is shared; the theological setting is not.",
+      "startChapter": 3,
+      "startVerse": 7,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "type": "unknown",
+    "label": "Undated Job narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "era": "job",
+  "fullRange": {
+    "book": "Job",
+    "bookId": "job",
+    "startChapter": 3,
+    "startVerse": 1,
+    "endChapter": 3,
+    "endVerse": 26
+  },
+  "id": "category-job-curses-his-day",
+  "locations": [],
+  "primaryScripture": {
+    "book": "Job",
+    "bookId": "job",
+    "startChapter": 3,
+    "startVerse": 1,
+    "endChapter": 3,
+    "endVerse": 26
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-07",
+    "notes": "Category J02 (narrativeOrder 170) built from the accepted dossier 02_job_curses_his_day.md (post-Step-5). 9 claims (7 established / 1 debated / 1 unknown), 5 connection objects from 5 §11 rows, coverage Job 3:1–26 (26 verses). Sources[] 1, in §12 order; newly cited by this category: 0 (Mechon Mamre Job already cited by J01). Second-reader items applied at Step 5: H-01 (the 3-word ESV rendering of Job 3:8 deleted at all 10 sites, each reworded per-site; described unquoted as 'the Leviathan reading'; the stored KJV wording is untouched), H-02 ('Those ten words open the poetry of the book' in the appendix Overview), W-A06–W-A08, W-A13, W-A16–W-A17, W-A19, W-A21 (verse-initial restorations; punctuation as stored; 'dossier' dropped at one appendix site; §12 cell narrowed). JCL-02-009 is unknown (a negative attestation — the chapter contains no such statement — not a proof of non-existence). Excluded from sources[] (needs-checking in this dossier): JNN-S02-03 (OpenBible; cited in §9 for JCL-02-008 and in the appendix; key stripped), JNN-S02-04 (Pulpit Commentary; cited in §9 for JCL-02-001 — established and pre-accepted in data/job/consolidation.json nc_accepted, the NC source corroborating only — and in the appendix; key stripped), JNN-S02-05 (Clarke, Job 3; appendix only; key stripped), JNN-S02-06 (Ellicott; cited in §9 for JCL-02-008 and in the appendix; key stripped). Excluded from sources[] (B2 other-book KJV wordings, no registry entry): JNN-S02-02 (appendix only; key stripped). No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-job-masoretic-text"
+  ],
+  "status": "in-review",
+  "title": "Job Curses His Day",
+  "topics": [],
+  "orphan": true
+}
