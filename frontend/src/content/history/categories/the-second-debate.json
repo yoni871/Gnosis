@@ -1,0 +1,648 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "Eliphaz charges that Job's own words convict him: his speech is \"vain knowledge\" and \"the east wind\", he \"castest off fear, and restrainest prayer before God\", and \"Thine own mouth condemneth thee, and not I\". This is Eliphaz's charge, not a fact about Job: the prologue presents Job as prayerful, and Job answers the prayer charge directly at 16:17 (\"my prayer is pure\").",
+      "evidence": "Stored KJV text, Job 15:2–6, read in full.",
+      "id": "clm-job-04-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Eliphaz appeals to seniority and inherited tradition against Job's claim to insight (\"Art thou the first man that was born?\", \"With us are both the grayheaded and very aged men, much elder than thy father\", \"Which wise men have told from their fathers\"). The appeal is to human tradition and age, not to a divine revelation; Eliphaz's earlier night-vision is not repeated here.",
+      "evidence": "Stored KJV text, Job 15:7–10, 17–19, read in full; BiblicalTraining Library \"Eliphaz\" entry, excerpt level.",
+      "id": "clm-job-04-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "Eliphaz states his axiom: no human can be clean before God (\"What is man, that he should be clean? and he which is born of a woman, that he should be righteous?\", \"he putteth no trust in his saints; yea, the heavens are not clean in his sight\"). It is a general axiom as Eliphaz states it; the book as a whole does not treat it as settling Job's case, since Job's integrity is the question at issue and the LORD's verdict vindicates Job's speech over the friends'.",
+      "evidence": "Stored KJV text, Job 15:14–16, read in full.",
+      "id": "clm-job-04-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Eliphaz's portrait of the wicked man: tormented all his days, hearing dread in prosperity, defiant toward God, outwardly fat yet losing wealth, house and branch, ending in a desolate \"congregation of hypocrites\". It is a general portrait offered as traditional wisdom, with Job as the implied referent — Eliphaz never names Job here — and it must be set against Job's counter-evidence in ch. 21.",
+      "evidence": "Stored KJV text, Job 15:20–35, read in full; BiblicalTraining Library \"Eliphaz\" entry and Reformed Homiletics analysis of Job 15, excerpt level, for the portrait as a veiled warning to Job.",
+      "id": "clm-job-04-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job names the friends \"miserable comforters\" and offers the reversibility test: he could heap up words as they do, but he would strengthen them with his mouth instead. This is a claim about how the friends have comforted (or failed to), not a doctrinal proposition; \"I also could speak as ye do\" is conditional and hypothetical.",
+      "evidence": "Stored KJV text, Job 16:2, 16:4–5, read in full; Bible Learning commentary on Job 16, excerpt level.",
+      "id": "clm-job-04-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job reports his experience of God as an attacker who has wearied him, delivered him to the ungodly, set him up as a mark, and broken him \"with breach upon breach\". This is Job's reported experience and accusation, not the book's doctrine about God; \"who hateth me\" (16:9) is Job's construal of his suffering.",
+      "evidence": "Stored KJV text, Job 16:7–14, read in full.",
+      "id": "clm-job-04-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job protests his innocence in specific terms: \"Not for any injustice in mine hands: also my prayer is pure.\" It is a claim of innocence of the charged wrongdoing, answering Eliphaz 15:4–5, not a claim of sinlessness in every respect.",
+      "evidence": "Stored KJV text, Job 16:17, read in full.",
+      "id": "clm-job-04-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job appeals to a witness in heaven: \"Also now, behold, my witness is in heaven, and my record is on high.\" The witness is unnamed and undescribed; the text does not say the witness is God, a mediator, or an angel — it says only that Job's witness and record are in heaven and on high.",
+      "evidence": "Stored KJV text, Job 16:19, read in full; BibleHub commentaries on Job 16:19 and BibleHub Q pages on Job 16:19, excerpt level.",
+      "id": "clm-job-04-008"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Job wishes for one to plead for a man with God \"as a man pleadeth for his neighbour\". It is a wish (\"O that one might plead…\"), not a report that such a pleader exists or has acted. It connects backward to Job's earlier longing for a daysman (9:33) and forward to the surety plea (17:3) and the redeemer claim (19:25) — a developing longing, not a settled doctrine.",
+      "evidence": "Stored KJV text, Job 16:20–21, read in full; BibleHub Q pages on Job 16:19, excerpt level, for the legal-lament framing.",
+      "id": "clm-job-04-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job asks God to stand surety for him: \"Lay down now, put me in a surety with thee; who is he that will strike hands with me?\" It is a plea addressed to God to guarantee Job against God; no human surety is available. The paradox (God as both judge and surety) is the point and must not be resolved into a simple statement that God is Job's surety.",
+      "evidence": "Stored KJV text, Job 17:3, read in full.",
+      "id": "clm-job-04-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job expects his hope to go down with him to the grave: \"the grave is mine house… I have said to corruption, Thou art my father: to the worm, Thou art my mother, and my sister… where is now my hope?… They shall go down to the bars of the pit, when our rest together is in the dust.\" This is Job's expectation as he states it in ch. 17 — he sees no vindication in this life and expects death — and it stands in tension with 19:25–27, which must not be harmonised away.",
+      "evidence": "Stored KJV text, Job 17:13–16, read in full.",
+      "id": "clm-job-04-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "Bildad's portrait: the light and candle of the wicked is put out, and the wicked is caught in his own net, snare, gin and trap. It is Bildad's general portrait, offered as \"Surely such are the dwellings of the wicked\" (18:21); the net and snare must not be presented as facts about Job. Note Job's reversal of the image at 19:6 (\"God… hath compassed me with his net\").",
+      "evidence": "Stored KJV text, Job 18:5–10, read in full.",
+      "id": "clm-job-04-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Bildad's sharpest threat: the wicked's root dried up, branch cut off, remembrance perished, \"no name in the street\", \"neither… son nor nephew among his people\". Its force depends on Job's actual losses (children dead, name a byword, 17:6); Job answers this specific threat in 19:23–25, with words written for ever and a redeemer who lives.",
+      "evidence": "Stored KJV text, Job 18:16–19, read in full.",
+      "id": "clm-job-04-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job counts the friends' reproaches (\"These ten times have ye reproached me\") and charges that God has overthrown him and compassed him with his net; \"I cry out of wrong, but I am not heard… there is no judgment.\" *Ten times* is Job's own rhetorical count, not an independently verifiable tally of speeches (only two debate rounds have occurred); \"God hath overthrown me\" is Job's charge, not the book's verdict.",
+      "evidence": "Stored KJV text, Job 19:2–7, read in full.",
+      "id": "clm-job-04-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job's catalogue of estrangement: brethren, acquaintance, kinsfolk, familiar friends, household, maids, wife, young children and inward friends have all turned from him; \"My bone cleaveth to my skin and to my flesh, and I am escaped with the skin of my teeth.\" This is Job's report of his social death; the details are as Job states them, and no biographical specifics beyond the text are to be added (the text does not say his wife left him, only that his breath is strange to her).",
+      "evidence": "Stored KJV text, Job 19:13–20, read in full.",
+      "id": "clm-job-04-015"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Job pleads for pity (\"Have pity upon me, have pity upon me, O ye my friends; for the hand of God hath touched me\") and wishes his words written in a book and \"graven with an iron pen and lead in the rock for ever\". It is a wish for permanent record, introduced as the lead-in to 19:25 (\"For I know…\"), and it answers Bildad's \"remembrance shall perish\" (18:17) — not a claim that such a book exists.",
+      "evidence": "Stored KJV text, Job 19:21–24, read in full.",
+      "id": "clm-job-04-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "Job asserts: \"For I know that my redeemer liveth, and that he shall stand at the latter day upon the earth\" [D] Readings to record: (a) vindication — a living kinsman-redeemer or vindicator who will stand on the dust or earth, with God as the background figure; (b) resurrection — the long traditional reading, shaped in part by the Latin rendering, that Job will himself rise and see God; (c) temporal deliverance — a vindication or restoration within Job's lifetime. The redeemer is unnamed, and the Hebrew behind the verse is disputed. The KJV wording is presented as stored, the kinsman-redeemer background is noted, and the readings are recorded without endorsing one as Job's (or the book's) doctrine.",
+      "evidence": "Stored KJV text, Job 19:25, read in full; NET Bible notes on Job 19:25–27, BibleHub commentaries on Job 19:25, Barnes on Job 19:25, Girdlestone on redemption, and BiblicalTraining Library \"Goel\", all excerpt level.",
+      "id": "clm-job-04-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "Job asserts: \"And though after my skin worms destroy this body, yet in my flesh shall I see God: Whom I shall see for myself, and mine eyes shall behold, and not another; though my reins be consumed within me.\" [D] The verse has serious interpretation problems: the Hebrew behind \"after my skin worms destroy this body\" is uncertain (the KJV's \"worms destroy this body\" reflects a supplied and interpretive rendering); \"in my flesh\" may mean in or with his (restored) flesh or apart from his flesh; whether the seeing is in this life, after death, or at a resurrection is not stated by the verse itself. The KJV wording is quoted exactly, the uncertainty is stated, and 19:26–27 must NOT be presented as the book teaching resurrection doctrine.",
+      "evidence": "Stored KJV text, Job 19:26–27, read in full; NET Bible notes on Job 19:25–27, BibleHub commentaries on Job 19:25, Barnes on Job 19:25, Girdlestone on redemption, all excerpt level.",
+      "id": "clm-job-04-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "Zophar's thesis: \"the triumphing of the wicked is short, and the joy of the hypocrite but for a moment\", known \"of old, since man was placed upon earth\". It is Zophar's assertion of settled, ancient knowledge, and it is the claim Job directly contests with observed counter-examples in ch. 21. It must not be built as the book's position.",
+      "evidence": "Stored KJV text, Job 20:4–5, read in full.",
+      "id": "clm-job-04-019"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Zophar's image: wickedness sweet in the mouth turns to \"the gall of asps\" in the bowels; swallowed riches are vomited up; \"That which he laboured for shall he restore, and shall not swallow it down\". It is a moral-physiological portrait of the wicked in general; the implied application to Job (that his wealth was ill-gotten and must be disgorged) is Zophar's inference, not a fact the text establishes about Job.",
+      "evidence": "Stored KJV text, Job 20:12–18, read in full.",
+      "id": "clm-job-04-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "Zophar's closing formula: \"This is the portion of a wicked man from God, and the heritage appointed unto him by God.\" It is Zophar's summary claim that the fate he has described is divinely appointed — the friends' doctrine in its most absolute form in this cycle, and the form Job answers in ch. 21.",
+      "evidence": "Stored KJV text, Job 20:29, read in full.",
+      "id": "clm-job-04-021"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job's counter-question: \"Wherefore do the wicked live, become old, yea, are mighty in power?\" It is a question posed as counter-evidence to the friends' doctrine, not a denial that God judges; its force is empirical (\"wherefore\" — why does this happen, on your theory?). It is Job's challenge, not Job teaching that the wicked are never judged.",
+      "evidence": "Stored KJV text, Job 21:7, read in full; BibleHub Q pages on the prosperity of the wicked, excerpt level.",
+      "id": "clm-job-04-022"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job's counter-evidence: the wicked's seed established, houses safe from fear, livestock fruitful, children dancing to timbrel and harp, days spent in wealth, and death \"in a moment\" down to the grave. This is Job's evidence against 15:20, 18:16–19 and 20:5 — each friend's portrait is contradicted point by point. It must not be softened into *some wicked prosper briefly*; Job's claim is that they live long, grow old and die peacefully.",
+      "evidence": "Stored KJV text, Job 21:8–13, read in full; BibleHub Q pages on the prosperity of the wicked, excerpt level.",
+      "id": "clm-job-04-023"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Job quotes the wicked's own defiance: \"Therefore they say unto God, Depart from us; for we desire not the knowledge of thy ways. What is the Almighty, that we should serve him? and what profit should we have, if we pray unto him?\" This is quoted speech of the wicked, reported by Job — not Job's own view, and not a fact about any named person. Note the echo: \"what profit… if we pray\" answers Eliphaz's charge that Job restrains prayer (15:4) by showing open non-prayers prospering. Job distances himself: \"the counsel of the wicked is far from me\" (21:16).",
+      "evidence": "Stored KJV text, Job 21:14–16, read in full.",
+      "id": "clm-job-04-024"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Job presses the friends' deferred-judgment answers with questions (\"How oft is the candle of the wicked put out!\", \"God layeth up his iniquity for his children… For what pleasure hath he in his house after him, when the number of his months is cut off in the midst?\") and cites travellers' tokens that \"the wicked is reserved to the day of destruction… Yet shall he be brought to the grave, and shall remain in the tomb. The clods of the valley shall be sweet unto him\". Job reports what travellers say and asks how often the friends' promised destruction actually comes — he does not withdraw 21:7–13, and he does not affirm a timetable for judgment. The tension between \"the wicked live\" and die peacefully (21:7–13) and \"reserved to the day of destruction\" (21:30) is left standing in the chapter.",
+      "evidence": "Stored KJV text, Job 21:17–21, 29–33, read in full.",
+      "id": "clm-job-04-025"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job's closing verdict on the friends: \"Behold, I know your thoughts, and the devices which ye wrongfully imagine against me… How then comfort ye me in vain, seeing in your answers there remaineth falsehood?\" It is Job's judgment on the friends' answers (that they imagine wrongly against him and that falsehood remains in them). It is Job's verdict in the debate; the book's own verdict comes later at 42:7 and is cited there, not merged into this claim.",
+      "evidence": "Stored KJV text, Job 21:27, 21:34, read in full.",
+      "id": "clm-job-04-026"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 31,
+      "endVerse": 50,
+      "id": "conn-job-04-001",
+      "note": "Targets Genesis 31:50 (\"see, God is witness betwixt me and thee\"), Malachi 2:14 (\"the LORD hath been witness between thee and the wife of thy youth\"), and Malachi 3:5 (\"I will be a swift witness against the sorcerers\"). God as witness between parties is an established Old Testament idiom, so Job's appeal to a heavenly witness uses familiar legal language. The parallel supports the legal frame, not the identity of the witness: in Genesis and Malachi 2 God witnesses a covenant between humans, and in Malachi 3 God witnesses against wrongdoers, while Job 16:19 is a witness for Job's innocence. Job does not name God as the witness here.",
+      "startChapter": 31,
+      "startVerse": 50,
+      "type": "thematic"
+    },
+    {
+      "book": "Malachi",
+      "bookId": "malachi",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 5,
+      "id": "conn-job-04-002",
+      "note": "Targets Genesis 31:50 (\"see, God is witness betwixt me and thee\"), Malachi 2:14 (\"the LORD hath been witness between thee and the wife of thy youth\"), and Malachi 3:5 (\"I will be a swift witness against the sorcerers\"). God as witness between parties is an established Old Testament idiom, so Job's appeal to a heavenly witness uses familiar legal language. The parallel supports the legal frame, not the identity of the witness: in Genesis and Malachi 2 God witnesses a covenant between humans, and in Malachi 3 God witnesses against wrongdoers, while Job 16:19 is a witness for Job's innocence. Job does not name God as the witness here.",
+      "startChapter": 2,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 33,
+      "endVerse": 23,
+      "id": "conn-job-04-003",
+      "note": "Targets Job 9:33 (\"Neither is there any daysman betwixt us, that might lay his hand upon us both\"), Job 33:23 (\"If there be a messenger with him, an interpreter, one among a thousand, to shew unto man his uprightness\"), and Genesis 43:9 (\"I will be surety for him; of my hand shalt thou require him\"). Job's longing for an intermediary runs from no daysman, to the wish that one might plead, to the surety plea, to the redeemer claim — a developing longing, not a settled doctrine. Genesis 43:9 shows the surety idiom in its ordinary human form. None of these passages identifies the pleader, daysman, or messenger; Elihu's messenger is Elihu's later speech, not Job's claim, and must not be retro-fitted onto chapters 16–17.",
+      "startChapter": 9,
+      "startVerse": 33,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 43,
+      "endVerse": 9,
+      "id": "conn-job-04-004",
+      "note": "Targets Job 9:33 (\"Neither is there any daysman betwixt us, that might lay his hand upon us both\"), Job 33:23 (\"If there be a messenger with him, an interpreter, one among a thousand, to shew unto man his uprightness\"), and Genesis 43:9 (\"I will be surety for him; of my hand shalt thou require him\"). Job's longing for an intermediary runs from no daysman, to the wish that one might plead, to the surety plea, to the redeemer claim — a developing longing, not a settled doctrine. Genesis 43:9 shows the surety idiom in its ordinary human form. None of these passages identifies the pleader, daysman, or messenger; Elihu's messenger is Elihu's later speech, not Job's claim, and must not be retro-fitted onto chapters 16–17.",
+      "startChapter": 43,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 49,
+      "id": "conn-job-04-005",
+      "note": "Targets Leviticus 25:25 (the kin who redeems what his brother sold), Leviticus 25:48–49 (the order of kin who may redeem), Ruth 3:12–13 (Boaz as near kinsman), and Ruth 4:14 (\"Blessed be the LORD, which hath not left thee this day without a kinsman\"). The near kinsman redeems land, frees a kinsman sold into servitude, and vindicates family rights; Ruth and Boaz are the narrative illustration. The background explains what a kinsman-redeemer does; it does not identify Job's redeemer. Job has no human kinsman left to act (his kinsfolk have failed, his friends have forgotten him), and the text does not say the redeemer is a human kinsman.",
+      "startChapter": 25,
+      "startVerse": 25,
+      "type": "background"
+    },
+    {
+      "book": "Ruth",
+      "bookId": "ruth",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 14,
+      "id": "conn-job-04-006",
+      "note": "Targets Leviticus 25:25 (the kin who redeems what his brother sold), Leviticus 25:48–49 (the order of kin who may redeem), Ruth 3:12–13 (Boaz as near kinsman), and Ruth 4:14 (\"Blessed be the LORD, which hath not left thee this day without a kinsman\"). The near kinsman redeems land, frees a kinsman sold into servitude, and vindicates family rights; Ruth and Boaz are the narrative illustration. The background explains what a kinsman-redeemer does; it does not identify Job's redeemer. Job has no human kinsman left to act (his kinsfolk have failed, his friends have forgotten him), and the text does not say the redeemer is a human kinsman.",
+      "startChapter": 3,
+      "startVerse": 12,
+      "type": "background"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 63,
+      "endVerse": 16,
+      "id": "conn-job-04-007",
+      "note": "Targets Isaiah 41:14 (\"thy redeemer, the Holy One of Israel\"), Isaiah 44:6 (\"his redeemer the LORD of hosts\"), Isaiah 47:4, Isaiah 54:5, Isaiah 59:20 (\"the Redeemer shall come to Zion\"), Isaiah 63:16 (\"thou, O LORD, art our father, our redeemer\"), Jeremiah 50:34 (\"Their Redeemer is strong; the LORD of hosts is his name: he shall throughly plead their cause\"), Psalms 19:14 (\"O LORD, my strength, and my redeemer\"), and Proverbs 23:11 (\"For their redeemer is mighty; he shall plead their cause with thee\"). In the prophets and Psalms, God himself is called Redeemer, and the Redeemer pleads a cause — the strongest background for reading Job's redeemer as God acting as vindicator. None of these passages is cited by Job, and Job 19:25 does not say \"the LORD\" — the identification is an interpretive step, not a textual equation.",
+      "startChapter": 41,
+      "startVerse": 14,
+      "type": "background"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 50,
+      "endVerse": 34,
+      "id": "conn-job-04-008",
+      "note": "Targets Isaiah 41:14 (\"thy redeemer, the Holy One of Israel\"), Isaiah 44:6 (\"his redeemer the LORD of hosts\"), Isaiah 47:4, Isaiah 54:5, Isaiah 59:20 (\"the Redeemer shall come to Zion\"), Isaiah 63:16 (\"thou, O LORD, art our father, our redeemer\"), Jeremiah 50:34 (\"Their Redeemer is strong; the LORD of hosts is his name: he shall throughly plead their cause\"), Psalms 19:14 (\"O LORD, my strength, and my redeemer\"), and Proverbs 23:11 (\"For their redeemer is mighty; he shall plead their cause with thee\"). In the prophets and Psalms, God himself is called Redeemer, and the Redeemer pleads a cause — the strongest background for reading Job's redeemer as God acting as vindicator. None of these passages is cited by Job, and Job 19:25 does not say \"the LORD\" — the identification is an interpretive step, not a textual equation.",
+      "startChapter": 50,
+      "startVerse": 34,
+      "type": "background"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 19,
+      "endVerse": 14,
+      "id": "conn-job-04-009",
+      "note": "Targets Isaiah 41:14 (\"thy redeemer, the Holy One of Israel\"), Isaiah 44:6 (\"his redeemer the LORD of hosts\"), Isaiah 47:4, Isaiah 54:5, Isaiah 59:20 (\"the Redeemer shall come to Zion\"), Isaiah 63:16 (\"thou, O LORD, art our father, our redeemer\"), Jeremiah 50:34 (\"Their Redeemer is strong; the LORD of hosts is his name: he shall throughly plead their cause\"), Psalms 19:14 (\"O LORD, my strength, and my redeemer\"), and Proverbs 23:11 (\"For their redeemer is mighty; he shall plead their cause with thee\"). In the prophets and Psalms, God himself is called Redeemer, and the Redeemer pleads a cause — the strongest background for reading Job's redeemer as God acting as vindicator. None of these passages is cited by Job, and Job 19:25 does not say \"the LORD\" — the identification is an interpretive step, not a textual equation.",
+      "startChapter": 19,
+      "startVerse": 14,
+      "type": "background"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 23,
+      "endVerse": 11,
+      "id": "conn-job-04-010",
+      "note": "Targets Isaiah 41:14 (\"thy redeemer, the Holy One of Israel\"), Isaiah 44:6 (\"his redeemer the LORD of hosts\"), Isaiah 47:4, Isaiah 54:5, Isaiah 59:20 (\"the Redeemer shall come to Zion\"), Isaiah 63:16 (\"thou, O LORD, art our father, our redeemer\"), Jeremiah 50:34 (\"Their Redeemer is strong; the LORD of hosts is his name: he shall throughly plead their cause\"), Psalms 19:14 (\"O LORD, my strength, and my redeemer\"), and Proverbs 23:11 (\"For their redeemer is mighty; he shall plead their cause with thee\"). In the prophets and Psalms, God himself is called Redeemer, and the Redeemer pleads a cause — the strongest background for reading Job's redeemer as God acting as vindicator. None of these passages is cited by Job, and Job 19:25 does not say \"the LORD\" — the identification is an interpretive step, not a textual equation.",
+      "startChapter": 23,
+      "startVerse": 11,
+      "type": "background"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 49,
+      "endVerse": 15,
+      "id": "conn-job-04-011",
+      "note": "Targets Psalms 49:15 (\"But God will redeem my soul from the power of the grave: for he shall receive me\"), Hosea 13:14 (\"I will ransom them from the power of the grave; I will redeem them from death\"), Isaiah 26:19 (\"Thy dead men shall live, together with my dead body shall they arise. Awake and sing, ye that dwell in dust\"), and Daniel 12:2 (\"And many of them that sleep in the dust of the earth shall awake, some to everlasting life, and some to shame and everlasting contempt\"). These are the Old Testament passages most often set beside Job 19:25–27 in resurrection readings. They are later canonical parallels readers have drawn, not evidence that Job taught resurrection: Daniel 12:2 and Isaiah 26:19 state resurrection and awakening explicitly, while Job 19:26–27 does not state it explicitly. They must not be used to settle Job 19.",
+      "startChapter": 49,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Hosea",
+      "bookId": "hosea",
+      "confidence": "debated",
+      "endChapter": 13,
+      "endVerse": 14,
+      "id": "conn-job-04-012",
+      "note": "Targets Psalms 49:15 (\"But God will redeem my soul from the power of the grave: for he shall receive me\"), Hosea 13:14 (\"I will ransom them from the power of the grave; I will redeem them from death\"), Isaiah 26:19 (\"Thy dead men shall live, together with my dead body shall they arise. Awake and sing, ye that dwell in dust\"), and Daniel 12:2 (\"And many of them that sleep in the dust of the earth shall awake, some to everlasting life, and some to shame and everlasting contempt\"). These are the Old Testament passages most often set beside Job 19:25–27 in resurrection readings. They are later canonical parallels readers have drawn, not evidence that Job taught resurrection: Daniel 12:2 and Isaiah 26:19 state resurrection and awakening explicitly, while Job 19:26–27 does not state it explicitly. They must not be used to settle Job 19.",
+      "startChapter": 13,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 26,
+      "endVerse": 19,
+      "id": "conn-job-04-013",
+      "note": "Targets Psalms 49:15 (\"But God will redeem my soul from the power of the grave: for he shall receive me\"), Hosea 13:14 (\"I will ransom them from the power of the grave; I will redeem them from death\"), Isaiah 26:19 (\"Thy dead men shall live, together with my dead body shall they arise. Awake and sing, ye that dwell in dust\"), and Daniel 12:2 (\"And many of them that sleep in the dust of the earth shall awake, some to everlasting life, and some to shame and everlasting contempt\"). These are the Old Testament passages most often set beside Job 19:25–27 in resurrection readings. They are later canonical parallels readers have drawn, not evidence that Job taught resurrection: Daniel 12:2 and Isaiah 26:19 state resurrection and awakening explicitly, while Job 19:26–27 does not state it explicitly. They must not be used to settle Job 19.",
+      "startChapter": 26,
+      "startVerse": 19,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "debated",
+      "endChapter": 12,
+      "endVerse": 2,
+      "id": "conn-job-04-014",
+      "note": "Targets Psalms 49:15 (\"But God will redeem my soul from the power of the grave: for he shall receive me\"), Hosea 13:14 (\"I will ransom them from the power of the grave; I will redeem them from death\"), Isaiah 26:19 (\"Thy dead men shall live, together with my dead body shall they arise. Awake and sing, ye that dwell in dust\"), and Daniel 12:2 (\"And many of them that sleep in the dust of the earth shall awake, some to everlasting life, and some to shame and everlasting contempt\"). These are the Old Testament passages most often set beside Job 19:25–27 in resurrection readings. They are later canonical parallels readers have drawn, not evidence that Job taught resurrection: Daniel 12:2 and Isaiah 26:19 state resurrection and awakening explicitly, while Job 19:26–27 does not state it explicitly. They must not be used to settle Job 19.",
+      "startChapter": 12,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 32,
+      "endVerse": 32,
+      "id": "conn-job-04-015",
+      "note": "Targets Exodus 32:32 (\"blot me, I pray thee, out of thy book which thou hast written\"), Psalms 69:28 (\"Let them be blotted out of the book of the living, and not be written with the righteous\"), Daniel 12:1 (\"every one that shall be found written in the book\"), and Malachi 3:16 (\"a book of remembrance was written before him for them that feared the LORD\"). The book in which names and words are written (and from which they can be blotted) is a recurring Old Testament image, and Malachi's book of remembrance for them that feared the LORD is the closest thematic parallel to Job wanting his words preserved. Job wishes his words written in a book and rock; the other passages concern names written in God's book. The parallel is imagistic, not doctrinal — Job is not claiming his name is in the book of life.",
+      "startChapter": 32,
+      "startVerse": 32,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 69,
+      "endVerse": 28,
+      "id": "conn-job-04-016",
+      "note": "Targets Exodus 32:32 (\"blot me, I pray thee, out of thy book which thou hast written\"), Psalms 69:28 (\"Let them be blotted out of the book of the living, and not be written with the righteous\"), Daniel 12:1 (\"every one that shall be found written in the book\"), and Malachi 3:16 (\"a book of remembrance was written before him for them that feared the LORD\"). The book in which names and words are written (and from which they can be blotted) is a recurring Old Testament image, and Malachi's book of remembrance for them that feared the LORD is the closest thematic parallel to Job wanting his words preserved. Job wishes his words written in a book and rock; the other passages concern names written in God's book. The parallel is imagistic, not doctrinal — Job is not claiming his name is in the book of life.",
+      "startChapter": 69,
+      "startVerse": 28,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 1,
+      "id": "conn-job-04-017",
+      "note": "Targets Exodus 32:32 (\"blot me, I pray thee, out of thy book which thou hast written\"), Psalms 69:28 (\"Let them be blotted out of the book of the living, and not be written with the righteous\"), Daniel 12:1 (\"every one that shall be found written in the book\"), and Malachi 3:16 (\"a book of remembrance was written before him for them that feared the LORD\"). The book in which names and words are written (and from which they can be blotted) is a recurring Old Testament image, and Malachi's book of remembrance for them that feared the LORD is the closest thematic parallel to Job wanting his words preserved. Job wishes his words written in a book and rock; the other passages concern names written in God's book. The parallel is imagistic, not doctrinal — Job is not claiming his name is in the book of life.",
+      "startChapter": 12,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Malachi",
+      "bookId": "malachi",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 16,
+      "id": "conn-job-04-018",
+      "note": "Targets Exodus 32:32 (\"blot me, I pray thee, out of thy book which thou hast written\"), Psalms 69:28 (\"Let them be blotted out of the book of the living, and not be written with the righteous\"), Daniel 12:1 (\"every one that shall be found written in the book\"), and Malachi 3:16 (\"a book of remembrance was written before him for them that feared the LORD\"). The book in which names and words are written (and from which they can be blotted) is a recurring Old Testament image, and Malachi's book of remembrance for them that feared the LORD is the closest thematic parallel to Job wanting his words preserved. Job wishes his words written in a book and rock; the other passages concern names written in God's book. The parallel is imagistic, not doctrinal — Job is not claiming his name is in the book of life.",
+      "startChapter": 3,
+      "startVerse": 16,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 11,
+      "id": "conn-job-04-019",
+      "note": "Targets Genesis 4:10 (\"the voice of thy brother's blood crieth unto me from the ground\"), Genesis 4:11, Isaiah 26:21 (\"the earth also shall disclose her blood, and shall no more cover her slain\"), and Ezekiel 24:7–8 (blood set upon the top of a rock, that it should not be covered). Innocent blood crying from the earth, and the earth refusing or being made to refuse to cover it, is an established image from Abel onward; Isaiah 26:21 is the closest verbal parallel to Job's plea that the earth not cover his blood. In Genesis, Isaiah, and Ezekiel the blood is a murdered person's; Job is alive and speaks of his own blood and cry metaphorically, his suffering as a wrong demanding a hearing. The parallel supports the legal-cry frame of Job 16:18–21, not a claim that Job has been murdered.",
+      "startChapter": 4,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 26,
+      "endVerse": 21,
+      "id": "conn-job-04-020",
+      "note": "Targets Genesis 4:10 (\"the voice of thy brother's blood crieth unto me from the ground\"), Genesis 4:11, Isaiah 26:21 (\"the earth also shall disclose her blood, and shall no more cover her slain\"), and Ezekiel 24:7–8 (blood set upon the top of a rock, that it should not be covered). Innocent blood crying from the earth, and the earth refusing or being made to refuse to cover it, is an established image from Abel onward; Isaiah 26:21 is the closest verbal parallel to Job's plea that the earth not cover his blood. In Genesis, Isaiah, and Ezekiel the blood is a murdered person's; Job is alive and speaks of his own blood and cry metaphorically, his suffering as a wrong demanding a hearing. The parallel supports the legal-cry frame of Job 16:18–21, not a claim that Job has been murdered.",
+      "startChapter": 26,
+      "startVerse": 21,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "probable",
+      "endChapter": 24,
+      "endVerse": 8,
+      "id": "conn-job-04-021",
+      "note": "Targets Genesis 4:10 (\"the voice of thy brother's blood crieth unto me from the ground\"), Genesis 4:11, Isaiah 26:21 (\"the earth also shall disclose her blood, and shall no more cover her slain\"), and Ezekiel 24:7–8 (blood set upon the top of a rock, that it should not be covered). Innocent blood crying from the earth, and the earth refusing or being made to refuse to cover it, is an established image from Abel onward; Isaiah 26:21 is the closest verbal parallel to Job's plea that the earth not cover his blood. In Genesis, Isaiah, and Ezekiel the blood is a murdered person's; Job is alive and speaks of his own blood and cry metaphorically, his suffering as a wrong demanding a hearing. The parallel supports the legal-cry frame of Job 16:18–21, not a claim that Job has been murdered.",
+      "startChapter": 24,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 73,
+      "endVerse": 19,
+      "id": "conn-job-04-022",
+      "note": "Targets Psalms 73:3 (\"For I was envious at the foolish, when I saw the prosperity of the wicked\"), Psalms 73:4–5 (\"For there are no bands in their death: but their strength is firm. They are not in trouble as other men\"), Psalms 73:7 (\"Their eyes stand out with fatness: they have more than heart could wish\"), and Psalms 73:12 (\"Behold, these are the ungodly, who prosper in the world; they increase in riches\"). Asaph's psalm states the same observation in the same terms, and Job 21:7 is the same question as the psalm's premise. The psalm resolves the tension in the sanctuary (73:17) and ends with the wicked cast down (73:18–19); Job 21 offers no such resolution — it leaves the question open. The psalm's resolution must not be imported into Job 21.",
+      "startChapter": 73,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 2,
+      "id": "conn-job-04-023",
+      "note": "Targets Jeremiah 12:1 (\"Wherefore doth the way of the wicked prosper? wherefore are all they happy that deal very treacherously?\"), Jeremiah 12:2 (\"Thou hast planted them, yea, they have taken root: they grow, yea, they bring forth fruit: thou art near in their mouth, and far from their reins.\"), Habakkuk 1:13 (why God holds his tongue \"when the wicked devoureth the man that is more righteous than he\"), and Malachi 3:14–15 (\"Ye have said, It is vain to serve God: and what profit is it that we have kept his ordinance… And now we call the proud happy; yea, they that work wickedness are set up; yea, they that tempt God are even delivered.\"). The same complaint recurs across the prophets — Jeremiah's question is nearly Job 21:7 in question form, and Malachi 3:14 echoes Job 21:15 (\"what profit should we have, if we pray unto him?\"). Each prophet's complaint sits in a different argument. The parallel shows Job's question is a recognised biblical question, not that Job's answer is theirs.",
+      "startChapter": 12,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Habakkuk",
+      "bookId": "habakkuk",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 13,
+      "id": "conn-job-04-024",
+      "note": "Targets Jeremiah 12:1 (\"Wherefore doth the way of the wicked prosper? wherefore are all they happy that deal very treacherously?\"), Jeremiah 12:2 (\"Thou hast planted them, yea, they have taken root: they grow, yea, they bring forth fruit: thou art near in their mouth, and far from their reins.\"), Habakkuk 1:13 (why God holds his tongue \"when the wicked devoureth the man that is more righteous than he\"), and Malachi 3:14–15 (\"Ye have said, It is vain to serve God: and what profit is it that we have kept his ordinance… And now we call the proud happy; yea, they that work wickedness are set up; yea, they that tempt God are even delivered.\"). The same complaint recurs across the prophets — Jeremiah's question is nearly Job 21:7 in question form, and Malachi 3:14 echoes Job 21:15 (\"what profit should we have, if we pray unto him?\"). Each prophet's complaint sits in a different argument. The parallel shows Job's question is a recognised biblical question, not that Job's answer is theirs.",
+      "startChapter": 1,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "Malachi",
+      "bookId": "malachi",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 15,
+      "id": "conn-job-04-025",
+      "note": "Targets Jeremiah 12:1 (\"Wherefore doth the way of the wicked prosper? wherefore are all they happy that deal very treacherously?\"), Jeremiah 12:2 (\"Thou hast planted them, yea, they have taken root: they grow, yea, they bring forth fruit: thou art near in their mouth, and far from their reins.\"), Habakkuk 1:13 (why God holds his tongue \"when the wicked devoureth the man that is more righteous than he\"), and Malachi 3:14–15 (\"Ye have said, It is vain to serve God: and what profit is it that we have kept his ordinance… And now we call the proud happy; yea, they that work wickedness are set up; yea, they that tempt God are even delivered.\"). The same complaint recurs across the prophets — Jeremiah's question is nearly Job 21:7 in question form, and Malachi 3:14 echoes Job 21:15 (\"what profit should we have, if we pray unto him?\"). Each prophet's complaint sits in a different argument. The parallel shows Job's question is a recognised biblical question, not that Job's answer is theirs.",
+      "startChapter": 3,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 14,
+      "id": "conn-job-04-026",
+      "note": "Targets Ecclesiastes 7:15 (\"there is a just man that perisheth in his righteousness, and there is a wicked man that prolongeth his life in his wickedness\"), Ecclesiastes 8:14 (\"there be just men, unto whom it happeneth according to the work of the wicked; again, there be wicked men, to whom it happeneth according to the work of the righteous: I said that this also is vanity\"), and Ecclesiastes 8:11–13 (\"Because sentence against an evil work is not executed speedily, therefore the heart of the sons of men is fully set in them to do evil… it shall not be well with the wicked, neither shall he prolong his days, which are as a shadow; because he feareth not before God.\"). Ecclesiastes states the same mismatch between desert and outcome, and 8:11 supplies one explanation for it (delayed sentence emboldens evil) that Job 21 does not offer. Ecclesiastes 8:12–13 still affirms it shall be well with God-fearers and not well with the wicked; Job 21:17–21 questions whether that laying up for children is just or observable at all. Present as a parallel observation within wisdom literature, not as Job agreeing with Ecclesiastes.",
+      "startChapter": 7,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 73,
+      "endVerse": 19,
+      "id": "conn-job-04-027",
+      "note": "Targets Psalms 73:17–19 (\"Until I went into the sanctuary of God; then understood I their end. Surely thou didst set them in slippery places: thou castedst them down into destruction. How are they brought into desolation, as in a moment! they are utterly consumed with terrors\") and Psalms 37:35–36 (\"I have seen the wicked in great power, and spreading himself like a green bay tree. Yet he passed away, and, lo, he was not: yea, I sought him, but he could not be found\"). Psalm 73:19's \"brought into desolation, as in a moment\" and Psalm 37's wicked \"in great power… Yet he passed away\" are the friends' side of the argument stated by psalmists — sudden reversal after apparent power. This is a contrast with Job 21:7–13, not an agreement: Job's wicked go down to the grave \"in a moment\" in wealth (21:13), while the psalms' wicked are brought to desolation in a moment. The psalms are the canonical counter-voice to Job 21, and Job 21:30 (\"reserved to the day of destruction\") is the one place Job himself sounds the psalmic note — without resolving the tension.",
+      "startChapter": 37,
+      "startVerse": 35,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 6,
+      "id": "conn-job-04-028",
+      "note": "Targets Job 14:1 (\"Man that is born of a woman is of few days, and full of trouble\") and Job 25:4–6 (\"How then can man be justified with God? or how can he be clean that is born of a woman? Behold even to the moon, and it shineth not; yea, the stars are not pure in his sight. How much less man, that is a worm?\"). Eliphaz's axiom in 15:14–16 is repeated by Bildad in the third cycle in nearly identical terms, and Job himself uses \"born of a woman\" at 14:1. The recurrence shows the friends share the axiom; it does not show the book endorses it as an answer to Job — Job 14:1 uses the phrase to lament brevity and trouble, not to concede guilt.",
+      "startChapter": 14,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 24,
+      "endVerse": 20,
+      "id": "conn-job-04-029",
+      "note": "Targets Proverbs 13:9 (\"The light of the righteous rejoiceth: but the lamp of the wicked shall be put out\"), Proverbs 24:20 (\"For there shall be no reward to the evil man; the candle of the wicked shall be put out\"), Psalms 37:1–2 (\"Fret not thyself because of evildoers… For they shall soon be cut down like the grass\"), Psalms 37:7 and 37:10 (\"For yet a little while, and the wicked shall not be\"), and Psalms 92:7 (\"When the wicked spring as the grass, and when all the workers of iniquity do flourish; it is that they shall be destroyed for ever\"). The friends' doctrine is not invented by them — Proverbs and Psalms state the same retribution pattern (lamp and candle of the wicked put out; wicked cut down, soon not found; flourishing only to be destroyed). Bildad's \"light of the wicked shall be put out\" (18:5) is verbally close to Proverbs 13:9 and 24:20, and Job 21:17 quotes the same image back as a question. The wisdom and psalm pattern is stated as a general, often proverbial truth about how things tend; the friends apply it as an infallible diagnostic of one man's case. The book disputes the application, not necessarily every proverb.",
+      "startChapter": 13,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 92,
+      "endVerse": 7,
+      "id": "conn-job-04-030",
+      "note": "Targets Proverbs 13:9 (\"The light of the righteous rejoiceth: but the lamp of the wicked shall be put out\"), Proverbs 24:20 (\"For there shall be no reward to the evil man; the candle of the wicked shall be put out\"), Psalms 37:1–2 (\"Fret not thyself because of evildoers… For they shall soon be cut down like the grass\"), Psalms 37:7 and 37:10 (\"For yet a little while, and the wicked shall not be\"), and Psalms 92:7 (\"When the wicked spring as the grass, and when all the workers of iniquity do flourish; it is that they shall be destroyed for ever\"). The friends' doctrine is not invented by them — Proverbs and Psalms state the same retribution pattern (lamp and candle of the wicked put out; wicked cut down, soon not found; flourishing only to be destroyed). Bildad's \"light of the wicked shall be put out\" (18:5) is verbally close to Proverbs 13:9 and 24:20, and Job 21:17 quotes the same image back as a question. The wisdom and psalm pattern is stated as a general, often proverbial truth about how things tend; the friends apply it as an infallible diagnostic of one man's case. The book disputes the application, not necessarily every proverb.",
+      "startChapter": 37,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 14,
+      "id": "conn-job-04-031",
+      "note": "Targets Psalms 7:14 (\"Behold, he travaileth with iniquity, and hath conceived mischief, and brought forth falsehood\") and Isaiah 59:4 (\"they trust in vanity, and speak lies; they conceive mischief, and bring forth iniquity\"). *Conceive mischief, and bring forth* is a fixed Old Testament idiom for evil plotted and then enacted; Eliphaz's closing line (15:35) uses it of the hypocrites' congregation. The idiom is generic — it does not show Eliphaz quoting Psalm 7 or Isaiah, and it does not prove the charge against Job. Job 15:20's \"travaileth with pain\" shares the travail image with Psalm 7:14 (\"travaileth with iniquity\").",
+      "startChapter": 7,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 59,
+      "endVerse": 4,
+      "id": "conn-job-04-032",
+      "note": "Targets Psalms 7:14 (\"Behold, he travaileth with iniquity, and hath conceived mischief, and brought forth falsehood\") and Isaiah 59:4 (\"they trust in vanity, and speak lies; they conceive mischief, and bring forth iniquity\"). *Conceive mischief, and bring forth* is a fixed Old Testament idiom for evil plotted and then enacted; Eliphaz's closing line (15:35) uses it of the hypocrites' congregation. The idiom is generic — it does not show Eliphaz quoting Psalm 7 or Isaiah, and it does not prove the charge against Job. Job 15:20's \"travaileth with pain\" shares the travail image with Psalm 7:14 (\"travaileth with iniquity\").",
+      "startChapter": 59,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 35,
+      "endVerse": 8,
+      "id": "conn-job-04-033",
+      "note": "Targets Psalms 9:15 (\"The heathen are sunk down in the pit that they made: in the net which they hid is their own foot taken\") and Psalms 35:8 (\"let his net that he hath hid catch himself: into that very destruction let him fall\"). The self-caught net is a psalmic image for the wicked ensnared by their own device; Bildad's \"cast into a net by his own feet\" (18:8) matches Psalm 9:15's \"in the net which they hid is their own foot taken\". Bildad's net is a fate that befalls the wicked; Job 19:6 turns the image against Bildad's use (\"God… hath compassed me with his net\") — both the parallel and Job's reversal are recorded.",
+      "startChapter": 9,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 32,
+      "endVerse": 33,
+      "id": "conn-job-04-034",
+      "note": "Targets Deuteronomy 32:33 (\"Their wine is the poison of dragons, and the cruel venom of asps\"), Psalms 140:3 (\"They have sharpened their tongues like a serpent; adders' poison is under their lips\"), and Romans 3:13 (\"the poison of asps is under their lips\"). \"poison\" or \"venom of asps\" as the inward corruption of the wicked is a fixed Old Testament image, later taken up in Romans. In Deuteronomy and the Psalms the poison is the wicked's speech or wine; in Zophar it is the wicked's swallowed wealth turned to gall in his bowels — Zophar adapts the image to his disgorgement theme. The parallel supports the image's currency, not Zophar's application to Job.",
+      "startChapter": 32,
+      "startVerse": 33,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 140,
+      "endVerse": 3,
+      "id": "conn-job-04-035",
+      "note": "Targets Deuteronomy 32:33 (\"Their wine is the poison of dragons, and the cruel venom of asps\"), Psalms 140:3 (\"They have sharpened their tongues like a serpent; adders' poison is under their lips\"), and Romans 3:13 (\"the poison of asps is under their lips\"). \"poison\" or \"venom of asps\" as the inward corruption of the wicked is a fixed Old Testament image, later taken up in Romans. In Deuteronomy and the Psalms the poison is the wicked's speech or wine; in Zophar it is the wicked's swallowed wealth turned to gall in his bowels — Zophar adapts the image to his disgorgement theme. The parallel supports the image's currency, not Zophar's application to Job.",
+      "startChapter": 140,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Romans",
+      "bookId": "romans",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 13,
+      "id": "conn-job-04-036",
+      "note": "Targets Deuteronomy 32:33 (\"Their wine is the poison of dragons, and the cruel venom of asps\"), Psalms 140:3 (\"They have sharpened their tongues like a serpent; adders' poison is under their lips\"), and Romans 3:13 (\"the poison of asps is under their lips\"). \"poison\" or \"venom of asps\" as the inward corruption of the wicked is a fixed Old Testament image, later taken up in Romans. In Deuteronomy and the Psalms the poison is the wicked's speech or wine; in Zophar it is the wicked's swallowed wealth turned to gall in his bowels — Zophar adapts the image to his disgorgement theme. The parallel supports the image's currency, not Zophar's application to Job.",
+      "startChapter": 3,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "established",
+      "endChapter": 42,
+      "endVerse": 8,
+      "id": "conn-job-04-037",
+      "note": "Targets Job 42:7 (\"the LORD said to Eliphaz the Temanite, My wrath is kindled against thee, and against thy two friends: for ye have not spoken of me the thing that is right, as my servant Job hath\") and Job 42:8 (the friends must offer a burnt offering and Job shall pray for them, \"lest I deal with you after your folly, in that ye have not spoken of me the thing which is right, like my servant Job\"). This is a forward link, within the book, to the LORD's verdict at the end of the book: it judges the friends' speech — including the second-cycle speeches — as not right, and Job's as right. It does not itemise which propositions were wrong, and it does not say every sentence the friends uttered was false (much of their general doctrine recurs in Proverbs and the Psalms). 42:7 is cited as the book's verdict on the friends' application of retribution doctrine to Job, not as a blanket invalidation of every proverb they quoted.",
+      "startChapter": 42,
+      "startVerse": 7,
+      "type": "direct-account"
+    }
+  ],
+  "date": {
+    "type": "unknown",
+    "label": "Undated Job narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "era": "job",
+  "fullRange": {
+    "book": "Job",
+    "bookId": "job",
+    "startChapter": 15,
+    "startVerse": 1,
+    "endChapter": 21,
+    "endVerse": 34
+  },
+  "id": "category-the-second-debate",
+  "locations": [],
+  "primaryScripture": {
+    "book": "Job",
+    "bookId": "job",
+    "startChapter": 15,
+    "startVerse": 1,
+    "endChapter": 16,
+    "endVerse": 22
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-07",
+    "notes": "Category J04 (narrativeOrder 172) built from the accepted dossier 04_the_second_debate.md (post-Step-5). 26 claims (17 established / 7 probable / 2 debated), 37 connection objects from 17 §11 rows, coverage Job 15:1–21:34 (186 verses; §9 anchoring 115/186 — the remaining 71 verses are §3-addressed, per the Step 5 verification). primaryScripture is Job 15:1–16:22 (the opening two chapters: Eliphaz's second speech and Job's reply), the dossier-proposed representative passage: the full range spans 7 chapters and the validator requires primaryScripture to span at most 3. Confirmed at build time per the J03 D-2 pattern (dossier line 10 + Dossier notes flag it as a worker's proposal for Dev 2/EM to confirm). Sources[] 1, in §12 order; newly cited by this category: 0 (Mechon Mamre Job already cited by J01). Second-reader items applied at Step 5: J04-01–J04-11, J04-14–J04-16 (verse-initial restorations; quotations completed in full; JCL-04-014 Passage widened to Job 19:2–7; JCL-04-024 Passage and Evidence widened to Job 21:14–16; 'dossier' dropped at two appendix sites; JCO-04-008 target widened to Psalms 73:17–19, the 14th range — S5-C2: 57 connection target items, 14 ranges + 43 singles). JCL-04-002, -005, -008, -022, -023 are established and pre-accepted in data/job/consolidation.json nc_accepted (the NC sources corroborating only). JCL-04-017 and -018 are debated (the Job 19:25–27 readings recorded, not settled — EM-confirmed). Excluded from sources[] (needs-checking in this dossier): JNN-S04-03 (BibleHub Q; cited in §9 for JCL-04-017 and JCL-04-018 and in the appendix; key stripped), JNN-S04-04 (BibleHub commentaries; cited in §9 for JCL-04-008, -009, -022, -023; key not in the appendix), JNN-S04-05 (BibleHub commentaries; cited in §9 for JCL-04-008, -017, -018; key not in the appendix), JNN-S04-06 (David Guzik; appendix only; key stripped), JNN-S04-07 (BiblicalTraining; cited in §9 for JCL-04-002, -004, -017; key not in the appendix), JNN-S04-08 (Albert Barnes and R. B. Girdlestone; cited in §9 for JCL-04-017 and JCL-04-018 and in the appendix; key stripped), JNN-S04-09 (Bible Learning; cited in §9 for JCL-04-005; key not in the appendix), JNN-S04-10 (Reformed Homiletics; cited in §9 for JCL-04-004; key not in the appendix). Excluded from sources[] (B2 other-book KJV wordings, no registry entry): JNN-S04-02 (appendix only; key stripped). JNN-S04-11 (the Job research report, internal, read in full) is cited in neither §9 nor the appendix and has no registry entry. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-job-masoretic-text"
+  ],
+  "status": "in-review",
+  "title": "The Second Debate",
+  "topics": [],
+  "orphan": true
+}

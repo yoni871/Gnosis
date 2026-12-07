@@ -1,0 +1,228 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "Job swears by the living God \"who hath taken away my judgment\" and the Almighty \"who hath vexed my soul\" that his lips will not speak wickedness or deceit, that he will not justify his friends, and that he will hold his integrity and righteousness till death. The oath is sworn by the God Job accuses — the paradox is in the text and must be kept. \"God forbid that I should justify you: till I die I will not remove mine integrity from me\" is a resolve, not a claim already vindicated.",
+      "evidence": "Stored KJV text, Job 27:2–6, read in full.",
+      "id": "clm-job-06-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job wishes his enemy to be as the wicked, and asks what the hope of the hypocrite is when God takes away his soul, and whether God will hear his cry or he will delight in the Almighty. This describes the hypocrite, not Job; it is Job distancing himself from that figure. Do not read 27:8–10 as Job's self-description or confession.",
+      "evidence": "Stored KJV text, Job 27:7–10, read in full.",
+      "id": "clm-job-06-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "Job says he will teach \"by the hand of God\" what is with the Almighty, and states \"This is the portion of a wicked man with God, and the heritage of oppressors\" [D]. The teaching claim (27:11) is Job's in the received text. Verse 13's wording is nearly identical to Zophar's closing in 20:29; that echo is the main ground for the reassignment proposals for what follows. Record the echo; do not settle the speaker.",
+      "evidence": "Stored KJV text, Job 27:11–13, read in full; Job 20:29, read in full, for the echo.",
+      "id": "clm-job-06-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "The fate of the wicked: children for the sword, offspring unsatisfied, survivors buried in death, silver heaped as dust but worn by the just, a house as a moth, the rich man lying down and \"he is not\", terrors as waters, the east wind, God casting upon him and not sparing, men clapping and hissing him out of his place [D]. Received text: Job, no heading break. It contradicts Job's position in chapter 24 (wicked unpunished) and echoes the friends' doctrine (Zophar 20, Bildad 18). Proposals reported: Zophar as speaker; 27:11–28:28 to Zophar. No manuscript support for any reassignment was reported in the sources read. Record the readings; present the passage as stated in the received text under Job's parable, with the debate flagged.",
+      "evidence": "Stored KJV text, Job 27:14–23, read in full; reassignment proposals reported in secondary excerpts.",
+      "id": "clm-job-06-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "Men search out silver, gold, iron, brass, sapphires and the stones of darkness; they set an end to darkness, overturn mountains by the roots, cut rivers among rocks, bind floods, and bring the hidden thing to light. The content is the poem's, stated as written; the speaker is unnamed (no heading at 28:1) and debated — the poem must not be introduced as \"Job says…\" without qualification.",
+      "evidence": "Stored KJV text, Job 28:1–11, read in full. The speaker caveat is the poem's own state in the received text.",
+      "id": "clm-job-06-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "Wisdom is not found in the land of the living, not in the depth or the sea, not bought for gold or silver, not valued with the gold of Ophir, onyx, sapphire, coral, pearls, rubies or topaz of Ethiopia; it is hid from the eyes of all living, and Destruction and Death have only heard its fame. The refrain sounds at 28:12 and 28:20 (\"But where shall wisdom be found?…\" / \"Whence then cometh wisdom?...\"). Same speaker caveat as the mining description: the content is the poem's, the speaker unnamed. The price list reuses the mining vocabulary of verses 1–11 — a deliberate echo, not two unrelated sections.",
+      "evidence": "Stored KJV text, Job 28:12–22, read in full. The speaker caveat is the poem's own state in the received text.",
+      "id": "clm-job-06-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "God alone understands the way of wisdom and knows its place; he looks to the ends of the earth, weighs winds and waters, makes a decree for rain and a way for lightning, and \"then did he see it, and declare it; he prepared it, yea, and searched it out\". Wisdom is located in God's creative ordering. Same speaker caveat: do not present this as Job's answer to his own questions in chapter 23 unless the speaker question is first flagged — the poem may be another voice answering, or interrupting, the debate.",
+      "evidence": "Stored KJV text, Job 28:23–27, read in full. The speaker caveat is the poem's own state in the received text.",
+      "id": "clm-job-06-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"And unto man he said, Behold, the fear of the LORD, that is wisdom; and to depart from evil is understanding.\" The verse's wording echoes the prologue's description of Job (1:1, \"feared God, and eschewed evil\") — a textual resonance, not proof that Job speaks chapter 28. The practical definition (fear plus departing from evil) is the poem's conclusion; present it as the poem's, not as the debate's agreed verdict. Same speaker caveat.",
+      "evidence": "Stored KJV text, Job 28:28, read in full. The speaker caveat is the poem's own state in the received text.",
+      "id": "clm-job-06-008"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 1,
+      "id": "conn-job-06-001",
+      "note": "Targets Proverbs 8:1 (\"Doth not wisdom cry? and understanding put forth her voice?\") and Job 11:7–9 (\"Canst thou by searching find out God? canst thou find out the Almighty unto perfection? It is as high as heaven; what canst thou do? deeper than hell; what canst thou know?\"). Proverbs 8 presents Wisdom crying out and accessible; Job 28 presents wisdom hidden and unfindable by searching; Zophar's question expects \"no\". The three passages share the question; they do not share the answer.",
+      "startChapter": 8,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 11,
+      "endVerse": 9,
+      "id": "conn-job-06-002",
+      "note": "Targets Proverbs 8:1 (\"Doth not wisdom cry? and understanding put forth her voice?\") and Job 11:7–9 (\"Canst thou by searching find out God? canst thou find out the Almighty unto perfection? It is as high as heaven; what canst thou do? deeper than hell; what canst thou know?\"). Proverbs 8 presents Wisdom crying out and accessible; Job 28 presents wisdom hidden and unfindable by searching; Zophar's question expects \"no\". The three passages share the question; they do not share the answer.",
+      "startChapter": 11,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 11,
+      "id": "conn-job-06-003",
+      "note": "Targets Proverbs 3:14–15 (\"She is more precious than rubies: and all the things thou canst desire are not to be compared unto her\") and Proverbs 8:11 (\"For wisdom is better than rubies; and all the things that may be desired are not to be compared to it\"). Near-verbatim shared wisdom vocabulary (rubies, gold, silver, \"not to be compared\") — the strongest verbal link between Job 28 and Proverbs. It shows a shared wisdom tradition, not that one passage quotes the other.",
+      "startChapter": 3,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 23,
+      "id": "conn-job-06-004",
+      "note": "Targets Proverbs 8:22–23 (\"The LORD possessed me in the beginning of his way, before his works of old. I was set up from everlasting, from the beginning, or ever the earth was\") and Psalm 104:24 (\"O LORD, how manifold are thy works! in wisdom hast thou made them all: the earth is full of thy riches\"). Proverbs 8 personifies Wisdom as present \"in the beginning of his way\"; Job 28:23–27 has God seeing and preparing wisdom in the act of ordering creation. Proverbs personifies, Job does not.",
+      "startChapter": 8,
+      "startVerse": 22,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 104,
+      "endVerse": 24,
+      "id": "conn-job-06-005",
+      "note": "Targets Proverbs 8:22–23 (\"The LORD possessed me in the beginning of his way, before his works of old. I was set up from everlasting, from the beginning, or ever the earth was\") and Psalm 104:24 (\"O LORD, how manifold are thy works! in wisdom hast thou made them all: the earth is full of thy riches\"). Proverbs 8 personifies Wisdom as present \"in the beginning of his way\"; Job 28:23–27 has God seeing and preparing wisdom in the act of ordering creation. Proverbs personifies, Job does not.",
+      "startChapter": 104,
+      "startVerse": 24,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 10,
+      "id": "conn-job-06-006",
+      "note": "Targets Proverbs 9:10 (\"The fear of the LORD is the beginning of wisdom: and the knowledge of the holy is understanding\"), Psalm 111:10 (\"The fear of the LORD is the beginning of wisdom\"), Proverbs 1:7 (\"The fear of the LORD is the beginning of knowledge\"), and Ecclesiastes 12:13 (\"Let us hear the conclusion of the whole matter: Fear God, and keep his commandments: for this is the whole duty of man\"). Proverbs and the Psalms say fear of the LORD is the beginning of wisdom; Job 28:28 says it is wisdom. Ecclesiastes 12:13 is the closest structural parallel, a concluding summary.",
+      "startChapter": 1,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 111,
+      "endVerse": 10,
+      "id": "conn-job-06-007",
+      "note": "Targets Proverbs 9:10 (\"The fear of the LORD is the beginning of wisdom: and the knowledge of the holy is understanding\"), Psalm 111:10 (\"The fear of the LORD is the beginning of wisdom\"), Proverbs 1:7 (\"The fear of the LORD is the beginning of knowledge\"), and Ecclesiastes 12:13 (\"Let us hear the conclusion of the whole matter: Fear God, and keep his commandments: for this is the whole duty of man\"). Proverbs and the Psalms say fear of the LORD is the beginning of wisdom; Job 28:28 says it is wisdom. Ecclesiastes 12:13 is the closest structural parallel, a concluding summary.",
+      "startChapter": 111,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 13,
+      "id": "conn-job-06-008",
+      "note": "Targets Proverbs 9:10 (\"The fear of the LORD is the beginning of wisdom: and the knowledge of the holy is understanding\"), Psalm 111:10 (\"The fear of the LORD is the beginning of wisdom\"), Proverbs 1:7 (\"The fear of the LORD is the beginning of knowledge\"), and Ecclesiastes 12:13 (\"Let us hear the conclusion of the whole matter: Fear God, and keep his commandments: for this is the whole duty of man\"). Proverbs and the Psalms say fear of the LORD is the beginning of wisdom; Job 28:28 says it is wisdom. Ecclesiastes 12:13 is the closest structural parallel, a concluding summary.",
+      "startChapter": 12,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 31,
+      "endVerse": 3,
+      "id": "conn-job-06-009",
+      "note": "Targets Job 20:29 (\"This is the portion of a wicked man from God, and the heritage appointed unto him by God\", Zophar's closing words), Job 18:21, and Job 31:2–3 (\"For what portion of God is there from above? and what inheritance of the Almighty from on high?\"). Job 27:13 and 20:29 share \"portion of a wicked man\" + \"heritage\" + \"God\" in the same order; the echo is the key evidence in the speaker debate. It proves a verbal link, not the speaker.",
+      "startChapter": 18,
+      "startVerse": 21,
+      "type": "direct-account"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 20,
+      "endVerse": 5,
+      "id": "conn-job-06-010",
+      "note": "Targets Job 20:5 (\"That the triumphing of the wicked is short, and the joy of the hypocrite but for a moment?\", Zophar) and Job 8:13 (\"So are the paths of all that forget God; and the hypocrite's hope shall perish\", Bildad — quoted here as stored). Zophar and Job both use \"hypocrite\" for the figure whose joy and hope fail. The link shows a shared term of the debate; it does not show agreement — Zophar applies it to Job, Job applies it to his enemy.",
+      "startChapter": 8,
+      "startVerse": 13,
+      "type": "direct-account"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 9,
+      "id": "conn-job-06-011",
+      "note": "Targets Deuteronomy 8:9 (\"A land wherein thou shalt eat bread without scarceness… a land whose stones are iron, and out of whose hills thou mayest dig brass\"). Deuteronomy describes the promised land's mineral wealth as a blessing; Job 28:1–11 describes mining as human achievement that still cannot find wisdom. The link is lexical and thematic only.",
+      "startChapter": 8,
+      "startVerse": 9,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "type": "unknown",
+    "label": "Undated Job narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "era": "job",
+  "fullRange": {
+    "book": "Job",
+    "bookId": "job",
+    "startChapter": 27,
+    "startVerse": 1,
+    "endChapter": 28,
+    "endVerse": 28
+  },
+  "id": "category-jobs-parable-and-the-wisdom-poem",
+  "locations": [],
+  "primaryScripture": {
+    "book": "Job",
+    "bookId": "job",
+    "startChapter": 27,
+    "startVerse": 1,
+    "endChapter": 28,
+    "endVerse": 28
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-07",
+    "notes": "Category J06 (narrativeOrder 174) built from the accepted dossier 06_jobs_parable_and_the_wisdom_poem.md (post-Step-5). 8 claims (6 established / 2 debated), 11 connection objects from 7 §11 rows, coverage Job 27:1–28:28 (51 verses; §9 anchoring 50/51 — verse 27:1 is the parable heading within JCL-06-001's speech). primaryScripture is the full range Job 27:1–28:28 (span 1 chapter difference, within the validator limit; the dossier's own line 10 proposes the full range). Sources[] 1, in §12 order; newly cited by this category: 0 (Mechon Mamre Job already cited by J01). Second-reader items applied at Step 5: D-01–D-04 (7 'dossier' self-references reworded; the hypocrite-paragraph sentence rewritten into the dossier's own words; mid-verse fragments restored or given a leading ellipsis; '…' added after '?' or verses quoted in full). V-02 (Job 8:13) applied: the paraphrase form appears nowhere in this dossier and JCO-06-006 quotes the stored wording. The speaker debates (27:13–23; the chapter 28 block) remain debated: the received attribution is followed, the proposals recorded and not settled (EM-confirmed §10.3 item 2); chapter 28 has no named speaker in the received text and none is assigned. Excluded from sources[] (needs-checking in this dossier): JNN-S06-03 (Pulpit Commentary; cited in §9 for JCL-06-004 — debated — and in the appendix; key stripped), JNN-S06-05 (fromdusttoglory.org; cited in §9 for JCL-06-004 and in the appendix; key stripped), JNN-S06-08 (Utley; cited in §9 for JCL-06-004; key not in the appendix), JNN-S06-04 (SPU Lectio; appendix only; key stripped), JNN-S06-06 (Snodgrass summary; appendix only; key stripped), JNN-S06-07 (review of Jones; appendix only; key stripped), JNN-S06-09 (StudyYourBible.org; appendix only; key stripped), JNN-S06-10 (Bible Gateway notes) and JNN-S06-11 (Dustin Smith), each cited in neither §9 nor the appendix. Excluded from sources[] (B2 other-book KJV wordings, no registry entry): JNN-S06-02 (appendix only; key stripped). No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-job-masoretic-text"
+  ],
+  "status": "in-review",
+  "title": "Job's Parable and the Wisdom Poem",
+  "topics": [],
+  "orphan": true
+}
