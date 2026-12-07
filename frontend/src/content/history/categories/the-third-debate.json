@@ -1,0 +1,312 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "Eliphaz argues a man cannot be profitable to God, and God's gain is not in Job's righteousness, so God would not reprove Job \"for fear of thee\". \"Can a man be profitable unto God, as he that is wise may be profitable unto himself? Is it any pleasure to the Almighty, that thou art righteous?\" This is Eliphaz's premise, not the book's doctrine.",
+      "evidence": "Stored KJV text, Job 22:2–4, read in full.",
+      "id": "clm-job-05-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Eliphaz charges Job with specific sins against the defenceless: taking a pledge for nought, stripping the naked, withholding water and bread, sending widows away empty, breaking the arms of the fatherless. These are accusations only. The prologue calls Job \"perfect and upright\" (1:1, 1:8); Job's counter-account is 29:12–17 and 31:16–23. Never present 22:6–9 as established fact about Job.",
+      "evidence": "Stored KJV text, Job 22:6–9, read in full.",
+      "id": "clm-job-05-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "Eliphaz infers Job's present fear and darkness are the consequence (\"Therefore\") of those sins, citing the \"old way\" of the wicked cut down, whose houses God had filled with good things (22:18). The \"therefore\" (22:10) is Eliphaz's inference, not a narrated causal link; his own concession in 22:18 that the wicked's houses were filled with good things qualifies his retribution scheme.",
+      "evidence": "Stored KJV text, Job 22:10–11, 15–20, read in full.",
+      "id": "clm-job-05-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "Eliphaz attributes to Job the claim \"How doth God know? can he judge through the dark cloud?\" and that thick clouds cover God so \"he seeth not\" [D]. The words are Eliphaz's (\"thou sayest\"), and Job never says this anywhere in the book as the text stands; Job's actual position in chapter 23 is that God sees him and hides himself. A contested attribution, not Job's doctrine. Do not quote 22:13–14 as Job's words.",
+      "evidence": "Stored KJV text, Job 22:13–14, read in full; Job 23:8–10, read in full, states the opposite position.",
+      "id": "clm-job-05-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "Eliphaz calls Job to acquaint himself with God, receive the law from his mouth, and return to the Almighty, promising restoration: gold as dust, the Almighty as defence, answered prayer, decrees established, light on his ways. \"If thou return to the Almighty, thou shalt be built up, thou shalt put away iniquity far from thy tabernacles.\" The call is genuine pastoral counsel in form; its premise (that Job needs to return from the sins of 22:6–9) is Eliphaz's assumption. Do not present the restoration as something that in fact follows in the book.",
+      "evidence": "Stored KJV text, Job 22:21–30, read in full.",
+      "id": "clm-job-05-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job wishes to find God, come to his seat, order his cause, fill his mouth with arguments, and know God's answer; he is confident God would put strength in him and the righteous might dispute with God and be delivered. \"Oh that I knew where I might find him! that I might come even to his seat!\" This is Job's desire for a hearing, not a claim that a hearing has been granted.",
+      "evidence": "Stored KJV text, Job 23:3–7, read in full.",
+      "id": "clm-job-05-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job searches forward, backward, left and right and cannot perceive God, who hides himself; yet God knows the way Job takes, and \"when he hath tried me, I shall come forth as gold\". The two halves are held together by Job himself: hiddenness and divine knowledge of his way. Do not resolve the tension by dropping either half; do not read \"tried… as gold\" as Job conceding his suffering is punitive — the image is refining, and Job states it as his own hope.",
+      "evidence": "Stored KJV text, Job 23:8–10, read in full.",
+      "id": "clm-job-05-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job claims unbroken obedience (\"My foot hath held his steps… I have esteemed the words of his mouth more than my necessary food\") and that God is \"in one mind\" and performs what is appointed for him, which troubles and frightens him. Both the obedience claim (23:11–12) and the sovereignty claim (23:13–14) are Job's assertions. The fear (\"Therefore am I troubled at his presence\") is the chapter's close; do not present 23:13 as the book's doctrine of divine immutability — it is Job's description of his experience of God's unchangeability.",
+      "evidence": "Stored KJV text, Job 23:11–17, read in full.",
+      "id": "clm-job-05-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job asks why, since times are not hidden from the Almighty, those who know him do not see his days; he catalogues the wicked oppressing the poor, fatherless, widow and naked, and concludes \"yet God layeth not folly to them\" (24:12). The catalogue deliberately reuses Eliphaz's 22:6–9 vocabulary (pledge, naked, widow, fatherless) with the roles reversed. Present as Job's argument from observation, not as a narrated fact that God never judges.",
+      "evidence": "Stored KJV text, Job 24:1–12, read in full.",
+      "id": "clm-job-05-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "Evildoers (murderer, adulterer, house-breaker) rebel against the light, work in darkness, and find the morning \"even as the shadow of death\". A moral description (they \"know not the ways\" of light), not a claim about their punishment. Do not merge with 24:18–24, which is separately debated.",
+      "evidence": "Stored KJV text, Job 24:13–17, read in full.",
+      "id": "clm-job-05-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "The wicked are \"exalted for a little while, but are gone and brought low… cut off as the tops of the ears of corn\"; Job closes by challenging anyone to make him a liar (24:25) [D]. In the received text this is Job, with no heading break, and it sits in tension with 24:2–12 and with 21:7, 21:13. Some commentators reassign 24:18–24 to Zophar. Record the tension and the reassignment proposal; do not settle it and do not smooth 24:18–24 into agreement with 24:2–12. The 24:25 challenge is Job's in either reading.",
+      "evidence": "Stored KJV text, Job 24:18–25, read in full; reassignment proposal reported in secondary excerpts.",
+      "id": "clm-job-05-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "Bildad asks \"How then can man be justified with God? or how can he be clean that is born of a woman?\" and argues that even the moon and stars are not pure in God's sight, \"how much less man, that is a worm?\" The whole speech is 6 verses (25:1–6). It is Bildad's question, not the book's answer — the book never answers it in these chapters. Do not present \"man, that is a worm\" as the book's verdict on humanity.",
+      "evidence": "Stored KJV text, Job 25:1–6, read in full.",
+      "id": "clm-job-05-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job rebukes Bildad: his help has helped no one without power or strength, his counsel has counselled no one without wisdom, and Job questions the source of his words (\"whose spirit came from thee?\"). Rhetorical questions, each implying a negative. This is Job's assessment of Bildad's speech, not a narrated fact about Bildad's intent.",
+      "evidence": "Stored KJV text, Job 26:2–4, read in full.",
+      "id": "clm-job-05-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "A hymn to God's power over the dead, Sheol, the empty north, the earth hung on nothing, the bounded waters, the trembling pillars of heaven, the divided sea and the crooked serpent, closing \"these are parts of his ways: but how little a portion is heard of him?\" [D]. Received text: one heading (26:1, \"But Job answered\") and no break, so the hymn is Job's as printed. Some commentators give 26:5–14 to Bildad; others keep it with Job as Job outdoing Bildad. The content of the hymn is not disputed; only its voice. The closing verse (26:14) limits what the hymn proves in either reading. Do not attribute the hymn to Bildad or to Job as settled fact.",
+      "evidence": "Stored KJV text, Job 26:1–14, read in full; reassignment proposal reported in secondary excerpts.",
+      "id": "clm-job-05-014"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 31,
+      "endVerse": 23,
+      "id": "conn-job-05-001",
+      "note": "Targets Job 29:12–17 (Job delivering the poor, the fatherless, the widow, clothing the naked) and 31:16–23 (withholding nothing from the poor, the widow, the fatherless). Same classes, same acts, opposite signs to Eliphaz's charges at 22:6–9. The link is structural and deliberate; it proves the two accounts conflict, not which is true.",
+      "startChapter": 29,
+      "startVerse": 12,
+      "type": "direct-account"
+    },
+    {
+      "book": "James",
+      "bookId": "james",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 8,
+      "id": "conn-job-05-002",
+      "note": "Targets James 4:8 (\"Draw nigh to God, and he will draw nigh to you. Cleanse your hands, ye sinners; and purify your hearts, ye double minded\"). Eliphaz's call (\"Acquaint now thyself with him, and be at peace… If thou return to the Almighty, thou shalt be built up\", 22:21–23) is a thematic parallel on return and drawing near, not a quotation. Eliphaz's call is conditional on a repentance he assumes is owed; James's call is general.",
+      "startChapter": 4,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 38,
+      "endVerse": 1,
+      "id": "conn-job-05-003",
+      "note": "Targets Job 9:32–33 (\"Neither is there any daysman betwixt us, that might lay his hand upon us both\"), 13:3 (\"Surely I would speak to the Almighty, and I desire to reason with God\"), 13:18 (\"Behold now, I have ordered my cause; I know that I shall be justified\"), and 16:21 (\"O that one might plead for a man with God, as a man pleadeth for his neighbour!\"). Job's wish for a hearing and an arbiter recurs across the debate; 23:3–7 is its fullest statement in these chapters. The hearing is still ungranted at 23:7 and is only granted in chapter 38.",
+      "startChapter": 9,
+      "startVerse": 32,
+      "type": "direct-account"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 139,
+      "endVerse": 8,
+      "id": "conn-job-05-004",
+      "note": "Targets Psalm 139:7–8 (\"Whither shall I go from thy spirit? or whither shall I flee from thy presence? If I ascend up into heaven, thou art there\"), Isaiah 45:15 (\"Verily thou art a God that hidest thyself, O God of Israel, the Saviour\"), and Psalm 10:1 (\"Why standest thou afar off, O LORD? why hidest thou thyself in times of trouble?\"). Psalm 139 asserts God's inescapable presence where Job 23 asserts his unfindability; Isaiah and Psalm 10 share Job's language of hiddenness from different postures. The contrast is the point.",
+      "startChapter": 10,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 45,
+      "endVerse": 15,
+      "id": "conn-job-05-005",
+      "note": "Targets Psalm 139:7–8 (\"Whither shall I go from thy spirit? or whither shall I flee from thy presence? If I ascend up into heaven, thou art there\"), Isaiah 45:15 (\"Verily thou art a God that hidest thyself, O God of Israel, the Saviour\"), and Psalm 10:1 (\"Why standest thou afar off, O LORD? why hidest thou thyself in times of trouble?\"). Psalm 139 asserts God's inescapable presence where Job 23 asserts his unfindability; Isaiah and Psalm 10 share Job's language of hiddenness from different postures. The contrast is the point.",
+      "startChapter": 45,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 1,
+      "id": "conn-job-05-006",
+      "note": "Targets Jeremiah 12:1 (\"Wherefore doth the way of the wicked prosper?\"), Habakkuk 1:2–4 (\"O LORD, how long shall I cry, and thou wilt not hear!… Therefore the law is slacked, and judgment doth never go forth\"), and Psalm 73:3, 12 (\"For I was envious at the foolish, when I saw the prosperity of the wicked… these are the ungodly, who prosper in the world\"). Jeremiah and Habakkuk ask the prosperity question as prophets pleading with God; Psalm 73 asks it and resolves it in the sanctuary; Job 24 asks it and leaves it unresolved within the chapter.",
+      "startChapter": 12,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Habakkuk",
+      "bookId": "habakkuk",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 4,
+      "id": "conn-job-05-007",
+      "note": "Targets Jeremiah 12:1 (\"Wherefore doth the way of the wicked prosper?\"), Habakkuk 1:2–4 (\"O LORD, how long shall I cry, and thou wilt not hear!… Therefore the law is slacked, and judgment doth never go forth\"), and Psalm 73:3, 12 (\"For I was envious at the foolish, when I saw the prosperity of the wicked… these are the ungodly, who prosper in the world\"). Jeremiah and Habakkuk ask the prosperity question as prophets pleading with God; Psalm 73 asks it and resolves it in the sanctuary; Job 24 asks it and leaves it unresolved within the chapter.",
+      "startChapter": 1,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 73,
+      "endVerse": 17,
+      "id": "conn-job-05-008",
+      "note": "Targets Jeremiah 12:1 (\"Wherefore doth the way of the wicked prosper?\"), Habakkuk 1:2–4 (\"O LORD, how long shall I cry, and thou wilt not hear!… Therefore the law is slacked, and judgment doth never go forth\"), and Psalm 73:3, 12 (\"For I was envious at the foolish, when I saw the prosperity of the wicked… these are the ungodly, who prosper in the world\"). Jeremiah and Habakkuk ask the prosperity question as prophets pleading with God; Psalm 73 asks it and resolves it in the sanctuary; Job 24 asks it and leaves it unresolved within the chapter.",
+      "startChapter": 73,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 14,
+      "id": "conn-job-05-009",
+      "note": "Targets Ecclesiastes 8:11 (\"Because sentence against an evil work is not executed speedily, therefore the heart of the sons of men is fully set in them to do evil\") and 8:14 (\"There be just men, unto whom it happeneth according to the work of the wicked; again, there be wicked men, to whom it happeneth according to the work of the righteous: I said that this also is vanity\"). Ecclesiastes states as observed vanity what Job states as accusation and question. Neither passage comments on the other.",
+      "startChapter": 8,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 143,
+      "endVerse": 2,
+      "id": "conn-job-05-010",
+      "note": "Targets Psalm 143:2 (\"in thy sight shall no man living be justified\") and Psalm 130:3 (\"If thou, LORD, shouldest mark iniquities, O Lord, who shall stand?\"). Same question as Bildad's (\"How then can man be justified with God?\", 25:4), same answer (no one), different use: the Psalms use it as a plea for mercy; Bildad uses it to close down Job's claim to a hearing.",
+      "startChapter": 130,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 22,
+      "endVerse": 6,
+      "id": "conn-job-05-011",
+      "note": "Targets Psalm 22:6 (\"But I am a worm, and no man; a reproach of men, and despised of the people\") and Job 14:1–2 (\"Man that is born of a woman is of few days, and full of trouble. He cometh forth like a flower, and is cut down: he fleeth also as a shadow, and continueth not.\"). In Psalm 22 the worm language is self-description in lament; in Job 25 it is Bildad's description of Job. Job 14:1 shares the \"born of a woman\" formula with 25:4.",
+      "startChapter": 22,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 14,
+      "endVerse": 2,
+      "id": "conn-job-05-012",
+      "note": "Targets Psalm 22:6 (\"But I am a worm, and no man; a reproach of men, and despised of the people\") and Job 14:1–2 (\"Man that is born of a woman is of few days, and full of trouble. He cometh forth like a flower, and is cut down: he fleeth also as a shadow, and continueth not.\"). In Psalm 22 the worm language is self-description in lament; in Job 25 it is Bildad's description of Job. Job 14:1 shares the \"born of a woman\" formula with 25:4.",
+      "startChapter": 14,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 2,
+      "id": "conn-job-05-013",
+      "note": "Targets Genesis 1:1–2, Psalm 104:2–3 (\"Who coverest thyself with light as with a garment: who stretchest out the heavens like a curtain\"), Isaiah 40:22 (\"that stretcheth out the heavens as a curtain\"), Psalm 74:13–14 (\"Thou didst divide the sea by thy strength… Thou brakest the heads of leviathan in pieces\"), and Isaiah 27:1 (\"leviathan the piercing serpent, even leviathan that crooked serpent\"). Job 26:13's \"crooked serpent\" is verbally identical to Isaiah 27:1's phrase, and 26:12's dividing of the sea matches Psalm 74:13. A shared poetic cosmology, not proof of literary dependence.",
+      "startChapter": 1,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 104,
+      "endVerse": 3,
+      "id": "conn-job-05-014",
+      "note": "Targets Genesis 1:1–2, Psalm 104:2–3 (\"Who coverest thyself with light as with a garment: who stretchest out the heavens like a curtain\"), Isaiah 40:22 (\"that stretcheth out the heavens as a curtain\"), Psalm 74:13–14 (\"Thou didst divide the sea by thy strength… Thou brakest the heads of leviathan in pieces\"), and Isaiah 27:1 (\"leviathan the piercing serpent, even leviathan that crooked serpent\"). Job 26:13's \"crooked serpent\" is verbally identical to Isaiah 27:1's phrase, and 26:12's dividing of the sea matches Psalm 74:13. A shared poetic cosmology, not proof of literary dependence.",
+      "startChapter": 74,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 40,
+      "endVerse": 22,
+      "id": "conn-job-05-015",
+      "note": "Targets Genesis 1:1–2, Psalm 104:2–3 (\"Who coverest thyself with light as with a garment: who stretchest out the heavens like a curtain\"), Isaiah 40:22 (\"that stretcheth out the heavens as a curtain\"), Psalm 74:13–14 (\"Thou didst divide the sea by thy strength… Thou brakest the heads of leviathan in pieces\"), and Isaiah 27:1 (\"leviathan the piercing serpent, even leviathan that crooked serpent\"). Job 26:13's \"crooked serpent\" is verbally identical to Isaiah 27:1's phrase, and 26:12's dividing of the sea matches Psalm 74:13. A shared poetic cosmology, not proof of literary dependence.",
+      "startChapter": 27,
+      "startVerse": 1,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "type": "unknown",
+    "label": "Undated Job narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "era": "job",
+  "fullRange": {
+    "book": "Job",
+    "bookId": "job",
+    "startChapter": 22,
+    "startVerse": 1,
+    "endChapter": 26,
+    "endVerse": 14
+  },
+  "id": "category-the-third-debate",
+  "locations": [],
+  "primaryScripture": {
+    "book": "Job",
+    "bookId": "job",
+    "startChapter": 22,
+    "startVerse": 1,
+    "endChapter": 24,
+    "endVerse": 25
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-07",
+    "notes": "Category J05 (narrativeOrder 173) built from the accepted dossier 05_the_third_debate.md (post-Step-5). 14 claims (11 established / 3 debated), 15 connection objects from 9 §11 rows, coverage Job 22:1–26:14 (92 verses; §9 anchoring 86/92 — the remaining 6 verses are headings or claim context: 22:1, 22:5, 22:12, 23:1, 23:2, 26:1). primaryScripture is Job 22:1–24:25, the dossier-proposed representative passage (span 2 chapters, within the validator limit): the full range spans 5 chapters. Confirmed at build time per the J03 D-2 pattern. Sources[] 1, in §12 order; newly cited by this category: 0 (Mechon Mamre Job already cited by J01). Second-reader items applied at Step 5: J05-01–J05-11 (terminal period dropped at Job 22:23; quotations completed in full; Ps 73:3 'For' restored; JCL-05-011 Passage widened to Job 24:18–25; JCL-05-012 Passage widened to Job 25:1–6; JCO-05-005 target adds Psalms 73:17; JCO-05-003 target adds Job 38:1; 'dossier' dropped at one appendix site). The speaker debates (24:18–24; 26:5–14) remain debated: the received attribution is followed, the reassignment proposals recorded and not settled (EM-confirmed §10.3 item 2). Excluded from sources[] (needs-checking in this dossier): JNN-S05-04 (fromdusttoglory.org; cited in §9 for JCL-05-011 and JCL-05-014 — both debated — and in the appendix; key stripped), JNN-S05-03 (BibleHub Q&A), JNN-S05-05 (CCEL) and JNN-S05-06 (ps-church.com), each cited in neither §9 nor the appendix. Excluded from sources[] (B2 other-book KJV wordings, no registry entry): JNN-S05-02 (appendix only; key stripped). No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-job-masoretic-text"
+  ],
+  "status": "in-review",
+  "title": "The Third Debate",
+  "topics": [],
+  "orphan": true
+}
