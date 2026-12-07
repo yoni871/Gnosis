@@ -5553,5 +5553,16 @@
     "url": "https://www.myjewishlearning.com/article/reading-the-megillah/",
     "verification": "verified",
     "verificationDetail": "Verified (2026-12-06): the 'Reading the Megillah' article read in full; the 'Purim in the Community' excerpt inspected. The walled-cities rule as the sages' conclusion (Mishnah Megillah 1:1) and the Fast of Esther as later tradition. Contemporary Jewish practice, not ancient evidence. Cited in E09 §9: ECL-09-012."
+  },
+  "source-mechon-mamre-job-masoretic-text": {
+    "id": "source-mechon-mamre-job-masoretic-text",
+    "author": "Mechon Mamre (Masoretic text; JPS 1917 English)",
+    "title": "Hebrew Bible: Job (Masoretic text with JPS 1917 English)",
+    "publisher": "Mechon Mamre (mechon-mamre.org)",
+    "year": "n.d. (accessed 2026-12-07)",
+    "pagesOrSection": "Stored KJV text of Job 1–42 read in full (1,070 verses). J01: chs. 1–2 (35 vv); J02: ch. 3 (26 vv); J03: chs. 4–14 (273 vv); J04: chs. 15–21 (186 vv); J05: chs. 22–26 (92 vv); J06: chs. 27–28 (51 vv); J07: chs. 29–31 (96 vv); J08: chs. 32–37 (165 vv); J09: chs. 38–42:6 (135 vv); J10: ch. 42:7–17 (11 vv). The Hebrew (Mechon Mamre) was not read in this lane.",
+    "url": "https://www.mechon-mamre.org/p/pt/pt27.htm",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-07): Stored KJV text of Job 1–42 read in full from the Gnosis Preview Bible API (1,070 verses; per-chapter 22/13/26/21/27/30/21/22/35/22/20/25/28/22/35/22/16/21/29/29/34/30/17/25/6/14/23/28/25/31/40/22/33/37/16/33/24/41/30/24/34/17) and checked against the KJV verification run 2026-12-07 (kjv.xlsx, sheet \"KJV\"): 1,070 verses compared, 1,070 identical, 0 diffs in 0 of 42 chapters — Class A 0, Class B 0, Class C 0, Class D 0. There are ZERO Class A stored-text errors in Job; no database fix is proposed. No Mechon Mamre (Hebrew) check was required and none was done: there are zero diffs, hence zero divine-name candidates, and no MT/KJV numbering correspondence for Job was verified — do not cite the Hebrew for Job until read. Per-dossier reads: J01: chs. 1–2 (35 vv); J02: ch. 3 (26 vv); J03: chs. 4–14 (273 vv); J04: chs. 15–21 (186 vv); J05: chs. 22–26 (92 vv); J06: chs. 27–28 (51 vv); J07: chs. 29–31 (96 vv); J08: chs. 32–37 (165 vv); J09: chs. 38–42:6 (135 vv); J10: ch. 42:7–17 (11 vv). Total 1,070. All 183 claims cite this entry as primary text."
   }
 }
