@@ -944,6 +944,61 @@
       "source": "/biblical-history/nehemiah",
       "destination": "/biblical-history/nehemiah-nehemiahs-prayer-and-the-kings-commission",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/esther/esther-vashti-deposed",
+      "destination": "/biblical-history/esther-vashti-deposed",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/esther/esther-esther-chosen-queen",
+      "destination": "/biblical-history/esther-esther-chosen-queen",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/esther/esther-hamans-decree-against-the-jews",
+      "destination": "/biblical-history/esther-hamans-decree-against-the-jews",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/esther/esther-esther-resolves-to-go-to-the-king",
+      "destination": "/biblical-history/esther-esther-resolves-to-go-to-the-king",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/esther/esther-the-first-banquet-and-the-gallows",
+      "destination": "/biblical-history/esther-the-first-banquet-and-the-gallows",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/esther/esther-mordecai-honoured",
+      "destination": "/biblical-history/esther-mordecai-honoured",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/esther/esther-haman-exposed-and-hanged",
+      "destination": "/biblical-history/esther-haman-exposed-and-hanged",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/esther/esther-the-counter-decree",
+      "destination": "/biblical-history/esther-the-counter-decree",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/esther/esther-the-jews-defend-themselves-and-purim-is-instituted",
+      "destination": "/biblical-history/esther-the-jews-defend-themselves-and-purim-is-instituted",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/esther/esther-mordecais-greatness",
+      "destination": "/biblical-history/esther-mordecais-greatness",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/esther",
+      "destination": "/biblical-history/esther-vashti-deposed",
+      "permanent": true
     }
   ],
   "rewrites": [

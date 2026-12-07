@@ -17,9 +17,9 @@ test("renders nothing while closed", () => {
 test("shows one canonical testament at a time, book names only, with a scroll hint", async () => {
     const user = userEvent.setup();
     mount();
-    expect(screen.getAllByRole("link")).toHaveLength(16);
+    expect(screen.getAllByRole("link")).toHaveLength(17);
     expect(screen.getByRole("link", { name: "Genesis" })).toHaveAttribute("href", "/biblical-history/creation");
-    expect(screen.getAllByText("Coming Soon")).toHaveLength(23);
+    expect(screen.getAllByText("Coming Soon")).toHaveLength(22);
     const exodusChip = document.querySelector('[data-history-book="exodus"]');
     expect(exodusChip).not.toBeNull();
     expect(exodusChip).toHaveAttribute("href", "/biblical-history/oppression-and-moses-early-life");
@@ -37,6 +37,7 @@ test("shows one canonical testament at a time, book names only, with a scroll hi
     expect(document.querySelector('[data-history-book="2-chronicles"]')).toHaveAttribute("href", "/biblical-history/2-chronicles-solomons-wisdom-and-the-building-of-the-temple");
     expect(document.querySelector('[data-history-book="ezra"]')).toHaveAttribute("href", "/biblical-history/ezra-cyruss-decree-and-the-return-of-the-temple-vessels");
     expect(document.querySelector('[data-history-book="nehemiah"]')).toHaveAttribute("href", "/biblical-history/nehemiah-nehemiahs-prayer-and-the-kings-commission");
+    expect(document.querySelector('[data-history-book="esther"]')).toHaveAttribute("href", "/biblical-history/esther-vashti-deposed");
     expect(screen.queryByText("Upcoming")).toBeNull();
     expect(screen.queryByText(/4 categories · 10 events/)).toBeNull();
     expect(screen.getByText(/Scroll for more books/)).toBeInTheDocument();
