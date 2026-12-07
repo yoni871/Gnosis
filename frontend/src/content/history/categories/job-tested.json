@@ -1,0 +1,312 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "\"There was a man in the land of Uz, whose name was Job; and that man was perfect and upright, and one that feared God, and eschewed evil.\" Job of Uz is perfect and upright, one that fears God and eschews evil. No genealogy, no date, no tribal or national identity is given. The land of Uz is named and never located by the text.",
+      "evidence": "Stored KJV text, Job 1:1, read in full. Narrator's verdict in the opening verse, repeated by the LORD in 1:8. \"Perfect\" means blameless and wholehearted, not sinless; the text never says Job was sinless.",
+      "id": "clm-job-01-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job has seven sons and three daughters and great wealth — 7,000 sheep, 3,000 camels, 500 yoke of oxen, 500 she asses, \"a very great household\" — and he is \"the greatest of all the men of the east.\"",
+      "evidence": "Stored KJV text, Job 1:2–3, read in full. Numbers are exact as given. \"Men of the east\" places him east of the Jordan; the text gives no account of how the wealth was gained.",
+      "id": "clm-job-01-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job continually offers burnt offerings for his children after their feasting, saying \"It may be that my sons have sinned, and cursed God in their hearts.\"",
+      "evidence": "Stored KJV text, Job 1:4–5, read in full. The motive is precautionary (\"it may be\"); the text never states the children did sin. Job acts as family priest; no Levitical priesthood or law is in view.",
+      "id": "clm-job-01-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Now there was a day when the sons of God came to present themselves before the LORD, and Satan came also among them.\" The identity of the \"sons of God\" is debated.",
+      "evidence": "Stored KJV text, Job 1:6, read in full. The assembly itself is plain text. The phrase is generally read as angelic or heavenly beings (cf. Job 38:7; 1 Kings 22:19), but the text does not define it; alternative readings exist. No identification is presented as the text's own.",
+      "id": "clm-job-01-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "Satan reports he has been \"From going to and fro in the earth, and from walking up and down in it.\"",
+      "evidence": "Stored KJV text, Job 1:7, read in full. Satan's own answer to the LORD's question \"Whence comest thou?\" The text does not explain his roaming further.",
+      "id": "clm-job-01-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD himself raises Job and testifies \"there is none like him in the earth, a perfect and an upright man, one that feareth God, and escheweth evil?\"",
+      "evidence": "Stored KJV text, Job 1:8, read in full. The initiative is the LORD's, not Satan's. The testimony is God's own, not Job's self-description.",
+      "id": "clm-job-01-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "Satan charges that Job fears God \"for nought,\" that God has \"made an hedge about him,\" and predicts: touch all he has \"and he will curse thee to thy face.\"",
+      "evidence": "Stored KJV text, Job 1:9–11, read in full. This is Satan's assertion, not the book's position. The charge is transactional religion; the \"hedge\" image recurs in 3:23 with reversed force. The councils are not a negotiation between equals, a wager, or a contest God might lose.",
+      "id": "clm-job-01-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD permits Satan power over all Job has, with the limit \"only upon himself put not forth thine hand.\"",
+      "evidence": "Stored KJV text, Job 1:12, read in full. Permission is bounded and explicit; Satan does not act independently. No reason for the permission is given.",
+      "id": "clm-job-01-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "In a single day Job loses oxen and asses to the Sabeans, sheep to \"the fire of God\" from heaven, camels to the Chaldeans, and all ten children to a wind collapsing the house; each time one messenger alone escapes to tell him.",
+      "evidence": "Stored KJV text, Job 1:13–19, read in full. Four disasters, four sole-survivor messengers, chained by \"While he was yet speaking,\" The text does not sort the agents into natural versus supernatural causes and does not name Satan as the agent of any one loss.",
+      "id": "clm-job-01-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job rends his mantle, shaves his head, falls down and worships, saying \"Naked came I out of my mother's womb, and naked shall I return thither: the LORD gave, and the LORD hath taken away; blessed be the name of the LORD.\"",
+      "evidence": "Stored KJV text, Job 1:20–21, read in full. Job attributes both giving and taking to the LORD. Quoted verbatim from the stored text.",
+      "id": "clm-job-01-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"In all this Job sinned not, nor charged God foolishly.\"",
+      "evidence": "Stored KJV text, Job 1:22, read in full. The narrator's explicit verdict on chapter 1 as a whole. Satan's prediction in 1:11 has failed.",
+      "id": "clm-job-01-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "At a second council the LORD again testifies to Job and adds \"still he holdeth fast his integrity, although thou movedst me against him, to destroy him without cause.\"",
+      "evidence": "Stored KJV text, Job 2:1–3, read in full. \"Without cause\" is the book's own verdict on the first test: there was no cause in Job. The LORD attributes the moving-against to Satan (\"thou movedst me\").",
+      "id": "clm-job-01-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "Satan answers \"Skin for skin, yea, all that a man hath will he give for his life.\" and demands leave to touch Job's \"bone and his flesh,\" again predicting he will curse God to his face.",
+      "evidence": "Stored KJV text, Job 2:4–5, read in full. Satan's assertion; the shift of ground concedes the first test failed. \"Skin for skin\" is a proverbial saying whose exact sense is not explained by the text.",
+      "id": "clm-job-01-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "The second permission: \"Behold, he is in thine hand; but save his life.\"",
+      "evidence": "Stored KJV text, Job 2:6, read in full. The limit moves from possessions to person, but a limit remains. Satan still acts only inside permission.",
+      "id": "clm-job-01-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "Satan smites Job \"with sore boils from the sole of his foot unto his crown\"; Job scrapes himself with a potsherd and sits among the ashes.",
+      "evidence": "Stored KJV text, Job 2:7–8, read in full. Total affliction (sole to crown). No diagnosis is given; none is supplied.",
+      "id": "clm-job-01-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "Job's wife says \"Dost thou still retain thine integrity? curse God, and die.\" Job replies \"Thou speakest as one of the foolish women speaketh. What? shall we receive good at the hand of God, and shall we not receive evil?\" The narrator adds \"In all this did not Job sin with his lips.\"",
+      "evidence": "Stored KJV text, Job 2:9–10, read in full. The wife's words echo Satan's prediction (1:11; 2:5). She is unnamed, not condemned by the narrator, and never appears again. Note the narrowing from 1:22 (\"sinned not\") to \"did not Job sin with his lips.\"",
+      "id": "clm-job-01-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "Eliphaz the Temanite, Bildad the Shuhite, and Zophar the Naamathite come by appointment \"to mourn with him and to comfort him\"; seeing him afar they \"knew him not,\" weep, rend their mantles, and sprinkle dust on their heads.",
+      "evidence": "Stored KJV text, Job 2:11–12, read in full. Stated intent is comfort. The friends are named with home places (Teman, Shuah, Naamah); the text locates none of these places.",
+      "id": "clm-job-01-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "The friends sit with Job on the ground \"seven days and seven nights, and none spake a word unto him: for they saw that his grief was very great.\"",
+      "evidence": "Stored KJV text, Job 2:13, read in full. Duration and stated reason only. The text does not say what the silence meant — agreement, understanding, condemnation, or wisdom are all unstated.",
+      "id": "clm-job-01-018"
+    }
+  ],
+  "connections": [
+    {
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "confidence": "probable",
+      "endChapter": 22,
+      "endVerse": 22,
+      "id": "conn-job-01-001",
+      "note": "Targets 1 Kings 22:19–22 (\"I saw the LORD sitting on his throne, and all the host of heaven standing by him on his right hand and on his left\"; \"And there came forth a spirit, and stood before the LORD, and said, I will persuade him\"). The closest parallel heavenly-court scene: the LORD enthroned, the host in attendance, a spirit volunteering for a mission. Limits: in 1 Kings the spirit volunteers to deceive Ahab; in Job Satan is questioned and permitted to test a righteous man. The scenes share the court form, not the purpose.",
+      "startChapter": 22,
+      "startVerse": 19,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 82,
+      "endVerse": 1,
+      "id": "conn-job-01-002",
+      "note": "Targets Psalms 82:1 (\"God standeth in the congregation of the mighty; he judgeth among the gods\"). Same council imagery: God presiding among heavenly beings. Limits: Psalm 82 is a judgment pronounced on the gods, not a report-and-permission scene; it does not parallel the Job councils' structure.",
+      "startChapter": 82,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 38,
+      "endVerse": 7,
+      "id": "conn-job-01-003",
+      "note": "Targets Job 38:7 (\"When the morning stars sang together, and all the sons of God shouted for joy?\"). Same phrase inside Job, at creation: the sons of God as witnesses of creation. Limits: creation context, not a council; but it supports that reading within Job.",
+      "startChapter": 38,
+      "startVerse": 7,
+      "type": "direct-account"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 4,
+      "id": "conn-job-01-004",
+      "note": "Targets Genesis 6:2 (\"the sons of God saw the daughters of men\") and 6:4 (\"when the sons of God came in unto the daughters of men\"). Same Hebrew phrase, the only other Old Testament occurrence of the exact phrase. Limits: the Genesis 6 usage is itself debated, and the contexts (antediluvian marriages against a heavenly court) differ sharply; the shared phrase does not settle the referent in either place.",
+      "startChapter": 6,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Zechariah",
+      "bookId": "zechariah",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 2,
+      "id": "conn-job-01-005",
+      "note": "Targets Zechariah 3:1–2 (\"Satan standing at his right hand to resist him. And the LORD said unto Satan, The LORD rebuke thee, O Satan…\"). The only other Old Testament scene of Satan standing in the heavenly court as accuser. Limits: in Zechariah the LORD rebukes Satan and defends Joshua; in Job the LORD permits Satan's test. Same courtroom role, opposite outcome.",
+      "startChapter": 3,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 17,
+      "endVerse": 1,
+      "id": "conn-job-01-006",
+      "note": "Targets Genesis 6:9 (\"Noah was a just man and perfect in his generations\"), Genesis 17:1 (\"walk before me, and be thou perfect\"), and Psalms 37:37 (\"Mark the perfect man, and behold the upright: for the end of that man is peace\"). \"Perfect\" (blameless, wholehearted) is applied to Noah and commanded of Abram; Psalm 37:37 pairs \"perfect\" and \"upright\" exactly as Job 1:1 does. Limits: in each case the word describes wholehearted devotion, not sinlessness; Job's perfection is the narrator's and God's testimony, not his own claim.",
+      "startChapter": 6,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 37,
+      "endVerse": 37,
+      "id": "conn-job-01-007",
+      "note": "Targets Genesis 6:9 (\"Noah was a just man and perfect in his generations\"), Genesis 17:1 (\"walk before me, and be thou perfect\"), and Psalms 37:37 (\"Mark the perfect man, and behold the upright: for the end of that man is peace\"). \"Perfect\" (blameless, wholehearted) is applied to Noah and commanded of Abram; Psalm 37:37 pairs \"perfect\" and \"upright\" exactly as Job 1:1 does. Limits: in each case the word describes wholehearted devotion, not sinlessness; Job's perfection is the narrator's and God's testimony, not his own claim.",
+      "startChapter": 37,
+      "startVerse": 37,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 23,
+      "id": "conn-job-01-008",
+      "note": "Targets Job 3:23 (\"a man whose way is hid, and whom God hath hedged in\"). Same-book reversal: the hedge of protection in chapter 1 becomes the hedge of confinement in chapter 3. Limits: within-book wordplay, not a cross-book connection; the same word does opposite work in Job's mouth.",
+      "startChapter": 3,
+      "startVerse": 23,
+      "type": "direct-account"
+    },
+    {
+      "book": "1 Peter",
+      "bookId": "1-peter",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 8,
+      "id": "conn-job-01-009",
+      "note": "Targets 1 Peter 5:8 (\"Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour:\"). A New Testament parallel of the adversary's earthly roaming. Limits: cross-testament; 1 Peter identifies the devil as a devouring lion, while Job presents Satan as a court figure reporting to the LORD. Do not collapse the two portraits.",
+      "startChapter": 5,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 15,
+      "id": "conn-job-01-010",
+      "note": "Targets Ezekiel 3:15 (\"I sat where they sat, and remained there astonished among them seven days\"). The only other seven-day sitting in stunned silence in the Old Testament. Limits: Ezekiel sits astonished among the exiles after his vision; Job's friends sit in grief with a sufferer. Shared duration and posture, different cause and meaning.",
+      "startChapter": 3,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Lamentations",
+      "bookId": "lamentations",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 21,
+      "id": "conn-job-01-011",
+      "note": "Targets Lamentations 4:21 (\"O daughter of Edom, that dwellest in the land of Uz\"), Jeremiah 25:20 (\"all the kings of the land of Uz\"), Genesis 10:23 (\"And the children of Aram; Uz, and Hul, and Gether, and Mash\"), and Genesis 36:28 (\"The children of Dishan are these; Uz, and Aran\"). The only other biblical mentions of Uz link it to Edom (Lamentations 4:21) and to Aram (Genesis 10:23) and to a Horite or Edomite clan (Genesis 36:28). Limits: none of these passages fixes Uz's location; the name occurs in three separate genealogies (Aram, Nahor's son Huz in Genesis 22:21, Dishan's son), so genealogy alone cannot locate it.",
+      "startChapter": 4,
+      "startVerse": 21,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 20,
+      "id": "conn-job-01-012",
+      "note": "Targets Lamentations 4:21 (\"O daughter of Edom, that dwellest in the land of Uz\"), Jeremiah 25:20 (\"all the kings of the land of Uz\"), Genesis 10:23 (\"And the children of Aram; Uz, and Hul, and Gether, and Mash\"), and Genesis 36:28 (\"The children of Dishan are these; Uz, and Aran\"). The only other biblical mentions of Uz link it to Edom (Lamentations 4:21) and to Aram (Genesis 10:23) and to a Horite or Edomite clan (Genesis 36:28). Limits: none of these passages fixes Uz's location; the name occurs in three separate genealogies (Aram, Nahor's son Huz in Genesis 22:21, Dishan's son), so genealogy alone cannot locate it.",
+      "startChapter": 25,
+      "startVerse": 20,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 36,
+      "endVerse": 28,
+      "id": "conn-job-01-013",
+      "note": "Targets Lamentations 4:21 (\"O daughter of Edom, that dwellest in the land of Uz\"), Jeremiah 25:20 (\"all the kings of the land of Uz\"), Genesis 10:23 (\"And the children of Aram; Uz, and Hul, and Gether, and Mash\"), and Genesis 36:28 (\"The children of Dishan are these; Uz, and Aran\"). The only other biblical mentions of Uz link it to Edom (Lamentations 4:21) and to Aram (Genesis 10:23) and to a Horite or Edomite clan (Genesis 36:28). Limits: none of these passages fixes Uz's location; the name occurs in three separate genealogies (Aram, Nahor's son Huz in Genesis 22:21, Dishan's son), so genealogy alone cannot locate it.",
+      "startChapter": 10,
+      "startVerse": 23,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "type": "unknown",
+    "label": "Undated Job narrative",
+    "yearStart": null,
+    "yearEnd": null,
+    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+  },
+  "era": "job",
+  "fullRange": {
+    "book": "Job",
+    "bookId": "job",
+    "startChapter": 1,
+    "startVerse": 1,
+    "endChapter": 2,
+    "endVerse": 13
+  },
+  "id": "category-job-tested",
+  "locations": [],
+  "primaryScripture": {
+    "book": "Job",
+    "bookId": "job",
+    "startChapter": 1,
+    "startVerse": 1,
+    "endChapter": 2,
+    "endVerse": 13
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-07",
+    "notes": "Category J01 (narrativeOrder 169) built from the accepted dossier 01_job_tested.md (post-Step-5). 18 claims (17 established / 1 debated), 13 connection objects from 10 §11 rows, coverage Job 1:1–2:13 (35 verses). Sources[] 1, in §12 order; newly cited by this category: 1 (Mechon Mamre Job). Second-reader items applied at Step 5: W-A03–W-A05, W-A09–W-A12, W-A14–W-A15, W-A18, W-A20, W-A22–W-A24 (verse-initial restorations; Job 1:8 quoted in full; punctuation as stored; 'dossier' dropped at two appendix sites; §12 cell narrowed; Josephus dropped to a general statement). S5-C1: the Overview was trimmed by two words ('each his day', 'lest they have sinned') to hold the 600-word band limit — any future J01 appendix edit must re-check the band. Excluded from sources[] (needs-checking in this dossier): JNN-S01-03 (BibleHub sons-of-God Q&A; cited in §9 for JCL-01-004 and in the appendix; key stripped), JNN-S01-04 (OpenBible; cited in §9 for JCL-01-004 and in the appendix; key stripped), JNN-S01-05 (Sermon Academy; cited in §9 for JCL-01-007 and JCL-01-008 — both established and pre-accepted in data/job/consolidation.json nc_accepted, the NC source corroborating only — and in the appendix; key stripped), JNN-S01-06 (Wikipedia Land of Uz; appendix only; key stripped), JNN-S01-07 (Bible Gateway Uz encyclopedia; appendix only; key stripped), JNN-S01-09 (Watson Expositor's Bible; appendix only; key stripped). Excluded from sources[] (B2 other-book KJV wordings, no registry entry): JNN-S01-02 (cited in §9 for JCL-01-004, which rests on stored Job text; the other-book wordings are cited only as parallels, carried descriptively). JNN-S01-08 (BiblicalTraining Uz) is cited in neither §9 nor the appendix. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-job-masoretic-text"
+  ],
+  "status": "in-review",
+  "title": "Job Tested",
+  "topics": [],
+  "orphan": true
+}
