@@ -9,8 +9,10 @@ branch-rule updates or migration-tool dependency changes.
   lockfiles. It fails closed on registry/parse errors, unrecognized severity,
   and new moderate-or-higher findings. Regression tests prove exception scope,
   expiration and rejection of new/high advisories.
-- Four pre-existing backend advisory records remain temporarily tracked through
-  November 23, 2026, limited to two exact advisory URLs and moderate severity.
+- Four pre-existing backend advisory records were temporarily tracked through
+  November 23, 2026, limited to two exact advisory URLs and moderate severity;
+  they were removed when PR #449 emptied the exceptions file (merged
+  December 7, 2026).
   This deadline is a tracking mechanism, not production risk acceptance. The
   migration/nodemon toolchain must be fixed with Muse 1 before that date or the
   gate fails. Reviewed migration-tool major overrides are applied

@@ -38,6 +38,18 @@ const HOP_BY_HOP = new Set([
     "upgrade",
 ]);
 
+// Prefixes whose responses carry per-user private data and must never be
+// cached: auth (sessions) plus the user-private non-auth prefixes
+// (notes, bookmarks, highlights, reading-state). Every other prefix
+// serves public reference data that is legitimately cacheable.
+const PRIVATE_PREFIXES = new Set([
+    "auth",
+    "notes",
+    "bookmarks",
+    "highlights",
+    "reading-state",
+]);
+
 export function backendBaseUrl() {
     // Preferred: an explicit server-side backend origin.
     const explicit = process.env.GNOSIS_API_BASE_URL;
@@ -176,12 +188,14 @@ export async function handleProxy(req, res, prefix, subPath, unavailableMessage)
         return;
     }
 
-    // Every auth proxy response is private, including upstream errors and
-    // responses from an unexpectedly misconfigured backend. Non-auth
-    // prefixes keep the upstream caching headers (public reference data
-    // is legitimately cacheable), so the override applies to auth only.
-    const isAuth = prefix === "auth";
-    const responseHeaders = isAuth ? { "Cache-Control": "private, no-store" } : {};
+    // Responses for private prefixes are never cached, including upstream
+    // errors and responses from an unexpectedly misconfigured backend:
+    // auth (sessions) and the user-private non-auth prefixes (notes,
+    // bookmarks, highlights, reading-state) all carry per-user data.
+    // The remaining prefixes serve public reference data that is
+    // legitimately cacheable, so they keep the upstream caching headers.
+    const isPrivate = PRIVATE_PREFIXES.has(prefix);
+    const responseHeaders = isPrivate ? { "Cache-Control": "private, no-store" } : {};
     for (const [name, value] of upstream.headers.entries()) {
         const lower = name.toLowerCase();
         if (HOP_BY_HOP.has(lower)) {
@@ -193,7 +207,7 @@ export async function handleProxy(req, res, prefix, subPath, unavailableMessage)
         if (lower === "set-cookie") {
             continue;
         }
-        if (lower === "cache-control" && isAuth) {
+        if (lower === "cache-control" && isPrivate) {
             continue;
         }
         responseHeaders[name] = value;
