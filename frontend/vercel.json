@@ -999,6 +999,61 @@
       "source": "/biblical-history/esther",
       "destination": "/biblical-history/esther-vashti-deposed",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/job/job-tested",
+      "destination": "/biblical-history/job-tested",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/job/job-curses-his-day",
+      "destination": "/biblical-history/job-curses-his-day",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/job/the-first-debate",
+      "destination": "/biblical-history/the-first-debate",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/job/the-second-debate",
+      "destination": "/biblical-history/the-second-debate",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/job/the-third-debate",
+      "destination": "/biblical-history/the-third-debate",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/job/jobs-parable-and-the-wisdom-poem",
+      "destination": "/biblical-history/jobs-parable-and-the-wisdom-poem",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/job/jobs-final-oath",
+      "destination": "/biblical-history/jobs-final-oath",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/job/elihu-speaks",
+      "destination": "/biblical-history/elihu-speaks",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/job/god-speaks-from-the-whirlwind",
+      "destination": "/biblical-history/god-speaks-from-the-whirlwind",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/job/job-restored",
+      "destination": "/biblical-history/job-restored",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/job",
+      "destination": "/biblical-history/job-tested",
+      "permanent": true
     }
   ],
   "rewrites": [
