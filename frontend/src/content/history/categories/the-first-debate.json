@@ -15,7 +15,7 @@
     },
     {
       "assessment": "established",
-      "claim": "The vision's claim: no mortal is more just than God; God puts no trust in his servants and charges his angels with folly. \"Shall mortal man be more just than God? shall a man be more pure than his maker? Behold, he put no trust in his servants; and his angels he charged with folly:\" This is the voice in Eliphaz's vision, quoted by Eliphaz — two removes from the narrator. The comparative reading (\"more just than God\") is the KJV's; an alternative reading (\"Can a mortal be innocent before God?\") is noted in the commentaries consulted.",
+      "claim": "The vision's claim: no mortal is more just than God; God puts no trust in his servants and charges his angels with folly. \"Shall mortal man be more just than God? shall a man be more pure than his maker? Behold, he put no trust in his servants; and his angels he charged with folly:\" This is the voice in Eliphaz's vision, quoted by Eliphaz — two removes from the narrator. The comparative reading (\"more just than God\") is the KJV's; an alternative reading, which takes the verse as asking about human innocence rather than comparative justice, is noted in the commentaries consulted.",
       "evidence": "Stored KJV text, Job 4:17–18, read in full.",
       "id": "clm-job-03-003"
     },
@@ -213,7 +213,7 @@
     },
     {
       "assessment": "debated",
-      "claim": "\"Though he slay me, yet will I trust in him: but I will maintain mine own ways before him. He also shall be my salvation: for an hypocrite shall not come before him.\" The KJV follows the marginal (Qere) reading \"in him\" (*lo*). The written text (Ketiv) reads \"not\" (*lo'*), yielding \"Behold, he will slay me, I have no hope\" — a recognised variant discussed in the commentaries consulted (Gill, Barnes). Marked debated [D]: the KJV rendering is presented as the stored-text reading and the variant is noted, not treated as uncontested. Either way, the second half is unambiguous: Job will maintain his ways before God. No Hebrew text was consulted directly in this task; the variant is reported from commentary excerpts and marked as such.",
+      "claim": "\"Though he slay me, yet will I trust in him: but I will maintain mine own ways before him. He also shall be my salvation: for an hypocrite shall not come before him.\" The KJV follows the marginal (Qere) reading \"in him\" (*lo*). The written text (Ketiv) reads \"not\" (*lo'*), yielding the opposite reading, in which Job expects God to slay him and does not expect to live — a recognised variant discussed in the commentaries consulted (Gill, Barnes). Marked debated [D]: the KJV rendering is presented as the stored-text reading and the variant is noted, not treated as uncontested. Either way, the second half is unambiguous: Job will maintain his ways before God. No Hebrew text was consulted directly in this task; the variant is reported from commentary excerpts and marked as such.",
       "evidence": "Stored KJV text, Job 13:15–16, read in full; the Ketiv/Qere variant as reported in the commentaries consulted.",
       "id": "clm-job-03-036"
     },
