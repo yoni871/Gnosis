@@ -162,6 +162,70 @@ test('upstream status, headers, and body pass through unchanged', async () => {
     expect(JSON.parse(res.body.toString())).toEqual([{ book: 'Genesis' }]);
 });
 
+describe('private prefixes force no-store', () => {
+    // The known-private non-auth prefixes (notes, bookmarks, highlights,
+    // reading-state) carry per-user data and must never be cached. The
+    // upstream sends a cacheable Cache-Control in every case; the proxy
+    // must override it with private, no-store.
+    const PRIVATE_CASES = [
+        // [name, method, url, body]
+        ['notes list', 'GET', '/api/notes?limit=20', ''],
+        ['notes single', 'GET', '/api/notes/42', ''],
+        ['bookmarks list', 'GET', '/api/bookmarks', ''],
+        ['bookmarks single', 'GET', '/api/bookmarks/7', ''],
+        ['highlights list', 'GET', '/api/highlights?limit=50', ''],
+        ['highlights passage delete', 'DELETE', '/api/highlights/passage', ''],
+        ['reading-state read', 'GET', '/api/reading-state', ''],
+        ['reading-state write', 'PUT', '/api/reading-state', '{"bookId":"Genesis","chapter":1}'],
+    ];
+
+    describe.each(PRIVATE_CASES)('%s forces private, no-store', (_name, method, url, body) => {
+        test('overrides upstream Cache-Control', async () => {
+            const fetchMock = vi.fn().mockResolvedValue(upstreamResponse(
+                { ok: true },
+                { headers: { 'cache-control': 'public, max-age=3600' } },
+            ));
+            vi.stubGlobal('fetch', fetchMock);
+
+            const res = mockRes();
+            await catchAllHandler(mockReq({ url, method, headers: { 'content-type': 'application/json' }, body }), res);
+            expect(res.statusCode).toBe(200);
+            expect(res.headers['Cache-Control']).toBe('private, no-store');
+        });
+    });
+});
+
+describe('non-private prefixes pass upstream caching through', () => {
+    // The #354 regression: a no-store change must not strip caching from
+    // public reference data. One representative request per non-private
+    // prefix (books is already covered by the passthrough test above);
+    // upstream sends a cacheable Cache-Control and it must pass through
+    // unchanged.
+    const PUBLIC_CASES = [
+        // [name, method, url, body]
+        ['bible chapter', 'GET', '/api/bible/Genesis/1/ESV', ''],
+        ['translations (bare)', 'GET', '/api/translations', ''],
+        ['commentaries (bare)', 'GET', '/api/commentaries', ''],
+        ['search with query', 'GET', '/api/search/bible?q=grace', ''],
+        ['original-language word', 'GET', '/api/original-language/words/123', ''],
+    ];
+
+    describe.each(PUBLIC_CASES)('%s passes upstream Cache-Control through', (_name, method, url, body) => {
+        test('passes upstream Cache-Control through', async () => {
+            const fetchMock = vi.fn().mockResolvedValue(upstreamResponse(
+                { ok: true },
+                { headers: { 'cache-control': 'public, max-age=3600' } },
+            ));
+            vi.stubGlobal('fetch', fetchMock);
+
+            const res = mockRes();
+            await catchAllHandler(mockReq({ url, method, headers: { 'content-type': 'application/json' }, body }), res);
+            expect(res.statusCode).toBe(200);
+            expect(res.headers['cache-control']).toBe('public, max-age=3600');
+        });
+    });
+});
+
 test('multiple Set-Cookie headers pass through intact', async () => {
     const upstream = new Response(JSON.stringify({ ok: true }), {
         status: 200,
