@@ -153,6 +153,18 @@ const GENERIC_VERIFY = {
     code: "INVALID_VERIFICATION_LINK",
 };
 
+
+// Phase 2 item 8: sends dispatch after the response, so stub-email
+// assertions wait for delivery instead of assuming the handler
+// awaited the provider.
+async function waitStubEmails(count) {
+    const deadline = Date.now() + 5000;
+    while (stubEmails.length < count && Date.now() < deadline) {
+        await new Promise((resolve) => setTimeout(resolve, 25));
+    }
+    return stubEmails;
+}
+
 test("login gate: correct password for an unverified account returns 403", async () => {
     resetBehaviors();
     const passwordHash = await bcrypt.hash("correct-password", 10);
@@ -235,7 +247,7 @@ test("register success sends a link whose token matches the stored hash", async 
     });
     assert.equal(result.response.status, 200);
     assert.deepEqual(result.json, { email: "new@example.com" });
-    assert.equal(stubEmails.length, 1);
+    assert.equal((await waitStubEmails(1)).length, 1);
     const body = JSON.parse(stubEmails[0].body);
     assert.equal(body.from, "Gnosis Test <test@example.invalid>");
     assert.equal(body.to, "new@example.com");
@@ -323,7 +335,7 @@ test("resend for an unverified address supersedes and sends", async () => {
     assert.deepEqual(result.json, GENERIC_RESEND);
     assert.ok(clientQueries.some((sql) => /consumed_reason = 'superseded'/.test(sql)), "old tokens must supersede");
     assert.ok(clientQueries.some((sql) => /INSERT INTO email_verification_tokens/.test(sql)), "a fresh token must insert");
-    assert.equal(stubEmails.length, 1);
+    assert.equal((await waitStubEmails(1)).length, 1);
     assert.equal(JSON.parse(stubEmails[0].body).to, "new@example.com");
 });
 
@@ -343,7 +355,7 @@ test("resend still returns the generic body when the provider is down", async ()
     const result = await post("/api/auth/resend-verification", { email: "new@example.com" });
     assert.equal(result.response.status, 200);
     assert.deepEqual(result.json, GENERIC_RESEND);
-    assert.equal(stubEmails.length, 1, "the attempt was made; the failure changed nothing");
+    assert.equal((await waitStubEmails(1)).length, 1, "the attempt was made; the failure changed nothing");
 });
 
 test("verify returns the generic body for unknown, superseded, and expired tokens", async () => {

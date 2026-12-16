@@ -1,12 +1,17 @@
 // Lightweight new-device/IP detection for roadmap T2.6.
 //
-// On a successful login, the login route calls recordLoginDevice() with
-// the request's IP and user-agent. If this user has never logged in
-// from that combination before, the device is recorded and the audit
+// On a successful login, every login route calls recordLoginDevice()
+// with the request's IP and user-agent: password login
+// (routes/authRoutes.js), MFA-completed login (routes/mfaRoutes.js),
+// and passkey login (routes/passkeyRoutes.js) — Phase 2 item 7
+// closed the gap where the latter two bypassed detection entirely.
+// If this user has never logged in from that combination before,
+// the device is recorded and the audit
 // event `login.new_device` is emitted (see docs/SecurityEvents.md);
 // if it has been seen, only its last_seen_at is refreshed and nothing
 // is emitted. The login is never blocked or challenged here: step-up
-// MFA is DEFERRED until Muse 3's TOTP work lands, and a new device
+// MFA step-up on new device remains deferred by design (Phase 2
+// closure: detection + notification, no blocking), and a new device
 // alone is not proof of compromise.
 //
 // A new device also notifies the user by email (roadmap PR3,

@@ -20,6 +20,7 @@ const { createRateLimitMiddleware } = require("../utils/rateLimit");
 const webAuthn = require("../utils/webauthn");
 const { MAX_PASSKEYS_PER_USER } = webAuthn;
 const passkeys = require("../services/passkeyService");
+const { recordLoginDevice } = require("../services/loginDevices");
 
 const ROUTE_REGISTER_OPTIONS = "POST /api/auth/passkeys/register/options";
 const ROUTE_REGISTER_VERIFY = "POST /api/auth/passkeys/register/verify";
@@ -560,6 +561,10 @@ router.post("/login/verify", requireSessionOrigin, validateCeremonyBody, loginVe
         res.set("Cache-Control", "no-store");
         await audit(pool, "passkey.login", userId);
         await req.rateLimit.finalize("release");
+        // Phase 2 item 7: best-effort new-device detection on the
+        // passkey login, exactly as on password login. Never throws,
+        // never changes the 200 response, never blocks.
+        await recordLoginDevice(pool, userId, req.ip, req.get("user-agent"));
         return res.json({ token: session.token, expiresIn: sessions.ACCESS_SECONDS });
     }));
 

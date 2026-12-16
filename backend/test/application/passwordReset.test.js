@@ -105,8 +105,24 @@ async function reset(url, token, password = NEW_PASSWORD) {
 function deliveredTo(email) {
     return delivered.filter(item => item.to === email);
 }
-function tokenFrom(email) {
-    const items = deliveredTo(email);
+// Phase 2 item 8: sends dispatch after the response, so delivery
+// assertions wait for the loopback stub instead of assuming the
+// handler awaited the provider.
+async function waitDelivered(email, atLeast) {
+    const deadline = Date.now() + 5000;
+    while (deliveredTo(email).length < atLeast && Date.now() < deadline) {
+        await new Promise(resolve => setTimeout(resolve, 25));
+    }
+    return deliveredTo(email);
+}
+async function assertNoneDelivered(email) {
+    // Give a wrongly-dispatched send time to arrive before asserting
+    // none did; loopback delivery lands in milliseconds.
+    await new Promise(resolve => setTimeout(resolve, 300));
+    await assertNoneDelivered(email);
+}
+async function tokenFrom(email, atLeast = 1) {
+    const items = await waitDelivered(email, atLeast);
     assert.ok(items.length > 0, `expected a delivered email for ${email}`);
     const match = items[items.length - 1].html.match(/#token=([A-Za-z0-9_-]{43})/);
     assert.ok(match, 'delivered email must carry a fragment reset link');
@@ -165,8 +181,8 @@ test('full flow: forgot, reset, login with the new password, old password fails'
     const requested = await forgot(worker.url, email);
     assert.equal(requested.status, 200);
     assert.deepEqual(requested.json, GENERIC_FORGOT);
-    assert.equal(deliveredTo(email).length, 1);
-    const token = tokenFrom(email);
+    assert.equal((await waitDelivered(email, 1)).length, 1);
+    const token = await tokenFrom(email);
     const rows = await tokensFor(userId);
     assert.equal(rows.length, 1);
     assert.deepEqual(rows[0].token_hash, hashPasswordResetToken(token));
@@ -199,7 +215,7 @@ test('superseded token is generically invalid and the newest link works', async 
     const requested = await forgot(worker.url, email);
     assert.equal(requested.status, 200);
     assert.deepEqual(requested.json, GENERIC_FORGOT);
-    const newToken = tokenFrom(email);
+    const newToken = await tokenFrom(email);
     assert.notEqual(newToken, oldToken);
     const stale = await reset(worker.url, oldToken);
     assert.equal(stale.status, 400);
@@ -218,7 +234,7 @@ test('a successful reset supersedes other outstanding tokens', async () => {
     const otherToken = randomToken();
     await seedToken(userId, otherToken);
     await forgot(worker.url, email);
-    const token = tokenFrom(email);
+    const token = await tokenFrom(email);
     assert.notEqual(token, otherToken);
     assert.equal((await reset(worker.url, token)).status, 200);
     const rows = await tokensFor(userId);
@@ -270,13 +286,13 @@ test('provider failure preserves the token and a later forgot succeeds', async (
         const requested = await forgot(worker.url, email);
         assert.equal(requested.status, 200);
         assert.deepEqual(requested.json, GENERIC_FORGOT);
-        assert.equal(deliveredTo(email).length, 0);
+        await assertNoneDelivered(email);
         assert.equal(await unusedTokenCount(userId), 1, 'the issued token survives the send failure');
         stubMode = 'ok';
         const again = await forgot(worker.url, email);
         assert.equal(again.status, 200);
-        assert.equal(deliveredTo(email).length, 1);
-        assert.equal((await reset(worker.url, tokenFrom(email))).status, 200);
+        assert.equal((await waitDelivered(email, 1)).length, 1);
+        assert.equal((await reset(worker.url, await tokenFrom(email))).status, 200);
     } finally {
         stubMode = 'ok';
     }
@@ -291,8 +307,8 @@ test('provider timeout preserves the token', async () => {
         const requested = await forgot(worker.url, email);
         const elapsed = Date.now() - started;
         assert.equal(requested.status, 200);
-        assert.ok(elapsed >= 5000 && elapsed < 15000, `forgot must wait out the 5s send timeout, took ${elapsed}ms`);
-        assert.equal(deliveredTo(email).length, 0);
+        assert.ok(elapsed < 5000, `forgot must not wait for the dispatched send (Phase 2 item 8), took ${elapsed}ms`);
+        await assertNoneDelivered(email);
         assert.equal(await unusedTokenCount(userId), 1);
     } finally {
         stubMode = 'ok';
@@ -300,7 +316,7 @@ test('provider timeout preserves the token', async () => {
     const email = freshEmail('provider-timeout-retry');
     const userId = await seedUser(email, true);
     assert.equal((await forgot(worker.url, email)).status, 200);
-    assert.equal(deliveredTo(email).length, 1);
+    assert.equal((await waitDelivered(email, 1)).length, 1);
 });
 
 async function raceRound(round) {
@@ -330,9 +346,9 @@ async function raceRound(round) {
         assert.deepEqual(a.json, GENERIC_FORGOT);
         assert.deepEqual(b.json, GENERIC_FORGOT);
         assert.equal(await unusedTokenCount(userId), 1);
-        // Both sends completed (each handler awaits its send), so both
-        // emails arrive even though only the newest link works.
-        assert.equal(deliveredTo(email).length, 2);
+        // Both sends dispatch after their responses; both emails
+        // still arrive even though only the newest link works.
+        assert.equal((await waitDelivered(email, 2)).length, 2);
     }
     // reset-vs-forgot: exactly one final state for the seeded token,
     // never a 500; the forgot always leaves one fresh token behind.
@@ -390,8 +406,8 @@ test('uniform forgot: unknown, unverified, and verified share one generic respon
         assert.equal(blocked.status, 429, `${state} sixth forgot must hit the per-email limit`);
         bodies429.push({ json: blocked.json, retryAfter: blocked.retryAfter });
         if (verified === false) assert.equal(await unusedTokenCount(userId), 1, 'a blocked forgot writes nothing');
-        if (verified === true) assert.equal(deliveredTo(email).length, 5, 'each passing forgot sends');
-        if (verified === null) assert.equal(deliveredTo(email).length, 0, 'unknown addresses never receive email');
+        if (verified === true) assert.equal((await waitDelivered(email, 5)).length, 5, 'each passing forgot sends');
+        if (verified === null) await assertNoneDelivered(email); // unknown addresses never receive email
     }
     for (const body of bodies200) assert.deepEqual(body, GENERIC_FORGOT);
     for (const entry of bodies429) {

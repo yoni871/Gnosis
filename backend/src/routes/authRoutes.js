@@ -21,6 +21,7 @@ const {
     hashPasswordResetToken,
 } = require("../utils/passwordReset");
 const { createResendClient } = require("../utils/resendClient");
+const { dispatchEmailAfterResponse } = require("../utils/emailDispatch");
 const { isBreachedPassword } = require("../utils/breachedPasswords");
 const { audit } = require("../utils/auditLog");
 const { recordLoginDevice } = require("../services/loginDevices");
@@ -351,14 +352,19 @@ router.post("/register", validateRegister, registerRateLimit, withRateLimitFinal
     // Registration successes count toward the per-IP limit, as do
     // duplicate-email attempts above.
     await req.rateLimit.finalize("count");
-    // Email sending happens only after commit, with no lock held. A send
-    // failure preserves the unverified account and changes nothing about
-    // this response: the user resends for a fresh token.
-    try {
-        await createResendClient().sendVerificationEmail({ to: email, token });
-    } catch (error) {
-        logAuthFailure("POST /api/auth/register", "email", error);
-    }
+    // Email sending happens only after commit, with no lock held, and
+    // is dispatched after the response (Phase 2 item 8): the duplicate
+    // path above sends nothing, so awaiting the provider here would
+    // leak account existence through timing. A send failure preserves
+    // the unverified account and changes nothing about this response:
+    // the user resends for a fresh token.
+    dispatchEmailAfterResponse(async () => {
+        try {
+            await createResendClient().sendVerificationEmail({ to: email, token });
+        } catch (error) {
+            logAuthFailure("POST /api/auth/register", "email", error);
+        }
+    });
     // No auto-login for issue #9: the frontend shows the check-email
     // state for this address instead of a session.
     return res.json({ email });
@@ -395,7 +401,11 @@ router.post("/login", (req, res, next) => {
     // run inside this handler's own try/catch and become controlled 500s.
     let passwordMatch;
     try {
-        passwordMatch = await passwordHash.verifyPassword(password, user ? user.password_hash : passwordHash.UNKNOWN_PASSWORD_HASH);
+        // Timing-equalized verify (Phase 2 item 8): unknown email,
+        // Argon2id account, and unmigrated bcrypt account all cost
+        // the same Argon2id + bcrypt work, so login timing cannot
+        // enumerate accounts during the migration transition.
+        passwordMatch = await passwordHash.verifyLoginPassword(password, user ? user.password_hash : null);
     } catch (error) {
         logAuthFailure("POST /api/auth/login", "password", error);
         await req.rateLimit.finalize("release");
@@ -1058,14 +1068,19 @@ router.post("/resend-verification", validateResend, resendRateLimit, withRateLim
     }
 
     // The transaction is closed before any network call: no lock is held
-    // across the Resend request. A send failure preserves the account
-    // and its fresh token, and the response is unchanged either way.
+    // across the Resend request. The send is dispatched after the
+    // response (Phase 2 item 8) so the unknown/verified paths above,
+    // which send nothing, are timing-indistinguishable from this one.
+    // A send failure preserves the account and its fresh token, and
+    // the response is unchanged either way.
     await req.rateLimit.finalize("count");
-    try {
-        await createResendClient().sendVerificationEmail({ to: email, token });
-    } catch (error) {
-        logAuthFailure("POST /api/auth/resend-verification", "email", error);
-    }
+    dispatchEmailAfterResponse(async () => {
+        try {
+            await createResendClient().sendVerificationEmail({ to: email, token });
+        } catch (error) {
+            logAuthFailure("POST /api/auth/resend-verification", "email", error);
+        }
+    });
     return res.status(200).json(RESEND_GENERIC_BODY);
 }));
 
@@ -1160,14 +1175,19 @@ router.post("/forgot-password", validateForgot, forgotRateLimit, withRateLimitFi
     }
 
     // The transaction is closed before any network call: no lock is held
-    // across the Resend request. A send failure preserves the account
-    // and its fresh token, and the response is unchanged either way.
+    // across the Resend request. The send is dispatched after the
+    // response (Phase 2 item 8) so the unknown/unverified paths above,
+    // which send nothing, are timing-indistinguishable from this one.
+    // A send failure preserves the account and its fresh token, and
+    // the response is unchanged either way.
     await req.rateLimit.finalize("count");
-    try {
-        await createResendClient().sendPasswordResetEmail({ to: email, token });
-    } catch (error) {
-        logAuthFailure("POST /api/auth/forgot-password", "email", error);
-    }
+    dispatchEmailAfterResponse(async () => {
+        try {
+            await createResendClient().sendPasswordResetEmail({ to: email, token });
+        } catch (error) {
+            logAuthFailure("POST /api/auth/forgot-password", "email", error);
+        }
+    });
     return res.status(200).json(FORGOT_GENERIC_BODY);
 }));
 

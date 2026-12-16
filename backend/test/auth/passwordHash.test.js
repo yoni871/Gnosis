@@ -92,3 +92,99 @@ test("unknown-account and known-account verification do not obviously diverge", 
     // accounts migrate and is rate-limited to 5 attempts per 15 min.)
     assert.ok(Math.abs(dummyMs - knownMs) < 500, `dummy ${dummyMs} ms vs known ${knownMs} ms`);
 });
+
+// Phase 2 item 8: complementary dummy verify. Structural tests pin
+// that BOTH algorithms run on every login path (the timing property
+// follows from bcrypt-scale work always being present); verdict
+// tests pin that only the real hash decides.
+const {
+    UNKNOWN_BCRYPT_HASH,
+    verifyLoginPassword,
+} = require("../../src/utils/passwordHash");
+
+function recordingDeps(results = {}) {
+    const calls = [];
+    return {
+        calls,
+        deps: {
+            argon2Verify: async (hash) => {
+                calls.push(["argon2", hash]);
+                if (results.argon2Error) throw results.argon2Error;
+                return results.argon2 ?? false;
+            },
+            bcryptCompare: async (hash) => {
+                calls.push(["bcrypt", hash]);
+                if (results.bcryptError) throw results.bcryptError;
+                return results.bcrypt ?? false;
+            },
+        },
+    };
+}
+
+test("verifyLoginPassword runs both algorithms against both dummies for an unknown email", async () => {
+    const { calls, deps } = recordingDeps({ argon2: true, bcrypt: true });
+    // Even if the submitted password matches a dummy plaintext, an
+    // unknown email can never verify.
+    assert.equal(await verifyLoginPassword("whatever", null, deps), false);
+    assert.deepEqual(calls.sort(), [
+        ["argon2", UNKNOWN_PASSWORD_HASH],
+        ["bcrypt", UNKNOWN_BCRYPT_HASH],
+    ]);
+});
+
+test("verifyLoginPassword pairs a real Argon2id verify with the bcrypt dummy", async () => {
+    const real = await hashPassword(PASSWORD);
+    const { calls, deps } = recordingDeps({ argon2: true, bcrypt: false });
+    assert.equal(await verifyLoginPassword(PASSWORD, real, deps), true);
+    assert.deepEqual(calls.sort(), [
+        ["argon2", real],
+        ["bcrypt", UNKNOWN_BCRYPT_HASH],
+    ]);
+});
+
+test("verifyLoginPassword pairs a real bcrypt compare with the Argon2id dummy", async () => {
+    const real = await bcrypt.hash(PASSWORD, 10);
+    const { calls, deps } = recordingDeps({ argon2: false, bcrypt: true });
+    assert.equal(await verifyLoginPassword(PASSWORD, real, deps), true);
+    assert.deepEqual(calls.sort(), [
+        ["argon2", UNKNOWN_PASSWORD_HASH],
+        ["bcrypt", real],
+    ]);
+});
+
+test("verifyLoginPassword verdict comes only from the real hash", async () => {
+    const argon2Real = await hashPassword(PASSWORD);
+    const bcryptReal = await bcrypt.hash(PASSWORD, 10);
+    // Dummy matching (true) must not rescue a wrong real password.
+    assert.equal(await verifyLoginPassword("wrong", argon2Real,
+        recordingDeps({ argon2: false, bcrypt: true }).deps), false);
+    assert.equal(await verifyLoginPassword("wrong", bcryptReal,
+        recordingDeps({ argon2: true, bcrypt: false }).deps), false);
+    // A stored value in neither format fails closed after both dummies.
+    const { calls, deps } = recordingDeps({ argon2: true, bcrypt: true });
+    assert.equal(await verifyLoginPassword(PASSWORD, "synthetic-hash", deps), false);
+    assert.equal(calls.length, 2);
+});
+
+test("verifyLoginPassword with real hashes: correct and wrong on every path", async () => {
+    const argon2Real = await hashPassword(PASSWORD);
+    const bcryptReal = await bcrypt.hash(PASSWORD, 10);
+    assert.equal(await verifyLoginPassword(PASSWORD, argon2Real), true);
+    assert.equal(await verifyLoginPassword("wrong password", argon2Real), false);
+    assert.equal(await verifyLoginPassword(PASSWORD, bcryptReal), true);
+    assert.equal(await verifyLoginPassword("wrong password", bcryptReal), false);
+    assert.equal(await verifyLoginPassword(PASSWORD, null), false);
+    assert.equal(await verifyLoginPassword("gnosis-unknown-account-dummy", null), false);
+    assert.equal(await verifyLoginPassword("gnosis-unknown-account-dummy-bcrypt", null), false);
+});
+
+test("verifyLoginPassword still throws for a malformed Argon2id hash, after the dummy work", async () => {
+    const { calls, deps } = recordingDeps({ argon2Error: new Error("malformed") });
+    await assert.rejects(verifyLoginPassword(PASSWORD, "$argon2id$garbage", deps));
+    assert.equal(calls.length, 2, "bcrypt dummy ran before the throw");
+});
+
+test("the bcrypt dummy is a cost-10 bcrypt hash", async () => {
+    assert.match(UNKNOWN_BCRYPT_HASH, /^\$2b\$10\$/);
+    assert.equal(isBcryptHash(UNKNOWN_BCRYPT_HASH), true);
+});

@@ -164,6 +164,18 @@ async function postRaw(path, rawBody) {
     return { response, json: text ? JSON.parse(text) : null, text };
 }
 
+
+// Phase 2 item 8: sends dispatch after the response, so stub-email
+// assertions wait for delivery instead of assuming the handler
+// awaited the provider.
+async function waitStubEmails(count) {
+    const deadline = Date.now() + 5000;
+    while (stubEmails.length < count && Date.now() < deadline) {
+        await new Promise((resolve) => setTimeout(resolve, 25));
+    }
+    return stubEmails;
+}
+
 test("forgot rejects invalid input before the limiter and database", async () => {
     resetBehaviors();
     const beforeQuery = queryMock.mock.calls.length;
@@ -219,7 +231,7 @@ test("forgot for a verified address supersedes and sends a hashed reset link", a
     assert.deepEqual(result.json, GENERIC_FORGOT);
     assert.ok(clientQueries.some((sql) => /consumed_reason = 'superseded'/.test(sql)), "old tokens must supersede");
     assert.ok(clientQueries.some((sql) => /INSERT INTO password_reset_tokens/.test(sql)), "a fresh token must insert");
-    assert.equal(stubEmails.length, 1);
+    assert.equal((await waitStubEmails(1)).length, 1);
     const body = JSON.parse(stubEmails[0].body);
     assert.equal(body.from, "Gnosis Test <test@example.invalid>");
     assert.equal(body.to, "old@example.com");
@@ -254,7 +266,7 @@ test("forgot still returns the generic body when the provider is down", async ()
     const result = await post("/api/auth/forgot-password", { email: "old@example.com" });
     assert.equal(result.response.status, 200);
     assert.deepEqual(result.json, GENERIC_FORGOT);
-    assert.equal(stubEmails.length, 1, "the attempt was made; the failure changed nothing");
+    assert.equal((await waitStubEmails(1)).length, 1, "the attempt was made; the failure changed nothing");
 });
 
 test("reset rejects malformed tokens and short passwords before the limiter and database", async () => {

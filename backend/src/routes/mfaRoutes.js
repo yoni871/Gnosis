@@ -28,6 +28,7 @@ const { isValidMfaChallengeTokenFormat, hashMfaChallengeToken } = require("../ut
 const { isTotpCodeFormat } = require("../utils/mfaTotp");
 const { isRecoveryCodeFormat } = require("../utils/mfaRecoveryCodes");
 const mfa = require("../services/mfaService");
+const { recordLoginDevice } = require("../services/loginDevices");
 const { MfaUnavailableError } = mfa;
 
 // MFA is optional, so a missing encryption key is a controlled 503,
@@ -301,6 +302,10 @@ router.post("/verify", (req, res, next) => {
     }
     sessions.setCookie(res, result.session.refresh);
     await req.rateLimit.finalize("release");
+    // Phase 2 item 7: best-effort new-device detection on the
+    // MFA-completed login, exactly as on password login. Never
+    // throws, never changes the 200 response, never blocks.
+    await recordLoginDevice(pool, result.userId, req.ip, req.get("user-agent"));
     return noStore(res).json({ token: result.session.token, expiresIn: sessions.ACCESS_SECONDS });
 }));
 
