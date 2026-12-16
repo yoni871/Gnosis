@@ -1,0 +1,668 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "\"In my distress I cried unto the LORD, and he heard me\"; \"Deliver my soul, O LORD, from lying lips, and from a deceitful tongue\"; the false tongue's portion is \"Sharp arrows of the mighty, with coals of juniper\"; \"Woe is me, that I sojourn in Mesech, that I dwell in the tents of Kedar! My soul hath long dwelt with him that hateth peace. I am for peace: but when I speak, they are for war.\" The cry is already answered when the psalm begins, but no deliverance is narrated; the psalm ends unresolved.",
+      "evidence": "Stored KJV text, Psalms 120:1–7, read in full. The cry (v. 1) is answered, the plea (v. 2) is against speech, the geography of estrangement (v. 5) is the psalmist's complaint, and the close (vv. 6–7) leaves the conflict unresolved — which is why the collection continues to Ps 121.",
+      "id": "clm-psalms-11-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "The psalmist says he sojourns in Mesech and dwells in the tents of Kedar, among those who hate peace.",
+      "evidence": "Stored KJV text, Psalms 120:5, read in full. What the verse says. Mesech (Meshech) is the far north (Gen 10:2; Ezek 38:2) and Kedar the Arabian south (Gen 25:13; Isa 21:16). Whether literal or emblematic is debated.",
+      "id": "clm-psalms-11-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Whether the psalmist literally dwelt among the peoples of Mesech and Kedar, or names them as the two farthest points of estrangement from Jerusalem, is debated; the psalm gives no itinerary and no place of residence beyond the two names.",
+      "evidence": "Stored KJV text, Psalms 120:5, read in full. The verse gives two names and a complaint, no itinerary. Excerpt-level: the NCB note reads Mesech and Kedar as the far north (Black Sea/Asia Minor) and the far south (Arabian desert), expressing the feeling of living among distant hostile peoples. Do not place the psalmist on a map.",
+      "id": "clm-psalms-11-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"I will lift up mine eyes unto the hills, from whence cometh my help. My help cometh from the LORD, which made heaven and earth\"; \"He will not suffer thy foot to be moved: he that keepeth thee will not slumber. Behold, he that keepeth Israel shall neither slumber nor sleep\"; \"The LORD is thy keeper: the LORD is thy shade upon thy right hand\"; \"The sun shall not smite thee by day, nor the moon by night\"; \"The LORD shall preserve thee from all evil: he shall preserve thy soul. The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore.\"",
+      "evidence": "Stored KJV text, Psalms 121:1–8, read in full. The psalm moves from \"I\" (vv. 1–2) to \"thee\" (vv. 3–8): confession becomes blessing spoken over the pilgrim. The Maker-of-heaven-and-earth refrain recurs, in varied wording, at 124:8 and 134:3.",
+      "id": "clm-psalms-11-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Whether \"the hills\" are the place from which help comes, or the direction toward which the question is asked (with the answer, \"My help cometh from the LORD,\" correcting any thought that the hills themselves help), is debated among commentators.",
+      "evidence": "Stored KJV text, Psalms 121:1–2, read in full. The psalm's own answer (v. 2) is clear — help comes from the LORD — but the function of the hills in v. 1 is genuinely disputed. Record both readings; do not settle.",
+      "id": "clm-psalms-11-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"I was glad when they said unto me, Let us go into the house of the LORD. Our feet shall stand within thy gates, O Jerusalem\"; \"Jerusalem is builded as a city that is compact together: Whither the tribes go up, the tribes of the LORD, unto the testimony of Israel, to give thanks unto the name of the LORD\"; \"For there are set thrones of judgment, the thrones of the house of David\"; \"Pray for the peace of Jerusalem: they shall prosper that love thee. Peace be within thy walls, and prosperity within thy palaces\"; \"For my brethren and companions' sakes, I will now say, Peace be within thee. Because of the house of the LORD our God I will seek thy good.\"",
+      "evidence": "Stored KJV text, Psalms 122:1–9, read in full. The going up is the pilgrimage the Law commands (Deut 16:16; Exod 23:17). The psalm's gladness is communal (tribes together), judicial (thrones), and centred on the house of the LORD. The thrones name no king and no case judged.",
+      "id": "clm-psalms-11-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Unto thee lift I up mine eyes, O thou that dwellest in the heavens\"; \"Behold, as the eyes of servants look unto the hand of their masters, and as the eyes of a maiden unto the hand of her mistress; so our eyes wait upon the LORD our God, until that he have mercy upon us\"; \"Have mercy upon us, O LORD, have mercy upon us: for we are exceedingly filled with contempt\"; \"Our soul is exceedingly filled with the scorning of those that are at ease, and with the contempt of the proud.\"",
+      "evidence": "Stored KJV text, Psalms 123:1–4, read in full. The image is of household service: the eyes wait on the master's hand. The psalm does nothing but wait; no deliverance is narrated.",
+      "id": "clm-psalms-11-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"If it had not been the LORD who was on our side, now may Israel say; If it had not been the LORD who was on our side, when men rose up against us: Then they had swallowed us up quick, when their wrath was kindled against us: Then the waters had overwhelmed us, the stream had gone over our soul: Then the proud waters had gone over our soul\"; \"Blessed be the LORD, who hath not given us as a prey to their teeth\"; \"Our soul is escaped as a bird out of the snare of the fowlers: the snare is broken, and we are escaped\"; \"Our help is in the name of the LORD, who made heaven and earth.\"",
+      "evidence": "Stored KJV text, Psalms 124:1–8, read in full. The counterfactual is drawn in three images (swallowed, drowned, preyed upon); the escape is the snare broken. No enemy and no battle is named; the deliverance is remembered, not dated.",
+      "id": "clm-psalms-11-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"They that trust in the LORD shall be as mount Zion, which cannot be removed, but abideth for ever\"; \"As the mountains are round about Jerusalem, so the LORD is round about his people from henceforth even for ever\"; \"For the rod of the wicked shall not rest upon the lot of the righteous; lest the righteous put forth their hands unto iniquity\"; \"Do good, O LORD, unto those that be good, and to them that are upright in their hearts\"; \"As for such as turn aside unto their crooked ways, the LORD shall lead them forth with the workers of iniquity: but peace shall be upon Israel.\"",
+      "evidence": "Stored KJV text, Psalms 125:1–5, read in full. The geography is the theology: the mountains around Jerusalem image the LORD around his people. The limit on the wicked's rod (v. 3) is the psalm's own reason — lest the righteous be drawn into iniquity.",
+      "id": "clm-psalms-11-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"When the LORD turned again the captivity of Zion, we were like them that dream\"; \"Then was our mouth filled with laughter, and our tongue with singing: then said they among the heathen, The LORD hath done great things for them. The LORD hath done great things for us; whereof we are glad\"; \"Turn again our captivity, O LORD, as the streams in the south\"; \"They that sow in tears shall reap in joy. He that goeth forth and weepeth, bearing precious seed, shall doubtless come again with rejoicing, bringing his sheaves with him.\"",
+      "evidence": "Stored KJV text, Psalms 126:1–6, read in full. The psalm holds a past restoration (vv. 1–3) and a present prayer for restoration (v. 4) side by side. Do not flatten them into one event.",
+      "id": "clm-psalms-11-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The \"turned again the captivity of Zion\" is read by most commentators as the return from the Babylonian exile (Cambridge Bible: \"No doubt the restoration from exile in Babylon is meant\"; Matthew Henry: \"most likely their return out of Babylon in Ezra's time\"), but the psalm names no captor, no king, and no date, and the relation between the past restoration of vv. 1–3 and the prayer of v. 4 is itself debated.",
+      "evidence": "Stored KJV text, Psalms 126:1–4, read in full. The majority reading is recorded as a reading, not as the text's own date. The Cambridge Bible and Matthew Henry quotations are commentary quotations, attributed in place. Do not date the psalm to the return or to any year.",
+      "id": "clm-psalms-11-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Except the LORD build the house, they labour in vain that build it: except the LORD keep the city, the watchman waketh but in vain\"; \"It is vain for you to rise up early, to sit up late, to eat the bread of sorrows: for so he giveth his beloved sleep\"; \"Lo, children are an heritage of the LORD: and the fruit of the womb is his reward. As arrows are in the hand of a mighty man; so are children of the youth. Happy is the man that hath his quiver full of them: they shall not be ashamed, but they shall speak with the enemies in the gate.\"",
+      "evidence": "Stored KJV text, Psalms 127:1–5, read in full. The house the LORD builds is a household, and its defence is its children speaking in the gate (v. 5). The \"house\" and \"city\" are general, not named buildings.",
+      "id": "clm-psalms-11-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "[C] The psalm is attributed to Solomon in its heading (\"A Song of degrees for Solomon\" in the KJV), and is read as Solomon's wisdom on building, watching, and the household.",
+      "evidence": "Heading-based only: the attribution is not in the stored extract (the workbook carries psalm-proper verses only). State it as the received heading, excerpt-level, not as a verified textual claim. The heading wording is as printed in the KJV, checked against search-result excerpts only.",
+      "id": "clm-psalms-11-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Blessed is every one that feareth the LORD; that walketh in his ways\"; \"For thou shalt eat the labour of thine hands: happy shalt thou be, and it shall be well with thee. Thy wife shall be as a fruitful vine by the sides of thine house: thy children like olive plants round about thy table\"; \"Behold, that thus shall the man be blessed that feareth the LORD\"; \"The LORD shall bless thee out of Zion: and thou shalt see the good of Jerusalem all the days of thy life. Yea, thou shalt see thy children's children, and peace upon Israel.\"",
+      "evidence": "Stored KJV text, Psalms 128:1–6, read in full. The household blessing and the city's peace are one blessing (vv. 5–6). The blessing is restated from Ps 1 and Ps 119:1–2 for the household.",
+      "id": "clm-psalms-11-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Many a time have they afflicted me from my youth, may Israel now say: Many a time have they afflicted me from my youth: yet they have not prevailed against me\"; \"The plowers plowed upon my back: they made long their furrows\"; \"The LORD is righteous: he hath cut asunder the cords of the wicked\"; \"Let them all be confounded and turned back that hate Zion. Let them be as the grass upon the housetops, which withereth afore it groweth up: Wherewith the mower filleth not his hand; nor he that bindeth sheaves his bosom. Neither do they which go by say, The blessing of the LORD be upon you: we bless you in the name of the LORD.\"",
+      "evidence": "Stored KJV text, Psalms 129:1–8, read in full. The \"I\" is Israel speaking as one person (\"may Israel now say\"). The affliction is from \"youth\" — the nation's whole history — and no afflicter is named. The imprecation (vv. 5–8) is the psalmist's wish against Zion's haters, reported as written.",
+      "id": "clm-psalms-11-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Out of the depths have I cried unto thee, O LORD. Lord, hear my voice: let thine ears be attentive to the voice of my supplications\"; \"If thou, LORD, shouldest mark iniquities, O Lord, who shall stand? But there is forgiveness with thee, that thou mayest be feared\"; \"I wait for the LORD, my soul doth wait, and in his word do I hope. My soul waiteth for the Lord more than they that watch for the morning: I say, more than they that watch for the morning\"; \"Let Israel hope in the LORD: for with the LORD there is mercy, and with him is plenteous redemption. And he shall redeem Israel from all his iniquities.\"",
+      "evidence": "Stored KJV text, Psalms 130:1–8, read in full. Forgiveness is the ground of fear (v. 4), not its removal. The redemption promised is from iniquities (v. 8), not only from enemies. The psalm is the collection's penitential centre.",
+      "id": "clm-psalms-11-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Lord, my heart is not haughty, nor mine eyes lofty: neither do I exercise myself in great matters, or in things too high for me\"; \"Surely I have behaved and quieted myself, as a child that is weaned of his mother: my soul is even as a weaned child\"; \"Let Israel hope in the LORD from henceforth and for ever.\"",
+      "evidence": "Stored KJV text, Psalms 131:1–3, read in full. The psalm's humility is rest, not self-abasement: a weaned child no longer cries for the breast. The personal quiet becomes Israel's hope (v. 3).",
+      "id": "clm-psalms-11-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Lord, remember David, and all his afflictions: How he sware unto the LORD, and vowed unto the mighty God of Jacob; Surely I will not come into the tabernacle of my house, nor go up into my bed; I will not give sleep to mine eyes, or slumber to mine eyelids, Until I find out a place for the LORD, an habitation for the mighty God of Jacob\"; \"Lo, we heard of it at Ephratah: we found it in the fields of the wood. We will go into his tabernacles: we will worship at his footstool\"; \"Arise, O LORD, into thy rest; thou, and the ark of thy strength. Let thy priests be clothed with righteousness; and let thy saints shout for joy. For thy servant David's sake turn not away the face of thine anointed.\"",
+      "evidence": "Stored KJV text, Psalms 132:1–10, read in full. David's vow is the psalm's own record; the historical books give no account of it (Pulpit Commentary, excerpt-level). \"Arise, O LORD\" is the ark's ancient marching cry (Num 10:35).",
+      "id": "clm-psalms-11-018"
+    },
+    {
+      "assessment": "probable",
+      "claim": "By the received reading, the \"it\" heard of at Ephratah and found in the fields of the wood is the ark: \"Lo, we heard of it at Ephratah: we found it in the fields of the wood.\" on that reading Ephratah is the Bethlehem district (Gen 35:19, \"Ephrath, which is Bethlehem\"), and the fields of the wood are Kirjathjearim, where the ark abode twenty years (1 Sam 7:1–2) before David brought it up (2 Sam 6:12, 17).",
+      "evidence": "Stored KJV text, Psalms 132:6, read in full; Gen 35:19, 1 Sam 7:1–2, 2 Sam 6:12, 17 checked against the stored KJV workbook. The identification is the received reading (Pulpit Commentary; USCCB note, excerpt-level); the verse itself names neither the ark nor Kirjathjearim, so the identification is presented as the reading of \"it\", not as the verse's own words.",
+      "id": "clm-psalms-11-019"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The LORD hath sworn in truth unto David; he will not turn from it; Of the fruit of thy body will I set upon thy throne. If thy children will keep my covenant and my testimony that I shall teach them, their children shall also sit upon thy throne for evermore\"; \"For the LORD hath chosen Zion; he hath desired it for his habitation. This is my rest for ever: here will I dwell; for I have desired it\"; \"I will abundantly bless her provision: I will satisfy her poor with bread. I will also clothe her priests with salvation: and her saints shall shout aloud for joy. There will I make the horn of David to bud: I have ordained a lamp for mine anointed. His enemies will I clothe with shame: but upon himself shall his crown flourish.\"",
+      "evidence": "Stored KJV text, Psalms 132:11–18, read in full. The LORD's oath answers David's (vv. 11–12, cf. 2 Sam 7:12–13, 16), with its conditional clause (\"If thy children will keep my covenant\"). David's restlessness is answered by the LORD's rest (v. 14).",
+      "id": "clm-psalms-11-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Behold, how good and how pleasant it is for brethren to dwell together in unity! It is like the precious ointment upon the head, that ran down upon the beard, even Aaron's beard: that went down to the skirts of his garments; As the dew of Hermon, and as the dew that descended upon the mountains of Zion: for there the LORD commanded the blessing, even life for evermore.\"",
+      "evidence": "Stored KJV text, Psalms 133:1–3, read in full. Two images: the anointing oil running down from Aaron's head (Exod 30:25, 30; Lev 8:12) and the dew of high Hermon falling on Zion. The blessing commanded \"there\" is life for evermore.",
+      "id": "clm-psalms-11-021"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Behold, bless ye the LORD, all ye servants of the LORD, which by night stand in the house of the LORD. Lift up your hands in the sanctuary, and bless the LORD\"; \"The LORD that made heaven and earth bless thee out of Zion.\"",
+      "evidence": "Stored KJV text, Psalms 134:1–3, read in full. The collection ends inside the house, at night, with blessing given and received. \"that made heaven and earth\" closes the refrain opened at 121:2 and repeated at 124:8.",
+      "id": "clm-psalms-11-022"
+    },
+    {
+      "assessment": "probable",
+      "claim": "[C] The fifteen psalms each carry the heading \"A Song of degrees\" (KJV), \"a song of ascents\" — Hebrew *šîr hammaʿălôt*, \"song of the ascents\" (Ps 121 has the variant *šîr lammaʿălôt*, \"a song for the ascents\") — and form a distinct collection within Book V. The most widely held reading is that they were sung by pilgrims going up to Jerusalem for the feasts; other proposals link the title to the temple steps (Mishnah, Middot 2:5), to a step-like poetic style, or to the return from exile.",
+      "evidence": "Heading-based: the designation is not in the stored verse text. The pilgrim reading is the majority excerpt-level view (BiblicalTraining Library; NCB note); the alternatives are recorded, not settled. No date or single occasion is assigned to the collection. The Hebrew forms are reported from commentary excerpts, not verified against a Hebrew text.",
+      "id": "clm-psalms-11-023"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "In the verse text, no psalm in the collection names a king other than David (132), names a dated historical event, or names a foreign nation other than Mesech and Kedar (120:5).",
+      "evidence": "Recorded from the full-collection read (101 verses). The collection's historical claims rest on the pilgrimage, the house, and David's ark — not on any dated event.",
+      "id": "clm-psalms-11-024"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 2,
+      "id": "conn-psalms-11-001",
+      "note": "Targets Genesis 10:2 (\"The sons of Japheth; Gomer, and Magog, and Madai, and Javan, and Tubal, and Meshech, and Tiras\"), Ezekiel 38:2 (\"Son of man, set thy face against Gog, the land of Magog, the chief prince of Meshech and Tubal, and prophesy against him\"), Genesis 25:13 (\"And these are the names of the sons of Ishmael, by their names, according to their generations: the firstborn of Ishmael, Nebajoth; and Kedar, and Adbeel, and Mibsam\"), and Isaiah 21:16 (\"For thus hath the LORD said unto me, Within a year, according to the years of an hireling, and all the glory of Kedar shall fail\"). Meshech is the far north (Japheth's son; the northern prince of Ezekiel 38) and Kedar the Arabian south (Ishmael's son; the desert tribesmen of Isaiah 21). Limits: the psalm names them as a dwelling, not as enemies in a dated war; whether literal or emblematic is debated.",
+      "startChapter": 10,
+      "startVerse": 2,
+      "type": "background"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "probable",
+      "endChapter": 38,
+      "endVerse": 2,
+      "id": "conn-psalms-11-002",
+      "note": "Targets Genesis 10:2 (\"The sons of Japheth; Gomer, and Magog, and Madai, and Javan, and Tubal, and Meshech, and Tiras\"), Ezekiel 38:2 (\"Son of man, set thy face against Gog, the land of Magog, the chief prince of Meshech and Tubal, and prophesy against him\"), Genesis 25:13 (\"And these are the names of the sons of Ishmael, by their names, according to their generations: the firstborn of Ishmael, Nebajoth; and Kedar, and Adbeel, and Mibsam\"), and Isaiah 21:16 (\"For thus hath the LORD said unto me, Within a year, according to the years of an hireling, and all the glory of Kedar shall fail\"). Meshech is the far north (Japheth's son; the northern prince of Ezekiel 38) and Kedar the Arabian south (Ishmael's son; the desert tribesmen of Isaiah 21). Limits: the psalm names them as a dwelling, not as enemies in a dated war; whether literal or emblematic is debated.",
+      "startChapter": 38,
+      "startVerse": 2,
+      "type": "background"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 13,
+      "id": "conn-psalms-11-003",
+      "note": "Targets Genesis 10:2 (\"The sons of Japheth; Gomer, and Magog, and Madai, and Javan, and Tubal, and Meshech, and Tiras\"), Ezekiel 38:2 (\"Son of man, set thy face against Gog, the land of Magog, the chief prince of Meshech and Tubal, and prophesy against him\"), Genesis 25:13 (\"And these are the names of the sons of Ishmael, by their names, according to their generations: the firstborn of Ishmael, Nebajoth; and Kedar, and Adbeel, and Mibsam\"), and Isaiah 21:16 (\"For thus hath the LORD said unto me, Within a year, according to the years of an hireling, and all the glory of Kedar shall fail\"). Meshech is the far north (Japheth's son; the northern prince of Ezekiel 38) and Kedar the Arabian south (Ishmael's son; the desert tribesmen of Isaiah 21). Limits: the psalm names them as a dwelling, not as enemies in a dated war; whether literal or emblematic is debated.",
+      "startChapter": 25,
+      "startVerse": 13,
+      "type": "background"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 21,
+      "endVerse": 16,
+      "id": "conn-psalms-11-004",
+      "note": "Targets Genesis 10:2 (\"The sons of Japheth; Gomer, and Magog, and Madai, and Javan, and Tubal, and Meshech, and Tiras\"), Ezekiel 38:2 (\"Son of man, set thy face against Gog, the land of Magog, the chief prince of Meshech and Tubal, and prophesy against him\"), Genesis 25:13 (\"And these are the names of the sons of Ishmael, by their names, according to their generations: the firstborn of Ishmael, Nebajoth; and Kedar, and Adbeel, and Mibsam\"), and Isaiah 21:16 (\"For thus hath the LORD said unto me, Within a year, according to the years of an hireling, and all the glory of Kedar shall fail\"). Meshech is the far north (Japheth's son; the northern prince of Ezekiel 38) and Kedar the Arabian south (Ishmael's son; the desert tribesmen of Isaiah 21). Limits: the psalm names them as a dwelling, not as enemies in a dated war; whether literal or emblematic is debated.",
+      "startChapter": 21,
+      "startVerse": 16,
+      "type": "background"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 121,
+      "endVerse": 2,
+      "id": "conn-psalms-11-005",
+      "note": "Targets Psalms 121:2 (\"My help cometh from the LORD, which made heaven and earth\"), Psalms 124:8 (\"Our help is in the name of the LORD, who made heaven and earth\"), and Psalms 134:3 (\"The LORD that made heaven and earth bless thee out of Zion\"). The same refrain, in varied wording, opens (121:2), steadies (124:8), and closes (134:3) the collection — a deliberate refrain binding the fifteen psalms. Limits: within-collection repetition, not a cross-book connection; it shows the collection's design, not an external parallel.",
+      "startChapter": 121,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 124,
+      "endVerse": 8,
+      "id": "conn-psalms-11-006",
+      "note": "Targets Psalms 121:2 (\"My help cometh from the LORD, which made heaven and earth\"), Psalms 124:8 (\"Our help is in the name of the LORD, who made heaven and earth\"), and Psalms 134:3 (\"The LORD that made heaven and earth bless thee out of Zion\"). The same refrain, in varied wording, opens (121:2), steadies (124:8), and closes (134:3) the collection — a deliberate refrain binding the fifteen psalms. Limits: within-collection repetition, not a cross-book connection; it shows the collection's design, not an external parallel.",
+      "startChapter": 124,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 134,
+      "endVerse": 3,
+      "id": "conn-psalms-11-007",
+      "note": "Targets Psalms 121:2 (\"My help cometh from the LORD, which made heaven and earth\"), Psalms 124:8 (\"Our help is in the name of the LORD, who made heaven and earth\"), and Psalms 134:3 (\"The LORD that made heaven and earth bless thee out of Zion\"). The same refrain, in varied wording, opens (121:2), steadies (124:8), and closes (134:3) the collection — a deliberate refrain binding the fifteen psalms. Limits: within-collection repetition, not a cross-book connection; it shows the collection's design, not an external parallel.",
+      "startChapter": 134,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "confidence": "probable",
+      "endChapter": 18,
+      "endVerse": 27,
+      "id": "conn-psalms-11-008",
+      "note": "Targets 1 Kings 18:27 (\"And it came to pass at noon, that Elijah mocked them, and said, Cry aloud: for he is a god; either he is talking, or he is pursuing, or he is in a journey, or peradventure he sleepeth, and must be awaked\"). Contrast: Baal may sleep and must be awaked; the Keeper of Israel neither slumbers nor sleeps. Limits: a contrast, not a parallel — the two passages say opposite things about the gods they name.",
+      "startChapter": 18,
+      "startVerse": 27,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 16,
+      "endVerse": 16,
+      "id": "conn-psalms-11-009",
+      "note": "Targets Deuteronomy 16:16 (\"Three times in a year shall all thy males appear before the LORD thy God in the place which he shall choose; in the feast of unleavened bread, and in the feast of weeks, and in the feast of tabernacles: and they shall not appear before the LORD empty\") and Exodus 23:17 (\"Three times in the year all thy males shall appear before the LORD God\"). The going up is the pilgrimage the Law commands. Limits: the psalm names no feast; the Law's three feasts are the standing ground for the pilgrim reading, not the psalm's own words.",
+      "startChapter": 16,
+      "startVerse": 16,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 23,
+      "endVerse": 17,
+      "id": "conn-psalms-11-010",
+      "note": "Targets Deuteronomy 16:16 (\"Three times in a year shall all thy males appear before the LORD thy God in the place which he shall choose; in the feast of unleavened bread, and in the feast of weeks, and in the feast of tabernacles: and they shall not appear before the LORD empty\") and Exodus 23:17 (\"Three times in the year all thy males shall appear before the LORD God\"). The going up is the pilgrimage the Law commands. Limits: the psalm names no feast; the Law's three feasts are the standing ground for the pilgrim reading, not the psalm's own words.",
+      "startChapter": 23,
+      "startVerse": 17,
+      "type": "historical-setting"
+    },
+    {
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 13,
+      "id": "conn-psalms-11-011",
+      "note": "Targets 2 Samuel 7:13 (\"He shall build an house for my name, and I will stablish the throne of his kingdom for ever\") and 2 Samuel 7:16 (\"And thine house and thy kingdom shall be established for ever before thee: thy throne shall be established for ever\"). The thrones of the house of David rest on the LORD's promise to establish David's throne for ever. Limits: the psalm names no king and no reign; do not attach the thrones to a specific Davidic king.",
+      "startChapter": 7,
+      "startVerse": 13,
+      "type": "background"
+    },
+    {
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 16,
+      "id": "conn-psalms-11-012",
+      "note": "Targets 2 Samuel 7:13 (\"He shall build an house for my name, and I will stablish the throne of his kingdom for ever\") and 2 Samuel 7:16 (\"And thine house and thy kingdom shall be established for ever before thee: thy throne shall be established for ever\"). The thrones of the house of David rest on the LORD's promise to establish David's throne for ever. Limits: the psalm names no king and no reign; do not attach the thrones to a specific Davidic king.",
+      "startChapter": 7,
+      "startVerse": 16,
+      "type": "background"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 15,
+      "id": "conn-psalms-11-013",
+      "note": "Targets Psalms 25:15 (\"Mine eyes are ever toward the LORD; for he shall pluck my feet out of the net\"). Same posture: eyes ever toward the LORD, waiting. Limits: Psalms 25:15 gives the reason (he shall pluck the feet out of the net); Psalms 123:2 gives the image of the servant's eyes and waits \"until that he have mercy\".",
+      "startChapter": 25,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 5,
+      "id": "conn-psalms-11-014",
+      "note": "Targets Proverbs 6:5 (\"Deliver thyself as a roe from the hand of the hunter, and as a bird from the hand of the fowler\") and Psalms 91:3 (\"Surely he shall deliver thee from the snare of the fowler, and from the noisome pestilence\"). Same image: the bird escaping the fowler's snare. Limits: Proverbs 6:5 is advice to deliver oneself; Psalms 91:3 is a promise of deliverance; Psalms 124:7 is thanksgiving for an escape already given.",
+      "startChapter": 6,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 91,
+      "endVerse": 3,
+      "id": "conn-psalms-11-015",
+      "note": "Targets Proverbs 6:5 (\"Deliver thyself as a roe from the hand of the hunter, and as a bird from the hand of the fowler\") and Psalms 91:3 (\"Surely he shall deliver thee from the snare of the fowler, and from the noisome pestilence\"). Same image: the bird escaping the fowler's snare. Limits: Proverbs 6:5 is advice to deliver oneself; Psalms 91:3 is a promise of deliverance; Psalms 124:7 is thanksgiving for an escape already given.",
+      "startChapter": 91,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 46,
+      "endVerse": 5,
+      "id": "conn-psalms-11-016",
+      "note": "Targets Psalms 46:5 (\"God is in the midst of her; she shall not be moved: God shall help her, and that right early\") and Hebrews 12:28 (\"Wherefore we receiving a kingdom which cannot be moved, let us have grace, whereby we may serve God acceptably with reverence and godly fear\"). Same immovability: the city and God's people cannot be moved because God is in the midst. Limits: Psalms 46:5 speaks of the city itself; Hebrews 12:28 of a kingdom received; Psalms 125:1 of those who trust.",
+      "startChapter": 46,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Hebrews",
+      "bookId": "hebrews",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 28,
+      "id": "conn-psalms-11-017",
+      "note": "Targets Psalms 46:5 (\"God is in the midst of her; she shall not be moved: God shall help her, and that right early\") and Hebrews 12:28 (\"Wherefore we receiving a kingdom which cannot be moved, let us have grace, whereby we may serve God acceptably with reverence and godly fear\"). Same immovability: the city and God's people cannot be moved because God is in the midst. Limits: Psalms 46:5 speaks of the city itself; Hebrews 12:28 of a kingdom received; Psalms 125:1 of those who trust.",
+      "startChapter": 12,
+      "startVerse": 28,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 85,
+      "endVerse": 1,
+      "id": "conn-psalms-11-018",
+      "note": "Targets Psalms 85:1 (\"Lord, thou hast been favourable unto thy land: thou hast brought back the captivity of Jacob\"), Jeremiah 29:10 (\"For thus saith the LORD, That after seventy years be accomplished at Babylon I will visit you, and perform my good word toward you, in causing you to return to this place\"), and Ezra 1:1 (\"Now in the first year of Cyrus king of Persia, that the word of the LORD by the mouth of Jeremiah might be fulfilled, the LORD stirred up the spirit of Cyrus king of Persia, that he made a proclamation throughout all his kingdom, and put it also in writing, saying\"). Same turning: the captivity brought back. Limits: Psalms 85:1 shares the phrase \"brought back the captivity\"; Jeremiah 29:10 names Babylon and seventy years; Ezra 1:1 names Cyrus and the proclamation. Psalms 126 names none of these; the return-from-Babylon reading is the majority commentary view, not the psalm's own date.",
+      "startChapter": 85,
+      "startVerse": 1,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "debated",
+      "endChapter": 29,
+      "endVerse": 10,
+      "id": "conn-psalms-11-019",
+      "note": "Targets Psalms 85:1 (\"Lord, thou hast been favourable unto thy land: thou hast brought back the captivity of Jacob\"), Jeremiah 29:10 (\"For thus saith the LORD, That after seventy years be accomplished at Babylon I will visit you, and perform my good word toward you, in causing you to return to this place\"), and Ezra 1:1 (\"Now in the first year of Cyrus king of Persia, that the word of the LORD by the mouth of Jeremiah might be fulfilled, the LORD stirred up the spirit of Cyrus king of Persia, that he made a proclamation throughout all his kingdom, and put it also in writing, saying\"). Same turning: the captivity brought back. Limits: Psalms 85:1 shares the phrase \"brought back the captivity\"; Jeremiah 29:10 names Babylon and seventy years; Ezra 1:1 names Cyrus and the proclamation. Psalms 126 names none of these; the return-from-Babylon reading is the majority commentary view, not the psalm's own date.",
+      "startChapter": 29,
+      "startVerse": 10,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 1,
+      "id": "conn-psalms-11-020",
+      "note": "Targets Psalms 85:1 (\"Lord, thou hast been favourable unto thy land: thou hast brought back the captivity of Jacob\"), Jeremiah 29:10 (\"For thus saith the LORD, That after seventy years be accomplished at Babylon I will visit you, and perform my good word toward you, in causing you to return to this place\"), and Ezra 1:1 (\"Now in the first year of Cyrus king of Persia, that the word of the LORD by the mouth of Jeremiah might be fulfilled, the LORD stirred up the spirit of Cyrus king of Persia, that he made a proclamation throughout all his kingdom, and put it also in writing, saying\"). Same turning: the captivity brought back. Limits: Psalms 85:1 shares the phrase \"brought back the captivity\"; Jeremiah 29:10 names Babylon and seventy years; Ezra 1:1 names Cyrus and the proclamation. Psalms 126 names none of these; the return-from-Babylon reading is the majority commentary view, not the psalm's own date.",
+      "startChapter": 1,
+      "startVerse": 1,
+      "type": "historical-setting"
+    },
+    {
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 11,
+      "id": "conn-psalms-11-021",
+      "note": "Targets 2 Samuel 7:11 (\"And as since the time that I commanded judges to be over my people Israel, and have caused thee to rest from all thine enemies. Also the LORD telleth thee that he will make thee an house\"). Same reversal: the LORD builds the house, not man. Limits: in 2 Samuel 7 the house is David's dynasty, promised by the LORD; in Psalms 127 the house is the household, built only if the LORD builds. The verb is shared; the house differs.",
+      "startChapter": 7,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 113,
+      "endVerse": 9,
+      "id": "conn-psalms-11-022",
+      "note": "Targets Psalms 113:9 (\"He maketh the barren woman to keep house, and to be a joyful mother of children. Praise ye the LORD\"). Children as the LORD's gift and reward. Limits: Psalms 113:9 speaks of the barren woman made a joyful mother; Psalms 127:3 speaks of children as heritage and reward generally.",
+      "startChapter": 113,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 50,
+      "endVerse": 6,
+      "id": "conn-psalms-11-023",
+      "note": "Targets Isaiah 50:6 (\"I gave my back to the smiters, and my cheeks to them that plucked off the hair: I hid not my face from shame and spitting\"). Same image: the back given to the smiters and plowers. Limits: Isaiah 50:6 is the Servant's voluntary giving of his back; Psalms 129:3 is Israel's affliction from youth, inflicted by unnamed plowers.",
+      "startChapter": 50,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 143,
+      "endVerse": 2,
+      "id": "conn-psalms-11-024",
+      "note": "Targets Psalms 143:2 (\"And enter not into judgment with thy servant: for in thy sight shall no man living be justified\") and Romans 3:20 (\"Therefore by the deeds of the law there shall no flesh be justified in his sight: for by the law is the knowledge of sin\"). Same question, same answer: no one stands if iniquities are marked. Limits: Psalms 143:2 is the closest parallel; Romans 3:20 grounds it in the law's knowledge of sin.",
+      "startChapter": 143,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Romans",
+      "bookId": "romans",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 20,
+      "id": "conn-psalms-11-025",
+      "note": "Targets Psalms 143:2 (\"And enter not into judgment with thy servant: for in thy sight shall no man living be justified\") and Romans 3:20 (\"Therefore by the deeds of the law there shall no flesh be justified in his sight: for by the law is the knowledge of sin\"). Same question, same answer: no one stands if iniquities are marked. Limits: Psalms 143:2 is the closest parallel; Romans 3:20 grounds it in the law's knowledge of sin.",
+      "startChapter": 3,
+      "startVerse": 20,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 9,
+      "id": "conn-psalms-11-026",
+      "note": "Targets Daniel 9:9 (\"To the Lord our God belong mercies and forgivenesses, though we have rebelled against him\") and 1 John 1:9 (\"If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness\"). Forgiveness belongs to God and is the ground of fear and confession. Limits: Daniel 9:9 confesses rebellion; 1 John 1:9 conditions forgiveness on confession; Psalms 130:4 states forgiveness as the reason God is feared.",
+      "startChapter": 9,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "1 John",
+      "bookId": "1-john",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 9,
+      "id": "conn-psalms-11-027",
+      "note": "Targets Daniel 9:9 (\"To the Lord our God belong mercies and forgivenesses, though we have rebelled against him\") and 1 John 1:9 (\"If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness\"). Forgiveness belongs to God and is the ground of fear and confession. Limits: Daniel 9:9 confesses rebellion; 1 John 1:9 conditions forgiveness on confession; Psalms 130:4 states forgiveness as the reason God is feared.",
+      "startChapter": 1,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 33,
+      "endVerse": 20,
+      "id": "conn-psalms-11-028",
+      "note": "Targets Psalms 33:20 (\"Our soul waiteth for the LORD: he is our help and our shield\") and Isaiah 40:31 (\"But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint\"). Same waiting on the LORD, in the soul, with hope. Limits: Psalms 33:20 names the LORD as help and shield; Isaiah 40:31 promises renewed strength; Psalms 130:5–6 measures the waiting against the watchmen for the morning.",
+      "startChapter": 33,
+      "startVerse": 20,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 40,
+      "endVerse": 31,
+      "id": "conn-psalms-11-029",
+      "note": "Targets Psalms 33:20 (\"Our soul waiteth for the LORD: he is our help and our shield\") and Isaiah 40:31 (\"But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint\"). Same waiting on the LORD, in the soul, with hope. Limits: Psalms 33:20 names the LORD as help and shield; Isaiah 40:31 promises renewed strength; Psalms 130:5–6 measures the waiting against the watchmen for the morning.",
+      "startChapter": 40,
+      "startVerse": 31,
+      "type": "thematic"
+    },
+    {
+      "book": "Numbers",
+      "bookId": "numbers",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 35,
+      "id": "conn-psalms-11-030",
+      "note": "Targets Numbers 10:35 (\"And it came to pass, when the ark set forward, that Moses said, Rise up, LORD, and let thine enemies be scattered; and let them that hate thee flee before thee\") and 2 Chronicles 6:41–42 (\"Now therefore arise, O LORD God, into thy resting place, thou, and the ark of thy strength: let thy priests, O LORD God, be clothed with salvation, and let thy saints rejoice in goodness. O LORD God, turn not away the face of thine anointed: remember the mercies of David thy servant\"). Close parallel: 2 Chronicles 6:41–42 repeats much of the wording of Psalms 132:8–10 (\"arise… into thy resting place, thou, and the ark of thy strength… priests… clothed with salvation… saints rejoice… turn not away the face of thine anointed\"). Limits: the Chronicler puts the words in Solomon's dedication prayer; the psalm puts them in the pilgrims' mouth. Direction of dependence is not asserted.",
+      "startChapter": 10,
+      "startVerse": 35,
+      "type": "direct-account"
+    },
+    {
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 42,
+      "id": "conn-psalms-11-031",
+      "note": "Targets Numbers 10:35 (\"And it came to pass, when the ark set forward, that Moses said, Rise up, LORD, and let thine enemies be scattered; and let them that hate thee flee before thee\") and 2 Chronicles 6:41–42 (\"Now therefore arise, O LORD God, into thy resting place, thou, and the ark of thy strength: let thy priests, O LORD God, be clothed with salvation, and let thy saints rejoice in goodness. O LORD God, turn not away the face of thine anointed: remember the mercies of David thy servant\"). Close parallel: 2 Chronicles 6:41–42 repeats much of the wording of Psalms 132:8–10 (\"arise… into thy resting place, thou, and the ark of thy strength… priests… clothed with salvation… saints rejoice… turn not away the face of thine anointed\"). Limits: the Chronicler puts the words in Solomon's dedication prayer; the psalm puts them in the pilgrims' mouth. Direction of dependence is not asserted.",
+      "startChapter": 6,
+      "startVerse": 41,
+      "type": "direct-account"
+    },
+    {
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 13,
+      "id": "conn-psalms-11-032",
+      "note": "Targets 2 Samuel 7:12 (\"And when thy days be fulfilled, and thou shalt sleep with thy fathers, I will set up thy seed after thee, which shall proceed out of thy bowels, and I will establish his kingdom\"), 2 Samuel 7:13 (\"He shall build an house for my name, and I will stablish the throne of his kingdom for ever\"), Psalms 89:3 (\"I have made a covenant with my chosen, I have sworn unto David my servant\"), and Psalms 89:4 (\"Thy seed will I establish for ever, and build up thy throne to all generations. Selah\"). The same oath: the LORD swears to David, his seed on the throne for ever; the covenant-keeping condition is stated in Psalm 132:12 (\"If thy children will keep my covenant and my testimony that I shall teach them, their children shall also sit upon thy throne for evermore\"), not in the cited targets. Limits: 2 Samuel 7 is the narrative promise; Psalms 89:3–4 is the same oath in psalm form; Psalms 132 states it as the LORD's answer to David's vow.",
+      "startChapter": 7,
+      "startVerse": 12,
+      "type": "background"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 89,
+      "endVerse": 4,
+      "id": "conn-psalms-11-033",
+      "note": "Targets 2 Samuel 7:12 (\"And when thy days be fulfilled, and thou shalt sleep with thy fathers, I will set up thy seed after thee, which shall proceed out of thy bowels, and I will establish his kingdom\"), 2 Samuel 7:13 (\"He shall build an house for my name, and I will stablish the throne of his kingdom for ever\"), Psalms 89:3 (\"I have made a covenant with my chosen, I have sworn unto David my servant\"), and Psalms 89:4 (\"Thy seed will I establish for ever, and build up thy throne to all generations. Selah\"). The same oath: the LORD swears to David, his seed on the throne for ever; the covenant-keeping condition is stated in Psalm 132:12 (\"If thy children will keep my covenant and my testimony that I shall teach them, their children shall also sit upon thy throne for evermore\"), not in the cited targets. Limits: 2 Samuel 7 is the narrative promise; Psalms 89:3–4 is the same oath in psalm form; Psalms 132 states it as the LORD's answer to David's vow.",
+      "startChapter": 89,
+      "startVerse": 3,
+      "type": "background"
+    },
+    {
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "confidence": "probable",
+      "endChapter": 11,
+      "endVerse": 36,
+      "id": "conn-psalms-11-034",
+      "note": "Targets 1 Kings 11:36 (\"And unto his son will I give one tribe, that David my servant may have a light alway before me in Jerusalem, the city which I have chosen me to put my name there\") and Luke 1:69 (\"And hath raised up an horn of salvation for us in the house of his servant David\"). Same two images: the horn of David and the lamp or light of David in Jerusalem. Limits: 1 Kings 11:36 ties the lamp to the one tribe left to David's son; Luke 1:69 is Zechariah's song of the horn of salvation raised up in David's house.",
+      "startChapter": 11,
+      "startVerse": 36,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 69,
+      "id": "conn-psalms-11-035",
+      "note": "Targets 1 Kings 11:36 (\"And unto his son will I give one tribe, that David my servant may have a light alway before me in Jerusalem, the city which I have chosen me to put my name there\") and Luke 1:69 (\"And hath raised up an horn of salvation for us in the house of his servant David\"). Same two images: the horn of David and the lamp or light of David in Jerusalem. Limits: 1 Kings 11:36 ties the lamp to the one tribe left to David's son; Luke 1:69 is Zechariah's song of the horn of salvation raised up in David's house.",
+      "startChapter": 1,
+      "startVerse": 69,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 30,
+      "endVerse": 25,
+      "id": "conn-psalms-11-036",
+      "note": "Targets Exodus 30:25 (\"And thou shalt make it an oil of holy ointment, an ointment compound after the art of the apothecary: it shall be an holy anointing oil\"), Exodus 30:30 (\"And thou shalt anoint Aaron and his sons, and consecrate them, that they may minister unto me in the priest's office\"), and Leviticus 8:12 (\"And he poured of the anointing oil upon Aaron's head, and anointed him, to sanctify him\"). The anointing oil poured on Aaron's head. Limits: the Law's anointing consecrates Aaron to the priest's office; Psalms 133 uses the running-down oil as the image of brethren dwelling in unity.",
+      "startChapter": 30,
+      "startVerse": 25,
+      "type": "background"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 30,
+      "endVerse": 30,
+      "id": "conn-psalms-11-037",
+      "note": "Targets Exodus 30:25 (\"And thou shalt make it an oil of holy ointment, an ointment compound after the art of the apothecary: it shall be an holy anointing oil\"), Exodus 30:30 (\"And thou shalt anoint Aaron and his sons, and consecrate them, that they may minister unto me in the priest's office\"), and Leviticus 8:12 (\"And he poured of the anointing oil upon Aaron's head, and anointed him, to sanctify him\"). The anointing oil poured on Aaron's head. Limits: the Law's anointing consecrates Aaron to the priest's office; Psalms 133 uses the running-down oil as the image of brethren dwelling in unity.",
+      "startChapter": 30,
+      "startVerse": 30,
+      "type": "background"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 12,
+      "id": "conn-psalms-11-038",
+      "note": "Targets Exodus 30:25 (\"And thou shalt make it an oil of holy ointment, an ointment compound after the art of the apothecary: it shall be an holy anointing oil\"), Exodus 30:30 (\"And thou shalt anoint Aaron and his sons, and consecrate them, that they may minister unto me in the priest's office\"), and Leviticus 8:12 (\"And he poured of the anointing oil upon Aaron's head, and anointed him, to sanctify him\"). The anointing oil poured on Aaron's head. Limits: the Law's anointing consecrates Aaron to the priest's office; Psalms 133 uses the running-down oil as the image of brethren dwelling in unity.",
+      "startChapter": 8,
+      "startVerse": 12,
+      "type": "background"
+    },
+    {
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 33,
+      "id": "conn-psalms-11-039",
+      "note": "Targets 1 Chronicles 9:33 (\"And these are the singers, chief of the fathers of the Levites, who remaining in the chambers were free: for they were employed in that work day and night\"). The servants who stand in the house by night are the singers employed day and night. Limits: 1 Chronicles 9:33 names Levitical singers in chambers; Psalms 134 addresses all the LORD's servants who stand by night.",
+      "startChapter": 9,
+      "startVerse": 33,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Psalms 120–134",
+    "note": "No psalm in the collection dates itself, and the collection itself gives no date; no invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "psalms",
+  "fullRange": {
+    "book": "Psalms",
+    "bookId": "psalms",
+    "endChapter": 134,
+    "endVerse": 3,
+    "startChapter": 120,
+    "startVerse": 1
+  },
+  "id": "category-psalms-songs-of-ascents",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Psalms",
+    "bookId": "psalms",
+    "endChapter": 122,
+    "endVerse": 9,
+    "startChapter": 121,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-15",
+    "notes": "P11 (narrativeOrder 189) built from dossier 11_songs-of-ascents.md post-F5-16. 24 claims (17 established / 3 probable / 3 debated / 1 unknown), 39 connection objects from 20 §11 rows, coverage Psalms 120:1–134:3 (101 verses). Sources[] 9, in §12 order (S11-03 split into NCB notes + BibleFacts headings; S11-04 split into BiblicalTraining Songs of Ascents + Song of Degrees). Excluded: stored-text PNN-S11-01/PNN-S11-02 (keys stripped). S11-03 cited per site: NCB Psalm 120:5 note only at the Mesech/Kedar site (licensed notes paraphrase-only; NCB passage text and Psalms 121–134 notes excluded), and BibleFacts 'Psalm Titles' only at the Psalm 127 heading site (KJV heading wordings Ps 120/Ps 127 verified in that table; venue differs from §12's Bible Gateway attribution, and no Bible Gateway KJV heading read is claimed). S11-04 both BiblicalTraining entries cited at each title-explanation site for the fifteen degrees psalms and the pilgrim/temple-steps/step-like-style/return-from-exile explanations; Hezekiah explanation and authorship/date/arrangement material are not P11 scope. The pilgrim reading's 'most widely held' is carried by BiblicalTraining jointly with Baptist.org's 'widely held' (S11-09 title-meaning section only; devotional/application sections excluded), and PCL-11-023 remains probable. S11-05 Cambridge Psalm 126 and S11-06 Henry Psalm 126 jointly carry the Babylonian-exile reading; 'majority reading' is the dossier's joint framing, not a Cambridge head-count, Henry's 'most likely' hedge is not upgraded, and PCL-11-011 remains debated. S11-07 Pulpit Psalm 132 cited for no historical-books account of David's vow and the v. 6 ark/Kirjathjearim reading, with Ephratah as the district containing Bethlehem (not simply Bethlehem); S11-08 USCCB Psalm 132:6 note jointly at the second site, licensed notes paraphrase-only. Non-appendix Hebrew-heading forms, Book V placement, Mishnah Middot 2:5, heading-count and journey-shape material, and any NCB support for the pilgrim reading were not cleared by the appendix reads and are not carried as registry-sourced claims. The Maker-of-heaven-and-earth refrain wording is preserved exactly in its varied forms (121:2 'which made', 124:8 'who made', 134:3 'that made'), not harmonised. Mesech/Kedar literal-or-emblematic, the hills of Ps 121:1, and Ps 126 captivity remain debated [D]. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-ncb-notes-psalms",
+    "source-biblefacts-psalm-titles",
+    "source-biblicaltraining-songs-of-ascents",
+    "source-biblicaltraining-song-of-degrees",
+    "source-cambridge-bible-psalms",
+    "source-henry-commentary-psalm-126",
+    "source-pulpit-commentary-psalm-132",
+    "source-usccb-psalm-132",
+    "source-baptist-org-psalms-of-ascent"
+  ],
+  "status": "in-review",
+  "title": "Songs of Ascents",
+  "topics": []
+}

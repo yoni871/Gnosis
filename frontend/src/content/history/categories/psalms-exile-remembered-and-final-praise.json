@@ -1,0 +1,825 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "\"Praise ye the LORD. Praise ye the name of the LORD; praise him, O ye servants of the LORD. Ye that stand in the house of the LORD, in the courts of the house of our God\"; \"Praise the LORD; for the LORD is good: sing praises unto his name; for it is pleasant. For the LORD hath chosen Jacob unto himself, and Israel for his peculiar treasure\"; \"For I know that the LORD is great, and that our Lord is above all gods. Whatsoever the LORD pleased, that did he in heaven, and in earth, in the seas, and all deep places\"; \"He causeth the vapours to ascend from the ends of the earth; he maketh lightnings for the rain; he bringeth the wind out of his treasuries.\"",
+      "evidence": "Stored KJV text, Psalms 135:1–7, read in full. The opening picks up Ps 134's servants and carries them into praise. The theology is sovereignty: whatsoever the LORD pleased, that did he.",
+      "id": "clm-psalms-12-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD \"smote the firstborn of Egypt, both of man and beast\" and \"sent tokens and wonders into the midst of thee, O Egypt, upon Pharaoh, and upon all his servants\"; he \"smote great nations, and slew mighty kings; Sihon king of the Amorites, and Og king of Bashan, and all the kingdoms of Canaan: And gave their land for an heritage, an heritage unto Israel his people\"; \"Thy name, O LORD, endureth for ever; and thy memorial, O LORD, throughout all generations. For the LORD will judge his people, and he will repent himself concerning his servants.\"",
+      "evidence": "Stored KJV text, Psalms 135:8–14, read in full. The history in compressed form: exodus, then conquest, then the enduring name. Sihon and Og are the only foreign kings named in the whole scope.",
+      "id": "clm-psalms-12-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The idols of the heathen are silver and gold, the work of men's hands. They have mouths, but they speak not; eyes have they, but they see not; They have ears, but they hear not; neither is there any breath in their mouths. They that make them are like unto them: so is every one that trusteth in them\"; \"Bless the LORD, O house of Israel: bless the LORD, O house of Aaron: Bless the LORD, O house of Levi: ye that fear the LORD, bless the LORD. Blessed be the LORD out of Zion, which dwelleth at Jerusalem. Praise ye the LORD.\"",
+      "evidence": "Stored KJV text, Psalms 135:15–21, read in full. The idol passage is nearly verbatim Psalm 115:4–8; it is shared material, not independent attestation.",
+      "id": "clm-psalms-12-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "The psalm is a litany of thanksgiving in 26 verses, every verse ending \"for his mercy endureth for ever\": thanks to the LORD, the God of gods, the Lord of lords, who alone does great wonders, by wisdom made the heavens, stretched out the earth above the waters, made the great lights (sun to rule by day, moon and stars by night); who smote Egypt in their firstborn, brought out Israel with a strong hand and stretched out arm, divided the Red sea, made Israel pass through, overthrew Pharaoh and his host; who led his people through the wilderness, smote great kings and slew famous kings — Sihon and Og — and gave their land for a heritage unto Israel; who remembered us in our low estate, redeemed us from our enemies, and gives food to all flesh; \"O give thanks unto the God of heaven: for his mercy endureth for ever.\"",
+      "evidence": "Stored KJV text, Psalms 136:1–26, read in full. The refrain is the claim: every act, from creation to the gift of food, is the same enduring mercy. The history is the same as Ps 135's, retold as thanksgiving.",
+      "id": "clm-psalms-12-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"By the rivers of Babylon, there we sat down, yea, we wept, when we remembered Zion. We hanged our harps upon the willows in the midst thereof\"; \"For there they that carried us away captive required of us a song; and they that wasted us required of us mirth, saying, Sing us one of the songs of Zion\"; \"How shall we sing the LORD's song in a strange land?\"",
+      "evidence": "Stored KJV text, Psalms 137:1–4, read in full. The only psalm in the scope that names a foreign captor. The captors demand song and mirth; the exiles answer with a question, not a song.",
+      "id": "clm-psalms-12-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"If I forget thee, O Jerusalem, let my right hand forget her cunning. If I do not remember thee, let my tongue cleave to the roof of my mouth; if I prefer not Jerusalem above my chief joy.\"",
+      "evidence": "Stored KJV text, Psalms 137:5–6, read in full. A self-curse of loyalty: the hand and the tongue are pledged to remember Jerusalem above the chief joy. The speaker is singular (\"I\") where vv. 1–3 are plural (\"we\").",
+      "id": "clm-psalms-12-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Remember, O LORD, the children of Edom in the day of Jerusalem; who said, Rase it, rase it, even to the foundation thereof\"; \"O daughter of Babylon, who art to be destroyed; happy shall he be, that rewardeth thee as thou hast served us. Happy shall he be, that taketh and dasheth thy little ones against the stones.\"",
+      "evidence": "Stored KJV text, Psalms 137:7–9, read in full. A blessing pronounced on the agent of retribution, in lex talionis form (\"as thou hast served us\"). It is a wish for judgment entrusted to God, not a command to the singer; the imprecation is reported as written, neither softened nor presented as the book's doctrine.",
+      "id": "clm-psalms-12-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The date and occasion of the psalm are debated: the Cambridge Bible places it soon after the return from Babylon (~537 BCE), reading vv. 1–3 as remembered past; others place it in the exile itself (597–538 BCE), reading the past tenses as the ongoing state of exile. Authorship is unattributed in the stored text; the Septuagint heading names Jeremiah in some manuscripts (excerpt-level).",
+      "evidence": "Stored KJV text, Psalms 137:1–9, read in full. No date is given by the psalm. Record the proposals and do not settle them; David cannot be the author, having lived about four centuries before the exile (excerpt-level).",
+      "id": "clm-psalms-12-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"I will praise thee with my whole heart: before the gods will I sing praise unto thee\"; \"I will worship toward thy holy temple, and praise thy name for thy lovingkindness and for thy truth: for thou hast magnified thy word above all thy name\"; \"In the day when I cried thou answeredst me, and strengthenedst me with strength in my soul\"; \"All the kings of the earth shall praise thee, O LORD, when they hear the words of thy mouth. Yea, they shall sing in the ways of the LORD: for great is the glory of the LORD\"; \"Though the LORD be high, yet hath he respect unto the lowly: but the proud he knoweth afar off\"; \"Though I walk in the midst of trouble, thou wilt revive me: thou shalt stretch forth thine hand against the wrath of mine enemies, and thy right hand shall save me. The LORD will perfect that which concerneth me: thy mercy, O LORD, endureth for ever: forsake not the works of thine own hands.\"",
+      "evidence": "Stored KJV text, Psalms 138:1–8, read in full. Praise \"before the gods\" (v. 1) is public, not hidden. The paradox of height and lowliness (v. 6) is the psalm's theology. \"magnified thy word above all thy name\" (v. 2) is the psalmist's claim, not a general doctrine about word and name.",
+      "id": "clm-psalms-12-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"O LORD, thou hast searched me, and known me. Thou knowest my downsitting and mine uprising, thou understandest my thought afar off. Thou compassest my path and my lying down, and art acquainted with all my ways. For there is not a word in my tongue, but, lo, O LORD, thou knowest it altogether. Thou hast beset me behind and before, and laid thine hand upon me. Such knowledge is too wonderful for me; it is high, I cannot attain unto it.\"",
+      "evidence": "Stored KJV text, Psalms 139:1–6, read in full. Total knowledge: sitting, rising, thought, path, lying down, every word before it is spoken. The response is wonder, not fear — \"too wonderful for me\"",
+      "id": "clm-psalms-12-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Whither shall I go from thy spirit? or whither shall I flee from thy presence? If I ascend up into heaven, thou art there: if I make my bed in hell, behold, thou art there. If I take the wings of the morning, and dwell in the uttermost parts of the sea; Even there shall thy hand lead me, and thy right hand shall hold me. If I say, Surely the darkness shall cover me; even the night shall be light about me. Yea, the darkness hideth not from thee; but the night shineth as the day: the darkness and the light are both alike to thee.\"",
+      "evidence": "Stored KJV text, Psalms 139:7–12, read in full. Total presence: heaven, hell, the uttermost sea, the darkness — all alike to the LORD. The flight is imagined and answered in the same breath; there is no escape, and no need of one.",
+      "id": "clm-psalms-12-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"For thou hast possessed my reins: thou hast covered me in my mother's womb. I will praise thee; for I am fearfully and wonderfully made: marvellous are thy works; and that my soul knoweth right well. My substance was not hid from thee, when I was made in secret, and curiously wrought in the lowest parts of the earth. Thine eyes did see my substance, yet being unperfect; and in thy book all my members were written, which in continuance were fashioned, when as yet there was none of them. How precious also are thy thoughts unto me, O God! how great is the sum of them! If I should count them, they are more in number than the sand: when I awake, I am still with thee.\"",
+      "evidence": "Stored KJV text, Psalms 139:13–18, read in full. Formation in the womb, known before any member existed. \"in thy book all my members were written\" (v. 16) is the psalmist's image of being known before being made.",
+      "id": "clm-psalms-12-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Surely thou wilt slay the wicked, O God: depart from me therefore, ye bloody men. For they speak against thee wickedly, and thine enemies take thy name in vain. Do not I hate them, O LORD, that hate thee? and am not I grieved with those that rise up against thee? I hate them with perfect hatred: I count them mine enemies\"; \"Search me, O God, and know my heart: try me, and know my thoughts: And see if there be any wicked way in me, and lead me in the way everlasting.\"",
+      "evidence": "Stored KJV text, Psalms 139:19–24, read in full. The \"perfect hatred\" (v. 22) is the psalmist's own assertion about God's enemies; the psalm immediately turns it into self-examination (vv. 23–24). Do not present the hatred as a general doctrine.",
+      "id": "clm-psalms-12-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Deliver me, O LORD, from the evil man: preserve me from the violent man; Which imagine mischiefs in their heart; continually are they gathered together for war. They have sharpened their tongues like a serpent; adders' poison is under their lips\"; the proud have hid a snare, cords, a net by the wayside, and gins for him; \"I said unto the LORD, Thou art my God: hear the voice of my supplications, O LORD. O GOD the Lord, the strength of my salvation, thou hast covered my head in the day of battle\"; \"Grant not, O LORD, the desires of the wicked: further not his wicked device; lest they exalt themselves\"; \"let the mischief of their own lips cover them… Let burning coals fall upon them: let them be cast into the fire; into deep pits, that they rise not up again. Let not an evil speaker be established in the earth: evil shall hunt the violent man to overthrow him\"; \"I know that the LORD will maintain the cause of the afflicted, and the right of the poor. Surely the righteous shall give thanks unto thy name: the upright shall dwell in thy presence.\"",
+      "evidence": "Stored KJV text, Psalms 140:1–13, read in full. The enemy's weapons are speech and snares; the psalmist's answer is confession (vv. 6–7) and imprecation (vv. 9–11), closed by the anchor claim of v. 12.",
+      "id": "clm-psalms-12-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Lord, I cry unto thee: make haste unto me; give ear unto my voice, when I cry unto thee. Let my prayer be set forth before thee as incense; and the lifting up of my hands as the evening sacrifice\"; \"Set a watch, O LORD, before my mouth; keep the door of my lips. Incline not my heart to any evil thing, to practise wicked works with men that work iniquity: and let me not eat of their dainties\"; \"Let the righteous smite me; it shall be a kindness: and let him reprove me; it shall be an excellent oil, which shall not break my head\"; \"When their judges are overthrown in stony places, they shall hear my words; for they are sweet. Our bones are scattered at the grave's mouth, as when one cutteth and cleaveth wood upon the earth\"; \"But mine eyes are unto thee, O GOD the Lord: in thee is my trust; leave not my soul destitute. Keep me from the snares which they have laid for me, and the gins of the workers of iniquity. Let the wicked fall into their own nets, whilst that I withal escape.\"",
+      "evidence": "Stored KJV text, Psalms 141:1–10, read in full. The guarded mouth (vv. 3–4) is the psalm's centre. Verses 6–7 are the psalm's darkest and least explained lines; do not explain them beyond what the text gives.",
+      "id": "clm-psalms-12-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"I cried unto the LORD with my voice; with my voice unto the LORD did I make my supplication. I poured out my complaint before him; I shewed before him my trouble\"; \"When my spirit was overwhelmed within me, then thou knewest my path. In the way wherein I walked have they privily laid a snare for me. I looked on my right hand, and beheld, but there was no man that would know me: refuge failed me; no man cared for my soul\"; \"I cried unto thee, O LORD: I said, Thou art my refuge and my portion in the land of the living. Attend unto my cry; for I am brought very low: deliver me from my persecutors; for they are stronger than I. Bring my soul out of prison, that I may praise thy name: the righteous shall compass me about; for thou shalt deal bountifully with me.\"",
+      "evidence": "Stored KJV text, Psalms 142:1–7, read in full. The psalmist is alone — \"no man cared for my soul\" (v. 4) — and the LORD is refuge and portion (v. 5). No place is named in the stored text; the cave heading is excerpt-level only.",
+      "id": "clm-psalms-12-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Hear my prayer, O LORD, give ear to my supplications: in thy faithfulness answer me, and in thy righteousness. And enter not into judgment with thy servant: for in thy sight shall no man living be justified\"; \"For the enemy hath persecuted my soul; he hath smitten my life down to the ground; he hath made me to dwell in darkness, as those that have been long dead. Therefore is my spirit overwhelmed within me; my heart within me is desolate\"; \"I remember the days of old; I meditate on all thy works; I muse on the work of thy hands. I stretch forth my hands unto thee: my soul thirsteth after thee, as a thirsty land\"; \"Hear me speedily, O LORD: my spirit faileth: hide not thy face from me, lest I be like unto them that go down into the pit. Cause me to hear thy lovingkindness in the morning; for in thee do I trust: cause me to know the way wherein I should walk; for I lift up my soul unto thee\"; \"Deliver me, O LORD, from mine enemies: I flee unto thee to hide me. Teach me to do thy will; for thou art my God: thy spirit is good; lead me into the land of uprightness. Quicken me, O LORD, for thy name's sake: for thy righteousness' sake bring my soul out of trouble. And of thy mercy cut off mine enemies, and destroy all them that afflict my soul: for I am thy servant.\"",
+      "evidence": "Stored KJV text, Psalms 143:1–12, read in full. \"no man living be justified\" (v. 2) is the psalm's own plea against judgment, not a systematic doctrine — though it is the ground of the prayer. The petitions are for morning mercy, direction, and deliverance.",
+      "id": "clm-psalms-12-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Blessed be the LORD my strength, which teacheth my hands to war, and my fingers to fight: My goodness, and my fortress; my high tower, and my deliverer; my shield, and he in whom I trust; who subdueth my people under me\"; \"LORD, what is man, that thou takest knowledge of him! or the son of man, that thou makest account of him! Man is like to vanity: his days are as a shadow that passeth away\"; \"Bow thy heavens, O LORD, and come down: touch the mountains, and they shall smoke. Cast forth lightning, and scatter them: shoot out thine arrows, and destroy them. Send thine hand from above; rid me, and deliver me out of great waters, from the hand of strange children; Whose mouth speaketh vanity, and their right hand is a right hand of falsehood\"; \"I will sing a new song unto thee, O God: upon a psaltery and an instrument of ten strings will I sing praises unto thee. It is he that giveth salvation unto kings: who delivereth David his servant from the hurtful sword\"; \"That our sons may be as plants grown up in their youth; that our daughters may be as corner stones, polished after the similitude of a palace: That our garners may be full, affording all manner of store: that our sheep may bring forth thousands and ten thousands in our streets: That our oxen may be strong to labour; that there be no breaking in, nor going out; that there be no complaining in our streets. Happy is that people, that is in such a case: yea, happy is that people, whose God is the LORD.\"",
+      "evidence": "Stored KJV text, Psalms 144:1–15, read in full. The warrior's psalm ends in full garners and quiet streets (vv. 12–15). The \"strange children\" (vv. 7, 11) are foreigners whose mouth speaks vanity; no nation is named. \"David his servant\" (v. 10) is the only named king of Israel or Judah in P12.",
+      "id": "clm-psalms-12-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"I will extol thee, my God, O king; and I will bless thy name for ever and ever. Every day will I bless thee; and I will praise thy name for ever and ever\"; \"Great is the LORD, and greatly to be praised; and his greatness is unsearchable. One generation shall praise thy works to another, and shall declare thy mighty acts\"; \"I will speak of the glorious honour of thy majesty, and of thy wondrous works… They shall abundantly utter the memory of thy great goodness, and shall sing of thy righteousness.\"",
+      "evidence": "Stored KJV text, Psalms 145:1–7, read in full. The praise is generational: one generation declares to another. The King is praised daily and for ever.",
+      "id": "clm-psalms-12-019"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The LORD is gracious, and full of compassion; slow to anger, and of great mercy. The LORD is good to all: and his tender mercies are over all his works\"; \"All thy works shall praise thee, O LORD; and thy saints shall bless thee. They shall speak of the glory of thy kingdom, and talk of thy power; To make known to the sons of men his mighty acts, and the glorious majesty of his kingdom\"; \"Thy kingdom is an everlasting kingdom, and thy dominion endureth throughout all generations.\"",
+      "evidence": "Stored KJV text, Psalms 145:8–13, read in full. The divine character (v. 8) is echoing Exodus 34:6. The kingdom is everlasting and its dominion endures throughout all generations (v. 13).",
+      "id": "clm-psalms-12-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The LORD upholdeth all that fall, and raiseth up all those that be bowed down. The eyes of all wait upon thee; and thou givest them their meat in due season. Thou openest thine hand, and satisfiest the desire of every living thing\"; \"The LORD is righteous in all his ways, and holy in all his works. The LORD is nigh unto all them that call upon him, to all that call upon him in truth. He will fulfil the desire of them that fear him: he also will hear their cry, and will save them. The LORD preserveth all them that love him: but all the wicked will he destroy. My mouth shall speak the praise of the LORD: and let all flesh bless his holy name for ever and ever.\"",
+      "evidence": "Stored KJV text, Psalms 145:14–21, read in full. Providence for all living things (vv. 15–16) and nearness to all who call in truth (v. 18). The psalm ends with \"all flesh\" blessing his holy name — the widest praise in the psalm.",
+      "id": "clm-psalms-12-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Psalm 145 is an acrostic (one verse per Hebrew letter), but the stored KJV text has 21 verses and the Masoretic text lacks a nun verse between the mem verse (v. 13) and the samekh verse (v. 14). Ancient witnesses — one medieval Hebrew manuscript, the Qumran scroll 11QPs, the Septuagint, and the Syriac — supply a nun verse, and scholars are divided on its originality.",
+      "evidence": "Stored KJV text, Psalms 145:1–21, read in full (21 verses). The stored text (21 verses) is the authority; the nun line must not be added as a verse. The dispute is recorded from the NET Bible note (excerpt-level). The acrostic form itself is excerpt-level — the stored extract carries no Hebrew letters.",
+      "id": "clm-psalms-12-022"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Praise ye the LORD. Praise the LORD, O my soul. While I live will I praise the LORD: I will sing praises unto my God while I have any being\"; \"Put not your trust in princes, nor in the son of man, in whom there is no help. His breath goeth forth, he returneth to his earth; in that very day his thoughts perish\"; \"Happy is he that hath the God of Jacob for his help, whose hope is in the LORD his God: Which made heaven, and earth, the sea, and all that therein is: which keepeth truth for ever: Which executeth judgment for the oppressed: which giveth food to the hungry. The LORD looseth the prisoners: The LORD openeth the eyes of the blind: the LORD raiseth them that are bowed down: the LORD loveth the righteous: The LORD preserveth the strangers; he relieveth the fatherless and widow: but the way of the wicked he turneth upside down\"; \"The LORD shall reign for ever, even thy God, O Zion, unto all generations. Praise ye the LORD.\"",
+      "evidence": "Stored KJV text, Psalms 146:1–10, read in full. Against the perishing prince stands the God of Jacob, Maker of heaven and earth, keeper of truth for ever. The works listed (vv. 7–9) are the LORD's own acts for the oppressed, hungry, imprisoned, blind, bowed down, stranger, fatherless, and widow.",
+      "id": "clm-psalms-12-023"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Praise ye the LORD: for it is good to sing praises unto our God; for it is pleasant; and praise is comely\"; \"The LORD doth build up Jerusalem: he gathereth together the outcasts of Israel. He healeth the broken in heart, and bindeth up their wounds. He telleth the number of the stars; he calleth them all by their names. Great is our Lord, and of great power: his understanding is infinite. The LORD lifteth up the meek: he casteth the wicked down to the ground\"; \"Sing unto the LORD with thanksgiving; sing praise upon the harp unto our God: Who covereth the heaven with clouds, who prepareth rain for the earth, who maketh grass to grow upon the mountains. He giveth to the beast his food, and to the young ravens which cry\"; \"He delighteth not in the strength of the horse: he taketh not pleasure in the legs of a man. The LORD taketh pleasure in them that fear him, in those that hope in his mercy\"; \"Praise the LORD, O Jerusalem; praise thy God, O Zion. For he hath strengthened the bars of thy gates; he hath blessed thy children within thee. He maketh peace in thy borders, and filleth thee with the finest of the wheat\"; \"He sendeth forth his commandment upon earth: his word runneth very swiftly. He giveth snow like wool: he scattereth the hoarfrost like ashes. He casteth forth his ice like morsels: who can stand before his cold? He sendeth out his word, and melteth them: he causeth his wind to blow, and the waters flow\"; \"He sheweth his word unto Jacob, his statutes and his judgments unto Israel. He hath not dealt so with any nation: and as for his judgments, they have not known them. Praise ye the LORD.\"",
+      "evidence": "Stored KJV text, Psalms 147:1–20, read in full. The psalm holds together the Builder of Jerusalem and the Counter of stars (vv. 2–4), and the word that runs swiftly over the earth (vv. 15–18) with the word shown to Jacob alone (vv. 19–20). \"Word\" here is the LORD's spoken commandment, not the Johannine Logos.",
+      "id": "clm-psalms-12-024"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Praise ye the LORD. Praise ye the LORD from the heavens: praise him in the heights. Praise ye him, all his angels: praise ye him, all his hosts. Praise ye him, sun and moon: praise him, all ye stars of light. Praise him, ye heavens of heavens, and ye waters that be above the heavens. Let them praise the name of the LORD: for he commanded, and they were created. He hath also stablished them for ever and ever: he hath made a decree which shall not pass\"; \"Praise the LORD from the earth, ye dragons, and all deeps: Fire, and hail; snow, and vapours; stormy wind fulfilling his word: Mountains, and all hills; fruitful trees, and all cedars: Beasts, and all cattle; creeping things, and flying fowl: Kings of the earth, and all people; princes, and all judges of the earth: Both young men, and maidens; old men, and children: Let them praise the name of the LORD: for his name alone is excellent; his glory is above the earth and heaven\"; \"He also exalteth the horn of his people, the praise of all his saints; even of the children of Israel, a people near unto him. Praise ye the LORD.\"",
+      "evidence": "Stored KJV text, Psalms 148:1–14, read in full. The call descends from heaven (vv. 1–6) to earth (vv. 7–13) and closes on Israel, \"a people near unto him\" (v. 14). The ground of praise is creation by command (v. 5).",
+      "id": "clm-psalms-12-025"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Praise ye the LORD. Sing unto the LORD a new song, and his praise in the congregation of saints. Let Israel rejoice in him that made him: let the children of Zion be joyful in their King. Let them praise his name in the dance: let them sing praises unto him with the timbrel and harp. For the LORD taketh pleasure in his people: he will beautify the meek with salvation. Let the saints be joyful in glory: let them sing aloud upon their beds\"; \"Let the high praises of God be in their mouth, and a two-edged sword in their hand; To execute vengeance upon the heathen, and punishments upon the people; To bind their kings with chains, and their nobles with fetters of iron; To execute upon them the judgment written: this honour have all his saints. Praise ye the LORD.\"",
+      "evidence": "Stored KJV text, Psalms 149:1–9, read in full. The high praises and the two-edged sword are in the same hands; the vengeance is \"the judgment written\", not the saints' invention. Report the psalm as it stands; do not present it as a standing command.",
+      "id": "clm-psalms-12-026"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Praise ye the LORD. Praise God in his sanctuary: praise him in the firmament of his power. Praise him for his mighty acts: praise him according to his excellent greatness. Praise him with the sound of the trumpet: praise him with the psaltery and harp. Praise him with the timbrel and dance: praise him with stringed instruments and organs. Praise him upon the loud cymbals: praise him upon the high sounding cymbals. Let every thing that hath breath praise the LORD. Praise ye the LORD.\"",
+      "evidence": "Stored KJV text, Psalms 150:1–6, read in full. Praise frames the psalm; the instruments are the fullest list in the Psalter; the last word belongs to everything that breathes.",
+      "id": "clm-psalms-12-027"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The five closing psalms each open and close with \"Praise ye the LORD\", and Psalm 150 closes Book V and the whole Psalter, as the doxology of the book (cf. the book-closing doxologies at 41:13, 72:18–19, 89:52, 106:48).",
+      "evidence": "Stored KJV text, Psalms 146:1–150:6, read in full. The Hallelujah framing is visible in the stored text itself (each of Pss 146–150 opens and closes with \"Praise ye the LORD\"; Ps 150:1–6 is the final doxology). The \"Book V\" framing is the Psalter's received structure, stated in the proposal.",
+      "id": "clm-psalms-12-028"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "No psalm in the category dates itself or names a king of Israel or Judah by name other than David (144:10, \"David his servant\"); the only named foreign kings are Sihon and Og (135:11; 136:19–20), both from the conquest narrative, and the only named captor is Babylon (137:1).",
+      "evidence": "Recorded from full-category read (225 verses). The category's historical claims rest on the exodus, the conquest, David, and the exile — and on nothing later that the text itself dates.",
+      "id": "clm-psalms-12-029"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 115,
+      "endVerse": 8,
+      "id": "conn-psalms-12-001",
+      "note": "Targets Psalms 115:4–8 (\"Their idols are silver and gold, the work of men's hands. They have mouths, but they speak not: eyes have they, but they see not: They have ears, but they hear not: noses have they, but they smell not: They have hands, but they handle not: feet have they, but they walk not: neither speak they through their throat. They that make them are like unto them; so is every one that trusteth in them\"). Near-verbatim shared passage: the closing line is shared in wording; Psalms 115 adds noses, hands, feet, and throat. Limits: shared material, not independent attestation. Direction of dependence is not asserted.",
+      "startChapter": 115,
+      "startVerse": 4,
+      "type": "direct-account"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 29,
+      "id": "conn-psalms-12-002",
+      "note": "Targets Exodus 12:29 (\"And it came to pass, that at midnight the LORD smote all the firstborn in the land of Egypt, from the firstborn of Pharaoh that sat on his throne unto the firstborn of the captive that was in the dungeon; and all the firstborn of cattle\") and Numbers 21:24 (\"And Israel smote him with the edge of the sword, and possessed his land from Arnon unto Jabbok, even unto the children of Ammon: for the border of the children of Ammon was strong\"). The psalm's compressed history rests on the exodus and conquest narratives. Limits: Numbers 21:24 is Sihon's defeat; Og's is in Numbers 21:33–35 (not quoted here). The psalm compresses both kings into two verses.",
+      "startChapter": 12,
+      "startVerse": 29,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Numbers",
+      "bookId": "numbers",
+      "confidence": "probable",
+      "endChapter": 21,
+      "endVerse": 24,
+      "id": "conn-psalms-12-003",
+      "note": "Targets Exodus 12:29 (\"And it came to pass, that at midnight the LORD smote all the firstborn in the land of Egypt, from the firstborn of Pharaoh that sat on his throne unto the firstborn of the captive that was in the dungeon; and all the firstborn of cattle\") and Numbers 21:24 (\"And Israel smote him with the edge of the sword, and possessed his land from Arnon unto Jabbok, even unto the children of Ammon: for the border of the children of Ammon was strong\"). The psalm's compressed history rests on the exodus and conquest narratives. Limits: Numbers 21:24 is Sihon's defeat; Og's is in Numbers 21:33–35 (not quoted here). The psalm compresses both kings into two verses.",
+      "startChapter": 21,
+      "startVerse": 24,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 14,
+      "endVerse": 22,
+      "id": "conn-psalms-12-004",
+      "note": "Targets Exodus 14:21 (\"And Moses stretched out his hand over the sea; and the LORD caused the sea to go back by a strong east wind all that night, and made the sea dry land, and the waters were divided\"), Exodus 14:22 (\"And the children of Israel went into the midst of the sea upon the dry ground: and the waters were a wall unto them on their right hand, and on their left\"), and Exodus 14:27 (\"And Moses stretched forth his hand over the sea, and the sea returned to his strength when the morning appeared; and the Egyptians fled against it; and the LORD overthrew the Egyptians in the midst of the sea\"). The Red Sea crossing as narrated: divided waters, Israel passing on dry ground, Pharaoh overthrown. Limits: the psalm attributes the acts to the LORD alone; Exodus names Moses stretching out his hand as the instrument.",
+      "startChapter": 14,
+      "startVerse": 21,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 14,
+      "endVerse": 27,
+      "id": "conn-psalms-12-005",
+      "note": "Targets Exodus 14:21 (\"And Moses stretched out his hand over the sea; and the LORD caused the sea to go back by a strong east wind all that night, and made the sea dry land, and the waters were divided\"), Exodus 14:22 (\"And the children of Israel went into the midst of the sea upon the dry ground: and the waters were a wall unto them on their right hand, and on their left\"), and Exodus 14:27 (\"And Moses stretched forth his hand over the sea, and the sea returned to his strength when the morning appeared; and the Egyptians fled against it; and the LORD overthrew the Egyptians in the midst of the sea\"). The Red Sea crossing as narrated: divided waters, Israel passing on dry ground, Pharaoh overthrown. Limits: the psalm attributes the acts to the LORD alone; Exodus names Moses stretching out his hand as the instrument.",
+      "startChapter": 14,
+      "startVerse": 27,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 8,
+      "id": "conn-psalms-12-006",
+      "note": "Targets Deuteronomy 7:8 (\"But because the LORD loved you, and because he would keep the oath which he had sworn unto your fathers, hath the LORD brought you out with a mighty hand, and redeemed you out of the house of bondmen, from the hand of Pharaoh king of Egypt\"). Redemption from the house of bondmen because the LORD loved Israel and kept his oath. Limits: Deuteronomy 7:8 names Pharaoh and the oath to the fathers; Psalms 136:23–24 states the remembrance and redemption without naming the enemy.",
+      "startChapter": 7,
+      "startVerse": 8,
+      "type": "background"
+    },
+    {
+      "book": "Obadiah",
+      "bookId": "obadiah",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 12,
+      "id": "conn-psalms-12-007",
+      "note": "Targets Obadiah 1:11 (\"In the day that thou stoodest on the other side, in the day that the strangers carried away captive his forces, and foreigners entered into his gates, and cast lots upon Jerusalem, even thou wast as one of them\") and Obadiah 1:12 (\"But thou shouldest not have looked on the day of thy brother in the day that he became a stranger; neither shouldest thou have rejoiced over the children of Judah in the day of their destruction; neither shouldest thou have spoken proudly in the day of distress\"). Same charge: Edom stood aside and rejoiced in the day of Jerusalem's destruction. Limits: Obadiah charges Edom with looking on, rejoicing, and speaking proudly; Psalms 137:7 charges Edom with the cry \"Rase it, rase it\".",
+      "startChapter": 1,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 13,
+      "endVerse": 16,
+      "id": "conn-psalms-12-008",
+      "note": "Targets Isaiah 13:16 (\"Their children also shall be dashed to pieces before their eyes; their houses shall be spoiled, and their wives ravished\"), Jeremiah 51:24 (\"And I will render unto Babylon and to all the inhabitants of Chaldea all their evil that they have done in Zion in your sight, saith the LORD\"), and Revelation 18:6 (\"Reward her even as she rewarded you, and double unto her double according to her works: in the cup which she hath filled fill to her double\"). Same lex talionis: Babylon repaid as she served, her children dashed. Limits: Isaiah 13:16 is the oracle against Babylon; Jeremiah 51:24 is the LORD's rendering; Revelation 18:6 is the fall of Babylon the Great. The psalm's blessing on the agent of retribution is a wish, not a command.",
+      "startChapter": 13,
+      "startVerse": 16,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 51,
+      "endVerse": 24,
+      "id": "conn-psalms-12-009",
+      "note": "Targets Isaiah 13:16 (\"Their children also shall be dashed to pieces before their eyes; their houses shall be spoiled, and their wives ravished\"), Jeremiah 51:24 (\"And I will render unto Babylon and to all the inhabitants of Chaldea all their evil that they have done in Zion in your sight, saith the LORD\"), and Revelation 18:6 (\"Reward her even as she rewarded you, and double unto her double according to her works: in the cup which she hath filled fill to her double\"). Same lex talionis: Babylon repaid as she served, her children dashed. Limits: Isaiah 13:16 is the oracle against Babylon; Jeremiah 51:24 is the LORD's rendering; Revelation 18:6 is the fall of Babylon the Great. The psalm's blessing on the agent of retribution is a wish, not a command.",
+      "startChapter": 51,
+      "startVerse": 24,
+      "type": "thematic"
+    },
+    {
+      "book": "Revelation",
+      "bookId": "revelation",
+      "confidence": "probable",
+      "endChapter": 18,
+      "endVerse": 6,
+      "id": "conn-psalms-12-010",
+      "note": "Targets Isaiah 13:16 (\"Their children also shall be dashed to pieces before their eyes; their houses shall be spoiled, and their wives ravished\"), Jeremiah 51:24 (\"And I will render unto Babylon and to all the inhabitants of Chaldea all their evil that they have done in Zion in your sight, saith the LORD\"), and Revelation 18:6 (\"Reward her even as she rewarded you, and double unto her double according to her works: in the cup which she hath filled fill to her double\"). Same lex talionis: Babylon repaid as she served, her children dashed. Limits: Isaiah 13:16 is the oracle against Babylon; Jeremiah 51:24 is the LORD's rendering; Revelation 18:6 is the fall of Babylon the Great. The psalm's blessing on the agent of retribution is a wish, not a command.",
+      "startChapter": 18,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 55,
+      "endVerse": 11,
+      "id": "conn-psalms-12-011",
+      "note": "Targets Isaiah 55:11 (\"So shall my word be that goeth forth out of my mouth: it shall not return unto me void, but it shall accomplish that which I please, and it shall prosper in the thing whereto I sent it\"). The word going forth and accomplishing its purpose. Limits: Isaiah 55:11 speaks of the word's efficacy, not of its magnification above the name; Psalms 138:2's \"above all thy name\" has no direct parallel and must not be generalised.",
+      "startChapter": 55,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 17,
+      "endVerse": 10,
+      "id": "conn-psalms-12-012",
+      "note": "Targets Jeremiah 17:10 (\"I the LORD search the heart, I try the reins, even to give every man according to his ways, and according to the fruit of his doings\") and 1 Chronicles 28:9 (\"And thou, Solomon my son, know thou the God of thy father, and serve him with a perfect heart and with a willing mind: for the LORD searcheth all hearts, and understandeth all the imaginations of the thoughts: if thou seek him, he will be found of thee; but if thou forsake him, he will cast thee off for ever\"). The LORD searches the heart and knows the thoughts. Limits: Jeremiah 17:10 adds the giving according to ways and fruit; 1 Chronicles 28:9 is David's charge to Solomon; Psalms 139 states the searching as wonder, not as judgment.",
+      "startChapter": 17,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "confidence": "probable",
+      "endChapter": 28,
+      "endVerse": 9,
+      "id": "conn-psalms-12-013",
+      "note": "Targets Jeremiah 17:10 (\"I the LORD search the heart, I try the reins, even to give every man according to his ways, and according to the fruit of his doings\") and 1 Chronicles 28:9 (\"And thou, Solomon my son, know thou the God of thy father, and serve him with a perfect heart and with a willing mind: for the LORD searcheth all hearts, and understandeth all the imaginations of the thoughts: if thou seek him, he will be found of thee; but if thou forsake him, he will cast thee off for ever\"). The LORD searches the heart and knows the thoughts. Limits: Jeremiah 17:10 adds the giving according to ways and fruit; 1 Chronicles 28:9 is David's charge to Solomon; Psalms 139 states the searching as wonder, not as judgment.",
+      "startChapter": 28,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 23,
+      "endVerse": 24,
+      "id": "conn-psalms-12-014",
+      "note": "Targets Jeremiah 23:24 (\"Can any hide himself in secret places that I shall not see him? saith the LORD. Do not I fill heaven and earth? saith the LORD\") and Amos 9:2 (\"Though they dig into hell, thence shall mine hand take them; though they climb up to heaven, thence will I bring them down\"). No hiding from the LORD, in heaven or hell. Limits: Jeremiah 23:24 is about false prophets hiding; Amos 9:2 is judgment on Israel — \"thence shall mine hand take them\"; Psalms 139 turns the same omnipresence into \"there shall thy hand lead me\". Same presence, opposite posture.",
+      "startChapter": 23,
+      "startVerse": 24,
+      "type": "thematic"
+    },
+    {
+      "book": "Amos",
+      "bookId": "amos",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 2,
+      "id": "conn-psalms-12-015",
+      "note": "Targets Jeremiah 23:24 (\"Can any hide himself in secret places that I shall not see him? saith the LORD. Do not I fill heaven and earth? saith the LORD\") and Amos 9:2 (\"Though they dig into hell, thence shall mine hand take them; though they climb up to heaven, thence will I bring them down\"). No hiding from the LORD, in heaven or hell. Limits: Jeremiah 23:24 is about false prophets hiding; Amos 9:2 is judgment on Israel — \"thence shall mine hand take them\"; Psalms 139 turns the same omnipresence into \"there shall thy hand lead me\". Same presence, opposite posture.",
+      "startChapter": 9,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 5,
+      "id": "conn-psalms-12-016",
+      "note": "Targets Jeremiah 1:5 (\"Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, and I ordained thee a prophet unto the nations\") and Job 10:11 (\"Thou hast clothed me with skin and flesh, and hast fenced me with bones and sinews\"). Known and formed before birth. Limits: Jeremiah 1:5 is the prophet's call, with sanctification and ordination; Job 10:11 is Job's address to God about his making; Psalms 139 is praise for being fearfully made.",
+      "startChapter": 1,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 11,
+      "id": "conn-psalms-12-017",
+      "note": "Targets Jeremiah 1:5 (\"Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, and I ordained thee a prophet unto the nations\") and Job 10:11 (\"Thou hast clothed me with skin and flesh, and hast fenced me with bones and sinews\"). Known and formed before birth. Limits: Jeremiah 1:5 is the prophet's call, with sanctification and ordination; Job 10:11 is Job's address to God about his making; Psalms 139 is praise for being fearfully made.",
+      "startChapter": 10,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 26,
+      "endVerse": 5,
+      "id": "conn-psalms-12-018",
+      "note": "Targets Psalms 26:5 (\"I have hated the congregation of evil doers; and will not sit with the wicked\"). Same hatred of the congregation of evildoers. Limits: Psalms 26:5 hates the congregation and will not sit with the wicked; Psalms 139:22 counts God's haters as the psalmist's own enemies. Both are the psalmist's assertions, not a doctrine of hating persons.",
+      "startChapter": 26,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 58,
+      "endVerse": 4,
+      "id": "conn-psalms-12-019",
+      "note": "Targets Psalms 58:4 (\"Their poison is like the poison of a serpent: they are like the deaf adder that stoppeth her ear\") and Romans 3:13 (\"Their throat is an open sepulchre; with their tongues they have used deceit; the poison of asps is under their lips\"). Same image: the serpent's tongue and the poison under the lips. Limits: Romans 3:13 is Paul's catena of human sin; Psalms 58:4 and Psalms 140:3 are psalmists' charges against the wicked.",
+      "startChapter": 58,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Romans",
+      "bookId": "romans",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 13,
+      "id": "conn-psalms-12-020",
+      "note": "Targets Psalms 58:4 (\"Their poison is like the poison of a serpent: they are like the deaf adder that stoppeth her ear\") and Romans 3:13 (\"Their throat is an open sepulchre; with their tongues they have used deceit; the poison of asps is under their lips\"). Same image: the serpent's tongue and the poison under the lips. Limits: Romans 3:13 is Paul's catena of human sin; Psalms 58:4 and Psalms 140:3 are psalmists' charges against the wicked.",
+      "startChapter": 3,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 82,
+      "endVerse": 3,
+      "id": "conn-psalms-12-021",
+      "note": "Targets Psalms 82:3 (\"Defend the poor and fatherless: do justice to the afflicted and needy\"). The LORD's cause for the afflicted and poor. Limits: Psalms 82:3 is a command to the judges to defend the poor; Psalms 140:12 is the psalmist's confidence that the LORD will maintain their cause.",
+      "startChapter": 82,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 30,
+      "endVerse": 7,
+      "id": "conn-psalms-12-022",
+      "note": "Targets Exodus 30:7 (\"And Aaron shall burn thereon sweet incense every morning: when he dresseth the lamps, he shall burn incense upon it\") and Revelation 8:4 (\"And the smoke of the incense, which came with the prayers of the saints, ascended up before God out of the angel's hand\"). Prayer as incense ascending before God. Limits: Exodus 30:7 is the morning incense of the tabernacle service; Revelation 8:4 is the incense with the prayers of the saints in heaven; Psalms 141:2 is the psalmist's evening prayer offered as incense.",
+      "startChapter": 30,
+      "startVerse": 7,
+      "type": "background"
+    },
+    {
+      "book": "Revelation",
+      "bookId": "revelation",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 4,
+      "id": "conn-psalms-12-023",
+      "note": "Targets Exodus 30:7 (\"And Aaron shall burn thereon sweet incense every morning: when he dresseth the lamps, he shall burn incense upon it\") and Revelation 8:4 (\"And the smoke of the incense, which came with the prayers of the saints, ascended up before God out of the angel's hand\"). Prayer as incense ascending before God. Limits: Exodus 30:7 is the morning incense of the tabernacle service; Revelation 8:4 is the incense with the prayers of the saints in heaven; Psalms 141:2 is the psalmist's evening prayer offered as incense.",
+      "startChapter": 8,
+      "startVerse": 4,
+      "type": "background"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 69,
+      "endVerse": 20,
+      "id": "conn-psalms-12-024",
+      "note": "Targets Psalms 69:20 (\"Reproach hath broken my heart; and I am full of heaviness: and I looked for some to take pity, but there was none; and for comforters, but I found none\"). Same desolation: looking for pity and comfort and finding none. Limits: Psalms 69:20 speaks of reproach breaking the heart; Psalms 142:4 speaks of no man knowing or caring for the soul.",
+      "startChapter": 69,
+      "startVerse": 20,
+      "type": "thematic"
+    },
+    {
+      "book": "Romans",
+      "bookId": "romans",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 20,
+      "id": "conn-psalms-12-025",
+      "note": "Targets Romans 3:20 (\"Therefore by the deeds of the law there shall no flesh be justified in his sight: for by the law is the knowledge of sin\") and Job 9:2 (\"I know it is so of a truth: but how should man be just with God?\"). No flesh justified in God's sight. Limits: Romans 3:20 grounds it in the law's knowledge of sin; Job 9:2 asks how man should be just with God; Psalms 143:2 pleads it as the reason not to enter into judgment.",
+      "startChapter": 3,
+      "startVerse": 20,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 2,
+      "id": "conn-psalms-12-026",
+      "note": "Targets Romans 3:20 (\"Therefore by the deeds of the law there shall no flesh be justified in his sight: for by the law is the knowledge of sin\") and Job 9:2 (\"I know it is so of a truth: but how should man be just with God?\"). No flesh justified in God's sight. Limits: Romans 3:20 grounds it in the law's knowledge of sin; Job 9:2 asks how man should be just with God; Psalms 143:2 pleads it as the reason not to enter into judgment.",
+      "startChapter": 9,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 90,
+      "endVerse": 14,
+      "id": "conn-psalms-12-027",
+      "note": "Targets Psalms 90:14 (\"O satisfy us early with thy mercy; that we may rejoice and be glad all our days\"), Lamentations 3:22 (\"It is of the LORD's mercies that we are not consumed, because his compassions fail not\"), and Lamentations 3:23 (\"They are new every morning: great is thy faithfulness\"). Morning mercy, new every morning. Limits: Lamentations 3:22–23 states the mercies are new every morning as the ground of not being consumed; Psalms 90:14 asks to be satisfied early with mercy; Psalms 143:8 asks to hear lovingkindness in the morning.",
+      "startChapter": 90,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "Lamentations",
+      "bookId": "lamentations",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 23,
+      "id": "conn-psalms-12-028",
+      "note": "Targets Psalms 90:14 (\"O satisfy us early with thy mercy; that we may rejoice and be glad all our days\"), Lamentations 3:22 (\"It is of the LORD's mercies that we are not consumed, because his compassions fail not\"), and Lamentations 3:23 (\"They are new every morning: great is thy faithfulness\"). Morning mercy, new every morning. Limits: Lamentations 3:22–23 states the mercies are new every morning as the ground of not being consumed; Psalms 90:14 asks to be satisfied early with mercy; Psalms 143:8 asks to hear lovingkindness in the morning.",
+      "startChapter": 3,
+      "startVerse": 22,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 4,
+      "id": "conn-psalms-12-029",
+      "note": "Targets Psalms 8:4 (\"What is man, that thou art mindful of him? and the son of man, that thou visitest him?\") and Job 7:17 (\"What is man, that thou shouldest magnify him? and that thou shouldest set thine heart upon him?\"). Same question, *What is man?* Limits: Psalms 8:4 answers with man's crowning (\"thou hast made him a little lower than the angels\"); Job 7:17 protests the magnifying; Psalms 144:3–4 answers with vanity and a passing shadow. Three different answers to the same question.",
+      "startChapter": 8,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 17,
+      "id": "conn-psalms-12-030",
+      "note": "Targets Psalms 8:4 (\"What is man, that thou art mindful of him? and the son of man, that thou visitest him?\") and Job 7:17 (\"What is man, that thou shouldest magnify him? and that thou shouldest set thine heart upon him?\"). Same question, *What is man?* Limits: Psalms 8:4 answers with man's crowning (\"thou hast made him a little lower than the angels\"); Job 7:17 protests the magnifying; Psalms 144:3–4 answers with vanity and a passing shadow. Three different answers to the same question.",
+      "startChapter": 7,
+      "startVerse": 17,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 18,
+      "endVerse": 9,
+      "id": "conn-psalms-12-031",
+      "note": "Targets Psalms 18:9 (\"He bowed the heavens also, and came down: and darkness was under his feet\") and Isaiah 64:1 (\"Oh that thou wouldest rend the heavens, that thou wouldest come down, that the mountains might flow down at thy presence\"). The heavens bowed and the LORD coming down, the mountains smoking and flowing. Limits: Psalms 18:9 narrates the coming down as past deliverance; Isaiah 64:1 pleads for it; Psalms 144:5–6 petitions it against the strange children.",
+      "startChapter": 18,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 64,
+      "endVerse": 1,
+      "id": "conn-psalms-12-032",
+      "note": "Targets Psalms 18:9 (\"He bowed the heavens also, and came down: and darkness was under his feet\") and Isaiah 64:1 (\"Oh that thou wouldest rend the heavens, that thou wouldest come down, that the mountains might flow down at thy presence\"). The heavens bowed and the LORD coming down, the mountains smoking and flowing. Limits: Psalms 18:9 narrates the coming down as past deliverance; Isaiah 64:1 pleads for it; Psalms 144:5–6 petitions it against the strange children.",
+      "startChapter": 64,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 34,
+      "endVerse": 6,
+      "id": "conn-psalms-12-033",
+      "note": "Targets Exodus 34:6 (\"And the LORD passed by before him, and proclaimed, The LORD, The LORD God, merciful and gracious, longsuffering, and abundant in goodness and truth\"). The divine character in the LORD's own proclamation. Limits: Exodus 34:6 is the LORD proclaiming his name to Moses on Sinai; Psalms 145:8 is the psalmist's praise of the King. Same formula, different speakers and wording.",
+      "startChapter": 34,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 3,
+      "id": "conn-psalms-12-034",
+      "note": "Targets Daniel 4:3 (\"How great are his signs! and how mighty are his wonders! his kingdom is an everlasting kingdom, and his dominion is from generation to generation\"). Same confession, nearly verbatim: an everlasting kingdom, dominion from generation to generation. Limits: Daniel 4:3 is Nebuchadnezzar's confession after his humbling; Psalms 145:13 is the psalmist's praise of the King.",
+      "startChapter": 4,
+      "startVerse": 3,
+      "type": "direct-account"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 104,
+      "endVerse": 28,
+      "id": "conn-psalms-12-035",
+      "note": "Targets Psalms 104:27 (\"These wait all upon thee; that thou mayest give them their meat in due season\") and Psalms 104:28 (\"That thou givest them they gather: thou openest thine hand, they are filled with good\"). Same providence: all wait, meat in due season, the opened hand. Limits: Psalms 104:27–28 speaks of the creatures of the sea and earth gathering what is given; Psalms 145:15–16 speaks of every living thing's desire satisfied.",
+      "startChapter": 104,
+      "startVerse": 27,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 118,
+      "endVerse": 9,
+      "id": "conn-psalms-12-036",
+      "note": "Targets Psalms 118:8 (\"It is better to trust in the LORD than to put confidence in man\") and Psalms 118:9 (\"It is better to trust in the LORD than to put confidence in princes\"). Same warning: trust in the LORD, not in man or princes. Limits: Psalms 118:8–9 states the better trust; Psalms 146:3–4 gives the reason — the prince's breath goes forth and his thoughts perish.",
+      "startChapter": 118,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 61,
+      "endVerse": 1,
+      "id": "conn-psalms-12-037",
+      "note": "Targets Isaiah 61:1 (\"The Spirit of the Lord GOD is upon me; because the LORD hath anointed me to preach good tidings unto the meek; he hath sent me to bind up the brokenhearted, to proclaim liberty to the captives, and the opening of the prison to them that are bound\") and Deuteronomy 10:18 (\"He doth execute the judgment of the fatherless and widow, and loveth the stranger, in giving him food and raiment\"). The same works of the LORD for the oppressed, captive, fatherless, widow, and stranger. Limits: Isaiah 61:1 is the anointed one's commission; Deuteronomy 10:18 is the LORD's own character; Psalms 146:7–9 is praise of what the LORD does.",
+      "startChapter": 61,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 18,
+      "id": "conn-psalms-12-038",
+      "note": "Targets Isaiah 61:1 (\"The Spirit of the Lord GOD is upon me; because the LORD hath anointed me to preach good tidings unto the meek; he hath sent me to bind up the brokenhearted, to proclaim liberty to the captives, and the opening of the prison to them that are bound\") and Deuteronomy 10:18 (\"He doth execute the judgment of the fatherless and widow, and loveth the stranger, in giving him food and raiment\"). The same works of the LORD for the oppressed, captive, fatherless, widow, and stranger. Limits: Isaiah 61:1 is the anointed one's commission; Deuteronomy 10:18 is the LORD's own character; Psalms 146:7–9 is praise of what the LORD does.",
+      "startChapter": 10,
+      "startVerse": 18,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 40,
+      "endVerse": 26,
+      "id": "conn-psalms-12-039",
+      "note": "Targets Isaiah 40:26 (\"Lift up your eyes on high, and behold who hath created these things, that bringeth out their host by number: he calleth them all by names by the greatness of his might, for that he is strong in power; not one faileth\"). The stars called by name by number. Limits: Isaiah 40:26 stresses that not one faileth by the greatness of his might; Psalms 147:4 pairs the star-counting with building up Jerusalem and healing the broken in heart.",
+      "startChapter": 40,
+      "startVerse": 26,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 21,
+      "endVerse": 31,
+      "id": "conn-psalms-12-040",
+      "note": "Targets Proverbs 21:31 (\"The horse is prepared against the day of battle: but safety is of the LORD\") and 1 Samuel 16:7 (\"But the LORD said unto Samuel, Look not on his countenance, or on the height of his stature; because I have refused him: for the LORD seeth not as man seeth; for man looketh on the outward appearance, but the LORD looketh on the heart\"). Safety and pleasure are the LORD's, not the horse's or the outward appearance. Limits: Proverbs 21:31 is about battle preparation; 1 Samuel 16:7 is about choosing a king; Psalms 147:10–11 is about what the LORD delights in.",
+      "startChapter": 21,
+      "startVerse": 31,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Samuel",
+      "bookId": "1-samuel",
+      "confidence": "probable",
+      "endChapter": 16,
+      "endVerse": 7,
+      "id": "conn-psalms-12-041",
+      "note": "Targets Proverbs 21:31 (\"The horse is prepared against the day of battle: but safety is of the LORD\") and 1 Samuel 16:7 (\"But the LORD said unto Samuel, Look not on his countenance, or on the height of his stature; because I have refused him: for the LORD seeth not as man seeth; for man looketh on the outward appearance, but the LORD looketh on the heart\"). Safety and pleasure are the LORD's, not the horse's or the outward appearance. Limits: Proverbs 21:31 is about battle preparation; 1 Samuel 16:7 is about choosing a king; Psalms 147:10–11 is about what the LORD delights in.",
+      "startChapter": 16,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 8,
+      "id": "conn-psalms-12-042",
+      "note": "Targets Deuteronomy 4:7 (\"For what nation is there so great, who hath God so nigh unto them, as the LORD our God is in all things that we call upon him for?\") and Deuteronomy 4:8 (\"And what nation is there so great, that hath statutes and judgments so righteous as all this law, which I set before you this day?\"). Israel's distinction: God near, and statutes and judgments so righteous. Limits: Deuteronomy 4:7–8 asks the question (\"what nation is there so great\"); Psalms 147:19–20 states it (\"He hath not dealt so with any nation\").",
+      "startChapter": 4,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 3,
+      "id": "conn-psalms-12-043",
+      "note": "Targets Genesis 1:3 (\"And God said, Let there be light: and there was light\") and Psalms 33:6 (\"By the word of the LORD were the heavens made; and all the host of them by the breath of his mouth\"). Creation by command and word. Limits: Genesis 1:3 is the first \"God said\"; Psalms 33:6 names the word of the LORD as the maker of the heavens; Psalms 148:5 gives the command as the ground of praise.",
+      "startChapter": 1,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 33,
+      "endVerse": 6,
+      "id": "conn-psalms-12-044",
+      "note": "Targets Genesis 1:3 (\"And God said, Let there be light: and there was light\") and Psalms 33:6 (\"By the word of the LORD were the heavens made; and all the host of them by the breath of his mouth\"). Creation by command and word. Limits: Genesis 1:3 is the first \"God said\"; Psalms 33:6 names the word of the LORD as the maker of the heavens; Psalms 148:5 gives the command as the ground of praise.",
+      "startChapter": 33,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 32,
+      "endVerse": 41,
+      "id": "conn-psalms-12-045",
+      "note": "Targets Deuteronomy 32:41 (\"If I whet my glittering sword, and mine hand take hold on judgment; I will render vengeance to mine enemies, and will reward them that hate me\") and Hebrews 4:12 (\"For the word of God is quick, and powerful, and sharper than any twoedged sword, piercing even to the dividing asunder of soul and spirit, and of the joints and marrow, and is a discerner of the thoughts and intents of the heart\"). The sword and the judgment. Limits: Deuteronomy 32:41 is the LORD's own sword and vengeance; Hebrews 4:12 is the word of God as the two-edged sword discerning thoughts; Psalms 149 puts the sword in the saints' hands to execute the judgment written. Do not collapse the three.",
+      "startChapter": 32,
+      "startVerse": 41,
+      "type": "thematic"
+    },
+    {
+      "book": "Hebrews",
+      "bookId": "hebrews",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 12,
+      "id": "conn-psalms-12-046",
+      "note": "Targets Deuteronomy 32:41 (\"If I whet my glittering sword, and mine hand take hold on judgment; I will render vengeance to mine enemies, and will reward them that hate me\") and Hebrews 4:12 (\"For the word of God is quick, and powerful, and sharper than any twoedged sword, piercing even to the dividing asunder of soul and spirit, and of the joints and marrow, and is a discerner of the thoughts and intents of the heart\"). The sword and the judgment. Limits: Deuteronomy 32:41 is the LORD's own sword and vengeance; Hebrews 4:12 is the word of God as the two-edged sword discerning thoughts; Psalms 149 puts the sword in the saints' hands to execute the judgment written. Do not collapse the three.",
+      "startChapter": 4,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "confidence": "probable",
+      "endChapter": 15,
+      "endVerse": 16,
+      "id": "conn-psalms-12-047",
+      "note": "Targets 1 Chronicles 15:16 (\"And David spake to the chief of the Levites to appoint their brethren to be the singers with instruments of musick, psalteries and harps and cymbals, sounding, by lifting up the voice with joy\") and 1 Chronicles 15:28 (\"Thus all Israel brought up the ark of the covenant of the LORD with shouting, and with sound of the cornet, and with trumpets, and with cymbals, making a noise with psalteries and harps\"). The same instruments in the ark's procession: psalteries, harps, cymbals, trumpets, shouting. Limits: 1 Chronicles 15 is the ark brought up to Jerusalem; Psalms 150 is the call to praise in the sanctuary and the firmament. The instruments are shared; the occasion differs.",
+      "startChapter": 15,
+      "startVerse": 16,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "confidence": "probable",
+      "endChapter": 15,
+      "endVerse": 28,
+      "id": "conn-psalms-12-048",
+      "note": "Targets 1 Chronicles 15:16 (\"And David spake to the chief of the Levites to appoint their brethren to be the singers with instruments of musick, psalteries and harps and cymbals, sounding, by lifting up the voice with joy\") and 1 Chronicles 15:28 (\"Thus all Israel brought up the ark of the covenant of the LORD with shouting, and with sound of the cornet, and with trumpets, and with cymbals, making a noise with psalteries and harps\"). The same instruments in the ark's procession: psalteries, harps, cymbals, trumpets, shouting. Limits: 1 Chronicles 15 is the ark brought up to Jerusalem; Psalms 150 is the call to praise in the sanctuary and the firmament. The instruments are shared; the occasion differs.",
+      "startChapter": 15,
+      "startVerse": 28,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 7,
+      "id": "conn-psalms-12-049",
+      "note": "Targets Genesis 2:7 (\"And the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul\") and Revelation 5:13 (\"And every creature which is in heaven, and on the earth, and under the earth, and such as are in the sea, and all that are in them, heard I saying, Blessing, and honour, and glory, and power, be unto him that sitteth upon the throne, and unto the Lamb for ever and ever\"). Every breathing thing praising. Limits: Genesis 2:7 is the breath of life given to man; Revelation 5:13 is every creature blessing the throne and the Lamb; Psalms 150:6 is the Psalter's final call to everything that hath breath.",
+      "startChapter": 2,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Revelation",
+      "bookId": "revelation",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 13,
+      "id": "conn-psalms-12-050",
+      "note": "Targets Genesis 2:7 (\"And the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul\") and Revelation 5:13 (\"And every creature which is in heaven, and on the earth, and under the earth, and such as are in the sea, and all that are in them, heard I saying, Blessing, and honour, and glory, and power, be unto him that sitteth upon the throne, and unto the Lamb for ever and ever\"). Every breathing thing praising. Limits: Genesis 2:7 is the breath of life given to man; Revelation 5:13 is every creature blessing the throne and the Lamb; Psalms 150:6 is the Psalter's final call to everything that hath breath.",
+      "startChapter": 5,
+      "startVerse": 13,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Psalms 135–150",
+    "note": "No psalm in the category dates itself, and no psalm names a king of Israel or Judah by name other than David (144:10). No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "psalms",
+  "fullRange": {
+    "book": "Psalms",
+    "bookId": "psalms",
+    "endChapter": 150,
+    "endVerse": 6,
+    "startChapter": 135,
+    "startVerse": 1
+  },
+  "id": "category-psalms-exile-remembered-and-final-praise",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Psalms",
+    "bookId": "psalms",
+    "endChapter": 138,
+    "endVerse": 8,
+    "startChapter": 137,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-15",
+    "notes": "P12 (narrativeOrder 190) built from dossier 12_exile-remembered-and-final-praise.md post-F5-16. 29 claims (25 established / 1 probable / 2 debated / 1 unknown), 50 connection objects from 31 §11 rows, coverage Psalms 135:1–150:6 (225 verses). Sources[] 4, in §12 order. Excluded: stored-text PNN-S12-01/PNN-S12-02 (keys stripped) and non-gate needs-checking S12-06 Westog, which is not cited in the appendix, was not cleared by the F5-16 packet, and is not carried into this category. S12-03 NET Psalm 145:14 textual note only, paraphrase-only, for the acrostic/nun-verse witnesses and scholars divided on originality; NET passage text and the supplied nun verse's rendering are not cited or quoted, and PCL-12-022 remains debated [D]. S12-04 Cambridge Psalm 137 dating judgment only (generally soon after the Return, ~537 BCE in the commentary's view, pre-close-of-exile alternative discussed, Maccabean view rejected); S12-05 William relied-on sections only for the in-exile dating (597–538 BCE), the Septuagint superscription in some manuscripts naming David and Jeremiah (not Jeremiah alone), and David most likely not the author, with ancestral-land/trauma application sections excluded; PCL-12-008 remains debated [D]. S12-07 Psalms.org Psalm 150 cited only for the five-book doxology list and Psalm 150 concluding Book Five and the Psalter; the broader 'doxology of doxologies' phrasing is excluded from P12 scope, and PCL-12-028 remains capped at probable (full read does not itself lift the cap). Stale excerpt-level wording inside transferred claim evidence is retained verbatim; F5-16 clearance and exact registry scopes are recorded here rather than by silently editing claims. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-net-bible-notes-psalms",
+    "source-cambridge-bible-psalms",
+    "source-william-loyola-papers-psalm-137",
+    "source-psalms-org-psalm-150"
+  ],
+  "status": "in-review",
+  "title": "Exile Remembered and Final Praise",
+  "topics": []
+}
