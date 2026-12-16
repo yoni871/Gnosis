@@ -94,7 +94,9 @@ async function withApplicationDatabase(admin, operator, migrationDatabase, callb
             GRANT USAGE ON SEQUENCE users_id_seq,notes_id_seq,bookmarks_id_seq,highlights_id_seq,mfa_recovery_codes_id_seq TO "${role}";
             GRANT SELECT,INSERT,DELETE ON rate_limit_attempts TO "${role}";
             GRANT SELECT,UPDATE ON rate_limit_sweep_state TO "${role}";
-            GRANT SELECT,INSERT,UPDATE ON auth_sessions,auth_refresh_tokens TO "${role}";
+            GRANT SELECT,INSERT ON auth_sessions,auth_refresh_tokens TO "${role}";
+            GRANT UPDATE (revoked_at, mfa_verified, mfa_generation) ON auth_sessions TO "${role}";
+            GRANT UPDATE (used_at) ON auth_refresh_tokens TO "${role}";
             GRANT SELECT,INSERT ON security_events TO "${role}";
             GRANT USAGE ON SEQUENCE security_events_id_seq TO "${role}";
             GRANT SELECT,INSERT ON known_login_devices TO "${role}";

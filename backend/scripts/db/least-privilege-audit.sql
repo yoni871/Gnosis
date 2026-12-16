@@ -6,7 +6,7 @@
 -- or creates anything. Compare the output against the expected grant set
 -- for the branch's runtime role(s):
 --   * App (Gnosis project): gnosis_app (production) / gnosis_preview_app_next
---     (preview; old role gnosis_preview_app deleted Nov 25, 2026, PR #359) — see NeonInfrastructureSetup.md §11.
+--     (preview; old role gnosis_preview_app deleted Nov 25, 2026, PR #359) — see NeonInfrastructureSetup.md §5.4/§10.2.
 --   * Bible: gnosis_bible_app / gnosis_bible_preview_app — SELECT only.
 --   * Commentary: gnosis_commentary_app / gnosis_commentary_preview_app —
 --     SELECT only.
@@ -37,7 +37,7 @@ ORDER BY 1, 2;
 
 -- Q3 — Table-level grants per grantee. Bible/Commentary runtime roles
 -- must show SELECT only. The App runtime role shows the staged set from
--- §11 (SELECT/INSERT/UPDATE/DELETE exactly where the feature docs say).
+-- §5.4/§10.2 (SELECT/INSERT/UPDATE/DELETE exactly where the feature docs say).
 
 SELECT grantee, table_schema, table_name,
        string_agg(privilege_type, ', ' ORDER BY privilege_type) AS privileges
@@ -46,18 +46,58 @@ WHERE grantee <> 'PUBLIC'
 GROUP BY 1, 2, 3
 ORDER BY 1, 2, 3;
 
--- Q4 — Column-level UPDATE grants. These are the sensitive ones: the App
--- runtime role must hold exactly seventeen UPDATE column pairs (users
--- email_verified_at + password_hash; email_verification_tokens,
--- password_reset_tokens and mfa_challenges used_at + consumed_reason;
--- user_mfa enrolled, enrolled_at, secret_encrypted, key_version,
--- last_totp_step, mfa_generation, updated_at; mfa_recovery_codes used_at;
--- known_login_devices last_seen_at) and must NOT hold UPDATE on
--- token_hash, expires_at, or users.email.
+-- Q4 — Column-level UPDATE grants (all tables). Postgres expands a
+-- table-level UPDATE grant into one role_column_grants row per column,
+-- so this unfiltered list mixes the deliberate column pairs on the
+-- sensitive tables (Q4b) with every column of every table where the
+-- runtime role legitimately holds table-level UPDATE (e.g. notes,
+-- bookmarks, highlights, user_reading_state, rate_limit_sweep_state;
+-- auth_sessions/auth_refresh_tokens were converted to column grants on
+-- Preview 2026-12-16, production conversion is promotion-gated). Its row count is
+-- therefore far above seventeen and is NOT itself a finding; use it as
+-- the full inventory and judge it against the staged grant set
+-- (NeonInfrastructureSetup.md §5.4/§10.2). The binding expectations are
+-- Q4b (exactly seventeen sensitive pairs) and Q4c (zero forbidden
+-- pairs). Note role_column_grants lists direct grants per grantee:
+-- gnosis_preview_app_next also inherits gnosis_app's grants, so count
+-- distinct (table, column) pairs across both grantees.
 
 SELECT grantee, table_schema, table_name, column_name
 FROM information_schema.role_column_grants
 WHERE privilege_type = 'UPDATE'
+ORDER BY 1, 2, 3, 4;
+
+-- Q4b — Sensitive-table UPDATE pairs. Expect exactly seventeen distinct
+-- (table, column) pairs for the App runtime role (direct plus inherited
+-- via gnosis_app): users email_verified_at + password_hash;
+-- email_verification_tokens, password_reset_tokens and mfa_challenges
+-- used_at + consumed_reason; user_mfa enrolled, enrolled_at,
+-- secret_encrypted, key_version, last_totp_step, mfa_generation,
+-- updated_at; mfa_recovery_codes used_at; known_login_devices
+-- last_seen_at. Any other pair here is a finding.
+
+SELECT grantee, table_schema, table_name, column_name
+FROM information_schema.role_column_grants
+WHERE privilege_type = 'UPDATE'
+  AND table_name IN ('users', 'email_verification_tokens',
+    'password_reset_tokens', 'mfa_challenges', 'user_mfa',
+    'mfa_recovery_codes', 'known_login_devices')
+ORDER BY 1, 2, 3, 4;
+
+-- Q4c — Forbidden UPDATE pairs. Expect zero rows: the runtime role must
+-- NOT hold UPDATE on token_hash, expires_at, or password_hash on the
+-- token/challenge tables, nor on users.email — directly or via
+-- inheritance. (Table-level UPDATE on auth_refresh_tokens would surface
+-- here as its token_hash row; that is the 2026-12-16 Control 8 finding,
+-- fixed by converting to column grants.)
+
+SELECT grantee, table_schema, table_name, column_name
+FROM information_schema.role_column_grants
+WHERE privilege_type = 'UPDATE'
+  AND ((table_name IN ('mfa_challenges', 'auth_refresh_tokens',
+        'email_verification_tokens', 'password_reset_tokens')
+        AND column_name IN ('token_hash', 'expires_at', 'password_hash'))
+       OR (table_name = 'users' AND column_name = 'email'))
 ORDER BY 1, 2, 3, 4;
 
 -- Q5 — USAGE grants (schemas, sequences, types). Runtime roles need USAGE
