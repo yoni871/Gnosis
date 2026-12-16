@@ -372,6 +372,10 @@ router.post("/register", validateRegister, registerRateLimit, withRateLimitFinal
 
 
 //to login into an exisitng account
+// Rate-limited by loginRateLimit below (per-IP and per-IP+email
+// buckets in utils/rateLimit.js); CodeQL does not recognize the
+// custom limiter middleware.
+// codeql[js/missing-rate-limiting]
 router.post("/login", (req, res, next) => {
     if (req.headers.origin && req.headers.origin !== new URL(process.env.FRONTEND_URL).origin) {
         return res.status(403).json({ error: "Invalid session request.", code: "SESSION_REQUEST_INVALID" });

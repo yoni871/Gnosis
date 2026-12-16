@@ -284,6 +284,10 @@ router.post("/enroll/confirm", authenticateMfaEnroll, validateTotpCode, codeRate
 // grants nothing without a valid code, expires in 10 minutes, and is
 // consumed on success. The Origin check mirrors login: a mismatched
 // Origin is a controlled 403, never a session.
+// Rate-limited by verifyRateLimit below (per-IP, per-challenge, and
+// per-account buckets in utils/rateLimit.js); CodeQL does not
+// recognize the custom limiter middleware.
+// codeql[js/missing-rate-limiting]
 router.post("/verify", (req, res, next) => {
     if (req.headers.origin && req.headers.origin !== new URL(process.env.FRONTEND_URL).origin) {
         return res.status(403).json({ error: "Invalid session request.", code: "SESSION_REQUEST_INVALID" });
