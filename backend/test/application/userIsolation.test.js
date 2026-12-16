@@ -48,6 +48,8 @@ test.after(async () => { if (worker) await worker.stop(); if (database) await da
 test('every private route rejects missing and invalid authentication before exposing data', async () => {
     const cases = [
         ['auth/profile', 'GET'], ['auth/logout-all', 'POST'], ['auth/account', 'DELETE', { password: 'wrong' }],
+        ['auth/sessions', 'GET'], ['auth/sessions/00000000-0000-0000-0000-000000000001', 'DELETE'],
+        ['auth/change-password', 'POST', {}],
         ['auth/mfa/status', 'GET'], ['auth/mfa/enroll', 'POST', {}],
         ['auth/mfa/enroll/confirm', 'POST', {}], ['auth/mfa/recovery-codes/regenerate', 'POST', {}],
         ['auth/mfa/disable', 'POST', {}],
