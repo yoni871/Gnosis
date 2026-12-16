@@ -1,0 +1,949 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "The psalmist lifts up his soul to the LORD and trusts in him, asking not to be ashamed and that his enemies not triumph over him.",
+      "evidence": "Stored KJV text, Psalms 25:1–2, read in full. The opening act is trust (\"I lift up my soul\"); the two fears named are shame and the enemies' triumph.",
+      "id": "clm-psalms-04-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Shew me thy ways, O LORD; teach me thy paths. Lead me in thy truth, and teach me: for thou art the God of my salvation; on thee do I wait all the day.\"",
+      "evidence": "Stored KJV text, Psalms 25:4–5, read in full. The request is for guidance, grounded in God's character as \"the God of my salvation,\" not in the psalmist's merit. Waiting is the repeated posture (25:3, 5, 21).",
+      "id": "clm-psalms-04-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD is asked to remember his tender mercies and lovingkindnesses, which \"have been ever of old,\" and to \"remember not the sins of my youth\"; to \"pardon mine iniquity; for it is great,\" for his name's sake; and to \"forgive all my sins.\"",
+      "evidence": "Stored KJV text, Psalms 25:6–7, 11, 18, read in full. Two rememberings are held against each other. The iniquity is not minimised (\"it is great\"); pardon is sought for God's name's sake. Affliction and sin are named together in 25:18 without the psalm saying one caused the other.",
+      "id": "clm-psalms-04-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Good and upright is the LORD: therefore will he teach sinners in the way. The meek will he guide in judgment… All the paths of the LORD are mercy and truth unto such as keep his covenant and his testimonies.\" The fearer of the LORD is taught the way he shall choose; his soul dwells at ease and his seed inherits the earth; \"The secret of the LORD is with them that fear him.\"",
+      "evidence": "Stored KJV text, Psalms 25:8–10, 12–14, read in full. Teaching is promised to sinners, the meek, and the fearers — not only to the already righteous. \"Mercy and truth\" together recur in the block (36:5–6; 40:11).",
+      "id": "clm-psalms-04-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "The psalmist's eyes are ever toward the LORD, who shall pluck his feet out of the net; he is desolate and afflicted, his heart's troubles enlarged, his enemies many and hating \"with cruel hatred\"; \"Let integrity and uprightness preserve me; for I wait on thee.\"",
+      "evidence": "Stored KJV text, Psalms 25:15–17, 19–21, read in full. The net image (25:15) recurs in the block (31:4; 35:7–8). Integrity and uprightness are asked to preserve him — a plea, not a claim of sinlessness.",
+      "id": "clm-psalms-04-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Redeem Israel, O God, out of all his troubles.\"",
+      "evidence": "Stored KJV text, Psalms 25:22, read in full. The verse stands outside the acrostic alphabet (extra *pe* verse); the psalm widens from the individual to the nation at its close. Same shape as 34:22.",
+      "id": "clm-psalms-04-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Judge me, O LORD; for I have walked in mine integrity: I have trusted also in the LORD; therefore I shall not slide. Examine me, O LORD, and prove me; try my reins and my heart… But as for me, I will walk in mine integrity: redeem me, and be merciful unto me.\"",
+      "evidence": "Stored KJV text, Psalms 26:1–3, 11, read in full. The psalmist invites God's examination — a claim of integrity in a dispute, offered for testing, not a claim of sinlessness; v. 11 resumes the integrity claim as resolve and plea (\"I will walk in mine integrity: redeem me, and be merciful unto me\"). Ground: God's lovingkindness \"before mine eyes\" and walking \"in thy truth.\"",
+      "id": "clm-psalms-04-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"I have not sat with vain persons, neither will I go in with dissemblers. I have hated the congregation of evil doers; and will not sit with the wicked.\"",
+      "evidence": "Stored KJV text, Psalms 26:4–5, read in full. The integrity is partly social: whom the psalmist sits with. The hatred is of the congregation of evil doers, not of named individuals.",
+      "id": "clm-psalms-04-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"I will wash mine hands in innocency: so will I compass thine altar, O LORD… LORD, I have loved the habitation of thy house, and the place where thine honour dwelleth… in the congregations will I bless the LORD.\"",
+      "evidence": "Stored KJV text, Psalms 26:6–8, 12, read in full. Washing hands is a ritual gesture of innocence before the altar. The plea of 26:9–10 (\"Gather not my soul with sinners\") asks not to share the sinners' fate.",
+      "id": "clm-psalms-04-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom shall I be afraid?\" Though a host encamp and war rise, his heart shall not fear; the wicked who came \"to eat up my flesh… stumbled and fell.\"",
+      "evidence": "Stored KJV text, Psalms 27:1–3, read in full. Threefold naming (light, salvation, strength), each with a self-answering question. Past deliverance (27:2) is the evidence for present confidence.",
+      "id": "clm-psalms-04-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"One thing have I desired of the LORD… that I may dwell in the house of the LORD all the days of my life, to behold the beauty of the LORD, and to enquire in his temple.\" In trouble he shall hide the psalmist in his pavilion and set him on a rock; therefore he will offer \"sacrifices of joy\" and sing praises.",
+      "evidence": "Stored KJV text, Psalms 27:4–6, read in full. The desire is single and sustained — dwelling, beholding, enquiring. The hiddenness is God's act; the outcome is public praise.",
+      "id": "clm-psalms-04-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Hear, O LORD, when I cry… Hide not thy face far from me… When my father and my mother forsake me, then the LORD will take me up… I had fainted, unless I had believed to see the goodness of the LORD in the land of the living. Wait on the LORD: be of good courage, and he shall strengthen thine heart: wait, I say, on the LORD.\"",
+      "evidence": "Stored KJV text, Psalms 27:7–10, 13–14, read in full. The seeking answers God's own command (\"Seek ye my face,\" 27:8). Even parental forsaking is outlasted by God's taking-up. The doubled \"wait\" closes the psalm.",
+      "id": "clm-psalms-04-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Unto thee will I cry, O LORD my rock; be not silent to me: lest, if thou be silent to me, I become like them that go down into the pit.\"",
+      "evidence": "Stored KJV text, Psalms 28:1–2, read in full. Silence from God is presented as itself a kind of death. The posture is hands lifted \"toward thy holy oracle.\"",
+      "id": "clm-psalms-04-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Draw me not away with the wicked… which speak peace to their neighbours, but mischief is in their hearts. Give them according to their deeds… render to them their desert. Because they regard not the works of the LORD… he shall destroy them, and not build them up.\"",
+      "evidence": "Stored KJV text, Psalms 28:3–5, read in full. The wicked are defined by the split between speech and heart. The measure is their own deeds returned to them. The imprecation is the psalmist's prayer, not a command to the reader.",
+      "id": "clm-psalms-04-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Blessed be the LORD, because he hath heard the voice of my supplications. The LORD is my strength and my shield; my heart trusted in him, and I am helped… The LORD is their strength, and he is the saving strength of his anointed. Save thy people, and bless thine inheritance: feed them also, and lift them up for ever.\"",
+      "evidence": "Stored KJV text, Psalms 28:6–9, read in full. The psalm turns from cry to thanks within nine verses, stated as already answered (\"he hath heard\"). The close widens to the people and \"his anointed\" (the king).",
+      "id": "clm-psalms-04-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Give unto the LORD, O ye mighty, give unto the LORD glory and strength. Give unto the LORD the glory due unto his name; worship the LORD in the beauty of holiness.\" The addressees are the Hebrew *bene elim* (\"sons of gods/God\"); the NET notes read it as the heavenly assembly, but the KJV's \"ye mighty\" is a genuine rendering choice.",
+      "evidence": "D — Stored KJV text, Psalms 29:1–2, read in full. The phrase occurs only here and in Ps 89:6. The call to ascribe glory is plain text; the identity of the addressees is the debated element. Do not present either rendering as the text's own without noting the other.",
+      "id": "clm-psalms-04-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The voice of the LORD\" is heard seven times over the waters, breaking the cedars of Lebanon, making Lebanon and Sirion skip like a calf, dividing the flames of fire, shaking the wilderness of Kadesh, making the hinds to calve and discovering the forests; \"in his temple doth every one speak of his glory.\"",
+      "evidence": "Stored KJV text, Psalms 29:3–9, read in full. A storm theophany moving across waters, cedars, mountains, wilderness, and forest, ending in the temple. The Baal-polemic reading is scholarly reconstruction (excerpt-based); the psalm names no other god.",
+      "id": "clm-psalms-04-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The LORD sitteth upon the flood; yea, the LORD sitteth King for ever. The LORD will give strength unto his people; the LORD will bless his people with peace.\"",
+      "evidence": "Stored KJV text, Psalms 29:10–11, read in full. The storm's power ends in blessing: strength and peace for his people. The kingship is \"for ever.\"",
+      "id": "clm-psalms-04-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"I will extol thee, O LORD; for thou hast lifted me up… thou hast healed me… thou hast brought up my soul from the grave… Thou hast turned for me my mourning into dancing: thou hast put off my sackcloth, and girded me with gladness; To the end that my glory may sing praise to thee, and not be silent.\"",
+      "evidence": "Stored KJV text, Psalms 30:1–3, 11–12, read in full. Deliverance is threefold: lifted up, healed, brought up from the grave. The reversal (mourning to dancing, sackcloth to gladness) is God's act, and its purpose is praise that will not be silent.",
+      "id": "clm-psalms-04-019"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"For his anger endureth but a moment; in his favour is life: weeping may endure for a night, but joy cometh in the morning.\"",
+      "evidence": "Stored KJV text, Psalms 30:5, read in full. The contrast is temporal and complete: anger a moment, favour life; weeping a night, joy the morning.",
+      "id": "clm-psalms-04-020"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"And in my prosperity I said, I shall never be moved… thou didst hide thy face, and I was troubled… What profit is there in my blood, when I go down to the pit? Shall the dust praise thee? shall it declare thy truth?\" The psalm's heading ties it to \"the dedication of the house of David,\" but which house — David's palace, the temple site, or a later liturgical use — is undecided.",
+      "evidence": "D — Stored KJV text, Psalms 30:6–10, read in full. The verses' content (prosperity's error, the hidden face, the argument from the pit) is plain text. The heading's occasion is the debated element; \"Shall the dust praise thee?\" is the psalmist's argument, not a doctrinal statement about the dead.",
+      "id": "clm-psalms-04-021"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"In thee, O LORD, do I put my trust; let me never be ashamed… be thou my strong rock, for an house of defence to save me. For thou art my rock and my fortress; therefore for thy name's sake lead me, and guide me. Pull me out of the net that they have laid privily for me… Into thine hand I commit my spirit: thou hast redeemed me, O LORD God of truth.\"",
+      "evidence": "Stored KJV text, Psalms 31:1–5, read in full. Rock, fortress, and the net laid privily; the committed spirit is the psalmist's act of trust. Jesus quotes 31:5 on the cross (Luke 23:46) — recorded as the New Testament's own use.",
+      "id": "clm-psalms-04-022"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Have mercy upon me, O LORD, for I am in trouble: mine eye is consumed with grief… my strength faileth because of mine iniquity, and my bones are consumed. I was a reproach among all mine enemies… I am forgotten as a dead man out of mind: I am like a broken vessel. For I have heard the slander of many: fear was on every side: while they took counsel together against me, they devised to take away my life.\"",
+      "evidence": "Stored KJV text, Psalms 31:9–13, read in full. The psalmist names his own iniquity as part of the trouble (\"my strength faileth because of mine iniquity\") — this is why the psalm sits in the penitence block. The ruin is social as well as bodily: reproach, forgotten, slander, counsel to kill.",
+      "id": "clm-psalms-04-023"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"But I trusted in thee, O LORD: I said, Thou art my God. My times are in thy hand… Make thy face to shine upon thy servant: save me for thy mercies' sake… Oh how great is thy goodness, which thou hast laid up for them that fear thee… Thou shalt hide them in the secret of thy presence from the pride of man… O love the LORD, all ye his saints: for the LORD preserveth the faithful… Be of good courage, and he shall strengthen your heart, all ye that hope in the LORD.\"",
+      "evidence": "Stored KJV text, Psalms 31:14–16, 19–24, read in full. The turn is marked by \"But I trusted.\" The psalmist corrects his own hasty word (\"I am cut off from before thine eyes,\" 31:22) with \"nevertheless thou heardest.\" The close is exhortation to all the saints.",
+      "id": "clm-psalms-04-024"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Blessed is he whose transgression is forgiven, whose sin is covered. Blessed is the man unto whom the LORD imputeth not iniquity, and in whose spirit there is no guile.\"",
+      "evidence": "Stored KJV text, Psalms 32:1–2, read in full. Three words for sin (transgression, sin, iniquity) matched by three for removal (forgiven, covered, not imputed). Paul quotes these verses in Romans 4:6–8 (as verified in the research report).",
+      "id": "clm-psalms-04-025"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"When I kept silence, my bones waxed old through my roaring all the day long. For day and night thy hand was heavy upon me: my moisture is turned into the drought of summer… I acknowledged my sin unto thee, and mine iniquity have I not hid. I said, I will confess my transgressions unto the LORD; and thou forgavest the iniquity of my sin.\"",
+      "evidence": "Stored KJV text, Psalms 32:3–5, read in full. The sequence is the psalm's argument: silence brings wasting under God's heavy hand; acknowledgement and confession bring forgiveness in the same verse, without delay or condition stated.",
+      "id": "clm-psalms-04-026"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"For this shall every one that is godly pray unto thee in a time when thou mayest be found: surely in the floods of great waters they shall not come nigh unto him. Thou art my hiding place; thou shalt preserve me from trouble; thou shalt compass me about with songs of deliverance… Many sorrows shall be to the wicked: but he that trusteth in the LORD, mercy shall compass him about. Be glad in the LORD, and rejoice, ye righteous.\"",
+      "evidence": "Stored KJV text, Psalms 32:6–7, 10–11, read in full. The psalmist's experience becomes instruction for the godly. The contrast closes the psalm: sorrows for the wicked, mercy compassing the one who trusts.",
+      "id": "clm-psalms-04-027"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"I will instruct thee and teach thee in the way which thou shalt go: I will guide thee with mine eye. Be ye not as the horse, or as the mule, which have no understanding: whose mouth must be held in with bit and bridle, lest they come near unto thee.\" Whether the \"I\" of 32:8 is God speaking or the psalmist teaching is debated.",
+      "evidence": "D — Stored KJV text, Psalms 32:8–9, read in full. The instruction itself and the horse/mule warning are plain text. The speaker's identity is the debated element; both readings are recorded; neither is settled silently. The Cambridge Bible on Psalm 32 poses the speaker question and records both views.",
+      "id": "clm-psalms-04-028"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"For the word of the LORD is right; and all his works are done in truth. He loveth righteousness and judgment: the earth is full of the goodness of the LORD. By the word of the LORD were the heavens made; and all the host of them by the breath of his mouth… For he spake, and it was done; he commanded, and it stood fast.\"",
+      "evidence": "Stored KJV text, Psalms 33:4–9, read in full. Creation is by speaking — word and breath. The response is fear and awe from all the earth (33:8).",
+      "id": "clm-psalms-04-029"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The LORD bringeth the counsel of the heathen to nought: he maketh the devices of the people of none effect. The counsel of the LORD standeth for ever, the thoughts of his heart to all generations. Blessed is the nation whose God is the LORD; and the people whom he hath chosen for his own inheritance.\"",
+      "evidence": "Stored KJV text, Psalms 33:10–12, read in full. Human counsel is brought to nothing; the LORD's counsel stands for ever. The blessed nation is defined by whose God is the LORD.",
+      "id": "clm-psalms-04-030"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The LORD looketh from heaven; he beholdeth all the sons of men… He fashioneth their hearts alike; he considereth all their works. There is no king saved by the multitude of an host: a mighty man is not delivered by much strength. An horse is a vain thing for safety… Behold, the eye of the LORD is upon them that fear him, upon them that hope in his mercy; To deliver their soul from death, and to keep them alive in famine.\"",
+      "evidence": "Stored KJV text, Psalms 33:13–19, read in full. God's universal sight is set against military power: host, strength, and horse all fail. The LORD's eye is on those who fear him and hope in his mercy.",
+      "id": "clm-psalms-04-031"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Our soul waiteth for the LORD: he is our help and our shield. For our heart shall rejoice in him, because we have trusted in his holy name. Let thy mercy, O LORD, be upon us, according as we hope in thee.\"",
+      "evidence": "Stored KJV text, Psalms 33:20–22, read in full. The \"our\" is corporate. Mercy is asked \"according as we hope\" — the measure of the hope is the measure of the mercy sought.",
+      "id": "clm-psalms-04-032"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"I will bless the LORD at all times: his praise shall continually be in my mouth… I sought the LORD, and he heard me, and delivered me from all my fears… This poor man cried, and the LORD heard him, and saved him out of all his troubles. The angel of the LORD encampeth round about them that fear him, and delivereth them.\"",
+      "evidence": "Stored KJV text, Psalms 34:1–7, read in full. Praise at all times, deliverance from all fears and all troubles, the angel encamping round those who fear him. The psalm is an acrostic.",
+      "id": "clm-psalms-04-033"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"O taste and see that the LORD is good: blessed is the man that trusteth in him. O fear the LORD, ye his saints: for there is no want to them that fear him. The young lions do lack, and suffer hunger: but they that seek the LORD shall not want any good thing.\"",
+      "evidence": "Stored KJV text, Psalms 34:8–10, read in full. The invitation is sensory — taste and see. The promise (\"shall not want any good thing\") is set against the young lions that lack and hunger.",
+      "id": "clm-psalms-04-034"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Come, ye children, hearken unto me: I will teach you the fear of the LORD. What man is he that desireth life, and loveth many days, that he may see good? Keep thy tongue from evil, and thy lips from speaking guile. Depart from evil, and do good; seek peace, and pursue it.\"",
+      "evidence": "Stored KJV text, Psalms 34:11–14, read in full. The second half turns didactic: the fear of the LORD is taught, and its content is practical — tongue, lips, departing from evil, pursuing peace.",
+      "id": "clm-psalms-04-035"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D, heading] \"The eyes of the LORD are upon the righteous, and his ears are open unto their cry… The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit. Many are the afflictions of the righteous: but the LORD delivereth him out of them all. He keepeth all his bones: not one of them is broken… The LORD redeemeth the soul of his servants: and none of them that trust in him shall be desolate.\" The heading ties the psalm to David feigning madness before Abimelech, but 1 Sam 21:10–15 names the king Achish of Gath, not Abimelech.",
+      "evidence": "D — Stored KJV text, Psalms 34:15–22, read in full. The verses are plain text; the [D] marks the heading's occasion only. The afflictions are \"many\" — deliverance is \"out of them all,\" not exemption. 34:20 is applied by John 19:36 to Christ (as verified in the research report). The closing verse 34:22 stands outside the acrostic, as 25:22 does.",
+      "id": "clm-psalms-04-036"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Plead my cause, O LORD, with them that strive with me: fight against them that fight against me. Take hold of shield and buckler, and stand up for mine help… Let them be confounded and put to shame that seek after my soul… For without cause have they hid for me their net in a pit, which without cause they have digged for my soul. Let destruction come upon him at unawares; and let his net that he hath hid catch himself: into that very destruction let him fall.\"",
+      "evidence": "Stored KJV text, Psalms 35:1–8, read in full. The legal plea (\"plead my cause\") becomes a battle cry (shield, buckler, spear). The enemies act \"without cause\" (twice in 35:7) — the ground of the plea. The net catches its maker; the imprecation is the psalmist's prayer.",
+      "id": "clm-psalms-04-037"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"False witnesses did rise up; they laid to my charge things that I knew not. They rewarded me evil for good to the spoiling of my soul. But as for me, when they were sick, my clothing was sackcloth: I humbled my soul with fasting… I behaved myself as though he had been my friend or brother… But in mine adversity they rejoiced, and gathered themselves together… they did tear me, and ceased not: With hypocritical mockers in feasts, they gnashed upon me with their teeth.\"",
+      "evidence": "Stored KJV text, Psalms 35:11–16, read in full. The contrast is deliberate: the psalmist fasted and mourned when they were sick; they rejoice and gather against him in his adversity. The charge is of things he \"knew not.\"",
+      "id": "clm-psalms-04-038"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Lord, how long wilt thou look on? rescue my soul from their destructions, my darling from the lions… Judge me, O LORD my God, according to thy righteousness; and let them not rejoice over me. Let them not say in their hearts, Ah, so would we have it: let them not say, We have swallowed him up… Let them shout for joy, and be glad, that favour my righteous cause: yea, let them say continually, Let the LORD be magnified, which hath pleasure in the prosperity of his servant. And my tongue shall speak of thy righteousness and of thy praise all the day long.\"",
+      "evidence": "Stored KJV text, Psalms 35:17–19, 22–28, read in full. Two crowds close the psalm: those who rejoice at his hurt, to be clothed with shame, and those who favour his righteous cause, to say \"Let the LORD be magnified.\" \"that hate me without a cause\" (35:19) is quoted in John 15:25 (as verified in the research report).",
+      "id": "clm-psalms-04-039"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The transgression of the wicked saith within my heart, that there is no fear of God before his eyes. For he flattereth himself in his own eyes, until his iniquity be found to be hateful. The words of his mouth are iniquity and deceit: he hath left off to be wise, and to do good. He deviseth mischief upon his bed; he setteth himself in a way that is not good; he abhorreth not evil.\"",
+      "evidence": "Stored KJV text, Psalms 36:1–4, read in full. The defining mark is the absence of the fear of God \"before his eyes\"; self-flattery, deceitful mouth, and night-time devising follow. \"He hath left off to be wise\" — the wickedness is a departure.",
+      "id": "clm-psalms-04-040"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Thy mercy, O LORD, is in the heavens; and thy faithfulness reacheth unto the clouds. Thy righteousness is like the great mountains; thy judgments are a great deep: O LORD, thou preservest man and beast. How excellent is thy lovingkindness, O God! therefore the children of men put their trust under the shadow of thy wings… For with thee is the fountain of life: in thy light shall we see light.\"",
+      "evidence": "Stored KJV text, Psalms 36:5–9, read in full. The scale rises (heavens, clouds, mountains, great deep) and narrows (shadow of the wings, fatness of the house, river of pleasures, fountain of life). The preservation covers \"man and beast\" alike.",
+      "id": "clm-psalms-04-041"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"O continue thy lovingkindness unto them that know thee; and thy righteousness to the upright in heart. Let not the foot of pride come against me, and let not the hand of the wicked remove me. There are the workers of iniquity fallen: they are cast down, and shall not be able to rise.\"",
+      "evidence": "Stored KJV text, Psalms 36:10–12, read in full. The plea for continued lovingkindness, and the fall of the workers of iniquity already seen: \"There are… fallen.\"",
+      "id": "clm-psalms-04-042"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Fret not thyself because of evildoers, neither be thou envious against the workers of iniquity. For they shall soon be cut down like the grass, and wither as the green herb. Trust in the LORD, and do good… Delight thyself also in the LORD: and he shall give thee the desires of thine heart. Commit thy way unto the LORD; trust also in him; and he shall bring it to pass… Rest in the LORD, and wait patiently for him… For evildoers shall be cut off: but those that wait upon the LORD, they shall inherit the earth.\"",
+      "evidence": "Stored KJV text, Psalms 37:1–9, read in full. \"Fret not\" opens the psalm and returns (37:1, 7, 8). The positive commands — trust, delight, commit, rest, wait — each carry a promise. The inheritance is \"the earth.\"",
+      "id": "clm-psalms-04-043"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"For yet a little while, and the wicked shall not be: yea, thou shalt diligently consider his place, and it shall not be. But the meek shall inherit the earth; and shall delight themselves in the abundance of peace… the wicked shall perish, and the enemies of the LORD shall be as the fat of lambs: they shall consume; into smoke shall they consume away… I have seen the wicked in great power, and spreading himself like a green bay tree. Yet he passed away, and, lo, he was not: yea, I sought him, but he could not be found.\"",
+      "evidence": "Stored KJV text, Psalms 37:10–11, 20, 35–36, read in full. The wicked's disappearance is stated as seen fact: his place \"shall not be,\" he \"passed away,\" and \"he could not be found.\" \"The meek shall inherit the earth\" is echoed in Matthew 5:5 (as verified in the research report).",
+      "id": "clm-psalms-04-044"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"A little that a righteous man hath is better than the riches of many wicked. For the arms of the wicked shall be broken: but the LORD upholdeth the righteous… The wicked borroweth, and payeth not again: but the righteous sheweth mercy, and giveth… The steps of a good man are ordered by the LORD: and he delighteth in his way. Though he fall, he shall not be utterly cast down: for the LORD upholdeth him with his hand. I have been young, and now am old; yet have I not seen the righteous forsaken, nor his seed begging bread… The mouth of the righteous speaketh wisdom, and his tongue talketh of judgment. The law of his God is in his heart; none of his steps shall slide.\"",
+      "evidence": "Stored KJV text, Psalms 37:16–17, 21, 23–26, 30–31, read in full. The witness \"I have been young, and now am old\" is the psalmist's own testimony from a long life, stated as observed experience, not as a universal guarantee. The fall is not final: \"he shall not be utterly cast down.\" The anchored verses fill out the contrast: the wicked's arms broken while the LORD upholdeth the righteous (37:17), and the wicked borrowing without repaying against the righteous who \"sheweth mercy, and giveth\" (37:21).",
+      "id": "clm-psalms-04-045"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Depart from evil, and do good; and dwell for evermore. For the LORD loveth judgment, and forsaketh not his saints; they are preserved for ever: but the seed of the wicked shall be cut off. The righteous shall inherit the land, and dwell therein for ever. … Mark the perfect man, and behold the upright: for the end of that man is peace… But the salvation of the righteous is of the LORD: he is their strength in the time of trouble. And the LORD shall help them, and deliver them… because they trust in him.\"",
+      "evidence": "Stored KJV text, Psalms 37:27–29, 37–40, read in full. The \"…\" between \"for ever.\" and \"Mark the perfect man\" marks the elision of vv. 30–36 (V-01): Psalms 37:27–29 and 37:37 are not contiguous. The second \"…\" marks the elision of v. 38. \"Perfect\" here is wholehearted/blameless, not sinless. The psalm closes where it began: trust, and deliverance because they trust.",
+      "id": "clm-psalms-04-046"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"O LORD, rebuke me not in thy wrath: neither chasten me in thy hot displeasure. For thine arrows stick fast in me, and thy hand presseth me sore. There is no soundness in my flesh because of thine anger; neither is there any rest in my bones because of my sin. For mine iniquities are gone over mine head: as an heavy burden they are too heavy for me. My wounds stink and are corrupt because of my foolishness… I am feeble and sore broken: I have roared by reason of the disquietness of my heart.\"",
+      "evidence": "Stored KJV text, Psalms 38:1–8, read in full. God's anger and the psalmist's own sin are named together as the cause (\"because of thine anger… because of my sin,\" 38:3). The iniquities are a burden gone over his head, too heavy to bear. No diagnosis is given beyond the psalmist's own description; none should be supplied.",
+      "id": "clm-psalms-04-047"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Lord, all my desire is before thee; and my groaning is not hid from thee. My heart panteth, my strength faileth me: as for the light of mine eyes, it also is gone from me. My lovers and my friends stand aloof from my sore; and my kinsmen stand afar off. They also that seek after my life lay snares for me… But I, as a deaf man, heard not; and I was as a dumb man that openeth not his mouth… For in thee, O LORD, do I hope: thou wilt hear, O Lord my God.\"",
+      "evidence": "Stored KJV text, Psalms 38:9–16, read in full. Friends stand aloof, kinsmen afar off, enemies lay snares; the psalmist answers with a chosen silence, deaf and dumb, \"in whose mouth are no reproofs.\" The reason given is hope.",
+      "id": "clm-psalms-04-048"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"For I am ready to halt, and my sorrow is continually before me. For I will declare mine iniquity; I will be sorry for my sin. But mine enemies are lively, and they are strong: and they that hate me wrongfully are multiplied. They also that render evil for good are mine adversaries; because I follow the thing that good is. Forsake me not, O LORD: O my God, be not far from me. Make haste to help me, O Lord my salvation.\"",
+      "evidence": "Stored KJV text, Psalms 38:17–22, read in full. The confession is unqualified and sits beside the enemies who \"render evil for good.\" The psalm ends in the plea, not in resolution: \"Make haste to help me.\"",
+      "id": "clm-psalms-04-049"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"I said, I will take heed to my ways, that I sin not with my tongue: I will keep my mouth with a bridle, while the wicked is before me. I was dumb with silence, I held my peace, even from good; and my sorrow was stirred. My heart was hot within me, while I was musing the fire burned: then spake I with my tongue.\"",
+      "evidence": "Stored KJV text, Psalms 39:1–3, read in full. The resolve to bridle the tongue produces a silence that itself becomes a fault (\"even from good\"), and the suppressed speech breaks out as the fire burns.",
+      "id": "clm-psalms-04-050"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"LORD, make me to know mine end, and the measure of my days, what it is: that I may know how frail I am. Behold, thou hast made my days as an handbreadth; and mine age is as nothing before thee: verily every man at his best state is altogether vanity. Selah. Surely every man walketh in a vain shew: surely they are disquieted in vain: he heapeth up riches, and knoweth not who shall gather them.\"",
+      "evidence": "Stored KJV text, Psalms 39:4–6, read in full. The measure of days is a handbreadth; man's age is \"as nothing before thee\"; at his best state man is \"altogether vanity.\" The riches are heaped by one who \"knoweth not who shall gather them.\"",
+      "id": "clm-psalms-04-051"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"And now, Lord, what wait I for? my hope is in thee. Deliver me from all my transgressions: make me not the reproach of the foolish. I was dumb, I opened not my mouth; because thou didst it. Remove thy stroke away from me: I am consumed by the blow of thine hand. When thou with rebukes dost correct man for iniquity, thou makest his beauty to consume away like a moth: surely every man is vanity… for I am a stranger with thee, and a sojourner, as all my fathers were. O spare me, that I may recover strength, before I go hence, and be no more.\"",
+      "evidence": "Stored KJV text, Psalms 39:7–13, read in full. The psalmist accepts the stroke as God's doing (\"because thou didst it\") and still asks for it to be removed. The closing self-description — stranger and sojourner — frames the whole meditation.",
+      "id": "clm-psalms-04-052"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"I waited patiently for the LORD; and he inclined unto me, and heard my cry. He brought me up also out of an horrible pit, out of the miry clay, and set my feet upon a rock, and established my goings. And he hath put a new song in my mouth, even praise unto our God: many shall see it, and fear, and shall trust in the LORD.\"",
+      "evidence": "Stored KJV text, Psalms 40:1–3, read in full. The waiting was patient; the lifting was from pit and miry clay to rock; the result is a new song whose purpose is that \"many shall see it, and fear, and shall trust.\"",
+      "id": "clm-psalms-04-053"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Blessed is that man that maketh the LORD his trust, and respecteth not the proud, nor such as turn aside to lies. Many, O LORD my God, are thy wonderful works which thou hast done, and thy thoughts which are to us-ward: they cannot be reckoned up in order unto thee: if I would declare and speak of them, they are more than can be numbered.\"",
+      "evidence": "Stored KJV text, Psalms 40:4–5, read in full. Trust is set against respecting the proud and turning aside to lies; the works and thoughts are more than can be numbered.",
+      "id": "clm-psalms-04-054"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Sacrifice and offering thou didst not desire; mine ears hast thou opened: burnt offering and sin offering hast thou not required. Then said I, Lo, I come: in the volume of the book it is written of me, I delight to do thy will, O my God: yea, thy law is within my heart.\" The psalm's own claim is that obedience — the opened ear, the law within the heart — is what God desires over sacrifice; Hebrews 10:5 quotes the passage from the Septuagint as \"a body hast thou prepared me,\" and the messianic reading of 40:7–8 is the reading Hebrews itself gives.",
+      "evidence": "D — Stored KJV text, Psalms 40:6–8, read in full; the KJV wording is verified verbatim from the extract. The [D] marks the Hebrew/Greek wording difference and the messianic reading: the stored KJV is quoted and Hebrews is noted as following the LXX, not harmonised silently.",
+      "id": "clm-psalms-04-055"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"I have preached righteousness in the great congregation: lo, I have not refrained my lips, O LORD, thou knowest. I have not hid thy righteousness within my heart; I have declared thy faithfulness and thy salvation: I have not concealed thy lovingkindness and thy truth from the great congregation.\"",
+      "evidence": "Stored KJV text, Psalms 40:9–10, read in full. The witness is public and unhidden — righteousness preached, faithfulness and salvation declared, lovingkindness and truth not concealed — and the appeal is to God's own knowledge.",
+      "id": "clm-psalms-04-056"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Withhold not thou thy tender mercies from me, O LORD: let thy lovingkindness and thy truth continually preserve me. For innumerable evils have compassed me about: mine iniquities have taken hold upon me, so that I am not able to look up; they are more than the hairs of mine head: therefore my heart faileth me… Let all those that seek thee rejoice and be glad in thee: let such as love thy salvation say continually, The LORD be magnified. But I am poor and needy; yet the Lord thinketh upon me: thou art my help and my deliverer; make no tarrying, O my God.\"",
+      "evidence": "Stored KJV text, Psalms 40:11–17, read in full. The psalm does not end in the deliverance of 40:1–3; it returns to innumerable evils and iniquities \"more than the hairs of mine head\" and closes as a plea. Thanksgiving and supplication sit in the same psalm.",
+      "id": "clm-psalms-04-057"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Blessed is he that considereth the poor: the LORD will deliver him in time of trouble. The LORD will preserve him, and keep him alive; and he shall be blessed upon the earth: and thou wilt not deliver him unto the will of his enemies. The LORD will strengthen him upon the bed of languishing: thou wilt make all his bed in his sickness.\"",
+      "evidence": "Stored KJV text, Psalms 41:1–3, read in full. The blessing is on the one who considers the poor, and the promised deliverance is in the very trouble the psalmist himself is in — including sickness, \"the bed of languishing.\"",
+      "id": "clm-psalms-04-058"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"I said, LORD, be merciful unto me: heal my soul; for I have sinned against thee. Mine enemies speak evil of me, When shall he die, and his name perish?… An evil disease, say they, cleaveth fast unto him: and now that he lieth he shall rise up no more. Yea, mine own familiar friend, in whom I trusted, which did eat of my bread, hath lifted up his heel against me.\"",
+      "evidence": "Stored KJV text, Psalms 41:4–9, read in full. The psalmist confesses his own sin and reports the enemies' verdict that his disease is fatal. The sharpest wound is the familiar friend — trusted, sharing bread — who has lifted up his heel. Jesus quotes 41:9 of Judas in John 13:18 (as verified in the research report).",
+      "id": "clm-psalms-04-059"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"But thou, O LORD, be merciful unto me, and raise me up, that I may requite them. By this I know that thou favourest me, because mine enemy doth not triumph over me. And as for me, thou upholdest me in mine integrity, and settest me before thy face for ever. Blessed be the LORD God of Israel from everlasting, and to everlasting. Amen, and Amen.\"",
+      "evidence": "Stored KJV text, Psalms 41:10–13, read in full. The request \"that I may requite them\" is the psalmist's own plea for vindication, stated plainly. The doxology closes the psalm and Book I — the first of the Psalter's five book-closing doxologies.",
+      "id": "clm-psalms-04-060"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "No verse in this block names a historical person, king, or occasion in the verse text itself; no verse names Saul, Absalom, Achish, Abimelech, Bathsheba, or Nathan. Every occasion identification for these psalms rests on the superscriptions, which are not in the stored extract.",
+      "evidence": "N — Established by full-scope read of all 304 verses. The absence is the load-bearing fact: the verse text is occasion-free, so no occasion may be presented as the psalm's own statement.",
+      "id": "clm-psalms-04-061"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 5,
+      "id": "conn-psalms-04-001",
+      "note": "Targets Matthew 5:5 (\"Blessed are the meek: for they shall inherit the earth\"). The inheritance promise runs through the block (25:13; 37:9, 11, 22, 29) and is echoed in the Beatitudes. Limits: Matthew's saying is Jesus' own teaching, not a quotation of the psalm; the psalm's \"land/earth\" is the promised land in its own context, and the two settings must not be collapsed.",
+      "startChapter": 5,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 34,
+      "endVerse": 6,
+      "id": "conn-psalms-04-002",
+      "note": "Targets Exodus 34:6 (\"The LORD, The LORD God, merciful and gracious, longsuffering, and abundant in goodness and truth…\"). The same pairing of mercy and goodness/truth as God's character, proclaimed at Sinai. Limits: Exodus 34 is God's self-proclamation to Moses; Psalm 25 applies the pairing to \"paths\" — the connection is the shared character language, not a quotation.",
+      "startChapter": 34,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 73,
+      "endVerse": 13,
+      "id": "conn-psalms-04-003",
+      "note": "Targets Psalms 73:13 (\"Verily I have cleansed my heart in vain, and washed my hands in innocency\"). The same idiom in varied form — \"I will wash mine hands\" (26:6) against \"washed my hands\" here, tense and pronoun differing. Limits: the use is opposite — Ps 26 claims the washing as innocence before the altar; Ps 73:13 questions whether it was \"in vain.\" The shared phrase does not carry a shared verdict.",
+      "startChapter": 73,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 12,
+      "id": "conn-psalms-04-004",
+      "note": "Targets John 8:12 (\"I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life\"). \"Light\" as God's saving presence in the psalm; \"the light of the world\" as Jesus' self-identification in John. Limits: cross-testament; John does not quote the psalm, and the psalm does not predict the saying. The link is the image, not a citation.",
+      "startChapter": 8,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 40,
+      "endVerse": 31,
+      "id": "conn-psalms-04-005",
+      "note": "Targets Isaiah 40:31 (\"But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint\"). Same waiting, same promised strength. Limits: Isaiah's promise is renewal and soaring/running/walking imagery; the psalm's is courage and a strengthened heart. Shared vocabulary, different expression.",
+      "startChapter": 40,
+      "startVerse": 31,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 35,
+      "endVerse": 22,
+      "id": "conn-psalms-04-006",
+      "note": "Targets Psalms 35:22 (\"This thou hast seen, O LORD: keep not silence: O Lord, be not far from me\"). The same plea against God's silence, twice in the block. Limits: within-scope echo, not a cross-book connection; 28:1 fears becoming like the dead, 35:22 appeals to what God has seen.",
+      "startChapter": 35,
+      "startVerse": 22,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 89,
+      "endVerse": 6,
+      "id": "conn-psalms-04-007",
+      "note": "Targets Psalms 89:6 (\"For who in the heaven can be compared unto the LORD? who among the sons of the mighty can be likened unto the LORD?\"). The only other occurrence of the *bene elim* phrase in the Psalter. Limits: Ps 89:6 is itself a rhetorical question about incomparability, not a summons to ascribe glory; the shared phrase does not settle whether the addressees are angels or \"mighty ones\".",
+      "startChapter": 89,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 37,
+      "endVerse": 5,
+      "id": "conn-psalms-04-008",
+      "note": "Targets Job 37:4–5 (\"After it a voice roareth: he thundereth with the voice of his excellency; and he will not stay them when his voice is heard. God thundereth marvellously with his voice; great things doeth he, which we cannot comprehend\"). The same thunder-voice theophany: God's voice as thunder, marvellous and incomprehensible. Limits: Job 37 is Elihu's speech about God's power in the storm; Psalm 29 is a summons to ascribe glory. Different speakers, shared imagery.",
+      "startChapter": 37,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 93,
+      "endVerse": 4,
+      "id": "conn-psalms-04-009",
+      "note": "Targets Psalms 93:3–4 (\"The floods have lifted up, O LORD, the floods have lifted up their voice; the floods lift up their waves. The LORD on high is mightier than the noise of many waters, yea, than the mighty waves of the sea\"). The LORD enthroned above the flood/waters, mightier than their noise. Limits: Ps 93 is a kingship psalm (\"The LORD reigneth\"); Ps 29:10 is the close of a storm theophany. Shared enthronement-above-waters image.",
+      "startChapter": 93,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 126,
+      "endVerse": 5,
+      "id": "conn-psalms-04-010",
+      "note": "Targets Psalms 126:5 (\"They that sow in tears shall reap in joy\"). The same night-to-morning / tears-to-joy turn. Limits: Ps 126 is a communal psalm of return (\"they that sow in tears\"); Ps 30:5 is the psalmist's own deliverance from sickness. Shared pattern, different occasions.",
+      "startChapter": 126,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "established",
+      "endChapter": 23,
+      "endVerse": 46,
+      "id": "conn-psalms-04-011",
+      "note": "Targets Luke 23:46 (\"And when Jesus had cried with a loud voice, he said, Father, into thy hands I commend my spirit: and having said thus, he gave up the ghost\"). Jesus speaks the psalm's words on the cross, in the KJV's own wording (\"into thy hands I commend my spirit\"). Limits: the psalmist commits his spirit in trust for deliverance from enemies; Jesus speaks them at death. The New Testament use is the New Testament's own; the psalm does not predict the cross in its own voice.",
+      "startChapter": 23,
+      "startVerse": 46,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Romans",
+      "bookId": "romans",
+      "confidence": "established",
+      "endChapter": 4,
+      "endVerse": 8,
+      "id": "conn-psalms-04-012",
+      "note": "Targets Romans 4:6–8 (\"Even as David also describeth the blessedness of the man, unto whom God imputeth righteousness without works, Saying, Blessed are they whose iniquities are forgiven, and whose sins are covered. Blessed is the man to whom the Lord will not impute sin\"). Paul quotes Ps 32:1–2 and attributes the psalm to David (\"Even as David also describeth\"). Limits: Paul's argument is about righteousness imputed without works; the psalm's own point is the blessedness of forgiven sin. The quotation is Paul's application, and the Davidic attribution is Paul's, not the stored verse text's.",
+      "startChapter": 4,
+      "startVerse": 6,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "1 John",
+      "bookId": "1-john",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 9,
+      "id": "conn-psalms-04-013",
+      "note": "Targets 1 John 1:9 (\"If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness\") and 2 Samuel 12:13 (\"And David said unto Nathan, I have sinned against the LORD. And Nathan said unto David, The LORD also hath put away thy sin; thou shalt not die\"). Confession followed by forgiveness, in the psalm and in 1 John; and the same sequence in David's confession to Nathan (2 Sam 12:13), which the traditional reading links to Ps 32. Limits: 1 John states a general principle; 2 Sam 12:13 is the narrative the tradition connects, not a quotation of the psalm.",
+      "startChapter": 1,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 13,
+      "id": "conn-psalms-04-014",
+      "note": "Targets 1 John 1:9 (\"If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness\") and 2 Samuel 12:13 (\"And David said unto Nathan, I have sinned against the LORD. And Nathan said unto David, The LORD also hath put away thy sin; thou shalt not die\"). Confession followed by forgiveness, in the psalm and in 1 John; and the same sequence in David's confession to Nathan (2 Sam 12:13), which the traditional reading links to Ps 32. Limits: 1 John states a general principle; 2 Sam 12:13 is the narrative the tradition connects, not a quotation of the psalm.",
+      "startChapter": 12,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 39,
+      "endVerse": 1,
+      "id": "conn-psalms-04-015",
+      "note": "Targets Psalms 39:1 (\"I will take heed to my ways, that I sin not with my tongue: I will keep my mouth with a bridle, while the wicked is before me\"). The bridle image, twice in the block: in Ps 32 as a warning against being like the horse/mule, in Ps 39 as the psalmist's own resolve. Limits: within-scope echo; the uses differ — one is instruction, the other a failed resolve.",
+      "startChapter": 39,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 3,
+      "id": "conn-psalms-04-016",
+      "note": "Targets Genesis 1:3 (\"And God said, Let there be light: and there was light\") and John 1:1, 3 (\"In the beginning was the Word, and the Word was with God, and the Word was God… All things were made by him; and without him was not any thing made that was made\"). Creation by the spoken word: Genesis 1:3 is the pattern (\"And God said\"), and John 1 identifies the Word as the agent of all making. Limits: Genesis narrates the speaking; the psalm states the doctrine; John is the New Testament's identification of the Word, not a quotation of the psalm.",
+      "startChapter": 1,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 1,
+      "id": "conn-psalms-04-017",
+      "note": "Targets Genesis 1:3 (\"And God said, Let there be light: and there was light\") and John 1:1, 3 (\"In the beginning was the Word, and the Word was with God, and the Word was God… All things were made by him; and without him was not any thing made that was made\"). Creation by the spoken word: Genesis 1:3 is the pattern (\"And God said\"), and John 1 identifies the Word as the agent of all making. Limits: Genesis narrates the speaking; the psalm states the doctrine; John is the New Testament's identification of the Word, not a quotation of the psalm.",
+      "startChapter": 1,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 3,
+      "id": "conn-psalms-04-018",
+      "note": "Targets Genesis 1:3 (\"And God said, Let there be light: and there was light\") and John 1:1, 3 (\"In the beginning was the Word, and the Word was with God, and the Word was God… All things were made by him; and without him was not any thing made that was made\"). Creation by the spoken word: Genesis 1:3 is the pattern (\"And God said\"), and John 1 identifies the Word as the agent of all making. Limits: Genesis narrates the speaking; the psalm states the doctrine; John is the New Testament's identification of the Word, not a quotation of the psalm.",
+      "startChapter": 1,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 20,
+      "endVerse": 7,
+      "id": "conn-psalms-04-019",
+      "note": "Targets Psalms 20:7 (\"Some trust in chariots, and some in horses: but we will remember the name of the LORD our God\"). The same rejection of military trust (host, strength, horse/chariot) in favour of the LORD's name. Limits: Ps 20 is a royal psalm of the king going to battle; Ps 33 is a hymn of creation and providence. Shared conviction, different settings.",
+      "startChapter": 20,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Peter",
+      "bookId": "1-peter",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 3,
+      "id": "conn-psalms-04-020",
+      "note": "Targets 1 Peter 2:3 (\"If so be ye have tasted that the Lord is gracious\"). The tasting image carried into the New Testament: \"taste and see\" becomes \"ye have tasted that the Lord is gracious.\" Limits: 1 Peter does not quote the psalm; it echoes the image in a new context (the newborn's milk of the word). Do not present it as a quotation.",
+      "startChapter": 2,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "established",
+      "endChapter": 19,
+      "endVerse": 36,
+      "id": "conn-psalms-04-021",
+      "note": "Targets John 19:36 (\"For these things were done, that the scripture should be fulfilled, A bone of him shall not be broken\") and Exodus 12:46 (\"neither shall ye break a bone thereof\"). John says the unbroken bones at the crucifixion happened \"that the scripture should be fulfilled,\" and the Passover lamb's unbroken bone (Ex 12:46) stands behind the same image. Limits: Ps 34:20 speaks of the righteous man's bones kept in deliverance from affliction; John applies the line to Christ's body. The fulfilment claim is John's, not the psalmist's.",
+      "startChapter": 19,
+      "startVerse": 36,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "established",
+      "endChapter": 12,
+      "endVerse": 46,
+      "id": "conn-psalms-04-022",
+      "note": "Targets John 19:36 (\"For these things were done, that the scripture should be fulfilled, A bone of him shall not be broken\") and Exodus 12:46 (\"neither shall ye break a bone thereof\"). John says the unbroken bones at the crucifixion happened \"that the scripture should be fulfilled,\" and the Passover lamb's unbroken bone (Ex 12:46) stands behind the same image. Limits: Ps 34:20 speaks of the righteous man's bones kept in deliverance from affliction; John applies the line to Christ's body. The fulfilment claim is John's, not the psalmist's.",
+      "startChapter": 12,
+      "startVerse": 46,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 51,
+      "endVerse": 17,
+      "id": "conn-psalms-04-023",
+      "note": "Targets Psalms 51:17 (\"The sacrifices of God are a broken spirit: a broken and a contrite heart, O God, thou wilt not despise\") and Isaiah 57:15 (\"I dwell in the high and holy place, with him also that is of a contrite and humble spirit, to revive the spirit of the humble, and to revive the heart of the contrite ones\"). The broken/contrite heart as the place where God dwells and does not despise. Limits: Ps 51:17 is the same pairing in a penitential psalm; Isaiah 57:15 is God's own speech about dwelling with the contrite. Shared language, three different voices.",
+      "startChapter": 51,
+      "startVerse": 17,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 57,
+      "endVerse": 15,
+      "id": "conn-psalms-04-024",
+      "note": "Targets Psalms 51:17 (\"The sacrifices of God are a broken spirit: a broken and a contrite heart, O God, thou wilt not despise\") and Isaiah 57:15 (\"I dwell in the high and holy place, with him also that is of a contrite and humble spirit, to revive the spirit of the humble, and to revive the heart of the contrite ones\"). The broken/contrite heart as the place where God dwells and does not despise. Limits: Ps 51:17 is the same pairing in a penitential psalm; Isaiah 57:15 is God's own speech about dwelling with the contrite. Shared language, three different voices.",
+      "startChapter": 57,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 27,
+      "endVerse": 12,
+      "id": "conn-psalms-04-025",
+      "note": "Targets Psalms 27:12 (\"Deliver me not over unto the will of mine enemies: for false witnesses are risen up against me, and such as breathe out cruelty\"). The same charge in different words twice in the block — \"false witnesses are risen up against me\" (27:12) against \"False witnesses did rise up; they laid to my charge things that I knew not\" (35:11); the shared element is the false-witness charge only. Limits: within-scope echo; the two psalms give the same complaint in different contexts (Ps 27 in a trust psalm, Ps 35 in a plea for vindication).",
+      "startChapter": 27,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "established",
+      "endChapter": 15,
+      "endVerse": 25,
+      "id": "conn-psalms-04-026",
+      "note": "Targets John 15:25 (\"But this cometh to pass, that the word might be fulfilled that is written in their law, They hated me without a cause\") and Psalms 69:4 (\"They that hate me without a cause are more than the hairs of mine head\"). Jesus in John 15:25 quotes \"They hated me without a cause\" as fulfilled in himself; Ps 69:4 carries the same phrase. Limits: the psalmist's \"without a cause\" is about his own enemies' groundless hatred; John's application to Jesus is the New Testament's own.",
+      "startChapter": 15,
+      "startVerse": 25,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "established",
+      "endChapter": 69,
+      "endVerse": 4,
+      "id": "conn-psalms-04-027",
+      "note": "Targets John 15:25 (\"But this cometh to pass, that the word might be fulfilled that is written in their law, They hated me without a cause\") and Psalms 69:4 (\"They that hate me without a cause are more than the hairs of mine head\"). Jesus in John 15:25 quotes \"They hated me without a cause\" as fulfilled in himself; Ps 69:4 carries the same phrase. Limits: the psalmist's \"without a cause\" is about his own enemies' groundless hatred; John's application to Jesus is the New Testament's own.",
+      "startChapter": 69,
+      "startVerse": 4,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 13,
+      "id": "conn-psalms-04-028",
+      "note": "Targets Jeremiah 2:13 (\"For my people have committed two evils; they have forsaken me the fountain of living waters, and hewed them out cisterns, broken cisterns, that can hold no water\"). The fountain of life/living waters as God himself. Limits: the uses are opposite — the psalm delights in the fountain, Jeremiah charges Israel with forsaking it for broken cisterns. Shared image, opposite verdicts.",
+      "startChapter": 2,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 5,
+      "id": "conn-psalms-04-029",
+      "note": "Targets Proverbs 3:5 (\"Trust in the LORD with all thine heart; and lean not unto thine own understanding\"). The same wisdom command: trust in the LORD, not in one's own understanding/way. Limits: Proverbs is didactic wisdom to \"my son\"; Ps 37 is an acrostic address to the fretful. Shared command, different forms.",
+      "startChapter": 3,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 1,
+      "id": "conn-psalms-04-030",
+      "note": "Targets Job 1:1 (\"There was a man in the land of Uz, whose name was Job; and that man was perfect and upright, and one that feared God, and eschewed evil\") and Genesis 6:9 (\"Noah was a just man and perfect in his generations, and Noah walked with God\"). \"Perfect\" (blameless/wholehearted) is paired with \"upright\" in Job (\"perfect and upright\"), with \"just\" for Noah (\"a just man and perfect\"), and stands beside \"the upright\" as a separate figure in the psalm (\"Mark the perfect man, and behold the upright\", 37:37). Limits: in each case the word describes wholehearted devotion, not sinlessness; Job's perfection is the narrator's and God's testimony, Noah's the narrator's, the psalm's an exhortation to mark such a man.",
+      "startChapter": 1,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 9,
+      "id": "conn-psalms-04-031",
+      "note": "Targets Job 1:1 (\"There was a man in the land of Uz, whose name was Job; and that man was perfect and upright, and one that feared God, and eschewed evil\") and Genesis 6:9 (\"Noah was a just man and perfect in his generations, and Noah walked with God\"). \"Perfect\" (blameless/wholehearted) is paired with \"upright\" in Job (\"perfect and upright\"), with \"just\" for Noah (\"a just man and perfect\"), and stands beside \"the upright\" as a separate figure in the psalm (\"Mark the perfect man, and behold the upright\", 37:37). Limits: in each case the word describes wholehearted devotion, not sinlessness; Job's perfection is the narrator's and God's testimony, Noah's the narrator's, the psalm's an exhortation to mark such a man.",
+      "startChapter": 6,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 1,
+      "id": "conn-psalms-04-032",
+      "note": "Targets Psalms 6:1 (\"O LORD, rebuke me not in thine anger, neither chasten me in thy hot displeasure\") and Proverbs 3:11–12 (\"My son, despise not the chastening of the LORD; neither be weary of his correction: For whom the LORD loveth he correcteth; even as a father the son in whom he delighteth\"). Nearly the same opening line in Ps 6:1 (\"in thine anger, neither\") and Ps 38:1 (\"in thy wrath: neither\") — the two penitential psalms open with the same plea in varied wording. Limits: Ps 6 and Ps 38 are distinct psalms with distinct developments; Proverbs 3:11–12 gives the chastening a father's-love frame the psalms themselves do not state.",
+      "startChapter": 6,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 12,
+      "id": "conn-psalms-04-033",
+      "note": "Targets Psalms 6:1 (\"O LORD, rebuke me not in thine anger, neither chasten me in thy hot displeasure\") and Proverbs 3:11–12 (\"My son, despise not the chastening of the LORD; neither be weary of his correction: For whom the LORD loveth he correcteth; even as a father the son in whom he delighteth\"). Nearly the same opening line in Ps 6:1 (\"in thine anger, neither\") and Ps 38:1 (\"in thy wrath: neither\") — the two penitential psalms open with the same plea in varied wording. Limits: Ps 6 and Ps 38 are distinct psalms with distinct developments; Proverbs 3:11–12 gives the chastening a father's-love frame the psalms themselves do not state.",
+      "startChapter": 3,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 4,
+      "id": "conn-psalms-04-034",
+      "note": "Targets Job 6:4 (\"For the arrows of the Almighty are within me, the poison whereof drinketh up my spirit: the terrors of God do set themselves in array against me\"). The same image: God's arrows within the sufferer. Limits: Job 6:4 is Job's speech about his affliction under the test; Ps 38:2 is the psalmist's about chastening for his own sin. Same image, different stated causes.",
+      "startChapter": 6,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "James",
+      "bookId": "james",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 14,
+      "id": "conn-psalms-04-035",
+      "note": "Targets James 4:14 (\"Whereas ye know not what shall be on the morrow. For what is your life? It is even a vapour, that appeareth for a little time, and then vanisheth away\"). The brevity of life — a handbreadth, a vapour — as the ground for humility. Limits: James's vapour is a warning against presumptuous planning; the psalm's handbreadth is a prayer to know frailty. Shared theme, different applications.",
+      "startChapter": 4,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "Hebrews",
+      "bookId": "hebrews",
+      "confidence": "established",
+      "endChapter": 10,
+      "endVerse": 7,
+      "id": "conn-psalms-04-036",
+      "note": "Targets Hebrews 10:5–7 (\"Wherefore when he cometh into the world, he saith, Sacrifice and offering thou wouldest not, but a body hast thou prepared me… Then said I, Lo, I come (in the volume of the book it is written of me,) to do thy will, O God\"), 1 Samuel 15:22 (\"Behold, to obey is better than sacrifice, and to hearken than the fat of rams\") and Psalms 51:16 (\"For thou desirest not sacrifice; else would I give it: thou delightest not in burnt offering\"). Hebrews quotes Ps 40:6–8 from the Septuagint (\"a body hast thou prepared me\") where the Hebrew/KJV reads \"mine ears hast thou opened\". 1 Sam 15:22 and Ps 51:16 state the same principle — obedience over sacrifice — in the psalm's own terms. Limits: the stored KJV is quoted and the LXX difference noted, not harmonised away.",
+      "startChapter": 10,
+      "startVerse": 5,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "1 Samuel",
+      "bookId": "1-samuel",
+      "confidence": "established",
+      "endChapter": 15,
+      "endVerse": 22,
+      "id": "conn-psalms-04-037",
+      "note": "Targets Hebrews 10:5–7 (\"Wherefore when he cometh into the world, he saith, Sacrifice and offering thou wouldest not, but a body hast thou prepared me… Then said I, Lo, I come (in the volume of the book it is written of me,) to do thy will, O God\"), 1 Samuel 15:22 (\"Behold, to obey is better than sacrifice, and to hearken than the fat of rams\") and Psalms 51:16 (\"For thou desirest not sacrifice; else would I give it: thou delightest not in burnt offering\"). Hebrews quotes Ps 40:6–8 from the Septuagint (\"a body hast thou prepared me\") where the Hebrew/KJV reads \"mine ears hast thou opened\". 1 Sam 15:22 and Ps 51:16 state the same principle — obedience over sacrifice — in the psalm's own terms. Limits: the stored KJV is quoted and the LXX difference noted, not harmonised away.",
+      "startChapter": 15,
+      "startVerse": 22,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "established",
+      "endChapter": 51,
+      "endVerse": 16,
+      "id": "conn-psalms-04-038",
+      "note": "Targets Hebrews 10:5–7 (\"Wherefore when he cometh into the world, he saith, Sacrifice and offering thou wouldest not, but a body hast thou prepared me… Then said I, Lo, I come (in the volume of the book it is written of me,) to do thy will, O God\"), 1 Samuel 15:22 (\"Behold, to obey is better than sacrifice, and to hearken than the fat of rams\") and Psalms 51:16 (\"For thou desirest not sacrifice; else would I give it: thou delightest not in burnt offering\"). Hebrews quotes Ps 40:6–8 from the Septuagint (\"a body hast thou prepared me\") where the Hebrew/KJV reads \"mine ears hast thou opened\". 1 Sam 15:22 and Ps 51:16 state the same principle — obedience over sacrifice — in the psalm's own terms. Limits: the stored KJV is quoted and the LXX difference noted, not harmonised away.",
+      "startChapter": 51,
+      "startVerse": 16,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "established",
+      "endChapter": 13,
+      "endVerse": 18,
+      "id": "conn-psalms-04-039",
+      "note": "Targets John 13:18 (\"I speak not of you all: I know whom I have chosen: but that the scripture may be fulfilled, He that eateth bread with me hath lifted up his heel against me\"). Jesus says the scripture is fulfilled in Judas, quoting the psalm's line and applying it at the Last Supper. Limits: the psalmist's \"familiar friend\" is unnamed in the psalm; the identification with Judas is John's, not the psalm's own statement.",
+      "startChapter": 13,
+      "startVerse": 18,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 72,
+      "endVerse": 19,
+      "id": "conn-psalms-04-040",
+      "note": "Targets Psalms 72:18–19 (\"Blessed be the LORD God, the God of Israel, who only doeth wondrous things. And blessed be his glorious name for ever: and let the whole earth be filled with his glory; Amen, and Amen\"), Psalms 89:52 (\"Blessed be the LORD for evermore. Amen, and Amen\"), and Psalms 106:48 (\"Blessed be the LORD God of Israel from everlasting to everlasting: and let all the people say, Amen. Praise ye the LORD\"). The book-closing doxologies differ in wording: Ps 41:13 (Book I) has \"Blessed be the LORD God of Israel from everlasting, and to everlasting. Amen, and Amen\"; Ps 72:18–19 (Book II) blesses \"the LORD God, the God of Israel\" and then \"his glorious name for ever\", ending \"Amen, and Amen\"; Ps 89:52 (Book III) has only \"Blessed be the LORD for evermore. Amen, and Amen\"; Ps 106:48 (Book IV) has \"Blessed be the LORD God of Israel from everlasting to everlasting\" but a single \"Amen\" followed by \"Praise ye the LORD\". Limits: the doxologies are editorial closings of the Psalter's books, not part of the psalms' own speech; the pattern is structural, not a quotation.",
+      "startChapter": 72,
+      "startVerse": 18,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 89,
+      "endVerse": 52,
+      "id": "conn-psalms-04-041",
+      "note": "Targets Psalms 72:18–19 (\"Blessed be the LORD God, the God of Israel, who only doeth wondrous things. And blessed be his glorious name for ever: and let the whole earth be filled with his glory; Amen, and Amen\"), Psalms 89:52 (\"Blessed be the LORD for evermore. Amen, and Amen\"), and Psalms 106:48 (\"Blessed be the LORD God of Israel from everlasting to everlasting: and let all the people say, Amen. Praise ye the LORD\"). The book-closing doxologies differ in wording: Ps 41:13 (Book I) has \"Blessed be the LORD God of Israel from everlasting, and to everlasting. Amen, and Amen\"; Ps 72:18–19 (Book II) blesses \"the LORD God, the God of Israel\" and then \"his glorious name for ever\", ending \"Amen, and Amen\"; Ps 89:52 (Book III) has only \"Blessed be the LORD for evermore. Amen, and Amen\"; Ps 106:48 (Book IV) has \"Blessed be the LORD God of Israel from everlasting to everlasting\" but a single \"Amen\" followed by \"Praise ye the LORD\". Limits: the doxologies are editorial closings of the Psalter's books, not part of the psalms' own speech; the pattern is structural, not a quotation.",
+      "startChapter": 89,
+      "startVerse": 52,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 106,
+      "endVerse": 48,
+      "id": "conn-psalms-04-042",
+      "note": "Targets Psalms 72:18–19 (\"Blessed be the LORD God, the God of Israel, who only doeth wondrous things. And blessed be his glorious name for ever: and let the whole earth be filled with his glory; Amen, and Amen\"), Psalms 89:52 (\"Blessed be the LORD for evermore. Amen, and Amen\"), and Psalms 106:48 (\"Blessed be the LORD God of Israel from everlasting to everlasting: and let all the people say, Amen. Praise ye the LORD\"). The book-closing doxologies differ in wording: Ps 41:13 (Book I) has \"Blessed be the LORD God of Israel from everlasting, and to everlasting. Amen, and Amen\"; Ps 72:18–19 (Book II) blesses \"the LORD God, the God of Israel\" and then \"his glorious name for ever\", ending \"Amen, and Amen\"; Ps 89:52 (Book III) has only \"Blessed be the LORD for evermore. Amen, and Amen\"; Ps 106:48 (Book IV) has \"Blessed be the LORD God of Israel from everlasting to everlasting\" but a single \"Amen\" followed by \"Praise ye the LORD\". Limits: the doxologies are editorial closings of the Psalter's books, not part of the psalms' own speech; the pattern is structural, not a quotation.",
+      "startChapter": 106,
+      "startVerse": 48,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 33,
+      "endVerse": 3,
+      "id": "conn-psalms-04-043",
+      "note": "Targets Psalms 33:3 (\"Sing unto him a new song; play skilfully with a loud noise\") and Revelation 5:9 (\"And they sung a new song, saying, Thou art worthy to take the book, and to open the seals thereof: for thou wast slain, and hast redeemed us to God by thy blood\"). The \"new song\" in the block (33:3 as command, 40:3 as gift) and in Revelation as the song of the redeemed. Limits: within-scope echo for 33:3; Revelation's new song is the Lamb's redemption song, not a quotation of the psalm. The link is the phrase and its praise-function.",
+      "startChapter": 33,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Revelation",
+      "bookId": "revelation",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 9,
+      "id": "conn-psalms-04-044",
+      "note": "Targets Psalms 33:3 (\"Sing unto him a new song; play skilfully with a loud noise\") and Revelation 5:9 (\"And they sung a new song, saying, Thou art worthy to take the book, and to open the seals thereof: for thou wast slain, and hast redeemed us to God by thy blood\"). The \"new song\" in the block (33:3 as command, 40:3 as gift) and in Revelation as the song of the redeemed. Limits: within-scope echo for 33:3; Revelation's new song is the Lamb's redemption song, not a quotation of the psalm. The link is the phrase and its praise-function.",
+      "startChapter": 5,
+      "startVerse": 9,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated psalms (Psalms 25–41)",
+    "note": "No psalm in this range is dated by its verse text; no invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "psalms",
+  "fullRange": {
+    "book": "Psalms",
+    "bookId": "psalms",
+    "endChapter": 41,
+    "endVerse": 13,
+    "startChapter": 25,
+    "startVerse": 1
+  },
+  "id": "category-psalms-penitence-and-trust",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Psalms",
+    "bookId": "psalms",
+    "endChapter": 33,
+    "endVerse": 22,
+    "startChapter": 32,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-15",
+    "notes": "Category P04 (narrativeOrder 182) built from dossier 04_penitence-and-trust.md post-Step-5/F5-16 clearance. 61 claims ({'established': 55, 'debated': 5, 'unknown': 1}), 44 connection objects from 31 §11 rows (multi-target rows split, notes verbatim), coverage Psalms 25:1–41:13. Sources[] 8 verified registry entries at exact packet scope; stored-text footnote keys stripped (no registry entry). Licensed sources paraphrase-only. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-net-bible-notes-psalms",
+    "source-biblicaltraining-acrostic",
+    "source-logos-sermons-psalm-32",
+    "source-written-exposition-psalm-32",
+    "source-barnes-notes-psalms",
+    "source-cambridge-bible-psalms",
+    "source-gill-exposition-psalm-30",
+    "source-isbe-acrostic"
+  ],
+  "status": "in-review",
+  "title": "Penitence and Trust",
+  "topics": []
+}
