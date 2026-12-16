@@ -1,0 +1,969 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "\"O give thanks unto the LORD, for he is good: for his mercy endureth for ever. Let the redeemed of the LORD say so, whom he hath redeemed from the hand of the enemy; And gathered them out of the lands, from the east, and from the west, from the north, and from the south.\" The redeemed of the LORD are gathered out of the lands from all four directions.",
+      "evidence": "Stored KJV text, Ps 107:1–3, read in full. Book V opens as an answer to 106:47's plea to be gathered. The post-exilic reading (return from Babylon) is an inference from excerpt-level sources; the psalm names no exile, no Babylon, no Cyrus, and no date.",
+      "id": "clm-psalms-09-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Wanderers in the wilderness, hungry and thirsty, their soul fainted; \"Then they cried unto the LORD in their trouble, and he delivered them out of their distresses. And he led them forth by the right way, that they might go to a city of habitation… For he satisfieth the longing soul, and filleth the hungry soul with goodness.\"",
+      "evidence": "Stored KJV text, Ps 107:4–9, read in full. First of four vignettes in the same shape (distress, cry, deliverance, refrain). The refrain \"Oh that men would praise the LORD for his goodness, and for his wonderful works to the children of men!\" follows at 107:8.",
+      "id": "clm-psalms-09-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "Prisoners sitting \"in darkness and in the shadow of death, being bound in affliction and iron; Because they rebelled against the words of God, and contemned the counsel of the most High\"; they cry, and \"He brought them out of darkness and the shadow of death, and brake their bands in sunder… For he hath broken the gates of brass, and cut the bars of iron in sunder.\"",
+      "evidence": "Stored KJV text, Ps 107:10–16, read in full. Second vignette; here the distress is explicitly caused by rebellion, unlike the wanderers'. Refrain at 107:15.",
+      "id": "clm-psalms-09-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Fools because of their transgression, and because of their iniquities, are afflicted. Their soul abhorreth all manner of meat; and they draw near unto the gates of death. Then they cry unto the LORD in their trouble, and he saveth them out of their distresses. He sent his word, and healed them, and delivered them from their destructions… And let them sacrifice the sacrifices of thanksgiving, and declare his works with rejoicing.\"",
+      "evidence": "Stored KJV text, Ps 107:17–22, read in full. Third vignette; the deliverance is by God's word sent. Refrain at 107:21.",
+      "id": "clm-psalms-09-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "Seafarers: \"They that go down to the sea in ships, that do business in great waters; These see the works of the LORD, and his wonders in the deep. For he commandeth, and raiseth the stormy wind, which lifteth up the waves thereof. They mount up to the heaven, they go down again to the depths: their soul is melted because of trouble. They reel to and fro, and stagger like a drunken man, and are at their wit's end. Then they cry unto the LORD in their trouble, and he bringeth them out of their distresses. He maketh the storm a calm, so that the waves thereof are still. Then are they glad because they be quiet; so he bringeth them unto their desired haven.\"",
+      "evidence": "Stored KJV text, Ps 107:23–32, read in full. Fourth vignette; the storm is God's command and the calm is God's making. Refrain at 107:31.",
+      "id": "clm-psalms-09-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"He turneth rivers into a wilderness, and the watersprings into dry ground; A fruitful land into barrenness, for the wickedness of them that dwell therein. He turneth the wilderness into a standing water, and dry ground into watersprings… He poureth contempt upon princes, and causeth them to wander in the wilderness, where there is no way. Yet setteth he the poor on high from affliction, and maketh him families like a flock. The righteous shall see it, and rejoice: and all iniquity shall stop her mouth. Whoso is wise, and will observe these things, even they shall understand the lovingkindness of the LORD.\"",
+      "evidence": "Stored KJV text, Ps 107:33–43, read in full. The close is God's reversal of land and fortune in both directions; the psalm ends on wisdom observing lovingkindness, not on a dated event.",
+      "id": "clm-psalms-09-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "The fourfold refrain \"Oh that men would praise the LORD for his goodness, and for his wonderful works to the children of men!\" structures the psalm, closing each of the four deliverance vignettes.",
+      "evidence": "Stored KJV text, Ps 107, read in full. Verified by full-psalm read: the identical refrain occurs at 107:8, 15, 21, and 31.",
+      "id": "clm-psalms-09-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"O God, my heart is fixed; I will sing and give praise, even with my glory. Awake, psaltery and harp: I myself will awake early. I will praise thee, O LORD, among the people: and I will sing praises unto thee among the nations. For thy mercy is great above the heavens: and thy truth reacheth unto the clouds. Be thou exalted, O God, above the heavens: and thy glory above all the earth\"",
+      "evidence": "Stored KJV text, Ps 108:1–5, read in full. Boundary: vv. 1–5 reuse Psalm 57:7–11, \"almost word for word\" (excerpt-level); the differences are recorded in §11 (PCO-09-008).",
+      "id": "clm-psalms-09-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"That thy beloved may be delivered: save with thy right hand, and answer me. God hath spoken in his holiness; I will rejoice, I will divide Shechem, and mete out the valley of Succoth. Gilead is mine; Manasseh is mine; Ephraim also is the strength of mine head; Judah is my lawgiver; Moab is my washpot; over Edom will I cast out my shoe; over Philistia will I triumph… Through God we shall do valiantly: for he it is that shall tread down our enemies.\"",
+      "evidence": "Stored KJV text, Ps 108:6–13, read in full. Boundary: vv. 6–13 reuse Psalm 60:5–12; the differences are recorded in §11 (PCO-09-009). The places and peoples are named (Shechem, Succoth, Gilead, Manasseh, Ephraim, Judah, Moab, Edom, Philistia); no king or dated campaign is named.",
+      "id": "clm-psalms-09-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The psalm is headed \"A Song or Psalm of David.\" Its composite character (Psalms 57 + 60) raises the question whether the final shape was set down later than David's reign; the date of compilation is debated.",
+      "evidence": "Heading NOT in the stored extract; composite character checked via search-result excerpts. The dossier must not treat Ps 108 as two independent Davidic compositions.",
+      "id": "clm-psalms-09-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Hold not thy peace, O God of my praise; For the mouth of the wicked and the mouth of the deceitful are opened against me: they have spoken against me with a lying tongue. They compassed me about also with words of hatred; and fought against me without a cause. For my love they are my adversaries: but I give myself unto prayer. And they have rewarded me evil for good, and hatred for my love.\"",
+      "evidence": "Stored KJV text, Ps 109:1–5, read in full. The complaint is lying speech and uncaused hatred repaid for love; the psalmist's answer is prayer, not retaliation in kind.",
+      "id": "clm-psalms-09-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "Imprecations: \"Set thou a wicked man over him: and let Satan stand at his right hand. When he shall be judged, let him be condemned: and let his prayer become sin. Let his days be few; and let another take his office. Let his children be fatherless, and his wife a widow… Let his posterity be cut off; and in the generation following let their name be blotted out… Let this be the reward of mine adversaries from the LORD, and of them that speak evil against my soul.\"",
+      "evidence": "Stored KJV text, Ps 109:6–20, read in full. Boundary: these are the psalmist's petitions addressed to God, not the book's endorsement of cursing and not divine verdicts. The adversary is never named in the psalm. Acts 1:20 applies 109:8 to Judas — a New Testament application, not the psalm's own claim (wording verified against the stored KJV workbook).",
+      "id": "clm-psalms-09-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"But do thou for me, O GOD the Lord, for thy name's sake: because thy mercy is good, deliver thou me. For I am poor and needy, and my heart is wounded within me. I am gone like the shadow when it declineth: I am tossed up and down as the locust… Help me, O LORD my God: O save me according to thy mercy: That they may know that this is thy hand; that thou, LORD, hast done it. Let them curse, but bless thou… I will greatly praise the LORD with my mouth… For he shall stand at the right hand of the poor, to save him from those that condemn his soul.\"",
+      "evidence": "Stored KJV text, Ps 109:21–31, read in full. The psalm turns from imprecation to plea for deliverance \"for thy name's sake\" and ends in public praise; the LORD stands at the poor man's right hand against the Satan of 109:6 standing at the adversary's.",
+      "id": "clm-psalms-09-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The LORD said unto my Lord, Sit thou at my right hand, until I make thine enemies thy footstool. The LORD shall send the rod of thy strength out of Zion: rule thou in the midst of thine enemies. Thy people shall be willing in the day of thy power, in the beauties of holiness from the womb of the morning: thou hast the dew of thy youth.\"",
+      "evidence": "Stored KJV text, Ps 110:1–3, read in full. The psalm's opening is an oracle of session at God's right hand and rule from Zion. \"from the womb of the morning: thou hast the dew of thy youth\" (110:3) is obscure Hebrew in the KJV rendering; no alternative rendering is adopted — the dossier quotes the stored KJV as-is.",
+      "id": "clm-psalms-09-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The LORD hath sworn, and will not repent, Thou art a priest for ever after the order of Melchizedek. The Lord at thy right hand shall strike through kings in the day of his wrath. He shall judge among the heathen, he shall fill the places with the dead bodies; he shall wound the heads over many countries. He shall drink of the brook in the way: therefore shall he lift up the head.\"",
+      "evidence": "Stored KJV text, Ps 110:4–7, read in full. The oath joins priesthood \"after the order of Melchizedek\" to a warrior-judge; Melchizedek appears nowhere else in the Psalms and only in Genesis 14:18–20 elsewhere in the Old Testament.",
+      "id": "clm-psalms-09-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The psalm is headed \"A Psalm of David\", and the identity of \"my Lord\" (110:1) is debated — the Davidic king, a later king, or the Messiah. The New Testament applies the psalm to Christ (Matthew 22:44; Acts 2:34–35; Hebrews 1:13; 5:6; 7:17, 21), but the psalm itself names no one.",
+      "evidence": "Heading NOT in the stored extract; New Testament applications checked via search-result excerpts and verified against the stored KJV workbook. The dossier must keep the psalm's own claim distinct from its New Testament application.",
+      "id": "clm-psalms-09-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Praise ye the LORD. I will praise the LORD with my whole heart, in the assembly of the upright, and in the congregation. The works of the LORD are great, sought out of all them that have pleasure therein. His work is honourable and glorious: and his righteousness endureth for ever… He hath shewed his people the power of his works, that he may give them the heritage of the heathen… He sent redemption unto his people: he hath commanded his covenant for ever: holy and reverend is his name. The fear of the LORD is the beginning of wisdom: a good understanding have all they that do his commandments: his praise endureth for ever.\"",
+      "evidence": "Stored KJV text, Ps 111:1–10, read in full. The psalm celebrates God's works, covenant, and redemption; \"The fear of the LORD is the beginning of wisdom\" (111:10) is its closing maxim. Form: in the Hebrew it is an alphabetic acrostic (excerpt-level).",
+      "id": "clm-psalms-09-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Praise ye the LORD. Blessed is the man that feareth the LORD, that delighteth greatly in his commandments. His seed shall be mighty upon earth: the generation of the upright shall be blessed. Wealth and riches shall be in his house: and his righteousness endureth for ever… He hath dispersed, he hath given to the poor; his righteousness endureth for ever; his horn shall be exalted with honour. The wicked shall see it, and be grieved; he shall gnash with his teeth, and melt away: the desire of the wicked shall perish.\"",
+      "evidence": "Stored KJV text, Ps 112:1–10, read in full. The companion to Ps 111: the God-fearing man described in the same acrostic form. \"Wealth and riches shall be in his house\" is the psalm's blessing language, not a promise of wealth to every God-fearing person; the psalm does not address exceptions.",
+      "id": "clm-psalms-09-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Praise ye the LORD. Praise, O ye servants of the LORD, praise the name of the LORD. Blessed be the name of the LORD from this time forth and for evermore. From the rising of the sun unto the going down of the same the LORD's name is to be praised. The LORD is high above all nations, and his glory above the heavens. Who is like unto the LORD our God, who dwelleth on high, Who humbleth himself to behold the things that are in heaven, and in the earth! He raiseth up the poor out of the dust, and lifteth the needy out of the dunghill; That he may set him with princes, even with the princes of his people. He maketh the barren woman to keep house, and to be a joyful mother of children.\"",
+      "evidence": "Stored KJV text, Ps 113:1–9, read in full. The God \"high above all nations\" stoops to the dust, the dunghill, and the barren woman — the psalm's central reversal. The \"Egyptian Hallel\" designation for Ps 113–118 is liturgical tradition, not a claim of the psalm text.",
+      "id": "clm-psalms-09-019"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"When Israel went out of Egypt, the house of Jacob from a people of strange language; Judah was his sanctuary, and Israel his dominion. The sea saw it, and fled: Jordan was driven back. The mountains skipped like rams, and the little hills like lambs… Tremble, thou earth, at the presence of the Lord, at the presence of the God of Jacob; Which turned the rock into a standing water, the flint into a fountain of waters.\"",
+      "evidence": "Stored KJV text, Ps 114:1–8, read in full. The exodus, the Jordan crossing, and the rock-water are compressed into eight verses and addressed to creation itself; no Pharaoh, no Moses, no date is named.",
+      "id": "clm-psalms-09-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Not unto us, O LORD, not unto us, but unto thy name give glory, for thy mercy, and for thy truth's sake. Wherefore should the heathen say, Where is now their God? But our God is in the heavens: he hath done whatsoever he hath pleased. Their idols are silver and gold, the work of men's hands. They have mouths, but they speak not: eyes have they, but they see not: They have ears, but they hear not: noses have they, but they smell not: They have hands, but they handle not: feet have they, but they walk not: neither speak they through their throat. They that make them are like unto them; so is every one that trusteth in them.\"",
+      "evidence": "Stored KJV text, Ps 115:1–8, read in full. The living God who does what he pleases stands against idols that cannot speak, see, hear, smell, handle, or walk; makers and trusters become like them.",
+      "id": "clm-psalms-09-021"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"O Israel, trust thou in the LORD: he is their help and their shield. O house of Aaron, trust in the LORD: he is their help and their shield. Ye that fear the LORD, trust in the LORD: he is their help and their shield… The heaven, even the heavens, are the LORD's: but the earth hath he given to the children of men. The dead praise not the LORD, neither any that go down into silence. But we will bless the LORD from this time forth and for evermore.\"",
+      "evidence": "Stored KJV text, Ps 115:9–18, read in full. Threefold call to trust (Israel, house of Aaron, them that fear the LORD) and threefold blessing. \"The dead praise not the LORD\" (115:17) is the psalmist's assertion about the grave's silence; no doctrine of the afterlife is built on it in this scope.",
+      "id": "clm-psalms-09-022"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"I love the LORD, because he hath heard my voice and my supplications. Because he hath inclined his ear unto me, therefore will I call upon him as long as I live. The sorrows of death compassed me, and the pains of hell gat hold upon me: I found trouble and sorrow. Then called I upon the name of the LORD; O LORD, I beseech thee, deliver my soul… The LORD preserveth the simple: I was brought low, and he helped me. Return unto thy rest, O my soul; for the LORD hath dealt bountifully with thee. For thou hast delivered my soul from death, mine eyes from tears, and my feet from falling. I will walk before the LORD in the land of the living.\"",
+      "evidence": "Stored KJV text, Ps 116:1–9, read in full. Personal thanksgiving for rescue from death's sorrows; the deliverance is past (\"thou hast delivered\"), the walk before the LORD is the response.",
+      "id": "clm-psalms-09-023"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"I believed, therefore have I spoken: I was greatly afflicted: I said in my haste, All men are liars. What shall I render unto the LORD for all his benefits toward me? I will take the cup of salvation, and call upon the name of the LORD. I will pay my vows unto the LORD now in the presence of all his people. Precious in the sight of the LORD is the death of his saints. O LORD, truly I am thy servant; I am thy servant, and the son of thine handmaid: thou hast loosed my bonds. I will offer to thee the sacrifice of thanksgiving, and will call upon the name of the LORD. I will pay my vows unto the LORD now in the presence of all his people, In the courts of the LORD's house, in the midst of thee, O Jerusalem.\"",
+      "evidence": "Stored KJV text, Ps 116:10–19, read in full. Boundary: \"the cup of salvation\" (116:13) and \"Precious in the sight of the LORD is the death of his saints\" (116:15) have no narrative or New Testament parallel that settles their sense; record them as the psalmist's own language. 2 Corinthians 4:13 quotes 116:10 (wording verified against the stored KJV workbook).",
+      "id": "clm-psalms-09-024"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"O Praise the LORD, all ye nations: praise him, all ye people. For his merciful kindness is great toward us: and the truth of the LORD endureth for ever. Praise ye the LORD.\"",
+      "evidence": "Stored KJV text, Ps 117:1–2, read in full. The shortest psalm (2 verses): a universal call (\"all ye nations… all ye people\") grounded in a particular mercy (\"toward us\"). Romans 15:11 quotes 117:1 (wording verified against the stored KJV workbook).",
+      "id": "clm-psalms-09-025"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"O give thanks unto the LORD; for he is good: because his mercy endureth for ever. Let Israel now say, that his mercy endureth for ever. Let the house of Aaron now say, that his mercy endureth for ever. Let them now that fear the LORD say, that his mercy endureth for ever.\"",
+      "evidence": "Stored KJV text, Ps 118:1–4, read in full. The refrain \"his mercy endureth for ever\" is sounded by Israel, the house of Aaron, and them that fear the LORD in turn; the same refrain opens Ps 106:1, 107:1, and 136:1.",
+      "id": "clm-psalms-09-026"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"I called upon the LORD in distress: the LORD answered me, and set me in a large place. The LORD is on my side; I will not fear: what can man do unto me? The LORD taketh my part with them that help me: therefore shall I see my desire upon them that hate me. It is better to trust in the LORD than to put confidence in man. It is better to trust in the LORD than to put confidence in princes. All nations compassed me about: but in the name of the LORD will I destroy them… They compassed me about like bees; they are quenched as the fire of thorns: for in the name of the LORD I will destroy them. Thou hast thrust sore at me that I might fall: but the LORD helped me. The LORD is my strength and song, and is become my salvation.\"",
+      "evidence": "Stored KJV text, Ps 118:5–14, read in full. The speaker is unnamed; no king, no named enemy, no dated event. \"The LORD is my strength and song, and is become my salvation\" repeats Exodus 15:2 near-verbatim (omitting \"he\") (wording verified against the stored KJV workbook).",
+      "id": "clm-psalms-09-027"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The voice of rejoicing and salvation is in the tabernacles of the righteous: the right hand of the LORD doeth valiantly. The right hand of the LORD is exalted: the right hand of the LORD doeth valiantly. I shall not die, but live, and declare the works of the LORD. The LORD hath chastened me sore: but he hath not given me over unto death.\"",
+      "evidence": "Stored KJV text, Ps 118:15–18, read in full. Chastening \"sore\" stops short of death; the speaker's answer is to live and declare God's works.",
+      "id": "clm-psalms-09-028"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Open to me the gates of righteousness: I will go into them, and I will praise the LORD: This gate of the LORD, into which the righteous shall enter. I will praise thee: for thou hast heard me, and art become my salvation. The stone which the builders refused is become the head stone of the corner. This is the LORD's doing; it is marvellous in our eyes. This is the day which the LORD hath made; we will rejoice and be glad in it. Save now, I beseech thee, O LORD: O LORD, I beseech thee, send now prosperity. Blessed be he that cometh in the name of the LORD: we have blessed you out of the house of the LORD. God is the LORD, which hath shewed us light: bind the sacrifice with cords, even unto the horns of the altar. Thou art my God, and I will praise thee: thou art my God, I will exalt thee. O give thanks unto the LORD; for he is good: for his mercy endureth for ever.\"",
+      "evidence": "Stored KJV text, Ps 118:19–29, read in full. The procession to the gates, the rejected stone become head stone, the day the LORD made, \"Save now\" (the Hosanna cry), and the comer blessed in the LORD's name. The psalm names neither the stone, the comer, nor the occasion; the New Testament applications are recorded in §11, not asserted here.",
+      "id": "clm-psalms-09-029"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "[N] No psalm in 107–118 names a human king, a prophet, or a specific historical enemy by name.",
+      "evidence": "Established by full read of all twelve psalms: enemies remain unnamed (\"mine adversaries\", \"all nations\"), deliverances are told without dated events, and the only named figures are God, the peoples and places of Ps 108:7–9, and the groups of Ps 115:9–11 and 118:2–4 (Israel, house of Aaron, them that fear the LORD). \"Kings\" in 110:5 is generic.",
+      "id": "clm-psalms-09-030"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 43,
+      "endVerse": 6,
+      "id": "conn-psalms-09-001",
+      "note": "Targets Isaiah 43:5–6 (\"Fear not: for I am with thee: I will bring thy seed from the east, and gather thee from the west; I will say to the north, Give up; and to the south, Keep not back: bring my sons from far, and my daughters from the ends of the earth;\") and Deuteronomy 30:3 (\"That then the LORD thy God will turn thy captivity, and have compassion upon thee, and will return and gather thee from all the nations, whither the LORD thy God hath scattered thee.\"). The four-direction gathering of Psalm 107:2–3 matches Isaiah 43:5–6 (east, west, north, south in the same order) and the Deuteronomy 30:3 promise. Limits: Isaiah's is a promise to the exiles; the psalm celebrates the gathering as done. The psalm names no exile or return; the post-exilic reading is an inference.",
+      "startChapter": 43,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 30,
+      "endVerse": 3,
+      "id": "conn-psalms-09-002",
+      "note": "Targets Isaiah 43:5–6 (\"Fear not: for I am with thee: I will bring thy seed from the east, and gather thee from the west; I will say to the north, Give up; and to the south, Keep not back: bring my sons from far, and my daughters from the ends of the earth;\") and Deuteronomy 30:3 (\"That then the LORD thy God will turn thy captivity, and have compassion upon thee, and will return and gather thee from all the nations, whither the LORD thy God hath scattered thee.\"). The four-direction gathering of Psalm 107:2–3 matches Isaiah 43:5–6 (east, west, north, south in the same order) and the Deuteronomy 30:3 promise. Limits: Isaiah's is a promise to the exiles; the psalm celebrates the gathering as done. The psalm names no exile or return; the post-exilic reading is an inference.",
+      "startChapter": 30,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Judges",
+      "bookId": "judges",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 9,
+      "id": "conn-psalms-09-003",
+      "note": "Targets Judges 3:9 (\"And when the children of Israel cried unto the LORD, the LORD raised up a deliverer to the children of Israel, who delivered them, even Othniel the son of Kenaz, Caleb's younger brother.\"). The cry-deliverance pattern of Psalm 107:6, 13, 19, 28 (\"Then they cried unto the LORD in their trouble\" — and he delivered them, or saved them, out of their distresses) is the Judges cycle's pattern. Limits: Judges names a deliverer (Othniel) and a dated oppression; Psalm 107 names no deliverer and no occasion — the pattern is the same, the history is not.",
+      "startChapter": 3,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 42,
+      "endVerse": 7,
+      "id": "conn-psalms-09-004",
+      "note": "Targets Isaiah 42:7 (\"To open the blind eyes, to bring out the prisoners from the prison, and them that sit in darkness out of the prison house.\"). Same prisoners-in-darkness image and the same release as Psalm 107:10–14 (\"Such as sit in darkness and in the shadow of death, being bound in affliction and iron… He brought them out of darkness and the shadow of death, and brake their bands in sunder.\"). Limits: Isaiah 42:7 is the Servant's commission; Psalm 107:10–14 is a thanksgiving vignette. Shared image, different speakers and settings.",
+      "startChapter": 42,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 55,
+      "endVerse": 11,
+      "id": "conn-psalms-09-005",
+      "note": "Targets Isaiah 55:11 (\"So shall my word be that goeth forth out of my mouth: it shall not return unto me void, but it shall accomplish that which I please, and it shall prosper in the thing whereto I sent it.\"). God's word sent and accomplishing its purpose in both Isaiah and Psalm 107:20 (\"He sent his word, and healed them, and delivered them from their destructions.\"). Limits: Isaiah's word accomplishes whatever God pleases; Psalm 107's word heals and delivers the sick. The psalm's is the narrower application.",
+      "startChapter": 55,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Jonah",
+      "bookId": "jonah",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 4,
+      "id": "conn-psalms-09-006",
+      "note": "Targets Jonah 1:4 (\"But the LORD sent out a great wind into the sea, and there was a mighty tempest in the sea, so that the ship was like to be broken.\"), Jonah 1:15 (\"So they took up Jonah, and cast him forth into the sea: and the sea ceased from her raging.\"), and Matthew 8:26 (\"And he saith unto them, Why are ye fearful, O ye of little faith? Then he arose, and rebuked the winds and the sea; and there was a great calm.\"). The LORD sends the storm and stills it, in Jonah and in Psalm 107:25–29; Jesus stills the storm in Matthew. Limits: Jonah's storm has a named cause (Jonah's flight) and a named resolution (casting him in); the psalm's sailors are unnamed and their storm has no stated cause.",
+      "startChapter": 1,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Jonah",
+      "bookId": "jonah",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 15,
+      "id": "conn-psalms-09-007",
+      "note": "Targets Jonah 1:4 (\"But the LORD sent out a great wind into the sea, and there was a mighty tempest in the sea, so that the ship was like to be broken.\"), Jonah 1:15 (\"So they took up Jonah, and cast him forth into the sea: and the sea ceased from her raging.\"), and Matthew 8:26 (\"And he saith unto them, Why are ye fearful, O ye of little faith? Then he arose, and rebuked the winds and the sea; and there was a great calm.\"). The LORD sends the storm and stills it, in Jonah and in Psalm 107:25–29; Jesus stills the storm in Matthew. Limits: Jonah's storm has a named cause (Jonah's flight) and a named resolution (casting him in); the psalm's sailors are unnamed and their storm has no stated cause.",
+      "startChapter": 1,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 26,
+      "id": "conn-psalms-09-008",
+      "note": "Targets Jonah 1:4 (\"But the LORD sent out a great wind into the sea, and there was a mighty tempest in the sea, so that the ship was like to be broken.\"), Jonah 1:15 (\"So they took up Jonah, and cast him forth into the sea: and the sea ceased from her raging.\"), and Matthew 8:26 (\"And he saith unto them, Why are ye fearful, O ye of little faith? Then he arose, and rebuked the winds and the sea; and there was a great calm.\"). The LORD sends the storm and stills it, in Jonah and in Psalm 107:25–29; Jesus stills the storm in Matthew. Limits: Jonah's storm has a named cause (Jonah's flight) and a named resolution (casting him in); the psalm's sailors are unnamed and their storm has no stated cause.",
+      "startChapter": 8,
+      "startVerse": 26,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 50,
+      "endVerse": 2,
+      "id": "conn-psalms-09-009",
+      "note": "Targets Isaiah 50:2 (\"behold, at my rebuke I dry up the sea, I make the rivers a wilderness: their fish stinketh, because there is no water, and dieth for thirst.\"). Same reversal — rivers made wilderness — by God's rebuke as in Psalm 107:33–35 (\"He turneth rivers into a wilderness, and the watersprings into dry ground… He turneth the wilderness into a standing water, and dry ground into watersprings.\"). Limits: Isaiah's is a challenge to Israel's unbelief (\"Is my hand shortened at all, that it cannot redeem?\"); Psalm 107's is praise of God's reversals of fortune.",
+      "startChapter": 50,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 21,
+      "id": "conn-psalms-09-010",
+      "note": "Targets Job 12:21 (\"He poureth contempt upon princes, and weakeneth the strength of the mighty.\"). \"He poureth contempt upon princes\" is verbatim in both Job 12:21 and Psalm 107:40. Limits: Job 12:21 is part of Job's speech on God's overturning of the mighty; Psalm 107:40 is the psalm's closing reversal. Same phrase, different contexts.",
+      "startChapter": 12,
+      "startVerse": 21,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 57,
+      "endVerse": 11,
+      "id": "conn-psalms-09-011",
+      "note": "Targets Psalms 57:7–11 (\"My heart is fixed, O God, my heart is fixed: I will sing and give praise. Awake up, my glory; awake, psaltery and harp: I myself will awake early. I will praise thee, O Lord, among the people: I will sing unto thee among the nations. For thy mercy is great unto the heavens, and thy truth unto the clouds. Be thou exalted, O God, above the heavens: let thy glory be above all the earth.\"). Psalm 108:1–5 is taken from Psalm 57:7–11, almost word for word. Differences (record, do not harmonise): Psalm 57:7 repeats \"my heart is fixed\" twice (\"My heart is fixed, O God, my heart is fixed\") where 108:1 has it once; Psalm 57:9 \"I will praise thee, O Lord\" against 108:3 \"I will praise thee, O LORD\"; Psalm 57:10 \"thy mercy is great unto the heavens\" against 108:4 \"thy mercy is great above the heavens: and thy truth reacheth unto the clouds\"; Psalm 57:11 \"let thy glory be above all the earth\" against 108:5 \"and thy glory above all the earth\".",
+      "startChapter": 57,
+      "startVerse": 7,
+      "type": "direct-account"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 60,
+      "endVerse": 12,
+      "id": "conn-psalms-09-012",
+      "note": "Targets Psalms 60:5–12 (\"That thy beloved may be delivered; save with thy right hand, and hear me. God hath spoken in his holiness; I will rejoice, I will divide Shechem, and mete out the valley of Succoth. Gilead is mine, and Manasseh is mine; Ephraim also is the strength of mine head; Judah is my lawgiver; Moab is my washpot; over Edom will I cast out my shoe: Philistia, triumph thou because of me. Who will bring me into the strong city? who will lead me into Edom? Wilt not thou, O God, which hadst cast us off? and thou, O God, which didst not go out with our armies? Give us help from trouble: for vain is the help of man. Through God we shall do valiantly: for he it is that shall tread down our enemies.\"). Psalm 108:6–13 is taken from Psalm 60:5–12. Differences: Psalm 60:8 \"Philistia, triumph thou because of me\" against 108:9 \"over Philistia will I triumph\"; Psalm 60:10 \"Wilt not thou, O God, which hadst cast us off? and thou, O God, which didst not go out with our armies?\" against 108:11 \"Wilt not thou, O God, who hast cast us off? and wilt not thou, O God, go forth with our hosts?\"; Psalm 60:5 \"save with thy right hand, and hear me\" against 108:6 \"save with thy right hand, and answer me\". The compilation was, in the commentators' words, doubtless for liturgical use.",
+      "startChapter": 60,
+      "startVerse": 5,
+      "type": "direct-account"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "probable",
+      "endChapter": 15,
+      "endVerse": 25,
+      "id": "conn-psalms-09-013",
+      "note": "Targets John 15:25 (\"But this cometh to pass, that the word might be fulfilled that is written in their law, They hated me without a cause.\"). The psalm's \"fought against me without a cause\" is applied by Jesus to himself in John 15:25, citing \"their law\". Limits: John applies the phrase to Jesus' rejection; the psalm's speaker is unnamed and the hatred is repaid \"for my love\". Record the psalm's claim and the New Testament application separately.",
+      "startChapter": 15,
+      "startVerse": 25,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Zechariah",
+      "bookId": "zechariah",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 1,
+      "id": "conn-psalms-09-014",
+      "note": "Targets Zechariah 3:1 (\"And he shewed me Joshua the high priest standing before the angel of the LORD, and Satan standing at his right hand to resist him.\"). Satan standing at the right hand as accuser and resister in both — the only other Old Testament scene of the figure at the right hand, beside Psalm 109:6 (\"let Satan stand at his right hand\"). Limits: in Zechariah the LORD rebukes Satan and defends Joshua; in Psalm 109 the psalmist asks for Satan to stand there. Same posture, opposite outcomes.",
+      "startChapter": 3,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 20,
+      "id": "conn-psalms-09-015",
+      "note": "Targets Acts 1:20 (\"For it is written in the book of Psalms, Let his habitation be desolate, and let no man dwell therein: and his bishoprick let another take.\"). Peter quotes Psalm 109:8 (\"Let his days be few; and let another take his office.\", with Psalm 69:25) as the scriptural ground for replacing Judas, and Matthias is chosen. Limits: the psalm itself names no one and its \"office\" is the adversary's unnamed position; the application to Judas is Peter's, recorded in Acts, not the psalm's own claim.",
+      "startChapter": 1,
+      "startVerse": 20,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 27,
+      "endVerse": 39,
+      "id": "conn-psalms-09-016",
+      "note": "Targets Matthew 27:39 (\"And they that passed by reviled him, wagging their heads,\"). Head-shaking as contempt for the sufferer in both Matthew and Psalm 109:25 (\"I became also a reproach unto them: when they looked upon me they shaked their heads.\"). Limits: Matthew's is the passers-by at the crucifixion; the psalm's is the psalmist's unnamed reproachers. A shared gesture, not an asserted fulfilment in the psalm.",
+      "startChapter": 27,
+      "startVerse": 39,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 22,
+      "endVerse": 44,
+      "id": "conn-psalms-09-017",
+      "note": "Targets Matthew 22:44 (\"The LORD said unto my Lord, Sit thou on my right hand, till I make thine enemies thy footstool?\"), Mark 12:36 (\"For David himself said by the Holy Ghost, The LORD said to my Lord, Sit thou on my right hand, till I make thine enemies thy footstool.\"), Luke 20:42–43 (\"And David himself saith in the book of Psalms, The LORD said unto my Lord, Sit thou on my right hand, Till I make thine enemies thy footstool.\"), Acts 2:34–35 (\"For David is not ascended into the heavens: but he saith himself, The Lord said unto my Lord, Sit thou on my right hand, Until I make thy foes thy footstool.\"), and Hebrews 1:13 (\"But to which of the angels said he at any time, Sit on my right hand, until I make thine enemies thy footstool?\"). A verse quoted repeatedly in the New Testament: Jesus quotes Psalm 110:1 against the Pharisees (Matthew 22:44), Peter at Pentecost (Acts 2:34–35), Hebrews of the Son (1:13). Limits: the New Testament speakers identify \"my Lord\" with Christ and attribute the psalm to David; the psalm itself names neither. Record the psalm's claim and the New Testament applications separately.",
+      "startChapter": 22,
+      "startVerse": 44,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 36,
+      "id": "conn-psalms-09-018",
+      "note": "Targets Matthew 22:44 (\"The LORD said unto my Lord, Sit thou on my right hand, till I make thine enemies thy footstool?\"), Mark 12:36 (\"For David himself said by the Holy Ghost, The LORD said to my Lord, Sit thou on my right hand, till I make thine enemies thy footstool.\"), Luke 20:42–43 (\"And David himself saith in the book of Psalms, The LORD said unto my Lord, Sit thou on my right hand, Till I make thine enemies thy footstool.\"), Acts 2:34–35 (\"For David is not ascended into the heavens: but he saith himself, The Lord said unto my Lord, Sit thou on my right hand, Until I make thy foes thy footstool.\"), and Hebrews 1:13 (\"But to which of the angels said he at any time, Sit on my right hand, until I make thine enemies thy footstool?\"). A verse quoted repeatedly in the New Testament: Jesus quotes Psalm 110:1 against the Pharisees (Matthew 22:44), Peter at Pentecost (Acts 2:34–35), Hebrews of the Son (1:13). Limits: the New Testament speakers identify \"my Lord\" with Christ and attribute the psalm to David; the psalm itself names neither. Record the psalm's claim and the New Testament applications separately.",
+      "startChapter": 12,
+      "startVerse": 36,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 20,
+      "endVerse": 43,
+      "id": "conn-psalms-09-019",
+      "note": "Targets Matthew 22:44 (\"The LORD said unto my Lord, Sit thou on my right hand, till I make thine enemies thy footstool?\"), Mark 12:36 (\"For David himself said by the Holy Ghost, The LORD said to my Lord, Sit thou on my right hand, till I make thine enemies thy footstool.\"), Luke 20:42–43 (\"And David himself saith in the book of Psalms, The LORD said unto my Lord, Sit thou on my right hand, Till I make thine enemies thy footstool.\"), Acts 2:34–35 (\"For David is not ascended into the heavens: but he saith himself, The Lord said unto my Lord, Sit thou on my right hand, Until I make thy foes thy footstool.\"), and Hebrews 1:13 (\"But to which of the angels said he at any time, Sit on my right hand, until I make thine enemies thy footstool?\"). A verse quoted repeatedly in the New Testament: Jesus quotes Psalm 110:1 against the Pharisees (Matthew 22:44), Peter at Pentecost (Acts 2:34–35), Hebrews of the Son (1:13). Limits: the New Testament speakers identify \"my Lord\" with Christ and attribute the psalm to David; the psalm itself names neither. Record the psalm's claim and the New Testament applications separately.",
+      "startChapter": 20,
+      "startVerse": 42,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 35,
+      "id": "conn-psalms-09-020",
+      "note": "Targets Matthew 22:44 (\"The LORD said unto my Lord, Sit thou on my right hand, till I make thine enemies thy footstool?\"), Mark 12:36 (\"For David himself said by the Holy Ghost, The LORD said to my Lord, Sit thou on my right hand, till I make thine enemies thy footstool.\"), Luke 20:42–43 (\"And David himself saith in the book of Psalms, The LORD said unto my Lord, Sit thou on my right hand, Till I make thine enemies thy footstool.\"), Acts 2:34–35 (\"For David is not ascended into the heavens: but he saith himself, The Lord said unto my Lord, Sit thou on my right hand, Until I make thy foes thy footstool.\"), and Hebrews 1:13 (\"But to which of the angels said he at any time, Sit on my right hand, until I make thine enemies thy footstool?\"). A verse quoted repeatedly in the New Testament: Jesus quotes Psalm 110:1 against the Pharisees (Matthew 22:44), Peter at Pentecost (Acts 2:34–35), Hebrews of the Son (1:13). Limits: the New Testament speakers identify \"my Lord\" with Christ and attribute the psalm to David; the psalm itself names neither. Record the psalm's claim and the New Testament applications separately.",
+      "startChapter": 2,
+      "startVerse": 34,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Hebrews",
+      "bookId": "hebrews",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 13,
+      "id": "conn-psalms-09-021",
+      "note": "Targets Matthew 22:44 (\"The LORD said unto my Lord, Sit thou on my right hand, till I make thine enemies thy footstool?\"), Mark 12:36 (\"For David himself said by the Holy Ghost, The LORD said to my Lord, Sit thou on my right hand, till I make thine enemies thy footstool.\"), Luke 20:42–43 (\"And David himself saith in the book of Psalms, The LORD said unto my Lord, Sit thou on my right hand, Till I make thine enemies thy footstool.\"), Acts 2:34–35 (\"For David is not ascended into the heavens: but he saith himself, The Lord said unto my Lord, Sit thou on my right hand, Until I make thy foes thy footstool.\"), and Hebrews 1:13 (\"But to which of the angels said he at any time, Sit on my right hand, until I make thine enemies thy footstool?\"). A verse quoted repeatedly in the New Testament: Jesus quotes Psalm 110:1 against the Pharisees (Matthew 22:44), Peter at Pentecost (Acts 2:34–35), Hebrews of the Son (1:13). Limits: the New Testament speakers identify \"my Lord\" with Christ and attribute the psalm to David; the psalm itself names neither. Record the psalm's claim and the New Testament applications separately.",
+      "startChapter": 1,
+      "startVerse": 13,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 14,
+      "endVerse": 20,
+      "id": "conn-psalms-09-022",
+      "note": "Targets Genesis 14:18–20 (\"And Melchizedek king of Salem brought forth bread and wine: and he was the priest of the most high God. And he blessed him, and said, Blessed be Abram of the most high God, possessor of heaven and earth: And blessed be the most high God, which hath delivered thine enemies into thy hand. And he gave him tithes of all.\"), Hebrews 5:6 (\"As he saith also in another place, Thou art a priest for ever after the order of Melchisedec.\"), Hebrews 7:17 (\"For he testifieth, Thou art a priest for ever after the order of Melchisedec.\"), and Hebrews 7:21 (\"(For those priests were made without an oath; but this with an oath by him that said unto him, The Lord sware and will not repent, Thou art a priest for ever after the order of Melchisedec:)\"). Melchizedek appears only in Genesis 14:18–20 and Psalm 110:4 in the Old Testament; Hebrews 7 builds its whole argument on the psalm's oath (\"with an oath\", 7:21). Limits: Genesis gives no genealogy, no end, and no order for Melchizedek; the \"order\" is the psalm's word, developed by Hebrews, not by Genesis.",
+      "startChapter": 14,
+      "startVerse": 18,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Hebrews",
+      "bookId": "hebrews",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 6,
+      "id": "conn-psalms-09-023",
+      "note": "Targets Genesis 14:18–20 (\"And Melchizedek king of Salem brought forth bread and wine: and he was the priest of the most high God. And he blessed him, and said, Blessed be Abram of the most high God, possessor of heaven and earth: And blessed be the most high God, which hath delivered thine enemies into thy hand. And he gave him tithes of all.\"), Hebrews 5:6 (\"As he saith also in another place, Thou art a priest for ever after the order of Melchisedec.\"), Hebrews 7:17 (\"For he testifieth, Thou art a priest for ever after the order of Melchisedec.\"), and Hebrews 7:21 (\"(For those priests were made without an oath; but this with an oath by him that said unto him, The Lord sware and will not repent, Thou art a priest for ever after the order of Melchisedec:)\"). Melchizedek appears only in Genesis 14:18–20 and Psalm 110:4 in the Old Testament; Hebrews 7 builds its whole argument on the psalm's oath (\"with an oath\", 7:21). Limits: Genesis gives no genealogy, no end, and no order for Melchizedek; the \"order\" is the psalm's word, developed by Hebrews, not by Genesis.",
+      "startChapter": 5,
+      "startVerse": 6,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Hebrews",
+      "bookId": "hebrews",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 17,
+      "id": "conn-psalms-09-024",
+      "note": "Targets Genesis 14:18–20 (\"And Melchizedek king of Salem brought forth bread and wine: and he was the priest of the most high God. And he blessed him, and said, Blessed be Abram of the most high God, possessor of heaven and earth: And blessed be the most high God, which hath delivered thine enemies into thy hand. And he gave him tithes of all.\"), Hebrews 5:6 (\"As he saith also in another place, Thou art a priest for ever after the order of Melchisedec.\"), Hebrews 7:17 (\"For he testifieth, Thou art a priest for ever after the order of Melchisedec.\"), and Hebrews 7:21 (\"(For those priests were made without an oath; but this with an oath by him that said unto him, The Lord sware and will not repent, Thou art a priest for ever after the order of Melchisedec:)\"). Melchizedek appears only in Genesis 14:18–20 and Psalm 110:4 in the Old Testament; Hebrews 7 builds its whole argument on the psalm's oath (\"with an oath\", 7:21). Limits: Genesis gives no genealogy, no end, and no order for Melchizedek; the \"order\" is the psalm's word, developed by Hebrews, not by Genesis.",
+      "startChapter": 7,
+      "startVerse": 17,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Hebrews",
+      "bookId": "hebrews",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 21,
+      "id": "conn-psalms-09-025",
+      "note": "Targets Genesis 14:18–20 (\"And Melchizedek king of Salem brought forth bread and wine: and he was the priest of the most high God. And he blessed him, and said, Blessed be Abram of the most high God, possessor of heaven and earth: And blessed be the most high God, which hath delivered thine enemies into thy hand. And he gave him tithes of all.\"), Hebrews 5:6 (\"As he saith also in another place, Thou art a priest for ever after the order of Melchisedec.\"), Hebrews 7:17 (\"For he testifieth, Thou art a priest for ever after the order of Melchisedec.\"), and Hebrews 7:21 (\"(For those priests were made without an oath; but this with an oath by him that said unto him, The Lord sware and will not repent, Thou art a priest for ever after the order of Melchisedec:)\"). Melchizedek appears only in Genesis 14:18–20 and Psalm 110:4 in the Old Testament; Hebrews 7 builds its whole argument on the psalm's oath (\"with an oath\", 7:21). Limits: Genesis gives no genealogy, no end, and no order for Melchizedek; the \"order\" is the psalm's word, developed by Hebrews, not by Genesis.",
+      "startChapter": 7,
+      "startVerse": 21,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 10,
+      "id": "conn-psalms-09-026",
+      "note": "Targets Proverbs 9:10 (\"The fear of the LORD is the beginning of wisdom: and the knowledge of the holy is understanding.\") and Job 28:28 (\"And unto man he said, Behold, the fear of the LORD, that is wisdom; and to depart from evil is understanding.\"). The same wisdom maxim as Psalm 111:10 (\"The fear of the LORD is the beginning of wisdom: a good understanding have all they that do his commandments\"). Limits: Proverbs adds \"the knowledge of the holy\"; Job adds departing from evil; Psalm 111 adds doing his commandments. Same root, different completions.",
+      "startChapter": 9,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 28,
+      "endVerse": 28,
+      "id": "conn-psalms-09-027",
+      "note": "Targets Proverbs 9:10 (\"The fear of the LORD is the beginning of wisdom: and the knowledge of the holy is understanding.\") and Job 28:28 (\"And unto man he said, Behold, the fear of the LORD, that is wisdom; and to depart from evil is understanding.\"). The same wisdom maxim as Psalm 111:10 (\"The fear of the LORD is the beginning of wisdom: a good understanding have all they that do his commandments\"). Limits: Proverbs adds \"the knowledge of the holy\"; Job adds departing from evil; Psalm 111 adds doing his commandments. Same root, different completions.",
+      "startChapter": 28,
+      "startVerse": 28,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Corinthians",
+      "bookId": "2-corinthians",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 9,
+      "id": "conn-psalms-09-028",
+      "note": "Targets 2 Corinthians 9:9 (\"(As it is written, He hath dispersed abroad; he hath given to the poor: his righteousness remaineth for ever.\"). Paul quotes Psalm 112:9 (\"He hath dispersed, he hath given to the poor; his righteousness endureth for ever; his horn shall be exalted with honour.\") in the collection for the saints. Limits: Paul applies it to generous giving; the psalm's subject is the God-fearing man whose righteousness endures.",
+      "startChapter": 9,
+      "startVerse": 9,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "1 Samuel",
+      "bookId": "1-samuel",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 8,
+      "id": "conn-psalms-09-029",
+      "note": "Targets 1 Samuel 2:8 (\"He raiseth up the poor out of the dust, and lifteth up the beggar from the dunghill, to set them among princes, and to make them inherit the throne of glory: for the pillars of the earth are the LORD's, and he hath set the world upon them.\") and Luke 1:52 (\"He hath put down the mighty from their seats, and exalted them of low degree.\"). Near-verbatim with Hannah's song (1 Samuel 2:8) for Psalm 113:7–8 (\"He raiseth up the poor out of the dust, and lifteth the needy out of the dunghill; That he may set him with princes, even with the princes of his people.\"). Luke 1:52 (the Magnificat) carries the same reversal. Limits: Hannah's song adds \"to make them inherit the throne of glory\" and the pillars of the earth; the psalm stops at \"set him with princes\". Direction of dependence is debated; do not assert borrowing either way.",
+      "startChapter": 2,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 52,
+      "id": "conn-psalms-09-030",
+      "note": "Targets 1 Samuel 2:8 (\"He raiseth up the poor out of the dust, and lifteth up the beggar from the dunghill, to set them among princes, and to make them inherit the throne of glory: for the pillars of the earth are the LORD's, and he hath set the world upon them.\") and Luke 1:52 (\"He hath put down the mighty from their seats, and exalted them of low degree.\"). Near-verbatim with Hannah's song (1 Samuel 2:8) for Psalm 113:7–8 (\"He raiseth up the poor out of the dust, and lifteth the needy out of the dunghill; That he may set him with princes, even with the princes of his people.\"). Luke 1:52 (the Magnificat) carries the same reversal. Limits: Hannah's song adds \"to make them inherit the throne of glory\" and the pillars of the earth; the psalm stops at \"set him with princes\". Direction of dependence is debated; do not assert borrowing either way.",
+      "startChapter": 1,
+      "startVerse": 52,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Samuel",
+      "bookId": "1-samuel",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 5,
+      "id": "conn-psalms-09-031",
+      "note": "Targets 1 Samuel 2:5 (\"They that were full have hired out themselves for bread; and they that were hungry ceased: so that the barren hath born seven; and she that hath many children is waxed feeble.\"). Same barren-woman reversal as Hannah's song for Psalm 113:9 (\"He maketh the barren woman to keep house, and to be a joyful mother of children.\"). Limits: Hannah's is \"the barren hath born seven\"; the psalm's is \"a joyful mother of children\" keeping house. Shared theme, different wording.",
+      "startChapter": 2,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 14,
+      "endVerse": 22,
+      "id": "conn-psalms-09-032",
+      "note": "Targets Exodus 14:21–22 (\"And Moses stretched out his hand over the sea; and the LORD caused the sea to go back by a strong east wind all that night, and made the sea dry land, and the waters were divided.\"), Exodus 14:27–28 (\"And the waters returned, and covered the chariots, and the horsemen, and all the host of Pharaoh that came into the sea after them; there remained not so much as one of them.\"), and Joshua 3:14–17 (\"And it came to pass, when the people removed from their tents, to pass over Jordan… That the waters which came down from above stood and rose up upon an heap… and the people passed over right against Jericho.\"). The sea fleeing is the Red Sea crossing; Jordan driven back is the crossing under Joshua (Psalm 114:3). Limits: the psalm personifies sea and Jordan (\"What ailed thee, O thou sea, that thou fleddest?\"); the narratives report the waters parting and returning.",
+      "startChapter": 14,
+      "startVerse": 21,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 14,
+      "endVerse": 28,
+      "id": "conn-psalms-09-033",
+      "note": "Targets Exodus 14:21–22 (\"And Moses stretched out his hand over the sea; and the LORD caused the sea to go back by a strong east wind all that night, and made the sea dry land, and the waters were divided.\"), Exodus 14:27–28 (\"And the waters returned, and covered the chariots, and the horsemen, and all the host of Pharaoh that came into the sea after them; there remained not so much as one of them.\"), and Joshua 3:14–17 (\"And it came to pass, when the people removed from their tents, to pass over Jordan… That the waters which came down from above stood and rose up upon an heap… and the people passed over right against Jericho.\"). The sea fleeing is the Red Sea crossing; Jordan driven back is the crossing under Joshua (Psalm 114:3). Limits: the psalm personifies sea and Jordan (\"What ailed thee, O thou sea, that thou fleddest?\"); the narratives report the waters parting and returning.",
+      "startChapter": 14,
+      "startVerse": 27,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Joshua",
+      "bookId": "joshua",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 17,
+      "id": "conn-psalms-09-034",
+      "note": "Targets Exodus 14:21–22 (\"And Moses stretched out his hand over the sea; and the LORD caused the sea to go back by a strong east wind all that night, and made the sea dry land, and the waters were divided.\"), Exodus 14:27–28 (\"And the waters returned, and covered the chariots, and the horsemen, and all the host of Pharaoh that came into the sea after them; there remained not so much as one of them.\"), and Joshua 3:14–17 (\"And it came to pass, when the people removed from their tents, to pass over Jordan… That the waters which came down from above stood and rose up upon an heap… and the people passed over right against Jericho.\"). The sea fleeing is the Red Sea crossing; Jordan driven back is the crossing under Joshua (Psalm 114:3). Limits: the psalm personifies sea and Jordan (\"What ailed thee, O thou sea, that thou fleddest?\"); the narratives report the waters parting and returning.",
+      "startChapter": 3,
+      "startVerse": 14,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 15,
+      "id": "conn-psalms-09-035",
+      "note": "Targets Deuteronomy 8:15 (\"Who led thee through that great and terrible wilderness… who brought thee forth water out of the rock of flint;\"), Exodus 17:6 (\"Behold, I will stand before thee there upon the rock in Horeb; and thou shalt smite the rock, and there shall come water out of it, that the people may drink.\"), Numbers 20:11 (\"And Moses lifted up his hand, and with his rod he smote the rock twice: and the water came out abundantly\"), and 1 Corinthians 10:4 (\"And did all drink the same spiritual drink: for they drank of that spiritual Rock that followed them: and that Rock was Christ.\"). \"rock of flint\" is Deuteronomy 8:15's phrase for Psalm 114:8 (\"Which turned the rock into a standing water, the flint into a fountain of waters.\"); the water from the rock is Exodus 17:6 and Numbers 20:11. Limits: Paul's reading (\"that Rock was Christ\") is a New Testament interpretation, not the psalm's claim; record it as such.",
+      "startChapter": 8,
+      "startVerse": 15,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 17,
+      "endVerse": 6,
+      "id": "conn-psalms-09-036",
+      "note": "Targets Deuteronomy 8:15 (\"Who led thee through that great and terrible wilderness… who brought thee forth water out of the rock of flint;\"), Exodus 17:6 (\"Behold, I will stand before thee there upon the rock in Horeb; and thou shalt smite the rock, and there shall come water out of it, that the people may drink.\"), Numbers 20:11 (\"And Moses lifted up his hand, and with his rod he smote the rock twice: and the water came out abundantly\"), and 1 Corinthians 10:4 (\"And did all drink the same spiritual drink: for they drank of that spiritual Rock that followed them: and that Rock was Christ.\"). \"rock of flint\" is Deuteronomy 8:15's phrase for Psalm 114:8 (\"Which turned the rock into a standing water, the flint into a fountain of waters.\"); the water from the rock is Exodus 17:6 and Numbers 20:11. Limits: Paul's reading (\"that Rock was Christ\") is a New Testament interpretation, not the psalm's claim; record it as such.",
+      "startChapter": 17,
+      "startVerse": 6,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Numbers",
+      "bookId": "numbers",
+      "confidence": "probable",
+      "endChapter": 20,
+      "endVerse": 11,
+      "id": "conn-psalms-09-037",
+      "note": "Targets Deuteronomy 8:15 (\"Who led thee through that great and terrible wilderness… who brought thee forth water out of the rock of flint;\"), Exodus 17:6 (\"Behold, I will stand before thee there upon the rock in Horeb; and thou shalt smite the rock, and there shall come water out of it, that the people may drink.\"), Numbers 20:11 (\"And Moses lifted up his hand, and with his rod he smote the rock twice: and the water came out abundantly\"), and 1 Corinthians 10:4 (\"And did all drink the same spiritual drink: for they drank of that spiritual Rock that followed them: and that Rock was Christ.\"). \"rock of flint\" is Deuteronomy 8:15's phrase for Psalm 114:8 (\"Which turned the rock into a standing water, the flint into a fountain of waters.\"); the water from the rock is Exodus 17:6 and Numbers 20:11. Limits: Paul's reading (\"that Rock was Christ\") is a New Testament interpretation, not the psalm's claim; record it as such.",
+      "startChapter": 20,
+      "startVerse": 11,
+      "type": "historical-setting"
+    },
+    {
+      "book": "1 Corinthians",
+      "bookId": "1-corinthians",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 4,
+      "id": "conn-psalms-09-038",
+      "note": "Targets Deuteronomy 8:15 (\"Who led thee through that great and terrible wilderness… who brought thee forth water out of the rock of flint;\"), Exodus 17:6 (\"Behold, I will stand before thee there upon the rock in Horeb; and thou shalt smite the rock, and there shall come water out of it, that the people may drink.\"), Numbers 20:11 (\"And Moses lifted up his hand, and with his rod he smote the rock twice: and the water came out abundantly\"), and 1 Corinthians 10:4 (\"And did all drink the same spiritual drink: for they drank of that spiritual Rock that followed them: and that Rock was Christ.\"). \"rock of flint\" is Deuteronomy 8:15's phrase for Psalm 114:8 (\"Which turned the rock into a standing water, the flint into a fountain of waters.\"); the water from the rock is Exodus 17:6 and Numbers 20:11. Limits: Paul's reading (\"that Rock was Christ\") is a New Testament interpretation, not the psalm's claim; record it as such.",
+      "startChapter": 10,
+      "startVerse": 4,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 28,
+      "id": "conn-psalms-09-039",
+      "note": "Targets Deuteronomy 4:28 (\"And there ye shall serve gods, the work of men's hands, wood and stone, which neither see, nor hear, nor eat, nor smell.\") and Isaiah 44:9 (\"They that make a graven image are all of them vanity; and their delectable things shall not profit; and they are their own witnesses; they see not, nor know; that they may be ashamed.\"). The idol polemic of Psalm 115:4–8 matches Deuteronomy's (gods of men's hands that neither see nor hear nor eat nor smell) and Isaiah's (makers are vanity, they see not nor know). Limits: the psalm's catalogue (mouths, eyes, ears, noses, hands, feet, throat) is fuller than either; the psalm adds \"They that make them are like unto them\".",
+      "startChapter": 4,
+      "startVerse": 28,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 44,
+      "endVerse": 9,
+      "id": "conn-psalms-09-040",
+      "note": "Targets Deuteronomy 4:28 (\"And there ye shall serve gods, the work of men's hands, wood and stone, which neither see, nor hear, nor eat, nor smell.\") and Isaiah 44:9 (\"They that make a graven image are all of them vanity; and their delectable things shall not profit; and they are their own witnesses; they see not, nor know; that they may be ashamed.\"). The idol polemic of Psalm 115:4–8 matches Deuteronomy's (gods of men's hands that neither see nor hear nor eat nor smell) and Isaiah's (makers are vanity, they see not nor know). Limits: the psalm's catalogue (mouths, eyes, ears, noses, hands, feet, throat) is fuller than either; the psalm adds \"They that make them are like unto them\".",
+      "startChapter": 44,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 18,
+      "endVerse": 5,
+      "id": "conn-psalms-09-041",
+      "note": "Targets Psalms 18:4–5 (\"The sorrows of death compassed me, and the floods of ungodly men made me afraid. The sorrows of hell compassed me about: the snares of death prevented me.\"). Near-verbatim with Psalm 116:3 (\"The sorrows of death compassed me, and the pains of hell gat hold upon me: I found trouble and sorrow.\"). Limits: Psalm 18 is a Davidic deliverance song; the shared language does not imply dependence either way.",
+      "startChapter": 18,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Corinthians",
+      "bookId": "2-corinthians",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 13,
+      "id": "conn-psalms-09-042",
+      "note": "Targets 2 Corinthians 4:13 (\"We having the same spirit of faith, according as it is written, I believed, and therefore have I spoken; we also believe, and therefore speak;\"). Paul quotes Psalm 116:10 (\"I believed, therefore have I spoken: I was greatly afflicted:\") as the pattern of faith speaking under affliction. Limits: Paul's context is apostolic suffering and the resurrection hope (4:14); the psalm's is personal deliverance from death's sorrows.",
+      "startChapter": 4,
+      "startVerse": 13,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Romans",
+      "bookId": "romans",
+      "confidence": "probable",
+      "endChapter": 15,
+      "endVerse": 11,
+      "id": "conn-psalms-09-043",
+      "note": "Targets Romans 15:11 (\"And again, Praise the Lord, all ye Gentiles; and laud him, all ye people.\"). Paul quotes Psalm 117:1 (\"O Praise the LORD, all ye nations: praise him, all ye people.\") as the Gentiles' praise of God. Limits: Paul's is one citation among several (Romans 15:9–12) arguing that the Gentiles glorify God; the psalm's call is to \"all ye nations\" without the argument.",
+      "startChapter": 15,
+      "startVerse": 11,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Hebrews",
+      "bookId": "hebrews",
+      "confidence": "probable",
+      "endChapter": 13,
+      "endVerse": 6,
+      "id": "conn-psalms-09-044",
+      "note": "Targets Hebrews 13:6 (\"So that we may boldly say, The Lord is my helper, and I will not fear what man shall do unto me.\"). Hebrews quotes the confidence of Psalm 118:6 (\"The LORD is on my side; I will not fear: what can man do unto me?\") with \"The Lord is my helper\" from 118:7's \"The LORD taketh my part\". Limits: Hebrews applies it to contentment without covetousness (13:5); the psalm's setting is distress and encompassing nations.",
+      "startChapter": 13,
+      "startVerse": 6,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 146,
+      "endVerse": 3,
+      "id": "conn-psalms-09-045",
+      "note": "Targets Psalms 146:3 (\"Put not your trust in princes, nor in the son of man, in whom there is no help.\"). Same warning against trusting princes and man as Psalm 118:8–9 (\"It is better to trust in the LORD than to put confidence in man. It is better to trust in the LORD than to put confidence in princes.\"). Limits: Psalm 146:3 is the negative form (\"Put not your trust\"); Psalm 118:8–9 is the comparative (\"It is better to trust in the LORD\").",
+      "startChapter": 146,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 15,
+      "endVerse": 2,
+      "id": "conn-psalms-09-046",
+      "note": "Targets Exodus 15:2 (\"The LORD is my strength and song, and he is become my salvation: he is my God, and I will prepare him an habitation; my father's God, and I will exalt him.\") and Isaiah 12:2 (\"Behold, God is my salvation; I will trust, and not be afraid: for the LORD JEHOVAH is my strength and my song; he also is become my salvation.\"). Near-verbatim with Exodus 15:2 (which has \"and he is become\") and Isaiah 12:2 (with \"the LORD JEHOVAH\" and \"my song\") for Psalm 118:14 (\"The LORD is my strength and song, and is become my salvation.\"). The psalm takes up the Song of the Sea's line. Limits: Exodus 15:2 is Moses' song after the Red Sea; the psalm's speaker is unnamed and the deliverance is his own.",
+      "startChapter": 15,
+      "startVerse": 2,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 2,
+      "id": "conn-psalms-09-047",
+      "note": "Targets Exodus 15:2 (\"The LORD is my strength and song, and he is become my salvation: he is my God, and I will prepare him an habitation; my father's God, and I will exalt him.\") and Isaiah 12:2 (\"Behold, God is my salvation; I will trust, and not be afraid: for the LORD JEHOVAH is my strength and my song; he also is become my salvation.\"). Near-verbatim with Exodus 15:2 (which has \"and he is become\") and Isaiah 12:2 (with \"the LORD JEHOVAH\" and \"my song\") for Psalm 118:14 (\"The LORD is my strength and song, and is become my salvation.\"). The psalm takes up the Song of the Sea's line. Limits: Exodus 15:2 is Moses' song after the Red Sea; the psalm's speaker is unnamed and the deliverance is his own.",
+      "startChapter": 12,
+      "startVerse": 2,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 21,
+      "endVerse": 42,
+      "id": "conn-psalms-09-048",
+      "note": "Targets Matthew 21:42 (\"Jesus saith unto them, Did ye never read in the scriptures, The stone which the builders rejected, the same is become the head of the corner: this is the Lord's doing, and it is marvellous in our eyes?\"), Mark 12:10–11 (\"And have ye not read this scripture; The stone which the builders rejected is become the head of the corner: This was the Lord's doing, and it is marvellous in our eyes?\"), Luke 20:17 (\"And he beheld them, and said, What is this then that is written, The stone which the builders rejected, the same is become the head of the corner?\"), Acts 4:11 (\"This is the stone which was set at nought of you builders, which is become the head of the corner.\"), and 1 Peter 2:7 (\"Unto you therefore which believe he is precious: but unto them which be disobedient, the stone which the builders disallowed, the same is made the head of the corner,\"). Direct quotation by Jesus (all three Synoptics) and application by Peter (Acts 4:11; 1 Peter 2:7) to Christ of Psalm 118:22–23 (\"The stone which the builders refused is become the head stone of the corner. This is the LORD's doing; it is marvellous in our eyes.\"). Limits: the psalm itself does not name the stone or the builders. Record the psalm's claim and the New Testament applications separately.",
+      "startChapter": 21,
+      "startVerse": 42,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 11,
+      "id": "conn-psalms-09-049",
+      "note": "Targets Matthew 21:42 (\"Jesus saith unto them, Did ye never read in the scriptures, The stone which the builders rejected, the same is become the head of the corner: this is the Lord's doing, and it is marvellous in our eyes?\"), Mark 12:10–11 (\"And have ye not read this scripture; The stone which the builders rejected is become the head of the corner: This was the Lord's doing, and it is marvellous in our eyes?\"), Luke 20:17 (\"And he beheld them, and said, What is this then that is written, The stone which the builders rejected, the same is become the head of the corner?\"), Acts 4:11 (\"This is the stone which was set at nought of you builders, which is become the head of the corner.\"), and 1 Peter 2:7 (\"Unto you therefore which believe he is precious: but unto them which be disobedient, the stone which the builders disallowed, the same is made the head of the corner,\"). Direct quotation by Jesus (all three Synoptics) and application by Peter (Acts 4:11; 1 Peter 2:7) to Christ of Psalm 118:22–23 (\"The stone which the builders refused is become the head stone of the corner. This is the LORD's doing; it is marvellous in our eyes.\"). Limits: the psalm itself does not name the stone or the builders. Record the psalm's claim and the New Testament applications separately.",
+      "startChapter": 12,
+      "startVerse": 10,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 20,
+      "endVerse": 17,
+      "id": "conn-psalms-09-050",
+      "note": "Targets Matthew 21:42 (\"Jesus saith unto them, Did ye never read in the scriptures, The stone which the builders rejected, the same is become the head of the corner: this is the Lord's doing, and it is marvellous in our eyes?\"), Mark 12:10–11 (\"And have ye not read this scripture; The stone which the builders rejected is become the head of the corner: This was the Lord's doing, and it is marvellous in our eyes?\"), Luke 20:17 (\"And he beheld them, and said, What is this then that is written, The stone which the builders rejected, the same is become the head of the corner?\"), Acts 4:11 (\"This is the stone which was set at nought of you builders, which is become the head of the corner.\"), and 1 Peter 2:7 (\"Unto you therefore which believe he is precious: but unto them which be disobedient, the stone which the builders disallowed, the same is made the head of the corner,\"). Direct quotation by Jesus (all three Synoptics) and application by Peter (Acts 4:11; 1 Peter 2:7) to Christ of Psalm 118:22–23 (\"The stone which the builders refused is become the head stone of the corner. This is the LORD's doing; it is marvellous in our eyes.\"). Limits: the psalm itself does not name the stone or the builders. Record the psalm's claim and the New Testament applications separately.",
+      "startChapter": 20,
+      "startVerse": 17,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 11,
+      "id": "conn-psalms-09-051",
+      "note": "Targets Matthew 21:42 (\"Jesus saith unto them, Did ye never read in the scriptures, The stone which the builders rejected, the same is become the head of the corner: this is the Lord's doing, and it is marvellous in our eyes?\"), Mark 12:10–11 (\"And have ye not read this scripture; The stone which the builders rejected is become the head of the corner: This was the Lord's doing, and it is marvellous in our eyes?\"), Luke 20:17 (\"And he beheld them, and said, What is this then that is written, The stone which the builders rejected, the same is become the head of the corner?\"), Acts 4:11 (\"This is the stone which was set at nought of you builders, which is become the head of the corner.\"), and 1 Peter 2:7 (\"Unto you therefore which believe he is precious: but unto them which be disobedient, the stone which the builders disallowed, the same is made the head of the corner,\"). Direct quotation by Jesus (all three Synoptics) and application by Peter (Acts 4:11; 1 Peter 2:7) to Christ of Psalm 118:22–23 (\"The stone which the builders refused is become the head stone of the corner. This is the LORD's doing; it is marvellous in our eyes.\"). Limits: the psalm itself does not name the stone or the builders. Record the psalm's claim and the New Testament applications separately.",
+      "startChapter": 4,
+      "startVerse": 11,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "1 Peter",
+      "bookId": "1-peter",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 7,
+      "id": "conn-psalms-09-052",
+      "note": "Targets Matthew 21:42 (\"Jesus saith unto them, Did ye never read in the scriptures, The stone which the builders rejected, the same is become the head of the corner: this is the Lord's doing, and it is marvellous in our eyes?\"), Mark 12:10–11 (\"And have ye not read this scripture; The stone which the builders rejected is become the head of the corner: This was the Lord's doing, and it is marvellous in our eyes?\"), Luke 20:17 (\"And he beheld them, and said, What is this then that is written, The stone which the builders rejected, the same is become the head of the corner?\"), Acts 4:11 (\"This is the stone which was set at nought of you builders, which is become the head of the corner.\"), and 1 Peter 2:7 (\"Unto you therefore which believe he is precious: but unto them which be disobedient, the stone which the builders disallowed, the same is made the head of the corner,\"). Direct quotation by Jesus (all three Synoptics) and application by Peter (Acts 4:11; 1 Peter 2:7) to Christ of Psalm 118:22–23 (\"The stone which the builders refused is become the head stone of the corner. This is the LORD's doing; it is marvellous in our eyes.\"). Limits: the psalm itself does not name the stone or the builders. Record the psalm's claim and the New Testament applications separately.",
+      "startChapter": 2,
+      "startVerse": 7,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 21,
+      "endVerse": 9,
+      "id": "conn-psalms-09-053",
+      "note": "Targets Matthew 21:9 (\"And the multitudes that went before, and that followed, cried, saying, Hosanna to the son of David: Blessed is he that cometh in the name of the Lord; Hosanna in the highest.\"), Mark 11:9 (\"And they that went before, and they that followed, cried, saying, Hosanna; Blessed is he that cometh in the name of the Lord:\"), Luke 19:38 (\"Saying, Blessed be the King that cometh in the name of the Lord: peace in heaven, and glory in the highest.\"), and John 12:13 (\"Took branches of palm trees, and went forth to meet him, and cried, Hosanna: Blessed is the King of Israel that cometh in the name of the Lord.\"). \"Save now\" (Psalm 118:25) is the \"Hosanna\" of the triumphal entry cries, and \"Blessed be he that cometh in the name of the LORD\" (118:26) is cried at the entry in all four Gospels. Limits: the psalm's \"comer\" is unnamed and the occasion is a temple procession (\"bind the sacrifice with cords, even unto the horns of the altar\", 118:27); the Gospels' application is to Jesus' entry into Jerusalem.",
+      "startChapter": 21,
+      "startVerse": 9,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "probable",
+      "endChapter": 11,
+      "endVerse": 9,
+      "id": "conn-psalms-09-054",
+      "note": "Targets Matthew 21:9 (\"And the multitudes that went before, and that followed, cried, saying, Hosanna to the son of David: Blessed is he that cometh in the name of the Lord; Hosanna in the highest.\"), Mark 11:9 (\"And they that went before, and they that followed, cried, saying, Hosanna; Blessed is he that cometh in the name of the Lord:\"), Luke 19:38 (\"Saying, Blessed be the King that cometh in the name of the Lord: peace in heaven, and glory in the highest.\"), and John 12:13 (\"Took branches of palm trees, and went forth to meet him, and cried, Hosanna: Blessed is the King of Israel that cometh in the name of the Lord.\"). \"Save now\" (Psalm 118:25) is the \"Hosanna\" of the triumphal entry cries, and \"Blessed be he that cometh in the name of the LORD\" (118:26) is cried at the entry in all four Gospels. Limits: the psalm's \"comer\" is unnamed and the occasion is a temple procession (\"bind the sacrifice with cords, even unto the horns of the altar\", 118:27); the Gospels' application is to Jesus' entry into Jerusalem.",
+      "startChapter": 11,
+      "startVerse": 9,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 19,
+      "endVerse": 38,
+      "id": "conn-psalms-09-055",
+      "note": "Targets Matthew 21:9 (\"And the multitudes that went before, and that followed, cried, saying, Hosanna to the son of David: Blessed is he that cometh in the name of the Lord; Hosanna in the highest.\"), Mark 11:9 (\"And they that went before, and they that followed, cried, saying, Hosanna; Blessed is he that cometh in the name of the Lord:\"), Luke 19:38 (\"Saying, Blessed be the King that cometh in the name of the Lord: peace in heaven, and glory in the highest.\"), and John 12:13 (\"Took branches of palm trees, and went forth to meet him, and cried, Hosanna: Blessed is the King of Israel that cometh in the name of the Lord.\"). \"Save now\" (Psalm 118:25) is the \"Hosanna\" of the triumphal entry cries, and \"Blessed be he that cometh in the name of the LORD\" (118:26) is cried at the entry in all four Gospels. Limits: the psalm's \"comer\" is unnamed and the occasion is a temple procession (\"bind the sacrifice with cords, even unto the horns of the altar\", 118:27); the Gospels' application is to Jesus' entry into Jerusalem.",
+      "startChapter": 19,
+      "startVerse": 38,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 13,
+      "id": "conn-psalms-09-056",
+      "note": "Targets Matthew 21:9 (\"And the multitudes that went before, and that followed, cried, saying, Hosanna to the son of David: Blessed is he that cometh in the name of the Lord; Hosanna in the highest.\"), Mark 11:9 (\"And they that went before, and they that followed, cried, saying, Hosanna; Blessed is he that cometh in the name of the Lord:\"), Luke 19:38 (\"Saying, Blessed be the King that cometh in the name of the Lord: peace in heaven, and glory in the highest.\"), and John 12:13 (\"Took branches of palm trees, and went forth to meet him, and cried, Hosanna: Blessed is the King of Israel that cometh in the name of the Lord.\"). \"Save now\" (Psalm 118:25) is the \"Hosanna\" of the triumphal entry cries, and \"Blessed be he that cometh in the name of the LORD\" (118:26) is cried at the entry in all four Gospels. Limits: the psalm's \"comer\" is unnamed and the occasion is a temple procession (\"bind the sacrifice with cords, even unto the horns of the altar\", 118:27); the Gospels' application is to Jesus' entry into Jerusalem.",
+      "startChapter": 12,
+      "startVerse": 13,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 106,
+      "endVerse": 1,
+      "id": "conn-psalms-09-057",
+      "note": "Targets Psalms 106:1, 1 Chronicles 16:34 (\"O give thanks unto the LORD; for he is good; for his mercy endureth for ever.\"), and Psalms 136:1 (\"O give thanks unto the LORD; for he is good: for his mercy endureth for ever.\"). The same opening line as Psalms 107:1 and 118:1, which stand inside this category: the refrain frames Book IV's close (106:1), Book V's opening (107:1), and the Hallel's close (118:1), and sounds again at 136:1. The Psalms 106:1 citation reaches into the preceding category, P08 (Psalms 90–106); it is disclosed here because the row's subject is the refrain itself, which spans the Book IV / Book V boundary. Limits: the shared line is liturgical, not evidence of common authorship or date.",
+      "startChapter": 106,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "confidence": "probable",
+      "endChapter": 16,
+      "endVerse": 34,
+      "id": "conn-psalms-09-058",
+      "note": "Targets Psalms 106:1, 1 Chronicles 16:34 (\"O give thanks unto the LORD; for he is good; for his mercy endureth for ever.\"), and Psalms 136:1 (\"O give thanks unto the LORD; for he is good: for his mercy endureth for ever.\"). The same opening line as Psalms 107:1 and 118:1, which stand inside this category: the refrain frames Book IV's close (106:1), Book V's opening (107:1), and the Hallel's close (118:1), and sounds again at 136:1. The Psalms 106:1 citation reaches into the preceding category, P08 (Psalms 90–106); it is disclosed here because the row's subject is the refrain itself, which spans the Book IV / Book V boundary. Limits: the shared line is liturgical, not evidence of common authorship or date.",
+      "startChapter": 16,
+      "startVerse": 34,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 136,
+      "endVerse": 1,
+      "id": "conn-psalms-09-059",
+      "note": "Targets Psalms 106:1, 1 Chronicles 16:34 (\"O give thanks unto the LORD; for he is good; for his mercy endureth for ever.\"), and Psalms 136:1 (\"O give thanks unto the LORD; for he is good: for his mercy endureth for ever.\"). The same opening line as Psalms 107:1 and 118:1, which stand inside this category: the refrain frames Book IV's close (106:1), Book V's opening (107:1), and the Hallel's close (118:1), and sounds again at 136:1. The Psalms 106:1 citation reaches into the preceding category, P08 (Psalms 90–106); it is disclosed here because the row's subject is the refrain itself, which spans the Book IV / Book V boundary. Limits: the shared line is liturgical, not evidence of common authorship or date.",
+      "startChapter": 136,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 26,
+      "endVerse": 30,
+      "id": "conn-psalms-09-060",
+      "note": "Targets Matthew 26:30 (\"And when they had sung an hymn, they went out into the mount of Olives.\") and Mark 14:26 (\"And when they had sung an hymn, they went out into the mount of Olives.\"). The hymn sung by Jesus and his disciples at the close of the Last Supper was \"probably\" the second part of the Egyptian Hallel (Psalms 115–118), in the tradition recorded by the reference works consulted. Limits: the Gospels say only \"an hymn\"; the identification with the Hallel is tradition, stated as \"probably\", not as text. Do not present it as established.",
+      "startChapter": 26,
+      "startVerse": 30,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "debated",
+      "endChapter": 14,
+      "endVerse": 26,
+      "id": "conn-psalms-09-061",
+      "note": "Targets Matthew 26:30 (\"And when they had sung an hymn, they went out into the mount of Olives.\") and Mark 14:26 (\"And when they had sung an hymn, they went out into the mount of Olives.\"). The hymn sung by Jesus and his disciples at the close of the Last Supper was \"probably\" the second part of the Egyptian Hallel (Psalms 115–118), in the tradition recorded by the reference works consulted. Limits: the Gospels say only \"an hymn\"; the identification with the Hallel is tradition, stated as \"probably\", not as text. Do not present it as established.",
+      "startChapter": 14,
+      "startVerse": 26,
+      "type": "historical-setting"
+    }
+  ],
+  "date": {
+    "label": "Undated psalms (Psalms 107–118)",
+    "note": "No psalm in this range is dated by its verse text; no invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "psalms",
+  "fullRange": {
+    "book": "Psalms",
+    "bookId": "psalms",
+    "endChapter": 118,
+    "endVerse": 29,
+    "startChapter": 107,
+    "startVerse": 1
+  },
+  "id": "category-psalms-the-return-and-the-egyptian-hallel",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Psalms",
+    "bookId": "psalms",
+    "endChapter": 108,
+    "endVerse": 13,
+    "startChapter": 107,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-15",
+    "notes": "Category P09 (narrativeOrder 187) built from dossier 09_the-return-and-the-egyptian-hallel.md post-Step-5/F5-16 clearance. 30 claims ({'established': 27, 'debated': 2, 'unknown': 1}), 61 connection objects from 32 §11 rows (multi-target rows split, notes verbatim), coverage Psalms 107:1–118:29. Sources[] 10 verified registry entries at exact packet scope; stored-text footnote keys stripped (no registry entry). Licensed sources paraphrase-only. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-ncb-notes-psalms",
+    "source-biblehub-commentaries-psalms-108-1",
+    "source-biblicaltraining-acrostic",
+    "source-wikipedia-psalm-108",
+    "source-cambridge-bible-psalms",
+    "source-isbe-hallel",
+    "source-easton-hallel",
+    "source-concordia-peter-references-psalms-acts",
+    "source-sermonindex-everett-psalm-107",
+    "source-cambridge-bible-1-samuel-2"
+  ],
+  "status": "in-review",
+  "title": "The Return and the Egyptian Hallel",
+  "topics": []
+}
