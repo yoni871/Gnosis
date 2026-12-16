@@ -74,10 +74,25 @@ test('logout revokes one session; logout-all revokes every session for the accou
     assert.equal((await post('refresh', third.cookie)).status, 401);
 });
 test('absolute expiry prevents refresh and access, even before the JWT expires', async () => {
-    const first = await login();
-    await database.pool.query('UPDATE auth_sessions SET expires_at = now() - interval \'1 second\' WHERE user_id = $1', [userId]);
-    assert.equal(await profile(first.data.token), 403);
-    assert.equal((await post('refresh', first.cookie)).status, 401);
+    // Control 8: the runtime role holds no UPDATE on
+    // auth_sessions.expires_at, so the expired session is inserted
+    // already-expired (INSERT is granted) instead of backdated. The
+    // access token is minted exactly as sessionService mints it, with
+    // a full 15-minute JWT life, so only the session row's absolute
+    // expiry can reject it.
+    const crypto = require('node:crypto');
+    const sessionId = crypto.randomUUID();
+    const refresh = crypto.randomBytes(32).toString('hex');
+    await database.pool.query(
+        `INSERT INTO auth_sessions(id, user_id, expires_at, mfa_verified, mfa_generation)
+         VALUES ($1, $2, now() - interval '1 second', FALSE, NULL)`, [sessionId, userId]);
+    await database.pool.query('INSERT INTO auth_refresh_tokens(token_hash, session_id) VALUES ($1, $2)',
+        [crypto.createHash('sha256').update(refresh).digest('hex'), sessionId]);
+    const token = jwt.sign({ userId, sid: sessionId },
+        require('../helpers/syntheticSecrets').JWT_SECRET,
+        { algorithm: 'HS256', expiresIn: 15 * 60, issuer: 'gnosis', audience: 'gnosis-api' });
+    assert.equal(await profile(token), 403);
+    assert.equal((await post('refresh', `gnosisRefresh=${refresh}`)).status, 401);
 });
 
 // Wait for an actual PostgreSQL lock wait, rather than relying on sleeps to
@@ -156,10 +171,17 @@ test('login wins the account lock: its newly inserted session is revoked by the 
     const blocker = await database.pool.connect();
     let loggingIn, resetting;
     try {
+        // Control 8: the runtime role can no longer LOCK TABLE
+        // auth_sessions IN SHARE MODE (column-level UPDATE only), so
+        // serialization is staged on the account row instead — the
+        // same lock both flows already take. The blocker holds it;
+        // login queues first, reset queues behind login; releasing
+        // the blocker lets login insert and commit its session, then
+        // the waiting reset revokes it.
         await blocker.query('BEGIN');
-        await blocker.query('LOCK TABLE auth_sessions IN SHARE MODE');
+        await blocker.query('SELECT id FROM users WHERE id = $1 FOR UPDATE', [userId]);
         loggingIn = login();
-        await waitingFor('INSERT INTO auth_sessions');
+        await waitingFor('SELECT password_hash, email FROM users WHERE id = $1 FOR UPDATE');
         resetting = reset(token);
         await waitingFor('SELECT id FROM users WHERE id = $1 FOR UPDATE');
         await blocker.query('COMMIT');

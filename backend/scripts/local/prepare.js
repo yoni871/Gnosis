@@ -64,7 +64,10 @@ async function main() {
             GRANT SELECT,INSERT ON known_login_devices TO gnosis_reader;
             GRANT UPDATE(last_seen_at) ON known_login_devices TO gnosis_reader;
             GRANT SELECT,INSERT,UPDATE,DELETE ON notes,bookmarks,highlights TO gnosis_reader;
-            GRANT SELECT,INSERT,UPDATE ON user_reading_state,auth_sessions,auth_refresh_tokens TO gnosis_reader;
+            GRANT SELECT,INSERT,UPDATE ON user_reading_state TO gnosis_reader;
+            GRANT SELECT,INSERT ON auth_sessions,auth_refresh_tokens TO gnosis_reader;
+            GRANT UPDATE(revoked_at,mfa_verified,mfa_generation) ON auth_sessions TO gnosis_reader;
+            GRANT UPDATE(used_at) ON auth_refresh_tokens TO gnosis_reader;
             GRANT SELECT,INSERT,DELETE ON user_passkeys,webauthn_challenges TO gnosis_reader;
             GRANT UPDATE(counter,last_used_at,flagged_at,label) ON user_passkeys TO gnosis_reader;
             GRANT UPDATE(used_at) ON webauthn_challenges TO gnosis_reader;

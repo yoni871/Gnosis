@@ -15,8 +15,13 @@ test('migrated application schema permits only the approved runtime grants', asy
     const grants = await pool.query(`SELECT table_name,privilege_type,is_grantable FROM information_schema.role_table_grants
         WHERE grantee=current_user AND table_schema='public' ORDER BY table_name,privilege_type`);
     const expected = [];
+    // Control 8 (Dec 16): session tables are read/inserted by the app;
+    // updates are column-level only (auth_sessions revoked_at /
+    // mfa_verified / mfa_generation, auth_refresh_tokens used_at — see
+    // the column-grant test below), so no table-level UPDATE row
+    // appears here.
     for (const table of ['auth_sessions', 'auth_refresh_tokens']) {
-        for (const privilege of ['SELECT', 'INSERT', 'UPDATE']) expected.push(`${table}:${privilege}`);
+        for (const privilege of ['SELECT', 'INSERT']) expected.push(`${table}:${privilege}`);
     }
     for (const table of ['bible_translations', 'bible_books', 'bible_chapters', 'bible_verses',
         'sources', 'commentaries', 'commentary_entries']) expected.push(`${table}:SELECT`);
@@ -112,7 +117,11 @@ test('migrated application schema permits only the approved runtime grants', asy
         "UPDATE mfa_challenges SET token_hash='\\x00'", 'UPDATE mfa_challenges SET user_id=999999',
         "UPDATE mfa_challenges SET expires_at=now()", "UPDATE mfa_challenges SET created_at=now()",
         "UPDATE mfa_recovery_codes SET code_hash='synthetic'", "UPDATE mfa_recovery_codes SET code_salt='synthetic'",
-        'UPDATE mfa_recovery_codes SET user_id=999999', "UPDATE mfa_recovery_codes SET created_at=now()"]) {
+        'UPDATE mfa_recovery_codes SET user_id=999999', "UPDATE mfa_recovery_codes SET created_at=now()",
+        "UPDATE auth_sessions SET expires_at=now()", 'UPDATE auth_sessions SET user_id=999999',
+        "UPDATE auth_sessions SET created_at=now()",
+        "UPDATE auth_refresh_tokens SET token_hash='synthetic'",
+        'UPDATE auth_refresh_tokens SET session_id=gen_random_uuid()']) {
         await assert.rejects(pool.query(sql), { code: '42501' });
     }
 });
@@ -121,10 +130,13 @@ test('issue #9 and #10 column grants allow exactly the approved column updates',
     const { pool } = database;
     const columns = await pool.query(`SELECT table_name,column_name,privilege_type FROM information_schema.role_column_grants
         WHERE grantee=current_user AND table_schema='public' AND privilege_type='UPDATE'
-        AND table_name IN ('users','email_verification_tokens','password_reset_tokens','user_mfa','mfa_challenges','mfa_recovery_codes','user_passkeys','webauthn_challenges') ORDER BY table_name,column_name`);
+        AND table_name IN ('users','email_verification_tokens','password_reset_tokens','user_mfa','mfa_challenges','mfa_recovery_codes','user_passkeys','webauthn_challenges','auth_sessions','auth_refresh_tokens') ORDER BY table_name,column_name`);
     assert.deepEqual(
         columns.rows.map(row => `${row.table_name}.${row.column_name}:${row.privilege_type}`),
-        ['email_verification_tokens.consumed_reason:UPDATE', 'email_verification_tokens.used_at:UPDATE',
+        ['auth_refresh_tokens.used_at:UPDATE',
+            'auth_sessions.mfa_generation:UPDATE', 'auth_sessions.mfa_verified:UPDATE',
+            'auth_sessions.revoked_at:UPDATE',
+            'email_verification_tokens.consumed_reason:UPDATE', 'email_verification_tokens.used_at:UPDATE',
             'mfa_challenges.consumed_reason:UPDATE', 'mfa_challenges.used_at:UPDATE',
             'mfa_recovery_codes.used_at:UPDATE',
             'password_reset_tokens.consumed_reason:UPDATE', 'password_reset_tokens.used_at:UPDATE',
@@ -148,7 +160,10 @@ test('issue #9 and #10 column grants allow exactly the approved column updates',
         ['mfa_recovery_codes', 'user_id'], ['mfa_recovery_codes', 'created_at'],
         ['user_passkeys', 'user_id'], ['user_passkeys', 'credential_id'], ['user_passkeys', 'public_key'],
         ['webauthn_challenges', 'user_id'], ['webauthn_challenges', 'challenge'],
-        ['webauthn_challenges', 'expires_at']]) {
+        ['webauthn_challenges', 'expires_at'],
+        ['auth_sessions', 'id'], ['auth_sessions', 'user_id'],
+        ['auth_sessions', 'expires_at'], ['auth_sessions', 'created_at'],
+        ['auth_refresh_tokens', 'token_hash'], ['auth_refresh_tokens', 'session_id']]) {
         const check = await pool.query('SELECT has_column_privilege(current_user,$1,$2,$3) AS allowed',
             [`public.${table}`, column, 'UPDATE']);
         assert.equal(check.rows[0].allowed, false, `${table}.${column} must not be updatable`);
