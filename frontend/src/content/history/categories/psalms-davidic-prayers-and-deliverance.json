@@ -522,12 +522,13 @@
     "author": "Gnosis Biblical History",
     "checklistVersion": "1.0",
     "lastReviewed": "2026-12-15",
-    "notes": "P02 (narrativeOrder 180) built from dossier 02_davidic-prayers-and-deliverance.md post-F5-16. 37 claims (33 established / 3 probable / 1 debated), 22 connection objects from 19 §11 rows, coverage Psalms 3:1–18:50 (211 verses). Sources[] 7, in §12 order. Excluded: stored-text PNN-S02-01 (key stripped), S02-07 TheTorah.com dropped/not cleared (assertion on S02-10 + stored text), non-gate NC rows S02-08/S02-11/S02-12 not cited in appendix and excluded; S02-10 Biblia-only (BibleFacts excluded for P02, Ps 3–13 headings not cleared); S02-04 appendix scope Cush page only. No editorialOverride.",
+    "notes": "P02 (narrativeOrder 180) built from dossier 02_davidic-prayers-and-deliverance.md post-F5-16. 37 claims (33 established / 3 probable / 1 debated), 22 connection objects from 19 §11 rows, coverage Psalms 3:1–18:50 (211 verses). Sources[] 8, in §12 order (S02-04 split into Cush + Poole). Excluded: stored-text PNN-S02-01 (key stripped), S02-07 TheTorah.com dropped/not cleared (assertion on S02-10 + stored text), non-gate NC rows S02-08/S02-11/S02-12 not cited in appendix and excluded; S02-10 Biblia-only (BibleFacts excluded for P02, Ps 3–13 headings not cleared); S02-04 appendix scope split: Cush page + Poole Psalm 7 (veiled-name-for-Saul option); S02-09 Keil ch. 7 tale-bearer only. No editorialOverride.",
     "reviewer": "Author-side preflight only; independent Muse QA pending"
   },
   "sources": [
     "source-net-bible-notes-psalms",
     "source-biblehub-dictionary-cush",
+    "source-poole-commentary-psalm-7",
     "source-biblicaltraining-acrostic",
     "source-wikipedia-lower-than-the-angels",
     "source-wikipedia-psalm-53",
