@@ -117,6 +117,50 @@ test('record IDs and forged owner fields cannot read, change, or delete another 
     assert.equal((await owned('user_reading_state', victim.id)).translation, 'KJV');
 });
 
+test('highlight listing, recoloring, and passage deletion stay within the caller account', async () => {
+    const verses = [{ chapter: 1, verse: 1 }];
+    const victimHighlight = await withUser(database.pool, victim.id, async client => {
+        const result = await client.query(`INSERT INTO highlights(user_id,book_id,chapter,verse,color)
+            VALUES ($1,$2,1,1,'#FFD54F')
+            ON CONFLICT (user_id,book_id,chapter,verse) DO UPDATE SET color=EXCLUDED.color
+            RETURNING id`, [victim.id, bookId]);
+        return result.rows[0].id;
+    });
+    const before = await request('highlights?limit=50');
+    assert.equal(before.status, 200);
+    assert.ok(before.data.items.every(row => row.user_id === attacker.id));
+    assert.ok(!before.data.items.some(row => row.id === victimHighlight));
+
+    const recolored = await request('highlights', 'POST',
+        { bookId, verses, color: '#123456', userId: victim.id, user_id: victim.id });
+    assert.equal(recolored.status, 200);
+    assert.ok(recolored.data.every(row => row.user_id === attacker.id));
+    assert.equal((await owned('highlights', victimHighlight)).color, '#FFD54F');
+    const attackerHighlight = recolored.data[0].id;
+
+    const cleared = await request('highlights/passage', 'DELETE',
+        { bookId, verses, userId: victim.id, user_id: victim.id });
+    assert.equal(cleared.status, 200);
+    assert.deepEqual(cleared.data.removedIds, [attackerHighlight]);
+    assert.equal(await owned('highlights', attackerHighlight, attacker), undefined);
+    assert.equal((await owned('highlights', victimHighlight)).color, '#FFD54F');
+});
+
+test('reading-state GET and PUT use the caller account despite forged owner fields', async () => {
+    await withUser(database.pool, victim.id, client => client.query(`INSERT INTO user_reading_state
+        (user_id,book_id,chapter_number,translation) VALUES ($1,$2,1,'KJV')
+        ON CONFLICT (user_id) DO UPDATE SET chapter_number=1,translation='KJV'`, [victim.id, bookId]));
+    const saved = await request(`reading-state?userId=${victim.id}`, 'PUT',
+        { bookId, chapter: 2, translation: 'KJV', userId: victim.id, user_id: victim.id });
+    assert.equal(saved.status, 200);
+    assert.equal(saved.data.user_id, attacker.id);
+    const fetched = await request(`reading-state?userId=${victim.id}`);
+    assert.equal(fetched.status, 200);
+    assert.equal(fetched.data.user_id, attacker.id);
+    assert.equal(fetched.data.chapter_number, 2);
+    assert.equal((await owned('user_reading_state', victim.id)).chapter_number, 1);
+});
+
 test('account fields stay unchanged when extra owner or account fields are submitted', async () => {
     const before = (await database.pool.query('SELECT email,first_name,password_hash,email_verified_at FROM users WHERE id=$1', [victim.id])).rows[0];
     const body = { bookId, startChapter: 1, startVerse: 1, endChapter: 1, endVerse: 1,
