@@ -323,7 +323,8 @@
 .doctrine-interpretation-toggle:hover { background: var(--doctrine-wash); }
 .doctrine-interpretation-toggle:focus-visible { outline: 2px solid var(--doctrine-maroon); outline-offset: 2px; }
 .doctrine-interpretation-explanation-body,
-.doctrine-interpretation-source-details-body { padding: 0 2px 16px; }
+.doctrine-interpretation-source-details-body { padding: 0 2px 16px; scroll-margin-block: 16px; }
+.doctrine-interpretation-quotation blockquote { scroll-margin-block: 16px; }
 .doctrine-interpretation-explanation-body p { margin: 0; font-size: .96rem; line-height: 1.8; }
 .doctrine-interpretation-source-details-body dl { margin: 0; }
 .doctrine-interpretation-source-details-body dl > div {
@@ -413,7 +414,7 @@
     outline-offset: 2px;
     border-color: var(--doctrine-maroon);
 }
-.doctrine-verse-body { padding: 14px clamp(22px, 4vw, 34px) 28px; }
+.doctrine-verse-body { padding: 14px clamp(22px, 4vw, 34px) 28px; scroll-margin-block: 16px; }
 .doctrine-scripture-verses { border-left: 3px solid var(--doctrine-gold); padding-left: 22px; }
 .doctrine-scripture-verses p {
     margin: 0 0 10px;
@@ -493,20 +494,42 @@
    and interpretation columns are each bounded to the remaining
    viewport height and scroll independently of one another. */
 @media (min-width: 1024px) {
-    .doctrine-study { background: var(--doctrine-page); }
+    /* Viewport-bounded page: header, title, and timeline take their
+       natural height and the columns fill exactly what remains, so
+       the bottom of both columns (verse nav, source details) is
+       always fully visible — never clipped by a fixed-height guess. */
+    .doctrine-study {
+        background: var(--doctrine-page);
+        height: 100dvh;
+        display: flex;
+        flex-direction: column;
+    }
+    .doctrine-study > main {
+        flex: 1 1 auto;
+        min-height: 0;
+        display: flex;
+        flex-direction: column;
+    }
+    .doctrine-study-workspace-wrap {
+        flex: 1 1 auto;
+        min-height: 0;
+        display: flex;
+    }
     .public-page.doctrine-study .landing-header.landing-header-solid { position: static; }
     .doctrine-study-head { padding: 14px var(--public-gutter) 2px; }
     .doctrine-study .doctrine-study-head h1 { font-size: 1.7rem; }
     .doctrine-workspace {
         width: 100%;
-        padding-bottom: 0;
+        flex: 1 1 auto;
+        min-height: 0;
+        padding-bottom: 18px;
         display: grid;
         grid-template-columns: 45% 55%;
         grid-template-areas:
             "notice notice"
             "timeline timeline"
             "scripture interpretation";
-        grid-template-rows: auto auto auto;
+        grid-template-rows: auto auto minmax(0, 1fr);
     }
     .doctrine-workspace-notice { grid-area: notice; margin: 18px clamp(36px, 4.5vw, 64px) 0; }
     .doctrine-timeline {
@@ -523,7 +546,7 @@
        scrolls on its own without moving the other column or the page. */
     .doctrine-scripture-panel,
     .doctrine-interpretation-panel {
-        height: clamp(420px, calc(100dvh - 232px), 1100px);
+        min-height: 0;
         overflow-y: auto;
         overscroll-behavior: contain;
         scrollbar-width: thin;
@@ -561,7 +584,7 @@
     .doctrine-interpretation-panel {
         flex: 1 1 auto;
         margin-top: 0;
-        padding: 20px clamp(36px, 4.5vw, 64px) 4px;
+        padding: 20px clamp(36px, 4.5vw, 64px) 24px;
         border: 0;
         border-radius: 0;
         background: transparent;
@@ -582,7 +605,10 @@
 @media (max-width: 1023px) {
     .doctrine-study-head { padding-top: 8px; }
     .doctrine-study .doctrine-study-head h1 { font-size: 1.32rem; }
-    .doctrine-workspace { width: calc(100% - 36px); }
+    .doctrine-workspace {
+        width: calc(100% - 36px);
+        padding-bottom: calc(72px + env(safe-area-inset-bottom, 0px));
+    }
     .doctrine-timeline { margin: 8px -18px 0; padding: 7px 18px 2px; }
     .doctrine-timeline-strip { padding-top: 3px; padding-bottom: 3px; }
     .doctrine-timeline-node-dot { margin-bottom: 4px; }

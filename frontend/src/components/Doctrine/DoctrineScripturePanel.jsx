@@ -13,6 +13,7 @@ import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { getBibleChapter } from "../../services/bibleService";
 import { readerLinkFor } from "../../services/historyService";
+import { scrollExpandedIntoView } from "./scrollExpandedIntoView";
 
 function versesInRange(chapterVerses, chapter, ref) {
     const picked = [];
@@ -65,6 +66,12 @@ export default function DoctrineScripturePanel({
         return () => query.removeEventListener?.("change", onChange);
     }, []);
     const expanded = isDesktop || verseOpen;
+    const verseBodyRef = useRef(null);
+    // Opening the mobile verse disclosure scrolls the verse into
+    // view. Desktop always shows it open, so only the toggle counts.
+    useEffect(() => {
+        if (verseOpen) scrollExpandedIntoView(verseBodyRef.current);
+    }, [verseOpen]);
 
     // Focus management: after a user-initiated passage change the
     // panel remounts (the workspace keys it by passage + translation)
@@ -159,6 +166,7 @@ export default function DoctrineScripturePanel({
                 role="region"
                 aria-label={`Verse text: ${passage.label}`}
                 hidden={!expanded}
+                ref={verseBodyRef}
             >
             <div className="doctrine-scripture-body">
                 {isLoading && (
