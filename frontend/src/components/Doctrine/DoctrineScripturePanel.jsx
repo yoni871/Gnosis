@@ -42,12 +42,29 @@ export default function DoctrineScripturePanel({
     translations = [],
     onTranslationChange,
     focusHeadingSignal = 0,
+    children,
 }) {
     const [verses, setVerses] = useState(null);
     const [error, setError] = useState("");
     const [isLoading, setIsLoading] = useState(true);
     const [retryKey, setRetryKey] = useState(0);
     const headingRef = useRef(null);
+    // Mobile: the verse is a disclosure, closed by default. Desktop
+    // (>=1024px, matching the CSS grid) always shows it open.
+    const [verseOpen, setVerseOpen] = useState(false);
+    const [isDesktop, setIsDesktop] = useState(() =>
+        typeof window === "undefined" || !window.matchMedia
+            ? true
+            : window.matchMedia("(min-width: 1024px)").matches,
+    );
+    useEffect(() => {
+        const query = window.matchMedia?.("(min-width: 1024px)");
+        if (!query) return undefined;
+        const onChange = (event) => setIsDesktop(event.matches);
+        query.addEventListener?.("change", onChange);
+        return () => query.removeEventListener?.("change", onChange);
+    }, []);
+    const expanded = isDesktop || verseOpen;
 
     // Focus management: after a user-initiated passage change the
     // panel remounts (the workspace keys it by passage + translation)
@@ -95,13 +112,23 @@ export default function DoctrineScripturePanel({
     }, [passage, translation, retryKey]);
 
     return (
-        <section className="doctrine-scripture-panel" aria-label={`Scripture: ${passage.label}`}>
+        <section className={`doctrine-scripture-panel${expanded ? " doctrine-scripture-panel--open" : ""}`} aria-label={`Scripture: ${passage.label}`}>
             <header className="doctrine-panel-header">
                 <p className="doctrine-panel-eyebrow">Scripture</p>
                 <div className="doctrine-scripture-title-row">
                     {/* tabIndex -1: the heading is a focus target after
                         a passage change, never a tab stop. */}
                     <h2 className="doctrine-panel-title" tabIndex={-1} ref={headingRef}>{passage.label}</h2>
+                    <button
+                        type="button"
+                        className="doctrine-verse-toggle"
+                        aria-expanded={expanded}
+                        aria-controls="doctrine-verse-body"
+                        onClick={() => setVerseOpen((open) => !open)}
+                    >
+                        <span>{expanded ? "Hide verse" : "Show verse"}</span>
+                        <span className="doctrine-toggle-chevron" aria-hidden="true">▾</span>
+                    </button>
                     {/* The label stays associated for assistive tech and
                         tests (getByLabelText) but is visually hidden: the
                         selector sits beside the reference, not under it. */}
@@ -126,6 +153,13 @@ export default function DoctrineScripturePanel({
                     </select>
                 </div>
             </header>
+            <div
+                id="doctrine-verse-body"
+                className={`doctrine-verse-body${expanded ? " doctrine-verse-body--open" : ""}`}
+                role="region"
+                aria-label={`Verse text: ${passage.label}`}
+                hidden={!expanded}
+            >
             <div className="doctrine-scripture-body">
                 {isLoading && (
                     <p className="doctrine-scripture-status" role="status">Loading passage…</p>
@@ -170,6 +204,8 @@ export default function DoctrineScripturePanel({
                 )}
                 <span>{translationName}</span>
             </footer>
+            {children}
+            </div>
         </section>
     );
 }

@@ -1,11 +1,9 @@
-// The Trace the Doctrine study workspace: Scripture beside its
-// historical interpretation, with the Church Fathers timeline at the
-// bottom of the right column.
-//
-// Layout is a continuous parchment surface — 45% Scripture, 55%
-// Historical Interpretation, one thin vertical divider between the
-// columns, no floating cards — with the timeline strip at the bottom
-// of the right column, beneath the interpretation panel.
+// The Trace the Doctrine study workspace: the Church Fathers timeline
+// above both columns; on desktop Scripture (45%, open) beside its
+// historical interpretation (55%); on mobile the interpretation comes
+// first and the verse is a disclosure, closed by default. DOM order
+// is timeline, interpretation, Scripture; desktop grid areas place
+// Scripture in the left column.
 //
 // State lives here: the selected passage index, the selected
 // interpretation, and the translation (KJV by default). Changing the
@@ -119,28 +117,41 @@ export default function DoctrineWorkspace({ study }) {
 
     return (
         <div className="doctrine-workspace">
-            <p className="doctrine-workspace-notice" role="note">
-                {activeStudy.source === "demonstration" && (
+            {activeStudy.source === "demonstration" && (
+                <p className="doctrine-workspace-notice" role="note">
                     <span className="doctrine-pill doctrine-workspace-notice-pill">Prototype</span>
-                )}
-                <span className="doctrine-workspace-notice-label">
-                    {activeStudy.source === "demonstration" ? "Demonstration data" : "Verified research"}
-                </span>
-                <span>{activeStudy.notice}</span>
-            </p>
-            <div className="doctrine-workspace-grid">
-                <div className="doctrine-workspace-scripture">
-                    {/* Keyed by passage + translation: a change remounts
-                        the panel, resetting its loading state — the same
-                        pattern as the History Scripture companion. */}
-                    <DoctrineScripturePanel
-                        key={`${passage.id}:${translation}`}
-                        passage={passage}
-                        translation={translation}
-                        translations={translations}
-                        onTranslationChange={setTranslation}
-                        focusHeadingSignal={passageFocusSignal}
-                    />
+                    <span className="doctrine-workspace-notice-label">Demonstration data</span>
+                    <span>{activeStudy.notice}</span>
+                </p>
+            )}
+            <DoctrineTimeline
+                entries={timelineEntries}
+                selectedId={selectedInterpretation?.id ?? null}
+                passage={passage}
+                onSelect={selectInterpretation}
+                dataSource={activeStudy.source}
+            />
+            <div className="doctrine-workspace-interpretation">
+                <DoctrineInterpretationPanel
+                    interpretation={selectedInterpretation}
+                    figure={selectedFigure}
+                    work={selectedWork}
+                    passage={passage}
+                    dataSource={activeStudy.source}
+                />
+            </div>
+            <div className="doctrine-workspace-scripture">
+                {/* Keyed by passage + translation: a change remounts
+                    the panel, resetting its loading state — the same
+                    pattern as the History Scripture companion. */}
+                <DoctrineScripturePanel
+                    key={`${passage.id}:${translation}`}
+                    passage={passage}
+                    translation={translation}
+                    translations={translations}
+                    onTranslationChange={setTranslation}
+                    focusHeadingSignal={passageFocusSignal}
+                >
                     <DoctrineScriptureNav
                         passageIndex={passageIndex}
                         passageCount={passages.length}
@@ -152,23 +163,7 @@ export default function DoctrineWorkspace({ study }) {
                         onPrevious={() => goToPassage(passageIndex - 1)}
                         onNext={() => goToPassage(passageIndex + 1)}
                     />
-                </div>
-                <div className="doctrine-workspace-interpretation">
-                    <DoctrineInterpretationPanel
-                        interpretation={selectedInterpretation}
-                        figure={selectedFigure}
-                        work={selectedWork}
-                        passage={passage}
-                        dataSource={activeStudy.source}
-                    />
-                    <DoctrineTimeline
-                        entries={timelineEntries}
-                        selectedId={selectedInterpretation?.id ?? null}
-                        passage={passage}
-                        onSelect={selectInterpretation}
-                        dataSource={activeStudy.source}
-                    />
-                </div>
+                </DoctrineScripturePanel>
             </div>
         </div>
     );

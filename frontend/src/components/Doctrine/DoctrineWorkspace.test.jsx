@@ -159,8 +159,8 @@ describe("DoctrineWorkspace study wiring", () => {
         const user = userEvent.setup();
         renderWorkspace(undefined);
         expect(screen.getByText("Prototype")).toBeInTheDocument();
-        expect(screen.getAllByText("Demonstration data").length).toBeGreaterThanOrEqual(3);
-        expect(screen.getAllByText(/Demonstration data — the theologian entries are placeholders pending research/).length).toBeGreaterThanOrEqual(3);
+        expect(screen.getAllByText("Demonstration data").length).toBeGreaterThanOrEqual(1);
+        expect(screen.getAllByText(/Demonstration data — the theologian entries are placeholders pending research/).length).toBeGreaterThanOrEqual(1);
         expect(screen.getByLabelText("Passage")).toHaveValue("gen-1-26");
         expect(await screen.findByText("Genesis 1 verse 26.")).toBeInTheDocument();
         expect(screen.getByRole("heading", { name: "Justin Martyr" })).toBeInTheDocument();
@@ -177,8 +177,8 @@ describe("DoctrineWorkspace study wiring", () => {
         renderWorkspace(study);
         expect(screen.queryByText("Prototype")).toBeNull();
         expect(screen.queryByText("Demonstration data")).toBeNull();
-        expect(screen.getAllByText("Verified research").length).toBeGreaterThanOrEqual(3);
-        expect(screen.getAllByText(/Verified research — quotations, titles, and dates checked/).length).toBeGreaterThanOrEqual(3);
+        expect(screen.queryByText("Verified research")).toBeNull();
+        expect(screen.queryByText(/Verified research — quotations, titles, and dates checked/)).toBeNull();
         expect(screen.getByLabelText("Passage")).toHaveValue("gen-1-26");
         expect(await screen.findByText("Genesis 1 verse 26.")).toBeInTheDocument();
         expect(screen.getByRole("heading", { name: "Justin Martyr" })).toBeInTheDocument();
@@ -195,7 +195,7 @@ describe("DoctrineWorkspace study wiring", () => {
         const { study } = resolveStudy(bundle);
         renderWorkspace(study);
         expect(screen.getByText("Prototype")).toBeInTheDocument();
-        expect(screen.getAllByText("Demonstration data").length).toBeGreaterThanOrEqual(3);
+        expect(screen.getAllByText("Demonstration data").length).toBeGreaterThanOrEqual(1);
         expect(screen.queryByText("Verified research")).toBeNull();
         expect(screen.getByLabelText("Passage")).toHaveValue("gen-1-26");
         expect(await screen.findByText("Genesis 1 verse 26.")).toBeInTheDocument();

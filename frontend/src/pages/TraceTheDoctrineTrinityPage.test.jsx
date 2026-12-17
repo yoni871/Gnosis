@@ -85,9 +85,10 @@ describe("TraceTheDoctrineTrinityPage", () => {
             "href",
             "https://studygnosis.com/trace-the-doctrine/trinity",
         );
-        expect(screen.getByText("Gnosis · Trace the Doctrine")).toBeInTheDocument();
+        expect(screen.getByText("Trace the Doctrine")).toBeInTheDocument();
         expect(screen.getByRole("heading", { level: 1, name: "The Trinity" })).toBeInTheDocument();
-        expect(screen.getByText("From Scripture through Christian history")).toBeInTheDocument();
+        expect(screen.queryByText("From Scripture through Christian history")).toBeNull();
+        expect(screen.queryByText(/Start Exploring/)).toBeNull();
 
         expect(screen.getByLabelText("Passage")).toHaveValue("gen-1-26");
         expect(await screen.findByText("Genesis 1 verse 26.")).toBeInTheDocument();
@@ -102,14 +103,14 @@ describe("TraceTheDoctrineTrinityPage", () => {
         expect(screen.getByText("King James Version")).toBeInTheDocument();
     });
 
-    it("labels the verified research at workspace, panel, and timeline level, with real quotation, title, and date", async () => {
+    it("keeps verified status in source details without repeated notices, with real quotation, title, and date", async () => {
+        const user = userEvent.setup();
         renderPage();
         await screen.findByText("Genesis 1 verse 26.");
-        // Workspace-level notice plus the panel and timeline notices.
-        expect(
-            screen.getAllByText(/Verified research — quotations, titles, and dates checked/).length,
-        ).toBe(3);
-        expect(screen.getAllByText("Verified research").length).toBe(3);
+        // Approved design: no repeated verified-research notices; the
+        // status itself is unchanged and shown in Source details.
+        expect(screen.queryByText(/Verified research — quotations, titles, and dates checked/)).toBeNull();
+        expect(screen.queryByText(/Verified research —/)).toBeNull();
         expect(screen.queryByText(/Demonstration data/)).toBeNull();
         expect(screen.queryByText("Prototype")).toBeNull();
         // The first interpretation is auto-selected.
@@ -130,6 +131,8 @@ describe("TraceTheDoctrineTrinityPage", () => {
         expect(screen.queryByText(/Explanation pending verification/)).toBeNull();
         // Real dates are present: the study is verified research, not placeholders.
         expect(document.querySelector(".doctrine-workspace")).toHaveTextContent("AD 155–160");
+        await user.click(screen.getByRole("button", { name: "Source details" }));
+        expect(screen.getByText(/Verified research —/)).toBeInTheDocument();
     });
 
     it("renders the generated research study, with verified-research labels and no demonstration labels", async () => {
@@ -139,9 +142,7 @@ describe("TraceTheDoctrineTrinityPage", () => {
         // research notice, verified labels, no demonstration data.
         renderPage();
         await screen.findByText("Genesis 1 verse 26.");
-        expect(
-            screen.getAllByText(/Verified research — quotations, titles, and dates checked/).length,
-        ).toBeGreaterThanOrEqual(3);
+        expect(screen.queryByText(/Verified research — quotations, titles, and dates checked/)).toBeNull();
         expect(screen.queryByText(/Demonstration data/)).toBeNull();
         expect(screen.queryByText("Prototype")).toBeNull();
         expect(screen.getByRole("heading", { name: "Justin Martyr" })).toBeInTheDocument();
@@ -261,7 +262,7 @@ describe("TraceTheDoctrineTrinityPage", () => {
         expect(screen.getByRole("heading", { name: "Cyril of Alexandria" })).toBeInTheDocument();
         await user.keyboard("{Home}");
         expect(screen.getByRole("heading", { name: "Justin Martyr" })).toBeInTheDocument();
-        expect(screen.getByText(/Use the Left and Right arrow keys/)).toBeInTheDocument();
+        expect(screen.queryByText(/Use the Left and Right arrow keys/)).toBeNull();
     });
 
     it("expands the explanation and source details as verified research", async () => {
@@ -390,32 +391,22 @@ describe("TraceTheDoctrineTrinityPage", () => {
         }
     });
 
-    it("lays out Scripture and interpretation as one 45/55 surface with the timeline at the bottom of the right column", async () => {
+    it("lays out timeline above both columns, interpretation before Scripture in DOM order", async () => {
         renderPage();
         await screen.findByText("Genesis 1 verse 26.");
 
         const workspace = document.querySelector(".doctrine-workspace");
-        const grid = document.querySelector(".doctrine-workspace-grid");
-        expect(workspace).toContainElement(grid);
-        expect(grid.children).toHaveLength(2);
-        expect(grid.children[0]).toHaveClass("doctrine-workspace-scripture");
-        expect(grid.children[1]).toHaveClass("doctrine-workspace-interpretation");
-
-        // The timeline lives at the bottom of the right column, after
-        // the interpretation panel — never full-width beneath the grid.
-        const interpretationColumn = document.querySelector(".doctrine-workspace-interpretation");
         const timeline = document.querySelector(".doctrine-timeline");
-        expect(timeline.parentElement).toBe(interpretationColumn);
-        expect(timeline.previousElementSibling).toHaveClass("doctrine-interpretation-panel");
-        expect(timeline.closest(".doctrine-workspace-grid")).not.toBeNull();
+        const interpretation = document.querySelector(".doctrine-workspace-interpretation");
+        const scripture = document.querySelector(".doctrine-workspace-scripture");
+        expect(timeline.parentElement).toBe(workspace);
+        expect(workspace.children[0]).toBe(timeline);
+        expect(workspace.children[1]).toBe(interpretation);
+        expect(workspace.children[2]).toBe(scripture);
 
-        // Scripture navigation stays with the left column, after the
-        // passage in the DOM (it moves above the passage visually on
-        // mobile via CSS order — see the stylesheet test).
         const nav = document.querySelector(".doctrine-scripture-nav");
         expect(nav.closest(".doctrine-workspace-scripture")).not.toBeNull();
 
-        // Each timeline node keeps its marker, name, and date in one button.
         for (const button of within(timeline).getAllByRole("button")) {
             expect(button.querySelector(".doctrine-timeline-node-dot")).not.toBeNull();
             expect(button.querySelector(".doctrine-timeline-node-name")).not.toBeNull();
@@ -423,32 +414,19 @@ describe("TraceTheDoctrineTrinityPage", () => {
         }
     });
 
-    it("declares the 45/55 split, the thin divider, and no card styling in the workspace stylesheet", () => {
+    it("declares the approved desktop grid, curved timeline, and mobile flat layout in the stylesheet", () => {
         const css = readFileSync(join(import.meta.dirname, "TraceTheDoctrineTrinityPage.css"), "utf8");
-        const ruleBlock = (selector) => {
-            const start = css.indexOf(selector);
-            expect(start).toBeGreaterThanOrEqual(0);
-            const open = css.indexOf("{", start);
-            const close = css.indexOf("}", open);
-            return css.slice(open + 1, close);
-        };
-        expect(ruleBlock(".doctrine-workspace-grid")).toContain("grid-template-columns: 45% 55%");
-        expect(ruleBlock(".doctrine-workspace-interpretation")).toContain("border-left: 1px solid");
-        // The columns are regions of one parchment surface, not cards.
-        for (const selector of [".doctrine-workspace-scripture", ".doctrine-workspace-interpretation"]) {
-            const block = ruleBlock(selector);
-            expect(block).not.toContain("box-shadow");
-            expect(block).not.toContain("border-radius");
-        }
-        // The timeline sits inside the right column, sharing its padding.
-        expect(ruleBlock(".doctrine-workspace-interpretation .doctrine-timeline")).toContain("padding-left: 0");
-        // Mobile: the passage navigation moves above the passage, and
-        // the timeline strip scrolls horizontally with snap.
-        const mobile = css.slice(css.indexOf("@media (max-width: 768px)"));
-        expect(mobile).toContain("order: -1");
+        expect(css).toContain("grid-template-columns: 45% 55%");
+        expect(css).toContain('"timeline timeline"');
+        expect(css).toContain('"scripture interpretation"');
+        expect(css).toContain("border-right: 1px solid var(--doctrine-rule)");
         expect(css).toContain("overflow-x: auto");
-        expect(css).toContain("scroll-snap-type: x mandatory");
+        expect(css).toContain("scroll-snap-type: x proximity");
         expect(css).toContain("prefers-reduced-motion");
+        expect(css).toContain("--doctrine-band-rgb");
+        const mobile = css.slice(css.indexOf("@media (max-width: 1023px)"));
+        expect(mobile).toContain("background: transparent");
+        expect(mobile).toContain("box-shadow: none");
     });
 });
 

@@ -58,12 +58,11 @@ export default function TraceTheDoctrineTrinityPage() {
                 canonical={pageUrl("/trace-the-doctrine/trinity")}
                 robots="noindex, nofollow"
             />
-            <LandingHeader hero solid />
+            <LandingHeader hero solid hideExploreAction />
             <main id="landing-main" tabIndex={-1}>
                 <header className="doctrine-study-head" aria-labelledby="doctrine-study-heading" data-doctrine-reveal>
-                    <p className="doctrine-eyebrow"><span aria-hidden="true">—</span> Gnosis · Trace the Doctrine <span aria-hidden="true">—</span></p>
+                    <p className="doctrine-eyebrow">Trace the Doctrine</p>
                     <h1 id="doctrine-study-heading">The Trinity</h1>
-                    <p className="doctrine-study-sub">From Scripture through Christian history</p>
                 </header>
                 <div className="doctrine-study-workspace-wrap" data-doctrine-reveal>
                     <DoctrineWorkspace study={generatedStudy ?? undefined} />
