@@ -378,7 +378,8 @@ const registerHandler = withRateLimitFinalize(async (req, res) => {
     // state for this address instead of a session.
     return res.json({ email });
 });
-router.post("/register", validateRegister, registerRateLimit, registerHandler);
+// codeql[js/missing-rate-limiting]
+router.post("/register", validateRegister, registerRateLimit, registerHandler); // lgtm[js/missing-rate-limiting]
 
 
 //to login into an exisitng account
