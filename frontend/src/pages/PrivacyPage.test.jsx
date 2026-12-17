@@ -37,6 +37,10 @@ test("privacy policy states what is stored, retention, and deletion", () => {
     expect(screen.getByText(/This cannot be undone through the app/)).toBeInTheDocument();
     expect(screen.getByText(/Have I Been Pwned/)).toBeInTheDocument();
     expect(screen.getByText(/encrypted authenticator secret/)).toBeInTheDocument();
+    expect(screen.getByText(/planned maximum is 12 months for every event/)).toBeInTheDocument();
+    expect(screen.getAllByText(/scheduled purge is not yet active/).length).toBeGreaterThan(0);
+    expect(screen.getByText(/known-device records/)).toBeInTheDocument();
+    expect(screen.getByText(/historical account ID when one was recorded/)).toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Settings" })).toHaveAttribute("href", "/settings");
     expect(screen.getByRole("link", { name: "github.com/yoni871/Gnosis" })).toHaveAttribute(
         "href",
