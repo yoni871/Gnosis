@@ -482,9 +482,14 @@
 .doctrine-scripture-nav-button:focus-visible { outline: 2px solid var(--doctrine-maroon); outline-offset: 2px; }
 .doctrine-scripture-nav-select { flex: 1 1 auto; min-width: 0; max-width: 240px; text-overflow: ellipsis; }
 
-/* ---------- Desktop: original two columns, timeline above both ---------- */
+/* ---------- Desktop: original two columns, timeline above both ----------
+   The site header is static on this page: it sits in normal flow and
+   scrolls away with the page (never sticky or fixed). The Scripture
+   and interpretation columns are each bounded to the remaining
+   viewport height and scroll independently of one another. */
 @media (min-width: 1024px) {
     .doctrine-study { background: var(--doctrine-page); }
+    .public-page.doctrine-study .landing-header.landing-header-solid { position: static; }
     .doctrine-study-head { padding: 24px var(--public-gutter) 20px; }
     .doctrine-study .doctrine-study-head h1 { font-size: 2.55rem; }
     .doctrine-workspace {
@@ -496,8 +501,7 @@
             "notice notice"
             "timeline timeline"
             "scripture interpretation";
-        grid-template-rows: auto auto 1fr;
-        min-height: calc(100dvh - 220px);
+        grid-template-rows: auto auto auto;
     }
     .doctrine-workspace-notice { grid-area: notice; margin: 18px clamp(36px, 4.5vw, 64px) 0; }
     .doctrine-timeline {
@@ -507,8 +511,26 @@
     }
     .doctrine-timeline-node-item { flex-basis: 108px; min-width: 108px; }
     .doctrine-timeline-node-name { font-size: .9rem; min-height: 2.5em; }
-    .doctrine-workspace-scripture { grid-area: scripture; min-width: 0; display: flex; }
-    .doctrine-workspace-interpretation { grid-area: interpretation; min-width: 0; display: flex; }
+    .doctrine-workspace-scripture { grid-area: scripture; min-width: 0; min-height: 0; display: flex; }
+    .doctrine-workspace-interpretation { grid-area: interpretation; min-width: 0; min-height: 0; display: flex; }
+    /* Independently scrollable columns: each panel is bounded to the
+       viewport height left below the header, title, and timeline, and
+       scrolls on its own without moving the other column or the page. */
+    .doctrine-scripture-panel,
+    .doctrine-interpretation-panel {
+        height: clamp(420px, calc(100dvh - 368px), 900px);
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        scrollbar-width: thin;
+        scrollbar-color: var(--doctrine-gold) transparent;
+    }
+    .doctrine-scripture-panel::-webkit-scrollbar,
+    .doctrine-interpretation-panel::-webkit-scrollbar { width: 6px; }
+    .doctrine-scripture-panel::-webkit-scrollbar-thumb,
+    .doctrine-interpretation-panel::-webkit-scrollbar-thumb {
+        background: var(--doctrine-gold);
+        border-radius: 3px;
+    }
     .doctrine-scripture-panel {
         flex: 1 1 auto;
         margin-top: 0;
@@ -518,7 +540,6 @@
         border-radius: 0;
         background: transparent;
         box-shadow: none;
-        overflow: visible;
         display: flex;
         flex-direction: column;
     }
