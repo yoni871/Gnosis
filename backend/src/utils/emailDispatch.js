@@ -12,16 +12,13 @@
 // Reliability on Vercel: a serverless function may be frozen once
 // the response is sent, so a bare fire-and-forget promise is not
 // guaranteed to run to completion. The supported mechanism is
-// waitUntil() from @vercel/functions, which keeps the invocation
-// alive until the promise settles. That dependency is NOT yet
-// approved (Yonatan decision pending, Phase 2 closure checklist
-// decision 4), so this helper uses it only if it is resolvable at
-// runtime and otherwise falls back to fire-and-forget, which is
-// reliable on a long-lived server (local dev) but best-effort on
-// Vercel. The token row is already committed before dispatch, and
-// a lost send is recoverable through the resend flow; still, the
-// dependency should be approved before this is relied on in a
-// serverless deployment. See the Phase 2 items 7-8 PR description.
+// waitUntil() from @vercel/functions (approved and installed
+// 2026-12-16), which keeps the invocation alive until the promise
+// settles. Outside a Vercel invocation waitUntil is a no-op and the
+// promise simply runs on the long-lived process; if the package
+// ever fails to resolve, dispatch falls back to fire-and-forget.
+// The token row is already committed before dispatch, and a lost
+// send is recoverable through the resend flow.
 //
 // Failure discipline mirrors the previous awaited sends: the send
 // task logs its own failure (route + kind only) and never throws
@@ -34,10 +31,10 @@ function resolveWaitUntil() {
     if (!waitUntilResolved) {
         waitUntilResolved = true;
         try {
-            // Optional at runtime until the dependency is approved;
-            // absence is an expected state, not an error.
             cachedWaitUntil = require("@vercel/functions").waitUntil;
         } catch {
+            // Installed dependency; a resolution failure must still
+            // never break dispatch — fall back to fire-and-forget.
             cachedWaitUntil = undefined;
         }
     }
@@ -46,9 +43,9 @@ function resolveWaitUntil() {
 
 // Schedule `task` (a function returning a promise) to run after the
 // response. Never throws and never blocks the caller. `deps.waitUntil`
-// is injectable so unit tests can pin the scheduling behaviour
-// without the optional dependency installed; pass null to force the
-// fire-and-forget fallback.
+// is injectable so unit tests can pin the scheduling behaviour;
+// pass null to force the fire-and-forget fallback. Without deps the
+// real @vercel/functions waitUntil is resolved.
 function dispatchEmailAfterResponse(task, deps = {}) {
     let promise;
     try {

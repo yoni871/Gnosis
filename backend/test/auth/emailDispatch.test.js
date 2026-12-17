@@ -43,3 +43,13 @@ test("a waitUntil scheduling failure leaves the send running", async () => {
     await new Promise((resolve) => setImmediate(resolve));
     assert.equal(ran, true);
 });
+
+test("default dispatch resolves the installed @vercel/functions waitUntil without throwing", async () => {
+    // @vercel/functions is a real dependency (approved 2026-12-16);
+    // outside a Vercel invocation its waitUntil is a no-op, so the
+    // task must still run and dispatch must not throw.
+    let ran = false;
+    dispatchEmailAfterResponse(async () => { ran = true; });
+    await new Promise((resolve) => setImmediate(resolve));
+    assert.equal(ran, true);
+});
