@@ -27,9 +27,8 @@ back and returns the generic `500 INTERNAL_ERROR` body.
 ### Operator grant (deploy step)
 
 The runtime role deliberately holds no `DELETE` grant on the child
-tables. Deletion needs exactly one new grant, applied by the
-operator at deploy time on every App database (preview now,
-production at the Phase 4 cutover):
+tables. Deletion requires the operator to verify this grant on each
+App database before enabling the endpoint:
 
 ```sql
 GRANT DELETE ON users TO gnosis_app;
@@ -89,7 +88,6 @@ only, and a re-run finds nothing left to delete.
 - Rate-limit attempt rows are swept by the application itself
   (see docs/RateLimiting.md); licensed-translation cache rows
   expire after 30 days (see docs/LicensedTranslations.md).
-- Deleted data may remain in the hosting provider's point-in-time
-  backups for a short window (currently up to 6 hours for database
-  point-in-time recovery); after that window it is gone. No
-  restore of deleted user data is possible after that.
+- Deleted data may remain in provider backups or operational logs.
+  Their actual retention and deletion timing cannot be verified from
+  this repository; see `docs/EncryptedBackupsAndRecovery.md`.
