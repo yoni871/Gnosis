@@ -59,6 +59,8 @@ test('registration shows the check-email state without logging in or navigating'
     const fetchMock = vi.fn().mockReturnValue(registration.promise);
     vi.stubGlobal('fetch', fetchMock);
     mount();
+    expect(screen.getByRole('link', { name: 'Privacy Policy' })).toHaveAttribute('href', '/privacy');
+    expect(screen.getByRole('link', { name: 'Terms of Service' })).toHaveAttribute('href', '/terms');
     await submit();
     expect(screen.getByRole('button', { name: /creating account/i })).toBeDisabled();
     await settle(registration, response(profile));

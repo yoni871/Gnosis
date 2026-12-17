@@ -641,6 +641,7 @@ export default function RegisterPage() {
                             text-[12px]
                             text-[var(--text-muted)]
                         ">
+                            Review our{" "}
                             <Link
                                 to="/privacy"
                                 className="
@@ -652,7 +653,12 @@ export default function RegisterPage() {
                                 "
                             >
                                 Privacy Policy
-                            </Link>
+                            </Link> and <Link
+                                to="/terms"
+                                className="underline decoration-[var(--border-control)] underline-offset-4 hover:decoration-[var(--color-brand)]"
+                            >
+                                Terms of Service
+                            </Link> before creating an account.
                         </p>
                 </div>
             </div>
