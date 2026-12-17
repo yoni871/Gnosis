@@ -256,8 +256,7 @@ const RESET_INVALID_BODY = {
 // Registration is limited per IP before password work or the acceptance
 // transaction. CodeQL does not recognize the custom registerRateLimit middleware;
 // its reservation and finalization are covered by application rate-limit tests.
-// codeql[js/missing-rate-limiting]
-const registerHandler = withRateLimitFinalize(async (req, res) => {
+router.post("/register", validateRegister, registerRateLimit, withRateLimitFinalize(async (req, res) => {
     const { firstName, lastName, email, password, termsVersion } = req.validated;
 
 // Breached-password screening (roadmap T1.7): this handler runs only
@@ -377,9 +376,7 @@ const registerHandler = withRateLimitFinalize(async (req, res) => {
     // No auto-login for issue #9: the frontend shows the check-email
     // state for this address instead of a session.
     return res.json({ email });
-});
-// codeql[js/missing-rate-limiting]
-router.post("/register", validateRegister, registerRateLimit, registerHandler); // lgtm[js/missing-rate-limiting]
+}));
 
 
 //to login into an exisitng account
