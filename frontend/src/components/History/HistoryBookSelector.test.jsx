@@ -17,9 +17,9 @@ test("renders nothing while closed", () => {
 test("shows one canonical testament at a time, book names only, with a scroll hint", async () => {
     const user = userEvent.setup();
     mount();
-    expect(screen.getAllByRole("link")).toHaveLength(18);
+    expect(screen.getAllByRole("link")).toHaveLength(19);
     expect(screen.getByRole("link", { name: "Genesis" })).toHaveAttribute("href", "/biblical-history/creation");
-    expect(screen.getAllByText("Coming Soon")).toHaveLength(21);
+    expect(screen.getAllByText("Coming Soon")).toHaveLength(20);
     const exodusChip = document.querySelector('[data-history-book="exodus"]');
     expect(exodusChip).not.toBeNull();
     expect(exodusChip).toHaveAttribute("href", "/biblical-history/oppression-and-moses-early-life");
@@ -39,6 +39,7 @@ test("shows one canonical testament at a time, book names only, with a scroll hi
     expect(document.querySelector('[data-history-book="nehemiah"]')).toHaveAttribute("href", "/biblical-history/nehemiah-nehemiahs-prayer-and-the-kings-commission");
     expect(document.querySelector('[data-history-book="esther"]')).toHaveAttribute("href", "/biblical-history/esther-vashti-deposed");
     expect(document.querySelector('[data-history-book="job"]')).toHaveAttribute("href", "/biblical-history/job-tested");
+    expect(document.querySelector('[data-history-book="psalms"]')).toHaveAttribute("href", "/biblical-history/psalms-the-two-ways-and-the-anointed-king");
     expect(screen.queryByText("Upcoming")).toBeNull();
     expect(screen.queryByText(/4 categories · 10 events/)).toBeNull();
     expect(screen.getByText(/Scroll for more books/)).toBeInTheDocument();

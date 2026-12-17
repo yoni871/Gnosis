@@ -1054,6 +1054,71 @@
       "source": "/biblical-history/job",
       "destination": "/biblical-history/job-tested",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/psalms/psalms-the-two-ways-and-the-anointed-king",
+      "destination": "/biblical-history/psalms-the-two-ways-and-the-anointed-king",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/psalms/psalms-davidic-prayers-and-deliverance",
+      "destination": "/biblical-history/psalms-davidic-prayers-and-deliverance",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/psalms/psalms-torah-creation-and-the-king",
+      "destination": "/biblical-history/psalms-torah-creation-and-the-king",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/psalms/psalms-penitence-and-trust",
+      "destination": "/biblical-history/psalms-penitence-and-trust",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/psalms/psalms-worship-judgment-and-repentance",
+      "destination": "/biblical-history/psalms-worship-judgment-and-repentance",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/psalms/psalms-davids-laments-and-the-kingdom-psalm",
+      "destination": "/biblical-history/psalms-davids-laments-and-the-kingdom-psalm",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/psalms/psalms-asaph-and-the-crisis",
+      "destination": "/biblical-history/psalms-asaph-and-the-crisis",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/psalms/psalms-moses-yahweh-reigns-and-the-history-psalms",
+      "destination": "/biblical-history/psalms-moses-yahweh-reigns-and-the-history-psalms",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/psalms/psalms-the-return-and-the-egyptian-hallel",
+      "destination": "/biblical-history/psalms-the-return-and-the-egyptian-hallel",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/psalms/psalms-the-torah-acrostic",
+      "destination": "/biblical-history/psalms-the-torah-acrostic",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/psalms/psalms-songs-of-ascents",
+      "destination": "/biblical-history/psalms-songs-of-ascents",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/psalms/psalms-exile-remembered-and-final-praise",
+      "destination": "/biblical-history/psalms-exile-remembered-and-final-praise",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/psalms",
+      "destination": "/biblical-history/psalms-the-two-ways-and-the-anointed-king",
+      "permanent": true
     }
   ],
   "rewrites": [
