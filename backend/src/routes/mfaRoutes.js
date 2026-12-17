@@ -292,8 +292,7 @@ router.post("/verify", (req, res, next) => {
         return res.status(403).json({ error: "Invalid session request.", code: "SESSION_REQUEST_INVALID" });
     }
     next();
-    // codeql[js/missing-rate-limiting]
-}, validateVerify, resolveMfaChallengeUser, verifyRateLimit, withRateLimitFinalize(async (req, res) => {
+}, validateVerify, resolveMfaChallengeUser, verifyRateLimit, withRateLimitFinalize(async (req, res) => { // codeql[js/missing-rate-limiting]
     let result;
     try {
         result = await mfa.verifyMfaChallenge(pool, req.validated.challenge, req.validated.code);

@@ -380,8 +380,7 @@ router.post("/login", (req, res, next) => {
         return res.status(403).json({ error: "Invalid session request.", code: "SESSION_REQUEST_INVALID" });
     }
     next();
-    // codeql[js/missing-rate-limiting]
-}, validateLogin, loginRateLimit, withRateLimitFinalize(async (req, res) => {
+}, validateLogin, loginRateLimit, withRateLimitFinalize(async (req, res) => { // codeql[js/missing-rate-limiting]
     const { email, password } = req.validated;
 
     let result;
