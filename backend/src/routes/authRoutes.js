@@ -257,7 +257,7 @@ const RESET_INVALID_BODY = {
 // transaction. CodeQL does not recognize the custom registerRateLimit middleware;
 // its reservation and finalization are covered by application rate-limit tests.
 // codeql[js/missing-rate-limiting]
-router.post("/register", validateRegister, registerRateLimit, withRateLimitFinalize(async (req, res) => {
+router.post("/register", validateRegister, registerRateLimit, withRateLimitFinalize(async (req, res) => { // lgtm[js/missing-rate-limiting]
     const { firstName, lastName, email, password, termsVersion } = req.validated;
 
 // Breached-password screening (roadmap T1.7): this handler runs only
