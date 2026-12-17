@@ -119,7 +119,7 @@ async function assertNoneDelivered(email) {
     // Give a wrongly-dispatched send time to arrive before asserting
     // none did; loopback delivery lands in milliseconds.
     await new Promise(resolve => setTimeout(resolve, 300));
-    await assertNoneDelivered(email);
+    assert.equal(deliveredTo(email).length, 0);
 }
 async function tokenFrom(email, atLeast = 1) {
     const items = await waitDelivered(email, atLeast);
