@@ -112,10 +112,10 @@ export function parseHistoryMarkdown(mdText) {
         const end = i + 1 < headings.length ? headings[i + 1].index : text.length;
         sections[name] = text.slice(start, end).trim();
     }
-    // Ancient World subsections (### headings) become expandable sections.
+    // Ancient World subsections (### or #### headings) become expandable sections.
     const ancientWorld = sections["Ancient World"] ?? "";
     const subsections = [];
-    const subPattern = /^### (.+)$/gm;
+    const subPattern = /^#{3,4} (.+)$/gm;
     const subs = [...ancientWorld.matchAll(subPattern)];
     for (let i = 0; i < subs.length; i += 1) {
         const heading = subs[i][1].trim();

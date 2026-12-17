@@ -2,7 +2,7 @@
 // generation (the publication gate). Fixtures are copies of the real
 // shipped content tree, mutated per case, so the shipped Creation content
 // is itself under test.
-import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -16,7 +16,6 @@ import {
 import { formatScriptureRange, parseHistoryMarkdown, resolveHistoryFootnotes } from "../utils/historyContent";
 import {
     allIds,
-    allRecords,
     bookById,
     citedSourceIds,
     nonPublishedIds,
@@ -516,6 +515,19 @@ describe("shared content helpers", () => {
         expect(parsed.headings).toEqual(["Overview", "Ancient World", "Why This Context Matters"]);
         expect(parsed.ancientWorldSubsections.map((s) => s.heading)).toEqual(["First", "Second"]);
         expect(parsed.whyItMatters).toBe("C.");
+    });
+    it("gives every published Context page accordion subsections, including #### Psalms headings", () => {
+        for (const kind of ["events", "categories"]) {
+            const dir = path.join(repoContentDir, kind);
+            for (const file of readdirSync(dir).filter((name) => name.endsWith(".json"))) {
+                const record = JSON.parse(readFileSync(path.join(dir, file), "utf8"));
+                if (record.status !== "published") continue;
+                const markdown = readFileSync(path.join(dir, file.replace(/\.json$/, ".md")), "utf8");
+                const parsed = parseHistoryMarkdown(markdown);
+                expect(parsed.ancientWorldSubsections.length, record.id).toBeGreaterThan(0);
+                expect(parsed.ancientWorldSubsections.every((sub) => sub.body.length > 0), record.id).toBe(true);
+            }
+        }
     });
     it("resolveHistoryFootnotes numbers citations into sources-list links", () => {
         const { markdown, footnotes } = resolveHistoryFootnotes(

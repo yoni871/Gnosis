@@ -43,6 +43,28 @@ test('History timeline replaces its route and keeps direct-link parameters', asy
     }
 });
 
+test('published Context accordions are present and initially collapsed at desktop and mobile widths', async ({ page }) => {
+    const slugs = [
+        'psalms-moses-yahweh-reigns-and-the-history-psalms',
+        'psalms-penitence-and-trust',
+        'psalms-the-return-and-the-egyptian-hallel',
+        'psalms-worship-judgment-and-repentance',
+    ];
+    for (const width of [390, 1440]) {
+        await page.setViewportSize({ width, height: 800 });
+        for (const slug of slugs) {
+            await page.goto(`${fixture.origin}/biblical-history/${slug}`);
+            await page.getByRole('tab', { name: 'Context' }).click();
+            const buttons = page.locator('.history-ancient-subsection button');
+            await expect(buttons.first()).toBeVisible();
+            expect(await buttons.count()).toBeGreaterThan(0);
+            for (const button of await buttons.all()) await expect(button).toHaveAttribute('aria-expanded', 'false');
+            await buttons.first().click();
+            await expect(buttons.first()).toHaveAttribute('aria-expanded', 'true');
+        }
+    }
+});
+
 test('Trace the Doctrine timeline replaces its URL and restores selection on refresh', async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 800 });
     await page.goto(`${fixture.origin}/trace-the-doctrine`);
