@@ -20,7 +20,7 @@ export default function PrivacyPage() {
             <LandingHeader hero solid />
             <main id="landing-main" tabIndex={-1} className="privacy-layout">
                 <h1>Privacy Policy</h1>
-                <p className="privacy-updated">Last updated: November 19, 2026.</p>
+                <p className="privacy-updated">Last updated: December 16, 2026.</p>
                 <p>
                     Gnosis is a Bible study application. This policy explains what data Gnosis
                     collects, why, how long it is kept, and how you can delete it.
@@ -108,7 +108,8 @@ export default function PrivacyPage() {
                         <li>Sessions expire after 7 days. Email-verification links expire after 24 hours, password-reset links after 1 hour, and MFA login challenges after 10 minutes. Expiry does not by itself establish when their database rows are removed.</li>
                         <li>Your notes, bookmarks, highlights, and reading position are kept until you delete them or delete your account.</li>
                         <li>Rate-limit attempts are counted within windows of up to 60 minutes and are subject to a database sweep. Licensed chapter cache entries are refreshed or cleared after up to 30 days.</li>
-                        <li>The repository does not verify the retention periods for security events, device records, provider logs, or backups.</li>
+                        <li>Security events record an event type, time, and account ID when known, including historical IDs for deleted accounts. The planned maximum is 12 months for every event, with an operator purge at 11 months. The scheduled purge is not yet active, so this maximum is not currently enforced.</li>
+                        <li>The repository does not verify the retention periods for provider logs or backups.</li>
                     </ul>
                 </section>
 
@@ -117,8 +118,9 @@ export default function PrivacyPage() {
                     <p>
                         In <Link to="/settings">Settings</Link>, under Delete account, you can
                         delete your account yourself. It asks for your current password, then
-                        deletes your account and its linked study data and sessions from the
-                        application database. This cannot be undone through the app.
+                        deletes your account and its linked study data, known-device records,
+                        MFA records, passkeys, and sessions from the application database. This
+                        cannot be undone through the app.
                     </p>
                     <p>
                         Copies may remain temporarily in provider backups or operational logs.
@@ -126,10 +128,9 @@ export default function PrivacyPage() {
                         application code.
                     </p>
                     <p>
-                        The account-deletion transaction does not delete the separate security
-                        event and known-device tables. Those records may retain a historical
-                        account identifier or one-way device key after account deletion; the
-                        repository does not establish a retention period for them.
+                        Account deletion does not remove security events. Those records retain
+                        the historical account ID when one was recorded, including for the
+                        account-deletion event. The planned purge described above is not yet active.
                     </p>
                 </section>
 

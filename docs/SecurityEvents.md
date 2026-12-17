@@ -96,20 +96,31 @@ the revoke makes the intent explicit and survives a future broad
 grant.) The disposable-database test harness applies the same grants
 to its generated app role (`backend/scripts/testing/application-database.js`).
 
-## Retention (operator step)
+## Retention (operator step; activation pending)
 
-Retention is **12 months** (the roadmap allows 90 days–12 months;
-12 months chosen so a full year of suspicious-login history is
-available to the T2.6 alerting work). Purge with:
+The approved maximum is **12 calendar months from `created_at` for every
+event**, including rows with `user_id = NULL` and rows for deleted
+accounts. There are no investigation holds beyond that maximum.
+`backend/scripts/purge-security-events.js` deletes rows at **11 calendar
+months**, leaving a one-month safety buffer before the maximum. It uses
+database time, checks whether any row had already exceeded 12 months,
+and exits nonzero if the maximum was breached or any expired row remains
+after the sweep. It reports counts only.
 
-```sql
-DELETE FROM security_events WHERE created_at < now() - interval '12 months';
+Run it with the `security_events` table owner's direct App database
+connection, never with runtime credentials:
+
+```sh
+GNOSIS_APP_DATABASE_URL=<owner connection string> node backend/scripts/purge-security-events.js
 ```
 
-Run it as a scheduled operator step, not from the application: the
-runtime role has no `DELETE` privilege by design. Before the first
-purge, confirm with the operator whether any incident investigation
-needs older rows held longer.
+The existing operator scheduler must run this **daily** and alert on a
+failed or missed run within 24 hours. A missed run alert must be
+configured in that scheduler; the script cannot detect that it was
+never started. The scheduler and alert have not been activated by this
+repository change, so the 12-month maximum is not yet operationally
+enforced. An outage longer than the buffer can still breach the maximum;
+the operator must restore the job promptly and investigate any breach.
 
 ## What is NEVER stored
 

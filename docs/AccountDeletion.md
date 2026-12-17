@@ -5,16 +5,17 @@
 `DELETE /api/auth/account` (authenticated, current password in the
 body as confirmation) deletes the account irreversibly:
 
-1. The password is checked with bcrypt **before** any lock or
+1. The password is checked with the password-hash verifier **before** any lock or
    transaction, then rechecked against the locked user row inside the
    transaction, so a concurrent password change cannot delete an
    account on a stale credential.
 2. Every session for the account is revoked, then the user row is
    deleted in the same transaction. The user-owned rows — notes,
-   bookmarks, highlights, reading state, email-verification tokens,
-   password-reset tokens, sessions, and refresh tokens (via their
-   session) — are removed by the schema's `ON DELETE CASCADE` rules,
-   not by explicit `DELETE`s.
+   bookmarks, highlights, reading state, MFA enrollment and recovery
+   codes, MFA challenges, passkeys and WebAuthn challenges, known login
+   devices, email-verification tokens, password-reset tokens, sessions,
+   and refresh tokens (via their session) — are removed by the schema's
+   `ON DELETE CASCADE` rules, not by explicit child `DELETE`s.
 3. The refresh cookie is cleared and the response is
    `{ deleted: true }`. The deleted access token stops working
    immediately because its session row is gone.
@@ -26,9 +27,8 @@ back and returns the generic `500 INTERNAL_ERROR` body.
 ### Operator grant (deploy step)
 
 The runtime role deliberately holds no `DELETE` grant on the child
-tables. Deletion needs exactly one new grant, applied by the
-operator at deploy time on every App database (preview now,
-production at the Phase 4 cutover):
+tables. Deletion requires the operator to verify this grant on each
+App database before enabling the endpoint:
 
 ```sql
 GRANT DELETE ON users TO gnosis_app;
@@ -42,15 +42,15 @@ this repo: migrations contain no `GRANT` statements, and the
 operator applies runtime grants at deploy time (see
 docs/PasswordReset.md).
 
-### Audit logging (pending rebase)
+### Security events
 
-The endpoint currently logs completion through the allowlisted
-`logAuthEvent` helper only (route + kind, no user data). Once this
-branch rebases onto the audit-logging track
-(`security/audit-logging`), emit `account-deletion-requested` (after
-the password confirms, before the transaction) and
-`account-deletion-completed` (after commit) through its `audit()`
-helper, with the user id captured before the user row is deleted.
+After commit, the endpoint writes an `account_deletion.completed` event
+through the allowlisted `audit()` helper. The event contains the deleted
+account's historical user ID. `security_events` has no foreign key to
+`users`, so account deletion does not remove earlier events for that ID.
+The runtime role cannot delete audit rows. See `docs/SecurityEvents.md`
+for the currently documented operator purge; no scheduled purge is
+configured in this repository.
 
 ## Expired-auth purge
 
@@ -88,7 +88,6 @@ only, and a re-run finds nothing left to delete.
 - Rate-limit attempt rows are swept by the application itself
   (see docs/RateLimiting.md); licensed-translation cache rows
   expire after 30 days (see docs/LicensedTranslations.md).
-- Deleted data may remain in the hosting provider's point-in-time
-  backups for a short window (currently up to 6 hours for database
-  point-in-time recovery); after that window it is gone. No
-  restore of deleted user data is possible after that.
+- Deleted data may remain in provider backups or operational logs.
+  Their actual retention and deletion timing cannot be verified from
+  this repository; see `docs/EncryptedBackupsAndRecovery.md`.
