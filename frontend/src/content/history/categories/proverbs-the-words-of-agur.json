@@ -1,0 +1,192 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] The heading reads \"The words of Agur the son of Jakeh, even the prophecy: the man spake unto Ithiel, even unto Ithiel and Ucal,\" and its interpretation is debated. Readings reported in excerpts: Agur son of Jakeh as an otherwise unknown sage, Israelite or foreign and Massaite if the prophecy word is read as the place or ethnic name Massa; a traditional allegorical cipher for Solomon, generally rejected in the excerpts on the strength of the confession and prayer that follow; and Ithiel and Ucal as disciples or addressees, against a repointed reading in which the words open a confession of weariness before God. Identity, origin, and date are not settled, and no date is given in the text.",
+      "evidence": "Stored KJV text, Proverbs 30:1, read in full. The heading is stored verse text and may be cited like any verse; attribution does not settle identity or date. The Massa, Solomon-cipher, and weariness readings are excerpt-reported and paraphrased, with no Hebrew consulted; the wording is certain and the interpretation is debated [D].",
+      "id": "clm-proverbs-06-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Whether all 33 verses are one man's words is debated. The confession and prayer differ in kind from the numerical sayings, and the Septuagint arrangement reported in excerpts splits the chapter, displaces Lemuel material, and does not carry the Agur and Lemuel names, which may reflect a different Hebrew arrangement or translator creativity.",
+      "evidence": "Stored KJV text, Proverbs 30:1–33, read in full. The stored chapter and its order are certain; internal unity and original order are debated [D] on excerpt evidence, with no Septuagint text consulted. The category follows the stored-text chapter as approved.",
+      "id": "clm-proverbs-06-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "Agur confesses ignorance rather than claiming wisdom: \"Surely I am more brutish than any man, and have not the understanding of a man.\" \"I neither learned wisdom, nor have the knowledge of the holy.\"",
+      "evidence": "Stored KJV text, Proverbs 30:2–3, read in full. The confession frames the chapter; Agur is not presented as claiming a Solomonic wisdom reputation. The holy of the second verse is not further specified in the text.",
+      "id": "clm-proverbs-06-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Unanswerable questions about ascent and descent, wind, waters, and the ends of the earth end by asking the name and the son's name: \"Who hath ascended up into heaven, or descended? who hath gathered the wind in his fists? who hath bound the waters in a garment? who hath established all the ends of the earth? what is his name, and what is his son's name, if thou canst tell?\" Whom the son names, if anyone specific, is debated and is not answered in the verse.",
+      "evidence": "Stored KJV text, Proverbs 30:4, read in full. The questions assert human limits before the Creator, and their wording is certain; the son's identity is debated [D] in interpretation, and later applications are readings, not the verse's own identification.",
+      "id": "clm-proverbs-06-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "God's word is pure and shielding, and must not be added to: \"Every word of God is pure: he is a shield unto them that put their trust in him.\" \"Add thou not unto his words, lest he reprove thee, and thou be found a liar.\"",
+      "evidence": "Stored KJV text, Proverbs 30:5–6, read in full. The scope of his words in context is God's word as Agur has just invoked it; the scope is neither expanded nor narrowed without argument.",
+      "id": "clm-proverbs-06-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "The two-things prayer asks for vanity and lies to be removed and for a middle provision, with both extremes named as spiritual dangers: \"Two things have I required of thee; deny me them not before I die:\" \"Remove far from me vanity and lies: give me neither poverty nor riches; feed me with food convenient for me:\" \"Lest I be full, and deny thee, and say, Who is the LORD? or lest I be poor, and steal, and take the name of my God in vain.\"",
+      "evidence": "Stored KJV text, Proverbs 30:7–9, read in full. A prayer, reported as Agur's own asking, not a guarantee of the outcome. Convenient food is sufficiency language, and neither extreme is romanticised.",
+      "id": "clm-proverbs-06-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "A servant must not be accused to his master, and four generation portraits follow — parent-cursing, self-pure yet unwashed, lofty-eyed, and poor-devouring: \"Accuse not a servant unto his master, lest he curse thee, and thou be found guilty.\" \"There is a generation that curseth their father, and doth not bless their mother.\" \"There is a generation that are pure in their own eyes, and yet is not washed from their filthiness.\" \"There is a generation, O how lofty are their eyes! and their eyelids are lifted up.\" \"There is a generation, whose teeth are as swords, and their jaw teeth as knives, to devour the poor from off the earth, and the needy from among men.\"",
+      "evidence": "Stored KJV text, Proverbs 30:10–14, read in full. Generation in each saying is a type portrait, not a dated cohort, and the text does not name which generation. The portraits state the sayings' own judgments, in their own terms.",
+      "id": "clm-proverbs-06-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Numerical sayings of insatiability and wonder, with the mocking eye between them and the adulterous woman appended: \"The horseleach hath two daughters, crying, Give, give. There are three things that are never satisfied, yea, four things say not, It is enough:\" \"The grave; and the barren womb; the earth that is not filled with water; and the fire that saith not, It is enough.\" \"The eye that mocketh at his father, and despiseth to obey his mother, the ravens of the valley shall pick it out, and the young eagles shall eat it.\" \"There be three things which are too wonderful for me, yea, four which I know not:\" \"The way of an eagle in the air; the way of a serpent upon a rock; the way of a ship in the midst of the sea; and the way of a man with a maid.\" \"Such is the way of an adulterous woman; she eateth, and wipeth her mouth, and saith, I have done no wickedness.\" The horseleach sense and the way of a man with a maid and its link to the adulterous woman are debated.",
+      "evidence": "Stored KJV text, Proverbs 30:15–20, read in full. The graded three/four form carries its climax in the fourth item, and the lists are observations, not exhaustive inventories or promises. Horseleach is a rare word whose exact creature or sense is debated [D] in excerpts, as are the tracelessness, mystery, and sexual-union readings of the maid saying and its link to the next verse. The eye saying sits between the lists and is not dropped.",
+      "id": "clm-proverbs-06-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Earth-disquieting reversals and little-but-wise creatures: \"For three things the earth is disquieted, and for four which it cannot bear:\" \"For a servant when he reigneth; and a fool when he is filled with meat;\" \"For an odious woman when she is married; and an handmaid that is heir to her mistress.\" \"There be four things which are little upon the earth, but they are exceeding wise:\" \"The ants are a people not strong, yet they prepare their meat in the summer;\" \"The conies are but a feeble folk, yet make they their houses in the rocks;\" \"The locusts have no king, yet go they forth all of them by bands;\" \"The spider taketh hold with her hands, and is in kings' palaces.\" The conies and spider identifications are debated.",
+      "evidence": "Stored KJV text, Proverbs 30:21–28, read in full. The disquieted list judges unfit elevation as the saying frames it and is reported as written. The conies and spider identifications are translation choices reported as debated [D] in excerpts — a rock-dwelling creature and a lizard- or gecko-type creature, in paraphrase — so the stored KJV names are quoted and no natural-history claim rests on them alone.",
+      "id": "clm-proverbs-06-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Comely going, self-restraint, and pressure producing outcome: \"There be three things which go well, yea, four are comely in going:\" \"A lion which is strongest among beasts, and turneth not away for any;\" \"A greyhound; an he goat also; and a king, against whom there is no rising up.\" \"If thou hast done foolishly in lifting up thyself, or if thou hast thought evil, lay thine hand upon thy mouth.\" \"Surely the churning of milk bringeth forth butter, and the wringing of the nose bringeth forth blood: so the forcing of wrath bringeth forth strife.\" The greyhound and the king clause are debated.",
+      "evidence": "Stored KJV text, Proverbs 30:29–33, read in full. Greyhound is a substantiated crux [D]: excerpts report the underlying word as occurring only here, with a girded-loins sense and proposed creatures including war-horse- or zebra-type readings, in paraphrase, and the king clause also has an alternative with-his-people or army sense in excerpts. The stored KJV is quoted and both cruxes are flagged.",
+      "id": "clm-proverbs-06-010"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "The righteous and wicked antithesis vocabulary and the heart vocabulary that dominate the neighbouring collections are absent from this chapter, and no king and no place is named in the stored text.",
+      "evidence": "Stored KJV text, Proverbs 30:1–33, read in full and parsed: righteous 0, wicked 0, heart 0. The absence is established by the full read; the identity, court, and place that might fill it are not attested in the text, and none is supplied from the Massa hypothesis.",
+      "id": "clm-proverbs-06-011"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 40,
+      "endVerse": 13,
+      "id": "conn-proverbs-06-001",
+      "note": "Targets Isaiah 40:12–13 (\"Who hath measured the waters in the hollow of his hand, and meted out heaven with the span\"; \"Who hath directed the Spirit of the LORD, or being his counsellor hath taught him?\"). Shared unanswerable Creator questions about waters, heaven, and counsel, beside the ascent, descent, wind, and waters questions of Proverbs 30:4. Limits: Agur adds ascent and descent and the name and son's-name question, which Isaiah does not ask or answer; no dependence direction is settled, and shared imagery alone does not prove dependence.",
+      "startChapter": 40,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 2,
+      "id": "conn-proverbs-06-002",
+      "note": "Targets Deuteronomy 4:2 (\"Ye shall not add unto the word which I command you, neither shall ye diminish ought from it\"). The add-not charge in law, beside the add-not charge in Agur's confession at Proverbs 30:6. Limits: the scopes differ — the commanded word and law against his words as Agur invokes them — and the scopes must not be merged without argument.",
+      "startChapter": 4,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 11,
+      "id": "conn-proverbs-06-003",
+      "note": "Targets Matthew 6:11 (\"Give us this day our daily bread.\"). A sufficiency prayer in both places, beside the food-convenient asking of Proverbs 30:8. Limits: Agur's two-extremes rationale, fullness denying God and poverty stealing, is his own; the later prayer does not quote Agur, and the kinship is thematic only.",
+      "startChapter": 6,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Micah",
+      "bookId": "micah",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 3,
+      "id": "conn-proverbs-06-004",
+      "note": "Targets Micah 3:2–3 (\"Who hate the good, and love the evil; who pluck off their skin from off them, and their flesh from off their bones;\"; \"Who also eat the flesh of my people, and flay their skin from off them\"). Devouring-the-poor imagery in prophetic indictment, beside the sword-teeth generation of Proverbs 30:14. Limits: Micah names its own addressees in context; Agur names a generation type, and the shared image does not make the addressees the same.",
+      "startChapter": 3,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 27,
+      "endVerse": 16,
+      "id": "conn-proverbs-06-005",
+      "note": "Targets Deuteronomy 27:16 (\"Cursed be he that setteth light by his father or his mother. And all the people shall say, Amen.\"). Parent-despising condemned in a curse list, beside the mocking eye of Proverbs 30:17. Limits: the ravens of the valley and the young eagles are Agur's image, not the law's stated sanction.",
+      "startChapter": 27,
+      "startVerse": 16,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 8,
+      "id": "conn-proverbs-06-006",
+      "note": "Targets Proverbs 6:6–8 (\"Go to the ant, thou sluggard; consider her ways, and be wise:\"; \"Provideth her meat in the summer, and gathereth her food in the harvest.\"). The ant as wisdom model in the prologue and among Agur's four little-but-wise creatures at Proverbs 30:25, within the same book. Limits: Agur lists the ants among four creatures; chapter 6 addresses the sluggard directly, and the direction of dependence between the sayings is not settled.",
+      "startChapter": 6,
+      "startVerse": 6,
+      "type": "direct-account"
+    }
+  ],
+  "date": {
+    "label": "Undated Proverbs 30",
+    "note": "The heading names Agur the son of Jakeh, but Agur's identity, origin, and date are debated and no invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "proverbs",
+  "fullRange": {
+    "book": "Proverbs",
+    "bookId": "proverbs",
+    "endChapter": 30,
+    "endVerse": 33,
+    "startChapter": 30,
+    "startVerse": 1
+  },
+  "id": "category-proverbs-the-words-of-agur",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Proverbs",
+    "bookId": "proverbs",
+    "endChapter": 30,
+    "endVerse": 33,
+    "startChapter": 30,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-17",
+    "notes": "Category PV06 (narrativeOrder 196) built from dossier 06_the_words_of_agur.md. 11 claims (4 established / 0 probable / 6 debated / 1 unknown; debated-majority), 6 connection objects from 6 §11 rows (all probable), coverage Proverbs 30:1–33 (33 verses). Sources[] 7, appendix-cited only, in §12 order; split key S06-03 cites both relied-on registry entries (Book of Proverbs and Agur) at each appendix site. Stored range text cited as the registered Mechon Mamre Proverbs entry; other-book KJV keys stripped in the MD with descriptive passage attribution and no registry citation. Needs-checking row excluded from sources[]; debated points and caps preserved, never upgraded. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-proverbs-masoretic-text",
+    "source-wikipedia-book-of-proverbs",
+    "source-wikipedia-agur",
+    "source-ellicott-pulpit-proverbs-30-1",
+    "source-barnes-proverbs-30",
+    "source-tov-recensional-differences-proverbs",
+    "source-polak-verse-order-septuagint-proverbs"
+  ],
+  "status": "in-review",
+  "title": "The Words of Agur",
+  "topics": []
+}
