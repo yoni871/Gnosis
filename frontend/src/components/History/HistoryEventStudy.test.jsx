@@ -241,7 +241,11 @@ describe("HistoryEventStudy", () => {
         expect(screen.getByRole("tab", { name: "Connections" })).toHaveAttribute("aria-selected", "true");
         expect(screen.getByRole("heading", { name: "Primary Passage" })).toBeInTheDocument();
         await user.click(screen.getByRole("tab", { name: "Context" }));
-        expect(screen.getByRole("button", { name: /Creation in the ancient Near East/ })).toBeInTheDocument();
+        const subsection = screen.getByRole("button", { name: /Creation in the ancient Near East/ });
+        expect(subsection).toHaveAttribute("aria-expanded", "false");
+        expect(screen.queryByText("Subsection prose.")).toBeNull();
+        await user.click(subsection);
+        expect(subsection).toHaveAttribute("aria-expanded", "true");
         expect(screen.getByText("Subsection prose.")).toBeInTheDocument();
     });
 
@@ -407,6 +411,22 @@ describe("HistoryEventStudy — mobile single column", () => {
         await userEvent.click(screen.getByTestId("history-companion-close"));
         expect(document.querySelector(".history-study")).not.toHaveClass("history-study--scripture-open");
     });
+
+    it("starts Context subsections collapsed on mobile", async () => {
+        window.matchMedia = vi.fn((query) => ({
+            matches: query === "(max-width: 768px)", media: query,
+            addEventListener: vi.fn(), removeEventListener: vi.fn(),
+        }));
+        const user = userEvent.setup();
+        renderStudy();
+        await waitFor(() => expect(screen.getByText("Overview prose here.")).toBeInTheDocument());
+        await user.click(screen.getByRole("tab", { name: "Context" }));
+        const subsection = screen.getByRole("button", { name: /Creation in the ancient Near East/ });
+        expect(subsection).toHaveAttribute("aria-expanded", "false");
+        expect(screen.queryByText("Subsection prose.")).toBeNull();
+        await user.click(subsection);
+        expect(screen.getByText("Subsection prose.")).toBeInTheDocument();
+    });
 });
 
 describe("HistoryEventStudy — category record", () => {
@@ -544,6 +564,24 @@ describe("HistoryEventStudy — category page (mocked service, routes mirror App
         expect(document.querySelector('link[rel="canonical"]')?.getAttribute("href")).toBe(
             "https://studygnosis.com/biblical-history/patriarchs",
         );
+    });
+
+    it("resets Context accordions when navigating between pages", async () => {
+        const user = userEvent.setup();
+        renderCategoryPage("/biblical-history/creation");
+        await waitFor(() => expect(screen.getByText("Overview prose here.")).toBeInTheDocument());
+        await user.click(screen.getByRole("tab", { name: "Context" }));
+        const creation = screen.getByRole("button", { name: /Creation in the ancient Near East/ });
+        expect(creation).toHaveAttribute("aria-expanded", "false");
+        await user.click(creation);
+        expect(creation).toHaveAttribute("aria-expanded", "true");
+
+        await user.click(screen.getByRole("button", { name: /The Patriarchs, Category/ }));
+        await waitFor(() => expect(screen.getByText("Patriarchs overview prose.")).toBeInTheDocument());
+        await user.click(screen.getByRole("tab", { name: "Context" }));
+        expect(screen.getByRole("button", { name: /The patriarchs in the ancient Near East/ }))
+            .toHaveAttribute("aria-expanded", "false");
+        expect(screen.queryByText("Patriarchs subsection prose.")).toBeNull();
     });
 
     it("renders the 404 page for an unknown category slug", () => {

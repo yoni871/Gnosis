@@ -1,21 +1,15 @@
 // The Ancient World section: the event's ### subsections as expandable
-// subsections. The first subsection starts open; every subsection is a
+// subsections. Every subsection starts closed; every subsection is a
 // real button, so the content is reachable by keyboard, touch, and
 // screen reader alike.
 //
-// Some records have no ### subheadings at all — their Ancient World
-// prose is all top-level (eight of the twelve Joshua categories). That
-// prose used to be dropped entirely: this component returned null when
-// there were no subsections, so the Context tab rendered empty. When
-// there are no subsections, render the top-level prose directly
-// instead. When subsections exist, the accordion is unchanged — and
-// no record with subsections has leading prose before its first ###
-// (verified across every category), so nothing is lost there.
+// If a record has no recognized subsection headings, render its
+// top-level prose directly so the Context tab never silently drops it.
 import { useState } from "react";
 import HistoryMarkdown from "./HistoryMarkdown";
 
 export default function HistoryAncientWorld({ ancientWorld, subsections = [] }) {
-    const [open, setOpen] = useState(() => (subsections.length > 0 ? new Set([0]) : new Set()));
+    const [open, setOpen] = useState(() => new Set());
     if (subsections.length === 0) {
         const prose = ancientWorld?.markdown?.trim() ?? "";
         if (!prose) return null;
