@@ -21,12 +21,20 @@ test("draft terms cover current account, content, translation, and availability 
     renderTerms();
     expect(screen.getByRole("heading", { level: 1, name: "Terms of Service" })).toBeInTheDocument();
     for (const name of ["Your account", "Using Gnosis responsibly", "Your study content",
-        "Bible translations and other sources", "Availability and changes", "Ending your use", "Questions"]) {
+        "Bible translations and other sources", "Availability and changes", "When these terms apply and change",
+        "Legal framework", "Ending your use", "Questions"]) {
         expect(screen.getByRole("heading", { level: 2, name })).toBeInTheDocument();
     }
     expect(screen.getByText(/Draft for review/)).toBeInTheDocument();
-    expect(screen.getByText(/Your notes remain yours/)).toBeInTheDocument();
-    expect(screen.getByText(/does not offer a public note-sharing feature/)).toBeInTheDocument();
+    expect(screen.getByText(/You own your notes/)).toBeInTheDocument();
+    expect(screen.getByText(/do not use notes for advertising or AI training/)).toBeInTheDocument();
+    expect(screen.getByText(/People of all ages can read public study material/)).toBeInTheDocument();
+    expect(screen.getByText(/Registration will be limited to people age 13 or older/)).toBeInTheDocument();
+    expect(screen.getByText(/acceptance step is not active yet/)).toBeInTheDocument();
+    expect(screen.getByText(/record the accepted version and time/)).toBeInTheDocument();
+    expect(screen.getByText(/at least 30 days/)).toBeInTheDocument();
+    expect(screen.getByText(/Texas law is the proposed governing framework/)).toBeInTheDocument();
+    expect(screen.getByText(/do not require arbitration/)).toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Privacy Policy" })).toHaveAttribute("href", "/privacy");
     expect(screen.getByRole("link", { name: "Settings" })).toHaveAttribute("href", "/settings");
 });
