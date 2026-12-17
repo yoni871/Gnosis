@@ -33,6 +33,7 @@ function validRegister(overrides = {}) {
         lastName: "User",
         email: "test@example.com",
         password: "a-valid-password",
+        age13OrOlder: true, acceptTerms: true, termsVersion: "draft-launch-v1",
         ...overrides,
     };
 }
@@ -72,7 +73,7 @@ test("validator requires names and trims them", () => {
     }
     assert.deepEqual(
         validateRegisterInput(validRegister({ firstName: "  Test  ", lastName: "  User " })).value,
-        { firstName: "Test", lastName: "User", email: "test@example.com", password: "a-valid-password" },
+        { firstName: "Test", lastName: "User", email: "test@example.com", password: "a-valid-password", termsVersion: "draft-launch-v1" },
     );
 });
 
@@ -200,9 +201,23 @@ test("validator ignores unknown fields", () => {
         lastName: "User",
         email: "test@example.com",
         password: "a-valid-password",
+        termsVersion: "draft-launch-v1",
     });
     const login = validateLoginInput(validLogin({ role: "admin" }));
     assert.deepEqual(login.value, { email: "test@example.com", password: "a-valid-password" });
+});
+
+test("registration requires literal age and Terms consent and the current server version", () => {
+    for (const value of [undefined, null, false, "true", 1, {}]) {
+        assert.deepEqual(validateRegisterInput(validRegister({ age13OrOlder: value })),
+            { error: "Confirm you are at least 13 years old." });
+        assert.deepEqual(validateRegisterInput(validRegister({ acceptTerms: value })),
+            { error: "Accept the Terms of Service to register." });
+    }
+    for (const version of [undefined, null, "", "old-v1", {}, 1]) {
+        assert.deepEqual(validateRegisterInput(validRegister({ termsVersion: version })),
+            { error: "Terms version is outdated. Review the current Terms and try again." });
+    }
 });
 
 test("forgot validator takes only a structurally valid email", () => {
@@ -464,6 +479,12 @@ test("register rejects invalid input before password hashing and the database", 
     await assertRejected("/api/auth/register",
         validRegister({ email: "not-an-email" }), "Email address is invalid.");
     await assertRejected("/api/auth/register",
+        validRegister({ acceptTerms: false }), "Accept the Terms of Service to register.");
+    await assertRejected("/api/auth/register",
+        validRegister({ age13OrOlder: "true" }), "Confirm you are at least 13 years old.");
+    await assertRejected("/api/auth/register",
+        validRegister({ termsVersion: "old-v1" }), "Terms version is outdated. Review the current Terms and try again.");
+    await assertRejected("/api/auth/register",
         validRegister({ email: "a@.b.com" }), "Email address is invalid.");
     await assertRejected("/api/auth/register",
         validRegister({ lastName: "n".repeat(101) }), "Last name must be at most 100 characters.");
@@ -514,6 +535,8 @@ test("register passes trimmed values to the insert and hashes the password", asy
     const tokenInsert = captured.find((args) => /INSERT INTO email_verification_tokens/.test(args[0]));
     assert.ok(tokenInsert, "token insert must run in the same transaction");
     assert.equal(tokenInsert[1][0], 7);
+    const acceptanceInsert = captured.find((args) => /INSERT INTO user_terms_acceptances/.test(args[0]));
+    assert.deepEqual(acceptanceInsert[1], [7, "draft-launch-v1"]);
     assert.ok(Buffer.isBuffer(tokenInsert[1][1]), "only the hash is stored");
     assert.equal(tokenInsert[1][1].length, 32);
     const expiry = new Date(tokenInsert[1][2]).getTime();

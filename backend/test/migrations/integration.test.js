@@ -25,7 +25,7 @@ async function runAll(command, extra = {}) {
 }
 // Expected applied history per project, in file order.
 const PROJECTS = {
-    app: { applied: [baselineName, '20261103010729_add-auth-rate-limiting', '20261104021959_add-email-verification', '20261105231211_add-password-reset', '20261106144711_add-licensed-translations-cache', '20261106190359_add-user-reading-state', '20261106210000_add-sessions', '20261107005916_add-licensed-cache-verse-count-index', '20261107010016_add-licensed-ip-limits-window-index', '20261109150000_add-totp-mfa', '20261109194138_add-security-events', '20261109200233_add-known-login-devices', '20261109215600_add-passkeys', '20261109220000_add-row-level-security', '20261112130000_make-note-passage-optional', '20261112180000_add-mfa-key-version', '20261112210000_add-note-titles', '20261113000000_mfa-session-assurance'] },
+    app: { applied: [baselineName, '20261103010729_add-auth-rate-limiting', '20261104021959_add-email-verification', '20261105231211_add-password-reset', '20261106144711_add-licensed-translations-cache', '20261106190359_add-user-reading-state', '20261106210000_add-sessions', '20261107005916_add-licensed-cache-verse-count-index', '20261107010016_add-licensed-ip-limits-window-index', '20261109150000_add-totp-mfa', '20261109194138_add-security-events', '20261109200233_add-known-login-devices', '20261109215600_add-passkeys', '20261109220000_add-row-level-security', '20261112130000_make-note-passage-optional', '20261112180000_add-mfa-key-version', '20261112210000_add-note-titles', '20261113000000_mfa-session-assurance', '20261217000000_add-user-terms-acceptances'] },
     bible: { applied: [baselineName, '20261106144711_add-licensed-translations', '20261106234443_add-original-language-analysis', '20261107051000_allow-verse-zero-in-original-language'] },
     commentary: { applied: [baselineName] },
 };
@@ -74,7 +74,7 @@ test('main migration history upgrades with the reviewed late MFA migrations', as
     // TOTP. The genuinely late MFA migrations — the ones a database
     // with the rest of history can still gain — are the key-version
     // and session-assurance migrations.
-    const missing = new Set(['20261112180000_add-mfa-key-version.sql', '20261113000000_mfa-session-assurance.sql']);
+    const missing = new Set(['20261112180000_add-mfa-key-version.sql', '20261113000000_mfa-session-assurance.sql', '20261217000000_add-user-terms-acceptances.sql']);
     for (const name of await fs.readdir(projectDir('app'))) {
         if (name.endsWith('.sql') && !missing.has(name)) await fs.copyFile(path.join(projectDir('app'), name), path.join(dir, name));
     }
@@ -220,6 +220,7 @@ test('failed migration rolls back schema and history and can safely retry', asyn
     await fs.writeFile(path.join(dir, '29990101000000_fixture.sql'), '-- Up Migration\nCREATE TABLE fixture(id integer);\n-- Down Migration\nDROP TABLE fixture;');
     await run('app', 'up', { dir });
     assert.deepEqual((await run('app', 'down', { dir })).migrations, ['29990101000000_fixture']);
+    assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261217000000_add-user-terms-acceptances']);
     assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261113000000_mfa-session-assurance']);
     assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261112210000_add-note-titles']);
     assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261112180000_add-mfa-key-version']);

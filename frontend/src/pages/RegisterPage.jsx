@@ -5,6 +5,7 @@ import AuthContext from "../context/AuthContext";
 import Seo from "../components/Seo";
 import PasswordInput from "../components/PasswordInput";
 import { pageUrl } from "../utils/seo";
+import terms from "../../../shared/terms.json";
 
 export default function RegisterPage() {
     const {
@@ -15,6 +16,8 @@ export default function RegisterPage() {
     const [lastName, setLastName] = useState("");
     const [email, setEmail] = useState("");
     const [password, setPassword] = useState("");
+    const [age13OrOlder, setAge13OrOlder] = useState(false);
+    const [acceptTerms, setAcceptTerms] = useState(false);
     const [registerError, setRegisterError] = useState("");
     // Issue #9: registration creates an unverified account and does not
     // log in. The page shows the check-email state for the registered
@@ -38,7 +41,10 @@ export default function RegisterPage() {
                 firstName,
                 lastName,
                 email,
-                password
+                password,
+                age13OrOlder,
+                acceptTerms,
+                termsVersion: terms.version,
             });
 
             if (result && result.email) {
@@ -538,6 +544,26 @@ export default function RegisterPage() {
                                         focus:ring-0
                                     "
                                 />
+                            </div>
+
+                            <div className="space-y-3 text-[13px] leading-6 text-[var(--text-primary)]">
+                                <div className="flex items-start gap-3">
+                                    <input id="age13OrOlder" type="checkbox" required checked={age13OrOlder}
+                                        onChange={(event) => setAge13OrOlder(event.target.checked)}
+                                        className="mt-1.5 h-4 w-4 shrink-0 accent-[var(--color-brand)]" />
+                                    <label htmlFor="age13OrOlder">I confirm I am at least 13 years old.</label>
+                                </div>
+                                <div className="flex items-start gap-3">
+                                    <input id="acceptTerms" type="checkbox" required checked={acceptTerms}
+                                        onChange={(event) => setAcceptTerms(event.target.checked)}
+                                        className="mt-1.5 h-4 w-4 shrink-0 accent-[var(--color-brand)]" />
+                                    <label htmlFor="acceptTerms">I agree to the Terms of Service.</label>
+                                </div>
+                                <p className="pl-7 text-[12px] text-[var(--text-muted)]">
+                                    Read the <Link to="/terms" className="underline">Terms of Service</Link> and{" "}
+                                    <Link to="/privacy" className="underline">Privacy Policy</Link>.
+                                    The Terms are a draft and are not yet in effect.
+                                </p>
                             </div>
 
                             {registerError && (

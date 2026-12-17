@@ -215,7 +215,7 @@ test("register rolls back when the token insert fails", async () => {
         return { rows: [] };
     };
     const result = await post("/api/auth/register", {
-        firstName: "Test", lastName: "User", email: "new@example.com", password: "a-valid-password",
+        firstName: "Test", lastName: "User", email: "new@example.com", password: "a-valid-password", age13OrOlder: true, acceptTerms: true, termsVersion: "draft-launch-v1",
     });
     assert.equal(result.response.status, 500);
     assert.deepEqual(result.json, { error: "Can not create an account.", code: "INTERNAL_ERROR" });
@@ -227,6 +227,28 @@ test("register rolls back when the token insert fails", async () => {
     assert.ok(handlerQueries.some((sql) => /^ROLLBACK/.test(sql.trim())), "rollback must run");
     assert.ok(!handlerQueries.some((sql) => /^COMMIT/.test(sql.trim())), "commit must not run");
     assert.equal(stubEmails.length, 0, "no email may send for a rolled-back registration");
+});
+
+test("register rolls back when Terms acceptance persistence fails", async () => {
+    resetBehaviors();
+    clientBehavior = async (...args) => {
+        if (/INSERT INTO users/.test(args[0])) {
+            return { rows: [{ id: 7, first_name: "Test", last_name: "User", email: "new@example.com" }] };
+        }
+        if (/INSERT INTO user_terms_acceptances/.test(args[0])) throw new Error("synthetic acceptance failure");
+        return { rows: [] };
+    };
+    const result = await post("/api/auth/register", {
+        firstName: "Test", lastName: "User", email: "new@example.com", password: "a-valid-password",
+        age13OrOlder: true, acceptTerms: true, termsVersion: "draft-launch-v1",
+    });
+    assert.equal(result.response.status, 500);
+    const start = allClientQueries.findIndex((sql) => /INSERT INTO users/.test(sql));
+    const queries = allClientQueries.slice(start);
+    assert.ok(queries.some((sql) => /^ROLLBACK/.test(sql.trim())));
+    assert.ok(!queries.some((sql) => /^COMMIT/.test(sql.trim())));
+    assert.ok(!queries.some((sql) => /INSERT INTO email_verification_tokens/.test(sql)));
+    assert.equal(stubEmails.length, 0);
 });
 
 test("register success sends a link whose token matches the stored hash", async () => {
@@ -243,7 +265,7 @@ test("register success sends a link whose token matches the stored hash", async 
         return { rows: [] };
     };
     const result = await post("/api/auth/register", {
-        firstName: "Test", lastName: "User", email: "new@example.com", password: "a-valid-password",
+        firstName: "Test", lastName: "User", email: "new@example.com", password: "a-valid-password", age13OrOlder: true, acceptTerms: true, termsVersion: "draft-launch-v1",
     });
     assert.equal(result.response.status, 200);
     assert.deepEqual(result.json, { email: "new@example.com" });

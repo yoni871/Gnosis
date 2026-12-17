@@ -1,0 +1,9 @@
+# Registration eligibility and Terms acceptance (Increment 2)
+
+This change prepares registration for the draft Terms in PR #477. It does not approve or publish those Terms or activate public registration. `shared/terms.json` is the single version identifier used by the registration form and API; its `draft-launch-v1` value must be reviewed and replaced with the approved launch version before registration opens. The server accepts only that exact version, and records the version from server configuration, not a caller-supplied database value.
+
+A user must explicitly declare that they are at least 13 and accept the Terms. Both values must be JSON `true`; missing, false, or other types fail validation before the rate limiter, password work, or database access. No birth date is collected. Public Bible reading remains independent of registration.
+
+The App migration creates `user_terms_acceptances` with one row per user, a user foreign key with `ON DELETE CASCADE`, and a PostgreSQL-generated `accepted_at` timestamp. The table has FORCE RLS with SELECT and INSERT scoped to transaction-local `app.user_id`. The runtime role must receive only `SELECT, INSERT` on this new table; it must not receive UPDATE or DELETE. The disposable and local role setup scripts include those grants. Applying the migration to a hosted App database and granting the hosted runtime role are separate operator steps requiring launch approval. Verify the grant, policy, FORCE flag, and runtime role before enabling registration. The account, acceptance row, and initial email-verification token are inserted in one transaction; any persistence failure rolls them all back.
+
+PR #477 supplies the `/terms` route and reviewed draft content. Merge and approve it before relying on the registration link. The public effective date, operator legal identity and contact, and legal review remain pending. The draft Terms stay `noindex` and outside the sitemap.

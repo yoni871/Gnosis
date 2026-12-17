@@ -45,7 +45,7 @@ function installSinglePool() {
 }
 
 const RLS_TABLES = ['notes', 'bookmarks', 'highlights', 'user_reading_state',
-    'user_mfa', 'mfa_recovery_codes', 'known_login_devices'];
+    'user_mfa', 'mfa_recovery_codes', 'known_login_devices', 'user_terms_acceptances'];
 const UNPROTECTED = ['users', 'email_verification_tokens', 'password_reset_tokens',
     'auth_sessions', 'auth_refresh_tokens', 'rate_limit_attempts', 'rate_limit_sweep_state',
     'licensed_chapter_cache', 'licensed_api_usage', 'licensed_ip_limits',
@@ -56,7 +56,7 @@ const UNPROTECTED = ['users', 'email_verification_tokens', 'password_reset_token
     // context exists, so RLS there would break login.
     'mfa_challenges', 'user_passkeys', 'webauthn_challenges'];
 
-test('the app role cannot bypass RLS; exactly the seven user tables are forced', async () => {
+test('the app role cannot bypass RLS; all protected user tables are forced', async () => {
     const { pool } = database;
     const identity = await pool.query(
         'SELECT rolbypassrls FROM pg_roles WHERE rolname = current_user');
@@ -90,15 +90,31 @@ test('the app role cannot bypass RLS; exactly the seven user tables are forced',
             'user_mfa.user_isolation_insert', 'user_mfa.user_isolation_select',
             'user_mfa.user_isolation_update',
             'user_reading_state.user_isolation_insert', 'user_reading_state.user_isolation_select',
-            'user_reading_state.user_isolation_update']);
+            'user_reading_state.user_isolation_update',
+            'user_terms_acceptances.user_terms_acceptance_insert',
+            'user_terms_acceptances.user_terms_acceptance_select']);
     // The policies mirror the grants: reading state, MFA and device
     // tables have no DELETE grant, so they must have no DELETE policy
     // either.
-    for (const table of ['user_reading_state', 'user_mfa', 'mfa_recovery_codes', 'known_login_devices']) {
+    for (const table of ['user_reading_state', 'user_mfa', 'mfa_recovery_codes', 'known_login_devices', 'user_terms_acceptances']) {
         assert.equal((await pool.query(
             `SELECT has_table_privilege(current_user, 'public.${table}', 'DELETE') AS allowed`
         )).rows[0].allowed, false, `${table} must have no DELETE grant`);
     }
+});
+
+test('Terms acceptance rows require matching transaction identity and cannot be edited', async () => {
+    const { pool } = database;
+    assert.equal((await pool.query('SELECT * FROM user_terms_acceptances')).rows.length, 0);
+    await assert.rejects(pool.query(
+        "INSERT INTO user_terms_acceptances(user_id, terms_version) VALUES ($1, 'draft-launch-v1')", [userA]), { code: '42501' });
+    await assert.rejects(withUser(pool, userB, client => client.query(
+        "INSERT INTO user_terms_acceptances(user_id, terms_version) VALUES ($1, 'draft-launch-v1')", [userA])), { code: '42501' });
+    await withUser(pool, userA, client => client.query(
+        "INSERT INTO user_terms_acceptances(user_id, terms_version) VALUES ($1, 'draft-launch-v1')", [userA]));
+    assert.equal((await withUser(pool, userB, client => client.query('SELECT * FROM user_terms_acceptances'))).rows.length, 0);
+    assert.equal((await withUser(pool, userA, client => client.query('SELECT * FROM user_terms_acceptances'))).rows.length, 1);
+    assert.equal((await pool.query("SELECT has_table_privilege(current_user, 'user_terms_acceptances', 'UPDATE') AS allowed")).rows[0].allowed, false);
 });
 
 async function seedNote(ownerId) {
@@ -404,6 +420,9 @@ test('saveHighlights clears the context on commit', async () => {
 });
 
 test('DELETE /account clears the context on commit', async () => {
+    // Other application files stress the shared IP limiter; keep this
+    // connection-cleanup check independent of their attempt history.
+    await database.pool.query('DELETE FROM rate_limit_attempts');
     const single = installSinglePool();
     // In-process app on the installed one-connection pool: the handler
     // borrows the pool's only client, so the follow-up query below

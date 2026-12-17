@@ -38,6 +38,7 @@ const MAX_NAME_CHARS = 100;
 const MAX_EMAIL_CHARS = 254;
 const MIN_REGISTER_PASSWORD_CHARS = 8;
 const MAX_PASSWORD_BYTES = 72;
+const { version: CURRENT_TERMS_VERSION } = require("../../../shared/terms.json");
 
 // Issue #10: the reset-token format gate lives in the token module, so
 // this file stays dependency-free apart from that pure helper.
@@ -157,12 +158,16 @@ function validateRegisterInput(body) {
     if (email.error) return email;
     const password = validateRegisterPassword(body.password);
     if (password.error) return password;
+    if (body.age13OrOlder !== true) return { error: "Confirm you are at least 13 years old." };
+    if (body.acceptTerms !== true) return { error: "Accept the Terms of Service to register." };
+    if (body.termsVersion !== CURRENT_TERMS_VERSION) return { error: "Terms version is outdated. Review the current Terms and try again." };
     return {
         value: {
             firstName: firstName.value,
             lastName: lastName.value,
             email: email.value,
             password: password.value,
+            termsVersion: CURRENT_TERMS_VERSION,
         },
     };
 }
