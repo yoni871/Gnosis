@@ -905,6 +905,13 @@ const TITLE_COLLISION_ALLOWLIST = new Set([
     // check still applies. (Flagged C1 deviation: one allowlist line in
     // the shared gate lib, added by the N01 commit of the N01–N03 batch.)
     "source-wikipedia-nehemiah-4",
+    // Proverbs PV02: "Proverbs 11" is ordinary published prose — the
+    // published Psalms category psalms-the-two-ways-and-the-anointed-
+    // king.json uses the phrase "Targets Proverbs 11:30" in a connection
+    // note — not a citation of the Wikipedia Proverbs 11 source. The id
+    // check still applies. (Flagged C1 deviation: one allowlist line in
+    // the shared gate lib, added by the Proverbs Batch 1 PR.)
+    "source-wikipedia-proverbs-11",
 ]);
 
 // A non-published title is a leak signal only as a whole phrase on word
