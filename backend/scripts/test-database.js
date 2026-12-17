@@ -54,8 +54,12 @@ function applicationSuite(context, intentionalFailure = false, rotationOnly = fa
             child.stdout.on('data', chunk => { output = (output + chunk).slice(-65536); });
             child.stderr.on('data', () => {});
         }
-        const timer = setTimeout(() => stopApplicationProcess(child, 'SIGTERM'), 180000);
-        const killTimer = setTimeout(() => stopApplicationProcess(child, 'SIGKILL'), 185000);
+        // 300s: Phase 2 item 8 timing-equalized login verify makes
+        // every login attempt bcrypt-scale (~290 ms) by design, and
+        // the application suite performs well over a hundred logins;
+        // the previous 180s cap no longer fits the suite it guards.
+        const timer = setTimeout(() => stopApplicationProcess(child, 'SIGTERM'), 300000);
+        const killTimer = setTimeout(() => stopApplicationProcess(child, 'SIGKILL'), 305000);
         child.once('error', () => {
             clearTimeout(timer); clearTimeout(killTimer);
             activeChild = undefined;

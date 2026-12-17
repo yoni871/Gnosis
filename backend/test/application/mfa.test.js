@@ -57,10 +57,10 @@ async function freshAdminUser(index) {
     return { userId: result.rows[0].id, email };
 }
 
-async function request(path, { method = 'POST', cookie, token, body = {} } = {}) {
+async function request(path, { method = 'POST', cookie, token, body = {}, headers = {} } = {}) {
     const response = await fetch(`${worker.url}/api/auth/${path}`, {
         method,
-        headers: { 'Content-Type': 'application/json', 'X-Gnosis-Session': '1',
+        headers: { 'Content-Type': 'application/json', 'X-Gnosis-Session': '1', ...headers,
             ...(cookie ? { Cookie: cookie } : {}), ...(token ? { Authorization: `Bearer ${token}` } : {}) },
         body: method === 'POST' ? JSON.stringify(body) : undefined,
         signal: AbortSignal.timeout(10000),
@@ -863,4 +863,41 @@ test('challenge verification and issuance serialize in user-first order', async 
     finally { releaseUser(); }
     assert.equal((await verification).ok, true);
     assert.ok(await issuance);
+});
+
+// Phase 2 item 7: an MFA-completed login records its device exactly
+// like a password login. Before the fix, recordLoginDevice ran only
+// on the password path, so the strongest accounts got no new-device
+// detection, audit event, or notification email.
+test('MFA-completed login from a new device records it and emits login.new_device once', async () => {
+    const { userId, email } = await freshUser();
+    const { recoveryCodes } = await enrollAndConfirm(email, userId);
+    const events = async () => (await database.pool.query(
+        "SELECT id FROM security_events WHERE user_id = $1 AND kind = 'login.new_device'", [userId])).rows.length;
+    const devices = async () => (await withUser(database.pool, userId, client => client.query(
+        'SELECT id FROM known_login_devices WHERE user_id = $1', [userId]))).rows.length;
+    const eventsBefore = await events();
+    const devicesBefore = await devices();
+    // Password step alone issues no session and records no device.
+    const challenged = await login(email);
+    assert.equal(challenged.status, 401);
+    assert.equal(challenged.data.code, 'MFA_REQUIRED');
+    assert.equal(await events(), eventsBefore);
+    // Completing MFA from a new user-agent records the device.
+    const verified = await request('mfa/verify', {
+        body: { challenge: challenged.data.challenge, code: recoveryCodes[0] },
+        headers: { 'User-Agent': 'MfaDeviceTest/1.0' },
+    });
+    assert.equal(verified.status, 200, JSON.stringify(verified.data));
+    assert.equal(await events(), eventsBefore + 1);
+    assert.equal(await devices(), devicesBefore + 1);
+    // The same device again: session issued, no second event.
+    const second = await login(email);
+    const reverified = await request('mfa/verify', {
+        body: { challenge: second.data.challenge, code: recoveryCodes[1] },
+        headers: { 'User-Agent': 'MfaDeviceTest/1.0' },
+    });
+    assert.equal(reverified.status, 200, JSON.stringify(reverified.data));
+    assert.equal(await events(), eventsBefore + 1);
+    assert.equal(await devices(), devicesBefore + 1);
 });

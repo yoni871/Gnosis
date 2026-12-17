@@ -130,12 +130,13 @@ async function createUser(suffix) {
 test.beforeEach(async () => { await database.pool.query("DELETE FROM rate_limit_attempts"); });
 test.after(async () => { if (worker) await worker.stop(); if (database) await database.close(); });
 
-async function post(path, token, body = {}) {
+async function post(path, token, body = {}, headers = {}) {
     const response = await fetch(`${worker.url}/api/auth/${path}`, {
         method: "POST",
         headers: {
             "Content-Type": "application/json",
             "X-Gnosis-Session": "1",
+            ...headers,
             ...(token ? { Authorization: `Bearer ${token}` } : {}),
         },
         body: JSON.stringify(body),
@@ -174,11 +175,11 @@ async function registerCredential(account, label, credential) {
     assert.equal(verified.status, 201, JSON.stringify(verified.data));
     return verified.data;
 }
-async function loginWithPasskey(account, credential, counter) {
+async function loginWithPasskey(account, credential, counter, headers = {}) {
     const options = await post("passkeys/login/options", null, { email: account.email });
     assert.equal(options.status, 200);
     const response = makeAssertionResponse(credential, options.data.challenge, counter, account.id);
-    return post("passkeys/login/verify", null, { response });
+    return post("passkeys/login/verify", null, { response }, headers);
 }
 
 test("registration requires auth and the current password, then stores a passkey", async () => {
@@ -343,4 +344,29 @@ test("rename and remove work, and removal ends passkey login but not password lo
     assert.equal(noCredentials.status, 200);
     assert.deepEqual(noCredentials.data.allowCredentials, []);
     assert.equal((await login(account.email)).status, 200);
+});
+
+// Phase 2 item 7: a passkey login records its device exactly like a
+// password login. Before the fix, recordLoginDevice ran only on the
+// password path, so passkey accounts got no new-device detection,
+// audit event, or notification email.
+test("passkey login from a new device records it and emits login.new_device once", async () => {
+    const account = await createUser("device");
+    const credential = newCredential();
+    await registerCredential(account, "Device phone", credential);
+    const events = async () => (await database.pool.query(
+        "SELECT id FROM security_events WHERE user_id = $1 AND kind = 'login.new_device'", [account.id])).rows.length;
+    const devices = async () => (await withUser(database.pool, account.id, (client) => client.query(
+        "SELECT id FROM known_login_devices WHERE user_id = $1", [account.id]))).rows.length;
+    const eventsBefore = await events();
+    const devicesBefore = await devices();
+    const loggedIn = await loginWithPasskey(account, credential, 1, { "User-Agent": "PasskeyDeviceTest/1.0" });
+    assert.equal(loggedIn.status, 200, JSON.stringify(loggedIn.data));
+    assert.equal(await events(), eventsBefore + 1);
+    assert.equal(await devices(), devicesBefore + 1);
+    // The same device again: session issued, no second event.
+    const again = await loginWithPasskey(account, credential, 2, { "User-Agent": "PasskeyDeviceTest/1.0" });
+    assert.equal(again.status, 200, JSON.stringify(again.data));
+    assert.equal(await events(), eventsBefore + 1);
+    assert.equal(await devices(), devicesBefore + 1);
 });

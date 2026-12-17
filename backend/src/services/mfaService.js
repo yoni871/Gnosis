@@ -430,7 +430,10 @@ async function verifyMfaChallenge(db, challengeToken, code) {
         }
         await client.query("COMMIT");
         // AUDIT (rebase onto PR #78): audit(pool, "mfa.verified", user.id)
-        return { ok: true, session };
+        // userId rides along so the route can record the login device
+        // (Phase 2 item 7): an MFA-completed login is a login, and
+        // new-device detection must not skip the strongest accounts.
+        return { ok: true, session, userId: user.id };
     } catch (error) {
         await client.query("ROLLBACK").catch(() => {});
         throw error;

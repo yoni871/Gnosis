@@ -280,6 +280,7 @@ const pool = require("../../src/db/db");
 
 const realHash = passwordHash.hashPassword;
 const realVerify = passwordHash.verifyPassword;
+const realVerifyLogin = passwordHash.verifyLoginPassword;
 
 // The mock delegates to a per-test behavior so each test controls what
 // the "database" does: throw, return rows, or capture arguments.
@@ -341,6 +342,9 @@ let connectBehavior = async () => fakeLimiterClient();
 const connectMock = test.mock.method(pool, "connect", (...args) => connectBehavior(...args));
 const hashMock = test.mock.method(passwordHash, "hashPassword", (...args) => realHash(...args));
 const verifyMock = test.mock.method(passwordHash, "verifyPassword", (...args) => realVerify(...args));
+// Phase 2 item 8: login verifies through the timing-equalized
+// verifyLoginPassword; count it as the login verify work.
+const verifyLoginMock = test.mock.method(passwordHash, "verifyLoginPassword", (...args) => realVerifyLogin(...args));
 
 let server;
 let baseUrl;
@@ -425,7 +429,7 @@ function callCounts() {
         query: queryMock.mock.calls.length,
         connect: connectMock.mock.calls.length,
         hash: hashMock.mock.calls.length,
-        verify: verifyMock.mock.calls.length,
+        verify: verifyMock.mock.calls.length + verifyLoginMock.mock.calls.length,
     };
 }
 

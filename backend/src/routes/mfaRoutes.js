@@ -28,6 +28,7 @@ const { isValidMfaChallengeTokenFormat, hashMfaChallengeToken } = require("../ut
 const { isTotpCodeFormat } = require("../utils/mfaTotp");
 const { isRecoveryCodeFormat } = require("../utils/mfaRecoveryCodes");
 const mfa = require("../services/mfaService");
+const { recordLoginDevice } = require("../services/loginDevices");
 const { MfaUnavailableError } = mfa;
 
 // MFA is optional, so a missing encryption key is a controlled 503,
@@ -283,12 +284,15 @@ router.post("/enroll/confirm", authenticateMfaEnroll, validateTotpCode, codeRate
 // grants nothing without a valid code, expires in 10 minutes, and is
 // consumed on success. The Origin check mirrors login: a mismatched
 // Origin is a controlled 403, never a session.
+// Rate-limited by verifyRateLimit below (per-IP, per-challenge, and
+// per-account buckets in utils/rateLimit.js); CodeQL does not
+// recognize the custom limiter middleware.
 router.post("/verify", (req, res, next) => {
     if (req.headers.origin && req.headers.origin !== new URL(process.env.FRONTEND_URL).origin) {
         return res.status(403).json({ error: "Invalid session request.", code: "SESSION_REQUEST_INVALID" });
     }
     next();
-}, validateVerify, resolveMfaChallengeUser, verifyRateLimit, withRateLimitFinalize(async (req, res) => {
+}, validateVerify, resolveMfaChallengeUser, verifyRateLimit, withRateLimitFinalize(async (req, res) => { // codeql[js/missing-rate-limiting]
     let result;
     try {
         result = await mfa.verifyMfaChallenge(pool, req.validated.challenge, req.validated.code);
@@ -301,6 +305,10 @@ router.post("/verify", (req, res, next) => {
     }
     sessions.setCookie(res, result.session.refresh);
     await req.rateLimit.finalize("release");
+    // Phase 2 item 7: best-effort new-device detection on the
+    // MFA-completed login, exactly as on password login. Never
+    // throws, never changes the 200 response, never blocks.
+    await recordLoginDevice(pool, result.userId, req.ip, req.get("user-agent"));
     return noStore(res).json({ token: result.session.token, expiresIn: sessions.ACCESS_SECONDS });
 }));
 
