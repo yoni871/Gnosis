@@ -1,0 +1,658 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] \"The proverbs of Solomon\" is stored numbered verse text and may be cited like any verse, but it is an attribution, not settled authorship of every saying that follows.",
+      "evidence": "Stored KJV text, Proverbs 10:1, read in full. The heading wording is certain; its historical force is debated. Excerpts divide between traditional Solomonic authorship of the bulk, honorific or patron readings, and mixed models with later collection. The heading itself does not date individual sayings.",
+      "id": "clm-proverbs-02-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The dominant form is the antithetic two-line sentence proverb, second line reversing the first; the word but occurs 143 times in the 184 verses by parse, and pairs, catchwords, and clusters are proposed without agreed boundaries.",
+      "evidence": "Stored KJV text, Proverbs 10:1–15:33, read in full and parsed. Excerpted form criticism agrees these chapters favour antithetic parallelism, with clusters proposed but not agreed in detail. Not every verse is antithetic; observational and better-than sayings occur, and no cluster outline is structural fact.",
+      "id": "clm-proverbs-02-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Treasures of wickedness profit nothing: but righteousness delivereth from death\", and the LORD \"will not suffer the soul of the righteous to famish\".",
+      "evidence": "Stored KJV text, Proverbs 10:2–3, read in full. The second half of 10:2 recurs verbatim at 11:4; repetition proves no direction. Deliverance and non-famishing are stated without mechanism, timing, or treatment of exceptions, and are reported as the sayings' own assertions.",
+      "id": "clm-proverbs-02-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "Slackness makes poor and diligence makes rich; gathering in summer marks the wise son; \"The memory of the just is blessed\" while the wicked name rots.",
+      "evidence": "Stored KJV text, Proverbs 10:4–7, read in full. Work-consequence causation is asserted for the individual labourer; it does not account for drought, injustice, or inherited wealth, raised elsewhere in the category at 13:23 and 14:20.",
+      "id": "clm-proverbs-02-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The wise in heart will receive commandments: but a prating fool shall fall\", and walking uprightly is walking surely while perverted ways are exposed.",
+      "evidence": "Stored KJV text, Proverbs 10:8–9, read in full. Teachability, guarded speech, and integrity define wisdom here. The second half of 10:8 recurs at 10:10.",
+      "id": "clm-proverbs-02-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The stored second half repeats 10:8, while excerpted commentaries report an ancient-version reading in which open reproof makes peace; which form is earlier is not settled.",
+      "evidence": "Stored KJV text, Proverbs 10:10, read in full. The stored wording is certain and is carried as primary; the variant is reported from excerpts only, with no Hebrew or Greek text consulted directly, and the Greek witness is cautioned as free and interpretive.",
+      "id": "clm-proverbs-02-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "The righteous mouth is \"a well of life\" and \"love covereth all sins\", against violence-covered mouths, hatred stirring strife, and the foolish mouth near destruction.",
+      "evidence": "Stored KJV text, Proverbs 10:11–14, read in full. Speech and love are life-giving social acts. Covering sins is stated without specifying whose sins or what covering entails; wider scope is not silently supplied.",
+      "id": "clm-proverbs-02-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "\"The rich man's wealth is his strong city: the destruction of the poor is their poverty\", while \"The labour of the righteous tendeth to life\" — the first saying observing how wealth and poverty function rather than blessing the rich or blaming the poor.",
+      "evidence": "Stored KJV text, Proverbs 10:15–16, read in full. The descriptive reading of 10:15 is a careful inference from its unmoralised form and its place among the wealth sayings; a near-duplicate first half stands at 18:11 with a conceit qualification. Tendency language in 10:16 is reported as written.",
+      "id": "clm-proverbs-02-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "Keeping instruction is the way of life; hidden hatred, slander, and multiplied words mark the fool, while restrained lips and the just tongue \"as choice silver\" mark the wise, and the lips of the righteous feed many.",
+      "evidence": "Stored KJV text, Proverbs 10:17–21, read in full. Speech ethics here are quantitative in many words, qualitative in silver against little worth, and social in lips that feed many, each within its stated terms.",
+      "id": "clm-proverbs-02-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"The blessing of the LORD, it maketh rich, and he addeth no sorrow with it\" assigns enrichment to divine blessing, qualifying the diligence causation of 10:4.",
+      "evidence": "Stored KJV text, Proverbs 10:22, read in full. The wording is certain; whether blessing and diligence are complementary causes, rival explanations, or different genres of saying is debated in excerpts, and the category holds both unreconciled.",
+      "id": "clm-proverbs-02-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "Mischief is sport to a fool; the wicked fear comes upon him and the righteous desire is granted; \"the righteous is an everlasting foundation\"; the sluggard is vinegar and smoke to his senders.",
+      "evidence": "Stored KJV text, Proverbs 10:23–26, read in full. Absolute permanence language for the righteous is reported as written and as proverbial pattern, not as dated prediction. Sloth harms the sender, not only the sluggard.",
+      "id": "clm-proverbs-02-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"The fear of the LORD prolongeth days\" and \"The righteous shall never be removed\", while wicked years are shortened; the just mouth brings forth wisdom and the lips of the righteous know what is acceptable.",
+      "evidence": "Stored KJV text, Proverbs 10:27–32, read in full. The wording is certain; these are the chapter's strongest longevity and security absolutes, and their relation to lived exceptions and to Job and Ecclesiastes is debated in excerpts and must not be flattened either way.",
+      "id": "clm-proverbs-02-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"A false balance is abomination to the LORD: but a just weight is his delight\"; pride brings shame, lowliness wisdom, and integrity guides the upright.",
+      "evidence": "Stored KJV text, Proverbs 11:1–3, read in full. The abomination and delight pairing recurs at 11:20, 12:22, and 15:8–9 and 15:26. No market, king, or law code is named.",
+      "id": "clm-proverbs-02-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "Riches profit not in the day of wrath but righteousness delivers from death; the wicked fall by their own wickedness, their expectation perishes, and the righteous are delivered out of trouble.",
+      "evidence": "Stored KJV text, Proverbs 11:4–8, read in full. Self-destruction of the wicked is a recurring mechanism: transgressors are taken in their own naughtiness at 11:6. Outcomes are the sayings' assertions, without timing or exception handling.",
+      "id": "clm-proverbs-02-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "The hypocrite destroys his neighbour with his mouth; the city rejoices with the righteous and is overthrown by the wicked mouth; the faithful spirit \"concealeth the matter\" against talebearing.",
+      "evidence": "Stored KJV text, Proverbs 11:9–13, read in full. This is the category's clearest civic claim and no city is named. The stored text of 11:13 is intact, confirmed by byte-level check during research consolidation.",
+      "id": "clm-proverbs-02-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Where no counsel is, the people fall: but in the multitude of counsellors there is safety\", and surety for a stranger brings smarting.",
+      "evidence": "Stored KJV text, Proverbs 11:14–15, read in full. Prudential rather than moral-absolute sayings; both recur elsewhere in the book, at 15:22 and in the prologue surety warning.",
+      "id": "clm-proverbs-02-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"A gracious woman retaineth honour: and strong men retain riches\" pairs honour and riches across the sexes, but the force of the second half and the longer ancient-version form reported in excerpts are debated.",
+      "evidence": "Stored KJV text, Proverbs 11:16, read in full. The stored wording is certain; excerpts report a plus between the halves and divide over whether the strong are commendable or ruthless and whether honour outranks wealth. No Greek text was consulted directly.",
+      "id": "clm-proverbs-02-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "The merciful man does good to his own soul and the cruel troubles his own flesh; sowing righteousness yields a sure reward, and pursuing evil pursues death.",
+      "evidence": "Stored KJV text, Proverbs 11:17–19, read in full. Mercy and cruelty are reflexive: they return on the doer. Agricultural sowing imagery carries the deed-consequence pattern.",
+      "id": "clm-proverbs-02-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "The froward heart is abomination and the upright way delight; the wicked shall not go unpunished though hand join in hand; \"The desire of the righteous is only good\".",
+      "evidence": "Stored KJV text, Proverbs 11:20–23, read in full. Collective wickedness does not dilute accountability in the saying's terms. The jewel-in-snout simile at 11:22 sits inside this cluster as a discretion saying and is reported as written.",
+      "id": "clm-proverbs-02-019"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Scattering yet increasing, the liberal soul made fat, and blessing on the head of him that sells corn reverse simple accumulation: generosity prospers and withholding impoverishes and draws curses.",
+      "evidence": "Stored KJV text, Proverbs 11:24–26, read in full. Reading the three sayings as one paradox cluster against accumulation is a careful inference from their sequence and shared reversal; the mechanism, divine, social, or both, is not specified, and no investment rule is stated.",
+      "id": "clm-proverbs-02-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "Trusting in riches falls while the righteous flourish as a branch; \"The fruit of the righteous is a tree of life\"; and the righteous are recompensed in the earth, much more the wicked.",
+      "evidence": "Stored KJV text, Proverbs 11:27–31, read in full. Earthly recompense is explicit at 11:31. Its scope against exceptions is debated with the absolutes at 10:27–30 and 12:21 and is not settled here.",
+      "id": "clm-proverbs-02-021"
+    },
+    {
+      "assessment": "established",
+      "claim": "Loving instruction is loving knowledge and hating reproof is brutish; the good man obtains favour, and \"the root of the righteous shall not be moved\".",
+      "evidence": "Stored KJV text, Proverbs 12:1–3, read in full. Root imagery at 12:3 and 12:12 gives stability a botanical form.",
+      "id": "clm-proverbs-02-022"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"A virtuous woman is a crown to her husband\" against rottenness in his bones; righteous thoughts are right, wicked words lie in wait for blood, and the house of the righteous stands.",
+      "evidence": "Stored KJV text, Proverbs 12:4–7, read in full. Household sayings here are male-addressed and are presented as the text's address, not as a complete account of women in the category; compare 11:16, 11:22, and 14:1.",
+      "id": "clm-proverbs-02-023"
+    },
+    {
+      "assessment": "established",
+      "claim": "A man is commended according to his wisdom; the despised servant-holder is better than the self-honouring bread-lacker; \"A righteous man regardeth the life of his beast\"; tilling land satisfies with bread.",
+      "evidence": "Stored KJV text, Proverbs 12:8–11, read in full. Verses 9–10 are observational qualifications: status and animal care complicate any wealth-equals-worth reading.",
+      "id": "clm-proverbs-02-024"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"The wicked desireth the net of evil men: but the root of the righteous yieldeth fruit\" is a genuine crux: net, prey, and stronghold readings of the first half and a differing Greek second half are all reported in excerpts.",
+      "evidence": "Stored KJV text, Proverbs 12:12, read in full. The stored wording is certain and stands; the alternatives are reported from excerpted translator notes only and are recorded, not adopted. No Hebrew or Greek text was consulted directly.",
+      "id": "clm-proverbs-02-025"
+    },
+    {
+      "assessment": "established",
+      "claim": "The wicked is snared by the transgression of his lips while the just come out of trouble; the fool's way is right in his own eyes but the wise hearken to counsel; the prudent cover shame.",
+      "evidence": "Stored KJV text, Proverbs 12:13–16, read in full. Speech and labour bear fruit returning to the doer at 12:14; compare 13:2. Self-certainty and instant anger are folly markers.",
+      "id": "clm-proverbs-02-026"
+    },
+    {
+      "assessment": "established",
+      "claim": "Truth-speaking shows righteousness against false witness; piercing speech against the healing tongue; \"The lip of truth shall be established for ever: but a lying tongue is but for a moment\".",
+      "evidence": "Stored KJV text, Proverbs 12:17–20, read in full. The category's most concentrated speech-ethics cluster; permanence for truth's lip and momentariness for the lying tongue are the sayings' assertions within their stated terms.",
+      "id": "clm-proverbs-02-027"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"There shall no evil happen to the just: but the wicked shall be filled with mischief\" is the category's least qualified retribution absolute.",
+      "evidence": "Stored KJV text, Proverbs 12:21, read in full. The wording is certain; readings divide between general-rule proverb, theological ideal, and literal promise, and Job and Ecclesiastes state contrary observations in excerpts. The tension is recorded, not resolved, and character is not reverse-inferred from outcomes.",
+      "id": "clm-proverbs-02-028"
+    },
+    {
+      "assessment": "established",
+      "claim": "Lying lips are abomination and truth-dealers delight; the diligent hand bears rule; a good word gladdens the heavy heart; and \"In the way of righteousness is life\".",
+      "evidence": "Stored KJV text, Proverbs 12:22–28, read in full. Verse 28 adds \"in the pathway thereof there is no death\", an absolute handled with the debated absolutes and not pressed into a mapped afterlife.",
+      "id": "clm-proverbs-02-029"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"A wise son heareth his father's instruction: but a scorner heareth not rebuke\"; keeping the mouth keeps life; the sluggard desires and has nothing while the diligent soul is made fat; the righteous hate lying.",
+      "evidence": "Stored KJV text, Proverbs 13:1–6, read in full. Mouth, appetite, and diligence are linked: speech and work both feed or starve the doer at 13:2–4.",
+      "id": "clm-proverbs-02-030"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Self-made riches with nothing and self-made poverty with great riches stand beside riches as life-ransom, the lamp of the wicked put out, pride breeding contention, and vanity-wealth diminishing.",
+      "evidence": "Stored KJV text, Proverbs 13:7–11, read in full. The wording is certain; whether 13:7 is pretence, contentment, or spiritual against material wealth is debated in excerpts, and the paradox itself qualifies wealth causation.",
+      "id": "clm-proverbs-02-031"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Hope deferred maketh the heart sick: but when the desire cometh, it is a tree of life\"; the wise teaching is a fountain of life; good understanding gives favour; a faithful ambassador is health.",
+      "evidence": "Stored KJV text, Proverbs 13:12–17, read in full. Interior states — hope, desire, heart-sickness — carry the same life-and-death weight as outward outcomes in these sayings.",
+      "id": "clm-proverbs-02-032"
+    },
+    {
+      "assessment": "established",
+      "claim": "Refusing instruction brings poverty and shame and regarding reproof honour; \"He that walketh with wise men shall be wise: but a companion of fools shall be destroyed\".",
+      "evidence": "Stored KJV text, Proverbs 13:18–20, read in full. Company is formative; the destruction claim for fools' companions is absolute in form and reported as the saying's assertion.",
+      "id": "clm-proverbs-02-033"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Evil pursues sinners and good is repayed to the righteous; a good man leaves an inheritance to grandchildren while the sinner's wealth is laid up for the just; the poor tillage saying follows, with loss through want of judgment.",
+      "evidence": "Stored KJV text, Proverbs 13:21–23, read in full. The wording is certain; the wealth transfer at 13:22 and the direction of loss at 13:23 — on the poor through injustice, or on the unjust through their own want of judgment — are debated in excerpts, and neither is a guaranteed mechanism.",
+      "id": "clm-proverbs-02-034"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"He that spareth his rod hateth his son: but he that loveth him chasteneth him betimes\", and the righteous eat to satisfaction while the wicked belly wants.",
+      "evidence": "Stored KJV text, Proverbs 13:24–25, read in full. The wording is certain and reported as written; excerpted notes stress ancient corporal discipline, hyperbole in the hate and love contrast, and the verse's silence on age, limit, and method. Application is debated and no modern rule is imported in either direction.",
+      "id": "clm-proverbs-02-035"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Every wise woman buildeth her house: but the foolish plucketh it down with her hands\"; walking in uprightness is fearing the LORD; wise lips preserve; no oxen means a clean crib but increase by the ox.",
+      "evidence": "Stored KJV text, Proverbs 14:1–5, read in full. The wise woman is a house-builder in her own right, balancing the male-addressed women sayings. Verse 4 is a cost-of-productivity observation qualifying diligence sayings.",
+      "id": "clm-proverbs-02-036"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The scorner seeks wisdom and finds it not; fools mock at sin; the heart knows its own bitterness and laughter can hide sorrow, limiting what may be inferred from outward outcomes; and \"There is a way which seemeth right unto a man, but the end thereof are the ways of death\".",
+      "evidence": "Stored KJV text, Proverbs 14:6–14, read in full. Reading interior opacity at 14:10 and 14:13 as an internal check on inferring character from outcomes is a careful inference across the cluster. Verse 12 recurs at 16:25; direction is unsettled.",
+      "id": "clm-proverbs-02-037"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The simple believe every word while the prudent look well to their going; the evil bow before the good; the poor is hated by his neighbour while the rich has many friends, yet despising the neighbour is sin and mercy to the poor happiness — observation judged by the saying that follows it.",
+      "evidence": "Stored KJV text, Proverbs 14:15–22, read in full. The observation-then-judgment reading of 14:20–21 is a careful inference from their adjacency: the text reports social reality, then condemns acting on it. Poverty here is contempt suffered, not blame assigned.",
+      "id": "clm-proverbs-02-038"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"In all labour there is profit: but the talk of the lips tendeth only to penury\"; \"In the fear of the LORD is strong confidence\"; the king's honour is in a multitude of people.",
+      "evidence": "Stored KJV text, Proverbs 14:23–28, read in full. Verse 27 near-duplicates 13:14 with the subject changed from wise teaching to fear of the LORD; direction is unsettled. Riches as the crown of the wise at 14:24 is read with 15:16–17.",
+      "id": "clm-proverbs-02-039"
+    },
+    {
+      "assessment": "established",
+      "claim": "Slowness to wrath is great understanding; a sound heart is life of the flesh while envy rots bones; oppressing the poor reproaches his Maker, and honouring him is mercy to the poor.",
+      "evidence": "Stored KJV text, Proverbs 14:29–31, read in full. The poor sayings ground social ethics theologically: the Maker is the offended party.",
+      "id": "clm-proverbs-02-040"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"The wicked is driven away in his wickedness: but the righteous hath hope in his death\" is debated between hope in mortal danger, hope beyond death, and a differently read line.",
+      "evidence": "Stored KJV text, Proverbs 14:32, read in full. The stored wording is certain; excerpted commentaries divide and report a differing Greek form. No afterlife doctrine and no dating argument rests on this verse alone.",
+      "id": "clm-proverbs-02-041"
+    },
+    {
+      "assessment": "established",
+      "claim": "Wisdom rests in the understanding heart; \"Righteousness exalteth a nation: but sin is a reproach to any people\"; the king's favour is toward a wise servant.",
+      "evidence": "Stored KJV text, Proverbs 14:33–35, read in full. The category's only nation saying and, with 14:28, its only king sayings; both are generic, naming no nation or king.",
+      "id": "clm-proverbs-02-042"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"A soft answer turneth away wrath: but grievous words stir up anger\"; \"The eyes of the LORD are in every place, beholding the evil and the good\"; \"A wholesome tongue is a tree of life\".",
+      "evidence": "Stored KJV text, Proverbs 15:1–4, read in full. Speech ethics open the final chapter; tone, not only content, carries moral weight. Divine oversight grounds the abomination and delight sayings.",
+      "id": "clm-proverbs-02-043"
+    },
+    {
+      "assessment": "established",
+      "claim": "The fool despises his father's instruction while the prudent regard reproof; much treasure is in the righteous house; \"The sacrifice of the wicked is an abomination to the LORD: but the prayer of the upright is his delight\".",
+      "evidence": "Stored KJV text, Proverbs 15:5–9, read in full. Cultic act without righteousness is rejected and prayer is the upright counterpart. No temple, priest, or festival is named.",
+      "id": "clm-proverbs-02-044"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Hating reproof ends in death; \"Hell and destruction are before the LORD\"; the scorner will not go to the wise; a merry heart makes a cheerful countenance while all the days of the afflicted are evil.",
+      "evidence": "Stored KJV text, Proverbs 15:10–15, read in full. The wording is certain; spatial language for hell and destruction, with the way of life above at 15:24, is debated and is not pressed into a mapped afterlife. Verse 15 assigns the afflicted no blame.",
+      "id": "clm-proverbs-02-045"
+    },
+    {
+      "assessment": "probable",
+      "claim": "\"Better is little with the fear of the LORD than great treasure and trouble therewith\" and herbs with love over a stalled ox with hatred qualify every wealth saying in the category, each comparing only its two stated alternatives.",
+      "evidence": "Stored KJV text, Proverbs 15:16–17, read in full. Excerpted notes identify the better-than form and stress the limited comparison; the claim rests on that commentary identification together with the wording. Neither saying blesses poverty as such or condemns wealth as such.",
+      "id": "clm-proverbs-02-046"
+    },
+    {
+      "assessment": "established",
+      "claim": "The wrathful stir strife and the slow to anger appease it; purposes are established in many counsellors; a word in due season is good; the LORD establishes the widow's border; greed troubles a house while hating gifts is life.",
+      "evidence": "Stored KJV text, Proverbs 15:18–27, read in full. Verse 20 varies 10:1 and 15:22 varies 11:14; repetition with variation is a collection feature and direction is unsettled.",
+      "id": "clm-proverbs-02-047"
+    },
+    {
+      "assessment": "established",
+      "claim": "The righteous heart studies to answer; the LORD hears the righteous prayer; the ear hearing reproof abides among the wise; and \"before honour is humility\".",
+      "evidence": "Stored KJV text, Proverbs 15:28–33, read in full. The category closes on teachability and humility, returning to 11:2 and 12:1.",
+      "id": "clm-proverbs-02-048"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "No named historical person, king, nation, city, temple, covenant, prophet, or priest appears in the category; Solomon occurs once, in the 10:1 heading, and king twice, generically at 14:28 and 14:35, by parse.",
+      "evidence": "Stored KJV text, Proverbs 10:1–15:33, read in full and parsed. An absence established by the full-category read: no event, reign, or institution may be imported to date or locate these sayings from inside the category.",
+      "id": "clm-proverbs-02-049"
+    }
+  ],
+  "connections": [
+    {
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 32,
+      "id": "conn-proverbs-02-001",
+      "note": "Targets 1 Kings 4:32 (\"And he spake three thousand proverbs: and his songs were a thousand and five\"). The Kings notice supplies the traditional Solomonic wisdom reputation behind the heading at Proverbs 10:1. Limits: it does not prove Solomon authored these 184 sayings; authorship remains debated and the heading is attribution, not settlement.",
+      "startChapter": 4,
+      "startVerse": 32,
+      "type": "background"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "established",
+      "endChapter": 15,
+      "endVerse": 20,
+      "id": "conn-proverbs-02-002",
+      "note": "Targets Proverbs 15:20 (\"A wise son maketh a glad father: but a foolish man despiseth his mother\"). Internal repetition with variation across the category: the first half of 10:1 is reused verbatim and the second half is re-voiced from foolish son to foolish man. Limits: direction of dependence is not settled, and shared wording does not prove single authorship.",
+      "startChapter": 15,
+      "startVerse": 20,
+      "type": "direct-account"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "established",
+      "endChapter": 11,
+      "endVerse": 4,
+      "id": "conn-proverbs-02-003",
+      "note": "Targets Proverbs 11:4 (\"but righteousness delivereth from death\"). Exact half-line duplicate of the second half of 10:2 inside the category, with the first halves differing between treasures of wickedness and riches in the day of wrath. Limits: a collection feature, not a copying error to be harmonised away, and direction is unsettled.",
+      "startChapter": 11,
+      "startVerse": 4,
+      "type": "direct-account"
+    },
+    {
+      "book": "1 Peter",
+      "bookId": "1-peter",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 8,
+      "id": "conn-proverbs-02-004",
+      "note": "Targets 1 Peter 4:8 (\"for charity shall cover the multitude of sins\"). The later text echoes the covering image of Proverbs 10:12, where love covereth all sins, in a community exhortation. Limits: the echo is the later text's own use; it does not settle what covering means in the proverb, whose scope is stated without specifying whose sins or what covering entails.",
+      "startChapter": 4,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 18,
+      "endVerse": 11,
+      "id": "conn-proverbs-02-005",
+      "note": "Targets Proverbs 18:11 (\"The rich man's wealth is his strong city, and as an high wall in his own conceit\"). The later saying adds the conceit qualification that Proverbs 10:15 lacks, so the collection qualifies its own observation. Limits: which form is earlier is not settled, and the pair proves neither authorship nor date.",
+      "startChapter": 18,
+      "startVerse": 11,
+      "type": "direct-account"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 19,
+      "endVerse": 36,
+      "id": "conn-proverbs-02-006",
+      "note": "Targets Leviticus 19:36 (\"Just balances, just weights, a just ephah, and a just hin, shall ye have\"). Wisdom saying and law share the just-weights ethic behind Proverbs 11:1, where a false balance is abomination and a just weight delight. Limits: shared ethic does not prove the proverb quotes the law or dates from it, and no law code is named in the proverb.",
+      "startChapter": 19,
+      "startVerse": 36,
+      "type": "background"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 15,
+      "endVerse": 22,
+      "id": "conn-proverbs-02-007",
+      "note": "Targets Proverbs 15:22 (\"but in the multitude of counsellors they are established\"). Internal repetition with variation from Proverbs 11:14: safety of a people becomes establishment of purposes, with the multitude of counsellors held constant. Limits: direction is unsettled, and repetition proves neither single authorship nor date.",
+      "startChapter": 15,
+      "startVerse": 22,
+      "type": "direct-account"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 1,
+      "id": "conn-proverbs-02-008",
+      "note": "Targets Proverbs 6:1 (\"My son, if thou be surety for thy friend, if thou hast stricken thy hand with a stranger\"). The prologue surety warning and the sentence saying at Proverbs 11:15 share the institution and its risk. Limits: the parallel does not date either passage, and the warning targets rash guarantee rather than generosity.",
+      "startChapter": 6,
+      "startVerse": 1,
+      "type": "direct-account"
+    },
+    {
+      "book": "2 Corinthians",
+      "bookId": "2-corinthians",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 6,
+      "id": "conn-proverbs-02-009",
+      "note": "Targets 2 Corinthians 9:6 (\"He which soweth sparingly shall reap also sparingly; and he which soweth bountifully shall reap also bountifully\"). Sowing and scattering generosity imagery stands in both this text and Proverbs 11:24, where scattering yet increaseth. Limits: shared agricultural imagery does not prove dependence or a guaranteed return mechanism; the proverb specifies no mechanism.",
+      "startChapter": 9,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 9,
+      "id": "conn-proverbs-02-010",
+      "note": "Targets Genesis 2:9 (\"the tree of life also in the midst of the garden\"). Shared tree-of-life imagery links the fruit of the righteous at Proverbs 11:30 with the primeval narrative. Limits: imagery alone proves neither dependence nor a shared doctrine of immortality, and the proverb's tree is the righteous person's fruit, not the garden tree itself.",
+      "startChapter": 2,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Peter",
+      "bookId": "1-peter",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 18,
+      "id": "conn-proverbs-02-011",
+      "note": "Targets 1 Peter 4:18 (\"And if the righteous scarcely be saved, where shall the ungodly and the sinner appear?\"). The later text argues from the righteous and wicked contrast in a suffering context, beside the earthly recompense of Proverbs 11:31. Limits: its application is its own; it does not settle the scope of earthly recompense in the proverb, which remains debated against exceptions.",
+      "startChapter": 4,
+      "startVerse": 18,
+      "type": "thematic"
+    },
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 15,
+      "id": "conn-proverbs-02-012",
+      "note": "Targets Ecclesiastes 7:15 (\"there is a just man that perisheth in his righteousness, and there is a wicked man that prolongeth his life in his wickedness\"). Direct observational tension inside the wisdom corpus with Proverbs 12:21, where no evil shall happen to the just. Limits: neither text may be used to erase the other; both statements are recorded and the tension is not resolved.",
+      "startChapter": 7,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 1,
+      "id": "conn-proverbs-02-013",
+      "note": "Targets Job 1:1 (\"that man was perfect and upright, and one that feared God, and eschewed evil\"). The upright man who then suffers tests the absolute of Proverbs 12:21 from narrative rather than observation. Limits: the connection is thematic tension, not quotation, and character must not be reverse-inferred from suffering in either book.",
+      "startChapter": 1,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "established",
+      "endChapter": 14,
+      "endVerse": 27,
+      "id": "conn-proverbs-02-014",
+      "note": "Targets Proverbs 14:27 (\"The fear of the LORD is a fountain of life, to depart from the snares of death\"). Near-duplicate of Proverbs 13:14 with the second half reused verbatim and the subject changed from the wise teaching to the fear of the LORD. Limits: direction and the theological intent of the change are debated, and repetition proves neither authorship nor date.",
+      "startChapter": 14,
+      "startVerse": 27,
+      "type": "direct-account"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 1,
+      "id": "conn-proverbs-02-015",
+      "note": "Targets Psalms 1:1 (\"Blessed is the man that walketh not in the counsel of the ungodly, nor standeth in the way of sinners, nor sitteth in the seat of the scornful\"). Walking and company imagery frames both Proverbs 13:20, on walking with wise men, and the gateway psalm. Limits: shared way imagery does not prove dependence or date in either direction.",
+      "startChapter": 1,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 21,
+      "id": "conn-proverbs-02-016",
+      "note": "Targets Ecclesiastes 2:21 (\"yet to a man that hath not laboured therein shall he leave it for his portion\"). Inheritance as blessing in Proverbs 13:22 stands against inheritance as vanity here: the same transfer, opposite valuations. Limits: the tension is recorded, not resolved, and neither valuation cancels the other.",
+      "startChapter": 2,
+      "startVerse": 21,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 23,
+      "endVerse": 13,
+      "id": "conn-proverbs-02-017",
+      "note": "Targets Proverbs 23:13 (\"Withhold not correction from the child: for if thou beatest him with the rod, he shall not die\"). The later saying extends the rod cluster begun at Proverbs 13:24. Limits: neither verse specifies age, limit, or method, the hate and love contrast is hyperbolic in form, and application remains debated without a modern rule imported in either direction.",
+      "startChapter": 23,
+      "startVerse": 13,
+      "type": "direct-account"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 16,
+      "endVerse": 25,
+      "id": "conn-proverbs-02-018",
+      "note": "Targets Proverbs 16:25 (\"There is a way that seemeth right unto a man, but the end thereof are the ways of death\"). Near-duplicate of Proverbs 14:12 across the category boundary, one word differing in the stored text (which/that). Limits: repetition is certain and direction is unsettled; the pair proves neither single authorship nor date.",
+      "startChapter": 16,
+      "startVerse": 25,
+      "type": "direct-account"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 17,
+      "endVerse": 5,
+      "id": "conn-proverbs-02-019",
+      "note": "Targets Proverbs 17:5 (\"Whoso mocketh the poor reproacheth his Maker\"). The same Maker-reproach formula covers oppression of the poor at Proverbs 14:31 and mockery of the poor here. Limits: formula repetition shows collection style, not single authorship, and poverty is not blamed on the poor in either saying.",
+      "startChapter": 17,
+      "startVerse": 5,
+      "type": "direct-account"
+    },
+    {
+      "book": "James",
+      "bookId": "james",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 19,
+      "id": "conn-proverbs-02-020",
+      "note": "Targets James 1:19 (\"let every man be swift to hear, slow to speak, slow to wrath\"). Speech-and-anger ethics stand in both this exhortation and Proverbs 15:1, where a soft answer turneth away wrath. Limits: the later exhortation does not settle the proverb's original setting, and the proverb's claim stays within its stated terms.",
+      "startChapter": 1,
+      "startVerse": 19,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Samuel",
+      "bookId": "1-samuel",
+      "confidence": "probable",
+      "endChapter": 15,
+      "endVerse": 22,
+      "id": "conn-proverbs-02-021",
+      "note": "Targets 1 Samuel 15:22 (\"Behold, to obey is better than sacrifice, and to hearken than the fat of rams\"). Sacrifice without obedience is rejected in narrative and proverb alike, beside Proverbs 15:8 on the sacrifice of the wicked. Limits: shared conviction does not prove the proverb depends on the Samuel account, and no temple or priest is named in the proverb.",
+      "startChapter": 15,
+      "startVerse": 22,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 139,
+      "endVerse": 8,
+      "id": "conn-proverbs-02-022",
+      "note": "Targets Psalms 139:8 (\"if I make my bed in hell, behold, thou art there\"). Divine presence reaching even to hell stands in both this psalm and Proverbs 15:11, where hell and destruction are before the LORD. Limits: neither text maps the afterlife, and the spatial language is not pressed further in either place.",
+      "startChapter": 139,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 27,
+      "endVerse": 19,
+      "id": "conn-proverbs-02-023",
+      "note": "Targets Deuteronomy 27:19 (\"Cursed be he that perverteth the judgment of the stranger, fatherless, and widow\"). Widow protection appears as divine action in Proverbs 15:25, where the LORD establishes the widow's border, and as covenant curse in the law. Limits: shared ethic with no proven quotation, and the proverb names no covenant or law code.",
+      "startChapter": 27,
+      "startVerse": 19,
+      "type": "background"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "established",
+      "endChapter": 18,
+      "endVerse": 12,
+      "id": "conn-proverbs-02-024",
+      "note": "Targets Proverbs 18:12 (\"and before honour is humility\"). Exact half-line duplicate of the second half of Proverbs 15:33 across the category boundary. Limits: collection repetition with direction unsettled; shared wording proves neither single authorship nor date.",
+      "startChapter": 18,
+      "startVerse": 12,
+      "type": "direct-account"
+    },
+    {
+      "book": "James",
+      "bookId": "james",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 6,
+      "id": "conn-proverbs-02-025",
+      "note": "Targets James 3:6 (\"And the tongue is a fire, a world of iniquity\"). The tongue as weapon and fire, and as health, links Proverbs 12:18 with the later letter's destructive pole. Limits: shared imagery does not prove direct dependence, and the proverb's healing pole stands beside the destructive one.",
+      "startChapter": 3,
+      "startVerse": 6,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Proverbs 10–15",
+    "note": "The sayings name no datable setting; authorship and dating are debated, the Solomon heading is an attribution, and no invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "proverbs",
+  "fullRange": {
+    "book": "Proverbs",
+    "bookId": "proverbs",
+    "endChapter": 15,
+    "endVerse": 33,
+    "startChapter": 10,
+    "startVerse": 1
+  },
+  "id": "category-proverbs-the-righteous-and-the-wicked",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Proverbs",
+    "bookId": "proverbs",
+    "endChapter": 12,
+    "endVerse": 28,
+    "startChapter": 10,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-17",
+    "notes": "Category PV02 (narrativeOrder 192) built from dossier 02_the_righteous_and_the_wicked.md. 49 claims (30 established / 6 probable / 12 debated / 1 unknown), 25 connection objects from 25 §11 rows, coverage Proverbs 10:1–15:33 (184 verses). Sources[] 17, appendix-cited only, in §12 order; split keys S02-13 and S02-15 cite both relied-on registry entries at their appendix sites, with the Pulpit entry deduplicated. Stored range text cited as the registered Mechon Mamre Proverbs entry; other-book KJV keys stripped in the MD with descriptive passage attribution and no registry citation. Needs-checking rows excluded from sources[]; debated points and caps preserved. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-proverbs-masoretic-text",
+    "source-bible-gateway-encyclopedia-proverbs",
+    "source-biblicaltraining-book-of-proverbs",
+    "source-peake-commentary-proverbs-introduction",
+    "source-ebsco-proverbs",
+    "source-bible-outlines-proverbs-10-31",
+    "source-constable-proverbs",
+    "source-mainline-christian-proverbs-guide",
+    "source-clarke-commentary",
+    "source-roots-and-record-when-wisdom-contradicts-itself",
+    "source-essien-imperatives-of-retribution",
+    "source-wikipedia-proverbs-11",
+    "source-pulpit-commentary-proverbs",
+    "source-net-bible-notes-proverbs",
+    "source-tips-proverbs-13-23",
+    "source-commentary-critical-explanatory-proverbs-13",
+    "source-bible-study-tools-proverbs-summary"
+  ],
+  "status": "in-review",
+  "title": "The Righteous and the Wicked",
+  "topics": []
+}
