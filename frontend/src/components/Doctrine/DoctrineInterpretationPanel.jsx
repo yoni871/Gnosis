@@ -33,7 +33,6 @@ export default function DoctrineInterpretationPanel({ interpretation, figure, wo
     // and is labeled verified research. The default keeps every
     // existing rendering — and every existing test — unchanged.
     const isResearch = dataSource === "research";
-    const sourceBadge = isResearch ? "Verified research" : "Demonstration data";
     const sourceNotice = isResearch ? RESEARCH_NOTICE : DEMONSTRATION_NOTICE;
 
     // A new theologian starts with the quotation collapsed, even if
@@ -52,9 +51,8 @@ export default function DoctrineInterpretationPanel({ interpretation, figure, wo
         return (
             <section className="doctrine-interpretation-panel" aria-label="Historical interpretation">
                 <header className="doctrine-panel-header">
-                    <p className="doctrine-panel-eyebrow">Historical Interpretation</p>
-                    <p className="doctrine-demonstration-badge">{sourceBadge}</p>
-                </header>
+                    <p className="doctrine-panel-eyebrow">What the Fathers Said</p>
+                    </header>
                 <p className="doctrine-interpretation-empty" role="status">
                     No historical interpretations have been added for {passage?.label ?? "this passage"} yet.
                 </p>
@@ -78,10 +76,8 @@ export default function DoctrineInterpretationPanel({ interpretation, figure, wo
             aria-label={`Historical interpretation: ${figure.name} on ${passage?.label ?? ""}`}
         >
             <header className="doctrine-panel-header">
-                <p className="doctrine-panel-eyebrow">Historical Interpretation</p>
-                <p className="doctrine-demonstration-badge">{sourceBadge}</p>
+                <p className="doctrine-panel-eyebrow">What the Fathers Said</p>
             </header>
-            <p className="doctrine-demonstration-note">{sourceNotice}</p>
             <h2 className="doctrine-interpretation-name">{figure.name}</h2>
             <p className="doctrine-interpretation-source">
                 <span className="doctrine-interpretation-source-title">{getWorkTitleLabel(work)}</span>
@@ -106,7 +102,8 @@ export default function DoctrineInterpretationPanel({ interpretation, figure, wo
                                 aria-controls="doctrine-quotation-body"
                                 onClick={() => setQuotationOpen((open) => !open)}
                             >
-                                {quotationOpen ? "Show less" : "Read full quotation"}
+                                <span>{quotationOpen ? "Show less" : "Read full quotation"}</span>
+                                <span className="doctrine-toggle-chevron" aria-hidden="true">▾</span>
                             </button>
                         )}
                     </>
@@ -124,7 +121,8 @@ export default function DoctrineInterpretationPanel({ interpretation, figure, wo
                     aria-controls="doctrine-explanation-body"
                     onClick={() => setExplanationOpen((open) => !open)}
                 >
-                    {explanationOpen ? "Hide explanation" : "Show explanation"}
+                    <span>{explanationOpen ? "Hide explanation" : "Show explanation"}</span>
+                    <span className="doctrine-toggle-chevron" aria-hidden="true">▾</span>
                 </button>
                 {explanationOpen && (
                     <div id="doctrine-explanation-body" className="doctrine-interpretation-explanation-body">
@@ -146,7 +144,8 @@ export default function DoctrineInterpretationPanel({ interpretation, figure, wo
                     aria-controls="doctrine-source-details-body"
                     onClick={() => setSourceDetailsOpen((open) => !open)}
                 >
-                    {sourceDetailsOpen ? "Hide source details" : "Source details"}
+                    <span>{sourceDetailsOpen ? "Hide source details" : "Source details"}</span>
+                    <span className="doctrine-toggle-chevron" aria-hidden="true">▾</span>
                 </button>
                 {sourceDetailsOpen && (
                     <div id="doctrine-source-details-body" className="doctrine-interpretation-source-details-body">

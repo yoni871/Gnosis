@@ -56,9 +56,9 @@ export default function DoctrineScriptureNav({
                 value={passageId}
                 onChange={(event) => onSelectPassage?.(event.target.value)}
             >
-                {passages.map((passage, index) => (
+                {passages.map((passage) => (
                     <option key={passage.id} value={passage.id}>
-                        {passage.label} ({index + 1} of {passageCount})
+                        {passage.label}
                     </option>
                 ))}
             </select>
