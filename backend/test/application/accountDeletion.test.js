@@ -83,6 +83,16 @@ async function seedUserData(id) {
              VALUES ($1, $2, 'synthetic-hash', now() + interval '1 hour')`,
             [id, crypto.createHash('sha256').update(`synthetic-challenge-token-${id}`).digest()]
         );
+        await client.query(
+            `INSERT INTO user_passkeys(user_id, credential_id, public_key)
+             VALUES ($1, $2, 'synthetic-public-key')`,
+            [id, `synthetic-passkey-${id}`]
+        );
+        await client.query(
+            `INSERT INTO webauthn_challenges(user_id, type, challenge, expires_at)
+             VALUES ($1, 'registration', $2, now() + interval '1 hour')`,
+            [id, `synthetic-webauthn-challenge-${id}`]
+        );
     });
 }
 async function count(table, id) {
@@ -128,6 +138,8 @@ async function allUserRows(id) {
         mfa: await count('user_mfa', id),
         recoveryCodes: await count('mfa_recovery_codes', id),
         challenges: await count('mfa_challenges', id),
+        passkeys: await count('user_passkeys', id),
+        webauthnChallenges: await count('webauthn_challenges', id),
     };
 }
 
@@ -206,6 +218,7 @@ test('deletion without a password is a 400 and deletes nothing', async () => {
         notes: 1, bookmarks: 1, highlights: 1, readingState: 1,
         verificationTokens: 1, resetTokens: 1, sessions: 1,
         devices: 2, mfa: 1, recoveryCodes: 1, challenges: 1,
+        passkeys: 1, webauthnChallenges: 1,
     });
 });
 
@@ -220,6 +233,7 @@ test('a wrong password is a 401 and deletes nothing', async () => {
         notes: 1, bookmarks: 1, highlights: 1, readingState: 1,
         verificationTokens: 1, resetTokens: 1, sessions: 2,
         devices: 2, mfa: 1, recoveryCodes: 1, challenges: 1,
+        passkeys: 1, webauthnChallenges: 1,
     });
     assert.equal(await profile(session.data.token), 200);
     // A refused deletion writes no completion audit row.
@@ -243,6 +257,7 @@ test('the correct password deletes the account, its data, and its sessions', asy
         notes: 0, bookmarks: 0, highlights: 0, readingState: 0,
         verificationTokens: 0, resetTokens: 0, sessions: 0,
         devices: 0, mfa: 0, recoveryCodes: 0, challenges: 0,
+        passkeys: 0, webauthnChallenges: 0,
     });
     assert.equal((await database.pool.query(
         'SELECT count(*)::int AS n FROM auth_refresh_tokens'
@@ -268,6 +283,7 @@ test('the correct password deletes the account, its data, and its sessions', asy
         notes: 1, bookmarks: 1, highlights: 1, readingState: 1,
         verificationTokens: 1, resetTokens: 1, sessions: 1,
         devices: 2, mfa: 1, recoveryCodes: 1, challenges: 1,
+        passkeys: 1, webauthnChallenges: 1,
     });
     assert.equal(await profile(other.data.token), 200);
 });
