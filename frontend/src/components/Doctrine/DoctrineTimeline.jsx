@@ -20,10 +20,11 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { getWorkDateLabel } from "../../data/doctrineStudies";
 
-// The timeline axis is a gentle arc: y = 40 - 26*sin(pi*t) across the
-// strip's full scroll width. Node dots sit on the curve via per-node
-// --dy offsets measured after layout.
-const curveY = (t) => 40 - 26 * Math.sin(Math.PI * t);
+// The timeline axis is a gentle arc: y = 22 - 13*sin(pi*t) across the
+// strip's full scroll width (compact header, owner 2026-12-17: title +
+// timeline ~15% of viewport height). Node dots sit on the curve via
+// per-node --dy offsets measured after layout.
+const curveY = (t) => 22 - 13 * Math.sin(Math.PI * t);
 
 export default function DoctrineTimeline({
     entries = [],
@@ -63,7 +64,7 @@ export default function DoctrineTimeline({
                 if (!dot) return 0;
                 const rect = dot.getBoundingClientRect();
                 const centerX = rect.left - stripRect.left + strip.scrollLeft + rect.width / 2;
-                return curveY(centerX / width) - 30.5;
+                return curveY(centerX / width) - 15.5;
             });
             setCurve((previous) => {
                 const next = { width, height, path: `M${points.join(" L")}`, offsets };
@@ -160,7 +161,7 @@ export default function DoctrineTimeline({
                                     <path d={curve.path} className="doctrine-timeline-curve-axis" stroke={`url(#${gradientId})`} />
                                     <polygon
                                         className="doctrine-timeline-curve-arrow"
-                                        points={`${curve.width - 6},40 ${curve.width - 19},34.5 ${curve.width - 19},45.5`}
+                                        points={`${curve.width - 6},22 ${curve.width - 17},17.5 ${curve.width - 17},26.5`}
                                     />
                                 </svg>
                             </li>
