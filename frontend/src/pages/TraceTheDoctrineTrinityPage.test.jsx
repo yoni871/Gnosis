@@ -131,6 +131,7 @@ describe("TraceTheDoctrineTrinityPage", () => {
         expect(screen.queryByText(/Explanation pending verification/)).toBeNull();
         // Real dates are present: the study is verified research, not placeholders.
         expect(document.querySelector(".doctrine-workspace")).toHaveTextContent("AD 155–160");
+
         await user.click(screen.getByRole("button", { name: "Source details" }));
         expect(screen.getByText(/Verified research —/)).toBeInTheDocument();
     });
@@ -267,6 +268,8 @@ describe("TraceTheDoctrineTrinityPage", () => {
 
     it("expands the explanation and source details as verified research", async () => {
         const user = userEvent.setup();
+        const scrollIntoView = vi.fn();
+        window.HTMLElement.prototype.scrollIntoView = scrollIntoView;
         renderPage();
         await screen.findByText("Genesis 1 verse 26.");
 
@@ -277,7 +280,11 @@ describe("TraceTheDoctrineTrinityPage", () => {
             screen.getByText(/In Dialogue 62 Justin answers Trypho's teachers/),
         ).toBeInTheDocument();
 
+        // Opening a disclosure scrolls its expanded body into view.
+        expect(scrollIntoView).toHaveBeenCalledWith({ behavior: "smooth", block: "nearest" });
+
         await user.click(screen.getByRole("button", { name: "Source details" }));
+        expect(scrollIntoView).toHaveBeenCalledTimes(2);
         const details = document.getElementById("doctrine-source-details-body");
         expect(details).toHaveTextContent("Justin Martyr");
         expect(details).toHaveTextContent("Dialogue of Justin, Philosopher and Martyr, with Trypho, a Jew");

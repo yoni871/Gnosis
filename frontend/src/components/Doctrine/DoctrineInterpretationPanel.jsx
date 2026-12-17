@@ -8,7 +8,7 @@
 // theologian and the passage is what is unverified. No quotation,
 // title, or date is ever invented to fill the space: pending content
 // renders as an explicit placeholder, never as a fact.
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
     DEMONSTRATION_NOTICE,
     EXPLANATION_PENDING_LABEL,
@@ -17,6 +17,7 @@ import {
     getWorkTitleLabel,
 } from "../../data/doctrineStudies";
 import { RESEARCH_NOTICE } from "../../data/doctrineStudy";
+import { scrollExpandedIntoView } from "./scrollExpandedIntoView";
 
 // Quotations longer than this are collapsed to three lines with a
 // "Read full quotation" toggle, so a long quotation never pushes the
@@ -28,6 +29,14 @@ export default function DoctrineInterpretationPanel({ interpretation, figure, wo
     const [explanationOpen, setExplanationOpen] = useState(false);
     const [sourceDetailsOpen, setSourceDetailsOpen] = useState(false);
     const [quotationOpen, setQuotationOpen] = useState(false);
+    const quotationBodyRef = useRef(null);
+    const explanationBodyRef = useRef(null);
+    const sourceDetailsBodyRef = useRef(null);
+    // Opening a disclosure scrolls its expanded content into view
+    // (within the column on desktop, the page on mobile).
+    useEffect(() => { if (quotationOpen) scrollExpandedIntoView(quotationBodyRef.current); }, [quotationOpen]);
+    useEffect(() => { if (explanationOpen) scrollExpandedIntoView(explanationBodyRef.current); }, [explanationOpen]);
+    useEffect(() => { if (sourceDetailsOpen) scrollExpandedIntoView(sourceDetailsBodyRef.current); }, [sourceDetailsOpen]);
     // The origin of the data on screen. Demonstration data is labeled
     // as such everywhere; research data passed the §10 publication gate
     // and is labeled verified research. The default keeps every
@@ -90,7 +99,7 @@ export default function DoctrineInterpretationPanel({ interpretation, figure, wo
             >
                 {quotation ? (
                     <>
-                        <blockquote id="doctrine-quotation-body">
+                        <blockquote id="doctrine-quotation-body" ref={quotationBodyRef}>
                             <p>{quotation}</p>
                             {interpretation.citation && <cite>{interpretation.citation}</cite>}
                         </blockquote>
@@ -125,7 +134,7 @@ export default function DoctrineInterpretationPanel({ interpretation, figure, wo
                     <span className="doctrine-toggle-chevron" aria-hidden="true">▾</span>
                 </button>
                 {explanationOpen && (
-                    <div id="doctrine-explanation-body" className="doctrine-interpretation-explanation-body">
+                    <div id="doctrine-explanation-body" className="doctrine-interpretation-explanation-body" ref={explanationBodyRef}>
                         {explanation ? (
                             <p>{explanation}</p>
                         ) : (
@@ -148,7 +157,7 @@ export default function DoctrineInterpretationPanel({ interpretation, figure, wo
                     <span className="doctrine-toggle-chevron" aria-hidden="true">▾</span>
                 </button>
                 {sourceDetailsOpen && (
-                    <div id="doctrine-source-details-body" className="doctrine-interpretation-source-details-body">
+                    <div id="doctrine-source-details-body" className="doctrine-interpretation-source-details-body" ref={sourceDetailsBodyRef}>
                         <dl>
                             <div>
                                 <dt>Theologian</dt>
