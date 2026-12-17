@@ -2,7 +2,7 @@
 // (frontend/api/[...path].js), which replaces the 14 per-prefix route
 // files added by PR #406 with a single catch-all so the frontend Preview
 // deployment fits Vercel's Hobby-plan limit of 12 Serverless Functions
-// (7 auth + this 1 = 8).
+// (11 auth + this 1 = 12, exactly at the limit).
 //
 // Mirrors frontend/src/server/apiAuthProxy.test.js: the browser calls the
 // frontend's own /api/* (same origin) and the function forwards the
@@ -443,7 +443,12 @@ describe('Serverless Function count (Hobby-plan limit: 12)', () => {
         // standalone proxy-suite run and the full-suite run.
         const apiDir = join(dirname(fileURLToPath(import.meta.url)), '..', '..', 'api');
         const functions = listFunctionFiles(apiDir);
-        // The exact expected set: the 7 auth functions plus this catch-all.
+        // The exact expected set: the 11 auth functions plus this
+        // catch-all — exactly the Hobby-plan limit of 12. The nested
+        // sessions/passkeys routes need explicit files for the same reason
+        // the MFA routes do (the auth catch-all matches one segment only);
+        // adding another nested auth route requires consolidating existing
+        // files first.
         expect(functions).toEqual([
             '[...path].js',
             'auth/[...path].js',
@@ -453,6 +458,10 @@ describe('Serverless Function count (Hobby-plan limit: 12)', () => {
             'auth/mfa/recovery-codes/regenerate.js',
             'auth/mfa/status.js',
             'auth/mfa/verify.js',
+            'auth/passkeys/[id].js',
+            'auth/passkeys/login/[action].js',
+            'auth/passkeys/register/[action].js',
+            'auth/sessions/[id].js',
         ]);
         expect(functions.length).toBeLessThanOrEqual(12);
     });

@@ -2,7 +2,7 @@
 //
 // Replaces the 14 per-prefix route files added by PR #406 with a single
 // catch-all, so the frontend Preview deployment fits Vercel's Hobby-plan
-// limit of 12 Serverless Functions (7 auth + this 1 = 8). The browser
+// limit of 12 Serverless Functions (11 auth + this 1 = 12, exactly at the limit). The browser
 // calls the frontend's own /api/* (same origin) and this function forwards
 // the request to the Express API. Only the route the browser uses to reach
 // the API changes — no endpoint, response, or auth behaviour changes. The
