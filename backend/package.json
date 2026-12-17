@@ -27,7 +27,7 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "@simplewebauthn/server": "14.1.0",
+    "@simplewebauthn/server": "14.2.0",
     "@vercel/functions": "^4.0.3",
     "argon2": "^0.45.2",
     "bcrypt": "^6.0.0",
