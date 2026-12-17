@@ -91,7 +91,7 @@ describe("listBooks", () => {
         expect(rest).toHaveLength(65);
         expect(rest.every((book) => book.eventCount === 0 && !book.hasEvents)).toBe(true);
     });
-    it("reports four categories for Genesis, seven for Exodus, seven for Leviticus, nine for Numbers, ten for Deuteronomy, twelve for Joshua, twelve for Judges, four for Ruth, eleven for 1 Samuel, nine for 2 Samuel, eleven for 1 Kings, eleven for 2 Kings, ten for 1 Chronicles, twelve for 2 Chronicles, eight for Ezra, ten for Nehemiah, ten for Esther, ten for Job, and zero for every other book", () => {
+    it("reports four categories for Genesis, seven for Exodus, seven for Leviticus, nine for Numbers, ten for Deuteronomy, twelve for Joshua, twelve for Judges, four for Ruth, eleven for 1 Samuel, nine for 2 Samuel, eleven for 1 Kings, eleven for 2 Kings, ten for 1 Chronicles, twelve for 2 Chronicles, eight for Ezra, ten for Nehemiah, ten for Esther, ten for Job, twelve for Psalms, and zero for every other book", () => {
         const books = listBooks();
         const genesis = books.find((book) => book.id === "genesis");
         expect(genesis.categoryCount).toBe(4);
@@ -147,8 +147,11 @@ describe("listBooks", () => {
         const job = books.find((book) => book.id === "job");
         expect(job.categoryCount).toBe(10);
         expect(job.hasCategories).toBe(true);
-        const rest = books.filter((book) => book.id !== "genesis" && book.id !== "exodus" && book.id !== "leviticus" && book.id !== "numbers" && book.id !== "deuteronomy" && book.id !== "joshua" && book.id !== "judges" && book.id !== "ruth" && book.id !== "1-samuel" && book.id !== "2-samuel" && book.id !== "1-kings" && book.id !== "2-kings" && book.id !== "1-chronicles" && book.id !== "2-chronicles" && book.id !== "ezra" && book.id !== "nehemiah" && book.id !== "esther" && book.id !== "job");
-        expect(rest).toHaveLength(48);
+        const psalms = books.find((book) => book.id === "psalms");
+        expect(psalms.categoryCount).toBe(12);
+        expect(psalms.hasCategories).toBe(true);
+        const rest = books.filter((book) => book.id !== "genesis" && book.id !== "exodus" && book.id !== "leviticus" && book.id !== "numbers" && book.id !== "deuteronomy" && book.id !== "joshua" && book.id !== "judges" && book.id !== "ruth" && book.id !== "1-samuel" && book.id !== "2-samuel" && book.id !== "1-kings" && book.id !== "2-kings" && book.id !== "1-chronicles" && book.id !== "2-chronicles" && book.id !== "ezra" && book.id !== "nehemiah" && book.id !== "esther" && book.id !== "job" && book.id !== "psalms");
+        expect(rest).toHaveLength(47);
         expect(rest.every((book) => book.categoryCount === 0 && !book.hasCategories)).toBe(true);
     });
 });
@@ -543,7 +546,7 @@ describe("category lookups in a production build (twenty-seven categories publis
 });
 
 // Fixture-based category tests. The generated category directory now
-// holds the 129 published categories (four Genesis, seven Exodus, seven Leviticus, nine Numbers, ten Deuteronomy,
+// holds the 141 published categories (four Genesis, seven Exodus, seven Leviticus, nine Numbers, ten Deuteronomy,
 // twelve Joshua, twelve Judges, four Ruth, eleven 1 Samuel, nine 2 Samuel, eleven 1 Kings, eleven 2 Kings,
 // ten 1 Chronicles, twelve 2 Chronicles), and Exodus itself is a real
 // category-only book — but the positive paths below still run against
