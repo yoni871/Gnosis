@@ -5,16 +5,17 @@
 `DELETE /api/auth/account` (authenticated, current password in the
 body as confirmation) deletes the account irreversibly:
 
-1. The password is checked with bcrypt **before** any lock or
+1. The password is checked with the password-hash verifier **before** any lock or
    transaction, then rechecked against the locked user row inside the
    transaction, so a concurrent password change cannot delete an
    account on a stale credential.
 2. Every session for the account is revoked, then the user row is
    deleted in the same transaction. The user-owned rows — notes,
-   bookmarks, highlights, reading state, email-verification tokens,
-   password-reset tokens, sessions, and refresh tokens (via their
-   session) — are removed by the schema's `ON DELETE CASCADE` rules,
-   not by explicit `DELETE`s.
+   bookmarks, highlights, reading state, MFA enrollment and recovery
+   codes, MFA challenges, passkeys and WebAuthn challenges, known login
+   devices, email-verification tokens, password-reset tokens, sessions,
+   and refresh tokens (via their session) — are removed by the schema's
+   `ON DELETE CASCADE` rules, not by explicit child `DELETE`s.
 3. The refresh cookie is cleared and the response is
    `{ deleted: true }`. The deleted access token stops working
    immediately because its session row is gone.
@@ -42,15 +43,15 @@ this repo: migrations contain no `GRANT` statements, and the
 operator applies runtime grants at deploy time (see
 docs/PasswordReset.md).
 
-### Audit logging (pending rebase)
+### Security events
 
-The endpoint currently logs completion through the allowlisted
-`logAuthEvent` helper only (route + kind, no user data). Once this
-branch rebases onto the audit-logging track
-(`security/audit-logging`), emit `account-deletion-requested` (after
-the password confirms, before the transaction) and
-`account-deletion-completed` (after commit) through its `audit()`
-helper, with the user id captured before the user row is deleted.
+After commit, the endpoint writes an `account_deletion.completed` event
+through the allowlisted `audit()` helper. The event contains the deleted
+account's historical user ID. `security_events` has no foreign key to
+`users`, so account deletion does not remove earlier events for that ID.
+The runtime role cannot delete audit rows. See `docs/SecurityEvents.md`
+for the currently documented operator purge; no scheduled purge is
+configured in this repository.
 
 ## Expired-auth purge
 
