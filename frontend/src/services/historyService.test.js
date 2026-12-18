@@ -150,8 +150,11 @@ describe("listBooks", () => {
         const psalms = books.find((book) => book.id === "psalms");
         expect(psalms.categoryCount).toBe(12);
         expect(psalms.hasCategories).toBe(true);
-        const rest = books.filter((book) => book.id !== "genesis" && book.id !== "exodus" && book.id !== "leviticus" && book.id !== "numbers" && book.id !== "deuteronomy" && book.id !== "joshua" && book.id !== "judges" && book.id !== "ruth" && book.id !== "1-samuel" && book.id !== "2-samuel" && book.id !== "1-kings" && book.id !== "2-kings" && book.id !== "1-chronicles" && book.id !== "2-chronicles" && book.id !== "ezra" && book.id !== "nehemiah" && book.id !== "esther" && book.id !== "job" && book.id !== "psalms");
-        expect(rest).toHaveLength(47);
+        const proverbs = books.find((book) => book.id === "proverbs");
+        expect(proverbs.categoryCount).toBe(7);
+        expect(proverbs.hasCategories).toBe(true);
+        const rest = books.filter((book) => book.id !== "genesis" && book.id !== "exodus" && book.id !== "leviticus" && book.id !== "numbers" && book.id !== "deuteronomy" && book.id !== "joshua" && book.id !== "judges" && book.id !== "ruth" && book.id !== "1-samuel" && book.id !== "2-samuel" && book.id !== "1-kings" && book.id !== "2-kings" && book.id !== "1-chronicles" && book.id !== "2-chronicles" && book.id !== "ezra" && book.id !== "nehemiah" && book.id !== "esther" && book.id !== "job" && book.id !== "psalms" && book.id !== "proverbs");
+        expect(rest).toHaveLength(46);
         expect(rest.every((book) => book.categoryCount === 0 && !book.hasCategories)).toBe(true);
     });
 });
@@ -546,7 +549,7 @@ describe("category lookups in a production build (twenty-seven categories publis
 });
 
 // Fixture-based category tests. The generated category directory now
-// holds the 141 published categories (four Genesis, seven Exodus, seven Leviticus, nine Numbers, ten Deuteronomy,
+// holds the 148 published categories (four Genesis, seven Exodus, seven Leviticus, nine Numbers, ten Deuteronomy,
 // twelve Joshua, twelve Judges, four Ruth, eleven 1 Samuel, nine 2 Samuel, eleven 1 Kings, eleven 2 Kings,
 // ten 1 Chronicles, twelve 2 Chronicles), and Exodus itself is a real
 // category-only book — but the positive paths below still run against
