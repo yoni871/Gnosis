@@ -1,0 +1,248 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "The righteous, the wise, and their works are in the hand of God, and love or hatred cannot be known from what is before men: \"For all this I considered in my heart even to declare all this, that the righteous, and the wise, and their works, are in the hand of God: no man knoweth either love or hatred by all that is before them.\"",
+      "evidence": "Stored KJV text, Ecclesiastes 9:1, read in full. Both assertions stand together; outward circumstance is not a disclosed index of love or hatred.",
+      "id": "clm-ecclesiastes-05-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "One event comes alike to all the paired kinds, and is called an evil under the sun: \"All things come alike to all: there is one event to the righteous, and to the wicked; to the good and to the clean, and to the unclean; to him that sacrificeth, and to him that sacrificeth not: as is the good, so is the sinner; and he that sweareth, as he that feareth an oath.\" \"This is an evil among all things that are done under the sun, that there is one event unto all: yea, also the heart of the sons of men is full of evil, and madness is in their heart while they live, and after that they go to the dead.\"",
+      "evidence": "Stored KJV text, Ecclesiastes 9:2–3, read in full. The pairs are moral and cultic kinds; the sequence ends at the dead.",
+      "id": "clm-ecclesiastes-05-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "Hope belongs to the living: \"For to him that is joined to all the living there is hope: for a living dog is better than a dead lion.\"",
+      "evidence": "Stored KJV text, Ecclesiastes 9:4, read in full.",
+      "id": "clm-ecclesiastes-05-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The dead know not any thing and have no more portion under the sun: \"For the living know that they shall die: but the dead know not any thing, neither have they any more a reward; for the memory of them is forgotten.\" \"Also their love, and their hatred, and their envy, is now perished; neither have they any more a portion for ever in any thing that is done under the sun.\" Readings debated: earthly-scope (no knowledge of or share in this world's affairs; corroborated by Henry), and — internal, NC-dependent only — Sheol-shadow (without knowledge, feeling, or desire) and unconscious sleep until resurrection.",
+      "evidence": "Stored KJV text, Ecclesiastes 9:5–6, read in full; wording certain, scope debated [D]. The \"under the sun\" qualifier stands in v. 6. Earthly-scope reading paraphrased from Henry (ECNN-S05-06, Verified); Sheol-shadow and unconscious-sleep readings and their holders rest solely on ECNN-S05-08 (Needs-checking: full article read, but no author/credentials recorded and no in-dossier corroboration — Barnes EC05 scope is 9:7–12 and does not cover 9:5; corroboration owed). NC reliance disclosed; none adopted; appendix presents only the stored text, qualifier, and earthly-scope reading.",
+      "id": "clm-ecclesiastes-05-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Enjoyment and work are commanded in death's shadow: \"Go thy way, eat thy bread with joy, and drink thy wine with a merry heart; for God now accepteth thy works.\" \"Let thy garments be always white; and let thy head lack no ointment.\" \"Live joyfully with the wife whom thou lovest all the days of the life of thy vanity, which he hath given thee under the sun, all the days of thy vanity: for that is thy portion in this life, and in thy labour which thou takest under the sun.\" \"Whatsoever thy hand findeth to do, do it with thy might; for there is no work, nor device, nor knowledge, nor wisdom, in the grave, whither thou goest.\" Gift-affirmation versus resignation is debated.",
+      "evidence": "Stored KJV text, Ecclesiastes 9:7–10, read in full; wording certain, interpretation debated [D]. God's acceptance (v. 7) and vanity (v. 9, twice) stand in one passage. Commentary and excerpt-reported debate paraphrased; the excerpt source is Needs-checking and the claim is capped at debated.",
+      "id": "clm-ecclesiastes-05-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Outcomes do not reliably follow ability, and the evil time falls suddenly: \"I returned, and saw under the sun, that the race is not to the swift, nor the battle to the strong, neither yet bread to the wise, nor yet riches to men of understanding, nor yet favour to men of skill; but time and chance happeneth to them all.\" \"For man also knoweth not his time: as the fishes that are taken in an evil net, and as the birds that are caught in the snare; so are the sons of men snared in an evil time, when it falleth suddenly upon them.\" The relation of chance to the hand of God (9:1) is debated.",
+      "evidence": "Stored KJV text, Ecclesiastes 9:11–12, read in full; wording certain, mechanism debated [D]. Incident and providence glosses paraphrased from commentary read in full; the text itself reconciles nothing.",
+      "id": "clm-ecclesiastes-05-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A poor wise man delivered a besieged little city and was not remembered: \"This wisdom have I seen also under the sun, and it seemed great unto me:\" \"There was a little city, and few men within it; and there came a great king against it, and besieged it, and built great bulwarks against it:\" \"Now there was found in it a poor wise man, and he by his wisdom delivered the city; yet no man remembered that same poor man.\" History versus parable is debated; no city, king, or man is named.",
+      "evidence": "Stored KJV text, Ecclesiastes 9:13–15, read in full; wording certain, historicity debated [D]. Identifications are excerpt-reported proposals (Needs-checking), never adopted.",
+      "id": "clm-ecclesiastes-05-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Wisdom is better than strength and weapons, yet despised when poor: \"Then said I, Wisdom is better than strength: nevertheless the poor man's wisdom is despised, and his words are not heard.\" \"The words of wise men are heard in quiet more than the cry of him that ruleth among fools.\" \"Wisdom is better than weapons of war: but one sinner destroyeth much good.\"",
+      "evidence": "Stored KJV text, Ecclesiastes 9:16–18, read in full. The anecdote's stated lesson.",
+      "id": "clm-ecclesiastes-05-008"
+    },
+    {
+      "assessment": "probable",
+      "claim": "A little folly spoils honour; the fool shows himself: \"Dead flies cause the ointment of the apothecary to send forth a stinking savour: so doth a little folly him that is in reputation for wisdom and honour.\" \"A wise man's heart is at his right hand; but a fool's heart at his left.\" \"Yea also, when he that is a fool walketh by the way, his wisdom faileth him, and he saith to every one that he is a fool.\" The right/left image is read as readiness versus uselessness of sense, in paraphrase of commentary.",
+      "evidence": "Stored KJV text, Ecclesiastes 10:1–3, read in full. The right/left image read as readiness versus uselessness of sense, paraphrased from commentary read in full; hence probable rather than established for that gloss.",
+      "id": "clm-ecclesiastes-05-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "Composure before the ruler, and rank inverted by the ruler's error: \"If the spirit of the ruler rise up against thee, leave not thy place; for yielding pacifieth great offences.\" \"There is an evil which I have seen under the sun, as an error which proceedeth from the ruler:\" \"Folly is set in great dignity, and the rich sit in low place.\" \"I have seen servants upon horses, and princes walking as servants upon the earth.\"",
+      "evidence": "Stored KJV text, Ecclesiastes 10:4–7, read in full.",
+      "id": "clm-ecclesiastes-05-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Work's hazards and wisdom's preparation: \"He that diggeth a pit shall fall into it; and whoso breaketh an hedge, a serpent shall bite him.\" \"Whoso removeth stones shall be hurt therewith; and he that cleaveth wood shall be endangered thereby.\" \"If the iron be blunt, and he do not whet the edge, then must he put to more strength: but wisdom is profitable to direct.\" \"Surely the serpent will bite without enchantment; and a babbler is no better.\" The serpent/babbler sense is debated.",
+      "evidence": "Stored KJV text, Ecclesiastes 10:8–11, read in full; wording certain, v. 11 sense debated [D] between commentary readings paraphrased from sources read in full.",
+      "id": "clm-ecclesiastes-05-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "Gracious words against the fool's self-swallowing talk and wearying labour: \"The words of a wise man's mouth are gracious; but the lips of a fool will swallow up himself.\" \"The beginning of the words of his mouth is foolishness: and the end of his talk is mischievous madness.\" \"A fool also is full of words: a man cannot tell what shall be; and what shall be after him, who can tell him?\" \"The labour of the foolish wearieth every one of them, because he knoweth not how to go to the city.\"",
+      "evidence": "Stored KJV text, Ecclesiastes 10:12–15, read in full.",
+      "id": "clm-ecclesiastes-05-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The land's weal under child and noble kings: \"Woe to thee, O land, when thy king is a child, and thy princes eat in the morning!\" \"Blessed art thou, O land, when thy king is the son of nobles, and thy princes eat in due season, for strength, and not for drunkenness!\" Whether \"child\" is age or inexperience, and whether a particular king is meant, is debated; none is named.",
+      "evidence": "Stored KJV text, Ecclesiastes 10:16–17, read in full; wording certain, referent debated [D]. Youth gloss and Rehoboam parallel paraphrased from commentary read in full, not adopted as identification.",
+      "id": "clm-ecclesiastes-05-013"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Sloth decays the house; feast, wine, and money: \"By much slothfulness the building decayeth; and through idleness of the hands the house droppeth through.\" \"A feast is made for laughter, and wine maketh merry: but money answereth all things\" — a saying about money's reach in present affairs, not a claim that it answers the soul or every question the book raises.",
+      "evidence": "Stored KJV text, Ecclesiastes 10:18–19, read in full. The money saying's scope — present affairs, not the soul or every question — is a careful limitation paraphrased from commentary read in full; hence probable.",
+      "id": "clm-ecclesiastes-05-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "Secret cursing counselled against: \"Curse not the king, no not in thy thought; and curse not the rich in thy bedchamber: for a bird of the air shall carry the voice, and that which hath wings shall tell the matter.\"",
+      "evidence": "Stored KJV text, Ecclesiastes 10:20, read in full. The stated ground is that the voice will be carried and told.",
+      "id": "clm-ecclesiastes-05-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "The refrain \"vanity\" occurs in this range only at 9:9 (twice) and is absent from ch. 10 entirely; no person, city, or land is named in 9:1–10:20.",
+      "evidence": "Stored KJV text, Ecclesiastes 9:1–10:20, read in full and parsed: vanity in 1 verse of ch. 9 (9:9), 0 verses of ch. 10. The absence is established by parse; its compositional significance is not attested, and none is supplied.",
+      "id": "clm-ecclesiastes-05-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship and date are debated: rabbinic tradition ascribes the book to Solomon in old age, while Persian loanwords and Aramaisms are argued to point no earlier than about 450 BCE with about 180 BCE as latest bound, Persian versus Hellenistic setting disputed. Date is `unknown`.",
+      "evidence": "Paraphrased from source read in full; Solomon is never named in the book, and this range names no reign. No date is adopted.",
+      "id": "clm-ecclesiastes-05-017"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 14,
+      "id": "conn-ecclesiastes-05-001",
+      "note": "Targets Ecclesiastes 2:14; 2:16 (\"The wise man's eyes are in his head; but the fool walketh in darkness: and I myself perceived also that one event happeneth to them all.\"; \"For there is no remembrance of the wise more than of the fool for ever; seeing that which now is in the days to come shall all be forgotten. And how dieth the wise man? as the fool.\"). The one event and the forgetting of Ecclesiastes 9:2–5 are stated earlier in the same book, of wise and fool. Limits: chapter 9 widens the pairs to righteous and wicked, clean and unclean, and sacrificer and non-sacrificer, and adds the command to eat, drink, love, and work.",
+      "startChapter": 2,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 16,
+      "id": "conn-ecclesiastes-05-002",
+      "note": "Targets Ecclesiastes 2:14; 2:16 (\"The wise man's eyes are in his head; but the fool walketh in darkness: and I myself perceived also that one event happeneth to them all.\"; \"For there is no remembrance of the wise more than of the fool for ever; seeing that which now is in the days to come shall all be forgotten. And how dieth the wise man? as the fool.\"). The one event and the forgetting of Ecclesiastes 9:2–5 are stated earlier in the same book, of wise and fool. Limits: chapter 9 widens the pairs to righteous and wicked, clean and unclean, and sacrificer and non-sacrificer, and adds the command to eat, drink, love, and work.",
+      "startChapter": 2,
+      "startVerse": 16,
+      "type": "thematic"
+    },
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 21,
+      "id": "conn-ecclesiastes-05-003",
+      "note": "Targets Ecclesiastes 3:19–21 (\"For that which befalleth the sons of men befalleth beasts; even one thing befalleth them: as the one dieth, so dieth the other; yea, they have all one breath; so that a man hath no preeminence above a beast: for all is vanity.\"; \"All go unto one place; all are of the dust, and all turn to dust again.\"; \"Who knoweth the spirit of man that goeth upward, and the spirit of the beast that goeth downward to the earth?\"). Shared levelling, breath, and dust beside Ecclesiastes 9:2–6. Limits: the spirit verse is a question in this wording — who knoweth — and must not be quoted as a settled statement of ascent.",
+      "startChapter": 3,
+      "startVerse": 19,
+      "type": "thematic"
+    },
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 15,
+      "id": "conn-ecclesiastes-05-004",
+      "note": "Targets Ecclesiastes 8:14–15 (\"There is a vanity which is done upon the earth; that there be just men, unto whom it happeneth according to the work of the wicked; again, there be wicked men, to whom it happeneth according to the work of the righteous: I said that this also is vanity.\"; \"Then I commended mirth, because a man hath no better thing under the sun, than to eat, and to drink, and to be merry: for that shall abide with him of his labour the days of his life, which God giveth him under the sun.\"). Reversed outcomes and commended mirth immediately before Ecclesiastes 9:1–10. Limits: chapter 9 grounds eating and drinking in God's acceptance of works and adds the wife, the portion, and the grave; the two passages commend enjoyment on related but not identical terms.",
+      "startChapter": 8,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 146,
+      "endVerse": 4,
+      "id": "conn-ecclesiastes-05-005",
+      "note": "Targets Psalms 146:3–4 (\"Put not your trust in princes, nor in the son of man, in whom there is no help.\"; \"His breath goeth forth, he returneth to his earth; in that very day his thoughts perish.\"). Perishing thoughts beside the dead who know not any thing at Ecclesiastes 9:5–6, and princes beside this passage's rulers. Limits: the scope of the dead's not-knowing at Ecclesiastes 9:5–6 is debated, and the psalm's wording does not by itself settle it.",
+      "startChapter": 146,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 16,
+      "endVerse": 33,
+      "id": "conn-ecclesiastes-05-006",
+      "note": "Targets Proverbs 16:33 (\"The lot is cast into the lap; but the whole disposing thereof is of the LORD.\"). A disposing beyond the caster, beside time and chance happening to all at Ecclesiastes 9:11 and works in the hand of God at Ecclesiastes 9:1. Limits: the proverb speaks of the lot; Ecclesiastes speaks of race, battle, bread, riches, and favour, and explains no mechanism. The tension between chance and disposing is preserved, not resolved.",
+      "startChapter": 16,
+      "startVerse": 33,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "confidence": "probable",
+      "endChapter": 20,
+      "endVerse": 22,
+      "id": "conn-ecclesiastes-05-007",
+      "note": "Targets 2 Samuel 20:16–22 (\"Then cried a wise woman out of the city, Hear, hear; say, I pray you, unto Joab, Come near hither, that I may speak with thee.\"; \"Then the woman went unto all the people in her wisdom. And they cut off the head of Sheba the son of Bichri, and cast it out to Joab. And he blew a trumpet, and they retired from the city, every man to his tent. And Joab returned to Jerusalem unto the king.\"). A besieged city delivered by wisdom and counsel, beside the poor wise man of Ecclesiastes 9:13–15. Limits: the Samuel account names its people and outcome; Ecclesiastes names no city, king, or man, and the parallel is not an identification of the little city, whose historicity is debated.",
+      "startChapter": 20,
+      "startVerse": 16,
+      "type": "thematic"
+    },
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 7,
+      "id": "conn-ecclesiastes-05-008",
+      "note": "Targets Ecclesiastes 12:7 (\"Then shall the dust return to the earth as it was: and the spirit shall return unto God who gave it.\"). The book's later word on dust and spirit, beside the grave of Ecclesiastes 9:10 where there is no work, device, knowledge, or wisdom. Limits: this verse states the dust/spirit return in those words and does not by itself settle the scope of the dead's not-knowing at Ecclesiastes 9:5–6.",
+      "startChapter": 12,
+      "startVerse": 7,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated wisdom discourse (Ecclesiastes 9:1–10:20)",
+    "note": "No verse in this range names a person, king, place, or date; authorship and dating are debated [D]. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "ecclesiastes",
+  "fullRange": {
+    "book": "Ecclesiastes",
+    "bookId": "ecclesiastes",
+    "endChapter": 10,
+    "endVerse": 20,
+    "startChapter": 9,
+    "startVerse": 1
+  },
+  "id": "category-ecclesiastes-one-event-to-all",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Ecclesiastes",
+    "bookId": "ecclesiastes",
+    "endChapter": 10,
+    "endVerse": 20,
+    "startChapter": 9,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-18",
+    "notes": "Category EC05 (narrativeOrder 202) built from dossier 05_one-event-to-all.md post-Step-5/registry gate. 17 claims ({'established': 8, 'debated': 7, 'probable': 2}), 8 connection objects from 7 §11 rows (exact-target), coverage Ecclesiastes 9:1–10:20. Sources[] 3 appendix-cited verified registry entries at exact scope (split keys cited per site); B2 other-book KJV key stripped, descriptive attribution only (no registry entry). Licensed sources paraphrase-only. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-ecclesiastes",
+    "source-henry-commentary-ecclesiastes",
+    "source-mechon-mamre-ecclesiastes-masoretic-text"
+  ],
+  "status": "in-review",
+  "title": "One Event to All",
+  "topics": []
+}
