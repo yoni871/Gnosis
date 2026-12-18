@@ -34,7 +34,7 @@ explicit owner approval for the final Terms and Privacy Policy,
 operator identity/contact, age policy, effective
 date, and approved Terms version. Verify the App migration and runtime grants
 on hosted Neon, FORCE RLS and isolation, email delivery, rate limiting and
-proxy configuration, security-event retention operations, green CI, and
+proxy configuration, security-event retention operations in Production (Preview retention verified complete 2026-12-18; Production verification separate), green CI, and
 independent QA. This repository change does not approve or perform those steps.
 Qualified legal advice is recommended for unresolved interpretations; a
 lawyer's signature is not automatically required by statute to open registration.
