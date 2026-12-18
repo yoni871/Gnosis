@@ -1,0 +1,231 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "The time poem opens \"To every thing there is a season, and a time to every purpose under the heaven:\" and lists fourteen paired times: born/die, plant/pluck up, kill/heal, break down/build up, weep/laugh, mourn/dance, cast away stones/gather stones, embrace/refrain from embracing, get/lose, keep/cast away, rend/sew, keep silence/speak, love/hate, war/peace.",
+      "evidence": "Stored KJV text read in full; pairs counted from 3:2–8. Wording and pairing are text-stated. Individual pair senses (e.g. stones) carry commentary alternatives and are not settled by the list alone.",
+      "id": "clm-ecclesiastes-02-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Whether the poem teaches determinism — every event fixed by divine appointment — is debated against a text-anchored question the poem itself leaves open: it states a season and a time for every purpose, without specifying whether those times are fixed appointments or fitting occasions in which human action has its place. Public-domain commentary read here leans to appointed times and conformity with God's arrangement, and frames the free-will/decree tension explicitly; that is one reading, not a settlement, and no holder is claimed here for the fitting-occasion side of the question.",
+      "evidence": "Stored text states season/time for every purpose but does not itself use determinism language, specify fixed appointment over fitting occasion, or deny human action; the reflections that follow include rejoicing, doing good, and fearing God (3:12–14). Barnes and Ellicott readings are paraphrased, not adopted as settled; the fitting-occasion side is a question anchored in the poem's own wording — times stated, mechanism unspecified — not a sourced alternative attributed to any holder. The reading remains debated [D].",
+      "id": "clm-ecclesiastes-02-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "The poem is immediately questioned: \"What profit hath he that worketh in that wherein he laboureth?\" and the travail is God's gift to the sons of men \"to be exercised in it.\"",
+      "evidence": "Stored KJV text read in full. The profit question links the poem to the book's labour theme; no profit answer is given in these two verses.",
+      "id": "clm-ecclesiastes-02-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"He hath made every thing beautiful in his time: also he hath set the world in their heart, so that no man can find out the work that God maketh from the beginning to the end.\" The stored KJV word is \"world\"; commentary read here argues in paraphrase for an eternity/long-duration sense — a longing or capacity for abiding continuance set against appointed times — while recording the world/universe sense and rejecting it on usage grounds. Which sense governs is debated and is not settled here.",
+      "evidence": "Stored wording is certain; the underlying term's sense is the crux. Barnes and Ellicott both prefer the eternity sense in paraphrase; neither is a licensed rendering and no licensed wording is reproduced. The limit clause — no man can find out God's work from beginning to end — is text-stated either way; which sense governs remains debated [D].",
+      "id": "clm-ecclesiastes-02-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Enjoyment is commended as gift: \"there is no good in them, but for a man to rejoice, and to do good in his life\" and \"every man should eat and drink, and enjoy the good of all his labour, it is the gift of God.\" Whether this enjoyment is positive gift or resignation within limits is the framing question the probable grading leaves open.",
+      "evidence": "Stored KJV text read in full. Graded probable rather than established because whether this is positive gift theology or resignation within limits is an interpretive framing the two verses alone do not close; the gift wording itself is explicit; the Wikipedia article read in full likewise summarises enjoyment of daily pleasures as gifts from God's hand, in paraphrase.",
+      "id": "clm-ecclesiastes-02-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] God's work endures and cannot be added to or taken from, \"that men should fear before him\"; and \"That which hath been is now; and that which is to be hath already been; and God requireth that which is past.\" The sense of \"requireth\" is debated in commentary read here: seeking/recalling the past within a repeating order, against requiring it for judgment.",
+      "evidence": "Stored wording certain; interpretation of 3:15 differs between Barnes and Ellicott in paraphrase. Fear before God (3:14) is text-stated; a full doctrine of recurrence or judgment is not built on 3:15 alone. The sense remains debated [D].",
+      "id": "clm-ecclesiastes-02-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] In the place of judgment there is wickedness and in the place of righteousness iniquity; against that, \"God shall judge the righteous and the wicked: for there is a time there for every purpose and for every work.\" Whether 3:17 is a settled conclusion or a belief held against the doubts that follow is debated; the verse is framed as speech in the heart.",
+      "evidence": "Stored text read in full. Ellicott in paraphrase treats post-life judgment here as belief conflicting with following doubts, not yet a definitely adopted conclusion; Barnes in paraphrase treats the anomaly as to be rectified by God. Neither reading is adopted as settled, and the standing of the assertion remains debated [D].",
+      "id": "clm-ecclesiastes-02-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Man and beast share one event in death: \"as the one dieth, so dieth the other; yea, they have all one breath; so that a man hath no preeminence above a beast: for all is vanity\" and \"All go unto one place; all are of the dust, and all turn to dust again.\"",
+      "evidence": "Stored KJV text read in full. This states the observed common lot in death; it does not by itself settle what, if anything, differs beyond death — that question is raised, not answered, in 3:21.",
+      "id": "clm-ecclesiastes-02-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Who knoweth the spirit of man that goeth upward, and the spirit of the beast that goeth downward to the earth?\" Whether this asserts the directions and confesses ignorance of God's future dealing, or asks whether the directions happen at all, is debated; commentary read here records both the stored-KJV pointing and an alternative whether-reading associated in paraphrase with ancient versions.",
+      "evidence": "Stored wording certain; pointing/translation and force of \"who knoweth\" are the crux. Barnes defends the stored rendering and a confession-of-much-ignorance sense in paraphrase; Ellicott prefers the whether-reading in paraphrase. No settlement; no licensed wording reproduced; the force of the question remains debated [D].",
+      "id": "clm-ecclesiastes-02-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "The chapter's portion conclusion: \"there is nothing better, than that a man should rejoice in his own works; for that is his portion: for who shall bring him to see what shall be after him?\"",
+      "evidence": "Stored KJV text read in full. Rejoicing in one's works is bounded by not seeing what comes after; the verse does not claim knowledge of the future.",
+      "id": "clm-ecclesiastes-02-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "Oppression is considered \"under the sun\": tears of the oppressed with \"no comforter\" (twice), power on the oppressors' side; the dead are praised above the living, and the unborn, who has not seen the evil work, above both.",
+      "evidence": "Stored KJV text read in full. The better-dead/unborn judgment is the speaker's provisional observation in context, not presented here as a settled doctrine of death; compare the living-dog saying later in the book, outside this range.",
+      "id": "clm-ecclesiastes-02-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Travail and right work draw a neighbour's envy (\"vanity and vexation of spirit\"); the fool folds his hands and eats his own flesh; \"Better is an handful with quietness, than both the hands full with travail and vexation of spirit.\"",
+      "evidence": "Stored KJV text read in full. Graded probable: Barnes in paraphrase records that 4:6 may be the fool's sarcasm or the speaker's contentment counsel; Ellicott in paraphrase reads a mean between sloth and vexatious toil. The handful saying's voice is therefore not closed here.",
+      "id": "clm-ecclesiastes-02-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "A solitary man with neither child nor brother labours without end, his eye unsatisfied with riches, never asking \"For whom do I labour, and bereave my soul of good?\" — \"vanity, yea, it is a sore travail.\"",
+      "evidence": "Stored KJV text read in full. A portrait/type, not an identified historical person; no biography is supplied.",
+      "id": "clm-ecclesiastes-02-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Two are better than one\": a good reward for labour, lifting a fallen fellow, warmth together, withstanding an attacker, and \"a threefold cord is not quickly broken.\"",
+      "evidence": "Stored KJV text read in full. Companionship goods are stated in work, fall, cold, and defence terms; the verses do not name marriage or any specific institution, and none is supplied.",
+      "id": "clm-ecclesiastes-02-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Better is a poor and a wise child than an old and foolish king, who will no more be admonished.\" One comes out of prison to reign while one born in the kingdom becomes poor; the living walk with the second child who stands in his stead; later people \"shall not rejoice in him\" — \"vanity and vexation of spirit.\" Whether this is parable/fiction, proverbial royal vicissitude, or a definite historical reference, and who the pronouns and the second child denote, is debated.",
+      "evidence": "Stored wording certain; reference is not. Barnes in paraphrase divides opinion between parable/fiction and proverbial vicissitudes and prefers the former; Ellicott in paraphrase warns no confidence can be placed in definite historical identifications and records pronoun-antecedent ambiguity. No king is named in the stored text and none is supplied. Reference and pronouns remain debated [D].",
+      "id": "clm-ecclesiastes-02-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] No person, place, reign, or datable event is named in this range, and the book's authorship and date are not settled by it. Traditional Solomonic attribution and later-date arguments from language are both on record in the source read in full; date remains `unknown` [D].",
+      "evidence": "Stored range read in full: no named person or place occurs in 3:1–4:16. Wikipedia article read in full records rabbinic Solomonic tradition against Persian-loanword/Aramaism dating arguments and a latest-possible bound; recorded as debate, not adopted [D].",
+      "id": "clm-ecclesiastes-02-016"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 21,
+      "id": "conn-ecclesiastes-02-001",
+      "note": "Targets Daniel 2:21 (\"And he changeth the times and the seasons: he removeth kings, and setteth up kings: he giveth wisdom unto the wise, and knowledge to them that know understanding:\"). God and times/seasons and the removal of kings, beside the time poem (3:1–8) and the old king (4:13–16). Limits: Daniel speaks in a court narrative of revelation; Ecclesiastes names no king or empire, and shared times/seasons language does not prove dependence or settle determinism.",
+      "startChapter": 2,
+      "startVerse": 21,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 14,
+      "endVerse": 5,
+      "id": "conn-ecclesiastes-02-002",
+      "note": "Targets Job 14:5 (\"Seeing his days are determined, the number of his months are with thee, thou hast appointed his bounds that he cannot pass;\"). Appointed bounds and a time to die (3:2). Limits: Job's speech is a plea within suffering; Ecclesiastes' poem is a catalogue of paired times. Neither text is used to settle the other's determinism question.",
+      "startChapter": 14,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 11,
+      "id": "conn-ecclesiastes-02-003",
+      "note": "Targets Ecclesiastes 9:11 (\"…but time and chance happeneth to them all.\"). A counterpoint inside the same book to any simple determinist reading of 3:1–8. Limits: 9:11 is outside this category and is not imported as this range's conclusion; the tension between appointed times and time-and-chance is preserved, not harmonised.",
+      "startChapter": 9,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 19,
+      "id": "conn-ecclesiastes-02-004",
+      "note": "Targets Genesis 3:19 (\"…for dust thou art, and unto dust shalt thou return.\"). Dust return beside 3:20 (\"All go unto one place; all are of the dust, and all turn to dust again.\"). Limits: Genesis addresses the man in a judgment speech; Ecclesiastes extends dust-return to man and beast alike as observed common lot. Shared dust language does not prove direct quotation.",
+      "startChapter": 3,
+      "startVerse": 19,
+      "type": "thematic"
+    },
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 7,
+      "id": "conn-ecclesiastes-02-005",
+      "note": "Targets Ecclesiastes 12:7 (\"Then shall the dust return to the earth as it was: and the spirit shall return unto God who gave it\"). Dust and spirit-return at the book's close, beside the open question of 3:21. Limits: 12:7 is outside this category and in the concluding poem; it is not used to answer 3:21 inside this range, and whether the two statements cohere is part of the book's debate.",
+      "startChapter": 12,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 24,
+      "id": "conn-ecclesiastes-02-006",
+      "note": "Targets Ecclesiastes 2:24 (\"There is nothing better for a man, than that he should eat and drink, and that he should make his soul enjoy good in his labour. This also I saw, that it was from the hand of God\"). The enjoyment-as-gift conclusion the time poem's reflection repeats at 3:12–13 and 3:22. Limits: the verse belongs to the previous category's experiment conclusion; repetition shows a refrain, not a proof, and the gathering clause that follows in that conclusion is not merged into 3:12–13.",
+      "startChapter": 2,
+      "startVerse": 24,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 35,
+      "endVerse": 9,
+      "id": "conn-ecclesiastes-02-007",
+      "note": "Targets Job 35:9 (\"By reason of the multitude of oppressions they make the oppressed to cry: they cry out by reason of the arm of the mighty.\"). Oppression and the cry of the oppressed, beside 4:1's tears and absent comforter. Limits: Job 35 is Elihu's speech with its own argument about unanswered cries; Ecclesiastes 4:1–3 draws a better-dead observation Elihu does not draw. The kinship is thematic only.",
+      "startChapter": 35,
+      "startVerse": 9,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Ecclesiastes 3–4",
+    "note": "The range names no person, place, reign, or datable event, and the book's authorship and date are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "ecclesiastes",
+  "fullRange": {
+    "book": "Ecclesiastes",
+    "bookId": "ecclesiastes",
+    "endChapter": 4,
+    "endVerse": 16,
+    "startChapter": 3,
+    "startVerse": 1
+  },
+  "id": "category-ecclesiastes-a-time-for-every-purpose",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Ecclesiastes",
+    "bookId": "ecclesiastes",
+    "endChapter": 4,
+    "endVerse": 16,
+    "startChapter": 3,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-18",
+    "notes": "Category EC02 (narrativeOrder 199) built from dossier 02_a-time-for-every-purpose.md. 16 claims (7 established / 2 probable / 7 debated), 7 connection objects from 7 §11 rows, coverage Ecclesiastes 3:1–4:16 (38 verses). Sources[] 4, appendix-cited only, in §12 order. Stored range text cited as the registered Mechon Mamre Ecclesiastes entry; other-book KJV keys stripped in the MD with descriptive passage attribution and no registry citation. Needs-checking rows excluded from sources[]; debated points preserved. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-ecclesiastes-masoretic-text",
+    "source-wikipedia-ecclesiastes",
+    "source-barnes-notes-ecclesiastes",
+    "source-ellicott-commentary-ecclesiastes"
+  ],
+  "status": "in-review",
+  "title": "A Time for Every Purpose",
+  "topics": []
+}
