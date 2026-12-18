@@ -90,6 +90,36 @@ test('main migration history upgrades with the reviewed late MFA migrations', as
     await assert.rejects(run('app', 'down'), /Rollback of late MFA history/);
 });
 
+test('approved Preview history gains the reviewed late passkeys, RLS and Terms migrations', async () => {
+    // Phase 3 Step 4 Route A: hosted Preview applied every app
+    // migration except these three, in canonical order. Reproduce
+    // that exact history, then apply the three late, in dependency
+    // order, and prove check/idempotency/rollback refusal.
+    const late = ['20261109215600_add-passkeys', '20261109220000_add-row-level-security',
+        '20261217000000_add-user-terms-acceptances'];
+    const dir = await fs.mkdtemp(path.join(scratch, 'preview-history-'));
+    for (const name of await fs.readdir(projectDir('app'))) {
+        if (name.endsWith('.sql') && !late.includes(name.slice(0, -4))) {
+            await fs.copyFile(path.join(projectDir('app'), name), path.join(dir, name));
+        }
+    }
+    await run('app', 'up', { dir });
+    const oldHistory = (await db.query('SELECT name FROM pgmigrations_app ORDER BY id')).rows.map(row => row.name);
+    assert.equal(oldHistory.length, 16);
+    const checkedBefore = await run('app', 'check');
+    assert.deepEqual(checkedBefore.pending, late);
+    assert.equal(checkedBefore.baselineMatches, true);
+    assert.deepEqual((await run('app', 'up')).migrations, late);
+    const physicalHistory = (await db.query('SELECT name FROM pgmigrations_app ORDER BY id')).rows.map(row => row.name);
+    assert.deepEqual(physicalHistory.slice(0, oldHistory.length), oldHistory);
+    assert.deepEqual(physicalHistory.slice(oldHistory.length), late);
+    const checked = await run('app', 'check');
+    assert.equal(checked.baselineMatches, true);
+    assert.deepEqual(checked.pending, []);
+    assert.deepEqual((await run('app', 'up')).migrations, []);
+    await assert.rejects(run('app', 'down'), /Rollback of late migration history/);
+});
+
 test('empty database initializes, catalog matches fixture, and rerun is a no-op', async () => {
     // Baseline-only directory: this test pins baseline initialization
     // exactly, independent of later real migrations. Every project gets
