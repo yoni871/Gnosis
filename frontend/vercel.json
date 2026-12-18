@@ -1119,6 +1119,46 @@
       "source": "/biblical-history/psalms",
       "destination": "/biblical-history/psalms-the-two-ways-and-the-anointed-king",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/proverbs/proverbs-lemuel-and-the-virtuous-woman",
+      "destination": "/biblical-history/proverbs-lemuel-and-the-virtuous-woman",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/proverbs/proverbs-the-hezekiah-collection",
+      "destination": "/biblical-history/proverbs-the-hezekiah-collection",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/proverbs/proverbs-the-king-and-the-heart",
+      "destination": "/biblical-history/proverbs-the-king-and-the-heart",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/proverbs/proverbs-the-prologue-wisdom-calls",
+      "destination": "/biblical-history/proverbs-the-prologue-wisdom-calls",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/proverbs/proverbs-the-righteous-and-the-wicked",
+      "destination": "/biblical-history/proverbs-the-righteous-and-the-wicked",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/proverbs/proverbs-the-words-of-agur",
+      "destination": "/biblical-history/proverbs-the-words-of-agur",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/proverbs/proverbs-words-of-the-wise",
+      "destination": "/biblical-history/proverbs-words-of-the-wise",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/proverbs",
+      "destination": "/biblical-history/proverbs-the-prologue-wisdom-calls",
+      "permanent": true
     }
   ],
   "rewrites": [
