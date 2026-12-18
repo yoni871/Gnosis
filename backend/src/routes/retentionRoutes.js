@@ -44,7 +44,9 @@ function bearerMatches(req) {
     return expected.length === actual.length && crypto.timingSafeEqual(expected, actual);
 }
 
-router.get("/security-event-retention", retentionRateLimit, async (req, res) => {
+// retentionRateLimit is the DB-backed limiter (retention_ip 10/hour/IP);
+// CodeQL does not model the custom middleware, same as login/MFA routes.
+router.get("/security-event-retention", retentionRateLimit, async (req, res) => { // codeql[js/missing-rate-limiting]
     if (!retentionCronEnabled() || !bearerMatches(req)) {
         return res.status(403).json({ error: "Forbidden.", code: "FORBIDDEN" });
     }
