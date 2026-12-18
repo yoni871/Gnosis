@@ -24,8 +24,14 @@ for (const width of [390, 1440]) {
         await expect(terms).not.toBeChecked();
         await expect(age).toHaveAttribute('required', '');
         await expect(terms).toHaveAttribute('required', '');
-        await expect(page.getByRole('link', { name: 'Terms of Service' }).first()).toHaveAttribute('href', '/terms');
-        await expect(page.getByRole('link', { name: 'Privacy Policy' }).first()).toHaveAttribute('href', '/privacy');
+        const termsLinks = page.getByRole('link', { name: 'Terms of Service' });
+        await expect(termsLinks).toHaveCount(2);
+        await expect(termsLinks.nth(0)).toHaveAttribute('href', '/terms');
+        await expect(termsLinks.nth(1)).toHaveAttribute('href', '/terms');
+        const privacyLinks = page.getByRole('link', { name: 'Privacy Policy' });
+        await expect(privacyLinks).toHaveCount(2);
+        await expect(privacyLinks.nth(0)).toHaveAttribute('href', '/privacy');
+        await expect(privacyLinks.nth(1)).toHaveAttribute('href', '/privacy');
         await age.focus();
         await page.keyboard.press('Space');
         await expect(age).toBeChecked();
