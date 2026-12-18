@@ -673,45 +673,20 @@
     }
 }
 
-/* ---------- Minimal repositioning (owner, 2026-12-18) ----------
-   ONLY: title left-aligned on a subtly distinct band, and the
-   timeline moved to a fixed compact bottom dock with a shallow
-   outward 3D curve. Header, panels, independent scrolling,
-   palette, and content are otherwise unchanged. */
-.doctrine-study-head {
-    width: 100%;
-    margin: 0;
-    padding: 14px clamp(20px, 4vw, 56px) 12px;
-    text-align: left;
-    background: rgba(var(--doctrine-band-rgb), .35);
-}
+/* Owner 2026-12-18: ONLY title left + timeline to bottom. */
+.doctrine-study-head { margin-inline: 0; text-align: left; }
 .doctrine-timeline {
     position: fixed;
     left: 0; right: 0; bottom: 0;
     z-index: 20;
-    height: calc(80px + env(safe-area-inset-bottom, 0px));
-    margin: 0;
-    padding: 6px clamp(16px, 4vw, 56px) calc(4px + env(safe-area-inset-bottom, 0px));
-    background: linear-gradient(180deg, transparent, rgba(var(--doctrine-band-rgb), .55) 30%, rgba(var(--doctrine-band-rgb), .97) 62%);
-    backdrop-filter: blur(6px);
 }
-.doctrine-timeline-strip { height: calc(100% - 16px); align-items: center; perspective: 700px; padding: 0; }
-.doctrine-timeline-node-item { transition: transform .35s ease, opacity .35s ease; transform: rotateX(8deg) scale(.94); opacity: .72; }
-.doctrine-timeline-node-item:has(.doctrine-timeline-node--current) { transform: rotateX(0deg) translateZ(28px) scale(1.06); opacity: 1; }
-.doctrine-timeline-node-item:has(+ .doctrine-timeline-node-item .doctrine-timeline-node--current),
-.doctrine-timeline-node-item:has(.doctrine-timeline-node--current) + .doctrine-timeline-node-item { transform: rotateX(4deg) scale(.98); opacity: .88; }
-.doctrine-timeline-node { padding: 2px 4px; }
-.doctrine-timeline-node-name { min-height: 0; }
 @media (min-width: 1024px) {
     .doctrine-workspace {
         grid-template-areas: "notice notice" "scripture interpretation";
         grid-template-rows: auto minmax(0, 1fr);
-        padding-bottom: 88px;
+        padding-bottom: 120px;
     }
 }
 @media (max-width: 1023px) {
-    .doctrine-workspace { padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
-}
-@media (prefers-reduced-motion: reduce) {
-    .doctrine-timeline-node-item { transition: none; }
+    .doctrine-workspace { padding-bottom: 150px; }
 }
