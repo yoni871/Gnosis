@@ -38,14 +38,16 @@ export default function PrivacyPage() {
                         <li>
                             <strong>Your study data.</strong> The notes, bookmarks, highlights,
                             and reading position you create while signed in. Notes and other saved
-                            study data may reveal your religious beliefs. We use this data to provide
-                            your private study features and to operate and secure the service. We do
-                            not publicly share notes or use them for advertising or AI training.
+                            study data may reveal your religious beliefs or interests. We use this data
+                            to provide and secure your private study features. We do not sell private
+                            study data, use it for targeted advertising or AI training, or intentionally
+                            make it public.
                         </li>
                         <li>
                             <strong>Registration declarations.</strong> When registration is enabled,
-                            you must confirm that you are at least 13 and accept the Terms of Service.
-                            The application does not request or store your birth date. It stores the
+                            you choose an age range before entering account details. Under-13 visitors
+                            cannot register. The application does not request or store your birth date
+                            or selected age range. You must also accept the Terms of Service. It stores the
                             accepted Terms version and a database-generated acceptance time linked to
                             your account.
                         </li>
@@ -157,7 +159,13 @@ export default function PrivacyPage() {
 
                 <section aria-labelledby="privacy-changes-heading">
                     <h2 id="privacy-changes-heading">Changes to this policy</h2>
-                    <p>If this policy changes, the updated version will be posted here.</p>
+                    <p>
+                        The current policy and its update date appear here. For material changes, we
+                        propose to give registered users at least 30 days&apos; advance notice on the
+                        website and by email, except when urgent security or legal needs require an
+                        earlier change with notice when reasonably possible. This notification process
+                        is not yet active; final wording and an effective date await owner review.
+                    </p>
                 </section>
             </main>
             <LandingFooter />

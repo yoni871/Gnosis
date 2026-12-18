@@ -39,6 +39,10 @@ for (const Page of [LoginPage, RegisterPage]) {
         render(<MemoryRouter><AuthContext.Provider value={{ login: submit, register: submit }}>
             <Page />
         </AuthContext.Provider></MemoryRouter>);
+        if (Page === RegisterPage) {
+            await user.click(await screen.findByRole('radio', { name: '18 or older' }));
+            await user.click(screen.getByRole('button', { name: 'Continue' }));
+        }
         const password = await screen.findByLabelText('Password');
         expect(password).toHaveAttribute('type', 'password');
         await user.type(password, 'synthetic-password');

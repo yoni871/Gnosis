@@ -45,6 +45,8 @@ test("privacy policy states what is stored, retention, and deletion", () => {
     expect(screen.getByText(/study data may reveal your religious beliefs/)).toBeInTheDocument();
     expect(screen.getByText(/does not request or store your birth date/)).toBeInTheDocument();
     expect(screen.getByText(/accepted Terms version and a database-generated acceptance time/)).toBeInTheDocument();
+    expect(screen.getByText(/do not sell private study data/)).toBeInTheDocument();
+    expect(screen.getByText(/notification process is not yet active/)).toBeInTheDocument();
     expect(screen.getByText(/your Terms acceptance record/)).toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Settings" })).toHaveAttribute("href", "/settings");
     const main = screen.getByRole("main");

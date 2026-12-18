@@ -156,7 +156,7 @@ test("public registration defaults closed for every value except exact true", as
             const result = await request('/api/auth/register', {
                 method: 'POST', headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({ firstName: 'Test', lastName: 'User', email: 'test@example.com',
-                    password: 'a-valid-looking-password', age13OrOlder: true, acceptTerms: true,
+                    password: 'a-valid-looking-password', ageRange: "13to17", acceptTerms: true,
                     termsVersion: 'draft-launch-v1', PUBLIC_REGISTRATION_ENABLED: 'true' }),
             });
             assertJsonError(result, 403, { error: 'Account registration is currently closed.', code: 'REGISTRATION_CLOSED' });
@@ -183,7 +183,7 @@ test("register with the database down returns a generic 500 JSON", async () => {
             lastName: "User",
             email: "test@example.com",
             password: "a-valid-looking-password",
-            age13OrOlder: true, acceptTerms: true, termsVersion: "draft-launch-v1",
+            ageRange: "13to17", acceptTerms: true, termsVersion: "draft-launch-v1",
         }),
     });
     assertJsonError(result, 500, {

@@ -102,7 +102,7 @@ function freshEmail(tag) {
     return `${tag}-${emailCounter}@example.invalid`;
 }
 async function register(url, email) {
-    return post(url, '/api/auth/register', { firstName: 'Test', lastName: 'User', email, password: PASSWORD, age13OrOlder: true, acceptTerms: true, termsVersion: 'draft-launch-v1' });
+    return post(url, '/api/auth/register', { firstName: 'Test', lastName: 'User', email, password: PASSWORD, ageRange: "13to17", acceptTerms: true, termsVersion: 'draft-launch-v1' });
 }
 async function login(url, email, password = PASSWORD) {
     return post(url, '/api/auth/login', { email, password });
@@ -194,7 +194,7 @@ test('closed registration rejects direct requests without user, acceptance, or t
     const email = freshEmail('closed-gate');
     const result = await post(closedWorker.url, '/api/auth/register', {
         firstName: 'Test', lastName: 'User', email, password: PASSWORD,
-        age13OrOlder: true, acceptTerms: true, termsVersion: 'draft-launch-v1',
+        ageRange: "13to17", acceptTerms: true, termsVersion: 'draft-launch-v1',
         PUBLIC_REGISTRATION_ENABLED: 'true',
     });
     assert.equal(result.status, 403);
@@ -244,12 +244,13 @@ test('full flow: register, login gate, verify, login, profile', async () => {
 
 test('direct registration requests reject missing or false declarations and stale versions', async () => {
     const valid = { firstName: 'Test', lastName: 'User', email: freshEmail('invalid-consent'),
-        password: PASSWORD, age13OrOlder: true, acceptTerms: true, termsVersion: 'draft-launch-v1' };
+        password: PASSWORD, ageRange: "13to17", acceptTerms: true, termsVersion: 'draft-launch-v1' };
     for (const [change, error] of [
         [{ acceptTerms: false }, 'Accept the Terms of Service to register.'],
         [{ acceptTerms: null }, 'Accept the Terms of Service to register.'],
-        [{ age13OrOlder: false }, 'Confirm you are at least 13 years old.'],
-        [{ age13OrOlder: 'true' }, 'Confirm you are at least 13 years old.'],
+        [{ ageRange: 'under13' }, 'Accounts are available only to people age 13 or older.'],
+        [{ ageRange: undefined, age13OrOlder: true }, 'Accounts are available only to people age 13 or older.'],
+        [{ ageRange: 'true' }, 'Accounts are available only to people age 13 or older.'],
         [{ termsVersion: 'old-v1' }, 'Terms version is outdated. Review the current Terms and try again.'],
     ]) {
         const result = await post(worker.url, '/api/auth/register', { ...valid, ...change });

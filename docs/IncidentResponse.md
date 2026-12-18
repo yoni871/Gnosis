@@ -99,6 +99,31 @@ honest: name the data the logs show was accessed, and say plainly what
 is still unknown. Never claim more than the logs prove, and never say
 "no data was accessed" unless the logs establish it.
 
+### Privacy-breach decision record (prelaunch update)
+
+Record the discovery time, determination time, affected data categories,
+known or likely jurisdictions, number of Texas residents, and evidence for
+each conclusion in the private incident note. Escalate promptly to the
+operator and affected providers. Preserve provider notices and logs without
+copying private study content into a public issue or this repository.
+
+For a qualifying incident, check the current law before issuing notices.
+[Texas Business & Commerce Code § 521.053](https://tcss.legis.texas.gov/Docs/BC/htm/BC.521.htm)
+generally requires affected-individual notice without unreasonable delay and
+no later than 60 days after determination, subject to statutory exceptions;
+when at least 250 Texas residents are involved, it generally requires notice
+to the Attorney General as soon as practicable and no later than 30 days.
+These clocks are conditional on the statute's actual breach and data triggers.
+Religious-belief data is sensitive in some laws but does not automatically
+meet § 521.053's different definition of sensitive personal information.
+Check other applicable jurisdictions and provider contracts separately.
+
+The operator owns the clock and the decision log. The response checklist is:
+contain; establish facts and resident counts; assess statutory triggers and
+exceptions; document counsel or research input where used; approve accurate
+notices; send through verified private channels; retain proof and follow-up.
+No draft notice is sent merely because this runbook exists.
+
 ## 6. Learn
 
 Write the incident note within a week: timeline, root cause, what

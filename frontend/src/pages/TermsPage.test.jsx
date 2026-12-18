@@ -27,7 +27,7 @@ test("draft terms cover current account, content, translation, and availability 
     }
     expect(screen.getByText(/Draft for review/)).toBeInTheDocument();
     expect(screen.getByText(/retain ownership of your notes and other original study content/)).toBeInTheDocument();
-    expect(screen.getByText(/do not use notes for advertising or AI training/)).toBeInTheDocument();
+    expect(screen.getByText(/do not sell your private study content/)).toBeInTheDocument();
     expect(screen.getByText(/People of all ages can read public study material/)).toBeInTheDocument();
     expect(screen.getByText(/Registration will be limited to people age 13 or older/)).toBeInTheDocument();
     expect(screen.getByText(/acceptance step is not active yet/)).toBeInTheDocument();
@@ -35,7 +35,8 @@ test("draft terms cover current account, content, translation, and availability 
     expect(screen.getByText(/at least 30 days/)).toBeInTheDocument();
     expect(screen.getByText(/Texas law is the proposed governing framework/)).toBeInTheDocument();
     expect(screen.getByText(/do not require arbitration/)).toBeInTheDocument();
-    expect(screen.getByText(/Effective date: Pending owner approval and qualified legal review/)).toBeInTheDocument();
+    expect(screen.getByText(/Effective date and version: Pending documented risk review and owner approval/)).toBeInTheDocument();
+    expect(screen.getByText(/does not limit liability that applicable law prohibits/)).toBeInTheDocument();
     const main = screen.getByRole("main");
     expect(within(main).getByRole("link", { name: "studygnosis.general@gmail.com" }))
         .toHaveAttribute("href", "mailto:studygnosis.general@gmail.com");

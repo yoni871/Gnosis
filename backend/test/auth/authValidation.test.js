@@ -11,6 +11,7 @@ process.env.JWT_SECRET = require('../helpers/syntheticSecrets').JWT_SECRET;
 process.env.RATE_LIMIT_KEY_SECRET = require('../helpers/syntheticSecrets').RATE_LIMIT_KEY_SECRET;
 // Issue #9: app.js validates email configuration at import time.
 process.env.RESEND_API_KEY = 'synthetic-test-resend-key';
+process.env.PUBLIC_REGISTRATION_ENABLED = 'true';
 process.env.EMAIL_FROM = 'Gnosis Test <test@example.invalid>';
 process.env.FRONTEND_URL = 'https://frontend.example.invalid';
 
@@ -33,7 +34,7 @@ function validRegister(overrides = {}) {
         lastName: "User",
         email: "test@example.com",
         password: "a-valid-password",
-        age13OrOlder: true, acceptTerms: true, termsVersion: "draft-launch-v1",
+        ageRange: "13to17", acceptTerms: true, termsVersion: "draft-launch-v1",
         ...overrides,
     };
 }
@@ -207,12 +208,15 @@ test("validator ignores unknown fields", () => {
     assert.deepEqual(login.value, { email: "test@example.com", password: "a-valid-password" });
 });
 
-test("registration requires literal age and Terms consent and the current server version", () => {
-    for (const value of [undefined, null, false, "true", 1, {}]) {
-        assert.deepEqual(validateRegisterInput(validRegister({ age13OrOlder: value })),
-            { error: "Confirm you are at least 13 years old." });
+test("registration requires an eligible age range, Terms consent, and the current server version", () => {
+    for (const value of [undefined, null, false, "true", "under13", "13", "18", 1, {}]) {
+        assert.deepEqual(validateRegisterInput(validRegister({ ageRange: value })),
+            { error: "Accounts are available only to people age 13 or older." });
         assert.deepEqual(validateRegisterInput(validRegister({ acceptTerms: value })),
             { error: "Accept the Terms of Service to register." });
+    }
+    for (const ageRange of ["13to17", "18plus"]) {
+        assert.ok(validateRegisterInput(validRegister({ ageRange })).value);
     }
     for (const version of [undefined, null, "", "old-v1", {}, 1]) {
         assert.deepEqual(validateRegisterInput(validRegister({ termsVersion: version })),
@@ -481,7 +485,7 @@ test("register rejects invalid input before password hashing and the database", 
     await assertRejected("/api/auth/register",
         validRegister({ acceptTerms: false }), "Accept the Terms of Service to register.");
     await assertRejected("/api/auth/register",
-        validRegister({ age13OrOlder: "true" }), "Confirm you are at least 13 years old.");
+        validRegister({ ageRange: "true" }), "Accounts are available only to people age 13 or older.");
     await assertRejected("/api/auth/register",
         validRegister({ termsVersion: "old-v1" }), "Terms version is outdated. Review the current Terms and try again.");
     await assertRejected("/api/auth/register",

@@ -15,15 +15,15 @@ The Terms page reflects the owner's approved policy direction. It remains a draf
 
 ## Before approval or publication
 
-- [ ] Have qualified counsel determine which operator identity and address disclosures are legally required. The approved public email does not resolve that question; personal details should not be published unnecessarily.
-- [ ] Obtain legal review of Texas governing law, age screening, consumer rights, intellectual-property notices, dispute resolution, and any appropriate warranty or liability provisions. No unreviewed liability or arbitration language is in this draft.
+- [ ] Document a research/risk review of operator identity and address rules, including Texas assumed-name status. Seek qualified counsel where interpretation remains material; do not publish personal details unnecessarily.
+- [ ] Complete documented research/risk review and explicit owner approval of Texas law, age screening, consumer rights, intellectual-property notices, dispute resolution, warranty and liability language. Qualified counsel is recommended for unresolved interpretations, but a lawyer signature is not automatically a statutory prerequisite.
 - [ ] Confirm the public registration launch and effective date. Do not display an invented date.
 - [x] Implement and test explicit, versioned, timestamped acceptance and the age gate (PR #480).
 - [ ] Verify the hosted App migration, restricted-role grants, and public registration gate before activating registration under approved Terms.
 - [ ] Review the final page and Privacy Policy together; confirm note handling, account deletion, security-event wording, and Terms acceptance records remain accurate. See `docs/LegalPrivacyReadiness_Review.md`.
-- [ ] Decide how to deliver and document material-change notices. The proposed Terms generally allow at least 30 days; the Privacy Policy's notice approach still needs owner approval.
+- [ ] Build and verify website plus registered-user email notice delivery, an immutable version archive, and notice evidence before promising or sending material-change notices. The owner approved this proposed channel and 30-day period; it is not operational yet.
 - [ ] Verify the approved email inbox can privately receive and answer legal, privacy, and account-deletion requests.
-- [ ] After owner and legal approval, remove the draft label and `noindex`, and decide when to add `/terms` to the sitemap. Until then, the publicly reachable page remains a non-effective review draft.
+- [ ] After documented risk review and explicit owner approval, remove the draft label and `noindex`, and decide when to add `/terms` to the sitemap. Until then, the publicly reachable page remains a non-effective review draft.
 
 ## Source check
 

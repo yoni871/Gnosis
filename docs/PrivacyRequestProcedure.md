@@ -1,0 +1,35 @@
+# Private privacy-request procedure (prelaunch draft)
+
+Public entry point: `studygnosis.general@gmail.com`. The operator must verify
+that the inbox is private, MFA-protected, and monitored before registration
+opens. Never direct account holders to a public issue or ask for a password,
+recovery code, or identity document by email.
+
+1. Record a case ID, receipt time, request type, jurisdiction claimed, and
+   deadline assessment in a **private** request log. Do not put the message or
+   study content in this repository. Restrict log access and define its own
+   retention before use.
+2. Acknowledge receipt without confirming that an email address has an account.
+   For a signed-in requester, prefer an authenticated in-product action such as
+   account deletion. For other requests, verify control of the account email
+   using a single-use link or equivalent channel before disclosing or changing
+   data. Escalate disputed ownership; do not rely on an email From header.
+3. Identify what is requested: access, correction, deletion, explanation,
+   withdrawal, or another issue. Check whether an applicable law creates a
+   response deadline or exception. Record the source and decision in the
+   private case. Do not promise a universal statutory right or deadline.
+4. Fulfill verified requests using existing account features where possible.
+   For deletion, follow `docs/AccountDeletion.md`; explain separately that
+   security events may retain historical IDs and provider backups/logs may
+   persist. Never query or alter hosted data without the normal approval path.
+   If a credible report establishes that an account holder is under 13,
+   immediately escalate for containment and prompt deletion or a properly
+   approved parental-consent process. The application has no parental-consent
+   workflow; ordinary registration must not continue for that account.
+5. Record the disposition, date, operator, and any provider escalation in the
+   private log. Send a concise response through the verified channel, then
+   close the case. Do not include study text in routine email.
+
+Open operational checks: inbox MFA and access, private log location and
+retention, request ownership, provider assistance paths, and jurisdictional
+deadline matrix. This procedure is not a claim that every privacy law applies.

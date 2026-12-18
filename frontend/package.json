@@ -7,7 +7,7 @@
     "dev": "vite",
     "sitemap": "node scripts/generate-sitemap.js",
     "predev": "node scripts/build-history-content-dev.js && node scripts/build-doctrine-content.js",
-    "prebuild": "node scripts/build-history-content.js && node scripts/build-doctrine-content.js && node scripts/generate-sitemap.js",
+    "prebuild": "node ../legal/check-policy-records.js && node scripts/build-history-content.js && node scripts/build-doctrine-content.js && node scripts/generate-sitemap.js",
     "build": "vite build",
     "postbuild": "node scripts/check-history-gate.js && node scripts/check-doctrine-gate.js",
     "lint": "eslint .",
