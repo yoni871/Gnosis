@@ -6,5 +6,13 @@
       "main": true,
       "production": true
     }
+  },
+  "schedules": {
+    "security-event-retention": {
+      "schedule": "17 3 * * *",
+      "timezone": "UTC",
+      "path": "/api/internal/security-event-retention",
+      "requestMethod": "GET"
+    }
   }
 }

@@ -64,6 +64,9 @@ const POLICIES = {
     delete_account_ip_user: { windowMs: 15 * 60 * 1000, limit: 5 },
     delete_account_ip: { windowMs: 15 * 60 * 1000, limit: 30 },
     register_ip: { windowMs: 60 * 60 * 1000, limit: 5 },
+    // Phase 3 Step 5: retention cron endpoint (Bearer-secret gated);
+    // daily job plus manual verification retries fit in 10/hour/IP.
+    retention_ip: { windowMs: 60 * 60 * 1000, limit: 10 },
     // Issue #9: resend and verify limits. Resend counts every
     // structurally valid request (unknown, verified, and unverified
     // alike) because the limiter runs before any account lookup; the

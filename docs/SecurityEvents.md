@@ -86,6 +86,12 @@ no GRANT statements (repo convention); the operator applies them.
 GRANT SELECT, INSERT ON security_events TO gnosis_app;
 GRANT USAGE ON SEQUENCE security_events_id_seq TO gnosis_app;
 REVOKE UPDATE, DELETE ON security_events FROM gnosis_app;
+-- Phase 3 Step 5 (migration 20261218000000), per runtime role:
+GRANT EXECUTE ON FUNCTION purge_security_events() TO gnosis_app;
+GRANT SELECT ON security_event_retention_runs TO gnosis_app;
+-- NO grant for anonymization: it is a BEFORE DELETE trigger on users
+-- (users_anonymize_security_events), not a callable function, so the
+-- runtime role cannot anonymize arbitrary user ids.
 ```
 
 `SELECT, INSERT` is the full runtime privilege: the application
@@ -96,31 +102,113 @@ the revoke makes the intent explicit and survives a future broad
 grant.) The disposable-database test harness applies the same grants
 to its generated app role (`backend/scripts/testing/application-database.js`).
 
-## Retention (operator step; activation pending)
+## Retention (Phase 3 Step 5)
 
 The approved maximum is **12 calendar months from `created_at` for every
 event**, including rows with `user_id = NULL` and rows for deleted
 accounts. There are no investigation holds beyond that maximum.
-`backend/scripts/purge-security-events.js` deletes rows at **11 calendar
-months**, leaving a one-month safety buffer before the maximum. It uses
-database time, checks whether any row had already exceeded 12 months,
-and exits nonzero if the maximum was breached or any expired row remains
-after the sweep. It reports counts only.
+Routine cleanup deletes rows **older than 11 calendar months**
+(strict `< now() - interval '11 months'`, database time), leaving a
+one-month safety buffer. Semantics are timezone-independent: cutoffs
+are `timestamptz` arithmetic in PostgreSQL.
 
-Run it with the `security_events` table owner's direct App database
-connection, never with runtime credentials:
+Mechanism: migration `20261218000000_security-event-retention.sql`
+creates the owner-owned `SECURITY DEFINER` function
+`purge_security_events()` (no caller-supplied predicate; advisory-lock
+serialized; idempotent and retry-safe) and the
+`security_event_retention_runs` ledger recording every successful run
+(start/finish, deleted count, whether the 12-month maximum was already
+breached). The runtime role holds `EXECUTE` only — still no
+`UPDATE`/`DELETE` on the table. `backend/scripts/purge-security-events.js`
+remains as a manual owner-run fallback with identical cutoffs.
 
-```sh
-GNOSIS_APP_DATABASE_URL=<owner connection string> node backend/scripts/purge-security-events.js
-```
+Scheduler: Vercel **Schedules** (public beta; legacy Cron Jobs run on
+Production deployments only and cannot drive Preview). Static schedule
+`security-event-retention` in `backend/vercel.json` (path target,
+`GET /api/internal/security-event-retention`, daily 03:17 UTC, jitter
+1-15 min by plan). Schedules are per-environment: a new static
+schedule starts **inactive on Preview branches** and active in
+Production, and its enabled state persists across deployments.
+Activation (Preview only, operator): set Preview-scope
+`SECURITY_EVENT_RETENTION_CRON_ENABLED=true`, `CRON_SECRET`
+(>= 32 chars; Vercel sends it as the Bearer token on path-target
+invocations; scheduler-only credential), and
+`SECURITY_EVENT_RETENTION_HEALTH_SECRET` (>= 32 chars, distinct
+value; external-monitor-only credential), redeploy Preview, then enable the schedule for the
+Preview branch (`vercel schedules enable security-event-retention
+--git-branch main` or dashboard Observability > Schedules > Preview >
+main > Enable; no `--for`, so it stays active). Verify with Run
+Schedule / `vercel schedules invoke security-event-retention
+--git-branch main`, an unauthorized call returning 403, a ledger row,
+and registration still closed. Production stays inert behind the env
+gate even though its schedule instance is active by default; enabling
+there is a separate promotion decision. Beta risk: Schedules
+behavior/APIs/limits may change before GA — the env gate + health
+check below bound the blast radius, and disabling is one dashboard
+action with no redeploy.
 
-The existing operator scheduler must run this **daily** and alert on a
-failed or missed run within 24 hours. A missed run alert must be
-configured in that scheduler; the script cannot detect that it was
-never started. The scheduler and alert have not been activated by this
-repository change, so the 12-month maximum is not yet operationally
-enforced. An outage longer than the buffer can still breach the maximum;
-the operator must restore the job promptly and investigate any breach.
+Both endpoints fail closed unless
+`SECURITY_EVENT_RETENTION_CRON_ENABLED` is exactly `true` AND the
+route's own Bearer secret matches (timing-safe). Credential
+separation: the sweep accepts ONLY `CRON_SECRET` (held by Vercel
+Schedules); the health check accepts ONLY
+`SECURITY_EVENT_RETENTION_HEALTH_SECRET` (held by the external
+monitor). Cross-credential calls return 403 both ways, so the
+monitor credential is read-only in effect and cannot invoke the
+purge. Missing/short (< 32 chars)/wrong secrets fail closed. Both
+routes sit behind the DB-backed `retention_ip` rate limit
+(10/hour/IP) before the bearer check.
+
+Monitoring (two layers):
+1. Endpoint-observed failures: previous-success gap > 36 hours,
+   pre-existing 12-month breach, or sweep failure returns HTTP 500,
+   logs one safe `[retention] alert ...` line, and emails a sanitized
+   alert (fixed text, no event data) via Resend to
+   `SECURITY_EVENT_RETENTION_ALERT_EMAIL` (default
+   studygnosis.general@gmail.com) when `RESEND_API_KEY`/`EMAIL_FROM`
+   are configured in that environment.
+2. Dead-man's switch: `GET /api/internal/security-event-retention/health`
+   (same enable gate + rate limit, separate health secret) returns
+   200 only if a sweep succeeded
+   within 36 hours and no row exceeds 12 months; 500 otherwise
+   (never ran, stale, overdue). An external checker independent of
+   Vercel Schedules (e.g. healthchecks.io / UptimeRobot / scheduled
+   GitHub Action, operator's choice) must poll it at least every
+   6 hours with `SECURITY_EVENT_RETENTION_HEALTH_SECRET` as the
+   Bearer token (never `CRON_SECRET` — the checker must not hold a
+   credential capable of invoking the sweep) and email
+   studygnosis.general@gmail.com on non-200/timeout, so a scheduler
+   that never fires still alerts within the 36-hour window. Checker
+   account/secret wiring is an operator activation step; without it
+   monitoring is incomplete and Step 5 is not PASS.
+
+Account deletion de-identifies audit rows via the
+`users_anonymize_security_events` BEFORE DELETE trigger on `users`
+(SECURITY DEFINER, EXECUTE revoked from PUBLIC, no runtime grant):
+inside the deletion transaction it sets `user_id = NULL` on that
+account's rows, and `account_deletion.completed` is recorded with
+`user_id = NULL`. Kind + timestamp remain for aggregate abuse
+statistics until the retention sweep removes them. A compromised
+runtime role cannot anonymize arbitrary ids: there is no callable
+anonymize function, and direct UPDATE/DELETE on `security_events`
+remain denied. (Owner-approved 2026-12-18.)
+
+Existing orphan rows (one-time, owner approval required, not part of
+activation): Preview dry run 2026-12-18 — 319 total rows, 16 already
+anonymous, 16 orphans across 3 deleted user ids (kinds:
+login.success 7, login.new_device 6, account_deletion.completed 2,
+refresh_token.reused 1). Approved procedure, exact-count guarded:
+`BEGIN; UPDATE security_events SET user_id=NULL WHERE user_id IS NOT
+NULL AND NOT EXISTS (SELECT 1 FROM users WHERE users.id =
+security_events.user_id);` verify UPDATE 16, total still 319,
+anonymous 32, orphans 0, then COMMIT (else ROLLBACK). Records are
+retained; only identifiers are removed. Rollback after commit is
+snapshot restore only, which is why the count guard matters.
+
+Rollback: disable by removing/renaming the enable/secret env vars
+(endpoints fail closed immediately); schema rollback is the migration Down
+section (drops trigger, functions + runs ledger; deleted rows are not
+restored — restore from the pre-activation snapshot if ever needed).
 
 ## What is NEVER stored
 
