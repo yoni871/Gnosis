@@ -253,9 +253,11 @@ const RESET_INVALID_BODY = {
 };
 
 
-//to register an account
+// Registration is limited per IP before password work or the acceptance
+// transaction. CodeQL does not recognize the custom registerRateLimit middleware;
+// its reservation and finalization are covered by application rate-limit tests.
 router.post("/register", validateRegister, registerRateLimit, withRateLimitFinalize(async (req, res) => {
-    const { firstName, lastName, email, password } = req.validated;
+    const { firstName, lastName, email, password, termsVersion } = req.validated;
 
 // Breached-password screening (roadmap T1.7): this handler runs only
     // after the rate limiter has reserved, and the check runs before any
@@ -289,8 +291,8 @@ router.post("/register", validateRegister, registerRateLimit, withRateLimitFinal
         return res.status(500).json(internalErrorBody("register"));
     }
 
-    // Issue #9: the user row and its first verification token are created
-    // in one short transaction. Either both land or neither does; the
+    // The user row, Terms acceptance, and first verification token are created
+    // in one short transaction. All three land or none does; the
     // transaction is closed before any network call, so no lock is ever
     // held across the Resend request below.
     const { token, tokenHash } = generateVerificationToken();
@@ -304,6 +306,7 @@ router.post("/register", validateRegister, registerRateLimit, withRateLimitFinal
         return res.status(500).json(internalErrorBody("register"));
     }
     let user;
+    let broken = false;
     try {
         await client.query("BEGIN");
         try {
@@ -317,7 +320,7 @@ router.post("/register", validateRegister, registerRateLimit, withRateLimitFinal
             );
             user = result.rows[0];
         } catch (error) {
-            await client.query("ROLLBACK").catch(() => {});
+            await client.query("ROLLBACK").catch(() => { broken = true; });
             // Do not disclose existing accounts. Duplicate signup neither
             // changes the account nor sends another verification email.
             if (error && error.code === "23505") {
@@ -329,6 +332,11 @@ router.post("/register", validateRegister, registerRateLimit, withRateLimitFinal
             return res.status(500).json(internalErrorBody("register"));
         }
         try {
+            await setUserContext(client, user.id);
+            await client.query(
+                `INSERT INTO user_terms_acceptances(user_id, terms_version) VALUES ($1, $2)`,
+                [user.id, termsVersion]
+            );
             await client.query(
                 `
                 INSERT INTO email_verification_tokens(user_id, token_hash, expires_at)
@@ -338,15 +346,15 @@ router.post("/register", validateRegister, registerRateLimit, withRateLimitFinal
             );
             await client.query("COMMIT");
         } catch (error) {
-            // A token-insert failure rolls the whole transaction back:
+            // An acceptance or token insert failure rolls the whole transaction back:
             // no partial account is ever left behind.
-            await client.query("ROLLBACK").catch(() => {});
+            await client.query("ROLLBACK").catch(() => { broken = true; });
             logAuthFailure("POST /api/auth/register", "database", error);
             await req.rateLimit.finalize("release");
             return res.status(500).json(internalErrorBody("register"));
         }
     } finally {
-        client.release();
+        client.release(broken);
     }
 
     // Registration successes count toward the per-IP limit, as do

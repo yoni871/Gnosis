@@ -88,6 +88,7 @@ async function withApplicationDatabase(admin, operator, migrationDatabase, callb
                 sources,commentaries,commentary_entries TO "${role}";
             GRANT SELECT ON ol_sources,ol_lexical_entries,ol_word_occurrences,ol_morphology_codes TO "${role}";
             GRANT SELECT,INSERT ON users TO "${role}";
+            GRANT SELECT,INSERT ON user_terms_acceptances TO "${role}";
             GRANT SELECT,INSERT,UPDATE,DELETE ON notes,bookmarks,highlights TO "${role}";
             GRANT SELECT,INSERT,UPDATE ON user_reading_state TO "${role}";
             GRANT DELETE ON users TO "${role}";
