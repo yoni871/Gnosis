@@ -6613,5 +6613,109 @@
     "url": "https://archium.ateneo.edu/loyola/vol7/iss2/7",
     "verification": "verified",
     "verificationDetail": "Verified (2026-12-13): relied-on sections read in full — abstract, Socio-Historical Background, and the opening of Historical-Critical Exegesis including authorship and genre (fetched lines 0–418 of 2,169 from the full text at https://archium.ateneo.edu/cgi/viewcontent.cgi?article=1170&context=loyola; full-text search confirmed the 538 BCE terminus appears only in the sections read, consistently). Verification is at relied-on-sections level, not whole-article. P12 S12-05 scope only: in-exile dating (597–538 BCE, terminus 538), the LXX superscription in some manuscripts naming David and Jeremiah (not Jeremiah alone), and David most likely not the author. The ancestral-land and trauma application sections are not P12 scope, and later sections were not relied on and are excluded."
+  },
+  "source-mechon-mamre-ecclesiastes-masoretic-text": {
+    "id": "source-mechon-mamre-ecclesiastes-masoretic-text",
+    "author": "Mechon Mamre (Masoretic text; JPS 1917 English)",
+    "title": "Hebrew Bible: Ecclesiastes (Masoretic text with JPS 1917 English)",
+    "publisher": "Mechon Mamre (mechon-mamre.org)",
+    "year": "n.d. (stored KJV read 2026-12-18; Mechon Mamre page URL to verify live before registry build)",
+    "pagesOrSection": "Stored KJV text of Ecclesiastes 1-12 read in full (222 verses). EC01: 1:1-2:26 (44 vv); EC02: 3:1-4:16 (38 vv); EC03: 5:1-6:12 (32 vv); EC04: 7:1-8:17 (46 vv); EC05: 9:1-10:20 (38 vv); EC06: 11:1-12:14 (24 vv). The Hebrew (Mechon Mamre) was not read in this lane.",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-18): Stored KJV text of Ecclesiastes 1:1-12:14 read in full from the stored KJV extract (ecclesiastes/kjv-ecclesiastes.txt, 222 rows from kjv.xlsx sheet KJV; per-chapter 18/26/22/16/20/12/29/17/18/20/10/14) and every verse verified verbatim in its category dossier (222/222). Per-dossier reads: EC01 ECNN-S01-01 1:1-2:26 (44 vv); EC02 ECNN-S02-01 3:1-4:16 (38 vv, within a full read of the extract); EC03 ECNN-S03-01 5:1-6:12 (32 vv, English numbering); EC04 ECNN-S04-01 7:1-8:17 (46 vv); EC05 ECNN-S05-01 9:1-10:20 (38 vv, whole book parsed for refrain counts); EC06 ECNN-S06-01 11:1-12:14 (24 vv, plus 1:2 and 3:20-21). Total 222. No Mechon Mamre (Hebrew) read was done and none is claimed: do not cite the Hebrew for Ecclesiastes until read. Versification: English 5:1 = Hebrew 4:17, English 5:2-20 = Hebrew 5:1-19, realignment at 6:1 (recorded in EC03; correspondence itself sourced to NET Ecclesiastes 5 notes entry, not to a Hebrew read). B2 other-passage stored rows (ECNN-S01-02 to S06-02) have no entry and are not covered by this entry. URL deliberately omitted in prep: verify the live Mechon Mamre Ecclesiastes page before the registry PR; do not pattern-guess it."
+  },
+  "source-wikipedia-ecclesiastes": {
+    "id": "source-wikipedia-ecclesiastes",
+    "author": "Wikipedia contributors",
+    "title": "Ecclesiastes",
+    "publisher": "Wikipedia",
+    "year": "n.d. (accessed 2026-12-18)",
+    "pagesOrSection": "Full article",
+    "url": "https://en.wikipedia.org/wiki/Ecclesiastes",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-18): full article read in full in EC01-EC05 (ECNN-S01-03, S02-03, S03-03, S04-03, S05-03; not used in EC06). Per-dossier relied-on topics, paraphrase only: EC01 title, hebel, structure/frame, authorship/date both sides, genre, themes; EC02 authorship/date debate, genre and themes, hebel senses, enjoyment-as-gift summary, and fate/enjoyment readings plus life-affirming/pessimistic and coherent/contradictory disagreement as actually reported (never load-bearing alone; explicitly not cited for any fittingness/opportunity or fitting-occasion reading of 3:1-8, nor for any later orthodoxising-note option at 3:17); EC03 authorship/date debate, vanity senses, enjoyment summary; EC04 authorship/date debate, structure proposals, reception (appendix-uncited; section 8/9 justification); EC05 authorship/date debate, title, structure, themes (appendix-uncited; section 8/9 justification). Licensed-translation quotations inside the article are not reproduced or relied on. Mutable article, no revision pin: scope is the article as accessed 2026-12-18 and the topics above; later revisions do not widen scope. Tertiary survey; dependent claims capped debated/probable.",
+    "licenseNote": "CC BY-SA 4.0; summarised and paraphrased; factual content only."
+  },
+  "source-barnes-notes-ecclesiastes": {
+    "id": "source-barnes-notes-ecclesiastes",
+    "author": "Albert Barnes",
+    "title": "Barnes' Notes on the Bible — Ecclesiastes 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12 (chapter pages as read; chapter 6 not read)",
+    "publisher": "King James Bible Online (kjbo.org); Internet Sacred Text Archive; BibleHub; StudyLight.org (public-domain reprints)",
+    "year": "19th c. / 1834 / 1832 as stated per chapter (accessed 2026-12-18)",
+    "pagesOrSection": "Ecclesiastes 1 whole page; 2 summary + notes on 2:12, 2:14, 2:16, 2:17, 2:19, 2:20, 2:23, 2:24, 2:26 only; 3 whole page; 4 whole page; 5 whole page; 7 whole page; 8 whole page; 9 notes on 9:7-12 only; 10 whole page; 11 notes on 11:1, 11:2, 11:3, 11:5, 11:7-10 only; 12 whole page (vv. 1-14). Chapter 6 excluded — not read.",
+    "url": "https://kjbo.org/commentary/Ecclesiastes-Chapter-1",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-18): chapter pages read in full at the exact scopes in pagesOrSection. Per chapter (key, host, year as stated, URL): ch. 1 ECNN-S01-04 kjbo.org 19th c. https://kjbo.org/commentary/Ecclesiastes-Chapter-1; ch. 2 ECNN-S01-05 kjbo.org 19th c. https://kjbo.org/commentary/Ecclesiastes-Chapter-2 (introductory summary and notes on 2:12, 2:14, 2:16, 2:17, 2:19, 2:20, 2:23, 2:24, 2:26 only — not cited for verses its fetched page does not note); ch. 3 ECNN-S02-04 archive.sacred-texts.com 1834 https://archive.sacred-texts.com/bib/cmt/barnes/ecc003.htm; ch. 4 ECNN-S02-05 archive.sacred-texts.com 1834 https://archive.sacred-texts.com/bib/cmt/barnes/ecc004.htm; ch. 5 ECNN-S03-04 kingjamesbibleonline.org 19th c. https://m.kingjamesbibleonline.org/commentary/Ecclesiastes-Chapter-5; ch. 7 ECNN-S04-04 archive.sacred-texts.com 1834 https://archive.sacred-texts.com/bib/cmt/barnes/ecc007.htm; ch. 8 ECNN-S04-05 archive.sacred-texts.com 1834 https://archive.sacred-texts.com/bib/cmt/barnes/ecc008.htm; ch. 9 ECNN-S05-04 kjbo.org 19th c. https://kjbo.org/commentary/Ecclesiastes-Chapter-9 (notes as paged 9:7-12 only; 9:1-6 and 9:13-18 excluded, little-city material not cited to Barnes); ch. 10 ECNN-S05-05 BibleHub 19th c. https://biblehub.com/commentaries/barnes/ecclesiastes/10.htm; ch. 11 ECNN-S06-05 archive.sacred-texts.com 1834 https://archive.sacred-texts.com/bib/cmt/barnes/ecc011.htm (notes on 11:1, 11:2, 11:3, 11:5, 11:7-10 only; 11:4 and 11:6 excluded); ch. 12 ECNN-S06-06 StudyLight.org 1832 https://www.studylight.org/commentaries/eng/bnb/ecclesiastes-12.html. Chapter 6 was not read (Henry covers ch. 6) and no Ecclesiastes 6 scope is claimed. Years/titles recorded as stated per chapter, not harmonized into one edition claim. Historical reading, paraphrase only; Solomon assumption where stated is recorded, not adopted. KJV text displayed on these pages is not the relied-on scope (stored text entry covers quotations)."
+  },
+  "source-ellicott-commentary-ecclesiastes": {
+    "id": "source-ellicott-commentary-ecclesiastes",
+    "author": "Charles John Ellicott",
+    "title": "Ellicott's Commentary for English Readers — Ecclesiastes 1, 3, 4 (chapter pages as read)",
+    "publisher": "biblecollab.org; BibleHub (public-domain reprints)",
+    "year": "19th c. (accessed 2026-12-18)",
+    "pagesOrSection": "Ecclesiastes 1 whole page; 3 whole page as fetched; 4 whole page as fetched ending with the 4:15 note (no 4:16 note). No other chapters.",
+    "url": "https://www.biblecollab.org/english/commentaries/ellicott/Eccl/1",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-18): chapter pages read in full at fetched scope. Ch. 1 ECNN-S01-06 via biblecollab.org https://www.biblecollab.org/english/commentaries/ellicott/Eccl/1; ch. 3 ECNN-S02-06 via BibleHub https://www.biblehub.com/commentaries/ellicott/ecclesiastes/3.htm; ch. 4 ECNN-S02-07 via BibleHub https://biblehub.com/commentaries/ellicott/ecclesiastes/4.htm (fetched page ends with the 4:15 note; no 4:16 note present — nothing is cited to Ellicott on 4:16). No other Ecclesiastes chapter scope is claimed. Paraphrase only."
+  },
+  "source-henry-commentary-ecclesiastes": {
+    "id": "source-henry-commentary-ecclesiastes",
+    "author": "Matthew Henry",
+    "title": "Commentary on the Whole Bible — Ecclesiastes 6, 9, 10 (chapter pages as read)",
+    "publisher": "Internet Sacred Text Archive; Bible History Online (public-domain reprints)",
+    "year": "[1706] / 18th c. as stated per chapter (accessed 2026-12-18)",
+    "pagesOrSection": "Ecclesiastes 6 whole page; 9 whole page; 10 whole page. No other chapters.",
+    "url": "https://archive.sacred-texts.com/bib/cmt/henry/ecc006.htm",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-18): chapter pages read in full. Ch. 6 ECNN-S03-05 via archive.sacred-texts.com, year stated [1706], https://archive.sacred-texts.com/bib/cmt/henry/ecc006.htm (Solomon assumption recorded, not adopted); ch. 9 ECNN-S05-06 via bible-history.com, 18th c., https://bible-history.com/books/Matthew/Ecclesiastes/Chapter+9/; ch. 10 ECNN-S05-07 via bible-history.com, 18th c., https://bible-history.com/books/matthew/Ecclesiastes/Chapter+10/ (appendix-cited once). Path case differs between ch. 9 and ch. 10 URLs as stated in dossiers — verify both resolve as written before the registry PR. No other Ecclesiastes chapter scope is claimed. Paraphrase only.",
+    "licenseNote": "Public-domain commentary."
+  },
+  "source-net-bible-notes-ecclesiastes": {
+    "id": "source-net-bible-notes-ecclesiastes",
+    "author": "NET Bible translators / editors",
+    "title": "NET Bible notes on Ecclesiastes 5 only",
+    "publisher": "classic.net.bible.org (publisher not stated in dossier; confirm before registry build)",
+    "year": "n.d. (accessed 2026-12-18)",
+    "pagesOrSection": "Notes on Ecclesiastes 5 only (whole chapter notes page as read)",
+    "url": "https://classic.net.bible.org/bible.php?book=Ecc&chapter=5&lang=de/1000",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-18): Ecclesiastes 5 notes page read in full (ECNN-S03-06). Relied on, paraphrase only, for versification mapping (English 5:1 = Hebrew 4:17 through English 5:20 = Hebrew 5:19, realignment at 6:1; internal Hebrew-numbered references converted before use) and reported alternatives (hear/obey, angel/official, hierarchy/field, perishing riches). Scope is Ecclesiastes 5 notes only; chapter 6 notes and all other NET scope excluded. URL as stated in dossier contains a suspect lang parameter — verify the canonical notes-page URL before the registry PR and record the URL actually read. Publisher not stated in dossier; do not copy silently from other NET entries.",
+    "licenseNote": "Licensed translation and notes; paraphrase only, never quote."
+  },
+  "source-usccb-ecclesiastes-12": {
+    "id": "source-usccb-ecclesiastes-12",
+    "author": "United States Conference of Catholic Bishops",
+    "title": "Ecclesiastes, chapter 12 (text and notes)",
+    "publisher": "bible.usccb.org",
+    "year": "n.d. (accessed 2026-12-18)",
+    "pagesOrSection": "Notes on Ecclesiastes 12:1-7, 12:3-5, 12:6, 12:7, 12:9, 12:11, 12:12, 12:13-14 only",
+    "url": "https://bible.usccb.org/bible/ecclesiastes/12",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-18): whole Ecclesiastes 12 chapter page read in full (ECNN-S06-04); registered scope is the notes listed in pagesOrSection only, paraphrase only. Translation wording never quoted, especially for 12:9-14. Whole site and whole book excluded. Translation/version not named in dossier — do not import a version name from other USCCB entries without verifying this page. The Needs-checking USCCB Ecclesiastes 4 row (ECNN-S02-08, excerpt only) is NOT covered by this entry and must not be folded in without a full read.",
+    "licenseNote": "Licensed translation and notes; paraphrase only, never quote."
+  },
+  "source-sots-ecclesiastes": {
+    "id": "source-sots-ecclesiastes",
+    "author": "Society for Old Testament Study",
+    "title": "Ecclesiastes",
+    "publisher": "SOTS wiki (sots.ac.uk)",
+    "year": "n.d. (accessed 2026-12-18)",
+    "pagesOrSection": "Whole article",
+    "url": "https://www.sots.ac.uk/wiki/ecclesiastes",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-18): whole article read in full (ECNN-S06-03). Scope topics: name, contents, epilogue/frame debate, date/authorship debate, genre, hebel and tone debates, reception. Paraphrase only. Individual author and date not stated in dossier — corporate author recorded as stated; do not invent an author.",
+    "licenseNote": "All rights reserved; paraphrase and citation only."
+  },
+  "source-dbts-woman-snare-ecclesiastes-7": {
+    "id": "source-dbts-woman-snare-ecclesiastes-7",
+    "author": "Author not stated on fetched page",
+    "title": "The Woman Who Is a Snare: The Identity and Nature of the Female Figure in Ecclesiastes 7:25-29",
+    "publisher": "Detroit Baptist Seminary (dbts.edu)",
+    "year": "2022-09-24 (accessed 2026-12-18)",
+    "pagesOrSection": "Full article",
+    "url": "https://dbts.edu/2022/09/24/the-woman-who-is-a-snare-the-identity-and-nature-of-the-female-figure-in-ecclesiastes-725-29/",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-18): full article read in full (ECNN-S04-06). Its own translation of 7:25-29 is paraphrased only, never quoted; its particular-kind reading is recorded as one side of a debated passage, not a settled finding. Author not stated on fetched page and venue series not stated in dossier — record as such or re-fetch byline before the registry PR; do not invent an author.",
+    "licenseNote": "All rights reserved; paraphrase and citation only. The article's own translation is never quoted."
   }
 }
