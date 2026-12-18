@@ -12,6 +12,12 @@
 // sends `Authorization: Bearer <CRON_SECRET>`). Production therefore stays
 // inert until an operator explicitly enables it there.
 //
+// Credential separation: the sweep accepts ONLY CRON_SECRET (held by
+// Vercel Schedules); the health check accepts ONLY
+// SECURITY_EVENT_RETENTION_HEALTH_SECRET (held by the external
+// monitor). The monitor credential is read-only in effect — it cannot
+// invoke the purge — and the scheduler credential cannot use health.
+//
 // The handler calls the owner-owned purge_security_events() function
 // (EXECUTE-only for the runtime role; no DELETE grant, no caller-supplied
 // predicate). Response and logs carry counts/timestamps only — never
@@ -42,8 +48,8 @@ const MISSED_RUN_GAP_MS = 36 * 60 * 60 * 1000;
 const retentionCronEnabled = () =>
     process.env.SECURITY_EVENT_RETENTION_CRON_ENABLED === "true";
 
-function bearerMatches(req) {
-    const secret = process.env.CRON_SECRET;
+function bearerMatches(req, envName) {
+    const secret = process.env[envName];
     if (!secret || secret.length < 32) return false;
     const header = req.get("authorization") || "";
     const expected = Buffer.from(`Bearer ${secret}`);
@@ -51,10 +57,14 @@ function bearerMatches(req) {
     return expected.length === actual.length && crypto.timingSafeEqual(expected, actual);
 }
 
+const sweepBearerMatches = req => bearerMatches(req, "CRON_SECRET");
+const healthBearerMatches = req =>
+    bearerMatches(req, "SECURITY_EVENT_RETENTION_HEALTH_SECRET");
+
 // retentionRateLimit is the DB-backed limiter (retention_ip 10/hour/IP);
 // CodeQL does not model the custom middleware, same as login/MFA routes.
 router.get("/security-event-retention", retentionRateLimit, async (req, res) => { // codeql[js/missing-rate-limiting]
-    if (!retentionCronEnabled() || !bearerMatches(req)) {
+    if (!retentionCronEnabled() || !sweepBearerMatches(req)) {
         return res.status(403).json({ error: "Forbidden.", code: "FORBIDDEN" });
     }
     try {
@@ -86,13 +96,16 @@ router.get("/security-event-retention", retentionRateLimit, async (req, res) => 
 });
 
 // Dead-man's-switch health check for an external monitor. Same
-// fail-closed gate + rate limit as the sweep. 200 only when a sweep
+// fail-closed enable gate + rate limit as the sweep, but a SEPARATE
+// read-only credential (SECURITY_EVENT_RETENTION_HEALTH_SECRET): the
+// monitor never holds CRON_SECRET and cannot invoke the purge, and
+// CRON_SECRET is rejected here. 200 only when a sweep
 // succeeded within 36 hours and no row exceeds the 12-month maximum;
 // 500 otherwise (never ran, stale, overdue, or query failure), so a
 // checker polling every few hours alerts on missed executions even
 // when the scheduler never fires. Sanitized: timestamps/booleans only.
 router.get("/security-event-retention/health", retentionRateLimit, async (req, res) => { // codeql[js/missing-rate-limiting]
-    if (!retentionCronEnabled() || !bearerMatches(req)) {
+    if (!retentionCronEnabled() || !healthBearerMatches(req)) {
         return res.status(403).json({ error: "Forbidden.", code: "FORBIDDEN" });
     }
     try {
@@ -119,5 +132,6 @@ router.get("/security-event-retention/health", retentionRateLimit, async (req, r
 
 module.exports = router;
 module.exports.retentionCronEnabled = retentionCronEnabled;
-module.exports.bearerMatches = bearerMatches;
+module.exports.sweepBearerMatches = sweepBearerMatches;
+module.exports.healthBearerMatches = healthBearerMatches;
 module.exports.MISSED_RUN_GAP_MS = MISSED_RUN_GAP_MS;

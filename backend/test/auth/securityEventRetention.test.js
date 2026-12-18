@@ -70,17 +70,50 @@ test('retention cron gate fails closed unless exactly enabled with a strong secr
 
         const req = header => ({ get: () => header });
         delete process.env.CRON_SECRET;
-        assert.equal(retention.bearerMatches(req('Bearer anything')), false);
+        assert.equal(retention.sweepBearerMatches(req('Bearer anything')), false);
         process.env.CRON_SECRET = 'short';
-        assert.equal(retention.bearerMatches(req('Bearer short')), false, 'weak secret rejected');
+        assert.equal(retention.sweepBearerMatches(req('Bearer short')), false, 'weak secret rejected');
         process.env.CRON_SECRET = 'x'.repeat(40);
-        assert.equal(retention.bearerMatches(req(`Bearer ${'x'.repeat(40)}`)), true);
-        assert.equal(retention.bearerMatches(req(`Bearer ${'y'.repeat(40)}`)), false);
-        assert.equal(retention.bearerMatches(req(undefined)), false);
+        assert.equal(retention.sweepBearerMatches(req(`Bearer ${'x'.repeat(40)}`)), true);
+        assert.equal(retention.sweepBearerMatches(req(`Bearer ${'y'.repeat(40)}`)), false);
+        assert.equal(retention.sweepBearerMatches(req(undefined)), false);
     } finally {
         process.env = saved;
     }
     assert.equal(retention.MISSED_RUN_GAP_MS, 36 * 60 * 60 * 1000);
+});
+
+test('monitor credential is separate and read-only: cross-credential rejected both ways', () => {
+    const saved = { ...process.env };
+    try {
+        const req = header => ({ get: () => header });
+        const cron = 'c'.repeat(40);
+        const health = 'h'.repeat(40);
+        process.env.CRON_SECRET = cron;
+        process.env.SECURITY_EVENT_RETENTION_HEALTH_SECRET = health;
+        // Each credential works only on its own endpoint.
+        assert.equal(retention.sweepBearerMatches(req(`Bearer ${cron}`)), true);
+        assert.equal(retention.healthBearerMatches(req(`Bearer ${health}`)), true);
+        // Monitor credential cannot invoke the sweep/purge.
+        assert.equal(retention.sweepBearerMatches(req(`Bearer ${health}`)), false);
+        // Scheduler credential cannot use the health endpoint.
+        assert.equal(retention.healthBearerMatches(req(`Bearer ${cron}`)), false);
+        // Health secret fail-closed: missing, short, wrong, absent header.
+        delete process.env.SECURITY_EVENT_RETENTION_HEALTH_SECRET;
+        assert.equal(retention.healthBearerMatches(req(`Bearer ${health}`)), false);
+        process.env.SECURITY_EVENT_RETENTION_HEALTH_SECRET = 'short';
+        assert.equal(retention.healthBearerMatches(req('Bearer short')), false, 'weak health secret rejected');
+        process.env.SECURITY_EVENT_RETENTION_HEALTH_SECRET = health;
+        assert.equal(retention.healthBearerMatches(req(`Bearer ${'z'.repeat(40)}`)), false);
+        assert.equal(retention.healthBearerMatches(req(undefined)), false);
+        // Route wiring: sweep handler uses sweep gate, health uses health gate.
+        const route = fs.readFileSync(path.join(__dirname,
+            '../../src/routes/retentionRoutes.js'), 'utf8');
+        assert.match(route, /security-event-retention", retentionRateLimit,[\s\S]*?!sweepBearerMatches\(req\)/);
+        assert.match(route, /security-event-retention\/health", retentionRateLimit,[\s\S]*?!healthBearerMatches\(req\)/);
+    } finally {
+        process.env = saved;
+    }
 });
 
 test('retention migration is execute-only, definer-scoped, and records runs', () => {

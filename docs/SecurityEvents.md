@@ -130,9 +130,11 @@ Production deployments only and cannot drive Preview). Static schedule
 schedule starts **inactive on Preview branches** and active in
 Production, and its enabled state persists across deployments.
 Activation (Preview only, operator): set Preview-scope
-`SECURITY_EVENT_RETENTION_CRON_ENABLED=true` and `CRON_SECRET`
+`SECURITY_EVENT_RETENTION_CRON_ENABLED=true`, `CRON_SECRET`
 (>= 32 chars; Vercel sends it as the Bearer token on path-target
-invocations), redeploy Preview, then enable the schedule for the
+invocations; scheduler-only credential), and
+`SECURITY_EVENT_RETENTION_HEALTH_SECRET` (>= 32 chars, distinct
+value; external-monitor-only credential), redeploy Preview, then enable the schedule for the
 Preview branch (`vercel schedules enable security-event-retention
 --git-branch main` or dashboard Observability > Schedules > Preview >
 main > Enable; no `--for`, so it stays active). Verify with Run
@@ -145,10 +147,16 @@ behavior/APIs/limits may change before GA — the env gate + health
 check below bound the blast radius, and disabling is one dashboard
 action with no redeploy.
 
-The endpoint fails closed unless
-`SECURITY_EVENT_RETENTION_CRON_ENABLED` is exactly `true` AND
-`CRON_SECRET` matches the Bearer token (timing-safe). Both the sweep
-and health routes sit behind the DB-backed `retention_ip` rate limit
+Both endpoints fail closed unless
+`SECURITY_EVENT_RETENTION_CRON_ENABLED` is exactly `true` AND the
+route's own Bearer secret matches (timing-safe). Credential
+separation: the sweep accepts ONLY `CRON_SECRET` (held by Vercel
+Schedules); the health check accepts ONLY
+`SECURITY_EVENT_RETENTION_HEALTH_SECRET` (held by the external
+monitor). Cross-credential calls return 403 both ways, so the
+monitor credential is read-only in effect and cannot invoke the
+purge. Missing/short (< 32 chars)/wrong secrets fail closed. Both
+routes sit behind the DB-backed `retention_ip` rate limit
 (10/hour/IP) before the bearer check.
 
 Monitoring (two layers):
@@ -160,12 +168,15 @@ Monitoring (two layers):
    studygnosis.general@gmail.com) when `RESEND_API_KEY`/`EMAIL_FROM`
    are configured in that environment.
 2. Dead-man's switch: `GET /api/internal/security-event-retention/health`
-   (same gate + rate limit) returns 200 only if a sweep succeeded
+   (same enable gate + rate limit, separate health secret) returns
+   200 only if a sweep succeeded
    within 36 hours and no row exceeds 12 months; 500 otherwise
    (never ran, stale, overdue). An external checker independent of
    Vercel Schedules (e.g. healthchecks.io / UptimeRobot / scheduled
    GitHub Action, operator's choice) must poll it at least every
-   6 hours with the Bearer secret and email
+   6 hours with `SECURITY_EVENT_RETENTION_HEALTH_SECRET` as the
+   Bearer token (never `CRON_SECRET` — the checker must not hold a
+   credential capable of invoking the sweep) and email
    studygnosis.general@gmail.com on non-200/timeout, so a scheduler
    that never fires still alerts within the 36-hour window. Checker
    account/secret wiring is an operator activation step; without it
@@ -194,8 +205,8 @@ anonymous 32, orphans 0, then COMMIT (else ROLLBACK). Records are
 retained; only identifiers are removed. Rollback after commit is
 snapshot restore only, which is why the count guard matters.
 
-Rollback: disable by removing/renaming the two env vars (endpoint
-fails closed immediately); schema rollback is the migration Down
+Rollback: disable by removing/renaming the enable/secret env vars
+(endpoints fail closed immediately); schema rollback is the migration Down
 section (drops trigger, functions + runs ledger; deleted rows are not
 restored — restore from the pre-activation snapshot if ever needed).
 
