@@ -1,0 +1,249 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] The superscription reads \"The words of the Preacher, the son of David, king in Jerusalem.\" Whether this identifies Solomon himself, a later writer in a Solomonic persona, or a frame narrator introducing Qohelet is debated; the name Solomon does not appear.",
+      "evidence": "Stored KJV text, Ecclesiastes 1:1, read in full. The heading is stored verse text and may be cited like any verse; attribution does not settle identity or date. Traditional, persona, and frame readings are paraphrased from sources read in full; wording certain, identification debated [D].",
+      "id": "clm-ecclesiastes-01-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"The Preacher\" renders Qohelet, a title connected with assembling or addressing an assembly; its exact sense (convener, speaker before an assembly, teacher/preacher) and its feminine form are debated.",
+      "evidence": "Stored KJV wording at 1:1–2, 12. Lexical discussion paraphrased from Wikipedia, Barnes ch. 1, and Ellicott ch. 1, read in full at stated scope. No Hebrew text consulted directly; the title's sense and form remain debated [D].",
+      "id": "clm-ecclesiastes-01-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The motto \"Vanity of vanities, saith the Preacher, vanity of vanities; all is vanity.\" uses *hebel*, whose rendering is debated: stored KJV \"vanity,\" with breath/vapour as the primary image and figurative senses such as insubstantial, futile, or meaningless reported in paraphrase. No single modern rendering is settled here.",
+      "evidence": "Stored KJV text, Ecclesiastes 1:2, read in full. *Hebel* discussion paraphrased from sources read in full; licensed renderings are not quoted; the rendering remains debated [D].",
+      "id": "clm-ecclesiastes-01-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "The governing question is stated: \"What profit hath a man of all his labour which he taketh under the sun?\"",
+      "evidence": "Stored KJV text, Ecclesiastes 1:3, read in full. Profit is the experiment's stated measure, answered in its own terms at 2:11.",
+      "id": "clm-ecclesiastes-01-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "Generations pass while earth abides, and sun, wind, and rivers move in returning circuits: \"One generation passeth away, and another generation cometh: but the earth abideth for ever.\" \"The sun also ariseth, and the sun goeth down, and hasteth to his place where he arose.\" \"The wind goeth toward the south, and turneth about unto the north; it whirleth about continually, and the wind returneth again according to his circuits.\" \"All the rivers run into the sea; yet the sea is not full; unto the place from whence the rivers come, thither they return again.\"",
+      "evidence": "Stored KJV text, Ecclesiastes 1:4–7, read in full. Cycles stated as observation under the sun, not as a dated cosmology claim.",
+      "id": "clm-ecclesiastes-01-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "Labour, unsatisfied eye and ear, no new thing, and no remembrance: \"All things are full of labour; man cannot utter it: the eye is not satisfied with seeing, nor the ear filled with hearing.\" \"The thing that hath been, it is that which shall be; and that which is done is that which shall be done: and there is no new thing under the sun.\" \"Is there any thing whereof it may be said, See, this is new? it hath been already of old time, which was before us.\" \"There is no remembrance of former things; neither shall there be any remembrance of things that are to come with those that shall come after.\"",
+      "evidence": "Stored KJV text, Ecclesiastes 1:8–11, read in full. Reported in the text's own under-the-sun scope.",
+      "id": "clm-ecclesiastes-01-006"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The speaker presents himself in first person as king and investigator: \"I the Preacher was king over Israel in Jerusalem.\" \"And I gave my heart to seek and search out by wisdom concerning all things that are done under heaven: this sore travail hath God given to the sons of man to be exercised therewith.\" \"I have seen all the works that are done under the sun; and, behold, all is vanity and vexation of spirit.\" Framing this as a deliberate royal experiment is an inference from the sequence 1:12–2:26.",
+      "evidence": "Stored KJV text, Ecclesiastes 1:12–14, read in full. Experiment framing inferred from the test sequence that follows, hence probable; persona identity remains debated.",
+      "id": "clm-ecclesiastes-01-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "What is crooked cannot be straightened, and increased wisdom and knowledge bring grief and sorrow: \"That which is crooked cannot be made straight: and that which is wanting cannot be numbered.\" \"I communed with mine own heart, saying, Lo, I am come to great estate, and have gotten more wisdom than all they that have been before me in Jerusalem: yea, my heart had great experience of wisdom and knowledge.\" \"And I gave my heart to know wisdom, and to know madness and folly: I perceived that this also is vexation of spirit.\" \"For in much wisdom is much grief: and he that increaseth knowledge increaseth sorrow.\"",
+      "evidence": "Stored KJV text, Ecclesiastes 1:15–18, read in full.",
+      "id": "clm-ecclesiastes-01-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "Mirth, laughter, and wine are tested while the heart is kept acquainted with wisdom, and found vanity and madness: \"I said in mine heart, Go to now, I will prove thee with mirth, therefore enjoy pleasure: and, behold, this also is vanity.\" \"I said of laughter, It is mad: and of mirth, What doeth it?\" \"I sought in mine heart to give myself unto wine, yet acquainting mine heart with wisdom; and to lay hold on folly, till I might see what was that good for the sons of men, which they should do under the heaven all the days of their life.\"",
+      "evidence": "Stored KJV text, Ecclesiastes 2:1–3, read in full. The test is deliberate and self-aware as the text presents it.",
+      "id": "clm-ecclesiastes-01-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "The speaker catalogues great works — houses, vineyards, gardens, orchards, pools, servants, cattle, silver and gold, singers — with greatness above predecessors and wisdom remaining: \"I made me great works; I builded me houses; I planted me vineyards:\" \"I made me gardens and orchards, and I planted trees in them of all kind of fruits:\" \"I made me pools of water, to water therewith the wood that bringeth forth trees:\" \"I got me servants and maidens, and had servants born in my house; also I had great possessions of great and small cattle above all that were in Jerusalem before me:\" \"I gathered me also silver and gold, and the peculiar treasure of kings and of the provinces: I gat me men singers and women singers, and the delights of the sons of men, as musical instruments, and that of all sorts.\" \"So I was great, and increased more than all that were before me in Jerusalem: also my wisdom remained with me.\"",
+      "evidence": "Stored KJV text, Ecclesiastes 2:4–9, read in full. Catalogue reported as the speaker's account, not as independently attested building history.",
+      "id": "clm-ecclesiastes-01-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "Enjoyment in labour is called his portion, yet the whole is weighed as vanity with no profit: \"And whatsoever mine eyes desired I kept not from them, I withheld not my heart from any joy; for my heart rejoiced in all my labour: and this was my portion of all my labour.\" \"Then I looked on all the works that my hands had wrought, and on the labour that I had laboured to do: and, behold, all was vanity and vexation of spirit, and there was no profit under the sun.\"",
+      "evidence": "Stored KJV text, Ecclesiastes 2:10–11, read in full. Portion enjoyed and profit denied stand together.",
+      "id": "clm-ecclesiastes-01-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "Wisdom excels folly as light excels darkness, yet one event happens to wise and fool and neither is remembered for ever: \"And I turned myself to behold wisdom, and madness, and folly: for what can the man do that cometh after the king? even that which hath been already done.\" \"Then I saw that wisdom excelleth folly, as far as light excelleth darkness.\" \"The wise man's eyes are in his head; but the fool walketh in darkness: and I myself perceived also that one event happeneth to them all.\" \"Then said I in my heart, As it happeneth to the fool, so it happeneth even to me; and why was I then more wise? Then I said in my heart, that this also is vanity.\" \"For there is no remembrance of the wise more than of the fool for ever; seeing that which now is in the days to come shall all be forgotten. And how dieth the wise man? as the fool.\"",
+      "evidence": "Stored KJV text, Ecclesiastes 2:12–16, read in full. Both halves stand; successor identification at 2:12 is not settled and is not claimed.",
+      "id": "clm-ecclesiastes-01-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "The speaker hates life and labour because the labour must be left to the man after him, wise or fool unknown, and turns to despair of his labour: \"Therefore I hated life; because the work that is wrought under the sun is grievous unto me: for all is vanity and vexation of spirit.\" \"Yea, I hated all my labour which I had taken under the sun: because I should leave it unto the man that shall be after me.\" \"And who knoweth whether he shall be a wise man or a fool? yet shall he have rule over all my labour wherein I have laboured, and wherein I have shewed myself wise under the sun. This is also vanity.\" \"Therefore I went about to cause my heart to despair of all the labour which I took under the sun.\"",
+      "evidence": "Stored KJV text, Ecclesiastes 2:17–20, read in full. The successor is unidentified in the text.",
+      "id": "clm-ecclesiastes-01-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "Labour in wisdom, knowledge, and equity left to one who did not labour is vanity and a great evil; days are sorrows and the heart takes no rest at night: \"For there is a man whose labour is in wisdom, and in knowledge, and in equity; yet to a man that hath not laboured therein shall he leave it for his portion. This also is vanity and a great evil.\" \"For what hath man of all his labour, and of the vexation of his heart, wherein he hath laboured under the sun?\" \"For all his days are sorrows, and his travail grief; yea, his heart taketh not rest in the night. This is also vanity.\"",
+      "evidence": "Stored KJV text, Ecclesiastes 2:21–23, read in full.",
+      "id": "clm-ecclesiastes-01-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Enjoyment is commended as from God's hand — \"There is nothing better for a man, than that he should eat and drink, and that he should make his soul enjoy good in his labour. This also I saw, that it was from the hand of God.\" \"For who can eat, or who else can hasten hereunto, more than I?\" \"For God giveth to a man that is good in his sight wisdom, and knowledge, and joy: but to the sinner he giveth travail, to gather and to heap up, that he may give to him that is good before God. This also is vanity and vexation of spirit.\" Whether this is gift, resignation, or both, and how the sinner clause works, is debated.",
+      "evidence": "Stored KJV text, Ecclesiastes 2:24–26, read in full. Gift and resignation readings paraphrased from sources read in full; wording certain, interpretation debated [D], closing vanity verdict retained.",
+      "id": "clm-ecclesiastes-01-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship and date are debated. Traditional/rabbinic reading: Solomon in old age. Critical reading reported in paraphrase: a later anonymous sage in Solomonic persona, with Persian loanwords and Aramaisms pointing to a reported range of no earlier than about 450 BCE to composition by about 180 BCE, Persian-period and Hellenistic datings both argued. Neither side is settled here and no date is assigned.",
+      "evidence": "Stored text gives son-of-David king persona but no name Solomon and no date. Both sides paraphrased from Wikipedia read in full; Barnes and Ellicott represent the traditional Solomonic reading in paraphrase; authorship and date remain debated [D].",
+      "id": "clm-ecclesiastes-01-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "The successor who will rule over the labour (2:18–19), the specific houses, gardens, and pools (2:4–6), and any datable occasion for the experiment are not identified in the stored text.",
+      "evidence": "Stored KJV text, Ecclesiastes 1:1–2:26, read in full. Absence established by the full read; identities unattested and not supplied from Kings or elsewhere.",
+      "id": "clm-ecclesiastes-01-017"
+    }
+  ],
+  "connections": [
+    {
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 13,
+      "id": "conn-ecclesiastes-01-001",
+      "note": "Targets 1 Kings 3:12–13 (\"Behold, I have done according to thy words: lo, I have given thee a wise and an understanding heart; so that there was none like thee before thee, neither after thee shall any arise like unto thee.\"; \"And I have also given thee that which thou hast not asked, both riches, and honour: so that there shall not be any among the kings like unto thee all thy days.\"). Unmatched wisdom with riches and honour given to Solomon, beside the Preacher's claim to have gotten more wisdom than predecessors and to have increased above them. Limits: Ecclesiastes never names Solomon; the kinship supports the persona reading without settling authorship or date.",
+      "startChapter": 3,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 23,
+      "id": "conn-ecclesiastes-01-002",
+      "note": "Targets 1 Kings 10:23 (\"So king Solomon exceeded all the kings of the earth for riches and for wisdom.\"). Exceeding in riches and wisdom, beside the catalogue and verdict of Ecclesiastes 2:4–11. Limits: shared royal-excess motif only; no building, treasure, or event in Ecclesiastes 2 is identified with a Kings account.",
+      "startChapter": 10,
+      "startVerse": 23,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 1,
+      "id": "conn-ecclesiastes-01-003",
+      "note": "Targets Proverbs 1:1 (\"The proverbs of Solomon the son of David, king of Israel;\"). A son-of-David king superscription in Proverbs beside the son-of-David king superscription of Ecclesiastes 1:1. Limits: superscription kinship does not prove common authorship, date, or that either heading is autobiographical.",
+      "startChapter": 1,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 39,
+      "endVerse": 5,
+      "id": "conn-ecclesiastes-01-004",
+      "note": "Targets Psalms 39:5 (\"Behold, thou hast made my days as an handbreadth; and mine age is as nothing before thee: verily every man at his best state is altogether vanity. Selah.\"). Human life at its best as vanity, beside the motto of Ecclesiastes 1:2. Limits: the psalm's prayer setting differs from the Preacher's experiment; shared vanity language does not prove dependence or direction.",
+      "startChapter": 39,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 49,
+      "endVerse": 10,
+      "id": "conn-ecclesiastes-01-005",
+      "note": "Targets Psalms 49:10, Psalms 49:17 (\"For he seeth that wise men die, likewise the fool and the brutish person perish, and leave their wealth to others.\"; \"For when he dieth he shall carry nothing away: his glory shall not descend after him.\"). Wise and fool alike die and leave wealth to others, beside Ecclesiastes 2:14–21. Limits: the psalm does not name the Preacher's successor and no dependence direction is settled.",
+      "startChapter": 49,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 49,
+      "endVerse": 17,
+      "id": "conn-ecclesiastes-01-006",
+      "note": "Targets Psalms 49:10, Psalms 49:17 (\"For he seeth that wise men die, likewise the fool and the brutish person perish, and leave their wealth to others.\"; \"For when he dieth he shall carry nothing away: his glory shall not descend after him.\"). Wise and fool alike die and leave wealth to others, beside Ecclesiastes 2:14–21. Limits: the psalm does not name the Preacher's successor and no dependence direction is settled.",
+      "startChapter": 49,
+      "startVerse": 17,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 19,
+      "id": "conn-ecclesiastes-01-007",
+      "note": "Targets Genesis 3:19 (\"In the sweat of thy face shalt thou eat bread, till thou return unto the ground; for out of it wast thou taken: for dust thou art, and unto dust shalt thou return.\"). Labour in sweat ending in return to dust, beside the profit question and the one-event verdict of Ecclesiastes 1:3 and 2:14–16. Limits: Genesis frames labour and death in its own narrative; Ecclesiastes does not quote it here, and the link is thematic only.",
+      "startChapter": 3,
+      "startVerse": 19,
+      "type": "thematic"
+    },
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "established",
+      "endChapter": 12,
+      "endVerse": 8,
+      "id": "conn-ecclesiastes-01-008",
+      "note": "Targets Ecclesiastes 12:8 (\"Vanity of vanities, saith the preacher; all is vanity.\"). The motto of Ecclesiastes 1:2 returns near the book's close, framing the experiment and all that follows. Limits: the return frames the book; it does not by itself settle whether frame and body share one author, which remains debated.",
+      "startChapter": 12,
+      "startVerse": 8,
+      "type": "direct-account"
+    }
+  ],
+  "date": {
+    "label": "Undated Ecclesiastes 1–2",
+    "note": "The superscription presents a son of David, king in Jerusalem, but Qohelet's authorship and the book's date are debated, the name Solomon never appears in the range, and the text gives no date or reign synchronism. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "ecclesiastes",
+  "fullRange": {
+    "book": "Ecclesiastes",
+    "bookId": "ecclesiastes",
+    "endChapter": 2,
+    "endVerse": 26,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-ecclesiastes-the-preacher-and-the-royal-experiment",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Ecclesiastes",
+    "bookId": "ecclesiastes",
+    "endChapter": 2,
+    "endVerse": 26,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-18",
+    "notes": "Category EC01 (narrativeOrder 198) built from dossier 01_the-preacher-and-the-royal-experiment.md. 17 claims (11 established / 1 probable / 5 debated), 8 connection objects from 7 §11 rows under exact-target splitting, coverage Ecclesiastes 1:1–2:26 (44 verses). Sources[] 4, appendix-cited only, in §12 order. Stored range text cited as the registered Mechon Mamre Ecclesiastes entry; other-book KJV keys stripped in the MD with descriptive passage attribution and no registry citation. Needs-checking rows excluded from sources[]; debated points preserved. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-ecclesiastes-masoretic-text",
+    "source-wikipedia-ecclesiastes",
+    "source-barnes-notes-ecclesiastes",
+    "source-ellicott-commentary-ecclesiastes"
+  ],
+  "status": "in-review",
+  "title": "The Preacher and the Royal Experiment",
+  "topics": []
+}
