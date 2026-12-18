@@ -494,14 +494,14 @@ describe("LandingPage", () => {
         expect(document.getElementById("how-it-works")).toHaveClass("landing-bible");
     });
 
-    test("footer links only to routes that exist: Privacy yes, Terms no", () => {
+    test("footer links to the Privacy Policy and draft Terms page", () => {
         renderLanding(LOGGED_OUT);
 
         const footer = screen.getByRole("contentinfo");
         expect(
             within(footer).getByRole("link", { name: "Privacy" }),
         ).toHaveAttribute("href", "/privacy");
-        expect(within(footer).queryByText("Terms")).toBeNull();
+        expect(within(footer).getByRole("link", { name: "Terms" })).toHaveAttribute("href", "/terms");
         const logo = within(footer).getByRole("link", { name: "Gnosis home" });
         expect(logo).toHaveAttribute("href", "/");
         expect(logo.querySelector("img")).toHaveAttribute("src", "/gnosis.svg");

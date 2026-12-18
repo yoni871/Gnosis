@@ -9,6 +9,7 @@ test('footer links to the published study sections', () => {
     render(<MemoryRouter><ThemeProvider><LandingFooter /></ThemeProvider></MemoryRouter>);
     expect(screen.getByRole('link', { name: 'Biblical History' })).toHaveAttribute('href', '/biblical-history');
     expect(screen.getByRole('link', { name: 'Trace the Doctrine' })).toHaveAttribute('href', '/trace-the-doctrine');
+    expect(screen.getByRole('link', { name: 'Terms' })).toHaveAttribute('href', '/terms');
 });
 
 test.each([false, true])('footer logo scrolls to top (reduced motion: %s)', async (reducedMotion) => {
