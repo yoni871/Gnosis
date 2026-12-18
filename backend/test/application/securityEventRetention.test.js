@@ -10,7 +10,7 @@ test.after(async () => { await database.pool.end(); });
 
 async function seed(kind, ageSql, userId = null) {
     await database.pool.query(
-        `INSERT INTO security_events(kind, user_id, created_at) VALUES ($1, $2, now() - ${ageSql})`,
+        `INSERT INTO security_events(kind, user_id, created_at) VALUES ($1, $2, now() - (${ageSql}))`,
         [kind, userId]);
 }
 
