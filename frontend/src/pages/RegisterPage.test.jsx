@@ -30,11 +30,15 @@ function State() {
         <button onClick={logout}>Log out test session</button>
     </>;
 }
-function mount() {
+function mount({ registrationEnabled = true } = {}) {
     const requests = fetch;
-    vi.stubGlobal('fetch', (url, options) => String(url).endsWith('/auth/refresh')
-        ? Promise.resolve(response({ error: 'No session', code: 'SESSION_INVALID' }, 401))
-        : requests(url, options));
+    vi.stubGlobal('fetch', (url, options) => {
+        if (String(url).endsWith('/auth/refresh')) return Promise.resolve(response({ error: 'No session', code: 'SESSION_INVALID' }, 401));
+        if (String(url).endsWith('/auth/registration-status')) return registrationEnabled === null
+            ? Promise.reject(new Error('Synthetic status failure'))
+            : Promise.resolve(response({ enabled: registrationEnabled }));
+        return requests(url, options);
+    });
     render(<MemoryRouter initialEntries={['/register']}><AuthProvider><State /><Routes>
         <Route path="/register" element={<RegisterPage />} />
         <Route path="/bible/Genesis/1" element={<h1>Study destination</h1>} />
@@ -42,6 +46,7 @@ function mount() {
 }
 async function submit() {
     const user = userEvent.setup();
+    await screen.findByLabelText('First name');
     await user.type(screen.getByLabelText('First name'), 'Synthetic');
     await user.type(screen.getByLabelText('Last name'), 'Reader');
     await user.type(screen.getByLabelText('Email address'), profile.email);
@@ -77,10 +82,34 @@ test('registration shows the check-email state without logging in or navigating'
     state(null, null, false);
 });
 
+test.each([false, null])('closed or unavailable registration status hides the form (enabled=%s)', async registrationEnabled => {
+    const fetchMock = vi.fn();
+    vi.stubGlobal('fetch', fetchMock);
+    mount({ registrationEnabled });
+    expect(await screen.findByText(/Account registration is currently closed/)).toBeInTheDocument();
+    expect(screen.queryByLabelText('First name')).not.toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Privacy Policy' })).toHaveAttribute('href', '/privacy');
+    expect(screen.getByRole('link', { name: 'Terms of Service' })).toHaveAttribute('href', '/terms');
+    expect(fetchMock).not.toHaveBeenCalled();
+});
+
+test('a 403 from a gate closed after page load removes the registration form', async () => {
+    const fetchMock = vi.fn().mockResolvedValue(response({
+        error: 'Account registration is currently closed.', code: 'REGISTRATION_CLOSED',
+    }, 403));
+    vi.stubGlobal('fetch', fetchMock);
+    mount();
+    await submit();
+    expect(await screen.findByText(/Account registration is currently closed/)).toBeInTheDocument();
+    expect(screen.queryByLabelText('First name')).not.toBeInTheDocument();
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+});
+
 test('age and Terms checkboxes start unchecked and block submission until both are checked', async () => {
     const fetchMock = vi.fn();
     vi.stubGlobal('fetch', fetchMock);
     mount();
+    await screen.findByLabelText('First name');
     const age = screen.getByRole('checkbox', { name: /at least 13 years old/i });
     const terms = screen.getByRole('checkbox', { name: /agree to the Terms of Service/i });
     expect(age).not.toBeChecked();

@@ -3,6 +3,15 @@ const pool = require("../db/db");
 const { setUserContext, withUser } = require("../db/userContext");
 const passwordHash = require("../utils/passwordHash");
 const router = express.Router();
+const registrationEnabled = () => process.env.PUBLIC_REGISTRATION_ENABLED === "true";
+const registrationClosedBody = { error: "Account registration is currently closed.", code: "REGISTRATION_CLOSED" };
+
+// Public status is only for the form; POST enforcement never trusts the client.
+router.get("/registration-status", (req, res) => res.json({ enabled: registrationEnabled() }));
+function requireOpenRegistration(req, res, next) {
+    if (!registrationEnabled()) return res.status(403).json(registrationClosedBody);
+    return next();
+}
 const sessions = require("../services/sessionService");
 const mfaService = require("../services/mfaService");
 const authenticateToken = require("../middleware/authMiddleware");
@@ -256,6 +265,7 @@ const RESET_INVALID_BODY = {
 // Registration is limited per IP before password work or the acceptance
 // transaction. CodeQL does not recognize the custom registerRateLimit middleware;
 // its reservation and finalization are covered by application rate-limit tests.
+router.use("/register", requireOpenRegistration);
 router.post("/register", validateRegister, registerRateLimit, withRateLimitFinalize(async (req, res) => {
     const { firstName, lastName, email, password, termsVersion } = req.validated;
 

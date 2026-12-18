@@ -5,6 +5,7 @@ const jwt = require("jsonwebtoken");
 
 // Explicit isolation also protects direct node --test invocations.
 process.env.GNOSIS_TEST_ISOLATION = "1";
+process.env.PUBLIC_REGISTRATION_ENABLED = "true";
 process.env.JWT_SECRET = require('../helpers/syntheticSecrets').JWT_SECRET;
 process.env.RATE_LIMIT_KEY_SECRET = require('../helpers/syntheticSecrets').RATE_LIMIT_KEY_SECRET;
 // Issue #9: app.js validates email configuration at import time.
@@ -135,6 +136,42 @@ test("register with a missing password returns a controlled 400 VALIDATION_FAILE
         error: "Password is required.",
         code: "VALIDATION_FAILED",
     });
+});
+
+test("public registration defaults closed for every value except exact true", async () => {
+    const passwordHash = require('../../src/utils/passwordHash');
+    const hashMock = test.mock.method(passwordHash, 'hashPassword', async () => { throw new Error('Must not hash'); });
+    const original = process.env.PUBLIC_REGISTRATION_ENABLED;
+    const values = [undefined, '', 'false', 'TRUE', 'True', '1', ' true', 'true ', 'yes', '{}'];
+    try {
+        for (const value of values) {
+            if (value === undefined) delete process.env.PUBLIC_REGISTRATION_ENABLED;
+            else process.env.PUBLIC_REGISTRATION_ENABLED = value;
+            const queries = queryMock.mock.callCount();
+            const connections = connectMock.mock.callCount();
+            const status = await request('/api/auth/registration-status');
+            assert.equal(status.response.status, 200);
+            assert.match(status.response.headers.get('cache-control') || '', /no-store/);
+            assert.deepEqual(status.json, { enabled: false });
+            const result = await request('/api/auth/register', {
+                method: 'POST', headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ firstName: 'Test', lastName: 'User', email: 'test@example.com',
+                    password: 'a-valid-looking-password', age13OrOlder: true, acceptTerms: true,
+                    termsVersion: 'draft-launch-v1', PUBLIC_REGISTRATION_ENABLED: 'true' }),
+            });
+            assertJsonError(result, 403, { error: 'Account registration is currently closed.', code: 'REGISTRATION_CLOSED' });
+            assert.equal(queryMock.mock.callCount(), queries);
+            assert.equal(connectMock.mock.callCount(), connections);
+            assert.equal(hashMock.mock.callCount(), 0);
+        }
+        process.env.PUBLIC_REGISTRATION_ENABLED = 'true';
+        const status = await request('/api/auth/registration-status');
+        assert.deepEqual(status.json, { enabled: true });
+    } finally {
+        if (original === undefined) delete process.env.PUBLIC_REGISTRATION_ENABLED;
+        else process.env.PUBLIC_REGISTRATION_ENABLED = original;
+        hashMock.mock.restore();
+    }
 });
 
 test("register with the database down returns a generic 500 JSON", async () => {

@@ -52,6 +52,17 @@ export async function registerUser(userData) {
     return postJson("/auth/register", userData, "Unable to create your account.");
 }
 
+export async function getRegistrationStatus() {
+    const response = await fetch(`${AUTH_API_URL}/auth/registration-status`, {
+        signal: AbortSignal.timeout(15000),
+        credentials: "include",
+        cache: "no-store",
+    });
+    if (!response.ok) throw new Error("Registration status is unavailable.");
+    const data = await response.json();
+    return data?.enabled === true;
+}
+
 export async function loginUser(credentials) {
     return sessionRequest(() => postJson("/auth/login", credentials, "Unable to login."));
 }

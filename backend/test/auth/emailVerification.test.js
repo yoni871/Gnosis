@@ -11,6 +11,7 @@ process.env.JWT_SECRET = require('../helpers/syntheticSecrets').JWT_SECRET;
 process.env.RATE_LIMIT_KEY_SECRET = require('../helpers/syntheticSecrets').RATE_LIMIT_KEY_SECRET;
 // Issue #9: app.js validates email configuration at import time.
 process.env.RESEND_API_KEY = "synthetic-test-resend-key";
+process.env.PUBLIC_REGISTRATION_ENABLED = "true";
 process.env.EMAIL_FROM = "Gnosis Test <test@example.invalid>";
 process.env.FRONTEND_URL = "https://frontend.example.invalid";
 

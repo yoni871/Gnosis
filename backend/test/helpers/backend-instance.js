@@ -5,7 +5,7 @@ const { validateContext } = require('./application-database');
 // Independent allowlist: never forward a parent test's migration/operator settings,
 // NODE_OPTIONS, execArgv, dotenv paths, or database defaults to an application worker.
 function workerEnvironment() {
-    const env = { GNOSIS_TEST_ISOLATION: '1', NODE_ENV: 'test',
+    const env = { GNOSIS_TEST_ISOLATION: '1', NODE_ENV: 'test', PUBLIC_REGISTRATION_ENABLED: 'true',
         JWT_SECRET: require('./syntheticSecrets').JWT_SECRET,
         RATE_LIMIT_KEY_SECRET: require('./syntheticSecrets').RATE_LIMIT_KEY_SECRET, TZ: 'UTC',
         // Issue #9: workers import app.js, which validates email
@@ -38,10 +38,12 @@ function workerEnvironment() {
     return env;
 }
 
-async function startBackend(value) {
+async function startBackend(value, { registrationEnabled = true } = {}) {
     const context = validateContext(value);
+    if (typeof registrationEnabled !== 'boolean') throw new Error('Invalid test registration setting.');
     const child = fork(path.join(__dirname, 'backend-worker.js'), [], {
-        env: workerEnvironment(), execArgv: [], stdio: ['ignore', 'ignore', 'ignore', 'ipc'],
+        env: { ...workerEnvironment(), PUBLIC_REGISTRATION_ENABLED: String(registrationEnabled) },
+        execArgv: [], stdio: ['ignore', 'ignore', 'ignore', 'ipc'],
     });
     child.on('error', () => {}); // Readiness reports a fixed safe error below.
     const exited = new Promise(resolve => child.once('close', resolve));
