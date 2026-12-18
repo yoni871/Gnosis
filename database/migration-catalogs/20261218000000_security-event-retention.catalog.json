@@ -78,9 +78,9 @@
     },
     {
       "kind": "function",
-      "name": "anonymize_security_events(p_user_id integer)",
+      "name": "anonymize_deleted_user_security_events()",
       "definition": {
-        "sql": "CREATE OR REPLACE FUNCTION public.anonymize_security_events(p_user_id integer)\n RETURNS integer\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\nDECLARE\n    v_updated INTEGER;\nBEGIN\n    IF p_user_id IS NULL THEN\n        RAISE EXCEPTION 'anonymize_security_events requires a user id';\n    END IF;\n    UPDATE security_events SET user_id = NULL WHERE user_id = p_user_id;\n    GET DIAGNOSTICS v_updated = ROW_COUNT;\n    RETURN v_updated;\nEND;\n$function$\n"
+        "sql": "CREATE OR REPLACE FUNCTION public.anonymize_deleted_user_security_events()\n RETURNS trigger\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\nBEGIN\n    UPDATE security_events SET user_id = NULL WHERE user_id = OLD.id;\n    RETURN OLD;\nEND;\n$function$\n"
       }
     },
     {
@@ -136,6 +136,14 @@
         "increment": 1,
         "ownerTable": "security_event_retention_runs",
         "ownerColumn": "id"
+      }
+    },
+    {
+      "kind": "trigger",
+      "name": "users.users_anonymize_security_events",
+      "definition": {
+        "sql": "CREATE TRIGGER users_anonymize_security_events BEFORE DELETE ON public.users FOR EACH ROW EXECUTE FUNCTION anonymize_deleted_user_security_events()",
+        "enabled": "O"
       }
     }
   ],

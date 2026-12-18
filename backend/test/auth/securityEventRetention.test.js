@@ -90,9 +90,52 @@ test('retention migration is execute-only, definer-scoped, and records runs', ()
     assert.match(sql, /interval '11 months'/);
     assert.match(sql, /interval '12 months'/);
     assert.match(sql, /REVOKE ALL ON FUNCTION purge_security_events\(\) FROM PUBLIC/);
-    assert.match(sql, /REVOKE ALL ON FUNCTION anonymize_security_events\(INTEGER\) FROM PUBLIC/);
-    assert.match(sql, /UPDATE security_events SET user_id = NULL WHERE user_id = p_user_id/);
+    // No callable anonymize function: de-identification is trigger-only,
+    // so the runtime role cannot anonymize arbitrary user ids.
+    assert.doesNotMatch(sql, /anonymize_security_events\(p_user_id/);
+    assert.match(sql, /CREATE TRIGGER users_anonymize_security_events\s+BEFORE DELETE ON users/);
+    assert.match(sql, /UPDATE security_events SET user_id = NULL WHERE user_id = OLD\.id/);
+    assert.match(sql, /REVOKE ALL ON FUNCTION anonymize_deleted_user_security_events\(\) FROM PUBLIC/);
     assert.doesNotMatch(sql, /GRANT .* ON security_events/);
+    // Vercel Schedules (not legacy Cron, which is Production-only):
+    // static path schedule, daily, GET, UTC.
     const vercel = JSON.parse(fs.readFileSync(path.join(__dirname, '../../vercel.json'), 'utf8'));
-    assert.deepEqual(vercel.crons, [{ path: '/api/internal/security-event-retention', schedule: '17 3 * * *' }]);
+    assert.equal(vercel.crons, undefined);
+    assert.deepEqual(vercel.schedules, {
+        'security-event-retention': {
+            schedule: '17 3 * * *', timezone: 'UTC',
+            path: '/api/internal/security-event-retention', requestMethod: 'GET',
+        },
+    });
+});
+
+const { sendRetentionAlert } = require('../../src/utils/retentionAlerts');
+const { POLICIES } = require('../../src/utils/rateLimit');
+
+test('retention endpoint rate limit policy is 10/hour/IP (CodeQL evidence)', () => {
+    assert.deepEqual(POLICIES.retention_ip, { windowMs: 60 * 60 * 1000, limit: 10 });
+    const route = fs.readFileSync(path.join(__dirname,
+        '../../src/routes/retentionRoutes.js'), 'utf8');
+    // Limiter middleware runs before both handlers; bearer gate inside.
+    assert.match(route, /router\.get\("\/security-event-retention", retentionRateLimit,/);
+    assert.match(route, /router\.get\("\/security-event-retention\/health", retentionRateLimit,/);
+});
+
+test('retention alert email is sanitized and addressed to the ops mailbox', async () => {
+    let captured;
+    const fetchImpl = async (url, options) => {
+        captured = { url, body: JSON.parse(options.body) };
+        return { ok: true };
+    };
+    const env = { RESEND_API_KEY: 'test-key', EMAIL_FROM: 'Gnosis <alerts@example.invalid>' };
+    const result = await sendRetentionAlert('missed-run', { fetchImpl, env });
+    assert.equal(result.sent, true);
+    assert.deepEqual(captured.body.to, ['studygnosis.general@gmail.com']);
+    assert.match(captured.body.subject, /missed-run/);
+    assert.doesNotMatch(captured.body.text, /user_id|Bearer|test-key/);
+    // Unconfigured email never throws and reports not-configured.
+    assert.deepEqual(await sendRetentionAlert('overdue', { fetchImpl, env: {} }),
+        { sent: false, reason: 'not-configured' });
+    assert.deepEqual(await sendRetentionAlert('bogus', { fetchImpl, env }),
+        { sent: false, reason: 'unknown-kind' });
 });

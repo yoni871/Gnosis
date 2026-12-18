@@ -43,15 +43,39 @@ test('runtime role cannot delete or update security_events directly', async () =
         database.pool.query('UPDATE security_events SET user_id = NULL'), /permission denied/);
 });
 
-test('anonymize strips only the target user id', async () => {
-    await seed('login.success', "interval '1 hour'", 424242);
-    await seed('login.success', "interval '1 hour'", 434343);
-    const result = await database.pool.query('SELECT anonymize_security_events($1) AS n', [424242]);
-    assert.equal(result.rows[0].n, 1);
-    const rows = await database.pool.query(
-        'SELECT count(*)::int AS n FROM security_events WHERE user_id = 424242');
-    assert.equal(rows.rows[0].n, 0);
-    const other = await database.pool.query(
-        'SELECT count(*)::int AS n FROM security_events WHERE user_id = 434343');
-    assert.equal(other.rows[0].n, 1);
+test('deletion trigger anonymizes only the deleted user; runtime cannot anonymize arbitrarily', async () => {
+    const mkUser = async email => (await database.pool.query(
+        `INSERT INTO users(first_name, last_name, email, password_hash, email_verified_at)
+         VALUES ('Ret', 'Test', $1, 'x', now()) RETURNING id`, [email])).rows[0].id;
+    const gone = await mkUser('retention-gone@example.invalid');
+    const kept = await mkUser('retention-kept@example.invalid');
+    await seed('login.success', "interval '1 hour'", gone);
+    await seed('login.success', "interval '1 hour'", kept);
+
+    // Compromised-runtime model: no callable anonymize function exists,
+    // and direct UPDATE/DELETE are denied (asserted above).
+    await assert.rejects(
+        database.pool.query('SELECT anonymize_security_events($1)', [kept]),
+        /does not exist/);
+    await assert.rejects(
+        database.pool.query('SELECT anonymize_deleted_user_security_events()'),
+        /permission denied|does not exist/);
+
+    await database.pool.query('DELETE FROM users WHERE id = $1', [gone]);
+    const goneRows = await database.pool.query(
+        'SELECT count(*)::int AS n FROM security_events WHERE user_id = $1', [gone]);
+    assert.equal(goneRows.rows[0].n, 0, 'deleted user id stripped by trigger');
+    const keptRows = await database.pool.query(
+        'SELECT count(*)::int AS n FROM security_events WHERE user_id = $1', [kept]);
+    assert.equal(keptRows.rows[0].n, 1, 'other user untouched');
+    const anon = await database.pool.query(
+        `SELECT count(*)::int AS n FROM security_events
+         WHERE user_id IS NULL AND kind = 'login.success'`);
+    assert.ok(anon.rows[0].n >= 1, 'event record retained, identifier removed');
+});
+
+test('health ledger is readable by runtime for dead-man switch', async () => {
+    const result = await database.pool.query(
+        'SELECT max(finished_at) AS last_success_at FROM security_event_retention_runs');
+    assert.ok(result.rows[0].last_success_at, 'purge runs recorded in ledger');
 });

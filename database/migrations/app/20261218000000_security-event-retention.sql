@@ -7,14 +7,19 @@
 -- run and nothing can reach 12 months while the daily job runs).
 --
 -- Least privilege: the runtime role keeps SELECT/INSERT only on
--- security_events. It receives EXECUTE on exactly two owner-owned
--- SECURITY DEFINER functions (operator grant step, documented in
+-- security_events. It receives EXECUTE on exactly one owner-owned
+-- SECURITY DEFINER function (operator grant step, documented in
 -- docs/SecurityEvents.md; no GRANT statements in migrations by repo
 -- convention):
 --   purge_security_events()          -- the daily retention sweep
---   anonymize_security_events(int)   -- account-deletion de-identification
--- Neither function accepts a cutoff, predicate, or table name from the
--- caller, so EXECUTE cannot be turned into arbitrary deletion/update.
+-- It accepts no cutoff, predicate, or table name from the caller, so
+-- EXECUTE cannot be turned into arbitrary deletion.
+--
+-- Account-deletion de-identification is a BEFORE DELETE trigger on
+-- users, NOT a callable function: no role receives EXECUTE on the
+-- trigger function, so a compromised runtime role cannot anonymize
+-- arbitrary user ids. Anonymization happens only as part of deleting
+-- that user row, in the same transaction.
 CREATE TABLE security_event_retention_runs (
     id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     started_at TIMESTAMPTZ NOT NULL,
@@ -62,25 +67,24 @@ REVOKE ALL ON FUNCTION purge_security_events() FROM PUBLIC;
 -- account's audit rows in the same transaction as the user delete.
 -- kind + created_at remain for aggregate abuse/security statistics;
 -- no row can be tied back to the deleted account afterwards.
-CREATE FUNCTION anonymize_security_events(p_user_id INTEGER)
-RETURNS INTEGER
+CREATE FUNCTION anonymize_deleted_user_security_events()
+RETURNS TRIGGER
 LANGUAGE plpgsql
 SECURITY DEFINER
 SET search_path = public
 AS $$
-DECLARE
-    v_updated INTEGER;
 BEGIN
-    IF p_user_id IS NULL THEN
-        RAISE EXCEPTION 'anonymize_security_events requires a user id';
-    END IF;
-    UPDATE security_events SET user_id = NULL WHERE user_id = p_user_id;
-    GET DIAGNOSTICS v_updated = ROW_COUNT;
-    RETURN v_updated;
+    UPDATE security_events SET user_id = NULL WHERE user_id = OLD.id;
+    RETURN OLD;
 END;
 $$;
-REVOKE ALL ON FUNCTION anonymize_security_events(INTEGER) FROM PUBLIC;
+REVOKE ALL ON FUNCTION anonymize_deleted_user_security_events() FROM PUBLIC;
+CREATE TRIGGER users_anonymize_security_events
+    BEFORE DELETE ON users
+    FOR EACH ROW
+    EXECUTE FUNCTION anonymize_deleted_user_security_events();
 -- Down Migration
-DROP FUNCTION anonymize_security_events(INTEGER);
+DROP TRIGGER users_anonymize_security_events ON users;
+DROP FUNCTION anonymize_deleted_user_security_events();
 DROP FUNCTION purge_security_events();
 DROP TABLE security_event_retention_runs;

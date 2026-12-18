@@ -1,7 +1,11 @@
 // Daily security-event retention sweep endpoint (Phase 3 Step 5).
 //
-// Invoked by Vercel Cron (backend/vercel.json, daily 03:17 UTC) in the
-// Preview deployment only. Fail-closed by default, mirroring the
+// Invoked by Vercel Schedules (backend/vercel.json static schedule
+// "security-event-retention", daily 03:17 UTC, path target GET).
+// Legacy Vercel Cron Jobs run on Production deployments only and
+// cannot drive Preview; Schedules (public beta) run per environment:
+// the Preview-branch schedule starts inactive and is enabled once by
+// the operator, Production's stays inert behind the env gate below. Fail-closed by default, mirroring the
 // registration gate: the sweep runs ONLY when
 // SECURITY_EVENT_RETENTION_CRON_ENABLED is exactly "true" AND CRON_SECRET
 // is configured AND the request carries it as a Bearer token (Vercel Cron
@@ -13,18 +17,21 @@
 // predicate). Response and logs carry counts/timestamps only — never
 // event contents, user ids, or secrets.
 //
-// Missed/failed-run detection: the function records every successful run
-// and returns the previous run's finish time. A gap over 36 hours (daily
-// job + 12h grace), a pre-existing 12-month breach, or any failure makes
-// this endpoint return 500 and log one safe alert line, so the cron
-// platform marks the run failed. An external alert destination watching
-// cron failures / these log lines is an operator configuration step
-// (docs/SecurityEvents.md runbook); this endpoint cannot detect that it
-// was never invoked.
+// Missed/failed-run detection, two layers:
+// 1. This endpoint: a previous-success gap over 36 hours (daily job +
+//    12h grace), a pre-existing 12-month breach, or any failure
+//    returns 500, logs one safe alert line, and emails a sanitized
+//    alert (utils/retentionAlerts.js).
+// 2. Dead-man's switch: GET /security-event-retention/health reports
+//    500 when no successful run finished within 36 hours (or overdue
+//    rows exist), so an EXTERNAL checker polling it on its own
+//    schedule alerts even if the scheduler never invokes the sweep.
+//    Checker wiring is an operator step (docs/SecurityEvents.md).
 const crypto = require("crypto");
 const express = require("express");
 const pool = require("../db/db").appPool;
 const { createRateLimitMiddleware } = require("../utils/rateLimit");
+const { sendRetentionAlert } = require("../utils/retentionAlerts");
 const retentionRateLimit = createRateLimitMiddleware([
     { policy: "retention_ip", fields: (req, ip) => [ip] },
 ], "retention");
@@ -59,9 +66,11 @@ router.get("/security-event-retention", retentionRateLimit, async (req, res) => 
         const missedRun = previous !== null && Date.now() - previous.getTime() > MISSED_RUN_GAP_MS;
         if (missedRun) {
             console.error("[retention] alert missed-run gap exceeded 36h");
+            await sendRetentionAlert("missed-run");
         }
         if (row.overdue_before) {
             console.error("[retention] alert 12-month maximum was exceeded before this sweep");
+            await sendRetentionAlert("overdue");
         }
         const status = missedRun || row.overdue_before ? 500 : 200;
         return res.status(status).json({
@@ -71,7 +80,40 @@ router.get("/security-event-retention", retentionRateLimit, async (req, res) => 
         });
     } catch (error) {
         console.error(`[retention] alert sweep failed code=${error.code || "unknown"}`);
+        await sendRetentionAlert("sweep-failed");
         return res.status(500).json({ error: "Retention sweep failed.", code: "RETENTION_FAILED" });
+    }
+});
+
+// Dead-man's-switch health check for an external monitor. Same
+// fail-closed gate + rate limit as the sweep. 200 only when a sweep
+// succeeded within 36 hours and no row exceeds the 12-month maximum;
+// 500 otherwise (never ran, stale, overdue, or query failure), so a
+// checker polling every few hours alerts on missed executions even
+// when the scheduler never fires. Sanitized: timestamps/booleans only.
+router.get("/security-event-retention/health", retentionRateLimit, async (req, res) => { // codeql[js/missing-rate-limiting]
+    if (!retentionCronEnabled() || !bearerMatches(req)) {
+        return res.status(403).json({ error: "Forbidden.", code: "FORBIDDEN" });
+    }
+    try {
+        const result = await pool.query(
+            `SELECT (SELECT max(finished_at) FROM security_event_retention_runs) AS last_success_at,
+                    EXISTS (SELECT 1 FROM security_events
+                            WHERE created_at < now() - interval '12 months') AS overdue`
+        );
+        const row = result.rows[0];
+        const last = row.last_success_at ? new Date(row.last_success_at) : null;
+        const stale = last === null || Date.now() - last.getTime() > MISSED_RUN_GAP_MS;
+        const ok = !stale && !row.overdue;
+        return res.status(ok ? 200 : 500).json({
+            ok,
+            lastSuccessAt: last ? last.toISOString() : null,
+            stale,
+            overdue: row.overdue,
+        });
+    } catch (error) {
+        console.error(`[retention] alert health check failed code=${error.code || "unknown"}`);
+        return res.status(500).json({ ok: false, code: "RETENTION_HEALTH_FAILED" });
     }
 });
 
