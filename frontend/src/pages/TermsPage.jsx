@@ -19,6 +19,7 @@ export default function TermsPage() {
             <main id="landing-main" tabIndex={-1} className="privacy-layout">
                 <h1>Terms of Service</h1>
                 <p className="privacy-updated">Draft for review. These terms are not yet in effect.</p>
+                <p>Effective date: Pending owner approval and qualified legal review.</p>
                 <p>
                     Gnosis is individually operated and brings Bible text, classic commentary, and your own study tools together.
                     These proposed terms explain how the service may be used. The separate{" "}
@@ -60,8 +61,9 @@ export default function TermsPage() {
                 <section aria-labelledby="terms-content">
                     <h2 id="terms-content">Your study content</h2>
                     <p>
-                        You own your notes. You give Gnosis limited permission to store, process, back up,
-                        and display them as needed to operate and secure your account and the service.
+                        You retain ownership of your notes and other original study content you create.
+                        You give Gnosis limited permission to store, process, back up, and display that
+                        content as needed to operate and secure your account and the service.
                         We do not use notes for advertising or AI training, and do not publicly share them.
                         You can remove individual study items or delete
                         your account in Settings; see the Privacy Policy for what deletion removes and
@@ -103,8 +105,9 @@ export default function TermsPage() {
                     <h2 id="terms-law">Legal framework</h2>
                     <p>
                         Texas law is the proposed governing framework, subject to legal review. These draft
-                        Terms do not require arbitration. The operator&apos;s legal name, legal-contact address,
-                        and any further legal provisions remain pending review.
+                        Terms do not require arbitration. Gnosis is individually operated; the operator&apos;s
+                        legal identification, any legally required public address, and provisions on
+                        warranties, liability, and disputes remain subject to qualified legal review.
                     </p>
                 </section>
 
@@ -121,10 +124,8 @@ export default function TermsPage() {
                 <section aria-labelledby="terms-contact">
                     <h2 id="terms-contact">Questions</h2>
                     <p>
-                        For now, the project contact route is the{" "}
-                        <a href="https://github.com/yoni871/Gnosis">Gnosis GitHub repository</a>.
-                        The operator will confirm a suitable contact for terms and legal notices before
-                        these terms take effect.
+                        Contact Gnosis about these draft Terms, legal notices, privacy, or support at{" "}
+                        <a href="mailto:studygnosis.general@gmail.com">studygnosis.general@gmail.com</a>.
                     </p>
                 </section>
             </main>

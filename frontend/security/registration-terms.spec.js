@@ -6,6 +6,15 @@ test.beforeAll(async () => { fixture = await startFixture(); });
 test.afterAll(async () => { await fixture?.close({ endPool: false }); });
 
 for (const width of [390, 1440]) {
+    test(`privacy launch-review notice and private contact render at ${width}px`, async ({ page }) => {
+        await page.setViewportSize({ width, height: 800 });
+        await page.goto(`${fixture.origin}/privacy`);
+        await expect(page.getByRole('heading', { level: 1, name: 'Privacy Policy' })).toBeVisible();
+        await expect(page.getByText('Public registration is closed. This policy is under review for account launch.')).toBeVisible();
+        await expect(page.getByRole('main').getByRole('link', { name: 'studygnosis.general@gmail.com' }))
+            .toHaveAttribute('href', 'mailto:studygnosis.general@gmail.com');
+    });
+
     test(`draft Terms render without publication at ${width}px`, async ({ page }) => {
         await page.setViewportSize({ width, height: 800 });
         await page.goto(`${fixture.origin}/terms`);

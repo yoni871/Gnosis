@@ -41,11 +41,16 @@ test("privacy policy states what is stored, retention, and deletion", () => {
     expect(screen.getAllByText(/scheduled purge is not yet active/).length).toBeGreaterThan(0);
     expect(screen.getByText(/known-device records/)).toBeInTheDocument();
     expect(screen.getByText(/historical account ID when one was recorded/)).toBeInTheDocument();
+    expect(screen.getByText(/under review for account launch/)).toBeInTheDocument();
+    expect(screen.getByText(/study data may reveal your religious beliefs/)).toBeInTheDocument();
+    expect(screen.getByText(/does not request or store your birth date/)).toBeInTheDocument();
+    expect(screen.getByText(/accepted Terms version and a database-generated acceptance time/)).toBeInTheDocument();
+    expect(screen.getByText(/your Terms acceptance record/)).toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Settings" })).toHaveAttribute("href", "/settings");
-    expect(screen.getByRole("link", { name: "github.com/yoni871/Gnosis" })).toHaveAttribute(
-        "href",
-        "https://github.com/yoni871/Gnosis",
-    );
+    const main = screen.getByRole("main");
+    expect(within(main).getByRole("link", { name: "studygnosis.general@gmail.com" }))
+        .toHaveAttribute("href", "mailto:studygnosis.general@gmail.com");
+    expect(within(main).queryByRole("link", { name: /github/i })).toBeNull();
     expect(screen.getByRole("contentinfo")).toBeInTheDocument();
 });
 

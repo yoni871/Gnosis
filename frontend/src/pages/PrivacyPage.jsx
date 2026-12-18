@@ -21,6 +21,7 @@ export default function PrivacyPage() {
             <main id="landing-main" tabIndex={-1} className="privacy-layout">
                 <h1>Privacy Policy</h1>
                 <p className="privacy-updated">Last updated: December 16, 2026.</p>
+                <p>Public registration is closed. This policy is under review for account launch.</p>
                 <p>
                     Gnosis is a Bible study application. This policy explains what data Gnosis
                     collects, why, how long it is kept, and how you can delete it.
@@ -36,7 +37,17 @@ export default function PrivacyPage() {
                         </li>
                         <li>
                             <strong>Your study data.</strong> The notes, bookmarks, highlights,
-                            and reading position you create while signed in.
+                            and reading position you create while signed in. Notes and other saved
+                            study data may reveal your religious beliefs. We use this data to provide
+                            your private study features and to operate and secure the service. We do
+                            not publicly share notes or use them for advertising or AI training.
+                        </li>
+                        <li>
+                            <strong>Registration declarations.</strong> When registration is enabled,
+                            you must confirm that you are at least 13 and accept the Terms of Service.
+                            The application does not request or store your birth date. It stores the
+                            accepted Terms version and a database-generated acceptance time linked to
+                            your account.
                         </li>
                         <li>
                             <strong>Sessions.</strong> When you sign in, Gnosis keeps a session
@@ -119,7 +130,8 @@ export default function PrivacyPage() {
                         In <Link to="/settings">Settings</Link>, under Delete account, you can
                         delete your account yourself. It asks for your current password, then
                         deletes your account and its linked study data, known-device records,
-                        MFA records, passkeys, and sessions from the application database. This
+                        MFA records, passkeys, sessions, and your Terms acceptance record from the
+                        application database. This
                         cannot be undone through the app.
                     </p>
                     <p>
@@ -137,10 +149,9 @@ export default function PrivacyPage() {
                 <section aria-labelledby="privacy-contact-heading">
                     <h2 id="privacy-contact-heading">Contact</h2>
                     <p>
-                        Questions about this policy or your data: open an issue at{" "}
-                        <a href="https://github.com/yoni871/Gnosis">github.com/yoni871/Gnosis</a>.
-                        If you cannot sign in, use that same channel to ask for help deleting
-                        your account.
+                        For privacy, account-deletion help, legal notices, or support, email{" "}
+                        <a href="mailto:studygnosis.general@gmail.com">studygnosis.general@gmail.com</a>.
+                        Do not post account details in a public issue.
                     </p>
                 </section>
 
