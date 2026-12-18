@@ -31,6 +31,7 @@ test('migrated application schema permits only the approved runtime grants', asy
         expected.push(`${table}:SELECT`);
     }
     for (const privilege of ['SELECT', 'INSERT']) expected.push(`users:${privilege}`);
+    for (const privilege of ['SELECT', 'INSERT']) expected.push(`user_terms_acceptances:${privilege}`);
     // Account deletion (F08): the runtime role may delete a user row;
     // the user-owned rows go with it through the schema's ON DELETE
     // CASCADE rules, so no child table gains a DELETE grant.

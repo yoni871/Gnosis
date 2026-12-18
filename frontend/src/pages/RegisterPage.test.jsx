@@ -46,6 +46,8 @@ async function submit() {
     await user.type(screen.getByLabelText('Last name'), 'Reader');
     await user.type(screen.getByLabelText('Email address'), profile.email);
     await user.type(screen.getByLabelText('Password'), 'synthetic-password');
+    await user.click(screen.getByRole('checkbox', { name: /at least 13 years old/i }));
+    await user.click(screen.getByRole('checkbox', { name: /agree to the Terms of Service/i }));
     await user.click(screen.getByRole('button', { name: /create account/i }));
     return user;
 }
@@ -59,6 +61,8 @@ test('registration shows the check-email state without logging in or navigating'
     const fetchMock = vi.fn().mockReturnValue(registration.promise);
     vi.stubGlobal('fetch', fetchMock);
     mount();
+    expect(screen.getAllByRole('link', { name: 'Privacy Policy' }).every((link) => link.getAttribute('href') === '/privacy')).toBe(true);
+    expect(screen.getAllByRole('link', { name: 'Terms of Service' }).every((link) => link.getAttribute('href') === '/terms')).toBe(true);
     await submit();
     expect(screen.getByRole('button', { name: /creating account/i })).toBeDisabled();
     await settle(registration, response(profile));
@@ -68,8 +72,34 @@ test('registration shows the check-email state without logging in or navigating'
     expect(fetchMock).toHaveBeenCalledTimes(1);
     expect(JSON.parse(fetchMock.mock.calls[0][1].body)).toEqual({
         firstName: 'Synthetic', lastName: 'Reader', email: profile.email, password: 'synthetic-password',
+        age13OrOlder: true, acceptTerms: true, termsVersion: 'draft-launch-v1',
     });
     state(null, null, false);
+});
+
+test('age and Terms checkboxes start unchecked and block submission until both are checked', async () => {
+    const fetchMock = vi.fn();
+    vi.stubGlobal('fetch', fetchMock);
+    mount();
+    const age = screen.getByRole('checkbox', { name: /at least 13 years old/i });
+    const terms = screen.getByRole('checkbox', { name: /agree to the Terms of Service/i });
+    expect(age).not.toBeChecked();
+    expect(terms).not.toBeChecked();
+    expect(age).toBeRequired();
+    expect(terms).toBeRequired();
+    expect(screen.getAllByRole('link', { name: 'Terms of Service' }).every((link) => link.getAttribute('href') === '/terms')).toBe(true);
+    expect(screen.getAllByRole('link', { name: 'Privacy Policy' }).every((link) => link.getAttribute('href') === '/privacy')).toBe(true);
+    const user = userEvent.setup();
+    await user.type(screen.getByLabelText('First name'), 'Synthetic');
+    await user.type(screen.getByLabelText('Last name'), 'Reader');
+    await user.type(screen.getByLabelText('Email address'), profile.email);
+    await user.type(screen.getByLabelText('Password'), 'synthetic-password');
+    await user.click(age);
+    await user.click(screen.getByRole('button', { name: /create account/i }));
+    expect(fetchMock).not.toHaveBeenCalled();
+    await user.keyboard('{Tab}');
+    await user.click(terms);
+    expect(terms).toBeChecked();
 });
 
 test('VALIDATION_FAILED feedback stops registration without automatic login or navigation', async () => {

@@ -146,6 +146,7 @@ test("register with the database down returns a generic 500 JSON", async () => {
             lastName: "User",
             email: "test@example.com",
             password: "a-valid-looking-password",
+            age13OrOlder: true, acceptTerms: true, termsVersion: "draft-launch-v1",
         }),
     });
     assertJsonError(result, 500, {

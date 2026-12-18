@@ -28,6 +28,10 @@ async function createUser(email) {
 async function seedUserData(id) {
     await withUser(database.pool, id, async client => {
         await client.query(
+            `INSERT INTO user_terms_acceptances(user_id, terms_version) VALUES ($1, 'draft-launch-v1')`,
+            [id]
+        );
+        await client.query(
             `INSERT INTO notes(user_id, book_id, start_chapter, start_verse, end_chapter, end_verse, content)
              VALUES ($1, 1, 1, 1, 1, 1, 'synthetic note')`,
             [id]
@@ -99,7 +103,7 @@ async function count(table, id) {
     // mfa_challenges is deliberately unprotected (token-derived lookup),
     // so it reads context-free; the other RLS tables need the context.
     const protectedTables = new Set(["notes", "bookmarks", "highlights", "user_reading_state",
-        "user_mfa", "mfa_recovery_codes", "known_login_devices"]);
+        "user_mfa", "mfa_recovery_codes", "known_login_devices", "user_terms_acceptances"]);
     const query = client => client.query(
         `SELECT count(*)::int AS n FROM ${table} WHERE user_id = $1`, [id]
     );
@@ -140,6 +144,7 @@ async function allUserRows(id) {
         challenges: await count('mfa_challenges', id),
         passkeys: await count('user_passkeys', id),
         webauthnChallenges: await count('webauthn_challenges', id),
+        termsAcceptances: await count('user_terms_acceptances', id),
     };
 }
 
@@ -218,7 +223,7 @@ test('deletion without a password is a 400 and deletes nothing', async () => {
         notes: 1, bookmarks: 1, highlights: 1, readingState: 1,
         verificationTokens: 1, resetTokens: 1, sessions: 1,
         devices: 2, mfa: 1, recoveryCodes: 1, challenges: 1,
-        passkeys: 1, webauthnChallenges: 1,
+        passkeys: 1, webauthnChallenges: 1, termsAcceptances: 1,
     });
 });
 
@@ -233,7 +238,7 @@ test('a wrong password is a 401 and deletes nothing', async () => {
         notes: 1, bookmarks: 1, highlights: 1, readingState: 1,
         verificationTokens: 1, resetTokens: 1, sessions: 2,
         devices: 2, mfa: 1, recoveryCodes: 1, challenges: 1,
-        passkeys: 1, webauthnChallenges: 1,
+        passkeys: 1, webauthnChallenges: 1, termsAcceptances: 1,
     });
     assert.equal(await profile(session.data.token), 200);
     // A refused deletion writes no completion audit row.
@@ -257,7 +262,7 @@ test('the correct password deletes the account, its data, and its sessions', asy
         notes: 0, bookmarks: 0, highlights: 0, readingState: 0,
         verificationTokens: 0, resetTokens: 0, sessions: 0,
         devices: 0, mfa: 0, recoveryCodes: 0, challenges: 0,
-        passkeys: 0, webauthnChallenges: 0,
+        passkeys: 0, webauthnChallenges: 0, termsAcceptances: 0,
     });
     assert.equal((await database.pool.query(
         'SELECT count(*)::int AS n FROM auth_refresh_tokens'
@@ -283,7 +288,7 @@ test('the correct password deletes the account, its data, and its sessions', asy
         notes: 1, bookmarks: 1, highlights: 1, readingState: 1,
         verificationTokens: 1, resetTokens: 1, sessions: 1,
         devices: 2, mfa: 1, recoveryCodes: 1, challenges: 1,
-        passkeys: 1, webauthnChallenges: 1,
+        passkeys: 1, webauthnChallenges: 1, termsAcceptances: 1,
     });
     assert.equal(await profile(other.data.token), 200);
 });

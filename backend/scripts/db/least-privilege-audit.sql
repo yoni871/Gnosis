@@ -150,5 +150,6 @@ FROM pg_class c
 JOIN pg_namespace n ON n.oid = c.relnamespace
 WHERE n.nspname = 'public'
   AND c.relname IN ('notes', 'bookmarks', 'highlights', 'user_reading_state',
-    'user_mfa', 'mfa_recovery_codes', 'known_login_devices')
+    'user_mfa', 'mfa_recovery_codes', 'known_login_devices',
+    'user_terms_acceptances')
 ORDER BY c.relname;

@@ -24,6 +24,7 @@ export default function PublicFooter() {
                     <div className="landing-footer-group">
                         <h2>Legal</h2>
                         <Link to="/privacy">Privacy Policy</Link>
+                        <Link to="/terms">Terms of Service</Link>
                     </div>
                 </nav>
             </div>

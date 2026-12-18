@@ -18,6 +18,7 @@ client (mobile app, public API, direct database access) exists.
 | `user_mfa` | `user_isolation_select` / `_insert` / `_update` | No DELETE policy — the app role has no DELETE grant; UPDATE is column-scoped (enrolled, enrolled_at, secret_encrypted, key_version, last_totp_step, mfa_generation, updated_at) |
 | `mfa_recovery_codes` | `user_isolation_select` / `_insert` / `_update` | No DELETE policy — the app role has no DELETE grant; UPDATE is column-scoped (used_at) |
 | `known_login_devices` | `user_isolation_select` / `_insert` / `_update` | No DELETE policy — the app role has no DELETE grant; UPDATE is column-scoped (last_seen_at). The migration also adds the missing FK to `users`, so deleting a user cascades their device rows |
+| `user_terms_acceptances` | `user_terms_acceptance_select` / `_insert` | Initial acceptance uses the new user's transaction-local context. No UPDATE or DELETE grant; account deletion cascades the row. Added by `20261217000000_add-user-terms-acceptances`. |
 
 Every policy scopes rows to `user_id =
 NULLIF(current_setting('app.user_id', true), '')::integer`. The
@@ -33,7 +34,7 @@ in `backend/test/application/rowLevelSecurity.test.js`, which asserts a
 context-free read on the same pooled client returns zero rows after
 both commit and rollback).
 
-All seven tables have `FORCE ROW LEVEL SECURITY`: the policies apply to
+All eight tables have `FORCE ROW LEVEL SECURITY`: the policies apply to
 the table owner as well as the app role. Without FORCE, any owner-context
 tooling (migrations, the Neon console, `pg_dump`) would silently bypass
 them.
@@ -47,7 +48,7 @@ requirement — the cascade happens with or without it.
 
 ## What is deliberately NOT covered, and why
 
-Fourteen App tables carry a `user_id` column; seven are covered above and
+Fifteen App tables carry a `user_id` column; eight are covered above and
 the other seven are deliberately NOT covered:
 
 - **`users`.** No `user_id` column — its own `id` is the user key.
@@ -179,16 +180,16 @@ active:
 
 1. Put the application in maintenance mode and stop all writes.
 2. As the table owner, run `ALTER TABLE ... NO FORCE ROW LEVEL SECURITY` on
-   each of those seven tables. Keep `ENABLE ROW LEVEL SECURITY` and all policies
+   each of those eight tables. Keep `ENABLE ROW LEVEL SECURITY` and all policies
    in place; the restricted App role remains subject to them. Check
-   `pg_class.relforcerowsecurity = false` for all seven before extracting.
+   `pg_class.relforcerowsecurity = false` for all eight before extracting.
    Now record expected row counts for `notes`, `bookmarks`, `highlights`,
    `user_reading_state`, `user_mfa`, `mfa_recovery_codes`, and
-   `known_login_devices` through that owner connection.
+   `known_login_devices`, and `user_terms_acceptances` through that owner connection.
 3. Run the owner-context dump or copy. Check its exit status and compare
    extracted row counts with the recorded counts. Abort on any mismatch.
 4. In a guaranteed cleanup step, run `ALTER TABLE ... FORCE ROW LEVEL SECURITY`
-   on all seven tables, including when the dump fails. Verify all seven flags
+   on all eight tables, including when the dump fails. Verify all eight flags
    are true before releasing maintenance mode. Alert an operator if cleanup
    or verification fails; leave writes stopped.
 5. Test the restore into a **disposable** database with the same migration
@@ -211,6 +212,7 @@ active:
    ALTER TABLE user_mfa FORCE ROW LEVEL SECURITY;
    ALTER TABLE mfa_recovery_codes FORCE ROW LEVEL SECURITY;
    ALTER TABLE known_login_devices FORCE ROW LEVEL SECURITY;
+   ALTER TABLE user_terms_acceptances FORCE ROW LEVEL SECURITY;
    ```
 
    Then verify with:
@@ -218,11 +220,11 @@ active:
    ```sql
    SELECT relname, relforcerowsecurity FROM pg_class
    WHERE relname IN ('notes','bookmarks','highlights','user_reading_state',
-     'user_mfa','mfa_recovery_codes','known_login_devices')
+     'user_mfa','mfa_recovery_codes','known_login_devices','user_terms_acceptances')
    AND relnamespace = 'public'::regnamespace;
    ```
 
-   All seven rows must show `relforcerowsecurity = true`. Note that `backend/scripts/db/verify-restore.js` also checks this: it compares the as-found FORCE flags between source and restored target and fails with `forceMismatch` if they differ, so re-run it after re-enabling FORCE to confirm. Do not rely on a restored database that fails this check.
+   All eight rows must show `relforcerowsecurity = true`. Note that `backend/scripts/db/verify-restore.js` also checks this: it compares the as-found FORCE flags between source and restored target and fails with `forceMismatch` if they differ, so re-run it after re-enabling FORCE to confirm. Do not rely on a restored database that fails this check.
 
 Do not run the toggles and extraction inside one long transaction: PostgreSQL
 holds `ALTER TABLE` locks until commit. There is therefore a brief owner-bypass
@@ -263,7 +265,9 @@ actual hosted App role and table ownership before deployment.
 
 ## For the reviewer (Muse 1)
 
-Policy draft for review: the seven tables, the policy set, and the
+Original PR #95 policy review covered seven tables. The Terms acceptance
+table was added separately by `20261217000000_add-user-terms-acceptances`.
+The original review covered the policy set and the
 `users`/tokens/sessions/`mfa_challenges`/licensed exclusions above, against the audited
 grant set. Open questions: none on the role model — the swap renames
 the clean replacement into the same role name with identical grants,

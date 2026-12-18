@@ -14,6 +14,7 @@ import ScrollManager from './components/Navigation/ScrollManager';
 // add a round-trip to the first paint.
 const AboutPage = lazy(() => import('./pages/AboutPage'));
 const PrivacyPage = lazy(() => import('./pages/PrivacyPage'));
+const TermsPage = lazy(() => import('./pages/TermsPage'));
 const SettingsPage = lazy(() => import('./pages/SettingsPage'));
 const SearchResultsPage = lazy(() => import('./pages/SearchResultsPage'));
 const LoginPage = lazy(() => import('./pages/LoginPage'));
@@ -72,6 +73,8 @@ function App() {
             <Route path='/about' element={<AboutPage />} />
 
             <Route path='/privacy' element={<PrivacyPage />} />
+
+            <Route path='/terms' element={<TermsPage />} />
 
             <Route path='/settings' element={<SettingsPage />} />
             <Route path='/passkeys' element={<Navigate to='/settings' replace />} />

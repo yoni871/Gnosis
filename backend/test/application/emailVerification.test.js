@@ -5,6 +5,7 @@ const crypto = require('node:crypto');
 const bcrypt = require('bcrypt');
 const { contextFromEnvironment, createTestPool } = require('../helpers/application-database');
 const { startBackend } = require('../helpers/backend-instance');
+const { withUser, setUserContext } = require('../../src/db/userContext');
 const { hashVerificationToken } = require('../../src/utils/verification');
 const { RATE_LIMITED_BODY } = require('../../src/utils/rateLimit');
 
@@ -98,7 +99,7 @@ function freshEmail(tag) {
     return `${tag}-${emailCounter}@example.invalid`;
 }
 async function register(url, email) {
-    return post(url, '/api/auth/register', { firstName: 'Test', lastName: 'User', email, password: PASSWORD });
+    return post(url, '/api/auth/register', { firstName: 'Test', lastName: 'User', email, password: PASSWORD, age13OrOlder: true, acceptTerms: true, termsVersion: 'draft-launch-v1' });
 }
 async function login(url, email, password = PASSWORD) {
     return post(url, '/api/auth/login', { email, password });
@@ -194,6 +195,12 @@ test('full flow: register, login gate, verify, login, profile', async () => {
     assert.equal((await waitDelivered(email, 1)).length, 1);
     const token = await tokenFrom(email);
     const user = await userByEmail(email);
+    const acceptance = await withUser(database.pool, user.id, async client =>
+        (await client.query('SELECT user_id, terms_version, accepted_at FROM user_terms_acceptances WHERE user_id=$1', [user.id])).rows[0]);
+    assert.equal(acceptance.user_id, user.id);
+    assert.equal(acceptance.terms_version, 'draft-launch-v1');
+    assert.ok(new Date(acceptance.accepted_at).getTime() <= Date.now());
+    assert.ok(new Date(acceptance.accepted_at).getTime() > Date.now() - 60000);
     assert.equal(user.email_verified_at, null);
     const rows = await tokensFor(user.id);
     assert.equal(rows.length, 1);
@@ -213,6 +220,42 @@ test('full flow: register, login gate, verify, login, profile', async () => {
     const profile = await get(worker.url, '/api/auth/profile', loggedIn.json.token);
     assert.equal(profile.status, 200);
     assert.ok(profile.json.email_verified_at);
+});
+
+test('direct registration requests reject missing or false declarations and stale versions', async () => {
+    const valid = { firstName: 'Test', lastName: 'User', email: freshEmail('invalid-consent'),
+        password: PASSWORD, age13OrOlder: true, acceptTerms: true, termsVersion: 'draft-launch-v1' };
+    for (const [change, error] of [
+        [{ acceptTerms: false }, 'Accept the Terms of Service to register.'],
+        [{ acceptTerms: null }, 'Accept the Terms of Service to register.'],
+        [{ age13OrOlder: false }, 'Confirm you are at least 13 years old.'],
+        [{ age13OrOlder: 'true' }, 'Confirm you are at least 13 years old.'],
+        [{ termsVersion: 'old-v1' }, 'Terms version is outdated. Review the current Terms and try again.'],
+    ]) {
+        const result = await post(worker.url, '/api/auth/register', { ...valid, ...change });
+        assert.equal(result.status, 400);
+        assert.deepEqual(result.json, { error, code: 'VALIDATION_FAILED' });
+    }
+    assert.equal(await userByEmail(valid.email), undefined);
+});
+
+test('database rolls back a new user when acceptance persistence fails', async () => {
+    const email = freshEmail('acceptance-rollback');
+    const client = await database.pool.connect();
+    try {
+        await client.query('BEGIN');
+        const user = (await client.query(
+            'INSERT INTO users(email, password_hash) VALUES ($1, $2) RETURNING id',
+            [email, 'synthetic-hash'])).rows[0];
+        await setUserContext(client, user.id);
+        await assert.rejects(client.query(
+            'INSERT INTO user_terms_acceptances(user_id, terms_version) VALUES ($1, $2)',
+            [user.id, '']), { code: '23514' });
+        await client.query('ROLLBACK');
+    } finally {
+        client.release();
+    }
+    assert.equal(await userByEmail(email), undefined);
 });
 
 test('login gate leaves unknown and wrong-password responses identical', async () => {
