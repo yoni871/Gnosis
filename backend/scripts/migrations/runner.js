@@ -32,6 +32,14 @@ const PREVIEW_LATE_MIGRATIONS = [
     '20261217000000_add-user-terms-acceptances',
 ];
 const PREVIEW_LATE_ANCHOR = '20261113000000_mfa-session-assurance';
+// Reviewed late-MFA pair (hash-pinned by the caller, like the three
+// above): hosted databases applied these after note titles, before
+// session assurance, instead of in file order.
+const MFA_LATE_MIGRATIONS = [
+    '20261109150000_add-totp-mfa',
+    '20261112180000_add-mfa-key-version',
+];
+const MFA_LATE_AFTER = '20261112210000_add-note-titles';
 
 function previewLateHistory(rows, names) {
     const ordinaryNames = names.filter(name => !PREVIEW_LATE_MIGRATIONS.includes(name));
@@ -56,6 +64,54 @@ function previewLateHistory(rows, names) {
     return ordered;
 }
 
+// Combined reviewed shape (Phase 3 Step 4, found live 2026-12-18):
+// hosted Preview carries BOTH late shapes at once — the MFA pair
+// applied after note titles and before session assurance, and the
+// three Preview-late migrations still missing (or appended as one
+// contiguous block after the anchor by an interrupted/resumed run).
+// Neither single-shape path accepts the combination, so it is
+// reviewed explicitly here, and only while every pinned file (the
+// MFA pair and the three) still matches its hash: the caller enables
+// this path only when both compatibilities are on. Base history
+// (files minus the five) must be an exact prefix that already
+// includes the anchor; both MFA rows must be present, in approved
+// order, after note titles and before the anchor; late rows must be
+// a prefix of the three, in dependency order, forming one contiguous
+// block after the anchor. Anything else fails closed.
+function combinedLateHistory(rows, names) {
+    const special = [...MFA_LATE_MIGRATIONS, ...PREVIEW_LATE_MIGRATIONS];
+    const baseNames = names.filter(name => !special.includes(name));
+    const baseRows = rows.filter(name => !special.includes(name));
+    const mfaRows = rows.filter(name => MFA_LATE_MIGRATIONS.includes(name));
+    const lateRows = rows.filter(name => PREVIEW_LATE_MIGRATIONS.includes(name));
+    const anchorIndex = baseNames.indexOf(PREVIEW_LATE_ANCHOR);
+    if (new Set(rows).size !== rows.length
+        || rows.some(name => !names.includes(name))
+        || anchorIndex < 0 || baseRows.length <= anchorIndex
+        || baseRows.some((name, i) => name !== baseNames[i])
+        || mfaRows.length !== MFA_LATE_MIGRATIONS.length
+        || mfaRows.some((name, i) => name !== MFA_LATE_MIGRATIONS[i])
+        || lateRows.some((name, i) => name !== PREVIEW_LATE_MIGRATIONS[i])) {
+        return null;
+    }
+    const noteTitlesAt = rows.indexOf(MFA_LATE_AFTER);
+    const anchorAt = rows.indexOf(PREVIEW_LATE_ANCHOR);
+    if (noteTitlesAt < 0 || anchorAt < 0
+        || mfaRows.some(name => rows.indexOf(name) <= noteTitlesAt
+            || rows.indexOf(name) >= anchorAt)) {
+        return null;
+    }
+    const firstLate = rows.findIndex(name => PREVIEW_LATE_MIGRATIONS.includes(name));
+    if (firstLate >= 0 && (firstLate <= anchorAt
+        || rows.slice(firstLate, firstLate + lateRows.length).some((name, i) => name !== lateRows[i]))) {
+        return null;
+    }
+    const ordered = [...rows].sort((a, b) => names.indexOf(a) - names.indexOf(b));
+    Object.defineProperty(ordered, 'lateHistory', { value: true });
+    Object.defineProperty(ordered, 'mfaLate', { value: true });
+    return ordered;
+}
+
 // Pure history validation, exported for unit tests. Returns applied
 // names in file order (with mfaLate/lateHistory flags when a reviewed
 // late shape was accepted) or throws; never repairs history.
@@ -65,8 +121,12 @@ function validateHistoryRows(rows, names, { mfaCompatibility = false, previewCom
         const ordered = previewLateHistory(rows, names);
         if (ordered) return ordered;
     }
+    if (mfaCompatibility && previewCompatibility) {
+        const ordered = combinedLateHistory(rows, names);
+        if (ordered) return ordered;
+    }
     if (mfaCompatibility) {
-        const approved = ['20261109150000_add-totp-mfa', '20261112180000_add-mfa-key-version'];
+        const approved = MFA_LATE_MIGRATIONS;
         const ordinaryNames = names.filter(name => !approved.includes(name));
         const ordinaryRows = rows.filter(name => !approved.includes(name));
         const mfaRows = rows.filter(name => approved.includes(name));
