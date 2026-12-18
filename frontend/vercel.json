@@ -1159,6 +1159,41 @@
       "source": "/biblical-history/proverbs",
       "destination": "/biblical-history/proverbs-the-prologue-wisdom-calls",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/ecclesiastes/ecclesiastes-a-good-name-and-wisdoms-limits",
+      "destination": "/biblical-history/ecclesiastes-a-good-name-and-wisdoms-limits",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ecclesiastes/ecclesiastes-a-time-for-every-purpose",
+      "destination": "/biblical-history/ecclesiastes-a-time-for-every-purpose",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ecclesiastes/ecclesiastes-one-event-to-all",
+      "destination": "/biblical-history/ecclesiastes-one-event-to-all",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ecclesiastes/ecclesiastes-the-preacher-and-the-royal-experiment",
+      "destination": "/biblical-history/ecclesiastes-the-preacher-and-the-royal-experiment",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ecclesiastes/ecclesiastes-worship-vows-and-wealth",
+      "destination": "/biblical-history/ecclesiastes-worship-vows-and-wealth",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ecclesiastes/ecclesiastes-youth-age-and-the-epilogue",
+      "destination": "/biblical-history/ecclesiastes-youth-age-and-the-epilogue",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ecclesiastes",
+      "destination": "/biblical-history/ecclesiastes-the-preacher-and-the-royal-experiment",
+      "permanent": true
     }
   ],
   "rewrites": [
