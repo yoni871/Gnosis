@@ -120,12 +120,19 @@ async function main() {
         assert.equal((await fs.stat(path.join(bundle, 'app.dump.gnb'))).mode & 0o777, 0o600);
         const result = await backup.openedBundle(bundle, key, async manifest => manifest);
         assert.equal(result.projects.app.counts.notes, '1');
+        // The seeded licensed cache row is excluded from the dump, so
+        // the manifest records the expected restored count, not 1.
+        assert.deepEqual(backup.EXCLUDED_DATA_TABLES, ['licensed_chapter_cache']);
+        assert.equal(result.projects.app.counts.licensed_chapter_cache, '0');
         assert.deepEqual(result.projects.app.forced, ['notes']);
         assert.equal((await backup.restore(bundle, key)).verified, true);
         const restored = new Client({ connectionString: url('app_target') });
         await restored.connect();
         try {
             assert.equal((await restored.query('SELECT content FROM notes WHERE id=1')).rows[0].content, 'synthetic private note');
+            // Schema restored, licensed cache data not: the table exists
+            // but is empty, so no publisher text rides along in backups.
+            assert.equal((await restored.query('SELECT count(*)::int AS n FROM licensed_chapter_cache')).rows[0].n, 0);
             await restored.query('UPDATE notes SET book_id=999 WHERE id=1');
             const bible = new Client({ connectionString: url('bible_target') });
             const commentary = new Client({ connectionString: url('commentary_target') });

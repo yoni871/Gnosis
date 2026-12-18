@@ -76,6 +76,28 @@ through the APIs would burn quota and the licences' verse limits make
 full-text search impractical. The study endpoint (commentary view) also
 keeps using the stored text.
 
+## Cache retention (purge + backups)
+
+Stale cache rows are never served, but lazy expiry alone would retain
+the text in storage past the 30-day window. Two mechanisms bound it:
+
+- **Purge.** `backend/scripts/purge-expired.js` deletes
+  `licensed_chapter_cache` rows fetched 30+ days ago (alongside its
+  expired-auth deletes). Run it with the owner connection string, as
+  its header describes, **daily if possible and at least weekly** —
+  the cadence is what bounds how far past 30 days an expired row can
+  sit. Scheduling is operator-owned: `backend/vercel.json` defines no
+  Vercel cron, and the GitHub Actions schedule precedent
+  (`.github/workflows/security.yml`) must not hold the owner database
+  credentials this script requires, so use an operator scheduler
+  (cron/systemd timer on a trusted host) rather than CI. The 30-day
+  TTL itself is unchanged.
+- **Backups.** `backend/scripts/db/encrypted-backup.js` dumps the
+  cache table's schema with `--exclude-table-data=licensed_chapter_cache`,
+  so backups never retain licensed text; a restore starts with an
+  empty cache that refills on read, and the manifest records the
+  expected restored count (0) for the table.
+
 ## Attribution
 
 Every licensed passage shows its publisher notice under the text

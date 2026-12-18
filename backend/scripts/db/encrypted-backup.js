@@ -16,6 +16,11 @@ const PROJECTS = ['app', 'bible', 'commentary'];
 const MAGIC = Buffer.from('GNOSISB1');
 const HEADER_BYTES = MAGIC.length + 12;
 const TAG_BYTES = 16;
+// Licensed-translation cache rows hold publisher text under a 30-day
+// cache window; a whole-database backup would retain that text past
+// the window, so the table's schema is dumped but its data is not.
+// Restores therefore start with an empty cache, which refills on read.
+const EXCLUDED_DATA_TABLES = ['licensed_chapter_cache'];
 const REQUIRED_TABLES = {
     app: ['users', 'notes', 'bookmarks', 'highlights', 'user_reading_state'],
     bible: ['bible_books', 'bible_translations', 'bible_verses'],
@@ -97,7 +102,9 @@ async function dumpEncrypted(config, snapshot, destination, key) {
     const cipher = crypto.createCipheriv('aes-256-gcm', key, nonce);
     const output = fs.createWriteStream(destination, { flags: 'wx', mode: 0o600 });
     output.write(Buffer.concat([MAGIC, nonce]));
-    const child = spawn('pg_dump', ['--format=custom', '--no-owner', '--no-acl', '--snapshot', snapshot,
+    const child = spawn('pg_dump', ['--format=custom', '--no-owner', '--no-acl',
+        ...EXCLUDED_DATA_TABLES.map(table => `--exclude-table-data=${table}`),
+        '--snapshot', snapshot,
         '--host', config.host, '--port', String(config.port), '--username', config.user, '--dbname', config.database],
     { env: pgEnvironment(config), stdio: ['ignore', 'pipe', 'pipe'] });
     // pg_dump's diagnostics may contain connection details; never emit them.
@@ -184,6 +191,14 @@ async function backup(root, key) {
                 const snapshot = (await client.query('SELECT pg_export_snapshot() AS id')).rows[0].id;
                 const checkedAt = (await client.query('SELECT transaction_timestamp() AS at')).rows[0].at.toISOString();
                 const { counts, forced } = await inventory(client, project);
+                // Excluded-data tables restore empty; record the expected
+                // restored count (0), not the source count, so restore
+                // verification compares like with like. Older bundles
+                // keep their recorded source counts and still verify
+                // against their (non-excluded) restored data.
+                for (const table of EXCLUDED_DATA_TABLES) {
+                    if (table in counts) counts[table] = '0';
+                }
                 const file = `${project}.dump.gnb`;
                 await dumpEncrypted(config, snapshot, path.join(dir, file), key);
                 await syncFile(path.join(dir, file));
@@ -307,4 +322,4 @@ async function main() {
 }
 
 if (require.main === module) main().catch(error => { console.error(`Backup operation failed: ${error.message}`); process.exitCode = 1; });
-module.exports = { connection, sealBuffer, openBuffer, backup, openedBundle, restore, crossProjectIntegrity };
+module.exports = { connection, sealBuffer, openBuffer, backup, openedBundle, restore, crossProjectIntegrity, EXCLUDED_DATA_TABLES };

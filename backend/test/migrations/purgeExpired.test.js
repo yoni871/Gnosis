@@ -125,6 +125,21 @@ test.before(async () => {
          VALUES ('synthetic-live-refresh-used', $1, now())`,
         [liveSession.rows[0].id]
     );
+    // Licensed cache rows: well past the 30-day window, just past it,
+    // and still fresh. Only the first two may be purged; the fresh row
+    // is a live cache hit and must survive.
+    for (const [chapter, fetched] of [
+        [1, "now() - interval '31 days'"],
+        [2, "now() - interval '30 days 1 second'"],
+        [3, "now() - interval '29 days'"],
+    ]) {
+        await db.query(
+            `INSERT INTO licensed_chapter_cache
+                (translation_id, book_id, chapter_number, verses, verse_count, fetched_at)
+             VALUES (6, 2, $1, '[]'::jsonb, 0, ${fetched})`,
+            [chapter]
+        );
+    }
     purgeUserId = userId;
 });
 
@@ -144,6 +159,7 @@ test('purge deletes only expired and consumed rows, and is idempotent', async ()
         password_reset_tokens: 4,
         auth_refresh_tokens: 2,
         auth_sessions: 2,
+        licensed_chapter_cache: 2,
     });
 
     // What survives: the live verification token (used or not, while
@@ -154,11 +170,12 @@ test('purge deletes only expired and consumed rows, and is idempotent', async ()
             (SELECT count(*)::int FROM email_verification_tokens WHERE user_id = $1) AS verification,
             (SELECT count(*)::int FROM password_reset_tokens WHERE user_id = $1) AS reset,
             (SELECT count(*)::int FROM auth_sessions WHERE user_id = $1) AS sessions,
-            (SELECT count(*)::int FROM auth_refresh_tokens) AS refresh`,
+            (SELECT count(*)::int FROM auth_refresh_tokens) AS refresh,
+            (SELECT count(*)::int FROM licensed_chapter_cache) AS licensed_cache`,
         [userId]
     );
     assert.deepEqual(remaining.rows[0], {
-        verification: 2, reset: 1, sessions: 1, refresh: 2,
+        verification: 2, reset: 1, sessions: 1, refresh: 2, licensed_cache: 1,
     });
 
     // A second run finds nothing left to delete.
@@ -167,5 +184,6 @@ test('purge deletes only expired and consumed rows, and is idempotent', async ()
         password_reset_tokens: 0,
         auth_refresh_tokens: 0,
         auth_sessions: 0,
+        licensed_chapter_cache: 0,
     });
 });
