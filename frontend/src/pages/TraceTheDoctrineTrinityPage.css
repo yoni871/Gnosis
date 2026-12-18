@@ -672,3 +672,67 @@
         transform: translateY(var(--dy, 0px));
     }
 }
+
+/* ---------- Reading-first redesign (owner, 2026-12-18) ----------
+   Minimal chrome: small left-aligned title, no decorative lines,
+   panels fill the viewport and keep independent scrolling, and
+   the timeline becomes a fixed compact bottom dock with a shallow
+   outward 3D curve — selected author forward, neighbors recede. */
+.doctrine-study-head {
+    width: 100%;
+    margin: 0;
+    padding: 10px clamp(20px, 4vw, 56px) 4px;
+    text-align: left;
+}
+.doctrine-study .doctrine-eyebrow { font-size: .58rem; letter-spacing: .3em; margin-bottom: 1px; }
+.doctrine-study .doctrine-study-head h1 { font-size: clamp(1.05rem, 2vw, 1.3rem); }
+.doctrine-scripture-verses { border-left: 0; padding-left: 0; }
+.doctrine-timeline-node::after { display: none; }
+.doctrine-timeline {
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    z-index: 20;
+    height: calc(78px + env(safe-area-inset-bottom, 0px));
+    margin: 0;
+    padding: 6px clamp(16px, 4vw, 56px) calc(4px + env(safe-area-inset-bottom, 0px));
+    background: linear-gradient(180deg, transparent, rgba(var(--doctrine-band-rgb), .55) 30%, rgba(var(--doctrine-band-rgb), .96) 62%);
+    backdrop-filter: blur(6px);
+}
+.doctrine-timeline-header { display: none; }
+.doctrine-timeline-strip {
+    height: 100%;
+    align-items: center;
+    perspective: 700px;
+    padding: 0;
+}
+.doctrine-timeline-node-item { transition: transform .35s ease, opacity .35s ease; transform: rotateX(8deg) scale(.94); opacity: .72; }
+.doctrine-timeline-node-item:has(.doctrine-timeline-node--current) {
+    transform: rotateX(0deg) translateZ(28px) scale(1.06);
+    opacity: 1;
+}
+.doctrine-timeline-node-item:has(+ .doctrine-timeline-node-item .doctrine-timeline-node--current),
+.doctrine-timeline-node-item:has(.doctrine-timeline-node--current) + .doctrine-timeline-node-item {
+    transform: rotateX(4deg) scale(.98);
+    opacity: .88;
+}
+.doctrine-timeline-node { padding: 2px 4px; }
+.doctrine-timeline-node-name { min-height: 0; }
+.doctrine-timeline-curve { opacity: .55; }
+@media (min-width: 1024px) {
+    .doctrine-study { background: var(--doctrine-page); }
+    .doctrine-workspace {
+        grid-template-areas: "notice notice" "scripture interpretation";
+        grid-template-rows: auto minmax(0, 1fr);
+        padding-bottom: 86px;
+    }
+    .doctrine-scripture-panel { border-right: 0; padding: 12px clamp(28px, 3.5vw, 52px) 16px; }
+    .doctrine-interpretation-panel { padding: 12px clamp(28px, 3.5vw, 52px) 16px; }
+    .doctrine-timeline-node-item { flex-basis: 118px; min-width: 118px; }
+}
+@media (max-width: 1023px) {
+    .doctrine-workspace { padding-bottom: calc(92px + env(safe-area-inset-bottom, 0px)); }
+    .doctrine-interpretation-panel { margin-top: 8px; padding: 20px 18px; border: 0; box-shadow: none; background: transparent; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .doctrine-timeline-node-item { transition: none; }
+}
