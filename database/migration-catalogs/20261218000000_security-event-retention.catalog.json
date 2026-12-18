@@ -1,0 +1,143 @@
+{
+  "added": [
+    {
+      "kind": "column",
+      "name": "security_event_retention_runs.deleted_count",
+      "definition": {
+        "type": "integer",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "security_event_retention_runs.finished_at",
+      "definition": {
+        "type": "timestamp with time zone",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "security_event_retention_runs.id",
+      "definition": {
+        "type": "bigint",
+        "default": null,
+        "notNull": true,
+        "identity": "a",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "security_event_retention_runs.overdue_before",
+      "definition": {
+        "type": "boolean",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "security_event_retention_runs.started_at",
+      "definition": {
+        "type": "timestamp with time zone",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "security_event_retention_runs.security_event_retention_runs_del",
+      "definition": {
+        "sql": "CHECK ((deleted_count >= 0))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "security_event_retention_runs.security_event_retention_runs_pke",
+      "definition": {
+        "sql": "PRIMARY KEY (id)",
+        "validated": true
+      }
+    },
+    {
+      "kind": "function",
+      "name": "anonymize_security_events(p_user_id integer)",
+      "definition": {
+        "sql": "CREATE OR REPLACE FUNCTION public.anonymize_security_events(p_user_id integer)\n RETURNS integer\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\nDECLARE\n    v_updated INTEGER;\nBEGIN\n    IF p_user_id IS NULL THEN\n        RAISE EXCEPTION 'anonymize_security_events requires a user id';\n    END IF;\n    UPDATE security_events SET user_id = NULL WHERE user_id = p_user_id;\n    GET DIAGNOSTICS v_updated = ROW_COUNT;\n    RETURN v_updated;\nEND;\n$function$\n"
+      }
+    },
+    {
+      "kind": "function",
+      "name": "purge_security_events()",
+      "definition": {
+        "sql": "CREATE OR REPLACE FUNCTION public.purge_security_events()\n RETURNS TABLE(deleted_count integer, overdue_before boolean, previous_success_at timestamp with time zone)\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\nDECLARE\n    v_started TIMESTAMPTZ := clock_timestamp();\n    v_purge_before TIMESTAMPTZ;\n    v_max_before TIMESTAMPTZ;\n    v_deleted INTEGER;\n    v_overdue BOOLEAN;\n    v_previous TIMESTAMPTZ;\nBEGIN\n    -- Serialize concurrent sweeps; a second caller waits, then finds\n    -- nothing left to delete (idempotent, retry-safe).\n    PERFORM pg_advisory_xact_lock(hashtext('security_event_retention'));\n    SELECT max(finished_at) INTO v_previous FROM security_event_retention_runs;\n    v_purge_before := now() - interval '11 months';\n    v_max_before := now() - interval '12 months';\n    SELECT EXISTS (SELECT 1 FROM security_events WHERE created_at < v_max_before)\n        INTO v_overdue;\n    DELETE FROM security_events WHERE created_at < v_purge_before;\n    GET DIAGNOSTICS v_deleted = ROW_COUNT;\n    IF EXISTS (SELECT 1 FROM security_events WHERE created_at < v_purge_before) THEN\n        RAISE EXCEPTION 'security-event purge left expired rows';\n    END IF;\n    INSERT INTO security_event_retention_runs (started_at, finished_at, deleted_count, overdue_before)\n    VALUES (v_started, clock_timestamp(), v_deleted, v_overdue);\n    RETURN QUERY SELECT v_deleted, v_overdue, v_previous;\nEND;\n$function$\n"
+      }
+    },
+    {
+      "kind": "index",
+      "name": "security_event_retention_runs_pkey",
+      "definition": {
+        "sql": "CREATE UNIQUE INDEX security_event_retention_runs_pkey ON public.security_event_retention_runs USING btree (id)",
+        "ready": true,
+        "valid": true
+      }
+    },
+    {
+      "kind": "relation",
+      "name": "security_event_retention_runs",
+      "definition": {
+        "rls": false,
+        "kind": "r",
+        "view": null,
+        "options": null,
+        "forceRls": false,
+        "persistence": "p"
+      }
+    },
+    {
+      "kind": "relation",
+      "name": "security_event_retention_runs_id_seq",
+      "definition": {
+        "rls": false,
+        "kind": "S",
+        "view": null,
+        "options": null,
+        "forceRls": false,
+        "persistence": "p"
+      }
+    },
+    {
+      "kind": "sequence",
+      "name": "security_event_retention_runs_id_seq",
+      "definition": {
+        "max": 9223372036854776000,
+        "min": 1,
+        "type": "bigint",
+        "cache": 1,
+        "cycle": false,
+        "start": 1,
+        "increment": 1,
+        "ownerTable": "security_event_retention_runs",
+        "ownerColumn": "id"
+      }
+    }
+  ],
+  "removed": []
+}

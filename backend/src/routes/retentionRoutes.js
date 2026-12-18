@@ -24,6 +24,10 @@
 const crypto = require("crypto");
 const express = require("express");
 const pool = require("../db/db").appPool;
+const { createRateLimitMiddleware } = require("../utils/rateLimit");
+const retentionRateLimit = createRateLimitMiddleware([
+    { policy: "retention_ip", fields: (req, ip) => [ip] },
+], "retention");
 
 const router = express.Router();
 const MISSED_RUN_GAP_MS = 36 * 60 * 60 * 1000;
@@ -40,7 +44,7 @@ function bearerMatches(req) {
     return expected.length === actual.length && crypto.timingSafeEqual(expected, actual);
 }
 
-router.get("/security-event-retention", async (req, res) => {
+router.get("/security-event-retention", retentionRateLimit, async (req, res) => {
     if (!retentionCronEnabled() || !bearerMatches(req)) {
         return res.status(403).json({ error: "Forbidden.", code: "FORBIDDEN" });
     }
