@@ -120,6 +120,46 @@ test('approved Preview history gains the reviewed late passkeys, RLS and Terms m
     await assert.rejects(run('app', 'down'), /Rollback of late migration history/);
 });
 
+test('exact hosted Preview history (combined late shapes) gains the three late migrations', async () => {
+    // Hosted Preview verified live 2026-12-18 combines both late
+    // shapes: the MFA pair applied after note titles, before session
+    // assurance, and passkeys/RLS/Terms still missing (16 rows).
+    // Reproduce that exact physical history in two stages, then
+    // prove check passes, the three apply appended in dependency
+    // order (19 rows), re-up is a no-op, and rollback is refused.
+    const late = ['20261109215600_add-passkeys', '20261109220000_add-row-level-security',
+        '20261217000000_add-user-terms-acceptances'];
+    const mfaStage = ['20261109150000_add-totp-mfa', '20261112180000_add-mfa-key-version',
+        '20261113000000_mfa-session-assurance'];
+    const stageDir = async (label, exclude) => {
+        const dir = await fs.mkdtemp(path.join(scratch, label));
+        for (const name of await fs.readdir(projectDir('app'))) {
+            if (name.endsWith('.sql') && !exclude.includes(name.slice(0, -4))) {
+                await fs.copyFile(path.join(projectDir('app'), name), path.join(dir, name));
+            }
+        }
+        return dir;
+    };
+    await run('app', 'up', { dir: await stageDir('preview-combined-base-', [...late, ...mfaStage]) });
+    await run('app', 'up', { dir: await stageDir('preview-combined-mfa-', late) });
+    const oldHistory = (await db.query('SELECT name FROM pgmigrations_app ORDER BY id')).rows.map(row => row.name);
+    assert.equal(oldHistory.length, 16);
+    assert.deepEqual(oldHistory.slice(-4), ['20261112210000_add-note-titles', ...mfaStage]);
+    const checkedBefore = await run('app', 'check');
+    assert.deepEqual(checkedBefore.pending, late);
+    assert.equal(checkedBefore.baselineMatches, true);
+    assert.deepEqual((await run('app', 'up')).migrations, late);
+    const physicalHistory = (await db.query('SELECT name FROM pgmigrations_app ORDER BY id')).rows.map(row => row.name);
+    assert.equal(physicalHistory.length, 19);
+    assert.deepEqual(physicalHistory.slice(0, oldHistory.length), oldHistory);
+    assert.deepEqual(physicalHistory.slice(oldHistory.length), late);
+    const checked = await run('app', 'check');
+    assert.equal(checked.baselineMatches, true);
+    assert.deepEqual(checked.pending, []);
+    assert.deepEqual((await run('app', 'up')).migrations, []);
+    await assert.rejects(run('app', 'down'), /Rollback of late/);
+});
+
 test('empty database initializes, catalog matches fixture, and rerun is a no-op', async () => {
     // Baseline-only directory: this test pins baseline initialization
     // exactly, independent of later real migrations. Every project gets
