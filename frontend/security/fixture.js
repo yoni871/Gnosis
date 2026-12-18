@@ -78,6 +78,7 @@ export async function startFixture() {
         calls++;
         res.set('Cache-Control', 'no-store');
         if (req.params.action === 'refresh') return res.status(401).json({ error: 'No synthetic session.', code: 'SESSION_INVALID' });
+        if (req.params.action === 'registration-status') return res.json({ enabled: true });
         res.json({ ip: req.ip, host: req.headers.host, forwarded: Object.fromEntries(forwarded.map(name => [name, req.headers[name] || null])) });
     });
     // Central body-error handler, mirroring backend/src/app.js: an

@@ -1,5 +1,5 @@
-import { resendVerification } from "../services/authService";
-import { useContext, useState } from "react";
+import { getRegistrationStatus, resendVerification } from "../services/authService";
+import { useContext, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import AuthContext from "../context/AuthContext";
 import Seo from "../components/Seo";
@@ -27,12 +27,24 @@ export default function RegisterPage() {
     const [registeredEmail, setRegisteredEmail] = useState("");
     const [resendStatus, setResendStatus] = useState("idle");
     const [isSubmitting, setIsSubmitting] = useState(false);
+    const [registrationStatus, setRegistrationStatus] = useState("checking");
+
+    useEffect(() => {
+        let active = true;
+        getRegistrationStatus().then((enabled) => {
+            if (active) setRegistrationStatus(enabled ? "open" : "closed");
+        }).catch(() => {
+            if (active) setRegistrationStatus("closed");
+        });
+        return () => { active = false; };
+    }, []);
 
     //when a form is submitted, the browser creates a submit event
     //and passes it to the handler
     const handleSubmit = async (event) => {
         //without this react state could reset and the app would refresh
         event.preventDefault(); //html forms normally submit to a server url and reload the page
+        if (registrationStatus !== "open") return;
         setRegisterError("");
         setIsSubmitting(true);
 
@@ -52,7 +64,8 @@ export default function RegisterPage() {
                 setResendStatus("idle");
             }
         } catch (error) {
-            setRegisterError(error.message);
+            if (error.code === "REGISTRATION_CLOSED") setRegistrationStatus("closed");
+            else setRegisterError(error.message);
         } finally {
             setIsSubmitting(false);
         }
@@ -347,6 +360,12 @@ export default function RegisterPage() {
                                         Sign in
                                     </Link>
                                 </p>
+                            </div>
+                        ) : registrationStatus !== "open" ? (
+                            <div role="status" aria-live="polite" className="mt-7 text-[14px] leading-6 text-[var(--text-primary)]">
+                                {registrationStatus === "checking"
+                                    ? "Checking registration availability…"
+                                    : "Account registration is currently closed. You can still read the Bible without an account."}
                             </div>
                         ) : (
                         <form 

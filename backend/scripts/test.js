@@ -19,7 +19,7 @@ function testEnvironment() {
     // clearly non-routable values, never real credentials: the test
     // sender address uses the .invalid TLD and the key is not a Resend
     // key. Real email configuration is never present in unit tests.
-    return { ...env, GNOSIS_TEST_ISOLATION: '1', TZ: 'UTC',
+    return { ...env, GNOSIS_TEST_ISOLATION: '1', PUBLIC_REGISTRATION_ENABLED: 'true', TZ: 'UTC',
         RESEND_API_KEY: 'synthetic-test-resend-key',
         EMAIL_FROM: 'Gnosis Test <test@example.invalid>',
         FRONTEND_URL: 'https://frontend.example.invalid' };

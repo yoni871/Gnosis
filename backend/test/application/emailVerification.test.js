@@ -23,6 +23,7 @@ const delivered = [];
 let database;
 let worker;
 let workerB;
+let closedWorker;
 let stub;
 let stubUrl;
 let emailCounter = 0;
@@ -67,10 +68,12 @@ test.before(async () => {
     process.env.HIBP_API_BASE_URL = stubUrl;
     worker = await startBackend(context);
     workerB = await startBackend(context);
+    closedWorker = await startBackend(context, { registrationEnabled: false });
 });
 test.after(async () => {
     if (worker) await worker.stop();
     if (workerB) await workerB.stop();
+    if (closedWorker) await closedWorker.stop();
     if (database) await database.close();
     if (stub) await new Promise(resolve => stub.close(resolve));
     delete process.env.RESEND_API_BASE_URL;
@@ -186,6 +189,23 @@ async function resetRateLimits() {
 // Register is limited to 5/hour per IP, so only the tests that exercise
 // the register path itself use it; every other account is seeded
 // directly and every other token is forged with the same hash function.
+
+test('closed registration rejects direct requests without user, acceptance, or token rows', async () => {
+    const email = freshEmail('closed-gate');
+    const result = await post(closedWorker.url, '/api/auth/register', {
+        firstName: 'Test', lastName: 'User', email, password: PASSWORD,
+        age13OrOlder: true, acceptTerms: true, termsVersion: 'draft-launch-v1',
+        PUBLIC_REGISTRATION_ENABLED: 'true',
+    });
+    assert.equal(result.status, 403);
+    assert.deepEqual(result.json, { error: 'Account registration is currently closed.', code: 'REGISTRATION_CLOSED' });
+    const rows = await database.pool.query(`SELECT u.id FROM users u WHERE u.email=$1`, [email]);
+    assert.equal(rows.rows.length, 0);
+    const linked = await database.pool.query(`SELECT count(*)::int AS n FROM user_terms_acceptances a
+        JOIN users u ON u.id=a.user_id WHERE u.email=$1`, [email]);
+    assert.equal(linked.rows[0].n, 0);
+    assert.equal(deliveredTo(email).length, 0);
+});
 
 test('full flow: register, login gate, verify, login, profile', async () => {
     const email = freshEmail('full-flow');
