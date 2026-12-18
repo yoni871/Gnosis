@@ -86,6 +86,9 @@ no GRANT statements (repo convention); the operator applies them.
 GRANT SELECT, INSERT ON security_events TO gnosis_app;
 GRANT USAGE ON SEQUENCE security_events_id_seq TO gnosis_app;
 REVOKE UPDATE, DELETE ON security_events FROM gnosis_app;
+-- Phase 3 Step 5 (migration 20261218000000), per runtime role:
+GRANT EXECUTE ON FUNCTION purge_security_events() TO gnosis_app;
+GRANT EXECUTE ON FUNCTION anonymize_security_events(INTEGER) TO gnosis_app;
 ```
 
 `SELECT, INSERT` is the full runtime privilege: the application
@@ -96,31 +99,54 @@ the revoke makes the intent explicit and survives a future broad
 grant.) The disposable-database test harness applies the same grants
 to its generated app role (`backend/scripts/testing/application-database.js`).
 
-## Retention (operator step; activation pending)
+## Retention (Phase 3 Step 5)
 
 The approved maximum is **12 calendar months from `created_at` for every
 event**, including rows with `user_id = NULL` and rows for deleted
 accounts. There are no investigation holds beyond that maximum.
-`backend/scripts/purge-security-events.js` deletes rows at **11 calendar
-months**, leaving a one-month safety buffer before the maximum. It uses
-database time, checks whether any row had already exceeded 12 months,
-and exits nonzero if the maximum was breached or any expired row remains
-after the sweep. It reports counts only.
+Routine cleanup deletes rows **older than 11 calendar months**
+(strict `< now() - interval '11 months'`, database time), leaving a
+one-month safety buffer. Semantics are timezone-independent: cutoffs
+are `timestamptz` arithmetic in PostgreSQL.
 
-Run it with the `security_events` table owner's direct App database
-connection, never with runtime credentials:
+Mechanism: migration `20261218000000_security-event-retention.sql`
+creates the owner-owned `SECURITY DEFINER` function
+`purge_security_events()` (no caller-supplied predicate; advisory-lock
+serialized; idempotent and retry-safe) and the
+`security_event_retention_runs` ledger recording every successful run
+(start/finish, deleted count, whether the 12-month maximum was already
+breached). The runtime role holds `EXECUTE` only — still no
+`UPDATE`/`DELETE` on the table. `backend/scripts/purge-security-events.js`
+remains as a manual owner-run fallback with identical cutoffs.
 
-```sh
-GNOSIS_APP_DATABASE_URL=<owner connection string> node backend/scripts/purge-security-events.js
-```
+Scheduler: Vercel Cron (`backend/vercel.json`) calls
+`GET /api/internal/security-event-retention` daily at 03:17 UTC. The
+endpoint fails closed unless `SECURITY_EVENT_RETENTION_CRON_ENABLED`
+is exactly `true` AND `CRON_SECRET` (>= 32 chars) matches the Bearer
+token Vercel sends. Activation is therefore per-environment:
+Preview sets both variables (Preview scope only); Production stays
+inert until separately enabled at promotion.
 
-The existing operator scheduler must run this **daily** and alert on a
-failed or missed run within 24 hours. A missed run alert must be
-configured in that scheduler; the script cannot detect that it was
-never started. The scheduler and alert have not been activated by this
-repository change, so the 12-month maximum is not yet operationally
-enforced. An outage longer than the buffer can still breach the maximum;
-the operator must restore the job promptly and investigate any breach.
+Monitoring: a run that finds a previous-success gap over 36 hours, a
+pre-existing 12-month breach, or any failure returns HTTP 500 and logs
+one safe `[retention] alert ...` line (counts/codes only). The
+operator must watch cron failures / those log lines with an external
+alert destination — the endpoint cannot detect that it was never
+invoked, and no alert destination is configured by this change.
+
+Account deletion de-identifies audit rows: inside the deletion
+transaction, `anonymize_security_events(user_id)` sets `user_id = NULL`
+on that account's rows, and `account_deletion.completed` is recorded
+with `user_id = NULL`. Kind + timestamp remain for aggregate abuse
+statistics until the retention sweep removes them; no row remains
+tied to the deleted account. (This supersedes the earlier
+retain-with-user-id design; flagged for owner confirmation in the
+Step 5 report.)
+
+Rollback: disable by removing/renaming the two env vars (endpoint
+fails closed immediately); schema rollback is the migration Down
+section (drops functions + runs ledger; deleted rows are not
+restored — restore from the pre-activation snapshot if ever needed).
 
 ## What is NEVER stored
 

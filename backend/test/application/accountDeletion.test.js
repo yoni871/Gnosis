@@ -268,11 +268,17 @@ test('the correct password deletes the account, its data, and its sessions', asy
         'SELECT count(*)::int AS n FROM auth_refresh_tokens'
     )).rows[0].n, 1, 'only the other account\'s refresh token survives');
 
-    // The deletion is audit-logged with the deleted user's id (issue #137).
-    const auditRows = await auditCompletedRows(userId);
-    assert.equal(auditRows.length, 1);
-    assert.equal(auditRows[0].kind, 'account_deletion.completed');
-    assert.equal(auditRows[0].user_id, userId);
+    // Phase 3 Step 5: deletion de-identifies the account's security
+    // events in-transaction; no row keeps the deleted user id, and the
+    // completion event itself is recorded with user_id NULL.
+    assert.deepEqual(await auditCompletedRows(userId), []);
+    assert.equal((await database.pool.query(
+        'SELECT count(*)::int AS n FROM security_events WHERE user_id = $1', [userId]
+    )).rows[0].n, 0, 'no security event retains the deleted user id');
+    assert.equal((await database.pool.query(
+        `SELECT count(*)::int AS n FROM security_events
+         WHERE user_id IS NULL AND kind = 'account_deletion.completed'`
+    )).rows[0].n, 1);
 
     // Both of the deleted account's credentials are dead immediately.
     assert.equal(await profile(first.data.token), 403);

@@ -1,5 +1,11 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "crons": [
+    {
+      "path": "/api/internal/security-event-retention",
+      "schedule": "17 3 * * *"
+    }
+  ],
   "git": {
     "deploymentEnabled": {
       "**": false,

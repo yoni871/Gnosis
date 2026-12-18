@@ -781,6 +781,12 @@ router.delete("/account", authenticateToken, validateDelete, deleteAccountRateLi
         // password_reset_tokens, auth_sessions, and auth_refresh_tokens
         // via auth_sessions). No explicit child DELETEs: the runtime
         // role holds no DELETE grant on those tables, by design.
+        // De-identify this account's security_events in the same
+        // transaction (Phase 3 Step 5): kind + timestamp remain for
+        // aggregate abuse statistics, the direct identifier does not.
+        // EXECUTE-only SECURITY DEFINER function; without the operator
+        // grant this fails closed and nothing is deleted.
+        await client.query("SELECT anonymize_security_events($1)", [userId]);
         await client.query("DELETE FROM users WHERE id = $1", [userId]);
         await client.query("COMMIT");
     } catch (error) {
@@ -798,7 +804,9 @@ router.delete("/account", authenticateToken, validateDelete, deleteAccountRateLi
     // documented name for this event (docs/SecurityEvents.md). The old
     // stopgap string "account-deleted" is not in the audit allowlist,
     // so audit() would throw on it.
-    await audit(pool, "account_deletion.completed", userId);
+    // user_id is NULL: the completed-deletion event must not re-create
+    // the identifier anonymize_security_events just removed.
+    await audit(pool, "account_deletion.completed", null);
     return res.json({ deleted: true });
 }));
 

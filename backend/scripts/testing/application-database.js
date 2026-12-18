@@ -100,6 +100,8 @@ async function withApplicationDatabase(admin, operator, migrationDatabase, callb
             GRANT UPDATE (used_at) ON auth_refresh_tokens TO "${role}";
             GRANT SELECT,INSERT ON security_events TO "${role}";
             GRANT USAGE ON SEQUENCE security_events_id_seq TO "${role}";
+            GRANT EXECUTE ON FUNCTION purge_security_events() TO "${role}";
+            GRANT EXECUTE ON FUNCTION anonymize_security_events(INTEGER) TO "${role}";
             GRANT SELECT,INSERT ON known_login_devices TO "${role}";
             GRANT UPDATE (last_seen_at) ON known_login_devices TO "${role}";
             GRANT USAGE ON SEQUENCE known_login_devices_id_seq TO "${role}";

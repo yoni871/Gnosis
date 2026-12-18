@@ -51,3 +51,48 @@ test('sweep fails when expired rows remain after deletion', async () => {
     const db = database({ remaining: true });
     await assert.rejects(purgeSecurityEvents(db), /left expired rows/);
 });
+
+const fs = require('node:fs');
+const path = require('node:path');
+const retention = require('../../src/routes/retentionRoutes');
+
+test('retention cron gate fails closed unless exactly enabled with a strong secret', () => {
+    const saved = { ...process.env };
+    try {
+        delete process.env.SECURITY_EVENT_RETENTION_CRON_ENABLED;
+        assert.equal(retention.retentionCronEnabled(), false);
+        for (const value of ['false', 'TRUE', '1', ' true', 'yes']) {
+            process.env.SECURITY_EVENT_RETENTION_CRON_ENABLED = value;
+            assert.equal(retention.retentionCronEnabled(), false, value);
+        }
+        process.env.SECURITY_EVENT_RETENTION_CRON_ENABLED = 'true';
+        assert.equal(retention.retentionCronEnabled(), true);
+
+        const req = header => ({ get: () => header });
+        delete process.env.CRON_SECRET;
+        assert.equal(retention.bearerMatches(req('Bearer anything')), false);
+        process.env.CRON_SECRET = 'short';
+        assert.equal(retention.bearerMatches(req('Bearer short')), false, 'weak secret rejected');
+        process.env.CRON_SECRET = 'x'.repeat(40);
+        assert.equal(retention.bearerMatches(req(`Bearer ${'x'.repeat(40)}`)), true);
+        assert.equal(retention.bearerMatches(req(`Bearer ${'y'.repeat(40)}`)), false);
+        assert.equal(retention.bearerMatches(req(undefined)), false);
+    } finally {
+        process.env = saved;
+    }
+    assert.equal(retention.MISSED_RUN_GAP_MS, 36 * 60 * 60 * 1000);
+});
+
+test('retention migration is execute-only, definer-scoped, and records runs', () => {
+    const sql = fs.readFileSync(path.join(__dirname,
+        '../../../database/migrations/app/20261218000000_security-event-retention.sql'), 'utf8');
+    assert.match(sql, /SECURITY DEFINER/);
+    assert.match(sql, /interval '11 months'/);
+    assert.match(sql, /interval '12 months'/);
+    assert.match(sql, /REVOKE ALL ON FUNCTION purge_security_events\(\) FROM PUBLIC/);
+    assert.match(sql, /REVOKE ALL ON FUNCTION anonymize_security_events\(INTEGER\) FROM PUBLIC/);
+    assert.match(sql, /UPDATE security_events SET user_id = NULL WHERE user_id = p_user_id/);
+    assert.doesNotMatch(sql, /GRANT .* ON security_events/);
+    const vercel = JSON.parse(fs.readFileSync(path.join(__dirname, '../../vercel.json'), 'utf8'));
+    assert.deepEqual(vercel.crons, [{ path: '/api/internal/security-event-retention', schedule: '17 3 * * *' }]);
+});
