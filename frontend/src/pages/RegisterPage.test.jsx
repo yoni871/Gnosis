@@ -61,8 +61,8 @@ test('registration shows the check-email state without logging in or navigating'
     const fetchMock = vi.fn().mockReturnValue(registration.promise);
     vi.stubGlobal('fetch', fetchMock);
     mount();
-    expect(screen.getByRole('link', { name: 'Privacy Policy' })).toHaveAttribute('href', '/privacy');
-    expect(screen.getByRole('link', { name: 'Terms of Service' })).toHaveAttribute('href', '/terms');
+    expect(screen.getAllByRole('link', { name: 'Privacy Policy' }).every((link) => link.getAttribute('href') === '/privacy')).toBe(true);
+    expect(screen.getAllByRole('link', { name: 'Terms of Service' }).every((link) => link.getAttribute('href') === '/terms')).toBe(true);
     await submit();
     expect(screen.getByRole('button', { name: /creating account/i })).toBeDisabled();
     await settle(registration, response(profile));
@@ -87,7 +87,7 @@ test('age and Terms checkboxes start unchecked and block submission until both a
     expect(terms).not.toBeChecked();
     expect(age).toBeRequired();
     expect(terms).toBeRequired();
-    expect(screen.getByRole('link', { name: 'Terms of Service' })).toHaveAttribute('href', '/terms');
+    expect(screen.getAllByRole('link', { name: 'Terms of Service' }).every((link) => link.getAttribute('href') === '/terms')).toBe(true);
     expect(screen.getAllByRole('link', { name: 'Privacy Policy' }).every((link) => link.getAttribute('href') === '/privacy')).toBe(true);
     const user = userEvent.setup();
     await user.type(screen.getByLabelText('First name'), 'Synthetic');
