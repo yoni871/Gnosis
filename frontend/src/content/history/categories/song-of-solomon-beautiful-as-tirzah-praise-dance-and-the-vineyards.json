@@ -178,12 +178,24 @@
       "type": "thematic"
     },
     {
-      "book": "Song of Solomon 2:7, Song of Solomon",
-      "bookId": "song-of-solomon-2:7,-song-of-solomon",
+      "book": "Song of Solomon",
+      "bookId": "song-of-solomon",
+      "confidence": "established",
+      "endChapter": 2,
+      "endVerse": 7,
+      "id": "conn-song-of-solomon-05-006",
+      "note": "Targets Song of Solomon 2:7, Song of Solomon 3:5 (\"I charge you, O ye daughters of Jerusalem, by the roes, and by the hinds of the field, that ye stir not up, nor awake my love, till he please.\"; \"I charge you, O ye daughters of Jerusalem, by the roes, and by the hinds of the field, that ye stir not up, nor awake my love, till he please.\"). The adjuration to the daughters of Jerusalem not to stir or awake love, beside its third occurrence at 8:4. Limits: this exact adjuration refrain return is the direct-account link; refrain repetition frames movements and does not settle the adjuration's force, speaker staging, or genre.",
+      "startChapter": 2,
+      "startVerse": 7,
+      "type": "direct-account"
+    },
+    {
+      "book": "Song of Solomon",
+      "bookId": "song-of-solomon",
       "confidence": "established",
       "endChapter": 3,
       "endVerse": 5,
-      "id": "conn-song-of-solomon-05-006",
+      "id": "conn-song-of-solomon-05-007",
       "note": "Targets Song of Solomon 2:7, Song of Solomon 3:5 (\"I charge you, O ye daughters of Jerusalem, by the roes, and by the hinds of the field, that ye stir not up, nor awake my love, till he please.\"; \"I charge you, O ye daughters of Jerusalem, by the roes, and by the hinds of the field, that ye stir not up, nor awake my love, till he please.\"). The adjuration to the daughters of Jerusalem not to stir or awake love, beside its third occurrence at 8:4. Limits: this exact adjuration refrain return is the direct-account link; refrain repetition frames movements and does not settle the adjuration's force, speaker staging, or genre.",
       "startChapter": 3,
       "startVerse": 5,
@@ -195,7 +207,7 @@
       "confidence": "probable",
       "endChapter": 12,
       "endVerse": 24,
-      "id": "conn-song-of-solomon-05-007",
+      "id": "conn-song-of-solomon-05-008",
       "note": "Targets Joshua 12:24 (\"The king of Tirzah, one: all the kings thirty and one.\"). Tirzah as an old royal city, beside beautiful as Tirzah at 6:4. Limits: an old king list does not date the Song, prove Tirzah's beauty in any reign, or settle whether the pairing with Jerusalem implies divided kingdoms.",
       "startChapter": 12,
       "startVerse": 24,
@@ -234,7 +246,7 @@
     "author": "Gnosis Biblical History",
     "checklistVersion": "1.0",
     "lastReviewed": "2026-12-18",
-    "notes": "Category SG05 (narrativeOrder 208) built from dossier 05_beautiful-as-tirzah-praise-dance-and-the-vineyards.md post-Step-5/registry gate. 19 claims ({'debated': 11, 'probable': 5, 'established': 3}), 7 connection objects from 7 §11 rows (exact-target), coverage Song of Solomon 6:4–8:4. Sources[] 5 appendix-cited verified registry entries at exact scope (split keys cited per site); B2 other-book KJV key stripped, descriptive attribution only (no registry entry). Licensed sources paraphrase-only. No editorialOverride.",
+    "notes": "Category SG05 (narrativeOrder 208) built from dossier 05_beautiful-as-tirzah-praise-dance-and-the-vineyards.md post-Step-5/registry gate. 19 claims ({'debated': 11, 'probable': 5, 'established': 3}), 8 connection objects from 7 §11 rows (exact-target), coverage Song of Solomon 6:4–8:4. Sources[] 5 appendix-cited verified registry entries at exact scope (split keys cited per site); B2 other-book KJV key stripped, descriptive attribution only (no registry entry). Licensed sources paraphrase-only. No editorialOverride.",
     "reviewer": "Author-side preflight only; independent Muse QA pending"
   },
   "sources": [
