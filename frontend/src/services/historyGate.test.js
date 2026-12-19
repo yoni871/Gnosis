@@ -29,7 +29,11 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { spawnSync } from "node:child_process";
 import process from "node:process";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
+
+// Gate tests spawn real build subprocesses over the full content tree;
+// the default 5s test timeout is too tight as published content grows.
+vi.setConfig({ testTimeout: 30000 });
 import { findNonPublishedRecords, isLeakTitleMatch } from "../../scripts/history-content-lib";
 import {
     allIds,
