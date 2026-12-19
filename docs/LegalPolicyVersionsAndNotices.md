@@ -114,10 +114,15 @@ with an advisory lock). Hold records themselves expire 4 years after release/exp
 underlying legal matter details in the private operator record, not
 in this repository or the database.
 
-### Operator activation per environment (not yet performed)
+### Operator activation per environment (Preview complete 2026-12-18; Production pending)
 
-Repository implementation does not activate any hosted environment.
-For each environment, in order: apply the migration, apply exactly
+Preview activation completed 2026-12-18: migration `20261219000000`
+applied (history 21 rows), exact grants with zero PUBLIC privileges, daily
+03:47 UTC `legal-evidence-retention` schedule Active, automated run
+verified (ledger row 2, deleted 0/0, health 200, cross-credential 403 both
+ways), registration disabled. Production activation has not been performed
+and remains a separate owner-approved step; for Production (and any future
+environment), in order: apply the migration, apply exactly
 these grants to that environment's runtime role, verify the runtime
 role still has no evidence-table privilege, set
 `LEGAL_EVIDENCE_RETENTION_CRON_ENABLED=true` with the existing
@@ -136,9 +141,9 @@ coincide), leaving headroom for manual verification retries. Do not
 poll either health endpoint more often than every 30 minutes from one
 IP (that alone would spend 4/hour combined); a 5-minute cadence would
 exhaust the bucket and return 429s that look like outages.
-Preview activation and Production activation are
-separate owner-approved steps; Production verification remains
-separate and pending, and registration stays closed meanwhile.
+Preview activation is complete (2026-12-18, above); Production activation
+and verification remain separate owner-approved steps and pending, and
+registration stays closed/disabled meanwhile.
 
 ```sql
 GRANT EXECUTE ON FUNCTION purge_legal_evidence() TO gnosis_app;
