@@ -156,8 +156,11 @@ describe("listBooks", () => {
         const ecclesiastes = books.find((book) => book.id === "ecclesiastes");
         expect(ecclesiastes.categoryCount).toBe(6);
         expect(ecclesiastes.hasCategories).toBe(true);
-        const rest = books.filter((book) => book.id !== "genesis" && book.id !== "exodus" && book.id !== "leviticus" && book.id !== "numbers" && book.id !== "deuteronomy" && book.id !== "joshua" && book.id !== "judges" && book.id !== "ruth" && book.id !== "1-samuel" && book.id !== "2-samuel" && book.id !== "1-kings" && book.id !== "2-kings" && book.id !== "1-chronicles" && book.id !== "2-chronicles" && book.id !== "ezra" && book.id !== "nehemiah" && book.id !== "esther" && book.id !== "job" && book.id !== "psalms" && book.id !== "proverbs" && book.id !== "ecclesiastes");
-        expect(rest).toHaveLength(45);
+        const song = books.find((book) => book.id === "song-of-solomon");
+        expect(song.categoryCount).toBe(6);
+        expect(song.hasCategories).toBe(true);
+        const rest = books.filter((book) => book.id !== "genesis" && book.id !== "exodus" && book.id !== "leviticus" && book.id !== "numbers" && book.id !== "deuteronomy" && book.id !== "joshua" && book.id !== "judges" && book.id !== "ruth" && book.id !== "1-samuel" && book.id !== "2-samuel" && book.id !== "1-kings" && book.id !== "2-kings" && book.id !== "1-chronicles" && book.id !== "2-chronicles" && book.id !== "ezra" && book.id !== "nehemiah" && book.id !== "esther" && book.id !== "job" && book.id !== "psalms" && book.id !== "proverbs" && book.id !== "ecclesiastes" && book.id !== "song-of-solomon");
+        expect(rest).toHaveLength(44);
         expect(rest.every((book) => book.categoryCount === 0 && !book.hasCategories)).toBe(true);
     });
 });
@@ -552,7 +555,7 @@ describe("category lookups in a production build (twenty-seven categories publis
 });
 
 // Fixture-based category tests. The generated category directory now
-// holds the 154 published categories (four Genesis, seven Exodus, seven Leviticus, nine Numbers, ten Deuteronomy,
+// holds the 160 published categories (four Genesis, seven Exodus, seven Leviticus, nine Numbers, ten Deuteronomy,
 // twelve Joshua, twelve Judges, four Ruth, eleven 1 Samuel, nine 2 Samuel, eleven 1 Kings, eleven 2 Kings,
 // ten 1 Chronicles, twelve 2 Chronicles), and Exodus itself is a real
 // category-only book — but the positive paths below still run against
