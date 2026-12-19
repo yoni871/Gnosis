@@ -24,6 +24,8 @@ INSERT trigger in the registration transaction, so no caller can insert,
 backdate, or delete evidence directly. The runtime role has no table
 privilege on the evidence tables; see
 `docs/LegalPolicyVersionsAndNotices.md` for the operator grant step,
-legal holds, and hosted activation. This migration is repository-only
-until an operator applies it per environment; registration remains
-closed and Production verification remains separate.
+legal holds, and hosted activation. This migration was applied and
+verified in Preview on 2026-12-18 (history 21 rows, exact grants, daily
+03:47 UTC schedule Active, automated run verified); registration remains
+closed/disabled and Production application and verification remain
+separate owner-approved steps.
