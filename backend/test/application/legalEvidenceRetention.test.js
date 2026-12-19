@@ -171,7 +171,7 @@ test('legal-evidence endpoints fail closed over HTTP and separate credentials', 
             const sweep = await call(worker, '/legal-evidence-retention', cronSecret);
             assert.equal(sweep.status, 200);
             assert.deepEqual(Object.keys(sweep.body).sort(),
-                ['acceptanceDeleted', 'missedRun', 'noticeDeleted', 'overdueAfter', 'overdueBefore']);
+                ['acceptanceDeleted', 'consentDeleted', 'missedRun', 'noticeDeleted', 'overdueAfter', 'overdueBefore']);
             assert.equal(sweep.body.overdueBefore, false);
             assert.equal(sweep.body.overdueAfter, false);
             assert.equal(sweep.body.missedRun, false);

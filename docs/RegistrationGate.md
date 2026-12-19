@@ -34,6 +34,27 @@ rows. Eligible registrations record minimal pseudonymous eligibility
 evidence (policy version, country groups, age band, outcome) with the
 Terms acceptance evidence and its 4-year retention.
 
+## Sensitive-data consent for private notes (Step 7 PR D)
+
+Private notes can reveal religious beliefs. Accounts whose recorded
+eligibility country group is EU/EEA, UK, Brazil, or India must give
+separate, unticked, explicit consent (`sensitive-notes-v1`) before
+the server stores notes; US accounts are unchanged. Pre-existing
+accounts with no recorded group fail closed (notes off) until consent
+is recorded. Enforcement is server-side on note create/update
+(`403 SENSITIVE_CONSENT_REQUIRED`); reading and deleting notes stay
+available. Granting and withdrawing are one authenticated request
+each on the same Settings/Notes surface; withdrawal stops new note
+saves and offers retain-vs-delete for existing notes. Consent actions
+are recorded in the pseudonymous `legal_consent_evidence` ledger
+(subject ref, country group, action, version, disposition, timestamp;
+no name/email/IP/note content), stamped on account deletion and
+purged 4 years later unless a narrow legal hold applies. Operator
+step before enabling: apply migration
+`20261221000000_sensitive-data-consent` and grant the runtime role
+only `SELECT, INSERT, UPDATE` on `sensitive_data_consent_state`
+(no grant on `legal_consent_evidence`).
+
 ## Preview verification before launch
 
 1. With the Preview variable absent or `false`, open `/register`. The page

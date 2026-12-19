@@ -1,0 +1,495 @@
+{
+  "added": [
+    {
+      "kind": "column",
+      "name": "legal_consent_evidence.account_deleted_at",
+      "definition": {
+        "type": "timestamp with time zone",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_consent_evidence.action",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_consent_evidence.consent_version",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_consent_evidence.country_group",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_consent_evidence.id",
+      "definition": {
+        "type": "bigint",
+        "default": null,
+        "notNull": true,
+        "identity": "a",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_consent_evidence.notes_disposition",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_consent_evidence.occurred_at",
+      "definition": {
+        "type": "timestamp with time zone",
+        "default": "clock_timestamp()",
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_consent_evidence.subject_ref",
+      "definition": {
+        "type": "uuid",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_evidence_retention_runs.consent_deleted_count",
+      "definition": {
+        "type": "integer",
+        "default": "0",
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "sensitive_data_consent_state.consent_version",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "sensitive_data_consent_state.country_group",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "sensitive_data_consent_state.granted_at",
+      "definition": {
+        "type": "timestamp with time zone",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "sensitive_data_consent_state.notes_disposition",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "sensitive_data_consent_state.status",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "sensitive_data_consent_state.subject_ref",
+      "definition": {
+        "type": "uuid",
+        "default": "gen_random_uuid()",
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "sensitive_data_consent_state.updated_at",
+      "definition": {
+        "type": "timestamp with time zone",
+        "default": "clock_timestamp()",
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "sensitive_data_consent_state.user_id",
+      "definition": {
+        "type": "integer",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "sensitive_data_consent_state.withdrawn_at",
+      "definition": {
+        "type": "timestamp with time zone",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_consent_evidence.lce_action_check",
+      "definition": {
+        "sql": "CHECK ((action = ANY (ARRAY['granted'::text, 'withdrawn'::text])))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_consent_evidence.lce_country_group_check",
+      "definition": {
+        "sql": "CHECK ((country_group = ANY (ARRAY['US'::text, 'EU_EEA'::text, 'UK'::text, 'BR'::text, 'IN'::text, 'UNKNOWN'::text])))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_consent_evidence.lce_deleted_check",
+      "definition": {
+        "sql": "CHECK (((account_deleted_at IS NULL) OR (account_deleted_at >= occurred_at)))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_consent_evidence.lce_disposition_check",
+      "definition": {
+        "sql": "CHECK (((notes_disposition IS NULL) OR (notes_disposition = ANY (ARRAY['retain'::text, 'delete'::text]))))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_consent_evidence.lce_version_check",
+      "definition": {
+        "sql": "CHECK (((length(consent_version) >= 1) AND (length(consent_version) <= 100)))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_consent_evidence.legal_consent_evidence_pkey",
+      "definition": {
+        "sql": "PRIMARY KEY (id)",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_evidence_holds.legal_evidence_holds_evidence_kind_check",
+      "definition": {
+        "sql": "CHECK ((evidence_kind = ANY (ARRAY['acceptance'::text, 'notice'::text, 'consent'::text])))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_evidence_retention_runs.lerr_consent_deleted_check",
+      "definition": {
+        "sql": "CHECK ((consent_deleted_count >= 0))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "sensitive_data_consent_state.sdcs_country_group_check",
+      "definition": {
+        "sql": "CHECK ((country_group = ANY (ARRAY['US'::text, 'EU_EEA'::text, 'UK'::text, 'BR'::text, 'IN'::text, 'UNKNOWN'::text])))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "sensitive_data_consent_state.sdcs_disposition_check",
+      "definition": {
+        "sql": "CHECK (((notes_disposition IS NULL) OR (notes_disposition = ANY (ARRAY['retain'::text, 'delete'::text]))))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "sensitive_data_consent_state.sdcs_status_check",
+      "definition": {
+        "sql": "CHECK ((status = ANY (ARRAY['granted'::text, 'withdrawn'::text])))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "sensitive_data_consent_state.sdcs_status_times_check",
+      "definition": {
+        "sql": "CHECK ((((status = 'granted'::text) AND (granted_at IS NOT NULL)) OR ((status = 'withdrawn'::text) AND (withdrawn_at IS NOT NULL) AND (notes_disposition IS NOT NULL))))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "sensitive_data_consent_state.sdcs_subject_ref_unique",
+      "definition": {
+        "sql": "UNIQUE (subject_ref)",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "sensitive_data_consent_state.sdcs_version_check",
+      "definition": {
+        "sql": "CHECK (((length(consent_version) >= 1) AND (length(consent_version) <= 100)))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "sensitive_data_consent_state.sensitive_data_consent_state_pkey",
+      "definition": {
+        "sql": "PRIMARY KEY (user_id)",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "sensitive_data_consent_state.sensitive_data_consent_state_user_",
+      "definition": {
+        "sql": "FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE",
+        "validated": true
+      }
+    },
+    {
+      "kind": "function",
+      "name": "purge_legal_evidence()",
+      "definition": {
+        "sql": "CREATE OR REPLACE FUNCTION public.purge_legal_evidence()\n RETURNS TABLE(acceptance_deleted_count integer, notice_deleted_count integer, consent_deleted_count integer, overdue_before boolean, overdue_after boolean, previous_success_at timestamp with time zone)\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\nDECLARE\n    v_started TIMESTAMPTZ := clock_timestamp();\n    v_cutoff TIMESTAMPTZ := now() - interval '4 years';\n    v_overdue_before TIMESTAMPTZ := now() - interval '4 years' - interval '30 days';\n    v_acceptance_deleted INTEGER;\n    v_notice_deleted INTEGER;\n    v_consent_deleted INTEGER;\n    v_overdue BOOLEAN;\n    v_overdue_after BOOLEAN;\n    v_previous TIMESTAMPTZ;\nBEGIN\n    PERFORM pg_advisory_xact_lock(hashtext('legal_evidence_retention'));\n    SELECT max(finished_at) INTO v_previous FROM legal_evidence_retention_runs;\n    SELECT EXISTS (\n        SELECT 1 FROM legal_acceptance_evidence e\n        WHERE e.account_deleted_at < v_overdue_before\n          AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                          WHERE h.evidence_kind = 'acceptance'\n                            AND h.evidence_id = e.id\n                            AND h.released_at IS NULL\n                            AND h.expires_at > now())\n    ) OR EXISTS (\n        SELECT 1 FROM legal_notice_evidence e\n        WHERE e.notice_at < v_overdue_before\n          AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                          WHERE h.evidence_kind = 'notice'\n                            AND h.evidence_id = e.id\n                            AND h.released_at IS NULL\n                            AND h.expires_at > now())\n    ) OR EXISTS (\n        SELECT 1 FROM legal_consent_evidence e\n        WHERE e.account_deleted_at < v_overdue_before\n          AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                          WHERE h.evidence_kind = 'consent'\n                            AND h.evidence_id = e.id\n                            AND h.released_at IS NULL\n                            AND h.expires_at > now())\n    ) INTO v_overdue;\n    DELETE FROM legal_acceptance_evidence e\n    WHERE e.account_deleted_at < v_cutoff\n      AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                      WHERE h.evidence_kind = 'acceptance'\n                        AND h.evidence_id = e.id\n                        AND h.released_at IS NULL\n                        AND h.expires_at > now());\n    GET DIAGNOSTICS v_acceptance_deleted = ROW_COUNT;\n    DELETE FROM legal_notice_evidence e\n    WHERE e.notice_at < v_cutoff\n      AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                      WHERE h.evidence_kind = 'notice'\n                        AND h.evidence_id = e.id\n                        AND h.released_at IS NULL\n                        AND h.expires_at > now());\n    GET DIAGNOSTICS v_notice_deleted = ROW_COUNT;\n    DELETE FROM legal_consent_evidence e\n    WHERE e.account_deleted_at < v_cutoff\n      AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                      WHERE h.evidence_kind = 'consent'\n                        AND h.evidence_id = e.id\n                        AND h.released_at IS NULL\n                        AND h.expires_at > now());\n    GET DIAGNOSTICS v_consent_deleted = ROW_COUNT;\n    DELETE FROM legal_evidence_holds\n    WHERE COALESCE(released_at, expires_at) < v_cutoff\n      AND (released_at IS NOT NULL OR expires_at <= now());\n    IF EXISTS (\n        SELECT 1 FROM legal_acceptance_evidence e\n        WHERE e.account_deleted_at < v_cutoff\n          AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                          WHERE h.evidence_kind = 'acceptance'\n                            AND h.evidence_id = e.id\n                            AND h.released_at IS NULL\n                            AND h.expires_at > now())\n    ) OR EXISTS (\n        SELECT 1 FROM legal_notice_evidence e\n        WHERE e.notice_at < v_cutoff\n          AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                          WHERE h.evidence_kind = 'notice'\n                            AND h.evidence_id = e.id\n                            AND h.released_at IS NULL\n                            AND h.expires_at > now())\n    ) OR EXISTS (\n        SELECT 1 FROM legal_consent_evidence e\n        WHERE e.account_deleted_at < v_cutoff\n          AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                          WHERE h.evidence_kind = 'consent'\n                            AND h.evidence_id = e.id\n                            AND h.released_at IS NULL\n                            AND h.expires_at > now())\n    ) THEN\n        RAISE EXCEPTION 'legal-evidence purge left expired rows';\n    END IF;\n    SELECT EXISTS (\n        SELECT 1 FROM legal_acceptance_evidence e\n        WHERE e.account_deleted_at < v_overdue_before\n          AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                          WHERE h.evidence_kind = 'acceptance'\n                            AND h.evidence_id = e.id\n                            AND h.released_at IS NULL\n                            AND h.expires_at > now())\n    ) OR EXISTS (\n        SELECT 1 FROM legal_notice_evidence e\n        WHERE e.notice_at < v_overdue_before\n          AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                          WHERE h.evidence_kind = 'notice'\n                            AND h.evidence_id = e.id\n                            AND h.released_at IS NULL\n                            AND h.expires_at > now())\n    ) OR EXISTS (\n        SELECT 1 FROM legal_consent_evidence e\n        WHERE e.account_deleted_at < v_overdue_before\n          AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                          WHERE h.evidence_kind = 'consent'\n                            AND h.evidence_id = e.id\n                            AND h.released_at IS NULL\n                            AND h.expires_at > now())\n    ) INTO v_overdue_after;\n    INSERT INTO legal_evidence_retention_runs\n        (started_at, finished_at, acceptance_deleted_count,\n         notice_deleted_count, consent_deleted_count,\n         overdue_before, overdue_after)\n    VALUES (v_started, clock_timestamp(), v_acceptance_deleted,\n            v_notice_deleted, v_consent_deleted, v_overdue, v_overdue_after);\n    RETURN QUERY SELECT v_acceptance_deleted, v_notice_deleted,\n                        v_consent_deleted, v_overdue, v_overdue_after,\n                        v_previous;\nEND;\n$function$\n"
+      }
+    },
+    {
+      "kind": "function",
+      "name": "record_legal_consent_evidence()",
+      "definition": {
+        "sql": "CREATE OR REPLACE FUNCTION public.record_legal_consent_evidence()\n RETURNS trigger\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\nBEGIN\n    IF TG_OP = 'UPDATE' AND NEW.status = OLD.status\n       AND NEW.consent_version = OLD.consent_version THEN\n        RETURN NEW;\n    END IF;\n    INSERT INTO legal_consent_evidence\n        (subject_ref, country_group, action, consent_version, notes_disposition)\n    VALUES (NEW.subject_ref, NEW.country_group, NEW.status,\n            NEW.consent_version,\n            CASE WHEN NEW.status = 'withdrawn' THEN NEW.notes_disposition END);\n    RETURN NEW;\nEND;\n$function$\n"
+      }
+    },
+    {
+      "kind": "function",
+      "name": "stamp_legal_evidence_account_deletion()",
+      "definition": {
+        "sql": "CREATE OR REPLACE FUNCTION public.stamp_legal_evidence_account_deletion()\n RETURNS trigger\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\nBEGIN\n    UPDATE legal_acceptance_evidence\n    SET account_deleted_at = clock_timestamp()\n    WHERE subject_ref IN (\n        SELECT subject_ref FROM user_terms_acceptances WHERE user_id = OLD.id\n    ) AND account_deleted_at IS NULL;\n    UPDATE legal_consent_evidence\n    SET account_deleted_at = clock_timestamp()\n    WHERE subject_ref IN (\n        SELECT subject_ref FROM sensitive_data_consent_state WHERE user_id = OLD.id\n    ) AND account_deleted_at IS NULL;\n    RETURN OLD;\nEND;\n$function$\n"
+      }
+    },
+    {
+      "kind": "index",
+      "name": "legal_consent_evidence_deleted_idx",
+      "definition": {
+        "sql": "CREATE INDEX legal_consent_evidence_deleted_idx ON public.legal_consent_evidence USING btree (account_deleted_at) WHERE (account_deleted_at IS NOT NULL)",
+        "ready": true,
+        "valid": true
+      }
+    },
+    {
+      "kind": "index",
+      "name": "legal_consent_evidence_pkey",
+      "definition": {
+        "sql": "CREATE UNIQUE INDEX legal_consent_evidence_pkey ON public.legal_consent_evidence USING btree (id)",
+        "ready": true,
+        "valid": true
+      }
+    },
+    {
+      "kind": "index",
+      "name": "sdcs_subject_ref_unique",
+      "definition": {
+        "sql": "CREATE UNIQUE INDEX sdcs_subject_ref_unique ON public.sensitive_data_consent_state USING btree (subject_ref)",
+        "ready": true,
+        "valid": true
+      }
+    },
+    {
+      "kind": "index",
+      "name": "sensitive_data_consent_state_pkey",
+      "definition": {
+        "sql": "CREATE UNIQUE INDEX sensitive_data_consent_state_pkey ON public.sensitive_data_consent_state USING btree (user_id)",
+        "ready": true,
+        "valid": true
+      }
+    },
+    {
+      "kind": "policy",
+      "name": "sensitive_data_consent_state.sensitive_consent_insert",
+      "definition": {
+        "check": "(user_id = (NULLIF(current_setting('app.user_id'::text, true), ''::text))::integer)",
+        "using": null,
+        "command": "a",
+        "permissive": true
+      }
+    },
+    {
+      "kind": "policy",
+      "name": "sensitive_data_consent_state.sensitive_consent_select",
+      "definition": {
+        "check": null,
+        "using": "(user_id = (NULLIF(current_setting('app.user_id'::text, true), ''::text))::integer)",
+        "command": "r",
+        "permissive": true
+      }
+    },
+    {
+      "kind": "policy",
+      "name": "sensitive_data_consent_state.sensitive_consent_update",
+      "definition": {
+        "check": "(user_id = (NULLIF(current_setting('app.user_id'::text, true), ''::text))::integer)",
+        "using": "(user_id = (NULLIF(current_setting('app.user_id'::text, true), ''::text))::integer)",
+        "command": "w",
+        "permissive": true
+      }
+    },
+    {
+      "kind": "relation",
+      "name": "legal_consent_evidence",
+      "definition": {
+        "rls": true,
+        "kind": "r",
+        "view": null,
+        "options": null,
+        "forceRls": true,
+        "persistence": "p"
+      }
+    },
+    {
+      "kind": "relation",
+      "name": "legal_consent_evidence_id_seq",
+      "definition": {
+        "rls": false,
+        "kind": "S",
+        "view": null,
+        "options": null,
+        "forceRls": false,
+        "persistence": "p"
+      }
+    },
+    {
+      "kind": "relation",
+      "name": "sensitive_data_consent_state",
+      "definition": {
+        "rls": true,
+        "kind": "r",
+        "view": null,
+        "options": null,
+        "forceRls": true,
+        "persistence": "p"
+      }
+    },
+    {
+      "kind": "sequence",
+      "name": "legal_consent_evidence_id_seq",
+      "definition": {
+        "max": 9223372036854776000,
+        "min": 1,
+        "type": "bigint",
+        "cache": 1,
+        "cycle": false,
+        "start": 1,
+        "increment": 1,
+        "ownerTable": "legal_consent_evidence",
+        "ownerColumn": "id"
+      }
+    },
+    {
+      "kind": "trigger",
+      "name": "sensitive_data_consent_state.sensitive_consent_record_evidence",
+      "definition": {
+        "sql": "CREATE TRIGGER sensitive_consent_record_evidence AFTER INSERT OR UPDATE ON public.sensitive_data_consent_state FOR EACH ROW EXECUTE FUNCTION record_legal_consent_evidence()",
+        "enabled": "O"
+      }
+    }
+  ],
+  "removed": []
+}
