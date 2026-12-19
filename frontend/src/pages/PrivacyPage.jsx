@@ -45,9 +45,16 @@ export default function PrivacyPage() {
                         </li>
                         <li>
                             <strong>Registration declarations.</strong> When registration is enabled,
-                            you choose an age range before entering account details. Under-13 visitors
-                            cannot register. The application does not request or store your birth date
-                            or selected age range. You must also accept the Terms of Service. It stores the
+                            you choose an age range and declare your country of residence before
+                            entering account details. Registration opens in phases (United States
+                            13+, European Union/EEA and United Kingdom 16+, Brazil and India 18+;
+                            other countries are not yet available), and the stricter of your
+                            connection country and declared residence applies. The application
+                            does not request or store your birth date, precise location, or raw
+                            IP address for this check, and your selected age range is not stored
+                            on your account; a pseudonymous eligibility record (policy version,
+                            country group, age range, outcome) is kept with the acceptance
+                            evidence described under retention. You must also accept the Terms of Service. It stores the
                             accepted Terms version and a database-generated acceptance time linked to
                             your account, plus a pseudonymous acceptance-evidence record described under
                             retention below.
@@ -123,6 +130,7 @@ export default function PrivacyPage() {
                         <li>Your notes, bookmarks, highlights, and reading position are kept until you delete them or delete your account.</li>
                         <li>Rate-limit attempts are counted within windows of up to 60 minutes and are subject to a database sweep. Licensed chapter cache entries are refreshed or cleared after up to 30 days.</li>
                         <li>Security events record an event type, time, and account ID when known. The maximum is 12 months for every event, with a scheduled purge at 11 months. This retention system is active and verified in the Preview environment; Production activation and verification are separate and pending, and public registration remains closed.</li>
+                        <li>Sensitive-data consent evidence is likewise pseudonymous: for accounts in the European Union/EEA, United Kingdom, Brazil, or India, private notes require separate explicit consent before storage, withdrawable at any time in Settings with a choice to keep or delete existing notes. Each consent or withdrawal records only a random reference, country group, action, consent version, keep/delete choice, and time — no name, email address, IP address, or note content — kept for four years after account deletion under the same restricted access and narrow legal holds.</li>
                         <li>Terms-acceptance evidence is minimal and pseudonymous: the accepted Terms version, the acceptance time, and a random reference that is not your name, email address, IP address, or study content. It is kept while your account exists and for four years after account deletion, then deleted automatically. Legal-notice evidence — the policy version, whether notice was given on the website or by email, its delivery status, and the time — is kept for four years after the notice, then deleted automatically. Access to this evidence is restricted; it is not used for advertising or profiling. A narrowly scoped legal hold can keep a specific record longer when required for a legal matter; holds are time-limited and reviewed. This evidence system is implemented in the repository; hosted activation and verification are separate steps, and public registration remains closed.</li>
                         <li>The repository does not verify the retention periods for provider logs or backups.</li>
                     </ul>
