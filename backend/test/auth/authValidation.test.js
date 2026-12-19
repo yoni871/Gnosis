@@ -34,7 +34,7 @@ function validRegister(overrides = {}) {
         lastName: "User",
         email: "test@example.com",
         password: "a-valid-password",
-        ageRange: "13to17", acceptTerms: true, termsVersion: "draft-launch-v1",
+        ageRange: "16to17", acceptTerms: true, termsVersion: "draft-launch-v1",
         ...overrides,
     };
 }
@@ -209,13 +209,13 @@ test("validator ignores unknown fields", () => {
 });
 
 test("registration requires an eligible age range, Terms consent, and the current server version", () => {
-    for (const value of [undefined, null, false, "true", "under13", "13", "18", 1, {}]) {
+    for (const value of [undefined, null, false, "true", "under13", "13to17", "13", "18", 1, {}]) {
         assert.deepEqual(validateRegisterInput(validRegister({ ageRange: value })),
             { error: "Accounts are available only to people age 13 or older." });
         assert.deepEqual(validateRegisterInput(validRegister({ acceptTerms: value })),
             { error: "Accept the Terms of Service to register." });
     }
-    for (const ageRange of ["13to17", "18plus"]) {
+    for (const ageRange of ["13to15", "16to17", "18plus"]) {
         assert.ok(validateRegisterInput(validRegister({ ageRange })).value);
     }
     for (const version of [undefined, null, "", "old-v1", {}, 1]) {
