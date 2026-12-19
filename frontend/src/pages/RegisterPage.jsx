@@ -7,6 +7,29 @@ import PasswordInput from "../components/PasswordInput";
 import { pageUrl } from "../utils/seo";
 import terms from "../../../shared/terms.json";
 
+// Step 7 PR C: declared residence countries for the phased-registration
+// matrix (US 13+; EU/EEA 16+; UK 16+; Brazil/India 18+; all other
+// countries blocked pending assessment). This list only collects the
+// declaration; the server is authoritative and applies the most
+// restrictive of geo country and declared residence. "OTHER" lets a
+// resident of any other country answer truthfully without naming it;
+// it is never sent as a country code. Keep in sync with the backend
+// matrix in backend/src/utils/registrationEligibility.js.
+const RESIDENCE_COUNTRIES = [
+    ["AT", "Austria"], ["BE", "Belgium"], ["BR", "Brazil"],
+    ["BG", "Bulgaria"], ["HR", "Croatia"], ["CY", "Cyprus"],
+    ["CZ", "Czechia"], ["DK", "Denmark"], ["EE", "Estonia"],
+    ["FI", "Finland"], ["FR", "France"], ["DE", "Germany"],
+    ["GR", "Greece"], ["HU", "Hungary"], ["IS", "Iceland"],
+    ["IN", "India"], ["IE", "Ireland"], ["IT", "Italy"],
+    ["LV", "Latvia"], ["LI", "Liechtenstein"], ["LT", "Lithuania"],
+    ["LU", "Luxembourg"], ["MT", "Malta"], ["NL", "Netherlands"],
+    ["NO", "Norway"], ["PL", "Poland"], ["PT", "Portugal"],
+    ["RO", "Romania"], ["SK", "Slovakia"], ["SI", "Slovenia"],
+    ["ES", "Spain"], ["SE", "Sweden"], ["GB", "United Kingdom"],
+    ["US", "United States"], ["OTHER", "Another country"],
+];
+
 export default function RegisterPage() {
     const {
         register, //performs complete registeration process
@@ -17,7 +40,12 @@ export default function RegisterPage() {
     const [email, setEmail] = useState("");
     const [password, setPassword] = useState("");
     const [ageRange, setAgeRange] = useState("");
+    const [declaredCountry, setDeclaredCountry] = useState("");
     const [ageScreenComplete, setAgeScreenComplete] = useState(false);
+    // Neutral blocked state: set when the server returns
+    // REGISTRATION_NOT_AVAILABLE. It reveals neither the detected
+    // country nor the applicable age threshold.
+    const [eligibilityBlocked, setEligibilityBlocked] = useState(false);
     const [acceptTerms, setAcceptTerms] = useState(false);
     const [registerError, setRegisterError] = useState("");
     // Issue #9: registration creates an unverified account and does not
@@ -45,7 +73,8 @@ export default function RegisterPage() {
     const handleSubmit = async (event) => {
         //without this react state could reset and the app would refresh
         event.preventDefault(); //html forms normally submit to a server url and reload the page
-        if (registrationStatus !== "open" || !ageScreenComplete || ageRange === "under13") return;
+        if (registrationStatus !== "open" || !ageScreenComplete || ageRange === "under13"
+            || !declaredCountry || declaredCountry === "OTHER" || eligibilityBlocked) return;
         setRegisterError("");
         setIsSubmitting(true);
 
@@ -56,6 +85,7 @@ export default function RegisterPage() {
                 email,
                 password,
                 ageRange,
+                declaredCountry,
                 acceptTerms,
                 termsVersion: terms.version,
             });
@@ -66,6 +96,10 @@ export default function RegisterPage() {
             }
         } catch (error) {
             if (error.code === "REGISTRATION_CLOSED") setRegistrationStatus("closed");
+            else if (error.code === "REGISTRATION_NOT_AVAILABLE") {
+                setPassword("");
+                setEligibilityBlocked(true);
+            }
             else setRegisterError(error.message);
         } finally {
             setIsSubmitting(false);
@@ -371,7 +405,7 @@ export default function RegisterPage() {
                         ) : !ageScreenComplete ? (
                             <form className="mt-7 space-y-5" onSubmit={(event) => {
                                 event.preventDefault();
-                                if (ageRange) setAgeScreenComplete(true);
+                                if (ageRange && declaredCountry) setAgeScreenComplete(true);
                             }}>
                                 <fieldset className="space-y-3">
                                     <legend className="text-[14px] font-semibold text-[var(--text-primary)]">
@@ -379,7 +413,8 @@ export default function RegisterPage() {
                                     </legend>
                                     {[
                                         ["under13", "Under 13"],
-                                        ["13to17", "13–17"],
+                                        ["13to15", "13–15"],
+                                        ["16to17", "16–17"],
                                         ["18plus", "18 or older"],
                                     ].map(([value, label]) => (
                                         <label key={value} className="flex items-center gap-3 text-[14px] text-[var(--text-primary)]">
@@ -391,6 +426,21 @@ export default function RegisterPage() {
                                         </label>
                                     ))}
                                 </fieldset>
+                                <div>
+                                    <label htmlFor="declaredCountry" className="mb-1 block text-[14px] font-semibold text-[var(--text-primary)]">
+                                        Country of residence
+                                    </label>
+                                    <select id="declaredCountry" name="declaredCountry" required
+                                        value={declaredCountry}
+                                        onChange={(event) => setDeclaredCountry(event.target.value)}
+                                        autoComplete="country"
+                                        className="h-12 w-full border border-[var(--border-control)] bg-transparent px-3 text-[16px] text-[var(--text-primary)] outline-none transition-colors focus:border-[var(--color-brand)]">
+                                        <option value="">Select your country</option>
+                                        {RESIDENCE_COUNTRIES.map(([value, label]) => (
+                                            <option key={value} value={value}>{label}</option>
+                                        ))}
+                                    </select>
+                                </div>
                                 <button type="submit" className="h-12 w-full bg-[var(--color-brand)] px-5 text-white">
                                     Continue
                                 </button>
@@ -398,6 +448,11 @@ export default function RegisterPage() {
                         ) : ageRange === "under13" ? (
                             <div role="status" className="mt-7 space-y-4 text-[14px] leading-6 text-[var(--text-primary)]">
                                 <p>Accounts are available only to people age 13 or older. You can continue reading the Bible without an account.</p>
+                                <Link to="/" className="underline">Continue to public reading</Link>
+                            </div>
+                        ) : declaredCountry === "OTHER" || eligibilityBlocked ? (
+                            <div role="status" className="mt-7 space-y-4 text-[14px] leading-6 text-[var(--text-primary)]">
+                                <p>Account registration is not available. You can continue reading the Bible without an account.</p>
                                 <Link to="/" className="underline">Continue to public reading</Link>
                             </div>
                         ) : (
