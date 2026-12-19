@@ -146,31 +146,7 @@
     },
     {
       "kind": "constraint",
-      "name": "legal_acceptance_evidence.legal_acceptance_evidence_eligibility",
-      "definition": {
-        "sql": "CHECK (((eligibility_policy_version IS NULL) OR ((length(eligibility_policy_version) >= 1) AND (length(eligibility_policy_version) <= 100))))",
-        "validated": true
-      }
-    },
-    {
-      "kind": "constraint",
-      "name": "legal_acceptance_evidence.legal_acceptance_evidence_eligibility",
-      "definition": {
-        "sql": "CHECK ((((eligibility_policy_version IS NULL) AND (eligibility_geo_country_group IS NULL) AND (eligibility_declared_country_group IS NULL) AND (eligibility_effective_country_group IS NULL) AND (eligibility_age_band IS NULL) AND (eligibility_outcome IS NULL)) OR ((eligibility_policy_version IS NOT NULL) AND (eligibility_geo_country_group IS NOT NULL) AND (eligibility_declared_country_group IS NOT NULL) AND (eligibility_effective_country_group IS NOT NULL) AND (eligibility_age_band IS NOT NULL) AND (eligibility_outcome IS NOT NULL))))",
-        "validated": true
-      }
-    },
-    {
-      "kind": "constraint",
-      "name": "legal_acceptance_evidence.legal_acceptance_evidence_eligibility",
-      "definition": {
-        "sql": "CHECK (((eligibility_outcome IS NULL) OR (eligibility_outcome = 'eligible'::text)))",
-        "validated": true
-      }
-    },
-    {
-      "kind": "constraint",
-      "name": "legal_acceptance_evidence.legal_acceptance_evidence_eligibility",
+      "name": "legal_acceptance_evidence.lae_elig_band_check",
       "definition": {
         "sql": "CHECK (((eligibility_age_band IS NULL) OR (eligibility_age_band = ANY (ARRAY['13to15'::text, '16to17'::text, '18plus'::text]))))",
         "validated": true
@@ -178,15 +154,7 @@
     },
     {
       "kind": "constraint",
-      "name": "legal_acceptance_evidence.legal_acceptance_evidence_eligibility",
-      "definition": {
-        "sql": "CHECK (((eligibility_effective_country_group IS NULL) OR (eligibility_effective_country_group = ANY (ARRAY['US'::text, 'EU_EEA'::text, 'UK'::text, 'BR'::text, 'IN'::text]))))",
-        "validated": true
-      }
-    },
-    {
-      "kind": "constraint",
-      "name": "legal_acceptance_evidence.legal_acceptance_evidence_eligibility",
+      "name": "legal_acceptance_evidence.lae_elig_declared_check",
       "definition": {
         "sql": "CHECK (((eligibility_declared_country_group IS NULL) OR (eligibility_declared_country_group = ANY (ARRAY['US'::text, 'EU_EEA'::text, 'UK'::text, 'BR'::text, 'IN'::text]))))",
         "validated": true
@@ -194,39 +162,7 @@
     },
     {
       "kind": "constraint",
-      "name": "legal_acceptance_evidence.legal_acceptance_evidence_eligibility",
-      "definition": {
-        "sql": "CHECK (((eligibility_geo_country_group IS NULL) OR (eligibility_geo_country_group = ANY (ARRAY['US'::text, 'EU_EEA'::text, 'UK'::text, 'BR'::text, 'IN'::text]))))",
-        "validated": true
-      }
-    },
-    {
-      "kind": "constraint",
-      "name": "user_terms_acceptances.user_terms_acceptances_eligibility_age_b",
-      "definition": {
-        "sql": "CHECK (((eligibility_age_band IS NULL) OR (eligibility_age_band = ANY (ARRAY['13to15'::text, '16to17'::text, '18plus'::text]))))",
-        "validated": true
-      }
-    },
-    {
-      "kind": "constraint",
-      "name": "user_terms_acceptances.user_terms_acceptances_eligibility_compl",
-      "definition": {
-        "sql": "CHECK ((((eligibility_policy_version IS NULL) AND (eligibility_geo_country_group IS NULL) AND (eligibility_declared_country_group IS NULL) AND (eligibility_effective_country_group IS NULL) AND (eligibility_age_band IS NULL) AND (eligibility_outcome IS NULL)) OR ((eligibility_policy_version IS NOT NULL) AND (eligibility_geo_country_group IS NOT NULL) AND (eligibility_declared_country_group IS NOT NULL) AND (eligibility_effective_country_group IS NOT NULL) AND (eligibility_age_band IS NOT NULL) AND (eligibility_outcome IS NOT NULL))))",
-        "validated": true
-      }
-    },
-    {
-      "kind": "constraint",
-      "name": "user_terms_acceptances.user_terms_acceptances_eligibility_decla",
-      "definition": {
-        "sql": "CHECK (((eligibility_declared_country_group IS NULL) OR (eligibility_declared_country_group = ANY (ARRAY['US'::text, 'EU_EEA'::text, 'UK'::text, 'BR'::text, 'IN'::text]))))",
-        "validated": true
-      }
-    },
-    {
-      "kind": "constraint",
-      "name": "user_terms_acceptances.user_terms_acceptances_eligibility_effec",
+      "name": "legal_acceptance_evidence.lae_elig_effective_check",
       "definition": {
         "sql": "CHECK (((eligibility_effective_country_group IS NULL) OR (eligibility_effective_country_group = ANY (ARRAY['US'::text, 'EU_EEA'::text, 'UK'::text, 'BR'::text, 'IN'::text]))))",
         "validated": true
@@ -234,7 +170,7 @@
     },
     {
       "kind": "constraint",
-      "name": "user_terms_acceptances.user_terms_acceptances_eligibility_geo_c",
+      "name": "legal_acceptance_evidence.lae_elig_geo_check",
       "definition": {
         "sql": "CHECK (((eligibility_geo_country_group IS NULL) OR (eligibility_geo_country_group = ANY (ARRAY['US'::text, 'EU_EEA'::text, 'UK'::text, 'BR'::text, 'IN'::text]))))",
         "validated": true
@@ -242,7 +178,7 @@
     },
     {
       "kind": "constraint",
-      "name": "user_terms_acceptances.user_terms_acceptances_eligibility_outco",
+      "name": "legal_acceptance_evidence.lae_elig_outcome_check",
       "definition": {
         "sql": "CHECK (((eligibility_outcome IS NULL) OR (eligibility_outcome = 'eligible'::text)))",
         "validated": true
@@ -250,9 +186,73 @@
     },
     {
       "kind": "constraint",
-      "name": "user_terms_acceptances.user_terms_acceptances_eligibility_polic",
+      "name": "legal_acceptance_evidence.lae_elig_policy_check",
       "definition": {
         "sql": "CHECK (((eligibility_policy_version IS NULL) OR ((length(eligibility_policy_version) >= 1) AND (length(eligibility_policy_version) <= 100))))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_acceptance_evidence.lae_eligibility_complete",
+      "definition": {
+        "sql": "CHECK ((((eligibility_policy_version IS NULL) AND (eligibility_geo_country_group IS NULL) AND (eligibility_declared_country_group IS NULL) AND (eligibility_effective_country_group IS NULL) AND (eligibility_age_band IS NULL) AND (eligibility_outcome IS NULL)) OR ((eligibility_policy_version IS NOT NULL) AND (eligibility_geo_country_group IS NOT NULL) AND (eligibility_declared_country_group IS NOT NULL) AND (eligibility_effective_country_group IS NOT NULL) AND (eligibility_age_band IS NOT NULL) AND (eligibility_outcome IS NOT NULL))))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "user_terms_acceptances.uta_elig_band_check",
+      "definition": {
+        "sql": "CHECK (((eligibility_age_band IS NULL) OR (eligibility_age_band = ANY (ARRAY['13to15'::text, '16to17'::text, '18plus'::text]))))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "user_terms_acceptances.uta_elig_declared_check",
+      "definition": {
+        "sql": "CHECK (((eligibility_declared_country_group IS NULL) OR (eligibility_declared_country_group = ANY (ARRAY['US'::text, 'EU_EEA'::text, 'UK'::text, 'BR'::text, 'IN'::text]))))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "user_terms_acceptances.uta_elig_effective_check",
+      "definition": {
+        "sql": "CHECK (((eligibility_effective_country_group IS NULL) OR (eligibility_effective_country_group = ANY (ARRAY['US'::text, 'EU_EEA'::text, 'UK'::text, 'BR'::text, 'IN'::text]))))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "user_terms_acceptances.uta_elig_geo_check",
+      "definition": {
+        "sql": "CHECK (((eligibility_geo_country_group IS NULL) OR (eligibility_geo_country_group = ANY (ARRAY['US'::text, 'EU_EEA'::text, 'UK'::text, 'BR'::text, 'IN'::text]))))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "user_terms_acceptances.uta_elig_outcome_check",
+      "definition": {
+        "sql": "CHECK (((eligibility_outcome IS NULL) OR (eligibility_outcome = 'eligible'::text)))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "user_terms_acceptances.uta_elig_policy_check",
+      "definition": {
+        "sql": "CHECK (((eligibility_policy_version IS NULL) OR ((length(eligibility_policy_version) >= 1) AND (length(eligibility_policy_version) <= 100))))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "user_terms_acceptances.uta_eligibility_complete",
+      "definition": {
+        "sql": "CHECK ((((eligibility_policy_version IS NULL) AND (eligibility_geo_country_group IS NULL) AND (eligibility_declared_country_group IS NULL) AND (eligibility_effective_country_group IS NULL) AND (eligibility_age_band IS NULL) AND (eligibility_outcome IS NULL)) OR ((eligibility_policy_version IS NOT NULL) AND (eligibility_geo_country_group IS NOT NULL) AND (eligibility_declared_country_group IS NOT NULL) AND (eligibility_effective_country_group IS NOT NULL) AND (eligibility_age_band IS NOT NULL) AND (eligibility_outcome IS NOT NULL))))",
         "validated": true
       }
     },

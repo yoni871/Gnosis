@@ -20,26 +20,26 @@
 -- (Preview draft records) have no eligibility decision to record.
 ALTER TABLE user_terms_acceptances
     ADD COLUMN eligibility_policy_version TEXT
-        CHECK (eligibility_policy_version IS NULL
+        CONSTRAINT uta_elig_policy_check CHECK (eligibility_policy_version IS NULL
             OR length(eligibility_policy_version) BETWEEN 1 AND 100),
     ADD COLUMN eligibility_geo_country_group TEXT
-        CHECK (eligibility_geo_country_group IS NULL
+        CONSTRAINT uta_elig_geo_check CHECK (eligibility_geo_country_group IS NULL
             OR eligibility_geo_country_group IN ('US', 'EU_EEA', 'UK', 'BR', 'IN')),
     ADD COLUMN eligibility_declared_country_group TEXT
-        CHECK (eligibility_declared_country_group IS NULL
+        CONSTRAINT uta_elig_declared_check CHECK (eligibility_declared_country_group IS NULL
             OR eligibility_declared_country_group IN ('US', 'EU_EEA', 'UK', 'BR', 'IN')),
     ADD COLUMN eligibility_effective_country_group TEXT
-        CHECK (eligibility_effective_country_group IS NULL
+        CONSTRAINT uta_elig_effective_check CHECK (eligibility_effective_country_group IS NULL
             OR eligibility_effective_country_group IN ('US', 'EU_EEA', 'UK', 'BR', 'IN')),
     ADD COLUMN eligibility_age_band TEXT
-        CHECK (eligibility_age_band IS NULL
+        CONSTRAINT uta_elig_band_check CHECK (eligibility_age_band IS NULL
             OR eligibility_age_band IN ('13to15', '16to17', '18plus')),
     ADD COLUMN eligibility_outcome TEXT
-        CHECK (eligibility_outcome IS NULL OR eligibility_outcome = 'eligible');
+        CONSTRAINT uta_elig_outcome_check CHECK (eligibility_outcome IS NULL OR eligibility_outcome = 'eligible');
 -- The fields are all-or-nothing: a partial eligibility record is a
 -- bug, not evidence.
 ALTER TABLE user_terms_acceptances
-    ADD CONSTRAINT user_terms_acceptances_eligibility_complete CHECK (
+    ADD CONSTRAINT uta_eligibility_complete CHECK (
         (eligibility_policy_version IS NULL
             AND eligibility_geo_country_group IS NULL
             AND eligibility_declared_country_group IS NULL
@@ -56,24 +56,24 @@ ALTER TABLE user_terms_acceptances
 
 ALTER TABLE legal_acceptance_evidence
     ADD COLUMN eligibility_policy_version TEXT
-        CHECK (eligibility_policy_version IS NULL
+        CONSTRAINT lae_elig_policy_check CHECK (eligibility_policy_version IS NULL
             OR length(eligibility_policy_version) BETWEEN 1 AND 100),
     ADD COLUMN eligibility_geo_country_group TEXT
-        CHECK (eligibility_geo_country_group IS NULL
+        CONSTRAINT lae_elig_geo_check CHECK (eligibility_geo_country_group IS NULL
             OR eligibility_geo_country_group IN ('US', 'EU_EEA', 'UK', 'BR', 'IN')),
     ADD COLUMN eligibility_declared_country_group TEXT
-        CHECK (eligibility_declared_country_group IS NULL
+        CONSTRAINT lae_elig_declared_check CHECK (eligibility_declared_country_group IS NULL
             OR eligibility_declared_country_group IN ('US', 'EU_EEA', 'UK', 'BR', 'IN')),
     ADD COLUMN eligibility_effective_country_group TEXT
-        CHECK (eligibility_effective_country_group IS NULL
+        CONSTRAINT lae_elig_effective_check CHECK (eligibility_effective_country_group IS NULL
             OR eligibility_effective_country_group IN ('US', 'EU_EEA', 'UK', 'BR', 'IN')),
     ADD COLUMN eligibility_age_band TEXT
-        CHECK (eligibility_age_band IS NULL
+        CONSTRAINT lae_elig_band_check CHECK (eligibility_age_band IS NULL
             OR eligibility_age_band IN ('13to15', '16to17', '18plus')),
     ADD COLUMN eligibility_outcome TEXT
-        CHECK (eligibility_outcome IS NULL OR eligibility_outcome = 'eligible');
+        CONSTRAINT lae_elig_outcome_check CHECK (eligibility_outcome IS NULL OR eligibility_outcome = 'eligible');
 ALTER TABLE legal_acceptance_evidence
-    ADD CONSTRAINT legal_acceptance_evidence_eligibility_complete CHECK (
+    ADD CONSTRAINT lae_eligibility_complete CHECK (
         (eligibility_policy_version IS NULL
             AND eligibility_geo_country_group IS NULL
             AND eligibility_declared_country_group IS NULL
@@ -133,7 +133,7 @@ END;
 $$;
 REVOKE ALL ON FUNCTION record_legal_acceptance_evidence() FROM PUBLIC;
 ALTER TABLE legal_acceptance_evidence
-    DROP CONSTRAINT legal_acceptance_evidence_eligibility_complete,
+    DROP CONSTRAINT lae_eligibility_complete,
     DROP COLUMN eligibility_policy_version,
     DROP COLUMN eligibility_geo_country_group,
     DROP COLUMN eligibility_declared_country_group,
@@ -141,7 +141,7 @@ ALTER TABLE legal_acceptance_evidence
     DROP COLUMN eligibility_age_band,
     DROP COLUMN eligibility_outcome;
 ALTER TABLE user_terms_acceptances
-    DROP CONSTRAINT user_terms_acceptances_eligibility_complete,
+    DROP CONSTRAINT uta_eligibility_complete,
     DROP COLUMN eligibility_policy_version,
     DROP COLUMN eligibility_geo_country_group,
     DROP COLUMN eligibility_declared_country_group,
