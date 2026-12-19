@@ -1,9 +1,12 @@
 # Phase 3 Step 6: legal and privacy readiness
 
-Status: **NO-GO for public registration**. This branch prepares drafts and
-engineering checks; it does not make the Terms effective, activate registration,
-alter a hosted database, or certify legal compliance. `/terms` and `/privacy`
-are publicly reachable; `noindex` does not hide either route. Update public
+Status: **NO-GO for public registration**. Step 6 implementation merged in
+PR #502 (`32086d9`; runtime-denial runbook correction PR #508, `388f6bd`),
+independent QA PASS at head `fdad64e`, and Preview activation plus
+automated-run verification completed 2026-12-18. This does not make the
+Terms effective, activate registration, alter Production, or certify legal
+compliance; Production activation remains a separate owner-approved step.
+`/terms` and `/privacy` are publicly reachable; `noindex` does not hide either route. Update public
 dates only when the owner approves final publication.
 
 ## Evidence and completion checklist
@@ -11,9 +14,9 @@ dates only when the owner approves final publication.
 | Item | Status | Evidence / next action |
 | --- | --- | --- |
 | Public identity and private contact | Owner decision recorded; operation pending | Public identity is Gnosis and `studygnosis.general@gmail.com`. The operator's real legal identity is provided privately only where a filing or process requires it; it is never published in code, docs, or the website. Verify inbox MFA, privacy, monitoring, and any law-specific identity disclosures. |
-| Neutral 13+ registration | Implemented in this PR; QA pending | Three unselected age ranges precede name/email/password. Backend accepts only eligible enum values, stores no DOB/range, and registration remains default closed. Review self-reported age-screen risk; it is not proof of age. [FTC guidance](https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions). |
+| Neutral 13+ registration | Implemented in PR #502; QA PASS (`fdad64e`) | Three unselected age ranges precede name/email/password. Backend accepts only eligible enum values, stores no DOB/range, and registration remains disabled/default closed. Review self-reported age-screen risk; it is not proof of age. [FTC guidance](https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions). |
 | Versioned Terms acceptance | Repository implemented; Preview hosted check complete, Production pending | `shared/terms.json`, validation, and `user_terms_acceptances` store server version and DB timestamp atomically; account deletion cascades the row. Preview migration/grants/RLS applied and re-audited 2026-12-18 (Step 4). Production activation and a final legal version remain pending. |
-| Legal evidence retention | Repository implemented; hosted activation pending | Owner decisions 2026-12-18: minimal pseudonymous acceptance evidence (version + timestamp, no names/raw emails/IPs/study content) retained 4 years after account deletion; minimal notice/delivery evidence retained 4 years from notice. Access-restricted tables (no runtime table grant), daily automated expiration with ledger/health/alerts, narrowly scoped operator-only legal holds. See `LegalPolicyVersionsAndNotices.md`. Preview/Production migration, grants, gate, and schedule activation are separate owner-approved steps. |
+| Legal evidence retention | Preview verified complete (2026-12-18); Production separate/pending | Owner decisions 2026-12-18: minimal pseudonymous acceptance evidence (version + timestamp, no names/raw emails/IPs/study content) retained 4 years after account deletion; minimal notice/delivery evidence retained 4 years from notice. Access-restricted tables (no runtime table grant), daily automated expiration with ledger/health/alerts, narrowly scoped operator-only legal holds. See `LegalPolicyVersionsAndNotices.md`. Preview: migration `20261219000000` applied (history 21 rows), exact grants with zero PUBLIC privileges, daily 03:47 UTC schedule Active, automated run verified (ledger row 2, deleted 0/0, health 200, cross-credential 403 both ways), registration disabled. Production migration, grants, gate, and schedule activation remain separate owner-approved steps; do not claim Production enforcement until they pass. |
 | Effective Terms and Privacy versions | Blocked on owner approval | Current Terms explicitly non-effective and `noindex`; final effective dates, stable IDs, exact text archives, and publication evidence remain pending. Existing draft acceptance records are not final legal acceptance. |
 | Material-change notices | Approved proposal; delivery pending, evidence ledger implemented | Owner chose generally 30 days, website plus registered-user email, with urgent exceptions. Drafts disclose the proposal as inactive. The pseudonymous notice/delivery evidence ledger and 4-year retention are implemented; the sender, website banner, recipient reconciliation, and failure handling must still be built and tested before a firm promise. |
 | Security-event retention | Preview verified complete (Step 5, 2026-12-18); Production separate/pending | PR #503 mechanism activated and verified in Preview only: migration/grants applied, daily 03:17 UTC schedule Active, automated execution + ledger verified, health/monitor/alerts checked, registration closed. Production activation and verification remain separate owner-approved steps; do not claim an enforced Production maximum until they pass. |
@@ -63,10 +66,10 @@ account campaigns. Avoid unsupported claims of full compliance.
    audience, and EU/UK targeting determinations using actual operating facts.
    File or add jurisdiction-specific notices only when the applicable trigger
    is met.
-3. Approve hosted activation of the legal-evidence migration, grants, gate,
-   and schedule per environment (Preview first), and verify the ledger,
-   health endpoint, and runtime denial there. Production activation remains
-   a separate step.
+3. Approve Production hosted activation of the legal-evidence migration,
+   grants, gate, and schedule, and verify the ledger, health endpoint, and
+   runtime denial there. Preview activation and automated-run verification
+   completed 2026-12-18; Production remains a separate step.
 4. Verify provider contracts/settings and private inbox operation, then approve
    hosted RLS/grant and retention checks through the normal release process.
 

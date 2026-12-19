@@ -912,6 +912,14 @@ const TITLE_COLLISION_ALLOWLIST = new Set([
     // check still applies. (Flagged C1 deviation: one allowlist line in
     // the shared gate lib, added by the Proverbs Batch 1 PR.)
     "source-wikipedia-proverbs-11",
+    // Song of Solomon SG01–SG03: "Song of Songs" is ordinary published
+    // prose — the published 1 Kings category 1-kings-solomons-wisdom-and-
+    // the-ordering-of-the-kingdom.json uses the phrase "the Song of
+    // Songs, Qohelet (Ecclesiastes)" in a claim — not a citation of the
+    // Wikipedia Song of Songs source. The id check still applies.
+    // (Flagged C1 deviation: one allowlist line in the shared gate lib,
+    // added by the Song of Solomon Batch 1 PR.)
+    "source-wikipedia-song-of-songs",
 ]);
 
 // A non-published title is a leak signal only as a whole phrase on word

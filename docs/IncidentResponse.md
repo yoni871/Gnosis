@@ -16,8 +16,7 @@ running 24-hour soak from zero (see [Deployments](Deployments.md)).
 **First principles**
 
 - Do not guess. Use the logs: the `security_events` audit log
-  (audit-logging track, T1.16 — not yet live; until it lands, Vercel
-  function logs plus Neon logs) and the Neon database logs.
+  (live, with Step 5 retention) plus Vercel/Neon logs and the Neon database logs.
 - Never claim more than the logs prove — to users or to each other.
 - Preserve evidence before you fix anything: copy the relevant log lines
   and note exact times (America/Chicago).
@@ -25,8 +24,7 @@ running 24-hour soak from zero (see [Deployments](Deployments.md)).
 ## 1. Detect
 
 An incident starts when any of these fires, or when a report arrives
-through the private reporting channel in `SECURITY.md` (in progress —
-see T1.19 in [LaunchReadiness](LaunchReadiness.md)):
+through the private reporting channel in `SECURITY.md`:
 
 - Refresh-token reuse detection (a rotated refresh token presented again —
   the session service revokes the whole session on replay).
@@ -38,8 +36,9 @@ see T1.19 in [LaunchReadiness](LaunchReadiness.md)):
   licensed-translation quota burning faster than the budget allows.
 
 Record immediately: the time, the signal, and what is known so far.
-Open an incident note (a dated file under `docs/`, or a private issue)
-and keep the timeline in it from this point on.
+Open an incident entry in the private, access-restricted case register
+held outside this repository (owner decision 2026-12-18) and keep the
+timeline there; never put incident notes or private content in the repo.
 
 ## 2. Contain (first hour)
 
