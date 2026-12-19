@@ -27,13 +27,17 @@ for (const width of [390, 1440]) {
     test(`neutral age screen and Terms acceptance are accessible at ${width}px`, async ({ page }) => {
         await page.setViewportSize({ width, height: 800 });
         await page.goto(`${fixture.origin}/register`);
-        const age = page.getByRole('radio', { name: '13–17' });
+        const age = page.getByRole('radio', { name: '13–15' });
         await expect(page.getByRole('group', { name: 'What is your age range?' })).toBeVisible();
         await expect(page.getByLabel('First name')).toHaveCount(0);
         await expect(age).not.toBeChecked();
         await age.focus();
         await page.keyboard.press('Space');
         await expect(age).toBeChecked();
+        const country = page.getByLabel('Country of residence');
+        await expect(country).toHaveAttribute('required', '');
+        await expect(country).toHaveValue('');
+        await country.selectOption('US');
         await page.getByRole('button', { name: 'Continue' }).click();
         await expect(page.getByLabel('First name')).toBeVisible();
         const terms = page.getByRole('checkbox', { name: 'I agree to the Terms of Service.' });
