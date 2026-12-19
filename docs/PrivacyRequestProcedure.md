@@ -22,7 +22,12 @@ recovery code, or identity document by email.
    For deletion, follow `docs/AccountDeletion.md`; explain separately that
    security events may retain historical IDs and provider backups/logs may
    persist. Never query or alter hosted data without the normal approval path.
-   If a credible report establishes that an account holder is under 13,
+   Explain that minimal pseudonymous Terms-acceptance evidence (version and
+   time only; no name, email, IP address, or study content) is retained for
+   four years after account deletion and then automatically deleted, and
+   that a narrowly scoped legal hold can keep a specific record longer.
+   Evidence access is restricted and operator-only; do not disclose another
+   person's evidence. If a credible report establishes that an account holder is under 13,
    immediately escalate for containment and prompt deletion or a properly
    approved parental-consent process. The application has no parental-consent
    workflow; ordinary registration must not continue for that account.

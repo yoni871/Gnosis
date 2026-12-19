@@ -42,7 +42,12 @@ export default function TermsPage() {
                     <p>
                         At public registration launch, registration will require explicit acceptance of
                         the effective Terms. Gnosis will record the accepted version and time. This
-                        acceptance step is not active yet.
+                        acceptance step is not active yet. After an account is deleted, Gnosis retains
+                        minimal pseudonymous evidence of that acceptance — the accepted version and
+                        time, with no name, email address, IP address, or study content — for four
+                        years, then deletes it automatically unless a narrowly scoped legal hold
+                        requires keeping a specific record longer. The Privacy Policy explains this
+                        retention.
                     </p>
                 </section>
 
@@ -116,6 +121,10 @@ export default function TermsPage() {
                         Urgent security or legal changes may take effect sooner, with notice when reasonably
                         possible. If applicable law requires renewed acceptance, we will obtain it before
                         applying the change as required. The notice process is not yet operational.
+                        When it operates, Gnosis will retain minimal evidence of each website and
+                        email notice and its delivery for four years, without names, raw email
+                        addresses, IP addresses, or study content, subject to the same narrowly
+                        scoped legal holds described in the Privacy Policy.
                     </p>
                 </section>
 
@@ -125,9 +134,11 @@ export default function TermsPage() {
                         Texas law is the proposed governing framework, except where mandatory law applicable
                         to you provides otherwise. These draft Terms do not require arbitration. Nothing
                         here prevents either party from using a court or remedy that applicable law makes
-                        available and does not permit these Terms to waive. Any legally required operator
-                        identification or address remains pending review; personal details will not be
-                        published unnecessarily.
+                        available and does not permit these Terms to waive. Gnosis is the public name of
+                        the service, and studygnosis.general@gmail.com is its public contact. Any legally
+                        required operator identification remains pending review and, where required, is
+                        provided through the applicable filing or process rather than published
+                        unnecessarily.
                     </p>
                 </section>
 

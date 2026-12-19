@@ -14,6 +14,9 @@ const ALERT_KINDS = {
     "overdue": "security events older than the 12-month maximum existed before the sweep",
     "sweep-failed": "the daily security-event retention sweep failed",
     "stale-health": "the retention health check found no successful sweep within 36 hours",
+    "legal-missed-run": "the daily legal-evidence sweep found a previous-success gap over 36 hours",
+    "legal-overdue": "unheld legal evidence more than 30 days past its 4-year retention existed before the sweep",
+    "legal-sweep-failed": "the daily legal-evidence retention sweep failed",
 };
 
 async function sendRetentionAlert(kind, { fetchImpl = globalThis.fetch, env = process.env } = {}) {

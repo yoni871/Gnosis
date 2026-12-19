@@ -4,7 +4,7 @@ The Terms page reflects the owner's approved policy direction. It remains a draf
 
 ## Approved direction reflected in the draft
 
-- [x] Gnosis is individually operated and uses Gnosis as its public service name. The operator's legal identity is not invented in the draft.
+- [x] Gnosis is individually operated and uses Gnosis as its public service name, with studygnosis.general@gmail.com as the public contact. The operator's real legal identity is provided privately only where required and is not published.
 - [x] The owner approved studygnosis.general@gmail.com as the public legal, privacy, and support contact.
 - [x] Public Bible reading is open to all ages; registration will be limited to users age 13 or older.
 - [x] Registration requires explicit Terms acceptance recorded by version and timestamp in the merged Increment 2 implementation. Public registration remains closed.
@@ -21,7 +21,7 @@ The Terms page reflects the owner's approved policy direction. It remains a draf
 - [x] Implement and test explicit, versioned, timestamped acceptance and the age gate (PR #480).
 - [ ] Verify the hosted App migration, restricted-role grants, and public registration gate before activating registration under approved Terms.
 - [ ] Review the final page and Privacy Policy together; confirm note handling, account deletion, security-event wording, and Terms acceptance records remain accurate. See `docs/LegalPrivacyReadiness_Review.md`.
-- [ ] Build and verify website plus registered-user email notice delivery, an immutable version archive, and notice evidence before promising or sending material-change notices. The owner approved this proposed channel and 30-day period; it is not operational yet.
+- [ ] Build and verify website plus registered-user email notice delivery before promising or sending material-change notices. The owner approved this proposed channel and 30-day period; it is not operational yet. The version archive and pseudonymous notice/acceptance evidence ledger with 4-year retention, access restrictions, automated expiration, and narrowly scoped legal holds are implemented in the repository (owner decisions 2026-12-18); hosted activation is a separate step.
 - [ ] Verify the approved email inbox can privately receive and answer legal, privacy, and account-deletion requests.
 - [ ] After documented risk review and explicit owner approval, remove the draft label and `noindex`, and decide when to add `/terms` to the sitemap. Until then, the publicly reachable page remains a non-effective review draft.
 

@@ -13,6 +13,12 @@
       "timezone": "UTC",
       "path": "/api/internal/security-event-retention",
       "requestMethod": "GET"
+    },
+    "legal-evidence-retention": {
+      "schedule": "47 3 * * *",
+      "timezone": "UTC",
+      "path": "/api/internal/legal-evidence-retention",
+      "requestMethod": "GET"
     }
   }
 }

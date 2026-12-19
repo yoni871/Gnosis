@@ -39,7 +39,7 @@ function applicationSuite(context, intentionalFailure = false, rotationOnly = fa
         'test/application/refreshRateLimit.test.js',
         'test/application/sessions.test.js', 'test/application/rateLimit.test.js', 'test/application/emailVerification.test.js',
         'test/application/passwordReset.test.js', 'test/application/rowLevelSecurity.test.js', 'test/application/passwordMigration.test.js', 'test/application/auditLog.test.js',
-        'test/application/securityAlerts.test.js', 'test/application/accountNotifications.test.js', 'test/application/accountDeletion.test.js', 'test/application/securityEventRetention.test.js',
+        'test/application/securityAlerts.test.js', 'test/application/accountNotifications.test.js', 'test/application/accountDeletion.test.js', 'test/application/securityEventRetention.test.js', 'test/application/legalEvidenceRetention.test.js',
         'test/application/mfa.test.js', 'test/application/bibleChapter.test.js',
         'test/application/passkeys.test.js',
     ];

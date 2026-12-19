@@ -139,6 +139,10 @@ test('retention migration is execute-only, definer-scoped, and records runs', ()
             schedule: '17 3 * * *', timezone: 'UTC',
             path: '/api/internal/security-event-retention', requestMethod: 'GET',
         },
+        'legal-evidence-retention': {
+            schedule: '47 3 * * *', timezone: 'UTC',
+            path: '/api/internal/legal-evidence-retention', requestMethod: 'GET',
+        },
     });
 });
 

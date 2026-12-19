@@ -10,16 +10,17 @@ dates only when the owner approves final publication.
 
 | Item | Status | Evidence / next action |
 | --- | --- | --- |
-| Public identity and private contact | Draft complete; operation pending | Terms/Privacy use Gnosis, individual operation, and `studygnosis.general@gmail.com`. Verify inbox MFA, privacy, monitoring, and any law-specific identity disclosures. |
+| Public identity and private contact | Owner decision recorded; operation pending | Public identity is Gnosis and `studygnosis.general@gmail.com`. The operator's real legal identity is provided privately only where a filing or process requires it; it is never published in code, docs, or the website. Verify inbox MFA, privacy, monitoring, and any law-specific identity disclosures. |
 | Neutral 13+ registration | Implemented in this PR; QA pending | Three unselected age ranges precede name/email/password. Backend accepts only eligible enum values, stores no DOB/range, and registration remains default closed. Review self-reported age-screen risk; it is not proof of age. [FTC guidance](https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions). |
 | Versioned Terms acceptance | Repository implemented; Preview hosted check complete, Production pending | `shared/terms.json`, validation, and `user_terms_acceptances` store server version and DB timestamp atomically; account deletion cascades the row. Preview migration/grants/RLS applied and re-audited 2026-12-18 (Step 4). Production activation and a final legal version remain pending. |
+| Legal evidence retention | Repository implemented; hosted activation pending | Owner decisions 2026-12-18: minimal pseudonymous acceptance evidence (version + timestamp, no names/raw emails/IPs/study content) retained 4 years after account deletion; minimal notice/delivery evidence retained 4 years from notice. Access-restricted tables (no runtime table grant), daily automated expiration with ledger/health/alerts, narrowly scoped operator-only legal holds. See `LegalPolicyVersionsAndNotices.md`. Preview/Production migration, grants, gate, and schedule activation are separate owner-approved steps. |
 | Effective Terms and Privacy versions | Blocked on owner approval | Current Terms explicitly non-effective and `noindex`; final effective dates, stable IDs, exact text archives, and publication evidence remain pending. Existing draft acceptance records are not final legal acceptance. |
-| Material-change notices | Approved proposal; delivery pending | Owner chose generally 30 days, website plus registered-user email, with urgent exceptions. Drafts disclose the proposal as inactive. Delivery, recipient reconciliation, send evidence, publication timestamps, and failure handling must be built and tested before a firm promise. |
+| Material-change notices | Approved proposal; delivery pending, evidence ledger implemented | Owner chose generally 30 days, website plus registered-user email, with urgent exceptions. Drafts disclose the proposal as inactive. The pseudonymous notice/delivery evidence ledger and 4-year retention are implemented; the sender, website banner, recipient reconciliation, and failure handling must still be built and tested before a firm promise. |
 | Security-event retention | Preview verified complete (Step 5, 2026-12-18); Production separate/pending | PR #503 mechanism activated and verified in Preview only: migration/grants applied, daily 03:17 UTC schedule Active, automated execution + ledger verified, health/monitor/alerts checked, registration closed. Production activation and verification remain separate owner-approved steps; do not claim an enforced Production maximum until they pass. |
 | Hosted access controls | Preview verified; Production unverified | Preview passkeys/RLS/Terms migrations applied and re-audited 2026-12-18 (19 history rows, 8 tables RLS+FORCE, 17 policies). Before registration, verify Production App role, grants, FORCE RLS, cross-user behavior and acceptance records separately. |
 | Provider and backup claims | Evidence register prepared; operator verification pending | See `ProviderPrivacyEvidence.md`. Repository code does not prove provider contracts, regions, subprocessors, logs, backups, or deletion timing. |
 | Privacy requests and breach response | Procedures drafted; operation pending | See `PrivacyRequestProcedure.md` and `IncidentResponse.md`. Verify private case log, inbox, escalation, and clock ownership. |
-| Texas assumed-name determination | Owner fact review pending | See `TexasAssumedNameDetermination.md`. Chapter 71's regular-business trigger must be assessed, not presumed from a free project. File with real legal details if required. |
+| Texas assumed-name determination | Conditional, pending final legal review | See `TexasAssumedNameDetermination.md`. Gnosis currently operates free and non-revenue-generating; planned social-media monetization is documented there. The filing determination is conditional on operating facts and final legal review; file with real legal details privately if required. |
 | Licensed-content terms | Operator verification pending | Confirm ESV, API.Bible, NLT, and any other provider agreements permit the actual cache, attribution, links, and display behavior. |
 
 ## Applicable law versus safeguards
@@ -62,9 +63,10 @@ account campaigns. Avoid unsupported claims of full compliance.
    audience, and EU/UK targeting determinations using actual operating facts.
    File or add jurisdiction-specific notices only when the applicable trigger
    is met.
-3. Decide whether any acceptance evidence should survive account deletion.
-   Current cascading deletion is privacy protective; no longer-lived record
-   should be introduced without a purpose and retention limit.
+3. Approve hosted activation of the legal-evidence migration, grants, gate,
+   and schedule per environment (Preview first), and verify the ledger,
+   health endpoint, and runtime denial there. Production activation remains
+   a separate step.
 4. Verify provider contracts/settings and private inbox operation, then approve
    hosted RLS/grant and retention checks through the normal release process.
 

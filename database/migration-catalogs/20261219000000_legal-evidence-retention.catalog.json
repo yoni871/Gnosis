@@ -1,0 +1,806 @@
+{
+  "added": [
+    {
+      "kind": "column",
+      "name": "legal_acceptance_evidence.accepted_at",
+      "definition": {
+        "type": "timestamp with time zone",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_acceptance_evidence.account_deleted_at",
+      "definition": {
+        "type": "timestamp with time zone",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_acceptance_evidence.id",
+      "definition": {
+        "type": "bigint",
+        "default": null,
+        "notNull": true,
+        "identity": "a",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_acceptance_evidence.subject_ref",
+      "definition": {
+        "type": "uuid",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_acceptance_evidence.terms_version",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_evidence_holds.evidence_id",
+      "definition": {
+        "type": "bigint",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_evidence_holds.evidence_kind",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_evidence_holds.expires_at",
+      "definition": {
+        "type": "timestamp with time zone",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_evidence_holds.id",
+      "definition": {
+        "type": "bigint",
+        "default": null,
+        "notNull": true,
+        "identity": "a",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_evidence_holds.placed_at",
+      "definition": {
+        "type": "timestamp with time zone",
+        "default": "clock_timestamp()",
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_evidence_holds.reason_category",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_evidence_holds.released_at",
+      "definition": {
+        "type": "timestamp with time zone",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_evidence_holds.review_at",
+      "definition": {
+        "type": "timestamp with time zone",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_evidence_retention_runs.acceptance_deleted_count",
+      "definition": {
+        "type": "integer",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_evidence_retention_runs.finished_at",
+      "definition": {
+        "type": "timestamp with time zone",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_evidence_retention_runs.id",
+      "definition": {
+        "type": "bigint",
+        "default": null,
+        "notNull": true,
+        "identity": "a",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_evidence_retention_runs.notice_deleted_count",
+      "definition": {
+        "type": "integer",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_evidence_retention_runs.overdue_before",
+      "definition": {
+        "type": "boolean",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_evidence_retention_runs.started_at",
+      "definition": {
+        "type": "timestamp with time zone",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_notice_evidence.channel",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_notice_evidence.delivery_status",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_notice_evidence.id",
+      "definition": {
+        "type": "bigint",
+        "default": null,
+        "notNull": true,
+        "identity": "a",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_notice_evidence.notice_at",
+      "definition": {
+        "type": "timestamp with time zone",
+        "default": "clock_timestamp()",
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_notice_evidence.policy_kind",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_notice_evidence.policy_version",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_notice_evidence.provider_ref_hash",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_notice_evidence.subject_ref",
+      "definition": {
+        "type": "uuid",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "user_terms_acceptances.subject_ref",
+      "definition": {
+        "type": "uuid",
+        "default": "gen_random_uuid()",
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_acceptance_evidence.legal_acceptance_evidence_check",
+      "definition": {
+        "sql": "CHECK (((account_deleted_at IS NULL) OR (account_deleted_at >= accepted_at)))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_acceptance_evidence.legal_acceptance_evidence_pkey",
+      "definition": {
+        "sql": "PRIMARY KEY (id)",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_acceptance_evidence.legal_acceptance_evidence_subject_ref",
+      "definition": {
+        "sql": "UNIQUE (subject_ref)",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_acceptance_evidence.legal_acceptance_evidence_terms_versi",
+      "definition": {
+        "sql": "CHECK ((length(terms_version) > 0))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_evidence_holds.legal_evidence_holds_check",
+      "definition": {
+        "sql": "CHECK ((review_at >= placed_at))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_evidence_holds.legal_evidence_holds_check1",
+      "definition": {
+        "sql": "CHECK ((expires_at > placed_at))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_evidence_holds.legal_evidence_holds_check2",
+      "definition": {
+        "sql": "CHECK ((review_at <= expires_at))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_evidence_holds.legal_evidence_holds_check3",
+      "definition": {
+        "sql": "CHECK ((expires_at <= (placed_at + '1 year'::interval)))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_evidence_holds.legal_evidence_holds_check4",
+      "definition": {
+        "sql": "CHECK (((released_at IS NULL) OR (released_at >= placed_at)))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_evidence_holds.legal_evidence_holds_evidence_kind_check",
+      "definition": {
+        "sql": "CHECK ((evidence_kind = ANY (ARRAY['acceptance'::text, 'notice'::text])))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_evidence_holds.legal_evidence_holds_pkey",
+      "definition": {
+        "sql": "PRIMARY KEY (id)",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_evidence_holds.legal_evidence_holds_reason_category_check",
+      "definition": {
+        "sql": "CHECK ((reason_category = ANY (ARRAY['litigation'::text, 'regulatory'::text, 'dispute'::text, 'investigation'::text])))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_evidence_retention_runs.legal_evidence_retention_runs_acc",
+      "definition": {
+        "sql": "CHECK ((acceptance_deleted_count >= 0))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_evidence_retention_runs.legal_evidence_retention_runs_not",
+      "definition": {
+        "sql": "CHECK ((notice_deleted_count >= 0))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_evidence_retention_runs.legal_evidence_retention_runs_pke",
+      "definition": {
+        "sql": "PRIMARY KEY (id)",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_notice_evidence.legal_notice_evidence_channel_check",
+      "definition": {
+        "sql": "CHECK ((channel = ANY (ARRAY['website'::text, 'email'::text])))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_notice_evidence.legal_notice_evidence_check",
+      "definition": {
+        "sql": "CHECK ((((channel = 'website'::text) AND (subject_ref IS NULL) AND (delivery_status = ANY (ARRAY['published'::text, 'failed'::text]))) OR ((channel = 'email'::text) AND (subject_ref IS NOT NULL) AND (delivery_status = ANY (ARRAY['sent'::text, 'delivered'::text, 'failed'::text])))))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_notice_evidence.legal_notice_evidence_delivery_status_che",
+      "definition": {
+        "sql": "CHECK ((delivery_status = ANY (ARRAY['published'::text, 'sent'::text, 'delivered'::text, 'failed'::text])))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_notice_evidence.legal_notice_evidence_pkey",
+      "definition": {
+        "sql": "PRIMARY KEY (id)",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_notice_evidence.legal_notice_evidence_policy_kind_check",
+      "definition": {
+        "sql": "CHECK ((policy_kind = ANY (ARRAY['terms'::text, 'privacy'::text])))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_notice_evidence.legal_notice_evidence_policy_version_chec",
+      "definition": {
+        "sql": "CHECK ((length(policy_version) > 0))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_notice_evidence.legal_notice_evidence_provider_ref_hash_c",
+      "definition": {
+        "sql": "CHECK (((provider_ref_hash IS NULL) OR (provider_ref_hash ~ '^[a-f0-9]{64}$'::text)))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "user_terms_acceptances.user_terms_acceptances_subject_ref_uniqu",
+      "definition": {
+        "sql": "UNIQUE (subject_ref)",
+        "validated": true
+      }
+    },
+    {
+      "kind": "function",
+      "name": "purge_legal_evidence()",
+      "definition": {
+        "sql": "CREATE OR REPLACE FUNCTION public.purge_legal_evidence()\n RETURNS TABLE(acceptance_deleted_count integer, notice_deleted_count integer, overdue_before boolean, previous_success_at timestamp with time zone)\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\nDECLARE\n    v_started TIMESTAMPTZ := clock_timestamp();\n    v_cutoff TIMESTAMPTZ := now() - interval '4 years';\n    v_overdue_before TIMESTAMPTZ := now() - interval '4 years' - interval '30 days';\n    v_acceptance_deleted INTEGER;\n    v_notice_deleted INTEGER;\n    v_overdue BOOLEAN;\n    v_previous TIMESTAMPTZ;\nBEGIN\n    PERFORM pg_advisory_xact_lock(hashtext('legal_evidence_retention'));\n    SELECT max(finished_at) INTO v_previous FROM legal_evidence_retention_runs;\n    SELECT EXISTS (\n        SELECT 1 FROM legal_acceptance_evidence e\n        WHERE e.account_deleted_at < v_overdue_before\n          AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                          WHERE h.evidence_kind = 'acceptance'\n                            AND h.evidence_id = e.id\n                            AND h.released_at IS NULL\n                            AND h.expires_at > now())\n    ) OR EXISTS (\n        SELECT 1 FROM legal_notice_evidence e\n        WHERE e.notice_at < v_overdue_before\n          AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                          WHERE h.evidence_kind = 'notice'\n                            AND h.evidence_id = e.id\n                            AND h.released_at IS NULL\n                            AND h.expires_at > now())\n    ) INTO v_overdue;\n    DELETE FROM legal_acceptance_evidence e\n    WHERE e.account_deleted_at < v_cutoff\n      AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                      WHERE h.evidence_kind = 'acceptance'\n                        AND h.evidence_id = e.id\n                        AND h.released_at IS NULL\n                        AND h.expires_at > now());\n    GET DIAGNOSTICS v_acceptance_deleted = ROW_COUNT;\n    DELETE FROM legal_notice_evidence e\n    WHERE e.notice_at < v_cutoff\n      AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                      WHERE h.evidence_kind = 'notice'\n                        AND h.evidence_id = e.id\n                        AND h.released_at IS NULL\n                        AND h.expires_at > now());\n    GET DIAGNOSTICS v_notice_deleted = ROW_COUNT;\n    -- Hold records themselves expire 4 years after release/expiry.\n    DELETE FROM legal_evidence_holds\n    WHERE COALESCE(released_at, expires_at) < v_cutoff\n      AND (released_at IS NOT NULL OR expires_at <= now());\n    IF EXISTS (\n        SELECT 1 FROM legal_acceptance_evidence e\n        WHERE e.account_deleted_at < v_cutoff\n          AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                          WHERE h.evidence_kind = 'acceptance'\n                            AND h.evidence_id = e.id\n                            AND h.released_at IS NULL\n                            AND h.expires_at > now())\n    ) OR EXISTS (\n        SELECT 1 FROM legal_notice_evidence e\n        WHERE e.notice_at < v_cutoff\n          AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                          WHERE h.evidence_kind = 'notice'\n                            AND h.evidence_id = e.id\n                            AND h.released_at IS NULL\n                            AND h.expires_at > now())\n    ) THEN\n        RAISE EXCEPTION 'legal-evidence purge left expired rows';\n    END IF;\n    INSERT INTO legal_evidence_retention_runs\n        (started_at, finished_at, acceptance_deleted_count,\n         notice_deleted_count, overdue_before)\n    VALUES (v_started, clock_timestamp(), v_acceptance_deleted,\n            v_notice_deleted, v_overdue);\n    RETURN QUERY SELECT v_acceptance_deleted, v_notice_deleted,\n                        v_overdue, v_previous;\nEND;\n$function$\n"
+      }
+    },
+    {
+      "kind": "function",
+      "name": "record_legal_acceptance_evidence()",
+      "definition": {
+        "sql": "CREATE OR REPLACE FUNCTION public.record_legal_acceptance_evidence()\n RETURNS trigger\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\nBEGIN\n    INSERT INTO legal_acceptance_evidence (subject_ref, terms_version, accepted_at)\n    VALUES (NEW.subject_ref, NEW.terms_version, NEW.accepted_at);\n    RETURN NEW;\nEND;\n$function$\n"
+      }
+    },
+    {
+      "kind": "function",
+      "name": "record_legal_notice_evidence(p_policy_kind text, p_policy_versi",
+      "definition": {
+        "sql": "CREATE OR REPLACE FUNCTION public.record_legal_notice_evidence(p_policy_kind text, p_policy_version text, p_channel text, p_subject_ref uuid, p_delivery_status text, p_provider_ref_hash text)\n RETURNS void\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\nBEGIN\n    INSERT INTO legal_notice_evidence\n        (policy_kind, policy_version, channel, subject_ref,\n         delivery_status, provider_ref_hash)\n    VALUES (p_policy_kind, p_policy_version, p_channel, p_subject_ref,\n            p_delivery_status, p_provider_ref_hash);\nEND;\n$function$\n"
+      }
+    },
+    {
+      "kind": "function",
+      "name": "stamp_legal_evidence_account_deletion()",
+      "definition": {
+        "sql": "CREATE OR REPLACE FUNCTION public.stamp_legal_evidence_account_deletion()\n RETURNS trigger\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\nBEGIN\n    UPDATE legal_acceptance_evidence\n    SET account_deleted_at = clock_timestamp()\n    WHERE subject_ref IN (\n        SELECT subject_ref FROM user_terms_acceptances WHERE user_id = OLD.id\n    ) AND account_deleted_at IS NULL;\n    RETURN OLD;\nEND;\n$function$\n"
+      }
+    },
+    {
+      "kind": "index",
+      "name": "legal_acceptance_evidence_deleted_idx",
+      "definition": {
+        "sql": "CREATE INDEX legal_acceptance_evidence_deleted_idx ON public.legal_acceptance_evidence USING btree (account_deleted_at) WHERE (account_deleted_at IS NOT NULL)",
+        "ready": true,
+        "valid": true
+      }
+    },
+    {
+      "kind": "index",
+      "name": "legal_acceptance_evidence_pkey",
+      "definition": {
+        "sql": "CREATE UNIQUE INDEX legal_acceptance_evidence_pkey ON public.legal_acceptance_evidence USING btree (id)",
+        "ready": true,
+        "valid": true
+      }
+    },
+    {
+      "kind": "index",
+      "name": "legal_acceptance_evidence_subject_ref_key",
+      "definition": {
+        "sql": "CREATE UNIQUE INDEX legal_acceptance_evidence_subject_ref_key ON public.legal_acceptance_evidence USING btree (subject_ref)",
+        "ready": true,
+        "valid": true
+      }
+    },
+    {
+      "kind": "index",
+      "name": "legal_evidence_holds_active_idx",
+      "definition": {
+        "sql": "CREATE UNIQUE INDEX legal_evidence_holds_active_idx ON public.legal_evidence_holds USING btree (evidence_kind, evidence_id) WHERE (released_at IS NULL)",
+        "ready": true,
+        "valid": true
+      }
+    },
+    {
+      "kind": "index",
+      "name": "legal_evidence_holds_pkey",
+      "definition": {
+        "sql": "CREATE UNIQUE INDEX legal_evidence_holds_pkey ON public.legal_evidence_holds USING btree (id)",
+        "ready": true,
+        "valid": true
+      }
+    },
+    {
+      "kind": "index",
+      "name": "legal_evidence_retention_runs_pkey",
+      "definition": {
+        "sql": "CREATE UNIQUE INDEX legal_evidence_retention_runs_pkey ON public.legal_evidence_retention_runs USING btree (id)",
+        "ready": true,
+        "valid": true
+      }
+    },
+    {
+      "kind": "index",
+      "name": "legal_notice_evidence_notice_idx",
+      "definition": {
+        "sql": "CREATE INDEX legal_notice_evidence_notice_idx ON public.legal_notice_evidence USING btree (notice_at)",
+        "ready": true,
+        "valid": true
+      }
+    },
+    {
+      "kind": "index",
+      "name": "legal_notice_evidence_pkey",
+      "definition": {
+        "sql": "CREATE UNIQUE INDEX legal_notice_evidence_pkey ON public.legal_notice_evidence USING btree (id)",
+        "ready": true,
+        "valid": true
+      }
+    },
+    {
+      "kind": "index",
+      "name": "user_terms_acceptances_subject_ref_unique",
+      "definition": {
+        "sql": "CREATE UNIQUE INDEX user_terms_acceptances_subject_ref_unique ON public.user_terms_acceptances USING btree (subject_ref)",
+        "ready": true,
+        "valid": true
+      }
+    },
+    {
+      "kind": "relation",
+      "name": "legal_acceptance_evidence",
+      "definition": {
+        "rls": true,
+        "kind": "r",
+        "view": null,
+        "options": null,
+        "forceRls": false,
+        "persistence": "p"
+      }
+    },
+    {
+      "kind": "relation",
+      "name": "legal_acceptance_evidence_id_seq",
+      "definition": {
+        "rls": false,
+        "kind": "S",
+        "view": null,
+        "options": null,
+        "forceRls": false,
+        "persistence": "p"
+      }
+    },
+    {
+      "kind": "relation",
+      "name": "legal_evidence_holds",
+      "definition": {
+        "rls": true,
+        "kind": "r",
+        "view": null,
+        "options": null,
+        "forceRls": false,
+        "persistence": "p"
+      }
+    },
+    {
+      "kind": "relation",
+      "name": "legal_evidence_holds_id_seq",
+      "definition": {
+        "rls": false,
+        "kind": "S",
+        "view": null,
+        "options": null,
+        "forceRls": false,
+        "persistence": "p"
+      }
+    },
+    {
+      "kind": "relation",
+      "name": "legal_evidence_retention_runs",
+      "definition": {
+        "rls": false,
+        "kind": "r",
+        "view": null,
+        "options": null,
+        "forceRls": false,
+        "persistence": "p"
+      }
+    },
+    {
+      "kind": "relation",
+      "name": "legal_evidence_retention_runs_id_seq",
+      "definition": {
+        "rls": false,
+        "kind": "S",
+        "view": null,
+        "options": null,
+        "forceRls": false,
+        "persistence": "p"
+      }
+    },
+    {
+      "kind": "relation",
+      "name": "legal_notice_evidence",
+      "definition": {
+        "rls": true,
+        "kind": "r",
+        "view": null,
+        "options": null,
+        "forceRls": false,
+        "persistence": "p"
+      }
+    },
+    {
+      "kind": "relation",
+      "name": "legal_notice_evidence_id_seq",
+      "definition": {
+        "rls": false,
+        "kind": "S",
+        "view": null,
+        "options": null,
+        "forceRls": false,
+        "persistence": "p"
+      }
+    },
+    {
+      "kind": "sequence",
+      "name": "legal_acceptance_evidence_id_seq",
+      "definition": {
+        "max": 9223372036854776000,
+        "min": 1,
+        "type": "bigint",
+        "cache": 1,
+        "cycle": false,
+        "start": 1,
+        "increment": 1,
+        "ownerTable": "legal_acceptance_evidence",
+        "ownerColumn": "id"
+      }
+    },
+    {
+      "kind": "sequence",
+      "name": "legal_evidence_holds_id_seq",
+      "definition": {
+        "max": 9223372036854776000,
+        "min": 1,
+        "type": "bigint",
+        "cache": 1,
+        "cycle": false,
+        "start": 1,
+        "increment": 1,
+        "ownerTable": "legal_evidence_holds",
+        "ownerColumn": "id"
+      }
+    },
+    {
+      "kind": "sequence",
+      "name": "legal_evidence_retention_runs_id_seq",
+      "definition": {
+        "max": 9223372036854776000,
+        "min": 1,
+        "type": "bigint",
+        "cache": 1,
+        "cycle": false,
+        "start": 1,
+        "increment": 1,
+        "ownerTable": "legal_evidence_retention_runs",
+        "ownerColumn": "id"
+      }
+    },
+    {
+      "kind": "sequence",
+      "name": "legal_notice_evidence_id_seq",
+      "definition": {
+        "max": 9223372036854776000,
+        "min": 1,
+        "type": "bigint",
+        "cache": 1,
+        "cycle": false,
+        "start": 1,
+        "increment": 1,
+        "ownerTable": "legal_notice_evidence",
+        "ownerColumn": "id"
+      }
+    },
+    {
+      "kind": "trigger",
+      "name": "user_terms_acceptances.user_terms_acceptances_record_evidence",
+      "definition": {
+        "sql": "CREATE TRIGGER user_terms_acceptances_record_evidence AFTER INSERT ON public.user_terms_acceptances FOR EACH ROW EXECUTE FUNCTION record_legal_acceptance_evidence()",
+        "enabled": "O"
+      }
+    },
+    {
+      "kind": "trigger",
+      "name": "users.users_stamp_legal_evidence_deletion",
+      "definition": {
+        "sql": "CREATE TRIGGER users_stamp_legal_evidence_deletion BEFORE DELETE ON public.users FOR EACH ROW EXECUTE FUNCTION stamp_legal_evidence_account_deletion()",
+        "enabled": "O"
+      }
+    }
+  ],
+  "removed": []
+}

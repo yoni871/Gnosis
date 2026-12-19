@@ -91,3 +91,13 @@ only, and a re-run finds nothing left to delete.
 - Deleted data may remain in provider backups or operational logs.
   Their actual retention and deletion timing cannot be verified from
   this repository; see `docs/EncryptedBackupsAndRecovery.md`.
+
+### Legal evidence after deletion
+
+Account deletion removes the account-linked Terms acceptance row, but
+minimal pseudonymous acceptance evidence (accepted version, acceptance
+time, random subject reference; no name, email, IP address, or study
+content) is retained for 4 years after deletion and then automatically
+deleted by the daily legal-evidence sweep, unless a narrowly scoped
+legal hold applies to that specific record. See
+`docs/LegalPolicyVersionsAndNotices.md`.

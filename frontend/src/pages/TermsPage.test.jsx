@@ -32,6 +32,10 @@ test("draft terms cover current account, content, translation, and availability 
     expect(screen.getByText(/Registration will be limited to people age 13 or older/)).toBeInTheDocument();
     expect(screen.getByText(/acceptance step is not active yet/)).toBeInTheDocument();
     expect(screen.getByText(/record the accepted version and time/)).toBeInTheDocument();
+    expect(screen.getByText(/minimal pseudonymous evidence of that acceptance/)).toBeInTheDocument();
+    expect(screen.getByText(/for four\s+years, then deletes it automatically/)).toBeInTheDocument();
+    expect(screen.getAllByText(/narrowly scoped legal hold/).length).toBeGreaterThan(0);
+    expect(screen.getByText(/Gnosis is the public name of/)).toBeInTheDocument();
     expect(screen.getByText(/at least 30 days/)).toBeInTheDocument();
     expect(screen.getByText(/Texas law is the proposed governing framework/)).toBeInTheDocument();
     expect(screen.getByText(/do not require arbitration/)).toBeInTheDocument();

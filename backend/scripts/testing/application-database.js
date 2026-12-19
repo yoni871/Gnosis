@@ -102,6 +102,9 @@ async function withApplicationDatabase(admin, operator, migrationDatabase, callb
             GRANT USAGE ON SEQUENCE security_events_id_seq TO "${role}";
             GRANT EXECUTE ON FUNCTION purge_security_events() TO "${role}";
             GRANT SELECT ON security_event_retention_runs TO "${role}";
+            GRANT EXECUTE ON FUNCTION purge_legal_evidence() TO "${role}";
+            GRANT EXECUTE ON FUNCTION record_legal_notice_evidence(TEXT,TEXT,TEXT,UUID,TEXT,TEXT) TO "${role}";
+            GRANT SELECT ON legal_evidence_retention_runs TO "${role}";
             GRANT SELECT,INSERT ON known_login_devices TO "${role}";
             GRANT UPDATE (last_seen_at) ON known_login_devices TO "${role}";
             GRANT USAGE ON SEQUENCE known_login_devices_id_seq TO "${role}";

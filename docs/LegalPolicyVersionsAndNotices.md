@@ -22,24 +22,103 @@ approved deployed text remains to be designed and verified; the existing
 The owner approved a proposed default of **at least 30 days** of advance
 notice through both a website notice and email to registered users. An urgent
 security or legal change may use a shorter period with notice when reasonably
-possible. No automated bulk legal email, website banner, or durable delivery
-ledger exists yet. Draft policy text calls this a proposal, not an active
-guarantee. Do not send notices or set an effective date from this document.
+possible. No automated bulk legal email or website banner exists yet; the
+durable notice/delivery evidence ledger below is implemented in the
+repository but not hosted-activated. Draft policy text calls this a
+proposal, not an active guarantee. Do not send notices or set an effective
+date from this document.
 `legal/notice-plan.js` validates an approved effective policy ID, both
 channels, owner approval reference, and the 30-day window or a named urgent
 exception. Its tests use synthetic future dates; it sends nothing.
 
-For an approved future change, the operator should create a private notice
-record with policy kind, old and new version IDs/digests, approval and planned
-effective times, whether an urgent exception is invoked and why, website
-publication time and URL, recipient snapshot criteria and count, send attempts,
-provider message IDs, failures/retries, and final reconciliation. Exclude note
-text and passwords. Test with synthetic users, verify website and email match
-the archived policy, and only then publish the approved notice. A missed email
-must be visible to the operator; do not silently treat queued mail as delivered.
+For an approved future change, the operator should keep a private notice
+plan record with policy kind, old and new version IDs/digests, approval and
+planned effective times, whether an urgent exception is invoked and why,
+website publication time and URL, recipient snapshot criteria and count, and
+final reconciliation. Delivery evidence itself goes in the pseudonymous
+ledger below (hashed provider references only). Exclude note text,
+passwords, names, and raw email addresses from evidence. Test with synthetic
+users, verify website and email match the archived policy, and only then
+publish the approved notice. A missed email must be visible to the operator;
+do not silently treat queued mail as delivered.
 
-The outstanding engineering work is a durable, idempotent notice ledger and
-sender plus an accessible website notice. Its exact database and delivery
-design should be reviewed alongside the final policy text and hosted role
-permissions. Do not reuse the `security_events` retention table for legal
-notices without deciding an appropriate legal-record retention policy.
+The outstanding engineering work is the idempotent notice sender plus an
+accessible website notice, reviewed alongside the final policy text and
+hosted role permissions. The evidence ledger and its retention are
+implemented (next section) and are separate from `security_events`.
+
+## Legal evidence retention (owner decisions, 2026-12-18)
+
+Migration `20261219000000_legal-evidence-retention.sql` implements the
+approved 4-year retention for two minimal, pseudonymous evidence kinds:
+
+- **Terms acceptance** (`legal_acceptance_evidence`): accepted version,
+  acceptance timestamp, random `subject_ref` UUID, and the
+  account-deletion timestamp that starts the 4-year clock. Created by
+  trigger in the registration transaction; existing acceptances are
+  backfilled. Account deletion removes the only subject-to-account
+  mapping (`user_terms_acceptances` cascade) and stamps the clock.
+- **Legal notice/delivery** (`legal_notice_evidence`): policy
+  kind/version, channel (`website`/`email`), delivery status
+  (`published`/`sent`/`delivered`/`failed`), database timestamp,
+  pseudonymous `subject_ref` for email notices, and a SHA-256 hash of
+  any provider message reference. Appended only through
+  `record_legal_notice_evidence(...)` (backend helper
+  `backend/src/utils/legalEvidence.js`, which rejects identifying
+  fields). Retained 4 years from the notice timestamp.
+
+Neither table has columns for names, raw email addresses, IP addresses,
+user ids, or study content. Access is restricted: the runtime role
+receives **no table privilege** on either evidence table or on
+`legal_evidence_holds` (RLS enabled with no policy, so even a mistaken
+grant is default-denied), and exactly two EXECUTE grants. There is no
+runtime read, update, delete, anonymize, or hold-placement path.
+
+Automated expiration mirrors the Step 5 security-event sweep: Vercel
+Schedule `legal-evidence-retention` (daily 03:47 UTC) calls
+`GET /api/internal/legal-evidence-retention`, which runs the
+owner-owned `purge_legal_evidence()` (no caller-supplied predicate;
+strict 4-year cutoff on database time; run ledger in
+`legal_evidence_retention_runs`; sanitized alerts). It is fail-closed
+behind its own gate, `LEGAL_EVIDENCE_RETENTION_CRON_ENABLED` exactly
+`true`, plus `CRON_SECRET`; the read-only health endpoint
+`GET /api/internal/legal-evidence-retention/health` uses the separate
+health secret. Unheld evidence more than 30 days past its 4-year point
+before a sweep is reported as overdue (missed-run signal); held rows
+are never overdue.
+
+### Legal holds (narrowly scoped, operator-only)
+
+`legal_evidence_holds` rows are placed and released only by the
+operator as table owner — never by the runtime role. Each hold covers
+exactly one evidence row (`evidence_kind` + `evidence_id`), carries a
+reason category (`litigation`, `regulatory`, `dispute`,
+`investigation`; no free text), a mandatory review date, and an expiry
+at most one year out. One unreleased hold per evidence row. An
+unexpired, unreleased hold blocks the purge for that row only;
+releasing (`released_at`) or expiry makes it purgeable on the next
+run. Renewal after release/expiry is a new operator decision. Hold
+records themselves expire 4 years after release/expiry. Keep the
+underlying legal matter details in the private operator record, not
+in this repository or the database.
+
+### Operator activation per environment (not yet performed)
+
+Repository implementation does not activate any hosted environment.
+For each environment, in order: apply the migration, apply exactly
+these grants to that environment's runtime role, verify the runtime
+role still has no evidence-table privilege, set
+`LEGAL_EVIDENCE_RETENTION_CRON_ENABLED=true` with the existing
+`CRON_SECRET`/health secret, enable the `legal-evidence-retention`
+schedule for that environment, invoke once, and verify the ledger row
+and health endpoint. Preview activation and Production activation are
+separate owner-approved steps; Production verification remains
+separate and pending, and registration stays closed meanwhile.
+
+```sql
+GRANT EXECUTE ON FUNCTION purge_legal_evidence() TO gnosis_app;
+GRANT EXECUTE ON FUNCTION record_legal_notice_evidence(TEXT,TEXT,TEXT,UUID,TEXT,TEXT) TO gnosis_app;
+GRANT SELECT ON legal_evidence_retention_runs TO gnosis_app;
+-- No grants on legal_acceptance_evidence, legal_notice_evidence,
+-- or legal_evidence_holds.
+```

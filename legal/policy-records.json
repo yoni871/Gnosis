@@ -7,7 +7,7 @@
       "status": "draft",
       "effectiveAt": null,
       "archive": "legal/archives/draft-launch-v1/TermsPage.jsx",
-      "sha256": "971a1dbb4d6f5b80c7627afd9b0c0f27ff361067583f3125a3ed81e85c98cbf8"
+      "sha256": "126cbe4d9573b3c6109ae60bd6eab6b158cf29f3e066708175904d977cc936e0"
     },
     {
       "kind": "privacy",
@@ -15,7 +15,7 @@
       "status": "draft",
       "effectiveAt": null,
       "archive": "legal/archives/privacy-draft-2026-12-18/PrivacyPage.jsx",
-      "sha256": "8d3a2e1677c13ecf4496dd09bd79f7a38ff159a944f8adc634226db2912abaea"
+      "sha256": "ec3f69d462771b1aca4acc159d869b52b8c493145600143e0f0588cb85bc2534"
     }
   ]
 }

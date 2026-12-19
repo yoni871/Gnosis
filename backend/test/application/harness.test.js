@@ -64,6 +64,10 @@ test('migrated application schema permits only the approved runtime grants', asy
     // for the health endpoint; writes happen only inside the
     // SECURITY DEFINER purge function.
     expected.push('security_event_retention_runs:SELECT');
+    // Step 6: runtime reads only the legal-evidence run ledger;
+    // evidence/hold tables carry no runtime table grant at all
+    // (append/purge happen through EXECUTE-only definer functions).
+    expected.push('legal_evidence_retention_runs:SELECT');
     // T2.6 new-device detection: the runtime role records devices and
     // refreshes last_seen_at only; the column grant below is
     // column-level, so no table-level UPDATE row appears here (see the

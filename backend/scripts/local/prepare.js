@@ -52,6 +52,9 @@ async function main() {
             GRANT DELETE ON licensed_ip_limits TO gnosis_reader;
             GRANT SELECT,INSERT ON users,email_verification_tokens TO gnosis_reader;
             GRANT SELECT,INSERT ON user_terms_acceptances TO gnosis_reader;
+            GRANT EXECUTE ON FUNCTION purge_legal_evidence() TO gnosis_reader;
+            GRANT EXECUTE ON FUNCTION record_legal_notice_evidence(TEXT,TEXT,TEXT,UUID,TEXT,TEXT) TO gnosis_reader;
+            GRANT SELECT ON legal_evidence_retention_runs TO gnosis_reader;
             GRANT DELETE ON users TO gnosis_reader;
             GRANT UPDATE(email_verified_at, password_hash) ON users TO gnosis_reader;
             GRANT UPDATE(used_at,consumed_reason) ON email_verification_tokens TO gnosis_reader;
