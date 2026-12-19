@@ -22,11 +22,11 @@ approved deployed text remains to be designed and verified; the existing
 The owner approved a proposed default of **at least 30 days** of advance
 notice through both a website notice and email to registered users. An urgent
 security or legal change may use a shorter period with notice when reasonably
-possible. No automated bulk legal email or website banner exists yet; the
-durable notice/delivery evidence ledger below is implemented in the
-repository but not hosted-activated. Draft policy text calls this a
-proposal, not an active guarantee. Do not send notices or set an effective
-date from this document.
+possible. The operator-only sender and website banner are implemented in
+the repository, but no notice is active. The durable notice/delivery
+evidence ledger below is implemented but not Production-activated. Draft
+policy text calls this a proposal, not an active guarantee. Do not send
+notices or set an effective date from this document.
 `legal/notice-plan.js` validates an approved effective policy ID, both
 channels, owner approval reference, and the 30-day window or a named urgent
 exception. Its tests use synthetic future dates; it sends nothing.
@@ -42,10 +42,51 @@ users, verify website and email match the archived policy, and only then
 publish the approved notice. A missed email must be visible to the operator;
 do not silently treat queued mail as delivered.
 
-The outstanding engineering work is the idempotent notice sender plus an
-accessible website notice, reviewed alongside the final policy text and
-hosted role permissions. The evidence ledger and its retention are
-implemented (next section) and are separate from `security_events`.
+The repository now contains an operator-only sender
+(`backend/scripts/send-legal-notice.js`) and an accessible site banner.
+`legal/active-notices.json` is empty, so neither displays nor sends a
+notice today. The banner appears only for a matching **effective** archive
+and only between the approved notice and effective times. A future notice
+entry must contain `kind`, `version`, `noticeAt`, `effectiveAt`,
+`ownerApprovalRef`, `website: true`, and `email: true`; it must be reviewed
+with the exact archived text. The registration flag remains independent
+and disabled.
+
+For a future owner-approved change, add the reviewed notice entry, build
+and deploy the site through the normal separately approved process, then
+verify the banner and policy content at the actual hosted URL. Prepare a
+private plan JSON with the same fields plus `channels: ["website",
+"email"]`; do not commit the approval record or recipient addresses.
+The manual sender requires `LEGAL_NOTICE_SEND_ENABLED=true`,
+`LEGAL_NOTICE_WEBSITE_VERIFIED=true`,
+`LEGAL_NOTICE_OWNER_APPROVAL_REF` equal to the plan's approval reference,
+`LEGAL_NOTICE_OPERATOR_DATABASE_URL` (table-owner credential),
+`LEGAL_NOTICE_SUBJECT_KEY` (stable, randomly generated 64-hex secret),
+`FRONTEND_URL` (approved HTTPS site), and the existing Resend email
+configuration. Run `node backend/scripts/send-legal-notice.js
+<private-plan.json>` from the repository root only after those checks.
+No API route or schedule invokes it. Missing or malformed settings fail
+closed. Do not put the operator credential or subject key in the web
+runtime environment.
+
+The sender queries every account with an email address, including unverified
+accounts and accounts predating Terms acceptance, and derives a stable pseudonymous UUID using the
+operator-held HMAC key. Keep that key stable for retries; do not rotate
+it during an open campaign. It records website publication and each email
+attempt through the existing append-only evidence function. A successful
+provider response is recorded as **sent**, not delivered; delivery must be
+reconciled separately from provider evidence. Failed attempts remain
+visible and are skipped by default on reruns; an operator can set
+`LEGAL_NOTICE_RETRY_FAILURES=true` after reviewing them. [Resend idempotency
+keys](https://resend.com/blog/engineering-idempotency-keys) reduce duplicate
+sends on short retries, but provider deduplication lasts only 24 hours. If
+the script stops after provider acceptance but before ledger
+write, the delivery state is uncertain: reconcile provider records before
+rerunning, especially after 24 hours. Inspect counts and failures before
+claiming completion. The sender refuses ordinary delivery with less than
+30 days remaining; urgent security/legal exceptions require an approved
+reason in the plan. The ledger and its retention remain separate from
+`security_events` and are unchanged here.
 
 ## Legal evidence retention (owner decisions, 2026-12-18)
 

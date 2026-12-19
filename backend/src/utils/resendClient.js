@@ -147,7 +147,7 @@ function createResendClient({ fetchImpl = globalThis.fetch, baseUrl: injectedBas
         // sendPasswordResetEmail (no mailpit/disabled special-casing):
         // the notification callers are best-effort, so a failed send
         // is one safe log line and never changes an auth response.
-        async sendEmail({ to, subject, html, text }) {
+        async sendEmail({ to, subject, html, text, idempotencyKey }) {
             const result = validateEmailConfig(env);
             if (result.errors) {
                 throw new Error("Email configuration is invalid.");
@@ -158,6 +158,7 @@ function createResendClient({ fetchImpl = globalThis.fetch, baseUrl: injectedBas
                 headers: {
                     Authorization: `Bearer ${config.resendApiKey}`,
                     "Content-Type": "application/json",
+                    ...(idempotencyKey ? { "Idempotency-Key": idempotencyKey } : {}),
                 },
                 body: JSON.stringify({
                     from: config.emailFrom,
