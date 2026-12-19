@@ -16,6 +16,7 @@ import AuthContext from "../context/AuthContext";
 import { ThemeProvider } from "../context/ThemeContext";
 import DoctrineInterpretationPanel from "../components/Doctrine/DoctrineInterpretationPanel";
 import { getFigure, getWork, passages } from "../data/doctrineStudies";
+import { getGeneratedTrinityStudy } from "../data/doctrineStudy";
 import TraceTheDoctrineTrinityPage from "./TraceTheDoctrineTrinityPage";
 
 const { getBibleChapter, getTranslations } = vi.hoisted(() => ({
@@ -47,6 +48,15 @@ function renderPage() {
             </ThemeProvider>
         </MemoryRouter>,
     );
+}
+
+function passageTrigger() {
+    return screen.getByRole("button", { name: /^Passage:/ });
+}
+
+async function choosePassage(user, label) {
+    await user.click(passageTrigger());
+    await user.click(screen.getByRole("option", { name: new RegExp(label.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")) }));
 }
 
 beforeEach(() => {
@@ -91,7 +101,7 @@ describe("TraceTheDoctrineTrinityPage", () => {
         expect(screen.queryByText("From Scripture through Christian history")).toBeNull();
         expect(screen.queryByText(/Start Exploring/)).toBeNull();
 
-        expect(screen.getByLabelText("Passage")).toHaveValue("gen-1-26");
+        expect(passageTrigger()).toHaveTextContent("Genesis 1:26");
         expect(await screen.findByText("Genesis 1 verse 26.")).toBeInTheDocument();
         // Only the cited verse is shown — the rest of the chapter is not.
         expect(screen.queryByText("Genesis 1 verse 25.")).toBeNull();
@@ -184,7 +194,7 @@ describe("TraceTheDoctrineTrinityPage", () => {
         ];
         for (const [id, firstVerse, lastVerse, absentVerse] of steps) {
             await user.click(screen.getByRole("button", { name: /Next passage/ }));
-            expect(screen.getByLabelText("Passage")).toHaveValue(id);
+            expect(passageTrigger()).toHaveTextContent(getGeneratedTrinityStudy().passages.find((item) => item.id === id).label);
             expect(await screen.findByText(firstVerse)).toBeInTheDocument();
             expect(screen.getByText(lastVerse)).toBeInTheDocument();
             if (absentVerse) expect(screen.queryByText(absentVerse)).toBeNull();
@@ -195,12 +205,12 @@ describe("TraceTheDoctrineTrinityPage", () => {
         // The end is an honest end: Next is disabled and stays put.
         expect(screen.getByRole("button", { name: /Next passage/ })).toBeDisabled();
         await user.click(screen.getByRole("button", { name: /Next passage/ }));
-        expect(screen.getByLabelText("Passage")).toHaveValue("heb-1-8");
+        expect(passageTrigger()).toHaveTextContent("Hebrews 1:8");
 
         for (let step = 0; step < 12; step += 1) {
             await user.click(screen.getByRole("button", { name: /Previous passage/ }));
         }
-        expect(screen.getByLabelText("Passage")).toHaveValue("gen-1-26");
+        expect(passageTrigger()).toHaveTextContent("Genesis 1:26");
         expect(await screen.findByText("Genesis 1 verse 26.")).toBeInTheDocument();
         expect(screen.getByRole("button", { name: /Previous passage/ })).toBeDisabled();
         // Back on Genesis 1:26 the first interpretation is selected again.
@@ -212,7 +222,7 @@ describe("TraceTheDoctrineTrinityPage", () => {
         renderPage();
         await screen.findByText("Genesis 1 verse 26.");
         // Hebrews 1:8 is the one passage with no interpretations yet.
-        await user.selectOptions(screen.getByLabelText("Passage"), "heb-1-8");
+        await choosePassage(user, "Hebrews 1:8");
         await screen.findByText("Hebrews 1 verse 8.");
 
         expect(screen.getByText("No historical interpretations have been added for Hebrews 1:8 yet.")).toBeInTheDocument();
@@ -243,7 +253,7 @@ describe("TraceTheDoctrineTrinityPage", () => {
         expect(screen.getByRole("button", { name: /Justin Martyr/ })).not.toHaveAttribute("aria-current");
         // Scripture did not move.
         expect(screen.getByText("Genesis 1 verse 26.")).toBeInTheDocument();
-        expect(screen.getByLabelText("Passage")).toHaveValue("gen-1-26");
+        expect(passageTrigger()).toHaveTextContent("Genesis 1:26");
         expect(getBibleChapter).toHaveBeenCalledTimes(1);
     });
 
@@ -317,20 +327,22 @@ describe("TraceTheDoctrineTrinityPage", () => {
         expect(await screen.findByText("Genesis 1 verse 26.")).toBeInTheDocument();
     });
 
-    it("jumps straight to a passage with the passage select", async () => {
+    it("jumps straight to a passage with the accessible passage listbox", async () => {
         const user = userEvent.setup();
         renderPage();
         await screen.findByText("Genesis 1 verse 26.");
 
-        const select = screen.getByLabelText("Passage");
-        expect(select).toHaveValue("gen-1-26");
-        expect(within(select).getAllByRole("option")).toHaveLength(13);
-
-        await user.selectOptions(select, "matt-28-19");
+        const trigger = passageTrigger();
+        expect(trigger).toHaveTextContent("Genesis 1:26");
+        expect(trigger).toHaveAttribute("aria-expanded", "false");
+        await user.click(trigger);
+        expect(screen.getByRole("listbox", { name: "Passage" })).toBeInTheDocument();
+        expect(within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option")).toHaveLength(13);
+        await user.click(screen.getByRole("option", { name: /Matthew 28:19/ }));
         expect(await screen.findByText("Matthew 28 verse 19.")).toBeInTheDocument();
         expect(screen.queryByText("Matthew 28 verse 20.")).toBeNull();
         expect(getBibleChapter).toHaveBeenCalledWith("Matthew", 28, "KJV");
-        expect(screen.getByLabelText("Passage")).toHaveValue("matt-28-19");
+        expect(passageTrigger()).toHaveTextContent("Matthew 28:19");
         // Matthew 28:19 has eight interpretations — the first is
         // selected, not an empty state.
         expect(screen.getByRole("heading", { name: "Justin Martyr" })).toBeInTheDocument();
@@ -341,7 +353,24 @@ describe("TraceTheDoctrineTrinityPage", () => {
         expect(within(timeline).getAllByRole("button")).toHaveLength(8);
     });
 
-    it("steps passages with Left/Right arrows from the navigation, and leaves the select's native keys alone", async () => {
+    it("supports keyboard passage selection and closes on outside click", async () => {
+        const user = userEvent.setup();
+        renderPage();
+        await screen.findByText("Genesis 1 verse 26.");
+        passageTrigger().focus();
+        await user.keyboard("{ArrowDown}");
+        expect(screen.getByRole("option", { name: /Genesis 1:26/ })).toHaveFocus();
+        await user.keyboard("{ArrowDown}");
+        expect(screen.getByRole("option", { name: /Genesis 18:1/ })).toHaveFocus();
+        await user.keyboard("{Enter}");
+        expect(await screen.findByText("Genesis 18 verse 1.")).toBeInTheDocument();
+        expect(screen.queryByRole("listbox")).toBeNull();
+        await user.click(passageTrigger());
+        await user.click(screen.getByRole("heading", { name: "The Trinity" }));
+        expect(screen.queryByRole("listbox")).toBeNull();
+    });
+
+    it("steps passages with Left/Right arrows from the navigation, while listbox keys stay in the picker", async () => {
         const user = userEvent.setup();
         renderPage();
         await screen.findByText("Genesis 1 verse 26.");
@@ -356,13 +385,19 @@ describe("TraceTheDoctrineTrinityPage", () => {
         await user.keyboard("{ArrowLeft}");
         expect(await screen.findByText("Genesis 1 verse 26.")).toBeInTheDocument();
 
-        // Arrow keys inside the select keep their native meaning: the
-        // passage does not change.
-        const select = screen.getByLabelText("Passage");
-        select.focus();
+        // Arrow keys inside the picker never navigate the passage.
+        const trigger = passageTrigger();
+        trigger.focus();
         await user.keyboard("{ArrowRight}");
-        expect(screen.getByLabelText("Passage")).toHaveValue("gen-1-26");
+        expect(passageTrigger()).toHaveTextContent("Genesis 1:26");
         expect(screen.getByText("Genesis 1 verse 26.")).toBeInTheDocument();
+        await user.keyboard("{ArrowDown}");
+        expect(screen.getByRole("listbox", { name: "Passage" })).toBeInTheDocument();
+        await user.keyboard("{End}");
+        expect(screen.getByRole("option", { name: /Hebrews 1:8/ })).toHaveFocus();
+        await user.keyboard("{Escape}");
+        expect(trigger).toHaveFocus();
+        expect(screen.queryByRole("listbox")).toBeNull();
     });
 
     it("moves focus to the new passage heading after a passage change, and never steals focus on load", async () => {

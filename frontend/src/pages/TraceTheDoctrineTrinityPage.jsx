@@ -46,6 +46,21 @@ function useReveal(rootRef) {
 export default function TraceTheDoctrineTrinityPage() {
     const pageRef = useRef(null);
     useReveal(pageRef);
+    useEffect(() => {
+        const page = pageRef.current;
+        const header = page?.querySelector('.landing-header');
+        if (!page || !header) return undefined;
+        const measure = () => page.style.setProperty('--doctrine-site-header-height', `${header.getBoundingClientRect().height}px`);
+        measure();
+        const observer = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(measure) : null;
+        observer?.observe(header);
+        window.addEventListener('resize', measure);
+        return () => {
+            observer?.disconnect();
+            window.removeEventListener('resize', measure);
+            page.style.removeProperty('--doctrine-site-header-height');
+        };
+    }, []);
     // The generated study, when the research tree has publishable
     // passages; null while nothing is publishable, and the workspace
     // then renders the demonstration study, exactly as today.

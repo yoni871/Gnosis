@@ -54,14 +54,21 @@
 .doctrine-study-back {
     display: inline-flex;
     align-items: center;
-    gap: 5px;
+    gap: 8px;
     min-height: 44px;
     flex: none;
-    color: var(--public-muted);
-    font: 500 .8rem/1.3 var(--public-font-ui);
+    padding: 0 13px;
+    border: 1px solid var(--doctrine-rule);
+    border-radius: 9px;
+    background: var(--doctrine-ivory);
+    color: var(--doctrine-maroon);
+    font: 600 .8rem/1.3 var(--public-font-ui);
     text-decoration: none;
+    transition: border-color .18s ease, background-color .18s ease, color .18s ease;
 }
-.doctrine-study-back:hover { color: var(--doctrine-maroon); text-decoration: underline; }
+.doctrine-study-back span { font-size: 1.05rem; transition: transform .18s ease; }
+.doctrine-study-back:hover { border-color: var(--doctrine-maroon); background: var(--doctrine-wash); }
+.doctrine-study-back:hover span { transform: translateX(-3px); }
 .doctrine-study-back:focus-visible { outline: 2px solid var(--doctrine-maroon); outline-offset: 3px; }
 .doctrine-study .doctrine-eyebrow {
     margin: 0 0 3px;
@@ -399,38 +406,32 @@
 }
 .doctrine-verse-toggle:hover { background: var(--doctrine-wash); }
 .doctrine-verse-toggle:focus-visible { outline: 2px solid var(--doctrine-maroon); outline-offset: 2px; }
-.doctrine-translation-select,
-.doctrine-scripture-nav-select {
+.doctrine-translation-select {
     appearance: none;
     -webkit-appearance: none;
-    min-height: 40px;
-    padding: 8px 36px 8px 16px;
-    border: 1px solid rgba(133, 93, 66, .45);
-    border-radius: 999px;
+    min-height: 42px;
+    padding: 8px 34px 8px 12px;
+    border: 1px solid var(--doctrine-rule);
+    border-radius: 9px;
     background-color: var(--doctrine-ivory);
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%237a2e3a' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
     background-repeat: no-repeat;
     background-position: right 14px center;
-    box-shadow: 0 1px 3px rgba(73, 48, 31, .08);
     color: var(--public-ink);
     font: 600 .87rem/1.4 var(--public-font-ui);
     letter-spacing: .01em;
     cursor: pointer;
-    transition: border-color .15s ease, box-shadow .15s ease, background-color .15s ease;
+    transition: border-color .15s ease, background-color .15s ease;
 }
-[data-theme="dark"] .doctrine-translation-select,
-[data-theme="dark"] .doctrine-scripture-nav-select {
+[data-theme="dark"] .doctrine-translation-select {
     border-color: rgba(225, 195, 149, .4);
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%23d8b24f' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
 }
-.doctrine-translation-select:hover,
-.doctrine-scripture-nav-select:hover {
+.doctrine-translation-select:hover {
     border-color: var(--doctrine-maroon);
-    background-color: var(--doctrine-wash);
-    box-shadow: 0 2px 8px rgba(73, 48, 31, .12);
+    background-color: var(--doctrine-page);
 }
-.doctrine-translation-select:focus-visible,
-.doctrine-scripture-nav-select:focus-visible {
+.doctrine-translation-select:focus-visible {
     outline: 2px solid var(--doctrine-maroon);
     outline-offset: 2px;
     border-color: var(--doctrine-maroon);
@@ -507,7 +508,40 @@
     cursor: not-allowed;
 }
 .doctrine-scripture-nav-button:focus-visible { outline: 2px solid var(--doctrine-maroon); outline-offset: 2px; }
-.doctrine-scripture-nav-select { flex: 1 1 auto; min-width: 0; max-width: 240px; text-overflow: ellipsis; }
+.doctrine-passage-picker { position: relative; flex: 1 1 auto; min-width: 0; max-width: 240px; }
+.doctrine-passage-trigger {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    width: 100%; min-height: 40px; padding: 7px 12px;
+    border: 1px solid var(--doctrine-rule); border-radius: 9px;
+    background: var(--doctrine-ivory); color: var(--public-ink);
+    font: 600 .86rem/1.4 var(--public-font-ui); text-align: left; cursor: pointer;
+    transition: border-color .15s ease, background-color .15s ease;
+}
+.doctrine-passage-trigger:hover, .doctrine-passage-trigger[aria-expanded="true"] {
+    border-color: var(--doctrine-maroon); background: var(--doctrine-page);
+}
+.doctrine-passage-trigger:focus-visible, .doctrine-passage-option:focus-visible {
+    outline: 2px solid var(--doctrine-maroon); outline-offset: 2px;
+}
+.doctrine-passage-trigger-label { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.doctrine-passage-chevron { flex: none; color: var(--doctrine-maroon); font-size: 1.1rem; line-height: 1; }
+.doctrine-passage-listbox {
+    position: absolute; z-index: 12; bottom: calc(100% + 6px); left: 0; right: 0;
+    max-height: min(300px, 55dvh); overflow-y: auto;
+    padding: 5px; border: 1px solid var(--doctrine-rule); border-radius: 10px;
+    background: var(--doctrine-ivory); box-shadow: 0 8px 22px rgba(40, 25, 18, .14);
+    scrollbar-width: thin;
+}
+.doctrine-passage-option {
+    display: flex; justify-content: space-between; align-items: center; gap: 10px;
+    width: 100%; min-height: 38px; padding: 7px 9px;
+    border: 0; border-radius: 6px; background: transparent; color: var(--public-ink);
+    font: 500 .84rem/1.35 var(--public-font-ui); text-align: left; cursor: pointer;
+}
+.doctrine-passage-option:hover, .doctrine-passage-option:focus-visible,
+.doctrine-passage-option[aria-selected="true"] { background: var(--doctrine-wash); }
+.doctrine-passage-option[aria-selected="true"] { color: var(--doctrine-maroon); font-weight: 700; }
+.doctrine-passage-position { flex: none; color: var(--public-muted); font-size: .72rem; }
 
 /* ---------- Desktop: original two columns, timeline below both ----------
    The site header is static on this page: it sits in normal flow and
@@ -625,12 +659,21 @@
 
 /* ---------- Mobile: flat, blended, quote first, verse closed ---------- */
 @media (max-width: 1023px) {
+    .public-page.doctrine-study .landing-header.landing-header-solid {
+        position: sticky; top: 0; z-index: 30;
+    }
+    .doctrine-study-head {
+        position: sticky; top: var(--doctrine-site-header-height, 80px); z-index: 25;
+    }
     .doctrine-study .doctrine-study-head h1 { font-size: 1.32rem; }
     .doctrine-workspace {
         width: calc(100% - 36px);
-        padding-bottom: calc(72px + env(safe-area-inset-bottom, 0px));
+        padding-bottom: calc(var(--doctrine-dock-height, 110px) + 24px);
     }
-    .doctrine-timeline { margin: 8px -18px 0; padding: 7px 18px 2px; }
+    .doctrine-timeline {
+        position: fixed; z-index: 20; inset: auto 0 0;
+        margin: 0; padding: 7px 18px calc(2px + env(safe-area-inset-bottom, 0px));
+    }
     .doctrine-timeline-strip { padding-top: 3px; padding-bottom: 3px; }
     .doctrine-timeline-node-dot { margin-bottom: 4px; }
     .doctrine-timeline-node--current .doctrine-timeline-node-dot { margin-bottom: 2px; }
@@ -673,9 +716,13 @@
     .doctrine-scripture-panel .doctrine-panel-header { padding: 20px 0 0; }
     .doctrine-verse-body { padding: 14px 0 24px; }
     .doctrine-scripture-panel:not(.doctrine-scripture-panel--open) .doctrine-translation-select { display: none; }
-    .doctrine-scripture-nav-select { display: none; }
+    .doctrine-scripture-nav { flex-wrap: wrap; }
+    .doctrine-passage-picker { order: -1; flex-basis: 100%; max-width: none; }
     .doctrine-translation-select,
     .doctrine-scripture-nav-button { min-height: 44px; }
+}
+@media (max-width: 759px) {
+    .doctrine-study-back { padding-inline: 9px; font-size: .72rem; }
 }
 
 /* Scroll reveal: content is fully visible without JS/observer. */
@@ -683,11 +730,21 @@
 .doctrine-reveal-ready [data-doctrine-reveal] { opacity: 0; transform: translateY(18px); }
 .doctrine-reveal-ready [data-doctrine-reveal].is-visible { opacity: 1; transform: translateY(0); }
 
+/* A transformed ancestor would re-anchor the fixed mobile dock to the
+   workspace instead of the viewport. Keep this one wrapper untransformed. */
+@media (max-width: 1023px) {
+    .doctrine-study.doctrine-reveal-ready .doctrine-study-workspace-wrap[data-doctrine-reveal] {
+        opacity: 1;
+        transform: none;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
     .doctrine-reveal-ready [data-doctrine-reveal] { opacity: 1; transform: none; transition: none; }
     .doctrine-timeline-node-dot,
     .doctrine-scripture-nav-button,
-    .doctrine-toggle-chevron { transition: none; }
+    .doctrine-toggle-chevron, .doctrine-study-back, .doctrine-study-back span,
+    .doctrine-translation-select, .doctrine-passage-trigger { transition: none; }
     .doctrine-timeline-node:hover .doctrine-timeline-node-dot,
     .doctrine-timeline-node:focus-visible .doctrine-timeline-node-dot {
         transform: translateY(var(--dy, 0px));

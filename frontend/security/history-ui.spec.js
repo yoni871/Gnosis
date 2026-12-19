@@ -147,29 +147,67 @@ test('Trinity title aligns with Scripture and bottom timeline leaves both deskto
     await expect(page).toHaveURL(/\/trace-the-doctrine$/);
 });
 
-test('Trinity timeline follows both reading panels on mobile', async ({ page }) => {
-    await page.setViewportSize({ width: 390, height: 800 });
-    await page.goto(`${fixture.origin}/trace-the-doctrine/trinity`);
-    await expect(page.locator('.doctrine-scripture-panel')).toBeVisible();
-    await expect(page.locator('.doctrine-interpretation-panel')).toBeVisible();
-    await expect(page.locator('.doctrine-timeline')).toBeVisible();
-    await expect(page.getByRole('link', { name: 'All Doctrines' })).toBeVisible();
-    const layout = await page.evaluate(() => {
-        const title = document.querySelector('.doctrine-study-head');
-        const interpretation = document.querySelector('.doctrine-interpretation-panel');
-        const scripture = document.querySelector('.doctrine-scripture-panel');
-        const timeline = document.querySelector('.doctrine-timeline');
-        return {
-            titleLeft: title.getBoundingClientRect().left + parseFloat(getComputedStyle(title).paddingLeft),
-            panelLeft: interpretation.getBoundingClientRect().left + parseFloat(getComputedStyle(interpretation).paddingLeft),
-            panelBottom: Math.max(scripture.getBoundingClientRect().bottom, interpretation.getBoundingClientRect().bottom),
-            timelineTop: timeline.getBoundingClientRect().top,
-            timelineWidth: timeline.getBoundingClientRect().width,
-        };
-    });
-    expect(Math.abs(layout.titleLeft - layout.panelLeft)).toBeLessThanOrEqual(1);
-    expect(layout.timelineTop).toBeGreaterThanOrEqual(layout.panelBottom - 1);
-    expect(layout.timelineWidth).toBeGreaterThanOrEqual(389);
+test('Trinity mobile header and timeline stay docked without hiding reading controls', async ({ page }) => {
+    for (const width of [390, 768]) {
+        await page.setViewportSize({ width, height: 800 });
+        await page.goto(`${fixture.origin}/trace-the-doctrine/trinity`);
+        await expect(page.locator('.doctrine-scripture-panel')).toBeVisible();
+        await expect(page.locator('.doctrine-interpretation-panel')).toBeVisible();
+        await expect(page.locator('.doctrine-timeline')).toBeVisible();
+        await expect(page.getByRole('link', { name: 'All Doctrines' })).toBeVisible();
+        await page.getByRole('button', { name: 'Show verse' }).click();
+        await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+        await page.waitForTimeout(350);
+        const layout = await page.evaluate(() => {
+            const site = document.querySelector('.landing-header').getBoundingClientRect();
+            const title = document.querySelector('.doctrine-study-head').getBoundingClientRect();
+            const dock = document.querySelector('.doctrine-timeline').getBoundingClientRect();
+            const nav = document.querySelector('.doctrine-scripture-nav').getBoundingClientRect();
+            return {
+                siteTop: site.top, titleTop: title.top, siteBottom: site.bottom,
+                dockBottom: dock.bottom, dockWidth: dock.width, navBottom: nav.bottom,
+                dockTop: dock.top, viewportHeight: innerHeight,
+                dockPosition: getComputedStyle(document.querySelector('.doctrine-timeline')).position,
+            };
+        });
+        expect(layout.siteTop).toBeGreaterThanOrEqual(-1);
+        expect(Math.abs(layout.titleTop - layout.siteBottom)).toBeLessThanOrEqual(1);
+        expect(layout.dockPosition).toBe('fixed');
+        expect(Math.abs(layout.dockBottom - layout.viewportHeight)).toBeLessThanOrEqual(1);
+        expect(layout.dockWidth).toBeGreaterThanOrEqual(width - 1);
+        expect(layout.navBottom).toBeLessThanOrEqual(layout.dockTop - 1);
+        const lightDock = await page.locator('.doctrine-timeline').evaluate((element) => getComputedStyle(element).backgroundColor);
+        await page.evaluate(() => localStorage.setItem('gnosis-theme', 'dark'));
+        await page.reload();
+        const darkDock = await page.locator('.doctrine-timeline').evaluate((element) => getComputedStyle(element).backgroundColor);
+        expect(darkDock).not.toBe(lightDock);
+        await page.evaluate(() => localStorage.setItem('gnosis-theme', 'light'));
+    }
+});
+
+test('Trinity passage picker supports keyboard selection and preserves URL parameters', async ({ page }) => {
+    await page.setViewportSize({ width: 1440, height: 800 });
+    await page.goto(`${fixture.origin}/trace-the-doctrine/trinity?source=qa`);
+    const trigger = page.getByRole('button', { name: /^Passage:/ });
+    await trigger.focus();
+    await page.keyboard.press('ArrowDown');
+    await expect(page.getByRole('listbox', { name: 'Passage' })).toBeVisible();
+    await page.keyboard.press('ArrowDown');
+    await expect(page.getByRole('option', { name: /Genesis 18:1/ })).toBeFocused();
+    await page.keyboard.press('Enter');
+    await expect(page).toHaveURL(/source=qa&passage=gen-18-1/);
+    await expect(page.getByRole('heading', { name: 'Genesis 18:1–15' })).toBeFocused();
+    await expect(page.getByRole('listbox', { name: 'Passage' })).toHaveCount(0);
+    const version = page.getByLabel('Translation');
+    await expect(version).toBeVisible();
+    expect(await version.evaluate((element) => getComputedStyle(element).borderRadius)).toBe('9px');
+    const lightBorder = await version.evaluate((element) => getComputedStyle(element).borderColor);
+    await page.evaluate(() => localStorage.setItem('gnosis-theme', 'dark'));
+    await page.reload();
+    await expect(page.getByRole('button', { name: /^Passage: Genesis 18/ })).toBeVisible();
+    await expect(page.getByLabel('Translation')).toBeVisible();
+    const darkBorder = await page.getByLabel('Translation').evaluate((element) => getComputedStyle(element).borderColor);
+    expect(darkBorder).not.toBe(lightBorder);
 });
 
 test('History pages omit the header action across books, layouts, and themes', async ({ page }) => {
