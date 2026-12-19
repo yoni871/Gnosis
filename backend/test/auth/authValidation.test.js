@@ -12,6 +12,7 @@ process.env.RATE_LIMIT_KEY_SECRET = require('../helpers/syntheticSecrets').RATE_
 // Issue #9: app.js validates email configuration at import time.
 process.env.RESEND_API_KEY = 'synthetic-test-resend-key';
 process.env.PUBLIC_REGISTRATION_ENABLED = 'true';
+delete process.env.REGISTRATION_LAUNCH_PHASE; // Phase 1 US-only default
 process.env.EMAIL_FROM = 'Gnosis Test <test@example.invalid>';
 process.env.FRONTEND_URL = 'https://frontend.example.invalid';
 
@@ -575,7 +576,8 @@ test("register passes trimmed values to the insert and hashes the password", asy
     assert.ok(tokenInsert, "token insert must run in the same transaction");
     assert.equal(tokenInsert[1][0], 7);
     const acceptanceInsert = captured.find((args) => /INSERT INTO user_terms_acceptances/.test(args[0]));
-    assert.deepEqual(acceptanceInsert[1], [7, "draft-launch-v1", "phased-registration-v1",
+    assert.deepEqual(acceptanceInsert[1], [7, "draft-launch-v1",
+        "phased-registration-v1:phase1-us-only",
         "US", "US", "US", "16to17", "eligible"]);
     assert.ok(Buffer.isBuffer(tokenInsert[1][1]), "only the hash is stored");
     assert.equal(tokenInsert[1][1].length, 32);

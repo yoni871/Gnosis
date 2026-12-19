@@ -7,26 +7,20 @@ import PasswordInput from "../components/PasswordInput";
 import { pageUrl } from "../utils/seo";
 import terms from "../../../shared/terms.json";
 
-// Step 7 PR C: declared residence countries for the phased-registration
-// matrix (US 13+; EU/EEA 16+; UK 16+; Brazil/India 18+; all other
-// countries blocked pending assessment). This list only collects the
-// declaration; the server is authoritative and applies the most
-// restrictive of geo country and declared residence. "OTHER" lets a
-// resident of any other country answer truthfully without naming it;
-// it is never sent as a country code. Keep in sync with the backend
-// matrix in backend/src/utils/registrationEligibility.js.
+// Phase 1 launch scope (owner decision 2026-12-19): United States
+// 13+ only. The selector offers only the United States and "Another
+// country" so nobody outside the launch scope is invited to declare a
+// residence the server would block. This list only collects the
+// declaration; the server is authoritative, enforces the launch phase
+// (backend/src/utils/registrationLaunchPhase.js), and applies the most
+// restrictive of geo country and declared residence -- a direct API
+// caller naming any other country is blocked server-side regardless
+// of this selector. "OTHER" lets a resident of any other country
+// answer truthfully without naming it; it is never sent as a country
+// code. Expanding this list requires the same owner approval and
+// legal prerequisites as enabling the corresponding launch phase
+// (docs/RegistrationGate.md), in the same change.
 const RESIDENCE_COUNTRIES = [
-    ["AT", "Austria"], ["BE", "Belgium"], ["BR", "Brazil"],
-    ["BG", "Bulgaria"], ["HR", "Croatia"], ["CY", "Cyprus"],
-    ["CZ", "Czechia"], ["DK", "Denmark"], ["EE", "Estonia"],
-    ["FI", "Finland"], ["FR", "France"], ["DE", "Germany"],
-    ["GR", "Greece"], ["HU", "Hungary"], ["IS", "Iceland"],
-    ["IN", "India"], ["IE", "Ireland"], ["IT", "Italy"],
-    ["LV", "Latvia"], ["LI", "Liechtenstein"], ["LT", "Lithuania"],
-    ["LU", "Luxembourg"], ["MT", "Malta"], ["NL", "Netherlands"],
-    ["NO", "Norway"], ["PL", "Poland"], ["PT", "Portugal"],
-    ["RO", "Romania"], ["SK", "Slovakia"], ["SI", "Slovenia"],
-    ["ES", "Spain"], ["SE", "Sweden"], ["GB", "United Kingdom"],
     ["US", "United States"], ["OTHER", "Another country"],
 ];
 

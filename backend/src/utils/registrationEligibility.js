@@ -1,16 +1,24 @@
-// Step 7 phased-registration eligibility core (PR A).
+// Step 7 phased-registration eligibility core (PR A), enforced on the
+// register route by eligibilityGate.js (PR B).
 //
-// Pure, dependency-free, and not wired into any route yet: PR B adds route
-// enforcement and evidence recording. Nothing here reads the environment,
-// the database, or the network, and no result of this module may be shown
-// to a registrant verbatim -- callers must map every blocked outcome to
-// one generic, neutral error so the response is never an oracle for the
-// detected country or the applicable age threshold.
+// Pure and dependency-free apart from the launch-phase resolver: the
+// caller passes the raw phase configuration value in, and nothing here
+// reads the environment, the database, or the network. No result of
+// this module may be shown to a registrant verbatim -- callers must map
+// every blocked outcome to one generic, neutral error so the response
+// is never an oracle for the detected country or the applicable age
+// threshold.
 //
 // Owner-approved matrix (2026-12-18): US 13+; EU/EEA 16+; UK 16+;
 // Brazil 18+; India 18+; every other country blocked pending assessment.
+// Launch phase (owner decision 2026-12-19): Phase 1 enables the US
+// group only -- EU/EEA, UK, Brazil, and India are blocked regardless of
+// the matrix until a later phase is explicitly configured and approved
+// (registrationLaunchPhase.js, docs/RegistrationGate.md). An invalid
+// phase value enables no group at all.
 // Eligibility uses the MOST RESTRICTIVE of the edge-geo country and the
-// declared residence country: either signal blocked or unknown blocks.
+// declared residence country: either signal blocked, unknown, or
+// outside the active launch phase blocks.
 // This covers travel in both directions (a US-resident teen registering
 // from the EU is blocked by geo; an EU-resident teen registering from
 // the US is blocked by declaration) at the cost of temporary false
@@ -21,6 +29,8 @@
 //
 // Privacy: age is a self-attested band only. No date of birth, raw IP,
 // precise location, or stored age band is introduced by this module.
+
+const { resolveLaunchPhase } = require("./registrationLaunchPhase");
 
 const POLICY_VERSION = "phased-registration-v1";
 
@@ -108,20 +118,29 @@ function readGeoCountry(headers) {
 
 // Pure eligibility decision.
 //
-// Input: { geoCountry, declaredCountry, ageBand } -- raw signals; each is
-// normalized/validated here and anything missing or malformed blocks.
-// Output: { eligible, policyVersion, countryGroups, effectiveCountryGroup,
-// reasonCategory }. `countryGroups` is [geoGroup, declaredGroup] with
-// null for blocked/unknown; `effectiveCountryGroup` is the stricter of
-// the two (null when either blocks). `reasonCategory` is an internal
-// audit category only -- never return it to the registrant.
+// Input: { geoCountry, declaredCountry, ageBand, launchPhase } -- raw
+// signals; each is normalized/validated here and anything missing or
+// malformed blocks. `launchPhase` is the raw REGISTRATION_LAUNCH_PHASE
+// value: omitted/empty resolves to Phase 1 (US only), an exact later
+// phase value enables its groups, and any other value enables none.
+// Output: { eligible, policyVersion, launchPhase, countryGroups,
+// effectiveCountryGroup, reasonCategory }. `policyVersion` records the
+// matrix version and the phase that decided, so the pseudonymous
+// evidence shows which launch scope admitted the account.
+// `countryGroups` is [geoGroup, declaredGroup] with null for
+// blocked/unknown; `effectiveCountryGroup` is the stricter of the two
+// (null when either blocks, including outside the active phase).
+// `reasonCategory` is an internal audit category only -- never return
+// it to the registrant.
 function evaluateEligibility(input) {
-    const { geoCountry, declaredCountry, ageBand } = input ?? {};
+    const { geoCountry, declaredCountry, ageBand, launchPhase } = input ?? {};
+    const phase = resolveLaunchPhase(launchPhase);
     const geoGroup = countryGroup(geoCountry);
     const declaredGroup = countryGroup(declaredCountry);
     const base = {
         eligible: false,
-        policyVersion: POLICY_VERSION,
+        policyVersion: `${POLICY_VERSION}:${phase.phase ?? "invalid-config"}`,
+        launchPhase: phase.phase,
         countryGroups: [geoGroup, declaredGroup],
         effectiveCountryGroup: null,
     };
@@ -131,6 +150,13 @@ function evaluateEligibility(input) {
     }
     if (geoGroup === null || declaredGroup === null) {
         return { ...base, reasonCategory: "country_blocked_or_unknown" };
+    }
+    if (!phase.enabledGroups.includes(geoGroup)
+        || !phase.enabledGroups.includes(declaredGroup)) {
+        return {
+            ...base,
+            reasonCategory: phase.valid ? "launch_phase_blocked" : "launch_phase_invalid",
+        };
     }
 
     const geoMinimum = COUNTRY_GROUPS[geoGroup].minimumAge;
