@@ -343,6 +343,8 @@ GRANT SELECT, INSERT, DELETE ON user_passkeys, webauthn_challenges TO gnosis_app
 GRANT UPDATE (counter, last_used_at, flagged_at, label) ON user_passkeys TO gnosis_app;
 GRANT UPDATE (used_at) ON webauthn_challenges TO gnosis_app;
 GRANT SELECT, INSERT ON user_terms_acceptances TO gnosis_app;
+GRANT SELECT, INSERT, UPDATE ON sensitive_data_consent_state TO gnosis_app;
+-- never DELETE on sensitive_data_consent_state; no grant on legal_consent_evidence
 -- never UPDATE/DELETE on user_terms_acceptances; nothing to PUBLIC
 ```
 

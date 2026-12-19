@@ -28,6 +28,9 @@ const queryMock = test.mock.method(pool, "query", async (sql, params) => {
     // does when the lock is free.
     if (sql.includes('pg_try_advisory_xact_lock')) return { rows: [{ locked: true }] };
     if (sql === 'BEGIN' || sql === 'COMMIT' || sql === 'ROLLBACK' || sql.includes('pg_advisory_xact_lock')) return { rows: [] };
+    if (typeof sql === "string" && sql.includes("sensitive_data_consent_state")) {
+        return { rows: [{ eligibility_group: "US", consent_group: null, status: null, consent_version: null }] };
+    }
     if (sql.includes('COUNT(*)')) return { rows: [{ count: 0, bytes: 0 }] };
     if (typeof sql === "string" && sql.includes("FROM auth_sessions")) {
         return { rows: [{ id: '00000000-0000-4000-8000-000000000001' }] };

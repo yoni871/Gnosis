@@ -7,6 +7,7 @@ import LandingFooter from "../components/LandingFooter";
 import PasswordInput from "../components/PasswordInput";
 import { deleteAccount } from "../services/authService";
 import MfaSettings from "../components/MfaSettings";
+import SensitiveDataConsent from "../components/SensitiveDataConsent";
 import PasskeysPage from "./PasskeysPage";
 import { pageUrl } from "../utils/seo";
 import "./LandingPage.css";
@@ -81,6 +82,11 @@ export default function SettingsPage() {
                             <p>
                                 {user.first_name} {user.last_name} · {user.email}
                             </p>
+                        </section>
+
+                        <section aria-labelledby="settings-consent-heading">
+                            <h2 id="settings-consent-heading">Private notes consent</h2>
+                            <SensitiveDataConsent />
                         </section>
 
                         <section aria-labelledby="settings-security-heading">

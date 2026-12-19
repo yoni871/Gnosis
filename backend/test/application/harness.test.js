@@ -32,6 +32,9 @@ test('migrated application schema permits only the approved runtime grants', asy
     }
     for (const privilege of ['SELECT', 'INSERT']) expected.push(`users:${privilege}`);
     for (const privilege of ['SELECT', 'INSERT']) expected.push(`user_terms_acceptances:${privilege}`);
+    // Step 7 PR D: consent state read/insert/update, never delete;
+    // evidence ledger carries no runtime grant.
+    for (const privilege of ['SELECT', 'INSERT', 'UPDATE']) expected.push(`sensitive_data_consent_state:${privilege}`);
     // Account deletion (F08): the runtime role may delete a user row;
     // the user-owned rows go with it through the schema's ON DELETE
     // CASCADE rules, so no child table gains a DELETE grant.
