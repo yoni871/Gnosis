@@ -1,0 +1,262 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Renewed praise opens with city and army comparisons: \"Thou art beautiful, O my love, as Tirzah, comely as Jerusalem, terrible as an army with banners.\" Whether Tirzah beside Jerusalem implies a date after the kingdoms divided, reflects two famed fair cities, or is poetic place-praise is debated; the stored wording is certain.",
+      "evidence": "Stored KJV 6:4 read in full. Speaker basis: second-person address to 'my love' following the mutual-possession close at 6:3, consistent with the man praising the woman, but the stored text carries no speaker heading, so attribution is interpretation. Barnes ch.6 and Ellicott ch.6, read in full, are paraphrased on Tirzah/Jerusalem and the bannered-host image and differ on dating weight; hence debated [D].",
+      "id": "clm-song-of-solomon-05-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Eyes overcome the speaker, and hair, teeth, and temples are praised in images repeated from the earlier praise: \"Turn away thine eyes from me, for they have overcome me: thy hair is as a flock of goats that appear from Gilead.\" \"Thy teeth are as a flock of sheep which go up from the washing, whereof every one beareth twins, and there is not one barren among them.\" \"As a piece of a pomegranate are thy temples within thy locks.\"",
+      "evidence": "Stored KJV 6:5–7 read in full; repetition of 4:1–3 imagery (hair/Gilead, teeth/washing, temples/pomegranate) checked in stored text. Speaker basis as in SGCL-05-001 (address to 'my love', first-person 'overcome me'); no heading in stored text, hence probable rather than established for attribution, wording established.",
+      "id": "clm-song-of-solomon-05-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Sixty queens, eighty concubines, and virgins without number are set against the one dove, only one of her mother, blessed and praised by daughters, queens, and concubines: \"There are threescore queens, and fourscore concubines, and virgins without number.\" \"My dove, my undefiled is but one; she is the only one of her mother, she is the choice one of her that bare her. The daughters saw her, and blessed her; yea, the queens and the concubines, and they praised her.\" Whether this describes Solomon's court is debated: the commentaries read connect it with a royal harem, while the stored range names neither Solomon nor a king here and its numbers differ from the seven hundred wives and three hundred concubines of 1 Kings 11:3.",
+      "evidence": "Stored KJV 6:8–9 read in full (threescore/fourscore in stored wording). Barnes ch.6 and Ellicott ch.6 read in full and paraphrased: both connect the numbers with a royal harem and uniqueness/monogamy praise, while the stored text names no Solomon or king here and 1 Kings 11:3 (stored workbook) gives different numbers; identification debated [D].",
+      "id": "clm-song-of-solomon-05-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A question praises her as morning, moon, sun, and bannered army: \"Who is she that looketh forth as the morning, fair as the moon, clear as the sun, and terrible as an army with banners?\" Who asks is debated among the observer readings reported: a chorus/daughters or admiring ladies; no speaker is named in the verse.",
+      "evidence": "Stored KJV 6:10 read in full. Speaker basis: third-person 'Who is she' after second-person praise suggests a voice shift, but no heading is stored. Barnes ch.6 (chorus) and Ellicott ch.6 (admiring ladies, in paraphrase) read in full; Wikipedia's reported schema likewise treats observers here, in paraphrase. Attribution debated [D].",
+      "id": "clm-song-of-solomon-05-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A first-person descent into the garden of nuts to see valley fruits, vine, and pomegranates is reported: \"I went down into the garden of nuts to see the fruits of the valley, and to see whether the vine flourished, and the pomegranates budded.\" Who speaks and whether this is memory, present scene, or transition is debated; Barnes and Ellicott on chapter 6 report the passage obscure, and no candidate speaker is asserted here.",
+      "evidence": "Stored KJV 6:11 read in full. Speaker basis: first person with no named addressee; no addressee or self-identifying marker settles the speaker, and Barnes ch.6 and Ellicott ch.6 (read in full) treat 6:11–13 as obscure. Hence debated [D].",
+      "id": "clm-song-of-solomon-05-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The chariots of Amminadib verse is a crux: \"Or ever I was aware, my soul made me like the chariots of Amminadib.\" Amminadib as a name, a noble-people phrase, a prince's chariots, or a corrupted/uncertain reading, and the speaker and event, are all debated. No licensed rendering is quoted.",
+      "evidence": "Stored KJV 6:12 read in full. Barnes ch.6 and Ellicott ch.6 read in full and paraphrased: they report divergent construals of the noble-people wording and Ellicott reports textual obscurity in the whole 6:11–13 unit. Wording stored is certain; sense debated [D].",
+      "id": "clm-song-of-solomon-05-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Return is called fourfold to the Shulamite, that the callers may look upon her, with a question about seeing her as the company of two armies: \"Return, return, O Shulamite; return, return, that we may look upon thee. What will ye see in the Shulamite? As it were the company of two armies.\" Shulamite identity (woman of Shunem/Shulam, a title, or another derivation), who calls, who answers, and whether a dance of two camps/companies is meant are debated. Versification: stored 6:13 = Hebrew 7:1 (see header).",
+      "evidence": "Stored KJV 6:13 read in full. Barnes ch.6 and Ellicott ch.6 read in full and paraphrased on Shunem, the two-camps dance reading, and obscurity; versification page read in full for numbering and speaker uncertainty, paraphrase only. Speaker headings in editions are interpretation, not stored text. Debated [D].",
+      "id": "clm-song-of-solomon-05-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Praise moves from feet with shoes and thighs like jewels to navel like a round goblet and belly like wheat with lilies: \"How beautiful are thy feet with shoes, O prince's daughter! the joints of thy thighs are like jewels, the work of the hands of a cunning workman.\" \"Thy navel is like a round goblet, which wanteth not liquor: thy belly is like an heap of wheat set about with lilies.\" Who speaks — attendants/chorus in Barnes on chapter 7, with no speaker named in the stored text — the precise body terms, and the goblet image are debated. Versification: stored 7:1–2 = Hebrew 7:2–3.",
+      "evidence": "Stored KJV 7:1–2 read in full, described precisely and non-titillatingly. Barnes ch.7 read in full and paraphrased: attendants sing while she dances, with alternative construals of the goblet verse reported in paraphrase; the stored text itself names no speaker, so that attribution is not settled. No licensed wording reproduced. Debated [D].",
+      "id": "clm-song-of-solomon-05-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Breasts, neck, eyes, nose, head, and hair are praised with roes, ivory tower, Heshbon pools, Lebanon tower toward Damascus, Carmel, and purple, ending with the king held in the galleries: \"Thy two breasts are like two young roes that are twins.\" \"Thy neck is as a tower of ivory; thine eyes like the fishpools in Heshbon, by the gate of Bathrabbim: thy nose is as the tower of Lebanon which looketh toward Damascus.\" \"Thine head upon thee is like Carmel, and the hair of thine head like purple; the king is held in the galleries.\" Carmel as place or colour and galleries/tresses sense are debated; no speaker is named in the stored text. Versification: stored 7:3–5 = Hebrew 7:4–6.",
+      "evidence": "Stored KJV 7:3–5 read in full. Barnes ch.7 read in full and paraphrased on pools, towers, Carmel/colour alternative, and a king bound by tresses as a reported construal; wording quoted is stored KJV only. Debated [D].",
+      "id": "clm-song-of-solomon-05-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Fairness for delights, stature like a palm tree, breasts as clusters, resolve to go up the palm and take hold of boughs, nose/breath as apples, and mouth/roof of mouth as best wine going down sweetly and causing sleepers' lips to speak: \"How fair and how pleasant art thou, O love, for delights!\" \"This thy stature is like to a palm tree, and thy breasts to clusters of grapes.\" \"I said, I will go up to the palm tree, I will take hold of the boughs thereof: now also thy breasts shall be as clusters of the vine, and the smell of thy nose like apples;\" \"And the roof of thy mouth like the best wine for my beloved, that goeth down sweetly, causing the lips of those that are asleep to speak.\" Barnes on chapter 7 reports a division within 7:9 (the king speaking, the bride interrupting/finishing at the wine clause), but no heading is stored, so where one voice ends and another begins, and the sleepers clause, are debated. Versification: stored 7:6–9 = Hebrew 7:7–10.",
+      "evidence": "Stored KJV 7:6–9 read in full. Barnes ch.7 read in full and paraphrased: king speaks 7:6–9 with the bride interrupting/finishing at the wine clause; that division is interpretation, no heading stored, and no competing division is asserted here. Debated [D].",
+      "id": "clm-song-of-solomon-05-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Mutual belonging is most plausibly restated by the woman, with desire toward her: \"I am my beloved's, and his desire is toward me.\"",
+      "evidence": "Stored KJV 7:10 read in full. Speaker basis: 'I am my beloved's' with 'his desire is toward me' points to the woman speaking of the man on grammatical/contextual grounds; the verse names neither speaker nor addressee, so under the speaker-grading rule the attribution is probable, while the wording is certain. Versification: stored 7:10 = Hebrew 7:11.",
+      "id": "clm-song-of-solomon-05-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Most plausibly the woman invites her beloved to field and villages, early to vineyards to see vine, tender grape, and pomegranates, promising her loves there, with mandrakes' smell and pleasant fruits new and old laid up at the gates: \"Come, my beloved, let us go forth into the field; let us lodge in the villages.\" \"Let us get up early to the vineyards; let us see if the vine flourish, whether the tender grape appear, and the pomegranates bud forth: there will I give thee my loves.\" \"The mandrakes give a smell, and at our gates are all manner of pleasant fruits, new and old, which I have laid up for thee, O my beloved.\"",
+      "evidence": "Stored KJV 7:11–13 read in full. Speaker basis: 'Come, my beloved' and 'there will I give thee my loves' continue the probable woman's speech from 7:10; neither speaker nor addressee is named, so attribution is probable. Versification: stored 7:11–13 = Hebrew 7:12–14. Vineyard/mandrake imagery reported as text; no fertility rite or occasion is claimed.",
+      "id": "clm-song-of-solomon-05-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Most plausibly the woman wishes he were as her brother who sucked her mother's breasts, so finding him without she could kiss him and not be despised: \"O that thou wert as my brother, that sucked the breasts of my mother! when I should find thee without, I would kiss thee; yea, I should not be despised.\"",
+      "evidence": "Stored KJV 8:1 read in full. Speaker basis: 'my brother', 'my mother', first-person wish continuing 7:11–13; speaker unnamed, so attribution is probable. The wish is for public freedom without contempt as the text states it; no sibling relationship is claimed.",
+      "id": "clm-song-of-solomon-05-013"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Most plausibly the woman would lead him into her mother's house and give spiced wine of pomegranate juice: \"I would lead thee, and bring thee into my mother's house, who would instruct me: I would cause thee to drink of spiced wine of the juice of my pomegranate.\" The claim asserts the leading, the house, and the drink only; it does not assign the subject of 'who would instruct me'.",
+      "evidence": "Stored KJV 8:2 read in full; mother's house also at 3:4 in stored text. Speaker basis: 'my mother's house' continuing the probable woman's speech; speaker unnamed, so attribution is probable. No verified-scope source read for 8:2 assigns the instructing subject, and no Needs-checking source is used for it; that subject is left unassigned rather than debated on unsourced alternatives. No licensed rendering quoted.",
+      "id": "clm-song-of-solomon-05-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "Embrace and the third adjuration close the category: \"His left hand should be under my head, and his right hand should embrace me.\" \"I charge you, O daughters of Jerusalem, that ye stir not up, nor awake my love, until he please.\" This repeats the embrace of 2:6 and the charge of 2:7 and 3:5, with 'until he please' here.",
+      "evidence": "Stored KJV 8:3–4, 2:6–7, 3:5 read in full and compared. Speaker basis: 'under my head' and the charge to the named daughters continue the probable woman's speech; the claim asserts the embrace, charge, and refrain repetition only. Third adjuration by stored-text census.",
+      "id": "clm-song-of-solomon-05-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "Reception claim: allegorical and literal readings are both dated and attributed. Allegorical reading: Jewish tradition reading God and Israel, dominant for a thousand years and more as reported; Christian allegory from Origen onward reading Christ and the Church, with later moral/Marian layers reported. Literal reading: Theodore of Mopsuestia's literal reading condemned at the Second Council of Constantinople as reported, becoming predominant among biblical scholars from the 18th century onward as reported, with most contemporary scholars reported to view the Song as erotic love poetry celebrating human love. Barnes on chapter 6 likewise reports Jewish and Christian allegorical applications of the chapter-6 portion in paraphrase. Reception, not settled meaning.",
+      "evidence": "Wikipedia full article read in full and paraphrased for dated reception on both sides; Barnes ch.6 read in full and paraphrased for allegorical applications to the chapter-6 portion only (not credited beyond chapter 6). Established as dated, attributed reception history only; the meaning question is separate at SGCL-05-019.",
+      "id": "clm-song-of-solomon-05-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, genre, and unity are debated. Traditional ascription to Solomon from 1:1 stands beside reported modern argument that language points centuries later, with speculation reported from the 10th to 2nd centuries BCE and language supporting about the 3rd century as reported, and other scholars reported skeptical that language demands a post-exilic date. Anthology/collection vs single poem, drama, and wisdom-feature readings are likewise reported divided. No date is assigned.",
+      "evidence": "Stored text in range names no Solomon and gives no date (king only at 7:5). Wikipedia full article read in full and paraphrased for both sides; Ellicott ch.6 paraphrased on Tirzah dating argument. Debated [D].",
+      "id": "clm-song-of-solomon-05-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "Absences in the stored range: Solomon is not named, God is not named, no speaker heading, date, wedding ceremony, or narrative occasion is stated; 'king' occurs at 7:5 only in this range.",
+      "evidence": "Stored KJV 6:4–8:4 read in full (27 verses); absence established by full read and mechanical count. Identities and occasions are not supplied.",
+      "id": "clm-song-of-solomon-05-018"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Whether allegorical or literal reading gives the poem's own meaning is debated; neither is settled here. The dated reception facts are carried separately as established reception history (SGCL-05-016); this claim asserts only that the meaning question remains open between those traditions.",
+      "evidence": "Allegorical and literal traditions paraphrased from Wikipedia read in full; Barnes ch.6 paraphrased for allegorical applications to the chapter-6 portion. Meaning debated [D].",
+      "id": "clm-song-of-solomon-05-019"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Song of Solomon",
+      "bookId": "song-of-solomon",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 3,
+      "id": "conn-song-of-solomon-05-001",
+      "note": "Targets Song of Solomon 4:1–3 (\"Behold, thou art fair, my love; behold, thou art fair; thou hast doves' eyes within thy locks: thy hair is as a flock of goats, that appear from mount Gilead.\" \"Thy teeth are like a flock of sheep that are even shorn, which came up from the washing; whereof every one bear twins, and none is barren among them.\" \"Thy lips are like a thread of scarlet, and thy speech is comely: thy temples are like a piece of a pomegranate within thy locks.\"). Hair as goats from Gilead (4:1), teeth from the washing (4:2), and temples as pomegranate within locks (4:3) in the first praise, beside the repeated hair/teeth/temples praise of 6:5–7. Limits: praise repetition is a scene parallel, not an exact refrain return; it does not by itself prove one occasion, one speaker division, or unity of composition, which remain debated.",
+      "startChapter": 4,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "confidence": "probable",
+      "endChapter": 11,
+      "endVerse": 3,
+      "id": "conn-song-of-solomon-05-002",
+      "note": "Targets 1 Kings 11:3 (\"And he had seven hundred wives, princesses, and three hundred concubines: and his wives turned away his heart.\"). A royal household of many wives and concubines, beside threescore queens and fourscore concubines at 6:8. Limits: numbers differ greatly, Solomon is not named in 6:4–8:4, and the link does not identify the speaker as Solomon or settle authorship.",
+      "startChapter": 11,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 32,
+      "endVerse": 2,
+      "id": "conn-song-of-solomon-05-003",
+      "note": "Targets Genesis 32:2 (\"And when Jacob saw them, he said, This is God's host: and he called the name of that place Mahanaim.\"). The two-hosts place name, beside the company of two armies at 6:13 and reported two-camps dance readings. Limits: the stored Song wording does not name Mahanaim; the dance/place connection is a reported interpretation, not stored-text fact.",
+      "startChapter": 32,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 30,
+      "endVerse": 14,
+      "id": "conn-song-of-solomon-05-004",
+      "note": "Targets Genesis 30:14 (\"And Reuben went in the days of wheat harvest, and found mandrakes in the field, and brought them unto his mother Leah. Then Rachel said to Leah, Give me, I pray thee, of thy son's mandrakes.\"). Mandrakes sought in a household desire context, beside mandrakes giving smell at the gates in 7:13. Limits: shared plant imagery only; no fertility claim, rite, or dependence direction is settled.",
+      "startChapter": 30,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "Song of Solomon",
+      "bookId": "song-of-solomon",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 4,
+      "id": "conn-song-of-solomon-05-005",
+      "note": "Targets Song of Solomon 3:4 (\"It was but a little that I passed from them, but I found him whom my soul loveth: I held him, and would not let him go, until I had brought him into my mother's house, and into the chamber of her that conceived me.\"). Bringing the beloved into her mother's house after the first night search, beside leading him into her mother's house at 8:2. Limits: a mother's-house scene parallel, not an exact refrain return; the earlier verse reports finding and holding, 8:2 is a wish (\"I would lead thee\"), and neither settles marriage status or occasion.",
+      "startChapter": 3,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Song of Solomon",
+      "bookId": "song-of-solomon",
+      "confidence": "established",
+      "endChapter": 2,
+      "endVerse": 7,
+      "id": "conn-song-of-solomon-05-006",
+      "note": "Targets Song of Solomon 2:7, Song of Solomon 3:5 (\"I charge you, O ye daughters of Jerusalem, by the roes, and by the hinds of the field, that ye stir not up, nor awake my love, till he please.\"; \"I charge you, O ye daughters of Jerusalem, by the roes, and by the hinds of the field, that ye stir not up, nor awake my love, till he please.\"). The adjuration to the daughters of Jerusalem not to stir or awake love, beside its third occurrence at 8:4. Limits: this exact adjuration refrain return is the direct-account link; refrain repetition frames movements and does not settle the adjuration's force, speaker staging, or genre.",
+      "startChapter": 2,
+      "startVerse": 7,
+      "type": "direct-account"
+    },
+    {
+      "book": "Song of Solomon",
+      "bookId": "song-of-solomon",
+      "confidence": "established",
+      "endChapter": 3,
+      "endVerse": 5,
+      "id": "conn-song-of-solomon-05-007",
+      "note": "Targets Song of Solomon 2:7, Song of Solomon 3:5 (\"I charge you, O ye daughters of Jerusalem, by the roes, and by the hinds of the field, that ye stir not up, nor awake my love, till he please.\"; \"I charge you, O ye daughters of Jerusalem, by the roes, and by the hinds of the field, that ye stir not up, nor awake my love, till he please.\"). The adjuration to the daughters of Jerusalem not to stir or awake love, beside its third occurrence at 8:4. Limits: this exact adjuration refrain return is the direct-account link; refrain repetition frames movements and does not settle the adjuration's force, speaker staging, or genre.",
+      "startChapter": 3,
+      "startVerse": 5,
+      "type": "direct-account"
+    },
+    {
+      "book": "Joshua",
+      "bookId": "joshua",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 24,
+      "id": "conn-song-of-solomon-05-008",
+      "note": "Targets Joshua 12:24 (\"The king of Tirzah, one: all the kings thirty and one.\"). Tirzah as an old royal city, beside beautiful as Tirzah at 6:4. Limits: an old king list does not date the Song, prove Tirzah's beauty in any reign, or settle whether the pairing with Jerusalem implies divided kingdoms.",
+      "startChapter": 12,
+      "startVerse": 24,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated wisdom discourse (Song of Solomon 6:4–8:4)",
+    "note": "No verse in this range names a person, king, place, or date; authorship and dating are debated [D]. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "song-of-solomon",
+  "fullRange": {
+    "book": "Song of Solomon",
+    "bookId": "song-of-solomon",
+    "endChapter": 8,
+    "endVerse": 4,
+    "startChapter": 6,
+    "startVerse": 4
+  },
+  "id": "category-song-of-solomon-beautiful-as-tirzah-praise-dance-and-the-vineyards",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Song of Solomon",
+    "bookId": "song-of-solomon",
+    "endChapter": 8,
+    "endVerse": 4,
+    "startChapter": 6,
+    "startVerse": 4
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-18",
+    "notes": "Category SG05 (narrativeOrder 208) built from dossier 05_beautiful-as-tirzah-praise-dance-and-the-vineyards.md post-Step-5/registry gate. 19 claims ({'debated': 11, 'probable': 5, 'established': 3}), 8 connection objects from 7 §11 rows (exact-target), coverage Song of Solomon 6:4–8:4. Sources[] 5 appendix-cited verified registry entries at exact scope (split keys cited per site); B2 other-book KJV key stripped, descriptive attribution only (no registry entry). Licensed sources paraphrase-only. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-song-of-solomon",
+    "source-ellicott-commentary-song-of-solomon",
+    "source-mechon-mamre-song-of-solomon-masoretic-text",
+    "source-sil-oet-song-of-solomon-6-13",
+    "source-wikipedia-song-of-songs"
+  ],
+  "status": "in-review",
+  "title": "Beautiful as Tirzah: Praise, Dance, and the Vineyards",
+  "topics": []
+}
