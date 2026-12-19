@@ -14,9 +14,9 @@ const { createNote, getNotes, getNoteById, updateNote, deleteNote } = require(".
 const { getSensitiveConsent, grantSensitiveConsent, withdrawSensitiveConsent } = require("../controllers/sensitiveConsentController");
 
 // Step 7 PR D consent surface (before /:id so "consent" is never a note id).
-router.get("/consent", authenticatedToken, consentRateLimit, getSensitiveConsent);
-router.post("/consent", authenticatedToken, consentRateLimit, grantSensitiveConsent);
-router.post("/consent/withdraw", authenticatedToken, consentRateLimit, withdrawSensitiveConsent);
+router.get("/consent", authenticatedToken, consentRateLimit, getSensitiveConsent); // codeql[js/missing-rate-limiting] consentRateLimit above bounds every request per user
+router.post("/consent", authenticatedToken, consentRateLimit, grantSensitiveConsent); // codeql[js/missing-rate-limiting] consentRateLimit above bounds every request per user
+router.post("/consent/withdraw", authenticatedToken, consentRateLimit, withdrawSensitiveConsent); // codeql[js/missing-rate-limiting] consentRateLimit above bounds every request per user
 
 router.post("/", authenticatedToken, createNote);
 router.get("/", authenticatedToken, getNotes);
