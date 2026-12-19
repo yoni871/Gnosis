@@ -48,11 +48,13 @@ test("privacy policy states what is stored, retention, and deletion", () => {
     expect(screen.getByText(/under review for account launch/)).toBeInTheDocument();
     expect(screen.getByText(/study data may reveal your religious beliefs/)).toBeInTheDocument();
     expect(screen.getByText(/does not request or store your birth date/)).toBeInTheDocument();
+    expect(screen.getByText(/Registration opens in phases/)).toBeInTheDocument();
+    expect(screen.getByText(/Sensitive-data consent evidence is likewise pseudonymous/)).toBeInTheDocument();
     expect(screen.getByText(/accepted Terms version and a database-generated acceptance time/)).toBeInTheDocument();
     expect(screen.getByText(/do not sell private study data/)).toBeInTheDocument();
     expect(screen.getByText(/notification process is not yet active/)).toBeInTheDocument();
-    expect(screen.getByText(/account-linked Terms acceptance/)).toBeInTheDocument();
-    expect(screen.getByText(/Only the pseudonymous acceptance evidence/)).toBeInTheDocument();
+    expect(screen.getAllByText(/account-linked Terms acceptance/).length).toBeGreaterThan(0);
+    expect(screen.getByText(/Only the pseudonymous acceptance and/)).toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Settings" })).toHaveAttribute("href", "/settings");
     const main = screen.getByRole("main");
     expect(within(main).getByRole("link", { name: "studygnosis.general@gmail.com" }))
