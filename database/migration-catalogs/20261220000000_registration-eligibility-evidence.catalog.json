@@ -1,0 +1,268 @@
+{
+  "added": [
+    {
+      "kind": "column",
+      "name": "legal_acceptance_evidence.eligibility_age_band",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_acceptance_evidence.eligibility_declared_country_group",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_acceptance_evidence.eligibility_effective_country_group",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_acceptance_evidence.eligibility_geo_country_group",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_acceptance_evidence.eligibility_outcome",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "legal_acceptance_evidence.eligibility_policy_version",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "user_terms_acceptances.eligibility_age_band",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "user_terms_acceptances.eligibility_declared_country_group",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "user_terms_acceptances.eligibility_effective_country_group",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "user_terms_acceptances.eligibility_geo_country_group",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "user_terms_acceptances.eligibility_outcome",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "user_terms_acceptances.eligibility_policy_version",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_acceptance_evidence.legal_acceptance_evidence_eligibility",
+      "definition": {
+        "sql": "CHECK (((eligibility_policy_version IS NULL) OR ((length(eligibility_policy_version) >= 1) AND (length(eligibility_policy_version) <= 100))))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_acceptance_evidence.legal_acceptance_evidence_eligibility",
+      "definition": {
+        "sql": "CHECK ((((eligibility_policy_version IS NULL) AND (eligibility_geo_country_group IS NULL) AND (eligibility_declared_country_group IS NULL) AND (eligibility_effective_country_group IS NULL) AND (eligibility_age_band IS NULL) AND (eligibility_outcome IS NULL)) OR ((eligibility_policy_version IS NOT NULL) AND (eligibility_geo_country_group IS NOT NULL) AND (eligibility_declared_country_group IS NOT NULL) AND (eligibility_effective_country_group IS NOT NULL) AND (eligibility_age_band IS NOT NULL) AND (eligibility_outcome IS NOT NULL))))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_acceptance_evidence.legal_acceptance_evidence_eligibility",
+      "definition": {
+        "sql": "CHECK (((eligibility_outcome IS NULL) OR (eligibility_outcome = 'eligible'::text)))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_acceptance_evidence.legal_acceptance_evidence_eligibility",
+      "definition": {
+        "sql": "CHECK (((eligibility_age_band IS NULL) OR (eligibility_age_band = ANY (ARRAY['13to15'::text, '16to17'::text, '18plus'::text]))))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_acceptance_evidence.legal_acceptance_evidence_eligibility",
+      "definition": {
+        "sql": "CHECK (((eligibility_effective_country_group IS NULL) OR (eligibility_effective_country_group = ANY (ARRAY['US'::text, 'EU_EEA'::text, 'UK'::text, 'BR'::text, 'IN'::text]))))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_acceptance_evidence.legal_acceptance_evidence_eligibility",
+      "definition": {
+        "sql": "CHECK (((eligibility_declared_country_group IS NULL) OR (eligibility_declared_country_group = ANY (ARRAY['US'::text, 'EU_EEA'::text, 'UK'::text, 'BR'::text, 'IN'::text]))))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "legal_acceptance_evidence.legal_acceptance_evidence_eligibility",
+      "definition": {
+        "sql": "CHECK (((eligibility_geo_country_group IS NULL) OR (eligibility_geo_country_group = ANY (ARRAY['US'::text, 'EU_EEA'::text, 'UK'::text, 'BR'::text, 'IN'::text]))))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "user_terms_acceptances.user_terms_acceptances_eligibility_age_b",
+      "definition": {
+        "sql": "CHECK (((eligibility_age_band IS NULL) OR (eligibility_age_band = ANY (ARRAY['13to15'::text, '16to17'::text, '18plus'::text]))))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "user_terms_acceptances.user_terms_acceptances_eligibility_compl",
+      "definition": {
+        "sql": "CHECK ((((eligibility_policy_version IS NULL) AND (eligibility_geo_country_group IS NULL) AND (eligibility_declared_country_group IS NULL) AND (eligibility_effective_country_group IS NULL) AND (eligibility_age_band IS NULL) AND (eligibility_outcome IS NULL)) OR ((eligibility_policy_version IS NOT NULL) AND (eligibility_geo_country_group IS NOT NULL) AND (eligibility_declared_country_group IS NOT NULL) AND (eligibility_effective_country_group IS NOT NULL) AND (eligibility_age_band IS NOT NULL) AND (eligibility_outcome IS NOT NULL))))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "user_terms_acceptances.user_terms_acceptances_eligibility_decla",
+      "definition": {
+        "sql": "CHECK (((eligibility_declared_country_group IS NULL) OR (eligibility_declared_country_group = ANY (ARRAY['US'::text, 'EU_EEA'::text, 'UK'::text, 'BR'::text, 'IN'::text]))))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "user_terms_acceptances.user_terms_acceptances_eligibility_effec",
+      "definition": {
+        "sql": "CHECK (((eligibility_effective_country_group IS NULL) OR (eligibility_effective_country_group = ANY (ARRAY['US'::text, 'EU_EEA'::text, 'UK'::text, 'BR'::text, 'IN'::text]))))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "user_terms_acceptances.user_terms_acceptances_eligibility_geo_c",
+      "definition": {
+        "sql": "CHECK (((eligibility_geo_country_group IS NULL) OR (eligibility_geo_country_group = ANY (ARRAY['US'::text, 'EU_EEA'::text, 'UK'::text, 'BR'::text, 'IN'::text]))))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "user_terms_acceptances.user_terms_acceptances_eligibility_outco",
+      "definition": {
+        "sql": "CHECK (((eligibility_outcome IS NULL) OR (eligibility_outcome = 'eligible'::text)))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "user_terms_acceptances.user_terms_acceptances_eligibility_polic",
+      "definition": {
+        "sql": "CHECK (((eligibility_policy_version IS NULL) OR ((length(eligibility_policy_version) >= 1) AND (length(eligibility_policy_version) <= 100))))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "function",
+      "name": "record_legal_acceptance_evidence()",
+      "definition": {
+        "sql": "CREATE OR REPLACE FUNCTION public.record_legal_acceptance_evidence()\n RETURNS trigger\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\nBEGIN\n    INSERT INTO legal_acceptance_evidence (\n        subject_ref, terms_version, accepted_at,\n        eligibility_policy_version, eligibility_geo_country_group,\n        eligibility_declared_country_group,\n        eligibility_effective_country_group, eligibility_age_band,\n        eligibility_outcome)\n    VALUES (\n        NEW.subject_ref, NEW.terms_version, NEW.accepted_at,\n        NEW.eligibility_policy_version, NEW.eligibility_geo_country_group,\n        NEW.eligibility_declared_country_group,\n        NEW.eligibility_effective_country_group, NEW.eligibility_age_band,\n        NEW.eligibility_outcome);\n    RETURN NEW;\nEND;\n$function$\n"
+      }
+    }
+  ],
+  "removed": []
+}
