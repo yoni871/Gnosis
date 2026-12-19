@@ -29,7 +29,9 @@ test("draft terms cover current account, content, translation, and availability 
     expect(screen.getByText(/retain ownership of your notes and other original study content/)).toBeInTheDocument();
     expect(screen.getByText(/do not sell your private study content/)).toBeInTheDocument();
     expect(screen.getByText(/People of all ages can read public study material/)).toBeInTheDocument();
-    expect(screen.getByText(/Registration will be limited to people age 13 or older/)).toBeInTheDocument();
+    expect(screen.getByText(/Registration\s+will open in phases by country and age/)).toBeInTheDocument();
+    expect(screen.getByText(/Brazil and India\s+age 18 or older/)).toBeInTheDocument();
+    expect(screen.getByText(/do not use a VPN/)).toBeInTheDocument();
     expect(screen.getByText(/acceptance step is not active yet/)).toBeInTheDocument();
     expect(screen.getByText(/record the accepted version and time/)).toBeInTheDocument();
     expect(screen.getByText(/minimal pseudonymous evidence of that acceptance/)).toBeInTheDocument();
