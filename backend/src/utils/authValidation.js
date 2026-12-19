@@ -43,6 +43,7 @@ const { version: CURRENT_TERMS_VERSION } = require("../../../shared/terms.json")
 // Issue #10: the reset-token format gate lives in the token module, so
 // this file stays dependency-free apart from that pure helper.
 const { isValidPasswordResetTokenFormat } = require("./passwordReset");
+const { isRegistrableAgeBand } = require("./registrationEligibility");
 
 function isObjectBody(body) {
     return body !== null && typeof body === "object" && !Array.isArray(body);
@@ -158,7 +159,11 @@ function validateRegisterInput(body) {
     if (email.error) return email;
     const password = validateRegisterPassword(body.password);
     if (password.error) return password;
-    if (body.ageRange !== "13to17" && body.ageRange !== "18plus") {
+    // Step 7 PR A: finer bands only (13to15/16to17/18plus). The legacy
+    // "13to17" band straddles the 16+ country thresholds and is rejected
+    // fail-closed; country eligibility itself is enforced in PR B.
+    // ageRange is never stored.
+    if (!isRegistrableAgeBand(body.ageRange)) {
         return { error: "Accounts are available only to people age 13 or older." };
     }
     if (body.acceptTerms !== true) return { error: "Accept the Terms of Service to register." };
