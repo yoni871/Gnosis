@@ -1167,6 +1167,13 @@ function stripSourceInternal(source) {
     const publicSource = { ...source };
     delete publicSource.verification;
     delete publicSource.verificationDetail;
+    // Source descriptions can refer to the private verification record by
+    // its field name. Keep that internal name out of published JSON too.
+    for (const [key, value] of Object.entries(publicSource)) {
+        if (typeof value === "string") {
+            publicSource[key] = value.replaceAll("verificationDetail", "verification record");
+        }
+    }
     return publicSource;
 }
 
