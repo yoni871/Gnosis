@@ -1,0 +1,149 @@
+# Legal versions and material-change notice preparation
+
+`legal/policy-records.json` records separately versioned Terms and Privacy
+source snapshots, a SHA-256 digest, status, and effective time. The two initial
+records are **draft archives**, with no effective date or claim of legal effect.
+`node --test legal/check-policy-records.test.js` checks hashes and requires the
+registration Terms ID to have an archive. Git review must treat archived files
+as append-only: a new approved text receives a new ID and snapshot; changing
+an older snapshot or its hash requires explicit investigation. Hash checking
+detects accidental changes, but is not an external timestamp or signature.
+
+Before public registration, the operator must approve the exact final Terms
+and Privacy text, ID, effective time and source commit. Create new archived
+copies, mark them effective only after approval, and verify that the deployed
+pages display those exact versions. The current `draft-launch-v1` registration
+ID is not an approved launch version. A runtime guard tying activation to the
+approved deployed text remains to be designed and verified; the existing
+`PUBLIC_REGISTRATION_ENABLED` flag must remain unset meanwhile.
+
+## Material-change notice mechanism: prepared workflow, not active delivery
+
+The owner approved a proposed default of **at least 30 days** of advance
+notice through both a website notice and email to registered users. An urgent
+security or legal change may use a shorter period with notice when reasonably
+possible. No automated bulk legal email or website banner exists yet; the
+durable notice/delivery evidence ledger below is implemented in the
+repository but not hosted-activated. Draft policy text calls this a
+proposal, not an active guarantee. Do not send notices or set an effective
+date from this document.
+`legal/notice-plan.js` validates an approved effective policy ID, both
+channels, owner approval reference, and the 30-day window or a named urgent
+exception. Its tests use synthetic future dates; it sends nothing.
+
+For an approved future change, the operator should keep a private notice
+plan record with policy kind, old and new version IDs/digests, approval and
+planned effective times, whether an urgent exception is invoked and why,
+website publication time and URL, recipient snapshot criteria and count, and
+final reconciliation. Delivery evidence itself goes in the pseudonymous
+ledger below (hashed provider references only). Exclude note text,
+passwords, names, and raw email addresses from evidence. Test with synthetic
+users, verify website and email match the archived policy, and only then
+publish the approved notice. A missed email must be visible to the operator;
+do not silently treat queued mail as delivered.
+
+The outstanding engineering work is the idempotent notice sender plus an
+accessible website notice, reviewed alongside the final policy text and
+hosted role permissions. The evidence ledger and its retention are
+implemented (next section) and are separate from `security_events`.
+
+## Legal evidence retention (owner decisions, 2026-12-18)
+
+Migration `20261219000000_legal-evidence-retention.sql` implements the
+approved 4-year retention for two minimal, pseudonymous evidence kinds:
+
+- **Terms acceptance** (`legal_acceptance_evidence`): accepted version,
+  acceptance timestamp, random `subject_ref` UUID, and the
+  account-deletion timestamp that starts the 4-year clock. Created by
+  trigger in the registration transaction; existing acceptances are
+  backfilled. Account deletion removes the only subject-to-account
+  mapping (`user_terms_acceptances` cascade) and stamps the clock.
+- **Legal notice/delivery** (`legal_notice_evidence`): policy
+  kind/version, channel (`website`/`email`), delivery status
+  (`published`/`sent`/`delivered`/`failed`), database timestamp,
+  pseudonymous `subject_ref` for email notices, and a SHA-256 hash of
+  any provider message reference. Appended only through
+  `record_legal_notice_evidence(...)` (backend helper
+  `backend/src/utils/legalEvidence.js`, which rejects identifying
+  fields). Retained 4 years from the notice timestamp.
+
+Neither table has columns for names, raw email addresses, IP addresses,
+user ids, or study content. Access is restricted: the runtime role
+receives **no table privilege** on either evidence table or on
+`legal_evidence_holds` (RLS enabled with no policy, so even a mistaken
+grant is default-denied), and exactly two EXECUTE grants. There is no
+runtime read, update, delete, anonymize, or hold-placement path.
+
+Automated expiration mirrors the Step 5 security-event sweep: Vercel
+Schedule `legal-evidence-retention` (daily 03:47 UTC) calls
+`GET /api/internal/legal-evidence-retention`, which runs the
+owner-owned `purge_legal_evidence()` (no caller-supplied predicate;
+strict 4-year cutoff on database time; run ledger in
+`legal_evidence_retention_runs`; sanitized alerts). It is fail-closed
+behind its own gate, `LEGAL_EVIDENCE_RETENTION_CRON_ENABLED` exactly
+`true`, plus `CRON_SECRET`; the read-only health endpoint
+`GET /api/internal/legal-evidence-retention/health` uses the separate
+health secret. Unheld evidence more than 30 days past its 4-year point
+before a sweep is reported as overdue for that sweep (`overdue_before`,
+a missed-run signal that also alerts); held rows are never overdue.
+The health endpoint instead reads `overdue_after` — the same check
+computed by the purge after its deletions and stored in the run
+ledger — so a sweep that cleaned up a breach reports healthy
+immediately, not at the next daily run. Health is 200 only when a
+sweep succeeded within 36 hours and the latest sweep's `overdue_after`
+is false.
+
+### Legal holds (narrowly scoped, operator-only)
+
+`legal_evidence_holds` rows are placed and released only by the
+operator as table owner — never by the runtime role. Each hold covers
+exactly one evidence row (`evidence_kind` + `evidence_id`), carries a
+reason category (`litigation`, `regulatory`, `dispute`,
+`investigation`; no free text), a mandatory review date, and an expiry
+at most one year out. One active (unreleased, unexpired) hold per
+evidence row. An
+unexpired, unreleased hold blocks the purge for that row only;
+releasing (`released_at`) or expiry makes it purgeable on the next
+run. Renewal after release **or expiry** is a new operator decision:
+inserting a fresh hold succeeds once the previous hold has expired,
+without first stamping `released_at` on the lapsed row (a trigger,
+not a partial unique index, enforces one active — unreleased and
+unexpired — hold per evidence row, since an index predicate cannot
+use `now()`; concurrent placements for the same row are serialized
+with an advisory lock). Hold records themselves expire 4 years after release/expiry. Keep the
+underlying legal matter details in the private operator record, not
+in this repository or the database.
+
+### Operator activation per environment (not yet performed)
+
+Repository implementation does not activate any hosted environment.
+For each environment, in order: apply the migration, apply exactly
+these grants to that environment's runtime role, verify the runtime
+role still has no evidence-table privilege, set
+`LEGAL_EVIDENCE_RETENTION_CRON_ENABLED=true` with the existing
+`CRON_SECRET`/health secret, enable the `legal-evidence-retention`
+schedule for that environment, invoke once, and verify the ledger row
+and health endpoint. Wire the external health checker to poll the
+legal-evidence health endpoint **every 6 hours** (the same cadence as
+the security-event health check; it may poll both). All four retention
+endpoints (both sweeps, both health checks) share one DB-backed
+`retention_ip` rate-limit bucket of **10 requests/hour/source IP**, and
+every request — successful or not — spends from it, so the checker
+must not poll aggressively: every 6 hours per endpoint spends at most
+2 of the 10 hourly slots in the worst hour (one poll of each health
+endpoint from the same checker IP, plus the daily sweeps when they
+coincide), leaving headroom for manual verification retries. Do not
+poll either health endpoint more often than every 30 minutes from one
+IP (that alone would spend 4/hour combined); a 5-minute cadence would
+exhaust the bucket and return 429s that look like outages.
+Preview activation and Production activation are
+separate owner-approved steps; Production verification remains
+separate and pending, and registration stays closed meanwhile.
+
+```sql
+GRANT EXECUTE ON FUNCTION purge_legal_evidence() TO gnosis_app;
+GRANT EXECUTE ON FUNCTION record_legal_notice_evidence(TEXT,TEXT,TEXT,UUID,TEXT,TEXT) TO gnosis_app;
+GRANT SELECT ON legal_evidence_retention_runs TO gnosis_app;
+-- No grants on legal_acceptance_evidence, legal_notice_evidence,
+-- or legal_evidence_holds.
+```

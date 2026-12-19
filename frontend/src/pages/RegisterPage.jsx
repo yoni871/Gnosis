@@ -16,7 +16,8 @@ export default function RegisterPage() {
     const [lastName, setLastName] = useState("");
     const [email, setEmail] = useState("");
     const [password, setPassword] = useState("");
-    const [age13OrOlder, setAge13OrOlder] = useState(false);
+    const [ageRange, setAgeRange] = useState("");
+    const [ageScreenComplete, setAgeScreenComplete] = useState(false);
     const [acceptTerms, setAcceptTerms] = useState(false);
     const [registerError, setRegisterError] = useState("");
     // Issue #9: registration creates an unverified account and does not
@@ -44,7 +45,7 @@ export default function RegisterPage() {
     const handleSubmit = async (event) => {
         //without this react state could reset and the app would refresh
         event.preventDefault(); //html forms normally submit to a server url and reload the page
-        if (registrationStatus !== "open") return;
+        if (registrationStatus !== "open" || !ageScreenComplete || ageRange === "under13") return;
         setRegisterError("");
         setIsSubmitting(true);
 
@@ -54,7 +55,7 @@ export default function RegisterPage() {
                 lastName,
                 email,
                 password,
-                age13OrOlder,
+                ageRange,
                 acceptTerms,
                 termsVersion: terms.version,
             });
@@ -367,6 +368,38 @@ export default function RegisterPage() {
                                     ? "Checking registration availability…"
                                     : "Account registration is currently closed. You can still read the Bible without an account."}
                             </div>
+                        ) : !ageScreenComplete ? (
+                            <form className="mt-7 space-y-5" onSubmit={(event) => {
+                                event.preventDefault();
+                                if (ageRange) setAgeScreenComplete(true);
+                            }}>
+                                <fieldset className="space-y-3">
+                                    <legend className="text-[14px] font-semibold text-[var(--text-primary)]">
+                                        What is your age range?
+                                    </legend>
+                                    {[
+                                        ["under13", "Under 13"],
+                                        ["13to17", "13–17"],
+                                        ["18plus", "18 or older"],
+                                    ].map(([value, label]) => (
+                                        <label key={value} className="flex items-center gap-3 text-[14px] text-[var(--text-primary)]">
+                                            <input type="radio" name="ageRange" value={value} required
+                                                checked={ageRange === value}
+                                                onChange={() => setAgeRange(value)}
+                                                className="h-4 w-4 accent-[var(--color-brand)]" />
+                                            {label}
+                                        </label>
+                                    ))}
+                                </fieldset>
+                                <button type="submit" className="h-12 w-full bg-[var(--color-brand)] px-5 text-white">
+                                    Continue
+                                </button>
+                            </form>
+                        ) : ageRange === "under13" ? (
+                            <div role="status" className="mt-7 space-y-4 text-[14px] leading-6 text-[var(--text-primary)]">
+                                <p>Accounts are available only to people age 13 or older. You can continue reading the Bible without an account.</p>
+                                <Link to="/" className="underline">Continue to public reading</Link>
+                            </div>
                         ) : (
                         <form 
                         onSubmit={handleSubmit}
@@ -566,12 +599,6 @@ export default function RegisterPage() {
                             </div>
 
                             <div className="space-y-3 text-[13px] leading-6 text-[var(--text-primary)]">
-                                <div className="flex items-start gap-3">
-                                    <input id="age13OrOlder" type="checkbox" required checked={age13OrOlder}
-                                        onChange={(event) => setAge13OrOlder(event.target.checked)}
-                                        className="mt-1.5 h-4 w-4 shrink-0 accent-[var(--color-brand)]" />
-                                    <label htmlFor="age13OrOlder">I confirm I am at least 13 years old.</label>
-                                </div>
                                 <div className="flex items-start gap-3">
                                     <input id="acceptTerms" type="checkbox" required checked={acceptTerms}
                                         onChange={(event) => setAcceptTerms(event.target.checked)}

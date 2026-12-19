@@ -216,7 +216,7 @@ test("register rolls back when the token insert fails", async () => {
         return { rows: [] };
     };
     const result = await post("/api/auth/register", {
-        firstName: "Test", lastName: "User", email: "new@example.com", password: "a-valid-password", age13OrOlder: true, acceptTerms: true, termsVersion: "draft-launch-v1",
+        firstName: "Test", lastName: "User", email: "new@example.com", password: "a-valid-password", ageRange: "13to17", acceptTerms: true, termsVersion: "draft-launch-v1",
     });
     assert.equal(result.response.status, 500);
     assert.deepEqual(result.json, { error: "Can not create an account.", code: "INTERNAL_ERROR" });
@@ -241,7 +241,7 @@ test("register rolls back when Terms acceptance persistence fails", async () => 
     };
     const result = await post("/api/auth/register", {
         firstName: "Test", lastName: "User", email: "new@example.com", password: "a-valid-password",
-        age13OrOlder: true, acceptTerms: true, termsVersion: "draft-launch-v1",
+        ageRange: "13to17", acceptTerms: true, termsVersion: "draft-launch-v1",
     });
     assert.equal(result.response.status, 500);
     const start = allClientQueries.findIndex((sql) => /INSERT INTO users/.test(sql));
@@ -266,7 +266,7 @@ test("register success sends a link whose token matches the stored hash", async 
         return { rows: [] };
     };
     const result = await post("/api/auth/register", {
-        firstName: "Test", lastName: "User", email: "new@example.com", password: "a-valid-password", age13OrOlder: true, acceptTerms: true, termsVersion: "draft-launch-v1",
+        firstName: "Test", lastName: "User", email: "new@example.com", password: "a-valid-password", ageRange: "13to17", acceptTerms: true, termsVersion: "draft-launch-v1",
     });
     assert.equal(result.response.status, 200);
     assert.deepEqual(result.json, { email: "new@example.com" });

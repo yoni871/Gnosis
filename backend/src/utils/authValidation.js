@@ -158,7 +158,9 @@ function validateRegisterInput(body) {
     if (email.error) return email;
     const password = validateRegisterPassword(body.password);
     if (password.error) return password;
-    if (body.age13OrOlder !== true) return { error: "Confirm you are at least 13 years old." };
+    if (body.ageRange !== "13to17" && body.ageRange !== "18plus") {
+        return { error: "Accounts are available only to people age 13 or older." };
+    }
     if (body.acceptTerms !== true) return { error: "Accept the Terms of Service to register." };
     if (body.termsVersion !== CURRENT_TERMS_VERSION) return { error: "Terms version is outdated. Review the current Terms and try again." };
     return {

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "kind": "terms",
+      "version": "draft-launch-v1",
+      "status": "draft",
+      "effectiveAt": null,
+      "archive": "legal/archives/draft-launch-v1/TermsPage.jsx",
+      "sha256": "126cbe4d9573b3c6109ae60bd6eab6b158cf29f3e066708175904d977cc936e0"
+    },
+    {
+      "kind": "privacy",
+      "version": "privacy-draft-2026-12-18",
+      "status": "draft",
+      "effectiveAt": null,
+      "archive": "legal/archives/privacy-draft-2026-12-18/PrivacyPage.jsx",
+      "sha256": "2bddde97ea9a7f05ef322ccfaef991562a7b0450f8321c66abe593115d605665"
+    }
+  ]
+}

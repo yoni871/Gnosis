@@ -37,15 +37,27 @@ test("privacy policy states what is stored, retention, and deletion", () => {
     expect(screen.getByText(/This cannot be undone through the app/)).toBeInTheDocument();
     expect(screen.getByText(/Have I Been Pwned/)).toBeInTheDocument();
     expect(screen.getByText(/encrypted authenticator secret/)).toBeInTheDocument();
-    expect(screen.getByText(/planned maximum is 12 months for every event/)).toBeInTheDocument();
-    expect(screen.getAllByText(/scheduled purge is not yet active/).length).toBeGreaterThan(0);
+    expect(screen.getByText(/maximum is 12 months for every event/)).toBeInTheDocument();
+    expect(screen.getAllByText(/active and verified in the Preview environment/).length).toBeGreaterThan(0);
     expect(screen.getByText(/known-device records/)).toBeInTheDocument();
-    expect(screen.getByText(/historical account ID when one was recorded/)).toBeInTheDocument();
+    expect(screen.getByText(/strips\s+the account ID from them/)).toBeInTheDocument();
+    expect(screen.getByText(/Terms-acceptance evidence is minimal and pseudonymous/)).toBeInTheDocument();
+    expect(screen.getByText(/four years after account deletion, then deleted automatically/)).toBeInTheDocument();
+    expect(screen.getByText(/Legal-notice evidence/)).toBeInTheDocument();
+    expect(screen.getByText(/narrowly scoped legal hold can keep a specific record longer/)).toBeInTheDocument();
+    expect(screen.getByText(/under review for account launch/)).toBeInTheDocument();
+    expect(screen.getByText(/study data may reveal your religious beliefs/)).toBeInTheDocument();
+    expect(screen.getByText(/does not request or store your birth date/)).toBeInTheDocument();
+    expect(screen.getByText(/accepted Terms version and a database-generated acceptance time/)).toBeInTheDocument();
+    expect(screen.getByText(/do not sell private study data/)).toBeInTheDocument();
+    expect(screen.getByText(/notification process is not yet active/)).toBeInTheDocument();
+    expect(screen.getByText(/account-linked Terms acceptance/)).toBeInTheDocument();
+    expect(screen.getByText(/Only the pseudonymous acceptance evidence/)).toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Settings" })).toHaveAttribute("href", "/settings");
-    expect(screen.getByRole("link", { name: "github.com/yoni871/Gnosis" })).toHaveAttribute(
-        "href",
-        "https://github.com/yoni871/Gnosis",
-    );
+    const main = screen.getByRole("main");
+    expect(within(main).getByRole("link", { name: "studygnosis.general@gmail.com" }))
+        .toHaveAttribute("href", "mailto:studygnosis.general@gmail.com");
+    expect(within(main).queryByRole("link", { name: /github/i })).toBeNull();
     expect(screen.getByRole("contentinfo")).toBeInTheDocument();
 });
 

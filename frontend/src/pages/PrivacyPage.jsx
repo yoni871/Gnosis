@@ -20,7 +20,8 @@ export default function PrivacyPage() {
             <LandingHeader hero solid />
             <main id="landing-main" tabIndex={-1} className="privacy-layout">
                 <h1>Privacy Policy</h1>
-                <p className="privacy-updated">Last updated: December 16, 2026.</p>
+                <p className="privacy-updated">Last updated: December 18, 2026.</p>
+                <p>Public registration is closed. This policy is under review for account launch.</p>
                 <p>
                     Gnosis is a Bible study application. This policy explains what data Gnosis
                     collects, why, how long it is kept, and how you can delete it.
@@ -36,7 +37,20 @@ export default function PrivacyPage() {
                         </li>
                         <li>
                             <strong>Your study data.</strong> The notes, bookmarks, highlights,
-                            and reading position you create while signed in.
+                            and reading position you create while signed in. Notes and other saved
+                            study data may reveal your religious beliefs or interests. We use this data
+                            to provide and secure your private study features. We do not sell private
+                            study data, use it for targeted advertising or AI training, or intentionally
+                            make it public.
+                        </li>
+                        <li>
+                            <strong>Registration declarations.</strong> When registration is enabled,
+                            you choose an age range before entering account details. Under-13 visitors
+                            cannot register. The application does not request or store your birth date
+                            or selected age range. You must also accept the Terms of Service. It stores the
+                            accepted Terms version and a database-generated acceptance time linked to
+                            your account, plus a pseudonymous acceptance-evidence record described under
+                            retention below.
                         </li>
                         <li>
                             <strong>Sessions.</strong> When you sign in, Gnosis keeps a session
@@ -108,7 +122,8 @@ export default function PrivacyPage() {
                         <li>Sessions expire after 7 days. Email-verification links expire after 24 hours, password-reset links after 1 hour, and MFA login challenges after 10 minutes. Expiry does not by itself establish when their database rows are removed.</li>
                         <li>Your notes, bookmarks, highlights, and reading position are kept until you delete them or delete your account.</li>
                         <li>Rate-limit attempts are counted within windows of up to 60 minutes and are subject to a database sweep. Licensed chapter cache entries are refreshed or cleared after up to 30 days.</li>
-                        <li>Security events record an event type, time, and account ID when known, including historical IDs for deleted accounts. The planned maximum is 12 months for every event, with an operator purge at 11 months. The scheduled purge is not yet active, so this maximum is not currently enforced.</li>
+                        <li>Security events record an event type, time, and account ID when known. The maximum is 12 months for every event, with a scheduled purge at 11 months. This retention system is active and verified in the Preview environment; Production activation and verification are separate and pending, and public registration remains closed.</li>
+                        <li>Terms-acceptance evidence is minimal and pseudonymous: the accepted Terms version, the acceptance time, and a random reference that is not your name, email address, IP address, or study content. It is kept while your account exists and for four years after account deletion, then deleted automatically. Legal-notice evidence — the policy version, whether notice was given on the website or by email, its delivery status, and the time — is kept for four years after the notice, then deleted automatically. Access to this evidence is restricted; it is not used for advertising or profiling. A narrowly scoped legal hold can keep a specific record longer when required for a legal matter; holds are time-limited and reviewed. This evidence system is implemented in the repository; hosted activation and verification are separate steps, and public registration remains closed.</li>
                         <li>The repository does not verify the retention periods for provider logs or backups.</li>
                     </ul>
                 </section>
@@ -119,8 +134,11 @@ export default function PrivacyPage() {
                         In <Link to="/settings">Settings</Link>, under Delete account, you can
                         delete your account yourself. It asks for your current password, then
                         deletes your account and its linked study data, known-device records,
-                        MFA records, passkeys, and sessions from the application database. This
-                        cannot be undone through the app.
+                        MFA records, passkeys, sessions, and the account-linked Terms acceptance
+                        record from the application database. This
+                        cannot be undone through the app. Only the pseudonymous acceptance evidence
+                        described above remains, for four years after deletion, with no name, email
+                        address, IP address, or study content.
                     </p>
                     <p>
                         Copies may remain temporarily in provider backups or operational logs.
@@ -128,25 +146,31 @@ export default function PrivacyPage() {
                         application code.
                     </p>
                     <p>
-                        Account deletion does not remove security events. Those records retain
-                        the historical account ID when one was recorded, including for the
-                        account-deletion event. The planned purge described above is not yet active.
+                        Account deletion does not immediately remove security events, but it strips
+                        the account ID from them. Security events are removed by the scheduled purge described above once they pass the retention maximum; that purge is verified in Preview, with Production activation separate and pending.
                     </p>
                 </section>
 
                 <section aria-labelledby="privacy-contact-heading">
                     <h2 id="privacy-contact-heading">Contact</h2>
                     <p>
-                        Questions about this policy or your data: open an issue at{" "}
-                        <a href="https://github.com/yoni871/Gnosis">github.com/yoni871/Gnosis</a>.
-                        If you cannot sign in, use that same channel to ask for help deleting
-                        your account.
+                        For privacy, account-deletion help, legal notices, or support, email{" "}
+                        <a href="mailto:studygnosis.general@gmail.com">studygnosis.general@gmail.com</a>.
+                        Do not post account details in a public issue.
                     </p>
                 </section>
 
                 <section aria-labelledby="privacy-changes-heading">
                     <h2 id="privacy-changes-heading">Changes to this policy</h2>
-                    <p>If this policy changes, the updated version will be posted here.</p>
+                    <p>
+                        The current policy and its update date appear here. For material changes, we
+                        propose to give registered users at least 30 days&apos; advance notice on the
+                        website and by email, except when urgent security or legal needs require an
+                        earlier change with notice when reasonably possible. This notification process
+                        is not yet active; final wording and an effective date await owner review.
+                        When notices are sent, minimal notice and delivery evidence is retained for
+                        four years as described above.
+                    </p>
                 </section>
             </main>
             <LandingFooter />

@@ -20,6 +20,14 @@ client (mobile app, public API, direct database access) exists.
 | `known_login_devices` | `user_isolation_select` / `_insert` / `_update` | No DELETE policy — the app role has no DELETE grant; UPDATE is column-scoped (last_seen_at). The migration also adds the missing FK to `users`, so deleting a user cascades their device rows |
 | `user_terms_acceptances` | `user_terms_acceptance_select` / `_insert` | Initial acceptance uses the new user's transaction-local context. No UPDATE or DELETE grant; account deletion cascades the row. Added by `20261217000000_add-user-terms-acceptances`. |
 
+Legal-evidence tables (`legal_acceptance_evidence`,
+`legal_notice_evidence`, `legal_evidence_holds`, migration
+`20261219000000_legal-evidence-retention`) are not user-scoped: they have
+RLS enabled with **no policy** and no runtime table grant, so the runtime
+role is default-denied even under a mistaken grant. Only owner-owned
+SECURITY DEFINER functions/triggers and the operator (holds) touch them;
+see `docs/LegalPolicyVersionsAndNotices.md`.
+
 Every policy scopes rows to `user_id =
 NULLIF(current_setting('app.user_id', true), '')::integer`. The
 two-argument form of `current_setting` returns NULL instead of erroring
