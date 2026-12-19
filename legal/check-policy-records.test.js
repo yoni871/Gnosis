@@ -3,7 +3,18 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const os = require("node:os");
 const path = require("node:path");
-const { checkRecords } = require("./check-policy-records");
+const { checkRecords, checkActiveNotices } = require("./check-policy-records");
+
+test('active notices require matching effective archives and both channels', () => {
+    const record = { kind: 'privacy', version: 'approved-v2', status: 'effective', effectiveAt: '2027-03-01T00:00:00Z' };
+    const notice = { kind: 'privacy', version: record.version, effectiveAt: record.effectiveAt,
+        noticeAt: '2027-01-01T00:00:00Z', ownerApprovalRef: 'review-1', website: true, email: true };
+    assert.doesNotThrow(() => checkActiveNotices([notice], [record]));
+    assert.throws(() => checkActiveNotices([notice], [{ ...record, status: 'draft' }]));
+    assert.throws(() => checkActiveNotices([{ ...notice, email: false }], [record]));
+    assert.throws(() => checkActiveNotices([{ ...notice, rawEmail: 'private@example.invalid' }], [record]));
+    assert.throws(() => checkActiveNotices([notice, notice], [record]));
+});
 
 test("draft legal archives match their declared hashes and the registration version", () => {
     assert.equal(checkRecords(path.resolve(__dirname, "..")), 2);

@@ -7,6 +7,7 @@ import { BrowserRouter, Navigate, Routes, Route } from 'react-router-dom';
 import LandingPage from './pages/LandingPage';
 import StudyPage from './pages/StudyPage';
 import ScrollManager from './components/Navigation/ScrollManager';
+import LegalNoticeBanner from './components/LegalNoticeBanner';
 
 // The remaining routes load on demand, so a first visit never downloads
 // or parses the auth, search, and About pages. Landing and the reader
@@ -55,6 +56,7 @@ function App() {
       <BrowserRouter>
         <AuthProvider>
           <ScrollManager />
+          <LegalNoticeBanner />
           <ErrorBoundary>
           <Suspense fallback={<RouteLoading />}>
           <Routes>
