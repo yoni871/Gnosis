@@ -77,7 +77,7 @@ beforeEach(() => {
 });
 
 describe("TraceTheDoctrineTrinityPage", () => {
-    it("renders the centered heading, noindex metadata, and the Genesis 1:26 starting state", async () => {
+    it("renders the compact heading, All Doctrines link, noindex metadata, and the Genesis 1:26 starting state", async () => {
         renderPage();
         expect(document.title).toBe("The Trinity — Trace the Doctrine | Gnosis");
         expect(document.querySelector('meta[name="robots"]')).toHaveAttribute("content", "noindex, nofollow");
@@ -87,6 +87,7 @@ describe("TraceTheDoctrineTrinityPage", () => {
         );
         expect(screen.getByText("Trace the Doctrine")).toBeInTheDocument();
         expect(screen.getByRole("heading", { level: 1, name: "The Trinity" })).toBeInTheDocument();
+        expect(screen.getByRole("link", { name: "All Doctrines" })).toHaveAttribute("href", "/trace-the-doctrine");
         expect(screen.queryByText("From Scripture through Christian history")).toBeNull();
         expect(screen.queryByText(/Start Exploring/)).toBeNull();
 

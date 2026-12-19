@@ -97,12 +97,17 @@ test('Trinity title aligns with Scripture and bottom timeline leaves both deskto
         interpretation.scrollTop = 50;
         return {
             titleLeft: title.getBoundingClientRect().left + parseFloat(getComputedStyle(title).paddingLeft),
+            titleHeight: title.getBoundingClientRect().height,
+            titleSurface: getComputedStyle(title).backgroundColor,
+            readingSurface: getComputedStyle(document.querySelector('.doctrine-study-workspace-wrap')).backgroundColor,
+            dockSurface: getComputedStyle(timeline).backgroundColor,
             scriptureLeft: scripture.getBoundingClientRect().left + parseFloat(getComputedStyle(scripture).paddingLeft),
             scriptureWidth: scripture.getBoundingClientRect().width,
             workspaceWidth: document.querySelector('.doctrine-workspace').getBoundingClientRect().width,
             scriptureRight: scripture.getBoundingClientRect().right,
             interpretationRight: interpretation.getBoundingClientRect().right,
             timelineTop: timeline.getBoundingClientRect().top,
+            timelineHeight: timeline.getBoundingClientRect().height,
             panelBottom: Math.max(scripture.getBoundingClientRect().bottom, interpretation.getBoundingClientRect().bottom),
             timelineWidth: timeline.getBoundingClientRect().width,
             scriptureOverflow: getComputedStyle(scripture).overflowY,
@@ -113,6 +118,11 @@ test('Trinity title aligns with Scripture and bottom timeline leaves both deskto
         };
     });
     expect(Math.abs(layout.titleLeft - layout.scriptureLeft)).toBeLessThanOrEqual(1);
+    expect(layout.titleHeight).toBeGreaterThanOrEqual(60);
+    expect(layout.titleHeight).toBeLessThanOrEqual(70);
+    expect(layout.timelineHeight).toBeGreaterThanOrEqual(75);
+    expect(layout.timelineHeight).toBeLessThanOrEqual(90);
+    expect(new Set([layout.titleSurface, layout.readingSurface, layout.dockSurface]).size).toBe(3);
     expect(layout.scriptureWidth / layout.workspaceWidth).toBeCloseTo(0.45, 2);
     expect(layout.timelineTop).toBeGreaterThanOrEqual(layout.panelBottom - 1);
     expect(layout.timelineWidth).toBeGreaterThan(layout.scriptureRight - layout.scriptureLeft);
@@ -133,6 +143,8 @@ test('Trinity title aligns with Scripture and bottom timeline leaves both deskto
     }));
     expect(darkLayout.background).not.toBe(lightBackground);
     expect(darkLayout.timelineTop).toBeGreaterThanOrEqual(darkLayout.panelBottom - 1);
+    await page.getByRole('link', { name: 'All Doctrines' }).click();
+    await expect(page).toHaveURL(/\/trace-the-doctrine$/);
 });
 
 test('Trinity timeline follows both reading panels on mobile', async ({ page }) => {
@@ -141,6 +153,7 @@ test('Trinity timeline follows both reading panels on mobile', async ({ page }) 
     await expect(page.locator('.doctrine-scripture-panel')).toBeVisible();
     await expect(page.locator('.doctrine-interpretation-panel')).toBeVisible();
     await expect(page.locator('.doctrine-timeline')).toBeVisible();
+    await expect(page.getByRole('link', { name: 'All Doctrines' })).toBeVisible();
     const layout = await page.evaluate(() => {
         const title = document.querySelector('.doctrine-study-head');
         const interpretation = document.querySelector('.doctrine-interpretation-panel');

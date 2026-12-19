@@ -7,6 +7,7 @@
 // content — the workspace owns the passage, interpretation, and
 // timeline state.
 import { useEffect, useRef } from "react";
+import { Link } from "react-router-dom";
 import LandingHeader from "../components/LandingHeader";
 import Seo from "../components/Seo";
 import DoctrineWorkspace from "../components/Doctrine/DoctrineWorkspace";
@@ -61,8 +62,13 @@ export default function TraceTheDoctrineTrinityPage() {
             <LandingHeader hero solid hideExploreAction />
             <main id="landing-main" tabIndex={-1}>
                 <header className="doctrine-study-head" aria-labelledby="doctrine-study-heading" data-doctrine-reveal>
-                    <p className="doctrine-eyebrow">Trace the Doctrine</p>
-                    <h1 id="doctrine-study-heading">The Trinity</h1>
+                    <div>
+                        <p className="doctrine-eyebrow">Trace the Doctrine</p>
+                        <h1 id="doctrine-study-heading">The Trinity</h1>
+                    </div>
+                    <Link className="doctrine-study-back" to="/trace-the-doctrine">
+                        <span aria-hidden="true">←</span> All Doctrines
+                    </Link>
                 </header>
                 <div className="doctrine-study-workspace-wrap" data-doctrine-reveal>
                     <DoctrineWorkspace study={generatedStudy ?? undefined} />
