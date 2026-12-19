@@ -1,6 +1,25 @@
 const fs = require("node:fs");
 const path = require("node:path");
 const crypto = require("node:crypto");
+const { validateNoticePlan } = require('./notice-plan');
+
+function checkActiveNotices(notices, records) {
+    if (!Array.isArray(notices)) throw new Error('Invalid active notice manifest');
+    const seen = new Set();
+    for (const notice of notices) {
+        const allowed = new Set(['kind', 'version', 'noticeAt', 'effectiveAt',
+            'ownerApprovalRef', 'website', 'email', 'urgentReason']);
+        if (Object.keys(notice).some((key) => !allowed.has(key))) {
+            throw new Error('Unexpected active notice field');
+        }
+        const key = `${notice.kind}:${notice.version}`;
+        if (seen.has(key) || notice.website !== true || notice.email !== true) {
+            throw new Error('Invalid or duplicate active notice');
+        }
+        seen.add(key);
+        validateNoticePlan({ ...notice, channels: ['website', 'email'] }, records);
+    }
+}
 
 function checkRecords(root) {
     const manifest = JSON.parse(fs.readFileSync(path.join(root, "legal/policy-records.json"), "utf8"));
@@ -22,6 +41,8 @@ function checkRecords(root) {
         if (actual !== record.sha256) throw new Error(`Policy archive hash mismatch: ${key}`);
     }
     if (!seen.has(`terms:${terms.version}`)) throw new Error("Registration Terms version has no archived record");
+    const notices = JSON.parse(fs.readFileSync(path.join(root, 'legal/active-notices.json'), 'utf8'));
+    checkActiveNotices(notices.notices, manifest.records);
     return manifest.records.length;
 }
 
@@ -34,4 +55,4 @@ if (require.main === module) {
     }
 }
 
-module.exports = { checkRecords };
+module.exports = { checkRecords, checkActiveNotices };
