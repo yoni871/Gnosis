@@ -35,6 +35,15 @@ function workerEnvironment() {
     // emails for the worker, so the login gate can be exercised
     // against the disposable database. Same isolation-only pattern.
     if (process.env.ADMIN_EMAILS) env.ADMIN_EMAILS = process.env.ADMIN_EMAILS;
+    // Retention sweeps (Steps 5/6): a test file may set synthetic
+    // gate/credential values for the worker so the internal endpoints
+    // can be exercised over HTTP. Same isolation-only pattern; unset
+    // in the parent means fail-closed in the worker.
+    for (const key of ['SECURITY_EVENT_RETENTION_CRON_ENABLED',
+        'LEGAL_EVIDENCE_RETENTION_CRON_ENABLED', 'CRON_SECRET',
+        'SECURITY_EVENT_RETENTION_HEALTH_SECRET']) {
+        if (process.env[key]) env[key] = process.env[key];
+    }
     return env;
 }
 

@@ -84,8 +84,14 @@ behind its own gate, `LEGAL_EVIDENCE_RETENTION_CRON_ENABLED` exactly
 `true`, plus `CRON_SECRET`; the read-only health endpoint
 `GET /api/internal/legal-evidence-retention/health` uses the separate
 health secret. Unheld evidence more than 30 days past its 4-year point
-before a sweep is reported as overdue (missed-run signal); held rows
-are never overdue.
+before a sweep is reported as overdue for that sweep (`overdue_before`,
+a missed-run signal that also alerts); held rows are never overdue.
+The health endpoint instead reads `overdue_after` — the same check
+computed by the purge after its deletions and stored in the run
+ledger — so a sweep that cleaned up a breach reports healthy
+immediately, not at the next daily run. Health is 200 only when a
+sweep succeeded within 36 hours and the latest sweep's `overdue_after`
+is false.
 
 ### Legal holds (narrowly scoped, operator-only)
 
@@ -94,11 +100,17 @@ operator as table owner — never by the runtime role. Each hold covers
 exactly one evidence row (`evidence_kind` + `evidence_id`), carries a
 reason category (`litigation`, `regulatory`, `dispute`,
 `investigation`; no free text), a mandatory review date, and an expiry
-at most one year out. One unreleased hold per evidence row. An
+at most one year out. One active (unreleased, unexpired) hold per
+evidence row. An
 unexpired, unreleased hold blocks the purge for that row only;
 releasing (`released_at`) or expiry makes it purgeable on the next
-run. Renewal after release/expiry is a new operator decision. Hold
-records themselves expire 4 years after release/expiry. Keep the
+run. Renewal after release **or expiry** is a new operator decision:
+inserting a fresh hold succeeds once the previous hold has expired,
+without first stamping `released_at` on the lapsed row (a trigger,
+not a partial unique index, enforces one active — unreleased and
+unexpired — hold per evidence row, since an index predicate cannot
+use `now()`; concurrent placements for the same row are serialized
+with an advisory lock). Hold records themselves expire 4 years after release/expiry. Keep the
 underlying legal matter details in the private operator record, not
 in this repository or the database.
 
@@ -111,7 +123,20 @@ role still has no evidence-table privilege, set
 `LEGAL_EVIDENCE_RETENTION_CRON_ENABLED=true` with the existing
 `CRON_SECRET`/health secret, enable the `legal-evidence-retention`
 schedule for that environment, invoke once, and verify the ledger row
-and health endpoint. Preview activation and Production activation are
+and health endpoint. Wire the external health checker to poll the
+legal-evidence health endpoint **every 6 hours** (the same cadence as
+the security-event health check; it may poll both). All four retention
+endpoints (both sweeps, both health checks) share one DB-backed
+`retention_ip` rate-limit bucket of **10 requests/hour/source IP**, and
+every request — successful or not — spends from it, so the checker
+must not poll aggressively: every 6 hours per endpoint spends at most
+2 of the 10 hourly slots in the worst hour (one poll of each health
+endpoint from the same checker IP, plus the daily sweeps when they
+coincide), leaving headroom for manual verification retries. Do not
+poll either health endpoint more often than every 30 minutes from one
+IP (that alone would spend 4/hour combined); a 5-minute cadence would
+exhaust the bucket and return 429s that look like outages.
+Preview activation and Production activation are
 separate owner-approved steps; Production verification remains
 separate and pending, and registration stays closed meanwhile.
 

@@ -126,6 +126,8 @@ test('purge deletes only expired unheld evidence; holds block only their row', a
     assert.equal(first.acceptance_deleted_count, 2, 'expired + lapsed-hold acceptance deleted');
     assert.equal(first.notice_deleted_count, 1);
     assert.equal(first.overdue_before, true, 'unheld rows >30 days past 4 years flagged');
+    assert.equal(first.overdue_after, false,
+        'cleanup sweep leaves nothing overdue: health recovers immediately (D1)');
     assert.equal(first.previous_success_at, null);
 
     const remainingAcceptance = (await db.query(
@@ -142,6 +144,14 @@ test('purge deletes only expired unheld evidence; holds block only their row', a
     assert.equal(second.acceptance_deleted_count, 0, 'idempotent re-run');
     assert.equal(second.notice_deleted_count, 0);
     assert.equal(second.overdue_before, false, 'held rows are never overdue');
+    assert.equal(second.overdue_after, false);
+    const ledger = (await db.query(
+        `SELECT overdue_before, overdue_after FROM legal_evidence_retention_runs
+         ORDER BY id`)).rows;
+    assert.deepEqual(ledger, [
+        { overdue_before: true, overdue_after: false },
+        { overdue_before: false, overdue_after: false },
+    ], 'ledger stores both, health reads overdue_after');
     assert.ok(second.previous_success_at);
     assert.equal((await db.query(
         'SELECT count(*)::int AS n FROM legal_evidence_retention_runs')).rows[0].n, 2);
@@ -175,6 +185,13 @@ test('notice evidence recording validates channel, subject, and status shape', a
     await assert.rejects(db.query(
         "SELECT record_legal_notice_evidence('other', 'v', 'website', NULL, 'published', NULL)"),
         /check constraint/);
+    // DB cap matches the JS validation cap (200 chars).
+    await assert.rejects(db.query(
+        "SELECT record_legal_notice_evidence('terms', $1, 'website', NULL, 'published', NULL)",
+        ['v'.repeat(201)]), /check constraint/);
+    await db.query(
+        "SELECT record_legal_notice_evidence('terms', $1, 'website', NULL, 'published', NULL)",
+        ['v'.repeat(200)]);
 });
 
 test('legal holds require a reason category, review date, and bounded expiry', async () => {
@@ -192,7 +209,41 @@ test('legal holds require a reason category, review date, and bounded expiry', a
     await assert.rejects(db.query(
         `INSERT INTO legal_evidence_holds(evidence_kind, evidence_id, reason_category, review_at, expires_at)
          VALUES ('acceptance', 1, 'litigation', now() + interval '30 days', now() + interval '6 months')`),
-        /duplicate key/, 'one active hold per evidence row');
+        /an active legal hold already exists/, 'one active hold per evidence row');
+    // Extending the active hold itself is allowed (self excluded).
+    await db.query(
+        `UPDATE legal_evidence_holds SET expires_at = now() + interval '9 months'
+         WHERE evidence_kind = 'acceptance' AND evidence_id = 1`);
+});
+
+test('hold renewal succeeds after expiry or release without stamping the lapsed hold', async () => {
+    const insertHold = (id, placed, review, expires) => db.query(
+        `INSERT INTO legal_evidence_holds(evidence_kind, evidence_id, reason_category,
+                                          placed_at, review_at, expires_at)
+         VALUES ('notice', $1, 'dispute', now() - ($2::interval),
+                 now() - ($3::interval), now() - ($4::interval))`,
+        [id, placed, review, expires]);
+    const renew = id => db.query(
+        `INSERT INTO legal_evidence_holds(evidence_kind, evidence_id, reason_category,
+                                          review_at, expires_at)
+         VALUES ('notice', $1, 'litigation', now() + interval '30 days',
+                 now() + interval '6 months')`, [id]);
+    // Expired but never released: renewal must succeed (D2).
+    await insertHold(7, '2 years', '18 months', '1 year');
+    await renew(7);
+    await assert.rejects(renew(7), /an active legal hold already exists/,
+        'the renewed hold is now the one active hold');
+    // Released: renewal succeeds too.
+    await db.query(
+        `UPDATE legal_evidence_holds SET released_at = now()
+         WHERE evidence_kind = 'notice' AND evidence_id = 7 AND released_at IS NULL
+           AND expires_at > now()`);
+    await renew(7);
+    const rows = (await db.query(
+        `SELECT count(*)::int AS n,
+                count(*) FILTER (WHERE released_at IS NULL AND expires_at > now())::int AS active
+         FROM legal_evidence_holds WHERE evidence_kind = 'notice' AND evidence_id = 7`)).rows[0];
+    assert.deepEqual(rows, { n: 3, active: 1 });
 });
 
 test('migration backfills evidence for pre-existing acceptances', async () => {

@@ -66,6 +66,9 @@ test('legal-evidence cron gate fails closed unless exactly enabled', () => {
         '../../src/routes/retentionRoutes.js'), 'utf8');
     assert.match(route, /legal-evidence-retention", retentionRateLimit,[\s\S]*?!legalEvidenceCronEnabled\(\) \|\| !sweepBearerMatches\(req\)/);
     assert.match(route, /legal-evidence-retention\/health", retentionRateLimit,[\s\S]*?!legalEvidenceCronEnabled\(\) \|\| !healthBearerMatches\(req\)/);
+    // D1: health reads overdue_after (post-cleanup), never overdue_before.
+    assert.match(route, /SELECT overdue_after FROM legal_evidence_retention_runs/);
+    assert.doesNotMatch(route, /SELECT overdue_before FROM legal_evidence_retention_runs/);
 });
 
 test('legal-evidence migration is pseudonymous, execute-only, and hold-aware', () => {
@@ -88,4 +91,25 @@ test('legal-evidence migration is pseudonymous, execute-only, and hold-aware', (
         schedule: '47 3 * * *', timezone: 'UTC',
         path: '/api/internal/legal-evidence-retention', requestMethod: 'GET',
     });
+});
+
+const { sendRetentionAlert } = require('../../src/utils/retentionAlerts');
+
+test('legal-evidence alert email uses legal wording and the legal doc', async () => {
+    for (const kind of ['legal-missed-run', 'legal-overdue', 'legal-sweep-failed']) {
+        let captured;
+        const fetchImpl = async (url, options) => {
+            captured = { url, body: JSON.parse(options.body) };
+            return { ok: true };
+        };
+        const env = { RESEND_API_KEY: 'test-key', EMAIL_FROM: 'Gnosis <alerts@example.invalid>' };
+        const result = await sendRetentionAlert(kind, { fetchImpl, env });
+        assert.equal(result.sent, true, kind);
+        assert.match(captured.body.subject, /Legal-evidence retention alert/, kind);
+        assert.doesNotMatch(captured.body.subject, /Security-event/, kind);
+        assert.match(captured.body.text, /legal-evidence retention alert/, kind);
+        assert.match(captured.body.text, /docs\/LegalPolicyVersionsAndNotices\.md/, kind);
+        assert.doesNotMatch(captured.body.text, /SecurityEvents\.md|security-event/, kind);
+        assert.doesNotMatch(captured.body.text, /subject_ref|Bearer|test-key/, kind);
+    }
 });

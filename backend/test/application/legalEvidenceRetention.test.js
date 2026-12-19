@@ -7,6 +7,7 @@ const crypto = require('node:crypto');
 const { contextFromEnvironment, createTestPool } = require('../helpers/application-database');
 const { withUser } = require('../../src/db/userContext');
 const { recordNoticeEvidence } = require('../../src/utils/legalEvidence');
+const { startBackend } = require('../helpers/backend-instance');
 
 const context = contextFromEnvironment();
 let database;
@@ -106,4 +107,86 @@ test('acceptance and account deletion work as runtime; fresh evidence survives p
     const ledger = await pool.query(
         'SELECT max(finished_at) AS last_success_at FROM legal_evidence_retention_runs');
     assert.ok(ledger.rows[0].last_success_at, 'purge run recorded in the ledger');
+});
+
+// D3: HTTP-level coverage of both legal-evidence endpoints, mirroring
+// the Step 5 credential/gate model. Synthetic secrets are forwarded
+// to the worker only under test isolation (backend-instance.js).
+test('legal-evidence endpoints fail closed over HTTP and separate credentials', async () => {
+    const cronSecret = 'c'.repeat(40);
+    const healthSecret = 'h'.repeat(40);
+    const saved = { ...process.env };
+    const call = async (worker, pathName, secret) => {
+        const response = await fetch(`${worker.url}/api/internal${pathName}`, {
+            headers: secret ? { authorization: `Bearer ${secret}` } : {},
+            signal: AbortSignal.timeout(5000),
+        });
+        return { status: response.status, body: await response.json() };
+    };
+    // All retention endpoints share the retention_ip bucket
+    // (10/hour/IP, every request spends); clear it between phases so
+    // the 403 matrix cannot trip the limiter instead of the gate.
+    const clearBucket = () => database.pool.query('DELETE FROM rate_limit_attempts');
+    try {
+        process.env.CRON_SECRET = cronSecret;
+        process.env.SECURITY_EVENT_RETENTION_HEALTH_SECRET = healthSecret;
+
+        // Gate unset, then gate not exactly "true": even the correct
+        // credentials are refused on both endpoints.
+        for (const gate of [undefined, 'TRUE', '1']) {
+            if (gate === undefined) delete process.env.LEGAL_EVIDENCE_RETENTION_CRON_ENABLED;
+            else process.env.LEGAL_EVIDENCE_RETENTION_CRON_ENABLED = gate;
+            await clearBucket();
+            const worker = await startBackend(context);
+            try {
+                assert.equal((await call(worker, '/legal-evidence-retention', cronSecret)).status,
+                    403, `sweep gate=${gate}`);
+                assert.equal((await call(worker, '/legal-evidence-retention/health', healthSecret)).status,
+                    403, `health gate=${gate}`);
+            } finally { await worker.stop(); }
+        }
+
+        process.env.LEGAL_EVIDENCE_RETENTION_CRON_ENABLED = 'true';
+        await clearBucket();
+        const worker = await startBackend(context);
+        try {
+            // Unauthenticated and wrong-secret calls.
+            for (const [pathName, secret] of [
+                ['/legal-evidence-retention', undefined],
+                ['/legal-evidence-retention', 'x'.repeat(40)],
+                ['/legal-evidence-retention/health', undefined],
+                ['/legal-evidence-retention/health', 'x'.repeat(40)],
+                // Cross-credential, both ways: the health (monitor)
+                // secret cannot invoke the purge, and the scheduler
+                // secret cannot use health.
+                ['/legal-evidence-retention', healthSecret],
+                ['/legal-evidence-retention/health', cronSecret],
+            ]) {
+                const result = await call(worker, pathName, secret);
+                assert.equal(result.status, 403, `${pathName} secret=${secret && secret[0]}`);
+                assert.deepEqual(result.body, { error: 'Forbidden.', code: 'FORBIDDEN' });
+            }
+            await clearBucket();
+            // Authorized sweep: sanitized counts/booleans only.
+            const sweep = await call(worker, '/legal-evidence-retention', cronSecret);
+            assert.equal(sweep.status, 200);
+            assert.deepEqual(Object.keys(sweep.body).sort(),
+                ['acceptanceDeleted', 'missedRun', 'noticeDeleted', 'overdueAfter', 'overdueBefore']);
+            assert.equal(sweep.body.overdueBefore, false);
+            assert.equal(sweep.body.overdueAfter, false);
+            assert.equal(sweep.body.missedRun, false);
+            // Authorized health right after the sweep: healthy, with
+            // overdue read from overdue_after (D1), sanitized shape.
+            const health = await call(worker, '/legal-evidence-retention/health', healthSecret);
+            assert.equal(health.status, 200);
+            assert.deepEqual(Object.keys(health.body).sort(),
+                ['lastSuccessAt', 'ok', 'overdue', 'stale']);
+            assert.equal(health.body.ok, true);
+            assert.equal(health.body.stale, false);
+            assert.equal(health.body.overdue, false);
+            assert.ok(health.body.lastSuccessAt);
+        } finally { await worker.stop(); }
+    } finally {
+        process.env = saved;
+    }
 });

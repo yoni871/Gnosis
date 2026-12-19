@@ -206,6 +206,18 @@
     },
     {
       "kind": "column",
+      "name": "legal_evidence_retention_runs.overdue_after",
+      "definition": {
+        "type": "boolean",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
       "name": "legal_evidence_retention_runs.overdue_before",
       "definition": {
         "type": "boolean",
@@ -500,7 +512,7 @@
       "kind": "constraint",
       "name": "legal_notice_evidence.legal_notice_evidence_policy_version_chec",
       "definition": {
-        "sql": "CHECK ((length(policy_version) > 0))",
+        "sql": "CHECK (((length(policy_version) >= 1) AND (length(policy_version) <= 200)))",
         "validated": true
       }
     },
@@ -522,9 +534,16 @@
     },
     {
       "kind": "function",
+      "name": "enforce_single_active_legal_hold()",
+      "definition": {
+        "sql": "CREATE OR REPLACE FUNCTION public.enforce_single_active_legal_hold()\n RETURNS trigger\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\nBEGIN\n    IF NEW.released_at IS NOT NULL OR NEW.expires_at <= now() THEN\n        RETURN NEW;\n    END IF;\n    PERFORM pg_advisory_xact_lock(\n        hashtext('legal_evidence_hold'), hashtext(NEW.evidence_kind || ':' || NEW.evidence_id));\n    IF EXISTS (SELECT 1 FROM legal_evidence_holds h\n               WHERE h.evidence_kind = NEW.evidence_kind\n                 AND h.evidence_id = NEW.evidence_id\n                 AND h.id <> NEW.id\n                 AND h.released_at IS NULL\n                 AND h.expires_at > now()) THEN\n        RAISE EXCEPTION 'an active legal hold already exists for this evidence row'\n            USING ERRCODE = 'unique_violation';\n    END IF;\n    RETURN NEW;\nEND;\n$function$\n"
+      }
+    },
+    {
+      "kind": "function",
       "name": "purge_legal_evidence()",
       "definition": {
-        "sql": "CREATE OR REPLACE FUNCTION public.purge_legal_evidence()\n RETURNS TABLE(acceptance_deleted_count integer, notice_deleted_count integer, overdue_before boolean, previous_success_at timestamp with time zone)\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\nDECLARE\n    v_started TIMESTAMPTZ := clock_timestamp();\n    v_cutoff TIMESTAMPTZ := now() - interval '4 years';\n    v_overdue_before TIMESTAMPTZ := now() - interval '4 years' - interval '30 days';\n    v_acceptance_deleted INTEGER;\n    v_notice_deleted INTEGER;\n    v_overdue BOOLEAN;\n    v_previous TIMESTAMPTZ;\nBEGIN\n    PERFORM pg_advisory_xact_lock(hashtext('legal_evidence_retention'));\n    SELECT max(finished_at) INTO v_previous FROM legal_evidence_retention_runs;\n    SELECT EXISTS (\n        SELECT 1 FROM legal_acceptance_evidence e\n        WHERE e.account_deleted_at < v_overdue_before\n          AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                          WHERE h.evidence_kind = 'acceptance'\n                            AND h.evidence_id = e.id\n                            AND h.released_at IS NULL\n                            AND h.expires_at > now())\n    ) OR EXISTS (\n        SELECT 1 FROM legal_notice_evidence e\n        WHERE e.notice_at < v_overdue_before\n          AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                          WHERE h.evidence_kind = 'notice'\n                            AND h.evidence_id = e.id\n                            AND h.released_at IS NULL\n                            AND h.expires_at > now())\n    ) INTO v_overdue;\n    DELETE FROM legal_acceptance_evidence e\n    WHERE e.account_deleted_at < v_cutoff\n      AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                      WHERE h.evidence_kind = 'acceptance'\n                        AND h.evidence_id = e.id\n                        AND h.released_at IS NULL\n                        AND h.expires_at > now());\n    GET DIAGNOSTICS v_acceptance_deleted = ROW_COUNT;\n    DELETE FROM legal_notice_evidence e\n    WHERE e.notice_at < v_cutoff\n      AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                      WHERE h.evidence_kind = 'notice'\n                        AND h.evidence_id = e.id\n                        AND h.released_at IS NULL\n                        AND h.expires_at > now());\n    GET DIAGNOSTICS v_notice_deleted = ROW_COUNT;\n    -- Hold records themselves expire 4 years after release/expiry.\n    DELETE FROM legal_evidence_holds\n    WHERE COALESCE(released_at, expires_at) < v_cutoff\n      AND (released_at IS NOT NULL OR expires_at <= now());\n    IF EXISTS (\n        SELECT 1 FROM legal_acceptance_evidence e\n        WHERE e.account_deleted_at < v_cutoff\n          AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                          WHERE h.evidence_kind = 'acceptance'\n                            AND h.evidence_id = e.id\n                            AND h.released_at IS NULL\n                            AND h.expires_at > now())\n    ) OR EXISTS (\n        SELECT 1 FROM legal_notice_evidence e\n        WHERE e.notice_at < v_cutoff\n          AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                          WHERE h.evidence_kind = 'notice'\n                            AND h.evidence_id = e.id\n                            AND h.released_at IS NULL\n                            AND h.expires_at > now())\n    ) THEN\n        RAISE EXCEPTION 'legal-evidence purge left expired rows';\n    END IF;\n    INSERT INTO legal_evidence_retention_runs\n        (started_at, finished_at, acceptance_deleted_count,\n         notice_deleted_count, overdue_before)\n    VALUES (v_started, clock_timestamp(), v_acceptance_deleted,\n            v_notice_deleted, v_overdue);\n    RETURN QUERY SELECT v_acceptance_deleted, v_notice_deleted,\n                        v_overdue, v_previous;\nEND;\n$function$\n"
+        "sql": "CREATE OR REPLACE FUNCTION public.purge_legal_evidence()\n RETURNS TABLE(acceptance_deleted_count integer, notice_deleted_count integer, overdue_before boolean, overdue_after boolean, previous_success_at timestamp with time zone)\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\nDECLARE\n    v_started TIMESTAMPTZ := clock_timestamp();\n    v_cutoff TIMESTAMPTZ := now() - interval '4 years';\n    v_overdue_before TIMESTAMPTZ := now() - interval '4 years' - interval '30 days';\n    v_acceptance_deleted INTEGER;\n    v_notice_deleted INTEGER;\n    v_overdue BOOLEAN;\n    v_overdue_after BOOLEAN;\n    v_previous TIMESTAMPTZ;\nBEGIN\n    PERFORM pg_advisory_xact_lock(hashtext('legal_evidence_retention'));\n    SELECT max(finished_at) INTO v_previous FROM legal_evidence_retention_runs;\n    SELECT EXISTS (\n        SELECT 1 FROM legal_acceptance_evidence e\n        WHERE e.account_deleted_at < v_overdue_before\n          AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                          WHERE h.evidence_kind = 'acceptance'\n                            AND h.evidence_id = e.id\n                            AND h.released_at IS NULL\n                            AND h.expires_at > now())\n    ) OR EXISTS (\n        SELECT 1 FROM legal_notice_evidence e\n        WHERE e.notice_at < v_overdue_before\n          AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                          WHERE h.evidence_kind = 'notice'\n                            AND h.evidence_id = e.id\n                            AND h.released_at IS NULL\n                            AND h.expires_at > now())\n    ) INTO v_overdue;\n    DELETE FROM legal_acceptance_evidence e\n    WHERE e.account_deleted_at < v_cutoff\n      AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                      WHERE h.evidence_kind = 'acceptance'\n                        AND h.evidence_id = e.id\n                        AND h.released_at IS NULL\n                        AND h.expires_at > now());\n    GET DIAGNOSTICS v_acceptance_deleted = ROW_COUNT;\n    DELETE FROM legal_notice_evidence e\n    WHERE e.notice_at < v_cutoff\n      AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                      WHERE h.evidence_kind = 'notice'\n                        AND h.evidence_id = e.id\n                        AND h.released_at IS NULL\n                        AND h.expires_at > now());\n    GET DIAGNOSTICS v_notice_deleted = ROW_COUNT;\n    -- Hold records themselves expire 4 years after release/expiry.\n    DELETE FROM legal_evidence_holds\n    WHERE COALESCE(released_at, expires_at) < v_cutoff\n      AND (released_at IS NOT NULL OR expires_at <= now());\n    IF EXISTS (\n        SELECT 1 FROM legal_acceptance_evidence e\n        WHERE e.account_deleted_at < v_cutoff\n          AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                          WHERE h.evidence_kind = 'acceptance'\n                            AND h.evidence_id = e.id\n                            AND h.released_at IS NULL\n                            AND h.expires_at > now())\n    ) OR EXISTS (\n        SELECT 1 FROM legal_notice_evidence e\n        WHERE e.notice_at < v_cutoff\n          AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                          WHERE h.evidence_kind = 'notice'\n                            AND h.evidence_id = e.id\n                            AND h.released_at IS NULL\n                            AND h.expires_at > now())\n    ) THEN\n        RAISE EXCEPTION 'legal-evidence purge left expired rows';\n    END IF;\n    SELECT EXISTS (\n        SELECT 1 FROM legal_acceptance_evidence e\n        WHERE e.account_deleted_at < v_overdue_before\n          AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                          WHERE h.evidence_kind = 'acceptance'\n                            AND h.evidence_id = e.id\n                            AND h.released_at IS NULL\n                            AND h.expires_at > now())\n    ) OR EXISTS (\n        SELECT 1 FROM legal_notice_evidence e\n        WHERE e.notice_at < v_overdue_before\n          AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h\n                          WHERE h.evidence_kind = 'notice'\n                            AND h.evidence_id = e.id\n                            AND h.released_at IS NULL\n                            AND h.expires_at > now())\n    ) INTO v_overdue_after;\n    INSERT INTO legal_evidence_retention_runs\n        (started_at, finished_at, acceptance_deleted_count,\n         notice_deleted_count, overdue_before, overdue_after)\n    VALUES (v_started, clock_timestamp(), v_acceptance_deleted,\n            v_notice_deleted, v_overdue, v_overdue_after);\n    RETURN QUERY SELECT v_acceptance_deleted, v_notice_deleted,\n                        v_overdue, v_overdue_after, v_previous;\nEND;\n$function$\n"
       }
     },
     {
@@ -577,9 +596,9 @@
     },
     {
       "kind": "index",
-      "name": "legal_evidence_holds_active_idx",
+      "name": "legal_evidence_holds_evidence_idx",
       "definition": {
-        "sql": "CREATE UNIQUE INDEX legal_evidence_holds_active_idx ON public.legal_evidence_holds USING btree (evidence_kind, evidence_id) WHERE (released_at IS NULL)",
+        "sql": "CREATE INDEX legal_evidence_holds_evidence_idx ON public.legal_evidence_holds USING btree (evidence_kind, evidence_id) WHERE (released_at IS NULL)",
         "ready": true,
         "valid": true
       }
@@ -783,6 +802,14 @@
         "increment": 1,
         "ownerTable": "legal_notice_evidence",
         "ownerColumn": "id"
+      }
+    },
+    {
+      "kind": "trigger",
+      "name": "legal_evidence_holds.legal_evidence_holds_single_active",
+      "definition": {
+        "sql": "CREATE TRIGGER legal_evidence_holds_single_active BEFORE INSERT OR UPDATE OF evidence_kind, evidence_id, expires_at, released_at ON public.legal_evidence_holds FOR EACH ROW EXECUTE FUNCTION enforce_single_active_legal_hold()",
+        "enabled": "O"
       }
     },
     {

@@ -55,7 +55,7 @@ ALTER TABLE legal_acceptance_evidence ENABLE ROW LEVEL SECURITY;
 CREATE TABLE legal_notice_evidence (
     id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     policy_kind TEXT NOT NULL CHECK (policy_kind IN ('terms', 'privacy')),
-    policy_version TEXT NOT NULL CHECK (length(policy_version) > 0),
+    policy_version TEXT NOT NULL CHECK (length(policy_version) BETWEEN 1 AND 200),
     channel TEXT NOT NULL CHECK (channel IN ('website', 'email')),
     subject_ref UUID,
     delivery_status TEXT NOT NULL
@@ -78,7 +78,10 @@ ALTER TABLE legal_notice_evidence ENABLE ROW LEVEL SECURITY;
 -- Narrowly scoped legal holds: one specific evidence row, a reason
 -- category (never free text, so no personal data can be filed here),
 -- and a mandatory review date and expiry at most one year out.
--- Renewal is a new operator decision after release or expiry.
+-- Renewal is a new operator decision after release or expiry: an
+-- expired-but-unreleased hold does not block a renewal (the trigger
+-- below, not a partial unique index, enforces one ACTIVE hold per
+-- evidence row, because an index predicate cannot use now()).
 CREATE TABLE legal_evidence_holds (
     id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     evidence_kind TEXT NOT NULL CHECK (evidence_kind IN ('acceptance', 'notice')),
@@ -95,9 +98,47 @@ CREATE TABLE legal_evidence_holds (
     CHECK (expires_at <= placed_at + interval '1 year'),
     CHECK (released_at IS NULL OR released_at >= placed_at)
 );
-CREATE UNIQUE INDEX legal_evidence_holds_active_idx
+CREATE INDEX legal_evidence_holds_evidence_idx
     ON legal_evidence_holds (evidence_kind, evidence_id)
     WHERE released_at IS NULL;
+
+-- One active (unreleased, unexpired) hold per evidence row. A
+-- partial unique index cannot express "unexpired" (now() is not
+-- immutable), so a trigger enforces it instead: it serializes
+-- concurrent placements for the same evidence row with a
+-- transaction advisory lock, then rejects a second active hold.
+-- Renewal after the previous hold expires or is released therefore
+-- succeeds without first stamping released_at on the lapsed hold.
+CREATE FUNCTION enforce_single_active_legal_hold()
+RETURNS TRIGGER
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = public
+AS $$
+BEGIN
+    IF NEW.released_at IS NOT NULL OR NEW.expires_at <= now() THEN
+        RETURN NEW;
+    END IF;
+    PERFORM pg_advisory_xact_lock(
+        hashtext('legal_evidence_hold'), hashtext(NEW.evidence_kind || ':' || NEW.evidence_id));
+    IF EXISTS (SELECT 1 FROM legal_evidence_holds h
+               WHERE h.evidence_kind = NEW.evidence_kind
+                 AND h.evidence_id = NEW.evidence_id
+                 AND h.id <> NEW.id
+                 AND h.released_at IS NULL
+                 AND h.expires_at > now()) THEN
+        RAISE EXCEPTION 'an active legal hold already exists for this evidence row'
+            USING ERRCODE = 'unique_violation';
+    END IF;
+    RETURN NEW;
+END;
+$$;
+REVOKE ALL ON FUNCTION enforce_single_active_legal_hold() FROM PUBLIC;
+CREATE TRIGGER legal_evidence_holds_single_active
+    BEFORE INSERT OR UPDATE OF evidence_kind, evidence_id, expires_at, released_at
+    ON legal_evidence_holds
+    FOR EACH ROW
+    EXECUTE FUNCTION enforce_single_active_legal_hold();
 REVOKE ALL ON legal_evidence_holds FROM PUBLIC;
 ALTER TABLE legal_evidence_holds ENABLE ROW LEVEL SECURITY;
 
@@ -107,7 +148,13 @@ CREATE TABLE legal_evidence_retention_runs (
     finished_at TIMESTAMPTZ NOT NULL,
     acceptance_deleted_count INTEGER NOT NULL CHECK (acceptance_deleted_count >= 0),
     notice_deleted_count INTEGER NOT NULL CHECK (notice_deleted_count >= 0),
-    overdue_before BOOLEAN NOT NULL
+    overdue_before BOOLEAN NOT NULL,
+    -- Unheld rows still more than 30 days past the 4-year point
+    -- AFTER this sweep. The health endpoint reads this (not
+    -- overdue_before), so a sweep that cleaned up a breach reports
+    -- healthy immediately instead of staying overdue until the next
+    -- daily run.
+    overdue_after BOOLEAN NOT NULL
 );
 REVOKE ALL ON legal_evidence_retention_runs FROM PUBLIC;
 
@@ -197,9 +244,13 @@ REVOKE ALL ON FUNCTION record_legal_notice_evidence(TEXT, TEXT, TEXT, UUID, TEXT
 -- one row. overdue_before flags unheld rows more than 30 days past
 -- the 4-year point before the sweep (a missed-run signal, mirroring
 -- the security-event buffer); held rows are never overdue.
+-- overdue_after repeats that check after the deletions and is what
+-- the health endpoint reports, so a successful cleanup sweep is
+-- healthy at once rather than at the next daily run.
 CREATE FUNCTION purge_legal_evidence()
 RETURNS TABLE (acceptance_deleted_count INTEGER, notice_deleted_count INTEGER,
-               overdue_before BOOLEAN, previous_success_at TIMESTAMPTZ)
+               overdue_before BOOLEAN, overdue_after BOOLEAN,
+               previous_success_at TIMESTAMPTZ)
 LANGUAGE plpgsql
 SECURITY DEFINER
 SET search_path = public
@@ -211,6 +262,7 @@ DECLARE
     v_acceptance_deleted INTEGER;
     v_notice_deleted INTEGER;
     v_overdue BOOLEAN;
+    v_overdue_after BOOLEAN;
     v_previous TIMESTAMPTZ;
 BEGIN
     PERFORM pg_advisory_xact_lock(hashtext('legal_evidence_retention'));
@@ -271,13 +323,30 @@ BEGIN
     ) THEN
         RAISE EXCEPTION 'legal-evidence purge left expired rows';
     END IF;
+    SELECT EXISTS (
+        SELECT 1 FROM legal_acceptance_evidence e
+        WHERE e.account_deleted_at < v_overdue_before
+          AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h
+                          WHERE h.evidence_kind = 'acceptance'
+                            AND h.evidence_id = e.id
+                            AND h.released_at IS NULL
+                            AND h.expires_at > now())
+    ) OR EXISTS (
+        SELECT 1 FROM legal_notice_evidence e
+        WHERE e.notice_at < v_overdue_before
+          AND NOT EXISTS (SELECT 1 FROM legal_evidence_holds h
+                          WHERE h.evidence_kind = 'notice'
+                            AND h.evidence_id = e.id
+                            AND h.released_at IS NULL
+                            AND h.expires_at > now())
+    ) INTO v_overdue_after;
     INSERT INTO legal_evidence_retention_runs
         (started_at, finished_at, acceptance_deleted_count,
-         notice_deleted_count, overdue_before)
+         notice_deleted_count, overdue_before, overdue_after)
     VALUES (v_started, clock_timestamp(), v_acceptance_deleted,
-            v_notice_deleted, v_overdue);
+            v_notice_deleted, v_overdue, v_overdue_after);
     RETURN QUERY SELECT v_acceptance_deleted, v_notice_deleted,
-                        v_overdue, v_previous;
+                        v_overdue, v_overdue_after, v_previous;
 END;
 $$;
 REVOKE ALL ON FUNCTION purge_legal_evidence() FROM PUBLIC;
@@ -288,6 +357,8 @@ DROP FUNCTION stamp_legal_evidence_account_deletion();
 DROP TRIGGER user_terms_acceptances_record_evidence ON user_terms_acceptances;
 DROP FUNCTION record_legal_acceptance_evidence();
 DROP FUNCTION purge_legal_evidence();
+DROP TRIGGER legal_evidence_holds_single_active ON legal_evidence_holds;
+DROP FUNCTION enforce_single_active_legal_hold();
 DROP FUNCTION record_legal_notice_evidence(TEXT, TEXT, TEXT, UUID, TEXT, TEXT);
 DROP TABLE legal_evidence_retention_runs;
 DROP TABLE legal_evidence_holds;

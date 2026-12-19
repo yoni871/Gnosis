@@ -20,8 +20,10 @@ recovery code, or identity document by email.
    private case. Do not promise a universal statutory right or deadline.
 4. Fulfill verified requests using existing account features where possible.
    For deletion, follow `docs/AccountDeletion.md`; explain separately that
-   security events may retain historical IDs and provider backups/logs may
-   persist. Never query or alter hosted data without the normal approval path.
+   account deletion strips the account ID from security events (the
+   anonymized events themselves remain until the scheduled retention
+   purge removes them) and provider backups/logs may persist. Never query
+   or alter hosted data without the normal approval path.
    Explain that minimal pseudonymous Terms-acceptance evidence (version and
    time only; no name, email, IP address, or study content) is retained for
    four years after account deletion and then automatically deleted, and

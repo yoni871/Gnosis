@@ -20,7 +20,7 @@ export default function PrivacyPage() {
             <LandingHeader hero solid />
             <main id="landing-main" tabIndex={-1} className="privacy-layout">
                 <h1>Privacy Policy</h1>
-                <p className="privacy-updated">Last updated: December 16, 2026.</p>
+                <p className="privacy-updated">Last updated: December 18, 2026.</p>
                 <p>Public registration is closed. This policy is under review for account launch.</p>
                 <p>
                     Gnosis is a Bible study application. This policy explains what data Gnosis

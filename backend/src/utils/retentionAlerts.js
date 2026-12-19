@@ -1,5 +1,8 @@
-// Sanitized operational alerts for the security-event retention sweep
-// (Phase 3 Step 5). Fixed subject/body per alert kind: no event data,
+// Sanitized operational alerts for the retention sweeps
+// (security events, Phase 3 Step 5; legal evidence, Step 6 — legal
+// kinds carry legal-evidence subject/body wording and point at the
+// legal-evidence doc, never the security-event one). Fixed
+// subject/body per alert kind: no event/evidence data,
 // no user ids, no counts beyond the alert kind, no secrets. Sent via
 // Resend only when RESEND_API_KEY + EMAIL_FROM are configured; the
 // destination defaults to the owner-approved operations mailbox and
@@ -22,6 +25,10 @@ const ALERT_KINDS = {
 async function sendRetentionAlert(kind, { fetchImpl = globalThis.fetch, env = process.env } = {}) {
     const detail = ALERT_KINDS[kind];
     if (!detail) return { sent: false, reason: "unknown-kind" };
+    const legal = kind.startsWith("legal-");
+    const label = legal ? "legal-evidence retention" : "security-event retention";
+    const doc = legal ? "docs/LegalPolicyVersionsAndNotices.md" : "docs/SecurityEvents.md";
+    const dataNoun = legal ? "evidence" : "event";
     const apiKey = env.RESEND_API_KEY;
     const from = env.EMAIL_FROM;
     const to = env.SECURITY_EVENT_RETENTION_ALERT_EMAIL || "studygnosis.general@gmail.com";
@@ -39,10 +46,10 @@ async function sendRetentionAlert(kind, { fetchImpl = globalThis.fetch, env = pr
             body: JSON.stringify({
                 from,
                 to: [to],
-                subject: `[Gnosis] Security-event retention alert: ${kind}`,
-                text: `Gnosis security-event retention alert (${kind}): ${detail}. ` +
+                subject: `[Gnosis] ${legal ? "Legal-evidence" : "Security-event"} retention alert: ${kind}`,
+                text: `Gnosis ${label} alert (${kind}): ${detail}. ` +
                     "Check the Preview deployment schedule, the retention run ledger, " +
-                    "and docs/SecurityEvents.md. This message contains no event data.",
+                    `and ${doc}. This message contains no ${dataNoun} data.`,
             }),
             signal: AbortSignal.timeout(5000),
         });

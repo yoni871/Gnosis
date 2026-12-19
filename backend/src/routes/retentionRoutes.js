@@ -151,7 +151,7 @@ router.get("/legal-evidence-retention", retentionRateLimit, async (req, res) => 
     try {
         const result = await pool.query(
             `SELECT acceptance_deleted_count, notice_deleted_count,
-                    overdue_before, previous_success_at
+                    overdue_before, overdue_after, previous_success_at
              FROM purge_legal_evidence()`
         );
         const row = result.rows[0];
@@ -170,6 +170,7 @@ router.get("/legal-evidence-retention", retentionRateLimit, async (req, res) => 
             acceptanceDeleted: row.acceptance_deleted_count,
             noticeDeleted: row.notice_deleted_count,
             overdueBefore: row.overdue_before,
+            overdueAfter: row.overdue_after,
             missedRun,
         });
     } catch (error) {
@@ -181,7 +182,10 @@ router.get("/legal-evidence-retention", retentionRateLimit, async (req, res) => 
 
 // Dead-man's-switch health for the legal-evidence sweep: read-only
 // health credential, 200 only when a sweep succeeded within 36 hours
-// and no unheld evidence is over 30 days past its 4-year retention.
+// and the latest sweep left no unheld evidence over 30 days past its
+// 4-year retention (overdue_after, computed by the purge after its
+// deletions — NOT overdue_before, which would keep health at 500 for
+// up to a day after a successful cleanup sweep).
 router.get("/legal-evidence-retention/health", retentionRateLimit, async (req, res) => { // codeql[js/missing-rate-limiting]
     if (!legalEvidenceCronEnabled() || !healthBearerMatches(req)) {
         return res.status(403).json({ error: "Forbidden.", code: "FORBIDDEN" });
@@ -189,7 +193,7 @@ router.get("/legal-evidence-retention/health", retentionRateLimit, async (req, r
     try {
         const result = await pool.query(
             `SELECT (SELECT max(finished_at) FROM legal_evidence_retention_runs) AS last_success_at,
-                    COALESCE((SELECT overdue_before FROM legal_evidence_retention_runs
+                    COALESCE((SELECT overdue_after FROM legal_evidence_retention_runs
                               ORDER BY finished_at DESC LIMIT 1), false) AS overdue`
         );
         const row = result.rows[0];
