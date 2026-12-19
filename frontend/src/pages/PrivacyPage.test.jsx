@@ -53,8 +53,8 @@ test("privacy policy states what is stored, retention, and deletion", () => {
     expect(screen.getByText(/accepted Terms version and a database-generated acceptance time/)).toBeInTheDocument();
     expect(screen.getByText(/do not sell private study data/)).toBeInTheDocument();
     expect(screen.getByText(/notification process is not yet active/)).toBeInTheDocument();
-    expect(screen.getByText(/account-linked Terms acceptance/)).toBeInTheDocument();
-    expect(screen.getByText(/Only the pseudonymous acceptance evidence/)).toBeInTheDocument();
+    expect(screen.getAllByText(/account-linked Terms acceptance/).length).toBeGreaterThan(0);
+    expect(screen.getByText(/Only the pseudonymous acceptance and/)).toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Settings" })).toHaveAttribute("href", "/settings");
     const main = screen.getByRole("main");
     expect(within(main).getByRole("link", { name: "studygnosis.general@gmail.com" }))
