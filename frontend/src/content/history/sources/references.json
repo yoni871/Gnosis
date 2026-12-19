@@ -6717,5 +6717,73 @@
     "verification": "verified",
     "verificationDetail": "Verified (2026-12-18): full article read in full (ECNN-S04-06). Its own translation of 7:25-29 is paraphrased only, never quoted; its particular-kind reading is recorded as one side of a debated passage, not a settled finding. Author not stated on fetched page and venue series not stated in dossier — record as such or re-fetch byline before the registry PR; do not invent an author.",
     "licenseNote": "All rights reserved; paraphrase and citation only. The article's own translation is never quoted."
+  },
+  "source-mechon-mamre-song-of-solomon-masoretic-text": {
+    "id": "source-mechon-mamre-song-of-solomon-masoretic-text",
+    "author": "Mechon Mamre (Masoretic text; JPS 1917 English)",
+    "title": "Hebrew Bible: Song of Solomon (Masoretic text with JPS 1917 English)",
+    "publisher": "Mechon Mamre (mechon-mamre.org)",
+    "year": "n.d. (stored KJV read 2026-12-18; Mechon Mamre page URL to verify live before registry build)",
+    "pagesOrSection": "Stored KJV text of Song of Solomon 1:1-8:14 read in full (117 verses). SG01: 1:1-2:7 (24 vv); SG02: 2:8-3:5 (15 vv); SG03: 3:6-5:1 (23 vv); SG04: 5:2-6:3 (18 vv); SG05: 6:4-8:4 (27 vv); SG06: 8:5-8:14 (10 vv). The Hebrew (Mechon Mamre) was not read in this lane.",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-18): stored KJV text of Song of Solomon 1:1-8:14 read in full from the stored extract (song-of-solomon/kjv-song-of-solomon.txt, 117 rows from kjv.xlsx sheet KJV; per-chapter 17/17/11/16/16/13/13/14) and every verse verified verbatim in its category dossier (117/117). Per-dossier B1 rows SGNN-S01-01 to S06-01 cover the ranges in pagesOrSection. No Mechon Mamre (Hebrew) read was done and none is claimed: do not cite the Hebrew for Song of Solomon until read. Stored text carries no speaker headings; modern speaker headings are not part of this scope. Versification recorded from the SIL/OET entry, not from a Hebrew read: stored 6:13 = Hebrew 7:1, stored 7:1-13 = Hebrew 7:2-14, stored 8:1 realigns. B2 other-passage stored rows (SGNN-S01-02 to S06-02) have no entry and are not covered. URL deliberately omitted in prep: verify the live Mechon Mamre Song of Solomon page before the registry PR; do not pattern-guess it."
+  },
+  "source-wikipedia-song-of-songs": {
+    "id": "source-wikipedia-song-of-songs",
+    "author": "Wikipedia contributors",
+    "title": "Song of Songs",
+    "publisher": "Wikipedia",
+    "year": "n.d. (accessed 2026-12-18)",
+    "pagesOrSection": "Full article",
+    "url": "https://en.wikipedia.org/wiki/Song_of_Solomon",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-18): full article read in full in SG01-SG06 (SGNN-S01-03 to S06-03). Dossier URLs: Song_of_Songs in SG01-SG02 (unified at Step 5 QA-14); Song_of_Solomon as stated in SG03-SG06 (canonical/redirect state to confirm before registry PR, do not silently harmonize). Per-dossier relied-on topics, paraphrase only: title senses, structure, superscription, authorship/date both sides, genre/unity, speaker/scene summaries where stated, and allegorical and literal reception with dates. Licensed-translation quotations and modern speaker headings inside the article are not reproduced or relied on as text. Mutable article, no revision pin: scope is the article as accessed 2026-12-18 and the topics above; later revisions do not widen scope. Tertiary survey; dependent claims capped debated/probable.",
+    "licenseNote": "CC BY-SA 4.0; summarised and paraphrased; factual content only."
+  },
+  "source-barnes-notes-song-of-solomon": {
+    "id": "source-barnes-notes-song-of-solomon",
+    "author": "Albert Barnes",
+    "title": "Barnes' Notes on the Bible — Song of Solomon 1-8 (chapter pages as read at stated scopes)",
+    "publisher": "King James Bible Online (kjbo.org); BibleHub; Internet Sacred Text Archive; StudyLight (public-domain reprints)",
+    "year": "19th c. / 1834 as stated per chapter (accessed 2026-12-18)",
+    "pagesOrSection": "Ch. 1 notes on 1:9-14 only; ch. 2 introduction and notes on 2:8-17 only; ch. 3 whole page; ch. 4 verse 8 note only; ch. 5 whole page (SG03 read; SG04 read notes on 5:1-5 and 5:8-16 only, no 5:6-7); ch. 6 whole page (SG05 read; SG04 read note on 6:1 then 6:4 onward only, no 6:2-3); ch. 7 whole page; ch. 8 whole page. Per-key limits in verificationDetail are load-bearing and are not widened by the union scope.",
+    "url": "https://kjbo.org/commentary/Song-of-Solomon-Chapter-1",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-18): chapter pages read in full at the exact per-key scopes stated here. Ch. 1 SGNN-S01-04 kjbo.org https://kjbo.org/commentary/Song-of-Solomon-Chapter-1 (scope limited to notes on 1:9-14; not cited beyond); ch. 2 SGNN-S01-05 and S02-04 kjbo.org https://kjbo.org/commentary/Song-of-Solomon-Chapter-2 (introduction and notes on 2:8-17 only; SG01 appendix-uncited, not cited for 2:1-7); ch. 3 SGNN-S03-04 BibleHub https://biblehub.com/commentaries/barnes/songs/3.htm (whole page; SG02 excerpt-only row S02-09 remains Needs-checking in that dossier (Step 5 did not retroactively upgrade it)); ch. 4 SGNN-S03-05 kjbo.org https://kjbo.org/commentary/Song-of-Solomon-Chapter-4 (verse 8 note only, appendix-uncited; not cited beyond 4:8); ch. 5 SGNN-S03-06 kjbo.org https://kjbo.org/commentary/Song-of-Solomon-Chapter-5 (whole page) and SGNN-S04-04 archive.sacred-texts.com 1834 https://archive.sacred-texts.com/bib/cmt/barnes/sol005.htm (notes on 5:1-5 and 5:8-16 only; SG04 not cited for 5:6-7); ch. 6 SGNN-S04-05 archive.sacred-texts.com 1834 https://archive.sacred-texts.com/bib/cmt/barnes/sol006.htm (note on 6:1 then 6:4 onward; appendix-uncited in SG04, not cited for 6:2-3) and SGNN-S05-04 StudyLight (year unified to 19th c. at Step 5) https://beta.studylight.org/commentaries/eng/bnb/song-of-solomon-6.html (whole page); ch. 7 SGNN-S05-05 BibleHub https://biblehub.com/commentaries/barnes/songs/7.htm (whole page); ch. 8 SGNN-S06-04 BibleHub https://biblehub.com/commentaries/barnes/songs/8.htm (whole page; SG05 excerpt-only row S05-08 remains Needs-checking in that dossier (Step 5: Barnes ch. 6 not credited to 8:4)). Host-case variants in dossiers normalized to lowercase host only; path case preserved. Years/titles as stated per chapter, not harmonized. Historical/allegorical reading recorded, not adopted; paraphrase only. KJV text displayed on these pages is not the relied-on scope."
+  },
+  "source-ellicott-commentary-song-of-solomon": {
+    "id": "source-ellicott-commentary-song-of-solomon",
+    "author": "Archdeacon Aglen in Charles John Ellicott (ed.)",
+    "title": "Ellicott's Commentary for English Readers — Song of Solomon 1-6, 8 (chapter pages as read; chapter 7 not verified)",
+    "publisher": "BibleHub; truthaccordingtoscripture.com; biblecollab.org (public-domain reprints)",
+    "year": "19th c. (accessed 2026-12-18)",
+    "pagesOrSection": "Ch. 1 whole page incl. introduction and excursuses on date/authorship and form; ch. 2 notes on 2:1-14, 2:16, 2:17 with spring essay (no separate note on 2:10 or 2:15); ch. 3 whole page (SG03 read; SG02 read notes on 3:1, 3:3, 3:4, 3:6-10 only, no 3:2, 3:5, 3:11); ch. 4 whole page; ch. 5 whole page (SG03 read; SG04 read notes on 5:1-7 and 5:9-16 only, no 5:8); ch. 6 whole page incl. Excursus III (SG05 read; SG04 read note on 6:1-3 then 6:4 onward); ch. 8 whole page. Chapter 7 excluded — excerpt-only Needs-checking row, not read in full. Per-key limits are load-bearing.",
+    "url": "https://biblehub.com/commentaries/ellicott/songs/1.htm",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-18): chapter pages read in full at exact per-key scopes. Ch. 1 SGNN-S01-06, author stated Archdeacon Aglen in Ellicott's Commentary, BibleHub http://biblehub.com/commentaries/ellicott/songs/1.htm (introduction, excursuses, notes 1:1-17); ch. 2 SGNN-S02-05, author stated Charles John Ellicott, truthaccordingtoscripture.com https://www.truthaccordingtoscripture.com/commentaries/ebc/song-of-solomon-2.php (notes 2:1-14, 16, 17; not cited for 2:15 speaker; SG01 excerpt-only row S01-08 remains Needs-checking in that dossier (Step 5 kept it uncited)); ch. 3 SGNN-S02-07 BibleHub https://biblehub.com/commentaries/ellicott/songs/3.htm (notes 3:1, 3, 4, 6-10 only; not cited for 3:5) and SGNN-S03-07 biblecollab.org https://www.biblecollab.org/english/commentaries/ellicott/Song/3 (whole page); ch. 4 SGNN-S03-08 biblecollab.org https://www.biblecollab.org/english/commentaries/ellicott/Song/4 (whole page); ch. 5 SGNN-S03-09 biblecollab.org https://www.biblecollab.org/english/commentaries/ellicott/Song/5 (whole page) and SGNN-S04-06 same host/page (notes 5:1-7, 5:9-16 only; SG04 not cited for 5:8); ch. 6 SGNN-S04-07 and S05-06 biblecollab.org https://www.biblecollab.org/english/commentaries/ellicott/Song/6 (SG05 whole page incl. Excursus III); ch. 8 SGNN-S06-05 biblecollab.org https://www.biblecollab.org/english/commentaries/ellicott/Song/8 (whole page; SG05 excerpt-only row S05-09 covers ch. 7 only (title narrowed at Step 5) and remains Needs-checking there). Author form unified at Step 5 QA-14 to Archdeacon Aglen in Charles John Ellicott (ed.) in SG01/SG02; later dossiers state Charles John Ellicott — confirm commentary authorship form before registry PR. Chapter 7 has no verified scope. Paraphrase only; speaker assignments recorded as interpretation, never as text."
+  },
+  "source-henry-commentary-song-of-solomon": {
+    "id": "source-henry-commentary-song-of-solomon",
+    "author": "Matthew Henry",
+    "title": "Commentary on the Whole Bible — Song of Solomon introduction, 1-4, 8 (pages/sections as read; chapters 5-7 not verified)",
+    "publisher": "Christian Classics Ethereal Library (ccel.org); theologica.us; Bible History Online; Internet Sacred Text Archive (public-domain reprints)",
+    "year": "1662-1714 / 18th c. (accessed 2026-12-18)",
+    "pagesOrSection": "Introduction whole page; ch. 1 chapter outline, title, and exposition of 1:2-6 with 1:7 begun only (remainder not read); ch. 2 whole page; ch. 3 chapter overview and 3:1-5 section only (3:6 onward not read in full); ch. 4 chapter outline and verses 1-7 section only (remainder not read beyond outline headings); ch. 8 whole page. Chapters 5, 6, 7 excluded — excerpt/partial Needs-checking rows only. Per-key limits are load-bearing.",
+    "url": "https://ccel.org/ccel/henry/mhc3.Song.i.html",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-18) at stated scopes only. Introduction + ch. 1 SGNN-S01-07 CCEL https://ccel.org/ccel/henry/mhc3.Song.i.html and https://ccel.org/ccel/henry/mhc3.Song.ii.html (intro in full; ch. 1 outline/title/1:2-6 with 1:7 begun; speaker assignments for 1:2-11 as outlined only); ch. 2 SGNN-S02-06 theologica.us (text courtesy of CCEL per page) https://theologica.us/commentary/henry/song-of-solomon/2 (whole page, allegorical reception); ch. 3 SGNN-S02-08 CCEL https://ccel.org/ccel/henry/mhc3.Song.iv.html (overview and 3:1-5 only; not cited beyond); ch. 4 SGNN-S03-10 Bible History Online https://bible-history.com/books/about/Song+of+Solomon/Chapter+4/ (outline and 4:1-7 only); ch. 8 SGNN-S06-06 Internet Sacred Text Archive, 18th c., https://archive.sacred-texts.com/bib/cmt/henry/sol008.htm (whole page). Needs-checking rows SGNN-S04-08 (chs. 5-6 partial/excerpt) and S05-10 (ch. 6 excerpt, title narrowed at Step 5) are not covered for chs. 5-7 by this entry; the verified ch. 8 read does not retroactively upgrade S05-10 (Step 5 kept it Needs-checking). Year form unified 18th c. at QA residual fix. Allegorical/traditional reading recorded as reception, not adopted; paraphrase only.",
+    "licenseNote": "Public-domain commentary."
+  },
+  "source-sil-oet-song-of-solomon-6-13": {
+    "id": "source-sil-oet-song-of-solomon-6-13",
+    "author": "SIL Open Translator's Notes via OET",
+    "title": "Song of Solomon 6:13",
+    "publisher": "Freely-Given.org",
+    "year": "n.d. (accessed 2026-12-18)",
+    "pagesOrSection": "Whole page (Song of Solomon 6:13 only)",
+    "url": "https://Freely-Given.org/OBD/ilr/SNG/C6V13.htm",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-18): whole page read in full (SGNN-S05-07) for versification and speaker uncertainty only. Relied on, paraphrase only, for stored 6:13 = Hebrew 7:1, stored 7:1-13 = Hebrew 7:2-14, stored 8:1 realignment, and speaker uncertainty at 6:13. Scope is this single-verse page only; no other verse, chapter, translation, or OET scope is claimed. Licensed renderings and speaker headings never reproduced. Host-case as stated in dossier; normalize host only if verified. Author/date/licence not stated in dossier — do not invent.",
+    "licenseNote": "Licence not stated in dossier; paraphrase and citation only, never quote renderings or speaker headings."
   }
 }
