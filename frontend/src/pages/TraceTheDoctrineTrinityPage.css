@@ -1,6 +1,6 @@
 /* The Trinity study workspace — approved design (owner, 2026-12-17).
    Title is only "Trace the Doctrine" / "The Trinity". The timeline
-   sits above both columns in a band that blends smoothly into the
+   sits below both columns in a band that blends smoothly into the
    darker parchment background, its axis a gentle maroon-to-gold
    curve with nodes on the curve, horizontally scrollable. Desktop:
    original two columns (Scripture open left, interpretation right).
@@ -39,10 +39,9 @@
    timeline together take ~15% of viewport height and the bottom
    info (columns / quote / verse) gets the rest. */
 .doctrine-study-head {
-    width: min(100%, 960px);
-    margin-inline: auto;
-    padding: 16px var(--public-gutter) 2px;
-    text-align: center;
+    width: 100%;
+    padding: 16px 18px 2px;
+    text-align: left;
 }
 .doctrine-study .doctrine-eyebrow {
     margin: 0 0 3px;
@@ -488,13 +487,13 @@
 .doctrine-scripture-nav-button:focus-visible { outline: 2px solid var(--doctrine-maroon); outline-offset: 2px; }
 .doctrine-scripture-nav-select { flex: 1 1 auto; min-width: 0; max-width: 240px; text-overflow: ellipsis; }
 
-/* ---------- Desktop: original two columns, timeline above both ----------
+/* ---------- Desktop: original two columns, timeline below both ----------
    The site header is static on this page: it sits in normal flow and
    scrolls away with the page (never sticky or fixed). The Scripture
    and interpretation columns are each bounded to the remaining
    viewport height and scroll independently of one another. */
 @media (min-width: 1024px) {
-    /* Viewport-bounded page: header, title, and timeline take their
+    /* Viewport-bounded page: header, title, and bottom timeline take their
        natural height and the columns fill exactly what remains, so
        the bottom of both columns (verse nav, source details) is
        always fully visible — never clipped by a fixed-height guess. */
@@ -516,20 +515,20 @@
         display: flex;
     }
     .public-page.doctrine-study .landing-header.landing-header-solid { position: static; }
-    .doctrine-study-head { padding: 14px var(--public-gutter) 2px; }
+    .doctrine-study-head { padding: 14px clamp(36px, 4.5vw, 64px) 2px; }
     .doctrine-study .doctrine-study-head h1 { font-size: 1.7rem; }
     .doctrine-workspace {
         width: 100%;
         flex: 1 1 auto;
         min-height: 0;
-        padding-bottom: 18px;
+        padding-bottom: 0;
         display: grid;
         grid-template-columns: 45% 55%;
         grid-template-areas:
             "notice notice"
-            "timeline timeline"
-            "scripture interpretation";
-        grid-template-rows: auto auto minmax(0, 1fr);
+            "scripture interpretation"
+            "timeline timeline";
+        grid-template-rows: auto minmax(0, 1fr) auto;
     }
     .doctrine-workspace-notice { grid-area: notice; margin: 18px clamp(36px, 4.5vw, 64px) 0; }
     .doctrine-timeline {
@@ -542,7 +541,7 @@
     .doctrine-workspace-scripture { grid-area: scripture; min-width: 0; min-height: 0; display: flex; }
     .doctrine-workspace-interpretation { grid-area: interpretation; min-width: 0; min-height: 0; display: flex; }
     /* Independently scrollable columns: each panel is bounded to the
-       viewport height left below the header, title, and timeline, and
+       viewport height between the header/title and the bottom dock, and
        scrolls on its own without moving the other column or the page. */
     .doctrine-scripture-panel,
     .doctrine-interpretation-panel {

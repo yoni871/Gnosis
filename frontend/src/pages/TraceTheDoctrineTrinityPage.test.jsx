@@ -398,7 +398,7 @@ describe("TraceTheDoctrineTrinityPage", () => {
         }
     });
 
-    it("lays out timeline above both columns, interpretation before Scripture in DOM order", async () => {
+    it("places the timeline after both reading panels without changing their DOM order", async () => {
         renderPage();
         await screen.findByText("Genesis 1 verse 26.");
 
@@ -407,9 +407,9 @@ describe("TraceTheDoctrineTrinityPage", () => {
         const interpretation = document.querySelector(".doctrine-workspace-interpretation");
         const scripture = document.querySelector(".doctrine-workspace-scripture");
         expect(timeline.parentElement).toBe(workspace);
-        expect(workspace.children[0]).toBe(timeline);
-        expect(workspace.children[1]).toBe(interpretation);
-        expect(workspace.children[2]).toBe(scripture);
+        expect(workspace.children[0]).toBe(interpretation);
+        expect(workspace.children[1]).toBe(scripture);
+        expect(workspace.children[2]).toBe(timeline);
 
         const nav = document.querySelector(".doctrine-scripture-nav");
         expect(nav.closest(".doctrine-workspace-scripture")).not.toBeNull();
@@ -426,6 +426,9 @@ describe("TraceTheDoctrineTrinityPage", () => {
         expect(css).toContain("grid-template-columns: 45% 55%");
         expect(css).toContain('"timeline timeline"');
         expect(css).toContain('"scripture interpretation"');
+        expect(css.indexOf('"timeline timeline"')).toBeGreaterThan(css.indexOf('"scripture interpretation"'));
+        expect(css).toContain("grid-template-rows: auto minmax(0, 1fr) auto");
+        expect(css).toContain("overflow-y: auto");
         expect(css).toContain("border-right: 1px solid var(--doctrine-rule)");
         expect(css).toContain("overflow-x: auto");
         expect(css).toContain("scroll-snap-type: x proximity");

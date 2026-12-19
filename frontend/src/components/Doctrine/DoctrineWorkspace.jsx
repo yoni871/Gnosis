@@ -1,8 +1,7 @@
-// The Trace the Doctrine study workspace: the Church Fathers timeline
-// above both columns; on desktop Scripture (45%, open) beside its
+// The Trace the Doctrine study workspace: on desktop Scripture (45%, open) beside its
 // historical interpretation (55%); on mobile the interpretation comes
-// first and the verse is a disclosure, closed by default. DOM order
-// is timeline, interpretation, Scripture; desktop grid areas place
+// first and the verse is a disclosure, closed by default. The timeline
+// follows both panels as a full-width bottom dock. Desktop grid areas place
 // Scripture in the left column.
 //
 // State lives here: the selected passage index, the selected
@@ -124,13 +123,6 @@ export default function DoctrineWorkspace({ study }) {
                     <span>{activeStudy.notice}</span>
                 </p>
             )}
-            <DoctrineTimeline
-                entries={timelineEntries}
-                selectedId={selectedInterpretation?.id ?? null}
-                passage={passage}
-                onSelect={selectInterpretation}
-                dataSource={activeStudy.source}
-            />
             <div className="doctrine-workspace-interpretation">
                 <DoctrineInterpretationPanel
                     interpretation={selectedInterpretation}
@@ -165,6 +157,13 @@ export default function DoctrineWorkspace({ study }) {
                     />
                 </DoctrineScripturePanel>
             </div>
+            <DoctrineTimeline
+                entries={timelineEntries}
+                selectedId={selectedInterpretation?.id ?? null}
+                passage={passage}
+                onSelect={selectInterpretation}
+                dataSource={activeStudy.source}
+            />
         </div>
     );
 }

@@ -80,6 +80,85 @@ test('Trace the Doctrine timeline replaces its URL and restores selection on ref
     await expect(page.locator('.doctrine-timeline-node').nth(1)).toHaveAttribute('aria-current', 'true');
 });
 
+test('Trinity title aligns with Scripture and bottom timeline leaves both desktop panels independently scrollable', async ({ page }) => {
+    await page.setViewportSize({ width: 1440, height: 360 });
+    await page.goto(`${fixture.origin}/trace-the-doctrine/trinity`);
+    await expect(page.getByRole('heading', { level: 1, name: 'The Trinity' })).toBeVisible();
+    await expect(page.locator('.doctrine-scripture-panel')).toBeVisible();
+    await expect(page.locator('.doctrine-interpretation-panel')).toBeVisible();
+    await expect(page.locator('.doctrine-timeline')).toBeVisible();
+    const layout = await page.evaluate(() => {
+        const title = document.querySelector('.doctrine-study-head');
+        const scripture = document.querySelector('.doctrine-scripture-panel');
+        const interpretation = document.querySelector('.doctrine-interpretation-panel');
+        const timeline = document.querySelector('.doctrine-timeline');
+        scripture.scrollTop = 50;
+        const scripturePosition = scripture.scrollTop;
+        interpretation.scrollTop = 50;
+        return {
+            titleLeft: title.getBoundingClientRect().left + parseFloat(getComputedStyle(title).paddingLeft),
+            scriptureLeft: scripture.getBoundingClientRect().left + parseFloat(getComputedStyle(scripture).paddingLeft),
+            scriptureWidth: scripture.getBoundingClientRect().width,
+            workspaceWidth: document.querySelector('.doctrine-workspace').getBoundingClientRect().width,
+            scriptureRight: scripture.getBoundingClientRect().right,
+            interpretationRight: interpretation.getBoundingClientRect().right,
+            timelineTop: timeline.getBoundingClientRect().top,
+            panelBottom: Math.max(scripture.getBoundingClientRect().bottom, interpretation.getBoundingClientRect().bottom),
+            timelineWidth: timeline.getBoundingClientRect().width,
+            scriptureOverflow: getComputedStyle(scripture).overflowY,
+            interpretationOverflow: getComputedStyle(interpretation).overflowY,
+            scripturePosition,
+            scriptureAfterInterpretationScroll: scripture.scrollTop,
+            interpretationPosition: interpretation.scrollTop,
+        };
+    });
+    expect(Math.abs(layout.titleLeft - layout.scriptureLeft)).toBeLessThanOrEqual(1);
+    expect(layout.scriptureWidth / layout.workspaceWidth).toBeCloseTo(0.45, 2);
+    expect(layout.timelineTop).toBeGreaterThanOrEqual(layout.panelBottom - 1);
+    expect(layout.timelineWidth).toBeGreaterThan(layout.scriptureRight - layout.scriptureLeft);
+    expect(layout.timelineWidth).toBeGreaterThanOrEqual(layout.interpretationRight - 1);
+    expect(layout.scriptureOverflow).toBe('auto');
+    expect(layout.interpretationOverflow).toBe('auto');
+    expect(layout.scripturePosition).toBeGreaterThan(0);
+    expect(layout.interpretationPosition).toBeGreaterThan(0);
+    expect(layout.scriptureAfterInterpretationScroll).toBe(layout.scripturePosition);
+    const lightBackground = await page.locator('.doctrine-study').evaluate((element) => getComputedStyle(element).backgroundColor);
+    await page.evaluate(() => localStorage.setItem('gnosis-theme', 'dark'));
+    await page.reload();
+    await expect(page.locator('.doctrine-timeline')).toBeVisible();
+    const darkLayout = await page.evaluate(() => ({
+        background: getComputedStyle(document.querySelector('.doctrine-study')).backgroundColor,
+        timelineTop: document.querySelector('.doctrine-timeline').getBoundingClientRect().top,
+        panelBottom: document.querySelector('.doctrine-scripture-panel').getBoundingClientRect().bottom,
+    }));
+    expect(darkLayout.background).not.toBe(lightBackground);
+    expect(darkLayout.timelineTop).toBeGreaterThanOrEqual(darkLayout.panelBottom - 1);
+});
+
+test('Trinity timeline follows both reading panels on mobile', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 800 });
+    await page.goto(`${fixture.origin}/trace-the-doctrine/trinity`);
+    await expect(page.locator('.doctrine-scripture-panel')).toBeVisible();
+    await expect(page.locator('.doctrine-interpretation-panel')).toBeVisible();
+    await expect(page.locator('.doctrine-timeline')).toBeVisible();
+    const layout = await page.evaluate(() => {
+        const title = document.querySelector('.doctrine-study-head');
+        const interpretation = document.querySelector('.doctrine-interpretation-panel');
+        const scripture = document.querySelector('.doctrine-scripture-panel');
+        const timeline = document.querySelector('.doctrine-timeline');
+        return {
+            titleLeft: title.getBoundingClientRect().left + parseFloat(getComputedStyle(title).paddingLeft),
+            panelLeft: interpretation.getBoundingClientRect().left + parseFloat(getComputedStyle(interpretation).paddingLeft),
+            panelBottom: Math.max(scripture.getBoundingClientRect().bottom, interpretation.getBoundingClientRect().bottom),
+            timelineTop: timeline.getBoundingClientRect().top,
+            timelineWidth: timeline.getBoundingClientRect().width,
+        };
+    });
+    expect(Math.abs(layout.titleLeft - layout.panelLeft)).toBeLessThanOrEqual(1);
+    expect(layout.timelineTop).toBeGreaterThanOrEqual(layout.panelBottom - 1);
+    expect(layout.timelineWidth).toBeGreaterThanOrEqual(389);
+});
+
 test('History pages omit the header action across books, layouts, and themes', async ({ page }) => {
     for (const width of [390, 1440]) {
         await page.setViewportSize({ width, height: 800 });
