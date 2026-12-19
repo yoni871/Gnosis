@@ -55,6 +55,48 @@ step before enabling: apply migration
 only `SELECT, INSERT, UPDATE` on `sensitive_data_consent_state`
 (no grant on `legal_consent_evidence`).
 
+## Launch and rollback runbook (Step 7 PR E)
+
+Registration enablement is a sequence of separate owner approvals; no
+step implies the next, and implementation completion never enables
+registration by itself.
+
+1. **Legal finalization first:** final Terms/Privacy version and
+   effective date approved and archived, counsel determinations on the
+   phased matrix/geo/targeting recorded, operator identity/contact
+   resolved. Drafts stay unpublished/noindex until then.
+2. **Per-environment prerequisites (Preview, then Production
+   separately):** database snapshot taken and preserved; pending
+   migrations applied in order (including
+   `20261220000000` eligibility evidence and
+   `20261221000000_sensitive-data-consent`) with exact runtime grants
+   verified (consent state `SELECT, INSERT, UPDATE` only; no grant on
+   evidence ledgers; PUBLIC none; RLS+FORCE checked); the same strong
+   `REGISTRATION_GEO_ASSERTION_SECRET` set on both the frontend and
+   API Vercel projects for that scope (unset/weak fails closed);
+   retention schedules and health checkers active and verified.
+3. **Disposable-scope verification:** in an authorized disposable
+   Preview scope only, set `PUBLIC_REGISTRATION_ENABLED` to exactly
+   `true`, redeploy that scope, and verify end to end with synthetic
+   accounts: matrix allow/block per country group (US 13+, EU/EEA
+   16+, UK 16+, Brazil/India 18+, others blocked), most-restrictive
+   geo-vs-declared behavior, neutral blocked errors, zero rows on
+   block, sensitive-data consent required/granted/withdrawn, and
+   pseudonymous evidence shape. Then close the disposable scope.
+4. **Owner enable decision per environment:** explicit owner approval
+   naming the environment; set the variable to exactly `true` and
+   redeploy that scope only. Production enablement additionally
+   requires the Production activation gates (promotion, hosted
+   migrations/grants, schedules, monitoring) each separately approved.
+5. **Rollback/disable (any environment, no approval chain needed to
+   close):** remove `PUBLIC_REGISTRATION_ENABLED` or set it to
+   `false` and redeploy; verify status reports disabled and a direct
+   register POST returns 403 `REGISTRATION_CLOSED`. Existing
+   accounts, login, and study data are unaffected. Geo-secret or
+   consent failures fail closed on their own; do not weaken them to
+   restore registration. Snapshot restore is a last resort requiring
+   separate owner approval.
+
 ## Preview verification before launch
 
 1. With the Preview variable absent or `false`, open `/register`. The page
