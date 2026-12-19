@@ -94,12 +94,13 @@ function countryGroup(country) {
 // cf-ipcountry, x-country, ...) are ignored by design. A missing,
 // repeated (array), or malformed header is unknown and blocks.
 //
-// TRUST REQUIREMENT (PR B / launch blocker): this header is trustworthy
-// only when the request actually traversed Vercel's edge, which sets it
-// from the connecting IP. If the API origin can be reached directly,
-// a caller could forge it. Before registration is enabled, PR B must
-// verify the deployment topology (or require a signed edge assertion);
-// until then this reader must not be the sole basis for admitting anyone.
+// TRUST REQUIREMENT (resolved in PR B): this header is trustworthy
+// only at the edge that received the browser's connection. The backend
+// sits behind the frontend proxy and can also be reached directly, so
+// the register route never reads this header -- it verifies the signed
+// geo assertion minted by the frontend proxy instead
+// (utils/geoAssertion.js). This reader remains for the pure-core tests
+// and as the documented statement of which raw header the proxy signs.
 function readGeoCountry(headers) {
     if (headers === null || typeof headers !== "object") return null;
     return normalizeCountry(headers["x-vercel-ip-country"]);

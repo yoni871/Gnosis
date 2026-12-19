@@ -26,6 +26,55 @@
 // under mfa/ pass their fixed sub-path (Vercel does not route two-segment
 // paths such as /api/auth/mfa/enroll to the catch-all, so those endpoints
 // need explicit route files — see the MFA fix PR).
+//
+// Step 7 PR B (signed geo assertion): this proxy is the one component
+// that sees the platform geo header (x-vercel-ip-country) on the
+// browser's own connection. For POST /api/auth/register it signs that
+// country with REGISTRATION_GEO_ASSERTION_SECRET (shared with the
+// backend project; format contract in backend/src/utils/geoAssertion.js)
+// and forwards x-gnosis-geo-country/-timestamp/-signature. Client-
+// supplied copies of those headers are always stripped, on every
+// prefix, so a browser can never inject its own assertion. When the
+// secret or the platform country is missing/malformed, no assertion is
+// sent and the backend fails closed (registration blocked). The raw
+// platform header is not forwarded: the backend never reads it, and
+// forwarding it would only invite a future reader to trust it.
+
+import { createHmac } from "node:crypto";
+
+const GEO_ASSERTION_HEADERS = new Set([
+    "x-gnosis-geo-country",
+    "x-gnosis-geo-timestamp",
+    "x-gnosis-geo-signature",
+]);
+
+// Mirror of the backend normalization: exactly two ASCII letters,
+// UK (exceptionally reserved) normalized to GB, anything else unknown.
+function normalizeGeoCountry(value) {
+    if (typeof value !== "string") return null;
+    const code = value.trim().toUpperCase();
+    if (!/^[A-Z]{2}$/.test(code)) return null;
+    return code === "UK" ? "GB" : code;
+}
+
+function signGeoAssertionHeaders(reqHeaders) {
+    const secret = process.env.REGISTRATION_GEO_ASSERTION_SECRET;
+    // The backend rejects weak secrets fail-closed; this length floor
+    // only avoids minting assertions that can never verify. Canonical
+    // hex/base64url strength validation lives in the backend verifier.
+    if (typeof secret !== "string" || secret.length < 43) return null;
+    const country = normalizeGeoCountry(reqHeaders?.["x-vercel-ip-country"]);
+    if (country === null) return null;
+    const timestamp = Math.floor(Date.now() / 1000);
+    const signature = createHmac("sha256", secret)
+        .update(`v1.${country}.${timestamp}`)
+        .digest("hex");
+    return {
+        "x-gnosis-geo-country": country,
+        "x-gnosis-geo-timestamp": String(timestamp),
+        "x-gnosis-geo-signature": signature,
+    };
+}
 
 const HOP_BY_HOP = new Set([
     "connection",
@@ -168,7 +217,19 @@ export async function handleProxy(req, res, prefix, subPath, unavailableMessage)
         if (lower === "host" || lower === "content-length") {
             continue;
         }
+        // Step 7 PR B: never forward client-supplied geo assertion
+        // headers (only this proxy may mint them, below) or the raw
+        // platform geo header (the backend must never trust it).
+        if (GEO_ASSERTION_HEADERS.has(lower) || lower === "x-vercel-ip-country") {
+            continue;
+        }
         headers[name] = value;
+    }
+
+    // Mint the signed geo assertion for registration attempts only.
+    if (prefix === "auth" && subPath === "register" && req.method === "POST") {
+        const assertion = signGeoAssertionHeaders(req.headers);
+        if (assertion) Object.assign(headers, assertion);
     }
 
     let upstream;

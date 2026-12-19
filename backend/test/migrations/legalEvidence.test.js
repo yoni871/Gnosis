@@ -251,7 +251,8 @@ test('migration backfills evidence for pre-existing acceptances', async () => {
     const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'gnosis-legal-backfill-'));
     try {
         for (const name of await fs.readdir(projectDir('app'))) {
-            if (name.endsWith('.sql') && name !== '20261219000000_legal-evidence-retention.sql') {
+            if (name.endsWith('.sql') && name !== '20261219000000_legal-evidence-retention.sql'
+                && name !== '20261220000000_registration-eligibility-evidence.sql') {
                 await fs.copyFile(path.join(projectDir('app'), name), path.join(dir, name));
             }
         }
