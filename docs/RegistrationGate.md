@@ -80,8 +80,8 @@ registration by itself.
    `true`, redeploy that scope, and verify end to end with synthetic
    accounts: matrix allow/block per country group (US 13+, EU/EEA
    16+, UK 16+, Brazil/India 18+, others blocked), most-restrictive
-   geo-vs-declared behavior, neutral blocked errors, zero rows on
-   block, sensitive-data consent required/granted/withdrawn, and
+   geo-vs-declared behavior, neutral blocked errors, zero user/acceptance/evidence
+   rows on block (IP-HMAC rate-limit rows are written by design), sensitive-data consent required/granted/withdrawn, and
    pseudonymous evidence shape. Then close the disposable scope.
 4. **Owner enable decision per environment:** explicit owner approval
    naming the environment; set the variable to exactly `true` and
