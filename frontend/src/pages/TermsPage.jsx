@@ -32,8 +32,14 @@ export default function TermsPage() {
                     <h2 id="terms-account">Your account</h2>
                     <p>
                         People of all ages can read public study material without an account. Registration
-                        will be limited to people age 13 or older. If you are under 13, do not
-                        create an account or submit information through registration. An account lets you save
+                        will open in phases by country and age: United States age 13 or older;
+                        European Union/EEA and United Kingdom age 16 or older; Brazil and India
+                        age 18 or older. Registration from other countries will not be available
+                        until those countries are assessed. If you do not meet the minimum age
+                        for your country, do not create an account or submit information through
+                        registration. Declare your true country of residence; do not use a VPN,
+                        proxy, or false declaration to evade these limits, and tell us if you
+                        permanently move to another country so your account can be updated. An account lets you save
                         notes, bookmarks, highlights, and a reading position. Use an email address you
                         control, keep your sign-in methods secure, and do not use someone else&apos;s account.
                         Tell us through the contact route below if you believe your account has been used
@@ -76,6 +82,11 @@ export default function TermsPage() {
                         from active systems, except for temporary backup copies described in the Privacy Policy.
                         We do not sell your private study content, use it for targeted advertising or
                         AI training, or intentionally make it public.
+                        If your account is in a country where separate explicit consent is
+                        required before private notes can be stored (currently the European
+                        Union/EEA, United Kingdom, Brazil, and India), notes stay off until
+                        you give that consent, and you can withdraw it at any time in
+                        Settings, choosing whether existing notes are kept or deleted.
                         You can remove individual study items or delete
                         your account in Settings; see the Privacy Policy for what deletion removes and
                         what may remain in security records or provider backups.
