@@ -147,3 +147,128 @@ GRANT SELECT ON legal_evidence_retention_runs TO gnosis_app;
 -- No grants on legal_acceptance_evidence, legal_notice_evidence,
 -- or legal_evidence_holds.
 ```
+
+#### Verifying runtime denial (required; do not use a SET ROLE write probe)
+
+Verify denial from the privilege catalog, as the table owner, with
+`has_table_privilege` / `has_function_privilege`. This is
+non-mutating, does not depend on the owner being a member of the
+runtime role, and cannot false-pass. Substitute that environment's
+runtime role name(s) (Production: `gnosis_app`; Preview also
+`gnosis_preview_app_next`) and require **every** value below to match
+exactly; any mismatch stops activation. The `*_any` probes cover
+**all seven** table privileges
+(`SELECT,INSERT,UPDATE,DELETE,TRUNCATE,REFERENCES,TRIGGER`) — a
+four-privilege probe could false-pass a mistaken
+`TRUNCATE`/`REFERENCES`/`TRIGGER` grant — and the PUBLIC checks
+cover table, column-level, and function `EXECUTE` privileges
+(counting only `information_schema.table_privileges` misses column
+grants and PUBLIC `EXECUTE` on the `SECURITY DEFINER` functions):
+
+```sql
+SELECT r AS runtime_role,
+  has_table_privilege(r, 'public.legal_acceptance_evidence',
+    'SELECT,INSERT,UPDATE,DELETE,TRUNCATE,REFERENCES,TRIGGER')
+    AS acceptance_any,                                  -- must be false
+  has_table_privilege(r, 'public.legal_notice_evidence',
+    'SELECT,INSERT,UPDATE,DELETE,TRUNCATE,REFERENCES,TRIGGER')
+    AS notice_any,                                      -- must be false
+  has_table_privilege(r, 'public.legal_evidence_holds',
+    'SELECT,INSERT,UPDATE,DELETE,TRUNCATE,REFERENCES,TRIGGER')
+    AS holds_any,                                       -- must be false
+  has_table_privilege(r, 'public.legal_evidence_retention_runs',
+    'SELECT') AS ledger_select,                         -- must be true
+  has_table_privilege(r, 'public.legal_evidence_retention_runs',
+    'INSERT,UPDATE,DELETE,TRUNCATE,REFERENCES,TRIGGER')
+    AS ledger_write_any,                                -- must be false
+  has_function_privilege(r, 'public.purge_legal_evidence()',
+    'EXECUTE') AS purge_execute,                        -- must be true
+  has_function_privilege(r,
+    'public.record_legal_notice_evidence(text,text,text,uuid,text,text)',
+    'EXECUTE') AS record_execute                        -- must be true
+FROM unnest(ARRAY['gnosis_app']) AS r;
+-- Zero PUBLIC table privileges on all four legal_* tables:
+SELECT count(*) AS public_table_privileges  -- must be 0
+FROM information_schema.table_privileges
+WHERE table_schema = 'public' AND grantee = 'PUBLIC'
+  AND table_name LIKE 'legal\_%';
+-- Zero PUBLIC column-level privileges (not covered above):
+SELECT count(*) AS public_column_privileges  -- must be 0
+FROM information_schema.column_privileges
+WHERE table_schema = 'public' AND grantee = 'PUBLIC'
+  AND table_name LIKE 'legal\_%';
+-- Zero PUBLIC EXECUTE on the SECURITY DEFINER functions. A NULL
+-- proacl means default PUBLIC EXECUTE and must also fail:
+SELECT count(*) AS public_function_privileges  -- must be 0
+FROM pg_proc p JOIN pg_namespace ns ON ns.oid = p.pronamespace
+WHERE ns.nspname = 'public'
+  AND p.proname IN ('purge_legal_evidence',
+                    'record_legal_notice_evidence')
+  AND (p.proacl IS NULL OR EXISTS (
+    SELECT 1 FROM aclexplode(p.proacl) a
+    WHERE a.grantee = 0 AND a.privilege_type = 'EXECUTE'));
+-- Exact runtime grants: the ONLY runtime table privilege on any
+-- legal_* table is SELECT on the ledger, per runtime role, and
+-- there are no runtime column-level privileges:
+SELECT grantee, table_name, privilege_type
+FROM information_schema.table_privileges
+WHERE table_schema = 'public' AND table_name LIKE 'legal\_%'
+  AND grantee IN ('gnosis_app')  -- add Preview role where applicable
+ORDER BY 1, 2, 3;
+-- must return exactly one row per runtime role:
+--   <role> | legal_evidence_retention_runs | SELECT
+SELECT count(*) AS runtime_column_privileges  -- must be 0
+FROM information_schema.column_privileges
+WHERE table_schema = 'public' AND table_name LIKE 'legal\_%'
+  AND grantee IN ('gnosis_app');  -- add Preview role where applicable
+-- RLS flags exactly as built: ENABLED (no FORCE, no policy) on
+-- acceptance/notice/holds; no RLS on the ledger table:
+SELECT relname, relrowsecurity, relforcerowsecurity
+FROM pg_class
+WHERE relname LIKE 'legal\_%' AND relkind = 'r'
+ORDER BY 1;
+--   legal_acceptance_evidence    | true  | false
+--   legal_evidence_holds         | true  | false
+--   legal_evidence_retention_runs| false | false
+--   legal_notice_evidence        | true  | false
+-- Function ACL: both functions SECURITY DEFINER, owned by the
+-- table owner, proacl present (NULL = default PUBLIC EXECUTE),
+-- no PUBLIC entry ('=X/...'), EXECUTE granted to each runtime
+-- role ('<role>=X/...') and to no one else:
+SELECT p.proname, p.prosecdef,
+       pg_get_userbyid(p.proowner) AS owner, p.proacl::text AS acl
+FROM pg_proc p
+WHERE p.proname IN ('purge_legal_evidence',
+                    'record_legal_notice_evidence')
+ORDER BY 1;
+```
+
+A verification script must **assert** every expected outcome above
+(including migration-history count/last migration and object
+existence for that environment) and **exit nonzero on any
+mismatch**; printing values without asserting them is not
+verification.
+
+Do **not** verify denial by `SET ROLE <runtime_role>` followed by a
+write probe such as `INSERT INTO legal_evidence_holds DEFAULT
+VALUES`. That probe is defective in both directions: if an `INSERT`
+grant were mistakenly present, the statement still fails — on the
+holds table's `NOT NULL` columns (SQLSTATE 23502), not on privilege
+(42501) — so a script that prints "DENIED" for any error reports a
+false pass exactly when the grant is wrong; and if the columns ever
+gained defaults, the "verification" would insert a real hold row
+into the environment being verified. `SET ROLE` also only works
+while the operator role happens to be a member of the runtime role,
+so it breaks (or tempts a membership grant) if that membership is
+ever tightened. The same applies to read probes under `SET ROLE`:
+a `SELECT` that returns zero rows may be RLS default-deny masking a
+present grant, not proof the grant is absent. If a live denial
+demonstration is wanted in addition to the catalog check, connect
+as the runtime role itself (its own credential, not `SET ROLE`
+from the owner), run only `SELECT count(*)` against the three
+evidence/hold tables, require SQLSTATE 42501 for each, and require
+the ledger `SELECT` to succeed; never issue a write as a probe, and
+treat any other outcome — including success with zero rows — as a
+failed verification. A verification script must assert these
+expected outcomes and exit nonzero on any mismatch; printing
+ALLOWED/DENIED lines without asserting them is not verification.
