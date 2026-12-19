@@ -37,7 +37,24 @@ test.after(async () => {
     delete process.env.HIBP_API_BASE_URL;
 });
 
+const { signGeoAssertion } = require('../../src/utils/geoAssertion');
+const { GEO_ASSERTION_SECRET } = require('../helpers/syntheticSecrets');
+// Step 7 PR B: default register attempts to declared US + signed US
+// geo assertion (the worker env carries the same synthetic secret).
+function registerDefaults(path, body, headers = {}) {
+    if (path !== '/api/auth/register' || body === null || typeof body !== 'object') {
+        return { body, headers };
+    }
+    return {
+        body: { declaredCountry: 'US', ...body },
+        headers: {
+            ...signGeoAssertion('US', GEO_ASSERTION_SECRET, Math.floor(Date.now() / 1000)),
+            ...headers,
+        },
+    };
+}
 async function post(url, path, body, headers = {}) {
+    ({ body, headers } = registerDefaults(path, body, headers));
     const response = await fetch(`${url}${path}`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', ...headers },

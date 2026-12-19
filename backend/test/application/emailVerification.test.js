@@ -80,7 +80,24 @@ test.after(async () => {
     delete process.env.HIBP_API_BASE_URL;
 });
 
+const { signGeoAssertion } = require('../../src/utils/geoAssertion');
+const { GEO_ASSERTION_SECRET } = require('../helpers/syntheticSecrets');
+// Step 7 PR B: default register attempts to declared US + signed US
+// geo assertion (the worker env carries the same synthetic secret).
+function registerDefaults(path, body, headers = {}) {
+    if (path !== '/api/auth/register' || body === null || typeof body !== 'object') {
+        return { body, headers };
+    }
+    return {
+        body: { declaredCountry: 'US', ...body },
+        headers: {
+            ...signGeoAssertion('US', GEO_ASSERTION_SECRET, Math.floor(Date.now() / 1000)),
+            ...headers,
+        },
+    };
+}
 async function post(url, path, body, headers = {}) {
+    ({ body, headers } = registerDefaults(path, body, headers));
     const response = await fetch(`${url}${path}`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', ...headers },
@@ -248,14 +265,25 @@ test('direct registration requests reject missing or false declarations and stal
     for (const [change, error] of [
         [{ acceptTerms: false }, 'Accept the Terms of Service to register.'],
         [{ acceptTerms: null }, 'Accept the Terms of Service to register.'],
-        [{ ageRange: 'under13' }, 'Accounts are available only to people age 13 or older.'],
-        [{ ageRange: undefined, age13OrOlder: true }, 'Accounts are available only to people age 13 or older.'],
-        [{ ageRange: 'true' }, 'Accounts are available only to people age 13 or older.'],
         [{ termsVersion: 'old-v1' }, 'Terms version is outdated. Review the current Terms and try again.'],
     ]) {
         const result = await post(worker.url, '/api/auth/register', { ...valid, ...change });
         assert.equal(result.status, 400);
         assert.deepEqual(result.json, { error, code: 'VALIDATION_FAILED' });
+    }
+    // Step 7 PR B: ineligible age bands are stopped by eligibility
+    // with the one neutral 403 before validation, whatever the band.
+    for (const change of [
+        { ageRange: 'under13' },
+        { ageRange: undefined, age13OrOlder: true },
+        { ageRange: 'true' },
+    ]) {
+        const result = await post(worker.url, '/api/auth/register', { ...valid, ...change });
+        assert.equal(result.status, 403);
+        assert.deepEqual(result.json, {
+            error: 'Account registration is not available.',
+            code: 'REGISTRATION_NOT_AVAILABLE',
+        });
     }
     assert.equal(await userByEmail(valid.email), undefined);
 });

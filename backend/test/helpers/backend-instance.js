@@ -1,6 +1,7 @@
 const { fork } = require('node:child_process');
 const path = require('node:path');
 const { validateContext } = require('./application-database');
+const { GEO_ASSERTION_SECRET } = require('./syntheticSecrets');
 
 // Independent allowlist: never forward a parent test's migration/operator settings,
 // NODE_OPTIONS, execArgv, dotenv paths, or database defaults to an application worker.
@@ -14,7 +15,10 @@ function workerEnvironment() {
         // delivery in application tests goes to a loopback stub.
         RESEND_API_KEY: 'synthetic-application-test-resend-key',
         EMAIL_FROM: 'Gnosis Test <test@example.invalid>',
-        FRONTEND_URL: 'https://frontend.example.invalid' };
+        FRONTEND_URL: 'https://frontend.example.invalid',
+        // Step 7 PR B: synthetic geo-assertion secret so application
+        // tests can mint signed assertions like the frontend proxy.
+        REGISTRATION_GEO_ASSERTION_SECRET: GEO_ASSERTION_SECRET };
     for (const key of ['PATH', 'SystemRoot', 'WINDIR', 'TMPDIR', 'TMP', 'TEMP']) {
         if (process.env[key]) env[key] = process.env[key];
     }

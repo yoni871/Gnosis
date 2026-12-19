@@ -62,6 +62,12 @@ test('acceptance creates pseudonymous evidence; deletion stamps the clock and re
         'legal_acceptance_evidence.id', 'legal_acceptance_evidence.subject_ref',
         'legal_acceptance_evidence.terms_version', 'legal_acceptance_evidence.accepted_at',
         'legal_acceptance_evidence.account_deleted_at',
+        'legal_acceptance_evidence.eligibility_policy_version',
+        'legal_acceptance_evidence.eligibility_geo_country_group',
+        'legal_acceptance_evidence.eligibility_declared_country_group',
+        'legal_acceptance_evidence.eligibility_effective_country_group',
+        'legal_acceptance_evidence.eligibility_age_band',
+        'legal_acceptance_evidence.eligibility_outcome',
         'legal_evidence_holds.id', 'legal_evidence_holds.evidence_kind',
         'legal_evidence_holds.evidence_id', 'legal_evidence_holds.reason_category',
         'legal_evidence_holds.placed_at', 'legal_evidence_holds.review_at',
@@ -251,7 +257,8 @@ test('migration backfills evidence for pre-existing acceptances', async () => {
     const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'gnosis-legal-backfill-'));
     try {
         for (const name of await fs.readdir(projectDir('app'))) {
-            if (name.endsWith('.sql') && name !== '20261219000000_legal-evidence-retention.sql') {
+            if (name.endsWith('.sql') && name !== '20261219000000_legal-evidence-retention.sql'
+                && name !== '20261220000000_registration-eligibility-evidence.sql') {
                 await fs.copyFile(path.join(projectDir('app'), name), path.join(dir, name));
             }
         }
@@ -273,4 +280,51 @@ test('migration backfills evidence for pre-existing acceptances', async () => {
     } finally {
         await fs.rm(dir, { recursive: true, force: true });
     }
+});
+
+test('eligibility fields copy into evidence; partial records are rejected', async () => {
+    const user = (await db.query(
+        `INSERT INTO users(first_name, last_name, email, password_hash)
+         VALUES ('Eligibility', 'Evidence', 'eligibility@example.invalid', 'x')
+         RETURNING id`)).rows[0];
+    await db.query("SELECT set_config('app.user_id', $1, false)", [String(user.id)]);
+    const acceptance = (await db.query(
+        `INSERT INTO user_terms_acceptances(
+            user_id, terms_version, eligibility_policy_version,
+            eligibility_geo_country_group, eligibility_declared_country_group,
+            eligibility_effective_country_group, eligibility_age_band,
+            eligibility_outcome)
+         VALUES ($1, 'draft-launch-v1', 'phased-registration-v1',
+                 'BR', 'US', 'BR', '18plus', 'eligible')
+         RETURNING subject_ref`, [user.id])).rows[0];
+    const evidence = (await db.query(
+        `SELECT eligibility_policy_version, eligibility_geo_country_group,
+                eligibility_declared_country_group,
+                eligibility_effective_country_group, eligibility_age_band,
+                eligibility_outcome
+         FROM legal_acceptance_evidence WHERE subject_ref = $1`,
+        [acceptance.subject_ref])).rows;
+    assert.deepEqual(evidence, [{
+        eligibility_policy_version: 'phased-registration-v1',
+        eligibility_geo_country_group: 'BR',
+        eligibility_declared_country_group: 'US',
+        eligibility_effective_country_group: 'BR',
+        eligibility_age_band: '18plus',
+        eligibility_outcome: 'eligible',
+    }]);
+    // All-or-nothing: a partial eligibility record is rejected, and an
+    // out-of-matrix group or band cannot be recorded as evidence.
+    await assert.rejects(db.query(
+        `INSERT INTO user_terms_acceptances(
+            user_id, terms_version, eligibility_age_band)
+         VALUES ($1, 'draft-launch-v1', '18plus')`, [user.id]), { code: '23514' });
+    await assert.rejects(db.query(
+        `INSERT INTO user_terms_acceptances(
+            user_id, terms_version, eligibility_policy_version,
+            eligibility_geo_country_group, eligibility_declared_country_group,
+            eligibility_effective_country_group, eligibility_age_band,
+            eligibility_outcome)
+         VALUES ($1, 'draft-launch-v1', 'phased-registration-v1',
+                 'CA', 'US', 'US', '18plus', 'eligible')`, [user.id]), { code: '23514' });
+    await db.query("SELECT set_config('app.user_id', '', false)");
 });

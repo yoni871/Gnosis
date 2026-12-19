@@ -64,6 +64,14 @@ const POLICIES = {
     delete_account_ip_user: { windowMs: 15 * 60 * 1000, limit: 5 },
     delete_account_ip: { windowMs: 15 * 60 * 1000, limit: 30 },
     register_ip: { windowMs: 60 * 60 * 1000, limit: 5 },
+    // Step 7 PR B: blocked eligibility attempts (country/age matrix)
+    // count per IP-HMAC so eligibility probing is bounded even though
+    // the neutral response is not an oracle. Eligible attempts never
+    // reserve here and are bounded by register_ip instead. The
+    // budget is looser than register_ip: a household or school NAT
+    // with several ineligible attempts must not lock out eligible
+    // registrations from the same address for an hour.
+    register_eligibility_ip: { windowMs: 60 * 60 * 1000, limit: 20 },
     // Phase 3 Step 5: retention cron endpoint (Bearer-secret gated);
     // daily job plus manual verification retries fit in 10/hour/IP.
     retention_ip: { windowMs: 60 * 60 * 1000, limit: 10 },

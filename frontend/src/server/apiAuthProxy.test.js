@@ -214,3 +214,78 @@ test('an unreachable backend returns 502', async () => {
     await handler(mockReq({ url: '/api/auth/refresh', body: '{}' }), res);
     expect(res.statusCode).toBe(502);
 });
+
+// Step 7 PR B: signed geo assertion minting/stripping.
+import { createHash, createHmac } from 'node:crypto';
+
+const GEO_SECRET = createHash('sha256').update('gnosis-public-test-geo-assertion').digest('hex');
+
+test('register mints a signed geo assertion from the platform country header', async () => {
+    vi.stubEnv('REGISTRATION_GEO_ASSERTION_SECRET', GEO_SECRET);
+    const fetchMock = vi.fn().mockResolvedValue(upstreamResponse({ email: 'new@example.com' }));
+    vi.stubGlobal('fetch', fetchMock);
+    const res = mockRes();
+    await handler(mockReq({
+        url: '/api/auth/register',
+        headers: {
+            'content-type': 'application/json',
+            'x-vercel-ip-country': 'DE',
+            // Client-supplied assertion headers must be replaced, never forwarded.
+            'x-gnosis-geo-country': 'US',
+            'x-gnosis-geo-timestamp': '1',
+            'x-gnosis-geo-signature': '0'.repeat(64),
+        },
+        body: '{}',
+    }), res);
+    const headers = fetchMock.mock.calls[0][1].headers;
+    expect(headers['x-gnosis-geo-country']).toBe('DE');
+    expect(headers['x-vercel-ip-country']).toBeUndefined();
+    const timestamp = Number(headers['x-gnosis-geo-timestamp']);
+    expect(Math.abs(Math.floor(Date.now() / 1000) - timestamp)).toBeLessThanOrEqual(5);
+    const expected = createHmac('sha256', GEO_SECRET)
+        .update(`v1.DE.${timestamp}`).digest('hex');
+    expect(headers['x-gnosis-geo-signature']).toBe(expected);
+});
+
+test('no assertion is minted without the secret, a valid country, or a register POST', async () => {
+    const fetchMock = vi.fn().mockImplementation(async () => upstreamResponse({}));
+    vi.stubGlobal('fetch', fetchMock);
+
+    // Secret unset: fail closed downstream, nothing minted.
+    let res = mockRes();
+    await handler(mockReq({
+        url: '/api/auth/register',
+        headers: { 'x-vercel-ip-country': 'US' },
+        body: '{}',
+    }), res);
+    let headers = fetchMock.mock.calls.at(-1)[1].headers;
+    expect(headers['x-gnosis-geo-country']).toBeUndefined();
+    expect(headers['x-vercel-ip-country']).toBeUndefined();
+
+    // Malformed platform country: nothing minted.
+    vi.stubEnv('REGISTRATION_GEO_ASSERTION_SECRET', GEO_SECRET);
+    res = mockRes();
+    await handler(mockReq({
+        url: '/api/auth/register',
+        headers: { 'x-vercel-ip-country': 'USA' },
+        body: '{}',
+    }), res);
+    headers = fetchMock.mock.calls.at(-1)[1].headers;
+    expect(headers['x-gnosis-geo-country']).toBeUndefined();
+
+    // Non-register auth routes: client assertion headers stripped, none minted.
+    res = mockRes();
+    await handler(mockReq({
+        url: '/api/auth/login',
+        headers: {
+            'x-vercel-ip-country': 'US',
+            'x-gnosis-geo-country': 'US',
+            'x-gnosis-geo-signature': '0'.repeat(64),
+        },
+        body: '{}',
+    }), res);
+    headers = fetchMock.mock.calls.at(-1)[1].headers;
+    expect(headers['x-gnosis-geo-country']).toBeUndefined();
+    expect(headers['x-gnosis-geo-signature']).toBeUndefined();
+    expect(headers['x-vercel-ip-country']).toBeUndefined();
+});

@@ -15,6 +15,25 @@ process.env.PUBLIC_REGISTRATION_ENABLED = "true";
 process.env.EMAIL_FROM = "Gnosis Test <test@example.invalid>";
 process.env.FRONTEND_URL = "https://frontend.example.invalid";
 
+const { signGeoAssertion } = require("../../src/utils/geoAssertion");
+const { GEO_ASSERTION_SECRET } = require("../helpers/syntheticSecrets");
+process.env.REGISTRATION_GEO_ASSERTION_SECRET = GEO_ASSERTION_SECRET;
+// Step 7 PR B: register attempts need a declared country and the
+// proxy's signed geo assertion; default both to US unless a test
+// overrides them explicitly.
+function registerDefaults(path, body, headers = {}) {
+    if (path !== "/api/auth/register" || body === null || typeof body !== "object") {
+        return { body, headers };
+    }
+    return {
+        body: { declaredCountry: "US", ...body },
+        headers: {
+            ...signGeoAssertion("US", GEO_ASSERTION_SECRET, Math.floor(Date.now() / 1000)),
+            ...headers,
+        },
+    };
+}
+
 const app = require("../../src/app");
 const pool = require("../../src/db/db");
 
@@ -124,10 +143,11 @@ test.after(async () => {
 });
 
 async function post(path, body) {
+    const defaults = registerDefaults(path, body);
     const response = await fetch(`${baseUrl}${path}`, {
         method: "POST",
-        headers: { "Content-Type": "application/json", Connection: "close" },
-        body: JSON.stringify(body),
+        headers: { "Content-Type": "application/json", Connection: "close", ...defaults.headers },
+        body: JSON.stringify(defaults.body),
     });
     const text = await response.text();
     return { response, json: text ? JSON.parse(text) : null, text };

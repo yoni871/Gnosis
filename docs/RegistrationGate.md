@@ -15,6 +15,25 @@ closed. Isolated tests set `true` explicitly. Do not set `true` in a hosted
 environment until the owner approves public registration and all launch checks
 are complete.
 
+## Phased-registration eligibility (Step 7 PR B)
+
+With the gate open, `POST /api/auth/register` next enforces the
+country/age matrix (US 13+; EU/EEA 16+; UK 16+; Brazil/India 18+; all
+other countries blocked) using the most restrictive of the geo country
+and the declared residence country, before validation. The geo country
+comes only from a signed assertion minted by the frontend proxy
+(`frontend/api/auth/_proxy.js`) from the platform geo header on the
+browser's connection; the backend never trusts the raw header, which a
+direct caller could forge. Both Vercel projects must carry the same
+strong `REGISTRATION_GEO_ASSERTION_SECRET` (canonical hex/base64url,
+at least 32 bytes) before registration is enabled in any scope: unset
+or weak on either side fails closed and every attempt is blocked with
+the neutral `REGISTRATION_NOT_AVAILABLE` 403. Blocked attempts are
+rate-limited per IP-HMAC and create no user, acceptance, or evidence
+rows. Eligible registrations record minimal pseudonymous eligibility
+evidence (policy version, country groups, age band, outcome) with the
+Terms acceptance evidence and its 4-year retention.
+
 ## Preview verification before launch
 
 1. With the Preview variable absent or `false`, open `/register`. The page

@@ -15,6 +15,25 @@ process.env.PUBLIC_REGISTRATION_ENABLED = 'true';
 process.env.EMAIL_FROM = 'Gnosis Test <test@example.invalid>';
 process.env.FRONTEND_URL = 'https://frontend.example.invalid';
 
+const { signGeoAssertion } = require("../../src/utils/geoAssertion");
+const { GEO_ASSERTION_SECRET } = require("../helpers/syntheticSecrets");
+process.env.REGISTRATION_GEO_ASSERTION_SECRET = GEO_ASSERTION_SECRET;
+// Step 7 PR B: register attempts need a declared country and the
+// proxy's signed geo assertion; default both to US unless a test
+// overrides them explicitly.
+function registerDefaults(path, body, headers = {}) {
+    if (path !== "/api/auth/register" || body === null || typeof body !== "object") {
+        return { body, headers };
+    }
+    return {
+        body: { declaredCountry: "US", ...body },
+        headers: {
+            ...signGeoAssertion("US", GEO_ASSERTION_SECRET, Math.floor(Date.now() / 1000)),
+            ...headers,
+        },
+    };
+}
+
 const {
     validateRegisterInput,
     validateLoginInput,
@@ -453,10 +472,11 @@ function callCounts() {
 }
 
 async function post(path, body, raw = false) {
+    const defaults = raw ? { body, headers: {} } : registerDefaults(path, body);
     return request(path, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: raw ? body : JSON.stringify(body),
+        headers: { "Content-Type": "application/json", ...defaults.headers },
+        body: raw ? body : JSON.stringify(defaults.body),
     });
 }
 
@@ -484,8 +504,16 @@ test("register rejects invalid input before password hashing and the database", 
         validRegister({ email: "not-an-email" }), "Email address is invalid.");
     await assertRejected("/api/auth/register",
         validRegister({ acceptTerms: false }), "Accept the Terms of Service to register.");
-    await assertRejected("/api/auth/register",
-        validRegister({ ageRange: "true" }), "Accounts are available only to people age 13 or older.");
+    // Step 7 PR B: an invalid age band is now stopped by eligibility
+    // (neutral 403, counted) before validation ever sees it; the
+    // validator's own age message is covered by the pure unit tests.
+    {
+        const result = await post("/api/auth/register", validRegister({ ageRange: "true" }));
+        assertJsonError(result, 403, {
+            error: "Account registration is not available.",
+            code: "REGISTRATION_NOT_AVAILABLE",
+        });
+    }
     await assertRejected("/api/auth/register",
         validRegister({ termsVersion: "old-v1" }), "Terms version is outdated. Review the current Terms and try again.");
     await assertRejected("/api/auth/register",
@@ -494,8 +522,15 @@ test("register rejects invalid input before password hashing and the database", 
         validRegister({ lastName: "n".repeat(101) }), "Last name must be at most 100 characters.");
     await assertRejected("/api/auth/register",
         validRegister({ firstName: 42 }), "First name is required.");
-    await assertRejected("/api/auth/register",
-        "[1, 2]", "Request body must be an object.", { raw: true });
+    // A non-object body carries no eligibility signals, so it is
+    // blocked neutrally before validation (Step 7 PR B order).
+    {
+        const result = await post("/api/auth/register", "[1, 2]", true);
+        assertJsonError(result, 403, {
+            error: "Account registration is not available.",
+            code: "REGISTRATION_NOT_AVAILABLE",
+        });
+    }
 });
 
 test("login rejects invalid input before password hashing and the database", async () => {
@@ -540,7 +575,8 @@ test("register passes trimmed values to the insert and hashes the password", asy
     assert.ok(tokenInsert, "token insert must run in the same transaction");
     assert.equal(tokenInsert[1][0], 7);
     const acceptanceInsert = captured.find((args) => /INSERT INTO user_terms_acceptances/.test(args[0]));
-    assert.deepEqual(acceptanceInsert[1], [7, "draft-launch-v1"]);
+    assert.deepEqual(acceptanceInsert[1], [7, "draft-launch-v1", "phased-registration-v1",
+        "US", "US", "US", "16to17", "eligible"]);
     assert.ok(Buffer.isBuffer(tokenInsert[1][1]), "only the hash is stored");
     assert.equal(tokenInsert[1][1].length, 32);
     const expiry = new Date(tokenInsert[1][2]).getTime();

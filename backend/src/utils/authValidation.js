@@ -162,7 +162,8 @@ function validateRegisterInput(body) {
     // Step 7 PR A: finer bands only (13to15/16to17/18plus). The legacy
     // "13to17" band straddles the 16+ country thresholds and is rejected
     // fail-closed; country eligibility itself is enforced in PR B.
-    // ageRange is never stored.
+    // ageRange is never stored on the user row; PR B records the band
+    // only in pseudonymous eligibility evidence.
     if (!isRegistrableAgeBand(body.ageRange)) {
         return { error: "Accounts are available only to people age 13 or older." };
     }

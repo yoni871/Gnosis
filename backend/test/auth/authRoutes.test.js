@@ -13,6 +13,25 @@ process.env.RESEND_API_KEY = 'synthetic-test-resend-key';
 process.env.EMAIL_FROM = 'Gnosis Test <test@example.invalid>';
 process.env.FRONTEND_URL = 'https://frontend.example.invalid';
 
+const { signGeoAssertion } = require("../../src/utils/geoAssertion");
+const { GEO_ASSERTION_SECRET } = require("../helpers/syntheticSecrets");
+process.env.REGISTRATION_GEO_ASSERTION_SECRET = GEO_ASSERTION_SECRET;
+// Step 7 PR B: register attempts need a declared country and the
+// proxy's signed geo assertion; default both to US unless a test
+// overrides them explicitly.
+function registerDefaults(path, body, headers = {}) {
+    if (path !== "/api/auth/register" || body === null || typeof body !== "object") {
+        return { body, headers };
+    }
+    return {
+        body: { declaredCountry: "US", ...body },
+        headers: {
+            ...signGeoAssertion("US", GEO_ASSERTION_SECRET, Math.floor(Date.now() / 1000)),
+            ...headers,
+        },
+    };
+}
+
 const app = require("../../src/app");
 const pool = require("../../src/db/db");
 
@@ -127,10 +146,12 @@ test("register with a missing password returns a controlled 400 VALIDATION_FAILE
     // Issue #3: a missing password is a validation failure (400), not an
     // internal error. The point here is that it is controlled JSON, never
     // HTML or a stack trace.
+    const defaults = registerDefaults("/api/auth/register",
+        { firstName: "Test", lastName: "User", email: "test@example.com", ageRange: "16to17" });
     const result = await request("/api/auth/register", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ firstName: "Test", lastName: "User", email: "test@example.com" }),
+        headers: { "Content-Type": "application/json", ...defaults.headers },
+        body: JSON.stringify(defaults.body),
     });
     assertJsonError(result, 400, {
         error: "Password is required.",
@@ -175,16 +196,17 @@ test("public registration defaults closed for every value except exact true", as
 });
 
 test("register with the database down returns a generic 500 JSON", async () => {
-    const result = await request("/api/auth/register", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
+    const defaults = registerDefaults("/api/auth/register", {
             firstName: "Test",
             lastName: "User",
             email: "test@example.com",
             password: "a-valid-looking-password",
             ageRange: "16to17", acceptTerms: true, termsVersion: "draft-launch-v1",
-        }),
+    });
+    const result = await request("/api/auth/register", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", ...defaults.headers },
+        body: JSON.stringify(defaults.body),
     });
     assertJsonError(result, 500, {
         error: "Can not create an account.",

@@ -18,6 +18,7 @@ const authenticateToken = require("../middleware/authMiddleware");
 const { resolveAuthError, internalErrorBody, logAuthFailure } = require("../utils/authErrors");
 const { validateRegisterInput, validateLoginInput, validateEmailAddress, validateForgotPasswordInput, validateResetPasswordInput, validateDeleteAccountInput, validateChangePasswordInput, VALIDATION_CODE } = require("../utils/authValidation");
 const { createRateLimitMiddleware } = require("../utils/rateLimit");
+const { registrationEligibilityRateLimit } = require("../utils/eligibilityGate");
 const {
     VERIFICATION_TTL_MS,
     generateVerificationToken,
@@ -266,7 +267,7 @@ const RESET_INVALID_BODY = {
 // transaction. CodeQL does not recognize the custom registerRateLimit middleware;
 // its reservation and finalization are covered by application rate-limit tests.
 router.use("/register", requireOpenRegistration);
-router.post("/register", validateRegister, registerRateLimit, withRateLimitFinalize(async (req, res) => {
+router.post("/register", registrationEligibilityRateLimit, validateRegister, registerRateLimit, withRateLimitFinalize(async (req, res) => { // codeql[js/missing-rate-limiting]
     const { firstName, lastName, email, password, termsVersion } = req.validated;
 
 // Breached-password screening (roadmap T1.7): this handler runs only
@@ -343,9 +344,24 @@ router.post("/register", validateRegister, registerRateLimit, withRateLimitFinal
         }
         try {
             await setUserContext(client, user.id);
+            // The acceptance row carries the minimal eligibility
+            // evidence fields; the evidence trigger copies them into
+            // the pseudonymous legal_acceptance_evidence record in
+            // this same transaction, so the 4-year retention, purge,
+            // and legal-hold machinery applies unchanged. A rollback
+            // leaves no evidence, exactly like the acceptance itself.
+            const eligibility = req.eligibility;
             await client.query(
-                `INSERT INTO user_terms_acceptances(user_id, terms_version) VALUES ($1, $2)`,
-                [user.id, termsVersion]
+                `INSERT INTO user_terms_acceptances(
+                    user_id, terms_version, eligibility_policy_version,
+                    eligibility_geo_country_group, eligibility_declared_country_group,
+                    eligibility_effective_country_group, eligibility_age_band,
+                    eligibility_outcome)
+                 VALUES ($1, $2, $3, $4, $5, $6, $7, $8)`,
+                [user.id, termsVersion, eligibility.policyVersion,
+                    eligibility.geoCountryGroup, eligibility.declaredCountryGroup,
+                    eligibility.effectiveCountryGroup, eligibility.ageBand,
+                    eligibility.outcome]
             );
             await client.query(
                 `
