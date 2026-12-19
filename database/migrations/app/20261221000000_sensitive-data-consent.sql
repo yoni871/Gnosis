@@ -80,7 +80,9 @@ SET search_path = public
 AS $$
 BEGIN
     IF TG_OP = 'UPDATE' AND NEW.status = OLD.status
-       AND NEW.consent_version = OLD.consent_version THEN
+       AND NEW.consent_version = OLD.consent_version
+       AND NEW.country_group = OLD.country_group
+       AND NEW.notes_disposition IS NOT DISTINCT FROM OLD.notes_disposition THEN
         RETURN NEW;
     END IF;
     INSERT INTO legal_consent_evidence

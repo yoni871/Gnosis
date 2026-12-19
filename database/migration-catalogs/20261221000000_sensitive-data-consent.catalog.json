@@ -355,7 +355,7 @@
       "kind": "function",
       "name": "record_legal_consent_evidence()",
       "definition": {
-        "sql": "CREATE OR REPLACE FUNCTION public.record_legal_consent_evidence()\n RETURNS trigger\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\nBEGIN\n    IF TG_OP = 'UPDATE' AND NEW.status = OLD.status\n       AND NEW.consent_version = OLD.consent_version THEN\n        RETURN NEW;\n    END IF;\n    INSERT INTO legal_consent_evidence\n        (subject_ref, country_group, action, consent_version, notes_disposition)\n    VALUES (NEW.subject_ref, NEW.country_group, NEW.status,\n            NEW.consent_version,\n            CASE WHEN NEW.status = 'withdrawn' THEN NEW.notes_disposition END);\n    RETURN NEW;\nEND;\n$function$\n"
+        "sql": "CREATE OR REPLACE FUNCTION public.record_legal_consent_evidence()\n RETURNS trigger\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\nBEGIN\n    IF TG_OP = 'UPDATE' AND NEW.status = OLD.status\n       AND NEW.consent_version = OLD.consent_version\n       AND NEW.country_group = OLD.country_group\n       AND NEW.notes_disposition IS NOT DISTINCT FROM OLD.notes_disposition THEN\n        RETURN NEW;\n    END IF;\n    INSERT INTO legal_consent_evidence\n        (subject_ref, country_group, action, consent_version, notes_disposition)\n    VALUES (NEW.subject_ref, NEW.country_group, NEW.status,\n            NEW.consent_version,\n            CASE WHEN NEW.status = 'withdrawn' THEN NEW.notes_disposition END);\n    RETURN NEW;\nEND;\n$function$\n"
       }
     },
     {
