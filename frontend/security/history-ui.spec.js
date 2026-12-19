@@ -198,16 +198,68 @@ test('Trinity passage picker supports keyboard selection and preserves URL param
     await expect(page).toHaveURL(/source=qa&passage=gen-18-1/);
     await expect(page.getByRole('heading', { name: 'Genesis 18:1–15' })).toBeFocused();
     await expect(page.getByRole('listbox', { name: 'Passage' })).toHaveCount(0);
-    const version = page.getByLabel('Translation');
+    const version = page.getByRole('button', { name: 'Translation: KJV' });
     await expect(version).toBeVisible();
     expect(await version.evaluate((element) => getComputedStyle(element).borderRadius)).toBe('9px');
     const lightBorder = await version.evaluate((element) => getComputedStyle(element).borderColor);
     await page.evaluate(() => localStorage.setItem('gnosis-theme', 'dark'));
     await page.reload();
     await expect(page.getByRole('button', { name: /^Passage: Genesis 18/ })).toBeVisible();
-    await expect(page.getByLabel('Translation')).toBeVisible();
-    const darkBorder = await page.getByLabel('Translation').evaluate((element) => getComputedStyle(element).borderColor);
+    await expect(page.getByRole('button', { name: 'Translation: KJV' })).toBeVisible();
+    const darkBorder = await page.getByRole('button', { name: 'Translation: KJV' }).evaluate((element) => getComputedStyle(element).borderColor);
     expect(darkBorder).not.toBe(lightBorder);
+});
+
+test('Trinity opened translation menu is anchored and styled in both themes and layouts', async ({ page }, testInfo) => {
+    await page.route('**/api/translations', (route) => route.fulfill({
+        status: 200, contentType: 'application/json',
+        body: JSON.stringify([
+            { abbreviation: 'KJV', name: 'King James Version' },
+            { abbreviation: 'ESV', name: 'English Standard Version' },
+        ]),
+    }));
+    for (const [width, theme] of [[1440, 'light'], [390, 'dark']]) {
+        await page.setViewportSize({ width, height: 800 });
+        await page.goto(`${fixture.origin}/trace-the-doctrine/trinity`);
+        await page.evaluate((value) => localStorage.setItem('gnosis-theme', value), theme);
+        await page.reload();
+        if (width < 1024) await page.getByRole('button', { name: 'Show verse' }).click();
+        const trigger = page.getByRole('button', { name: 'Translation: KJV' });
+        await expect(trigger).toBeVisible();
+        await trigger.click();
+        const menu = page.getByRole('listbox', { name: 'Translation' });
+        await expect(menu).toBeVisible();
+        const kjv = menu.getByRole('option', { name: /KJV/ });
+        const esv = menu.getByRole('option', { name: /ESV/ });
+        await expect(kjv).toHaveAttribute('aria-selected', 'true');
+        const beforeHover = await esv.evaluate((element) => getComputedStyle(element).backgroundColor);
+        await esv.hover();
+        const afterHover = await esv.evaluate((element) => getComputedStyle(element).backgroundColor);
+        expect(afterHover).not.toBe(beforeHover);
+        const layout = await page.evaluate(() => {
+            const trigger = document.querySelector('.doctrine-translation-trigger').getBoundingClientRect();
+            const menu = document.querySelector('.doctrine-translation-listbox').getBoundingClientRect();
+            const menuStyle = getComputedStyle(document.querySelector('.doctrine-translation-listbox'));
+            const selectedStyle = getComputedStyle(document.querySelector('.doctrine-translation-option[aria-selected="true"]'));
+            return { gap: menu.top - trigger.bottom, leftDelta: menu.left - trigger.left,
+                rightDelta: menu.right - trigger.right,
+                menuBackground: menuStyle.backgroundColor, selectedBackground: selectedStyle.backgroundColor,
+                menuBorder: menuStyle.borderTopWidth, menuWidth: menu.width };
+        });
+        expect(layout.gap).toBeGreaterThanOrEqual(0);
+        expect(layout.gap).toBeLessThanOrEqual(5);
+        expect(Math.abs(width < 1024 ? layout.rightDelta : layout.leftDelta)).toBeLessThanOrEqual(1);
+        expect(layout.menuBackground).not.toBe('rgb(255, 255, 255)');
+        expect(layout.selectedBackground).not.toBe(layout.menuBackground);
+        expect(layout.menuBorder).toBe('1px');
+        expect(layout.menuWidth).toBeGreaterThanOrEqual(220);
+        await page.screenshot({ path: testInfo.outputPath(`translation-menu-${width}-${theme}.png`) });
+    }
+    await page.setViewportSize({ width: 1440, height: 360 });
+    await page.goto(`${fixture.origin}/trace-the-doctrine/trinity`);
+    await page.getByRole('button', { name: 'Translation: KJV' }).click();
+    await page.getByRole('option', { name: /ESV/ }).click();
+    await expect(page.getByRole('button', { name: 'Translation: ESV' })).toBeVisible();
 });
 
 test('History pages omit the header action across books, layouts, and themes', async ({ page }) => {

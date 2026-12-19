@@ -310,10 +310,37 @@ describe("TraceTheDoctrineTrinityPage", () => {
         await screen.findByText("Genesis 1 verse 26.");
         expect(getTranslations).toHaveBeenCalled();
 
-        await user.selectOptions(screen.getByLabelText("Translation"), "ESV");
+        const trigger = screen.getByRole("button", { name: "Translation: KJV" });
+        expect(trigger).toHaveAttribute("aria-expanded", "false");
+        await user.click(trigger);
+        const listbox = screen.getByRole("listbox", { name: "Translation" });
+        expect(within(listbox).getAllByRole("option")).toHaveLength(2);
+        expect(within(listbox).getByRole("option", { name: /KJV/ })).toHaveAttribute("aria-selected", "true");
+        await user.click(within(listbox).getByRole("option", { name: /ESV/ }));
         expect(getBibleChapter).toHaveBeenCalledWith("Genesis", 1, "ESV");
         expect(await screen.findByText("Genesis 1 verse 26.")).toBeInTheDocument();
         expect(screen.getByText("English Standard Version")).toBeInTheDocument();
+        expect(screen.getByRole("button", { name: "Translation: ESV" })).toHaveFocus();
+        expect(screen.queryByRole("listbox", { name: "Translation" })).toBeNull();
+    });
+
+    it("opens the translation menu below the trigger with keyboard support and Escape", async () => {
+        const user = userEvent.setup();
+        renderPage();
+        await screen.findByText("Genesis 1 verse 26.");
+        const trigger = screen.getByRole("button", { name: "Translation: KJV" });
+        trigger.focus();
+        await user.keyboard("{ArrowDown}");
+        expect(screen.getByRole("option", { name: /KJV/ })).toHaveFocus();
+        await user.keyboard("{ArrowDown}");
+        expect(screen.getByRole("option", { name: /ESV/ })).toHaveFocus();
+        await user.keyboard("{Escape}");
+        expect(screen.queryByRole("listbox", { name: "Translation" })).toBeNull();
+        expect(trigger).toHaveFocus();
+        expect(getBibleChapter).toHaveBeenCalledTimes(1);
+        await user.keyboard("{ArrowDown}{ArrowDown}{Enter}");
+        expect(await screen.findByRole("button", { name: "Translation: ESV" })).toHaveFocus();
+        expect(getBibleChapter).toHaveBeenCalledWith("Genesis", 1, "ESV");
     });
 
     it("shows an error with a retry that reloads the passage", async () => {

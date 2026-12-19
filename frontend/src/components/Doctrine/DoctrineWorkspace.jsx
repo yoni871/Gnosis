@@ -53,6 +53,7 @@ export default function DoctrineWorkspace({ study }) {
     // never happens on the initial mount — the page never steals
     // focus on load.
     const [passageFocusSignal, setPassageFocusSignal] = useState(0);
+    const [translationFocusSignal, setTranslationFocusSignal] = useState(0);
 
     // The translation catalog (GET /api/translations, the same call the
     // reader uses). A failed catalog load is not fatal: the selector
@@ -99,7 +100,13 @@ export default function DoctrineWorkspace({ study }) {
         next.set("passage", passages[index].id);
         next.delete("interpretation");
         setSearchParams(next, { replace: true });
+        setTranslationFocusSignal(0);
         setPassageFocusSignal((signal) => signal + 1);
+    };
+
+    const changeTranslation = (value) => {
+        setTranslation(value);
+        setTranslationFocusSignal((signal) => signal + 1);
     };
 
     const selectPassage = (id) => {
@@ -141,8 +148,9 @@ export default function DoctrineWorkspace({ study }) {
                     passage={passage}
                     translation={translation}
                     translations={translations}
-                    onTranslationChange={setTranslation}
+                    onTranslationChange={changeTranslation}
                     focusHeadingSignal={passageFocusSignal}
+                    focusTranslationSignal={translationFocusSignal}
                 >
                     <DoctrineScriptureNav
                         passageIndex={passageIndex}
