@@ -6,6 +6,12 @@ import AuthContext from "../context/AuthContext";
 import { ThemeProvider } from "../context/ThemeContext";
 import SettingsPage from "./SettingsPage";
 
+vi.mock("../services/sensitiveConsentService", () => ({
+    getSensitiveConsent: vi.fn().mockResolvedValue({
+        required: false, status: "not_granted", notesAllowed: true }),
+    grantSensitiveConsent: vi.fn(),
+    withdrawSensitiveConsent: vi.fn(),
+}));
 vi.mock("../services/passkeyService", () => ({
     listPasskeys: vi.fn().mockResolvedValue([]),
     registerPasskey: vi.fn(),

@@ -150,7 +150,7 @@ router.get("/legal-evidence-retention", retentionRateLimit, async (req, res) => 
     }
     try {
         const result = await pool.query(
-            `SELECT acceptance_deleted_count, notice_deleted_count,
+            `SELECT acceptance_deleted_count, notice_deleted_count, consent_deleted_count,
                     overdue_before, overdue_after, previous_success_at
              FROM purge_legal_evidence()`
         );
@@ -169,6 +169,7 @@ router.get("/legal-evidence-retention", retentionRateLimit, async (req, res) => 
         return res.status(status).json({
             acceptanceDeleted: row.acceptance_deleted_count,
             noticeDeleted: row.notice_deleted_count,
+            consentDeleted: row.consent_deleted_count,
             overdueBefore: row.overdue_before,
             overdueAfter: row.overdue_after,
             missedRun,

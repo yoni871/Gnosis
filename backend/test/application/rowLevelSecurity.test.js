@@ -45,7 +45,8 @@ function installSinglePool() {
 }
 
 const RLS_TABLES = ['notes', 'bookmarks', 'highlights', 'user_reading_state',
-    'user_mfa', 'mfa_recovery_codes', 'known_login_devices', 'user_terms_acceptances'];
+    'user_mfa', 'mfa_recovery_codes', 'known_login_devices', 'user_terms_acceptances',
+    'sensitive_data_consent_state'];
 const UNPROTECTED = ['users', 'email_verification_tokens', 'password_reset_tokens',
     'auth_sessions', 'auth_refresh_tokens', 'rate_limit_attempts', 'rate_limit_sweep_state',
     'licensed_chapter_cache', 'licensed_api_usage', 'licensed_ip_limits',
@@ -87,6 +88,9 @@ test('the app role cannot bypass RLS; all protected user tables are forced', asy
             'mfa_recovery_codes.user_isolation_insert', 'mfa_recovery_codes.user_isolation_select',
             'mfa_recovery_codes.user_isolation_update',
             'notes.user_isolation',
+            'sensitive_data_consent_state.sensitive_consent_insert',
+            'sensitive_data_consent_state.sensitive_consent_select',
+            'sensitive_data_consent_state.sensitive_consent_update',
             'user_mfa.user_isolation_insert', 'user_mfa.user_isolation_select',
             'user_mfa.user_isolation_update',
             'user_reading_state.user_isolation_insert', 'user_reading_state.user_isolation_select',
@@ -96,7 +100,7 @@ test('the app role cannot bypass RLS; all protected user tables are forced', asy
     // The policies mirror the grants: reading state, MFA and device
     // tables have no DELETE grant, so they must have no DELETE policy
     // either.
-    for (const table of ['user_reading_state', 'user_mfa', 'mfa_recovery_codes', 'known_login_devices', 'user_terms_acceptances']) {
+    for (const table of ['user_reading_state', 'user_mfa', 'mfa_recovery_codes', 'known_login_devices', 'user_terms_acceptances', 'sensitive_data_consent_state']) {
         assert.equal((await pool.query(
             `SELECT has_table_privilege(current_user, 'public.${table}', 'DELETE') AS allowed`
         )).rows[0].allowed, false, `${table} must have no DELETE grant`);

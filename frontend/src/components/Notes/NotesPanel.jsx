@@ -4,6 +4,7 @@ import NotesEditorArea from "./NotesEditorArea";
 import NotesLibrary from "./NotesLibrary";
 import NotesLoggedOut from "./NotesLoggedOut";
 import ScripturePreviewSheet from "./ScripturePreviewSheet";
+import SensitiveDataConsent from "../SensitiveDataConsent";
 
 // Notes 2.0 — UI Foundation (Phase 1).
 //
@@ -178,6 +179,8 @@ export default function NotesPanel({
                 onNewNote={handleNewNote}
                 notesCount={notes.length}
             />
+
+            <SensitiveDataConsent compact />
 
             <div className="relative min-h-0 flex-1">
                 <NotesEditorArea

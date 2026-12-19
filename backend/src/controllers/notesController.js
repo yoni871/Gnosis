@@ -4,6 +4,22 @@ const pool = require("../db/db");
 const { withUser } = require("../db/userContext");
 const { bookExists } = require("../utils/bookValidation");
 const { logControllerError } = require("../utils/authErrors");
+const { readConsentState } = require("../services/sensitiveConsentService");
+
+// Step 7 PR D: server-enforced sensitive-data consent gate. Creating
+// or updating a note is processing religion-revealing data; reading
+// and deleting stay available without consent (access/erasure).
+class ConsentRequiredError extends Error {}
+async function requireNotesConsent(client, userId) {
+    const state = await readConsentState(client, userId);
+    if (!state.notesAllowed) throw new ConsentRequiredError();
+}
+function consentRequired(res) {
+    return res.status(403).json({
+        error: "Consent is required before private notes can be saved. Review it in Settings.",
+        code: "SENSITIVE_CONSENT_REQUIRED",
+    });
+}
 
 // The notes.content column is TEXT with no database-side bound, so the
 // application caps it: 100,000 characters is far above any real study
@@ -63,6 +79,7 @@ const createNote = async (req, res) => {
         }
 
         const result = await withUserBudget(userId, async client => {
+            await requireNotesConsent(client, userId);
             await ensureCapacity(client, userId, "notes", { add: 1, bytes: Buffer.byteLength(content, "utf8") + Buffer.byteLength(title || "", "utf8") });
             return client.query(
             `
@@ -94,6 +111,7 @@ const createNote = async (req, res) => {
 
         return res.status(201).json(result.rows[0]);
     } catch (error) {
+        if (error instanceof ConsentRequiredError) return consentRequired(res);
         if (knownResourceError(error, res)) return;
         logControllerError("notes.create", "database", error);
 
@@ -209,6 +227,7 @@ const updateNote = async (req, res) => {
         }
 
         const result = await withUserBudget(userId, async client => {
+            await requireNotesConsent(client, userId);
             if (content !== undefined || title !== undefined) {
                 const old = await client.query("SELECT content, COALESCE(title,'') AS title, octet_length(content) + octet_length(COALESCE(title,'')) AS bytes FROM notes WHERE id=$1 AND user_id=$2", [noteId, userId]);
                 if (old.rows.length) {
@@ -246,6 +265,7 @@ const updateNote = async (req, res) => {
         return res.status(200).json(result.rows[0]);
 
     } catch (error) {
+        if (error instanceof ConsentRequiredError) return consentRequired(res);
         if (knownResourceError(error, res)) return;
         logControllerError("notes.update", "database", error);
 

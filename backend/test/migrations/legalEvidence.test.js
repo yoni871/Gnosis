@@ -258,7 +258,8 @@ test('migration backfills evidence for pre-existing acceptances', async () => {
     try {
         for (const name of await fs.readdir(projectDir('app'))) {
             if (name.endsWith('.sql') && name !== '20261219000000_legal-evidence-retention.sql'
-                && name !== '20261220000000_registration-eligibility-evidence.sql') {
+                && name !== '20261220000000_registration-eligibility-evidence.sql'
+                && name !== '20261221000000_sensitive-data-consent.sql') {
                 await fs.copyFile(path.join(projectDir('app'), name), path.join(dir, name));
             }
         }
@@ -327,4 +328,61 @@ test('eligibility fields copy into evidence; partial records are rejected', asyn
          VALUES ($1, 'draft-launch-v1', 'phased-registration-v1',
                  'CA', 'US', 'US', '18plus', 'eligible')`, [user.id]), { code: '23514' });
     await db.query("SELECT set_config('app.user_id', '', false)");
+});
+
+test('consent evidence: trigger, disposition-change dedup, deletion stamp, hold-aware purge', async () => {
+    const user = (await db.query(
+        `INSERT INTO users(first_name, last_name, email, password_hash)
+         VALUES ('Consent', 'Evidence', 'consent@example.invalid', 'x') RETURNING id`)).rows[0];
+    await db.query("SELECT set_config('app.user_id', $1, false)", [String(user.id)]);
+    const state = (await db.query(
+        `INSERT INTO sensitive_data_consent_state
+             (user_id, country_group, status, consent_version, granted_at)
+         VALUES ($1, 'BR', 'granted', 'sensitive-notes-v1', clock_timestamp())
+         RETURNING subject_ref`, [user.id])).rows[0];
+    // Withdraw retain, then repeat withdraw changing disposition to
+    // delete: each is a distinct evidence row (dedup includes
+    // disposition), while a true no-op update adds none.
+    await db.query(
+        `UPDATE sensitive_data_consent_state
+            SET status = 'withdrawn', notes_disposition = 'retain',
+                withdrawn_at = clock_timestamp() WHERE user_id = $1`, [user.id]);
+    await db.query(
+        `UPDATE sensitive_data_consent_state
+            SET notes_disposition = 'delete' WHERE user_id = $1`, [user.id]);
+    await db.query(
+        `UPDATE sensitive_data_consent_state
+            SET updated_at = clock_timestamp() WHERE user_id = $1`, [user.id]);
+    await db.query("SELECT set_config('app.user_id', '', false)");
+    const evidence = (await db.query(
+        `SELECT id, action, notes_disposition, country_group, account_deleted_at
+           FROM legal_consent_evidence WHERE subject_ref = $1 ORDER BY id`,
+        [state.subject_ref])).rows;
+    assert.deepEqual(evidence.map(r => [r.action, r.notes_disposition]),
+        [['granted', null], ['withdrawn', 'retain'], ['withdrawn', 'delete']]);
+    assert.ok(evidence.every(r => r.country_group === 'BR' && r.account_deleted_at === null));
+
+    // Deletion stamps consent evidence; purge keeps fresh rows, then
+    // deletes >4-year rows except a held one.
+    await db.query('DELETE FROM users WHERE id = $1', [user.id]);
+    const stamped = (await db.query(
+        'SELECT count(*)::int AS n FROM legal_consent_evidence WHERE subject_ref = $1 AND account_deleted_at IS NOT NULL',
+        [state.subject_ref])).rows[0].n;
+    assert.equal(stamped, 3);
+    await db.query(
+        `UPDATE legal_consent_evidence
+            SET occurred_at = now() - interval '6 years',
+                account_deleted_at = now() - interval '5 years'
+          WHERE subject_ref = $1`, [state.subject_ref]);
+    await db.query(
+        `INSERT INTO legal_evidence_holds
+             (evidence_kind, evidence_id, reason_category, review_at, expires_at)
+         VALUES ('consent', $1, 'litigation', now() + interval '1 month',
+                 now() + interval '6 months')`, [evidence[0].id]);
+    const purge = (await db.query('SELECT * FROM purge_legal_evidence()')).rows[0];
+    assert.equal(purge.consent_deleted_count, 2);
+    const remaining = (await db.query(
+        'SELECT id FROM legal_consent_evidence WHERE subject_ref = $1',
+        [state.subject_ref])).rows;
+    assert.deepEqual(remaining.map(r => Number(r.id)), [Number(evidence[0].id)]);
 });

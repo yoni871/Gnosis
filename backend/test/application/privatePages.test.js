@@ -13,6 +13,12 @@ async function account() {
     const id = (await database.pool.query('INSERT INTO users(email) VALUES ($1) RETURNING id', [`pages-${crypto.randomUUID()}@fixture.invalid`])).rows[0].id;
     const sid = crypto.randomUUID();
     await database.pool.query("INSERT INTO auth_sessions(id,user_id,expires_at) VALUES ($1,$2,now()+interval '1 hour')", [sid, id]);
+    // Step 7 PR D: US eligibility group, so notes need no sensitive consent.
+    await withUser(database.pool, id, client => client.query(
+        `INSERT INTO user_terms_acceptances(user_id, terms_version, eligibility_policy_version,
+            eligibility_geo_country_group, eligibility_declared_country_group,
+            eligibility_effective_country_group, eligibility_age_band, eligibility_outcome)
+         VALUES ($1, 'draft-launch-v1', 'phased-registration-v1', 'US', 'US', 'US', '18plus', 'eligible')`, [id]));
     return { id, token: jwt.sign({ userId: id, sid }, workerEnvironment().JWT_SECRET, { algorithm: 'HS256', issuer: 'gnosis', audience: 'gnosis-api', expiresIn: '1h' }) };
 }
 async function request(user, path, method = 'GET', body) {
