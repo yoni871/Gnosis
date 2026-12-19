@@ -7,13 +7,18 @@ recovery code, or identity document by email.
 
 1. Record a case ID, receipt time, request type, jurisdiction claimed, and
    deadline assessment in a **private** request log. Do not put the message or
-   study content in this repository. Restrict log access and define its own
-   retention before use.
+   study content in this repository. Owner decision 2026-12-18: the log is a private,
+   access-restricted Markdown/CSV case register held outside this
+   repository, owner-only access; never copy entries into the repo.
 2. Acknowledge receipt without confirming that an email address has an account.
    For a signed-in requester, prefer an authenticated in-product action such as
    account deletion. For other requests, verify control of the account email
    using a single-use link or equivalent channel before disclosing or changing
-   data. Escalate disputed ownership; do not rely on an email From header.
+   data. Escalate disputed ownership to the Gnosis owner, who owns
+   escalation and legal-deadline tracking; do not rely on an email From header.
+   Access/correction requests are handled through
+   studygnosis.general@gmail.com, verifying account ownership before
+   any disclosure or correction.
 3. Identify what is requested: access, correction, deletion, explanation,
    withdrawal, or another issue. Check whether an applicable law creates a
    response deadline or exception. Record the source and decision in the
@@ -37,6 +42,9 @@ recovery code, or identity document by email.
    private log. Send a concise response through the verified channel, then
    close the case. Do not include study text in routine email.
 
-Open operational checks: inbox MFA and access, private log location and
-retention, request ownership, provider assistance paths, and jurisdictional
-deadline matrix. This procedure is not a claim that every privacy law applies.
+Tabletop completed 2026-12-18 (simulated): intake, identity dispute,
+access/correction, deletion, deadline assessment, closure documentation.
+Remaining: inbox MFA/monitoring owner verification (Step 6 item 2);
+dedicated single-use verification link is a future build (interim:
+account-email control verification). This procedure is not a claim that
+every privacy law applies.
