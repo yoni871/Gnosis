@@ -24,11 +24,13 @@ for (const width of [390, 1440]) {
         await expect(page.getByRole('radio', { name: 'Under 13' })).not.toBeChecked();
         await expect(page.getByLabel('First name')).toHaveCount(0);
         await page.getByRole('radio', { name: 'Under 13' }).check();
+        await page.getByLabel('Country of residence').selectOption('US');
         await page.getByRole('button', { name: 'Continue' }).click();
         await expect(page.getByLabel('First name')).toHaveCount(0);
         await expect(page.getByRole('link', { name: 'Continue to public reading' })).toBeVisible();
         await page.reload();
         await page.getByRole('radio', { name: '18 or older' }).check();
+        await page.getByLabel('Country of residence').selectOption('US');
         await page.getByRole('button', { name: 'Continue' }).click();
         await expect(page.getByRole('checkbox', { name: 'I agree to the Terms of Service.' })).not.toBeChecked();
     });

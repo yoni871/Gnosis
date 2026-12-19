@@ -41,6 +41,7 @@ for (const Page of [LoginPage, RegisterPage]) {
         </AuthContext.Provider></MemoryRouter>);
         if (Page === RegisterPage) {
             await user.click(await screen.findByRole('radio', { name: '18 or older' }));
+            await user.selectOptions(screen.getByLabelText('Country of residence'), screen.getByRole('option', { name: 'United States' }));
             await user.click(screen.getByRole('button', { name: 'Continue' }));
         }
         const password = await screen.findByLabelText('Password');
