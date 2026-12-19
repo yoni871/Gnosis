@@ -1,8 +1,6 @@
 // Step 7 PR B: phased-registration eligibility gate for
 // POST /api/auth/register. See docs/RegistrationGate.md.
-const pool = require("../db/db");
-const { internalErrorBody, logAuthFailure } = require("./authErrors");
-const { attemptReservation, computeKeyHash, getRateLimitSecret, RATE_LIMITED_BODY } = require("./rateLimit");
+const { createRateLimitMiddleware } = require("./rateLimit");
 const { evaluateEligibility } = require("./registrationEligibility");
 const { verifyGeoAssertion } = require("./geoAssertion");
 
@@ -26,6 +24,15 @@ const registrationIneligibleBody = {
     error: "Account registration is not available.",
     code: "REGISTRATION_NOT_AVAILABLE",
 };
+// Blocked attempts are counted through the standard limiter
+// middleware (generic 429 when the budget is spent, generic 500 on
+// counting-store failure -- fail closed, never an uncounted bypass).
+// It is invoked only on the blocked path, so eligible attempts never
+// reserve here and eligible-but-invalid input still fails validation
+// with zero database work.
+const eligibilityAttemptRateLimit = createRateLimitMiddleware([
+    { policy: "register_eligibility_ip", fields: (req, ip) => [ip] },
+], "register");
 async function registrationEligibilityRateLimit(req, res, next) {
     const body = req.body !== null && typeof req.body === "object" && !Array.isArray(req.body)
         ? req.body : {};
@@ -35,23 +42,10 @@ async function registrationEligibilityRateLimit(req, res, next) {
         ageBand: body.ageRange,
     });
     if (!decision.eligible) {
-        try {
-            if (!req.ip) throw new Error("Client address is unavailable.");
-            const keyHash = computeKeyHash(
-                "register_eligibility_ip", [req.ip], getRateLimitSecret());
-            const outcome = await attemptReservation(pool, "register_eligibility_ip", keyHash);
-            if (!outcome.allowed) {
-                return res.status(429)
-                    .set("Retry-After", String(outcome.retryAfter))
-                    .json(RATE_LIMITED_BODY);
-            }
-        } catch (error) {
-            // Fail closed like every other limiter: a counting-store
-            // failure is a generic 500, never an uncounted bypass.
-            logAuthFailure("POST /api/auth/register", "rate-limit", error);
-            return res.status(500).json(internalErrorBody("register"));
-        }
-        return res.status(403).json(registrationIneligibleBody);
+        return eligibilityAttemptRateLimit(req, res, async () => {
+            await req.rateLimit.finalize("count");
+            return res.status(403).json(registrationIneligibleBody);
+        });
     }
     // Minimal pseudonymous evidence fields for the acceptance record
     // (see the eligibility-evidence migration): policy version,
