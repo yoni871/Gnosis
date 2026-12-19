@@ -82,7 +82,7 @@ test('BR account: direct-API writes blocked until consent, withdrawal retain/del
     assert.equal(deleted.status, 200);
     assert.equal(deleted.data.deletedNotes, 1);
     const list = await request(user, 'notes');
-    assert.equal(list.data.items.length, 0);
+    assert.equal((list.data.items || list.data).length, 0);
 });
 
 test('US account unchanged; unknown pre-existing account fails closed', async () => {
