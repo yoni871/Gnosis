@@ -54,7 +54,7 @@ function validRegister(overrides = {}) {
         lastName: "User",
         email: "test@example.com",
         password: "a-valid-password",
-        ageRange: "16to17", acceptTerms: true, termsVersion: "draft-launch-v1",
+        ageRange: "16to17", acceptTerms: true, termsVersion: "launch-v1",
         ...overrides,
     };
 }
@@ -94,7 +94,7 @@ test("validator requires names and trims them", () => {
     }
     assert.deepEqual(
         validateRegisterInput(validRegister({ firstName: "  Test  ", lastName: "  User " })).value,
-        { firstName: "Test", lastName: "User", email: "test@example.com", password: "a-valid-password", termsVersion: "draft-launch-v1" },
+        { firstName: "Test", lastName: "User", email: "test@example.com", password: "a-valid-password", termsVersion: "launch-v1" },
     );
 });
 
@@ -222,7 +222,7 @@ test("validator ignores unknown fields", () => {
         lastName: "User",
         email: "test@example.com",
         password: "a-valid-password",
-        termsVersion: "draft-launch-v1",
+        termsVersion: "launch-v1",
     });
     const login = validateLoginInput(validLogin({ role: "admin" }));
     assert.deepEqual(login.value, { email: "test@example.com", password: "a-valid-password" });
@@ -576,7 +576,7 @@ test("register passes trimmed values to the insert and hashes the password", asy
     assert.ok(tokenInsert, "token insert must run in the same transaction");
     assert.equal(tokenInsert[1][0], 7);
     const acceptanceInsert = captured.find((args) => /INSERT INTO user_terms_acceptances/.test(args[0]));
-    assert.deepEqual(acceptanceInsert[1], [7, "draft-launch-v1",
+    assert.deepEqual(acceptanceInsert[1], [7, "launch-v1",
         "phased-registration-v1:phase1-us-only",
         "US", "US", "US", "16to17", "eligible"]);
     assert.ok(Buffer.isBuffer(tokenInsert[1][1]), "only the hash is stored");

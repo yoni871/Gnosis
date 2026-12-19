@@ -68,7 +68,7 @@ test('evidence schema carries no identifying columns', async () => {
 test('notice evidence appends through the definer function with a hashed provider reference', async () => {
     const evidence = await recordNoticeEvidence(database.pool, {
         policyKind: 'terms',
-        policyVersion: 'draft-launch-v1',
+        policyVersion: 'launch-v1',
         channel: 'email',
         subjectRef: crypto.randomUUID(),
         deliveryStatus: 'sent',
@@ -98,7 +98,7 @@ test('acceptance and account deletion work as runtime; fresh evidence survives p
          RETURNING id`)).rows[0].id;
     await withUser(pool, userId, client => client.query(
         `INSERT INTO user_terms_acceptances(user_id, terms_version)
-         VALUES ($1, 'draft-launch-v1')`, [userId]));
+         VALUES ($1, 'launch-v1')`, [userId]));
     await pool.query('DELETE FROM users WHERE id = $1', [userId]);
     const purge = (await pool.query('SELECT * FROM purge_legal_evidence()')).rows[0];
     assert.equal(purge.acceptance_deleted_count, 0,

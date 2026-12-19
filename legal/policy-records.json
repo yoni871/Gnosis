@@ -16,6 +16,22 @@
       "effectiveAt": null,
       "archive": "legal/archives/privacy-draft-2026-12-18/PrivacyPage.jsx",
       "sha256": "2bddde97ea9a7f05ef322ccfaef991562a7b0450f8321c66abe593115d605665"
+    },
+    {
+      "kind": "terms",
+      "version": "launch-v1",
+      "status": "draft",
+      "effectiveAt": null,
+      "archive": "legal/archives/launch-v1-terms/TermsPage.jsx",
+      "sha256": "de9e3788a65d996bea32e15665f841a69889feda934722ab235bc89ee8d1b71b"
+    },
+    {
+      "kind": "privacy",
+      "version": "launch-v1",
+      "status": "draft",
+      "effectiveAt": null,
+      "archive": "legal/archives/launch-v1-privacy/PrivacyPage.jsx",
+      "sha256": "92719bf938b7827057bc01c594cb4eceabd69522605486fb231070b18883d131"
     }
   ]
 }

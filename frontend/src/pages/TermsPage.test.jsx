@@ -17,41 +17,34 @@ function renderTerms() {
     );
 }
 
-test("draft terms cover current account, content, translation, and availability topics", () => {
+test("approved launch-v1 terms cover Phase 1 US-only topics and stay not in effect", () => {
     renderTerms();
     expect(screen.getByRole("heading", { level: 1, name: "Terms of Service" })).toBeInTheDocument();
-    for (const name of ["Your account", "Using Gnosis responsibly", "Your study content",
-        "Bible translations and other sources", "Availability and changes", "When these terms apply and change",
-        "Legal framework", "Ending your use", "Questions"]) {
+    for (const name of ["Eligibility and accounts", "Acceptable use", "Your study content; sensitive-data consent",
+        "Translations and sources", "Availability, warranties, liability", "Changes and notice",
+        "Governing law; disputes", "Ending use; identity and contact"]) {
         expect(screen.getByRole("heading", { level: 2, name })).toBeInTheDocument();
     }
-    expect(screen.getByText(/Draft for review/)).toBeInTheDocument();
-    expect(screen.getByText(/retain ownership of your notes and other original study content/)).toBeInTheDocument();
-    expect(screen.getByText(/do not sell your private study content/)).toBeInTheDocument();
-    expect(screen.getByText(/People of all ages can read public study material/)).toBeInTheDocument();
-    expect(screen.getByText(/Registration\s+will open in phases by country and age/)).toBeInTheDocument();
-    expect(screen.getByText(/Brazil and India\s+age 18 or older/)).toBeInTheDocument();
+    expect(screen.getByText(/Approved launch-v1 text\. Not yet in effect/)).toBeInTheDocument();
+    expect(screen.getByText(/Version: launch-v1\. Effective: \[EFFECTIVE DATE/)).toBeInTheDocument();
+    expect(screen.getByText(/only to residents of the United\s+States aged 13 or older/)).toBeInTheDocument();
+    expect(screen.getByText(/not available in any other\s+country/)).toBeInTheDocument();
+    expect(screen.queryByText(/Brazil and India/)).toBeNull();
     expect(screen.getByText(/do not use a VPN/)).toBeInTheDocument();
-    expect(screen.getByText(/acceptance step is not active yet/)).toBeInTheDocument();
-    expect(screen.getByText(/record the accepted version and time/)).toBeInTheDocument();
-    expect(screen.getByText(/minimal pseudonymous evidence of that acceptance/)).toBeInTheDocument();
-    expect(screen.getByText(/for four\s+years, then deletes it automatically/)).toBeInTheDocument();
-    expect(screen.getAllByText(/narrowly scoped legal hold/).length).toBeGreaterThan(0);
-    expect(screen.getByText(/Gnosis is the public name of/)).toBeInTheDocument();
+    expect(screen.getByText(/You own your notes/)).toBeInTheDocument();
+    expect(screen.getByText(/do not sell private study content/)).toBeInTheDocument();
     expect(screen.getByText(/at least 30 days/)).toBeInTheDocument();
-    expect(screen.getByText(/Texas law is the proposed governing framework/)).toBeInTheDocument();
+    expect(screen.getByText(/Texas law governs/)).toBeInTheDocument();
     expect(screen.getByText(/do not require arbitration/)).toBeInTheDocument();
-    expect(screen.getByText(/Effective date and version: Pending documented risk review and owner approval/)).toBeInTheDocument();
-    expect(screen.getByText(/does not limit liability that applicable law prohibits/)).toBeInTheDocument();
+    expect(screen.getByText(/No DMCA designated agent is registered/)).toBeInTheDocument();
     const main = screen.getByRole("main");
     expect(within(main).getByRole("link", { name: "studygnosis.general@gmail.com" }))
         .toHaveAttribute("href", "mailto:studygnosis.general@gmail.com");
-    expect(within(main).queryByRole("link", { name: /Gnosis GitHub repository/ })).toBeNull();
     expect(screen.getByRole("link", { name: "Privacy Policy" })).toHaveAttribute("href", "/privacy");
     expect(screen.getByRole("link", { name: "Settings" })).toHaveAttribute("href", "/settings");
 });
 
-test("draft terms have a canonical route and stay out of search indexes pending approval", () => {
+test("launch-v1 terms have a canonical route and stay out of search indexes pending publication approval", () => {
     renderTerms();
     expect(document.title).toBe("Terms of Service | Gnosis");
     expect(document.head.querySelector('link[rel="canonical"]')).toHaveAttribute("href", "https://studygnosis.com/terms");

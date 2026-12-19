@@ -119,7 +119,7 @@ function freshEmail(tag) {
     return `${tag}-${emailCounter}@example.invalid`;
 }
 async function register(url, email) {
-    return post(url, '/api/auth/register', { firstName: 'Test', lastName: 'User', email, password: PASSWORD, ageRange: "16to17", acceptTerms: true, termsVersion: 'draft-launch-v1' });
+    return post(url, '/api/auth/register', { firstName: 'Test', lastName: 'User', email, password: PASSWORD, ageRange: "16to17", acceptTerms: true, termsVersion: 'launch-v1' });
 }
 async function login(url, email, password = PASSWORD) {
     return post(url, '/api/auth/login', { email, password });
@@ -211,7 +211,7 @@ test('closed registration rejects direct requests without user, acceptance, or t
     const email = freshEmail('closed-gate');
     const result = await post(closedWorker.url, '/api/auth/register', {
         firstName: 'Test', lastName: 'User', email, password: PASSWORD,
-        ageRange: "16to17", acceptTerms: true, termsVersion: 'draft-launch-v1',
+        ageRange: "16to17", acceptTerms: true, termsVersion: 'launch-v1',
         PUBLIC_REGISTRATION_ENABLED: 'true',
     });
     assert.equal(result.status, 403);
@@ -235,7 +235,7 @@ test('full flow: register, login gate, verify, login, profile', async () => {
     const acceptance = await withUser(database.pool, user.id, async client =>
         (await client.query('SELECT user_id, terms_version, accepted_at FROM user_terms_acceptances WHERE user_id=$1', [user.id])).rows[0]);
     assert.equal(acceptance.user_id, user.id);
-    assert.equal(acceptance.terms_version, 'draft-launch-v1');
+    assert.equal(acceptance.terms_version, 'launch-v1');
     assert.ok(new Date(acceptance.accepted_at).getTime() <= Date.now());
     assert.ok(new Date(acceptance.accepted_at).getTime() > Date.now() - 60000);
     assert.equal(user.email_verified_at, null);
@@ -261,7 +261,7 @@ test('full flow: register, login gate, verify, login, profile', async () => {
 
 test('direct registration requests reject missing or false declarations and stale versions', async () => {
     const valid = { firstName: 'Test', lastName: 'User', email: freshEmail('invalid-consent'),
-        password: PASSWORD, ageRange: "16to17", acceptTerms: true, termsVersion: 'draft-launch-v1' };
+        password: PASSWORD, ageRange: "16to17", acceptTerms: true, termsVersion: 'launch-v1' };
     for (const [change, error] of [
         [{ acceptTerms: false }, 'Accept the Terms of Service to register.'],
         [{ acceptTerms: null }, 'Accept the Terms of Service to register.'],

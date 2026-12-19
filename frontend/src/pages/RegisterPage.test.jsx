@@ -80,7 +80,7 @@ test('registration shows the check-email state without logging in or navigating'
     expect(fetchMock).toHaveBeenCalledTimes(1);
     expect(JSON.parse(fetchMock.mock.calls[0][1].body)).toEqual({
         firstName: 'Synthetic', lastName: 'Reader', email: profile.email, password: 'synthetic-password',
-        ageRange: '13to15', declaredCountry: 'US', acceptTerms: true, termsVersion: 'draft-launch-v1',
+        ageRange: '13to15', declaredCountry: 'US', acceptTerms: true, termsVersion: 'launch-v1',
     });
     state(null, null, false);
 });

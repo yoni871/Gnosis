@@ -29,3 +29,12 @@ verified in Preview on 2026-12-18 (history 21 rows, exact grants, daily
 03:47 UTC schedule Active, automated run verified); registration remains
 closed/disabled and Production application and verification remain
 separate owner-approved steps.
+
+Launch-v1 update (2026-12-19, draft PR only): owner approved the Phase 1
+US-only launch-v1 Terms/Privacy text; `shared/terms.json` is wired to
+`launch-v1` in that draft and both policies are archived as draft records
+in `legal/policy-records.json`. The effective date remains a placeholder
+pending publication approval — do not merge, publish, remove noindex, or
+enable registration until the owner sets the effective date and approves
+publication. Research-based finalization without counsel; no legal
+clearance is claimed.
