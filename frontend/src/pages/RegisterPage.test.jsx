@@ -204,7 +204,7 @@ test('check-email resend requests a fresh link for the registered address', asyn
     expect(JSON.parse(fetchMock.mock.calls[1][1].body)).toEqual({ email: profile.email });
 });
 
-test('eligibility screen offers finer bands and matrix residence countries before personal fields', async () => {
+test('eligibility screen offers finer bands and Phase 1 residence choices before personal fields', async () => {
     const fetchMock = vi.fn();
     vi.stubGlobal('fetch', fetchMock);
     mount();
@@ -214,8 +214,12 @@ test('eligibility screen offers finer bands and matrix residence countries befor
     }
     const country = screen.getByLabelText('Country of residence');
     expect(country).toHaveValue('');
-    for (const label of ['United States', 'Germany', 'Iceland', 'United Kingdom', 'Brazil', 'India', 'Another country']) {
+    // Phase 1 is US-only: no other named country is offered.
+    for (const label of ['United States', 'Another country']) {
         expect(screen.getByRole('option', { name: label })).toBeInTheDocument();
+    }
+    for (const label of ['Germany', 'Iceland', 'United Kingdom', 'Brazil', 'India']) {
+        expect(screen.queryByRole('option', { name: label })).not.toBeInTheDocument();
     }
     expect(screen.queryByLabelText('First name')).not.toBeInTheDocument();
     // Continue without a country selection keeps personal fields hidden.
@@ -245,9 +249,9 @@ test('declared country and finer band are sent with registration', async () => {
     const fetchMock = vi.fn().mockReturnValue(registration.promise);
     vi.stubGlobal('fetch', fetchMock);
     mount();
-    await submit({ age: '16–17', country: 'Germany' });
+    await submit({ age: '16–17', country: 'United States' });
     expect(JSON.parse(fetchMock.mock.calls[0][1].body)).toMatchObject({
-        ageRange: '16to17', declaredCountry: 'DE',
+        ageRange: '16to17', declaredCountry: 'US',
     });
     await settle(registration, response(profile));
     expect(screen.getByText(/check your email to finish creating your account/i)).toBeInTheDocument();
@@ -259,12 +263,12 @@ test('REGISTRATION_NOT_AVAILABLE shows only the neutral blocked state', async ()
     }, 403));
     vi.stubGlobal('fetch', fetchMock);
     mount();
-    await submit({ age: '13–15', country: 'Germany' });
+    await submit({ age: '13–15', country: 'United States' });
     const status = await screen.findByText(/Account registration is not available/);
     expect(status).toBeInTheDocument();
     expect(screen.queryByLabelText('First name')).not.toBeInTheDocument();
     expect(screen.queryByRole('alert')).not.toBeInTheDocument();
-    expect(document.body.textContent).not.toMatch(/Germany|detected|16 or older|minimum age/i);
+    expect(document.body.textContent).not.toMatch(/detected|16 or older|minimum age|United States/i);
     expect(screen.getByRole('link', { name: 'Continue to public reading' })).toHaveAttribute('href', '/');
     expect(fetchMock).toHaveBeenCalledTimes(1);
 });

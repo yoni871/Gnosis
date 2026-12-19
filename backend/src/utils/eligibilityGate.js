@@ -2,11 +2,17 @@
 // POST /api/auth/register. See docs/RegistrationGate.md.
 const { createRateLimitMiddleware } = require("./rateLimit");
 const { evaluateEligibility } = require("./registrationEligibility");
+const { LAUNCH_PHASE_ENV_VAR } = require("./registrationLaunchPhase");
 const { verifyGeoAssertion } = require("./geoAssertion");
 
 // Step 7 PR B: phased-registration eligibility. Enforcement order on
-// POST /register is gate -> eligibility (signed geo assertion + country/
-// age matrix) -> validation -> register rate limit -> hashing/DB. The
+// POST /register is gate -> eligibility (launch phase + signed geo
+// assertion + country/age matrix) -> validation -> register rate
+// limit -> hashing/DB. The launch phase is server configuration only
+// (REGISTRATION_LAUNCH_PHASE, default Phase 1 US-only; an invalid
+// value blocks every group -- see registrationLaunchPhase.js), read
+// per request like the registration gate flag. No request field can
+// select or widen it. The
 // eligibility decision itself is pure and touches no database, so an
 // eligible-but-invalid request still fails validation with zero
 // database calls, exactly as before. A BLOCKED attempt is counted
@@ -40,6 +46,7 @@ async function registrationEligibilityRateLimit(req, res, next) {
         geoCountry: verifyGeoAssertion(req.headers),
         declaredCountry: body.declaredCountry,
         ageBand: body.ageRange,
+        launchPhase: process.env[LAUNCH_PHASE_ENV_VAR],
     });
     if (!decision.eligible) {
         return eligibilityAttemptRateLimit(req, res, async () => {
@@ -54,6 +61,7 @@ async function registrationEligibilityRateLimit(req, res, next) {
     // the user row.
     req.eligibility = {
         policyVersion: decision.policyVersion,
+        launchPhase: decision.launchPhase,
         geoCountryGroup: decision.countryGroups[0],
         declaredCountryGroup: decision.countryGroups[1],
         effectiveCountryGroup: decision.effectiveCountryGroup,

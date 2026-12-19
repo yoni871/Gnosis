@@ -9,6 +9,8 @@ const http = require("node:http");
 
 process.env.GNOSIS_TEST_ISOLATION = "1";
 process.env.PUBLIC_REGISTRATION_ENABLED = "true";
+// Phase 1 default: no launch-phase configuration (US 13+ only).
+delete process.env.REGISTRATION_LAUNCH_PHASE;
 const { JWT_SECRET, RATE_LIMIT_KEY_SECRET, GEO_ASSERTION_SECRET } =
     require("../helpers/syntheticSecrets");
 process.env.JWT_SECRET = JWT_SECRET;
@@ -104,6 +106,17 @@ async function register({ geo = "US", declared = "US", ageRange = "16to17", head
     const text = await response.text();
     return { status: response.status, json: text ? JSON.parse(text) : null, headers: response.headers };
 }
+async function withLaunchPhase(value, fn) {
+    const original = process.env.REGISTRATION_LAUNCH_PHASE;
+    if (value === undefined) delete process.env.REGISTRATION_LAUNCH_PHASE;
+    else process.env.REGISTRATION_LAUNCH_PHASE = value;
+    try {
+        return await fn();
+    } finally {
+        if (original === undefined) delete process.env.REGISTRATION_LAUNCH_PHASE;
+        else process.env.REGISTRATION_LAUNCH_PHASE = original;
+    }
+}
 function statementsMatching(pattern) {
     return captured.filter((args) => typeof args[0] === "string" && pattern.test(args[0]));
 }
@@ -136,7 +149,8 @@ test("gate closed takes precedence over eligibility, with zero database work", a
     }
 });
 
-test("each matrix row admits its minimum band and records evidence fields", async () => {
+test("each matrix row admits its minimum band and records evidence fields (Phase 4 config)", async () => {
+  await withLaunchPhase("phase4-full-matrix", async () => {
     const rows = [
         ["US", "13to15", "US"], ["DE", "16to17", "EU_EEA"], ["GB", "16to17", "UK"],
         ["BR", "18plus", "BR"], ["IN", "18plus", "IN"],
@@ -146,13 +160,15 @@ test("each matrix row admits its minimum band and records evidence fields", asyn
         assert.equal(result.status, 200, `${country}/${ageRange}`);
         const acceptance = statementsMatching(/INSERT INTO user_terms_acceptances/);
         assert.equal(acceptance.length, 1);
-        assert.deepEqual(acceptance[0][1], [7, "draft-launch-v1", "phased-registration-v1",
+        assert.deepEqual(acceptance[0][1], [7, "draft-launch-v1",
+            "phased-registration-v1:phase4-full-matrix",
             group, group, group, ageRange, "eligible"], `${country} evidence shape`);
         // Eligible attempts do not spend the eligibility budget.
         const attempts = statementsMatching(/INSERT INTO rate_limit_attempts/)
             .filter((args) => args[1][1] === "register_eligibility_ip");
         assert.equal(attempts.length, 0);
     }
+  });
 });
 
 test("below-minimum and blocked-country attempts get the one neutral 403", async () => {
@@ -179,12 +195,19 @@ test("most-restrictive rule: travel and discrepancy never resolve in the user's 
     // Either signal in a blocked country blocks an adult.
     assertBlocked(await register({ geo: "US", declared: "CA", ageRange: "18plus" }));
     assertBlocked(await register({ geo: "CA", declared: "US", ageRange: "18plus" }));
-    // Stricter group wins and is recorded as effective (both groups kept).
-    const result = await register({ geo: "BR", declared: "US", ageRange: "18plus" });
-    assert.equal(result.status, 200);
-    const acceptance = statementsMatching(/INSERT INTO user_terms_acceptances/);
-    assert.deepEqual(acceptance[0][1].slice(2),
-        ["phased-registration-v1", "BR", "US", "BR", "18plus", "eligible"]);
+    // Under Phase 1 the same adult is blocked: Brazil is outside the
+    // launch scope on either signal, whatever the matrix allows.
+    assertBlocked(await register({ geo: "BR", declared: "US", ageRange: "18plus" }));
+    assertBlocked(await register({ geo: "US", declared: "BR", ageRange: "18plus" }));
+    // With Brazil's phase explicitly configured, the stricter group
+    // wins and is recorded as effective (both groups kept).
+    await withLaunchPhase("phase3-us-india-brazil", async () => {
+        const result = await register({ geo: "BR", declared: "US", ageRange: "18plus" });
+        assert.equal(result.status, 200);
+        const acceptance = statementsMatching(/INSERT INTO user_terms_acceptances/);
+        assert.deepEqual(acceptance[0][1].slice(2),
+            ["phased-registration-v1:phase3-us-india-brazil", "BR", "US", "BR", "18plus", "eligible"]);
+    });
 });
 
 test("direct API calls cannot forge geo: raw header, bad signature, stale assertion", async () => {
@@ -236,4 +259,62 @@ test("eligible but invalid input fails validation with zero database work", asyn
     assert.equal(result.status, 400);
     assert.deepEqual(result.json, { error: "Password is required.", code: "VALIDATION_FAILED" });
     assert.equal(connectMock.mock.callCount(), connects);
+});
+
+test("Phase 1 default: direct POST admits US 13+ only, EU/UK/BR/IN blocked", async () => {
+    // US minimum band admitted with Phase 1 evidence recorded.
+    const admitted = await register({ geo: "US", declared: "US", ageRange: "13to15" });
+    assert.equal(admitted.status, 200);
+    const acceptance = statementsMatching(/INSERT INTO user_terms_acceptances/);
+    assert.deepEqual(acceptance[0][1], [7, "draft-launch-v1",
+        "phased-registration-v1:phase1-us-only", "US", "US", "US", "13to15", "eligible"]);
+    // Adults satisfying the underlying matrix are still blocked in
+    // Phase 1, on either signal, with the one neutral body and zero
+    // user/acceptance rows (assertBlocked). No client field widens it:
+    // a body-supplied launchPhase is ignored.
+    for (const attempt of [
+        { geo: "DE", declared: "DE", ageRange: "18plus" },
+        { geo: "GB", declared: "GB", ageRange: "18plus" },
+        { geo: "BR", declared: "BR", ageRange: "18plus" },
+        { geo: "IN", declared: "IN", ageRange: "18plus" },
+        { geo: "US", declared: "DE", ageRange: "18plus" },
+        { geo: "DE", declared: "US", ageRange: "18plus" },
+        { geo: "US", declared: "IN", ageRange: "18plus" },
+        { geo: "IN", declared: "US", ageRange: "18plus" },
+        { geo: "IN", declared: "IN", ageRange: "18plus",
+            body: { launchPhase: "phase4-full-matrix" } },
+        { geo: "US", declared: "OTHER", ageRange: "18plus" },
+    ]) {
+        assertBlocked(await register(attempt));
+    }
+});
+
+test("explicit Phase 2 config admits India 18+ only beyond the US", async () => {
+    await withLaunchPhase("phase2-us-india", async () => {
+        const admitted = await register({ geo: "IN", declared: "IN", ageRange: "18plus" });
+        assert.equal(admitted.status, 200);
+        const acceptance = statementsMatching(/INSERT INTO user_terms_acceptances/);
+        assert.deepEqual(acceptance[0][1].slice(2),
+            ["phased-registration-v1:phase2-us-india", "IN", "IN", "IN", "18plus", "eligible"]);
+        assertBlocked(await register({ geo: "IN", declared: "IN", ageRange: "16to17" }));
+        assertBlocked(await register({ geo: "BR", declared: "BR", ageRange: "18plus" }));
+        assertBlocked(await register({ geo: "DE", declared: "DE", ageRange: "18plus" }));
+        assertBlocked(await register({ geo: "GB", declared: "GB", ageRange: "18plus" }));
+    });
+});
+
+test("invalid launch phase config blocks all registration, including US", async () => {
+    for (const value of ["phase2", "all", "PHASE1-US-ONLY", " phase1-us-only", "true"]) {
+        await withLaunchPhase(value, async () => {
+            assertBlocked(await register({ geo: "US", declared: "US", ageRange: "18plus" }));
+        });
+    }
+    // Explicit Phase 1 and empty both resolve to the US-only default.
+    for (const value of ["phase1-us-only", ""]) {
+        await withLaunchPhase(value, async () => {
+            const admitted = await register({ geo: "US", declared: "US", ageRange: "18plus" });
+            assert.equal(admitted.status, 200, JSON.stringify(value));
+            assertBlocked(await register({ geo: "IN", declared: "IN", ageRange: "18plus" }));
+        });
+    }
 });

@@ -15,11 +15,66 @@ closed. Isolated tests set `true` explicitly. Do not set `true` in a hosted
 environment until the owner approves public registration and all launch checks
 are complete.
 
+## Launch phase (owner decision 2026-12-19: Phase 1 US-only)
+
+The assessed country/age matrix is wider than the approved launch
+scope, so a server-side launch phase decides which matrix groups may
+register at all. **Phase 1 is United States 13+ only**: EU/EEA, UK,
+Brazil, and India are blocked regardless of the matrix, on either the
+geo or the declared-residence signal. The frontend residence selector
+is aligned to Phase 1 (United States / another country); the server
+enforces the phase independently, so a direct API caller naming any
+other country is blocked the same way.
+
+Configuration is the backend environment variable
+`REGISTRATION_LAUNCH_PHASE`, parsed exactly and fail-closed:
+
+| Value | Groups enabled |
+|---|---|
+| unset or empty | `phase1-us-only` (US) — the approved default |
+| `phase1-us-only` | US |
+| `phase2-us-india` | US, India |
+| `phase3-us-india-brazil` | US, India, Brazil |
+| `phase4-full-matrix` | US, India, Brazil, EU/EEA, UK |
+| anything else | **none — all registration blocked** |
+
+Matching is exact (no trimming, case folding, or aliases). An
+unrecognized non-empty value is treated as an operator error — possibly
+a mistyped attempt to widen scope — and blocks everyone rather than
+silently falling back to a scope the operator did not intend. No
+request field can select or widen the phase. The phase that admitted
+an account is recorded in the pseudonymous eligibility evidence
+(policy version `phased-registration-v1:<phase>`).
+
+Enabling a later phase requires **both** setting the exact value in
+that environment **and** the owner's explicit approval after the
+phase's legal prerequisites are met; the environment value alone is
+never approval, and expanding the frontend selector is part of the
+same approved change:
+
+- **Phase 2 (India 18+):** DPDP notice/contact/grievance wording live
+  in the published Privacy Policy (substantive DPDP duties commence
+  13 May 2027; launch before then still needs the wording live).
+- **Phase 3 (Brazil 18+):** Portuguese authoritative
+  notice/consent/withdrawal/rights flow, a designated
+  Portuguese-capable encarregado/channel (or documented small-agent
+  waiver plus Portuguese channel), and a recorded ECA Digital
+  likely-access assessment.
+- **Phase 4 (EU/EEA 16+, UK 16+):** separate EU and UK Article 27
+  representatives appointed and published, processor transfer
+  mechanisms verified per processor, and DPIA / Children's-Code
+  proportionate assessment recorded.
+
+Until then, leave the variable unset or set to `phase1-us-only` in
+every scope. Registration additionally stays closed until
+`PUBLIC_REGISTRATION_ENABLED` is exactly `true` in that scope.
+
 ## Phased-registration eligibility (Step 7 PR B)
 
 With the gate open, `POST /api/auth/register` next enforces the
 country/age matrix (US 13+; EU/EEA 16+; UK 16+; Brazil/India 18+; all
-other countries blocked) using the most restrictive of the geo country
+other countries blocked) for the groups the active launch phase
+enables, using the most restrictive of the geo country
 and the declared residence country, before validation. The geo country
 comes only from a signed assertion minted by the frontend proxy
 (`frontend/api/auth/_proxy.js`) from the platform geo header on the
@@ -62,9 +117,11 @@ step implies the next, and implementation completion never enables
 registration by itself.
 
 1. **Legal finalization first:** final Terms/Privacy version and
-   effective date approved and archived, counsel determinations on the
-   phased matrix/geo/targeting recorded, operator identity/contact
-   resolved. Drafts stay unpublished/noindex until then.
+   effective date approved and archived for the Phase 1 US-only scope
+   (owner decisions 2026-12-19 recorded in the legal finalization
+   research), operator identity/contact resolved. Drafts stay
+   unpublished/noindex until then. Later phases repeat this step for
+   their scope before their phase value is set.
 2. **Per-environment prerequisites (Preview, then Production
    separately):** database snapshot taken and preserved; pending
    migrations applied in order (including
@@ -74,13 +131,17 @@ registration by itself.
    evidence ledgers; PUBLIC none; RLS+FORCE checked); the same strong
    `REGISTRATION_GEO_ASSERTION_SECRET` set on both the frontend and
    API Vercel projects for that scope (unset/weak fails closed);
-   retention schedules and health checkers active and verified.
+   `REGISTRATION_LAUNCH_PHASE` unset or exactly `phase1-us-only`
+   (any unrecognized value blocks all registration — verify the
+   value, do not guess it); retention schedules and health checkers
+   active and verified.
 3. **Disposable-scope verification:** in an authorized disposable
    Preview scope only, set `PUBLIC_REGISTRATION_ENABLED` to exactly
    `true`, redeploy that scope, and verify end to end with synthetic
-   accounts: matrix allow/block per country group (US 13+, EU/EEA
-   16+, UK 16+, Brazil/India 18+, others blocked), most-restrictive
-   geo-vs-declared behavior, neutral blocked errors, zero user/acceptance/evidence
+   accounts: Phase 1 scope (US 13+ admitted; EU/EEA, UK, Brazil,
+   India, and all other countries blocked at every age band, on
+   either signal), most-restrictive geo-vs-declared behavior,
+   neutral blocked errors, zero user/acceptance/evidence
    rows on block (IP-HMAC rate-limit rows are written by design), sensitive-data consent required/granted/withdrawn, and
    pseudonymous evidence shape. Then close the disposable scope.
 4. **Owner enable decision per environment:** explicit owner approval
@@ -91,11 +152,13 @@ registration by itself.
 5. **Rollback/disable (any environment, no approval chain needed to
    close):** remove `PUBLIC_REGISTRATION_ENABLED` or set it to
    `false` and redeploy; verify status reports disabled and a direct
-   register POST returns 403 `REGISTRATION_CLOSED`. Existing
-   accounts, login, and study data are unaffected. Geo-secret or
-   consent failures fail closed on their own; do not weaken them to
-   restore registration. Snapshot restore is a last resort requiring
-   separate owner approval.
+   register POST returns 403 `REGISTRATION_CLOSED`. To narrow scope
+   without closing registration, set `REGISTRATION_LAUNCH_PHASE` back
+   to `phase1-us-only` (or remove it) and redeploy. Existing
+   accounts, login, and study data are unaffected. Geo-secret,
+   consent, or invalid-phase failures fail closed on their own; do
+   not weaken them to restore registration. Snapshot restore is a
+   last resort requiring separate owner approval.
 
 ## Preview verification before launch
 
