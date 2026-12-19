@@ -151,6 +151,11 @@ const POLICIES = {
     // passkey list; revoke is 30/15 min so a legitimate device sweep
     // fits in one window while session-id probing is bounded.
     session_list_user: { windowMs: 15 * 60 * 1000, limit: 30 },
+    // Step 7 PR D: sensitive-data consent read/grant/withdraw are
+    // authenticated per-user actions; 30/15 min bounds toggling and
+    // evidence-ledger growth while leaving ample room for Settings
+    // plus Notes-panel reads. Every request counts.
+    sensitive_consent_user: { windowMs: 15 * 60 * 1000, limit: 30 },
     session_revoke_user: { windowMs: 15 * 60 * 1000, limit: 30 },
 };
 

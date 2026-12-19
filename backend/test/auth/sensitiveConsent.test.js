@@ -79,8 +79,8 @@ test('note writes are server-gated; reads and deletes are not', () => {
     assert.match(controller, /SENSITIVE_CONSENT_REQUIRED/);
     const routes = fs.readFileSync(path.join(__dirname,
         '../../src/routes/notesRoutes.js'), 'utf8');
-    assert.match(routes, /router\.post\("\/consent", authenticatedToken, grantSensitiveConsent\)/);
-    assert.match(routes, /router\.post\("\/consent\/withdraw", authenticatedToken, withdrawSensitiveConsent\)/);
+    assert.match(routes, /router\.post\("\/consent", authenticatedToken, consentRateLimit, grantSensitiveConsent\)/);
+    assert.match(routes, /router\.post\("\/consent\/withdraw", authenticatedToken, consentRateLimit, withdrawSensitiveConsent\)/);
     // Consent routes precede the /:id routes.
     assert.ok(routes.indexOf('/consent"') < routes.indexOf('"/:id"'));
 });

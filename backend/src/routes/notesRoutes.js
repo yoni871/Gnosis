@@ -6,13 +6,17 @@ const router = express.Router();
 router.use((req, res, next) => { res.set("Cache-Control", "private, no-store"); next(); });
 
 const authenticatedToken = require("../middleware/authMiddleware");
+const { createRateLimitMiddleware } = require("../utils/rateLimit");
+const consentRateLimit = createRateLimitMiddleware([
+    { policy: "sensitive_consent_user", fields: req => [String(req.user.userId)] },
+], "sensitive-consent");
 const { createNote, getNotes, getNoteById, updateNote, deleteNote } = require("../controllers/notesController");
 const { getSensitiveConsent, grantSensitiveConsent, withdrawSensitiveConsent } = require("../controllers/sensitiveConsentController");
 
 // Step 7 PR D consent surface (before /:id so "consent" is never a note id).
-router.get("/consent", authenticatedToken, getSensitiveConsent);
-router.post("/consent", authenticatedToken, grantSensitiveConsent);
-router.post("/consent/withdraw", authenticatedToken, withdrawSensitiveConsent);
+router.get("/consent", authenticatedToken, consentRateLimit, getSensitiveConsent);
+router.post("/consent", authenticatedToken, consentRateLimit, grantSensitiveConsent);
+router.post("/consent/withdraw", authenticatedToken, consentRateLimit, withdrawSensitiveConsent);
 
 router.post("/", authenticatedToken, createNote);
 router.get("/", authenticatedToken, getNotes);

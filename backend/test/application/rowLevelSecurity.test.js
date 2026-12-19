@@ -88,13 +88,13 @@ test('the app role cannot bypass RLS; all protected user tables are forced', asy
             'mfa_recovery_codes.user_isolation_insert', 'mfa_recovery_codes.user_isolation_select',
             'mfa_recovery_codes.user_isolation_update',
             'notes.user_isolation',
+            'sensitive_data_consent_state.sensitive_consent_insert',
+            'sensitive_data_consent_state.sensitive_consent_select',
+            'sensitive_data_consent_state.sensitive_consent_update',
             'user_mfa.user_isolation_insert', 'user_mfa.user_isolation_select',
             'user_mfa.user_isolation_update',
             'user_reading_state.user_isolation_insert', 'user_reading_state.user_isolation_select',
             'user_reading_state.user_isolation_update',
-            'sensitive_data_consent_state.sensitive_consent_insert',
-            'sensitive_data_consent_state.sensitive_consent_select',
-            'sensitive_data_consent_state.sensitive_consent_update',
             'user_terms_acceptances.user_terms_acceptance_insert',
             'user_terms_acceptances.user_terms_acceptance_select']);
     // The policies mirror the grants: reading state, MFA and device

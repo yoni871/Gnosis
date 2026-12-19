@@ -17,6 +17,12 @@ async function account(name) {
         [`isolation-${name}-${crypto.randomUUID()}@fixture.invalid`, name, await bcrypt.hash(password, 4)])).rows[0];
     const sid = crypto.randomUUID();
     await database.pool.query("INSERT INTO auth_sessions(id,user_id,expires_at) VALUES ($1,$2,now()+interval '1 hour')", [sid, row.id]);
+    // Step 7 PR D: US eligibility group, so notes need no sensitive consent.
+    await withUser(database.pool, row.id, client => client.query(
+        `INSERT INTO user_terms_acceptances(user_id, terms_version, eligibility_policy_version,
+            eligibility_geo_country_group, eligibility_declared_country_group,
+            eligibility_effective_country_group, eligibility_age_band, eligibility_outcome)
+         VALUES ($1, 'draft-launch-v1', 'phased-registration-v1', 'US', 'US', 'US', '18plus', 'eligible')`, [row.id]));
     return { ...row, password, sid, token: jwt.sign({ userId: row.id, sid }, workerEnvironment().JWT_SECRET,
         { algorithm: 'HS256', issuer: 'gnosis', audience: 'gnosis-api', expiresIn: '1h' }) };
 }
@@ -55,7 +61,7 @@ test('every private route rejects missing and invalid authentication before expo
         ['auth/mfa/disable', 'POST', {}],
         ['auth/passkeys', 'GET'], ['auth/passkeys/1', 'PATCH', {}], ['auth/passkeys/1', 'DELETE', {}],
         ['auth/passkeys/register/options', 'POST', {}], ['auth/passkeys/register/verify', 'POST', {}],
-        ['notes', 'GET'], ['notes', 'POST', {}], ['notes/1', 'GET'], ['notes/1', 'PATCH', {}], ['notes/1', 'DELETE'],
+        ['notes', 'GET'], ['notes', 'POST', {}], ['notes/consent', 'GET'], ['notes/consent', 'POST', {}], ['notes/consent/withdraw', 'POST', {}], ['notes/1', 'GET'], ['notes/1', 'PATCH', {}], ['notes/1', 'DELETE'],
         ['bookmarks', 'GET'], ['bookmarks', 'POST', {}], ['bookmarks/1', 'GET'], ['bookmarks/1', 'PUT', {}], ['bookmarks/1', 'DELETE'],
         ['highlights', 'GET'], ['highlights', 'POST', {}], ['highlights/1', 'DELETE'], ['highlights/passage', 'DELETE', {}],
         ['reading-state', 'GET'], ['reading-state', 'PUT', {}],
