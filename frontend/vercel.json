@@ -1194,6 +1194,41 @@
       "source": "/biblical-history/ecclesiastes",
       "destination": "/biblical-history/ecclesiastes-the-preacher-and-the-royal-experiment",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/song-of-solomon/song-of-solomon-beautiful-as-tirzah-praise-dance-and-the-vineyards",
+      "destination": "/biblical-history/song-of-solomon-beautiful-as-tirzah-praise-dance-and-the-vineyards",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/song-of-solomon/song-of-solomon-longing-and-the-vineyard",
+      "destination": "/biblical-history/song-of-solomon-longing-and-the-vineyard",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/song-of-solomon/song-of-solomon-love-strong-as-death",
+      "destination": "/biblical-history/song-of-solomon-love-strong-as-death",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/song-of-solomon/song-of-solomon-the-beloved-comes-spring-and-the-night-search",
+      "destination": "/biblical-history/song-of-solomon-the-beloved-comes-spring-and-the-night-search",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/song-of-solomon/song-of-solomon-the-procession-and-the-enclosed-garden",
+      "destination": "/biblical-history/song-of-solomon-the-procession-and-the-enclosed-garden",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/song-of-solomon/song-of-solomon-the-second-night-search",
+      "destination": "/biblical-history/song-of-solomon-the-second-night-search",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/song-of-solomon",
+      "destination": "/biblical-history/song-of-solomon-longing-and-the-vineyard",
+      "permanent": true
     }
   ],
   "rewrites": [
