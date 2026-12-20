@@ -18,6 +18,8 @@
     "test:database": "node scripts/test-database.js",
     "test:backup": "node scripts/db/test-encrypted-backup.js",
     "db:verify-security": "node scripts/db/verify-database-security.js",
+    "db:verify-backup-integrity": "node scripts/db/verify-backup-integrity.js",
+    "db:recovery-rehearsal": "node scripts/db/recovery-rehearsal.js",
     "local:setup": "node scripts/local/setup.js",
     "local:prepare": "node scripts/local/prepare.js",
     "config:check": "node scripts/check-config.js",
