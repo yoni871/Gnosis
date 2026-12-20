@@ -49,8 +49,11 @@ const createHighlight = async (req, res) => {
     } catch (error) {
         if (knownResourceError(error, res)) return;
         if(error.code === "INVALID_PASSAGE") {
+            const message = error.message === "Unknown book." ? "Unknown book."
+                : "One or more selected verses do not exist.";
             return res.status(400).json({
-                error: error.message
+                error: message,
+                code: "INVALID_PASSAGE"
             });
         }
         logControllerError("highlights.create", "database", error);

@@ -331,7 +331,7 @@ describe('auth delegation (defensive guard)', () => {
         const res = mockRes();
         await catchAllHandler(mockReq({ url: '/api/auth/refresh', method: 'POST', body: '{}' }), res);
         expect(res.statusCode).toBe(502);
-        expect(JSON.parse(res.body.toString())).toEqual({ error: 'Authentication service unavailable.' });
+        expect(JSON.parse(res.body.toString())).toEqual({ error: 'Authentication service unavailable.', code: 'UPSTREAM_UNAVAILABLE' });
     });
 });
 
@@ -343,7 +343,7 @@ test('a path escaping /api/bible is not proxied', async () => {
     await catchAllHandler(mockReq({ url: '/api/bible/../../auth/login' }), res);
     expect(fetchMock).not.toHaveBeenCalled();
     expect(res.statusCode).toBe(502);
-    expect(JSON.parse(res.body.toString())).toEqual({ error: 'Service unavailable.' });
+    expect(JSON.parse(res.body.toString())).toEqual({ error: 'Service unavailable.', code: 'UPSTREAM_UNAVAILABLE' });
 });
 
 test('a path escaping /api/auth is not proxied', async () => {
@@ -354,7 +354,7 @@ test('a path escaping /api/auth is not proxied', async () => {
     await catchAllHandler(mockReq({ url: '/api/auth/../bible/Genesis/1/ESV' }), res);
     expect(fetchMock).not.toHaveBeenCalled();
     expect(res.statusCode).toBe(502);
-    expect(JSON.parse(res.body.toString())).toEqual({ error: 'Authentication service unavailable.' });
+    expect(JSON.parse(res.body.toString())).toEqual({ error: 'Authentication service unavailable.', code: 'UPSTREAM_UNAVAILABLE' });
 });
 
 test('no backend origin configured returns 502 without calling fetch', async () => {
@@ -366,7 +366,7 @@ test('no backend origin configured returns 502 without calling fetch', async () 
     await catchAllHandler(mockReq({ url: '/api/bible/Genesis/1/ESV' }), res);
     expect(fetchMock).not.toHaveBeenCalled();
     expect(res.statusCode).toBe(502);
-    expect(JSON.parse(res.body.toString())).toEqual({ error: 'Service unavailable.' });
+    expect(JSON.parse(res.body.toString())).toEqual({ error: 'Service unavailable.', code: 'UPSTREAM_UNAVAILABLE' });
 });
 
 test('an unreachable backend returns JSON 502, not a plain-text page', async () => {
@@ -375,7 +375,7 @@ test('an unreachable backend returns JSON 502, not a plain-text page', async () 
     const res = mockRes();
     await catchAllHandler(mockReq({ url: '/api/bible/Genesis/1/ESV' }), res);
     expect(res.statusCode).toBe(502);
-    expect(JSON.parse(res.body.toString())).toEqual({ error: 'Service unavailable.' });
+    expect(JSON.parse(res.body.toString())).toEqual({ error: 'Service unavailable.', code: 'UPSTREAM_UNAVAILABLE' });
 });
 
 test('an unknown /api prefix returns the backend JSON 404 without calling fetch', async () => {

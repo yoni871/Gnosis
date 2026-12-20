@@ -222,7 +222,7 @@ export async function handleProxy(req, res, prefix, subPath, unavailableMessage)
     // passes an empty subPath (authSubPath returns null for it), so auth
     // behaviour is unchanged.
     if (!base || subPath == null) {
-        sendJson(res, 502, { error: unavailableMessage });
+        sendJson(res, 502, { error: unavailableMessage, code: "UPSTREAM_UNAVAILABLE" });
         return;
     }
 
@@ -298,7 +298,7 @@ export async function handleProxy(req, res, prefix, subPath, unavailableMessage)
             redirect: "manual",
         });
     } catch {
-        sendJson(res, 502, { error: unavailableMessage });
+        sendJson(res, 502, { error: unavailableMessage, code: "UPSTREAM_UNAVAILABLE" });
         return;
     }
 
