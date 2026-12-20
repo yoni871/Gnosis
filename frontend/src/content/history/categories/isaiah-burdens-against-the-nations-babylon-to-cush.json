@@ -1,0 +1,322 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "The burden series opens: \"The burden of Babylon, which Isaiah the son of Amoz did see.\"",
+      "evidence": "Stored text. Heading scope and date debated in authorship claim; wording established.",
+      "id": "clm-isaiah-03-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Banner, voice, hand summon gates of nobles; sanctified mighty ones, multitude in mountains, kingdoms gathered, LORD musters battle host from far country to destroy whole land.",
+      "evidence": "Stored text; Barnes ch.13 introduction analysis at stated scope paraphrases vision opening and assembled armies.",
+      "id": "clm-isaiah-03-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "Day of LORD at hand brings faint hands, melted hearts, pangs as travail, faces flames, cruel wrath, land desolate, stars and sun and moon withholding light.",
+      "evidence": "Stored text.",
+      "id": "clm-isaiah-03-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "World punished for evil, arrogancy proud cease, man precious than gold, heavens shaken, earth removed, fugitives flee to own land, thrust through, children dashed, houses spoiled, wives ravished.",
+      "evidence": "Stored text reported without softening; no modern event identification supplied.",
+      "id": "clm-isaiah-03-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "Medes are stirred against them, not regarding silver or delighting gold; bows dash young men, no pity on fruit of womb or children.",
+      "evidence": "Stored text names Medes as instrument in oracle presentation.",
+      "id": "clm-isaiah-03-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "Babylon glory of kingdoms and Chaldees excellency becomes as Sodom and Gomorrah overthrow, never inhabited, Arabian no tent, shepherds no fold, wild beasts, owls, satyrs, dragons in pleasant palaces, days not prolonged.",
+      "evidence": "Stored text; Barnes introduction paraphrases improbability argument in traditional predictive reading.",
+      "id": "clm-isaiah-03-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "LORD has mercy on Jacob, chooses Israel, sets them in own land, strangers join, peoples bring them, Israel possesses servants, captives rule oppressors, rest from sorrow, fear, hard bondage.",
+      "evidence": "Stored text; Ellicott ch.14 full paraphrases prevision of exile/return and authorship question; Barnes intro/notes 14:1–3 paraphrase captive comfort.",
+      "id": "clm-isaiah-03-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Taunt/proverb against Babylon king: oppressor and golden city ceased, staff wicked broken, continual stroke ended, earth rest singing, fir trees and cedars rejoice no feller comes.",
+      "evidence": "Stored text; Ellicott full paraphrases taunting-song form; Barnes intro paraphrases chorus design.",
+      "id": "clm-isaiah-03-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "Hell beneath moves, dead and chief ones raised from thrones ask art thou become weak as we, pomp brought to grave, viols noise, worm spread and worms cover.",
+      "evidence": "Stored text; Ellicott paraphrases Sheol shadow-world imagery.",
+      "id": "clm-isaiah-03-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"How art thou fallen from heaven, O Lucifer, son of the morning! how art thou cut down to the ground, which didst weaken the nations!\" Heart boasts ascend heaven, throne above stars, mount congregation sides north, above clouds, like most High, yet brought to hell sides pit. Addressee in the taunt is the Babylon king; medieval Latin reception made Lucifer a name of Satan whose fall was shadowed here. That reception is established as reception; the meaning of the morning-star address remains debated.",
+      "evidence": "Stored text context 14:4 king of Babylon. Ellicott full ch.14 paraphrases shining one/morning star, medieval Satan name, king not devil addressed; Barnes intro paraphrases king addressed as fallen morning star [D]. A Satan-addressee reading of the taunt itself is an unsourced option withheld: no arguing source for it as the taunt addressee was read at stated scope, so it is not presented as a sourced side; only the dated medieval reception is asserted.",
+      "id": "clm-isaiah-03-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "Onlookers narrowly consider man who made earth tremble, world wilderness, cities destroyed, prisoners house unopened; kings lie glory in own house, he cast out grave abominable branch, carcase trodden, not joined burial, seed evildoers never renowned.",
+      "evidence": "Stored text; Ellicott paraphrases unburied shame.",
+      "id": "clm-isaiah-03-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "Slaughter prepared for children for fathers iniquity, Babylon name remnant son nephew cut off, possession bittern pools water, swept besom destruction.",
+      "evidence": "Stored text.",
+      "id": "clm-isaiah-03-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "LORD sworn purpose stands: break Assyrian in my land, tread him mountains, yoke and burden depart; purpose upon whole earth, hand stretched nations, none disannul or turn back. Placement as a fragment is a hypothesis, not text fact.",
+      "evidence": "Stored text; the established grade covers the oracle wording (text observation). Ellicott paraphrases a fragment against Assyria possibly misplaced or proof added, fulfilment reading Sennacherib in paraphrase; that placement hypothesis is attributed and qualified, not settled.",
+      "id": "clm-isaiah-03-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "Philistia burden is dated by text: \"In the year that king Ahaz died was this burden.\"",
+      "evidence": "Stored text; Ellicott paraphrases date specified by Isaiah or compiler and death-year discussion. Exact calendar year not asserted here.",
+      "id": "clm-isaiah-03-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Whole Palestina must not rejoice rod broken; serpent root brings cockatrice and fiery flying serpent, poor feed safely, root killed famine, gate howl, smoke from north, answer messengers LORD founded Zion and poor trust. Serpent identities and historical sequence are debated.",
+      "evidence": "Stored text. Ellicott full ch.14 paraphrases Assyrian-king sequence reading and alternative Ahaz/Hezekiah/ideal-king reading. Both sourced [D].",
+      "id": "clm-isaiah-03-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "Burden of Moab: Ar and Kir laid waste night silence, Bajith Dibon high places weep, Nebo Medeba howl baldness beard cut, sackcloth streets housetops, Heshbon Elealeh cry to Jahaz, armed soldiers cry.",
+      "evidence": "Stored text. Occasion/date not named in chapter.",
+      "id": "clm-isaiah-03-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "Heart cries Moab, fugitives Zoar Luhith Horonaim, Nimrim waters desolate hay grass fail, abundance carried brook willows, cry borders Eglaim Beerelim, Dimon waters blood lions on escaped and remnant.",
+      "evidence": "Stored text read in full.",
+      "id": "clm-isaiah-03-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "Lamb sent ruler land Sela wilderness mount daughter Zion; daughters Moab wandering bird fords Arnon; counsel judgment shadow night, hide outcasts, covert spoiler, throne mercy established tabernacle David judging seeking judgment hasting righteousness.",
+      "evidence": "Stored text. Speaker/addressee shifts are not assigned beyond wording.",
+      "id": "clm-isaiah-03-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "Pride Moab heard haughtiness wrath lies not so; howl Kirhareseth, Heshbon fields Sibmah vine broken lords heathen Jazer sea, weeping tears, gladness taken vineyards no singing treaders, bowels harp Moab, sanctuary prayer not prevail.",
+      "evidence": "Stored text.",
+      "id": "clm-isaiah-03-019"
+    },
+    {
+      "assessment": "established",
+      "claim": "Word spoken concerning Moab since that time is distinguished from now word: within three years as hireling glory Moab contemned great multitude remnant very small feeble.",
+      "evidence": "Stored text gives relative three-year frame, no absolute date.",
+      "id": "clm-isaiah-03-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "Burden Damascus: Damascus taken away city ruinous heap, Aroer cities forsaken flocks, fortress Ephraim kingdom Damascus remnant Syria as glory children Israel.",
+      "evidence": "Stored text.",
+      "id": "clm-isaiah-03-021"
+    },
+    {
+      "assessment": "established",
+      "claim": "Glory Jacob made thin fatness lean, harvestman corn ears Rephaim, gleaning grapes olive shaking two three berries, man looks Maker Holy One, not altars groves images fingers made.",
+      "evidence": "Stored text.",
+      "id": "clm-isaiah-03-022"
+    },
+    {
+      "assessment": "established",
+      "claim": "Strong cities forsaken bough desolation because forgotten God salvation rock strength, pleasant plants strange slips flourish morning harvest heap grief desperate sorrow.",
+      "evidence": "Stored text.",
+      "id": "clm-isaiah-03-023"
+    },
+    {
+      "assessment": "established",
+      "claim": "Woe multitude many people noise seas rushing nations mighty waters; God rebukes flee chaff mountains rolling thing whirlwind, evening trouble before morning he is not, portion spoilers lot robbers.",
+      "evidence": "Stored text. Nations are not named in 17:12–14 and are not identified here.",
+      "id": "clm-isaiah-03-024"
+    },
+    {
+      "assessment": "established",
+      "claim": "Woe land shadowing wings beyond rivers Ethiopia, ambassadors sea vessels bulrushes to nation scattered peeled terrible beginning meted trodden rivers spoiled; inhabitants world see ensign mountains hear trumpet.",
+      "evidence": "Stored text. Ethiopia/Cush naming follows stored KJV wording; exact polity/occasion not supplied.",
+      "id": "clm-isaiah-03-025"
+    },
+    {
+      "assessment": "established",
+      "claim": "LORD takes rest considers dwelling clear heat herbs cloud dew harvest, before harvest cuts sprigs pruning hooks branches left fowls beasts summer winter, present brought LORD hosts from scattered peeled people to mount Zion.",
+      "evidence": "Stored text read in full.",
+      "id": "clm-isaiah-03-026"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Burdens historical settings, authorship, and dating are debated. Traditional predictive reading: Isaiah foresaw Babylon fall and release long before captivity, burdens dated by headings such as Ahaz death. Reported critical/editorial reading: Babylon section anticipates exile/return and authorship stands or falls with later Isaiah argument, fragments possibly placed by compiler, other burdens settings reconstructed variously. No category date assigned.",
+      "evidence": "Barnes ch.13–14 introductions paraphrase predictive certainty and interval; Ellicott ch.14 paraphrases exile prevision, authorship link, compiler date possibility; Wikipedia paraphrases Proto/Deutero/Trito and unity debate. Both sides [D]; Henry introduction supports the traditional predictive frame.",
+      "id": "clm-isaiah-03-027"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "Exact occasions for Moab, Damascus/Ephraim, and Cush burdens, and identity of unnamed nations in 17:12–14, are unknown from stored text alone.",
+      "evidence": "Full read gives headings and relative frames only; commentary chapters 15–18 were not read in full at scope and are Needs-checking, so no setting rests on them.",
+      "id": "clm-isaiah-03-028"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Rod broken in Philistia oracle probably points to Tiglath-pileser power in Ellicott reconstruction, while serpent sequence remains debated.",
+      "evidence": "Ellicott full ch.14 paraphrases rod Tiglath-pileser and Assyrian sequence; claim capped probable and identity debate retained in preceding claim.",
+      "id": "clm-isaiah-03-029"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 51,
+      "endVerse": 11,
+      "id": "conn-isaiah-03-001",
+      "note": "Targets Jeremiah 51:11 (\"Make bright the arrows; gather the shields: the LORD hath raised up the spirit of the kings of the Medes: for his device is against Babylon, to destroy it; because it is the vengeance of the LORD, the vengeance of his temple.\"). Medes against Babylon beside Isaiah 13:17. Limits: shared instrument motif; date relation unsettled.",
+      "startChapter": 51,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 30,
+      "id": "conn-isaiah-03-002",
+      "note": "Targets Daniel 5:30, Daniel 5:31 (\"In that night was Belshazzar the king of the Chaldeans slain.\"; \"And Darius the Median took the kingdom, being about threescore and two years old.\"). Babylon king fall and Median succession beside Isaiah 13–14. Limits: Daniel narrative parallel only; Isaiah taunt addresses an unnamed king of Babylon (14:4), and no identification with Belshazzar is asserted.",
+      "startChapter": 5,
+      "startVerse": 30,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 31,
+      "id": "conn-isaiah-03-003",
+      "note": "Targets Daniel 5:30, Daniel 5:31 (\"In that night was Belshazzar the king of the Chaldeans slain.\"; \"And Darius the Median took the kingdom, being about threescore and two years old.\"). Babylon king fall and Median succession beside Isaiah 13–14. Limits: Daniel narrative parallel only; Isaiah taunt addresses an unnamed king of Babylon (14:4), and no identification with Belshazzar is asserted.",
+      "startChapter": 5,
+      "startVerse": 31,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 18,
+      "id": "conn-isaiah-03-004",
+      "note": "Targets Luke 10:18 (\"And he said unto them, I beheld Satan as lightning fall from heaven.\"). Satan fall reception beside Lucifer taunt. Limits: later reception, not taunt addressee settlement.",
+      "startChapter": 10,
+      "startVerse": 18,
+      "type": "thematic"
+    },
+    {
+      "book": "Revelation",
+      "bookId": "revelation",
+      "confidence": "probable",
+      "endChapter": 22,
+      "endVerse": 16,
+      "id": "conn-isaiah-03-005",
+      "note": "Targets Revelation 22:16 (\"I Jesus have sent mine angel to testify unto you these things in the churches. I am the root and the offspring of David, and the bright and morning star.\"). Morning star title in later reception beside son of morning. Limits: shared star image with different referent as presented.",
+      "startChapter": 22,
+      "startVerse": 16,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 48,
+      "endVerse": 29,
+      "id": "conn-isaiah-03-006",
+      "note": "Targets Jeremiah 48:29 (\"We have heard the pride of Moab, (he is exceeding proud) his loftiness, and his arrogancy, and his pride, and the haughtiness of his heart.\"). Pride of Moab beside Isaiah 16:6. Limits: shared oracle theme; occasion relation unsettled.",
+      "startChapter": 48,
+      "startVerse": 29,
+      "type": "thematic"
+    },
+    {
+      "book": "Zephaniah",
+      "bookId": "zephaniah",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 8,
+      "id": "conn-isaiah-03-007",
+      "note": "Targets Zephaniah 2:8 (\"I have heard the reproach of Moab, and the revilings of the children of Ammon, whereby they have reproached my people, and magnified themselves against their border.\"). Moab reproach beside Isaiah 15–16. Limits: nation-oracle parallel only.",
+      "startChapter": 2,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "probable",
+      "endChapter": 32,
+      "endVerse": 18,
+      "id": "conn-isaiah-03-008",
+      "note": "Targets Ezekiel 32:18 (\"Son of man, wail for the multitude of Egypt, and cast them down, even her, and the daughters of the famous nations, unto the nether parts of the earth, with them that go down into the pit.\"). Nations down to pit beside Isaiah 14 Sheol taunt. Limits: imagery parallel; Egypt is next burden, not this category scope.",
+      "startChapter": 32,
+      "startVerse": 18,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Isaiah 13:1–18:7",
+    "note": "The Philistia burden is dated by the text to the year King Ahaz died, but the burdens' historical settings, authorship, and dating are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "isaiah",
+  "fullRange": {
+    "book": "Isaiah",
+    "bookId": "isaiah",
+    "endChapter": 18,
+    "endVerse": 7,
+    "startChapter": 13,
+    "startVerse": 1
+  },
+  "id": "category-isaiah-burdens-against-the-nations-babylon-to-cush",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Isaiah",
+    "bookId": "isaiah",
+    "endChapter": 14,
+    "endVerse": 32,
+    "startChapter": 13,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-19",
+    "notes": "Category IS03 (narrativeOrder 212) built from dossier 03_burdens-against-the-nations-babylon-to-cush.md. 29 claims (24 established / 1 probable / 3 debated / 1 unknown), 8 connection objects from 7 §11 rows under exact-target splitting, coverage Isaiah 13:1–18:7 (98 verses). primaryScripture Isaiah 13:1–14:32 is a representative span; fullRange 13:1–18:7 is the category scope. Sources[] 5, appendix-cited only, in §12 order. Stored range text cited as the registered Mechon Mamre Isaiah entry; other-book KJV keys stripped in the MD with the descriptive attribution already in the prose and no registry citation (Ancient World at the 1500-word band maximum, so no parenthetical refs added). Needs-checking rows excluded from sources[]; authorship, dating, burden settings, and the taunt addressee preserved debated, never settled. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-isaiah-masoretic-text",
+    "source-wikipedia-book-of-isaiah",
+    "source-barnes-notes-isaiah",
+    "source-ellicott-commentary-isaiah",
+    "source-henry-commentary-isaiah"
+  ],
+  "status": "in-review",
+  "title": "Burdens Against the Nations: Babylon to Cush",
+  "topics": []
+}
