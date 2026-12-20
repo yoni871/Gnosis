@@ -259,7 +259,8 @@ test('migration backfills evidence for pre-existing acceptances', async () => {
         for (const name of await fs.readdir(projectDir('app'))) {
             if (name.endsWith('.sql') && name !== '20261219000000_legal-evidence-retention.sql'
                 && name !== '20261220000000_registration-eligibility-evidence.sql'
-                && name !== '20261221000000_sensitive-data-consent.sql') {
+                && name !== '20261221000000_sensitive-data-consent.sql'
+                && name !== '20261222000000_data-integrity-runs.sql') {
                 await fs.copyFile(path.join(projectDir('app'), name), path.join(dir, name));
             }
         }
