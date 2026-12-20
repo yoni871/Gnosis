@@ -6,25 +6,21 @@ import { pageUrl } from "../utils/seo";
 import "./LandingPage.css";
 import "./PrivacyPage.css";
 
-// Approved launch-v1 text (owner approval 2026-12-19), NOT YET IN EFFECT.
-// Printed effective date December 19, 2026 (owner decision 2026-12-19).
-// These policies become operative only upon authorized publication
-// and any required notice/acceptance, regardless of the printed
-// date. Keep the not-in-effect banner and noindex, and do not
-// merge/enable registration, until the owner separately approves
-// merge/publication. See docs/LaunchV1PublicationRunbook.md.
+// Approved launch-v1 text (owner approval 2026-12-19), published
+// under separate owner publication approval. Printed effective
+// date December 19, 2026; operative upon that authorized
+// publication and any required notice/acceptance.
 export default function PrivacyPage() {
     return (
         <div className="public-page privacy-page">
             <Seo title="Privacy Policy | Gnosis"
                 description="What Gnosis stores about your account and study, why, how long it is kept, and how to delete it."
-                canonical={pageUrl("/privacy")}
-                robots="noindex, nofollow" />
+                canonical={pageUrl("/privacy")} />
             <LandingHeader hero solid />
             <main id="landing-main" tabIndex={-1} className="privacy-layout">
                 <h1>Privacy Policy</h1>
-                <p className="privacy-updated">Approved launch-v1 text. Not yet in effect: effective date December 19, 2026. These policies become operative only upon authorized publication and any required notice/acceptance, regardless of the printed date.</p>
-                <p>Version launch-v1. Effective date December 19, 2026 — operative only upon authorized publication and any required notice/acceptance, regardless of the printed date. Public registration is closed until launch.</p>
+                <p className="privacy-updated">Version launch-v1. Effective December 19, 2026.</p>
+                <p>Version launch-v1. Effective date December 19, 2026. Public registration is closed until launch.</p>
                 <p>Gnosis is a free, individually operated Bible study service (Texas, USA). Public contact: studygnosis.general@gmail.com. Phase 1 accounts are available only to United States residents aged 13 or older. No behavioural analytics, advertising tracking, profiling, AI analysis/training on private study data, sale/share of personal data, or public notes.</p>
                 <section aria-labelledby="privacy-what-we-collect-and-why">
                     <h2 id="privacy-what-we-collect-and-why">What we collect and why</h2>

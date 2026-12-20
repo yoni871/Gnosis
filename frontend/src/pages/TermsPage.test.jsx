@@ -17,7 +17,7 @@ function renderTerms() {
     );
 }
 
-test("approved launch-v1 terms cover Phase 1 US-only topics and stay not in effect", () => {
+test("approved launch-v1 terms cover Phase 1 US-only topics and are in effect", () => {
     renderTerms();
     expect(screen.getByRole("heading", { level: 1, name: "Terms of Service" })).toBeInTheDocument();
     for (const name of ["Eligibility and accounts", "Acceptable use", "Your study content; sensitive-data consent",
@@ -25,9 +25,9 @@ test("approved launch-v1 terms cover Phase 1 US-only topics and stay not in effe
         "Governing law; disputes", "Ending use; identity and contact"]) {
         expect(screen.getByRole("heading", { level: 2, name })).toBeInTheDocument();
     }
-    expect(screen.getByText(/Approved launch-v1 text\. Not yet in effect/)).toBeInTheDocument();
-    expect(screen.getByText(/Version: launch-v1\. Effective date: December 19, 2026 — operative only upon authorized publication/)).toBeInTheDocument();
-    expect(screen.getAllByText(/regardless of the printed date/)).toHaveLength(2);
+    expect(screen.getByText("Version launch-v1. Effective December 19, 2026.")).toBeInTheDocument();
+    expect(screen.getByText("Version: launch-v1. Effective date: December 19, 2026.")).toBeInTheDocument();
+    expect(screen.queryByText(/Not yet in effect/)).toBeNull();
     expect(screen.getByText(/only to residents of the United\s+States aged 13 or older/)).toBeInTheDocument();
     expect(screen.getByText(/not available in any other\s+country/)).toBeInTheDocument();
     expect(screen.queryByText(/Brazil and India/)).toBeNull();
@@ -45,9 +45,9 @@ test("approved launch-v1 terms cover Phase 1 US-only topics and stay not in effe
     expect(screen.getByRole("link", { name: "Settings" })).toHaveAttribute("href", "/settings");
 });
 
-test("launch-v1 terms have a canonical route and stay out of search indexes pending publication approval", () => {
+test("published launch-v1 terms have a canonical route and are indexable", () => {
     renderTerms();
     expect(document.title).toBe("Terms of Service | Gnosis");
     expect(document.head.querySelector('link[rel="canonical"]')).toHaveAttribute("href", "https://studygnosis.com/terms");
-    expect(document.head.querySelector('meta[name="robots"]')).toHaveAttribute("content", "noindex, nofollow");
+    expect(document.head.querySelector('meta[name="robots"]')).toHaveAttribute("content", "index, follow");
 });

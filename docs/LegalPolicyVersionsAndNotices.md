@@ -1,21 +1,27 @@
 # Legal versions and material-change notice preparation
 
 `legal/policy-records.json` records separately versioned Terms and Privacy
-source snapshots, a SHA-256 digest, status, and effective time. The two initial
-records are **draft archives**, with no effective date or claim of legal effect.
+source snapshots, a SHA-256 digest, status, and effective time. The two
+launch-v1 records are **effective** (printed effective date December 19,
+2026; `effectiveAt: 2026-12-20T03:11:43.638Z`; published upon merge of
+PR #527 to main under owner approval 2026-12-19 9:11 PM CST, main/Preview,
+registration disabled); the two older records remain draft archives with
+no claim of legal effect.
 `node --test legal/check-policy-records.test.js` checks hashes and requires the
 registration Terms ID to have an archive. Git review must treat archived files
 as append-only: a new approved text receives a new ID and snapshot; changing
 an older snapshot or its hash requires explicit investigation. Hash checking
 detects accidental changes, but is not an external timestamp or signature.
 
-Before public registration, the operator must approve the exact final Terms
-and Privacy text, ID, effective time and source commit. Create new archived
-copies, mark them effective only after approval, and verify that the deployed
-pages display those exact versions. The current `draft-launch-v1` registration
-ID is not an approved launch version. A runtime guard tying activation to the
-approved deployed text remains to be designed and verified; the existing
-`PUBLIC_REGISTRATION_ENABLED` flag must remain unset meanwhile.
+For any future version, the operator must approve the exact final Terms
+and Privacy text, ID, effective time and source commit before public
+registration relies on it. Create new archived copies, mark them effective
+only after approval, and verify that the deployed pages display those exact
+versions. The current registration ID is the approved `launch-v1` (above);
+`draft-launch-v1` is a superseded draft archive. Publication does not
+enable registration: the existing `PUBLIC_REGISTRATION_ENABLED` flag must
+remain unset until registration enablement is separately approved with its
+own gates.
 
 ## Material-change notice mechanism: prepared workflow, not active delivery
 

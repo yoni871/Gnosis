@@ -1,21 +1,19 @@
-// Launch-v1 publication transition: PREPARED, NOT EXECUTED.
+// Launch-v1 publication transition: EXECUTED in the publication
+// commit on PR #527 under owner merge/publication approval
+// 2026-12-19 9:11 PM CST (approved head e65d7cc6, main/Preview,
+// registration disabled). Printed effective date December 19, 2026;
+// records carry the actual publication timestamp as effectiveAt
+// (2026-12-20T03:11:43.638Z, not backdated). Publication takes
+// effect on merge to main; Production promotion and registration
+// enablement remain separate approvals. No notice was activated or
+// sent (initial publication triggers no material-change notice).
 //
-// Owner decision 2026-12-19: the printed effective-date field is
-// December 19, 2026. The policies nevertheless become operative only
-// upon authorized publication and any required notice/acceptance,
-// regardless of the printed date. Until the owner separately approves
-// merge/publication, both pages keep the not-in-effect banner and
-// noindex,nofollow, both policy records stay "draft" with
-// effectiveAt null, no notice is active, and registration stays
-// disabled.
-//
-// This module only transforms strings/objects in memory so the
-// transition can be tested and simulated (see
+// This module only transforms strings/objects in memory; it never
+// writes files, sends notices, or enables registration. The
+// transforms are retained as the exact record of the executed
+// transition and fail closed on the now-published state (see
 // launch-v1-publication-transition.test.js and
-// docs/LaunchV1PublicationRunbook.md). It never writes files, sends
-// notices, or enables registration. Every transform fails closed if
-// the expected unpublished state is not found exactly once, so it
-// cannot silently "publish" an already-changed source.
+// docs/LaunchV1PublicationRunbook.md).
 
 const PRINTED_EFFECTIVE_DATE = "December 19, 2026";
 const OPERATIVE_CLAUSE =

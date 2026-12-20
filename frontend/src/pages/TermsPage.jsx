@@ -6,25 +6,21 @@ import { pageUrl } from "../utils/seo";
 import "./LandingPage.css";
 import "./PrivacyPage.css";
 
-// Approved launch-v1 text (owner approval 2026-12-19), NOT YET IN EFFECT.
-// Printed effective date December 19, 2026 (owner decision 2026-12-19).
-// These policies become operative only upon authorized publication
-// and any required notice/acceptance, regardless of the printed
-// date. Keep the not-in-effect banner and noindex, and do not
-// merge/enable registration, until the owner separately approves
-// merge/publication. See docs/LaunchV1PublicationRunbook.md.
+// Approved launch-v1 text (owner approval 2026-12-19), published
+// under separate owner publication approval. Printed effective
+// date December 19, 2026; operative upon that authorized
+// publication and any required notice/acceptance.
 export default function TermsPage() {
     return (
         <div className="public-page terms-page">
             <Seo title="Terms of Service | Gnosis"
                 description="Terms for using Gnosis, including accounts, study content, Bible translations, and service availability."
-                canonical={pageUrl("/terms")}
-                robots="noindex, nofollow" />
+                canonical={pageUrl("/terms")} />
             <LandingHeader hero solid />
             <main id="landing-main" tabIndex={-1} className="privacy-layout">
                 <h1>Terms of Service</h1>
-                <p className="privacy-updated">Approved launch-v1 text. Not yet in effect: effective date December 19, 2026. These policies become operative only upon authorized publication and any required notice/acceptance, regardless of the printed date.</p>
-                <p>Version: launch-v1. Effective date: December 19, 2026 — operative only upon authorized publication and any required notice/acceptance, regardless of the printed date.</p>
+                <p className="privacy-updated">Version launch-v1. Effective December 19, 2026.</p>
+                <p>Version: launch-v1. Effective date: December 19, 2026.</p>
                 <p>Gnosis is an individually operated, free Bible study service based in Texas, United States. "Gnosis/we/us" means its operator. Public Bible reading needs no account. The Privacy Policy explains data handling.</p>
                 <section aria-labelledby="terms-eligibility-and-accounts">
                     <h2 id="terms-eligibility-and-accounts">Eligibility and accounts</h2>
