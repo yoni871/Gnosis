@@ -19,6 +19,12 @@
       "timezone": "UTC",
       "path": "/api/internal/legal-evidence-retention",
       "requestMethod": "GET"
+    },
+    "data-integrity": {
+      "schedule": "17 4 * * *",
+      "timezone": "UTC",
+      "path": "/api/internal/data-integrity",
+      "requestMethod": "GET"
     }
   }
 }

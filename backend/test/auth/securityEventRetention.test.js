@@ -143,6 +143,11 @@ test('retention migration is execute-only, definer-scoped, and records runs', ()
             schedule: '47 3 * * *', timezone: 'UTC',
             path: '/api/internal/legal-evidence-retention', requestMethod: 'GET',
         },
+        // Phase 5 PR 3: ships not activated (env gate defaults off).
+        'data-integrity': {
+            schedule: '17 4 * * *', timezone: 'UTC',
+            path: '/api/internal/data-integrity', requestMethod: 'GET',
+        },
     });
 });
 

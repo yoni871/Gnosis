@@ -23,6 +23,7 @@ const bookmarksRoutes = require("./routes/bookmarksRoutes");
 const highlightsRoutes = require("./routes/highlightsRoutes");
 const readingStateRoutes = require("./routes/readingStateRoutes");
 const retentionRoutes = require("./routes/retentionRoutes");
+const dataIntegrityRoutes = require("./routes/dataIntegrityRoutes");
 const { CLIENT_AUTH_RESPONSES, isBodyParseError, isBodyTooLarge, logAuthFailure } = require("./utils/authErrors");
 const { resolveTrustProxy } = require("./utils/rateLimit");
 const { securityHeaders, privateNoStore } = require("./middleware/securityHeaders");
@@ -88,6 +89,7 @@ app.use("/api/bookmarks", privateNoStore, bookmarksRoutes);
 app.use("/api/highlights", privateNoStore, highlightsRoutes);
 app.use("/api/reading-state", privateNoStore, readingStateRoutes);
 app.use("/api/internal", privateNoStore, retentionRoutes);
+app.use("/api/internal", privateNoStore, dataIntegrityRoutes);
 
 app.get("/", (req, res) => {
     res.json({
