@@ -31,7 +31,7 @@ const {
     findRecentReuseAlerts,
     findRecentNewDeviceAlerts,
 } = require("../src/utils/securityAlerts");
-const { tlsOptionsFor } = require("../src/db/tlsOptions");
+const { secureConnectionConfig } = require("../src/db/tlsOptions");
 
 function parseArgs(argv) {
     const options = { hours: ALERT_WINDOW_MS / 3600000, since: undefined, json: false };
@@ -78,12 +78,13 @@ async function main(argv) {
         throw new Error("GNOSIS_APP_DATABASE_URL is required.");
     }
     const since = options.since || new Date(Date.now() - options.hours * 3600000);
-    // Same TLS policy as the application pools: a remote host must
-    // verify the server certificate, and a URL carrying a weakening
-    // sslmode (disable, no-verify, libpq-compat modes) is refused
-    // here, before any connection is attempted. Loopback stays plain
-    // for local test databases.
-    const client = new Client({ connectionString, ...tlsOptionsFor(connectionString) });
+    // Same TLS policy as the application pools: explicit fields from
+    // the validated URL (never the original connection string, whose
+    // duplicate/override parameters pg would honor over explicit
+    // options). A remote host must verify the server certificate;
+    // weakening sslmodes are refused here, before any connection is
+    // attempted. Loopback stays plain for local test databases.
+    const client = new Client(secureConnectionConfig(connectionString));
     try {
         await client.connect();
         const reuse = await findRecentReuseAlerts(client, { since });

@@ -108,9 +108,9 @@ test("a remote URL without sslmode still forces verified TLS", () => {
     assert.deepEqual(result.app.options.ssl, { rejectUnauthorized: true });
 });
 
-test("a loopback URL leaves TLS unset (local development has no certificates)", () => {
+test("a loopback URL sets ssl false explicitly (local development has no certificates)", () => {
     const result = pools({ DATABASE_URL: "postgresql://role@127.0.0.1:5432/gnosis" });
-    assert.equal(result.app.options.ssl, undefined);
+    assert.equal(result.app.options.ssl, false);
 });
 
 test("sslmode=disable fails fast instead of connecting in plaintext", () => {
@@ -158,4 +158,27 @@ test("an idle pool error logs only the subsystem and safe code", () => {
     assert.ok(!text.includes("db.example.invalid"), text);
     assert.ok(!text.includes("dbpass"), text);
     assert.ok(!text.includes("10.0.0.1"), text);
+});
+
+test("remote DB_* fallback pool forces verified TLS (no plaintext pool)", () => {
+    const result = pools({
+        DB_USER: "operator", DB_HOST: "db.example.invalid",
+        DB_NAME: "gnosis", DB_PORT: "5432", DB_PASSWORD: "synthetic-password",
+    });
+    assert.deepEqual(result.app.options.ssl, { rejectUnauthorized: true });
+    assert.equal(result.app.options.host, "db.example.invalid");
+    assert.equal(result.app.options.connectionString, undefined);
+});
+
+test("loopback DB_* fallback pool is explicit ssl false", () => {
+    const result = pools({
+        DB_USER: "operator", DB_HOST: "127.0.0.1", DB_NAME: "gnosis", DB_PORT: "5432",
+    });
+    assert.equal(result.app.options.ssl, false);
+});
+
+test("duplicate sslmode URL fails pool construction fast", () => {
+    assert.throws(() => pools({
+        DATABASE_URL: "postgresql://role@ep.example.invalid:5432/neondb?sslmode=verify-full&sslmode=no-verify",
+    }), /duplicate connection parameter sslmode/);
 });

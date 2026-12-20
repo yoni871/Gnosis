@@ -101,23 +101,16 @@ const DANGEROUS_ROLE_ATTRIBUTES = [
 
 class UsageError extends Error {}
 
-let cachedTlsOptionsFor;
-function loadTlsOptionsFor() {
-    if (!cachedTlsOptionsFor) {
-        // Required lazily: src/db/db.js creates the application pools at
-        // require time. The verifier needs only its TLS rule, and must be
-        // able to report configuration errors in a controlled way before
-        // that module is loaded. Keep its dotenv reload quiet so verifier
-        // output stays one PASS/FAIL/INFO line per check.
-        const previousQuiet = process.env.DOTENV_CONFIG_QUIET;
-        if (previousQuiet === undefined) process.env.DOTENV_CONFIG_QUIET = 'true';
-        try {
-            cachedTlsOptionsFor = require('../../src/db/db').tlsOptionsFor;
-        } finally {
-            if (previousQuiet === undefined) delete process.env.DOTENV_CONFIG_QUIET;
-        }
+let cachedTlsPolicy;
+function loadTlsPolicy() {
+    if (!cachedTlsPolicy) {
+        // The shared TLS policy module only: src/db/db.js creates the
+        // application pools at require time and would throw on a
+        // weakening URL before the verifier could report it as a
+        // finding. tlsOptions.js has no side effects.
+        cachedTlsPolicy = require('../../src/db/tlsOptions');
     }
-    return cachedTlsOptionsFor;
+    return cachedTlsPolicy;
 }
 
 function result(status, scope, check, detail) {
@@ -283,61 +276,35 @@ function groupTargets(projectTargets) {
     }));
 }
 
-function tlsConfigurationProblem(target, tlsOptionsFor = loadTlsOptionsFor()) {
-    let options;
+function tlsConfigurationProblem(target, tlsOptionsFor) {
+    // The shared policy validates the raw parameter list (allowlist,
+    // no duplicates, no weakening sslmode) and returns explicit
+    // fields. Any refusal is a FAIL finding and no connection is
+    // attempted: duplicate parameters are exactly the bypass where
+    // a first-value assessment passes while pg acts on the last
+    // value, so they must fail here, not slip through as usage.
+    const policy = loadTlsPolicy();
+    let config;
     try {
-        options = tlsOptionsFor(target.url);
+        config = policy.secureConnectionConfig(target.url);
+        if (tlsOptionsFor) tlsOptionsFor(target.url);
     } catch (error) {
-        if (/sslmode=disable/.test(error.message)) {
-            return {
-                options: null,
-                problem: `remote host ${target.host} is configured with sslmode=disable`,
-            };
-        }
-        // tlsOptionsFor now refuses the certificate-weakening modes
-        // itself; report that refusal as the finding instead of
-        // crashing the verifier.
-        if (/sslmode=no-verify|uselibpqcompat=true/.test(error.message)) {
-            const parsed = new URL(target.url);
-            const sslmode = parsed.searchParams.get('sslmode');
-            const libpqCompat = parsed.searchParams.get('uselibpqcompat') === 'true';
-            return {
-                options: null,
-                problem: `remote host ${target.host} is configured with sslmode=${sslmode}` +
-                    `${libpqCompat ? ' and uselibpqcompat=true' : ''}, ` +
-                    'which does not fully verify the server certificate',
-            };
-        }
-        throw error;
-    }
-    if (target.loopback) return { options, problem: null };
-
-    // pg parses sslmode from the connection string after explicit client
-    // options. These modes would replace rejectUnauthorized=true with an
-    // unverified or identity-unchecked TLS configuration, so the verifier
-    // must refuse them rather than connect and merely observe encryption.
-    const parsed = new URL(target.url);
-    const sslmode = parsed.searchParams.get('sslmode');
-    const libpqCompat = parsed.searchParams.get('uselibpqcompat') === 'true';
-    if (sslmode === 'no-verify'
-        || (libpqCompat && ['prefer', 'require', 'verify-ca'].includes(sslmode))) {
         return {
-            options: null,
-            problem: `remote host ${target.host} is configured with sslmode=${sslmode}` +
-                `${libpqCompat ? ' and uselibpqcompat=true' : ''}, ` +
-                'which does not fully verify the server certificate',
+            config: null,
+            problem: `host ${target.host}: ${error.message}`,
         };
     }
-    if (!options || !options.ssl || options.ssl.rejectUnauthorized !== true) {
+    if (!target.loopback
+        && (!config.ssl || config.ssl.rejectUnauthorized !== true)) {
         return {
-            options: null,
+            config: null,
             problem: `remote host ${target.host} does not require verified TLS`,
         };
     }
-    return { options, problem: null };
+    return { config, problem: null };
 }
 
-function assessTlsConfiguration(targets, tlsOptionsFor = loadTlsOptionsFor()) {
+function assessTlsConfiguration(targets, tlsOptionsFor) {
     const results = [];
     for (const target of targets) {
         const { problem } = tlsConfigurationProblem(target, tlsOptionsFor);
@@ -348,7 +315,7 @@ function assessTlsConfiguration(targets, tlsOptionsFor = loadTlsOptionsFor()) {
                 `loopback host ${target.host}; plain local connection allowed`));
         } else {
             results.push(pass(target.scope, 'TLS certificate validation',
-                `remote host ${target.host} requires verified TLS (rejectUnauthorized=true)`));
+                `remote host ${target.host} requires verified TLS (rejectUnauthorized=true, explicit fields, no duplicate/override parameters)`));
         }
     }
     return results;
@@ -424,14 +391,25 @@ function evaluateSnapshot(snapshot, target) {
     const runtimeRoles = [...new Set([identity.session_user, identity.current_user].filter(Boolean))];
 
     // Live TLS state (configuration was assessed before connecting).
+    // pg_stat_ssl is bounded evidence only: behind a TLS-terminating
+    // proxy (Neon) it describes the proxy-to-backend leg, so false
+    // neither proves plaintext client transport nor disproves
+    // verified client-to-proxy TLS, and true does not prove
+    // certificate identity validation. It is therefore INFO either
+    // way for remote hosts; the configuration assessment above is
+    // the governing check. It must never be treated as proof of TLS.
     if (target.loopback) {
         results.push(pass(scope, 'live TLS session',
             'loopback connection; encrypted session not required'));
     } else if (snapshot.ssl && snapshot.ssl.ssl === true) {
-        results.push(pass(scope, 'live TLS session', 'pg_stat_ssl reports an encrypted session'));
+        results.push(info(scope, 'live TLS session',
+            'pg_stat_ssl reports an encrypted backend session (bounded evidence only; ' +
+            'does not by itself prove client certificate validation)'));
     } else {
-        results.push(fail(scope, 'live TLS session',
-            'pg_stat_ssl does not report an encrypted session for a remote host'));
+        results.push(info(scope, 'live TLS session',
+            'pg_stat_ssl does not report an encrypted backend session; inconclusive ' +
+            'behind a TLS-terminating proxy (e.g. Neon) — neither proof of plaintext ' +
+            'client transport nor disproof of verified TLS; configuration assessment governs'));
     }
 
     // Q1: connected runtime role attributes.
@@ -784,9 +762,9 @@ function safeErrorCode(error) {
 
 async function verifyTarget(target, {
     clientFactory = (config) => new Client(config),
-    tlsOptionsFor = loadTlsOptionsFor(),
+    tlsOptionsFor,
 } = {}) {
-    const { options: tlsOptions, problem } =
+    const { config, problem } =
         tlsConfigurationProblem(target, tlsOptionsFor);
     if (problem) {
         // Already reported by assessTlsConfiguration; never connect with
@@ -795,9 +773,11 @@ async function verifyTarget(target, {
             'not attempted: TLS certificate validation is not enforced')];
     }
 
+    // Explicit fields from the validated URL, never the original
+    // connection string: pg would honor duplicate/override
+    // parameters in the string over explicit options.
     const client = clientFactory({
-        connectionString: target.url,
-        ...tlsOptions,
+        ...config,
         connectionTimeoutMillis: 10000,
         statement_timeout: 10000,
         lock_timeout: 5000,

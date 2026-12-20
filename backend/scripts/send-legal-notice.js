@@ -2,6 +2,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const { Pool } = require('pg');
+const { secureConnectionConfig } = require('../src/db/tlsOptions');
 const { sendLegalNotice } = require('../src/services/legalNoticeSender');
 const { createResendClient } = require('../src/utils/resendClient');
 
@@ -22,16 +23,18 @@ async function main() {
         (notice) => notice.kind === plan.kind && notice.version === plan.version);
     const url = process.env.LEGAL_NOTICE_OPERATOR_DATABASE_URL;
     if (!url) throw new Error('Operator database credential is required.');
-    const parsed = new URL(url);
-    if (!['postgres:', 'postgresql:'].includes(parsed.protocol) || parsed.searchParams.get('sslmode') === 'disable') {
+    // Shared TLS policy, explicit fields only: duplicate/override
+    // parameters and weakening sslmodes (disable, no-verify, allow,
+    // prefer, libpq-compat modes) are refused before connecting;
+    // sslmode=no-verify is no longer silently neutralized. Remote
+    // hosts always verify the server certificate.
+    let config;
+    try {
+        config = secureConnectionConfig(url);
+    } catch {
         throw new Error('A secure operator database URL is required.');
     }
-    const host = parsed.hostname;
-    const local = ['localhost', '127.0.0.1', '::1'].includes(host);
-    // pg's URL parser can replace explicit TLS options when sslmode is present.
-    parsed.searchParams.delete('sslmode');
-    const db = new Pool({ connectionString: parsed.toString(), max: 1,
-        ...(!local ? { ssl: { rejectUnauthorized: true } } : {}) });
+    const db = new Pool({ ...config, max: 1 });
     try {
         const result = await sendLegalNotice({ db, plan, records, published,
             siteUrl: process.env.FRONTEND_URL,
