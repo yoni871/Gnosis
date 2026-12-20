@@ -311,3 +311,9 @@ test("PUT /api/bookmarks/:id rejects a nonexistent passage", async () => {
     assert.equal(response.status, 400);
     assert.equal(json.error, "The bookmark passage is invalid.");
 });
+
+test("PATCH /api/notes/:id rejects an explicit null bookId", async () => {
+    const { response, json } = await write("/api/notes/1", "PATCH", { bookId: null });
+    assert.equal(response.status, 400);
+    assert.equal(json.error, "Unknown book.");
+});

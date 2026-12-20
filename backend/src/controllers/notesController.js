@@ -1,6 +1,7 @@
 const { withUserBudget, ensureCapacity } = require("../utils/storageBudget");
 const { readPage, pageRows, sendPage, knownResourceError } = require("../utils/privatePages");
 const pool = require("../db/db");
+const { biblePool } = require("../db/db");
 const { withUser } = require("../db/userContext");
 const { validatePassageRange } = require("../utils/passageValidation");
 const { logControllerError } = require("../utils/authErrors");
@@ -224,6 +225,12 @@ const updateNote = async (req, res) => {
     }
     if (invalidTitle(title)) return res.status(400).json({ error: "Note title is too long." });
 
+    // Preserve the prior contract: an explicit null bookId is an
+    // unknown book, not a no-op (other null coordinates stay no-ops).
+    if (bookId === null) {
+        return res.status(400).json({ error: "Unknown book." });
+    }
+
     const passageSupplied = [bookId, startChapter, startVerse, endChapter, endVerse]
         .some((value) => value !== undefined && value !== null);
 
@@ -255,9 +262,15 @@ const updateNote = async (req, res) => {
                     error.code = "INVALID_PASSAGE";
                     throw error;
                 }
+                // In a single-database deployment biblePool IS the app
+                // pool: validate on the transaction client already
+                // held, or concurrent PATCHes each borrow a second
+                // client and exhaust the shared pool. Split pools keep
+                // the Bible-pool query (bible tables are not in App).
                 const passage = await validatePassageRange(
                     merged.bookId, merged.startChapter, merged.startVerse,
-                    merged.endChapter, merged.endVerse);
+                    merged.endChapter, merged.endVerse,
+                    biblePool === pool ? client : undefined);
                 if (passage !== "ok") {
                     const error = new Error(passage === "unknown-book"
                         ? "Unknown book."

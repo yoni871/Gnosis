@@ -33,11 +33,14 @@ function isValidPassageRange(startChapter, startVerse, endChapter, endVerse) {
 // point with verse === null asks only that the chapter exists (a
 // reading position may omit the verse). Duplicate points (a
 // single-verse range) are counted once.
-async function checkPassagePoints(bookId, points) {
+// `queryable` lets a caller that already holds a transaction client
+// on the same pool run the check on that client instead of borrowing
+// a second connection from a shared pool (see notes PATCH).
+async function checkPassagePoints(bookId, points, queryable = biblePool) {
     const unique = [...new Map(
         points.map((point) => [`${point.chapter}:${point.verse}`, point])
     ).values()];
-    const result = await biblePool.query(
+    const result = await queryable.query(
         `/* passage_validation */
          SELECT
              EXISTS (SELECT 1 FROM bible_books WHERE id = $1) AS book_exists,
@@ -64,7 +67,7 @@ async function checkPassagePoints(bookId, points) {
 // Full range check for notes/bookmarks. Returns "ok",
 // "unknown-book", or "invalid-passage"; shape failures (malformed or
 // reversed coordinates) never reach the database.
-async function validatePassageRange(bookId, startChapter, startVerse, endChapter, endVerse) {
+async function validatePassageRange(bookId, startChapter, startVerse, endChapter, endVerse, queryable) {
     if (!isPositiveInteger(bookId) ||
         !isValidPassageRange(startChapter, startVerse, endChapter, endVerse)) {
         return "invalid-passage";
@@ -72,7 +75,7 @@ async function validatePassageRange(bookId, startChapter, startVerse, endChapter
     const { bookExists, pointsExist } = await checkPassagePoints(bookId, [
         { chapter: startChapter, verse: startVerse },
         { chapter: endChapter, verse: endVerse },
-    ]);
+    ], queryable);
     if (!bookExists) return "unknown-book";
     return pointsExist ? "ok" : "invalid-passage";
 }
