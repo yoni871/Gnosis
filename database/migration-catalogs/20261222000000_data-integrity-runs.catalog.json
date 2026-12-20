@@ -1,0 +1,183 @@
+{
+  "added": [
+    {
+      "kind": "column",
+      "name": "data_integrity_runs.checks_failed",
+      "definition": {
+        "type": "integer",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "data_integrity_runs.checks_total",
+      "definition": {
+        "type": "integer",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "data_integrity_runs.finished_at",
+      "definition": {
+        "type": "timestamp with time zone",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "data_integrity_runs.id",
+      "definition": {
+        "type": "bigint",
+        "default": null,
+        "notNull": true,
+        "identity": "a",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "data_integrity_runs.ok",
+      "definition": {
+        "type": "boolean",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "data_integrity_runs.report",
+      "definition": {
+        "type": "jsonb",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "data_integrity_runs.started_at",
+      "definition": {
+        "type": "timestamp with time zone",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "data_integrity_runs.data_integrity_runs_checks_failed_check",
+      "definition": {
+        "sql": "CHECK ((checks_failed >= 0))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "data_integrity_runs.data_integrity_runs_checks_total_check",
+      "definition": {
+        "sql": "CHECK ((checks_total >= 0))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "data_integrity_runs.data_integrity_runs_pkey",
+      "definition": {
+        "sql": "PRIMARY KEY (id)",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "data_integrity_runs.data_integrity_runs_report_check",
+      "definition": {
+        "sql": "CHECK ((jsonb_typeof(report) = 'array'::text))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "function",
+      "name": "data_integrity_app_checks(p_bible_book_ids integer[])",
+      "definition": {
+        "sql": "CREATE OR REPLACE FUNCTION public.data_integrity_app_checks(p_bible_book_ids integer[])\n RETURNS TABLE(check_id text, violations bigint)\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\nBEGIN\n    -- Fail closed: without effective RLS bypass the FORCE-RLS tables\n    -- below would count zero rows with no user context and every\n    -- check would falsely pass.\n    IF NOT EXISTS (\n        SELECT 1 FROM pg_roles\n        WHERE rolname = current_user AND (rolbypassrls OR rolsuper)\n    ) THEN\n        RAISE EXCEPTION 'data integrity checks require an owner with effective BYPASSRLS';\n    END IF;\n\n    RETURN QUERY\n    SELECT 'app.orphan_notes', count(*) FROM notes n\n        WHERE NOT EXISTS (SELECT 1 FROM users u WHERE u.id = n.user_id)\n    UNION ALL\n    SELECT 'app.orphan_bookmarks', count(*) FROM bookmarks b\n        WHERE NOT EXISTS (SELECT 1 FROM users u WHERE u.id = b.user_id)\n    UNION ALL\n    SELECT 'app.orphan_highlights', count(*) FROM highlights h\n        WHERE NOT EXISTS (SELECT 1 FROM users u WHERE u.id = h.user_id)\n    UNION ALL\n    SELECT 'app.orphan_reading_state', count(*) FROM user_reading_state r\n        WHERE NOT EXISTS (SELECT 1 FROM users u WHERE u.id = r.user_id)\n    UNION ALL\n    SELECT 'app.orphan_sessions', count(*) FROM auth_sessions s\n        WHERE NOT EXISTS (SELECT 1 FROM users u WHERE u.id = s.user_id)\n    UNION ALL\n    SELECT 'app.orphan_refresh_tokens', count(*) FROM auth_refresh_tokens t\n        WHERE NOT EXISTS (SELECT 1 FROM auth_sessions s WHERE s.id = t.session_id)\n    UNION ALL\n    -- Duplicate lower(email) groups (email is UNIQUE as stored, so\n    -- this catches case-variant duplicates the constraint allows).\n    SELECT 'app.duplicate_emails', count(*) FROM (\n        SELECT lower(email) FROM users\n        WHERE email IS NOT NULL\n        GROUP BY lower(email) HAVING count(*) > 1\n    ) dup\n    UNION ALL\n    -- One combined MFA orphan check: TOTP enrolments, passkeys and\n    -- recovery codes without a user row.\n    SELECT 'app.orphan_mfa',\n        (SELECT count(*) FROM user_mfa m\n          WHERE NOT EXISTS (SELECT 1 FROM users u WHERE u.id = m.user_id))\n        + (SELECT count(*) FROM user_passkeys p\n            WHERE NOT EXISTS (SELECT 1 FROM users u WHERE u.id = p.user_id))\n        + (SELECT count(*) FROM mfa_recovery_codes c\n            WHERE NOT EXISTS (SELECT 1 FROM users u WHERE u.id = c.user_id))\n    UNION ALL\n    -- Distinct book references in user passage data that do not\n    -- exist in the Bible project's bible_books. book_id is a plain\n    -- integer in all four tables (no cross-project foreign key is\n    -- possible); the caller supplies the Bible catalogue ids.\n    SELECT 'cross.user_passage_books', count(*) FROM (\n        SELECT book_id FROM notes\n        UNION SELECT book_id FROM bookmarks\n        UNION SELECT book_id FROM highlights\n        UNION SELECT book_id FROM user_reading_state\n    ) refs\n    WHERE refs.book_id IS NOT NULL\n      AND NOT (refs.book_id = ANY (COALESCE(p_bible_book_ids, ARRAY[]::integer[])));\nEND;\n$function$\n"
+      }
+    },
+    {
+      "kind": "function",
+      "name": "record_data_integrity_run(p_started_at timestamp with time zone",
+      "definition": {
+        "sql": "CREATE OR REPLACE FUNCTION public.record_data_integrity_run(p_started_at timestamp with time zone, p_finished_at timestamp with time zone, p_ok boolean, p_checks_total integer, p_checks_failed integer, p_report jsonb)\n RETURNS TABLE(previous_success_at timestamp with time zone)\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\nDECLARE\n    v_previous TIMESTAMPTZ;\nBEGIN\n    -- Serialize concurrent runs; a second caller waits, then records\n    -- its own run (idempotent, retry-safe).\n    PERFORM pg_advisory_xact_lock(hashtext('data_integrity_runs'));\n    SELECT max(finished_at) INTO v_previous\n        FROM data_integrity_runs WHERE ok;\n    INSERT INTO data_integrity_runs\n        (started_at, finished_at, ok, checks_total, checks_failed, report)\n    VALUES\n        (p_started_at, p_finished_at, p_ok, p_checks_total, p_checks_failed, p_report);\n    RETURN QUERY SELECT v_previous;\nEND;\n$function$\n"
+      }
+    },
+    {
+      "kind": "index",
+      "name": "data_integrity_runs_pkey",
+      "definition": {
+        "sql": "CREATE UNIQUE INDEX data_integrity_runs_pkey ON public.data_integrity_runs USING btree (id)",
+        "ready": true,
+        "valid": true
+      }
+    },
+    {
+      "kind": "relation",
+      "name": "data_integrity_runs",
+      "definition": {
+        "rls": false,
+        "kind": "r",
+        "view": null,
+        "options": null,
+        "forceRls": false,
+        "persistence": "p"
+      }
+    },
+    {
+      "kind": "relation",
+      "name": "data_integrity_runs_id_seq",
+      "definition": {
+        "rls": false,
+        "kind": "S",
+        "view": null,
+        "options": null,
+        "forceRls": false,
+        "persistence": "p"
+      }
+    },
+    {
+      "kind": "sequence",
+      "name": "data_integrity_runs_id_seq",
+      "definition": {
+        "max": 9223372036854776000,
+        "min": 1,
+        "type": "bigint",
+        "cache": 1,
+        "cycle": false,
+        "start": 1,
+        "increment": 1,
+        "ownerTable": "data_integrity_runs",
+        "ownerColumn": "id"
+      }
+    }
+  ],
+  "removed": []
+}
