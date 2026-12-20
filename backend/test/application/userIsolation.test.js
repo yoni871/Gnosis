@@ -158,14 +158,18 @@ test('reading-state GET and PUT use the caller account despite forged owner fiel
     await withUser(database.pool, victim.id, client => client.query(`INSERT INTO user_reading_state
         (user_id,book_id,chapter_number,translation) VALUES ($1,$2,1,'KJV')
         ON CONFLICT (user_id) DO UPDATE SET chapter_number=1,translation='KJV'`, [victim.id, bookId]));
+    // Fixture book has only chapter 1 (verses 1-3); verse 2 keeps the
+    // attacker's position distinct from the victim's chapter-only row
+    // now that reading-state validates chapter/verse existence.
     const saved = await request(`reading-state?userId=${victim.id}`, 'PUT',
-        { bookId, chapter: 2, translation: 'KJV', userId: victim.id, user_id: victim.id });
+        { bookId, chapter: 1, verse: 2, translation: 'KJV', userId: victim.id, user_id: victim.id });
     assert.equal(saved.status, 200);
     assert.equal(saved.data.user_id, attacker.id);
     const fetched = await request(`reading-state?userId=${victim.id}`);
     assert.equal(fetched.status, 200);
     assert.equal(fetched.data.user_id, attacker.id);
-    assert.equal(fetched.data.chapter_number, 2);
+    assert.equal(fetched.data.chapter_number, 1);
+    assert.equal(fetched.data.verse_number, 2);
     assert.equal((await owned('user_reading_state', victim.id)).chapter_number, 1);
 });
 
