@@ -20,6 +20,7 @@ let savedRow = null;
 let bookExists = true;
 let translationExists = true;
 let commentaryExists = true;
+let positionExists = true;
 let lastInsertParams = null;
 
 const queryMock = test.mock.method(pool, "query", async (sql, params) => {
@@ -52,6 +53,9 @@ const queryMock = test.mock.method(pool, "query", async (sql, params) => {
     // the same way. In single-database mode the Bible and Commentary
     // pools are the same instance as the application pool, so this one
     // mock answers all three.
+    if (typeof sql === "string" && sql.includes("passage_validation")) {
+        return { rows: [{ book_exists: bookExists, matched: positionExists ? 1 : 0 }] };
+    }
     if (typeof sql === "string" && sql.includes("FROM bible_books")) {
         return { rows: bookExists ? [{ name: "Genesis" }] : [] };
     }
@@ -101,6 +105,7 @@ test.beforeEach(() => {
     bookExists = true;
     translationExists = true;
     commentaryExists = true;
+    positionExists = true;
     lastInsertParams = null;
 });
 
@@ -292,4 +297,40 @@ test("PUT /api/reading-state stores nulls when commentary and verse are omitted"
     assert.equal(json.commentary_id, null);
     assert.equal(json.verse_number, null);
     assert.deepEqual(lastInsertParams, [1, 2, 1, "KJV", null, null]);
+});
+
+// Phase 4 PR 2: the chapter/verse must exist, not merely be positive.
+test("PUT /api/reading-state rejects a nonexistent chapter or verse", async () => {
+    positionExists = false;
+    for (const body of [
+        { ...FULL_POSITION, chapter: 999 },
+        { ...FULL_POSITION, verse: 999 },
+        { bookId: 2, chapter: 999, translation: "KJV" },
+    ]) {
+        const { response, json } = await request("/api/reading-state", {
+            method: "PUT",
+            headers: { "Content-Type": "application/json", Authorization: `Bearer ${token()}` },
+            body: JSON.stringify(body),
+        });
+        assert.equal(response.status, 400, JSON.stringify(body));
+        assert.equal(json.error, "The reading position is invalid.");
+        assert.equal(lastInsertParams, null);
+    }
+});
+
+test("PUT /api/reading-state rejects coordinates beyond the integer columns", async () => {
+    for (const body of [
+        { ...FULL_POSITION, chapter: 2147483648 },
+        { ...FULL_POSITION, verse: 2147483648 },
+        { ...FULL_POSITION, bookId: 2147483648 },
+    ]) {
+        const { response, json } = await request("/api/reading-state", {
+            method: "PUT",
+            headers: { "Content-Type": "application/json", Authorization: `Bearer ${token()}` },
+            body: JSON.stringify(body),
+        });
+        assert.equal(response.status, 400, JSON.stringify(body));
+        assert.equal(json.error, "The reading position is invalid.");
+        assert.equal(lastInsertParams, null);
+    }
 });
