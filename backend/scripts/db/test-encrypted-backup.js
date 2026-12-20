@@ -146,6 +146,13 @@ async function main() {
         verification = verifyRestore(restrictedUrl('app_source'), restrictedUrl('app_target'));
         assert.equal(verification.status, 1);
         assert.match(verification.stderr, /requires a role that can read all RLS rows/);
+        const missingGrant = new Client({ connectionString: url('app_source') });
+        await missingGrant.connect();
+        try { await missingGrant.query('REVOKE SELECT ON bookmarks FROM backup_reader'); }
+        finally { await missingGrant.end(); }
+        verification = verifyRestore(restrictedUrl('app_source'), restrictedUrl('app_target'));
+        assert.equal(verification.status, 1, 'a source table without SELECT must not disappear from verification');
+        assert.match(verification.stderr, /requires a role that can read all RLS rows/);
         const flags = new Client({ connectionString: url('app_source') });
         await flags.connect();
         try {
@@ -156,6 +163,11 @@ async function main() {
         await restored.connect();
         try {
             assert.equal((await restored.query('SELECT content FROM notes WHERE id=1')).rows[0].content, 'synthetic private note');
+            await restored.query('CREATE TABLE unexpected_target_table(id integer)');
+            verification = verifyRestore(url('app_source'), url('app_target'));
+            assert.equal(verification.status, 1);
+            assert.deepEqual(JSON.parse(verification.stdout).tableSetMismatch, ['unexpected_target_table']);
+            await restored.query('DROP TABLE unexpected_target_table');
             await restored.query('UPDATE notes SET book_id=999 WHERE id=1');
             const bible = new Client({ connectionString: url('bible_target') });
             const commentary = new Client({ connectionString: url('commentary_target') });

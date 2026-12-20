@@ -80,8 +80,9 @@ async function warmUp(client) {
 
 async function publicTables(client) {
     const result = await client.query(
-        "SELECT table_name FROM information_schema.tables " +
-        "WHERE table_schema = 'public' AND table_type = 'BASE TABLE' ORDER BY table_name");
+        "SELECT c.relname AS table_name FROM pg_catalog.pg_class c " +
+        "JOIN pg_catalog.pg_namespace n ON n.oid = c.relnamespace " +
+        "WHERE n.nspname = 'public' AND c.relkind IN ('r', 'p') ORDER BY c.relname");
     return result.rows.map((row) => row.table_name);
 }
 
@@ -143,6 +144,9 @@ async function main() {
         const sourceStates = await rlsTableStates(source);
         const targetStates = await rlsTableStates(target);
         const tables = await publicTables(source);
+        const targetTables = await publicTables(target);
+        const tableSetMismatch = tables.filter((table) => !targetTables.includes(table))
+            .concat(targetTables.filter((table) => !tables.includes(table)));
         for (const table of tables) {
             const sourceCount = await countRows(source, table);
             const targetCount = await countRows(target, table);
@@ -183,11 +187,12 @@ async function main() {
         const summary = {
             tables: checks.length,
             mismatches: failed.map((c) => c.table),
+            tableSetMismatch,
             forceMismatch,
             history,
         };
         console.log(JSON.stringify(summary, null, 2));
-        if (failed.length || !historyMatch || forceMismatch.length) {
+        if (failed.length || tableSetMismatch.length || !historyMatch || forceMismatch.length) {
             process.exitCode = 1;
         }
     } finally {
