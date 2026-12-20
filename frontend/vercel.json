@@ -1229,6 +1229,71 @@
       "source": "/biblical-history/song-of-solomon",
       "destination": "/biblical-history/song-of-solomon-longing-and-the-vineyard",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/isaiah/isaiah-burdens-against-the-nations-babylon-to-cush",
+      "destination": "/biblical-history/isaiah-burdens-against-the-nations-babylon-to-cush",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/isaiah/isaiah-burdens-against-the-nations-egypt-to-tyre",
+      "destination": "/biblical-history/isaiah-burdens-against-the-nations-egypt-to-tyre",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/isaiah/isaiah-comfort-ye-the-way-in-the-wilderness",
+      "destination": "/biblical-history/isaiah-comfort-ye-the-way-in-the-wilderness",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/isaiah/isaiah-cyrus-and-the-fall-of-babylons-gods",
+      "destination": "/biblical-history/isaiah-cyrus-and-the-fall-of-babylons-gods",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/isaiah/isaiah-hezekiah-and-sennacherib-the-narrative-hinge",
+      "destination": "/biblical-history/isaiah-hezekiah-and-sennacherib-the-narrative-hinge",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/isaiah/isaiah-holy-holy-holy-the-call-immanuel-and-the-remnant",
+      "destination": "/biblical-history/isaiah-holy-holy-holy-the-call-immanuel-and-the-remnant",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/isaiah/isaiah-judgment-on-the-earth-and-the-feast-on-the-mountain",
+      "destination": "/biblical-history/isaiah-judgment-on-the-earth-and-the-feast-on-the-mountain",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/isaiah/isaiah-rebellious-children-and-the-vineyard",
+      "destination": "/biblical-history/isaiah-rebellious-children-and-the-vineyard",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/isaiah/isaiah-the-destroyer-edom-and-the-blossoming-desert",
+      "destination": "/biblical-history/isaiah-the-destroyer-edom-and-the-blossoming-desert",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/isaiah/isaiah-the-house-of-prayer-and-the-new-heavens",
+      "destination": "/biblical-history/isaiah-the-house-of-prayer-and-the-new-heavens",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/isaiah/isaiah-the-servant-and-the-free-invitation",
+      "destination": "/biblical-history/isaiah-the-servant-and-the-free-invitation",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/isaiah/isaiah-woes-and-the-cornerstone",
+      "destination": "/biblical-history/isaiah-woes-and-the-cornerstone",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/isaiah",
+      "destination": "/biblical-history/isaiah-rebellious-children-and-the-vineyard",
+      "permanent": true
     }
   ],
   "rewrites": [
