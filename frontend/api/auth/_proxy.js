@@ -175,6 +175,30 @@ function sendJson(res, status, body) {
     res.end(payload);
 }
 
+// Reject an oversized body with the backend's 413 shape. Ordering
+// matters on a real socket: destroying the request first tears down
+// the connection and the client sees ECONNRESET instead of the 413
+// (caught by QA + the browser security spec). So pause inbound flow,
+// send the response with Connection: close, and only destroy the
+// request stream once the response has finished flushing.
+function rejectOversizedBody(req, res) {
+    if (typeof req.pause === "function") req.pause();
+    const payload = Buffer.from(JSON.stringify({
+        error: "Request body too large.",
+        code: "BODY_TOO_LARGE",
+    }));
+    res.writeHead(413, {
+        "Content-Type": "application/json",
+        "Content-Length": payload.length,
+        "Cache-Control": "private, no-store",
+        Connection: "close",
+    });
+    if (typeof res.once === "function" && typeof req.destroy === "function") {
+        res.once("finish", () => req.destroy());
+    }
+    res.end(payload);
+}
+
 // Forward one request to the backend auth endpoint at /api/auth/<subPath>.
 // The query string (if any) is taken from the incoming request URL. All
 // failures here return JSON, never a plain-text page, so the browser's
@@ -217,8 +241,7 @@ export async function handleProxy(req, res, prefix, subPath, unavailableMessage)
     // header is absent, understated, or chunked encoding is used.
     const declaredLength = Number(req.headers?.["content-length"]);
     if (Number.isInteger(declaredLength) && declaredLength > MAX_PROXY_BODY_BYTES) {
-        if (typeof req.destroy === "function") req.destroy();
-        sendJson(res, 413, { error: "Request body too large.", code: "BODY_TOO_LARGE" });
+        rejectOversizedBody(req, res);
         return;
     }
 
@@ -227,11 +250,10 @@ export async function handleProxy(req, res, prefix, subPath, unavailableMessage)
     for await (const chunk of req) {
         bodyBytes += chunk.length;
         if (bodyBytes > MAX_PROXY_BODY_BYTES) {
-            // Stop reading: destroy the inbound stream (when the
-            // platform provides it) so the rest of an oversized body
-            // is never buffered, then return the backend's 413 shape.
-            if (typeof req.destroy === "function") req.destroy();
-            sendJson(res, 413, { error: "Request body too large.", code: "BODY_TOO_LARGE" });
+            // Stop reading here so the rest of an oversized body is
+            // never buffered; rejectOversizedBody pauses the stream
+            // and destroys it only after the 413 has flushed.
+            rejectOversizedBody(req, res);
             return;
         }
         chunks.push(chunk);

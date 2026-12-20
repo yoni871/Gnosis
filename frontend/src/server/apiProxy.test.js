@@ -510,7 +510,7 @@ describe('proxy request-body byte limit (Phase 4)', () => {
         const res = mockRes();
         await catchAllHandler(req, res);
         expect(fetchMock).not.toHaveBeenCalled();
-        expect(req.destroyed).toBe(true);
+        expect(req.destroyed).toBe(false); // destroyed only after 413 flushes (real-socket ordering)
         expect(res.statusCode).toBe(413);
         expect(JSON.parse(res.body.toString())).toEqual({
             error: 'Request body too large.',
@@ -540,7 +540,7 @@ describe('proxy request-body byte limit (Phase 4)', () => {
         const res = mockRes();
         await catchAllHandler(req, res);
         expect(pulled).toBe(2);
-        expect(req.destroyed).toBe(true);
+        expect(req.destroyed).toBe(false);
         expect(fetchMock).not.toHaveBeenCalled();
         expect(res.statusCode).toBe(413);
     });
@@ -569,4 +569,28 @@ describe('proxy request-body byte limit (Phase 4)', () => {
         expect(fetchMock).not.toHaveBeenCalled();
         expect(res.statusCode).toBe(413);
     });
+
+    test('413 is sent before the request stream is destroyed (no ECONNRESET)', async () => {
+        const fetchMock = vi.fn().mockResolvedValue(upstreamResponse({ ok: true }));
+        vi.stubGlobal('fetch', fetchMock);
+        const order = [];
+        let finishHandler = null;
+        const req = chunkedReq({
+            url: '/api/notes',
+            headers: { 'content-type': 'application/json' },
+            chunks: [Buffer.alloc(MAX_PROXY_BODY_BYTES + 1)],
+        });
+        req.destroy = () => { order.push('destroy'); };
+        const res = mockRes();
+        res.once = (event, handler) => { if (event === 'finish') finishHandler = handler; };
+        const originalEnd = res.end.bind(res);
+        res.end = (body) => { order.push('end'); originalEnd(body); };
+        await catchAllHandler(req, res);
+        expect(res.statusCode).toBe(413);
+        expect(res.headers.Connection).toBe('close');
+        expect(order).toEqual(['end']); // not destroyed yet
+        finishHandler();
+        expect(order).toEqual(['end', 'destroy']);
+    });
+
 });
