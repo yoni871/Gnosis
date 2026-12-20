@@ -16,6 +16,21 @@ const app = require("../../src/app");
 const pool = require("../../src/db/db");
 const { parsePagination } = require("../../src/utils/pagination");
 const { isValidVerseSelection, MAX_HIGHLIGHT_VERSES } = require("../../src/utils/highlightValidation");
+const { standardizeApiErrors } = require("../../src/middleware/apiErrors");
+
+test("error boundary drops unintended fields but preserves MFA login credentials", () => {
+    const send = (statusCode, body) => {
+        const response = { statusCode, json(value) { return value; } };
+        standardizeApiErrors({}, response, () => {});
+        return response.json(body);
+    };
+    assert.deepEqual(send(500, { error: "Failed safely.", sql: "SELECT secret", stack: "private stack" }),
+        { error: "Failed safely.", code: "INTERNAL_ERROR" });
+    assert.deepEqual(send(401, { error: "Multi-factor authentication is required.", code: "MFA_REQUIRED", challenge: "opaque-challenge" }),
+        { error: "Multi-factor authentication is required.", code: "MFA_REQUIRED", challenge: "opaque-challenge" });
+    assert.deepEqual(send(403, { error: "Enrollment required.", code: "MFA_ENROLLMENT_REQUIRED", enrollToken: "opaque-token" }),
+        { error: "Enrollment required.", code: "MFA_ENROLLMENT_REQUIRED", enrollToken: "opaque-token" });
+});
 
 let lastListQuery = null;
 
@@ -147,11 +162,45 @@ async function request(path, options = {}) {
 
 const NOTE = { bookId: 2, startChapter: 1, startVerse: 1, endChapter: 1, endVerse: 2, content: "My note" };
 
+test("API errors keep safe messages and stable codes across error categories", async () => {
+    const validation = await request("/api/notes", { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" });
+    assert.equal(validation.response.status, 400);
+    assert.deepEqual(validation.json, { error: "Note content is required.", code: "VALIDATION_FAILED" });
+
+    const missingToken = await fetch(`${baseUrl}/api/notes`, { headers: { Connection: "close" } });
+    assert.equal(missingToken.status, 401);
+    assert.deepEqual(await missingToken.json(), { error: "Access token required.", code: "TOKEN_REQUIRED" });
+
+    const oldRegistration = process.env.PUBLIC_REGISTRATION_ENABLED;
+    process.env.PUBLIC_REGISTRATION_ENABLED = "false";
+    try {
+        const forbidden = await request("/api/auth/register", { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" });
+        assert.equal(forbidden.response.status, 403);
+        assert.deepEqual(forbidden.json, { error: "Account registration is currently closed.", code: "REGISTRATION_CLOSED" });
+    } finally {
+        if (oldRegistration === undefined) delete process.env.PUBLIC_REGISTRATION_ENABLED;
+        else process.env.PUBLIC_REGISTRATION_ENABLED = oldRegistration;
+    }
+
+    const malformed = await request("/api/notes", { method: "POST", headers: { "Content-Type": "application/json" }, body: "{" });
+    assert.equal(malformed.response.status, 400);
+    assert.deepEqual(malformed.json, { error: "Invalid request body.", code: "INVALID_BODY" });
+
+    const missing = await request("/api/does-not-exist");
+    assert.equal(missing.response.status, 404);
+    assert.deepEqual(missing.json, { error: "Not found.", code: "NOT_FOUND" });
+
+    const internal = await request("/api/books");
+    assert.equal(internal.response.status, 500);
+    assert.deepEqual(internal.json, { error: "Failed to retrieve books", code: "INTERNAL_ERROR" });
+    assert.doesNotMatch(JSON.stringify(internal.json), /Unexpected query|SELECT|stack/i);
+});
+
 test("N03: a JSON body with no Content-Type gets a controlled 400, not a 500", async () => {
     for (const contentType of [undefined, "text/plain"]) {
         const result = await rawRequest({ path: "/api/notes", body: JSON.stringify(NOTE), contentType });
         assert.equal(result.status, 400, `Content-Type ${contentType}`);
-        assert.deepEqual(result.json, { error: "Note content is required." });
+        assert.deepEqual(result.json, { error: "Note content is required.", code: "VALIDATION_FAILED" });
     }
 });
 
@@ -220,7 +269,7 @@ test("F04: note content over 100,000 characters is rejected on create and update
         body: JSON.stringify(tooLong),
     });
     assert.equal(created.response.status, 400);
-    assert.deepEqual(created.json, { error: "Note content is too long." });
+    assert.deepEqual(created.json, { error: "Note content is too long.", code: "VALIDATION_FAILED" });
 
     const updated = await request("/api/notes/1", {
         method: "PATCH",
@@ -228,7 +277,7 @@ test("F04: note content over 100,000 characters is rejected on create and update
         body: JSON.stringify({ content: "x".repeat(100_001) }),
     });
     assert.equal(updated.response.status, 400);
-    assert.deepEqual(updated.json, { error: "Note content is too long." });
+    assert.deepEqual(updated.json, { error: "Note content is too long.", code: "VALIDATION_FAILED" });
 
     const atLimit = await request("/api/notes", {
         method: "POST",
@@ -247,7 +296,7 @@ test("note titles are bounded on create and update", async () => {
             body: JSON.stringify({ ...(method === "POST" ? NOTE : {}), title: "x".repeat(201) }),
         });
         assert.equal(result.response.status, 400);
-        assert.deepEqual(result.json, { error: "Note title is too long." });
+        assert.deepEqual(result.json, { error: "Note title is too long.", code: "VALIDATION_FAILED" });
     }
 });
 
@@ -259,7 +308,7 @@ test("F04: highlight verse selections over 200 are rejected", async () => {
         body: JSON.stringify({ bookId: 2, verses, color: "#FFD54F" }),
     });
     assert.equal(result.response.status, 400);
-    assert.deepEqual(result.json, { error: "Select at least one valid verse." });
+    assert.deepEqual(result.json, { error: "Select at least one valid verse.", code: "VALIDATION_FAILED" });
 });
 
 test("F04: highlight verse cap is 200 — a full chapter fits", () => {

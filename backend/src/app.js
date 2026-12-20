@@ -26,6 +26,7 @@ const retentionRoutes = require("./routes/retentionRoutes");
 const { CLIENT_AUTH_RESPONSES, isBodyParseError, isBodyTooLarge, logAuthFailure } = require("./utils/authErrors");
 const { resolveTrustProxy } = require("./utils/rateLimit");
 const { securityHeaders, privateNoStore } = require("./middleware/securityHeaders");
+const { standardizeApiErrors } = require("./middleware/apiErrors");
 
 const app = express();
 
@@ -36,6 +37,7 @@ app.disable("x-powered-by");
 // Audit F03: security headers on every response, including errors and
 // the JSON 404 below. HSTS is not set here; Vercel applies it.
 app.use(securityHeaders);
+app.use("/api", standardizeApiErrors);
 
 // Issue #4: trust proxy is disabled by default and set only from the
 // validated TRUST_PROXY environment setting. No production value is

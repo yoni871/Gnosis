@@ -190,7 +190,7 @@ test('no backend origin configured returns 502 without calling fetch', async () 
     expect(fetchMock).not.toHaveBeenCalled();
     expect(res.statusCode).toBe(502);
     expect(res.headers['Cache-Control']).toBe('private, no-store');
-    expect(JSON.parse(res.body.toString())).toEqual({ error: 'Authentication service unavailable.' });
+    expect(JSON.parse(res.body.toString())).toEqual({ error: 'Authentication service unavailable.', code: 'UPSTREAM_UNAVAILABLE' });
 });
 
 test('production refuses an HTTP backend before forwarding auth credentials', async () => {

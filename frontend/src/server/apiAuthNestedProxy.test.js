@@ -220,6 +220,7 @@ test('a traversal attempt through the session route is not proxied', async () =>
     expect(res.statusCode).toBe(502);
     expect(JSON.parse(res.body.toString())).toEqual({
         error: 'Authentication service unavailable.',
+        code: 'UPSTREAM_UNAVAILABLE',
     });
 });
 
@@ -236,6 +237,7 @@ test('an unreachable backend returns JSON 502, not a plain-text page', async () 
     expect(res.headers['Content-Type']).toBe('application/json');
     expect(JSON.parse(res.body.toString())).toEqual({
         error: 'Authentication service unavailable.',
+        code: 'UPSTREAM_UNAVAILABLE',
     });
 });
 

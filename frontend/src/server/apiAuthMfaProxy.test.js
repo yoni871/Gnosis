@@ -185,6 +185,7 @@ test('an unreachable backend returns JSON 502, not a plain-text page', async () 
     expect(res.headers['Content-Type']).toBe('application/json');
     expect(JSON.parse(res.body.toString())).toEqual({
         error: 'Authentication service unavailable.',
+        code: 'UPSTREAM_UNAVAILABLE',
     });
 });
 
@@ -204,6 +205,7 @@ test('no backend origin configured returns JSON 502 without calling fetch', asyn
     expect(res.headers['Content-Type']).toBe('application/json');
     expect(JSON.parse(res.body.toString())).toEqual({
         error: 'Authentication service unavailable.',
+        code: 'UPSTREAM_UNAVAILABLE',
     });
 });
 

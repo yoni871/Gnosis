@@ -317,7 +317,10 @@ const updateNote = async (req, res) => {
     } catch (error) {
         if (error instanceof ConsentRequiredError) return consentRequired(res);
         if (error.code === "INVALID_PASSAGE") {
-            return res.status(400).json({ error: error.message });
+            const message = ["Provide every passage field or omit the passage.", "Unknown book.",
+                "The note passage is invalid."].includes(error.message)
+                ? error.message : "The note passage is invalid.";
+            return res.status(400).json({ error: message, code: "INVALID_PASSAGE" });
         }
         if (knownResourceError(error, res)) return;
         logControllerError("notes.update", "database", error);
