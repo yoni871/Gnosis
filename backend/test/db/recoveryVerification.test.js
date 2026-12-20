@@ -194,6 +194,7 @@ test("RTO summary computes phases and per-project durations", () => {
         verifiedDone: 15000,
         projectRestoreStart: { app: 3000, bible: 8000, commentary: 11000 },
         projectRestored: { app: 8000, bible: 11000, commentary: 13000 },
+        projectVerifyStart: { app: 13000, bible: 13500, commentary: 13000 },
         projectVerified: { app: 13500, bible: 14000, commentary: 14500 },
     });
     assert.equal(timings.integrityMs, 2000);
