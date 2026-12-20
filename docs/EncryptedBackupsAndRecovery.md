@@ -6,7 +6,10 @@ storage, or any live backup. No hosted database was queried for this work.
 Companion document: [DisasterRecovery.md](DisasterRecovery.md) (bundle integrity
 verification, isolated restore rehearsal, RTO/RPO measurement, incident
 procedure). This document governs backup policy; that one governs the
-verification and rehearsal procedure.
+verification and rehearsal procedure. The dedicated backup identity
+required below is specified in [BackupIdentity.md](BackupIdentity.md)
+(design only, inactive); the permission findings behind it are in
+[DatabasePermissions.md](DatabasePermissions.md).
 
 ## Data and recovery priorities
 

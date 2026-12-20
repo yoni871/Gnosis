@@ -50,7 +50,7 @@ if (require.main === module) {
         'test/application/crossProjectValidation.test.js',
         'test/db/pools.test.js', 'test/db/tlsOptions.test.js',
         'test/db/verifyDatabaseSecurity.test.js',
-        'test/db/recoveryVerification.test.js',
+        'test/db/recoveryVerification.test.js', 'test/db/permissionFindings.test.js',
         'test/application/searchPagination.test.js',
         'test/application/errorBudgets.test.js',
         'test/application/cacheHeaders.test.js',
