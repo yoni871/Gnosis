@@ -48,7 +48,7 @@ if (require.main === module) {
         'test/translations/licensedService.test.js',
         'test/application/readingState.test.js',
         'test/application/crossProjectValidation.test.js',
-        'test/db/pools.test.js',
+        'test/db/pools.test.js', 'test/db/verifyDatabaseSecurity.test.js',
         'test/application/searchPagination.test.js',
         'test/application/errorBudgets.test.js',
         'test/application/cacheHeaders.test.js',

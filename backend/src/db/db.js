@@ -120,3 +120,4 @@ module.exports.appPool = pools.app;
 module.exports.biblePool = pools.bible;
 module.exports.commentaryPool = pools.commentary;
 module.exports.createPools = createPools;
+module.exports.tlsOptionsFor = tlsOptionsFor;
