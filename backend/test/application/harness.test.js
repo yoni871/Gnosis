@@ -42,6 +42,9 @@ test('migrated application schema permits only the approved runtime grants', asy
     // Reading state (docs/ReadingState.md): the runtime role reads and
     // writes the position row, never deletes it directly.
     for (const privilege of ['SELECT', 'INSERT', 'UPDATE']) expected.push(`user_reading_state:${privilege}`);
+    // Licensed usage reservation reads the current count and conditionally
+    // inserts or updates it; no delete permission is needed.
+    for (const privilege of ['SELECT', 'INSERT', 'UPDATE']) expected.push(`licensed_api_usage:${privilege}`);
     for (const table of ['notes', 'bookmarks', 'highlights']) {
         for (const privilege of ['SELECT', 'INSERT', 'UPDATE', 'DELETE']) expected.push(`${table}:${privilege}`);
     }
