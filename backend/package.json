@@ -16,7 +16,7 @@
     "db:migrate:create": "node scripts/migrate.js create",
     "test:migrations": "node scripts/test-migrations.js",
     "test:database": "node scripts/test-database.js",
-    "test:backup": "node scripts/db/test-encrypted-backup.js && node --test scripts/db/test-independent-backup.js",
+    "test:backup": "node scripts/db/test-encrypted-backup.js && node --test scripts/db/test-independent-backup.js scripts/db/test-recovery-rehearsal.js",
     "db:verify-security": "node scripts/db/verify-database-security.js",
     "db:verify-backup-integrity": "node scripts/db/verify-backup-integrity.js",
     "db:recovery-rehearsal": "node scripts/db/recovery-rehearsal.js",
