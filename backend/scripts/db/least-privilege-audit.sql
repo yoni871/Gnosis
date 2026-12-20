@@ -74,7 +74,12 @@ ORDER BY 1, 2, 3, 4;
 -- used_at + consumed_reason; user_mfa enrolled, enrolled_at,
 -- secret_encrypted, key_version, last_totp_step, mfa_generation,
 -- updated_at; mfa_recovery_codes used_at; known_login_devices
--- last_seen_at. Any other pair here is a finding.
+-- last_seen_at. Any other pair here is a finding. (Preview showed 24
+-- pairs on 2026-12-20: table-level UPDATE on user_mfa and
+-- mfa_recovery_codes. Migration 20261223000000_permission-findings
+-- converts those to the column set above; see
+-- docs/DatabasePermissions.md. Until it is applied hosted, expect
+-- the 7 excess pairs there and treat them as the known finding.)
 
 SELECT grantee, table_schema, table_name, column_name
 FROM information_schema.role_column_grants
@@ -153,3 +158,44 @@ WHERE n.nspname = 'public'
     'user_mfa', 'mfa_recovery_codes', 'known_login_devices',
     'user_terms_acceptances')
 ORDER BY c.relname;
+
+-- Q10 — PUBLIC EXECUTE on public-schema functions. Expect zero rows.
+-- PostgreSQL grants EXECUTE to PUBLIC by default (null proacl); the
+-- posture is explicit ACLs only. The search-vector trigger functions
+-- carried the default in all three databases (2026-12-20 finding);
+-- migrations 20261223000000_* revoke it. Triggers fire regardless of
+-- EXECUTE grants, so a row here is never load-bearing.
+
+SELECT p.proname AS function_name,
+       pg_get_function_identity_arguments(p.oid) AS arguments
+FROM pg_proc p
+JOIN pg_namespace n ON n.oid = p.pronamespace
+WHERE n.nspname = 'public'
+  AND p.prokind IN ('f', 'p')
+  AND (p.proacl IS NULL OR EXISTS (
+      SELECT 1 FROM aclexplode(p.proacl) x
+      WHERE x.grantee = 0 AND x.privilege_type = 'EXECUTE'))
+ORDER BY 1, 2;
+
+-- Q11 — PostgreSQL-default PUBLIC rights at database/schema level.
+-- Expect zero rows once the operator step in
+-- docs/DatabasePermissions.md has run. Until then expect PUBLIC
+-- CONNECT + TEMPORARY on the database and PUBLIC USAGE on the public
+-- schema (the 2026-12-20 finding in all three databases). Runtime
+-- roles hold explicit CONNECT/USAGE, so the PUBLIC entries are
+-- redundant; whether Neon permits revoking them is verified as part
+-- of that operator step, not assumed here.
+
+SELECT 'database' AS object_kind, current_database() AS object_name,
+       x.privilege_type
+FROM pg_database d
+CROSS JOIN LATERAL aclexplode(COALESCE(d.datacl, acldefault('d', d.datdba))) x
+WHERE d.datname = current_database()
+  AND x.grantee = 0
+UNION ALL
+SELECT 'schema', n.nspname, x.privilege_type
+FROM pg_namespace n
+CROSS JOIN LATERAL aclexplode(COALESCE(n.nspacl, acldefault('n', n.nspowner))) x
+WHERE n.nspname = 'public'
+  AND x.grantee = 0
+ORDER BY 1, 2, 3;

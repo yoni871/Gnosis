@@ -8,7 +8,8 @@ if (process.argv.slice(2).join(' ') !== '--target test') {
     // migration database and reset its schema between tests.
     spawnSync(process.execPath, ['--test', '--test-concurrency=1', 'test/migrations/config.test.js',
         'test/migrations/lateHistory.test.js',
-        'test/migrations/integration.test.js', 'test/migrations/legalEvidence.test.js', 'test/migrations/purgeExpired.test.js'], {cwd:require('node:path').resolve(__dirname,'..'),
+        'test/migrations/integration.test.js', 'test/migrations/legalEvidence.test.js', 'test/migrations/purgeExpired.test.js',
+        'test/migrations/permissionFindings.test.js'], {cwd:require('node:path').resolve(__dirname,'..'),
         env:{...process.env, GNOSIS_MIGRATION_TEST_TARGET:'test'}, stdio:'inherit'});
     process.exitCode = result.status ?? 1;
 }

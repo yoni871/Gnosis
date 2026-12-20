@@ -59,7 +59,9 @@ const SENSITIVE_TABLES = [
 // Audit Q4b: the only sensitive-table UPDATE pairs the App runtime role may
 // hold, directly or by inheritance. A subset is not a finding because the
 // Preview/Production column-grant conversion state can differ; any pair
-// outside this set is.
+// outside this set is. The user_mfa/mfa_recovery_codes table-level grants
+// found on Preview 2026-12-20 (24 pairs) are converted to this set by
+// migration 20261223000000_permission-findings (docs/DatabasePermissions.md).
 const EXPECTED_SENSITIVE_UPDATE_PAIRS = new Set([
     'users.email_verified_at',
     'users.password_hash',
@@ -482,6 +484,38 @@ function evaluateSnapshot(snapshot, target) {
         results.push(pass(scope, 'PUBLIC grants', 'no PUBLIC table or column grants'));
     }
 
+    // Q10: PUBLIC EXECUTE on public-schema functions. PostgreSQL grants
+    // EXECUTE to PUBLIC by default (null proacl); the posture is explicit
+    // ACLs only, so any PUBLIC EXECUTE is a finding
+    // (docs/DatabasePermissions.md).
+    const publicFunctionExecute = snapshot.publicFunctionExecute || [];
+    if (publicFunctionExecute.length > 0) {
+        for (const row of publicFunctionExecute) {
+            results.push(fail(scope, 'PUBLIC function EXECUTE',
+                `PUBLIC holds EXECUTE on ${row.function_name}(${row.arguments})`));
+        }
+    } else {
+        results.push(pass(scope, 'PUBLIC function EXECUTE',
+            'no PUBLIC EXECUTE on public-schema functions'));
+    }
+
+    // Q11: PostgreSQL-default PUBLIC rights at database/schema level
+    // (CONNECT/TEMP on the database, USAGE on the public schema).
+    // Runtime roles hold explicit CONNECT/USAGE, so the PUBLIC entries
+    // are redundant; removing them is an operator step
+    // (docs/DatabasePermissions.md), and until it runs this check
+    // reports the finding rather than passing silently.
+    const publicDatabaseAcl = snapshot.publicDatabaseAcl || [];
+    if (publicDatabaseAcl.length > 0) {
+        for (const row of publicDatabaseAcl) {
+            results.push(fail(scope, 'PUBLIC database/schema rights',
+                `PUBLIC holds ${row.privilege_type} on ${row.object_kind} ${row.object_name}`));
+        }
+    } else {
+        results.push(pass(scope, 'PUBLIC database/schema rights',
+            'no PUBLIC CONNECT/TEMP or public-schema USAGE'));
+    }
+
     // Q7: default ACLs granting beyond the owner.
     const defaultAclGrants = snapshot.defaultAclGrants || [];
     if (defaultAclGrants.length > 0) {
@@ -627,6 +661,31 @@ const QUERIES = {
           AND a.attnum > 0 AND NOT a.attisdropped
           AND x.grantee = 0
         ORDER BY 1, 2, 3`,
+    publicFunctionExecute: `
+        SELECT p.proname AS function_name,
+               pg_get_function_identity_arguments(p.oid) AS arguments
+        FROM pg_proc p
+        JOIN pg_namespace n ON n.oid = p.pronamespace
+        WHERE n.nspname = 'public'
+          AND p.prokind IN ('f', 'p')
+          AND (p.proacl IS NULL OR EXISTS (
+              SELECT 1 FROM aclexplode(p.proacl) x
+              WHERE x.grantee = 0 AND x.privilege_type = 'EXECUTE'))
+        ORDER BY 1, 2`,
+    publicDatabaseAcl: `
+        SELECT 'database' AS object_kind, current_database() AS object_name,
+               x.privilege_type
+        FROM pg_database d
+        CROSS JOIN LATERAL aclexplode(COALESCE(d.datacl, acldefault('d', d.datdba))) x
+        WHERE d.datname = current_database()
+          AND x.grantee = 0
+        UNION ALL
+        SELECT 'schema', n.nspname, x.privilege_type
+        FROM pg_namespace n
+        CROSS JOIN LATERAL aclexplode(COALESCE(n.nspacl, acldefault('n', n.nspowner))) x
+        WHERE n.nspname = 'public'
+          AND x.grantee = 0
+        ORDER BY 1, 2, 3`,
     defaultAclGrants: `
         SELECT d.defaclrole::regrole::text AS owner,
                CASE WHEN x.grantee = 0 THEN 'PUBLIC'
@@ -684,6 +743,8 @@ async function collectSnapshot(client, target) {
         const roles = (await client.query(QUERIES.roles, roleParams)).rows;
         const memberships = (await client.query(QUERIES.memberships, roleParams)).rows;
         const publicGrants = (await client.query(QUERIES.publicGrants)).rows;
+        const publicFunctionExecute = (await client.query(QUERIES.publicFunctionExecute)).rows;
+        const publicDatabaseAcl = (await client.query(QUERIES.publicDatabaseAcl)).rows;
         const defaultAclGrants = (await client.query(QUERIES.defaultAclGrants)).rows;
         const updateTables = [...new Set([...SENSITIVE_TABLES, ...FORBIDDEN_UPDATE_TABLES])];
         const columnUpdatePairs = (await client.query(
@@ -704,6 +765,8 @@ async function collectSnapshot(client, target) {
             roles,
             memberships,
             publicGrants,
+            publicFunctionExecute,
+            publicDatabaseAcl,
             defaultAclGrants,
             columnUpdatePairs,
             writePrivileges,

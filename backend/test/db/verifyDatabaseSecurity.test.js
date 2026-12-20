@@ -258,7 +258,7 @@ test("collectSnapshot runs catalog SELECTs in a read-only transaction and rolls 
     const client = {
         async query(sql) {
             queries.push(sql);
-            if (sql.includes("current_database()")) {
+            if (sql.includes("session_user, current_user")) {
                 return { rows: [cleanSnapshot().identity] };
             }
             if (sql.includes("pg_stat_ssl")) return { rows: [{ ssl: true }] };
@@ -289,7 +289,7 @@ test("collectSnapshot rolls back when a catalog query fails", async () => {
                 error.code = "XX000";
                 throw error;
             }
-            if (sql.includes("current_database()")) {
+            if (sql.includes("session_user, current_user")) {
                 return { rows: [cleanSnapshot().identity] };
             }
             return { rows: [] };
@@ -376,7 +376,7 @@ test("split verification connects once per distinct target and can pass", async 
             async connect() {},
             async end() {},
             async query(sql) {
-                if (sql.includes("current_database()")) {
+                if (sql.includes("session_user, current_user")) {
                     return { rows: [cleanSnapshot().identity] };
                 }
                 if (sql.includes("pg_stat_ssl")) return { rows: [{ ssl: true }] };
