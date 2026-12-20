@@ -61,7 +61,7 @@ async function main() {
             for (const name of ['app_source','bible_source','commentary_source','app_target','bible_target','commentary_target']) {
                 await admin.query(`CREATE DATABASE ${name}`);
             }
-            await admin.query("CREATE ROLE backup_reader LOGIN PASSWORD 'synthetic'");
+            await admin.query("CREATE ROLE backup_reader LOGIN PASSWORD 'synthetic'; CREATE ROLE verify_bypass LOGIN BYPASSRLS PASSWORD 'synthetic'");
         } finally { await admin.end(); }
         const clients = {};
         try {
@@ -148,9 +148,14 @@ async function main() {
         assert.match(verification.stderr, /requires a role that can read all RLS rows/);
         const missingGrant = new Client({ connectionString: url('app_source') });
         await missingGrant.connect();
-        try { await missingGrant.query('REVOKE SELECT ON bookmarks FROM backup_reader'); }
+        try { await missingGrant.query('GRANT USAGE ON SCHEMA public TO verify_bypass; GRANT SELECT ON ALL TABLES IN SCHEMA public TO verify_bypass; REVOKE SELECT ON bookmarks FROM verify_bypass'); }
         finally { await missingGrant.end(); }
-        verification = verifyRestore(restrictedUrl('app_source'), restrictedUrl('app_target'));
+        const bypassTargetGrant = new Client({ connectionString: url('app_target') });
+        await bypassTargetGrant.connect();
+        try { await bypassTargetGrant.query('GRANT USAGE ON SCHEMA public TO verify_bypass; GRANT SELECT ON ALL TABLES IN SCHEMA public TO verify_bypass'); }
+        finally { await bypassTargetGrant.end(); }
+        const bypassUrl = name => url(name).replace('postgres:synthetic', 'verify_bypass:synthetic');
+        verification = verifyRestore(bypassUrl('app_source'), bypassUrl('app_target'));
         assert.equal(verification.status, 1, 'a source table without SELECT must not disappear from verification');
         assert.match(verification.stderr, /requires a role that can read all RLS rows/);
         const flags = new Client({ connectionString: url('app_source') });
