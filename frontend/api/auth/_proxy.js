@@ -76,6 +76,17 @@ function signGeoAssertionHeaders(reqHeaders) {
     };
 }
 
+// Phase 4 resource bound: the proxy previously buffered the complete
+// inbound body with no limit before forwarding, so an oversized body
+// consumed function memory before the backend's own limit ever ran.
+// 100 KiB matches the backend's express.json({ limit: "100kb" })
+// exactly, so every body the backend would accept still passes and
+// anything larger gets the same controlled 413 the backend returns
+// (backend/src/utils/authErrors.js bodyTooLarge), enforced here while
+// buffering — the stream is abandoned as soon as the cap is crossed,
+// never after the whole body has been read into memory.
+export const MAX_PROXY_BODY_BYTES = 100 * 1024;
+
 const HOP_BY_HOP = new Set([
     "connection",
     "keep-alive",
@@ -164,6 +175,30 @@ function sendJson(res, status, body) {
     res.end(payload);
 }
 
+// Reject an oversized body with the backend's 413 shape. Ordering
+// matters on a real socket: destroying the request first tears down
+// the connection and the client sees ECONNRESET instead of the 413
+// (caught by QA + the browser security spec). So pause inbound flow,
+// send the response with Connection: close, and only destroy the
+// request stream once the response has finished flushing.
+function rejectOversizedBody(req, res) {
+    if (typeof req.pause === "function") req.pause();
+    const payload = Buffer.from(JSON.stringify({
+        error: "Request body too large.",
+        code: "BODY_TOO_LARGE",
+    }));
+    res.writeHead(413, {
+        "Content-Type": "application/json",
+        "Content-Length": payload.length,
+        "Cache-Control": "private, no-store",
+        Connection: "close",
+    });
+    if (typeof res.once === "function" && typeof req.destroy === "function") {
+        res.once("finish", () => req.destroy());
+    }
+    res.end(payload);
+}
+
 // Forward one request to the backend auth endpoint at /api/auth/<subPath>.
 // The query string (if any) is taken from the incoming request URL. All
 // failures here return JSON, never a plain-text page, so the browser's
@@ -201,8 +236,26 @@ export async function handleProxy(req, res, prefix, subPath, unavailableMessage)
         ? `${base}/api/${prefix}/${subPath}${query}`
         : `${base}/api/${prefix}${query}`;
 
+    // A declared Content-Length over the cap is rejected before any
+    // buffering; the streaming check below still applies when the
+    // header is absent, understated, or chunked encoding is used.
+    const declaredLength = Number(req.headers?.["content-length"]);
+    if (Number.isInteger(declaredLength) && declaredLength > MAX_PROXY_BODY_BYTES) {
+        rejectOversizedBody(req, res);
+        return;
+    }
+
     const chunks = [];
+    let bodyBytes = 0;
     for await (const chunk of req) {
+        bodyBytes += chunk.length;
+        if (bodyBytes > MAX_PROXY_BODY_BYTES) {
+            // Stop reading here so the rest of an oversized body is
+            // never buffered; rejectOversizedBody pauses the stream
+            // and destroys it only after the 413 has flushed.
+            rejectOversizedBody(req, res);
+            return;
+        }
         chunks.push(chunk);
     }
     const body = Buffer.concat(chunks);

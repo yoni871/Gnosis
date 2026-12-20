@@ -156,3 +156,38 @@ test("commentary search is unchanged: still a bare capped array", async () => {
     assert.ok(Array.isArray(body));
     assert.equal(body.length, 1);
 });
+
+test("public search rejects queries over 500 characters on both routes (Phase 4)", async () => {
+    const atLimit = "a".repeat(500);
+    const overLimit = "a".repeat(501);
+
+    // Boundary: exactly 500 characters is still a valid search.
+    const bibleOk = await searchBible(`?q=${atLimit}`);
+    assert.equal(bibleOk.results.length, 100);
+    assert.equal(lastBibleParams[0], atLimit);
+    const commentaryOk = await fetch(`${baseUrl}/api/search/commentary?q=${atLimit}`, {
+        headers: { Connection: "close" },
+    });
+    assert.equal(commentaryOk.status, 200);
+    await commentaryOk.json();
+
+    // One character over: controlled 400 on both public routes, and
+    // the oversized text never reaches the database query.
+    for (const route of ["/api/search/bible", "/api/search/commentary"]) {
+        const response = await fetch(`${baseUrl}${route}?q=${overLimit}`, {
+            headers: { Connection: "close" },
+        });
+        assert.equal(response.status, 400);
+        const body = await response.json();
+        assert.match(body.error, /at most 500 characters/);
+    }
+    assert.equal(lastBibleParams[0], atLimit);
+
+    // A repeated ?q= parses to an array; it is rejected the same way
+    // instead of reaching the database driver.
+    const repeated = await fetch(`${baseUrl}/api/search/bible?q=lord&q=grace`, {
+        headers: { Connection: "close" },
+    });
+    assert.equal(repeated.status, 400);
+    await repeated.json();
+});

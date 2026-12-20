@@ -505,6 +505,12 @@ test("GET occurrences validates the Strong's number, match, limit and offset", a
     assert.equal((await request("/api/original-language/lemmas/H7225/occurrences?limit=0")).response.status, 400);
     assert.equal((await request("/api/original-language/lemmas/H7225/occurrences?limit=101")).response.status, 400);
     assert.equal((await request("/api/original-language/lemmas/H7225/occurrences?offset=-1")).response.status, 400);
+    // Phase 4: offset is bounded (100,000) so a caller cannot force an
+    // arbitrary OFFSET scan; the boundary itself stays valid.
+    assert.equal((await request("/api/original-language/lemmas/H7225G/occurrences?offset=100000")).response.status, 200);
+    assert.deepEqual(occurrencesParams.slice(1), [20, 100000]);
+    assert.equal((await request("/api/original-language/lemmas/H7225/occurrences?offset=100001")).response.status, 400);
+    assert.equal((await request("/api/original-language/lemmas/H7225/occurrences?offset=999999999")).response.status, 400);
     const strong = await request("/api/original-language/lemmas/h7225g/occurrences?match=strong");
     assert.equal(strong.response.status, 200);
     assert.equal(strong.json.match, "strong");
