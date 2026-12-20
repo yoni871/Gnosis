@@ -1,0 +1,15 @@
+[Unit]
+Description=Gnosis independent encrypted backup
+
+[Service]
+Type=oneshot
+User=gnosis-backup
+Group=gnosis-backup
+EnvironmentFile=/etc/gnosis/backup.env
+ExecStart=/usr/bin/node /opt/gnosis/backend/scripts/db/run-independent-backup.js
+UMask=0077
+PrivateTmp=yes
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/tmp

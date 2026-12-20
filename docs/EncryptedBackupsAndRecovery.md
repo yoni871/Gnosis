@@ -166,3 +166,51 @@ activation plan, not evidence that production backups exist.
 References: [PostgreSQL `pg_dump` and RLS behavior](https://www.postgresql.org/docs/current/app-pgdump.html),
 [PostgreSQL RLS bypass rules](https://www.postgresql.org/docs/current/ddl-rowsecurity.html),
 [Neon recovery background](https://neon.com/blog/database-recovery-strategies-to-help-you-sleep-at-night).
+
+## Phase 5 PR 4: inactive off-site runner
+
+`backend/scripts/db/run-independent-backup.js` is the proposed scheduled entry
+point. It uses the existing three-project encrypted dump, uploads exactly four
+ciphertext files with AWS CLI to `GNOSIS_BACKUP_BUCKET/GNOSIS_BACKUP_PREFIX`,
+reads every file back to private temporary storage, and runs authenticated
+archive verification on the downloaded copy. It emits `backup.upload_verified`
+only after that succeeds. Any failure exits nonzero with `ALERT backup.failed`;
+no source URL, key, or provider diagnostic is printed. The runner removes local
+staging in either case. Partial remote bundles have no success event and should
+be excluded from recovery selection. The backup identity needs direct SELECT
+access to every source table and BYPASSRLS for App FORCE RLS tables, but no
+schema mutation, write, or role administration rights. Use separate credentials
+for each of the three databases. The sample object writer policy in
+`ops/backup/s3-writer-policy.json.example` grants only PutObject and GetObject
+under a fixed prefix. Configure the destination account separately from Neon,
+with bucket public access blocked, versioning, immutable retention, TLS-only
+access, and an independent read-only recovery identity. The writer must have no
+DeleteObject, lifecycle, or policy administration permission.
+
+The sample systemd service and timer under `ops/backup/` are **examples only**;
+no timer is installed or enabled by this PR. Configure a dedicated private
+host with Node 22, matching PostgreSQL clients, AWS CLI, and a secret manager
+that injects the three source URLs and 32-byte hex key into a protected
+EnvironmentFile or equivalent. Also set `GNOSIS_BACKUP_ALLOW_REMOTE=1`,
+`GNOSIS_BACKUP_BUCKET`, and optionally `GNOSIS_BACKUP_PREFIX`. Restrict the
+secret file to the backup service account, and keep previous key versions until
+all corresponding bundles expire. Prefer short-lived object-store credentials;
+object-store server-side encryption can supplement, but does not replace, the
+client-side AES-256-GCM envelope.
+
+A separate monitor must page the owner on any service failure and when no
+`backup.upload_verified` event has arrived for more than seven hours. That
+monitor should run outside the backup host and periodically check that the
+newest four remote objects can be read by the recovery identity. The approved
+retention policy must be enforced by destination lifecycle and object lock,
+with deletion authority held outside the backup writer. Test alert delivery,
+missing-heartbeat detection, object lock, and a recovery-identity download
+before activation. Run a monthly isolated restore from a downloaded bundle.
+
+**Owner decisions before activation:** approve the independent destination
+account/provider and cost, backup reader database grants (including BYPASSRLS),
+key custody and recovery access, schedule and acceptable RPO/RTO, retention
+period versus the published privacy/deletion terms, immutable storage duration,
+alert recipient and escalation path, and a write-freeze or branch strategy for
+cross-project consistency. Provisioning, live credentials, scheduling, alert
+routing, live backup, and recovery drill require separate authorization.
