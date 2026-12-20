@@ -17,6 +17,7 @@
     "test:migrations": "node scripts/test-migrations.js",
     "test:database": "node scripts/test-database.js",
     "test:backup": "node scripts/db/test-encrypted-backup.js",
+    "db:verify-security": "node scripts/db/verify-database-security.js",
     "local:setup": "node scripts/local/setup.js",
     "local:prepare": "node scripts/local/prepare.js",
     "config:check": "node scripts/check-config.js",
