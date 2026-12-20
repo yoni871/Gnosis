@@ -204,8 +204,18 @@ async function fetchAndStore(dbPool, translation, book, bookId, chapter, clientI
             "Too many uncached licensed chapters from this visitor."
         );
     }
+    // The reservation commits before the external request. Retain it if the
+    // request fails or its outcome is uncertain: the publisher may still
+    // count that attempt. This deliberately favors a lower internal budget
+    // over exceeding the licence's hard limit.
+    const reserved = await cache.reserveProviderCall(dbPool, translation.source, period, budget.limit);
+    if (reserved === null) {
+        throw new LicensedProviderError(
+            "quota",
+            `${translation.source} monthly/daily budget reached.`
+        );
+    }
     const fetched = await fetchChapterFromProvider(translation, book, chapter, options);
-    await cache.recordProviderCall(dbPool, translation.source, period);
     await cache.putCachedChapter(dbPool, {
         translationId: translation.id,
         bookId,
