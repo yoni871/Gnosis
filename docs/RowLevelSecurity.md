@@ -201,15 +201,13 @@ active:
    are true before releasing maintenance mode. Alert an operator if cleanup
    or verification fails; leave writes stopped.
 5. Test the restore into a **disposable** database with the same migration
-   history and compare row counts and representative rows before relying on
-   the backup — run `backend/scripts/db/verify-restore.js` for the
-   comparison. A restore into a schema already using FORCE may require the
-   same temporary owner bypass on the destination. The script detects a
-   restored database that lost FORCE: it compares the as-found FORCE flags
-   between source and restored target and fails with `forceMismatch`
-   (exit 1) if they differ — but it does NOT re-enable FORCE itself.
-   Remediation is the runbook's step 6; the script verifies, it does not
-   fix.
+   history and compare row counts before relying on the backup. Run
+   `backend/scripts/db/verify-restore.js` with a dedicated verification role
+   that can SELECT all tables and bypass FORCE RLS on both databases. The
+   script uses read-only transactions and `row_security=off`: a regular owner
+   or app role fails rather than silently comparing zero rows. It never
+   toggles FORCE or changes the source or target. Its `forceMismatch` result
+   detects a restored database that lost FORCE; remediation is step 6.
 6. After restoring into a database, re-enable FORCE ROW LEVEL SECURITY on the restored database and verify it before relying on the restored database. A dump or copy taken while FORCE was off restores without FORCE, and a restored database without FORCE silently leaves owner-context access unprotected. Run, as the table owner, on the restored database:
 
    ```sql
@@ -232,7 +230,9 @@ active:
    AND relnamespace = 'public'::regnamespace;
    ```
 
-   All eight rows must show `relforcerowsecurity = true`. Note that `backend/scripts/db/verify-restore.js` also checks this: it compares the as-found FORCE flags between source and restored target and fails with `forceMismatch` if they differ, so re-run it after re-enabling FORCE to confirm. Do not rely on a restored database that fails this check.
+   All eight rows must show `relforcerowsecurity = true`. The verifier also
+   compares source and target FORCE flags; rerun it after re-enabling FORCE.
+   Do not rely on a restored database that fails this check.
 
 Do not run the toggles and extraction inside one long transaction: PostgreSQL
 holds `ALTER TABLE` locks until commit. There is therefore a brief owner-bypass
