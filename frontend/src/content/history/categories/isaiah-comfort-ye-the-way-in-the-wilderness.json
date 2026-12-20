@@ -1,0 +1,334 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "The comfort block opens with doubled comfort, warfare accomplished and iniquity pardoned, double received: \"Comfort ye, comfort ye my people, saith your God.\" \"Speak ye comfortably to Jerusalem, and cry unto her, that her warfare is accomplished, that her iniquity is pardoned: for she hath received of the LORD's hand double for all her sins.\"",
+      "evidence": "Text-says claim on stored 40:1–2. Addressees of the plural comfort command are not named in the verses and are not identified here.",
+      "id": "clm-isaiah-09-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A voice cries to prepare the LORD's way and make a desert highway: \"The voice of him that crieth in the wilderness, Prepare ye the way of the LORD, make straight in the desert a highway for our God.\" Where the wilderness phrase attaches — voice crying in the wilderness, or prepare in the wilderness — and who the voice is, is debated; licensed punctuation/renderings are paraphrase-only.",
+      "evidence": "Stored KJV punctuation certain as stored, underlying punctuation debated. Ellicott ch. 40 (full) argues in paraphrase that Hebrew parallelism requires repunctuation (voice crying: in the wilderness prepare) and notes the Baptist's later taking of the passage; Wikipedia (full) paraphrases 40:3–5 repurposed in all four Gospels for John the Baptist and Jesus. Both punctuations and the reception are shown; neither is settled as original by reception.",
+      "id": "clm-isaiah-09-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "Valleys exalted, mountains lowered, crooked straightened, and the LORD's glory revealed to all flesh: \"Every valley shall be exalted, and every mountain and hill shall be made low: and the crooked shall be made straight, and the rough places plain:\" \"And the glory of the LORD shall be revealed, and all flesh shall see it together: for the mouth of the LORD hath spoken it.\"",
+      "evidence": "Text-says claim on stored 40:4–5.",
+      "id": "clm-isaiah-09-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "All flesh is grass, the flower fades, but the word of God stands for ever: \"The voice said, Cry. And he said, What shall I cry? All flesh is grass, and all the goodliness thereof is as the flower of the field:\" \"The grass withereth, the flower fadeth: but the word of our God shall stand for ever.\"",
+      "evidence": "Text-says claim on stored 40:6–8. Who asks what shall I cry is not named in the stored text.",
+      "id": "clm-isaiah-09-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "In the stored rendering, Zion/Jerusalem bring good tidings, behold your God, who comes with strong hand and feeds his flock like a shepherd: \"O Zion, that bringest good tidings, get thee up into the high mountain; O Jerusalem, that bringest good tidings, lift up thy voice with strength; lift it up, be not afraid; say unto the cities of Judah, Behold your God!\" \"He shall feed his flock like a shepherd: he shall gather the lambs with his arm, and carry them in his bosom, and shall gently lead those that are with young.\"",
+      "evidence": "Text-says claim on stored 40:9–11 as rendered. Disclosed qualification (probable-inside-established, no grade change): Ellicott ch. 40 (full) reports in paraphrase a version/interpretation taking Zion as recipient rather than herald and prefers the stored herald rendering; the recipient alternative is therefore disclosed and the herald wording is claimed only as the stored rendering, not as a settled construal against that alternative.",
+      "id": "clm-isaiah-09-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "The Creator measures waters and heaven, none counsels him, nations are a drop and less than nothing: \"Who hath measured the waters in the hollow of his hand, and meted out heaven with the span, and comprehended the dust of the earth in a measure, and weighed the mountains in scales, and the hills in a balance?\" \"Behold, the nations are as a drop of a bucket, and are counted as the small dust of the balance: behold, he taketh up the isles as a very little thing.\" \"All nations before him are as nothing; and they are counted to him less than nothing, and vanity.\"",
+      "evidence": "Text-says claim on stored 40:12–17.",
+      "id": "clm-isaiah-09-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "To whom will ye liken God? Workman, goldsmith and poor man's unrotting tree make images that shall not be moved: \"To whom then will ye liken God? or what likeness will ye compare unto him?\" \"He that is so impoverished that he hath no oblation chooseth a tree that will not rot; he seeketh unto him a cunning workman to prepare a graven image, that shall not be moved.\"",
+      "evidence": "Text-says claim on stored 40:18–20, the first idol-making passage of the category.",
+      "id": "clm-isaiah-09-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "He sits on the circle of the earth, brings princes to nothing, and calls the starry host by name, none failing: \"It is he that sitteth upon the circle of the earth, and the inhabitants thereof are as grasshoppers; that stretcheth out the heavens as a curtain, and spreadeth them out as a tent to dwell in:\" \"Lift up your eyes on high, and behold who hath created these things, that bringeth out their host by number: he calleth them all by names by the greatness of his might, for that he is strong in power; not one faileth.\"",
+      "evidence": "Text-says claim on stored 40:21–26. Circle wording quoted as stored; cosmological reconstruction is not claimed.",
+      "id": "clm-isaiah-09-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jacob's complaint my way is hid is answered by the everlasting Creator who gives power to the faint; waiters renew strength and mount with eagles' wings: \"Why sayest thou, O Jacob, and speakest, O Israel, My way is hid from the LORD, and my judgment is passed over from my God?\" \"He giveth power to the faint; and to them that have no might he increaseth strength.\" \"But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint.\"",
+      "evidence": "Text-says claim on stored 40:27–31.",
+      "id": "clm-isaiah-09-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "Islands and peoples are called to judgment; one raised from the east subdues nations, idols are fastened with nails, and the workman is encouraged: \"Who raised up the righteous man from the east, called him to his foot, gave the nations before him, and made him rule over kings? he gave them as the dust to his sword, and as driven stubble to his bow.\" \"So the carpenter encouraged the goldsmith, and he that smootheth with the hammer him that smote the anvil, saying, It is ready for the sodering: and he fastened it with nails, that it should not be moved.\"",
+      "evidence": "Text-says claim on stored 41:1–7. The one from the east is not named in these verses; naming him Cyrus here would import 44:28 and is not done.",
+      "id": "clm-isaiah-09-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "Israel is addressed as my servant, Jacob chosen, seed of Abraham, upheld by God's right hand: \"But thou, Israel, art my servant, Jacob whom I have chosen, the seed of Abraham my friend.\" \"Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness.\"",
+      "evidence": "Text-says claim: in 41:8 the servant is explicitly named Israel/Jacob in the stored text. This naming is the control against which the unnamed servant of 42:1 must be read, without pre-deciding that identity.",
+      "id": "clm-isaiah-09-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "Fear not, worm Jacob: a threshing instrument, desert rivers and trees, that all may see the Holy One of Israel has done it: \"Fear not, thou worm Jacob, and ye men of Israel; I will help thee, saith the LORD, and thy redeemer, the Holy One of Israel.\" \"That they may see, and know, and consider, and understand together, that the hand of the LORD hath done this, and the Holy One of Israel hath created it.\"",
+      "evidence": "Text-says claim on stored 41:14–20. Wikipedia (full) paraphrases 41:18 wilderness water within a new-Exodus theme; theme reported, wording established.",
+      "id": "clm-isaiah-09-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD challenges idols to declare former and coming things; they are nothing, and none answers: \"Produce your cause, saith the LORD; bring forth your strong reasons, saith the King of Jacob.\" \"Behold, ye are of nothing, and your work of nought: an abomination is he that chooseth you.\" \"Behold, they are all vanity; their works are nothing: their molten images are wind and confusion.\"",
+      "evidence": "Text-says claim on stored 41:21–29, a trial-of-the-gods passage. Prediction as the test is the text's own stated test.",
+      "id": "clm-isaiah-09-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Behold my servant, elect, Spirit upon him, judgment to the Gentiles, bruised reed unbroken, isles waiting for his law: \"Behold my servant, whom I uphold; mine elect, in whom my soul delighteth; I have put my spirit upon him: he shall bring forth judgment to the Gentiles.\" \"A bruised reed shall he not break, and the smoking flax shall he not quench: he shall bring forth judgment unto truth.\" \"He shall not fail nor be discouraged, till he have set judgment in the earth: and the isles shall wait for his law.\" Whether this servant is Israel collectively/ideally, an individual royal or prophetic figure, or a later messianic referent is debated and is linked forward to IS11 (49–53), never settled here.",
+      "evidence": "Stored text does not name the servant at 42:1, unlike Israel named servant at 41:8 and 44:21; the chain also presents the chosen servant beside the witnesses at 43:10 and the servant whose word is confirmed at 44:26, neither naming him there. Ellicott ch. 42 (read in full) argues in paraphrase for One who is centre of visible/ideal Israel, reproduced in his people and recognised in Jesus; Wikipedia (full) paraphrases four servant songs, Second Temple group (wise) and messianic identifications, and Christian reading of the fourth song. Divided identity, debated [D].",
+      "id": "clm-isaiah-09-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "The Creator calls the servant in righteousness, gives him for a covenant and light of the Gentiles, opens blind eyes, and will not give his glory to graven images: \"I the LORD have called thee in righteousness, and will hold thine hand, and will keep thee, and give thee for a covenant of the people, for a light of the Gentiles;\" \"I am the LORD: that is my name: and my glory will I not give to another, neither my praise to graven images.\"",
+      "evidence": "Text-says claim on stored 42:5–9; servant identity remains as debated in the preceding claim and is not narrowed here.",
+      "id": "clm-isaiah-09-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "A new song from sea, isles, Kedar and Sela; the LORD goes forth as a man of war, makes waste and leads the blind, idol-trusters ashamed: \"Sing unto the LORD a new song, and his praise from the end of the earth, ye that go down to the sea, and all that is therein; the isles, and the inhabitants thereof.\" \"The LORD shall go forth as a mighty man, he shall stir up jealousy like a man of war: he shall cry, yea, roar; he shall prevail against his enemies.\" \"They shall be turned back, they shall be greatly ashamed, that trust in graven images, that say to the molten images, Ye are our gods.\"",
+      "evidence": "Text-says claim on stored 42:10–17.",
+      "id": "clm-isaiah-09-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Hear, ye deaf; who is blind but my servant, a people robbed and spoiled, given to robbers for sin: \"Who is blind, but my servant? or deaf, as my messenger that I sent? who is blind as he that is perfect, and blind as the LORD's servant?\" \"But this is a people robbed and spoiled; they are all of them snared in holes, and they are hid in prison houses: they are for a prey, and none delivereth; for a spoil, and none saith, Restore.\" \"Who gave Jacob for a spoil, and Israel to the robbers? did not the LORD, he against whom we have sinned? for they would not walk in his ways, neither were they obedient unto his law.\" How this blind servant relates to the elect servant of 42:1 is debated; on the reading sourced here, actual Israel stands blind against the ideal servant pattern.",
+      "evidence": "Stored wording certain; relation not stated. Ellicott ch. 42 (full) paraphrases the people as ideally the servant (41:8) in whom the personal servant's pattern ought to have been reproduced, and actual Israel as blind messenger. That is the argued relation sourced here; debated [D]. A distinct-presentation option, and any same-collective option beyond Ellicott's ideal/actual framing, are not sourced in the material read at stated scope and are withheld, not presented as sourced sides.",
+      "id": "clm-isaiah-09-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "Fear not, redeemed and called by name, waters and fire shall not overwhelm, sons and daughters gathered from the ends of the earth: \"But now thus saith the LORD that created thee, O Jacob, and he that formed thee, O Israel, Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine.\" \"When thou passest through the waters, I will be with thee; and through the rivers, they shall not overflow thee: when thou walkest through the fire, thou shalt not be burned; neither shall the flame kindle upon thee.\" \"Even every one that is called by my name: for I have created him for my glory, I have formed him; yea, I have made him.\"",
+      "evidence": "Text-says claim on stored 43:1–7. Jacob/Israel is the named addressee.",
+      "id": "clm-isaiah-09-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "Blind people with eyes are brought forth; ye are my witnesses and my servant whom I have chosen (43:10), before me no God formed, I am he and none can deliver from my hand: \"Ye are my witnesses, saith the LORD, and my servant whom I have chosen: that ye may know and believe me, and understand that I am he: before me there was no God formed, neither shall there be after me.\" \"Yea, before the day was I am he; and there is none that can deliver out of my hand: I will work, and who shall let it?\"",
+      "evidence": "Text-says claim on stored 43:8–13. Servant-chain presentation: at 43:10 the chosen servant stands beside the witnesses (\"and my servant whom I have chosen\") without a name being given in the verse; how this presentation relates to 41:8, 42:1, 42:19, 44:21 and 44:26 is not settled here.",
+      "id": "clm-isaiah-09-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] For your sake I have sent to Babylon; remember not former things, I do a new thing, a way in the wilderness and rivers in the desert: \"Thus saith the LORD, your redeemer, the Holy One of Israel; For your sake I have sent to Babylon, and have brought down all their nobles, and the Chaldeans, whose cry is in the ships.\" \"Behold, I will do a new thing; now it shall spring forth; shall ye not know it? I will even make a way in the wilderness, and rivers in the desert.\" Whether the new thing is return from Babylonian exile as a new Exodus is debated as to scope on the reading sourced here.",
+      "evidence": "Stored wording certain; Babylon is named. Wikipedia (full) paraphrases Second Isaiah's central new-Exodus theme, return from Babylon to Jerusalem led by Yahweh, linked to the Egypt Exodus with new elements. Debated [D] as to scope. A further-act-beyond-return option and a both-in-layered-reading option are not sourced in the material read at stated scope and are withheld, not presented as sourced sides.",
+      "id": "clm-isaiah-09-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jacob has not called on God, has wearied him with iniquities; I, even I, blots out transgressions for mine own sake: \"Thou hast bought me no sweet cane with money, neither hast thou filled me with the fat of thy sacrifices: but thou hast made me to serve with thy sins, thou hast wearied me with thine iniquities.\" \"I, even I, am he that blotteth out thy transgressions for mine own sake, and will not remember thy sins.\"",
+      "evidence": "Text-says claim on stored 43:22–28. Barnes introduction to ch. 44 (stated scope) paraphrases 44:1 as continuation of this argument; chapter seam noted, not treated as sense break.",
+      "id": "clm-isaiah-09-021"
+    },
+    {
+      "assessment": "established",
+      "claim": "Yet now hear, Jacob my servant, Jesurun chosen; water and Spirit poured, offspring springing as willows, subscribing to the LORD: \"Yet now hear, O Jacob my servant; and Israel, whom I have chosen:\" \"Thus saith the LORD that made thee, and formed thee from the womb, which will help thee; Fear not, O Jacob, my servant; and thou, Jesurun, whom I have chosen.\" \"For I will pour water upon him that is thirsty, and floods upon the dry ground: I will pour my spirit upon thy seed, and my blessing upon thine offspring:\" \"One shall say, I am the LORD's; and another shall call himself by the name of Jacob; and another shall subscribe with his hand unto the LORD, and surname himself by the name of Israel.\"",
+      "evidence": "Text-says claim on stored 44:1–5. Servant here is again named Jacob/Israel in the text, and Jesurun is the stored spelling at 44:2.",
+      "id": "clm-isaiah-09-022"
+    },
+    {
+      "assessment": "established",
+      "claim": "I am the first and the last, beside me there is no God; who can declare as I? ye are my witnesses, is there a God beside me? \"Thus saith the LORD the King of Israel, and his redeemer the LORD of hosts; I am the first, and I am the last; and beside me there is no God.\" \"Fear ye not, neither be afraid: have not I told thee from that time, and have declared it? ye are even my witnesses. Is there a God beside me? yea, there is no God; I know not any.\"",
+      "evidence": "Text-says claim on stored 44:6–8. Wikipedia (full) paraphrases 44:6 as first clear statement of Yahwist monotheism in its account; that scholarly characterisation is reported, the wording established.",
+      "id": "clm-isaiah-09-023"
+    },
+    {
+      "assessment": "established",
+      "claim": "The idol satire: makers are vanity, smith and carpenter fashion a god, half the tree burns for bread and flesh, the residue is worshipped, none asks is there not a lie in my right hand: \"They that make a graven image are all of them vanity; and their delectable things shall not profit; and they are their own witnesses; they see not, nor know; that they may be ashamed.\" \"And the residue thereof he maketh a god, even his graven image: he falleth down unto it, and worshippeth it, and prayeth unto it, and saith, Deliver me; for thou art my god.\" \"And none considereth in his heart, neither is there knowledge nor understanding to say, I have burned part of it in the fire; yea, also I have baked bread upon the coals thereof; I have roasted flesh, and eaten it: and shall I make the residue thereof an abomination? shall I fall down to the stock of a tree?\" \"He feedeth on ashes: a deceived heart hath turned him aside, that he cannot deliver his soul, nor say, Is there not a lie in my right hand?\"",
+      "evidence": "Text-says claim on stored 44:9–20. Barnes introduction to ch. 44 (stated scope) and Wikipedia (full) both paraphrase it as sarcastic reproof/satire of idol-making; paraphrase only, no licensed wording.",
+      "id": "clm-isaiah-09-024"
+    },
+    {
+      "assessment": "established",
+      "claim": "Remember, Jacob my servant, not forgotten; transgressions blotted as a cloud, heavens and mountains sing, the LORD has redeemed Jacob: \"Remember these, O Jacob and Israel; for thou art my servant: I have formed thee; thou art my servant: O Israel, thou shalt not be forgotten of me.\" \"I have blotted out, as a thick cloud, thy transgressions, and, as a cloud, thy sins: return unto me; for I have redeemed thee.\" \"Sing, O ye heavens; for the LORD hath done it: shout, ye lower parts of the earth: break forth into singing, ye mountains, O forest, and every tree therein: for the LORD hath redeemed Jacob, and glorified himself in Israel.\"",
+      "evidence": "Text-says claim on stored 44:21–23.",
+      "id": "clm-isaiah-09-025"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The LORD who stretches heaven alone frustrates liars, confirms the word of his servant (44:26 presentation, servant unnamed in the verse), says Jerusalem shall be inhabited, dries the deep, and says of Cyrus, he is my shepherd: \"That confirmeth the word of his servant, and performeth the counsel of his messengers; that saith to Jerusalem, Thou shalt be inhabited; and to the cities of Judah, Ye shall be built, and I will raise up the decayed places thereof:\" \"That saith of Cyrus, He is my shepherd, and shall perform all my pleasure: even saying to Jerusalem, Thou shalt be built; and to the temple, Thy foundation shall be laid.\" Whether Cyrus named here is long-range prediction by the eighth-century Isaiah or address from Cyrus's own era is debated, with authorship implications carried unsettled.",
+      "evidence": "Stored naming of Cyrus at 44:28 certain, first express naming in the book as Barnes notes. Servant-chain presentation: 44:26 confirms \"the word of his servant\" beside the counsel of his messengers, without naming the servant in the verse; its relation to 41:8, 42:1, 42:19, 43:10 and 44:21 is not settled here. Barnes on 44:23–28 (stated scope) argues in paraphrase for delivery about 150 years before Cyrus's reign and inspiration; Wikipedia (full) argues in paraphrase for anonymous exilic authorship 550–539 BCE, Jerusalem destroyed and exile presupposed, Cyrus glorified as deliverer. Both sides sourced; debated [D].",
+      "id": "clm-isaiah-09-026"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Setting, authorship and unity of the comfort block are debated. Traditional reading: Isaiah himself, mind projected into the future, second volume linked to the first (35:9–10 to 40:1). Critical reading: anonymous Deutero-Isaiah in Babylonian exile, Isaiah's name stopping after ch. 39, style/theology shifting, essential unity now also researched. Date unknown; no side settled.",
+      "evidence": "Both sides paraphrased from sources read: Ellicott ch. 40 (full) expressly assuming Isaiah himself and future projection; Wikipedia (full) for Doderlein/Duhm, anonymity, style, historical situation and recent unity focus. Debated [D].",
+      "id": "clm-isaiah-09-027"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Reception is dated and attributed: 40:3–5 repurposed in all four Gospels for John the Baptist and Jesus; servant passages read in Second Temple group and messianic terms and, for the fourth song, by earliest Christians of Jesus; Handel's Messiah (Jennens libretto, composed 1741) opens Part I with 40:1–5, sets 40:9 and 40:11. What reception proves about original setting or servant identity is debated.",
+      "evidence": "Reception-history limb established as dated reception from Wikipedia (full) and Stanford Messiah libretto page (full), paraphrase only. Meaning/setting limb debated [D] (R-3 pattern).",
+      "id": "clm-isaiah-09-028"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "The comfort speakers' names, the voice's identity at 40:3, the east figure's name within 41:1–7 itself, the servant's settled identity at 42:1, and the composition date are unknown from the stored text of this range.",
+      "evidence": "Full read of stored 40:1–44:28 supplies none of these in settled form; later naming (Cyrus 44:28) and later reception do not retroactively name the earlier figures within their own verses.",
+      "id": "clm-isaiah-09-029"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 35,
+      "endVerse": 8,
+      "id": "conn-isaiah-09-001",
+      "note": "Targets Isaiah 35:8 (\"And an highway shall be there, and a way, and it shall be called The way of holiness; the unclean shall not pass over it; but it shall be for those: the wayfaring men, though fools, shall not err therein.\"). Way of holiness highway closing the preceding category, beside the desert highway for God at Isaiah 40:3. Limits: image echo across the seam; punctuation of 40:3 and authorship of either side remain debated.",
+      "startChapter": 35,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 3,
+      "id": "conn-isaiah-09-002",
+      "note": "Targets Matthew 3:3, John 1:23 (\"For this is he that was spoken of by the prophet Esaias, saying, The voice of one crying in the wilderness, Prepare ye the way of the Lord, make his paths straight.\"; \"He said, I am the voice of one crying in the wilderness, Make straight the way of the Lord, as said the prophet Esaias.\"). Gospel taking of Isaiah 40:3 for John the Baptist. Limits: dated reception link; it does not settle the voice's identity or punctuation in Isaiah's own setting.",
+      "startChapter": 3,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 23,
+      "id": "conn-isaiah-09-003",
+      "note": "Targets Matthew 3:3, John 1:23 (\"For this is he that was spoken of by the prophet Esaias, saying, The voice of one crying in the wilderness, Prepare ye the way of the Lord, make his paths straight.\"; \"He said, I am the voice of one crying in the wilderness, Make straight the way of the Lord, as said the prophet Esaias.\"). Gospel taking of Isaiah 40:3 for John the Baptist. Limits: dated reception link; it does not settle the voice's identity or punctuation in Isaiah's own setting.",
+      "startChapter": 1,
+      "startVerse": 23,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 41,
+      "endVerse": 8,
+      "id": "conn-isaiah-09-004",
+      "note": "Targets Isaiah 41:8 (\"But thou, Israel, art my servant, Jacob whom I have chosen, the seed of Abraham my friend.\"). Israel explicitly named my servant within these same chapters, beside the unnamed elect servant of Isaiah 42:1. Limits: this is a self-reference within the same range, and the naming contrast frames the identity question; it does not settle whether 42:1 is collective, individual or messianic.",
+      "startChapter": 41,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 49,
+      "endVerse": 6,
+      "id": "conn-isaiah-09-005",
+      "note": "Targets Isaiah 49:6 (\"And he said, It is a light thing that thou shouldest be my servant to raise up the tribes of Jacob, and to restore the preserved of Israel: I will also give thee for a light to the Gentiles, that thou mayest be my salvation unto the end of the earth.\"). Servant as light to the Gentiles in IS11, beside light of the Gentiles at Isaiah 42:6. Limits: forward link across categories; servant identity debated in both places and not harmonised by the link.",
+      "startChapter": 49,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 11,
+      "endVerse": 2,
+      "id": "conn-isaiah-09-006",
+      "note": "Targets Isaiah 11:2 (\"And the spirit of the LORD shall rest upon him, the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of the LORD;\"). Spirit of the LORD resting upon him at Isaiah 11:2, beside I have put my spirit upon him at Isaiah 42:1. Limits: shared Spirit language at this exact target verse only; it does not identify the servant with the figure of Isaiah 11:2 or settle either figure.",
+      "startChapter": 11,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 1,
+      "id": "conn-isaiah-09-007",
+      "note": "Targets Ezra 1:1, Ezra 1:2 (\"Now in the first year of Cyrus king of Persia, that the word of the LORD by the mouth of Jeremiah might be fulfilled, the LORD stirred up the spirit of Cyrus king of Persia, that he made a proclamation throughout all his kingdom, and put it also in writing, saying,\"; \"Thus saith Cyrus king of Persia, The LORD God of heaven hath given me all the kingdoms of the earth; and he hath charged me to build him an house at Jerusalem, which is in Judah.\"). Cyrus, stirred up to proclaim throughout his kingdom, says the LORD God of heaven has charged him to build him a house at Jerusalem, beside Cyrus my shepherd saying Jerusalem shall be built at Isaiah 44:28. Limits: later narrative of Cyrus's decree; it does not settle whether Isaiah 44:28 is prediction or contemporary address.",
+      "startChapter": 1,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 2,
+      "id": "conn-isaiah-09-008",
+      "note": "Targets Ezra 1:1, Ezra 1:2 (\"Now in the first year of Cyrus king of Persia, that the word of the LORD by the mouth of Jeremiah might be fulfilled, the LORD stirred up the spirit of Cyrus king of Persia, that he made a proclamation throughout all his kingdom, and put it also in writing, saying,\"; \"Thus saith Cyrus king of Persia, The LORD God of heaven hath given me all the kingdoms of the earth; and he hath charged me to build him an house at Jerusalem, which is in Judah.\"). Cyrus, stirred up to proclaim throughout his kingdom, says the LORD God of heaven has charged him to build him a house at Jerusalem, beside Cyrus my shepherd saying Jerusalem shall be built at Isaiah 44:28. Limits: later narrative of Cyrus's decree; it does not settle whether Isaiah 44:28 is prediction or contemporary address.",
+      "startChapter": 1,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 103,
+      "endVerse": 5,
+      "id": "conn-isaiah-09-009",
+      "note": "Targets Psalms 103:5 (\"Who satisfieth thy mouth with good things; so that thy youth is renewed like the eagle's.\"). Youth renewed like the eagle's, beside mounting up with wings as eagles at Isaiah 40:31. Limits: shared eagle-renewal image; dependence and direction not claimed.",
+      "startChapter": 103,
+      "startVerse": 5,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Isaiah 40:1–44:28",
+    "note": "Comfort is addressed to a people needing it in Babylon and Cyrus is named at 44:28, but authorship, unity, composition date, and servant identity are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "isaiah",
+  "fullRange": {
+    "book": "Isaiah",
+    "bookId": "isaiah",
+    "endChapter": 44,
+    "endVerse": 28,
+    "startChapter": 40,
+    "startVerse": 1
+  },
+  "id": "category-isaiah-comfort-ye-the-way-in-the-wilderness",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Isaiah",
+    "bookId": "isaiah",
+    "endChapter": 41,
+    "endVerse": 29,
+    "startChapter": 40,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-19",
+    "notes": "Category IS09 (narrativeOrder 218) built from dossier 09_comfort-ye-the-way-in-the-wilderness.md. 29 claims (21 established / 7 debated / 1 unknown), 9 connection objects from 7 §11 rows under exact-target splitting, coverage Isaiah 40:1–44:28 (141 verses). primaryScripture Isaiah 40:1–41:29 is a representative span; fullRange 40:1–44:28 is the category scope. Sources[] 5, appendix-cited only. Stored range text cited as the registered Mechon Mamre Isaiah entry; other-book KJV keys stripped in the MD with descriptive passage attribution and no registry citation. One connection targets Isaiah 41:8 inside this same category, kept deliberately as an intra-category self-reference with the self-reference stated in its public note, per the dossier build-handling note. Needs-checking rows excluded from sources[]; authorship, dating, Cyrus naming, 40:3 punctuation, and servant identity preserved debated, never settled. Handel libretto cited as dated reception only. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-isaiah-masoretic-text",
+    "source-ellicott-commentary-isaiah",
+    "source-wikipedia-book-of-isaiah",
+    "source-barnes-notes-isaiah",
+    "source-handel-messiah-libretto-isaiah"
+  ],
+  "status": "in-review",
+  "title": "Comfort Ye: The Way in the Wilderness",
+  "topics": []
+}
