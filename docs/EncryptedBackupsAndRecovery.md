@@ -203,12 +203,18 @@ The sample systemd service and timer under `ops/backup/` are **examples only**;
 no timer is installed or enabled by this PR. Configure a dedicated private
 host with Node 22, matching PostgreSQL clients, AWS CLI, and a secret manager
 that injects the three source URLs and a 32-byte key. Prefer a private
-`GNOSIS_BACKUP_KEY_FILE` containing its 64-character hex encoding with mode
-`0600`; the runner rejects group/world access and symbolic links. The legacy
-`GNOSIS_BACKUP_KEY_HEX` environment option remains available, but cannot be
-set alongside the file option. The AWS subprocess receives only AWS credential
-and configuration variables plus `PATH`, never database URLs or either key
-variable. The owner must approve key custody, rotation, and recovery access.
+`GNOSIS_BACKUP_KEY_FILE` (absolute path) containing its 64-character hex
+encoding with mode `0600`, owned by the backup service account; the runner
+rejects group/world access, symbolic links, relative paths, and files owned
+by another account. The legacy `GNOSIS_BACKUP_KEY_HEX` environment option
+remains available, but cannot be set alongside the file option. The runner
+zeroes its in-memory key buffer after each run. The AWS subprocess receives
+only AWS credential and configuration variables plus `PATH`, never database
+URLs, either key variable, or `HOME`; point `AWS_SHARED_CREDENTIALS_FILE` /
+`AWS_CONFIG_FILE` at absolute paths if file-based AWS credentials are used.
+The verify/restore tooling still reads the key from `GNOSIS_BACKUP_KEY_HEX`
+only; sharing the key-file loader with recovery is a follow-up before
+activation. The owner must approve key custody, rotation, and recovery access.
 Also set `GNOSIS_BACKUP_ALLOW_REMOTE=1`,
 `GNOSIS_BACKUP_BUCKET`, and optionally `GNOSIS_BACKUP_PREFIX`. Restrict the
 secret file to the backup service account, and keep previous key versions until

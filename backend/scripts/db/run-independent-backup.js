@@ -23,10 +23,12 @@ function approvedScope(env = process.env) {
 async function backupKey(env = process.env) {
     if (env.GNOSIS_BACKUP_KEY_FILE && env.GNOSIS_BACKUP_KEY_HEX) throw new Error('Choose one backup key source.');
     if (env.GNOSIS_BACKUP_KEY_FILE) {
+        if (!path.isAbsolute(env.GNOSIS_BACKUP_KEY_FILE)) throw new Error('Backup key file path must be absolute.');
         const handle = await fs.open(env.GNOSIS_BACKUP_KEY_FILE, require('node:fs').constants.O_RDONLY | require('node:fs').constants.O_NOFOLLOW);
         try {
             const stat = await handle.stat();
-            if (!stat.isFile() || (stat.mode & 0o077) || stat.size > 65) throw new Error('Backup key file must be private and contain one 64-character hex key.');
+            const owned = typeof process.getuid !== 'function' || stat.uid === process.getuid();
+            if (!stat.isFile() || !owned || (stat.mode & 0o077) || stat.size > 65) throw new Error('Backup key file must be private, owned by the backup account, and contain one 64-character hex key.');
             const raw = (await handle.readFile('utf8')).trimEnd();
             if (!/^[a-fA-F0-9]{64}$/.test(raw)) throw new Error('Backup key file must contain one 64-character hex key.');
             return Buffer.from(raw, 'hex');
@@ -53,12 +55,13 @@ function run(binary, args) {
     });
 }
 async function execute({ create = backup, verify = openedBundle, command = run, temporary = fs.mkdtemp } = {}) {
-    const { bucket, prefix } = destination();
     approvedScope();
+    const { bucket, prefix } = destination();
     const key = await backupKey();
-    const staging = await temporary(path.join(os.tmpdir(), 'gnosis-upload-'));
-    await fs.chmod(staging, 0o700);
+    let staging;
     try {
+        staging = await temporary(path.join(os.tmpdir(), 'gnosis-upload-'));
+        await fs.chmod(staging, 0o700);
         const bundle = await create(staging, key);
         const bundleId = path.basename(bundle);
         if (!/^gnosis-[a-zA-Z0-9_-]+$/.test(bundleId)) throw new Error('Invalid bundle identifier.');
@@ -71,10 +74,13 @@ async function execute({ create = backup, verify = openedBundle, command = run, 
         // A monitor can alert when this record is absent for >7 hours.
         console.log(JSON.stringify({ event: 'backup.upload_verified', bundleId, objectPrefix, verifiedAt: new Date().toISOString() }));
         return bundleId;
-    } finally { await fs.rm(staging, { recursive: true, force: true }); }
+    } finally {
+        key.fill(0);
+        if (staging) await fs.rm(staging, { recursive: true, force: true });
+    }
 }
 if (require.main === module) execute().catch(error => {
     console.error(`ALERT backup.failed: ${error.message}`);
     process.exitCode = 1;
 });
-module.exports = { destination, approvedScope, backupKey, execute, FILES, run };
+module.exports = { destination, approvedScope, backupKey, execute, FILES, run, AWS_ENV };
