@@ -15,7 +15,7 @@ const { Client } = require('pg');
 const { execute } = require('./migrations/runner');
 const { catalog } = require('./migrations/catalog');
 const { projectDir } = require('./migrations/config');
-const { assertLoopbackDatabaseUrl } = require('../src/db/tlsOptions');
+const { assertLoopbackDatabaseUrl, secureConnectionConfig } = require('../src/db/tlsOptions');
 
 async function main() {
     const migrationName = process.argv[2];
@@ -29,7 +29,9 @@ async function main() {
     // never reach a real database.
     assertLoopbackDatabaseUrl(process.env.MIGRATION_TEST_DATABASE_URL, 'MIGRATION_TEST_DATABASE_URL');
     const migrationsDir = projectDir(project);
-    const db = new Client({ connectionString: process.env.MIGRATION_TEST_DATABASE_URL, connectionTimeoutMillis: 5000 });
+    // Explicit fields, never the original string: a ?host= override
+    // must not be able to redirect this destructive helper remotely.
+    const db = new Client({ ...secureConnectionConfig(process.env.MIGRATION_TEST_DATABASE_URL), connectionTimeoutMillis: 5000 });
     await db.connect();
     try {
         await db.query('DROP SCHEMA public CASCADE; CREATE SCHEMA public');

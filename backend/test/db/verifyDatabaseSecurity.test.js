@@ -363,14 +363,14 @@ test("certificate-weakening sslmodes are findings and no connection is attempted
         assert.equal(clients, 0, query);
         assert.ok(outcome.results.some((entry) =>
             entry.status === "FAIL"
-            && /does not fully verify the server certificate/.test(entry.detail)), query);
+            && /must verify the server certificate/.test(entry.detail)), query);
     }
 });
 
 test("split verification connects once per distinct target and can pass", async () => {
     const connectedHosts = [];
     const clientFactory = (config) => {
-        const host = new URL(config.connectionString).hostname;
+        const host = config.host;
         connectedHosts.push(host);
         return {
             async connect() {},
@@ -413,4 +413,60 @@ test("split verification connects once per distinct target and can pass", async 
         "ep-bible.example.invalid",
         "ep-commentary.example.invalid",
     ]);
+});
+
+test("duplicate sslmode is a FAIL finding and no connection is attempted", async () => {
+    for (const query of [
+        "sslmode=verify-full&sslmode=no-verify",
+        "sslmode=verify-full&sslmode=disable",
+        "uselibpqcompat=false&uselibpqcompat=true&sslmode=require",
+    ]) {
+        let clients = 0;
+        const outcome = await verifyDatabaseSecurity({
+            env: { DATABASE_URL: `${remote("ep-app.example.invalid")}?${query}` },
+            argv: [],
+            clientFactory() {
+                clients += 1;
+                throw new Error("must not connect");
+            },
+        });
+        assert.equal(outcome.exitCode, 1, query);
+        assert.equal(clients, 0, query);
+        assert.ok(outcome.results.some((entry) =>
+            entry.status === "FAIL"
+            && /duplicate connection parameter/.test(entry.detail)), query);
+    }
+});
+
+test("pg_stat_ssl is bounded INFO for remote hosts, never PASS proof or FAIL", () => {
+    for (const ssl of [{ ssl: true }, { ssl: false }, {}]) {
+        const results = evaluateSnapshot(cleanSnapshot({ ssl }), target(["app"]));
+        const live = results.find((entry) => entry.check === "live TLS session");
+        assert.equal(live.status, "INFO", JSON.stringify(ssl));
+        assert.match(live.detail, /bounded|inconclusive/);
+        assert.deepEqual(failures(results), [], JSON.stringify(ssl));
+    }
+});
+
+test("verifier connects with explicit fields, never the original string", async () => {
+    let config;
+    const results = await verifyTarget(target(["app"], {
+        url: `${remote("ep-app.example.invalid")}?sslmode=require&channel_binding=require`,
+    }), {
+        clientFactory(received) {
+            config = received;
+            return {
+                async connect() {
+                    const error = new Error("synthetic");
+                    error.code = "ECONNREFUSED";
+                    throw error;
+                },
+                async end() {},
+            };
+        },
+    });
+    assert.equal(config.connectionString, undefined);
+    assert.equal(config.host, "ep-app.example.invalid");
+    assert.deepEqual(config.ssl, { rejectUnauthorized: true });
+    assert.equal(results[0].status, "FAIL");
 });
