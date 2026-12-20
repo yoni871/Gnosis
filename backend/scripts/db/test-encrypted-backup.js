@@ -128,6 +128,18 @@ async function main() {
         const result = await backup.openedBundle(bundle, key, async manifest => manifest);
         assert.equal(result.projects.app.counts.notes, '1');
         assert.deepEqual(result.projects.app.forced, ['notes']);
+        const occupied = new Client({ connectionString: url('bible_target') });
+        await occupied.connect();
+        try {
+            await occupied.query('CREATE TABLE rehearsal_obstacle(id integer)');
+            await assert.rejects(backup.restore(bundle, key), /bible: restore target must be empty/);
+            const untouched = new Client({ connectionString: url('app_target') });
+            await untouched.connect();
+            try {
+                assert.equal((await untouched.query("SELECT count(*)::int AS n FROM pg_class c JOIN pg_namespace s ON s.oid=c.relnamespace WHERE s.nspname='public' AND c.relkind='r'")).rows[0].n, 0);
+            } finally { await untouched.end(); }
+            await occupied.query('DROP TABLE rehearsal_obstacle');
+        } finally { await occupied.end(); }
         assert.equal((await backup.restore(bundle, key)).verified, true);
         // Verification must read complete FORCE RLS tables without changing
         // either database. A non-bypass role must fail rather than see 0 = 0.

@@ -53,6 +53,7 @@
 // Exit 2: usage/configuration error.
 
 const { Client } = require('pg');
+const { performance } = require('node:perf_hooks');
 
 const backup = require('./encrypted-backup');
 const { verifyBundleIntegrity } = require('./verify-backup-integrity');
@@ -158,7 +159,7 @@ function resolveTargets(env = process.env) {
 }
 
 // Pure timing summary. marks: {start, integrityDone, restoreDone,
-// verifiedDone, projectRestoreStart{}, projectRestored{},
+// verifiedDone, projectRestoreStart{}, projectRestored{}, projectVerifyStart{},
 // projectVerified{}} as epoch ms. RTO is start -> verifiedDone.
 function summarizeTimings(marks) {
     const duration = (from, to) => (from == null || to == null ? null : to - from);
@@ -169,7 +170,7 @@ function summarizeTimings(marks) {
                 marks.projectRestoreStart?.[project],
                 marks.projectRestored?.[project]),
             verifyMs: duration(
-                marks.projectRestored?.[project],
+                marks.projectVerifyStart?.[project],
                 marks.projectVerified?.[project]),
         };
     }
@@ -290,22 +291,24 @@ async function collectStructuralRows(config) {
 async function runRehearsal(bundleDir, key, {
     env = process.env,
     now = () => Date.now(),
+    elapsedNow = () => performance.now(),
     maxAgeMs = null,
 } = {}) {
     const targets = resolveTargets(env); // UsageError on bad config
     const marks = {
-        start: now(),
+        start: elapsedNow(),
         projectRestoreStart: {},
         projectRestored: {},
+        projectVerifyStart: {},
         projectVerified: {},
     };
     const results = [];
 
     const integrity = await verifyBundleIntegrity(bundleDir, key, {
-        now: marks.start,
+        now: now(),
         maxAgeMs,
     });
-    marks.integrityDone = now();
+    marks.integrityDone = elapsedNow();
     results.push(...integrity.results);
     const rpo = {
         recoveryPoint: integrity.recoveryPointMs === null
@@ -332,13 +335,16 @@ async function runRehearsal(bundleDir, key, {
     try {
         await backup.restore(bundleDir, key, {
             onProjectRestoreStart: (project) => {
-                marks.projectRestoreStart[project] = now();
+                marks.projectRestoreStart[project] = elapsedNow();
             },
             onProjectRestored: (project) => {
-                marks.projectRestored[project] = now();
+                marks.projectRestored[project] = elapsedNow();
+            },
+            onProjectVerifyStart: (project) => {
+                marks.projectVerifyStart[project] = elapsedNow();
             },
             onProjectVerified: (project) => {
-                marks.projectVerified[project] = now();
+                marks.projectVerified[project] = elapsedNow();
             },
         });
     } catch (error) {
@@ -352,7 +358,7 @@ async function runRehearsal(bundleDir, key, {
             else process.env[name] = value;
         }
     }
-    marks.restoreDone = now();
+    marks.restoreDone = elapsedNow();
     results.push(pass('rehearsal', 'data integrity',
         'row counts and FORCE RLS flags match the sealed manifest for all ' +
         'three projects; cross-project references verified'));
@@ -394,7 +400,7 @@ async function runRehearsal(bundleDir, key, {
             'before accepting traffic'));
     }
 
-    marks.verifiedDone = now();
+    marks.verifiedDone = elapsedNow();
     const timings = summarizeTimings(marks);
     const exitCode = results.some((entry) => entry.status === 'FAIL') ? 1 : 0;
     return { exitCode, results, rpo, timings };

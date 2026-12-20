@@ -29,12 +29,16 @@ verified bundle within 7 hours; see the companion document). Until a
 schedule is operating, exposure grows unboundedly and no RPO target is
 met, whatever the tooling measures.
 
-**RTO (recovery time objective).** The rehearsal measures wall-clock from
+**RTO (recovery time objective).** The rehearsal measures elapsed time from
 rehearsal start (bundle integrity verification) to **verified-ready**
 (post-restore integrity, permission, and RLS checks complete), with
 per-phase (integrity / restore / post-restore verify) and per-project
 (restore / verify) breakdowns. This measures the bundle-to-verified-
-databases path in the rehearsal environment only. It does **not** include
+databases path in the rehearsal environment only. Durations use a monotonic
+clock; RPO exposure uses wall time at rehearsal start. A project's verify
+duration begins when its own count/RLS check starts, and the restore checks
+all three targets are empty before writing to any target. It does **not** include
+bundle download time or
 incident detection, operator approval, infrastructure provisioning, role
 and grant recreation, secret re-issue, application cutover, or traffic
 restoration — each of those adds real time in an incident and must be

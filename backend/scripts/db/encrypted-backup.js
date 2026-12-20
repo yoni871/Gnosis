@@ -265,7 +265,8 @@ async function crossProjectIntegrity(clients) {
 
 // hooks (optional, used by the recovery rehearsal for RTO measurement):
 // onProjectRestoreStart(project), onProjectRestored(project),
-// onProjectVerified(project), onCrossProjectVerified(). Hooks observe
+// onProjectVerifyStart(project), onProjectVerified(project),
+// onCrossProjectVerified(). Hooks observe
 // only; they cannot change restore behaviour.
 async function restore(dir, key, hooks = {}) {
     const configs = Object.fromEntries(PROJECTS.map(project => [project,
@@ -274,8 +275,9 @@ async function restore(dir, key, hooks = {}) {
         throw new Error('Each restore target must be a distinct loopback database.');
     }
     return openedBundle(dir, key, async (manifest, dumps) => {
+        // Check every target before writing to any of them. A stale second or
+        // third target must not leave a partially restored set.
         for (const project of PROJECTS) {
-            hooks.onProjectRestoreStart?.(project);
             const config = configs[project];
             const client = dbClient(config);
             try {
@@ -283,7 +285,11 @@ async function restore(dir, key, hooks = {}) {
                 const count = (await client.query(`SELECT count(*)::int AS n FROM pg_class c JOIN pg_namespace n ON n.oid=c.relnamespace
                     WHERE n.nspname='public' AND c.relkind IN ('r','v','m','S')`)).rows[0].n;
                 if (count !== 0) throw new Error(`${project}: restore target must be empty.`);
-            } finally { await client.end(); }
+            } finally { await client.end().catch(() => {}); }
+        }
+        for (const project of PROJECTS) {
+            hooks.onProjectRestoreStart?.(project);
+            const config = configs[project];
             await command('pg_restore', ['--exit-on-error', '--no-owner', '--no-acl', '--host', config.host,
                 '--port', String(config.port), '--username', config.user, '--dbname', config.database, dumps[project]], config);
             hooks.onProjectRestored?.(project);
@@ -291,6 +297,7 @@ async function restore(dir, key, hooks = {}) {
         const clients = {};
         try {
             for (const project of PROJECTS) {
+                hooks.onProjectVerifyStart?.(project);
                 clients[project] = await verifyRestored(configs[project], manifest.projects[project]);
                 hooks.onProjectVerified?.(project);
             }
