@@ -92,6 +92,7 @@ async function withApplicationDatabase(admin, operator, migrationDatabase, callb
             GRANT SELECT,INSERT,UPDATE ON sensitive_data_consent_state TO "${role}";
             GRANT SELECT,INSERT,UPDATE,DELETE ON notes,bookmarks,highlights TO "${role}";
             GRANT SELECT,INSERT,UPDATE ON user_reading_state TO "${role}";
+            GRANT SELECT,INSERT,UPDATE ON licensed_api_usage TO "${role}";
             GRANT DELETE ON users TO "${role}";
             GRANT USAGE ON SEQUENCE users_id_seq,notes_id_seq,bookmarks_id_seq,highlights_id_seq,mfa_recovery_codes_id_seq TO "${role}";
             GRANT SELECT,INSERT,DELETE ON rate_limit_attempts TO "${role}";

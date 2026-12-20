@@ -80,25 +80,31 @@ async function putCachedChapter(pool, entry) {
 // One counter row per (provider, period). Period is 'YYYY-MM' for monthly
 // budgets (API.Bible) and 'YYYY-MM-DD' for daily budgets (ESV, NLT).
 
-async function recordProviderCall(pool, provider, period) {
+// Reserve a call before contacting the publisher. The unique provider/period
+// row serializes competing instances; the conflict UPDATE admits a caller
+// only while the committed count is below its budget.
+async function reserveProviderCall(pool, provider, period, limit) {
     const result = await pool.query(
         `INSERT INTO licensed_api_usage (provider, period, calls)
          VALUES ($1, $2, 1)
          ON CONFLICT (provider, period)
          DO UPDATE SET calls = licensed_api_usage.calls + 1
+         WHERE licensed_api_usage.calls < $3
          RETURNING calls`,
-        [provider, period]
+        [provider, period, limit]
     );
-    return Number(result.rows[0].calls);
+    return result.rows.length ? Number(result.rows[0].calls) : null;
 }
 
+// An early read preserves the existing behavior of rejecting an exhausted
+// provider budget before spending a visitor attempt. It is advisory only:
+// reserveProviderCall is the sole admission decision under concurrency.
 async function getProviderCalls(pool, provider, period) {
     const result = await pool.query(
-        `SELECT calls FROM licensed_api_usage
-         WHERE provider = $1 AND period = $2`,
+        `SELECT calls FROM licensed_api_usage WHERE provider = $1 AND period = $2`,
         [provider, period]
     );
-    return result.rows.length === 0 ? 0 : Number(result.rows[0].calls);
+    return result.rows.length ? Number(result.rows[0].calls) : 0;
 }
 
 // --- Per-visitor limit -------------------------------------------------
@@ -128,7 +134,7 @@ module.exports = {
     ESV_VERSE_CAP,
     getCachedChapter,
     putCachedChapter,
-    recordProviderCall,
+    reserveProviderCall,
     getProviderCalls,
     checkIpLimit,
 };
