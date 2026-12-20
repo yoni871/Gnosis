@@ -6,9 +6,35 @@ const fs = require('node:fs/promises');
 const os = require('node:os');
 const path = require('node:path');
 const { spawn } = require('node:child_process');
-const { backup, openedBundle } = require('./encrypted-backup');
+const { backup, openedBundle, PROJECTS } = require('./encrypted-backup');
 
 const FILES = ['app.dump.gnb', 'bible.dump.gnb', 'commentary.dump.gnb', 'manifest.gnb'];
+const AWS_ENV = ['PATH', 'AWS_ACCESS_KEY_ID', 'AWS_SECRET_ACCESS_KEY', 'AWS_SESSION_TOKEN',
+    'AWS_REGION', 'AWS_DEFAULT_REGION', 'AWS_PROFILE', 'AWS_CONFIG_FILE',
+    'AWS_SHARED_CREDENTIALS_FILE', 'AWS_ROLE_ARN', 'AWS_WEB_IDENTITY_TOKEN_FILE',
+    'AWS_ROLE_SESSION_NAME', 'AWS_CA_BUNDLE'];
+function approvedScope(env = process.env) {
+    const sources = (env.GNOSIS_BACKUP_APPROVED_SOURCES || '').split(',').map(value => value.trim());
+    if (sources.length !== PROJECTS.length || new Set(sources).size !== PROJECTS.length ||
+        sources.some(source => !PROJECTS.includes(source))) {
+        throw new Error('Approved backup source scope must exactly match supported sources: app,bible,commentary. Resolve any fourth source before activation.');
+    }
+}
+async function backupKey(env = process.env) {
+    if (env.GNOSIS_BACKUP_KEY_FILE && env.GNOSIS_BACKUP_KEY_HEX) throw new Error('Choose one backup key source.');
+    if (env.GNOSIS_BACKUP_KEY_FILE) {
+        const handle = await fs.open(env.GNOSIS_BACKUP_KEY_FILE, require('node:fs').constants.O_RDONLY | require('node:fs').constants.O_NOFOLLOW);
+        try {
+            const stat = await handle.stat();
+            if (!stat.isFile() || (stat.mode & 0o077) || stat.size > 65) throw new Error('Backup key file must be private and contain one 64-character hex key.');
+            const raw = (await handle.readFile('utf8')).trimEnd();
+            if (!/^[a-fA-F0-9]{64}$/.test(raw)) throw new Error('Backup key file must contain one 64-character hex key.');
+            return Buffer.from(raw, 'hex');
+        } finally { await handle.close(); }
+    }
+    if (!/^[a-fA-F0-9]{64}$/.test(env.GNOSIS_BACKUP_KEY_HEX || '')) throw new Error('A 32-byte backup key is required.');
+    return Buffer.from(env.GNOSIS_BACKUP_KEY_HEX, 'hex');
+}
 function destination() {
     const bucket = process.env.GNOSIS_BACKUP_BUCKET;
     const prefix = process.env.GNOSIS_BACKUP_PREFIX || 'gnosis';
@@ -20,16 +46,16 @@ function destination() {
 }
 function run(binary, args) {
     return new Promise((resolve, reject) => {
-        const child = spawn(binary, args, { stdio: 'ignore', env: process.env });
+        const env = Object.fromEntries(AWS_ENV.filter(name => process.env[name] !== undefined).map(name => [name, process.env[name]]));
+        const child = spawn(binary, args, { stdio: 'ignore', env });
         child.on('error', () => reject(new Error(`${binary} could not start.`)));
         child.on('close', code => code === 0 ? resolve() : reject(new Error(`${binary} failed (exit ${code}); diagnostics withheld.`)));
     });
 }
 async function execute({ create = backup, verify = openedBundle, command = run, temporary = fs.mkdtemp } = {}) {
     const { bucket, prefix } = destination();
-    const keyHex = process.env.GNOSIS_BACKUP_KEY_HEX;
-    if (!/^[a-fA-F0-9]{64}$/.test(keyHex || '')) throw new Error('A 32-byte backup key is required.');
-    const key = Buffer.from(keyHex, 'hex');
+    approvedScope();
+    const key = await backupKey();
     const staging = await temporary(path.join(os.tmpdir(), 'gnosis-upload-'));
     await fs.chmod(staging, 0o700);
     try {
@@ -51,4 +77,4 @@ if (require.main === module) execute().catch(error => {
     console.error(`ALERT backup.failed: ${error.message}`);
     process.exitCode = 1;
 });
-module.exports = { destination, execute, FILES };
+module.exports = { destination, approvedScope, backupKey, execute, FILES, run };

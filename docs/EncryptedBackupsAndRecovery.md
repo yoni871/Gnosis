@@ -38,8 +38,9 @@ three-database backup is one atomic point in time.
   documentation currently describe a much shorter backup deletion window and
   **must be reconciled and approved before this retention is activated**.
 - Generate a unique 32-byte backup key in an approved secret manager. Supply
-  its 64-character hex encoding as `GNOSIS_BACKUP_KEY_HEX` only to the backup
-  runner. Preserve previous keys until every bundle they protect has expired.
+  its 64-character hex encoding to the runner through a protected
+  `GNOSIS_BACKUP_KEY_FILE` (preferred) or `GNOSIS_BACKUP_KEY_HEX`. Preserve
+  previous keys until every bundle they protect has expired.
   Loss of the key makes independent backups unrecoverable. Limit key access to
   backup and incident responders; separate read, write, delete, and lifecycle
   permissions on the object store. Never place keys or database URLs in Git,
@@ -169,6 +170,17 @@ References: [PostgreSQL `pg_dump` and RLS behavior](https://www.postgresql.org/d
 
 ## Phase 5 PR 4: inactive off-site runner
 
+**Source-scope decision required:** the current bundle format and runner cover
+three database sources: App, Bible, and Commentary. The owner has identified
+four authorized sources, but the fourth source's identity and recovery treatment
+are not recorded here. The runner now requires
+`GNOSIS_BACKUP_APPROVED_SOURCES=app,bible,commentary` and rejects any other
+inventory, including a fourth name. Do not set this gate or activate the job
+until the owner decides whether the fourth source requires its own encrypted
+backup artifact and restore test or is covered by a separate approved process.
+If it belongs in this bundle, extend the format, verifier, restore path, and
+tests before activation.
+
 `backend/scripts/db/run-independent-backup.js` is the proposed scheduled entry
 point. It uses the existing three-project encrypted dump, uploads exactly four
 ciphertext files with AWS CLI to `GNOSIS_BACKUP_BUCKET/GNOSIS_BACKUP_PREFIX`,
@@ -190,8 +202,14 @@ DeleteObject, lifecycle, or policy administration permission.
 The sample systemd service and timer under `ops/backup/` are **examples only**;
 no timer is installed or enabled by this PR. Configure a dedicated private
 host with Node 22, matching PostgreSQL clients, AWS CLI, and a secret manager
-that injects the three source URLs and 32-byte hex key into a protected
-EnvironmentFile or equivalent. Also set `GNOSIS_BACKUP_ALLOW_REMOTE=1`,
+that injects the three source URLs and a 32-byte key. Prefer a private
+`GNOSIS_BACKUP_KEY_FILE` containing its 64-character hex encoding with mode
+`0600`; the runner rejects group/world access and symbolic links. The legacy
+`GNOSIS_BACKUP_KEY_HEX` environment option remains available, but cannot be
+set alongside the file option. The AWS subprocess receives only AWS credential
+and configuration variables plus `PATH`, never database URLs or either key
+variable. The owner must approve key custody, rotation, and recovery access.
+Also set `GNOSIS_BACKUP_ALLOW_REMOTE=1`,
 `GNOSIS_BACKUP_BUCKET`, and optionally `GNOSIS_BACKUP_PREFIX`. Restrict the
 secret file to the backup service account, and keep previous key versions until
 all corresponding bundles expire. Prefer short-lived object-store credentials;
@@ -207,8 +225,9 @@ with deletion authority held outside the backup writer. Test alert delivery,
 missing-heartbeat detection, object lock, and a recovery-identity download
 before activation. Run a monthly isolated restore from a downloaded bundle.
 
-**Owner decisions before activation:** approve the independent destination
-account/provider and cost, backup reader database grants (including BYPASSRLS),
+**Owner decisions before activation:** resolve the fourth source scope; approve
+the independent destination account/provider and recurring storage, request,
+retrieval, and immutable-retention costs; backup reader database grants (including BYPASSRLS),
 key custody and recovery access, schedule and acceptable RPO/RTO, retention
 period versus the published privacy/deletion terms, immutable storage duration,
 alert recipient and escalation path, and a write-freeze or branch strategy for
