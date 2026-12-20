@@ -1,0 +1,80 @@
+{
+  "entries": [
+    {
+      "bookNote": "Isaiah 1:1–5:30 examines Rebellious Children and the Vineyard as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-isaiah-rebellious-children-and-the-vineyard",
+      "kind": "category",
+      "narrativeOrder": 210
+    },
+    {
+      "bookNote": "Isaiah 6:1–12:6 examines Holy, Holy, Holy: The Call, Immanuel, and the Remnant as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-isaiah-holy-holy-holy-the-call-immanuel-and-the-remnant",
+      "kind": "category",
+      "narrativeOrder": 211
+    },
+    {
+      "bookNote": "Isaiah 13:1–18:7 examines Burdens Against the Nations: Babylon to Cush as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-isaiah-burdens-against-the-nations-babylon-to-cush",
+      "kind": "category",
+      "narrativeOrder": 212
+    },
+    {
+      "bookNote": "Isaiah 19:1–23:18 examines Burdens Against the Nations: Egypt to Tyre as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-isaiah-burdens-against-the-nations-egypt-to-tyre",
+      "kind": "category",
+      "narrativeOrder": 213
+    },
+    {
+      "bookNote": "Isaiah 24:1–27:13 examines Judgment on the Earth and the Feast on the Mountain as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-isaiah-judgment-on-the-earth-and-the-feast-on-the-mountain",
+      "kind": "category",
+      "narrativeOrder": 214
+    },
+    {
+      "bookNote": "Isaiah 28:1–32:20 examines Woes and the Cornerstone as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-isaiah-woes-and-the-cornerstone",
+      "kind": "category",
+      "narrativeOrder": 215
+    },
+    {
+      "bookNote": "Isaiah 33:1–35:10 examines The Destroyer, Edom, and the Blossoming Desert as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-isaiah-the-destroyer-edom-and-the-blossoming-desert",
+      "kind": "category",
+      "narrativeOrder": 216
+    },
+    {
+      "bookNote": "Isaiah 36:1–39:8 examines Hezekiah and Sennacherib: The Narrative Hinge as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-isaiah-hezekiah-and-sennacherib-the-narrative-hinge",
+      "kind": "category",
+      "narrativeOrder": 217
+    },
+    {
+      "bookNote": "Isaiah 40:1–44:28 examines Comfort Ye: The Way in the Wilderness as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-isaiah-comfort-ye-the-way-in-the-wilderness",
+      "kind": "category",
+      "narrativeOrder": 218
+    },
+    {
+      "bookNote": "Isaiah 45:1–48:22 examines Cyrus and the Fall of Babylon's Gods as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-isaiah-cyrus-and-the-fall-of-babylons-gods",
+      "kind": "category",
+      "narrativeOrder": 219
+    },
+    {
+      "bookNote": "Isaiah 49:1–55:13 examines The Servant and the Free Invitation as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-isaiah-the-servant-and-the-free-invitation",
+      "kind": "category",
+      "narrativeOrder": 220
+    },
+    {
+      "bookNote": "Isaiah 56:1–66:24 examines The House of Prayer and the New Heavens as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-isaiah-the-house-of-prayer-and-the-new-heavens",
+      "kind": "category",
+      "narrativeOrder": 221
+    }
+  ],
+  "id": "isaiah",
+  "introduction": "Isaiah follows the book's movements across twelve studies: the rebellious children and the vineyard, the call with Immanuel and the remnant, the burdens against the nations, judgment on the earth and the feast on the mountain, the woes and the cornerstone, the destroyer with Edom and the blossoming desert, and Hezekiah and Sennacherib as the narrative hinge; then comfort and the way in the wilderness, Cyrus and the fall of Babylon's gods, the servant and the free invitation, and the house of prayer and the new heavens. These studies follow the book's canonical sequence; they do not claim twelve independently dated historical events, and narrative order is not a composition chronology. The superscription at Isaiah 1:1 names Isaiah son of Amoz and the reigns of Uzziah, Jotham, Ahaz, and Hezekiah, while later material names Cyrus and addresses a later community; how those settings relate is debated and unsettled here. Authorship, unity, and dating are carried as debated on both sides — single-authorship and traditional readings of one Isaiah alongside successive-collection, school, and redaction accounts, including Deutero- and Trito-Isaiah hypotheses — with neither side presented as settled. The servant's identity is likewise debated and unsettled, with individual, collective, royal, and prophetic readings carried alongside later messianic readings, and no identity asserted by these studies. Reception is dated and attributed rather than treated as the text's settled meaning, including eighteenth-century exposition and later musical settings of Isaiah's words.",
+  "testament": "OT",
+  "title": "Isaiah"
+}
