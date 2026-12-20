@@ -1,5 +1,6 @@
 const { Pool } = require("pg");
 const { logPoolError } = require("../utils/authErrors");
+const { tlsOptionsFor } = require("./tlsOptions");
 require("../config/env").loadEnvironment();
 
 if (process.env.GNOSIS_LOCAL_DEV === '1') {
@@ -35,31 +36,13 @@ function assertSplitConfiguration(env) {
     }
 }
 
-const LOOPBACK_HOSTS = new Set(["127.0.0.1", "::1", "localhost"]);
-
-// Remote databases must use verified TLS, whatever the connection string
-// says. The pool previously relied on the URL carrying sslmode=require,
-// which encrypts but never verifies the server certificate — and a URL
-// with no sslmode falls back to pg's `prefer`. The OL importer already
-// enforces verified TLS for non-loopback hosts
-// (tools/bible-import/src/cli.js); the app pools now do the same.
-// Loopback stays plain: local development and tests use a
-// certificate-less local database. sslmode=disable fails the boot.
-function tlsOptionsFor(url) {
-    let parsed;
-    try {
-        parsed = new URL(url);
-    } catch {
-        throw new Error("Invalid database connection URL.");
-    }
-    const host = parsed.hostname.replace(/^\[|\]$/g, "");
-    if (LOOPBACK_HOSTS.has(host)) return {};
-    if (parsed.searchParams.get("sslmode") === "disable") {
-        throw new Error("Refusing a database connection with sslmode=disable.");
-    }
-    return { ssl: { rejectUnauthorized: true } };
-}
-
+// Remote databases must use verified TLS, whatever the connection
+// string says: tlsOptionsFor (./tlsOptions) forces
+// rejectUnauthorized for non-loopback hosts and fails the boot on a
+// URL carrying a weakening sslmode (disable, no-verify, or
+// libpq-compat prefer/require/verify-ca), which pg would otherwise
+// let override the explicit option. createPools runs at require
+// time, so a bad configuration fails the boot, not a query.
 function createPools(env = process.env) {
     assertSplitConfiguration(env);
     const appUrl = env.GNOSIS_APP_DATABASE_URL || env.DATABASE_URL || null;
