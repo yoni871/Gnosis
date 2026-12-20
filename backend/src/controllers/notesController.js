@@ -1,8 +1,9 @@
 const { withUserBudget, ensureCapacity } = require("../utils/storageBudget");
 const { readPage, pageRows, sendPage, knownResourceError } = require("../utils/privatePages");
 const pool = require("../db/db");
+const { biblePool } = require("../db/db");
 const { withUser } = require("../db/userContext");
-const { bookExists } = require("../utils/bookValidation");
+const { validatePassageRange } = require("../utils/passageValidation");
 const { logControllerError } = require("../utils/authErrors");
 const { readConsentState } = require("../services/sensitiveConsentService");
 
@@ -70,12 +71,19 @@ const createNote = async (req, res) => {
 
     try {
         // notes keep book_id as a plain integer (no foreign key crosses
-        // the project boundary): validate it against the Bible project
+        // the project boundary): validate the book, coordinate shape,
+        // ordering and both endpoints against the Bible project
         // before writing.
-        if (hasPassage && !(await bookExists(bookId))) {
-            return res.status(400).json({
-                error: "Unknown book."
-            });
+        if (hasPassage) {
+            const passage = await validatePassageRange(
+                bookId, startChapter, startVerse, endChapter, endVerse);
+            if (passage !== "ok") {
+                return res.status(400).json({
+                    error: passage === "unknown-book"
+                        ? "Unknown book."
+                        : "The note passage is invalid."
+                });
+            }
         }
 
         const result = await withUserBudget(userId, async client => {
@@ -217,23 +225,64 @@ const updateNote = async (req, res) => {
     }
     if (invalidTitle(title)) return res.status(400).json({ error: "Note title is too long." });
 
-    try {
-        // A supplied book_id is validated against the Bible project
-        // before the update (notes keep book_id as a plain integer).
-        if (bookId !== undefined && !(await bookExists(bookId))) {
-            return res.status(400).json({
-                error: "Unknown book."
-            });
-        }
+    // Preserve the prior contract: an explicit null bookId is an
+    // unknown book, not a no-op (other null coordinates stay no-ops).
+    if (bookId === null) {
+        return res.status(400).json({ error: "Unknown book." });
+    }
 
+    const passageSupplied = [bookId, startChapter, startVerse, endChapter, endVerse]
+        .some((value) => value !== undefined && value !== null);
+
+    try {
         const result = await withUserBudget(userId, async client => {
             await requireNotesConsent(client, userId);
-            if (content !== undefined || title !== undefined) {
-                const old = await client.query("SELECT content, COALESCE(title,'') AS title, octet_length(content) + octet_length(COALESCE(title,'')) AS bytes FROM notes WHERE id=$1 AND user_id=$2", [noteId, userId]);
-                if (old.rows.length) {
-                    const nextBytes = Buffer.byteLength(content ?? old.rows[0].content, "utf8") + Buffer.byteLength(title ?? old.rows[0].title, "utf8");
-                    await ensureCapacity(client, userId, 'notes', { bytes: nextBytes - Number(old.rows[0].bytes) });
+            // Lock the existing row: a partial passage update is
+            // validated as the merged reference it would produce, and
+            // the capacity check reads the same row.
+            const old = await client.query(
+                `SELECT book_id, start_chapter, start_verse, end_chapter, end_verse,
+                        content, COALESCE(title,'') AS title,
+                        octet_length(content) + octet_length(COALESCE(title,'')) AS bytes
+                 FROM notes WHERE id=$1 AND user_id=$2 FOR UPDATE`,
+                [noteId, userId]);
+            if (old.rows.length === 0) return { rows: [] };
+            const existing = old.rows[0];
+
+            const merged = {
+                bookId: bookId ?? existing.book_id,
+                startChapter: startChapter ?? existing.start_chapter,
+                startVerse: startVerse ?? existing.start_verse,
+                endChapter: endChapter ?? existing.end_chapter,
+                endVerse: endVerse ?? existing.end_verse,
+            };
+            if (passageSupplied) {
+                if (Object.values(merged).some((value) => value === null || value === undefined)) {
+                    const error = new Error("Provide every passage field or omit the passage.");
+                    error.code = "INVALID_PASSAGE";
+                    throw error;
                 }
+                // In a single-database deployment biblePool IS the app
+                // pool: validate on the transaction client already
+                // held, or concurrent PATCHes each borrow a second
+                // client and exhaust the shared pool. Split pools keep
+                // the Bible-pool query (bible tables are not in App).
+                const passage = await validatePassageRange(
+                    merged.bookId, merged.startChapter, merged.startVerse,
+                    merged.endChapter, merged.endVerse,
+                    biblePool === pool ? client : undefined);
+                if (passage !== "ok") {
+                    const error = new Error(passage === "unknown-book"
+                        ? "Unknown book."
+                        : "The note passage is invalid.");
+                    error.code = "INVALID_PASSAGE";
+                    throw error;
+                }
+            }
+
+            if (content !== undefined || title !== undefined) {
+                const nextBytes = Buffer.byteLength(content ?? existing.content, "utf8") + Buffer.byteLength(title ?? existing.title, "utf8");
+                await ensureCapacity(client, userId, 'notes', { bytes: nextBytes - Number(existing.bytes) });
             }
             return client.query(
             `
@@ -251,7 +300,8 @@ const updateNote = async (req, res) => {
             AND user_id = $10
             RETURNING *
             `,
-            [bookId, startChapter, startVerse, endChapter, endVerse, content,
+            [merged.bookId, merged.startChapter, merged.startVerse,
+                merged.endChapter, merged.endVerse, content,
                 title !== undefined, title?.trim() ?? null, noteId, userId]
         );
         });
@@ -266,6 +316,9 @@ const updateNote = async (req, res) => {
 
     } catch (error) {
         if (error instanceof ConsentRequiredError) return consentRequired(res);
+        if (error.code === "INVALID_PASSAGE") {
+            return res.status(400).json({ error: error.message });
+        }
         if (knownResourceError(error, res)) return;
         logControllerError("notes.update", "database", error);
 

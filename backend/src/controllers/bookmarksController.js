@@ -3,38 +3,8 @@ const { readPage, pageRows, sendPage, knownResourceError } = require("../utils/p
 const pool = require("../db/db");
 const { biblePool } = require("../db/db");
 const { withUser } = require("../db/userContext");
-const { bookExists } = require("../utils/bookValidation");
+const { isPositiveInteger, isValidPassageRange, validatePassageRange } = require("../utils/passageValidation");
 const { logControllerError } = require("../utils/authErrors");
-const isValidPassageRange = (
-    startChapter,
-    startVerse,
-    endChapter,
-    endVerse
-) => {
-    const values = [
-        startChapter,
-        startVerse,
-        endChapter,
-        endVerse
-    ];
-
-    const allPositiveIntegers = values.every((value) => {
-        return Number.isInteger(value) && value > 0;
-    });
-
-    if (!allPositiveIntegers) {
-        return false;
-    }
-
-    return (
-        endChapter > startChapter ||
-        (
-            endChapter === startChapter &&
-            endVerse >= startVerse
-        )
-    );
-};
-
 // Book names come from the Bible project (no join crosses the project
 // boundary). Rows whose book is missing are dropped, as the old join did.
 async function withBookNames(rows) {
@@ -55,12 +25,14 @@ const createBookmark = async (req, res) => {
 
     const { bookId, startChapter, startVerse, endChapter, endVerse } = req.body;
 
+    // Missing means absent, not merely falsy: a coordinate of 0 is
+    // present but invalid, and must reach the validity check below.
     if (
-        !bookId ||
-        !startChapter ||
-        !startVerse ||
-        !endChapter ||
-        !endVerse
+        bookId === undefined || bookId === null ||
+        startChapter === undefined || startChapter === null ||
+        startVerse === undefined || startVerse === null ||
+        endChapter === undefined || endChapter === null ||
+        endVerse === undefined || endVerse === null
     ) {
         return res.status(400).json({
             error: "All bookmark fields are required."
@@ -68,8 +40,7 @@ const createBookmark = async (req, res) => {
     }
 
     if (
-        !Number.isInteger(bookId) ||
-        bookId <= 0 ||
+        !isPositiveInteger(bookId) ||
         !isValidPassageRange(
             startChapter,
             startVerse,
@@ -84,11 +55,15 @@ const createBookmark = async (req, res) => {
 
     try {
         // bookmarks keep book_id as a plain integer (no foreign key
-        // crosses the project boundary): validate it against the Bible
-        // project before writing.
-        if (!(await bookExists(bookId))) {
+        // crosses the project boundary): validate the book and both
+        // passage endpoints against the Bible project before writing.
+        const passage = await validatePassageRange(
+            bookId, startChapter, startVerse, endChapter, endVerse);
+        if (passage !== "ok") {
             return res.status(400).json({
-                error: "Unknown book."
+                error: passage === "unknown-book"
+                    ? "Unknown book."
+                    : "The bookmark passage is invalid."
             });
         }
 
@@ -221,12 +196,14 @@ const updateBookmark = async (req, res) => {
         endVerse
     } = req.body;
 
+    // Missing means absent, not merely falsy: a coordinate of 0 is
+    // present but invalid, and must reach the validity check below.
     if (
-        !bookId ||
-        !startChapter ||
-        !startVerse ||
-        !endChapter ||
-        !endVerse
+        bookId === undefined || bookId === null ||
+        startChapter === undefined || startChapter === null ||
+        startVerse === undefined || startVerse === null ||
+        endChapter === undefined || endChapter === null ||
+        endVerse === undefined || endVerse === null
     ) {
         return res.status(400).json({
             error: "All bookmark fields are required."
@@ -234,8 +211,7 @@ const updateBookmark = async (req, res) => {
     }
 
     if (
-        !Number.isInteger(bookId) ||
-        bookId <= 0 ||
+        !isPositiveInteger(bookId) ||
         !isValidPassageRange(
             startChapter,
             startVerse,
@@ -249,11 +225,15 @@ const updateBookmark = async (req, res) => {
     }
 
     try {
-        // A supplied book_id is validated against the Bible project
+        // The supplied passage is validated against the Bible project
         // before the update (bookmarks keep book_id as a plain integer).
-        if (!(await bookExists(bookId))) {
+        const passage = await validatePassageRange(
+            bookId, startChapter, startVerse, endChapter, endVerse);
+        if (passage !== "ok") {
             return res.status(400).json({
-                error: "Unknown book."
+                error: passage === "unknown-book"
+                    ? "Unknown book."
+                    : "The bookmark passage is invalid."
             });
         }
 

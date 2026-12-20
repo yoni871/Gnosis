@@ -2,10 +2,7 @@ const pool = require("../db/db");
 const { biblePool, commentaryPool } = require("../db/db");
 const { withUser } = require("../db/userContext");
 const { logControllerError } = require("../utils/authErrors");
-
-const isPositiveInteger = (value) => {
-    return Number.isInteger(value) && value > 0;
-};
+const { isPositiveInteger, validateReadingPosition } = require("../utils/passageValidation");
 
 const getReadingState = async (req, res) => {
     const userId = req.user.userId;
@@ -95,6 +92,15 @@ const saveReadingState = async (req, res) => {
         if (book.rows.length === 0) {
             return res.status(400).json({
                 error: "The book does not exist."
+            });
+        }
+
+        // The chapter (and the verse, when supplied) must actually
+        // exist in that book, not merely be a positive integer.
+        const position = await validateReadingPosition(bookId, chapter, verse);
+        if (position !== "ok") {
+            return res.status(400).json({
+                error: "The reading position is invalid."
             });
         }
 

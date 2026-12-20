@@ -45,6 +45,13 @@ const queryMock = test.mock.method(pool, "query", async (sql, params) => {
     if (typeof sql === "string" && sql.includes("FROM auth_sessions")) {
         return { rows: [{ id: "00000000-0000-4000-8000-000000000001" }] };
     }
+    if (typeof sql === "string" && sql.includes("passage_validation")) {
+        return { rows: [{ book_exists: true, matched: JSON.parse(params[1]).length }] };
+    }
+    if (typeof sql === "string" && sql.includes("FOR UPDATE")) {
+        return { rows: [{ book_id: 2, start_chapter: 1, start_verse: 1, end_chapter: 1,
+            end_verse: 2, content: "My note", title: "", bytes: 7 }] };
+    }
     if (typeof sql === "string" && sql.includes("SELECT 1 FROM bible_books")) {
         return { rows: [{ "1": 1 }] };
     }

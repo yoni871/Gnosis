@@ -86,10 +86,14 @@ test('bookmark pages and passage filters are bounded and owner-scoped', async ()
 });
 test('bookmark creation quota is atomic under a concurrent burst', async () => {
     const user = await account();
+    // Seeded rows sit outside the fixture chapter so the six valid
+    // ranges inside it (chapter 1, verses 1-3) are all unbookmarked;
+    // passage validation now rejects nonexistent chapters.
     await withUser(database.pool, user.id, client => client.query(`INSERT INTO bookmarks(user_id,book_id,start_chapter,start_verse,end_chapter,end_verse)
-        SELECT $1,$2,1,g,1,g FROM generate_series(1,1999) g`, [user.id, bookId]));
-    const results = await Promise.all(Array.from({ length: 6 }, (_, i) => request(user, 'bookmarks', 'POST',
-        { bookId, startChapter: 50, startVerse: i + 1, endChapter: 50, endVerse: i + 1 })));
+        SELECT $1,$2,2,g,2,g FROM generate_series(1,1999) g`, [user.id, bookId]));
+    const ranges = [[1,1],[1,2],[1,3],[2,2],[2,3],[3,3]];
+    const results = await Promise.all(ranges.map(([startVerse, endVerse]) => request(user, 'bookmarks', 'POST',
+        { bookId, startChapter: 1, startVerse, endChapter: 1, endVerse })));
     assert.equal(results.filter(r => r.status === 201).length, 1);
     assert.equal(results.filter(r => r.status === 409 && r.data.code === 'RESOURCE_LIMIT').length, 5);
 });
