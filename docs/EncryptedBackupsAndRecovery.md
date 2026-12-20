@@ -3,6 +3,10 @@
 Status: **tooling rehearsed locally; off-site backup gate remains OPEN**. This document
 does not attest to the current Neon plan, restore window, scheduled jobs, object
 storage, or any live backup. No hosted database was queried for this work.
+Companion document: [DisasterRecovery.md](DisasterRecovery.md) (bundle integrity
+verification, isolated restore rehearsal, RTO/RPO measurement, incident
+procedure). This document governs backup policy; that one governs the
+verification and rehearsal procedure.
 
 ## Data and recovery priorities
 

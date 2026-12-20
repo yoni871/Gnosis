@@ -263,7 +263,11 @@ async function crossProjectIntegrity(clients) {
     }
 }
 
-async function restore(dir, key) {
+// hooks (optional, used by the recovery rehearsal for RTO measurement):
+// onProjectRestoreStart(project), onProjectRestored(project),
+// onProjectVerified(project), onCrossProjectVerified(). Hooks observe
+// only; they cannot change restore behaviour.
+async function restore(dir, key, hooks = {}) {
     const configs = Object.fromEntries(PROJECTS.map(project => [project,
         connection(process.env[`GNOSIS_RESTORE_${project.toUpperCase()}_URL`], project, true)]));
     if (new Set(PROJECTS.map(project => `${configs[project].host}:${configs[project].port}/${configs[project].database}`)).size !== 3) {
@@ -271,6 +275,7 @@ async function restore(dir, key) {
     }
     return openedBundle(dir, key, async (manifest, dumps) => {
         for (const project of PROJECTS) {
+            hooks.onProjectRestoreStart?.(project);
             const config = configs[project];
             const client = dbClient(config);
             try {
@@ -281,11 +286,16 @@ async function restore(dir, key) {
             } finally { await client.end(); }
             await command('pg_restore', ['--exit-on-error', '--no-owner', '--no-acl', '--host', config.host,
                 '--port', String(config.port), '--username', config.user, '--dbname', config.database, dumps[project]], config);
+            hooks.onProjectRestored?.(project);
         }
         const clients = {};
         try {
-            for (const project of PROJECTS) clients[project] = await verifyRestored(configs[project], manifest.projects[project]);
+            for (const project of PROJECTS) {
+                clients[project] = await verifyRestored(configs[project], manifest.projects[project]);
+                hooks.onProjectVerified?.(project);
+            }
             await crossProjectIntegrity(clients);
+            hooks.onCrossProjectVerified?.();
         } finally { await Promise.all(Object.values(clients).map(client => client.end())); }
         return { verified: true, projects: PROJECTS };
     });
@@ -307,4 +317,4 @@ async function main() {
 }
 
 if (require.main === module) main().catch(error => { console.error(`Backup operation failed: ${error.message}`); process.exitCode = 1; });
-module.exports = { connection, sealBuffer, openBuffer, backup, openedBundle, restore, crossProjectIntegrity };
+module.exports = { PROJECTS, REQUIRED_TABLES, connection, keyFromEnvironment, sealBuffer, openBuffer, backup, openedBundle, restore, crossProjectIntegrity };
