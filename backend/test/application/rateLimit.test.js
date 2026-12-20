@@ -75,7 +75,7 @@ async function login(url, email, password, headers) {
 
 async function register(url, email, password) {
     return post(url, '/api/auth/register',
-        { firstName: 'Test', lastName: 'User', email, password, ageRange: "16to17", acceptTerms: true, termsVersion: 'draft-launch-v1' });
+        { firstName: 'Test', lastName: 'User', email, password, ageRange: "16to17", acceptTerms: true, termsVersion: 'launch-v1' });
 }
 
 async function attemptCount(policy, fields) {

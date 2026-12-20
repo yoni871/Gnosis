@@ -10,7 +10,7 @@ const retention = require('../../src/routes/retentionRoutes');
 test('notice evidence validation rejects identifying and malformed fields', () => {
     const subjectRef = crypto.randomUUID();
     const valid = validateNoticeEvidence({
-        policyKind: 'terms', policyVersion: 'draft-launch-v1', channel: 'email',
+        policyKind: 'terms', policyVersion: 'launch-v1', channel: 'email',
         subjectRef, deliveryStatus: 'delivered', providerMessageId: 'provider-1',
     });
     assert.equal(valid.providerRefHash,

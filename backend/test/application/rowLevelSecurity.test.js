@@ -111,11 +111,11 @@ test('Terms acceptance rows require matching transaction identity and cannot be 
     const { pool } = database;
     assert.equal((await pool.query('SELECT * FROM user_terms_acceptances')).rows.length, 0);
     await assert.rejects(pool.query(
-        "INSERT INTO user_terms_acceptances(user_id, terms_version) VALUES ($1, 'draft-launch-v1')", [userA]), { code: '42501' });
+        "INSERT INTO user_terms_acceptances(user_id, terms_version) VALUES ($1, 'launch-v1')", [userA]), { code: '42501' });
     await assert.rejects(withUser(pool, userB, client => client.query(
-        "INSERT INTO user_terms_acceptances(user_id, terms_version) VALUES ($1, 'draft-launch-v1')", [userA])), { code: '42501' });
+        "INSERT INTO user_terms_acceptances(user_id, terms_version) VALUES ($1, 'launch-v1')", [userA])), { code: '42501' });
     await withUser(pool, userA, client => client.query(
-        "INSERT INTO user_terms_acceptances(user_id, terms_version) VALUES ($1, 'draft-launch-v1')", [userA]));
+        "INSERT INTO user_terms_acceptances(user_id, terms_version) VALUES ($1, 'launch-v1')", [userA]));
     assert.equal((await withUser(pool, userB, client => client.query('SELECT * FROM user_terms_acceptances'))).rows.length, 0);
     assert.equal((await withUser(pool, userA, client => client.query('SELECT * FROM user_terms_acceptances'))).rows.length, 1);
     assert.equal((await pool.query("SELECT has_table_privilege(current_user, 'user_terms_acceptances', 'UPDATE') AS allowed")).rows[0].allowed, false);

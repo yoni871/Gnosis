@@ -35,7 +35,7 @@ async function createUserWithAcceptance(email) {
     await db.query("SELECT set_config('app.user_id', $1, false)", [String(user.id)]);
     const acceptance = (await db.query(
         `INSERT INTO user_terms_acceptances(user_id, terms_version)
-         VALUES ($1, 'draft-launch-v1') RETURNING subject_ref, accepted_at`,
+         VALUES ($1, 'launch-v1') RETURNING subject_ref, accepted_at`,
         [user.id])).rows[0];
     await db.query("SELECT set_config('app.user_id', '', false)");
     return { userId: user.id, ...acceptance };
@@ -47,7 +47,7 @@ test('acceptance creates pseudonymous evidence; deletion stamps the clock and re
         'SELECT * FROM legal_acceptance_evidence WHERE subject_ref = $1',
         [subject_ref])).rows;
     assert.equal(evidence.length, 1, 'trigger recorded evidence in the acceptance transaction');
-    assert.equal(evidence[0].terms_version, 'draft-launch-v1');
+    assert.equal(evidence[0].terms_version, 'launch-v1');
     assert.ok(evidence[0].accepted_at);
     assert.equal(evidence[0].account_deleted_at, null);
 
@@ -96,11 +96,11 @@ test('acceptance creates pseudonymous evidence; deletion stamps the clock and re
 test('purge deletes only expired unheld evidence; holds block only their row', async () => {
     const seedAcceptance = async (deletedAge) => (await db.query(
         `INSERT INTO legal_acceptance_evidence(subject_ref, terms_version, accepted_at, account_deleted_at)
-         VALUES (gen_random_uuid(), 'draft-launch-v1', now() - interval '6 years',
+         VALUES (gen_random_uuid(), 'launch-v1', now() - interval '6 years',
                  now() - ($1::interval)) RETURNING id`, [deletedAge])).rows[0].id;
     const seedNotice = async (age) => (await db.query(
         `INSERT INTO legal_notice_evidence(policy_kind, policy_version, channel, delivery_status, notice_at)
-         VALUES ('terms', 'draft-launch-v1', 'website', 'published', now() - ($1::interval))
+         VALUES ('terms', 'launch-v1', 'website', 'published', now() - ($1::interval))
          RETURNING id`, [age])).rows[0].id;
     const hold = (kind, id, expires) => db.query(
         `INSERT INTO legal_evidence_holds(evidence_kind, evidence_id, reason_category, review_at, expires_at)
@@ -113,7 +113,7 @@ test('purge deletes only expired unheld evidence; holds block only their row', a
     const lapsedHoldAcceptance = await seedAcceptance('5 years');
     const activeAccount = (await db.query(
         `INSERT INTO legal_acceptance_evidence(subject_ref, terms_version, accepted_at)
-         VALUES (gen_random_uuid(), 'draft-launch-v1', now() - interval '10 years')
+         VALUES (gen_random_uuid(), 'launch-v1', now() - interval '10 years')
          RETURNING id`)).rows[0].id;
     const expiredNotice = await seedNotice('4 years 1 day');
     const freshNotice = await seedNotice('1 year');
@@ -175,7 +175,7 @@ test('notice evidence recording validates channel, subject, and status shape', a
     await db.query(
         "SELECT record_legal_notice_evidence('privacy', 'privacy-draft-2026-12-18', 'website', NULL, 'published', NULL)");
     await db.query(
-        "SELECT record_legal_notice_evidence('terms', 'draft-launch-v1', 'email', $1, 'delivered', $2)",
+        "SELECT record_legal_notice_evidence('terms', 'launch-v1', 'email', $1, 'delivered', $2)",
         [subject, 'a'.repeat(64)]);
     assert.equal((await db.query(
         'SELECT count(*)::int AS n FROM legal_notice_evidence')).rows[0].n, 2);
@@ -270,14 +270,14 @@ test('migration backfills evidence for pre-existing acceptances', async () => {
         await db.query("SELECT set_config('app.user_id', $1, false)", [String(user.id)]);
         await db.query(
             `INSERT INTO user_terms_acceptances(user_id, terms_version)
-             VALUES ($1, 'draft-launch-v1')`, [user.id]);
+             VALUES ($1, 'launch-v1')`, [user.id]);
         await db.query("SELECT set_config('app.user_id', '', false)");
         await run('up');
         const rows = (await db.query(
             `SELECT e.terms_version, e.account_deleted_at
              FROM legal_acceptance_evidence e
              JOIN user_terms_acceptances a ON a.subject_ref = e.subject_ref`)).rows;
-        assert.deepEqual(rows, [{ terms_version: 'draft-launch-v1', account_deleted_at: null }]);
+        assert.deepEqual(rows, [{ terms_version: 'launch-v1', account_deleted_at: null }]);
     } finally {
         await fs.rm(dir, { recursive: true, force: true });
     }
@@ -295,7 +295,7 @@ test('eligibility fields copy into evidence; partial records are rejected', asyn
             eligibility_geo_country_group, eligibility_declared_country_group,
             eligibility_effective_country_group, eligibility_age_band,
             eligibility_outcome)
-         VALUES ($1, 'draft-launch-v1', 'phased-registration-v1',
+         VALUES ($1, 'launch-v1', 'phased-registration-v1',
                  'BR', 'US', 'BR', '18plus', 'eligible')
          RETURNING subject_ref`, [user.id])).rows[0];
     const evidence = (await db.query(
@@ -318,14 +318,14 @@ test('eligibility fields copy into evidence; partial records are rejected', asyn
     await assert.rejects(db.query(
         `INSERT INTO user_terms_acceptances(
             user_id, terms_version, eligibility_age_band)
-         VALUES ($1, 'draft-launch-v1', '18plus')`, [user.id]), { code: '23514' });
+         VALUES ($1, 'launch-v1', '18plus')`, [user.id]), { code: '23514' });
     await assert.rejects(db.query(
         `INSERT INTO user_terms_acceptances(
             user_id, terms_version, eligibility_policy_version,
             eligibility_geo_country_group, eligibility_declared_country_group,
             eligibility_effective_country_group, eligibility_age_band,
             eligibility_outcome)
-         VALUES ($1, 'draft-launch-v1', 'phased-registration-v1',
+         VALUES ($1, 'launch-v1', 'phased-registration-v1',
                  'CA', 'US', 'US', '18plus', 'eligible')`, [user.id]), { code: '23514' });
     await db.query("SELECT set_config('app.user_id', '', false)");
 });

@@ -32,7 +32,7 @@ async function account(group) {
             `INSERT INTO user_terms_acceptances(user_id, terms_version, eligibility_policy_version,
                 eligibility_geo_country_group, eligibility_declared_country_group,
                 eligibility_effective_country_group, eligibility_age_band, eligibility_outcome)
-             VALUES ($1, 'draft-launch-v1', 'phased-registration-v1', $2, $2, $2, '18plus', 'eligible')`,
+             VALUES ($1, 'launch-v1', 'phased-registration-v1', $2, $2, $2, '18plus', 'eligible')`,
             [id, group]));
     }
     return { id, token: jwt.sign({ userId: id, sid }, workerEnvironment().JWT_SECRET,

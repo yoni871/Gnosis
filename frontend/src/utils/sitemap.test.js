@@ -284,13 +284,13 @@ describe("production sitemap output", () => {
     test("contains only canonical chapter, public, and published History URLs", () => {
         const historyPaths = publishedHistoryPaths();
         expect(historyPaths).toEqual(BH_PATHS);
-        const xml = buildSitemapXml(SITE_URL, chapterCounts, ["/", "/about", "/privacy", "/trace-the-doctrine", ...historyPaths]);
+        const xml = buildSitemapXml(SITE_URL, chapterCounts, ["/", "/about", "/privacy", "/terms", "/trace-the-doctrine", ...historyPaths]);
         const urls = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(([, url]) => url);
-        expect(urls).toHaveLength(1189 + 4 + BH_PATHS.length);
+        expect(urls).toHaveLength(1189 + 5 + BH_PATHS.length);
         expect(new Set(urls).size).toBe(urls.length);
         expect(urls[0]).toBe("https://studygnosis.com/bible/Genesis/1");
         expect(urls[1188]).toBe("https://studygnosis.com/bible/Revelation/22");
-        expect(urls.slice(1189)).toEqual(["/", "/about", "/privacy", "/trace-the-doctrine", ...BH_PATHS].map(path => `${SITE_URL}${path}`));
+        expect(urls.slice(1189)).toEqual(["/", "/about", "/privacy", "/terms", "/trace-the-doctrine", ...BH_PATHS].map(path => `${SITE_URL}${path}`));
         expect(urls).not.toContain(`${SITE_URL}/biblical-history/books`);
     });
 
@@ -302,7 +302,7 @@ describe("production sitemap output", () => {
             "utf8",
         );
         expect(committed).toBe(
-            buildSitemapXml(SITE_URL, chapterCounts, ["/", "/about", "/privacy", "/trace-the-doctrine", ...publishedHistoryPaths()]),
+            buildSitemapXml(SITE_URL, chapterCounts, ["/", "/about", "/privacy", "/terms", "/trace-the-doctrine", ...publishedHistoryPaths()]),
         );
     });
 });

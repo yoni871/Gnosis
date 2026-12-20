@@ -6,21 +6,24 @@ test.beforeAll(async () => { fixture = await startFixture(); });
 test.afterAll(async () => { await fixture?.close({ endPool: false }); });
 
 for (const width of [390, 1440]) {
-    test(`privacy launch-review notice and private contact render at ${width}px`, async ({ page }) => {
+    test(`published launch-v1 privacy effective line and private contact render at ${width}px`, async ({ page }) => {
         await page.setViewportSize({ width, height: 800 });
         await page.goto(`${fixture.origin}/privacy`);
         await expect(page.getByRole('heading', { level: 1, name: 'Privacy Policy' })).toBeVisible();
-        await expect(page.getByText('Public registration is closed. This policy is under review for account launch.')).toBeVisible();
+        await expect(page.getByText('Version launch-v1. Effective December 19, 2026.')).toBeVisible();
+        await expect(page.getByText(/Not yet in effect/)).toHaveCount(0);
+        await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'index, follow');
         await expect(page.getByRole('main').getByRole('link', { name: 'studygnosis.general@gmail.com' }))
             .toHaveAttribute('href', 'mailto:studygnosis.general@gmail.com');
     });
 
-    test(`draft Terms render without publication at ${width}px`, async ({ page }) => {
+    test(`published launch-v1 Terms render at ${width}px`, async ({ page }) => {
         await page.setViewportSize({ width, height: 800 });
         await page.goto(`${fixture.origin}/terms`);
         await expect(page.getByRole('heading', { level: 1, name: 'Terms of Service' })).toBeVisible();
-        await expect(page.getByText('Draft for review. These terms are not yet in effect.')).toBeVisible();
-        await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex, nofollow');
+        await expect(page.getByText('Version launch-v1. Effective December 19, 2026.')).toBeVisible();
+        await expect(page.getByText(/Not yet in effect/)).toHaveCount(0);
+        await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'index, follow');
         await expect(page.getByRole('main').getByRole('link', { name: 'Privacy Policy' })).toHaveAttribute('href', '/privacy');
     });
 

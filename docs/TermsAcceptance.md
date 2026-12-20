@@ -29,3 +29,22 @@ verified in Preview on 2026-12-18 (history 21 rows, exact grants, daily
 03:47 UTC schedule Active, automated run verified); registration remains
 closed/disabled and Production application and verification remain
 separate owner-approved steps.
+
+Launch-v1 update (2026-12-19): owner approved the Phase 1 US-only
+launch-v1 Terms/Privacy text and, 2026-12-19 9:11 PM CST, approved
+merge/publication of PR #527 (head `e65d7cc6`, main/Preview,
+registration disabled). `shared/terms.json` is wired to `launch-v1`;
+the printed effective date is December 19, 2026. The publication
+transition was executed in PR #527: banner/`noindex` removed, both
+launch-v1 records `effective` with
+`effectiveAt: 2026-12-20T03:11:43.638Z` (actual publication
+timestamp, not backdated), sitemap lists `/privacy` and `/terms`,
+and no notice was activated or sent (initial publication triggers
+no material-change notice). The policies are published upon merge
+to main; Production promotion and registration enablement remain
+separate owner approvals, and registration remains disabled. See
+`docs/LaunchV1PublicationRunbook.md`; the published state is tested
+by `legal/launch-v1-publication-transition.test.js`.
+Research-based finalization without counsel; no legal clearance is
+claimed. (The PR #477/#480 draft descriptions above are historical;
+the current registration Terms version is `launch-v1`.)

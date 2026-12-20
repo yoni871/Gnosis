@@ -17,7 +17,7 @@ test('active notices require matching effective archives and both channels', () 
 });
 
 test("draft legal archives match their declared hashes and the registration version", () => {
-    assert.equal(checkRecords(path.resolve(__dirname, "..")), 2);
+    assert.equal(checkRecords(path.resolve(__dirname, "..")), 4);
 });
 
 test("an archive edit fails verification", () => {

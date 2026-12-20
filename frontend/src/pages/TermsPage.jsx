@@ -6,170 +6,60 @@ import { pageUrl } from "../utils/seo";
 import "./LandingPage.css";
 import "./PrivacyPage.css";
 
-// Draft for owner and legal review. Keep noindex until the open decisions
-// in docs/TermsOfService_Review.md are resolved and the terms are approved.
+// Approved launch-v1 text (owner approval 2026-12-19), published
+// under separate owner publication approval. Printed effective
+// date December 19, 2026; operative upon that authorized
+// publication and any required notice/acceptance.
 export default function TermsPage() {
     return (
         <div className="public-page terms-page">
             <Seo title="Terms of Service | Gnosis"
-                description="Proposed terms for using Gnosis, including accounts, study content, Bible translations, and service availability."
-                canonical={pageUrl("/terms")}
-                robots="noindex, nofollow" />
+                description="Terms for using Gnosis, including accounts, study content, Bible translations, and service availability."
+                canonical={pageUrl("/terms")} />
             <LandingHeader hero solid />
             <main id="landing-main" tabIndex={-1} className="privacy-layout">
                 <h1>Terms of Service</h1>
-                <p className="privacy-updated">Draft for review. These terms are not yet in effect.</p>
-                <p>Effective date and version: Pending documented risk review and owner approval.</p>
+                <p className="privacy-updated">Version launch-v1. Effective December 19, 2026.</p>
+                <p>Version: launch-v1. Effective date: December 19, 2026.</p>
+                <p>Gnosis is an individually operated, free Bible study service based in Texas, United States. "Gnosis/we/us" means its operator. Public Bible reading needs no account. The Privacy Policy explains data handling.</p>
+                <section aria-labelledby="terms-eligibility-and-accounts">
+                    <h2 id="terms-eligibility-and-accounts">Eligibility and accounts</h2>
+                    <p>Phase 1 registration is available only to residents of the United States aged 13 or older. Registration is not available in any other country in this phase. Do not register if you are under 13 or do not reside in the United States. Declare your true country of residence; do not use a VPN, proxy, or false declaration to evade these limits; the stricter of connection country and declared residence applies. Tell us via the contact below if you permanently move outside the United States. Use an email you control, keep sign-in methods secure, do not use another's account. Registration requires explicit acceptance of these Terms; Gnosis records version and time, retaining minimal pseudonymous evidence (version/time, no name/email/IP/study content) for four years after account deletion, then automatic deletion unless a narrow legal hold applies.</p>
+                </section>
+                <section aria-labelledby="terms-acceptable-use">
+                    <h2 id="terms-acceptable-use">Acceptable use</h2>
+                    <p>Do not access another's data, disrupt the service, evade technical limits, submit harmful code, or use Gnosis unlawfully. Add only material you have the right to use. We may proportionately restrict access for violations, with notice when reasonably possible.</p>
+                </section>
+                <section aria-labelledby="terms-your-study-content-sensitive-data-consent">
+                    <h2 id="terms-your-study-content-sensitive-data-consent">Your study content; sensitive-data consent</h2>
+                    <p>You own your notes and original study content. You grant Gnosis a limited licence to store, process, back up, and display it solely to provide, maintain, secure, and recover your account/service; this ends on deletion from active systems except temporary backups per the Privacy Policy. We do not sell private study content, use it for targeted advertising or AI training, or intentionally make it public. Notes may reveal religious beliefs. US accounts are not subject to a separate sensitive-data consent step; pre-existing accounts with no recorded eligibility group keep private notes off until separate explicit consent is given in the app, withdrawable at any time in Settings, as easily as it was given, choosing whether existing notes are kept or deleted. You may delete items or your account in Settings.</p>
+                </section>
+                <section aria-labelledby="terms-translations-and-sources">
+                    <h2 id="terms-translations-and-sources">Translations and sources</h2>
+                    <p>Some translations/commentary are third-party and copyright-protected; publisher notices/attribution/links shown with the material apply. Reading through Gnosis grants no ownership or republication rights. Availability may depend on publishers.</p>
+                </section>
+                <section aria-labelledby="terms-availability-warranties-liability">
+                    <h2 id="terms-availability-warranties-liability">Availability, warranties, liability</h2>
+                    <p>Gnosis may be unavailable (maintenance, outages, providers); features and translations may change; uninterrupted access is not promised. Keep copies of material you need. To the extent permitted by law, Gnosis is provided without warranties beyond those expressly stated, and is not liable for indirect/incidental/special/consequential losses arising solely from use or unavailability, in each case only to the maximum extent permitted by applicable law. Nothing in these Terms excludes or limits liability for death or personal injury caused by negligence, fraud, wilful misconduct, breach of mandatory data-protection duties, or any liability, warranty, remedy, or statutory compensation that applicable law does not permit excluding/limiting; no cap based on amounts paid applies to the free service where that would defeat mandatory rights.</p>
+                </section>
+                <section aria-labelledby="terms-changes-and-notice">
+                    <h2 id="terms-changes-and-notice">Changes and notice</h2>
+                    <p>Material changes receive at least 30 days' direct notice by email and website notice before taking effect, stating the reasons/categories of change; urgent security/legal changes may take effect sooner with notice when reasonably possible. You may reject a material change by deleting your account before it takes effect, without penalty, and export/delete your data as the Privacy Policy describes. Material adverse changes to core purpose, data use, liability, governing law, eligibility, or paid conversion require your fresh affirmative acceptance where applicable law requires it; changes do not apply retroactively to accrued rights/claims. Minimal notice/delivery evidence is retained four years (no names/raw emails/IPs/content), subject to narrow legal holds.</p>
+                </section>
+                <section aria-labelledby="terms-governing-law-disputes">
+                    <h2 id="terms-governing-law-disputes">Governing law; disputes</h2>
+                    <p>Texas law governs, subject to mandatory consumer, data-protection, and capacity law applicable to you that cannot be waived by contract. These Terms do not require arbitration and do not waive any court, regulator complaint, or remedy applicable law makes non-waivable. If any term is unfair, null, or unenforceable for you, it does not bind you and the rest continues. Users under 18: your acceptance may be voidable under applicable law; nothing here waives a minor's or parent/guardian's statutory rights, and account deletion is available at any time. California registered users under 18 may remove content/information they posted using Settings deletion tools or by contacting us; removal from active systems may not be complete or comprehensive (backups/logs/provider copies may persist temporarily as described in the Privacy Policy).</p>
+                </section>
+                <section aria-labelledby="terms-ending-use-identity-and-contact">
+                    <h2 id="terms-ending-use-identity-and-contact">Ending use; identity and contact</h2>
+                    <p>You may delete your account in Settings. We may restrict access as above. Gnosis is the service's public name; studygnosis.general@gmail.com is its public contact for legal, privacy, and support matters. No DMCA designated agent is registered for Phase 1; copyright concerns may be sent to the same contact. Relocation/circumvention remedies are proportionate restriction or termination only; relocating or exercising statutory rights incurs no penalty, indemnity, or forfeiture, and mandatory rights are not waived by VPN use, misdeclaration, or relocation.</p>
+                </section>
                 <p>
-                    Gnosis is an individually operated service based in Texas, United States.
-                    References to Gnosis, we, us, and our mean its operator. These proposed Terms
-                    govern registered accounts and features that expressly ask for acceptance.
-                    Public Bible reading is available without an account. The separate{" "}
-                    <Link to="/privacy">Privacy Policy</Link> explains how account and study data is handled.
+                    Contact: <a href="mailto:studygnosis.general@gmail.com">studygnosis.general@gmail.com</a>.
+                    See also the 
+                    <Link to="/privacy">Privacy Policy</Link>
+                     and <Link to="/settings">Settings</Link>.
                 </p>
-
-                <section aria-labelledby="terms-account">
-                    <h2 id="terms-account">Your account</h2>
-                    <p>
-                        People of all ages can read public study material without an account. Registration
-                        will open in phases by country and age: United States age 13 or older;
-                        European Union/EEA and United Kingdom age 16 or older; Brazil and India
-                        age 18 or older. Registration from other countries will not be available
-                        until those countries are assessed. If you do not meet the minimum age
-                        for your country, do not create an account or submit information through
-                        registration. Declare your true country of residence; do not use a VPN,
-                        proxy, or false declaration to evade these limits, and tell us if you
-                        permanently move to another country so your account can be updated. An account lets you save
-                        notes, bookmarks, highlights, and a reading position. Use an email address you
-                        control, keep your sign-in methods secure, and do not use someone else&apos;s account.
-                        Tell us through the contact route below if you believe your account has been used
-                        without permission.
-                    </p>
-                    <p>
-                        At public registration launch, registration will require explicit acceptance of
-                        the effective Terms. Gnosis will record the accepted version and time. This
-                        acceptance step is not active yet. After an account is deleted, Gnosis retains
-                        minimal pseudonymous evidence of that acceptance — the accepted version and
-                        time, with no name, email address, IP address, or study content — for four
-                        years, then deletes it automatically unless a narrowly scoped legal hold
-                        requires keeping a specific record longer. The Privacy Policy explains this
-                        retention.
-                    </p>
-                </section>
-
-                <section aria-labelledby="terms-use">
-                    <h2 id="terms-use">Using Gnosis responsibly</h2>
-                    <p>
-                        Do not try to access another person&apos;s data, disrupt the service, evade its
-                        technical limits, submit harmful code, or use it for unlawful activity. Only add
-                        material to your notes that you have the right to use. These rules protect other
-                        readers and the services that provide the Bible text.
-                    </p>
-                    <p>
-                        If these rules are broken, we may take proportionate steps to protect the service
-                        and its users, including restricting account access. We will give notice when
-                        reasonably possible, considering security and legal needs.
-                    </p>
-                </section>
-
-                <section aria-labelledby="terms-content">
-                    <h2 id="terms-content">Your study content</h2>
-                    <p>
-                        You retain ownership of your notes and other original study content you create.
-                        You give Gnosis limited permission to store, process, back up, and display that
-                        content solely as reasonably needed to provide, maintain, secure, and recover
-                        your account and the service. This permission ends when the content is deleted
-                        from active systems, except for temporary backup copies described in the Privacy Policy.
-                        We do not sell your private study content, use it for targeted advertising or
-                        AI training, or intentionally make it public.
-                        If your account is in a country where separate explicit consent is
-                        required before private notes can be stored (currently the European
-                        Union/EEA, United Kingdom, Brazil, and India), notes stay off until
-                        you give that consent, and you can withdraw it at any time in
-                        Settings, choosing whether existing notes are kept or deleted.
-                        You can remove individual study items or delete
-                        your account in Settings; see the Privacy Policy for what deletion removes and
-                        what may remain in security records or provider backups.
-                    </p>
-                </section>
-
-                <section aria-labelledby="terms-translations">
-                    <h2 id="terms-translations">Bible translations and other sources</h2>
-                    <p>
-                        Some Bible translations and commentary are supplied by third parties and may be
-                        protected by copyright. The notice shown with a translation identifies its source
-                        and any publisher link. Reading text through Gnosis does not give you ownership of
-                        it or permission to republish it. Availability may depend on the publisher&apos;s
-                        service and Gnosis&apos;s access to that content.
-                        Publisher notices, attribution, and links displayed with that material remain applicable.
-                    </p>
-                </section>
-
-                <section aria-labelledby="terms-availability">
-                    <h2 id="terms-availability">Availability and changes</h2>
-                    <p>
-                        Gnosis may be unavailable during maintenance, outages, or provider interruptions.
-                        Features and available translations may change. We do not promise uninterrupted
-                        access. Keep a copy of study material that you need outside the service.
-                        To the extent permitted by applicable law, Gnosis is provided without warranties
-                        beyond those expressly stated here. This does not exclude a warranty or consumer
-                        remedy that applicable law does not permit us to exclude.
-                    </p>
-                    <p>
-                        To the extent permitted by applicable law, Gnosis is not liable for indirect,
-                        incidental, special, or consequential losses arising solely from use or unavailability
-                        of the service. This does not limit liability that applicable law prohibits us
-                        from limiting. This proposed provision remains subject to risk review and owner approval.
-                    </p>
-                </section>
-
-                <section aria-labelledby="terms-changes">
-                    <h2 id="terms-changes">When these terms apply and change</h2>
-                    <p>
-                        These Terms will take effect at public registration launch; the effective date is
-                        pending. We generally will give at least 30 days&apos; notice before material changes.
-                        We propose to give that notice on the website and by email to registered users.
-                        Urgent security or legal changes may take effect sooner, with notice when reasonably
-                        possible. If applicable law requires renewed acceptance, we will obtain it before
-                        applying the change as required. The notice process is not yet operational.
-                        When it operates, Gnosis will retain minimal evidence of each website and
-                        email notice and its delivery for four years, without names, raw email
-                        addresses, IP addresses, or study content, subject to the same narrowly
-                        scoped legal holds described in the Privacy Policy.
-                    </p>
-                </section>
-
-                <section aria-labelledby="terms-law">
-                    <h2 id="terms-law">Legal framework</h2>
-                    <p>
-                        Texas law is the proposed governing framework, except where mandatory law applicable
-                        to you provides otherwise. These draft Terms do not require arbitration. Nothing
-                        here prevents either party from using a court or remedy that applicable law makes
-                        available and does not permit these Terms to waive. Gnosis is the public name of
-                        the service, and studygnosis.general@gmail.com is its public contact. Any legally
-                        required operator identification remains pending review and, where required, is
-                        provided through the applicable filing or process rather than published
-                        unnecessarily.
-                    </p>
-                </section>
-
-                <section aria-labelledby="terms-ending">
-                    <h2 id="terms-ending">Ending your use</h2>
-                    <p>
-                        You may delete your account in <Link to="/settings">Settings</Link>. We may
-                        restrict access as described above to address misuse, protect the service or other users,
-                        or comply with law. The Privacy Policy describes how account deletion affects
-                        stored data.
-                    </p>
-                </section>
-
-                <section aria-labelledby="terms-contact">
-                    <h2 id="terms-contact">Questions</h2>
-                    <p>
-                        Contact Gnosis about these draft Terms, legal notices, privacy, or support at{" "}
-                        <a href="mailto:studygnosis.general@gmail.com">studygnosis.general@gmail.com</a>.
-                    </p>
-                </section>
             </main>
             <LandingFooter />
         </div>

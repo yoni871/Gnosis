@@ -16,6 +16,24 @@
       "effectiveAt": null,
       "archive": "legal/archives/privacy-draft-2026-12-18/PrivacyPage.jsx",
       "sha256": "2bddde97ea9a7f05ef322ccfaef991562a7b0450f8321c66abe593115d605665"
+    },
+    {
+      "kind": "terms",
+      "version": "launch-v1",
+      "status": "effective",
+      "effectiveAt": "2026-12-20T03:11:43.638Z",
+      "archive": "legal/archives/launch-v1-terms/TermsPage.jsx",
+      "sha256": "8df6a5b516361fcc99f97d2b3430561d820c01218c629aaa754c48e71d597150",
+      "printedEffectiveDate": "2026-12-19"
+    },
+    {
+      "kind": "privacy",
+      "version": "launch-v1",
+      "status": "effective",
+      "effectiveAt": "2026-12-20T03:11:43.638Z",
+      "archive": "legal/archives/launch-v1-privacy/PrivacyPage.jsx",
+      "sha256": "e1acee427af9300a3ee51d500113717aaff852aa594fb34f7884b9b5fee53da5",
+      "printedEffectiveDate": "2026-12-19"
     }
   ]
 }

@@ -92,7 +92,7 @@ async function register({ geo = "US", declared = "US", ageRange = "16to17", head
     const payload = {
         firstName: "Test", lastName: "User", email: "new@example.com",
         password: "a-valid-password", ageRange, acceptTerms: true,
-        termsVersion: "draft-launch-v1", ...body,
+        termsVersion: "launch-v1", ...body,
     };
     if (declared !== undefined) payload.declaredCountry = declared;
     const response = await fetch(`${baseUrl}/api/auth/register`, {
@@ -160,7 +160,7 @@ test("each matrix row admits its minimum band and records evidence fields (Phase
         assert.equal(result.status, 200, `${country}/${ageRange}`);
         const acceptance = statementsMatching(/INSERT INTO user_terms_acceptances/);
         assert.equal(acceptance.length, 1);
-        assert.deepEqual(acceptance[0][1], [7, "draft-launch-v1",
+        assert.deepEqual(acceptance[0][1], [7, "launch-v1",
             "phased-registration-v1:phase4-full-matrix",
             group, group, group, ageRange, "eligible"], `${country} evidence shape`);
         // Eligible attempts do not spend the eligibility budget.
@@ -236,7 +236,7 @@ test("spent eligibility budget returns the generic 429", async () => {
     const payload = {
         firstName: "Test", lastName: "User", email: "new@example.com",
         password: "a-valid-password", ageRange: "18plus", declaredCountry: "CA",
-        acceptTerms: true, termsVersion: "draft-launch-v1",
+        acceptTerms: true, termsVersion: "launch-v1",
     };
     eligibilityCount = 21;
     const response = await fetch(`${baseUrl}/api/auth/register`, {
@@ -266,7 +266,7 @@ test("Phase 1 default: direct POST admits US 13+ only, EU/UK/BR/IN blocked", asy
     const admitted = await register({ geo: "US", declared: "US", ageRange: "13to15" });
     assert.equal(admitted.status, 200);
     const acceptance = statementsMatching(/INSERT INTO user_terms_acceptances/);
-    assert.deepEqual(acceptance[0][1], [7, "draft-launch-v1",
+    assert.deepEqual(acceptance[0][1], [7, "launch-v1",
         "phased-registration-v1:phase1-us-only", "US", "US", "US", "13to15", "eligible"]);
     // Adults satisfying the underlying matrix are still blocked in
     // Phase 1, on either signal, with the one neutral body and zero

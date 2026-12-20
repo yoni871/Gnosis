@@ -28,7 +28,7 @@ async function createUser(email) {
 async function seedUserData(id) {
     await withUser(database.pool, id, async client => {
         await client.query(
-            `INSERT INTO user_terms_acceptances(user_id, terms_version) VALUES ($1, 'draft-launch-v1')`,
+            `INSERT INTO user_terms_acceptances(user_id, terms_version) VALUES ($1, 'launch-v1')`,
             [id]
         );
         await client.query(
