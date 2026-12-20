@@ -10,7 +10,27 @@ const router = express.Router();
 // cache: a fresh import should show up quickly.
 const cacheSearch = cacheControl({ maxAge: 60, sMaxAge: 300, staleWhileRevalidate: 60 });
 
+// Phase 4 resource bound: public search text was unbounded, so an
+// arbitrarily long q reached plainto_tsquery/ts_rank on every request.
+// 500 characters is far beyond any real word/phrase/verse-quotation
+// search while keeping the tsquery work per request small. A repeated
+// ?q= parameter parses to an array/object, which is likewise rejected
+// with a controlled 400 instead of reaching the database driver.
+const MAX_SEARCH_QUERY_LENGTH = 500;
+
+function searchQueryTooLong(req, res) {
+    const q = req.query.q;
+    if (q !== undefined && (typeof q !== "string" || q.length > MAX_SEARCH_QUERY_LENGTH)) {
+        res.status(400).json({
+            error: `Search query must be at most ${MAX_SEARCH_QUERY_LENGTH} characters.`,
+        });
+        return true;
+    }
+    return false;
+}
+
 router.get("/search/bible", cacheSearch, (req, res) => {
+    if (searchQueryTooLong(req, res)) return;
     // Pagination design (offset-based: ?page= is 1-based, ?limit=
     // defaults to 100 and is clamped to 1-100, so no single response
     // can grow back to the old multi-MB payload). Offset fits here
@@ -84,6 +104,7 @@ router.get("/search/bible", cacheSearch, (req, res) => {
 });
 
 router.get("/search/commentary", cacheSearch, (req, res) => {
+    if (searchQueryTooLong(req, res)) return;
     commentaryPool.query(
         `
         SELECT

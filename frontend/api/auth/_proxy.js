@@ -76,6 +76,17 @@ function signGeoAssertionHeaders(reqHeaders) {
     };
 }
 
+// Phase 4 resource bound: the proxy previously buffered the complete
+// inbound body with no limit before forwarding, so an oversized body
+// consumed function memory before the backend's own limit ever ran.
+// 100 KiB matches the backend's express.json({ limit: "100kb" })
+// exactly, so every body the backend would accept still passes and
+// anything larger gets the same controlled 413 the backend returns
+// (backend/src/utils/authErrors.js bodyTooLarge), enforced here while
+// buffering — the stream is abandoned as soon as the cap is crossed,
+// never after the whole body has been read into memory.
+export const MAX_PROXY_BODY_BYTES = 100 * 1024;
+
 const HOP_BY_HOP = new Set([
     "connection",
     "keep-alive",
@@ -201,8 +212,28 @@ export async function handleProxy(req, res, prefix, subPath, unavailableMessage)
         ? `${base}/api/${prefix}/${subPath}${query}`
         : `${base}/api/${prefix}${query}`;
 
+    // A declared Content-Length over the cap is rejected before any
+    // buffering; the streaming check below still applies when the
+    // header is absent, understated, or chunked encoding is used.
+    const declaredLength = Number(req.headers?.["content-length"]);
+    if (Number.isInteger(declaredLength) && declaredLength > MAX_PROXY_BODY_BYTES) {
+        if (typeof req.destroy === "function") req.destroy();
+        sendJson(res, 413, { error: "Request body too large.", code: "BODY_TOO_LARGE" });
+        return;
+    }
+
     const chunks = [];
+    let bodyBytes = 0;
     for await (const chunk of req) {
+        bodyBytes += chunk.length;
+        if (bodyBytes > MAX_PROXY_BODY_BYTES) {
+            // Stop reading: destroy the inbound stream (when the
+            // platform provides it) so the rest of an oversized body
+            // is never buffered, then return the backend's 413 shape.
+            if (typeof req.destroy === "function") req.destroy();
+            sendJson(res, 413, { error: "Request body too large.", code: "BODY_TOO_LARGE" });
+            return;
+        }
         chunks.push(chunk);
     }
     const body = Buffer.concat(chunks);

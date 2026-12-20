@@ -20,7 +20,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join, relative, sep } from 'node:path';
 import { afterEach, beforeEach, describe, expect, test, vi } from 'vitest';
 import catchAllHandler from '../../api/[...path].js';
-import { subPathFor } from '../../api/auth/_proxy.js';
+import { MAX_PROXY_BODY_BYTES, subPathFor } from '../../api/auth/_proxy.js';
 
 function mockReq({ url, method = 'GET', headers = {}, body = '' }) {
     const chunks = body ? [new TextEncoder().encode(body)] : [];
@@ -464,5 +464,109 @@ describe('Serverless Function count (Hobby-plan limit: 12)', () => {
             'auth/sessions/[id].js',
         ]);
         expect(functions.length).toBeLessThanOrEqual(12);
+    });
+});
+
+// Phase 4: the shared proxy buffers the inbound body before forwarding;
+// it must enforce the backend's 100 KiB limit during buffering so an
+// oversized body never fully lands in function memory and never
+// reaches the upstream.
+describe('proxy request-body byte limit (Phase 4)', () => {
+    function chunkedReq({ url, method = 'POST', headers = {}, chunks }) {
+        return {
+            url,
+            method,
+            headers,
+            destroyed: false,
+            destroy() { this.destroyed = true; },
+            async *[Symbol.asyncIterator]() {
+                yield* chunks;
+            },
+        };
+    }
+
+    test('a body exactly at the 100 KiB cap still forwards', async () => {
+        const fetchMock = vi.fn().mockResolvedValue(upstreamResponse({ ok: true }));
+        vi.stubGlobal('fetch', fetchMock);
+        const body = 'x'.repeat(MAX_PROXY_BODY_BYTES);
+        const res = mockRes();
+        await catchAllHandler(
+            chunkedReq({ url: '/api/notes', headers: { 'content-type': 'application/json' }, chunks: [Buffer.from(body)] }),
+            res,
+        );
+        expect(fetchMock).toHaveBeenCalledTimes(1);
+        expect(fetchMock.mock.calls[0][1].body.length).toBe(MAX_PROXY_BODY_BYTES);
+        expect(res.statusCode).toBe(200);
+    });
+
+    test('a body one byte over the cap gets the backend 413 shape and never forwards', async () => {
+        const fetchMock = vi.fn().mockResolvedValue(upstreamResponse({ ok: true }));
+        vi.stubGlobal('fetch', fetchMock);
+        const req = chunkedReq({
+            url: '/api/notes',
+            headers: { 'content-type': 'application/json' },
+            chunks: [Buffer.alloc(MAX_PROXY_BODY_BYTES + 1)],
+        });
+        const res = mockRes();
+        await catchAllHandler(req, res);
+        expect(fetchMock).not.toHaveBeenCalled();
+        expect(req.destroyed).toBe(true);
+        expect(res.statusCode).toBe(413);
+        expect(JSON.parse(res.body.toString())).toEqual({
+            error: 'Request body too large.',
+            code: 'BODY_TOO_LARGE',
+        });
+    });
+
+    test('buffering stops as soon as streamed chunks cross the cap', async () => {
+        const fetchMock = vi.fn().mockResolvedValue(upstreamResponse({ ok: true }));
+        vi.stubGlobal('fetch', fetchMock);
+        let pulled = 0;
+        const req = {
+            url: '/api/auth/login',
+            method: 'POST',
+            headers: { 'content-type': 'application/json' },
+            destroyed: false,
+            destroy() { this.destroyed = true; },
+            async *[Symbol.asyncIterator]() {
+                // Each chunk is under the cap alone; together they cross
+                // it on the second chunk, so the third must never be read.
+                for (let i = 0; i < 3; i += 1) {
+                    pulled += 1;
+                    yield Buffer.alloc(60 * 1024);
+                }
+            },
+        };
+        const res = mockRes();
+        await catchAllHandler(req, res);
+        expect(pulled).toBe(2);
+        expect(req.destroyed).toBe(true);
+        expect(fetchMock).not.toHaveBeenCalled();
+        expect(res.statusCode).toBe(413);
+    });
+
+    test('a declared Content-Length over the cap is rejected before buffering', async () => {
+        const fetchMock = vi.fn().mockResolvedValue(upstreamResponse({ ok: true }));
+        vi.stubGlobal('fetch', fetchMock);
+        let pulled = 0;
+        const req = {
+            url: '/api/notes',
+            method: 'POST',
+            headers: {
+                'content-type': 'application/json',
+                'content-length': String(MAX_PROXY_BODY_BYTES + 1),
+            },
+            destroyed: false,
+            destroy() { this.destroyed = true; },
+            async *[Symbol.asyncIterator]() {
+                pulled += 1;
+                yield Buffer.alloc(16);
+            },
+        };
+        const res = mockRes();
+        await catchAllHandler(req, res);
+        expect(pulled).toBe(0);
+        expect(fetchMock).not.toHaveBeenCalled();
+        expect(res.statusCode).toBe(413);
     });
 });
