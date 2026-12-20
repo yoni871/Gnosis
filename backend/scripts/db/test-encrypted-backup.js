@@ -24,6 +24,13 @@ function postgresClientMajor(binary) {
     return match[1];
 }
 
+function verifyRestore(sourceUrl, targetUrl) {
+    return spawnSync(process.execPath, [path.join(__dirname, 'verify-restore.js')], {
+        encoding: 'utf8', timeout: 120000,
+        env: { ...process.env, RESTORE_SOURCE_DATABASE_URL: sourceUrl, RESTORE_TARGET_DATABASE_URL: targetUrl },
+    });
+}
+
 async function main() {
     delete process.env.GNOSIS_BACKUP_ALLOW_REMOTE;
     assert.throws(() => backup.connection('postgresql://u:p@db.example.invalid/app?sslmode=verify-full', 'app'), /explicit opt-in/);
@@ -54,7 +61,7 @@ async function main() {
             for (const name of ['app_source','bible_source','commentary_source','app_target','bible_target','commentary_target']) {
                 await admin.query(`CREATE DATABASE ${name}`);
             }
-            await admin.query("CREATE ROLE backup_reader LOGIN PASSWORD 'synthetic'");
+            await admin.query("CREATE ROLE backup_reader LOGIN PASSWORD 'synthetic'; CREATE ROLE verify_bypass LOGIN BYPASSRLS PASSWORD 'synthetic'");
         } finally { await admin.end(); }
         const clients = {};
         try {
@@ -122,10 +129,50 @@ async function main() {
         assert.equal(result.projects.app.counts.notes, '1');
         assert.deepEqual(result.projects.app.forced, ['notes']);
         assert.equal((await backup.restore(bundle, key)).verified, true);
+        // Verification must read complete FORCE RLS tables without changing
+        // either database. A non-bypass role must fail rather than see 0 = 0.
+        let verification = verifyRestore(url('app_source'), url('app_target'));
+        assert.equal(verification.status, 0, verification.stderr);
+        assert.deepEqual(JSON.parse(verification.stdout).forceMismatch, []);
+        const restrictedUrl = name => url(name).replace('postgres:synthetic', 'backup_reader:synthetic');
+        const targetGrant = new Client({ connectionString: url('app_target') });
+        await targetGrant.connect();
+        try { await targetGrant.query('GRANT USAGE ON SCHEMA public TO backup_reader; GRANT SELECT ON ALL TABLES IN SCHEMA public TO backup_reader'); }
+        finally { await targetGrant.end(); }
+        const sourceGrant = new Client({ connectionString: url('app_source') });
+        await sourceGrant.connect();
+        try { await sourceGrant.query('GRANT SELECT ON ALL TABLES IN SCHEMA public TO backup_reader'); }
+        finally { await sourceGrant.end(); }
+        verification = verifyRestore(restrictedUrl('app_source'), restrictedUrl('app_target'));
+        assert.equal(verification.status, 1);
+        assert.match(verification.stderr, /requires a role that can read all RLS rows/);
+        const missingGrant = new Client({ connectionString: url('app_source') });
+        await missingGrant.connect();
+        try { await missingGrant.query('GRANT USAGE ON SCHEMA public TO verify_bypass; GRANT SELECT ON ALL TABLES IN SCHEMA public TO verify_bypass; REVOKE SELECT ON bookmarks FROM verify_bypass'); }
+        finally { await missingGrant.end(); }
+        const bypassTargetGrant = new Client({ connectionString: url('app_target') });
+        await bypassTargetGrant.connect();
+        try { await bypassTargetGrant.query('GRANT USAGE ON SCHEMA public TO verify_bypass; GRANT SELECT ON ALL TABLES IN SCHEMA public TO verify_bypass'); }
+        finally { await bypassTargetGrant.end(); }
+        const bypassUrl = name => url(name).replace('postgres:synthetic', 'verify_bypass:synthetic');
+        verification = verifyRestore(bypassUrl('app_source'), bypassUrl('app_target'));
+        assert.equal(verification.status, 1, 'a source table without SELECT must not disappear from verification');
+        assert.match(verification.stderr, /requires a role that can read all RLS rows/);
+        const flags = new Client({ connectionString: url('app_source') });
+        await flags.connect();
+        try {
+            const state = await flags.query("SELECT relforcerowsecurity FROM pg_class WHERE oid = 'notes'::regclass");
+            assert.equal(state.rows[0].relforcerowsecurity, true);
+        } finally { await flags.end(); }
         const restored = new Client({ connectionString: url('app_target') });
         await restored.connect();
         try {
             assert.equal((await restored.query('SELECT content FROM notes WHERE id=1')).rows[0].content, 'synthetic private note');
+            await restored.query('CREATE TABLE unexpected_target_table(id integer)');
+            verification = verifyRestore(url('app_source'), url('app_target'));
+            assert.equal(verification.status, 1);
+            assert.deepEqual(JSON.parse(verification.stdout).tableSetMismatch, ['unexpected_target_table']);
+            await restored.query('DROP TABLE unexpected_target_table');
             await restored.query('UPDATE notes SET book_id=999 WHERE id=1');
             const bible = new Client({ connectionString: url('bible_target') });
             const commentary = new Client({ connectionString: url('commentary_target') });
