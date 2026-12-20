@@ -7,9 +7,12 @@ import "./LandingPage.css";
 import "./PrivacyPage.css";
 
 // Approved launch-v1 text (owner approval 2026-12-19), NOT YET IN EFFECT.
-// Effective date is pending publication approval: keep the not-in-effect
-// banner and noindex, and do not merge/enable registration, until the
-// owner sets the effective date and approves publication.
+// Printed effective date December 19, 2026 (owner decision 2026-12-19).
+// These policies become operative only upon authorized publication
+// and any required notice/acceptance, regardless of the printed
+// date. Keep the not-in-effect banner and noindex, and do not
+// merge/enable registration, until the owner separately approves
+// merge/publication. See docs/LaunchV1PublicationRunbook.md.
 export default function TermsPage() {
     return (
         <div className="public-page terms-page">
@@ -20,8 +23,8 @@ export default function TermsPage() {
             <LandingHeader hero solid />
             <main id="landing-main" tabIndex={-1} className="privacy-layout">
                 <h1>Terms of Service</h1>
-                <p className="privacy-updated">Approved launch-v1 text. Not yet in effect: effective date pending publication approval.</p>
-                <p>Version: launch-v1. Effective: [EFFECTIVE DATE — public registration launch].</p>
+                <p className="privacy-updated">Approved launch-v1 text. Not yet in effect: effective date December 19, 2026. These policies become operative only upon authorized publication and any required notice/acceptance, regardless of the printed date.</p>
+                <p>Version: launch-v1. Effective date: December 19, 2026 — operative only upon authorized publication and any required notice/acceptance, regardless of the printed date.</p>
                 <p>Gnosis is an individually operated, free Bible study service based in Texas, United States. "Gnosis/we/us" means its operator. Public Bible reading needs no account. The Privacy Policy explains data handling.</p>
                 <section aria-labelledby="terms-eligibility-and-accounts">
                     <h2 id="terms-eligibility-and-accounts">Eligibility and accounts</h2>

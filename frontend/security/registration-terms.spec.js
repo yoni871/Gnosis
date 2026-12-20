@@ -10,7 +10,7 @@ for (const width of [390, 1440]) {
         await page.setViewportSize({ width, height: 800 });
         await page.goto(`${fixture.origin}/privacy`);
         await expect(page.getByRole('heading', { level: 1, name: 'Privacy Policy' })).toBeVisible();
-        await expect(page.getByText('Approved launch-v1 text. Not yet in effect: effective date pending publication approval.')).toBeVisible();
+        await expect(page.getByText('Approved launch-v1 text. Not yet in effect: effective date December 19, 2026. These policies become operative only upon authorized publication and any required notice/acceptance, regardless of the printed date.')).toBeVisible();
         await expect(page.getByRole('main').getByRole('link', { name: 'studygnosis.general@gmail.com' }))
             .toHaveAttribute('href', 'mailto:studygnosis.general@gmail.com');
     });
@@ -19,7 +19,7 @@ for (const width of [390, 1440]) {
         await page.setViewportSize({ width, height: 800 });
         await page.goto(`${fixture.origin}/terms`);
         await expect(page.getByRole('heading', { level: 1, name: 'Terms of Service' })).toBeVisible();
-        await expect(page.getByText('Approved launch-v1 text. Not yet in effect: effective date pending publication approval.')).toBeVisible();
+        await expect(page.getByText('Approved launch-v1 text. Not yet in effect: effective date December 19, 2026. These policies become operative only upon authorized publication and any required notice/acceptance, regardless of the printed date.')).toBeVisible();
         await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex, nofollow');
         await expect(page.getByRole('main').getByRole('link', { name: 'Privacy Policy' })).toHaveAttribute('href', '/privacy');
     });

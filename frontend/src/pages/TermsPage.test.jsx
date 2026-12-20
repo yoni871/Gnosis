@@ -26,7 +26,8 @@ test("approved launch-v1 terms cover Phase 1 US-only topics and stay not in effe
         expect(screen.getByRole("heading", { level: 2, name })).toBeInTheDocument();
     }
     expect(screen.getByText(/Approved launch-v1 text\. Not yet in effect/)).toBeInTheDocument();
-    expect(screen.getByText(/Version: launch-v1\. Effective: \[EFFECTIVE DATE/)).toBeInTheDocument();
+    expect(screen.getByText(/Version: launch-v1\. Effective date: December 19, 2026 — operative only upon authorized publication/)).toBeInTheDocument();
+    expect(screen.getAllByText(/regardless of the printed date/)).toHaveLength(2);
     expect(screen.getByText(/only to residents of the United\s+States aged 13 or older/)).toBeInTheDocument();
     expect(screen.getByText(/not available in any other\s+country/)).toBeInTheDocument();
     expect(screen.queryByText(/Brazil and India/)).toBeNull();

@@ -25,7 +25,8 @@ test("approved launch-v1 privacy states Phase 1 collection, retention, and delet
         expect(screen.getByRole("heading", { level: 2, name })).toBeInTheDocument();
     }
     expect(screen.getByText(/Approved launch-v1 text\. Not yet in effect/)).toBeInTheDocument();
-    expect(screen.getByText(/Version launch-v1\. Effective \[EFFECTIVE DATE\]/)).toBeInTheDocument();
+    expect(screen.getByText(/Version launch-v1\. Effective date December 19, 2026 — operative only upon authorized publication/)).toBeInTheDocument();
+    expect(screen.getAllByText(/regardless of the printed date/)).toHaveLength(2);
     expect(screen.getByText(/only to United States residents aged 13 or older/)).toBeInTheDocument();
     expect(screen.getByText(/password hash \(never the password\)/)).toBeInTheDocument();
     expect(screen.getByText(/No analytics\/advertising SDK/)).toBeInTheDocument();

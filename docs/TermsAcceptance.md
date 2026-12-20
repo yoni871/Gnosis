@@ -33,8 +33,15 @@ separate owner-approved steps.
 Launch-v1 update (2026-12-19, draft PR only): owner approved the Phase 1
 US-only launch-v1 Terms/Privacy text; `shared/terms.json` is wired to
 `launch-v1` in that draft and both policies are archived as draft records
-in `legal/policy-records.json`. The effective date remains a placeholder
-pending publication approval — do not merge, publish, remove noindex, or
-enable registration until the owner sets the effective date and approves
-publication. Research-based finalization without counsel; no legal
-clearance is claimed.
+in `legal/policy-records.json`. Owner decision 2026-12-19 9:04 PM CST set
+the printed effective-date field to December 19, 2026. The policies
+become operative only upon authorized publication and any required
+notice/acceptance, regardless of the printed date; the not-in-effect
+banner and `noindex` stay, and records stay `draft` with
+`effectiveAt: null`, until separate owner merge/publication approval.
+The prepared transition (banner/noindex removal, draft→effective
+records, sitemap fix, notice/acceptance, separate registration enable,
+rollback) is in `docs/LaunchV1PublicationRunbook.md`, tested by
+`legal/launch-v1-publication-transition.test.js` without publishing.
+Research-based finalization without counsel; no legal clearance is
+claimed.
