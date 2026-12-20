@@ -15,6 +15,7 @@ const { Client } = require('pg');
 const { execute } = require('./migrations/runner');
 const { catalog } = require('./migrations/catalog');
 const { projectDir } = require('./migrations/config');
+const { assertLoopbackDatabaseUrl } = require('../src/db/tlsOptions');
 
 async function main() {
     const migrationName = process.argv[2];
@@ -22,6 +23,11 @@ async function main() {
     const project = projectPosition < 0 ? undefined : process.argv[projectPosition + 1];
     if (!migrationName) throw new Error('Pass the migration file name, e.g. 20261106234443_add-original-language-analysis.sql');
     if (!project) throw new Error('Pass --project app, bible, or commentary.');
+    // This helper drops and rebuilds the public schema, so the
+    // target is validated as loopback BEFORE any client is
+    // constructed: a misconfigured MIGRATION_TEST_DATABASE_URL can
+    // never reach a real database.
+    assertLoopbackDatabaseUrl(process.env.MIGRATION_TEST_DATABASE_URL, 'MIGRATION_TEST_DATABASE_URL');
     const migrationsDir = projectDir(project);
     const db = new Client({ connectionString: process.env.MIGRATION_TEST_DATABASE_URL, connectionTimeoutMillis: 5000 });
     await db.connect();
@@ -53,4 +59,8 @@ async function main() {
         await db.end();
     }
 }
-main().catch(error => { console.error(error.message); process.exitCode = 1; });
+if (require.main === module) {
+    main().catch(error => { console.error(error.message); process.exitCode = 1; });
+}
+
+module.exports = { main };

@@ -292,6 +292,20 @@ function tlsConfigurationProblem(target, tlsOptionsFor = loadTlsOptionsFor()) {
                 problem: `remote host ${target.host} is configured with sslmode=disable`,
             };
         }
+        // tlsOptionsFor now refuses the certificate-weakening modes
+        // itself; report that refusal as the finding instead of
+        // crashing the verifier.
+        if (/sslmode=no-verify|uselibpqcompat=true/.test(error.message)) {
+            const parsed = new URL(target.url);
+            const sslmode = parsed.searchParams.get('sslmode');
+            const libpqCompat = parsed.searchParams.get('uselibpqcompat') === 'true';
+            return {
+                options: null,
+                problem: `remote host ${target.host} is configured with sslmode=${sslmode}` +
+                    `${libpqCompat ? ' and uselibpqcompat=true' : ''}, ` +
+                    'which does not fully verify the server certificate',
+            };
+        }
         throw error;
     }
     if (target.loopback) return { options, problem: null };
