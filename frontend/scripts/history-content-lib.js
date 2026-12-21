@@ -920,6 +920,14 @@ const TITLE_COLLISION_ALLOWLIST = new Set([
     // (Flagged C1 deviation: one allowlist line in the shared gate lib,
     // added by the Song of Solomon Batch 1 PR.)
     "source-wikipedia-song-of-songs",
+    // Jeremiah JR08: "Jeremiah 33" is ordinary published prose — the
+    // published 1 Chronicles category 1-chronicles-covenant-with-
+    // david.json uses the phrase "Targets Jeremiah 33:15, 17, 20–21"
+    // in a connection note — not a citation of the Wikipedia
+    // Jeremiah 33 source. The id check still applies. (Flagged C1
+    // deviation: one allowlist line in the shared gate lib, added by
+    // the Jeremiah Batch 3 PR.)
+    "source-wikipedia-jeremiah-33",
 ]);
 
 // A non-published title is a leak signal only as a whole phrase on word
