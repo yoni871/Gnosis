@@ -124,8 +124,13 @@ preview deployment).
 
 ## Production promotion
 
-Unchanged: merge `main` into `production` via a PR, check that PR's
-preview, then merge. A push to `production` still deploys to production
+Promotion follows the reviewed safeguards in
+[ProductionPromotionRunbook](ProductionPromotionRunbook.md): a defined
+change-scope manifest (never "auto all main"), nine-check CI/security +
+QA PASS at the exact head, explicit owner approval, Production carry-over
+verification, and registration remaining disabled. Mechanically it is
+still a PR merging `main` into `production`; check that PR's preview,
+then the owner merges. A push to `production` still deploys to production
 automatically (`"production": true`).
 
 ## If the quota is hit anyway
