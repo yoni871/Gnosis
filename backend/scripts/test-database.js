@@ -166,8 +166,8 @@ async function main() {
                 assert.equal(result.status, 1);
                 assert.equal(result.signal, null);
                 assert.ok(result.output.includes('intentional harness failure marker'));
-                assert.match(result.output, /# pass 3\b/);
-                assert.match(result.output, /# fail 1\b/);
+                assert.match(result.output, /(?:#|ℹ) pass 3\b/);
+                assert.match(result.output, /(?:#|ℹ) fail 1\b/);
                 throw marker;
             });
             assert.fail('Intentional failure was not propagated.');
