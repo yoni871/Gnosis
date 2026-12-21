@@ -56,7 +56,7 @@ remain private outside Git; collection guidance is in
 
 ## Installation and explicit targets
 
-Use Node 22 and `npm ci` from `backend/`. Stable `node-pg-migrate` is pinned at
+Use Node 24 and `npm ci` from `backend/`. Stable `node-pg-migrate` is pinned at
 8.0.4. All commands below run from `backend/` and require `--target` and
 `--project` (one of `app`, `bible`, `commentary`). No command silently falls
 back to the application's DATABASE_URL.

@@ -200,7 +200,7 @@ DeleteObject, lifecycle, or policy administration permission.
 
 The sample systemd service and timer under `ops/backup/` are **examples only**;
 no timer is installed or enabled by this PR. Configure a dedicated private
-host with Node 22, matching PostgreSQL clients, AWS CLI, and a secret manager
+host with Node 24, matching PostgreSQL clients, AWS CLI, and a secret manager
 that injects the three source URLs and a 32-byte key. Prefer a private
 `GNOSIS_BACKUP_KEY_FILE` (absolute path) containing its 64-character hex
 encoding with mode `0600`, owned by the backup service account; the runner
