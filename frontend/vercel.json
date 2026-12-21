@@ -1294,6 +1294,71 @@
       "source": "/biblical-history/isaiah",
       "destination": "/biblical-history/isaiah-rebellious-children-and-the-vineyard",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/jeremiah/jeremiah-a-lion-from-the-north",
+      "destination": "/biblical-history/jeremiah-a-lion-from-the-north",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jeremiah/jeremiah-babylon-fallen-and-the-appendix",
+      "destination": "/biblical-history/jeremiah-babylon-fallen-and-the-appendix",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jeremiah/jeremiah-oracles-against-the-nations-egypt-to-elam",
+      "destination": "/biblical-history/jeremiah-oracles-against-the-nations-egypt-to-elam",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jeremiah/jeremiah-shepherds-figs-and-the-cup",
+      "destination": "/biblical-history/jeremiah-shepherds-figs-and-the-cup",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jeremiah/jeremiah-the-book-of-consolation-and-the-new-covenant",
+      "destination": "/biblical-history/jeremiah-the-book-of-consolation-and-the-new-covenant",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jeremiah/jeremiah-the-broken-covenant-and-the-confessions",
+      "destination": "/biblical-history/jeremiah-the-broken-covenant-and-the-confessions",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jeremiah/jeremiah-the-call-and-the-forsaken-fountain",
+      "destination": "/biblical-history/jeremiah-the-call-and-the-forsaken-fountain",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jeremiah/jeremiah-the-fall-gedaliah-and-the-flight-to-egypt",
+      "destination": "/biblical-history/jeremiah-the-fall-gedaliah-and-the-flight-to-egypt",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jeremiah/jeremiah-the-potters-house-and-the-broken-bottle",
+      "destination": "/biblical-history/jeremiah-the-potters-house-and-the-broken-bottle",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jeremiah/jeremiah-the-scroll-the-cistern-and-the-burning-city",
+      "destination": "/biblical-history/jeremiah-the-scroll-the-cistern-and-the-burning-city",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jeremiah/jeremiah-the-temple-sermon-and-the-lying-pen",
+      "destination": "/biblical-history/jeremiah-the-temple-sermon-and-the-lying-pen",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jeremiah/jeremiah-the-yoke-and-the-letter-to-the-exiles",
+      "destination": "/biblical-history/jeremiah-the-yoke-and-the-letter-to-the-exiles",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jeremiah",
+      "destination": "/biblical-history/jeremiah-the-call-and-the-forsaken-fountain",
+      "permanent": true
     }
   ],
   "rewrites": [
