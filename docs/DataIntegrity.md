@@ -55,7 +55,7 @@ accepts no table name or predicate.
 | `bible.orphan_verses` | `bible_verses` with null/missing `chapter_id` |
 | `bible.empty_chapters` | chapters with zero verses |
 | `bible.book_count` | `bible_books` count differs from 66 (violations = absolute difference) |
-| `commentary.orphan_entries` | `commentary_entries` whose commentary is missing, or whose commentary's source is missing |
+| `commentary.orphan_entries` | `commentary_entries` whose commentary is missing, or whose commentary names a source that is missing (NULL `source_id` is schema-legal, not a violation) |
 | `commentary.book_count` | Commentary `bible_books` copy count differs from 66 |
 | `cross.book_alignment` | Bible vs Commentary `bible_books` id sets differ (violations = symmetric-difference size) |
 | `cross.user_passage_books` | distinct `book_id` values in notes/bookmarks/highlights/reading state absent from the Bible catalogue |

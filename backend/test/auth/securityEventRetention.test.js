@@ -175,6 +175,11 @@ test('retention alert email is sanitized and addressed to the ops mailbox', asyn
     assert.deepEqual(captured.body.to, ['studygnosis.general@gmail.com']);
     assert.match(captured.body.subject, /missed-run/);
     assert.doesNotMatch(captured.body.text, /user_id|Bearer|test-key/);
+    // D1 regression: EMAIL_FROM unset falls back to DEFAULT_EMAIL_FROM.
+    const fallback = await sendRetentionAlert('missed-run',
+        { fetchImpl, env: { RESEND_API_KEY: 'test-key' } });
+    assert.equal(fallback.sent, true);
+    assert.equal(captured.body.from, 'Gnosis <noreply@mail.studygnosis.com>');
     // Unconfigured email never throws and reports not-configured.
     assert.deepEqual(await sendRetentionAlert('overdue', { fetchImpl, env: {} }),
         { sent: false, reason: 'not-configured' });
