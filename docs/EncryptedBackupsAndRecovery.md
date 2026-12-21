@@ -173,16 +173,12 @@ References: [PostgreSQL `pg_dump` and RLS behavior](https://www.postgresql.org/d
 
 ## Phase 5 PR 4: inactive off-site runner
 
-**Source-scope decision required:** the current bundle format and runner cover
-three database sources: App, Bible, and Commentary. The owner has identified
-four authorized sources, but the fourth source's identity and recovery treatment
-are not recorded here. The runner now requires
-`GNOSIS_BACKUP_APPROVED_SOURCES=app,bible,commentary` and rejects any other
-inventory, including a fourth name. Do not set this gate or activate the job
-until the owner decides whether the fourth source requires its own encrypted
-backup artifact and restore test or is covered by a separate approved process.
-If it belongs in this bundle, extend the format, verifier, restore path, and
-tests before activation.
+**Approved source scope:** the complete encrypted backup scope is exactly
+three database sources: App, Bible, and Commentary. The fourth encrypted file
+is the sealed manifest, not a source. Set
+`GNOSIS_BACKUP_APPROVED_SOURCES=app,bible,commentary` on the private runner;
+the scope check rejects missing, duplicate, or unexpected sources. This
+approval does not activate the backup job.
 
 `backend/scripts/db/run-independent-backup.js` is the proposed scheduled entry
 point. It uses the existing three-project encrypted dump, uploads exactly four
@@ -234,8 +230,8 @@ with deletion authority held outside the backup writer. Test alert delivery,
 missing-heartbeat detection, object lock, and a recovery-identity download
 before activation. Run a monthly isolated restore from a downloaded bundle.
 
-**Owner decisions before activation:** resolve the fourth source scope; approve
-the independent destination account/provider and recurring storage, request,
+**Owner decisions before activation:** approve the independent destination
+account/provider and recurring storage, request,
 retrieval, and immutable-retention costs; backup reader database grants (including BYPASSRLS),
 key custody and recovery access, schedule and acceptable RPO/RTO, retention
 period versus the published privacy/deletion terms, immutable storage duration,

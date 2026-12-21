@@ -17,7 +17,7 @@ function approvedScope(env = process.env) {
     const sources = (env.GNOSIS_BACKUP_APPROVED_SOURCES || '').split(',').map(value => value.trim());
     if (sources.length !== PROJECTS.length || new Set(sources).size !== PROJECTS.length ||
         sources.some(source => !PROJECTS.includes(source))) {
-        throw new Error('Approved backup source scope must exactly match supported sources: app,bible,commentary. Resolve any fourth source before activation.');
+        throw new Error('Approved backup source scope must exactly match app,bible,commentary.');
     }
 }
 async function backupKey(env = process.env) {
