@@ -1,6 +1,6 @@
 # Automated testing and CI
 
-Use Node 22.14.0 and npm. Install reproducibly in both directories:
+Use Node 22.24.0 (the current patched 22.x security release) and npm. Install reproducibly in both directories:
 
 ```sh
 cd backend
@@ -220,7 +220,7 @@ flags. Never print or upload connection strings, JWTs, environment dumps or data
 
 Pull requests targeting main, pushes to main and manual workflow runs execute:
 
-- Backend tests on Node 22.14.0.
+- Backend tests on Node 22.24.0.
 - Frontend tests and isolated production build.
 - The complete migration suite and public CLI checks on PostgreSQL 14 and 18.
 
