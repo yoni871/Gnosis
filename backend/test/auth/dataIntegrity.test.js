@@ -334,6 +334,13 @@ test("data-integrity alert email is sanitized; unknown/unconfigured never throw"
         assert.match(captured.body.subject, new RegExp(kind));
         assert.doesNotMatch(captured.body.text, /user_id|Bearer|test-key|violations/);
     }
+    // D1 regression: EMAIL_FROM unset falls back to DEFAULT_EMAIL_FROM
+    // (documented default config), so alerts still send.
+    const fallback = await sendDataIntegrityAlert("checks-failed",
+        { fetchImpl, env: { RESEND_API_KEY: "test-key" } });
+    assert.equal(fallback.sent, true);
+    assert.equal(captured.body.from, "Gnosis <noreply@mail.studygnosis.com>");
+    // No API key at all: still log-only not-configured, never throws.
     assert.deepEqual(await sendDataIntegrityAlert("checks-failed", { fetchImpl, env: {} }),
         { sent: false, reason: "not-configured" });
     assert.deepEqual(await sendDataIntegrityAlert("bogus", { fetchImpl, env }),
@@ -366,4 +373,28 @@ test("migration is definer-scoped, fail-closed on RLS, and records sanitized run
         "../../src/routes/dataIntegrityRoutes.js"), "utf8");
     assert.match(route, /router\.get\("\/data-integrity", rateLimit,/);
     assert.match(route, /router\.get\("\/data-integrity\/health", rateLimit,/);
+});
+
+test("orphan_entries counts missing commentary/dangling source, not NULL source (D2)", async () => {
+    const sqlSeen = [];
+    const pools = stubPools({ appRows: cleanAppRows() });
+    const inner = pools.commentaryPool.query;
+    pools.commentaryPool = { query: async (sql) => { sqlSeen.push(sql); return inner(sql); } };
+    const result = await runDataIntegrityChecks(pools);
+    assert.equal(result.ok, true);
+    const orphanSql = sqlSeen.find(sql => sql.includes("commentary_entries"));
+    assert.ok(orphanSql, "orphan_entries query issued");
+    // NULL source_id is schema-legal: only a non-null source that is
+    // missing from sources counts, alongside a missing commentary.
+    assert.match(orphanSql, /c\.source_id IS NOT NULL/);
+    assert.doesNotMatch(orphanSql, /JOIN sources/);
+});
+
+test("search-path migration pins pg_temp last on both definer functions (D3)", () => {
+    const sql = fs.readFileSync(path.join(__dirname,
+        "../../../database/migrations/app/20261224000000_data-integrity-search-path.sql"), "utf8");
+    assert.match(sql, /ALTER FUNCTION data_integrity_app_checks\(INTEGER\[\]\)\s+SET search_path = public, pg_temp;/);
+    assert.match(sql, /ALTER FUNCTION record_data_integrity_run\(TIMESTAMPTZ, TIMESTAMPTZ, BOOLEAN, INTEGER, INTEGER, JSONB\)\s+SET search_path = public, pg_temp;/);
+    assert.match(sql, /-- Down Migration/);
+    assert.doesNotMatch(sql, /^\s*GRANT /m, "no GRANT statements in migrations");
 });

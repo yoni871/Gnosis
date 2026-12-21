@@ -65,12 +65,22 @@ const COMMENTARY_CHECKS = [
         // Entries whose commentary is missing, or whose commentary's
         // source is missing (commentaries.source_id -> sources.id).
         id: "commentary.orphan_entries",
+        // A NULL commentaries.source_id is schema-legal (source-less
+        // commentary), not corruption: count only entries whose
+        // commentary is missing, or whose commentary names a source
+        // that does not exist.
         sql: `SELECT count(*)::int AS violations FROM commentary_entries e
               WHERE e.commentary_id IS NULL
                  OR NOT EXISTS (
                         SELECT 1 FROM commentaries c
-                        JOIN sources s ON s.id = c.source_id
-                        WHERE c.id = e.commentary_id)`,
+                        WHERE c.id = e.commentary_id)
+                 OR EXISTS (
+                        SELECT 1 FROM commentaries c
+                        WHERE c.id = e.commentary_id
+                          AND c.source_id IS NOT NULL
+                          AND NOT EXISTS (
+                                SELECT 1 FROM sources s
+                                WHERE s.id = c.source_id))`,
     },
 ];
 
