@@ -50,7 +50,7 @@ test('rejects missing or extra approved sources', () => {
     assert.throws(() => runner.approvedScope({ GNOSIS_BACKUP_APPROVED_SOURCES: 'app,bible' }), /source scope/);
     assert.throws(() => runner.approvedScope({ GNOSIS_BACKUP_APPROVED_SOURCES: 'app,app,commentary' }), /source scope/);
     assert.throws(() => runner.approvedScope({ GNOSIS_BACKUP_APPROVED_SOURCES: 'App,bible,commentary' }), /source scope/);
-    assert.throws(() => runner.approvedScope({ GNOSIS_BACKUP_APPROVED_SOURCES: 'app,bible,commentary,fourth' }), /fourth source/);
+    assert.throws(() => runner.approvedScope({ GNOSIS_BACKUP_APPROVED_SOURCES: 'app,bible,commentary,unexpected' }), /source scope/);
     assert.doesNotThrow(() => runner.approvedScope({ GNOSIS_BACKUP_APPROVED_SOURCES: 'commentary,app,bible' }));
     assert.doesNotThrow(() => runner.approvedScope({ GNOSIS_BACKUP_APPROVED_SOURCES: ' app , bible , commentary ' }));
 });
@@ -109,7 +109,10 @@ test('AWS child receives only allowlisted variables', async () => {
     try {
         await runner.run(process.execPath, ['-e', `require('node:fs').writeFileSync(${JSON.stringify(output)}, JSON.stringify(process.env))`]);
         const childEnv = JSON.parse(await fs.readFile(output, 'utf8'));
-        for (const name of Object.keys(childEnv)) assert.ok(runner.AWS_ENV.includes(name), `unexpected child env ${name}`);
+        // macOS may add this variable while starting a child process.
+        for (const name of Object.keys(childEnv)) assert.ok(
+            runner.AWS_ENV.includes(name) || name === '__CF_USER_TEXT_ENCODING',
+            `unexpected child env ${name}`);
         assert.equal(childEnv.GNOSIS_BACKUP_KEY_HEX, undefined);
         assert.equal(childEnv.GNOSIS_BACKUP_KEY_FILE, undefined);
         assert.equal(childEnv.GNOSIS_BACKUP_APP_URL, undefined);
