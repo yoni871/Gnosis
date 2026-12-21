@@ -29,8 +29,10 @@
 // when a role cannot read every row of an RLS table.
 //
 // A restored branch is created by the operator (Neon console or API:
-// create a branch with parent_id + parent_timestamp inside the 6-hour
-// restore window), verified with this script, and then deleted. Creating
+// create a branch with parent_id + parent_timestamp inside the project's
+// verified restore window, checked per project in the console — the older
+// six-hour restore-window claim is unverified; do not rely on it),
+// verified with this script, and then deleted. Creating
 // the branch, and deleting it afterwards, are operator steps that need
 // Yonatan's approval — this script never creates or deletes anything.
 

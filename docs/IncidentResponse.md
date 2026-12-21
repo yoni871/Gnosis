@@ -85,8 +85,10 @@ Answer from the logs, not from intuition:
   for auth/session changes, the live preview checks before any
   production promotion.
 - Restore from the encrypted backup **only if data was corrupted or
-  lost**. Neon Free gives a 6-hour point-in-time recovery window per
-  project — after that, the data is gone, which is why the off-site
+  lost**. Check the actual Neon restore window and point-in-time
+  recovery capability for each project in the console; the older
+  six-hour restore-window claim is unverified — do not rely on it.
+  Outside the verified window, the data is gone, which is why the off-site
   backup routine (T1.15) exists. After any restore, verify row counts
   and hashes against the pre-incident state before serving traffic.
 
