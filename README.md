@@ -1,6 +1,6 @@
 # Gnosis
 
-Run the complete local development environment with Node 22 and Docker Desktop:
+Run the complete local development environment with Node 24 and Docker Desktop:
 
 ```sh
 npm run local:update

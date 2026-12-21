@@ -4,7 +4,7 @@
   "private": true,
   "description": "Explicit offline Bible workbook validation and transactional import",
   "engines": {
-    "node": "22.x"
+    "node": "24.x"
   },
   "scripts": {
     "start": "node src/cli.js",
