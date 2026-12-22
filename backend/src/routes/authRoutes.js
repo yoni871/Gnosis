@@ -57,6 +57,7 @@ const { dispatchEmailAfterResponse } = require("../utils/emailDispatch");
 const { isBreachedPassword } = require("../utils/breachedPasswords");
 const { audit } = require("../utils/auditLog");
 const { recordLoginDevice } = require("../services/loginDevices");
+const { notifyAccountSecurityEvent } = require("../services/accountNotifications");
 const { isAdminEmail } = require("../utils/adminAuth");
 const { createMfaEnrollToken } = require("../utils/mfaEnrollToken");
 
@@ -948,6 +949,10 @@ router.post("/change-password", authenticateToken, validateChangePassword, chang
         return res.status(401).json({ error: "Invalid email or password.", code: "INVALID_CREDENTIALS" });
     }
     await audit(pool, "password.changed", req.user.userId);
+    // Best-effort account-security email, after the change committed.
+    // notifyAccountSecurityEvent never throws, so a provider failure
+    // cannot change the password-change response.
+    await notifyAccountSecurityEvent(pool, req.user.userId, "password.changed");
     await req.rateLimit.finalize("release");
     res.set("Cache-Control", "private, no-store");
     return res.status(200).json({ changed: true });

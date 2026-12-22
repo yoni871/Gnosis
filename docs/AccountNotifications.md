@@ -12,9 +12,11 @@ block or challenge any login and does not change any auth response.
 | Audit kind | Email | When it is sent |
 | --- | --- | --- |
 | `login.new_device` | "New sign-in to your Gnosis account" | **Live in this PR.** First login from a device key not previously seen for that user. |
-| `password.changed` | "Your Gnosis password was changed" | **Wired later** — template + helper ready; call site lands with Muse 3's PR8 (see below). |
-| `mfa.enrolled` | "Two-factor authentication was turned on for your Gnosis account" | **Wired later** — template + helper ready; call site lands with Muse 3's PR7 (see below). |
-| `mfa.removed` | "Two-factor authentication was turned off for your Gnosis account" | **Wired later** — template + helper ready; call site lands with Muse 3's PR7 (see below). |
+| `password.changed` | "Your Gnosis password was changed" | **Live.** Authenticated password change completes (`routes/authRoutes.js`, after the `password.changed` audit). |
+| `mfa.enrolled` | "Two-factor authentication was turned on for your Gnosis account" | **Live.** TOTP enrolment confirms (`services/mfaService.js`, after commit + audit). |
+| `mfa.removed` | "Two-factor authentication was turned off for your Gnosis account" | **Live.** MFA disable completes (`services/mfaService.js`, after commit + audit). |
+| `recovery_code.used` | "A recovery code was used on your Gnosis account" | **Live.** A recovery code completes an MFA login (`services/mfaService.js`, after commit + audit). |
+| `recovery_codes.regenerated` | "New recovery codes were created for your Gnosis account" | **Live.** Recovery codes are regenerated (`services/mfaService.js`, after commit + audit). |
 
 Kind strings are the audit contract (`backend/src/utils/auditLog.js`)
 — this PR uses them as-is and renames nothing.
@@ -99,31 +101,16 @@ kind=login.new_device code=<code>` line and the login keeps its
 original 200 response. No log line ever carries an address, a
 message, or a stack (authErrors.js discipline).
 
-## Wiring points for Muse 3's PR7 / PR8
+## Wiring points
 
-The password-change and MFA-change emails have templates and a
-helper in this PR, but no live call site — their features do not
-exist yet. When they land, the owner PR wires one call each; no
-change to this module is needed:
-
-- **PR8 (authenticated password change):** in the service function
-  that completes the password change, immediately after the
-  `audit(db, "password.changed", userId)` call, add
-  `await notifyAccountSecurityEvent(db, userId, "password.changed")`.
-  Same best-effort discipline: the call never throws, so it cannot
-  change the password-change response.
-- **PR7 (TOTP enrol / remove):** in the service functions that
-  complete TOTP enrolment and removal, immediately after the
-  `audit(db, "mfa.enrolled", userId)` / `audit(db, "mfa.removed",
-  userId)` calls, add
-  `await notifyAccountSecurityEvent(db, userId, "mfa.enrolled")` /
-  `await notifyAccountSecurityEvent(db, userId, "mfa.removed")`.
-
-The helper resolves the recipient from the database by user id, so
-the call sites need only `db` and `userId` — no email plumbing. Do
-not add a notification call to the password-reset flow: that flow
-already emails the user, and `password_reset.completed` is not a
-notifiable kind.
+Every notifiable kind is wired at the call site that audits it,
+immediately after the audit call and after the transaction commits:
+`await notifyAccountSecurityEvent(db, userId, kind)`. The helper
+resolves the recipient from the database by user id, so call sites
+need only `db` and `userId`. The call never throws, so it cannot
+change any auth response. Do not add a notification call to the
+password-reset flow: that flow already emails the user, and
+`password_reset.completed` is not a notifiable kind.
 
 ## Tests
 
@@ -151,6 +138,6 @@ notifiable kind.
 - No live Resend send: delivery is verified only against the
   loopback stub. No live verification against preview or production
   (soak in progress; no live database was touched).
-- The password-change and MFA-change emails are template + helper
-  only until Muse 3's PR7/PR8 land; their live wiring is untested
-  until those call sites exist.
+- Live delivery on Preview/Production is verified only against the
+  loopback stub in application tests until a synthetic Preview send
+  is separately approved.
