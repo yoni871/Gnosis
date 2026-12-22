@@ -1,0 +1,26 @@
+{
+  "entries": [
+    {
+      "bookNote": "Joel 1 examines The Locusts and the Lament as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-joel-the-locusts-and-the-lament",
+      "kind": "category",
+      "narrativeOrder": 266
+    },
+    {
+      "bookNote": "Joel 2 examines Rend Your Heart and the Spirit Poured Out as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-joel-rend-your-heart-and-the-spirit-poured-out",
+      "kind": "category",
+      "narrativeOrder": 267
+    },
+    {
+      "bookNote": "Joel 3 examines The Valley of Decision as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-joel-the-valley-of-decision",
+      "kind": "category",
+      "narrativeOrder": 268
+    }
+  ],
+  "id": "joel",
+  "introduction": "Joel moves from lament over a land stripped by locusts, through the alarm of the day of the LORD and the call to rend the heart and return, to restoration, the Spirit poured out on all flesh, and the gathering of the nations in the valley of decision. These three studies follow the book's own movements; they do not claim three independently dated historical events. The book names no king and gives no date, and proposals for its setting span centuries; dating, the locusts' identity, the northern army, and the scope of its promises are carried as debated where the evidence is contested, and biblical testimony is distinguished from later interpretation.",
+  "testament": "OT",
+  "title": "Joel"
+}
