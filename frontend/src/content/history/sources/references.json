@@ -7205,5 +7205,107 @@
     "verification": "verified",
     "verificationDetail": "Verified (2026-12-22): 2 dossier keys folded (EZNN-S14-07, EZNN-S15-07). Per-key exact scope/exclusions load-bearing: EZNN-S14-07 (EZ14): Ezekiel 40 — MacArthur Study Bible notes - Whole page read in full as fetched (71 lines): notes on 40:1–48:35 introduction and Ezekiel 40 [https://lifebible.com/bible/1400/Ezekiel+40] Venue: Life Bible. Basis: Verified — read in full 2026-12-21. Literal millennial reading — paraphrase only, licensed wording nowhere quoted. | EZNN-S15-07 (EZ15): Ezekiel 40 — MacArthur Study Bible notes, section introduction - Lines 0–71 as fetched read in full: section introduction 40:1–48:35 and Ezekiel 40 notes; river-specific notes not in scope [https://lifebible.com/bible/1400/Ezekiel+40] Venue: Life Bible. Basis: Verified at stated scope 2026-12-21. Literal millennial frame — paraphrase only, licensed wording nowhere quoted. Licensed study notes: paraphrase only, licensed wording nowhere quoted. The section-introduction scope does not clear notes on chapters 41-48 or river-specific notes, and no undated MacArthur limb carries a dated reception claim. Union does not widen any dossier citation.",
     "licenseNote": "Licensed study notes; paraphrase and citation only at exact scope, licensed wording nowhere quoted."
+  },
+  "source-mechon-mamre-daniel-masoretic-text": {
+    "id": "source-mechon-mamre-daniel-masoretic-text",
+    "author": "Mechon Mamre (Masoretic text; JPS 1917 English)",
+    "title": "Hebrew Bible: Daniel (Masoretic text with JPS 1917 English)",
+    "publisher": "Mechon Mamre (mechon-mamre.org)",
+    "year": "n.d. (accessed 2026-12-22)",
+    "pagesOrSection": "The stored King James text of Daniel 1:1–12:13 (357 verses), together with the King James wording of the other passages cited alongside it. The Hebrew and Aramaic text was not read for these pages.",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-22): 12 dossier keys folded (DNNN-S01-01, DNNN-S01-02, DNNN-S02-01, DNNN-S02-02, DNNN-S03-01, DNNN-S03-02, DNNN-S04-01, DNNN-S04-02, DNNN-S05-01, DNNN-S05-02, DNNN-S06-01, DNNN-S06-02). Per-key exact scope/exclusions load-bearing: DNNN-S01-01 (DN01): Daniel 1:1–2:49, stored KJV text — Daniel 1:1–2:49 read in full (70 verses) [(Stored record; no public URL)] Venue: Gnosis KJV workbook kjv.xlsx via daniel/kjv-daniel.txt. Basis: Verified — read in full. Hebrew/Aramaic not read, stated. | DNNN-S01-02 (DN01): KJV wordings of other passages cited — Jeremiah 25:1; Jeremiah 46:2; Isaiah 39:7; Ezekiel 14:14; Ezekiel 28:3; Genesis 41:16; Daniel 7:14 [(Stored record)] Venue: Gnosis KJV workbook kjv.xlsx. Basis: Verified — checked directly. | DNNN-S02-01 (DN02): Daniel 3:1–4:37, stored KJV text — Daniel 3:1–4:37 read in full (67 verses) [(Stored record)] Venue: Gnosis KJV workbook via daniel/kjv-daniel.txt. Basis: Verified — read in full. Aramaic not read, stated. | DNNN-S02-02 (DN02): KJV wordings of other passages cited — Exodus 20:3; Hebrews 11:34; Ezekiel 31:3; Isaiah 14:13; Genesis 11:4 [(Stored record)] Venue: Gnosis KJV workbook. Basis: Verified — checked directly. | DNNN-S03-01 (DN03): Daniel 5:1–6:28, stored KJV text — Daniel 5:1–6:28 read in full (59 verses) [(Verification read record; no public URL)] Venue: Gnosis verification read record `kjv.xlsx`, sheet *KJV*. Basis: Verified — read in full 2026-12-22 from the stored KJV workbook. Every Daniel 5–6 quotation in this dossier is taken from this text. | DNNN-S03-02 (DN03): KJV wordings of other passages cited in the comparisons and connections (Daniel 2:38, 44; 4:25; Isaiah 13:17; Jeremiah 51:11; Genesis 41:41; Esther 1:19; 8:8) — The cited verses, checked against the workbook [(Verification read record; no public URL)] Venue: Gnosis verification read record `kjv.xlsx`, sheet *KJV*. Basis: Verified — checked directly against `kjv.xlsx`, sheet *KJV*, 2026-12-22. | DNNN-S04-01 (DN04): Daniel 7:1–8:27, stored KJV text — Daniel 7:1–8:27 read in full (55 verses) [(Verification read record; no public URL)] Venue: Gnosis verification read record `kjv.xlsx`, sheet *KJV*. Basis: Verified — read in full 2026-12-22 from the stored KJV workbook. Every Daniel 7–8 quotation in this dossier is taken from this text. | DNNN-S04-02 (DN04): KJV wordings of other passages cited in the comparisons and connections (Daniel 2:38, 44; 9:27; 11:31; 12:11; Matthew 24:30; 26:64; Mark 14:62; Revelation 13:1–2; Ezekiel 14:14; 28:3) — The cited verses, checked against the workbook [(Verification read record; no public URL)] Venue: Gnosis verification read record `kjv.xlsx`, sheet *KJV*. Basis: Verified — checked directly against `kjv.xlsx`, sheet *KJV*, 2026-12-22. | DNNN-S05-01 (DN05): Daniel 9:1–10:21, stored KJV text — Daniel 9:1–10:21 read in full (48 verses) [(Verification read record; no public URL)] Venue: Gnosis verification read record `kjv.xlsx`, sheet *KJV*. Basis: Verified — read in full 2026-12-22. Every Daniel quotation is from this text. | DNNN-S05-02 (DN05): KJV wordings of connection targets (Jeremiah 25:11; 29:10; Daniel 8:16; 11:31; 12:1; Ezra 1:1; Matthew 24:15) — Cited verses checked [(Verification read record; no public URL)] Venue: Gnosis verification read record `kjv.xlsx`, sheet *KJV*. Basis: Verified — checked against workbook 2026-12-22. | DNNN-S06-01 (DN06): Daniel 11:1–12:13, stored KJV text — Daniel 11:1–12:13 read in full (58 verses) [(Verification read record; no public URL)] Venue: Gnosis verification read record `kjv.xlsx`, sheet *KJV*. Basis: Verified — read in full 2026-12-22. | DNNN-S06-02 (DN06): KJV wordings of connection targets (Daniel 7:25; 8:11; 9:27; 10:21; Ezekiel 37:12; Matthew 24:15, 21) — Cited verses checked [(Verification read record; no public URL)] Venue: Gnosis verification read record `kjv.xlsx`, sheet *KJV*. Basis: Verified — checked against workbook 2026-12-22. Union does not widen any dossier citation; paraphrase only, licensed wording nowhere quoted. Stored-text entry: no public URL recorded; Hebrew/Aramaic not read, stated."
+  },
+  "source-wikipedia-book-of-daniel": {
+    "id": "source-wikipedia-book-of-daniel",
+    "author": "Wikipedia contributors",
+    "title": "Book of Daniel",
+    "publisher": "Wikipedia",
+    "year": "n.d. (accessed 2026-12-22)",
+    "pagesOrSection": "For Daniel 1–4, the named sections on the book’s structure, contents, historical background, composition, and genre and meaning; for Daniel 5–8, the full article.",
+    "url": "https://en.wikipedia.org/wiki/Book_of_Daniel",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-22): 4 dossier keys folded (DNNN-S01-03, DNNN-S02-03, DNNN-S03-03, DNNN-S04-03). Per-key exact scope/exclusions load-bearing: DNNN-S01-03 (DN01): Book of Daniel — Lead, Structure, Content (chs. 1–2), Historical background, Composition (Development/Authorship/Dating), and Genre/meaning sections read 2026-12-22; not whole article [https://en.wikipedia.org/wiki/Book_of_Daniel] Venue: Wikipedia. Basis: Verified for sections stated — paraphrase-only; licensed quotations inside article excluded. | DNNN-S02-03 (DN02): Book of Daniel — Lead, Structure, Content (chs. 3–4, Greek additions), Historical background, Composition, and Genre/meaning sections read 2026-12-22; not whole article [https://en.wikipedia.org/wiki/Book_of_Daniel] Venue: Wikipedia. Basis: Verified for sections stated — paraphrase-only. | DNNN-S03-03 (DN03): Book of Daniel — Full article body [https://en.wikipedia.org/wiki/Book_of_Daniel] Venue: Wikipedia. Basis: Verified — article body read in full 2026-12-22. Structure, language division, dating debate, Darius note, and content summaries paraphrased; no wording reproduced. | DNNN-S04-03 (DN04): Book of Daniel — Full article body incl. Structure (chiasm), Historical background, Composition, Manuscripts, Genre/Meaning (four kingdoms, little horn, Son of man, ram/goat, day-numbers, Ezekiel-Daniel), Notes [https://en.wikipedia.org/wiki/Book_of_Daniel] Venue: Wikipedia. Basis: Verified — article body read in full 2026-12-22, re-read Step 5. All listed sections paraphrased; no wording reproduced. Union does not widen any dossier citation; paraphrase only, licensed wording nowhere quoted. Revision pin owed before registry; none recorded.",
+    "licenseNote": "CC BY-SA (Wikipedia); paraphrase and citation only, no article wording reproduced."
+  },
+  "source-wikipedia-belshazzar": {
+    "id": "source-wikipedia-belshazzar",
+    "author": "Wikipedia contributors",
+    "title": "Belshazzar",
+    "publisher": "Wikipedia",
+    "year": "n.d. (accessed 2026-12-22)",
+    "pagesOrSection": "The full article, used for the account of Belshazzar’s feast in Daniel 5.",
+    "url": "https://en.wikipedia.org/wiki/Belshazzar",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-22): 1 dossier keys folded (DNNN-S03-07). Per-key exact scope/exclusions load-bearing: DNNN-S03-07 (DN03): Belshazzar — Full article body [https://en.wikipedia.org/wiki/Belshazzar] Venue: Wikipedia. Basis: Verified — article body read in full at Step 5, 2026-12-22. Nabonidus parentage, regency, title limits, fate unknown paraphrased; no wording reproduced. Union does not widen any dossier citation; paraphrase only, licensed wording nowhere quoted. Revision pin owed before registry; none recorded.",
+    "licenseNote": "CC BY-SA (Wikipedia); paraphrase and citation only, no article wording reproduced."
+  },
+  "source-wikipedia-prophecy-of-seventy-weeks": {
+    "id": "source-wikipedia-prophecy-of-seventy-weeks",
+    "author": "Wikipedia contributors",
+    "title": "Prophecy of Seventy Weeks",
+    "publisher": "Wikipedia",
+    "year": "n.d. (accessed 2026-12-22)",
+    "pagesOrSection": "The whole article: its summary, composition and structure, Daniel’s prayer, genre and themes, historical-critical analysis, the seventy-weeks prophecy, and Christological readings. A modern translation quoted inside the article is not reproduced here.",
+    "url": "https://en.wikipedia.org/wiki/Prophecy_of_Seventy_Weeks",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-22): 1 dossier keys folded (DNNN-S05-03). Per-key exact scope/exclusions load-bearing: DNNN-S05-03 (DN05): Prophecy of Seventy Weeks — Whole article as accessed 2026-12-22: summary, composition/structure, prayer, genre/themes, historical-critical analysis, seventy-weeks prophecy, Christological readings (licensed NRSV quotation excluded) [https://en.wikipedia.org/wiki/Prophecy_of_Seventy_Weeks] Venue: Wikipedia. Basis: Verified — read 2026-12-22. Licensed quotations inside (NRSV) excluded, paraphrase-only; CC BY-SA. Union does not widen any dossier citation; paraphrase only, licensed wording nowhere quoted. Revision pin owed before registry; none recorded. Licensed quotations inside the article excluded.",
+    "licenseNote": "CC BY-SA (Wikipedia); paraphrase and citation only, no article wording reproduced."
+  },
+  "source-wikipedia-daniels-final-vision": {
+    "id": "source-wikipedia-daniels-final-vision",
+    "author": "Wikipedia contributors",
+    "title": "Daniel's final vision",
+    "publisher": "Wikipedia",
+    "year": "n.d. (accessed 2026-12-22)",
+    "pagesOrSection": "The whole article: its summary, composition, genre and themes, and historical background, used for Daniel 9–12. Modern translations quoted inside the article are not reproduced here.",
+    "url": "https://en.wikipedia.org/wiki/Daniel%27s_final_vision",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-22): 2 dossier keys folded (DNNN-S05-07, DNNN-S06-07). Per-key exact scope/exclusions load-bearing: DNNN-S05-07 (DN05): Daniel's final vision — Whole article as accessed: summary, composition, genre/themes, historical background (licensed quotations inside excluded) [https://en.wikipedia.org/wiki/Daniel%27s_final_vision] Venue: Wikipedia. Basis: Verified — read in full 2026-12-22. Paraphrased; CC BY-SA. | DNNN-S06-07 (DN06): Daniel's final vision — Whole article as accessed: summary, composition, genre/themes, historical background (licensed quotations inside excluded) [https://en.wikipedia.org/wiki/Daniel%27s_final_vision] Venue: Wikipedia. Basis: Verified — read in full 2026-12-22. Paraphrased; CC BY-SA. Union does not widen any dossier citation; paraphrase only, licensed wording nowhere quoted. Revision pin owed before registry; none recorded. Licensed quotations inside the article excluded.",
+    "licenseNote": "CC BY-SA (Wikipedia); paraphrase and citation only, no article wording reproduced."
+  },
+  "source-barnes-notes-daniel": {
+    "id": "source-barnes-notes-daniel",
+    "author": "Albert Barnes",
+    "title": "Barnes' Notes on the Bible — Daniel",
+    "publisher": "Truth According to Scripture; BibleHub; Internet Sacred Text Archive (public-domain reprints)",
+    "year": "19th c. / 1834 as stated per chapter (accessed 2026-12-22)",
+    "pagesOrSection": "The introduction to Daniel 1; the introduction to Daniel 5; and the chapter analysis and notes on Daniel 9, 11, and 12. The notes on Daniel 6, 7, and 8 were not used.",
+    "url": "https://www.truthaccordingtoscripture.com/commentaries/bnb/daniel-1.php",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-22): 5 dossier keys folded (DNNN-S01-04, DNNN-S03-04, DNNN-S05-04, DNNN-S06-04, DNNN-S06-05). Per-key exact scope/exclusions load-bearing: DNNN-S01-04 (DN01): Notes on the Whole Bible — Daniel 1 — Introduction/authenticity section read [https://www.truthaccordingtoscripture.com/commentaries/bnb/daniel-1.php] Venue: Truth According to Scripture (public-domain reprint). Basis: Verified for section stated — historical reading, paraphrased. | DNNN-S03-04 (DN03): Barnes' Notes — Daniel 5 — Introduction Sections I–II (authenticity objections/replies; Belshazzar) read in full at Step 5; verse notes not read [https://biblehub.com/commentaries/barnes/daniel/5.htm] Venue: BibleHub. Basis: Verified for stated scope only — introduction read 2026-12-22; cited for authenticity objections and replies, paraphrased. | DNNN-S05-04 (DN05): Notes on the Bible — Daniel chapter 9 — Chapter analysis and notes as accessed [https://archive.sacred-texts.com/bib/cmt/barnes/dan009.htm] Venue: Internet Sacred Text Archive (public-domain reprint). Basis: Verified — read 2026-12-22. Paraphrased. | DNNN-S06-04 (DN06): Notes on the Bible — Daniel chapter 11 — Chapter analysis and notes as accessed [https://archive.sacred-texts.com/bib/cmt/barnes/dan011.htm] Venue: Internet Sacred Text Archive. Basis: Verified — read 2026-12-22. Paraphrased. | DNNN-S06-05 (DN06): Notes on the Bible — Daniel chapter 12 — Chapter analysis and notes as accessed [https://archive.sacred-texts.com/bib/cmt/barnes/dan012.htm] Venue: Internet Sacred Text Archive. Basis: Verified — read 2026-12-22. Paraphrased. Union does not widen any dossier citation; paraphrase only, licensed wording nowhere quoted. Excluded Needs-checking keys DNNN-S03-05 (Daniel 6), DNNN-S04-04 (Daniel 7), DNNN-S04-05 (Daniel 8) are not cleared by this entry."
+  },
+  "source-ellicott-commentary-daniel": {
+    "id": "source-ellicott-commentary-daniel",
+    "author": "H. Deane (ed. C. J. Ellicott)",
+    "title": "Ellicott's Commentary for English Readers — Daniel",
+    "publisher": "Truth According to Scripture; BibleHub (public-domain reprints)",
+    "year": "1905 ed. / 1905 as stated per chapter (accessed 2026-12-22)",
+    "pagesOrSection": "The commentary on Daniel 1, 9 (including Excursus F), 10, and 12. No other chapters.",
+    "url": "https://www.truthaccordingtoscripture.com/commentaries/ebc/daniel-1.php",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-22): 4 dossier keys folded (DNNN-S01-05, DNNN-S05-05, DNNN-S05-06, DNNN-S06-03). Per-key exact scope/exclusions load-bearing: DNNN-S01-05 (DN01): Ellicott's Commentary — Daniel 1 — Whole chapter page read [https://www.truthaccordingtoscripture.com/commentaries/ebc/daniel-1.php] Venue: Truth According to Scripture. Basis: Verified — read in full, paraphrased. | DNNN-S05-05 (DN05): Ellicott's Commentary — Daniel 9 — Chapter page incl. Excursus F as accessed [https://biblehub.com/commentaries/ellicott/daniel/9.htm] Venue: BibleHub (public-domain reprint). Basis: Verified — read 2026-12-22. Paraphrased. | DNNN-S05-06 (DN05): Ellicott's Commentary — Daniel 10 — Chapter page as accessed [https://biblehub.com/commentaries/ellicott/daniel/10.htm] Venue: BibleHub. Basis: Verified — read 2026-12-22. Paraphrased. | DNNN-S06-03 (DN06): Ellicott's Commentary — Daniel 12 — Chapter page as accessed [https://biblehub.com/commentaries/ellicott/daniel/12.htm] Venue: BibleHub. Basis: Verified — read 2026-12-22. Paraphrased. Union does not widen any dossier citation; paraphrase only, licensed wording nowhere quoted."
+  },
+  "source-henry-commentary-daniel": {
+    "id": "source-henry-commentary-daniel",
+    "author": "Matthew Henry",
+    "title": "Commentary on the Whole Bible — Daniel",
+    "publisher": "BibleHub; Internet Sacred Text Archive; Bible History Online; Bible Gateway (public-domain reprints)",
+    "year": "1706-1714 / 18th c. as stated per chapter (accessed 2026-12-22)",
+    "pagesOrSection": "The commentary on Daniel 3 and 7 in full; the introduction and opening verses of Daniel 4; the introduction and Daniel 5:1–9; and the section on Daniel 12:1–4.",
+    "url": "https://biblehub.com/commentaries/mhcw/daniel/3.htm",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-22): 5 dossier keys folded (DNNN-S02-05, DNNN-S02-06, DNNN-S03-06, DNNN-S04-06, DNNN-S06-06). Per-key exact scope/exclusions load-bearing: DNNN-S02-05 (DN02): Commentary on the Whole Bible — Daniel 3 — Whole chapter page read 2026-12-22 [https://biblehub.com/commentaries/mhcw/daniel/3.htm] Venue: BibleHub (public-domain reprint). Basis: Verified — read in full, paraphrased. | DNNN-S02-06 (DN02): Commentary on the Whole Bible — Daniel 4 — Introduction (incl. seven-years outline) and vv.1–9 (incl. seven years on 4:4) read 2026-12-22; not whole page [https://archive.sacred-texts.com/bib/cmt/henry/dan004.htm] Venue: Internet Sacred Text Archive (public-domain reprint). Basis: Verified for sections stated — paraphrased. | DNNN-S03-06 (DN03): Commentary on the Whole Bible — Daniel 5 — Chapter introduction and 5:1–9 section read at Step 5; remainder not read [https://bible-history.com/books/matthew/Daniel/Chapter+5/] Venue: Bible History Online. Basis: Verified for stated scope only — cited for feast-as-defiance reading, paraphrased. | DNNN-S04-06 (DN04): Matthew Henry's Commentary — Daniel 7 — Full chapter page (7:1–8, 7:9–14, 7:15–28 sections) [https://biblehub.com/commentaries/mhc/daniel/7.htm] Venue: BibleHub. Basis: Verified — page read in full at Step 5, 2026-12-22. Four-empires, Messiah Son-of-man, and papal-Rome horn readings paraphrased; no wording reproduced. | DNNN-S06-06 (DN06): Commentary — Daniel 12:1–4 — Verses 1–4 section as accessed [https://www.biblegateway.com/resources/matthew-henry/Dan.12.1-Dan.12.4] Venue: Bible Gateway (public-domain reprint). Basis: Verified — read 2026-12-22 at exact scope (12:1–4 only). Paraphrased. Union does not widen any dossier citation; paraphrase only, licensed wording nowhere quoted."
+  },
+  "source-jamieson-fausset-brown-daniel-2": {
+    "id": "source-jamieson-fausset-brown-daniel-2",
+    "author": "Jamieson, Fausset and Brown",
+    "title": "Commentary Critical and Explanatory on the Whole Bible — Daniel 2",
+    "publisher": "Internet Sacred Text Archive (public-domain reprint)",
+    "year": "1882 (accessed 2026-12-22)",
+    "pagesOrSection": "The commentary on Daniel 2 in full. No other chapters.",
+    "url": "https://archive.sacred-texts.com/bib/cmt/jfb/dan002.htm",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-22): 1 dossier keys folded (DNNN-S01-06). Per-key exact scope/exclusions load-bearing: DNNN-S01-06 (DN01): Commentary Critical and Explanatory — Daniel 2 — Whole Daniel 2 page read [https://archive.sacred-texts.com/bib/cmt/jfb/dan002.htm] Venue: Internet Sacred Text Archive (public-domain reprint). Basis: Verified — read in full, paraphrased; traditional kingdom/stone reading. Union does not widen any dossier citation; paraphrase only, licensed wording nowhere quoted."
   }
 }
