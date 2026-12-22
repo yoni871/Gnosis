@@ -165,8 +165,11 @@ describe("listBooks", () => {
         const jeremiah = books.find((book) => book.id === "jeremiah");
         expect(jeremiah.categoryCount).toBe(12);
         expect(jeremiah.hasCategories).toBe(true);
-        const rest = books.filter((book) => book.id !== "genesis" && book.id !== "exodus" && book.id !== "leviticus" && book.id !== "numbers" && book.id !== "deuteronomy" && book.id !== "joshua" && book.id !== "judges" && book.id !== "ruth" && book.id !== "1-samuel" && book.id !== "2-samuel" && book.id !== "1-kings" && book.id !== "2-kings" && book.id !== "1-chronicles" && book.id !== "2-chronicles" && book.id !== "ezra" && book.id !== "nehemiah" && book.id !== "esther" && book.id !== "job" && book.id !== "psalms" && book.id !== "proverbs" && book.id !== "ecclesiastes" && book.id !== "song-of-solomon" && book.id !== "isaiah" && book.id !== "jeremiah");
-        expect(rest).toHaveLength(42);
+        const lamentations = books.find((book) => book.id === "lamentations");
+        expect(lamentations.categoryCount).toBe(5);
+        expect(lamentations.hasCategories).toBe(true);
+        const rest = books.filter((book) => book.id !== "genesis" && book.id !== "exodus" && book.id !== "leviticus" && book.id !== "numbers" && book.id !== "deuteronomy" && book.id !== "joshua" && book.id !== "judges" && book.id !== "ruth" && book.id !== "1-samuel" && book.id !== "2-samuel" && book.id !== "1-kings" && book.id !== "2-kings" && book.id !== "1-chronicles" && book.id !== "2-chronicles" && book.id !== "ezra" && book.id !== "nehemiah" && book.id !== "esther" && book.id !== "job" && book.id !== "psalms" && book.id !== "proverbs" && book.id !== "ecclesiastes" && book.id !== "song-of-solomon" && book.id !== "isaiah" && book.id !== "jeremiah" && book.id !== "lamentations");
+        expect(rest).toHaveLength(41);
         expect(rest.every((book) => book.categoryCount === 0 && !book.hasCategories)).toBe(true);
     });
 });
