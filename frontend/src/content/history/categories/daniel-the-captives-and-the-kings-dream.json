@@ -4,13 +4,13 @@
     {
       "assessment": "debated",
       "claim": "[D] Date and authorship are unknown for these court tales. The book presents Daniel as a sixth-century exile carried to Babylon under Nebuchadnezzar and continuing to Cyrus (1:21); mainstream critical scholarship, paraphrased from the article read in part, dates the book's final form to the second century BC, with older court tales expanded by later visions, while traditional readers defend sixth-century authorship. Neither side is settled here and no date is assigned to chapters 1–2.",
-      "evidence": "Stored text for the range; positions paraphrased from Wikipedia (, sections read) and Barnes's authenticity defence (, introduction read), capped debated [D].",
+      "evidence": "Stored text for the range; positions paraphrased from the Wikipedia article on the Book of Daniel (the sections on historical background and composition) and from Barnes's defence of the book's authenticity in his introduction to Daniel 1. The claim is capped at debated.",
       "id": "clm-daniel-01-001"
     },
     {
       "assessment": "debated",
       "claim": "[D] In the third year of Jehoiakim Nebuchadnezzar besieged Jerusalem and carried part of the temple vessels to Shinar: \"In the third year of the reign of Jehoiakim king of Judah came Nebuchadnezzar king of Babylon unto Jerusalem, and besieged it.\" \"And the Lord gave Jehoiakim king of Judah into his hand, with part of the vessels of the house of God: which he carried into the land of Shinar to the house of his god; and he brought the vessels into the treasure house of his god.\" The third-year dating sits beside Jeremiah's fourth year for Nebuchadrezzar's first year and Carchemish; Ellicott harmonises by a march begun in the third year; the discrepancy between the two datings is not settled here.",
-      "evidence": "Stored KJV text, read in full. Ellicott's march discussion paraphrased (, read in full); Jeremiah wordings.",
+      "evidence": "Stored KJV text, read in full. Ellicott's discussion of the march, in his commentary on Daniel 1 read in full, is paraphrased; the Jeremiah wordings are quoted from the stored King James text.",
       "id": "clm-daniel-01-002"
     },
     {
@@ -174,7 +174,7 @@
   ],
   "date": {
     "label": "Date debated (Daniel 1:1–2:49)",
-    "note": "The book presents Daniel as a sixth-century exile; authorship and dating are debated [D], with second-century final-form arguments also made. No invented date is given.",
+    "note": "The book presents Daniel as a sixth-century exile; authorship and dating are debated, with second-century final-form arguments also made. No invented date is given.",
     "type": "unknown",
     "yearEnd": null,
     "yearStart": null

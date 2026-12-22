@@ -4,7 +4,7 @@
     {
       "assessment": "established",
       "claim": "Belshazzar feasts with a thousand lords and drinks from the Jerusalem temple vessels, praising gods of gold, silver, brass, iron, wood, and stone: \"Belshazzar the king made a great feast to a thousand of his lords, and drank wine before the thousand.\"",
-      "evidence": "Stored KJV text, Daniel 5:1–4, read in full; feast-as-defiance reading paraphrased from.",
+      "evidence": "Stored KJV text, Daniel 5:1–4, read in full; the feast-as-defiance reading is paraphrased from Barnes's introduction to Daniel 5.",
       "id": "clm-daniel-03-001"
     },
     {
@@ -40,7 +40,7 @@
     {
       "assessment": "debated",
       "claim": "[D] Belshazzar's identity is debated: the text calls him king and Nebuchadnezzar's son; cuneiform records name him Nabonidus's firstborn and regent in Babylon, never formally titled king in dated documents. Regent-effectively-king and late-compression readings both stand.",
-      "evidence": "Stored KJV text for the book's presentation; cuneiform regency paraphrased from, read in full. None adopted.",
+      "evidence": "Stored KJV text for the book's presentation; the cuneiform regency evidence is paraphrased from the Wikipedia article on Belshazzar, read in full. None adopted.",
       "id": "clm-daniel-03-007"
     },
     {
@@ -192,7 +192,7 @@
   ],
   "date": {
     "label": "Date debated (Daniel 5:1–6:28)",
-    "note": "The book presents Daniel as a sixth-century exile; authorship and dating are debated [D], with second-century final-form arguments also made. No invented date is given.",
+    "note": "The book presents Daniel as a sixth-century exile; authorship and dating are debated, with second-century final-form arguments also made. No invented date is given.",
     "type": "unknown",
     "yearEnd": null,
     "yearStart": null
