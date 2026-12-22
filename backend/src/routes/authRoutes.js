@@ -872,9 +872,7 @@ router.delete("/sessions/:id", authenticateToken, sessionRevokeRateLimit, withRa
     if (!revoked) {
         return res.status(404).json({ error: "Session not found.", code: "SESSION_NOT_FOUND" });
     }
-    // AUDIT (PR #78 rebase): emit audit('session.revoked', { userId,
-    // sessionId, current }) through Main Muse's audit() helper once
-    // security/audit-logging lands. No audit table is created here.
+    await audit(pool, "session.revoked", req.user.userId);
     if (sessionId === req.user.sid) {
         sessions.clearCookie(res);
     }
@@ -916,9 +914,7 @@ router.post("/change-password", authenticateToken, validateChangePassword, chang
         await req.rateLimit.finalize("count");
         return res.status(401).json({ error: "Invalid email or password.", code: "INVALID_CREDENTIALS" });
     }
-    // AUDIT (PR #78 rebase): emit audit('password.changed', { userId })
-    // through Main Muse's audit() helper once security/audit-logging
-    // lands. No audit table is created here.
+    await audit(pool, "password.changed", req.user.userId);
     await req.rateLimit.finalize("release");
     res.set("Cache-Control", "private, no-store");
     return res.status(200).json({ changed: true });
