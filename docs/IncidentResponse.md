@@ -44,10 +44,42 @@ timeline there; never put incident notes or private content in the repo.
 
 Do these in order; stop the bleeding before diagnosing the cause.
 
-1. **Revoke the affected sessions.** Use logout-all for the affected
-   user (`POST /api/auth/logout-all`; see [Sessions](Sessions.md)).
-   Logout-all revokes every refresh session for that user; the access
-   token then dies at its 15-minute expiry at the latest.
+1. **Revoke the affected sessions.** Two distinct mechanisms — do not
+   confuse them:
+
+   - **User-initiated logout-all** (`POST /api/auth/logout-all`; see
+     [Sessions](Sessions.md)): the account holder, authenticated as
+     themselves, revokes every refresh session for their own account.
+     Use this when the user can still authenticate and cooperate.
+   - **Operator containment**
+     (`POST /api/internal/operator/revoke-user-sessions`): an authorized
+     operator revokes every live session of a target account when the
+     holder cannot authenticate (compromised, locked out, unavailable).
+     It needs none of the target's credentials. Authorization is
+     layered and fail-closed: a valid operator session with enrolled,
+     session-verified MFA, the operator account's email on the
+     `ADMIN_EMAILS` allowlist (empty/unset allowlist refuses everyone),
+     and an exact confirmation string in an exact-shape body naming the
+     target by integer user id. Self-targeting is refused; the call is
+     idempotent (a repeat reports zero revoked) and rate-limited. The
+     only write is revoking the target's live sessions — no account
+     deletion, password reset, MFA change, or data read.
+
+   Either way, revocation is immediate for refresh (rotation/access
+   recheck the revoked session row); do not rely on access-token expiry
+   as the containment mechanism.
+
+   **Operator containment procedure:** confirm the target user id and
+   the authorization basis first; execute once from the operator's own
+   MFA-verified session; verify from the response (status and revoked
+   count) and, where safe, that the target's refresh is rejected;
+   preserve evidence — the `operator.sessions_revoked` audit event, the
+   route's safe log line (operator id, target id, count), exact times,
+   and the incident-register entry. Never record or transmit operator
+   or target credentials, tokens, or secret values in the incident
+   record, logs, or messages. Live Preview verification of this path
+   (2026-12-22, QA PASS) is recorded in
+   [Phase7PreviewEvidence](Phase7PreviewEvidence.md).
 2. **Rotating `JWT_SECRET` alone does not revoke sessions.** Sessions
    live in the database, not in the token. If you rotate the secret,
    pair it with a session-revocation step (logout-all for the affected
