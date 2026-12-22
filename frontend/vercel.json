@@ -1389,6 +1389,86 @@
       "source": "/biblical-history/lamentations",
       "destination": "/biblical-history/lamentations-the-widowed-city",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-a-new-heart-and-the-dry-bones",
+      "destination": "/biblical-history/ezekiel-a-new-heart-and-the-dry-bones",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-against-egypt-and-pharaoh",
+      "destination": "/biblical-history/ezekiel-against-egypt-and-pharaoh",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-false-prophets-and-the-useless-vine",
+      "destination": "/biblical-history/ezekiel-false-prophets-and-the-useless-vine",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-gog-of-the-land-of-magog",
+      "destination": "/biblical-history/ezekiel-gog-of-the-land-of-magog",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-signs-against-a-besieged-city",
+      "destination": "/biblical-history/ezekiel-signs-against-a-besieged-city",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-the-foundling-wife-and-the-two-eagles",
+      "destination": "/biblical-history/ezekiel-the-foundling-wife-and-the-two-eagles",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-the-glory-by-the-river-chebar",
+      "destination": "/biblical-history/ezekiel-the-glory-by-the-river-chebar",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-the-glory-departs-the-temple",
+      "destination": "/biblical-history/ezekiel-the-glory-departs-the-temple",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-the-nations-east-and-west-ammon-to-tyre",
+      "destination": "/biblical-history/ezekiel-the-nations-east-and-west-ammon-to-tyre",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-the-ordinances-and-the-healing-river",
+      "destination": "/biblical-history/ezekiel-the-ordinances-and-the-healing-river",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-the-soul-that-sins-and-the-history-reviewed",
+      "destination": "/biblical-history/ezekiel-the-soul-that-sins-and-the-history-reviewed",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-the-sword-and-the-bloody-city",
+      "destination": "/biblical-history/ezekiel-the-sword-and-the-bloody-city",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-the-temple-measured-and-the-glory-returns",
+      "destination": "/biblical-history/ezekiel-the-temple-measured-and-the-glory-returns",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-the-watchman-and-the-shepherds",
+      "destination": "/biblical-history/ezekiel-the-watchman-and-the-shepherds",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-two-sisters-and-the-boiling-pot",
+      "destination": "/biblical-history/ezekiel-two-sisters-and-the-boiling-pot",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel",
+      "destination": "/biblical-history/ezekiel-the-glory-by-the-river-chebar",
+      "permanent": true
     }
   ],
   "rewrites": [
