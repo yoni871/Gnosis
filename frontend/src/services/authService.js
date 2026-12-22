@@ -60,7 +60,9 @@ export async function getRegistrationStatus() {
     });
     if (!response.ok) throw new Error("Registration status is unavailable.");
     const data = await response.json();
-    return data?.enabled === true;
+    // Invite-only mode keeps enabled false; the form is shown so an
+    // invited address can register, and the server decides membership.
+    return { enabled: data?.enabled === true, inviteOnly: data?.inviteOnly === true };
 }
 
 export async function loginUser(credentials) {

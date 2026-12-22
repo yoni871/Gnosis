@@ -54,8 +54,8 @@ export default function RegisterPage() {
 
     useEffect(() => {
         let active = true;
-        getRegistrationStatus().then((enabled) => {
-            if (active) setRegistrationStatus(enabled ? "open" : "closed");
+        getRegistrationStatus().then(({ enabled, inviteOnly }) => {
+            if (active) setRegistrationStatus(enabled ? "open" : inviteOnly ? "invite" : "closed");
         }).catch(() => {
             if (active) setRegistrationStatus("closed");
         });
@@ -67,7 +67,7 @@ export default function RegisterPage() {
     const handleSubmit = async (event) => {
         //without this react state could reset and the app would refresh
         event.preventDefault(); //html forms normally submit to a server url and reload the page
-        if (registrationStatus !== "open" || !ageScreenComplete || ageRange === "under13"
+        if ((registrationStatus !== "open" && registrationStatus !== "invite") || !ageScreenComplete || ageRange === "under13"
             || !declaredCountry || declaredCountry === "OTHER" || eligibilityBlocked) return;
         setRegisterError("");
         setIsSubmitting(true);
@@ -390,13 +390,19 @@ export default function RegisterPage() {
                                     </Link>
                                 </p>
                             </div>
-                        ) : registrationStatus !== "open" ? (
+                        ) : registrationStatus !== "open" && registrationStatus !== "invite" ? (
                             <div role="status" aria-live="polite" className="mt-7 text-[14px] leading-6 text-[var(--text-primary)]">
                                 {registrationStatus === "checking"
                                     ? "Checking registration availability…"
                                     : "Account registration is currently closed. You can still read the Bible without an account."}
                             </div>
                         ) : !ageScreenComplete ? (
+                            <>
+                            {registrationStatus === "invite" && (
+                                <p role="status" className="mt-7 text-[14px] leading-6 text-[var(--text-primary)]">
+                                    Registration is currently invite-only. If you were invited, register with the invited email address.
+                                </p>
+                            )}
                             <form className="mt-7 space-y-5" onSubmit={(event) => {
                                 event.preventDefault();
                                 if (ageRange && declaredCountry) setAgeScreenComplete(true);
@@ -439,6 +445,7 @@ export default function RegisterPage() {
                                     Continue
                                 </button>
                             </form>
+                            </>
                         ) : ageRange === "under13" ? (
                             <div role="status" className="mt-7 space-y-4 text-[14px] leading-6 text-[var(--text-primary)]">
                                 <p>Accounts are available only to people age 13 or older. You can continue reading the Bible without an account.</p>
