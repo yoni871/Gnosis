@@ -15,14 +15,15 @@
 //
 // Failure discipline follows authErrors.js: nothing here logs a code,
 // a secret, a token, or a password. Callers log route + kind + code
-// only. Audit events (PR #78, security/audit-logging) are marked at
-// each event point with an AUDIT comment naming the kind; this PR
-// does not invent its own audit table.
+// only. Audit events are emitted through utils/auditLog (best-effort,
+// after the transaction commits or rolls back, so an audit failure
+// never changes the MFA outcome).
 
 const passwordHash = require("../utils/passwordHash");
 const pool = require("../db/db");
 const { withUser, setUserContext } = require("../db/userContext");
 const sessions = require("./sessionService");
+const { audit } = require("../utils/auditLog");
 const { isAdminEmail } = require("../utils/adminAuth");
 const { digestPasswordHash } = require("../utils/mfaEnrollToken");
 const { getMfaEncryptionKey, getCurrentMfaKeyVersion, getMfaEncryptionKeyForVersion, encryptTotpSecret, decryptTotpSecret } = require("../utils/mfaCrypto");
@@ -206,7 +207,7 @@ async function confirmEnrollment(db, userId, code, auth) {
         const step = await verifyTotpCodeStep(secret, code);
         if (step === null || !(await burnTotpStep(client, userId, step))) {
             await client.query("ROLLBACK");
-            // AUDIT (rebase onto PR #78): audit(client, "mfa.verification_failed", userId)
+            await audit(db, "mfa.verification_failed", userId);
             return { ok: false, reason: "code" };
         }
         const codes = generateRecoveryCodeSet();
@@ -232,7 +233,7 @@ async function confirmEnrollment(db, userId, code, auth) {
                 [userId, record.codeHash, record.codeSalt]);
         }
         await client.query("COMMIT");
-        // AUDIT (rebase onto PR #78): audit(pool, "mfa.enrolled", userId)
+        await audit(db, "mfa.enrolled", userId);
         return { ok: true, recoveryCodes: codes.map((record) => record.code) };
     } catch (error) {
         await client.query("ROLLBACK").catch(() => {});
@@ -403,7 +404,7 @@ async function verifyMfaChallenge(db, challengeToken, code) {
         }
         if (!codeOk) {
             await client.query("ROLLBACK");
-            // AUDIT (rebase onto PR #78): audit(client, "mfa.verification_failed", user.id)
+            await audit(db, "mfa.verification_failed", user.id);
             return { ok: false, reason: "code" };
         }
         await client.query(
@@ -413,7 +414,6 @@ async function verifyMfaChallenge(db, challengeToken, code) {
             await client.query(
                 "UPDATE mfa_recovery_codes SET used_at = now() WHERE id = $1",
                 [usedRecoveryId]);
-            // AUDIT (rebase onto PR #78): audit(client, "recovery_code.used", user.id)
         }
         // The session is issued inside this same transaction, so the
         // challenge consumption and the login are atomic: no session
@@ -429,7 +429,10 @@ async function verifyMfaChallenge(db, challengeToken, code) {
             return { ok: false, reason: "session" };
         }
         await client.query("COMMIT");
-        // AUDIT (rebase onto PR #78): audit(pool, "mfa.verified", user.id)
+        if (usedRecoveryId !== null) {
+            await audit(db, "recovery_code.used", user.id);
+        }
+        await audit(db, "mfa.verified", user.id);
         // userId rides along so the route can record the login device
         // (Phase 2 item 7): an MFA-completed login is a login, and
         // new-device detection must not skip the strongest accounts.
@@ -489,6 +492,7 @@ async function verifyPasswordAndTotp(db, userId, password, code) {
     }
     const step = await verifyTotpCodeStep(secret, code);
     if (step === null) {
+        await audit(db, "mfa.verification_failed", userId);
         return { ok: false, reason: "code" };
     }
     return { ok: true, passwordHash: user.password_hash, secretEncrypted: row.secret_encrypted, keyVersion: row.key_version, step };
@@ -538,7 +542,7 @@ async function regenerateRecoveryCodes(db, userId, password, code) {
                 [userId, record.codeHash, record.codeSalt]);
         }
         await client.query("COMMIT");
-        // AUDIT (rebase onto PR #78): audit(pool, "recovery_codes.regenerated", userId)
+        await audit(db, "recovery_codes.regenerated", userId);
         return { ok: true, recoveryCodes: codes.map((record) => record.code) };
     } catch (error) {
         await client.query("ROLLBACK").catch(() => {});
@@ -692,7 +696,7 @@ async function disableMfa(db, userId, password, code, sessionId) {
             [userId, sessionId]);
         await client.query("UPDATE auth_sessions SET mfa_verified = FALSE, mfa_generation = NULL WHERE id = $1 AND user_id = $2", [sessionId, userId]);
         await client.query("COMMIT");
-        // AUDIT (rebase onto PR #78): audit(pool, "mfa.removed", userId)
+        await audit(db, "mfa.removed", userId);
         // Note: usedRecoveryId is already spent above (marked used by
         // the bulk update); no separate update is needed.
         return { ok: true };

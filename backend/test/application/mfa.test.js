@@ -39,6 +39,11 @@ test.before(async () => {
     worker = await startBackend(context);
 });
 test.beforeEach(async () => { await database.pool.query('DELETE FROM rate_limit_attempts'); });
+async function eventCount(userId, kind) {
+    const result = await database.pool.query(
+        'SELECT count(*)::int AS n FROM security_events WHERE user_id = $1 AND kind = $2', [userId, kind]);
+    return result.rows[0].n;
+}
 test.after(async () => { if (worker) await worker.stop(); if (database) await database.close(); });
 
 async function freshUser() {
@@ -180,10 +185,13 @@ test('login returns MFA_REQUIRED; a wrong code fails and the challenge is single
     const wrong = await request('mfa/verify', { body: { challenge: challenged.data.challenge, code: '000000' } });
     assert.equal(wrong.status, 401);
     assert.equal(wrong.data.code, 'INVALID_MFA_CODE');
+    assert.equal(await eventCount(userId, 'mfa.enrolled'), 1);
+    assert.equal(await eventCount(userId, 'mfa.verification_failed'), 1);
     // The failed attempt did not consume the challenge: the same
     // challenge still accepts the right code.
     const token = await loginWithTotp(email, secret);
     assert.equal(await profile(token), 200);
+    assert.equal(await eventCount(userId, 'mfa.verified'), 1);
     // ...but that challenge is now spent: replaying it fails.
     const replay = await request('mfa/verify', { body: { challenge: challenged.data.challenge, code: await generateTotpCode(secret) } });
     assert.equal(replay.status, 401);
@@ -196,6 +204,7 @@ test('a recovery code works once, then never again', async () => {
     const first = await login(email);
     const used = await request('mfa/verify', { body: { challenge: first.data.challenge, code: recoveryCodes[0] } });
     assert.equal(used.status, 200);
+    assert.equal(await eventCount(userId, 'recovery_code.used'), 1);
     assert.equal(await profile(used.data.token), 200);
     const second = await login(email);
     const replay = await request('mfa/verify', { body: { challenge: second.data.challenge, code: recoveryCodes[0] } });
@@ -214,6 +223,7 @@ test('regenerating recovery codes invalidates the old set', async () => {
     assert.equal(wrongPassword.status, 401);
     const regenerated = await request('mfa/recovery-codes/regenerate', { token, body: { password, code: await generateTotpCodeForStep(secret, 1) } });
     assert.equal(regenerated.status, 200);
+    assert.equal(await eventCount(userId, 'recovery_codes.regenerated'), 1);
     assert.equal(regenerated.data.recoveryCodes.length, 10);
     assert.ok(!regenerated.data.recoveryCodes.some((code) => recoveryCodes.includes(code)));
     // An old unused code no longer works; a new one does.
@@ -233,6 +243,8 @@ test('disabling MFA requires password plus a code; login returns to password-onl
     assert.equal(wrongCode.status, 401);
     const disabled = await request('mfa/disable', { token, body: { password, code: await generateTotpCodeForStep(secret, 1) } });
     assert.equal(disabled.status, 200);
+    assert.equal(await eventCount(userId, 'mfa.removed'), 1);
+    assert.ok(await eventCount(userId, 'mfa.verification_failed') >= 1);
     assert.deepEqual(disabled.data, { disabled: true });
     assert.deepEqual((await get('mfa/status', token)).data, { enrolled: false });
     assert.equal((await login(email)).status, 200);

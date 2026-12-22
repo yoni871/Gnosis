@@ -46,6 +46,11 @@ async function revokeSession(token, sessionId) {
 async function changePassword(token, body) {
     return post('change-password', null, token, body);
 }
+async function eventCount(kind) {
+    const result = await database.pool.query(
+        'SELECT count(*)::int AS n FROM security_events WHERE user_id = $1 AND kind = $2', [userId, kind]);
+    return result.rows[0].n;
+}
 test('rotation, replay detection and immediate access revocation use real PostgreSQL', async () => {
     const first = await login();
     assert.equal(first.status, 200);
@@ -256,8 +261,10 @@ test('revoking an own session kills its refresh immediately and leaves other ses
     await originalPassword();
     const first = await login();
     const second = await login();
+    const revokedBefore = await eventCount('session.revoked');
     const result = await revokeSession(first.data.token, sessionIdOf(second));
     assert.equal(result.status, 204);
+    assert.equal(await eventCount('session.revoked'), revokedBefore + 1);
     assert.equal((await post('refresh', second.cookie)).status, 401);
     assert.equal(await profile(second.data.token), 403);
     assert.equal(await profile(first.data.token), 200);
@@ -290,9 +297,11 @@ test('change password revokes other sessions, keeps the current one, and swaps t
     const first = await login();
     const second = await login();
     const third = await login();
+    const changedBefore = await eventCount('password.changed');
     const result = await changePassword(first.data.token,
         { currentPassword: password, newPassword: 'replacement-change-password' });
     assert.equal(result.status, 200);
+    assert.equal(await eventCount('password.changed'), changedBefore + 1);
     assert.deepEqual(result.data, { changed: true });
     assert.equal(await profile(first.data.token), 200);
     assert.equal((await post('refresh', first.cookie)).status, 200);

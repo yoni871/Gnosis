@@ -23,11 +23,10 @@ const AUDIT_EVENT_KINDS = Object.freeze([
     "logout.all",
     // Wired by this PR (T2.6): first login from an unseen device key.
     "login.new_device",
-    // Defined only; wired by the owner PR when its feature lands.
-    // PR8 (auth hardening): single-session revoke, authenticated change.
+    // Wired Phase 7 Req 1-2: single-session revoke, authenticated change.
     "session.revoked",
     "password.changed",
-    // PR7 (auth hardening): TOTP enrol/verify/fail/remove, recovery codes.
+    // Wired Phase 7 Req 1-2: TOTP enrol/verify/fail/remove, recovery codes.
     "mfa.enrolled",
     "mfa.verified",
     "mfa.verification_failed",
