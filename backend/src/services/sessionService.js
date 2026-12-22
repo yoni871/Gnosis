@@ -155,6 +155,21 @@ async function revokeAccess(header) {
         || !/^[a-f0-9-]{36}$/.test(claims.sid)) return;
     await pool.query('UPDATE auth_sessions SET revoked_at = now() WHERE id = $1 AND user_id = $2', [claims.sid, claims.userId]);
 }
+// Operator containment (Phase 7): revoke every live session of the
+// target account and return how many were revoked. Live means not
+// already revoked and not past absolute expiry — expired sessions are
+// already dead for both access and refresh, so counting them would
+// overstate the containment. Idempotent: a repeat call returns 0.
+// Authorization, confirmation, rate limiting, and audit live in
+// routes/operatorContainmentRoutes.js; this is only the write, using
+// the same revoked_at update the app role already performs for
+// logout-all (no migration or grant change).
+async function revokeAllUserSessions(userId) {
+    const result = await pool.query(`UPDATE auth_sessions SET revoked_at = now()
+        WHERE user_id = $1 AND revoked_at IS NULL AND expires_at > now()
+        RETURNING id`, [userId]);
+    return result.rows.length;
+}
 function readCookie(req) {
     const cookies = (req.headers.cookie || '').split(';').map(part => part.trim());
     const matches = cookies.filter(part => part.startsWith(`${COOKIE}=`));
@@ -235,4 +250,4 @@ function browserSessionRequest(req, res, next) {
 }
 module.exports = { ACCESS_SECONDS, SESSION_MS, createSession, createSessionInTransaction, createPasskeySessionInTransaction, rotateSession, revokeRefresh,
     revokeAccess, readCookie, setCookie, clearCookie, browserSessionRequest, hash,
-    listSessions, revokeSession, changePassword };
+    listSessions, revokeSession, revokeAllUserSessions, changePassword };
