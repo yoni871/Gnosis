@@ -1469,6 +1469,41 @@
       "source": "/biblical-history/ezekiel",
       "destination": "/biblical-history/ezekiel-the-glory-by-the-river-chebar",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/daniel/daniel-the-captives-and-the-kings-dream",
+      "destination": "/biblical-history/daniel-the-captives-and-the-kings-dream",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/daniel/daniel-the-four-beasts-and-the-ram-and-goat",
+      "destination": "/biblical-history/daniel-the-four-beasts-and-the-ram-and-goat",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/daniel/daniel-the-furnace-and-the-tree",
+      "destination": "/biblical-history/daniel-the-furnace-and-the-tree",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/daniel/daniel-the-kings-of-the-north-and-south-and-the-resurrection",
+      "destination": "/biblical-history/daniel-the-kings-of-the-north-and-south-and-the-resurrection",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/daniel/daniel-the-seventy-weeks-and-the-man-clothed-in-linen",
+      "destination": "/biblical-history/daniel-the-seventy-weeks-and-the-man-clothed-in-linen",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/daniel/daniel-the-writing-on-the-wall-and-the-lions-den",
+      "destination": "/biblical-history/daniel-the-writing-on-the-wall-and-the-lions-den",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/daniel",
+      "destination": "/biblical-history/daniel-the-captives-and-the-kings-dream",
+      "permanent": true
     }
   ],
   "rewrites": [
