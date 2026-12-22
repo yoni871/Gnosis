@@ -70,12 +70,12 @@ test("the recovery-code templates cover use and regeneration", () => {
     assert.equal(used.subject, "A recovery code was used on your Gnosis account");
     assert.match(used.text, /A two-factor recovery code was used to sign in to your Gnosis account at Mon, 09 Nov 2026 19:05:00 GMT\./);
     assert.match(used.text, /That code cannot be used again\./);
-    assert.ok(used.text.includes(RESET_LINK));
+    assert.ok(used.text.split("\n").some((line) => line === `Reset your password: ${RESET_LINK}`));
     const regenerated = renderAccountSecurityEmail("recovery_codes.regenerated", { when: WHEN, frontendUrl: ENV.FRONTEND_URL });
     assert.equal(regenerated.subject, "New recovery codes were created for your Gnosis account");
     assert.match(regenerated.text, /A new set of two-factor recovery codes was created for your Gnosis account at Mon, 09 Nov 2026 19:05:00 GMT\./);
     assert.match(regenerated.text, /Your previous recovery codes no longer work\./);
-    assert.ok(regenerated.text.includes(RESET_LINK));
+    assert.ok(regenerated.text.split("\n").some((line) => line === `Reset your password: ${RESET_LINK}`));
 });
 
 test("templates never render a token, password, IP, or device fingerprint", () => {
