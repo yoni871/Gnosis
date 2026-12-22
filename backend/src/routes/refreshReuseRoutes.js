@@ -63,8 +63,7 @@ function createRefreshReuseRouter({
     // rateLimit is the DB-backed limiter (refresh_reuse_ip
     // 10/hour/IP); CodeQL does not model the custom middleware,
     // same as the data-integrity routes.
-    // codeql[js/missing-rate-limiting]
-    router.get("/refresh-reuse", rateLimit, async (req, res) => { // lgtm[js/missing-rate-limiting]
+    router.get("/refresh-reuse", rateLimit, async (req, res) => {
         if (!refreshReuseCronEnabled() || !bearerMatches(req)) {
             return res.status(403).json({ error: "Forbidden.", code: "FORBIDDEN" });
         }
