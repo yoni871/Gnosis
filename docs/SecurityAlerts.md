@@ -33,6 +33,37 @@ threshold: one reuse in the window is an alert**.
   the operator re-runs with a shorter `--since`). A future operator
   step can add an explicit acknowledgement table.
 
+## Scheduled reuse monitor (Phase 7 Req 3)
+
+`GET /api/internal/refresh-reuse` (`backend/src/routes/refreshReuseRoutes.js`)
+runs the reuse check on a schedule so detection no longer depends on
+an operator remembering the script. It ships **not activated**:
+fail-closed unless `REFRESH_REUSE_CRON_ENABLED` is exactly `"true"`
+and the request carries `CRON_SECRET` (≥32 chars) as a Bearer token.
+The static Vercel schedule entry `refresh-reuse` (daily 04:47 UTC,
+`backend/vercel.json`) is inert until an operator enables it and sets
+the env gate — activation is a separate owner-approved step; merging
+the code activates nothing.
+
+- Aggregate only: `summarizeRecentReuse` returns
+  `{ reuseCount, affectedUsers, latestAt }` over a 36-hour lookback
+  (daily + 12h grace). No user ids or token material in the response,
+  logs, or alert email. No migration or grants needed (app role
+  already holds `SELECT` on `security_events`).
+- Outcomes: clean window 200; any reuse 500 + `reuse-detected` alert
+  email (counts only); database failure 500 + `run-failed` alert —
+  never a silent pass. Alert delivery mirrors data-integrity alerts
+  (Resend, `EMAIL_FROM || DEFAULT_EMAIL_FROM`,
+  `REFRESH_REUSE_ALERT_EMAIL` override, log-only degradation, never
+  throws, never masks the 500). Gate/bearer failure is 403.
+- Acknowledgement: window-as-ack, same as the operator script. An
+  event alerts on every run while inside the 36h lookback, so
+  **duplicate alerts for the same event are possible by design**.
+- **Residual limitation:** no run ledger or health endpoint in this
+  PR. Two consecutive missed runs leave a blind gap no external
+  checker can see. Ledger/health parity with data integrity is a
+  follow-up owner decision.
+
 ## The new-device model
 
 On a successful login, the route calls

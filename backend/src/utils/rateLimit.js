@@ -79,6 +79,10 @@ const POLICIES = {
     // gated); daily job plus manual verification retries fit in
     // 10/hour/IP, mirroring retention_ip.
     data_integrity_ip: { windowMs: 60 * 60 * 1000, limit: 10 },
+    // Phase 7 Req 3: refresh-reuse cron endpoint (Bearer-secret
+    // gated); daily job plus manual verification retries fit in
+    // 10/hour/IP, mirroring data_integrity_ip.
+    refresh_reuse_ip: { windowMs: 60 * 60 * 1000, limit: 10 },
     // Issue #9: resend and verify limits. Resend counts every
     // structurally valid request (unknown, verified, and unverified
     // alike) because the limiter runs before any account lookup; the

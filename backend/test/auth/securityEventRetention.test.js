@@ -148,6 +148,11 @@ test('retention migration is execute-only, definer-scoped, and records runs', ()
             schedule: '17 4 * * *', timezone: 'UTC',
             path: '/api/internal/data-integrity', requestMethod: 'GET',
         },
+        // Phase 7 Req 3: ships not activated (env gate defaults off).
+        'refresh-reuse': {
+            schedule: '47 4 * * *', timezone: 'UTC',
+            path: '/api/internal/refresh-reuse', requestMethod: 'GET',
+        },
     });
 });
 
