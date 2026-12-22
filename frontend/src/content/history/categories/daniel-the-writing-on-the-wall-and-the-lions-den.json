@@ -1,0 +1,236 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "Belshazzar feasts with a thousand lords and drinks from the Jerusalem temple vessels, praising gods of gold, silver, brass, iron, wood, and stone: \"Belshazzar the king made a great feast to a thousand of his lords, and drank wine before the thousand.\"",
+      "evidence": "Stored KJV text, Daniel 5:1–4, read in full; the feast-as-defiance reading is paraphrased from Barnes's introduction to Daniel 5.",
+      "id": "clm-daniel-03-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Fingers of a man's hand write on the palace wall; the king is terrified and his wise men cannot read the writing: \"In the same hour came forth fingers of a man's hand, and wrote over against the candlestick upon the plaister of the wall of the king's palace.\"",
+      "evidence": "Stored KJV text, Daniel 5:5–9, read in full. Why the wise men could not read it is not stated.",
+      "id": "clm-daniel-03-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "The queen recalls Daniel, in whom is the spirit of the holy gods, master of magicians under Nebuchadnezzar, and he is summoned with the offer of scarlet, gold chain, and third ruler.",
+      "evidence": "Stored KJV text, Daniel 5:10–16, read in full.",
+      "id": "clm-daniel-03-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "Daniel refuses the gifts and preaches Nebuchadnezzar's humbling: the most high God gave the kingdom, pride deposed the king till he knew God rules, and Belshazzar, knowing all this, did not humble his heart but profaned the vessels: \"the God in whose hand thy breath is, and whose are all thy ways, hast thou not glorified.\"",
+      "evidence": "Stored KJV text, Daniel 5:17–24, read in full.",
+      "id": "clm-daniel-03-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "The writing is MENE, MENE, TEKEL, UPHARSIN: numbered and finished, weighed and found wanting, kingdom divided and given to the Medes and Persians: \"PERES; Thy kingdom is divided, and given to the Medes and Persians.\"",
+      "evidence": "Stored KJV text, Daniel 5:25–28, read in full.",
+      "id": "clm-daniel-03-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "As the text states it, Daniel is proclaimed third ruler; that night Belshazzar is slain and Darius the Median, about sixty-two, takes the kingdom: \"In that night was Belshazzar the king of the Chaldeans slain.\"",
+      "evidence": "Stored KJV text, Daniel 5:29–31, read in full, as the narrative's own sequence.",
+      "id": "clm-daniel-03-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Belshazzar's identity is debated: the text calls him king and Nebuchadnezzar's son; cuneiform records name him Nabonidus's firstborn and regent in Babylon, never formally titled king in dated documents. Regent-effectively-king and late-compression readings both stand.",
+      "evidence": "Stored KJV text for the book's presentation; the cuneiform regency evidence is paraphrased from the Wikipedia article on Belshazzar, read in full. None adopted.",
+      "id": "clm-daniel-03-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Darius sets 120 princes and three presidents, Daniel first, and his rivals find no fault in him except concerning the law of his God: \"We shall not find any occasion against this Daniel, except we find it against him concerning the law of his God.\"",
+      "evidence": "Stored KJV text, Daniel 6:1–5, read in full.",
+      "id": "clm-daniel-03-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "A thirty-day petition ban is signed according to the law of the Medes and Persians, which altereth not, on pain of the lions' den.",
+      "evidence": "Stored KJV text, Daniel 6:6–9, read in full.",
+      "id": "clm-daniel-03-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "Daniel prays three times a day toward Jerusalem as aforetime, is found, and is accused before the king.",
+      "evidence": "Stored KJV text, Daniel 6:10–13, read in full.",
+      "id": "clm-daniel-03-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "The king, displeased with himself, labours till sunset to deliver Daniel and cannot; Daniel is cast in, the stone sealed, and the king fasts sleepless.",
+      "evidence": "Stored KJV text, Daniel 6:14–18, read in full.",
+      "id": "clm-daniel-03-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "As the text states it, at morning Daniel is found unhurt — God sent his angel and shut the lions' mouths — and his accusers with their families are cast in and destroyed.",
+      "evidence": "Stored KJV text, Daniel 6:19–24, read in full, as the narrative's own account.",
+      "id": "clm-daniel-03-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "As the text states it, Darius decrees trembling before the God of Daniel, whose kingdom shall not be destroyed; Daniel prospers under Darius and Cyrus the Persian.",
+      "evidence": "Stored KJV text, Daniel 6:25–28, read in full.",
+      "id": "clm-daniel-03-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Darius the Mede's identity is debated: no such person is known to history on the mainstream reading; Cyaxares II and other identifications are proposed in commentary. None adopted.",
+      "evidence": "Source read in full and commentary excerpt-reported (not independently verified).",
+      "id": "clm-daniel-03-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship and date are debated: sixth-century exile presentation against second-century composition, court tales circulating earlier and visions addressing the Antiochus crisis. Date is `unknown`.",
+      "evidence": "Paraphrased from source read in full. No date adopted.",
+      "id": "clm-daniel-03-015"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The whole range lies inside the book's Aramaic section (2:4b–7:28), between Hebrew opening and Hebrew resumption at 8:1.",
+      "evidence": "Paraphrased from source read in full; the stored KJV carries no language marker, so this rests on that source and is probable.",
+      "id": "clm-daniel-03-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The irrevocable law of the Medes and Persians is debated: historical Persian court custom against narrative device. No source read here attests the custom outside Daniel and Esther, where the same motif appears (Esther 1:19; 8:8); neither custom nor device is asserted.",
+      "evidence": "Stored KJV text for the formula in Daniel 6 and the Esther parallels; absence of outside attestation stated as the limit of the sources read.",
+      "id": "clm-daniel-03-017"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 25,
+      "id": "conn-daniel-03-001",
+      "note": "Targets Daniel 4:25 (\"That they shall drive thee from men, and thy dwelling shall be with the beasts of the field, and they shall make thee to eat grass as oxen, and they shall wet thee with the dew of heaven, and seven times shall pass over thee, till thou know that the most High ruleth in the kingdom of men, and giveth it to whomsoever he will.\"). The humbling Daniel retells to Belshazzar in Daniel 5:18–22. Limits: chapter 4 is Nebuchadnezzar's decree in the book's presentation; chapter 5 draws its own lesson, that Belshazzar knew all this and did not humble his heart.",
+      "startChapter": 4,
+      "startVerse": 25,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 44,
+      "id": "conn-daniel-03-002",
+      "note": "Targets Daniel 2:44 (\"And in the days of these kings shall the God of heaven set up a kingdom, which shall never be destroyed: and the kingdom shall not be left to other people, but it shall break in pieces and consume all these kingdoms, and it shall stand for ever.\"). The everlasting kingdom beside a kingdom numbered, weighed, and divided in Daniel 5 and a kingdom that shall not be destroyed in Daniel 6:26. Limits: chapter 2 does not name the later kingdoms, and identifying them is debated.",
+      "startChapter": 2,
+      "startVerse": 44,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 13,
+      "endVerse": 17,
+      "id": "conn-daniel-03-003",
+      "note": "Targets Isaiah 13:17 (\"Behold, I will stir up the Medes against them, which shall not regard silver; and as for gold, they shall not delight in it.\"). The Medes stirred up against Babylon, beside the kingdom given to the Medes and Persians in Daniel 5:28. Limits: how this oracle relates to the book's Median figure is debated.",
+      "startChapter": 13,
+      "startVerse": 17,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 51,
+      "endVerse": 11,
+      "id": "conn-daniel-03-004",
+      "note": "Targets Jeremiah 51:11 (\"Make bright the arrows; gather the shields: the LORD hath raised up the spirit of the kings of the Medes: for his device is against Babylon, to destroy it; because it is the vengeance of the LORD, the vengeance of his temple.\"). The kings of the Medes against Babylon, beside Darius the Median taking the kingdom in Daniel 5:31. Limits: Darius's identity is debated and no identification is made here.",
+      "startChapter": 51,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 41,
+      "endVerse": 41,
+      "id": "conn-daniel-03-005",
+      "note": "Targets Genesis 41:41 (\"And Pharaoh said unto Joseph, See, I have set thee over all the land of Egypt.\"). The exile raised over a foreign realm after interpreting what the court could not, beside Daniel proclaimed third ruler and made first president. Limits: Joseph's elevation brings no plot in Genesis; Daniel's provokes the decree of Daniel 6.",
+      "startChapter": 41,
+      "startVerse": 41,
+      "type": "thematic"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 19,
+      "id": "conn-daniel-03-006",
+      "note": "Targets Esther 1:19 (\"If it please the king, let there go a royal commandment from him, and let it be written among the laws of the Persians and the Medes, that it be not altered, That Vashti come no more before king Ahasuerus; and let the king give her royal estate unto another that is better than she.\"). The unalterable law beside the law of the Medes and Persians which altereth not in Daniel 6. Limits: Esther's story counters a decree with a second decree; Daniel 6 permits the king no remedy.",
+      "startChapter": 1,
+      "startVerse": 19,
+      "type": "thematic"
+    },
+    {
+      "book": "Esther",
+      "bookId": "esther",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 8,
+      "id": "conn-daniel-03-007",
+      "note": "Targets Esther 8:8 (\"Write ye also for the Jews, as it liketh you, in the king's name, and seal it with the king's ring: for the writing which is written in the king's name, and sealed with the king's ring, may no man reverse.\"). Sealed writing no man may reverse, beside the sealed stone and unchangeable decree of Daniel 6:15–17. Limits: the parallel is of motif; whether it reflects historical custom is debated.",
+      "startChapter": 8,
+      "startVerse": 8,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Date debated (Daniel 5:1–6:28)",
+    "note": "The book presents Daniel as a sixth-century exile; authorship and dating are debated, with second-century final-form arguments also made. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "daniel",
+  "fullRange": {
+    "book": "Daniel",
+    "bookId": "daniel",
+    "endChapter": 6,
+    "endVerse": 28,
+    "startChapter": 5,
+    "startVerse": 1
+  },
+  "id": "category-daniel-the-writing-on-the-wall-and-the-lions-den",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Daniel",
+    "bookId": "daniel",
+    "endChapter": 6,
+    "endVerse": 28,
+    "startChapter": 5,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-22",
+    "notes": "Daniel category 03 (narrativeOrder 256) built from the approved research after source registration. 17 claims ({'established': 12, 'debated': 4, 'probable': 1}), 7 connection objects from 7 connection rows (exact-target), coverage Daniel 5:1–6:28. Sources list 3 appendix-cited verified registry entries at exact scope; other-book King James wording carries descriptive attribution only. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-daniel-masoretic-text",
+    "source-wikipedia-belshazzar",
+    "source-wikipedia-book-of-daniel"
+  ],
+  "status": "in-review",
+  "title": "The Writing on the Wall and the Lions' Den",
+  "topics": []
+}
