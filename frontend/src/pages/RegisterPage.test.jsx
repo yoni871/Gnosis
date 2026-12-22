@@ -30,13 +30,13 @@ function State() {
         <button onClick={logout}>Log out test session</button>
     </>;
 }
-function mount({ registrationEnabled = true } = {}) {
+function mount({ registrationEnabled = true, inviteOnly = false } = {}) {
     const requests = fetch;
     vi.stubGlobal('fetch', (url, options) => {
         if (String(url).endsWith('/auth/refresh')) return Promise.resolve(response({ error: 'No session', code: 'SESSION_INVALID' }, 401));
         if (String(url).endsWith('/auth/registration-status')) return registrationEnabled === null
             ? Promise.reject(new Error('Synthetic status failure'))
-            : Promise.resolve(response({ enabled: registrationEnabled }));
+            : Promise.resolve(response(inviteOnly ? { enabled: false, inviteOnly: true } : { enabled: registrationEnabled }));
         return requests(url, options);
     });
     render(<MemoryRouter initialEntries={['/register']}><AuthProvider><State /><Routes>
@@ -94,6 +94,15 @@ test.each([false, null])('closed or unavailable registration status hides the fo
     expect(screen.getByRole('link', { name: 'Privacy Policy' })).toHaveAttribute('href', '/privacy');
     expect(screen.getByRole('link', { name: 'Terms of Service' })).toHaveAttribute('href', '/terms');
     expect(fetchMock).not.toHaveBeenCalled();
+});
+
+test('invite-only status shows the form with neutral invite copy', async () => {
+    const fetchMock = vi.fn();
+    vi.stubGlobal('fetch', fetchMock);
+    mount({ inviteOnly: true });
+    expect(await screen.findByText(/Registration is currently invite-only/)).toBeInTheDocument();
+    expect(screen.getByRole('group', { name: 'What is your age range?' })).toBeInTheDocument();
+    expect(screen.queryByText(/Account registration is currently closed/)).not.toBeInTheDocument();
 });
 
 test('a 403 from a gate closed after page load removes the registration form', async () => {

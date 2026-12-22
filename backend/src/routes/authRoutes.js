@@ -5,11 +5,33 @@ const passwordHash = require("../utils/passwordHash");
 const router = express.Router();
 const registrationEnabled = () => process.env.PUBLIC_REGISTRATION_ENABLED === "true";
 const registrationClosedBody = { error: "Account registration is currently closed.", code: "REGISTRATION_CLOSED" };
+const { getRegistrationAllowlist, isRegistrationAllowlisted } = require("../utils/registrationAllowlist");
+
+// Registration modes, decided per request from server configuration
+// only: public (PUBLIC_REGISTRATION_ENABLED exactly "true"), invite
+// (public off and a valid non-empty REGISTRATION_ALLOWLIST_EMAILS), or
+// closed (everything else, including an invalid allowlist -- config
+// errors fail closed for everyone). Invite mode admits the request to
+// the normal eligibility/validation/rate-limit chain; membership is
+// decided in the handler, after those member-independent checks and
+// the rate-limit reservation, so a non-allowlisted attempt is counted
+// and receives the byte-identical closed body before breached-password
+// screening, hashing, or any account database access.
+function registrationMode() {
+    if (registrationEnabled()) return "public";
+    return getRegistrationAllowlist().state === "active" ? "invite" : "closed";
+}
 
 // Public status is only for the form; POST enforcement never trusts the client.
-router.get("/registration-status", (req, res) => res.json({ enabled: registrationEnabled() }));
+// Invite mode reports inviteOnly without ever naming an address.
+router.get("/registration-status", (req, res) => {
+    const mode = registrationMode();
+    if (mode === "public") return res.json({ enabled: true });
+    if (mode === "invite") return res.json({ enabled: false, inviteOnly: true });
+    return res.json({ enabled: false });
+});
 function requireOpenRegistration(req, res, next) {
-    if (!registrationEnabled()) return res.status(403).json(registrationClosedBody);
+    if (registrationMode() === "closed") return res.status(403).json(registrationClosedBody);
     return next();
 }
 const sessions = require("../services/sessionService");
@@ -269,6 +291,17 @@ const RESET_INVALID_BODY = {
 router.use("/register", requireOpenRegistration);
 router.post("/register", registrationEligibilityRateLimit, validateRegister, registerRateLimit, withRateLimitFinalize(async (req, res) => { // codeql[js/missing-rate-limiting]
     const { firstName, lastName, email, password, termsVersion } = req.validated;
+
+    // Invite-mode membership, re-decided here from current config (an
+    // allowlist removed or invalidated mid-request closes the gate).
+    // Eligibility, validation, and the rate-limit reservation above are
+    // identical for members and non-members, so none of them is a
+    // membership oracle; the attempt counts toward the per-IP limit,
+    // and the response is the same closed body as fully-closed mode.
+    if (!registrationEnabled() && !isRegistrationAllowlisted(email)) {
+        await req.rateLimit.finalize("count");
+        return res.status(403).json(registrationClosedBody);
+    }
 
 // Breached-password screening (roadmap T1.7): this handler runs only
     // after the rate limiter has reserved, and the check runs before any

@@ -183,3 +183,47 @@ proxy configuration, security-event retention operations in Production (Preview 
 independent QA. This repository change does not approve or perform those steps.
 Qualified legal advice is recommended for unresolved interpretations; a
 lawyer's signature is not automatically required by statute to open registration.
+
+## Invite-gated registration (operator provisioning)
+
+While public registration is off, `REGISTRATION_ALLOWLIST_EMAILS` can
+admit specific invited addresses without any public window. It is a
+comma-separated list parsed like `ADMIN_EMAILS` (trim, lowercase,
+exact match, read per request), with stricter failure handling:
+
+| Configuration | Mode |
+|---|---|
+| `PUBLIC_REGISTRATION_ENABLED` exactly `true` | public (allowlist ignored) |
+| public off, allowlist unset/empty | closed for everyone |
+| public off, allowlist non-empty, every entry a valid email | invite-only for listed addresses |
+| public off, allowlist contains any empty/invalid entry | **closed for everyone** (invalid entry poisons the list; never silently dropped) |
+
+In invite mode the request runs the normal chain — eligibility,
+validation, per-IP rate limit — and membership is decided after those
+member-independent checks, before breached-password screening, hashing,
+or any account database access. A non-allowlisted attempt counts toward
+the register rate limit and receives the byte-identical 403
+`REGISTRATION_CLOSED` body used when fully closed, so the response does
+not reveal allowlist membership. Password security, Terms acceptance
+and legal evidence, eligibility, and email verification are unchanged
+for invited registrations. `GET /api/auth/registration-status` returns
+`{ "enabled": false, "inviteOnly": true }` in invite mode (never the
+addresses); public and closed responses are unchanged. The register
+page shows the form in invite-only mode with neutral copy; the server
+decides membership.
+
+### Preview activation and rollback (each step owner-approved)
+
+1. Set `REGISTRATION_ALLOWLIST_EMAILS` on gnosis-api **Preview only**
+   to the invited operator email(s); redeploy Preview.
+   `PUBLIC_REGISTRATION_ENABLED` stays unset/`false` throughout.
+2. Verify status returns `{"enabled":false,"inviteOnly":true}` and a
+   non-allowlisted registration POST is refused 403
+   `REGISTRATION_CLOSED`.
+3. The invited owner registers through the normal UI, verifies email,
+   and completes any MFA enrollment.
+4. **Rollback/close:** remove `REGISTRATION_ALLOWLIST_EMAILS` and
+   redeploy; verify status returns `{"enabled":false}` with no
+   `inviteOnly`, a registration POST is refused, and a read-only audit
+   shows only the invited account(s) created in the window. Closing
+   needs no approval chain; existing accounts are unaffected.
