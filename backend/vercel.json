@@ -25,6 +25,12 @@
       "timezone": "UTC",
       "path": "/api/internal/data-integrity",
       "requestMethod": "GET"
+    },
+    "refresh-reuse": {
+      "schedule": "47 4 * * *",
+      "timezone": "UTC",
+      "path": "/api/internal/refresh-reuse",
+      "requestMethod": "GET"
     }
   }
 }
