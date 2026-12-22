@@ -1,0 +1,220 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] The messenger confirmed Darius the Mede; three kings stand up in Persia and a fourth, far richer, stirs all against Grecia. The kings' identities (Barnes: Cambyses, Smerdis, Darius Hystaspis, Xerxes) are debated as interpretation.",
+      "evidence": "Stored KJV 11:1–2; Barnes mapping paraphrase; critical final-vision article historical-background mapping paraphrase (ex eventu reading).",
+      "id": "clm-daniel-06-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A mighty king rules with great dominion and does according to his will; his kingdom breaks toward the four winds, not to his posterity. Identification with Alexander and the Diadochi division is debated interpretation.",
+      "evidence": "Stored KJV 11:3–4; Barnes paraphrase; critical article historical-background mapping paraphrase.",
+      "id": "clm-daniel-06-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Kings of south and north ally, betray, invade, and prevail in turn; the glorious land is entered; the invader stumbles, falls, and is not found. Ptolemaic/Seleucid identifications are debated.",
+      "evidence": "Stored KJV 11:5–19; Barnes Egypt/Syria mapping; critical article historical-background mapping paraphrase.",
+      "id": "clm-daniel-06-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A raiser of taxes stands in the kingdom's glory and within few days is destroyed, neither in anger nor battle. Identification (Barnes: Seleucus IV) debated.",
+      "evidence": "Stored KJV 11:20; Barnes paraphrase; critical article historical-background mapping paraphrase.",
+      "id": "clm-daniel-06-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A vile person, not given the kingdom's honour, obtains it peaceably by flatteries; flood arms overflow, prince of the covenant broken; deceit, small people strong, fattest places entered, prey scattered. Identification with Antiochus IV debated.",
+      "evidence": "Stored KJV 11:21–24; Barnes paraphrase; critical article: Antiochus persecution mapping paraphrase.",
+      "id": "clm-daniel-06-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] War with the south, devices, table lies, return with riches and heart against the holy covenant. Campaign identifications debated.",
+      "evidence": "Stored KJV 11:25–28; Barnes paraphrase; critical article historical-background mapping paraphrase.",
+      "id": "clm-daniel-06-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Ships of Chittim turn him back; indignation against the holy covenant; arms pollute the sanctuary, take away the daily sacrifice, and place the abomination that maketh desolate. Actor and event debated.",
+      "evidence": "Stored KJV 11:29–31; Barnes paraphrase; critical article: desecration under Antiochus paraphrase.",
+      "id": "clm-daniel-06-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Covenant-wicked are corrupted by flatteries, but the people that know their God are strong and do exploits; those who understand instruct many and fall by sword, flame, captivity, and spoil, purged and made white to the time of the end.",
+      "evidence": "Stored KJV 11:32–35.",
+      "id": "clm-daniel-06-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The king exalts himself above every god, speaks against the God of gods, regards no god, honours the God of forces, divides land for gain. Whether this is Antiochus, a later figure, or type-and-antitype is debated.",
+      "evidence": "Stored KJV 11:36–39; Barnes Antiochus; Henry (12:1–4 scope, applied here by extension as type) antichrist; critical article: 11:36–39 blasphemy of Antiochus.",
+      "id": "clm-daniel-06-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] At the time of the end, south pushes and north whirlwinds through countries and the glorious land; Egypt falls, tidings trouble him, palace tabernacles planted between the seas in the glorious holy mountain; he comes to his end, none helping. Fulfilment/reference debated.",
+      "evidence": "Stored KJV 11:40–45; Barnes Antiochus; critical: no third Egyptian war, Antiochus died in Persia/Babylon; minority summary reading.",
+      "id": "clm-daniel-06-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"And at that time shall Michael stand up, the great prince which standeth for the children of thy people: and there shall be a time of trouble, such as never was since there was a nation even to that same time: and at that time thy people shall be delivered, every one that shall be found written in the book.\" Michael's identity and the trouble's reference are debated.",
+      "evidence": "Stored KJV 12:1; Barnes: guardian angel, not Messiah; Henry: Christ.",
+      "id": "clm-daniel-06-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"And many of them that sleep in the dust of the earth shall awake, some to everlasting life, and some to shame and everlasting contempt.\" The wise shine as the firmament, turning many to righteousness as stars for ever. National revival, literal resurrection, or both is debated.",
+      "evidence": "Stored KJV 12:2–3; Barnes/Henry layered; Ellicott: general resurrection, eternal life, unjust and just; critical article: imaginative dust-to-kingship portrayal, need not be literal prediction, many not all.",
+      "id": "clm-daniel-06-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "Daniel shuts up the words and seals the book to the time of the end; many run to and fro and knowledge increases; the linen man swears a time, times, and an half; Daniel understands not; many are purified, wicked do not understand, wise understand.",
+      "evidence": "Stored KJV 12:4–10.",
+      "id": "clm-daniel-06-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] From daily sacrifice taken away and abomination set up: 1,290 days; blessed who waits to 1,335 days; Daniel rests and stands in his lot at the end of the days. Starting points and conversions are debated.",
+      "evidence": "Stored KJV 12:11–13; Barnes obscurity; Ellicott: relation to 2,300/time-times-half insoluble, Antiochus-death reckoning untrustworthy; critical: countdown likely added after prediction failed, or competing calendars.",
+      "id": "clm-daniel-06-014"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 21,
+      "id": "conn-daniel-06-001",
+      "note": "Targets Daniel 10:21, the scripture of truth and Michael your prince. Chapter 11 is that scripture's content, introduced in chapter 10. Limits: the vision is one; introduction and content must be read together.",
+      "startChapter": 10,
+      "startVerse": 21,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 11,
+      "id": "conn-daniel-06-002",
+      "note": "Targets Daniel 8:11, daily sacrifice taken away and sanctuary cast down. Beside Daniel 11:31 and 12:11. Limits: actor identification debated in both visions.",
+      "startChapter": 8,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 27,
+      "id": "conn-daniel-06-003",
+      "note": "Targets Daniel 9:27, sacrifice ceasing and abominations making desolate. Beside the abomination that maketh desolate in Daniel 11:31. Limits: referents debated in each passage.",
+      "startChapter": 9,
+      "startVerse": 27,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "probable",
+      "endChapter": 37,
+      "endVerse": 12,
+      "id": "conn-daniel-06-004",
+      "note": "Targets Ezekiel 37:12, graves opened and people brought into their land. Beside dust-sleepers awake in Daniel 12:2. Limits: Ezekiel interprets its vision as national restoration; Daniel adds everlasting life and contempt.",
+      "startChapter": 37,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 24,
+      "endVerse": 15,
+      "id": "conn-daniel-06-005",
+      "note": "Targets Matthew 24:15, the abomination of desolation spoken of by Daniel the prophet. Reception of Daniel 11:31/12:11. Limits: later application does not settle original referent.",
+      "startChapter": 24,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 24,
+      "endVerse": 21,
+      "id": "conn-daniel-06-006",
+      "note": "Targets Matthew 24:21, great tribulation such as was not since the beginning. Beside Daniel 12:1's time of trouble such as never was. Limits: echo/reception; scopes debated.",
+      "startChapter": 24,
+      "startVerse": 21,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 25,
+      "id": "conn-daniel-06-007",
+      "note": "Targets Daniel 7:25, saints given into his hand until a time and times and the dividing of time. Beside time, times, and an half in Daniel 12:7. Limits: shared period language; calendar conversion debated.",
+      "startChapter": 7,
+      "startVerse": 25,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Date debated (Daniel 11:1–12:13)",
+    "note": "The book presents Daniel as a sixth-century exile; authorship and dating are debated, with second-century final-form arguments also made. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "daniel",
+  "fullRange": {
+    "book": "Daniel",
+    "bookId": "daniel",
+    "endChapter": 12,
+    "endVerse": 13,
+    "startChapter": 11,
+    "startVerse": 1
+  },
+  "id": "category-daniel-the-kings-of-the-north-and-south-and-the-resurrection",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Daniel",
+    "bookId": "daniel",
+    "endChapter": 12,
+    "endVerse": 13,
+    "startChapter": 11,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-22",
+    "notes": "Daniel category 06 (narrativeOrder 259) built from the approved research after source registration. 14 claims ({'debated': 12, 'established': 2}), 7 connection objects from 7 connection rows (exact-target), coverage Daniel 11:1–12:13. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James wording carries descriptive attribution only. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-daniel",
+    "source-ellicott-commentary-daniel",
+    "source-henry-commentary-daniel",
+    "source-mechon-mamre-daniel-masoretic-text",
+    "source-wikipedia-daniels-final-vision"
+  ],
+  "status": "in-review",
+  "title": "The Kings of the North and South and the Resurrection",
+  "topics": []
+}
