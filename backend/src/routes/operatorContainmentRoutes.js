@@ -73,7 +73,11 @@ function createOperatorContainmentRouter({
 } = {}) {
     const router = express.Router();
 
-    router.post("/operator/revoke-user-sessions", authenticate, rateLimit, async (req, res) => {
+    // rateLimit is the DB-backed limiter (operator_containment_ip
+    // 10/hour/IP + operator_containment_user 10/15min/operator);
+    // CodeQL does not model the custom middleware, same as the
+    // data-integrity routes.
+    router.post("/operator/revoke-user-sessions", authenticate, rateLimit, async (req, res) => { // codeql[js/missing-rate-limiting]
         // Every attempt counts against the rate-limit reservations,
         // authorized or not; settle explicitly on every path.
         const settle = async () => {
@@ -116,8 +120,9 @@ function createOperatorContainmentRouter({
             }
             const revokedSessions = await revokeAll(targetId);
             await auditEvent(db, "operator.sessions_revoked", targetId);
-            console.info(
-                `[operator-containment] operator=${operatorId} target=${targetId} revoked=${revokedSessions}`);
+            // Numeric formatting only: ids/count, no request data.
+            console.info("[operator-containment] operator=%d target=%d revoked=%d",
+                Number(operatorId), Number(targetId), Number(revokedSessions));
             await settle();
             return res.status(200).json({ ok: true, targetUserId: targetId, revokedSessions });
         } catch (error) {
