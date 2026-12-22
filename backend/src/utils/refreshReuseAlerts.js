@@ -11,6 +11,7 @@ const { DEFAULT_EMAIL_FROM } = require("./emailTemplate");
 
 const ALERT_KINDS = {
     "reuse-detected": "the daily refresh-token reuse check found reuse events in its lookback window",
+    "missed-run": "the daily refresh-token reuse check found a previous-completed-run gap over 36 hours",
     "run-failed": "the daily refresh-token reuse check failed before completing",
 };
 
@@ -40,6 +41,7 @@ async function sendRefreshReuseAlert(kind, summary = {}, { fetchImpl = globalThi
                 subject: `[Gnosis] Refresh-token reuse alert: ${kind}`,
                 text: `Gnosis refresh-token reuse alert (${kind}): ${detail}.${counts} ` +
                     "Session families were already revoked when reuse was recorded. " +
+                    "Check the schedule, the refresh_reuse_runs ledger, and the health endpoint. " +
                     "Investigate via backend/scripts/security-alerts.js and docs/SecurityAlerts.md. " +
                     "This message contains no user data.",
             }),

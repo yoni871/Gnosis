@@ -1,0 +1,192 @@
+{
+  "added": [
+    {
+      "kind": "column",
+      "name": "refresh_reuse_runs.affected_users",
+      "definition": {
+        "type": "integer",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "refresh_reuse_runs.finished_at",
+      "definition": {
+        "type": "timestamp with time zone",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "refresh_reuse_runs.id",
+      "definition": {
+        "type": "bigint",
+        "default": null,
+        "notNull": true,
+        "identity": "a",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "refresh_reuse_runs.latest_reuse_at",
+      "definition": {
+        "type": "timestamp with time zone",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "refresh_reuse_runs.outcome",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "refresh_reuse_runs.reuse_count",
+      "definition": {
+        "type": "integer",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "refresh_reuse_runs.started_at",
+      "definition": {
+        "type": "timestamp with time zone",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "refresh_reuse_runs.refresh_reuse_runs_affected_users_check",
+      "definition": {
+        "sql": "CHECK ((affected_users >= 0))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "refresh_reuse_runs.refresh_reuse_runs_check",
+      "definition": {
+        "sql": "CHECK ((finished_at >= started_at))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "refresh_reuse_runs.refresh_reuse_runs_check1",
+      "definition": {
+        "sql": "CHECK ((((outcome = 'failed'::text) AND (reuse_count IS NULL) AND (affected_users IS NULL) AND (latest_reuse_at IS NULL)) OR ((outcome = 'clean'::text) AND (reuse_count = 0) AND (affected_users = 0) AND (latest_reuse_at IS NULL)) OR ((outcome = 'reuse'::text) AND (reuse_count > 0) AND (affected_users IS NOT NULL) AND (latest_reuse_at IS NOT NULL))))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "refresh_reuse_runs.refresh_reuse_runs_outcome_check",
+      "definition": {
+        "sql": "CHECK ((outcome = ANY (ARRAY['clean'::text, 'reuse'::text, 'failed'::text])))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "refresh_reuse_runs.refresh_reuse_runs_pkey",
+      "definition": {
+        "sql": "PRIMARY KEY (id)",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "refresh_reuse_runs.refresh_reuse_runs_reuse_count_check",
+      "definition": {
+        "sql": "CHECK ((reuse_count >= 0))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "function",
+      "name": "record_refresh_reuse_run(p_started_at timestamp with time zone,",
+      "definition": {
+        "sql": "CREATE OR REPLACE FUNCTION public.record_refresh_reuse_run(p_started_at timestamp with time zone, p_finished_at timestamp with time zone, p_outcome text, p_reuse_count integer, p_affected_users integer, p_latest_reuse_at timestamp with time zone)\n RETURNS TABLE(previous_success_at timestamp with time zone)\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public', 'pg_temp'\nAS $function$\nDECLARE\n    v_previous TIMESTAMPTZ;\nBEGIN\n    -- Serialize concurrent runs; a second caller waits, then records\n    -- its own run (idempotent, retry-safe).\n    PERFORM pg_advisory_xact_lock(hashtext('refresh_reuse_runs'));\n    SELECT max(finished_at) INTO v_previous\n        FROM refresh_reuse_runs WHERE outcome IN ('clean', 'reuse');\n    INSERT INTO refresh_reuse_runs\n        (started_at, finished_at, outcome, reuse_count, affected_users, latest_reuse_at)\n    VALUES\n        (p_started_at, p_finished_at, p_outcome, p_reuse_count, p_affected_users, p_latest_reuse_at);\n    RETURN QUERY SELECT v_previous;\nEND;\n$function$\n"
+      }
+    },
+    {
+      "kind": "index",
+      "name": "refresh_reuse_runs_pkey",
+      "definition": {
+        "sql": "CREATE UNIQUE INDEX refresh_reuse_runs_pkey ON public.refresh_reuse_runs USING btree (id)",
+        "ready": true,
+        "valid": true
+      }
+    },
+    {
+      "kind": "relation",
+      "name": "refresh_reuse_runs",
+      "definition": {
+        "rls": false,
+        "kind": "r",
+        "view": null,
+        "options": null,
+        "forceRls": false,
+        "persistence": "p"
+      }
+    },
+    {
+      "kind": "relation",
+      "name": "refresh_reuse_runs_id_seq",
+      "definition": {
+        "rls": false,
+        "kind": "S",
+        "view": null,
+        "options": null,
+        "forceRls": false,
+        "persistence": "p"
+      }
+    },
+    {
+      "kind": "sequence",
+      "name": "refresh_reuse_runs_id_seq",
+      "definition": {
+        "max": 9223372036854776000,
+        "min": 1,
+        "type": "bigint",
+        "cache": 1,
+        "cycle": false,
+        "start": 1,
+        "increment": 1,
+        "ownerTable": "refresh_reuse_runs",
+        "ownerColumn": "id"
+      }
+    }
+  ],
+  "removed": []
+}

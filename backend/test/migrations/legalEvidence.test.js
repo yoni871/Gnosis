@@ -262,7 +262,8 @@ test('migration backfills evidence for pre-existing acceptances', async () => {
                 && name !== '20261221000000_sensitive-data-consent.sql'
                 && name !== '20261222000000_data-integrity-runs.sql'
                 && name !== '20261223000000_permission-findings.sql'
-                && name !== '20261224000000_data-integrity-search-path.sql') {
+                && name !== '20261224000000_data-integrity-search-path.sql'
+                && name !== '20261225000000_refresh-reuse-runs.sql') {
                 await fs.copyFile(path.join(projectDir('app'), name), path.join(dir, name));
             }
         }
