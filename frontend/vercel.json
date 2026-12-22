@@ -1359,6 +1359,36 @@
       "source": "/biblical-history/jeremiah",
       "destination": "/biblical-history/jeremiah-the-call-and-the-forsaken-fountain",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/lamentations/lamentations-affliction-and-great-faithfulness",
+      "destination": "/biblical-history/lamentations-affliction-and-great-faithfulness",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/lamentations/lamentations-remember-o-lord",
+      "destination": "/biblical-history/lamentations-remember-o-lord",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/lamentations/lamentations-the-day-of-his-anger",
+      "destination": "/biblical-history/lamentations-the-day-of-his-anger",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/lamentations/lamentations-the-gold-grown-dim",
+      "destination": "/biblical-history/lamentations-the-gold-grown-dim",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/lamentations/lamentations-the-widowed-city",
+      "destination": "/biblical-history/lamentations-the-widowed-city",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/lamentations",
+      "destination": "/biblical-history/lamentations-the-widowed-city",
+      "permanent": true
     }
   ],
   "rewrites": [
