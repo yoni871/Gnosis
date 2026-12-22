@@ -1,0 +1,201 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] The superscription frames Amos under Uzziah and Jeroboam about the mid-eighth century, while composition, biography presentation, and editing of these chapters are debated; traditional reception receives the whole as Amos's words. Date unknown.",
+      "evidence": "Stored KJV 5:1–6:14; Amos article presentation/skepticism paraphrase.",
+      "id": "clm-amos-03-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "A lamentation is taken up against the house of Israel: the virgin of Israel is fallen and shall no more rise; the city of a thousand leaves an hundred, of an hundred leaves ten.",
+      "evidence": "Stored KJV 5:1–3; Ellicott dirge paraphrase.",
+      "id": "clm-amos-03-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Seek ye me, and ye shall live:\" but Bethel, Gilgal, and Beersheba are not to be sought; Gilgal shall go into captivity, Bethel come to nought, lest fire break out in the house of Joseph.",
+      "evidence": "Stored KJV 5:4–6; Ellicott shrine-seeking/Bethaven paraphrase.",
+      "id": "clm-amos-03-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Judgment is turned to wormwood and righteousness left off; the hymn names him that maketh the seven stars and Orion, turneth shadow of death into morning, calleth for the waters of the sea — the LORD is his name. Whether these verses are Amos's own, an ancient hymn he used, or a later insertion is debated; the integral reading is the null position (the verses stand in the received text), with no arguing source cited here for it.",
+      "evidence": "Stored KJV 5:7–9; Amos article hymn and Ellicott Pleiades paraphrases.",
+      "id": "clm-amos-03-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "The rebuker in the gate is hated; the poor are trodden on and burdens of wheat taken; houses of hewn stone shall not be dwelt in nor pleasant vineyards drunk; the just are afflicted, a bribe taken, the poor turned aside in the gate; the prudent keep silence.",
+      "evidence": "Stored KJV 5:10–13; Ellicott gate/bribe paraphrase.",
+      "id": "clm-amos-03-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Seek good, and not evil, that ye may live:\" Hate evil, love good, establish judgment in the gate; it may be the LORD will be gracious to the remnant of Joseph. Wailing fills streets and vineyards, for the LORD will pass through.",
+      "evidence": "Stored KJV 5:14–17; Ellicott conditional paraphrase.",
+      "id": "clm-amos-03-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Woe unto you that desire the day of the LORD! to what end is it for you? the day of the LORD is darkness, and not light\" — lion, bear, serpent, very dark with no brightness. Its precise referent beyond doom for Israel, rather than deliverance, is debated.",
+      "evidence": "Stored KJV 5:18–20; Amos article first-use/doom and Ellicott reverse paraphrases.",
+      "id": "clm-amos-03-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Feast days are hated and despised, offerings not accepted, songs and viols not heard. \"But let judgment run down as waters, and righteousness as a mighty stream.\"",
+      "evidence": "Stored KJV 5:21–24; Ellicott ritual/mercy and perennial-stream paraphrases.",
+      "id": "clm-amos-03-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Sacrifices in the wilderness forty years are questioned; the tabernacle of Moloch and Chiun, star of their god, is borne; captivity beyond Damascus follows. Past or future tense and the deities' identification are debated.",
+      "evidence": "Stored KJV 5:25–27; Ellicott uncertainty/Chiun paraphrase.",
+      "id": "clm-amos-03-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "Woe to them at ease in Zion trusting in Samaria, chief of the nations; Calneh, Hamath, and Gath are surveyed; they put far away the evil day and cause the seat of violence to come near.",
+      "evidence": "Stored KJV 6:1–3; Barnes ease/Samaria paraphrase.",
+      "id": "clm-amos-03-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "Beds of ivory, lambs and calves eaten, chanting to the viol, instruments invented like David, wine in bowls, chief ointments, not grieved for the affliction of Joseph; therefore first into captivity, the banquet removed.",
+      "evidence": "Stored KJV 6:4–7; Barnes ivory paraphrase.",
+      "id": "clm-amos-03-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD abhors the excellency of Jacob and hates his palaces, delivering up the city; ten men in one house die; bones are carried out and the LORD's name not mentioned; great house smitten with breaches, little with clefts.",
+      "evidence": "Stored KJV 6:8–11.",
+      "id": "clm-amos-03-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "Horses on the rock and plowing there are absurd beside judgment turned into gall and righteousness into hemlock; horns taken by their own strength are rejoiced in; a nation is raised up afflicting Israel from Hemath to the river of the wilderness.",
+      "evidence": "Stored KJV 6:12–14.",
+      "id": "clm-amos-03-013"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Hosea",
+      "bookId": "hosea",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 6,
+      "id": "conn-amos-03-001",
+      "note": "Targets Hosea 6:6, mercy desired and not sacrifice, knowledge of God more than burnt offerings. Beside feasts hated in Amos 5:21–24. Limits: shared demand; direction unsettled.",
+      "startChapter": 6,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Micah",
+      "bookId": "micah",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 8,
+      "id": "conn-amos-03-002",
+      "note": "Targets Micah 6:8, do justly, love mercy, walk humbly with thy God. Beside judgment in the gate and as waters. Limits: parallel requirement, not quotation.",
+      "startChapter": 6,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 28,
+      "endVerse": 30,
+      "id": "conn-amos-03-003",
+      "note": "Targets Deuteronomy 28:30, build an house and not dwell therein, plant a vineyard and not gather the grapes. Beside Amos 5:11. Limits: covenant-curse pattern.",
+      "startChapter": 28,
+      "startVerse": 30,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 29,
+      "id": "conn-amos-03-004",
+      "note": "Targets 1 Kings 12:29, the calf set in Bethel and the other in Dan. Behind seek not Bethel in Amos 5:5. Limits: background, not Amos's wording.",
+      "startChapter": 12,
+      "startVerse": 29,
+      "type": "background"
+    },
+    {
+      "book": "Hosea",
+      "bookId": "hosea",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 15,
+      "id": "conn-amos-03-005",
+      "note": "Targets Hosea 4:15, come not ye unto Gilgal, neither go ye up to Bethaven. Beside Amos 5:5. Limits: parallel shrine warning.",
+      "startChapter": 4,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 23,
+      "endVerse": 23,
+      "id": "conn-amos-03-006",
+      "note": "Targets Matthew 23:23, weightier matters of the law, judgment, mercy, and faith omitted. Beside Amos 5:21–24. Limits: later reception.",
+      "startChapter": 23,
+      "startVerse": 23,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Date debated (Amos 5:1–6:14)",
+    "note": "The superscription frames an eighth-century setting in the days of Uzziah and Jeroboam, but dating and editing are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "amos",
+  "fullRange": {
+    "book": "Amos",
+    "bookId": "amos",
+    "endChapter": 6,
+    "endVerse": 14,
+    "startChapter": 5,
+    "startVerse": 1
+  },
+  "id": "category-amos-let-judgment-run-down-as-waters",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Amos",
+    "bookId": "amos",
+    "endChapter": 6,
+    "endVerse": 14,
+    "startChapter": 5,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-22",
+    "notes": "Amos category 03 (narrativeOrder 271) built from the approved research after source registration. 13 claims ({'debated': 4, 'established': 9}), 6 connection objects from 6 connection rows (exact-target), coverage Amos 5:1–6:14. Sources list 4 appendix-cited verified registry entries at exact scope; other-book King James wording carries descriptive attribution only. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-amos-6",
+    "source-ellicott-commentary-amos",
+    "source-mechon-mamre-amos-masoretic-text",
+    "source-wikipedia-book-of-amos"
+  ],
+  "status": "in-review",
+  "title": "Let Judgment Run Down as Waters",
+  "topics": []
+}
