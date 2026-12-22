@@ -26,6 +26,11 @@ const AUDIT_EVENT_KINDS = Object.freeze([
     // Wired Phase 7 Req 1-2: single-session revoke, authenticated change.
     "session.revoked",
     "password.changed",
+    // Wired Phase 7 operator containment: an authorized operator
+    // revoked every live session of the target account. The row is
+    // recorded against the target; operator id + count are in the
+    // route's safe log line (the table stores kind + user + time).
+    "operator.sessions_revoked",
     // Wired Phase 7 Req 1-2: TOTP enrol/verify/fail/remove, recovery codes.
     "mfa.enrolled",
     "mfa.verified",

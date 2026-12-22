@@ -42,6 +42,7 @@ the kind strings do not change.
 | `logout.all` | This PR (T1.16) | The logout-all revocation ran for the account. |
 | `login.new_device` | This PR (T2.6) | First login from a device key (HMAC of IP + user-agent) not previously seen for this user. |
 | `session.revoked` | PR8 (auth hardening) | A single session was revoked. |
+| `operator.sessions_revoked` | Phase 7 operator containment | An authorized operator (`ADMIN_EMAILS`, MFA-verified session) revoked every live session of the target account. Recorded against the target; operator id and revoked count are in the route's safe log line. |
 | `password.changed` | PR8 (auth hardening) | An authenticated password change completed. |
 | `mfa.enrolled` | PR7 (auth hardening) | TOTP enrolled. |
 | `mfa.verified` | PR7 (auth hardening) | TOTP verification succeeded. |

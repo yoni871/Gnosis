@@ -14,6 +14,7 @@ const EXPECTED_KINDS = [
     'login.new_device',
     'session.revoked',
     'password.changed',
+    'operator.sessions_revoked',
     'mfa.enrolled',
     'mfa.verified',
     'mfa.verification_failed',

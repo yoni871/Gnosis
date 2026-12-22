@@ -165,6 +165,13 @@ const POLICIES = {
     // plus Notes-panel reads. Every request counts.
     sensitive_consent_user: { windowMs: 15 * 60 * 1000, limit: 30 },
     session_revoke_user: { windowMs: 15 * 60 * 1000, limit: 30 },
+    // Phase 7 operator containment: revoking another account's
+    // sessions is a rare, deliberate operator action. Per-operator
+    // 10/15 min bounds a stolen operator session's blast radius;
+    // per-IP 10/hour bounds probing of the endpoint itself. Every
+    // attempt counts, authorized or not.
+    operator_containment_user: { windowMs: 15 * 60 * 1000, limit: 10 },
+    operator_containment_ip: { windowMs: 60 * 60 * 1000, limit: 10 },
     // Public search (Bible + commentary) is unauthenticated full-text
     // search; one shared per-IP bucket bounds scripted FTS load across
     // both routes. 60/min is far above human search cadence (results
