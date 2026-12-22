@@ -161,6 +161,12 @@ const POLICIES = {
     // plus Notes-panel reads. Every request counts.
     sensitive_consent_user: { windowMs: 15 * 60 * 1000, limit: 30 },
     session_revoke_user: { windowMs: 15 * 60 * 1000, limit: 30 },
+    // Public search (Bible + commentary) is unauthenticated full-text
+    // search; one shared per-IP bucket bounds scripted FTS load across
+    // both routes. 60/min is far above human search cadence (results
+    // are also edge-cached for five minutes) while capping a single
+    // address at one search per second sustained. Every request counts.
+    search_ip: { windowMs: 60 * 1000, limit: 60 },
 };
 
 // The longest window above. The sweep deletes rows older than this, since

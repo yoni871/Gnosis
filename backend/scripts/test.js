@@ -52,6 +52,7 @@ if (require.main === module) {
         'test/db/verifyDatabaseSecurity.test.js',
         'test/db/recoveryVerification.test.js', 'test/db/permissionFindings.test.js',
         'test/application/searchPagination.test.js',
+        'test/application/searchRateLimit.test.js',
         'test/application/errorBudgets.test.js',
         'test/application/cacheHeaders.test.js',
         'test/dependencies/toolingSecurity.test.js',

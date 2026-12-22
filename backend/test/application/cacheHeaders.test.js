@@ -52,6 +52,29 @@ const queryMock = test.mock.method(pool, "query", (sql, params, callback) => {
     return Promise.resolve(finish());
 });
 
+// Public search now runs the DB-backed rate limiter first; its
+// reservation transaction checks out a client. Answer limiter queries
+// with an empty bucket so these tests exercise search behavior, not
+// limiting (searchRateLimit.test.js covers the limiter itself).
+const connectMock = test.mock.method(pool, "connect", async () => ({
+    query: async (sql) => {
+        if (typeof sql === "string" && sql.includes("pg_try_advisory_xact_lock")) {
+            return { rows: [{ locked: true }] };
+        }
+        if (typeof sql === "string" && sql.includes("INSERT INTO rate_limit_attempts")) {
+            return { rows: [{ id: "limiter-1" }] };
+        }
+        if (typeof sql === "string" && sql.includes("FROM rate_limit_attempts")) {
+            return { rows: [{ count: 0, oldest: null }] };
+        }
+        if (typeof sql === "string" && sql.includes("rate_limit_sweep_state")) {
+            return { rows: [{ last_swept_at: new Date() }] };
+        }
+        return { rows: [] };
+    },
+    release: () => {},
+}));
+
 let server;
 let baseUrl;
 
@@ -67,6 +90,7 @@ test.after(async () => {
     }
     await new Promise((resolve) => server.close(resolve));
     queryMock.mock.restore();
+    connectMock.mock.restore();
     await pool.end();
 });
 
