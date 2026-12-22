@@ -7364,5 +7364,60 @@
     "verification": "verified",
     "verificationDetail": "Verified (2026-12-22): 13 dossier keys folded (HONN-S01-07, HONN-S01-08, HONN-S01-09, HONN-S02-05, HONN-S02-06, HONN-S02-07, HONN-S03-07, HONN-S04-04, HONN-S04-05, HONN-S05-06, HONN-S05-07, HONN-S06-06, HONN-S06-07). Per-key exact scope/exclusions: HONN-S01-07: Introduction, excursuses, and Hosea 1 notes page read in full as fetched (lines 0–240) — Verified at stated scope 2026-12-22. Superscription/Judah debate, marriage historic vs allegory, dating, textual corruption, Hebrew chapter close at 1:9 — paraphrase only.; HONN-S01-08: Chapter 2 page read in full as fetched (lines 0–186) — Verified at stated scope 2026-12-22. Wife allegory, hedge, Baalim, Ishi/Baali, betrothal, Greek variant 2:12, Paul reception — paraphrase only.; HONN-S01-09: Chapter 3 page read in full as fetched (lines 0–52) — Verified at stated scope 2026-12-22. Same-woman identification, price, many days, Greek readings 3:1–2 — paraphrase only.; HONN-S02-05: Introduction, excursuses, and Hosea 1 notes page read in full as fetched (lines 0–240) — Verified at stated scope 2026-12-22. Superscription/Judah debate, dating arrangement, influence, Jareb excursus — paraphrase only.; HONN-S02-06: Chapter 4 page read in full as fetched (lines 0–133) — Verified at stated scope 2026-12-22. Controversy, knowledge crux, Gilgal/Bethaven, Greek variants — paraphrase only.; HONN-S02-07: Chapter 5 page read in full as fetched (lines 0–81) — Verified at stated scope 2026-12-22. Priests/king, places, Judah, Jareb, lion, return to place, Greek variant — paraphrase only.; HONN-S03-07: Chapter 6 page read in full as fetched (lines 0–123), including Excursus B — Verified at stated scope 2026-12-22. Imperfect penitence, third day, mercy, Adam/Buhl, textual note — paraphrase only.; HONN-S04-04: Chapter 9 page read in full as fetched (lines 0–84) — Verified at stated scope 2026-12-22. Feasts, prophet fool, Gibeah, children, root — paraphrase only.; HONN-S04-05: Chapter 10 page read in full as fetched (lines 0–72) — Verified at stated scope 2026-12-22. Vine, calf, Gibeah, sowing, Shalman, king — paraphrase only.; HONN-S05-06: Chapter 11 page read in full as fetched (124 lines) — Verified — read in full as fetched 2026-12-22 at stated scope. Paraphrase only.; HONN-S05-07: Chapter 12 page read in full as fetched (61 lines) — Verified — read in full as fetched 2026-12-22 at stated scope. Paraphrase only.; HONN-S06-06: Chapter 13 page read in full as fetched (71 lines) — Verified — read in full as fetched 2026-12-22 at stated scope. Paraphrase only.; HONN-S06-07: Chapter 14 page read in full as fetched (41 lines) — Verified — read in full as fetched 2026-12-22 at stated scope. Paraphrase only. Needs-checking, named not cleared (2 of 16): Ellicott's Commentary Hosea 7 (HONN-S03-a; not opened in full, no stable URL recorded); Ellicott's Commentary Hosea 8 (HONN-S03-b; not opened in full, no stable URL recorded) — cited nowhere, excluded from appendix. Chapter contributors were not verified per page and remain flagged; Hosea 7 and 8 chapter pages are not cleared. Union widens nothing; Needs-checking scopes named in dossiers are excluded and not cleared.",
     "licenseNote": "Paraphrase and citation only; no licensed-translation wording reproduced."
+  },
+  "source-mechon-mamre-joel-masoretic-text": {
+    "id": "source-mechon-mamre-joel-masoretic-text",
+    "author": "Mechon Mamre (Masoretic text; JPS 1917 English)",
+    "title": "Hebrew Bible: Joel (Masoretic text with JPS 1917 English)",
+    "publisher": "Mechon Mamre (mechon-mamre.org)",
+    "year": "n.d. (accessed 2026-12-22)",
+    "pagesOrSection": "The stored King James text of Joel 1:1–3:21 (73 verses), together with the King James wording of the other passages cited alongside it. The Hebrew text was not read for these pages.",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-22): 6 dossier keys folded (JONN-S01-01, JONN-S01-02, JONN-S02-01, JONN-S02-02, JONN-S03-01, JONN-S03-02). Per-key exact scope/exclusions load-bearing: JONN-S01-01 (JO01): Joel 1:1–20 read in full (20 verses); Hebrew not read | JONN-S01-02 (JO01): Exodus 10:14; Exodus 10:15; Isaiah 13:6; Joel 2:25 checked directly | JONN-S02-01 (JO02): Joel 2:1–32 read in full (32 verses); Hebrew not read | JONN-S02-02 (JO02): Zephaniah 1:14; Revelation 9:7; Ezekiel 39:29; Acts 2:16; Acts 2:17; Acts 2:18; Acts 2:19; Acts 2:20; Acts 2:21; Romans 10:13 checked directly | JONN-S03-01 (JO03): Joel 3:1–21 read in full (21 verses); Hebrew not read | JONN-S03-02 (JO03): Isaiah 2:4; Micah 4:3; Amos 1:2; Amos 9:13; Ezekiel 27:13; 2 Chronicles 20:26; Revelation 14:15 checked against workbook Paraphrase only; licensed wording nowhere quoted."
+  },
+  "source-wikipedia-book-of-joel": {
+    "id": "source-wikipedia-book-of-joel",
+    "author": "Wikipedia contributors",
+    "title": "Book of Joel",
+    "publisher": "Wikipedia",
+    "year": "n.d. (accessed 2026-12-22)",
+    "pagesOrSection": "The article's lead and its sections on manuscripts, content, chapter numbering, date, history of interpretation, and biblical quotations and allusions; the references list was not relied on. Modern translations quoted inside the article are not reproduced here.",
+    "url": "https://en.wikipedia.org/wiki/Book_of_Joel",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-22): 3 dossier keys folded (JONN-S01-03, JONN-S02-03, JONN-S03-03). Per-key exact scope/exclusions load-bearing: JONN-S01-03 (JO01): article body read — lead, manuscripts, Content, Chapters/numbering, Date, History of interpretation, Biblical quotes and allusions; references list not relied on [https://en.wikipedia.org/wiki/Book_of_Joel] Venue: Wikipedia. Licensed quotations inside excluded. Revision pin owed before registry; none invented | JONN-S02-03 (JO02): same scope as JONN-S01-03 [https://en.wikipedia.org/wiki/Book_of_Joel] Venue: Wikipedia. Licensed quotations inside excluded. Revision pin owed; none invented | JONN-S03-03 (JO03): whole article as accessed — lead, manuscripts, content, chapters/numbering, date, history of interpretation, quotes and allusions [https://en.wikipedia.org/wiki/Book_of_Joel] Venue: Wikipedia. Licensed quotations inside excluded. Revision pin owed; none invented Paraphrase only; licensed wording nowhere quoted.",
+    "licenseNote": "Wikipedia text is available under CC BY-SA; used here in paraphrase only, with attribution to Wikipedia contributors."
+  },
+  "source-barnes-notes-joel": {
+    "id": "source-barnes-notes-joel",
+    "author": "Albert Barnes",
+    "title": "Barnes' Notes on the Bible — Joel",
+    "publisher": "King James Bible Online (public-domain reprint)",
+    "year": "19th c. (accessed 2026-12-22)",
+    "pagesOrSection": "The opening of the introduction to Joel, and the notes on Joel 3:1–4. The remainder of the introduction and the notes on Joel 3:5–21 were not used.",
+    "url": "https://kjbo.org/commentary/Joel",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-22): 2 dossier keys folded (JONN-S01-04, JONN-S03-05). Per-key exact scope/exclusions load-bearing: JONN-S01-04 (JO01): Introduction opening read — prophet of Jerusalem, before Amos, dating arguments; remainder of introduction and verse notes not read [https://kjbo.org/commentary/Joel] Venue: King James Bible Online | JONN-S03-05 (JO03): notes on Joel 3:1–4 only; notes on vv. 5–21 not read and not cited [https://m.kingjamesbibleonline.org/commentary/Joel-Chapter-3] Venue: King James Bible Online Paraphrase only; licensed wording nowhere quoted."
+  },
+  "source-ellicott-commentary-joel": {
+    "id": "source-ellicott-commentary-joel",
+    "author": "S. L. Warren (ed. C. J. Ellicott)",
+    "title": "Ellicott's Commentary for English Readers — Joel",
+    "publisher": "BibleHub; Truth According to Scripture (public-domain reprints)",
+    "year": "1905 ed. (accessed 2026-12-22)",
+    "pagesOrSection": "The introduction and the notes on Joel 1:1–15; the commentary on Joel 2 in full; and the commentary on Joel 3 in full. The notes on Joel 1:16–20 were not used.",
+    "url": "https://biblehub.com/commentaries/ellicott/joel/1.htm",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-22): 3 dossier keys folded (JONN-S01-05, JONN-S02-04, JONN-S03-04). Per-key exact scope/exclusions load-bearing: JONN-S01-05 (JO01): introduction and notes on 1:1–15 read; notes on 1:16–20 not read [https://biblehub.com/commentaries/ellicott/joel/1.htm] Venue: BibleHub — distinct venue/scope, not merged silently with the Truth According to Scripture chapters | JONN-S02-04 (JO02): whole Joel 2 page read, notes on 2:1–32 as presented [https://www.truthaccordingtoscripture.com/commentaries/ebc/joel-2.php] Venue: Truth According to Scripture | JONN-S03-04 (JO03): whole chapter page as accessed, notes on vv. 1–21 as present [https://www.truthaccordingtoscripture.com/commentaries/ebc/joel-3.php] Venue: Truth According to Scripture Paraphrase only; licensed wording nowhere quoted."
+  },
+  "source-henry-commentary-joel": {
+    "id": "source-henry-commentary-joel",
+    "author": "Matthew Henry",
+    "title": "Commentary on the Whole Bible — Joel",
+    "publisher": "BibleHub; Bible.org study archive (public-domain reprints)",
+    "year": "18th c. / 1706–1721 as stated per chapter (accessed 2026-12-22)",
+    "pagesOrSection": "The concise commentary on Joel 2 in full, and the commentary on Joel 3 in full.",
+    "url": "https://biblehub.com/commentaries/mhc/joel/2.htm",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-22): 2 dossier keys folded (JONN-S02-05, JONN-S03-06). Per-key exact scope/exclusions load-bearing: JONN-S02-05 (JO02): whole concise Joel 2 page read (2:1–14, 2:15–27, 2:28–32 sections) [https://biblehub.com/commentaries/mhc/joel/2.htm] Venue: BibleHub concise commentary — distinct venue from the whole-Bible commentary, not merged silently | JONN-S03-06 (JO03): whole chapter commentary as accessed [https://study.bible.org/legacy/commentary/MHC/Joe/3] Venue: Bible.org study archive, Commentary on the Whole Bible Paraphrase only; licensed wording nowhere quoted."
   }
 }
