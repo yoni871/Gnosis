@@ -1,0 +1,226 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] The book names no king and gives no date; dating proposals for Joel, including this chapter, span ninth century (Joash), early eighth, c. 630–587, c. 520–500, Persian period c. 400/350, and argued Ptolemaic additions. Date unknown.",
+      "evidence": "Stored KJV 3:1–21 (no king/date); date positions in Wikipedia's Book of Joel article paraphrased.",
+      "id": "clm-joel-03-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "When the LORD brings again the captivity of Judah and Jerusalem, he gathers all nations into the valley of Jehoshaphat and pleads with them for his people and heritage Israel, scattered among the nations, his land parted.",
+      "evidence": "Stored KJV 3:1–2.",
+      "id": "clm-joel-03-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The valley of Jehoshaphat, also valley of decision, is where the LORD sits to judge; its location is unknown/debated — Kedron by later naming, Berachah/Tekoa imagery from Jehoshaphat's victory, or the name used for its meaning, the LORD judgeth. No modern site is asserted.",
+      "evidence": "Stored KJV 3:2, 12, 14; Ellicott/Barnes/Henry paraphrases.",
+      "id": "clm-joel-03-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "Lots were cast for the LORD's people; a boy was given for an harlot and a girl sold for wine.",
+      "evidence": "Stored KJV 3:3; Ellicott chattels paraphrase.",
+      "id": "clm-joel-03-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "Tyre, Zidon, and all the coasts of Palestine are charged: they took the LORD's silver and gold into their temples and sold the children of Judah and Jerusalem unto the Grecians, to remove them far from their border.",
+      "evidence": "Stored KJV 3:4–6; Ellicott/Henry paraphrases.",
+      "id": "clm-joel-03-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Which historical raids, temple seizures, or slave sales stand behind the Tyre/Zidon/Philistia charges, and what the Grecians reference implies for date, is debated; the text names no king, year, or campaign.",
+      "evidence": "Stored KJV 3:4–8; Greeks and dating in Wikipedia's Book of Joel article paraphrased; Ellicott Javan paraphrase.",
+      "id": "clm-joel-03-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "Recompense returns on their own head: the sold are raised from where they were sold, and the offenders' sons and daughters are sold into Judah's hand and to the Sabeans, a people far off, for the LORD hath spoken it.",
+      "evidence": "Stored KJV 3:7–8.",
+      "id": "clm-joel-03-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "The Gentiles are summoned to prepare war and wake the mighty men; the heathen assemble round about, and the LORD's mighty ones are called to come down.",
+      "evidence": "Stored KJV 3:9–11; Ellicott sanctify-war paraphrase.",
+      "id": "clm-joel-03-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Beat your plowshares into swords, and your pruninghooks into spears: let the weak say, I am strong.\" The wording reverses Isaiah 2:4 and Micah 4:3; which text reverses which, and what that implies for date, is debated.",
+      "evidence": "Stored KJV 3:10; Isaiah/Micah wordings checked; the variation noted in Wikipedia's Book of Joel article and Ellicott Micah-reversal paraphrases.",
+      "id": "clm-joel-03-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "The heathen come up to the valley of Jehoshaphat where the LORD sits to judge; sickle and press declare the harvest ripe and wickedness great; multitudes stand in the valley of decision, the day of the LORD near there.",
+      "evidence": "Stored KJV 3:12–14; Ellicott harvest paraphrase.",
+      "id": "clm-joel-03-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "Sun and moon are darkened and stars withdraw shining; the LORD roars out of Zion, heavens and earth shake, but the LORD is the hope of his people and strength of Israel.",
+      "evidence": "Stored KJV 3:15–16.",
+      "id": "clm-joel-03-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jerusalem shall be holy with no strangers passing through; mountains drop new wine, hills flow with milk, rivers of Judah flow with waters, and a fountain from the house of the LORD waters the valley of Shittim.",
+      "evidence": "Stored KJV 3:17–18; Ellicott symbolising paraphrase.",
+      "id": "clm-joel-03-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "Egypt shall be a desolation and Edom a desolate wilderness for violence and innocent blood; Judah shall dwell for ever, Jerusalem from generation to generation, for the LORD dwelleth in Zion.",
+      "evidence": "Stored KJV 3:19–21.",
+      "id": "clm-joel-03-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The scope of the closing promises — historical restoration, church's grace and glory, final judgment and renewal, or layered — is debated; no single fulfilment is asserted.",
+      "evidence": "Stored KJV 3:17–21; Henry part/full and Ellicott symbolising paraphrases.",
+      "id": "clm-joel-03-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"For I will cleanse their blood that I have not cleansed: for the LORD dwelleth in Zion.\" Whether cleansing means avenging innocent blood (Septuagint as reported) or pardoning bloody sin is debated.",
+      "evidence": "Stored KJV 3:21; Ellicott Septuagint/pardon and Henry cleansing paraphrases.",
+      "id": "clm-joel-03-015"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 4,
+      "id": "conn-joel-03-001",
+      "note": "Targets Isaiah 2:4, swords beaten into plowshares and spears into pruninghooks, nation not lifting sword against nation. Joel 3:10 commands the reverse. Limits: shared wording; which text reverses which is debated.",
+      "startChapter": 2,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Micah",
+      "bookId": "micah",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 3,
+      "id": "conn-joel-03-002",
+      "note": "Targets Micah 4:3, swords beaten into plowshares and spears into pruninghooks, nation not lifting sword against nation. Joel 3:10 commands the reverse. Limits: shared wording; direction and dating implication debated.",
+      "startChapter": 4,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Amos",
+      "bookId": "amos",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 2,
+      "id": "conn-joel-03-003",
+      "note": "Targets Amos 1:2, the LORD roaring from Zion and uttering his voice from Jerusalem. Beside Joel 3:16. Limits: parallel may show literary use either way.",
+      "startChapter": 1,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Amos",
+      "bookId": "amos",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 13,
+      "id": "conn-joel-03-004",
+      "note": "Targets Amos 9:13, mountains dropping sweet wine and hills melting. Beside Joel 3:18's mountains dropping new wine. Limits: shared abundance imagery; direction unsettled.",
+      "startChapter": 9,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "probable",
+      "endChapter": 27,
+      "endVerse": 13,
+      "id": "conn-joel-03-005",
+      "note": "Targets Ezekiel 27:13, Javan trading the persons of men in Tyre's market. Beside Judah's children sold unto the Grecians in Joel 3:6. Limits: attests a trade, not Joel's specific indictment or date.",
+      "startChapter": 27,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "confidence": "probable",
+      "endChapter": 20,
+      "endVerse": 26,
+      "id": "conn-joel-03-006",
+      "note": "Targets 2 Chronicles 20:26, assembly in the valley of Berachah where they blessed the LORD. Imagery behind the valley of Jehoshaphat as argued. Limits: that valley is not called Jehoshaphat there; identification debated.",
+      "startChapter": 20,
+      "startVerse": 26,
+      "type": "thematic"
+    },
+    {
+      "book": "Revelation",
+      "bookId": "revelation",
+      "confidence": "probable",
+      "endChapter": 14,
+      "endVerse": 15,
+      "id": "conn-joel-03-007",
+      "note": "Targets Revelation 14:15, thrust in thy sickle and reap, for the harvest of the earth is ripe. Beside Joel 3:13. Limits: later reception imagery; original referent debated.",
+      "startChapter": 14,
+      "startVerse": 15,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Date debated (Joel 3:1–3:21)",
+    "note": "The book names only Joel son of Pethuel and no king; authorship and dating are debated, with proposals from the ninth century to the post-exilic period. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "joel",
+  "fullRange": {
+    "book": "Joel",
+    "bookId": "joel",
+    "endChapter": 3,
+    "endVerse": 21,
+    "startChapter": 3,
+    "startVerse": 1
+  },
+  "id": "category-joel-the-valley-of-decision",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Joel",
+    "bookId": "joel",
+    "endChapter": 3,
+    "endVerse": 21,
+    "startChapter": 3,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-22",
+    "notes": "Joel category 03 (narrativeOrder 268) built from the approved research after source registration. 15 claims ({'debated': 6, 'established': 9}), 7 connection objects from 7 connection rows (exact-target), coverage Joel 3:1–3:21. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James wording carries descriptive attribution only. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-joel",
+    "source-ellicott-commentary-joel",
+    "source-henry-commentary-joel",
+    "source-mechon-mamre-joel-masoretic-text",
+    "source-wikipedia-book-of-joel"
+  ],
+  "status": "in-review",
+  "title": "The Valley of Decision",
+  "topics": []
+}
