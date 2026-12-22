@@ -4,6 +4,12 @@ const http = require('node:http');
 const bcrypt = require('bcrypt');
 const { contextFromEnvironment, createTestPool } = require('../helpers/application-database');
 const { startBackend } = require('../helpers/backend-instance');
+const crypto = require('node:crypto');
+const { generateTotpCode, generateTotpCodeForStep } = require('../../src/utils/mfaTotp');
+
+// Synthetic MFA key for the disposable worker only (forwarded by
+// backend-instance under test isolation, mirroring mfa.test.js).
+process.env.MFA_ENCRYPTION_KEY = crypto.randomBytes(32).toString('hex');
 
 const context = contextFromEnvironment(); // Fail before any connection if run directly.
 const PASSWORD = 'synthetic-notify-password';
@@ -141,4 +147,82 @@ test('a provider failure keeps the login at 200 and delivers nothing', async () 
     const second = await post('/api/auth/login', { email, password: PASSWORD }, { 'User-Agent': 'NotifyTest/1.0' });
     assert.equal(second.status, 200);
     assert.equal(deliveredTo(email).length, 0);
+});
+
+function subjectsTo(email) {
+    return deliveredTo(email).map((message) => message.subject);
+}
+async function loginToken(email) {
+    const login = await post('/api/auth/login', { email, password: PASSWORD }, { 'User-Agent': 'NotifyTest/1.0' });
+    assert.equal(login.status, 200, JSON.stringify(login.json));
+    return login.json.token;
+}
+
+test('a password change delivers the password-changed email; provider failure keeps 200', async () => {
+    const email = freshEmail('pwchange');
+    await seedUser(email);
+    const token = await loginToken(email);
+    const changed = await post('/api/auth/change-password',
+        { currentPassword: PASSWORD, newPassword: 'synthetic-notify-replacement' },
+        { Authorization: `Bearer ${token}` });
+    assert.equal(changed.status, 200, JSON.stringify(changed.json));
+    assert.deepEqual(subjectsTo(email).filter((s) => s.includes('password was changed')),
+        ['Your Gnosis password was changed']);
+    const message = deliveredTo(email).find((m) => m.subject.includes('password was changed'));
+    assert.ok(!`${message.html}\n${message.text}`.includes('synthetic-notify-replacement'));
+    // Provider failure: the change still succeeds, nothing delivered.
+    stubMode = 'fail';
+    try {
+        const again = await post('/api/auth/change-password',
+            { currentPassword: 'synthetic-notify-replacement', newPassword: 'synthetic-notify-final-pass' },
+            { Authorization: `Bearer ${token}` });
+        assert.equal(again.status, 200, 'a failed notification must never break password change');
+    } finally {
+        stubMode = 'ok';
+    }
+    assert.equal(subjectsTo(email).filter((s) => s.includes('password was changed')).length, 1);
+});
+
+test('MFA enrol, recovery regeneration, recovery-code login, and disable each deliver their email', async () => {
+    const email = freshEmail('mfa');
+    await seedUser(email);
+    const token = await loginToken(email);
+    const auth = { Authorization: `Bearer ${token}` };
+    const started = await post('/api/auth/mfa/enroll', {}, auth);
+    assert.equal(started.status, 200, JSON.stringify(started.json));
+    const secret = started.json.secret;
+    const confirmed = await post('/api/auth/mfa/enroll/confirm',
+        { code: await generateTotpCodeForStep(secret, -1) }, auth);
+    assert.equal(confirmed.status, 200, JSON.stringify(confirmed.json));
+    const recoveryCodes = confirmed.json.recoveryCodes;
+    assert.ok(subjectsTo(email).includes('Two-factor authentication was turned on for your Gnosis account'));
+
+    const regenerated = await post('/api/auth/mfa/recovery-codes/regenerate',
+        { password: PASSWORD, code: await generateTotpCode(secret) }, auth);
+    assert.equal(regenerated.status, 200, JSON.stringify(regenerated.json));
+    assert.ok(subjectsTo(email).includes('New recovery codes were created for your Gnosis account'));
+    const freshCodes = regenerated.json.recoveryCodes;
+
+    // Recovery-code login: password step returns the MFA challenge.
+    const challenged = await post('/api/auth/login', { email, password: PASSWORD }, { 'User-Agent': 'NotifyTest/1.0' });
+    assert.equal(challenged.status, 401);
+    assert.equal(challenged.json.code, 'MFA_REQUIRED');
+    const verified = await post('/api/auth/mfa/verify',
+        { challenge: challenged.json.challenge, code: freshCodes[0] });
+    assert.equal(verified.status, 200, JSON.stringify(verified.json));
+    assert.ok(subjectsTo(email).includes('A recovery code was used on your Gnosis account'));
+
+    const disabled = await post('/api/auth/mfa/disable',
+        { password: PASSWORD, code: await generateTotpCodeForStep(secret, 1) },
+        { Authorization: `Bearer ${verified.json.token}` });
+    assert.equal(disabled.status, 200, JSON.stringify(disabled.json));
+    assert.ok(subjectsTo(email).includes('Two-factor authentication was turned off for your Gnosis account'));
+    // Content policy across every delivered message: no codes/secrets.
+    for (const message of deliveredTo(email)) {
+        const combined = `${message.subject}\n${message.html}\n${message.text}`;
+        assert.ok(!combined.includes(secret), message.subject);
+        for (const code of [...recoveryCodes, ...freshCodes]) {
+            assert.ok(!combined.includes(code), message.subject);
+        }
+    }
 });

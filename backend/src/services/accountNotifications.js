@@ -30,11 +30,12 @@
 //
 // Wiring (see docs/AccountNotifications.md): the new-device email is
 // sent from services/loginDevices.js when login.new_device is
-// emitted. The password-change and MFA-change emails have templates
-// and a helper here, but no live call site yet — their features land
-// in Muse 3's PR8 (authenticated password change) and PR7 (TOTP),
-// which call notifyAccountSecurityEvent from the service function
-// that audits the matching kind. This module never re-emits
+// emitted. The password-change, MFA enrol/remove, and recovery-code
+// emails are sent from the call sites that audit the matching kind
+// (routes/authRoutes.js change-password; services/mfaService.js
+// enrol, disable, regenerate, and recovery-code login), immediately
+// after the audit call and after the transaction committed. This
+// module never re-emits
 // password_reset.completed: a password reset already notifies the
 // user through its own reset email.
 
@@ -53,6 +54,8 @@ const NOTIFICATION_KINDS = Object.freeze({
     "password.changed": "passwordChanged",
     "mfa.enrolled": "mfaEnrolled",
     "mfa.removed": "mfaRemoved",
+    "recovery_code.used": "recoveryCodeUsed",
+    "recovery_codes.regenerated": "recoveryCodesRegenerated",
 });
 
 function formatWhen(when) {
@@ -105,6 +108,14 @@ function renderAccountSecurityEmail(kind, { when, frontendUrl } = {}) {
         case "mfaRemoved":
             heading = "Two-factor authentication was turned off for your Gnosis account";
             intro = `Two-factor authentication was turned off for your Gnosis account at ${at}. Your account no longer asks for a second step when you sign in. If you made this change, you don't need to do anything.`;
+            break;
+        case "recoveryCodeUsed":
+            heading = "A recovery code was used on your Gnosis account";
+            intro = `A two-factor recovery code was used to sign in to your Gnosis account at ${at}. That code cannot be used again. If this was you, you don't need to do anything.`;
+            break;
+        case "recoveryCodesRegenerated":
+            heading = "New recovery codes were created for your Gnosis account";
+            intro = `A new set of two-factor recovery codes was created for your Gnosis account at ${at}. Your previous recovery codes no longer work. If you made this change, you don't need to do anything.`;
             break;
         default:
             throw new Error("Unknown account notification kind.");

@@ -24,6 +24,7 @@ const pool = require("../db/db");
 const { withUser, setUserContext } = require("../db/userContext");
 const sessions = require("./sessionService");
 const { audit } = require("../utils/auditLog");
+const { notifyAccountSecurityEvent } = require("./accountNotifications");
 const { isAdminEmail } = require("../utils/adminAuth");
 const { digestPasswordHash } = require("../utils/mfaEnrollToken");
 const { getMfaEncryptionKey, getCurrentMfaKeyVersion, getMfaEncryptionKeyForVersion, encryptTotpSecret, decryptTotpSecret } = require("../utils/mfaCrypto");
@@ -234,6 +235,7 @@ async function confirmEnrollment(db, userId, code, auth) {
         }
         await client.query("COMMIT");
         await audit(db, "mfa.enrolled", userId);
+        await notifyAccountSecurityEvent(db, userId, "mfa.enrolled");
         return { ok: true, recoveryCodes: codes.map((record) => record.code) };
     } catch (error) {
         await client.query("ROLLBACK").catch(() => {});
@@ -431,6 +433,7 @@ async function verifyMfaChallenge(db, challengeToken, code) {
         await client.query("COMMIT");
         if (usedRecoveryId !== null) {
             await audit(db, "recovery_code.used", user.id);
+            await notifyAccountSecurityEvent(db, user.id, "recovery_code.used");
         }
         await audit(db, "mfa.verified", user.id);
         // userId rides along so the route can record the login device
@@ -543,6 +546,7 @@ async function regenerateRecoveryCodes(db, userId, password, code) {
         }
         await client.query("COMMIT");
         await audit(db, "recovery_codes.regenerated", userId);
+        await notifyAccountSecurityEvent(db, userId, "recovery_codes.regenerated");
         return { ok: true, recoveryCodes: codes.map((record) => record.code) };
     } catch (error) {
         await client.query("ROLLBACK").catch(() => {});
@@ -697,6 +701,7 @@ async function disableMfa(db, userId, password, code, sessionId) {
         await client.query("UPDATE auth_sessions SET mfa_verified = FALSE, mfa_generation = NULL WHERE id = $1 AND user_id = $2", [sessionId, userId]);
         await client.query("COMMIT");
         await audit(db, "mfa.removed", userId);
+        await notifyAccountSecurityEvent(db, userId, "mfa.removed");
         // Note: usedRecoveryId is already spent above (marked used by
         // the bulk update); no separate update is needed.
         return { ok: true };

@@ -16,7 +16,7 @@ const ENV = {
 const WHEN = new Date("2026-11-09T19:05:00.000Z");
 const RESET_LINK = "https://frontend.example.invalid/forgot-password";
 
-// The four notifiable kinds, keyed on the audit kind strings — never
+// The six notifiable kinds, keyed on the audit kind strings — never
 // renamed here. MFA verification events are deliberately absent:
 // verifying a code is routine, not a change to what can sign in.
 test("the notifiable kinds are the audit kinds, and nothing else", () => {
@@ -25,6 +25,8 @@ test("the notifiable kinds are the audit kinds, and nothing else", () => {
         "password.changed": "passwordChanged",
         "mfa.enrolled": "mfaEnrolled",
         "mfa.removed": "mfaRemoved",
+        "recovery_code.used": "recoveryCodeUsed",
+        "recovery_codes.regenerated": "recoveryCodesRegenerated",
     });
     assert.ok(!("mfa.verified" in NOTIFICATION_KINDS));
     assert.ok(!("mfa.verification_failed" in NOTIFICATION_KINDS));
@@ -61,6 +63,19 @@ test("the MFA templates cover enrolment and removal", () => {
     assert.match(removed.text, /Two-factor authentication was turned off for your Gnosis account at Mon, 09 Nov 2026 19:05:00 GMT\./);
     assert.match(removed.text, /no longer asks for a second step/);
     assert.ok(removed.text.includes(RESET_LINK));
+});
+
+test("the recovery-code templates cover use and regeneration", () => {
+    const used = renderAccountSecurityEmail("recovery_code.used", { when: WHEN, frontendUrl: ENV.FRONTEND_URL });
+    assert.equal(used.subject, "A recovery code was used on your Gnosis account");
+    assert.match(used.text, /A two-factor recovery code was used to sign in to your Gnosis account at Mon, 09 Nov 2026 19:05:00 GMT\./);
+    assert.match(used.text, /That code cannot be used again\./);
+    assert.ok(used.text.includes(RESET_LINK));
+    const regenerated = renderAccountSecurityEmail("recovery_codes.regenerated", { when: WHEN, frontendUrl: ENV.FRONTEND_URL });
+    assert.equal(regenerated.subject, "New recovery codes were created for your Gnosis account");
+    assert.match(regenerated.text, /A new set of two-factor recovery codes was created for your Gnosis account at Mon, 09 Nov 2026 19:05:00 GMT\./);
+    assert.match(regenerated.text, /Your previous recovery codes no longer work\./);
+    assert.ok(regenerated.text.includes(RESET_LINK));
 });
 
 test("templates never render a token, password, IP, or device fingerprint", () => {
