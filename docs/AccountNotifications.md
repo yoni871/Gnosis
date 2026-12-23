@@ -17,6 +17,8 @@ block or challenge any login and does not change any auth response.
 | `mfa.removed` | "Two-factor authentication was turned off for your Gnosis account" | **Live.** MFA disable completes (`services/mfaService.js`, after commit + audit). |
 | `recovery_code.used` | "A recovery code was used on your Gnosis account" | **Live.** A recovery code completes an MFA login (`services/mfaService.js`, after commit + audit). |
 | `recovery_codes.regenerated` | "New recovery codes were created for your Gnosis account" | **Live.** Recovery codes are regenerated (`services/mfaService.js`, after commit + audit). |
+| `passkey.registered` | "A passkey was added to your Gnosis account" | **Live.** A passkey registration verifies (`routes/passkeyRoutes.js`, after audit). |
+| `passkey.removed` | "A passkey was removed from your Gnosis account" | **Live.** A passkey is removed (`routes/passkeyRoutes.js`, after the removal transaction commits + audit). Removal also revokes every other session, current kept — see `docs/Passkeys.md`. |
 
 Kind strings are the audit contract (`backend/src/utils/auditLog.js`)
 — this PR uses them as-is and renames nothing.

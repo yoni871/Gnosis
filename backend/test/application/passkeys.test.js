@@ -1,5 +1,6 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
+const http = require("node:http");
 const bcrypt = require("bcrypt");
 const crypto = require("node:crypto");
 const { contextFromEnvironment, createTestPool } = require("../helpers/application-database");
@@ -115,8 +116,27 @@ function makeAssertionResponse(credential, challenge, counter, userId, userVerif
     };
 }
 
+// Loopback Resend stub (the accountNotifications application-test
+// pattern): passkey register/remove send the owner notification, and
+// the worker honors RESEND_API_BASE_URL only under test isolation.
+let emailStub;
+const deliveredEmails = [];
+
 test.before(async () => {
     database = await createTestPool(context);
+    emailStub = http.createServer((req, res) => {
+        res.on("error", () => {});
+        let body = "";
+        req.on("data", (chunk) => { body += chunk; });
+        req.on("end", () => {
+            const payload = JSON.parse(body);
+            deliveredEmails.push({ to: payload.to, subject: payload.subject });
+            res.writeHead(200, { "Content-Type": "application/json" });
+            res.end(JSON.stringify({ id: "synthetic-resend-id" }));
+        });
+    });
+    await new Promise((resolve) => emailStub.listen(0, "127.0.0.1", resolve));
+    process.env.RESEND_API_BASE_URL = `http://127.0.0.1:${emailStub.address().port}`;
     worker = await startBackend(context);
 });
 // Each test owns its account, so passkeys registered in one test
@@ -128,7 +148,15 @@ async function createUser(suffix) {
     return { id: result.rows[0].id, email: address };
 }
 test.beforeEach(async () => { await database.pool.query("DELETE FROM rate_limit_attempts"); });
-test.after(async () => { if (worker) await worker.stop(); if (database) await database.close(); });
+test.after(async () => {
+    if (worker) await worker.stop();
+    if (database) await database.close();
+    if (emailStub) {
+        if (emailStub.closeAllConnections) emailStub.closeAllConnections();
+        await new Promise((resolve) => emailStub.close(resolve));
+    }
+    delete process.env.RESEND_API_BASE_URL;
+});
 
 async function post(path, token, body = {}, headers = {}) {
     const response = await fetch(`${worker.url}/api/auth/${path}`, {
@@ -369,4 +397,57 @@ test("passkey login from a new device records it and emits login.new_device once
     assert.equal(again.status, 200, JSON.stringify(again.data));
     assert.equal(await events(), eventsBefore + 1);
     assert.equal(await devices(), devicesBefore + 1);
+});
+
+// Phase 8 passkey-removal review: removal revokes every other
+// session in the delete transaction (current kept), a foreign id is
+// the same 404 as an unknown id, and register/remove each send
+// exactly one owner notification email.
+test("removal revokes other sessions, keeps current, cross-user is 404, one email each", async () => {
+    const account = await createUser("removal-effects");
+    const other = await createUser("removal-effects-other");
+    const credential = newCredential();
+    // Passkey subjects only: the setup logins also send new-device
+    // emails to the same stub, which are not this test's subject.
+    const emailsFor = (address) => deliveredEmails.filter(
+        (email) => email.to === address && email.subject.includes("passkey"));
+    const stored = await registerCredential(account, "Removal phone", credential);
+    assert.deepEqual(emailsFor(account.email).map((email) => email.subject),
+        ["A passkey was added to your Gnosis account"]);
+
+    const current = await login(account.email);
+    const victim = await login(account.email);
+    assert.equal(current.status, 200);
+    assert.equal(victim.status, 200);
+    assert.equal(await profile(victim.data.token), 200);
+
+    // Another account cannot remove it: same 404 as an unknown id,
+    // and the credential and sessions are untouched.
+    const otherSession = await login(other.email);
+    assert.equal(otherSession.status, 200);
+    const crossed = await fetch(`${worker.url}/api/auth/passkeys/${stored.id}`, {
+        method: "DELETE",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${otherSession.data.token}` },
+        body: JSON.stringify({ password }),
+        signal: AbortSignal.timeout(10000),
+    });
+    assert.equal(crossed.status, 404);
+    assert.equal((await crossed.json()).code, "PASSKEY_NOT_FOUND");
+    assert.equal(await profile(victim.data.token), 200);
+    assert.equal(emailsFor(account.email).length, 1);
+
+    const removed = await fetch(`${worker.url}/api/auth/passkeys/${stored.id}`, {
+        method: "DELETE",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${current.data.token}` },
+        body: JSON.stringify({ password }),
+        signal: AbortSignal.timeout(10000),
+    });
+    assert.equal(removed.status, 204);
+    // The other session is revoked; the removing session stays live.
+    assert.equal(await profile(victim.data.token), 403);
+    assert.equal(await profile(current.data.token), 200);
+    assert.deepEqual(emailsFor(account.email).map((email) => email.subject), [
+        "A passkey was added to your Gnosis account",
+        "A passkey was removed from your Gnosis account",
+    ]);
 });

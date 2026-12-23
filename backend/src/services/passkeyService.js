@@ -179,12 +179,39 @@ async function renamePasskey(userId, id, label) {
     return result.rows[0] ? mapStoredPasskey(result.rows[0]) : null;
 }
 
-async function removePasskey(userId, id) {
-    const result = await pool.query(
-        "DELETE FROM user_passkeys WHERE id = $1 AND user_id = $2",
-        [id, userId],
-    );
-    return result.rowCount === 1;
+// Removal is the containment action for a lost or cloned credential,
+// so it follows the change-password / MFA-disable precedent: the
+// delete and the revocation of every other session commit together,
+// and the current session (sessionId) stays signed in. Sessions are
+// not bound to the credential that created them, so revoking the
+// others is what ends any session the removed passkey minted. A
+// foreign or unknown id deletes nothing, revokes nothing, and
+// returns false — the caller answers the same 404 either way.
+async function removePasskey(userId, id, sessionId) {
+    const client = await pool.connect();
+    try {
+        await client.query("BEGIN");
+        const result = await client.query(
+            "DELETE FROM user_passkeys WHERE id = $1 AND user_id = $2",
+            [id, userId],
+        );
+        if (result.rowCount !== 1) {
+            await client.query("ROLLBACK");
+            return false;
+        }
+        await client.query(
+            `UPDATE auth_sessions SET revoked_at = now()
+             WHERE user_id = $1 AND id IS DISTINCT FROM $2 AND revoked_at IS NULL`,
+            [userId, sessionId],
+        );
+        await client.query("COMMIT");
+        return true;
+    } catch (error) {
+        await client.query("ROLLBACK").catch(() => {});
+        throw error;
+    } finally {
+        client.release();
+    }
 }
 
 module.exports = {

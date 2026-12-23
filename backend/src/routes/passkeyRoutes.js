@@ -21,6 +21,7 @@ const webAuthn = require("../utils/webauthn");
 const { MAX_PASSKEYS_PER_USER } = webAuthn;
 const passkeys = require("../services/passkeyService");
 const { recordLoginDevice } = require("../services/loginDevices");
+const { notifyAccountSecurityEvent } = require("../services/accountNotifications");
 
 const ROUTE_REGISTER_OPTIONS = "POST /api/auth/passkeys/register/options";
 const ROUTE_REGISTER_VERIFY = "POST /api/auth/passkeys/register/verify";
@@ -341,6 +342,10 @@ router.post("/register/verify", authenticateToken, validateCeremonyBody, registe
         return res.status(500).json(internalErrorBody("passkey"));
     }
     await audit(pool, "passkey.registered", user.id);
+    // Best-effort owner notice, after the audit (Phase 8 passkey
+    // review): adding a sign-in method must never be silent. The
+    // helper never throws, so it cannot change this response.
+    await notifyAccountSecurityEvent(pool, user.id, "passkey.registered");
     res.set("Cache-Control", "no-store");
     return res.status(201).json(publicPasskey(stored));
 }));
@@ -383,13 +388,19 @@ router.delete("/:id", authenticateToken, validatePasswordBody, passwordConfirmRa
     // passkey is gone. There is no passkey-only account to strand.
     let removed;
     try {
-        removed = await passkeys.removePasskey(user.id, req.params.id);
+        // The current session survives; every other session is
+        // revoked in the same transaction as the delete, so a
+        // session minted by the removed passkey cannot outlive it.
+        removed = await passkeys.removePasskey(user.id, req.params.id, req.user.sid);
     } catch (error) {
         logAuthFailure(ROUTE_REMOVE, "database", error);
         return res.status(500).json(internalErrorBody("passkey"));
     }
     if (!removed) return res.status(404).json(PASSKEY_NOT_FOUND_BODY);
     await audit(pool, "passkey.removed", user.id);
+    // Best-effort owner notice after the audit; never throws, so it
+    // cannot change this response.
+    await notifyAccountSecurityEvent(pool, user.id, "passkey.removed");
     res.set("Cache-Control", "no-store");
     return res.sendStatus(204);
 }));

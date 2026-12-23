@@ -1,5 +1,6 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
+const http = require("node:http");
 const bcrypt = require("bcrypt");
 const jwt = require("jsonwebtoken");
 
@@ -34,12 +35,16 @@ const token = jwt.sign({ userId: user.id, sid: "00000000-0000-0000-0000-00000000
 let behavior = () => { throw new Error("Unexpected database query in passkey unit test"); };
 const queryMock = test.mock.method(pool, "query", async (...args) => behavior(...args));
 const connectMock = test.mock.method(pool, "connect", async () => ({
-    query: async (sql) => {
+    query: async (sql, params) => {
         if (/^(BEGIN|COMMIT|ROLLBACK)$/.test(sql)) return { rows: [] };
         if (/pg_try_advisory_xact_lock/.test(sql)) return { rows: [{ locked: true }] };
         if (/INSERT INTO rate_limit_attempts/.test(sql)) return { rows: [{ id: 1 }] };
         if (/SELECT COUNT\(\*\)::int AS count/.test(sql)) return { rows: [{ count: 1, oldest: new Date() }] };
         if (/FROM rate_limit_sweep_state/.test(sql)) return { rows: [] };
+        // The passkey-removal transaction runs on a pooled client;
+        // its statements are planned through the same behavior mock.
+        if (/DELETE FROM user_passkeys/.test(sql)) return behavior(sql, params);
+        if (/UPDATE auth_sessions SET revoked_at/.test(sql)) return behavior(sql, params);
         throw new Error(`Unexpected rate-limit query: ${sql}`);
     },
     release() {},
@@ -47,9 +52,25 @@ const connectMock = test.mock.method(pool, "connect", async () => ({
 
 let server;
 let baseUrl;
+// Loopback Resend stub: passkey register/remove now send the owner
+// notification email, and unit tests must never touch the provider.
+let emailStub;
+const deliveredEmails = [];
 
 test.before(async () => {
     user.password_hash = await bcrypt.hash(userPassword, 4);
+    emailStub = http.createServer((req, res) => {
+        let body = "";
+        req.on("data", (chunk) => { body += chunk; });
+        req.on("end", () => {
+            const payload = JSON.parse(body);
+            deliveredEmails.push({ to: payload.to, subject: payload.subject });
+            res.writeHead(200, { "Content-Type": "application/json" });
+            res.end(JSON.stringify({ id: "synthetic-resend-id" }));
+        });
+    });
+    await new Promise((resolve) => emailStub.listen(0, "127.0.0.1", resolve));
+    process.env.RESEND_API_BASE_URL = `http://127.0.0.1:${emailStub.address().port}`;
     server = app.listen(0, "127.0.0.1");
     await new Promise((resolve) => server.once("listening", resolve));
     baseUrl = `http://127.0.0.1:${server.address().port}`;
@@ -58,6 +79,9 @@ test.before(async () => {
 test.after(async () => {
     if (server.closeAllConnections) server.closeAllConnections();
     await new Promise((resolve) => server.close(resolve));
+    if (emailStub.closeAllConnections) emailStub.closeAllConnections();
+    await new Promise((resolve) => emailStub.close(resolve));
+    delete process.env.RESEND_API_BASE_URL;
     queryMock.mock.restore();
     connectMock.mock.restore();
     await pool.end();
@@ -65,6 +89,7 @@ test.after(async () => {
 
 test.beforeEach(() => {
     behavior = () => { throw new Error("Unexpected database query in passkey unit test"); };
+    deliveredEmails.length = 0;
 });
 
 async function request(path, options = {}) {
@@ -307,6 +332,12 @@ test("registration verify stores the credential and returns no key material", as
     assert.equal(inserted[1], "Y3JlZGVudGlhbC1pZA");
     assert.equal(inserted[2], Buffer.from([1, 2, 3, 4]).toString("base64url"));
     assert.equal(inserted[5], true);
+    // Exactly one owner notification: adding a sign-in method is
+    // never silent (Phase 8 passkey review).
+    assert.deepEqual(deliveredEmails, [{
+        to: user.email,
+        subject: "A passkey was added to your Gnosis account",
+    }]);
 });
 
 // --- Management endpoints (mocked pool, no ceremony) ---
@@ -367,10 +398,15 @@ test("rename rejects an overlong label and renames a known passkey", async () =>
 });
 
 test("remove requires the current password and returns 204", async () => {
-    behavior = async (sql) => {
+    let revokeParams;
+    behavior = async (sql, params) => {
         if (/FROM auth_sessions/.test(sql)) return sessionRow();
         if (/FROM users WHERE id/.test(sql)) return userRow();
         if (/DELETE FROM user_passkeys/.test(sql)) return { rowCount: 1 };
+        if (/UPDATE auth_sessions SET revoked_at/.test(sql)) {
+            revokeParams = params;
+            return { rowCount: 2 };
+        }
         throw new Error(`Unexpected query: ${sql}`);
     };
     const result = await request("/api/auth/passkeys/00000000-0000-0000-0000-000000000021", {
@@ -381,4 +417,72 @@ test("remove requires the current password and returns 204", async () => {
         body: JSON.stringify({ password: "synthetic-password" }),
     });
     assert.equal(result.response.status, 204);
+    // Every other session is revoked in the removal transaction;
+    // the current session (the token's sid) is the one kept.
+    assert.deepEqual(revokeParams, [user.id, "00000000-0000-0000-0000-000000000011"]);
+    // Exactly one owner notification.
+    assert.deepEqual(deliveredEmails, [{
+        to: user.email,
+        subject: "A passkey was removed from your Gnosis account",
+    }]);
+});
+
+test("remove with a wrong password deletes nothing and sends no email", async () => {
+    let deleteAttempted = false;
+    behavior = async (sql) => {
+        if (/FROM auth_sessions/.test(sql)) return sessionRow();
+        if (/FROM users WHERE id/.test(sql)) return userRow();
+        if (/DELETE FROM user_passkeys/.test(sql)) {
+            deleteAttempted = true;
+            return { rowCount: 1 };
+        }
+        throw new Error(`Unexpected query: ${sql}`);
+    };
+    const result = await request("/api/auth/passkeys/00000000-0000-0000-0000-000000000021", {
+        method: "DELETE",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },
+        body: JSON.stringify({ password: "wrong-password" }),
+    });
+    assert.equal(result.response.status, 401);
+    assert.deepEqual(result.json, {
+        error: "Invalid email or password.", code: "INVALID_CREDENTIALS",
+    });
+    assert.equal(deleteAttempted, false);
+    assert.deepEqual(deliveredEmails, []);
+});
+
+test("remove of a foreign or unknown id is 404, revokes nothing, sends no email", async () => {
+    let revokeAttempted = false;
+    behavior = async (sql) => {
+        if (/FROM auth_sessions/.test(sql)) return sessionRow();
+        if (/FROM users WHERE id/.test(sql)) return userRow();
+        // The id AND user_id predicate matches nothing for a foreign
+        // or unknown id: both share this outcome.
+        if (/DELETE FROM user_passkeys/.test(sql)) return { rowCount: 0 };
+        if (/UPDATE auth_sessions SET revoked_at/.test(sql)) {
+            revokeAttempted = true;
+            return { rowCount: 0 };
+        }
+        throw new Error(`Unexpected query: ${sql}`);
+    };
+    const result = await request("/api/auth/passkeys/00000000-0000-0000-0000-000000000099", {
+        method: "DELETE",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },
+        body: JSON.stringify({ password: "synthetic-password" }),
+    });
+    assert.equal(result.response.status, 404);
+    assert.deepEqual(result.json, { error: "Passkey not found.", code: "PASSKEY_NOT_FOUND" });
+    assert.equal(revokeAttempted, false);
+    assert.deepEqual(deliveredEmails, []);
+});
+
+test("remove requires authentication", async () => {
+    const result = await request("/api/auth/passkeys/00000000-0000-0000-0000-000000000021", {
+        method: "DELETE",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ password: "synthetic-password" }),
+    });
+    assert.equal(result.response.status, 401);
+    assert.deepEqual(result.json, { error: "Access token required.", code: "TOKEN_REQUIRED" });
+    assert.deepEqual(deliveredEmails, []);
 });
