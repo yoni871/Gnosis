@@ -8,6 +8,7 @@
 // Never throws: a failed alert is logged as one safe line and must
 // not mask the monitor's own result.
 const { DEFAULT_EMAIL_FROM } = require("./emailTemplate");
+const { sendEscalation } = require("./escalationAlerts");
 
 const ALERT_KINDS = {
     "reuse-detected": "the daily refresh-token reuse check found reuse events in its lookback window",
@@ -26,6 +27,7 @@ async function sendRefreshReuseAlert(kind, summary = {}, { fetchImpl = globalThi
         : "";
     if (!apiKey || !from) {
         console.error(`[refresh-reuse] alert ${kind} (email not configured)`);
+        await sendEscalation(kind, detail, { fetchImpl, env });
         return { sent: false, reason: "not-configured" };
     }
     try {
@@ -48,9 +50,11 @@ async function sendRefreshReuseAlert(kind, summary = {}, { fetchImpl = globalThi
             signal: AbortSignal.timeout(5000),
         });
         if (!response.ok) throw new Error("provider rejected");
+        await sendEscalation(kind, detail, { fetchImpl, env });
         return { sent: true };
     } catch {
         console.error(`[refresh-reuse] alert ${kind} (email delivery failed)`);
+        await sendEscalation(kind, detail, { fetchImpl, env });
         return { sent: false, reason: "delivery-failed" };
     }
 }
