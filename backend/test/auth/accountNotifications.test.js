@@ -16,15 +16,19 @@ const ENV = {
 const WHEN = new Date("2026-11-09T19:05:00.000Z");
 const RESET_LINK = "https://frontend.example.invalid/forgot-password";
 
-// The eight notifiable kinds, keyed on the audit kind strings —
+// The nine notifiable kinds, keyed on the audit kind strings —
 // never renamed here. MFA verification events are deliberately
 // absent: verifying a code is routine, not a change to what can
 // sign in. Passkey register/remove notify (Phase 8 passkey review):
-// adding or removing a sign-in method must never be silent.
+// adding or removing a sign-in method must never be silent. A
+// completed password reset notifies too (Phase 8 residual): the
+// reset-link email only proves a reset was requested, not that one
+// succeeded.
 test("the notifiable kinds are the audit kinds, and nothing else", () => {
     assert.deepEqual(NOTIFICATION_KINDS, {
         "login.new_device": "newDevice",
         "password.changed": "passwordChanged",
+        "password_reset.completed": "passwordResetCompleted",
         "mfa.enrolled": "mfaEnrolled",
         "mfa.removed": "mfaRemoved",
         "recovery_code.used": "recoveryCodeUsed",
@@ -34,7 +38,6 @@ test("the notifiable kinds are the audit kinds, and nothing else", () => {
     });
     assert.ok(!("mfa.verified" in NOTIFICATION_KINDS));
     assert.ok(!("mfa.verification_failed" in NOTIFICATION_KINDS));
-    assert.ok(!("password_reset.completed" in NOTIFICATION_KINDS));
 });
 
 test("the new-device template states what happened and when, with the wasn't-you link", () => {
@@ -55,6 +58,18 @@ test("the password-change template states what happened and when", () => {
     assert.match(email.text, /If you made this change, you don't need to do anything\./);
     assert.ok(email.text.includes(RESET_LINK));
     assert.ok(email.html.includes(`href="${RESET_LINK}"`));
+});
+
+test("the password-reset-completion template states what happened and when, with no secret", () => {
+    const email = renderAccountSecurityEmail("password_reset.completed", { when: WHEN, frontendUrl: ENV.FRONTEND_URL });
+    assert.equal(email.subject, "Your Gnosis password was reset");
+    assert.match(email.text, /Your Gnosis password was reset at Mon, 09 Nov 2026 19:05:00 GMT\./);
+    assert.match(email.text, /All signed-in sessions were signed out\./);
+    assert.match(email.text, /If you made this change, you don't need to do anything\./);
+    assert.ok(email.text.includes("If this wasn't you, use the button above to reset your password right away."));
+    assert.ok(email.text.split("\n").some((line) => line === `Reset your password: ${RESET_LINK}`));
+    assert.ok(email.html.includes(`href="${RESET_LINK}"`));
+    assert.ok(!/token|code/i.test(`${email.subject}\n${email.html}\n${email.text}`));
 });
 
 test("the MFA templates cover enrolment and removal", () => {

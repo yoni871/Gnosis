@@ -1399,6 +1399,18 @@ router.post("/reset-password", validateReset, resetRateLimit, withRateLimitFinal
         // failed insert cannot change the 200 response.
         await audit(pool, "password_reset.completed", user.id);
         await req.rateLimit.finalize("count");
+        // Completion notice to the account owner, dispatched after
+        // the response like the forgot-password send: provider
+        // latency or failure can neither materially delay nor fail
+        // the reset, and notifyAccountSecurityEvent never throws.
+        // This point is reached only on a committed successful
+        // reset; every invalid/expired/used-token path above returns
+        // before it and sends nothing, with its response unchanged.
+        // The email carries no token, code, or password (see
+        // services/accountNotifications.js content policy).
+        dispatchEmailAfterResponse(async () => {
+            await notifyAccountSecurityEvent(pool, user.id, "password_reset.completed");
+        });
         return res.status(200).json({ reset: true });
     } catch (error) {
         await client.query("ROLLBACK").catch(() => {});
