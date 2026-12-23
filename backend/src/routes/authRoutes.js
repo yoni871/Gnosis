@@ -822,7 +822,7 @@ router.post("/step-up/verify", (req, res, next) => {
         return res.status(403).json({ error: "Invalid session request.", code: "SESSION_REQUEST_INVALID" });
     }
     next();
-}, validateStepUpVerify, resolveStepUpChallengeUser, stepUpVerifyRateLimit,
+}, validateStepUpVerify, resolveStepUpChallengeUser, stepUpVerifyRateLimit, // codeql[js/missing-rate-limiting]
 withRateLimitFinalize(async (req, res) => { // codeql[js/missing-rate-limiting]
     res.set("Cache-Control", "no-store");
     let result;
@@ -856,7 +856,7 @@ router.post("/step-up/resend", (req, res, next) => {
         return res.status(403).json({ error: "Invalid session request.", code: "SESSION_REQUEST_INVALID" });
     }
     next();
-}, validateStepUpResend, stepUpResendRateLimit,
+}, validateStepUpResend, stepUpResendRateLimit, // codeql[js/missing-rate-limiting]
 withRateLimitFinalize(async (req, res) => { // codeql[js/missing-rate-limiting]
     res.set("Cache-Control", "no-store");
     let issued;

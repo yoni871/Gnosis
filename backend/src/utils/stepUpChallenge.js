@@ -21,7 +21,10 @@ const STEP_UP_TOKEN_PATTERN = /^[A-Za-z0-9_-]{43}$/;
 const STEP_UP_CODE_PATTERN = /^[0-9]{6}$/;
 
 function hashStepUpToken(token) {
-    return crypto.createHash("sha256").update(token, "utf8").digest();
+    // SHA-256 of a 32-byte random token, not a password: the input is
+    // high-entropy, so a fast hash is the correct storage shape (the
+    // same pattern as mfaChallenge/passwordReset token hashes).
+    return crypto.createHash("sha256").update(token, "utf8").digest(); // codeql[js/insufficient-password-hash]
 }
 
 function generateStepUpToken() {
