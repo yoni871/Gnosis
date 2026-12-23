@@ -5,6 +5,7 @@ const router = express.Router();
 // which does not exist in main.
 router.use((req, res, next) => { res.set("Cache-Control", "private, no-store"); next(); });
 const authenticateToken = require("../middleware/authMiddleware");
+const { privateReadRateLimit, privateMutationRateLimit } = require("../utils/authenticatedRateLimit");
 const { 
     createBookmark, 
     getBookmarks,
@@ -13,10 +14,10 @@ const {
     deleteBookmark
 } = require("../controllers/bookmarksController");
 
-router.post("/", authenticateToken, createBookmark);
-router.get("/", authenticateToken, getBookmarks);
-router.get("/:id", authenticateToken, getBookmarkById);
-router.put("/:id", authenticateToken, updateBookmark);
-router.delete("/:id", authenticateToken, deleteBookmark);
+router.post("/", authenticateToken, privateMutationRateLimit, createBookmark);
+router.get("/", authenticateToken, privateReadRateLimit, getBookmarks);
+router.get("/:id", authenticateToken, privateReadRateLimit, getBookmarkById);
+router.put("/:id", authenticateToken, privateMutationRateLimit, updateBookmark);
+router.delete("/:id", authenticateToken, privateMutationRateLimit, deleteBookmark);
 
 module.exports = router;

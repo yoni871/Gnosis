@@ -341,11 +341,14 @@ test('two instances sweeping at once do not error or corrupt the sweep', async (
     }
 });
 
-test('profile reads stay unthrottled', async () => {
+test('profile reads count toward the private-read aggregate', async () => {
     const id = await seedUser('profile@example.com', 'correct-password');
     const sid = require('node:crypto').randomUUID();
     await database.pool.query("INSERT INTO auth_sessions(id,user_id,expires_at) VALUES ($1,$2,now() + interval '1 hour')", [sid, id]);
     const token = jwt.sign({ userId: id, sid }, JWT_SECRET, { expiresIn: '15m', issuer: 'gnosis', audience: 'gnosis-api' });
+    // Under-limit reads are unchanged, and each one spends exactly
+    // one private_read_user reservation (300/min/user aggregate;
+    // profile joined it, reversing the unthrottled exception).
     for (let i = 0; i < 10; i++) {
         const response = await fetch(`${worker.url}/api/auth/profile`, {
             headers: { Authorization: `Bearer ${token}` },
@@ -355,6 +358,29 @@ test('profile reads stay unthrottled', async () => {
         const body = await response.json();
         assert.equal(body.email, 'profile@example.com');
     }
+    assert.equal(await attemptCount('private_read_user', [String(id)]), 10);
+    // Seed to 299 (the sessions-list pattern): one live read fills
+    // the budget, the next is a generic 429 that consumes nothing.
+    await database.pool.query(
+        `INSERT INTO rate_limit_attempts(key_hash, policy)
+         SELECT $1, 'private_read_user' FROM generate_series(1, 289)`,
+        [computeKeyHash('private_read_user', [String(id)], RATE_SECRET)]);
+    const last = await fetch(`${worker.url}/api/auth/profile`, {
+        headers: { Authorization: `Bearer ${token}` },
+        signal: AbortSignal.timeout(10000),
+    });
+    assert.equal(last.status, 200, 'the 300th read must succeed');
+    await last.text();
+    const blocked = await fetch(`${worker.url}/api/auth/profile`, {
+        headers: { Authorization: `Bearer ${token}` },
+        signal: AbortSignal.timeout(10000),
+    });
+    assert.equal(blocked.status, 429);
+    assert.deepEqual(await blocked.json(), RATE_LIMITED_BODY);
+    assert.ok(Number.isInteger(Number(blocked.headers.get('retry-after')))
+        && Number(blocked.headers.get('retry-after')) >= 1);
+    assert.equal(await attemptCount('private_read_user', [String(id)]), 300,
+        'the blocked attempt rolled its reservation back');
 });
 
 // Session management (T2.5, PR #94): the list and revoke routes are

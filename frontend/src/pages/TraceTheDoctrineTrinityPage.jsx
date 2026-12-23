@@ -7,6 +7,7 @@
 // content — the workspace owns the passage, interpretation, and
 // timeline state.
 import { useEffect, useRef } from "react";
+import { Link } from "react-router-dom";
 import LandingHeader from "../components/LandingHeader";
 import Seo from "../components/Seo";
 import DoctrineWorkspace from "../components/Doctrine/DoctrineWorkspace";
@@ -45,6 +46,21 @@ function useReveal(rootRef) {
 export default function TraceTheDoctrineTrinityPage() {
     const pageRef = useRef(null);
     useReveal(pageRef);
+    useEffect(() => {
+        const page = pageRef.current;
+        const header = page?.querySelector('.landing-header');
+        if (!page || !header) return undefined;
+        const measure = () => page.style.setProperty('--doctrine-site-header-height', `${header.getBoundingClientRect().height}px`);
+        measure();
+        const observer = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(measure) : null;
+        observer?.observe(header);
+        window.addEventListener('resize', measure);
+        return () => {
+            observer?.disconnect();
+            window.removeEventListener('resize', measure);
+            page.style.removeProperty('--doctrine-site-header-height');
+        };
+    }, []);
     // The generated study, when the research tree has publishable
     // passages; null while nothing is publishable, and the workspace
     // then renders the demonstration study, exactly as today.
@@ -61,8 +77,13 @@ export default function TraceTheDoctrineTrinityPage() {
             <LandingHeader hero solid hideExploreAction />
             <main id="landing-main" tabIndex={-1}>
                 <header className="doctrine-study-head" aria-labelledby="doctrine-study-heading" data-doctrine-reveal>
-                    <p className="doctrine-eyebrow">Trace the Doctrine</p>
-                    <h1 id="doctrine-study-heading">The Trinity</h1>
+                    <div>
+                        <p className="doctrine-eyebrow">Trace the Doctrine</p>
+                        <h1 id="doctrine-study-heading">The Trinity</h1>
+                    </div>
+                    <Link className="doctrine-study-back" to="/trace-the-doctrine">
+                        <span aria-hidden="true">←</span> All Doctrines
+                    </Link>
                 </header>
                 <div className="doctrine-study-workspace-wrap" data-doctrine-reveal>
                     <DoctrineWorkspace study={generatedStudy ?? undefined} />

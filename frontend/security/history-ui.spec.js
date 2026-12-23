@@ -80,6 +80,188 @@ test('Trace the Doctrine timeline replaces its URL and restores selection on ref
     await expect(page.locator('.doctrine-timeline-node').nth(1)).toHaveAttribute('aria-current', 'true');
 });
 
+test('Trinity title aligns with Scripture and bottom timeline leaves both desktop panels independently scrollable', async ({ page }) => {
+    await page.setViewportSize({ width: 1440, height: 360 });
+    await page.goto(`${fixture.origin}/trace-the-doctrine/trinity`);
+    await expect(page.getByRole('heading', { level: 1, name: 'The Trinity' })).toBeVisible();
+    await expect(page.locator('.doctrine-scripture-panel')).toBeVisible();
+    await expect(page.locator('.doctrine-interpretation-panel')).toBeVisible();
+    await expect(page.locator('.doctrine-timeline')).toBeVisible();
+    const layout = await page.evaluate(() => {
+        const title = document.querySelector('.doctrine-study-head');
+        const scripture = document.querySelector('.doctrine-scripture-panel');
+        const interpretation = document.querySelector('.doctrine-interpretation-panel');
+        const timeline = document.querySelector('.doctrine-timeline');
+        scripture.scrollTop = 50;
+        const scripturePosition = scripture.scrollTop;
+        interpretation.scrollTop = 50;
+        return {
+            titleLeft: title.getBoundingClientRect().left + parseFloat(getComputedStyle(title).paddingLeft),
+            titleHeight: title.getBoundingClientRect().height,
+            titleSurface: getComputedStyle(title).backgroundColor,
+            readingSurface: getComputedStyle(document.querySelector('.doctrine-study-workspace-wrap')).backgroundColor,
+            dockSurface: getComputedStyle(timeline).backgroundColor,
+            scriptureLeft: scripture.getBoundingClientRect().left + parseFloat(getComputedStyle(scripture).paddingLeft),
+            scriptureWidth: scripture.getBoundingClientRect().width,
+            workspaceWidth: document.querySelector('.doctrine-workspace').getBoundingClientRect().width,
+            scriptureRight: scripture.getBoundingClientRect().right,
+            interpretationRight: interpretation.getBoundingClientRect().right,
+            timelineTop: timeline.getBoundingClientRect().top,
+            timelineHeight: timeline.getBoundingClientRect().height,
+            panelBottom: Math.max(scripture.getBoundingClientRect().bottom, interpretation.getBoundingClientRect().bottom),
+            timelineWidth: timeline.getBoundingClientRect().width,
+            scriptureOverflow: getComputedStyle(scripture).overflowY,
+            interpretationOverflow: getComputedStyle(interpretation).overflowY,
+            scripturePosition,
+            scriptureAfterInterpretationScroll: scripture.scrollTop,
+            interpretationPosition: interpretation.scrollTop,
+        };
+    });
+    expect(Math.abs(layout.titleLeft - layout.scriptureLeft)).toBeLessThanOrEqual(1);
+    expect(layout.titleHeight).toBeGreaterThanOrEqual(60);
+    expect(layout.titleHeight).toBeLessThanOrEqual(70);
+    expect(layout.timelineHeight).toBeGreaterThanOrEqual(75);
+    expect(layout.timelineHeight).toBeLessThanOrEqual(90);
+    expect(new Set([layout.titleSurface, layout.readingSurface, layout.dockSurface]).size).toBe(3);
+    expect(layout.scriptureWidth / layout.workspaceWidth).toBeCloseTo(0.45, 2);
+    expect(layout.timelineTop).toBeGreaterThanOrEqual(layout.panelBottom - 1);
+    expect(layout.timelineWidth).toBeGreaterThan(layout.scriptureRight - layout.scriptureLeft);
+    expect(layout.timelineWidth).toBeGreaterThanOrEqual(layout.interpretationRight - 1);
+    expect(layout.scriptureOverflow).toBe('auto');
+    expect(layout.interpretationOverflow).toBe('auto');
+    expect(layout.scripturePosition).toBeGreaterThan(0);
+    expect(layout.interpretationPosition).toBeGreaterThan(0);
+    expect(layout.scriptureAfterInterpretationScroll).toBe(layout.scripturePosition);
+    const lightBackground = await page.locator('.doctrine-study').evaluate((element) => getComputedStyle(element).backgroundColor);
+    await page.evaluate(() => localStorage.setItem('gnosis-theme', 'dark'));
+    await page.reload();
+    await expect(page.locator('.doctrine-timeline')).toBeVisible();
+    const darkLayout = await page.evaluate(() => ({
+        background: getComputedStyle(document.querySelector('.doctrine-study')).backgroundColor,
+        timelineTop: document.querySelector('.doctrine-timeline').getBoundingClientRect().top,
+        panelBottom: document.querySelector('.doctrine-scripture-panel').getBoundingClientRect().bottom,
+    }));
+    expect(darkLayout.background).not.toBe(lightBackground);
+    expect(darkLayout.timelineTop).toBeGreaterThanOrEqual(darkLayout.panelBottom - 1);
+    await page.getByRole('link', { name: 'All Doctrines' }).click();
+    await expect(page).toHaveURL(/\/trace-the-doctrine$/);
+});
+
+test('Trinity mobile header and timeline stay docked without hiding reading controls', async ({ page }) => {
+    for (const width of [390, 768]) {
+        await page.setViewportSize({ width, height: 800 });
+        await page.goto(`${fixture.origin}/trace-the-doctrine/trinity`);
+        await expect(page.locator('.doctrine-scripture-panel')).toBeVisible();
+        await expect(page.locator('.doctrine-interpretation-panel')).toBeVisible();
+        await expect(page.locator('.doctrine-timeline')).toBeVisible();
+        await expect(page.getByRole('link', { name: 'All Doctrines' })).toBeVisible();
+        await page.getByRole('button', { name: 'Show verse' }).click();
+        await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+        await page.waitForTimeout(350);
+        const layout = await page.evaluate(() => {
+            const site = document.querySelector('.landing-header').getBoundingClientRect();
+            const title = document.querySelector('.doctrine-study-head').getBoundingClientRect();
+            const dock = document.querySelector('.doctrine-timeline').getBoundingClientRect();
+            const nav = document.querySelector('.doctrine-scripture-nav').getBoundingClientRect();
+            return {
+                siteTop: site.top, titleTop: title.top, siteBottom: site.bottom,
+                dockBottom: dock.bottom, dockWidth: dock.width, navBottom: nav.bottom,
+                dockTop: dock.top, viewportHeight: innerHeight,
+                dockPosition: getComputedStyle(document.querySelector('.doctrine-timeline')).position,
+            };
+        });
+        expect(layout.siteTop).toBeGreaterThanOrEqual(-1);
+        expect(Math.abs(layout.titleTop - layout.siteBottom)).toBeLessThanOrEqual(1);
+        expect(layout.dockPosition).toBe('fixed');
+        expect(Math.abs(layout.dockBottom - layout.viewportHeight)).toBeLessThanOrEqual(1);
+        expect(layout.dockWidth).toBeGreaterThanOrEqual(width - 1);
+        expect(layout.navBottom).toBeLessThanOrEqual(layout.dockTop - 1);
+        const lightDock = await page.locator('.doctrine-timeline').evaluate((element) => getComputedStyle(element).backgroundColor);
+        await page.evaluate(() => localStorage.setItem('gnosis-theme', 'dark'));
+        await page.reload();
+        const darkDock = await page.locator('.doctrine-timeline').evaluate((element) => getComputedStyle(element).backgroundColor);
+        expect(darkDock).not.toBe(lightDock);
+        await page.evaluate(() => localStorage.setItem('gnosis-theme', 'light'));
+    }
+});
+
+test('Trinity passage picker supports keyboard selection and preserves URL parameters', async ({ page }) => {
+    await page.setViewportSize({ width: 1440, height: 800 });
+    await page.goto(`${fixture.origin}/trace-the-doctrine/trinity?source=qa`);
+    const trigger = page.getByRole('button', { name: /^Passage:/ });
+    await trigger.focus();
+    await page.keyboard.press('ArrowDown');
+    await expect(page.getByRole('listbox', { name: 'Passage' })).toBeVisible();
+    await page.keyboard.press('ArrowDown');
+    await expect(page.getByRole('option', { name: /Genesis 18:1/ })).toBeFocused();
+    await page.keyboard.press('Enter');
+    await expect(page).toHaveURL(/source=qa&passage=gen-18-1/);
+    await expect(page.getByRole('heading', { name: 'Genesis 18:1–15' })).toBeFocused();
+    await expect(page.getByRole('listbox', { name: 'Passage' })).toHaveCount(0);
+    const version = page.getByRole('button', { name: 'Translation: KJV' });
+    await expect(version).toBeVisible();
+    expect(await version.evaluate((element) => getComputedStyle(element).borderRadius)).toBe('9px');
+    const lightBorder = await version.evaluate((element) => getComputedStyle(element).borderColor);
+    await page.evaluate(() => localStorage.setItem('gnosis-theme', 'dark'));
+    await page.reload();
+    await expect(page.getByRole('button', { name: /^Passage: Genesis 18/ })).toBeVisible();
+    await expect(page.getByRole('button', { name: 'Translation: KJV' })).toBeVisible();
+    const darkBorder = await page.getByRole('button', { name: 'Translation: KJV' }).evaluate((element) => getComputedStyle(element).borderColor);
+    expect(darkBorder).not.toBe(lightBorder);
+});
+
+test('Trinity opened translation menu is anchored and styled in both themes and layouts', async ({ page }, testInfo) => {
+    await page.route('**/api/translations', (route) => route.fulfill({
+        status: 200, contentType: 'application/json',
+        body: JSON.stringify([
+            { abbreviation: 'KJV', name: 'King James Version' },
+            { abbreviation: 'ESV', name: 'English Standard Version' },
+        ]),
+    }));
+    for (const [width, theme] of [[1440, 'light'], [390, 'dark']]) {
+        await page.setViewportSize({ width, height: 800 });
+        await page.goto(`${fixture.origin}/trace-the-doctrine/trinity`);
+        await page.evaluate((value) => localStorage.setItem('gnosis-theme', value), theme);
+        await page.reload();
+        if (width < 1024) await page.getByRole('button', { name: 'Show verse' }).click();
+        const trigger = page.getByRole('button', { name: 'Translation: KJV' });
+        await expect(trigger).toBeVisible();
+        await trigger.click();
+        const menu = page.getByRole('listbox', { name: 'Translation' });
+        await expect(menu).toBeVisible();
+        const kjv = menu.getByRole('option', { name: /KJV/ });
+        const esv = menu.getByRole('option', { name: /ESV/ });
+        await expect(kjv).toHaveAttribute('aria-selected', 'true');
+        const beforeHover = await esv.evaluate((element) => getComputedStyle(element).backgroundColor);
+        await esv.hover();
+        const afterHover = await esv.evaluate((element) => getComputedStyle(element).backgroundColor);
+        expect(afterHover).not.toBe(beforeHover);
+        const layout = await page.evaluate(() => {
+            const trigger = document.querySelector('.doctrine-translation-trigger').getBoundingClientRect();
+            const menu = document.querySelector('.doctrine-translation-listbox').getBoundingClientRect();
+            const menuStyle = getComputedStyle(document.querySelector('.doctrine-translation-listbox'));
+            const selectedStyle = getComputedStyle(document.querySelector('.doctrine-translation-option[aria-selected="true"]'));
+            return { gap: menu.top - trigger.bottom, leftDelta: menu.left - trigger.left,
+                rightDelta: menu.right - trigger.right,
+                menuBackground: menuStyle.backgroundColor, selectedBackground: selectedStyle.backgroundColor,
+                menuBorder: menuStyle.borderTopWidth, menuWidth: menu.width };
+        });
+        expect(layout.gap).toBeGreaterThanOrEqual(0);
+        expect(layout.gap).toBeLessThanOrEqual(5);
+        expect(Math.abs(width < 1024 ? layout.rightDelta : layout.leftDelta)).toBeLessThanOrEqual(1);
+        expect(layout.menuBackground).not.toBe('rgb(255, 255, 255)');
+        expect(layout.selectedBackground).not.toBe(layout.menuBackground);
+        expect(layout.menuBorder).toBe('1px');
+        expect(layout.menuWidth).toBeGreaterThanOrEqual(220);
+        await page.screenshot({ path: testInfo.outputPath(`translation-menu-${width}-${theme}.png`) });
+    }
+    await page.setViewportSize({ width: 1440, height: 360 });
+    await page.goto(`${fixture.origin}/trace-the-doctrine/trinity`);
+    await page.getByRole('button', { name: 'Translation: KJV' }).click();
+    await page.getByRole('option', { name: /ESV/ }).click();
+    await expect(page.getByRole('button', { name: 'Translation: ESV' })).toBeVisible();
+});
+
 test('History pages omit the header action across books, layouts, and themes', async ({ page }) => {
     for (const width of [390, 1440]) {
         await page.setViewportSize({ width, height: 800 });

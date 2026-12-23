@@ -43,8 +43,28 @@ export default function DoctrineTimeline({
     // when one is selected, otherwise the first node.
     const focusIndex = currentIndex >= 0 ? currentIndex : 0;
     const stripRef = useRef(null);
+    const dockRef = useRef(null);
     const gradientId = useId().replace(/[^a-zA-Z0-9]/g, "");
     const [curve, setCurve] = useState(null);
+
+    // Reserve the dock's real height in the mobile reading flow. Text wraps
+    // differently across viewport widths and font settings, so a fixed
+    // padding guess could hide the final passage controls under the dock.
+    useEffect(() => {
+        const dock = dockRef.current;
+        const workspace = dock?.closest('.doctrine-workspace');
+        if (!dock || !workspace) return undefined;
+        const measure = () => workspace.style.setProperty('--doctrine-dock-height', `${dock.getBoundingClientRect().height}px`);
+        measure();
+        const observer = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(measure) : null;
+        observer?.observe(dock);
+        window.addEventListener('resize', measure);
+        return () => {
+            observer?.disconnect();
+            window.removeEventListener('resize', measure);
+            workspace.style.removeProperty('--doctrine-dock-height');
+        };
+    }, []);
 
     useEffect(() => {
         const strip = stripRef.current;
@@ -126,7 +146,7 @@ export default function DoctrineTimeline({
     };
 
     return (
-        <nav className="doctrine-timeline" aria-label={`Historical interpretations of ${passage?.label ?? "this passage"}`}>
+        <nav ref={dockRef} className="doctrine-timeline" aria-label={`Historical interpretations of ${passage?.label ?? "this passage"}`}>
             <header className="doctrine-timeline-header">
                 <p className="doctrine-panel-eyebrow">Historical Timeline</p>
             </header>

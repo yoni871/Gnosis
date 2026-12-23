@@ -1,8 +1,7 @@
-// The Trace the Doctrine study workspace: the Church Fathers timeline
-// above both columns; on desktop Scripture (45%, open) beside its
+// The Trace the Doctrine study workspace: on desktop Scripture (45%, open) beside its
 // historical interpretation (55%); on mobile the interpretation comes
-// first and the verse is a disclosure, closed by default. DOM order
-// is timeline, interpretation, Scripture; desktop grid areas place
+// first and the verse is a disclosure, closed by default. The timeline
+// follows both panels as a full-width bottom dock. Desktop grid areas place
 // Scripture in the left column.
 //
 // State lives here: the selected passage index, the selected
@@ -54,6 +53,7 @@ export default function DoctrineWorkspace({ study }) {
     // never happens on the initial mount — the page never steals
     // focus on load.
     const [passageFocusSignal, setPassageFocusSignal] = useState(0);
+    const [translationFocusSignal, setTranslationFocusSignal] = useState(0);
 
     // The translation catalog (GET /api/translations, the same call the
     // reader uses). A failed catalog load is not fatal: the selector
@@ -100,7 +100,13 @@ export default function DoctrineWorkspace({ study }) {
         next.set("passage", passages[index].id);
         next.delete("interpretation");
         setSearchParams(next, { replace: true });
+        setTranslationFocusSignal(0);
         setPassageFocusSignal((signal) => signal + 1);
+    };
+
+    const changeTranslation = (value) => {
+        setTranslation(value);
+        setTranslationFocusSignal((signal) => signal + 1);
     };
 
     const selectPassage = (id) => {
@@ -124,13 +130,6 @@ export default function DoctrineWorkspace({ study }) {
                     <span>{activeStudy.notice}</span>
                 </p>
             )}
-            <DoctrineTimeline
-                entries={timelineEntries}
-                selectedId={selectedInterpretation?.id ?? null}
-                passage={passage}
-                onSelect={selectInterpretation}
-                dataSource={activeStudy.source}
-            />
             <div className="doctrine-workspace-interpretation">
                 <DoctrineInterpretationPanel
                     interpretation={selectedInterpretation}
@@ -149,8 +148,9 @@ export default function DoctrineWorkspace({ study }) {
                     passage={passage}
                     translation={translation}
                     translations={translations}
-                    onTranslationChange={setTranslation}
+                    onTranslationChange={changeTranslation}
                     focusHeadingSignal={passageFocusSignal}
+                    focusTranslationSignal={translationFocusSignal}
                 >
                     <DoctrineScriptureNav
                         passageIndex={passageIndex}
@@ -165,6 +165,13 @@ export default function DoctrineWorkspace({ study }) {
                     />
                 </DoctrineScripturePanel>
             </div>
+            <DoctrineTimeline
+                entries={timelineEntries}
+                selectedId={selectedInterpretation?.id ?? null}
+                passage={passage}
+                onSelect={selectInterpretation}
+                dataSource={activeStudy.source}
+            />
         </div>
     );
 }
