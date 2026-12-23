@@ -1,0 +1,226 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Dating is unsettled. The chapter names no king and no datable event, so proposals argue from the wider book: the Thebes comparison in 3:8–10 speaks of that city's fall as accomplished, while Nineveh's fall is pictured as imminent in chapter 1 and as spectacle in chapters 2–3. The Wikipedia *Book of Nahum* article reports a majority placing writing after Ashurbanipal's sack of Thebes in 663 BC, proposals ranging from shortly after that fall to the Maccabean period, some placing the book at the time of Nineveh's fall in 612 BC, and an older view, held by Josephus, placing Nahum under Jotham before both falls, resting in part on the Greek and Latin forms speaking of Thebes in the present tense. Ellicott dates composition between the sack of Thebes and the fall of Nineveh, which he puts in 625 BC, assigning it to 665–635 BC. Barnes and Henry instead set chapter 1 in Hezekiah's reign against Sennacherib's invasion, before the sack of Thebes as the Wikipedia *Book of Nahum* article dates it, Barnes arguing that Judah's pictured state fits that invasion alone. Between the falls, before them, at or after Nineveh's fall, and later editing of earlier material all remain in play among Barnes, Ellicott, Henry, and the Wikipedia *Book of Nahum* article, which do not agree on the year of Nineveh's fall; Ellicott's 665–635 BC window also begins before the 663 BC sack of Thebes reported in the Wikipedia *Book of Nahum* article, a tension left unresolved. The date remains unknown.",
+      "evidence": "King James text of the range; positions from the Wikipedia *Book of Nahum* article, Barnes, Ellicott, and Henry. No liturgy-specific dating proposal is relied on.",
+      "id": "clm-nahum-01-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "The book opens with a double superscription naming its subject and its presented author, and nothing chronological: \"The burden of Nineveh. The book of the vision of Nahum the Elkoshite.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-nahum-01-002"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "Who Nahum was beyond the superscription, and where Elkosh was, are unknown. The text gives no father, king, call, or place that can be located from the chapter itself, and Ellicott and the Wikipedia *Book of Nahum* article agree the information stops at the title: Ellicott states the composition gives no information about its author beyond the styled name, with Elkosh undiscovered, and the Wikipedia *Book of Nahum* article states little is known of Nahum's personal history. Whether the name, read by Ellicott as comfort or comforter, is a personal name or an adopted title is raised by Ellicott and left open there.",
+      "evidence": "King James text of the range; positions from the Wikipedia *Book of Nahum* article and Ellicott.",
+      "id": "clm-nahum-01-003"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Traditional identifications of Elkosh are reception traditions, not an established location. Jerome placed Elcesi as a little village in Galilee, a placement Barnes, Ellicott, and Henry all record; Cyril of Alexandria placed it somewhere in the country of the Jews, as Barnes and Ellicott record; the name Capernaum has been read as the village of Nahum, as Barnes and the Wikipedia *Book of Nahum* article record; and Alcush or Alqosh near Mosul, with a shown tomb of Nahum, is recorded by Barnes as unconnected with Nahum in any known writer before the sixteenth century and by Ellicott as a modern identification resting on the tomb and similarity of sound. None of these identifications is established.",
+      "evidence": "Positions from the Wikipedia *Book of Nahum* article, Barnes, Ellicott, and Henry.",
+      "id": "clm-nahum-01-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The hymn opens with jealousy and vengeance set beside slowness to anger: \"God is jealous, and the LORD revengeth; the LORD revengeth, and is furious; the LORD will take vengeance on his adversaries, and he reserveth wrath for his enemies.\" \"The LORD is slow to anger, and great in power, and will not at all acquit the wicked: the LORD hath his way in the whirlwind and in the storm, and the clouds are the dust of his feet.\" Barnes reads Nahum as taking up the declaration of Exodus 34:6–7 from its awful side, slow to anger yet by no means clearing the guilty, where Jonah had recited its bright side; Ellicott reads the jealous and avenging God of 1:2 as the counterpoise to the merciful and gracious God of Exodus 34:6–7, with the jealous God of Exodus 20:5 also in view.",
+      "evidence": "King James text of the range and of the related passages named; readings from Barnes and Ellicott.",
+      "id": "clm-nahum-01-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "The hymn presents sea, rivers, and land rebuked and dried: \"He rebuketh the sea, and maketh it dry, and drieth up all the rivers: Bashan languisheth, and Carmel, and the flower of Lebanon languisheth.\" \"The mountains quake at him, and the hills melt, and the earth is burned at his presence, yea, the world, and all that dwell therein.\" \"Who can stand before his indignation? and who can abide in the fierceness of his anger? his fury is poured out like fire, and the rocks are thrown down by him.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-nahum-01-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "The hymn turns on the contrast between refuge and utter end: \"The LORD is good, a strong hold in the day of trouble; and he knoweth them that trust in him.\" \"But with an overrunning flood he will make an utter end of the place thereof, and darkness shall pursue his enemies.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-nahum-01-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Barnes, Ellicott, and Henry each divide the chapter with verses 2–8 as a hymn on God's character before the oracle turns to its plotters in verse 9.",
+      "evidence": "King James text of the range; chapter divisions from Barnes, Ellicott, and Henry.",
+      "id": "clm-nahum-01-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"What do ye imagine against the LORD? he will make an utter end: affliction shall not rise up the second time.\" \"For while they be folden together as thorns, and while they are drunken as drunkards, they shall be devoured as stubble fully dry.\" Whose affliction will not rise a second time is read two ways in the sources. Ellicott prefers Nineveh's affliction of Israel: Nineveh shall not afflict Israel a second time, the same word standing behind the trouble of 1:7 and the afflicting of 1:12; but Ellicott records the other possible reading, that God will not need to send affliction on Nineveh a second time because this visitation will be exhaustive. Barnes argues the first reading at length against the second, which others have held, that the blow destroys at once and need not be repeated. The verse does not settle which affliction is meant.",
+      "evidence": "King James text of the range; readings from Barnes and Ellicott.",
+      "id": "clm-nahum-01-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"There is one come out of thee, that imagineth evil against the LORD, a wicked counsellor.\" The text names no one. Barnes, Ellicott, and Henry all identify the counsellor with Sennacherib, Henry adding his spokesman Rabshakeh, reading the verse against the Assyrian invasion of Judah and the blasphemous messages of 2 Kings 18–19; Ellicott also records an alternative rendering in which the one who imagines evil has retired from Jerusalem, making the addressee of the verse itself uncertain, though Ellicott prefers the verse addressed to Nineveh. The Wikipedia *Book of Nahum* article offers no identification. The Sennacherib identification is therefore a reading in Barnes, Ellicott, and Henry, not a name the text supplies.",
+      "evidence": "King James text of the range; positions from the Wikipedia *Book of Nahum* article, Barnes, Ellicott, and Henry.",
+      "id": "clm-nahum-01-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "The sentence and the comfort are spoken together: \"Thus saith the LORD; Though they be quiet, and likewise many, yet thus shall they be cut down, when he shall pass through. Though I have afflicted thee, I will afflict thee no more.\" \"For now will I break his yoke from off thee, and will burst thy bonds in sunder.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-nahum-01-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"And the LORD hath given a commandment concerning thee, that no more of thy name be sown: out of the house of thy gods will I cut off the graven image and the molten image: I will make thy grave; for thou art vile.\" Who is addressed, and what the closing word carries, divide the readings. Ellicott and Barnes read the verse against Sennacherib, his royal line cut off, his grave made in the house of his gods where his sons slew him, and the closing word as light and of no account; Ellicott records and rejects the reading that the Assyrian power personified is addressed. Henry allows both Sennacherib slain in the temple of his god and, more generally, the ignominious fall of the Assyrian monarchy itself, the vile made vile by shameful punishment. The text names neither king nor empire in the verse, and the addressee remains disputed among Barnes, Ellicott, and Henry.",
+      "evidence": "King James text of the range and of the related passages named; readings from Barnes, Ellicott, and Henry.",
+      "id": "clm-nahum-01-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "The chapter closes addressing Judah with good tidings, solemn feasts, and vows: \"Behold upon the mountains the feet of him that bringeth good tidings, that publisheth peace! O Judah, keep thy solemn feasts, perform thy vows: for the wicked shall no more pass through thee; he is utterly cut off.\" On the Mechon Mamre pages this verse opens chapter 2; the numbering followed here is the numbering of the quoted text.",
+      "evidence": "King James text of the range; Hebrew numbering as presented by Mechon Mamre.",
+      "id": "clm-nahum-01-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The good-tidings messenger of 1:15 stands beside Isaiah 52:7, and the direction of dependence between Nahum and Isaiah is unsettled among Barnes, Ellicott, and Henry. Barnes holds that Isaiah expanded Nahum's few words; Ellicott holds that one author probably borrows from the other, with which passage is original depending on the view taken of Isaiah; Henry holds that the prophets used the same expressions by the same Spirit rather than borrowing. Henry also records the words as quoted by the apostle from both Isaiah and Nahum and applied to the gospel in Romans 10:15; whether Romans 10:15 quotes Nahum directly is not settled, its wording standing closest to Isaiah 52:7.",
+      "evidence": "King James text of the range and of the related passages named; positions from Barnes, Ellicott, and Henry.",
+      "id": "clm-nahum-01-014"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "Whether the hymn of verses 2–8 is built as a partial alphabetic acrostic, successive lines opening with successive letters of the Hebrew alphabet, and whether it is original to the oracle or a later framing addition, is unknown. Barnes, Ellicott, and Henry divide the hymn from the oracle that follows without arguing either question, and the Wikipedia *Book of Nahum* article does not argue it either.",
+      "evidence": "King James text of the range; Barnes, Ellicott, Henry, and the Wikipedia *Book of Nahum* article. The named sources do not argue the acrostic or originality question on either side.",
+      "id": "clm-nahum-01-015"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 34,
+      "endVerse": 6,
+      "id": "conn-nahum-01-001",
+      "note": "Exodus 34:6 reads, \"And the LORD passed by before him, and proclaimed, The LORD, The LORD God, merciful and gracious, longsuffering, and abundant in goodness and truth,\". Its merciful proclamation stands behind the slow to anger of Nahum 1:3 as Barnes and Ellicott read the verse. The shared formula language does not amount to a full quotation in Nahum and does not date Nahum.",
+      "startChapter": 34,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 34,
+      "endVerse": 7,
+      "id": "conn-nahum-01-002",
+      "note": "Exodus 34:7 reads, \"Keeping mercy for thousands, forgiving iniquity and transgression and sin, and that will by no means clear the guilty; visiting the iniquity of the fathers upon the children, and upon the children's children, unto the third and to the fourth generation.\". Its by-no-means-clear-the-guilty clause stands behind will not at all acquit the wicked in Nahum 1:3. The visiting-iniquity clause is not taken up in Nahum 1.",
+      "startChapter": 34,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 20,
+      "endVerse": 5,
+      "id": "conn-nahum-01-003",
+      "note": "Exodus 20:5 reads, \"Thou shalt not bow down thyself to them, nor serve them: for I the LORD thy God am a jealous God, visiting the iniquity of the fathers upon the children unto the third and fourth generation of them that hate me;\". Its jealous God stands beside God is jealous in Nahum 1:2. One shared attribute word in a wider formula tradition is not a quotation.",
+      "startChapter": 20,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Jonah",
+      "bookId": "jonah",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 2,
+      "id": "conn-nahum-01-004",
+      "note": "Jonah 1:2 reads, \"Arise, go to Nineveh, that great city, and cry against it; for their wickedness is come up before me.\". The same city is addressed in Nahum 1:1 as the burden of Nineveh. Neither book names the other, and the pairing settles neither book's date or order.",
+      "startChapter": 1,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 52,
+      "endVerse": 7,
+      "id": "conn-nahum-01-005",
+      "note": "Isaiah 52:7 reads, \"How beautiful upon the mountains are the feet of him that bringeth good tidings, that publisheth peace; that bringeth good tidings of good, that publisheth salvation; that saith unto Zion, Thy God reigneth!\". Its messenger on the mountains publishing peace stands beside Nahum 1:15 in close shared wording. Which passage is original is debated among Barnes, Ellicott, and Henry.",
+      "startChapter": 52,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Romans",
+      "bookId": "romans",
+      "confidence": "debated",
+      "endChapter": 10,
+      "endVerse": 15,
+      "id": "conn-nahum-01-006",
+      "note": "Romans 10:15 reads, \"And how shall they preach, except they be sent? as it is written, How beautiful are the feet of them that preach the gospel of peace, and bring glad tidings of good things!\". Henry records these words as quoted from both Isaiah and Nahum and applied to the gospel, beside Nahum 1:15. The wording stands closest to Isaiah 52:7, and whether Romans quotes Nahum directly is debated.",
+      "startChapter": 10,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "debated",
+      "endChapter": 19,
+      "endVerse": 37,
+      "id": "conn-nahum-01-007",
+      "note": "2 Kings 19:37 reads, \"And it came to pass, as he was worshipping in the house of Nisroch his god, that Adrammelech and Sharezer his sons smote him with the sword: and they escaped into the land of Armenia. And Esarhaddon his son reigned in his stead.\". The verse itself names neither the slain king nor Nineveh; Barnes, Ellicott, and Henry identify the slain king as Sennacherib and read the event behind the grave made in the house of thy gods in Nahum 1:14. Nahum names no king, and the identification, the counsellor's identity, and the book's date remain debated.",
+      "startChapter": 19,
+      "startVerse": 37,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Undated Nahum 1:1–15",
+    "note": "The superscription names Nahum the Elkoshite and no king or date; authorship, Elkosh, and dating between or after the falls of Thebes and Nineveh are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "nahum",
+  "fullRange": {
+    "book": "Nahum",
+    "bookId": "nahum",
+    "endChapter": 1,
+    "endVerse": 15,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-nahum-the-burden-of-nineveh",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Nahum",
+    "bookId": "nahum",
+    "endChapter": 1,
+    "endVerse": 15,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-23",
+    "notes": "Category NA01 (narrativeOrder 281) built from dossier 01_the-burden-of-nineveh.md. 15 claims (6 established / 1 probable / 5 debated / 2 unknown / 1 traditional), 7 connection objects from 7 rows under exact-target splitting (5 probable, 2 debated preserved), coverage Nahum 1:1-15 (15 verses). primaryScripture Nahum 1:1-15 is the full range; fullRange 1:1-15. Sources 5, appendix-cited only, in first-citation order. Range text and Mechon Mamre numbering cited as the registered Mechon Mamre Nahum entry; the other-book King James key (8 appendix sites) stripped with no registry citation, prose already naming Jonah, Exodus, Isaiah, and Romans, with minimal descriptive attribution added at the Exodus jealous-God and 2 Kings Sennacherib sites (Ancient World word delta recorded in the build log). Dating, the second affliction, the wicked counsellor, the vile grave sentence, and good-tidings dependence preserved debated, never settled; authorship/Elkosh and the hymn acrostic/originality question held unknown; Elkosh identifications traditional reception only. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-nahum-masoretic-text",
+    "source-barnes-notes-nahum",
+    "source-ellicott-commentary-nahum",
+    "source-henry-commentary-nahum",
+    "source-wikipedia-book-of-nahum"
+  ],
+  "status": "in-review",
+  "title": "The Burden of Nineveh",
+  "topics": []
+}
