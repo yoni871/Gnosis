@@ -7485,5 +7485,87 @@
     "url": "https://m.kingjamesbibleonline.org/commentary/Amos-Chapter-6",
     "verification": "verified",
     "verificationDetail": "Verified (2026-12-22): 1 dossier keys folded (AMNN-S03-05). Per-key exact scope/exclusions load-bearing: AMNN-S03-05 (AM03): Barnes' Notes on the Bible — Amos 6 — Notes on Amos 6:1–5 only, as read; remainder not read and not cited [https://m.kingjamesbibleonline.org/commentary/Amos-Chapter-6] Venue: King James Bible Online (public-domain reprint). Basis: Verified at exact scope 2026-12-22 (6:1–5 notes). Paraphrased. Partial scope: Amos 6:6–14 excluded, not cleared."
+  },
+  "source-mechon-mamre-obadiah-masoretic-text": {
+    "id": "source-mechon-mamre-obadiah-masoretic-text",
+    "author": "Mechon Mamre (Masoretic text; JPS 1917 English)",
+    "title": "Hebrew Bible: Obadiah (Masoretic text with JPS 1917 English)",
+    "publisher": "Mechon Mamre (mechon-mamre.org)",
+    "year": "n.d. (stored text read 2026-12-22)",
+    "pagesOrSection": "Stored KJV text of Obadiah 1:1-1:21 (21 verses); Hebrew text not included.",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-22): 1 dossier key folded (OBNN-S01-01). Per-key exact scope/exclusions: OBNN-S01-01: Obadiah 1:1–1:21 read in full (21 verses) — Verified — read in full 2026-12-22. All Obadiah quotations in range. The workbook connection-target row OBNN-S01-02 (Jeremiah 49:7, 49:9, 49:10, 49:14, 49:15, 49:16; Amos 1:11, 1:12; Ezekiel 25:12, 35:5; Psalms 137:7; Malachi 1:2, 1:3; Joel 2:32; Lamentations 4:21; Genesis 25:23, checked directly 2026-12-22) receives no registry entry and is cited 0 times in the appendix. Stored KJV numbering is followed throughout; single chapter, no versification offset asserted for Obadiah, and no Hebrew versification offset for the Joel 2:32 connection target is asserted or denied. The Hebrew text was not read. Union widens nothing; Needs-checking scopes named in the dossier are excluded and not cleared.",
+    "licenseNote": "Paraphrase and citation only; no licensed-translation wording reproduced."
+  },
+  "source-wikipedia-book-of-obadiah": {
+    "id": "source-wikipedia-book-of-obadiah",
+    "author": "Wikipedia contributors",
+    "title": "Book of Obadiah",
+    "publisher": "Wikipedia",
+    "year": "n.d. (accessed 2026-12-22)",
+    "pagesOrSection": "Lead, content, dating, and parallels sections of the article; summary paraphrase only.",
+    "url": "https://en.wikipedia.org/wiki/Book_of_Obadiah",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-22): 1 dossier key folded (OBNN-S01-03). Per-key exact scope/exclusions: OBNN-S01-03: Full article read (lines 0–145 as fetched); limbs cited only from lead, content, dating, and parallels sections (revision pin owed before registry, none recorded) — Verified — full article read 2026-12-22 at section scope stated. Majority dating, redaction, common-source parallel — paraphrase of summary only. Excluded from rendered scope and not relied on: the article's internal 597 BCE siege / c.590 BCE writing framing, which sits uneasily beside its own majority date shortly after 587 BCE, and the majority-date citation weakness (the reference cited for the majority date does not straightforwardly support it). Revision pin owed; none invented. Needs-checking, named not cleared (1 of 3): modern-scholarship placeholder on dating, composition, and Edom in Obadiah (OBNN-S01-b; unscoped, not opened, no stable URL recorded) — excluded from registry and rendered scopes, cited nowhere, and not part of this article's scope. Union widens nothing; Needs-checking scopes named in the dossier are excluded and not cleared.",
+    "licenseNote": "Paraphrase and citation only; no licensed-translation wording reproduced."
+  },
+  "source-barnes-notes-obadiah": {
+    "id": "source-barnes-notes-obadiah",
+    "author": "Albert Barnes",
+    "title": "Barnes' Notes on Obadiah",
+    "publisher": "King James Bible Online, public-domain reprint",
+    "year": "19th c. (accessed 2026-12-22)",
+    "pagesOrSection": "Introduction and chapter 1 verse notes only; paraphrase only.",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-22): 2 dossier keys folded (OBNN-S01-04, OBNN-S01-05) — one work at two scopes combined per QA-06, both scopes encoded, not two entries. Per-key exact scope/exclusions: OBNN-S01-04: Introduction page read in full as fetched (lines 0–353) — Verified at stated scope 2026-12-22. Eighth-century dating, unity, Jeremiah borrowed Obadiah, Sepharad as Sardis — paraphrase only.; OBNN-S01-05: Chapter 1 verse notes read in full as fetched (lines 0–565) — Verified at stated scope 2026-12-22. Petra, Teman wisdom, allies, cup, Zarephath and Sepharad, saviours — paraphrase only. Per-key venue/URL: OBNN-S01-04 King James Bible Online https://kjbo.org/commentary/Obadiah; OBNN-S01-05 King James Bible Online https://m.kingjamesbibleonline.org/commentary/Obadiah-Chapter-1. Union widens nothing; Needs-checking scopes named in the dossier are excluded and not cleared.",
+    "licenseNote": "Paraphrase and citation only; no licensed-translation wording reproduced."
+  },
+  "source-ellicott-commentary-obadiah": {
+    "id": "source-ellicott-commentary-obadiah",
+    "author": "Archdeacon Aglen (Ellicott ed.)",
+    "title": "Ellicott's Commentary for English Readers — Obadiah",
+    "publisher": "BibleHub, public-domain reprint",
+    "year": "19th c. (accessed 2026-12-22)",
+    "pagesOrSection": "Introduction, excursus on date and authorship, and chapter 1 notes; paraphrase only.",
+    "url": "http://biblehub.com/commentaries/ellicott/obadiah/1.htm",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-22): 1 dossier key folded (OBNN-S01-06). Per-key exact scope/exclusions: OBNN-S01-06: Whole page read in full as fetched (lines 0–523) — Verified at stated scope 2026-12-22. Dating undecided, two-stage composition, Jeremiah used earlier oracle, Sepharad unresolved, ancient-version variants, Edom-as-Rome reception — paraphrase only. Needs-checking, named not cleared (1 of 3): textual-witnesses placeholder on Greek codices and Dead Sea Scrolls witnesses to Obadiah and Teman site identification (OBNN-S01-c; unscoped, not opened, no witness list or site identification pinpointed, no stable URL recorded) — excluded from registry and rendered scopes, cited nowhere. Union widens nothing; Needs-checking scopes named in the dossier are excluded and not cleared.",
+    "licenseNote": "Paraphrase and citation only; no licensed-translation wording reproduced."
+  },
+  "source-henry-commentary-obadiah": {
+    "id": "source-henry-commentary-obadiah",
+    "author": "Matthew Henry",
+    "title": "Commentary on the Whole Bible — Obadiah introduction",
+    "publisher": "Internet Sacred Text Archive, public-domain reprint",
+    "year": "1706 (accessed 2026-12-22)",
+    "pagesOrSection": "Obadiah introduction only; paraphrase only.",
+    "url": "https://archive.sacred-texts.com/bib/cmt/henry/oba000.htm",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-22): 1 dossier key folded (OBNN-S01-07). Per-key exact scope/exclusions: OBNN-S01-07: Introduction page read in full as fetched (lines 0–44) — Verified — read in full 2026-12-22. Shortest book, authorship conjecture, dating alternatives undecided, Jeremiah borrowing — paraphrase only. Needs-checking, named not cleared (1 of 3): Henry's Obadiah 1 exposition (OBNN-S01-a; not read in full, no stable URL recorded) — cited nowhere, excluded from the appendix, and not cleared; introduction scope only. Union widens nothing; Needs-checking scopes named in the dossier are excluded and not cleared.",
+    "licenseNote": "Paraphrase and citation only; no licensed-translation wording reproduced."
+  },
+  "source-sots-obadiah": {
+    "id": "source-sots-obadiah",
+    "author": "Society for Old Testament Study",
+    "title": "Obadiah",
+    "publisher": "SOTS wiki",
+    "year": "n.d. (accessed 2026-12-22)",
+    "pagesOrSection": "Whole article; summary paraphrase only.",
+    "url": "https://www.sots.ac.uk/wiki/obadiah",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-22): 1 dossier key folded (OBNN-S01-08). Per-key exact scope/exclusions: OBNN-S01-08: Whole page read in full as fetched (lines 0–64) — Verified — read in full 2026-12-22. Twelve order Hebrew and Septuagint, sixth-century dating report, common-source majority, later-addition report — paraphrase only. Union widens nothing; Needs-checking scopes named in the dossier are excluded and not cleared.",
+    "licenseNote": "Paraphrase and citation only; no licensed-translation wording reproduced."
+  },
+  "source-catholic-answers-objection-deuterocanonical-books": {
+    "id": "source-catholic-answers-objection-deuterocanonical-books",
+    "author": "Catholic Answers",
+    "title": "Answering the Most Common Objection to the Deuterocanonical Books",
+    "publisher": "Catholic Answers Magazine",
+    "year": "2020 (accessed 2026-12-22)",
+    "pagesOrSection": "The single 2020 article, including its quotation of Bruce Metzger on direct New Testament quotation; paraphrase only.",
+    "url": "https://www.catholic.com/magazine/online-edition/answering-the-most-common-objection-to-the-deuterocanonical-books",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-22): 1 dossier key folded (OBNN-S01-09). Per-key exact scope/exclusions: OBNN-S01-09: Whole article read in full as fetched (lines 0–76); Metzger quotation on direct New Testament quotation — Verified — read in full 2026-12-22. No direct New Testament quotation from Obadiah, Metzger quoted secondhand — paraphrase only. Scope is exactly this single 2020 article with Metzger quoted secondhand; no wider Catholic Answers or Metzger scope is cleared. Union widens nothing; Needs-checking scopes named in the dossier are excluded and not cleared.",
+    "licenseNote": "Paraphrase and citation only; no licensed-translation wording reproduced."
   }
 }
