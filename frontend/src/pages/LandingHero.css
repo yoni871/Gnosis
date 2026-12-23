@@ -145,3 +145,107 @@
     }
     .landing-page .landing-hero-ctas .landing-btn { width: 100%; }
 }
+
+/* Homepage parchment scene. The original image remains mounted for the
+   existing scroll choreography; the visible surface is drawn behind it. */
+.landing-page .landing-hero-shell {
+    overflow: hidden;
+    background:
+        linear-gradient(to bottom, #fffdf790, transparent 150px),
+        radial-gradient(ellipse 48% 62% at 50% 46%, #fffefa 0%, #fcf9f3 68%, transparent 100%),
+        linear-gradient(100deg, #f5f0e7, #fffdf7 52%, #f1ece3);
+}
+.landing-page .landing-hero-shell::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    z-index: 1;
+    height: 110px;
+    background: linear-gradient(100deg, #f5f0e7, #fffdf7 52%, #f1ece3);
+    mask-image: linear-gradient(#000 0 65%, transparent 100%);
+    pointer-events: none;
+}
+.landing-page .landing-header-hero { box-shadow: none; }
+.landing-page .landing-hero-media picture,
+.landing-page .landing-hero-scrim { opacity: 0; }
+.landing-page .landing-hero-media::before,
+.landing-page .landing-hero-media::after {
+    content: "";
+    position: absolute;
+    top: 14%;
+    width: clamp(230px, 27vw, 430px);
+    height: 88%;
+    border: clamp(13px, 1.7vw, 25px) solid #d9d0c21c;
+    border-bottom: 0;
+    border-radius: 48% 51% 0 0 / 29% 31% 0 0;
+    background: linear-gradient(105deg, #c6b9a712, #e6dccb09 32%, transparent 72%);
+    box-shadow: inset 9px 8px 22px #8c806c15, -7px -5px 21px #ffffff8a;
+    pointer-events: none;
+}
+.landing-page .landing-hero-media::before { left: clamp(-235px, -13vw, -110px); transform: rotate(-2deg); }
+.landing-page .landing-hero-media::after { right: clamp(-270px, -15vw, -125px); top: 9%; height: 94%; transform: rotate(2.5deg); }
+.landing-page .landing-hero-copy {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: #332c27;
+}
+.landing-page .landing-hero-copy h1 {
+    max-width: 940px;
+    margin-inline: auto;
+    color: #302a26;
+    font-size: clamp(3.25rem, 6.2vw, 6rem);
+    line-height: 1.02;
+}
+.landing-page .landing-hero-copy h1 em { color: #783540; font-style: italic; font-weight: 600; }
+.landing-page .landing-hero-copy .public-eyebrow,
+[data-theme="dark"] .landing-page .landing-hero-copy .public-eyebrow { color: #81545b; }
+.landing-page .landing-hero-copy > p:not(.public-eyebrow) {
+    max-width: 58ch;
+    margin-inline: auto;
+    color: #4c423c;
+    line-height: 1.7;
+}
+.landing-page .landing-hero-ctas { justify-content: center; }
+.landing-page .landing-hero-ctas .landing-btn-primary {
+    background: #783540;
+    border-color: #783540;
+    color: #fffaf3;
+}
+.landing-page .landing-hero-ctas .landing-btn-primary:hover { background: #622b35; color: #fffaf3; }
+.landing-page .landing-hero-ctas .landing-btn-secondary {
+    background: transparent;
+    border-color: transparent;
+    color: #783540;
+}
+.landing-page .landing-hero-ctas .landing-btn-secondary:hover { background: #7835400d; }
+.landing-page .landing-hero-invitation {
+    position: absolute;
+    z-index: 2;
+    bottom: clamp(20px, 4vw, 46px);
+    left: 0;
+    width: 100%;
+    margin: 0;
+    color: #806e61;
+    font-family: "Gnosis Hero Inter", var(--public-font-ui);
+    font-size: .66rem;
+    font-weight: 600;
+    letter-spacing: .17em;
+    text-align: center;
+}
+@media (width < 1200px) {
+    .landing-page .landing-hero-copy { color: #332c27; padding-bottom: clamp(5rem, 9svh, 7rem); }
+    .landing-page .landing-hero-copy h1 { max-width: 940px; font-size: clamp(2.8rem, 6.4vw, 5rem); }
+    .landing-page .landing-hero-copy .public-eyebrow { color: #81545b; }
+    .landing-page .landing-hero-ctas .landing-btn-secondary { background: transparent; border-color: transparent; color: #783540; }
+    .landing-page .landing-hero-ctas .landing-btn-secondary:hover { background: #7835400d; }
+}
+@media (width < 768px) {
+    .landing-page .landing-hero-media::before { left: -210px; opacity: .65; }
+    .landing-page .landing-hero-media::after { right: -235px; opacity: .55; }
+    .landing-page .landing-hero-copy { padding-top: clamp(7rem, 14svh, 8.5rem); padding-bottom: 6rem; }
+    .landing-page .landing-hero-copy h1 { font-size: clamp(2.7rem, 11vw, 4.25rem); }
+    .landing-page .landing-hero-copy > p:not(.public-eyebrow) { max-width: 40ch; }
+    .landing-page .landing-hero-ctas { gap: 4px; }
+    .landing-page .landing-hero-invitation { bottom: 24px; font-size: .55rem; letter-spacing: .12em; }
+}

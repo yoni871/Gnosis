@@ -80,22 +80,23 @@ describe("LandingPage", () => {
         expect(
             screen.getByRole("heading", {
                 level: 1,
-                name: "Explore Scripture. Discover Its Depth.",
+                name: "Study Scripture. Understand it deeply.",
             }),
         ).toBeInTheDocument();
         expect(
             screen.getByText(
-                "Discover the richness of Scripture, explore the wisdom of Christian thinkers, and grow in your understanding of God's Word.",
+                "Explore the depth of God's Word through biblical history, theological study, and centuries of Christian commentary.",
             ),
         ).toBeInTheDocument();
 
         // The hero action and remaining study links all lead to the reader.
         expect(screen.getByRole("link", { name: "Explore the Bible →" })).toHaveAttribute("href", "/bible/Genesis/1");
-        for (const link of screen.getAllByRole("link", { name: "Start Exploring →" })) expect(link).toHaveAttribute("href", "/bible/Genesis/1");
-        expect(screen.getByText("SCRIPTURE • THEOLOGY • HISTORY")).toBeInTheDocument();
+        expect(within(screen.getByRole("region", { name: "Study Scripture. Understand it deeply." })).getByRole("link", { name: "Explore Scripture ↗" })).toHaveAttribute("href", "/bible/Genesis/1");
+        expect(screen.getByText("SCRIPTURE · THEOLOGY · HISTORY")).toBeInTheDocument();
+        expect(screen.getByText("AN INVITATION TO DEEPER STUDY ↓")).toBeInTheDocument();
 
         const howLink = screen.getByRole("link", {
-            name: "See How It Works",
+            name: "Discover Gnosis →",
         });
         expect(howLink).toHaveAttribute("href", "#how-it-works");
         expect(
@@ -108,7 +109,7 @@ describe("LandingPage", () => {
         vi.stubGlobal("matchMedia", vi.fn(() => ({ matches: reduce, addEventListener: vi.fn(), removeEventListener: vi.fn() })));
         renderLanding(LOGGED_OUT);
         document.getElementById("how-it-works").scrollIntoView = scrollIntoView;
-        await userEvent.setup().click(screen.getByRole("link", { name: "See How It Works" }));
+        await userEvent.setup().click(screen.getByRole("link", { name: "Discover Gnosis →" }));
         expect(scrollIntoView).toHaveBeenCalledWith({ behavior: reduce ? "instant" : "smooth", block: "start" });
         expect(window.location.hash).toBe("#how-it-works");
     });
@@ -530,7 +531,7 @@ describe("App routing with the landing page", () => {
         expect(
             screen.getByRole("heading", {
                 level: 1,
-                name: "Explore Scripture. Discover Its Depth.",
+                name: "Study Scripture. Understand it deeply.",
             }),
         ).toBeInTheDocument();
         expect(window.location.pathname).toBe("/");
@@ -550,7 +551,7 @@ describe("App routing with the landing page", () => {
         expect(
             screen.queryByRole("heading", {
                 level: 1,
-                name: "Explore Scripture. Discover Its Depth.",
+                name: "Study Scripture. Understand it deeply.",
             }),
         ).toBeNull();
     });
@@ -600,7 +601,7 @@ describe("LandingPage Continue reading", () => {
     // sections link to the reader too, so scope every CTA query to it.
     function hero() {
         return screen.getByRole("region", {
-            name: "Explore Scripture. Discover Its Depth.",
+            name: "Study Scripture. Understand it deeply.",
         });
     }
 
@@ -624,11 +625,11 @@ describe("LandingPage Continue reading", () => {
         expect(document.querySelectorAll("#landing-reading-location")).toHaveLength(1);
         expect(document.querySelector(".landing-continue-note")).toBeNull();
         expect(
-            within(hero()).queryByRole("link", { name: "Start Exploring →" }),
+            within(hero()).queryByRole("link", { name: "Explore Scripture ↗" }),
         ).toBeNull();
     });
 
-    test("keeps Start Exploring when nothing is saved yet", async () => {
+    test("keeps the Scripture action when nothing is saved yet", async () => {
         vi.stubGlobal("fetch", vi.fn(async () => jsonResponse(
             { error: "No saved reading position." },
             404,
@@ -637,7 +638,7 @@ describe("LandingPage Continue reading", () => {
         renderLanding(LOGGED_IN);
 
         expect(
-            await within(hero()).findByRole("link", { name: "Start Exploring →" }),
+            await within(hero()).findByRole("link", { name: "Explore Scripture ↗" }),
         ).toHaveAttribute("href", "/bible/Genesis/1");
         expect(
             within(hero()).queryByRole("link", { name: "Continue Reading →" }),
@@ -653,7 +654,7 @@ describe("LandingPage Continue reading", () => {
         renderLanding(LOGGED_OUT);
 
         expect(
-            await within(hero()).findByRole("link", { name: "Start Exploring →" }),
+            await within(hero()).findByRole("link", { name: "Explore Scripture ↗" }),
         ).toHaveAttribute("href", "/bible/Genesis/1");
         expect(
             within(hero()).queryByRole("link", { name: "Continue Reading →" }),

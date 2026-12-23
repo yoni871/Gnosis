@@ -26,13 +26,9 @@ import "./LandingHero.css";
 // warm sandstone, cream, burgundy, deep charcoal, literary serif
 // headings, clean sans-serif body.
 //
-// The hero image is supplied by Yonatan (a Gemini-generated desert
-// sunset scene with a laptop and a phone showing the study interface)
-// and is used exactly as supplied: no compositing, no screen
-// replacement, no retouching — only delivery resizing (see
-// frontend/public/images/landing/sunset-hero-images/README.md). No
-// heading, paragraph, button, navigation, or logo is baked into the
-// image; all of that is real semantic HTML below.
+// The original hero image remains mounted for the existing scroll motion
+// and social preview, while the homepage now shows a CSS parchment scene.
+// Headings, actions, and navigation remain semantic HTML below.
 
 const STUDY_DESTINATION = "/bible/Genesis/1";
 
@@ -125,15 +121,14 @@ export default function LandingPage() {
                     </div>
                     <section className="landing-hero" aria-labelledby="landing-hero-heading">
                         <div className="landing-hero-copy">
-                            <p className="public-eyebrow">SCRIPTURE • THEOLOGY • HISTORY</p>
+                            <p className="public-eyebrow">SCRIPTURE · THEOLOGY · HISTORY</p>
                             <h1 id="landing-hero-heading">
-                                <span>Explore Scripture.</span>{" "}
-                                <span>Discover Its Depth.</span>
+                                <span>Study Scripture.</span>{" "}
+                                <span><em>Understand it deeply.</em></span>
                             </h1>
                             <p>
-                                Discover the richness of Scripture, explore the wisdom
-                                of Christian thinkers, and grow in your understanding
-                                of God's Word.
+                                Explore the depth of God's Word through biblical history,
+                                theological study, and centuries of Christian commentary.
                             </p>
                             <div className="landing-hero-ctas">
                                 {savedState ? (
@@ -153,7 +148,7 @@ export default function LandingPage() {
                                         to={STUDY_DESTINATION}
                                         className="landing-btn landing-btn-primary landing-btn-large"
                                     >
-                                        Start Exploring →
+                                        Explore Scripture ↗
                                     </Link>
                                 )}
                                 <a
@@ -161,10 +156,11 @@ export default function LandingPage() {
                                     onClick={scrollToHowItWorks}
                                     className="landing-btn landing-btn-secondary landing-btn-large"
                                 >
-                                    See How It Works
+                                    Discover Gnosis →
                                 </a>
                             </div>
                         </div>
+                        <p className="landing-hero-invitation">AN INVITATION TO DEEPER STUDY ↓</p>
                     </section>
                 </div>
                 <LandingPurpose />
