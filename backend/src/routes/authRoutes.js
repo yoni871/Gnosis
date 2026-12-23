@@ -40,6 +40,7 @@ const authenticateToken = require("../middleware/authMiddleware");
 const { resolveAuthError, internalErrorBody, logAuthFailure } = require("../utils/authErrors");
 const { validateRegisterInput, validateLoginInput, validateEmailAddress, validateForgotPasswordInput, validateResetPasswordInput, validateDeleteAccountInput, validateChangePasswordInput, VALIDATION_CODE } = require("../utils/authValidation");
 const { createRateLimitMiddleware } = require("../utils/rateLimit");
+const { privateReadRateLimit, privateMutationRateLimit } = require("../utils/authenticatedRateLimit");
 const { registrationEligibilityRateLimit } = require("../utils/eligibilityGate");
 const {
     VERIFICATION_TTL_MS,
@@ -709,7 +710,7 @@ router.post("/logout", sessions.browserSessionRequest, async (req, res) => {
     sessions.clearCookie(res);
     res.set("Cache-Control", "no-store").sendStatus(204);
 });
-router.post("/logout-all", authenticateToken, async (req, res) => {
+router.post("/logout-all", authenticateToken, privateMutationRateLimit, async (req, res) => {
     await pool.query("UPDATE auth_sessions SET revoked_at = now() WHERE user_id = $1", [req.user.userId]);
     await audit(pool, "logout.all", req.user.userId);
     sessions.clearCookie(res);
@@ -1411,10 +1412,12 @@ router.post("/reset-password", validateReset, resetRateLimit, withRateLimitFinal
 
 
 //to get the profile of the currently logged in user
-// Issue #4: profile reads are intentionally unthrottled.
+// Profile reads join the authenticated private-read aggregate
+// (300/min/user, authenticatedRateLimit.js), reversing the earlier
+// intentionally-unthrottled exception.
 // Issue #9: the profile gains email_verified_at (additive, informational;
 // logged-in users are always verified under the hard gate).
-router.get("/profile", authenticateToken, async (req, res) => {
+router.get("/profile", authenticateToken, privateReadRateLimit, async (req, res) => {
     //get the id of the currently authenticated user
     const userId = req.user.userId;
 

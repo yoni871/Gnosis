@@ -54,6 +54,17 @@ const queryMock = test.mock.method(pool, "query", async (sql, params) => {
     if (typeof sql === "string" && sql.includes("sensitive_data_consent_state")) {
         return { rows: [{ eligibility_group: "US", consent_group: null, status: null, consent_version: null }] };
     }
+    // The authenticated aggregate limiter reserves before the
+    // controller: answer its INSERT/sweep with an empty bucket so
+    // these tests exercise validation/budgets, not limiting
+    // (authenticatedRateLimit.test.js covers the limiter itself).
+    // Its COUNT query is answered by the COUNT(*) branch below.
+    if (typeof sql === "string" && sql.includes("INSERT INTO rate_limit_attempts")) {
+        return { rows: [{ id: "limiter-1" }] };
+    }
+    if (typeof sql === "string" && sql.includes("rate_limit_sweep_state")) {
+        return { rows: [{ last_swept_at: new Date() }] };
+    }
     if (typeof sql === "string" && sql.includes("COUNT(*)")) {
         return { rows: [{ count: 0, bytes: 0 }] };
     }

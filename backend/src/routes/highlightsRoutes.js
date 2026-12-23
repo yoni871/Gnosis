@@ -5,6 +5,7 @@ const router = express.Router();
 // which does not exist in main.
 router.use((req, res, next) => { res.set("Cache-Control", "private, no-store"); next(); });
 const authenticateToken = require("../middleware/authMiddleware");
+const { privateReadRateLimit, privateMutationRateLimit } = require("../utils/authenticatedRateLimit");
 const { 
     createHighlight, 
     getHighlights, 
@@ -13,10 +14,10 @@ const {
 } = require("../controllers/highlightsController");
 
 // Run authentication first, then handle the validated user's request.
-router.post("/", authenticateToken, createHighlight);
-router.get("/", authenticateToken, getHighlights);
-router.delete("/passage", authenticateToken, deleteHighlightsInPassage);
-router.delete("/:id", authenticateToken, deleteHighlight);
+router.post("/", authenticateToken, privateMutationRateLimit, createHighlight);
+router.get("/", authenticateToken, privateReadRateLimit, getHighlights);
+router.delete("/passage", authenticateToken, privateMutationRateLimit, deleteHighlightsInPassage);
+router.delete("/:id", authenticateToken, privateMutationRateLimit, deleteHighlight);
 
 // Let server.js mount this router under /api/highlights.
 module.exports = router;

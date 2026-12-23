@@ -24,6 +24,23 @@ let positionExists = true;
 let lastInsertParams = null;
 
 const queryMock = test.mock.method(pool, "query", async (sql, params) => {
+    // The authenticated aggregate limiter (private_read_user /
+    // reading_state_write_user) reserves through pool.connect, which
+    // delegates here: answer its queries with an empty bucket so
+    // these tests exercise reading-state behavior, not limiting
+    // (authenticatedRateLimit.test.js covers the limiter itself).
+    if (typeof sql === "string" && sql.includes("pg_try_advisory_xact_lock")) {
+        return { rows: [{ locked: true }] };
+    }
+    if (typeof sql === "string" && sql.includes("INSERT INTO rate_limit_attempts")) {
+        return { rows: [{ id: "limiter-1" }] };
+    }
+    if (typeof sql === "string" && sql.includes("FROM rate_limit_attempts")) {
+        return { rows: [{ count: 1, oldest: new Date() }] };
+    }
+    if (typeof sql === "string" && sql.includes("rate_limit_sweep_state")) {
+        return { rows: [{ last_swept_at: new Date() }] };
+    }
     if (typeof sql === "string" && sql.includes("FROM auth_sessions")) {
         return { rows: [{ id: '00000000-0000-4000-8000-000000000001' }] };
     }

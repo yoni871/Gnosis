@@ -24,6 +24,7 @@ const authenticateMfaEnroll = require("../middleware/mfaEnrollMiddleware");
 const { internalErrorBody, logAuthFailure } = require("../utils/authErrors");
 const { VALIDATION_CODE } = require("../utils/authValidation");
 const { createRateLimitMiddleware } = require("../utils/rateLimit");
+const { privateReadRateLimit } = require("../utils/authenticatedRateLimit");
 const { isValidMfaChallengeTokenFormat, hashMfaChallengeToken } = require("../utils/mfaChallenge");
 const { isTotpCodeFormat } = require("../utils/mfaTotp");
 const { isRecoveryCodeFormat } = require("../utils/mfaRecoveryCodes");
@@ -196,7 +197,7 @@ function handleMfaError(route, error, req, res) {
     return noStore(res).status(500).json(internalErrorBody("mfa"));
 }
 
-router.get("/status", authenticateToken, async (req, res) => {
+router.get("/status", authenticateToken, privateReadRateLimit, async (req, res) => {
     try {
         const status = await mfa.getMfaStatus(pool, req.user.userId);
         return noStore(res).json(status);
