@@ -17,9 +17,9 @@ test("renders nothing while closed", () => {
 test("shows one canonical testament at a time, book names only, with a scroll hint", async () => {
     const user = userEvent.setup();
     mount();
-    expect(screen.getAllByRole("link")).toHaveLength(31);
+    expect(screen.getAllByRole("link")).toHaveLength(32);
     expect(screen.getByRole("link", { name: "Genesis" })).toHaveAttribute("href", "/biblical-history/creation");
-    expect(screen.getAllByText("Coming Soon")).toHaveLength(8);
+    expect(screen.getAllByText("Coming Soon")).toHaveLength(7);
     const exodusChip = document.querySelector('[data-history-book="exodus"]');
     expect(exodusChip).not.toBeNull();
     expect(exodusChip).toHaveAttribute("href", "/biblical-history/oppression-and-moses-early-life");
