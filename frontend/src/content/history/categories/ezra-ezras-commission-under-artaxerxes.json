@@ -22,11 +22,11 @@
     "endVerse": 28
   },
   "date": {
-    "type": "unknown",
-    "label": "Undated Ezra narrative",
-    "yearStart": null,
-    "yearEnd": null,
-    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+    "type": "proposed",
+    "label": "c. 458 BCE (anchor: seventh year, on the Artaxerxes I identification)",
+    "yearStart": -458,
+    "yearEnd": -458,
+    "note": "Proposed single-year anchor placement: the seventh year, on the identification of the king as Artaxerxes I; not an independently established date."
   },
   "locations": [],
   "topics": [],
