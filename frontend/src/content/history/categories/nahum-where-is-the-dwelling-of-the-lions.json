@@ -1,0 +1,178 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Dating and authorship are unsettled, and Elkosh is unknown. The chapter names no king, attacker, or date; the book's superscription (1:1, outside this range) names only Nahum the Elkoshite. Wikipedia's *Book of Nahum* article reports the prophet's general setting placed between the fall of Thebes and the fall of Nineveh, while the setting that produced the book is debated across proposals from shortly after Thebes fell, through around Nineveh's fall, to far later periods, with Josephus placing Nahum under Jotham and the ancient Greek and Latin forms supporting an earlier reading of the Thebes passage; it also reports little known of Nahum personally and Elkosh identified with several different places. Barnes, Ellicott, and Henry read the chapter as foretelling Nineveh's destruction before the event, Ellicott placing the empire's extermination around 625 BC in his chapter introduction and Henry naming the conquerors in his chapter exposition, while the chapter's own accomplished-sounding ruin (2:10) is what retrospective readings appeal to in the Wikipedia *Book of Nahum* article's report. Whether the siege is imminent prediction, present spectacle, or accomplished taunt remains debated among Barnes, Ellicott, Henry, and the Wikipedia *Book of Nahum* article, and the date remains unknown.",
+      "evidence": "King James text of the range and of 1:1; positions from Wikipedia, Barnes, Ellicott, and Henry.",
+      "id": "clm-nahum-02-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "One who dashes in pieces has come up before Nineveh's face, and the city is commanded to keep the munition, watch the way, make its loins strong, and fortify its power mightily: \"He that dasheth in pieces is come up before thy face: keep the munition, watch the way, make thy loins strong, fortify thy power mightily.\" The attacker is not named in the verse. Barnes, Ellicott, and Henry each read the commands as ironic; their differing identifications of the dasher remain their readings, not names the verse supplies.",
+      "evidence": "King James text of the range; irony from Barnes, Ellicott, and Henry.",
+      "id": "clm-nahum-02-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The excellency of Jacob verse is a translation crux. The quoted text reads: \"For the LORD hath turned away the excellency of Jacob, as the excellency of Israel: for the emptiers have emptied them out, and marred their vine branches.\" Barnes and Ellicott instead read the opening as the LORD restoring Jacob's excellency or glory, so that Nineveh falls because God restores his emptied people; Henry records both directions, Assyria's abuse of Jacob and Israel to be reckoned with, or God turning away Jacob's pride as he had Israel's, beginning with Nineveh. Whether excellency is restored to Jacob or turned away from Jacob remains debated among Barnes, Ellicott, and Henry; the emptiers emptying and marring vine branches is common to the Barnes, Ellicott, and Henry readings.",
+      "evidence": "King James text of the range; alternative directions from Barnes, Ellicott, and Henry.",
+      "id": "clm-nahum-02-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "The verse presents shields made red, valiant men in scarlet, chariots with flaming torches, and fir trees terribly shaken: \"The shield of his mighty men is made red, the valiant men are in scarlet: the chariots shall be with flaming torches in the day of his preparation, and the fir trees shall be terribly shaken.\" Whose mighty men these are is not named in the verse.",
+      "evidence": "King James text of the range.",
+      "id": "clm-nahum-02-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Chariots rage and jostle in the streets and broad ways like torches and lightnings, worthies stumble in their walk, haste is made to the wall, and the defence is prepared: \"The chariots shall rage in the streets, they shall justle one against another in the broad ways: they shall seem like torches, they shall run like the lightnings.\" \"He shall recount his worthies: they shall stumble in their walk; they shall make haste to the wall thereof, and the defence shall be prepared.\" Whose chariots and worthies these are is divided in the readings: Barnes and Ellicott take the street panic and stumbling worthies as the besieged city's, with the covering or storming-shed as the besiegers' work at the wall, while Henry takes the worthies as the attacker's commanders hurrying to the wall. The assignment of chariots and worthies remains debated among Barnes, Ellicott, and Henry.",
+      "evidence": "King James text of the range; assignments from Barnes, Ellicott, and Henry.",
+      "id": "clm-nahum-02-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The river gates are opened and the palace dissolved: \"The gates of the rivers shall be opened, and the palace shall be dissolved.\" How this happened, and whether a flood tradition lies behind it, is debated in the readings. Ellicott takes the dissolution literally as water undermining palace walls when river dams were forced, and treats the later classical account of storms swelling a river against the walls, preserved from Ctesias, as inaccurate in detail yet resting on a historical substratum. Barnes allows a river breach ending the siege as the tradition's basis, exaggerated in the telling, but reads the palace's dissolution as the empire's dissolution, not a physical loosening of bricks by the stream, and notes the excavated palaces bear marks of fire. Henry reads gates opening on the river forced or betrayed to the enemy, with palace or temple falling alike. The flood mechanism, palace identification, and classical detail remain debated among Barnes, Ellicott, and Henry beyond what the verse states.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, and Henry.",
+      "id": "clm-nahum-02-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Huzzab is led away captive and brought up, her maids leading her with dove-like voice, tabering on their breasts: \"And Huzzab shall be led away captive, she shall be brought up, and her maids shall lead her as with the voice of doves, tabering upon their breasts.\" Who or what Huzzab is is debated. Henry reads a queen, established and concealed, discovered and led away in disgrace with maids of honour mourning. Ellicott and Barnes read the opening word not as a name but as a decree that the matter is decided, with the city herself laid bare and removed and her maids as dependent cities mourning; Ellicott notes the quoted rendering follows a rabbinic reading, as he reports it, that took the word as an Assyrian queen's name or a symbolic designation of Nineveh. Goddess and place identifications are not argued by Barnes, Ellicott, or Henry in their chapter 2 notes. The identification remains debated among Barnes, Ellicott, and Henry.",
+      "evidence": "King James text of the range; identifications from Barnes, Ellicott, and Henry.",
+      "id": "clm-nahum-02-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Nineveh, of old like a pool of water, flees away; stand, stand is cried, but none looks back: \"But Nineveh is of old like a pool of water: yet they shall flee away. Stand, stand, shall they cry; but none shall look back.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-nahum-02-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "Spoil of silver and gold is taken, with no end of the store and glory from all the pleasant furniture: \"Take ye the spoil of silver, take the spoil of gold: for there is none end of the store and glory out of all the pleasant furniture.\" The verse names no taker and no amount.",
+      "evidence": "King James text of the range.",
+      "id": "clm-nahum-02-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "She is empty, void, and waste, with melting heart, smiting knees, much pain in loins, and faces gathering blackness: \"She is empty, and void, and waste: and the heart melteth, and the knees smite together, and much pain is in all loins, and the faces of them all gather blackness.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-nahum-02-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "The dwelling and feedingplace of the lions is asked after, where the old lion walked with the lion's whelp and none made them afraid; the lion tore in pieces for his whelps, strangled for his lionesses, and filled his holes with prey and dens with ravin: \"Where is the dwelling of the lions, and the feedingplace of the young lions, where the lion, even the old lion, walked, and the lion's whelp, and none made them afraid?\" \"The lion did tear in pieces enough for his whelps, and strangled for his lionesses, and filled his holes with prey, and his dens with ravin.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-nahum-02-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The lions imagery fits an Assyrian royal background kind: Ellicott notes the lion figure appears so frequently on Assyrian monuments that it may perhaps have been a national emblem, and reads the ravening beast against Assyrian levy records as Ellicott describes them, gold, silver, and goods levied from tributary cities, with the messengers of 2:13 as royal heralds in that business; Barnes and Henry likewise read the lion as the king and princes enriching their households by violence and extortion. This is background kind only; it identifies no particular king, monument, or event.",
+      "evidence": "Readings from Barnes, Ellicott, and Henry.",
+      "id": "clm-nahum-02-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD of hosts declares himself against her, to burn her chariots in the smoke, let the sword devour her young lions, cut off her prey from the earth, and silence her messengers' voice: \"Behold, I am against thee, saith the LORD of hosts, and I will burn her chariots in the smoke, and the sword shall devour thy young lions: and I will cut off thy prey from the earth, and the voice of thy messengers shall no more be heard.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-nahum-02-013"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 11,
+      "id": "conn-nahum-02-001",
+      "note": "Genesis 10:11 reads, \"Out of that land went forth Asshur, and builded Nineveh, and the city Rehoboth, and Calah,\". Nineveh's building in the table of nations stands behind the fortified city addressed in Nahum 2:1. The verse says nothing about the city's state or fall in Nahum 2.",
+      "startChapter": 10,
+      "startVerse": 11,
+      "type": "background"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "probable",
+      "endChapter": 19,
+      "endVerse": 36,
+      "id": "conn-nahum-02-002",
+      "note": "2 Kings 19:36 reads, \"So Sennacherib king of Assyria departed, and went and returned, and dwelt at Nineveh.\". An Assyrian king dwelling at Nineveh stands beside the unnamed palace and worthies of Nahum 2:5–6 as background for Nineveh as a royal seat. It does not name Nahum 2's king, attacker, or date.",
+      "startChapter": 19,
+      "startVerse": 36,
+      "type": "background"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 12,
+      "id": "conn-nahum-02-003",
+      "note": "Isaiah 10:12 reads, \"Wherefore it shall come to pass, that when the Lord hath performed his whole work upon mount Zion and on Jerusalem, I will punish the fruit of the stout heart of the king of Assyria, and the glory of his high looks.\". Punishment of the Assyrian king's pride stands beside the lions unafraid in Nahum 2:11 and the verdict of 2:13 as a thematic parallel, without quotation or a shared event.",
+      "startChapter": 10,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "Zephaniah",
+      "bookId": "zephaniah",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 13,
+      "id": "conn-nahum-02-004",
+      "note": "Zephaniah 2:13 reads, \"And he will stretch out his hand against the north, and destroy Assyria; and will make Nineveh a desolation, and dry like a wilderness.\". Nineveh made desolation stands beside empty, void, and waste in Nahum 2:10 as a parallel oracle. Dependence in either direction remains unestablished, and neither book's date is settled by the parallel.",
+      "startChapter": 2,
+      "startVerse": 13,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Nahum 2:1–13",
+    "note": "The siege chapter names no king, attacker, or date; dating, authorship, and Elkosh are debated between imminent-spectacle and accomplished or retrospective readings. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "nahum",
+  "fullRange": {
+    "book": "Nahum",
+    "bookId": "nahum",
+    "endChapter": 2,
+    "endVerse": 13,
+    "startChapter": 2,
+    "startVerse": 1
+  },
+  "id": "category-nahum-where-is-the-dwelling-of-the-lions",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Nahum",
+    "bookId": "nahum",
+    "endChapter": 2,
+    "endVerse": 13,
+    "startChapter": 2,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-23",
+    "notes": "Category NA02 (narrativeOrder 282) built from dossier 02_where-is-the-dwelling-of-the-lions.md. 13 claims (7 established / 1 probable / 5 debated), 4 connection objects from 4 rows under exact-target splitting, coverage Nahum 2:1-13 (13 verses). primaryScripture Nahum 2:1-13 is the full range; fullRange 2:1-13. Sources 5, appendix-cited only, in first-citation order. Range text and Mechon Mamre numbering cited as the registered Mechon Mamre Nahum entry; the other-book King James key (4 appendix sites) stripped with no registry citation, prose already naming Zephaniah and Isaiah, with minimal descriptive attribution added at the Genesis and 2 Kings sites (Ancient World word delta recorded in the build log). Dating and authorship, the excellency of Jacob, the 2:4-5 assignment, the river gates and palace, and Huzzab preserved debated, never settled; lions imagery held probable as background kind only. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-nahum-masoretic-text",
+    "source-barnes-notes-nahum",
+    "source-ellicott-commentary-nahum",
+    "source-henry-commentary-nahum",
+    "source-wikipedia-book-of-nahum"
+  ],
+  "status": "in-review",
+  "title": "Where Is the Dwelling of the Lions",
+  "topics": []
+}
