@@ -1,0 +1,438 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "The superscription as presented reads, \"The vision of Obadiah. Thus saith the Lord GOD concerning Edom;\" a rumour is heard from the LORD and an ambassador sent among the heathen to rise against her in battle. No king, date, patronymic, or place is given.",
+      "evidence": "Stored KJV read in full; presented heading claimed as presented, authorship/date not settled by heading.",
+      "id": "clm-obadiah-01-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Edom is made small among the heathen and greatly despised; pride of heart has deceived the dweller in the clefts of the rock who asks who shall bring him down, and though he exalt himself as the eagle and set his nest among the stars, thence he will be brought down.",
+      "evidence": "Stored text read in full.",
+      "id": "clm-obadiah-01-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "Thieves and robbers by night would steal till they had enough and grapegatherers would leave some grapes, but Esau's things are searched out and his hidden things sought up, with nothing left.",
+      "evidence": "Stored text read in full.",
+      "id": "clm-obadiah-01-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "All the men of Edom's confederacy bring him even to the border; the men at peace with him deceive and prevail against him; they that eat his bread lay a wound under him; there is none understanding in him. The allies are not named.",
+      "evidence": "Stored text read in full; ally identifications are debated in the confederacy-allies claim, and the wound reading is debated in the wound-or-snare claim.",
+      "id": "clm-obadiah-01-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "In that day the wise men are destroyed out of Edom and understanding out of the mount of Esau, and Teman's mighty men are dismayed so every one of the mount of Esau is cut off by slaughter.",
+      "evidence": "Stored text read in full.",
+      "id": "clm-obadiah-01-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"For thy violence against thy brother Jacob shame shall cover thee, and thou shalt be cut off for ever.\"",
+      "evidence": "Stored text read in full.",
+      "id": "clm-obadiah-01-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "In the day Edom stood on the other side, strangers carried away captive Jacob's forces, foreigners entered his gates and cast lots upon Jerusalem, and Edom was as one of them.",
+      "evidence": "Stored text read in full; which occasion is debated in the dating claim.",
+      "id": "clm-obadiah-01-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "The charges follow in \"thou shouldest not\" form: not looking on his brother's day, rejoicing over Judah's destruction, speaking proudly, entering the gate of God's people, looking on or laying hands on their substance in calamity, standing in the crossway to cut off escapees, or delivering up survivors in distress.",
+      "evidence": "Stored text read in full; past-reproof versus future-warning force is debated in the past-reproof-versus-future-warning claim.",
+      "id": "clm-obadiah-01-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"For the day of the LORD is near upon all the heathen: as thou hast done, it shall be done unto thee: thy reward shall return upon thine own head.\"",
+      "evidence": "Stored text read in full.",
+      "id": "clm-obadiah-01-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "As ye have drunk upon God's holy mountain, so all the heathen drink continually, drink and swallow down, and are as though they had not been.",
+      "evidence": "Stored text read in full; addressee and sense are debated in the holy-mountain drinking claim.",
+      "id": "clm-obadiah-01-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "Upon mount Zion is deliverance and holiness, and the house of Jacob possesses their possessions.",
+      "evidence": "Stored text read in full.",
+      "id": "clm-obadiah-01-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "The house of Jacob is a fire and the house of Joseph a flame and the house of Esau stubble, kindled and devoured with no remaining of the house of Esau, for the LORD has spoken it.",
+      "evidence": "Stored text read in full.",
+      "id": "clm-obadiah-01-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "They of the south possess the mount of Esau, they of the plain the Philistines, and they possess the fields of Ephraim and Samaria, and Benjamin possesses Gilead.",
+      "evidence": "Stored text read in full.",
+      "id": "clm-obadiah-01-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "The captivity of this host of the children of Israel possesses that of the Canaanites even unto Zarephath, and the captivity of Jerusalem which is in Sepharad possesses the cities of the south.",
+      "evidence": "Stored text read in full; place identifications are graded in the Zarephath claim and the Sepharad claim.",
+      "id": "clm-obadiah-01-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "Saviours come up on mount Zion to judge the mount of Esau, \"and the kingdom shall be the LORD's.\"",
+      "evidence": "Stored text read in full.",
+      "id": "clm-obadiah-01-015"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Edom or mount Esau is the mountain country east of the Arabah, with rock-cleft dwellings and Selah/Petra as its rock stronghold in Barnes' and Ellicott's accounts, traveller and Jerome based.",
+      "evidence": "Barnes verse notes and Ellicott on 1:2–3 paraphrased; two commentaries, identification probable not established.",
+      "id": "clm-obadiah-01-016"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Teman is associated with wisdom and with Eliphaz the Temanite in Barnes and Ellicott; neither source read identifies Teman's site, and its site is not identified.",
+      "evidence": "Barnes and Ellicott on 1:8–9 paraphrased; site limb unsourced and withheld.",
+      "id": "clm-obadiah-01-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Zarephath is the Sidonian coastal town, Sarepta, about halfway between Sidon and Tyre in Barnes' account; Ellicott gives only a north-west coastal drift for the exiles and reports the later Jewish reading of Zarephath as France as reception.",
+      "evidence": "Barnes verse notes and Ellicott on 1:20 paraphrased; capped probable.",
+      "id": "clm-obadiah-01-018"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Reception is dated and attributed: the SOTS summary places Obadiah fourth among the Twelve in the Hebrew Bible, after Hosea, Joel, and Amos, and fifth in the Septuagint order, after Hosea, Amos, Micah, and Joel. Canonical place is reception, not a composition date.",
+      "evidence": "SOTS Obadiah page read in full; single summary, capped probable.",
+      "id": "clm-obadiah-01-019"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Reception is dated and attributed: Bruce Metzger, as quoted by Catholic Answers (2020), lists Obadiah among the canonical books from which there is no direct quotation in the New Testament, with few allusions. Absence of direct quotation does not settle canonicity or meaning.",
+      "evidence": "Catholic Answers article read in full, Metzger quoted secondhand; capped probable.",
+      "id": "clm-obadiah-01-020"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Dating is debated and no side is asserted. The Wikipedia *Book of Obadiah* summary reports a majority shortly after Jerusalem's fall in 587 BCE, others shaping the book through fifth-to-fourth-century Yehud–Edom conflict and redaction, and two major contexts for the calamity: the Jehoram-era Philistine invasion and the Babylonian attacks of 605–587. Ellicott finds much to favour the Jehoram capture yet raises a scale objection, cannot decide among captures, and inclines to the early exile for the final form. Barnes argues an eighth-century setting near Joel and Amos from canonical place and language, with Jerusalem's destruction still future; Henry reports some making Obadiah contemporary with Hosea, Joel, and Amos and others placing him about Jerusalem's destruction, undecided. The SOTS summary reports many scholars dating the book to the sixth century from verses 11–14 while noting no direct evidence of Edomite support of the Babylonians. Date remains unknown.",
+      "evidence": "Wikipedia summary, Barnes introduction, Ellicott excursus, Henry introduction, SOTS summary paraphrased all sides as read; Wikipedia internal date framing inconsistent and not relied on for a settled date.",
+      "id": "clm-obadiah-01-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Composition is debated. Barnes argues unity of thought and style against division, rejecting Ewald's two-stage proposal and Eichhorn's late dating of the last verses. Ellicott proposes an earlier oracle in the opening verses, existing before Jeremiah 49, incorporated by a later hand with fresh matter, the present shape within the exile. The Wikipedia *Book of Obadiah* summary reports redaction and rewriting through later conflict. The SOTS summary reports many scholars holding verses 15–21 a later addition, calls that doubtful, and notes verses 19–21 are prose against the verse before them. No exact division is asserted.",
+      "evidence": "Barnes introduction, Ellicott excursus, Wikipedia summary, SOTS summary paraphrased all sides as read.",
+      "id": "clm-obadiah-01-022"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The Jeremiah 49 parallel's dependence direction is debated and unsettled; the Jeremiah parallel is likewise left unsettled. Barnes and Henry argue Jeremiah borrowed from Obadiah, Ellicott that Jeremiah used the earlier part of Obadiah; the Wikipedia *Book of Obadiah* summary and the SOTS summary report the majority view that both draw on a common, presently unknown source, SOTS noting all three solutions have been argued. No direction is asserted.",
+      "evidence": "Barnes introduction, Ellicott excursus, Henry introduction, Wikipedia summary, SOTS summary paraphrased all sides as read.",
+      "id": "clm-obadiah-01-023"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Sepharad's identification is debated and not asserted. Barnes identifies it confidently as Sardis, capital of Lydia, with captives there through the slave trade. Ellicott calls it never elsewhere mentioned and not satisfactorily identified, listing seven conjectures including Euphrates, Bosphorus, Spain, Sipphara, Sardis, Sparta, and Shefa Amar, and does not settle.",
+      "evidence": "Barnes introduction and verse notes, Ellicott on 1:20 paraphrased both sides.",
+      "id": "clm-obadiah-01-024"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The confederacy allies are unnamed in the text and their identification is debated. Barnes conjectures Moab, Ammon, Tyre, and Sidon from the league warned in Jeremiah 27; Ellicott states the members are not specified and conjectures the same circle, with Philistia also suggested. No named identification is asserted.",
+      "evidence": "Barnes and Ellicott on 1:7 paraphrased; conjecture labelled as such.",
+      "id": "clm-obadiah-01-025"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The drinking on the holy mountain is debated. Barnes reads literal profane revelry by Edom and the pagans on Zion answered by the cup of wrath drunk continually by successive empires. Ellicott is perplexed over the addressee, reporting a tropical cup-of-suffering reading addressed to Israel, an embedded older saying, and the literal carousing reading with Edom as type of all heathen. No reading is asserted.",
+      "evidence": "Barnes and Ellicott on 1:16 paraphrased both sides, crux paraphrase-only.",
+      "id": "clm-obadiah-01-026"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The wound laid under Edom is debated as a reading. Barnes prefers a snare laid by bread-friends; Ellicott reports wound, ambush or snare in older translators, net, and binding force among the ancient versions and commentators, with the bread syntax and the closing none-understanding clause also difficult. The stored wording stands as quoted; no alternative rendering is asserted.",
+      "evidence": "Barnes and Ellicott on 1:7 paraphrased, crux paraphrase-only.",
+      "id": "clm-obadiah-01-027"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Whether the charges reprove a past act or warn against a future one is debated. Barnes argues the prohibitions must be future warning, so Edom had not yet committed the sin and Jerusalem was not yet destroyed. Ellicott reads a warning enumerating past customary practices, neither definitely historical nor prophetic, past as type of future, with verse 11 recalling a conquest already taken place. No force is asserted.",
+      "evidence": "Barnes introduction and verse notes, Ellicott excursus and on 1:11–14 paraphrased both sides.",
+      "id": "clm-obadiah-01-028"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "Who Obadiah was is unknown: the book gives the name only, a common name meaning servant or worshipper of the LORD, with no patronymic, place, or king.",
+      "evidence": "Stored text; Wikipedia summary, Barnes, Ellicott, Henry, SOTS summary agree nothing further is known.",
+      "id": "clm-obadiah-01-029"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "Textual and Greek witnesses: Ellicott reports ancient-version variants at 1:7 and 1:17–20, including snare against wound, possessors against possessions, and differing place readings at 1:20. Which reading or form is earlier is unknown; no argued counter-limb for priority is cited, so priority is not asserted and no witness settles dating or authorship alone.",
+      "evidence": "Ellicott on 1:7, 1:17–20 paraphrased exact scope; capped unknown, no sourced counter-limb.",
+      "id": "clm-obadiah-01-030"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Traditional identifications are held as tradition only: with Ahab's officer who hid the prophets, the Shunammite's son, Jehoshaphat's teaching prince, a Josiah-era Levite, or an Edomite proselyte, and patristic tradition placing him from Ephraim with a grave at Sebaste. Barnes, Ellicott, and Henry report these as groundless conjecture.",
+      "evidence": "Barnes introduction, Ellicott introduction, Henry introduction paraphrased with attribution.",
+      "id": "clm-obadiah-01-031"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Reception is dated and attributed: Ellicott reports the later Jewish reading of Edom as Rome and Edomites as Christians generally, with Zarephath read as France and Sepharad as Spain and the saviours chastising Christians. This reception does not settle original referents.",
+      "evidence": "Ellicott introduction and on 1:20–21 paraphrased; single commentary's reception report, capped probable.",
+      "id": "clm-obadiah-01-032"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 49,
+      "endVerse": 14,
+      "id": "conn-obadiah-01-001",
+      "note": "Targets Jeremiah 49:14 (\"I have heard a rumour from the LORD, and an ambassador is sent unto the heathen, saying, Gather ye together, and come against her, and rise up to the battle.\"); Jeremiah 49:15 (\"For, lo, I will make thee small among the heathen, and despised among men.\"). Rumour, ambassador, and made small beside Obadiah 1:1–2. Limits: parallel wording; dependence direction unsettled.",
+      "startChapter": 49,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 49,
+      "endVerse": 15,
+      "id": "conn-obadiah-01-002",
+      "note": "Targets Jeremiah 49:14 (\"I have heard a rumour from the LORD, and an ambassador is sent unto the heathen, saying, Gather ye together, and come against her, and rise up to the battle.\"); Jeremiah 49:15 (\"For, lo, I will make thee small among the heathen, and despised among men.\"). Rumour, ambassador, and made small beside Obadiah 1:1–2. Limits: parallel wording; dependence direction unsettled.",
+      "startChapter": 49,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 49,
+      "endVerse": 16,
+      "id": "conn-obadiah-01-003",
+      "note": "Targets Jeremiah 49:16 (\"Thy terribleness hath deceived thee, and the pride of thine heart, O thou that dwellest in the clefts of the rock, that holdest the height of the hill: though thou shouldest make thy nest as high as the eagle, I will bring thee down from thence, saith the LORD.\"). Pride, clefts of the rock, and eagle's nest beside Obadiah 1:3–4. Limits: near image and wording; direction unsettled.",
+      "startChapter": 49,
+      "startVerse": 16,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 49,
+      "endVerse": 9,
+      "id": "conn-obadiah-01-004",
+      "note": "Targets Jeremiah 49:9 (\"If grapegatherers come to thee, would they not leave some gleaning grapes? if thieves by night, they will destroy till they have enough.\"). Grapegatherers and thieves beside Obadiah 1:5. Limits: parallel wording; dependence direction unsettled.",
+      "startChapter": 49,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 49,
+      "endVerse": 10,
+      "id": "conn-obadiah-01-005",
+      "note": "Targets Jeremiah 49:10 (\"But I have made Esau bare, I have uncovered his secret places, and he shall not be able to hide himself: his seed is spoiled, and his brethren, and his neighbours, and he is not.\"). Esau uncovered and hidden places beside Obadiah 1:6. Limits: parallel image; dependence direction unsettled.",
+      "startChapter": 49,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 49,
+      "endVerse": 7,
+      "id": "conn-obadiah-01-006",
+      "note": "Targets Jeremiah 49:7 (\"Concerning Edom, thus saith the LORD of hosts; Is wisdom no more in Teman? is counsel perished from the prudent? is their wisdom vanished?\"). Wisdom gone from Teman beside Obadiah 1:8–9. Limits: shared Teman-wisdom theme; dependence direction unsettled.",
+      "startChapter": 49,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Amos",
+      "bookId": "amos",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 11,
+      "id": "conn-obadiah-01-007",
+      "note": "Targets Amos 1:11 (\"Thus saith the LORD; For three transgressions of Edom, and for four, I will not turn away the punishment thereof; because he did pursue his brother with the sword, and did cast off all pity, and his anger did tear perpetually, and he kept his wrath for ever:\"); Amos 1:12 (\"But I will send a fire upon Teman, which shall devour the palaces of Bozrah.\"). Brother pursued and fire on Teman beside Obadiah 1:9–10. Limits: shared Edom-judgment theme; occasion and dependence not settled.",
+      "startChapter": 1,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Amos",
+      "bookId": "amos",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 12,
+      "id": "conn-obadiah-01-008",
+      "note": "Targets Amos 1:11 (\"Thus saith the LORD; For three transgressions of Edom, and for four, I will not turn away the punishment thereof; because he did pursue his brother with the sword, and did cast off all pity, and his anger did tear perpetually, and he kept his wrath for ever:\"); Amos 1:12 (\"But I will send a fire upon Teman, which shall devour the palaces of Bozrah.\"). Brother pursued and fire on Teman beside Obadiah 1:9–10. Limits: shared Edom-judgment theme; occasion and dependence not settled.",
+      "startChapter": 1,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 12,
+      "id": "conn-obadiah-01-009",
+      "note": "Targets Ezekiel 25:12 (\"Thus saith the Lord GOD; Because that Edom hath dealt against the house of Judah by taking vengeance, and hath greatly offended, and revenged himself upon them;\"). Edom's vengeance against Judah beside Obadiah 1:10–14. Limits: shared charge; single occasion not claimed.",
+      "startChapter": 25,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "probable",
+      "endChapter": 35,
+      "endVerse": 5,
+      "id": "conn-obadiah-01-010",
+      "note": "Targets Ezekiel 35:5 (\"Because thou hast had a perpetual hatred, and hast shed the blood of the children of Israel by the force of the sword in the time of their calamity, in the time that their iniquity had an end:\"). Hatred and sword in calamity beside Obadiah 1:11–14. Limits: shared theme; occasion not merged.",
+      "startChapter": 35,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 137,
+      "endVerse": 7,
+      "id": "conn-obadiah-01-011",
+      "note": "Targets Psalms 137:7 (\"Remember, O LORD, the children of Edom in the day of Jerusalem; who said, Rase it, rase it, even to the foundation thereof.\"). Edom in the day of Jerusalem beside Obadiah 1:11–12. Limits: shared memory of Edom at Jerusalem's fall; not a dating proof.",
+      "startChapter": 137,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Malachi",
+      "bookId": "malachi",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 2,
+      "id": "conn-obadiah-01-012",
+      "note": "Targets Malachi 1:2 (\"I have loved you, saith the LORD. Yet ye say, Wherein hast thou loved us? Was not Esau Jacob's brother? saith the LORD: yet I loved Jacob,\"); Malachi 1:3 (\"And I hated Esau, and laid his mountains and his heritage waste for the dragons of the wilderness.\"). Esau Jacob's brother and mountains laid waste beside Obadiah 1:10, 1:18–19. Limits: brother contrast shared; settings differ.",
+      "startChapter": 1,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Malachi",
+      "bookId": "malachi",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 3,
+      "id": "conn-obadiah-01-013",
+      "note": "Targets Malachi 1:2 (\"I have loved you, saith the LORD. Yet ye say, Wherein hast thou loved us? Was not Esau Jacob's brother? saith the LORD: yet I loved Jacob,\"); Malachi 1:3 (\"And I hated Esau, and laid his mountains and his heritage waste for the dragons of the wilderness.\"). Esau Jacob's brother and mountains laid waste beside Obadiah 1:10, 1:18–19. Limits: brother contrast shared; settings differ.",
+      "startChapter": 1,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Joel",
+      "bookId": "joel",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 32,
+      "id": "conn-obadiah-01-014",
+      "note": "Targets Joel 2:32 (\"And it shall come to pass, that whosoever shall call on the name of the LORD shall be delivered: for in mount Zion and in Jerusalem shall be deliverance, as the LORD hath said, and in the remnant whom the LORD shall call.\"). Deliverance in mount Zion beside Obadiah 1:17. Limits: shared Zion-deliverance wording; dependence not settled.",
+      "startChapter": 2,
+      "startVerse": 32,
+      "type": "thematic"
+    },
+    {
+      "book": "Lamentations",
+      "bookId": "lamentations",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 21,
+      "id": "conn-obadiah-01-015",
+      "note": "Targets Lamentations 4:21 (\"Rejoice and be glad, O daughter of Edom, that dwellest in the land of Uz; the cup also shall pass through unto thee: thou shalt be drunken, and shalt make thyself naked.\"). Cup passing to daughter of Edom beside Obadiah 1:16. Limits: shared cup image; addressee debate not settled by echo.",
+      "startChapter": 4,
+      "startVerse": 21,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 23,
+      "id": "conn-obadiah-01-016",
+      "note": "Targets Genesis 25:23 (\"And the LORD said unto her, Two nations are in thy womb, and two manner of people shall be separated from thy bowels; and the one people shall be stronger than the other people; and the elder shall serve the younger.\"). Two nations from one womb beside brother Jacob and Esau in Obadiah 1:10, 1:18. Limits: ancestry presentation shared; historical claims not merged.",
+      "startChapter": 25,
+      "startVerse": 23,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Obadiah 1:1–1:21",
+    "note": "The heading presents a vision of Obadiah concerning Edom with no king, date, patronymic, or place, and who Obadiah was is unknown while dating and composition are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "obadiah",
+  "fullRange": {
+    "book": "Obadiah",
+    "bookId": "obadiah",
+    "endChapter": 1,
+    "endVerse": 21,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-obadiah-edom-brought-down-and-zion-delivered",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Obadiah",
+    "bookId": "obadiah",
+    "endChapter": 1,
+    "endVerse": 21,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-22",
+    "notes": "Category OB01 (narrativeOrder 273) built from dossier 01_edom-brought-down-and-zion-delivered.md. 32 claims (15 established / 6 probable / 8 debated / 2 unknown / 1 traditional), 16 connection objects from 13 rows under exact-target splitting, coverage Obadiah 1:1–1:21 (21 verses). primaryScripture Obadiah 1:1–1:21 is the full range; fullRange 1:1–1:21. Sources[] 7, appendix-cited only, in first-citation order. Stored range text cited as the registered Mechon Mamre Obadiah entry; the other-book KJV key is cited nowhere in the appendix (0 sites), so no stripping or attribution delta arises. Needs-checking rows excluded from sources[]; dating, composition, Jeremiah 49 dependence direction, Sepharad identification, ally identification, holy-mountain drinking, wound-or-snare reading, and past-reproof versus future-warning force preserved debated, never settled; who Obadiah was and textual/Greek priority held unknown; traditional identifications held traditional only. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-henry-commentary-obadiah",
+    "source-mechon-mamre-obadiah-masoretic-text",
+    "source-wikipedia-book-of-obadiah",
+    "source-sots-obadiah",
+    "source-barnes-notes-obadiah",
+    "source-ellicott-commentary-obadiah",
+    "source-catholic-answers-objection-deuterocanonical-books"
+  ],
+  "status": "in-review",
+  "title": "Edom Brought Down and Zion Delivered",
+  "topics": []
+}
