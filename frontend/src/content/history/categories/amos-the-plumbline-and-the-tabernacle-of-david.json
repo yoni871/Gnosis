@@ -1,0 +1,201 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] The superscription frames Amos under Uzziah and Jeroboam; superscription, Amaziah narrative, visions, and epilogue are variously viewed as late or layered in recent scholarship. Date unknown.",
+      "evidence": "Stored KJV 7:1–9:15; Amos article presentation/skepticism paraphrase.",
+      "id": "clm-amos-04-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Locusts after the king's mowings and fire devouring the great deep are shown; Amos intercedes twice, by whom shall Jacob arise, for he is small; twice the LORD repented and it shall not be.",
+      "evidence": "Stored KJV 7:1–6; Ellicott locusts/fire paraphrase.",
+      "id": "clm-amos-04-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD stands upon a wall made by a plumbline with a plumbline in his hand, sets it in Israel's midst, will not again pass by them; high places desolate, sanctuaries waste, sword against Jeroboam's house.",
+      "evidence": "Stored KJV 7:7–9; Ellicott dismantling paraphrase.",
+      "id": "clm-amos-04-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "The narrative presents Amaziah priest of Bethel reporting Amos's conspiracy to Jeroboam and orders the seer to flee to Judah, eat bread and prophesy there, not at Bethel, the king's chapel and court.",
+      "evidence": "Stored KJV 7:10–13; Ellicott treason/profession paraphrase.",
+      "id": "clm-amos-04-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"I was no prophet, neither was I a prophet's son; but I was an herdman, and a gatherer of sycomore fruit:\" the LORD took him following the flock to prophesy to Israel. Guild status, occupation terms, wealth, and education are debated.",
+      "evidence": "Stored KJV 7:14–15; Ellicott guild/nipper and article education paraphrases.",
+      "id": "clm-amos-04-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "The narrative presents Amaziah, who forbade prophesying against Israel, hearing doom on wife, sons, daughters, land divided by line, death in a polluted land, and Israel surely into captivity.",
+      "evidence": "Stored KJV 7:16–17; Ellicott war/polluted-land paraphrase.",
+      "id": "clm-amos-04-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "A basket of summer fruit declares the end come upon Israel, not again passed by; temple songs become howlings, many dead bodies cast forth with silence.",
+      "evidence": "Stored KJV 8:1–3.",
+      "id": "clm-amos-04-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "The needy are swallowed up; new moon and sabbath resented while ephah is made small, shekel great, balances falsified; poor bought for silver, needy for shoes, refuse wheat sold; the LORD will never forget their works; land trembles and rises as a flood.",
+      "evidence": "Stored KJV 8:4–8.",
+      "id": "clm-amos-04-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "Sun goes down at noon, feasts turned to mourning; famine not of bread or water but of hearing the LORD's words, wandering sea to sea not finding it; swearing by Samaria, Dan, and Beersheba, they fall and never rise.",
+      "evidence": "Stored KJV 8:9–14.",
+      "id": "clm-amos-04-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD stands upon the altar ordering lintel smitten and all cut in the head, last slain by sword; hell, heaven, Carmel, sea-bottom, and captivity give no escape; his eyes are set for evil, not good.",
+      "evidence": "Stored KJV 9:1–4; Henry altar paraphrase.",
+      "id": "clm-amos-04-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] He that toucheth the land melts it, buildeth his stories in heaven, foundeth his troop in earth, calleth waters of the sea — the LORD is his name. Hymn origin and placement are debated.",
+      "evidence": "Stored KJV 9:5–6; Amos article hymn paraphrase.",
+      "id": "clm-amos-04-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "Israel is as children of Ethiopians to the LORD; he brought Israel from Egypt, Philistines from Caphtor, Syrians from Kir; eyes on the sinful kingdom to destroy it, yet not utterly destroy Jacob's house.",
+      "evidence": "Stored KJV 9:7–8; Henry levelling paraphrase.",
+      "id": "clm-amos-04-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Israel is sifted among all nations as corn in a sieve, least grain not falling; sinners saying evil shall not overtake die by the sword. Who the grain is and what sifting denotes are debated.",
+      "evidence": "Stored KJV 9:9–10; Henry precious/vile paraphrase.",
+      "id": "clm-amos-04-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"In that day will I raise up the tabernacle of David that is fallen,\" close breaches, build as in days of old, possess remnant of Edom and heathen called by his name. Authenticity, date, and scope of the whole closing restoration (9:11–15) are debated; Acts 15 wording differs as stated.",
+      "evidence": "Stored KJV 9:11–12; Acts wordings checked; article epilogue and Henry Messiah/church paraphrases.",
+      "id": "clm-amos-04-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "The text presents the promise: plowman overtakes reaper, mountains drop sweet wine; captivity brought again, waste cities built and inhabited, vineyards and gardens enjoyed; planted on their land, no more pulled up. Authenticity and scope of the closing restoration remain debated.",
+      "evidence": "Stored KJV 9:13–15; Henry abundance/planting paraphrase.",
+      "id": "clm-amos-04-015"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "probable",
+      "endChapter": 15,
+      "endVerse": 16,
+      "id": "conn-amos-04-001",
+      "note": "Targets Acts 15:16, build again the tabernacle of David which is fallen down, build again the ruins and set it up. Beside Amos 9:11 raise up the fallen tabernacle and close breaches. Limits: Greek wording; scope debated.",
+      "startChapter": 15,
+      "startVerse": 16,
+      "type": "thematic"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "probable",
+      "endChapter": 15,
+      "endVerse": 17,
+      "id": "conn-amos-04-002",
+      "note": "Targets Acts 15:17, residue of men seeking the Lord and all the Gentiles upon whom my name is called. Beside Amos 9:12 possess remnant of Edom and heathen called by my name. Limits: wording differs exactly as stated.",
+      "startChapter": 15,
+      "startVerse": 17,
+      "type": "thematic"
+    },
+    {
+      "book": "Joel",
+      "bookId": "joel",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 18,
+      "id": "conn-amos-04-003",
+      "note": "Targets Joel 3:18, mountains dropping new wine and hills flowing with milk. Beside Amos 9:13 mountains dropping sweet wine. Limits: shared abundance imagery; direction unsettled.",
+      "startChapter": 3,
+      "startVerse": 18,
+      "type": "thematic"
+    },
+    {
+      "book": "Zechariah",
+      "bookId": "zechariah",
+      "confidence": "probable",
+      "endChapter": 14,
+      "endVerse": 5,
+      "id": "conn-amos-04-004",
+      "note": "Targets Zechariah 14:5, fleeing as from the earthquake in the days of Uzziah king of Judah. Beside Amos 1:1 frame. Limits: memory, not a date for chs. 7–9.",
+      "startChapter": 14,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 4,
+      "id": "conn-amos-04-005",
+      "note": "Targets Ezekiel 9:4, mark upon foreheads of men that sigh and cry for abominations. Beside sifting and least grain in Amos 9:9. Limits: parallel preservation, not quotation.",
+      "startChapter": 9,
+      "startVerse": 4,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Date debated (Amos 7:1–9:15)",
+    "note": "The superscription frames an eighth-century setting in the days of Uzziah and Jeroboam, but dating and editing are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "amos",
+  "fullRange": {
+    "book": "Amos",
+    "bookId": "amos",
+    "endChapter": 9,
+    "endVerse": 15,
+    "startChapter": 7,
+    "startVerse": 1
+  },
+  "id": "category-amos-the-plumbline-and-the-tabernacle-of-david",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Amos",
+    "bookId": "amos",
+    "endChapter": 9,
+    "endVerse": 15,
+    "startChapter": 7,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-22",
+    "notes": "Amos category 04 (narrativeOrder 272) built from the approved research after source registration. 15 claims ({'debated': 5, 'established': 10}), 5 connection objects from 5 connection rows (exact-target), coverage Amos 7:1–9:15. Sources list 4 appendix-cited verified registry entries at exact scope; other-book King James wording carries descriptive attribution only. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-ellicott-commentary-amos",
+    "source-henry-commentary-amos",
+    "source-mechon-mamre-amos-masoretic-text",
+    "source-wikipedia-book-of-amos"
+  ],
+  "status": "in-review",
+  "title": "The Plumbline and the Tabernacle of David",
+  "topics": []
+}
