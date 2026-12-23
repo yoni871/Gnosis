@@ -1,0 +1,184 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, and the Chaldeans' identity and horizon are unsettled. The text names only Habakkuk the prophet and the Chaldeans, giving no king, city, or reign. Barnes takes Habakkuk himself as author, perhaps a Levite entitled to temple music, and places his ministry in the latter half of Manasseh's reign or the earlier half of Josiah's, the invasion still future and incredible while Babylon was subordinate; Henry heads the chapter about 600 BC and reads it as the Chaldean invasion of Judah foretold. Ellicott takes the Chaldeans as the Chaldaean or Babylonian armies not yet in Judaea, rejecting the theory that they were a newly arisen people distinct from the Chaldeans of earlier Scripture, while allowing that Babylon's population was mixed. Wikipedia's *Book of Habakkuk* article reports the book attributed to Habakkuk with no biographical information beyond it, the name explained either from a Hebrew word for embrace or an Akkadian plant name, some scholars making him a temple prophet or Levite cantor, most scholars aligning the content with Jehoiakim's reign (609–597 BC), the writing generally placed in the mid-to-late seventh century BC after Nineveh's fall and before Jerusalem's siege, the time he lived and preached expressly unknown, and whether chapter 3 shares the first two chapters' author debated. Neither side is settled here and no date is assigned.",
+      "evidence": "Stored text for the range; positions paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-habakkuk-01-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "The burden which Habakkuk the prophet did see: \"The burden which Habakkuk the prophet did see.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-habakkuk-01-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "The prophet cries how long, unheard and unsaved, crying out of violence; iniquity and grievance, spoiling and violence, strife and contention are before him; therefore the law is slacked, judgment never goes forth, the wicked compass about the righteous, and wrong judgment proceeds: \"O LORD, how long shall I cry, and thou wilt not hear! even cry out unto thee of violence, and thou wilt not save!\" \"Why dost thou shew me iniquity, and cause me to behold grievance? for spoiling and violence are before me: and there are that raise up strife and contention.\" \"Therefore the law is slacked, and judgment doth never go forth: for the wicked doth compass about the righteous; therefore wrong judgment proceedeth.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-habakkuk-01-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The hearers are bidden to behold among the heathen, regard, and wonder marvellously at a work in their days which they will not believe though it be told them: \"Behold ye among the heathen, and regard, and wonder marvellously: for I will work a work in your days, which ye will not believe, though it be told you.\" The opening address is unsettled in the readings: Ellicott takes \"among the heathen\" as emphatic — God manifesting himself among the Gentiles through the Chaldaeans — and records that the Greek translators probably misread the Hebrew, giving \"ye despisers,\" the form cited in Acts 13:41, while allowing that the Hebrew form may have been quoted; Barnes and Henry read the summons to look among the nations for the instrument of displeasure, Henry noting the Acts application. The Hebrew presentation was checked in Mechon Mamre's Habakkuk 1; which form stands behind the Acts citation is not settled here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read; Hebrew wording checked in Mechon Mamre.",
+      "id": "clm-habakkuk-01-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD raises up the Chaldeans, that bitter and hasty nation, marching through the breadth of the land to possess dwellingplaces that are not theirs; they are terrible and dreadful, their judgment and dignity proceeding of themselves; their horses are swifter than leopards and fiercer than evening wolves, their horsemen spread themselves and come from far, flying as the eagle that hastes to eat: \"For, lo, I raise up the Chaldeans, that bitter and hasty nation, which shall march through the breadth of the land, to possess the dwellingplaces that are not theirs.\" \"They are terrible and dreadful: their judgment and their dignity shall proceed of themselves.\" \"Their horses also are swifter than the leopards, and are more fierce than the evening wolves: and their horsemen shall spread themselves, and their horsemen shall come from far; they shall fly as the eagle that hasteth to eat.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-habakkuk-01-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] They come all for violence, their faces sup up as the east wind, and they gather the captivity as the sand; they scoff at kings, princes are a scorn to them, they deride every strong hold and heap dust and take it; then his mind changes, he passes over and offends, imputing his power unto his god: \"They shall come all for violence: their faces shall sup up as the east wind, and they shall gather the captivity as the sand.\" \"And they shall scoff at the kings, and the princes shall be a scorn unto them: they shall deride every strong hold; for they shall heap dust, and take it.\" \"Then shall his mind change, and he shall pass over, and offend, imputing this his power unto his god.\" Two renderings are unsettled: Ellicott calls 1:9 beset with philological difficulties, the key word meaning by analogy eastwards or forwards rather than east wind, with faces pressing or turning eagerly forwards as plausible alternatives, while Barnes and Henry keep the east-wind image of a scorching, swallowing blast; and for 1:11 Ellicott and Barnes render a sweeping by like wind, guilty, making his strength his god, against the wording as it stands, \"his mind change.\" Neither rendering is asserted over the wording as it stands here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-habakkuk-01-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Art thou not from everlasting, O LORD my God, mine Holy One? we shall not die; thou hast ordained them for judgment and established them for correction: \"Art thou not from everlasting, O LORD my God, mine Holy One? we shall not die. O LORD, thou hast ordained them for judgment; and, O mighty God, thou hast established them for correction.\" The confession's wording is unsettled in the readings: Wikipedia's *Book of Habakkuk* article reports a scribal emendation tradition at this verse, the text changed from a saying that God does not die to \"we shall not die\"; Barnes, Ellicott, and Henry read the wording as it stands, God's people chastened but not given over to death, and Barnes and Ellicott both note that \"mighty God\" renders a title literally meaning Rock. The wording as it stands is carried here; the emendation question is not settled here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-habakkuk-01-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Thou art of purer eyes than to behold evil and canst not look on iniquity; wherefore lookest thou on them that deal treacherously and holdest thy tongue when the wicked devours the man more righteous than he, and makest men as the fishes of the sea, as the creeping things that have no ruler over them: \"Thou art of purer eyes than to behold evil, and canst not look on iniquity: wherefore lookest thou upon them that deal treacherously, and holdest thy tongue when the wicked devoureth the man that is more righteous than he?\" \"And makest men as the fishes of the sea, as the creeping things, that have no ruler over them?\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-habakkuk-01-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "They take up all of them with the angle, catch them in their net, and gather them in their drag; therefore they rejoice and are glad: \"They take up all of them with the angle, they catch them in their net, and gather them in their drag: therefore they rejoice and are glad.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-habakkuk-01-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "They sacrifice unto their net and burn incense unto their drag, because by them their portion is fat and their meat plenteous; shall they therefore empty their net and not spare continually to slay the nations: \"Therefore they sacrifice unto their net, and burn incense unto their drag; because by them their portion is fat, and their meat plenteous.\" \"Shall they therefore empty their net, and not spare continually to slay the nations?\" The sacrifice is probably the worship of their own power rather than a literal rite to fishing gear: Ellicott judges the language probably metaphorical, weapons of war perhaps literally worshipped by the Babylonians notwithstanding, and Barnes and Henry likewise read self-idolatry, trusting in and glorifying their own strength and contrivance.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-habakkuk-01-010"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 13,
+      "endVerse": 1,
+      "id": "conn-habakkuk-01-001",
+      "note": "Targets Psalms 13:1 (\"How long wilt thou forget me, O LORD? for ever? how long wilt thou hide thy face from me?\"). The how-long cry to the LORD, beside Habakkuk 1:2. Limits: shared complaint form only; no quotation or direction of dependence claimed.",
+      "startChapter": 13,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "debated",
+      "endChapter": 13,
+      "endVerse": 41,
+      "id": "conn-habakkuk-01-002",
+      "note": "Targets Acts 13:41 (\"Behold, ye despisers, and wonder, and perish: for I work a work in your days, a work which ye shall in no wise believe, though a man declare it unto you.\"). The work-in-your-days wording of Habakkuk 1:5 as cited there, beside 1:5. Limits: the target opens \"ye despisers\" where Habakkuk 1:5 as it stands reads \"among the heathen\"; Ellicott records a probable Greek misreading behind the variant and allows the Hebrew form may have been quoted, so the form of the citation is debated and neither wording is corrected from the other here.",
+      "startChapter": 13,
+      "startVerse": 41,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "probable",
+      "endChapter": 24,
+      "endVerse": 2,
+      "id": "conn-habakkuk-01-003",
+      "note": "Targets 2 Kings 24:2 (\"And the LORD sent against him bands of the Chaldees, and bands of the Syrians, and bands of the Moabites, and bands of the children of Ammon, and sent them against Judah to destroy it, according to the word of the LORD, which he spake by his servants the prophets.\"). Bands of the Chaldees sent against Judah, beside the Chaldeans raised up in Habakkuk 1:6. Limits: background for Chaldean pressure on Judah only; it does not date Habakkuk's oracle before, during, or after those raids.",
+      "startChapter": 24,
+      "startVerse": 2,
+      "type": "background"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 9,
+      "id": "conn-habakkuk-01-004",
+      "note": "Targets Jeremiah 25:9 (\"Behold, I will send and take all the families of the north, saith the LORD, and Nebuchadrezzar the king of Babylon, my servant, and will bring them against this land, and against the inhabitants thereof, and against all these nations round about, and will utterly destroy them, and make them an astonishment, and an hissing, and perpetual desolations.\"). A named Babylonian king brought against the land as God's servant, beside the unnamed Chaldean instrument of Habakkuk 1:6 and 1:12. Limits: background for the instrument idea only; Habakkuk names neither Nebuchadrezzar nor Babylon, and no identity is imported from this verse.",
+      "startChapter": 25,
+      "startVerse": 9,
+      "type": "background"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 13,
+      "id": "conn-habakkuk-01-005",
+      "note": "Targets Jeremiah 4:13 (\"Behold, he shall come up as clouds, and his chariots shall be as a whirlwind: his horses are swifter than eagles. Woe unto us! for we are spoiled.\"). Horses swifter than eagles in an invader's approach, beside Habakkuk 1:8. Limits: parallel invasion imagery only; Ellicott notes the similarity without requiring either passage to be the other's original or echo.",
+      "startChapter": 4,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 26,
+      "id": "conn-habakkuk-01-006",
+      "note": "Targets Isaiah 5:26 (\"And he will lift up an ensign to the nations from far, and will hiss unto them from the end of the earth: and, behold, they shall come with speed swiftly:\"). A nation summoned from far and coming with speed swiftly, beside the horsemen from far in Habakkuk 1:8. Limits: parallel summons-and-speed imagery only; Ellicott pairs Habakkuk 1:6–11 with Isaiah 5:26 onward as the classic descriptions of the Chaldaeans and the Assyrians respectively, and no quotation is claimed.",
+      "startChapter": 5,
+      "startVerse": 26,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Date debated (Habakkuk 1:1–1:17)",
+    "note": "Authorship, date, unity, and the Chaldeans horizon are debated, with proposals ranging across the late seventh century and later editorial-growth accounts of the closing prayer. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "habakkuk",
+  "fullRange": {
+    "book": "Habakkuk",
+    "bookId": "habakkuk",
+    "endChapter": 1,
+    "endVerse": 17,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-habakkuk-o-lord-how-long-shall-i-cry",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Habakkuk",
+    "bookId": "habakkuk",
+    "endChapter": 1,
+    "endVerse": 17,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-23",
+    "notes": "Habakkuk category 01 (narrativeOrder 284) built from the approved research after source registration. 10 claims ({'debated': 4, 'established': 5, 'probable': 1}), 6 connection objects from 6 connection rows (exact-target), coverage Habakkuk 1:1–1:17. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James wording carries descriptive attribution only. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-habakkuk",
+    "source-ellicott-commentary-habakkuk",
+    "source-henry-commentary-habakkuk",
+    "source-mechon-mamre-habakkuk-masoretic-text",
+    "source-wikipedia-book-of-habakkuk"
+  ],
+  "status": "in-review",
+  "title": "O LORD, How Long Shall I Cry",
+  "topics": []
+}
