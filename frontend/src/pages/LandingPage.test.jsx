@@ -49,13 +49,14 @@ describe("LandingPage", () => {
 
     test("Bible and commentary follows the purpose section and links to the real reader", () => {
         renderLanding(LOGGED_OUT);
-        const section = screen.getByRole("region", { name: "Scripture and Wisdom, Side by Side." });
+        const section = screen.getByRole("region", { name: "Read with understanding." });
         expect(document.querySelector(".landing-purpose").nextElementSibling).toBe(section);
+        expect(within(section).getByText("SCRIPTURE & COMMENTARY")).toBeInTheDocument();
+        expect(within(section).getByText("Experience Scripture and Christian commentary side by side, with tools designed for focused study.")).toBeInTheDocument();
         expect(within(section).getByRole("link", { name: "Explore Scripture →" })).toHaveAttribute("href", "/bible/Genesis/1");
         expect(within(section).getByRole("img", { name: /actual Gnosis reader/ })).toHaveAttribute("loading", "lazy");
-        expect(within(section).getAllByRole("listitem")).toHaveLength(3);
         expect(within(section).getByRole("img", { name: "Gnosis mobile Scripture view showing John 1 in the KJV" })).toHaveAttribute("src", "/images/landing/bible-commentary/mobile-scripture-856.jpg");
-        expect(within(section).getByText("Compare trusted perspectives on a passage's meaning, context, and enduring significance.")).toBeInTheDocument();
+        expect(within(section).queryByRole("listitem")).toBeNull();
         expect(within(section).queryByText(/Matthew Henry|Jamieson|Fausset|Brown/i)).toBeNull();
         const devices = within(section).getByRole("figure", { name: "Gnosis on one laptop and one smartphone" });
         expect(within(devices).getAllByRole("img")).toHaveLength(2);
@@ -187,7 +188,7 @@ describe("LandingPage", () => {
         ).toHaveLength(1);
 
         for (const heading of [
-            "Scripture and Wisdom, Side by Side.",
+            "Read with understanding.",
             "A Deeper Way to Explore Christian Knowledge.",
             "One Passage. A World of Understanding.",
             "Every Journey Begins with a Passage.",
@@ -197,15 +198,7 @@ describe("LandingPage", () => {
             ).toBeInTheDocument();
         }
 
-        for (const card of [
-            "Read with Understanding",
-            "Explore Different Perspectives",
-            "Stay Focused on Scripture",
-        ]) {
-            expect(
-                screen.getByRole("heading", { level: 3, name: card }),
-            ).toBeInTheDocument();
-        }
+        expect(screen.queryByRole("heading", { level: 3, name: "Explore Different Perspectives" })).toBeNull();
     });
 
     test("logged-out header shows About, Sign In, Start Exploring →, and a working mobile menu", async () => {
