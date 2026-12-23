@@ -407,7 +407,10 @@ test("removal revokes other sessions, keeps current, cross-user is 404, one emai
     const account = await createUser("removal-effects");
     const other = await createUser("removal-effects-other");
     const credential = newCredential();
-    const emailsFor = (address) => deliveredEmails.filter((email) => email.to === address);
+    // Passkey subjects only: the setup logins also send new-device
+    // emails to the same stub, which are not this test's subject.
+    const emailsFor = (address) => deliveredEmails.filter(
+        (email) => email.to === address && email.subject.includes("passkey"));
     const stored = await registerCredential(account, "Removal phone", credential);
     assert.deepEqual(emailsFor(account.email).map((email) => email.subject),
         ["A passkey was added to your Gnosis account"]);

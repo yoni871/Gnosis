@@ -87,12 +87,12 @@ test("the passkey templates cover registration and removal", () => {
     assert.equal(registered.subject, "A passkey was added to your Gnosis account");
     assert.match(registered.text, /A passkey was added to your Gnosis account at Mon, 09 Nov 2026 19:05:00 GMT\./);
     assert.match(registered.text, /It can now be used to sign in\./);
-    assert.ok(registered.text.includes(RESET_LINK));
+    assert.ok(registered.text.split("\n").some((line) => line === `Reset your password: ${RESET_LINK}`));
     const removed = renderAccountSecurityEmail("passkey.removed", { when: WHEN, frontendUrl: ENV.FRONTEND_URL });
     assert.equal(removed.subject, "A passkey was removed from your Gnosis account");
     assert.match(removed.text, /A passkey was removed from your Gnosis account at Mon, 09 Nov 2026 19:05:00 GMT\./);
     assert.match(removed.text, /your other signed-in sessions were signed out/);
-    assert.ok(removed.text.includes(RESET_LINK));
+    assert.ok(removed.text.split("\n").some((line) => line === `Reset your password: ${RESET_LINK}`));
 });
 
 test("templates never render a token, password, IP, or device fingerprint", () => {
