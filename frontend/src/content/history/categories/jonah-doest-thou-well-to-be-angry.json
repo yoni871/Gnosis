@@ -1,0 +1,160 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Date, authorship, and genre are unsettled, and the ending is unresolved. The book names no king and gives no firm date; the prophet of 2 Kings 14:25 belongs to Jeroboam II's reign (786–746 BCE in Wikipedia's *Book of Jonah* article), while most scholars reported there place composition long after the events, in the postexilic period, on the strength of words and motifs found in postexilic Aramaic sources, with a Hellenistic date also proposed and the late or parable reading disputed by others. The mainstream reading reported by Wikipedia's *Book of Jonah* article takes the story as fictional and often partly satirical; traditional commentary reads it as the prophet's own record. The book ends abruptly on God's question (4:11) with no answer from Jonah; whether that openness is the designed point or a reconciliation is to be assumed is read differently. No date, genre, or ending is settled here.",
+      "evidence": "Stored text for the range; positions paraphrased from Wikipedia lead, Date, Narrative, Summary, and gourd sections, and the traditional limb paraphrased from Barnes and Henry on Jonah 4, as read.",
+      "id": "clm-jonah-03-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] It displeased Jonah exceedingly that Nineveh was spared, and he was very angry: \"But it displeased Jonah exceedingly, and he was very angry.\" Why mercy to Nineveh angers him is debated, the text stating the displeasure but not its motive. Readings paraphrased here include jealousy for God's honour among pagans lest the unfulfilled threat seem uncertain, wounded reputation as a prophet whose word did not come to pass, mistaken patriotism grieving that Israel's enemy and appointed scourge should escape, exclusiveness that cannot endure clemency extended to heathen, and grief that Nineveh's repentance shames unrepentant Israel; several commentators blend these. None is adopted here.",
+      "evidence": "Stored KJV text, read in full; motives paraphrased from Barnes, Ellicott, and Henry on 4:1 as read.",
+      "id": "clm-jonah-03-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jonah prays that this outcome is what he said in his own country and why he fled before to Tarshish, for he knew God gracious and merciful, slow to anger, of great kindness, and repenting of the evil; he asks the LORD to take his life, for it is better to die than to live: \"for I knew that thou art a gracious God, and merciful, slow to anger, and of great kindness, and repentest thee of the evil.\" \"Therefore now, O LORD, take, I beseech thee, my life from me; for it is better for me to die than to live.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-jonah-03-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD asks, \"Doest thou well to be angry?\" Jonah goes out of the city, sits on its east side, makes a booth, and sits under it in the shadow till he might see what would become of the city: \"So Jonah went out of the city, and sat on the east side of the city, and there made him a booth, and sat under it in the shadow, till he might see what would become of the city.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-jonah-03-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The LORD God prepared a gourd and made it come up over Jonah as shadow over his head, to deliver him from his grief, and Jonah was exceeding glad of the gourd: \"And the LORD God prepared a gourd, and made it to come up over Jonah, that it might be a shadow over his head, to deliver him from his grief. So Jonah was exceeding glad of the gourd.\" What plant the Hebrew word names is debated: the Septuagint's gourd rendering stands in the KJV; since Jerome the plant has usually been identified with the castor-oil tree, on a proposed derivation from an Egyptian word for castor oil, while practical argument from rapid growth, large leaves, common use shading arbours in Palestine, and equally rapid withering leans to the bottle gourd; Jerome's Latin chose ivy instead. Species is not asserted here.",
+      "evidence": "Stored KJV text, read in full; identifications paraphrased from Ellicott on 4:6 and Wikipedia gourd section as read.",
+      "id": "clm-jonah-03-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "God prepared a worm when the morning rose the next day, and it smote the gourd that it withered: \"But God prepared a worm when the morning rose the next day, and it smote the gourd that it withered.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-jonah-03-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] When the sun arose, God prepared a vehement east wind; the sun beat on Jonah's head, he fainted, wished in himself to die, and said it is better to die than to live: \"And it came to pass, when the sun did arise, that God prepared a vehement east wind; and the sun beat upon the head of Jonah, that he fainted, and wished in himself to die, and said, It is better for me to die than to live.\" What the wind's description denotes is debated: a derivation from a root meaning silent points to the quiet, sultry kind of sirocco travellers describe as more overpowering than the boisterous kind, while another derivation makes it a rough, scraping wind; commentators compare the hot desert winds of Assyria that burn up verdure and make heat almost intolerable. The wind's exact character is not settled here.",
+      "evidence": "Stored KJV text, read in full; derivations and traveller comparison paraphrased from Ellicott and Barnes on 4:8 as read.",
+      "id": "clm-jonah-03-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "God asks whether Jonah does well to be angry for the gourd, and Jonah answers that he does well to be angry, even unto death: \"And God said to Jonah, Doest thou well to be angry for the gourd? And he said, I do well to be angry, even unto death.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-jonah-03-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD says Jonah had pity on the gourd, for which he did not labour and which he did not make grow, which came up in a night and perished in a night: \"Then said the LORD, Thou hast had pity on the gourd, for the which thou hast not laboured, neither madest it grow; which came up in a night, and perished in a night:\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-jonah-03-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The LORD asks whether he should not spare Nineveh, that great city, wherein are more than sixscore thousand persons that cannot discern between their right hand and their left hand, and also much cattle: \"And should not I spare Nineveh, that great city, wherein are more than sixscore thousand persons that cannot discern between their right hand and their left hand; and also much cattle?\" What the figure counts is debated: commentators read the hundred and twenty thousand as infants or small children who had no share in the city's guilt, reckoning from them a total population of about six hundred thousand, while the number may instead be a round, rhetorical measure of the city's greatness rather than a census. Neither the count's referent nor any total population is asserted here.",
+      "evidence": "Stored KJV text, read in full; infant reckoning paraphrased from Barnes, Ellicott, and Henry on 4:11 as read.",
+      "id": "clm-jonah-03-010"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 34,
+      "endVerse": 6,
+      "id": "conn-jonah-03-001",
+      "note": "Targets Exodus 34:6 (\"And the LORD passed by before him, and proclaimed, The LORD, The LORD God, merciful and gracious, longsuffering, and abundant in goodness and truth,\"). The self-proclamation of mercy behind Jonah's complaint in 4:2, where the same attributes are turned into an accusation. Limits: shared formula, wording not identical; no direct quotation claimed.",
+      "startChapter": 34,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Joel",
+      "bookId": "joel",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 13,
+      "id": "conn-jonah-03-002",
+      "note": "Targets Joel 2:13 (\"And rend your heart, and not your garments, and turn unto the LORD your God: for he is gracious and merciful, slow to anger, and of great kindness, and repenteth him of the evil.\"). The closest wording to Jonah 4:2, where gracious, merciful, slow to anger, great kindness, and repenting of the evil appear in the same sequence. Limits: direction of borrowing depends on both books' debated dates; not settled.",
+      "startChapter": 2,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "confidence": "probable",
+      "endChapter": 19,
+      "endVerse": 4,
+      "id": "conn-jonah-03-003",
+      "note": "Targets 1 Kings 19:4 (\"But he himself went a day's journey into the wilderness, and came and sat down under a juniper tree: and he requested for himself that he might die; and said, It is enough; now, O LORD, take away my life; for I am not better than my fathers.\"). Elijah's death wish under a tree beside Jonah's in 4:3 and 4:8. Limits: parallel posture and plea; Elijah despairs after apparent failure, Jonah after apparent success, and the texts do not cite each other.",
+      "startChapter": 19,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Nahum",
+      "bookId": "nahum",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 1,
+      "id": "conn-jonah-03-004",
+      "note": "Targets Nahum 3:1 (\"Woe to the bloody city! it is all full of lies and robbery; the prey departeth not;\"). Nineveh named for bloodshed and robbery, the guilt Jonah expected to be punished and chapter 3 says was turned from. Limits: background contrast only; Nahum addresses a later Nineveh and does not narrate Jonah's episode.",
+      "startChapter": 3,
+      "startVerse": 1,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Date debated (Jonah 4:1–4:11)",
+    "note": "Authorship, date, and genre are debated, from an eighth-century prophet under Jeroboam II to postexilic composition proposals. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "jonah",
+  "fullRange": {
+    "book": "Jonah",
+    "bookId": "jonah",
+    "endChapter": 4,
+    "endVerse": 11,
+    "startChapter": 4,
+    "startVerse": 1
+  },
+  "id": "category-jonah-doest-thou-well-to-be-angry",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Jonah",
+    "bookId": "jonah",
+    "endChapter": 4,
+    "endVerse": 11,
+    "startChapter": 4,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-22",
+    "notes": "Jonah category 03 (narrativeOrder 276) built from the approved research after source registration. 10 claims ({'debated': 5, 'established': 5}), 4 connection objects from 4 connection rows (exact-target), coverage Jonah 4:1–4:11. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James wording carries descriptive attribution only. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-jonah",
+    "source-ellicott-commentary-jonah",
+    "source-henry-commentary-jonah",
+    "source-mechon-mamre-jonah-masoretic-text",
+    "source-wikipedia-book-of-jonah"
+  ],
+  "status": "in-review",
+  "title": "Doest Thou Well to Be Angry",
+  "topics": []
+}
