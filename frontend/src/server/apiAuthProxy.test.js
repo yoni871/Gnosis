@@ -72,7 +72,9 @@ test('refresh forwards the cookie and session header and passes the Set-Cookie t
     expect(init.headers.cookie).toBe('gnosisRefresh=abc');
     expect(init.headers['x-gnosis-session']).toBe('1');
     expect(init.headers.origin).toBe('https://frontend.example.invalid');
-    expect(init.headers['x-forwarded-for']).toBe('203.0.113.7');
+    // Package B: raw forwarding headers are stripped, never forwarded;
+    // per-IP identity travels only in the signed client-IP assertion.
+    expect(init.headers['x-forwarded-for']).toBeUndefined();
     expect(init.body.toString()).toBe('{}');
 
     expect(res.statusCode).toBe(200);
@@ -288,4 +290,97 @@ test('no assertion is minted without the secret, a valid country, or a register 
     expect(headers['x-gnosis-geo-country']).toBeUndefined();
     expect(headers['x-gnosis-geo-signature']).toBeUndefined();
     expect(headers['x-vercel-ip-country']).toBeUndefined();
+});
+
+// Package B: signed client-IP assertion minting/stripping.
+const CLIENT_IP_SECRET = createHash('sha256').update('package-b-client-ip-fixture').digest('hex');
+
+test('login mints a signed client-IP assertion from the platform address', async () => {
+    vi.stubEnv('CLIENT_IP_ASSERTION_SECRET', CLIENT_IP_SECRET);
+    const fetchMock = vi.fn().mockResolvedValue(upstreamResponse({ ok: true }));
+    vi.stubGlobal('fetch', fetchMock);
+    const res = mockRes();
+    await handler(mockReq({
+        url: '/api/auth/login',
+        headers: {
+            'content-type': 'application/json',
+            'x-vercel-forwarded-for': '::ffff:192.0.2.1',
+            'x-forwarded-for': '198.51.100.9',
+            'x-real-ip': '198.51.100.9',
+            // Client-supplied assertion headers must be replaced, never forwarded.
+            'x-gnosis-client-ip': '198.51.100.9',
+            'x-gnosis-client-timestamp': '1',
+            'x-gnosis-client-signature': '0'.repeat(64),
+        },
+        body: '{}',
+    }), res);
+    const headers = fetchMock.mock.calls[0][1].headers;
+    // IPv4-mapped form canonicalizes to the dotted quad (backend contract).
+    expect(headers['x-gnosis-client-ip']).toBe('192.0.2.1');
+    const timestamp = Number(headers['x-gnosis-client-timestamp']);
+    expect(Math.abs(Math.floor(Date.now() / 1000) - timestamp)).toBeLessThanOrEqual(5);
+    const expected = createHmac('sha256', CLIENT_IP_SECRET)
+        .update(`v1.192.0.2.1.${timestamp}`).digest('hex');
+    expect(headers['x-gnosis-client-signature']).toBe(expected);
+    // Raw platform IP headers are never forwarded.
+    expect(headers['x-vercel-forwarded-for']).toBeUndefined();
+    expect(headers['x-forwarded-for']).toBeUndefined();
+    expect(headers['x-real-ip']).toBeUndefined();
+});
+
+test('assertion mints on every auth route class, IPv6 canonicalized', async () => {
+    vi.stubEnv('CLIENT_IP_ASSERTION_SECRET', CLIENT_IP_SECRET);
+    const fetchMock = vi.fn().mockImplementation(async () => upstreamResponse({}));
+    vi.stubGlobal('fetch', fetchMock);
+    for (const url of ['/api/auth/register', '/api/auth/forgot-password',
+        '/api/auth/resend-verification', '/api/auth/refresh',
+        '/api/auth/mfa/verify', '/api/auth/passkeys/login/options']) {
+        const res = mockRes();
+        await handler(mockReq({
+            url,
+            headers: { 'x-vercel-forwarded-for': '2001:0DB8:0000:0000:0000:0000:0000:0001' },
+            body: '{}',
+        }), res);
+        const headers = fetchMock.mock.calls.at(-1)[1].headers;
+        expect(headers['x-gnosis-client-ip'], url).toBe('2001:db8::1');
+        expect(headers['x-gnosis-client-signature'], url).toMatch(/^[a-f0-9]{64}$/);
+    }
+});
+
+test('no assertion is minted without the secret or a single platform address', async () => {
+    const fetchMock = vi.fn().mockImplementation(async () => upstreamResponse({}));
+    vi.stubGlobal('fetch', fetchMock);
+    const attempt = async (headers) => {
+        const res = mockRes();
+        await handler(mockReq({ url: '/api/auth/login', headers, body: '{}' }), res);
+        return fetchMock.mock.calls.at(-1)[1].headers;
+    };
+
+    // Secret unset: nothing minted, client copies still stripped.
+    let headers = await attempt({
+        'x-vercel-forwarded-for': '192.0.2.1',
+        'x-gnosis-client-ip': '198.51.100.9',
+        'x-gnosis-client-signature': '0'.repeat(64),
+    });
+    expect(headers['x-gnosis-client-ip']).toBeUndefined();
+    expect(headers['x-gnosis-client-signature']).toBeUndefined();
+    expect(headers['x-vercel-forwarded-for']).toBeUndefined();
+
+    vi.stubEnv('CLIENT_IP_ASSERTION_SECRET', CLIENT_IP_SECRET);
+    // Chain / duplicate / malformed platform values mint nothing.
+    for (const value of ['192.0.2.1, 198.51.100.9', 'not-an-ip', 'fe80::1%eth0', '']) {
+        headers = await attempt({ 'x-vercel-forwarded-for': value });
+        expect(headers['x-gnosis-client-ip'], value).toBeUndefined();
+    }
+    headers = await attempt({ 'x-vercel-forwarded-for': ['192.0.2.1', '198.51.100.9'] });
+    expect(headers['x-gnosis-client-ip']).toBeUndefined();
+    // A malformed preferred header never falls through to a weaker one.
+    headers = await attempt({
+        'x-vercel-forwarded-for': 'not-an-ip',
+        'x-real-ip': '192.0.2.1',
+    });
+    expect(headers['x-gnosis-client-ip']).toBeUndefined();
+    // No platform address at all: nothing minted.
+    headers = await attempt({});
+    expect(headers['x-gnosis-client-ip']).toBeUndefined();
 });

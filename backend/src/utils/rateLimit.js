@@ -39,6 +39,7 @@ const crypto = require("node:crypto");
 const pool = require("../db/db");
 const { internalErrorBody, logAuthFailure } = require("./authErrors");
 const { isStrongSecret } = require("./secretStrength");
+const { verifyClientIpAssertion, rateLimitIpKey } = require("./clientIpAssertion");
 
 // Approved policies. Windows are milliseconds; limits are counted
 // failures per window. No email-only pre-auth limit exists on purpose:
@@ -450,7 +451,17 @@ function createRateLimitMiddleware(policySpecs, endpoint) {
         const reservations = [];
         try {
             const secret = getRateLimitSecret();
-            const ip = req.ip;
+            // Package B: a valid signed client-IP assertion (minted by
+            // the frontend proxy from the platform-asserted browser
+            // address) is the per-IP identity; every failure mode --
+            // forged, expired, replayed, secret unset/weak -- falls
+            // back to req.ip, never to the asserted value. The chosen
+            // address is canonicalized for bucketing (IPv4-mapped IPv6
+            // folds to IPv4; IPv6 keys on its /64), so equivalent
+            // spellings and privacy-extension rotation share one
+            // bucket. An undeterminable address still fails closed.
+            const assertedIp = verifyClientIpAssertion(req.headers);
+            const ip = rateLimitIpKey(assertedIp ?? req.ip);
             if (!ip) {
                 throw new Error("Client address is unavailable.");
             }

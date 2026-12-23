@@ -153,14 +153,71 @@ role gets exactly these grants; see
   closed with a generic 500.
 - `TRUST_PROXY` (optional, disabled by default): the Express trust
   proxy setting, validated at startup. Accepted values: unset/empty,
-  `0`/`false` (disabled), `true`, a hop count, or a comma-separated
+  `0`/`false` (disabled), a hop count of 1–5, or a comma-separated
   list of IPs, CIDRs, or subnet names (`loopback`, `linklocal`,
-  `uniquelocal`). Anything else fails fast. No production value is
-  guessed: the operator sets the value that matches the real proxy
-  chain when the backend host is chosen, and verifies it with
-  spoofed-header tests against staging on that host. Until then the
-  default (disabled, `req.ip` from the socket) is correct, because
-  nothing proxies the backend today.
+  `uniquelocal`). `true` is **rejected** at boot (issue #115): it
+  trusts every proxy hop, so any client-supplied `X-Forwarded-For`
+  entry becomes the client IP and defeats the per-IP buckets. A hop
+  count above 5 is rejected for the same reason. Anything else fails
+  fast. The frontend proxy does proxy the backend (browser → frontend
+  Vercel project → backend Vercel project), and the backend edge
+  overwrites the forwarding headers with the connecting address, so
+  the deployed backend value is `1`: direct requests key on the real
+  client, proxied requests key on the frontend egress unless the
+  signed client-IP assertion below verifies.
+- `CLIENT_IP_ASSERTION_SECRET` (Package B): shared HMAC secret for
+  the signed client-IP assertion, set to the same strong value
+  (canonical hex/base64url, at least 32 bytes, distinct from every
+  other secret) on **both** Vercel projects — frontend (proxy mints)
+  and backend (limiter verifies). Unset or weak does not fail boot:
+  the backend logs a boot warning and per-IP identity on proxied
+  traffic degrades to `req.ip`. Provisioning it is an owner step;
+  public registration must not open until it is set on both projects
+  and the live proxied-path probe passes.
+
+## Signed client-IP assertion (Package B)
+
+Per-IP identity on the proxied auth path cannot come from forwarding
+headers: the backend edge overwrites `x-forwarded-for` / `x-real-ip` /
+`x-vercel-forwarded-for` with the frontend function's egress address,
+so every proxied user would share one bucket (or dilute across
+rotating egress). Instead, mirroring the signed geo assertion, the
+frontend proxy signs the platform-asserted browser address it sees
+at the frontend edge and forwards `x-gnosis-client-ip`,
+`x-gnosis-client-timestamp`, and `x-gnosis-client-signature` (hex
+HMAC-SHA256 over `v1.<canonical-ip>.<unix-seconds>`). The proxy
+strips client-supplied copies of the assertion headers and the raw
+platform IP headers on every prefix, and mints only on the auth
+prefix. The backend verifies fail-closed with a 300-second freshness
+window and keys the limiter on the asserted IP **only** when valid;
+forged, expired, replayed, cross-IP, or unverifiable assertions fall
+back to `req.ip`, never to the asserted value. No unsigned header is
+ever trusted, and direct-to-backend callers cannot forge an assertion
+without the secret. Addresses are canonicalized before keying
+(IPv4-mapped IPv6 folds to IPv4; IPv6 keys on its /64 prefix so
+privacy-extension rotation inside one /64 cannot dilute a bucket).
+Non-auth prefixes mint nothing, so proxied search keeps `req.ip`
+identity — a documented residual; direct search binds per client.
+
+`register_ip` stays **5/hour** (Package B shared-NAT review): campus,
+dorm, and CGNAT egresses share one bucket, so a shared network can
+exhaust it legitimately, but raising it weakens the only pre-account
+registration bound while registration is closed/invite-only. The
+limit is launch-acceptable only with the owner's explicit
+confirmation at the registration-opening gate; if shared-NAT
+exhaustion is a launch concern, raise or combo-key it then, with
+owner approval — not silently here.
+
+Gate discipline: this implementation satisfies condition 1 of the
+Package B deferral (2026-12-22, pre-registration gate) and the
+regression-test half of condition 2. Registration must not open
+until the remaining conditions are recorded as satisfied — secret
+provisioned on both projects, live proxied-path probe showing
+per-client buckets bind without global lockout (QA-verified at the
+exact head), `register_ip` confirmation, and a registration-opening
+approval that explicitly references the deferral — or the owner
+explicitly accepts the Medium residual in their place. Silence is
+not acceptance.
 
 ## Issue #9 integration
 

@@ -73,7 +73,7 @@ export async function startFixture() {
     // so `calls` does not increment for it.
     app.use(express.json({ limit: '100kb' }));
     let calls = 0;
-    const forwarded = ['forwarded', 'x-forwarded-for', 'x-forwarded-host', 'x-real-ip', 'x-vercel-forwarded-for', 'cf-connecting-ip', 'true-client-ip'];
+    const forwarded = ['forwarded', 'x-forwarded-for', 'x-forwarded-host', 'x-real-ip', 'x-vercel-forwarded-for', 'cf-connecting-ip', 'true-client-ip', 'x-gnosis-client-ip', 'x-gnosis-client-timestamp', 'x-gnosis-client-signature'];
     app.all('/api/auth/:action', (req, res) => {
         calls++;
         res.set('Cache-Control', 'no-store');
@@ -101,25 +101,30 @@ export async function startFixture() {
     const backend = http.createServer(app);
     const target = await listen(backend);
     process.env.GNOSIS_API_BASE_URL = target;
+    // Package B: synthetic assertion secret so the proxy mints the
+    // signed client-IP assertion in the spoof test (deterministic
+    // fixture value, never a real credential).
+    process.env.CLIENT_IP_ASSERTION_SECRET =
+        backendRequire('node:crypto').createHash('sha256').update('package-b-client-ip-fixture').digest('hex');
     const { default: proxy } = await import('../api/auth/[...path].js');
     const frontend = http.createServer(async (req, res) => {
         try {
             const url = new URL(req.url, 'http://fixture.invalid');
             if (url.pathname.startsWith('/api/auth/')) {
-                // Simulate Vercel's edge: in production the edge appends
-                // the real client IP to X-Forwarded-For before the request
-                // reaches the frontend proxy. The proxy forwards XFF
-                // unchanged (PR #39, so rate limiting sees the real client
-                // IP), and the backend (TRUST_PROXY=1, #117) trusts only
-                // the last hop — the appended real IP — so spoofed earlier
-                // entries are ignored. Without this the fixture has no
-                // trusted last hop and the spoof test cannot verify the
-                // protection. This is test-only; the production proxy is
-                // unchanged.
+                // Simulate Vercel's edge: in production the edge
+                // overwrites x-forwarded-for / x-real-ip /
+                // x-vercel-forwarded-for with the single connecting
+                // client address before the request reaches the
+                // frontend proxy (Package B). The proxy strips those
+                // raw headers and mints a signed client-IP assertion
+                // from the platform address instead, so spoofed values
+                // never reach the backend. This is test-only; the
+                // production proxy is unchanged.
                 const clientIp = req.socket?.remoteAddress;
                 if (clientIp) {
-                    const existing = req.headers['x-forwarded-for'];
-                    req.headers['x-forwarded-for'] = existing ? `${existing}, ${clientIp}` : clientIp;
+                    req.headers['x-forwarded-for'] = clientIp;
+                    req.headers['x-real-ip'] = clientIp;
+                    req.headers['x-vercel-forwarded-for'] = clientIp;
                 }
                 return await proxy(req, res);
             }
