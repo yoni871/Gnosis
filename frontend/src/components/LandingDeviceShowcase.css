@@ -9,7 +9,7 @@
    Percentages keep the whole composition proportional without resize JS. */
 .landing-device-laptop-screen {
     position: absolute; left: 19.5964%; top: 13.5742%; width: 66.2109%; height: 58.4961%;
-    display: grid; align-items: center; overflow: hidden; background: #faf7ef;
+    display: grid; align-items: center; overflow: hidden; background: var(--bg-panel);
 }
 /* Preserve both reader columns. The cropped capture is contained rather
    than stretched; neutral display margins accommodate the screen's ratio. */
@@ -17,16 +17,13 @@
 .landing-device-desktop-crop img { position: absolute; display: block; width: 100%; height: auto; top: -27.75%; left: 0; }
 .landing-device-phone-screen {
     position: absolute; left: 5.2083%; top: 43.1641%; width: 13.0208%; height: 43.9453%;
-    overflow: hidden; border-radius: 15% / 6.667%; background: #f8f3e7;
+    overflow: hidden; border-radius: 15% / 6.667%; background: var(--device-screen);
 }
 .landing-device-phone-screen img { display: block; width: 100%; height: 100%; object-fit: contain; }
+/* The screen backdrops follow the theme; the captures inside are static
+   product images and stay as-is. */
 /* Retain the shell's physical camera cutout above the unmodified capture. */
-.landing-device-phone-screen::after { content: ""; position: absolute; top: 1.1%; left: 47%; width: 6%; aspect-ratio: 1; border-radius: 50%; background: #111511; }
+.landing-device-phone-screen::after { content: ""; position: absolute; top: 1.1%; left: 47%; width: 6%; aspect-ratio: 1; border-radius: 50%; background: var(--device-camera); }
 @media (width < 900px) {
     .landing-device-showcase { margin-top: 0; }
 }
-
-/* Dark mode: the device screens' backdrop goes dark so it blends with the
-   section. The captures inside are static product images and stay as-is. */
-[data-theme="dark"] .landing-device-laptop-screen { background: #29221d; }
-[data-theme="dark"] .landing-device-phone-screen { background: #2a231e; }

@@ -233,7 +233,7 @@ export default function SessionsPage() {
                                                         px-2
                                                         py-0.5
                                                         font-semibold
-                                                        text-white
+                                                        text-[var(--text-on-brand)]
                                                     ">
                                                         This device
                                                     </span>
@@ -504,7 +504,7 @@ export default function SessionsPage() {
                                 text-[12px]
                                 font-semibold
                                 tracking-wide
-                                text-white
+                                text-[var(--text-on-brand)]
                                 transition-all
                                 duration-200
                                 hover:bg-transparent

@@ -1,24 +1,9 @@
-/* Biblical History — token-only styling (no new global tokens).
-   Lora is the body font everywhere; colours come from the existing
-   --bg-*, --text-*, --color-brand, and --color-accent variables, so light
-   and dark mode work for free. The study redesign adds one scoped
-   accent — forest green, for the active rail section, the current
-   timeline dot, and the Scripture companion — as --history-forest
-   variables scoped to .history-study only, light and dark. */
+/* Biblical History — token-only styling.
+   Lora is the body font everywhere; every colour, including the study's
+   forest-green accent (--history-forest) and the homepage's night palette,
+   comes from src/styles/colors.css, light and dark. */
 
 /* ---------- Event study: standalone page, desktop workspace / mobile single column ---------- */
-
-.history-study {
-    --history-forest: #2e5339;
-    --history-forest-soft: #e4ebdf;
-    --history-on-forest: #fbf7ef;
-}
-
-[data-theme="dark"] .history-study {
-    --history-forest: #8fb996;
-    --history-forest-soft: #2c3a2d;
-    --history-on-forest: #1d2b20;
-}
 
 /* On mobile the article scrolls below sticky headers; the Scripture
    companion opens as a fixed half-screen sheet above the timeline. On
@@ -839,37 +824,37 @@
 @font-face { font-family: "Gnosis History Cormorant"; font-style: normal; font-weight: 600; font-display: swap; src: url("/fonts/hero/cormorant-garamond-latin-600.woff2") format("woff2"); }
 @font-face { font-family: "Gnosis History Inter"; font-style: normal; font-weight: 400 600; font-display: swap; src: url("/fonts/hero/inter-latin-variable.woff2") format("woff2"); }
 
-.history-home { --history-night: #241a18; --history-night-soft: #342522; --history-ivory: #fff9ed; --history-gold: #d6b574; overflow: hidden; font-family: "Gnosis History Inter", var(--public-font-ui); }
+.history-home { overflow: hidden; font-family: "Gnosis History Inter", var(--public-font-ui); }
 .history-home h1, .history-home h2, .history-home h3, .history-archive-title, .history-creation-seal { font-family: "Gnosis History Cormorant", Georgia, serif; letter-spacing: -.025em; }
-.history-home .landing-header-hero { background: linear-gradient(180deg, #120c0a80, transparent); }
+.history-home .landing-header-hero { background: linear-gradient(180deg, color-mix(in srgb, var(--history-shade) 50.2%, transparent), transparent); }
 .history-home-eyebrow { margin: 0 0 18px; color: var(--color-brand); font: 600 .68rem/1.5 "Gnosis History Inter", sans-serif; letter-spacing: .18em; text-transform: uppercase; }
 
 .history-hero { position: relative; min-height: min(900px, 100svh); overflow: hidden; color: var(--history-ivory); background: var(--history-night); isolation: isolate; }
 .history-hero::before, .history-hero::after { position: absolute; content: ""; pointer-events: none; }
-.history-hero::before { inset: 0; z-index: -2; background: radial-gradient(circle at 76% 48%, #9d754229 0 1px, transparent 2px), radial-gradient(circle at 76% 48%, transparent 0 22%, #d6b5741f 22.2% 22.4%, transparent 22.6% 32%, #d6b57412 32.2% 32.4%, transparent 32.6%); background-size: 19px 19px, auto; }
-.history-hero::after { inset: auto 0 0; height: 34%; background: linear-gradient(transparent, #140e0c70); }
-.history-hero-grain { position: absolute; inset: 0; z-index: -1; opacity: .14; background-image: repeating-linear-gradient(93deg, transparent 0 3px, #fff 4px, transparent 5px 9px); mix-blend-mode: soft-light; }
+.history-hero::before { inset: 0; z-index: -2; background: radial-gradient(circle at 76% 48%, color-mix(in srgb, var(--history-bronze) 16%, transparent) 0 1px, transparent 2px), radial-gradient(circle at 76% 48%, transparent 0 22%, color-mix(in srgb, var(--history-gold) 12%, transparent) 22.2% 22.4%, transparent 22.6% 32%, color-mix(in srgb, var(--history-gold) 7%, transparent) 32.2% 32.4%, transparent 32.6%); background-size: 19px 19px, auto; }
+.history-hero::after { inset: auto 0 0; height: 34%; background: linear-gradient(transparent, color-mix(in srgb, var(--history-shade-base) 44%, transparent)); }
+.history-hero-grain { position: absolute; inset: 0; z-index: -1; opacity: .14; background-image: repeating-linear-gradient(93deg, transparent 0 3px, var(--palette-white) 4px, transparent 5px 9px); mix-blend-mode: soft-light; }
 .history-hero-inner { position: relative; display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(360px, .88fr); align-items: center; gap: clamp(56px, 8vw, 120px); width: min(100%, 1200px); min-height: inherit; margin: auto; padding: 132px var(--public-gutter) 98px; }
 .history-hero-copy { position: relative; z-index: 2; }
 .history-hero-copy .history-home-eyebrow { color: var(--history-gold); }
 .history-hero-copy h1 { max-width: 740px; margin: 0 0 30px; font-size: clamp(4rem, 6.2vw, 6.2rem); font-weight: 600; line-height: .91; }
 .history-hero-copy h1 span { display: block; }
 .history-hero-copy h1 span:last-child { margin-left: clamp(0px, 4vw, 54px); color: var(--history-gold); }
-.history-hero-lede { max-width: 590px; margin: 0 0 36px; color: #e8ded1; font: 400 clamp(1rem, 1.3vw, 1.13rem)/1.85 "Gnosis History Inter", sans-serif; }
-.history-home-action { display: inline-flex; min-height: 52px; align-items: center; gap: 28px; padding: 12px 22px; color: var(--history-night); background: var(--history-ivory); border: 1px solid #fff9ed80; border-radius: 4px; font-size: .86rem; font-weight: 600; text-decoration: none; transition: transform 180ms ease, background-color 180ms ease, color 180ms ease; }
+.history-hero-lede { max-width: 590px; margin: 0 0 36px; color: var(--history-text); font: 400 clamp(1rem, 1.3vw, 1.13rem)/1.85 "Gnosis History Inter", sans-serif; }
+.history-home-action { display: inline-flex; min-height: 52px; align-items: center; gap: 28px; padding: 12px 22px; color: var(--history-night); background: var(--history-ivory); border: 1px solid color-mix(in srgb, var(--history-ivory) 50.2%, transparent); border-radius: 4px; font-size: .86rem; font-weight: 600; text-decoration: none; transition: transform 180ms ease, background-color 180ms ease, color 180ms ease; }
 .history-home-action:hover { color: var(--history-night); background: var(--history-gold); transform: translateY(-2px); }
-.history-hero-archive { position: relative; width: min(100%, 430px); aspect-ratio: .82; justify-self: end; padding: 72px 55px 48px; border: 1px solid #d6b57470; background: #fff9ed0a; box-shadow: inset 0 0 0 12px #241a18, inset 0 0 0 13px #d6b57429; text-align: center; }
+.history-hero-archive { position: relative; width: min(100%, 430px); aspect-ratio: .82; justify-self: end; padding: 72px 55px 48px; border: 1px solid color-mix(in srgb, var(--history-gold) 44%, transparent); background: color-mix(in srgb, var(--history-ivory) 4%, transparent); box-shadow: inset 0 0 0 12px var(--history-night), inset 0 0 0 13px color-mix(in srgb, var(--history-gold) 16%, transparent); text-align: center; }
 .history-hero-archive::before, .history-hero-archive::after { position: absolute; content: "✦"; color: var(--history-gold); font-size: 14px; }
 .history-hero-archive::before { top: 24px; left: 26px; }.history-hero-archive::after { right: 26px; bottom: 24px; }
-.history-archive-orbit { position: absolute; z-index: -1; border: 1px solid #d6b5742e; border-radius: 50%; }.history-archive-orbit--outer { inset: -46px; }.history-archive-orbit--inner { inset: -20px; }
+.history-archive-orbit { position: absolute; z-index: -1; border: 1px solid color-mix(in srgb, var(--history-gold) 18%, transparent); border-radius: 50%; }.history-archive-orbit--outer { inset: -46px; }.history-archive-orbit--inner { inset: -20px; }
 .history-archive-kicker { margin: 0 0 8px; color: var(--history-gold); font-size: .64rem; letter-spacing: .2em; text-transform: uppercase; }
 .history-archive-title { margin: 0; font-size: clamp(2rem, 3vw, 3rem); line-height: .95; }
 .history-archive-rule { width: 46px; height: 1px; margin: 28px auto; background: var(--history-gold); }
 .history-hero-archive ol { margin: 0; padding: 0; list-style: none; text-align: left; }
-.history-hero-archive li { display: flex; align-items: baseline; gap: 20px; padding: 10px 0; border-bottom: 1px solid #fff9ed1f; }
+.history-hero-archive li { display: flex; align-items: baseline; gap: 20px; padding: 10px 0; border-bottom: 1px solid color-mix(in srgb, var(--history-ivory) 12%, transparent); }
 .history-hero-archive li span { color: var(--history-gold); font-size: .62rem; }.history-hero-archive li b { font-family: "Gnosis History Cormorant", serif; font-size: 1.2rem; font-weight: 600; }
-.history-archive-mark { margin: 28px 0 0; color: #e8ded1a8; font-size: .57rem; letter-spacing: .15em; text-transform: uppercase; }
-.history-hero-scroll { position: absolute; bottom: 28px; left: var(--public-gutter); z-index: 2; display: flex; align-items: center; gap: 12px; margin: 0; color: #fff9ed8f; font-size: .62rem; letter-spacing: .14em; text-transform: uppercase; }.history-hero-scroll span { width: 46px; height: 1px; background: var(--history-gold); }
+.history-archive-mark { margin: 28px 0 0; color: color-mix(in srgb, var(--history-text) 66%, transparent); font-size: .57rem; letter-spacing: .15em; text-transform: uppercase; }
+.history-hero-scroll { position: absolute; bottom: 28px; left: var(--public-gutter); z-index: 2; display: flex; align-items: center; gap: 12px; margin: 0; color: color-mix(in srgb, var(--history-ivory) 56%, transparent); font-size: .62rem; letter-spacing: .14em; text-transform: uppercase; }.history-hero-scroll span { width: 46px; height: 1px; background: var(--history-gold); }
 
 .history-definition, .history-journey, .history-home-start, .history-scripture { width: min(100%, 1200px); margin: auto; padding-inline: var(--public-gutter); }
 .history-definition { display: grid; grid-template-columns: 120px minmax(0, 1.3fr) minmax(260px, .7fr); gap: clamp(36px, 6vw, 88px); align-items: start; padding-block: clamp(90px, 11vw, 150px); }
@@ -887,15 +872,14 @@
 .history-home-steps h3 { margin: 0 0 12px; font-size: 1.9rem; }.history-home-steps p { max-width: 220px; margin: 0; color: var(--public-muted); font-size: .86rem; line-height: 1.75; }
 
 .history-home-start { padding-block: clamp(88px, 11vw, 150px); scroll-margin-top: 20px; }.history-start-heading { display: flex; align-items: end; justify-content: space-between; margin-bottom: 45px; }.history-start-heading .history-home-eyebrow { max-width: 120px; }
-.history-home-recommendation { position: relative; display: grid; grid-template-columns: 80px minmax(0, 1fr) minmax(220px, .55fr); gap: clamp(28px, 5vw, 72px); align-items: center; min-height: 500px; padding: clamp(40px, 6vw, 76px); overflow: hidden; color: var(--history-ivory); background: var(--history-night-soft); border: 1px solid #d6b57457; }
-.history-home-recommendation::after { position: absolute; inset: 0; content: ""; background: radial-gradient(circle at 83% 50%, #d6b57414 0 1px, transparent 2px); background-size: 14px 14px; pointer-events: none; }
+.history-home-recommendation { position: relative; display: grid; grid-template-columns: 80px minmax(0, 1fr) minmax(220px, .55fr); gap: clamp(28px, 5vw, 72px); align-items: center; min-height: 500px; padding: clamp(40px, 6vw, 76px); overflow: hidden; color: var(--history-ivory); background: var(--history-night-soft); border: 1px solid color-mix(in srgb, var(--history-gold) 34%, transparent); }
+.history-home-recommendation::after { position: absolute; inset: 0; content: ""; background: radial-gradient(circle at 83% 50%, color-mix(in srgb, var(--history-gold) 8%, transparent) 0 1px, transparent 2px); background-size: 14px 14px; pointer-events: none; }
 .history-creation-number { align-self: start; color: var(--history-gold); font: 600 3.5rem/1 "Gnosis History Cormorant", serif; }
-.history-creation-copy { position: relative; z-index: 1; }.history-creation-copy .history-home-eyebrow { color: var(--history-gold); }.history-home-recommendation h3 { max-width: 560px; margin: 0 0 12px; font-size: clamp(3rem, 5vw, 5.2rem); font-weight: 600; line-height: .92; }.history-home-reference { margin: 0 0 24px; color: var(--history-gold); font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }.history-creation-copy > p:not(.history-home-eyebrow):not(.history-home-reference) { max-width: 560px; margin: 0; color: #e8ded1; font-size: .95rem; line-height: 1.85; }.history-home-recommendation .history-home-action { margin-top: 30px; }
-.history-home-action--light { color: var(--history-ivory); background: transparent; border-color: #d6b5748f; }.history-home-action--light:hover { color: var(--history-night); }
-.history-creation-seal { position: relative; z-index: 1; display: grid; width: 220px; height: 220px; place-content: center; justify-self: end; border: 1px solid #d6b57475; border-radius: 50%; text-align: center; }.history-creation-seal::before { position: absolute; inset: 11px; content: ""; border: 1px solid #d6b57438; border-radius: 50%; }.history-creation-seal span, .history-creation-seal small { color: var(--history-gold); font: 600 .6rem/1.5 "Gnosis History Inter", sans-serif; letter-spacing: .16em; text-transform: uppercase; }.history-creation-seal b { font-size: 2rem; font-weight: 600; }
+.history-creation-copy { position: relative; z-index: 1; }.history-creation-copy .history-home-eyebrow { color: var(--history-gold); }.history-home-recommendation h3 { max-width: 560px; margin: 0 0 12px; font-size: clamp(3rem, 5vw, 5.2rem); font-weight: 600; line-height: .92; }.history-home-reference { margin: 0 0 24px; color: var(--history-gold); font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }.history-creation-copy > p:not(.history-home-eyebrow):not(.history-home-reference) { max-width: 560px; margin: 0; color: var(--history-text); font-size: .95rem; line-height: 1.85; }.history-home-recommendation .history-home-action { margin-top: 30px; }
+.history-home-action--light { color: var(--history-ivory); background: transparent; border-color: color-mix(in srgb, var(--history-gold) 56%, transparent); }.history-home-action--light:hover { color: var(--history-night); }
+.history-creation-seal { position: relative; z-index: 1; display: grid; width: 220px; height: 220px; place-content: center; justify-self: end; border: 1px solid color-mix(in srgb, var(--history-gold) 46%, transparent); border-radius: 50%; text-align: center; }.history-creation-seal::before { position: absolute; inset: 11px; content: ""; border: 1px solid color-mix(in srgb, var(--history-gold) 22%, transparent); border-radius: 50%; }.history-creation-seal span, .history-creation-seal small { color: var(--history-gold); font: 600 .6rem/1.5 "Gnosis History Inter", sans-serif; letter-spacing: .16em; text-transform: uppercase; }.history-creation-seal b { font-size: 2rem; font-weight: 600; }
 
-.history-scripture { padding-block: 24px clamp(90px, 10vw, 140px); scroll-margin-top: 88px; --history-drawer-bg: #EEE5D5; --history-drawer-border: #DCCDBB; --history-book-bg: #FBF7EF; --history-book-bg-hover: #F3EAD9; --history-book-border: #D6C4AC; --history-book-border-hover: #C9B08E; --history-book-text: #463329; }
-[data-theme="dark"] .history-scripture { --history-drawer-bg: #241D18; --history-drawer-border: #473B31; --history-book-bg: #2A231E; --history-book-bg-hover: #332A23; --history-book-border: #57493A; --history-book-border-hover: #D8B24F; --history-book-text: #F0E7D9; }
+.history-scripture { padding-block: 24px clamp(90px, 10vw, 140px); scroll-margin-top: 88px; }
 .history-scripture > header { margin-bottom: 28px; }
 .history-scripture-heading-row { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .history-browse-books { flex-shrink: 0; display: inline-flex; min-height: 52px; align-items: center; gap: 12px; padding: 12px 24px; color: var(--history-ivory); background: var(--public-brand); border: 1px solid var(--public-brand); border-radius: var(--public-radius); font: 600 .86rem/1 "Gnosis History Inter", sans-serif; letter-spacing: .03em; cursor: pointer; transition: background-color 180ms ease, transform 180ms ease; }
@@ -1006,7 +990,7 @@
 }
 
 @media (max-width: 768px) {
-    .history-home .landing-header-hero { background: linear-gradient(180deg, #120c0ac7, transparent); }
+    .history-home .landing-header-hero { background: linear-gradient(180deg, color-mix(in srgb, var(--history-shade) 78%, transparent), transparent); }
     .history-hero { min-height: auto; }
     .history-hero-inner { display: flex; min-height: 100svh; flex-direction: column; justify-content: center; gap: 58px; padding-top: 118px; padding-bottom: 82px; }
     .history-hero-copy { width: 100%; }
@@ -1102,7 +1086,7 @@
         min-height: 0;
         border-top: 1px solid var(--border);
         border-radius: 14px 14px 0 0;
-        box-shadow: 0 -10px 30px rgb(0 0 0 / 18%);
+        box-shadow: 0 -10px 30px color-mix(in srgb, var(--shadow-neutral) 18%, transparent);
     }
     .history-study-body > .history-scripture-companion .history-scripture-companion-body {
         overflow-y: auto;

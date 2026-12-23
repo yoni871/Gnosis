@@ -129,7 +129,7 @@ export default function VerifyPage() {
                                     text-[12px]
                                     font-semibold
                                     tracking-wide
-                                    text-white
+                                    text-[var(--text-on-brand)]
                                     transition-all
                                     duration-200
                                     hover:bg-transparent
@@ -306,7 +306,7 @@ export default function VerifyPage() {
                                             text-[12px]
                                             font-semibold
                                             tracking-wide
-                                            text-white
+                                            text-[var(--text-on-brand)]
                                             transition-all
                                             duration-200
                                             hover:bg-transparent

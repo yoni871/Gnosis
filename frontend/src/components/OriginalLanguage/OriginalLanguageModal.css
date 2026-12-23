@@ -10,7 +10,7 @@
     align-items: center;
     justify-content: center;
     padding: 24px;
-    background: rgb(43 37 35 / 55%);
+    background: var(--overlay-modal);
 }
 
 .gnosis-ol-dialog {
@@ -23,8 +23,8 @@
     border-radius: 12px;
     background: var(--bg-panel);
     box-shadow:
-        0 8px 24px rgb(0 0 0 / 18%),
-        0 24px 64px rgb(0 0 0 / 22%);
+        0 8px 24px color-mix(in srgb, var(--shadow-neutral) 18%, transparent),
+        0 24px 64px color-mix(in srgb, var(--shadow-neutral) 22%, transparent);
 }
 
 .gnosis-ol-header {
@@ -242,7 +242,7 @@
 }
 
 .gnosis-ol-table tbody tr.is-selected {
-    background: rgb(122 46 58 / 8%);
+    background: color-mix(in srgb, var(--palette-brand) 8%, transparent);
     box-shadow: inset 3px 0 0 var(--color-brand);
 }
 
@@ -412,7 +412,7 @@
 .gnosis-ol-occurrences-actions button.is-active {
     background: var(--color-brand);
     border-color: var(--color-brand);
-    color: #fff7ec;
+    color: var(--text-on-brand-warm);
 }
 
 .gnosis-ol-occurrences-actions button:disabled {
@@ -575,7 +575,7 @@
         padding: 0 16px 16px;
         border-top: 1px solid var(--border);
         border-radius: 16px 16px 0 0;
-        box-shadow: 0 -8px 24px rgb(0 0 0 / 18%);
+        box-shadow: 0 -8px 24px color-mix(in srgb, var(--shadow-neutral) 18%, transparent);
         transition: height 200ms ease;
     }
 

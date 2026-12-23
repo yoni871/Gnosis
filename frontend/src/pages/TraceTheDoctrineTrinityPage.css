@@ -9,29 +9,17 @@
    All selectors stay under .doctrine-study / .doctrine-workspace. */
 
 .doctrine-study {
-    --doctrine-gold: var(--color-accent, #b08d57);
-    --doctrine-maroon: var(--color-brand, #7a2e3a);
-    --doctrine-page: #f5eedb;
-    --doctrine-bg: #efe6d0;
-    --doctrine-ivory: #fffdf8;
-    --doctrine-band: #eadbb9;
-    --doctrine-band-rgb: 234, 219, 185;
-    --doctrine-rule: rgba(133, 93, 66, .24);
-    --doctrine-wash: rgba(157, 111, 72, .07);
+    --doctrine-gold: var(--color-accent);
+    --doctrine-maroon: var(--doctrine-study-accent);
+    --doctrine-ivory: var(--doctrine-surface);
+    --doctrine-wash: color-mix(in srgb, var(--doctrine-wash-tint) 7%, transparent);
     overflow-x: clip;
     background:
-        radial-gradient(900px 420px at 50% -80px, rgba(176, 141, 87, .18), transparent 65%),
+        radial-gradient(900px 420px at 50% -80px, color-mix(in srgb, var(--palette-gold) 18%, transparent), transparent 65%),
         var(--doctrine-bg);
 }
 [data-theme="dark"] .doctrine-study {
-    --doctrine-maroon: #d97782;
-    --doctrine-page: #1b1512;
-    --doctrine-bg: #14100e;
-    --doctrine-ivory: #221a17;
-    --doctrine-band: #261c16;
-    --doctrine-band-rgb: 38, 28, 22;
-    --doctrine-rule: rgba(225, 195, 149, .23);
-    --doctrine-wash: rgba(220, 184, 132, .06);
+    --doctrine-wash: color-mix(in srgb, var(--doctrine-wash-tint) 6%, transparent);
 }
 
 /* ---------- Title: eyebrow + name, nothing else ----------
@@ -144,7 +132,7 @@
     width: 26px;
     height: 26px;
     flex: none;
-    border: 1px solid rgba(133, 93, 66, .45);
+    border: 1px solid color-mix(in srgb, var(--palette-tan) 45%, transparent);
     border-radius: 50%;
     background: var(--doctrine-ivory);
     color: var(--doctrine-maroon);
@@ -159,14 +147,14 @@
     padding: 9px 22px 5px;
     border-top: 1px solid var(--doctrine-rule);
     background:
-        linear-gradient(180deg, transparent, rgba(176, 141, 87, .14) 38%, rgba(122, 46, 58, .04) 66%, transparent),
+        linear-gradient(180deg, transparent, color-mix(in srgb, var(--palette-gold) 14%, transparent) 38%, color-mix(in srgb, var(--palette-brand) 4%, transparent) 66%, transparent),
         linear-gradient(180deg,
-            rgba(var(--doctrine-band-rgb), 0) 0%,
-            rgba(var(--doctrine-band-rgb), .45) 18%,
-            rgba(var(--doctrine-band-rgb), .92) 38%,
-            rgba(var(--doctrine-band-rgb), .92) 66%,
-            rgba(var(--doctrine-band-rgb), .45) 86%,
-            rgba(var(--doctrine-band-rgb), 0) 100%);
+            color-mix(in srgb, var(--doctrine-band) 0%, transparent) 0%,
+            color-mix(in srgb, var(--doctrine-band) 45%, transparent) 18%,
+            color-mix(in srgb, var(--doctrine-band) 92%, transparent) 38%,
+            color-mix(in srgb, var(--doctrine-band) 92%, transparent) 66%,
+            color-mix(in srgb, var(--doctrine-band) 45%, transparent) 86%,
+            color-mix(in srgb, var(--doctrine-band) 0%, transparent) 100%);
     background-color: var(--doctrine-band);
 }
 .doctrine-timeline-header .doctrine-panel-eyebrow { margin-bottom: 0; font-size: .6rem; line-height: 1.4; }
@@ -282,9 +270,9 @@
     border: 1px solid var(--doctrine-rule);
     border-radius: 18px;
     background: var(--doctrine-ivory);
-    box-shadow: 0 18px 45px rgba(73, 48, 31, .10), 0 2px 8px rgba(73, 48, 31, .06);
+    box-shadow: 0 18px 45px color-mix(in srgb, var(--shadow-walnut) 10%, transparent), 0 2px 8px color-mix(in srgb, var(--shadow-walnut) 6%, transparent);
 }
-[data-theme="dark"] .doctrine-interpretation-panel { box-shadow: 0 18px 45px rgba(0, 0, 0, .35); }
+[data-theme="dark"] .doctrine-interpretation-panel { box-shadow: 0 18px 45px color-mix(in srgb, var(--shadow-neutral) 35%, transparent); }
 .doctrine-study .doctrine-interpretation-name {
     margin: 0 0 8px;
     font-family: var(--public-font-literary);
@@ -382,10 +370,10 @@
     border: 1px solid var(--doctrine-rule);
     border-radius: 18px;
     background: var(--doctrine-ivory);
-    box-shadow: 0 18px 45px rgba(73, 48, 31, .10), 0 2px 8px rgba(73, 48, 31, .06);
+    box-shadow: 0 18px 45px color-mix(in srgb, var(--shadow-walnut) 10%, transparent), 0 2px 8px color-mix(in srgb, var(--shadow-walnut) 6%, transparent);
     overflow: hidden;
 }
-[data-theme="dark"] .doctrine-scripture-panel { box-shadow: 0 18px 45px rgba(0, 0, 0, .35); }
+[data-theme="dark"] .doctrine-scripture-panel { box-shadow: 0 18px 45px color-mix(in srgb, var(--shadow-neutral) 35%, transparent); }
 .doctrine-scripture-panel .doctrine-panel-header { padding: 22px clamp(22px, 4vw, 34px) 0; }
 .doctrine-scripture-title-row { display: flex; align-items: center; gap: 12px; }
 .doctrine-scripture-title-row .doctrine-study .doctrine-panel-title { flex: 1 1 auto; min-width: 0; }
@@ -409,14 +397,6 @@
 .doctrine-translation-picker {
     position: relative;
     flex: none;
-    --doctrine-translation-menu: #e6d6b5;
-    --doctrine-translation-hover: #dbc39b;
-    --doctrine-translation-selected: #d2b688;
-}
-[data-theme="dark"] .doctrine-translation-picker {
-    --doctrine-translation-menu: #30241e;
-    --doctrine-translation-hover: #46302a;
-    --doctrine-translation-selected: #54323a;
 }
 .doctrine-translation-trigger {
     display: inline-flex; align-items: center; justify-content: space-between; gap: 12px;
@@ -440,7 +420,7 @@
     overflow-y: auto; padding: 5px;
     border: 1px solid var(--doctrine-rule); border-radius: 9px;
     background: var(--doctrine-translation-menu);
-    box-shadow: 0 8px 22px rgba(40, 25, 18, .14);
+    box-shadow: 0 8px 22px color-mix(in srgb, var(--shadow-espresso) 14%, transparent);
     scrollbar-width: thin;
 }
 @media (max-width: 1023px) {
@@ -556,7 +536,7 @@
     position: absolute; z-index: 12; bottom: calc(100% + 6px); left: 0; right: 0;
     max-height: min(300px, 55dvh); overflow-y: auto;
     padding: 5px; border: 1px solid var(--doctrine-rule); border-radius: 10px;
-    background: var(--doctrine-ivory); box-shadow: 0 8px 22px rgba(40, 25, 18, .14);
+    background: var(--doctrine-ivory); box-shadow: 0 8px 22px color-mix(in srgb, var(--shadow-espresso) 14%, transparent);
     scrollbar-width: thin;
 }
 .doctrine-passage-option {

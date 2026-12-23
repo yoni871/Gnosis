@@ -334,7 +334,7 @@ export default function RegisterPage() {
                                             text-[12px]
                                             font-semibold
                                             tracking-wide
-                                            text-white
+                                            text-[var(--text-on-brand)]
                                             transition-all
                                             duration-200
                                             hover:bg-transparent
@@ -441,7 +441,7 @@ export default function RegisterPage() {
                                         ))}
                                     </select>
                                 </div>
-                                <button type="submit" className="h-12 w-full bg-[var(--color-brand)] px-5 text-white">
+                                <button type="submit" className="h-12 w-full bg-[var(--color-brand)] px-5 text-[var(--text-on-brand)]">
                                     Continue
                                 </button>
                             </form>
@@ -705,7 +705,7 @@ export default function RegisterPage() {
                                     text-[12px]
                                     font-semibold
                                     tracking-wide
-                                    text-white
+                                    text-[var(--text-on-brand)]
                                     transition-all
                                     duration-200
                                     hover:bg-transparent

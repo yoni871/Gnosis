@@ -4,21 +4,17 @@
    and Lora serif headings. All selectors stay under .doctrine-home. */
 
 .doctrine-home {
-    --doctrine-gold: var(--color-accent, #b08d57);
-    --doctrine-maroon: var(--color-brand-dark, #63242f);
-    --doctrine-maroon-deep: #4a1a23;
-    --doctrine-ivory: #fffdf8;
-    --doctrine-rule: rgba(133, 93, 66, .24);
-    --doctrine-wash: rgba(157, 111, 72, .07);
+    --doctrine-gold: var(--color-accent);
+    --doctrine-maroon: var(--color-brand-dark);
+    --doctrine-ivory: var(--palette-warm-white);
+    --doctrine-wash: color-mix(in srgb, var(--doctrine-wash-tint) 7%, transparent);
     overflow-x: clip;
 }
 [data-theme="dark"] .doctrine-home {
-    --doctrine-maroon-deep: #301219;
-    --doctrine-rule: rgba(225, 195, 149, .23);
-    --doctrine-wash: rgba(220, 184, 132, .045);
+    --doctrine-wash: color-mix(in srgb, var(--doctrine-wash-tint) 4.5%, transparent);
 }
 [data-theme="dark"] .doctrine-hero h1 em,
-[data-theme="dark"] .doctrine-card-numeral { color: #e0aeb0; }
+[data-theme="dark"] .doctrine-card-numeral { color: var(--doctrine-rose); }
 
 .doctrine-eyebrow {
     margin: 0 0 22px;
@@ -27,15 +23,15 @@
     letter-spacing: .22em;
     text-transform: uppercase;
 }
-.doctrine-eyebrow--light { color: #e0c294; }
+.doctrine-eyebrow--light { color: var(--doctrine-featured-eyebrow); }
 .doctrine-eyebrow span { color: var(--doctrine-gold); }
 
 /* ---------- Hero ---------- */
 .doctrine-hero {
     position: relative;
     background:
-        radial-gradient(ellipse 60% 65% at 50% 6%, rgba(176, 141, 87, .15), transparent 76%),
-        radial-gradient(ellipse 40% 45% at 6% 85%, rgba(122, 46, 58, .045), transparent 75%),
+        radial-gradient(ellipse 60% 65% at 50% 6%, color-mix(in srgb, var(--palette-gold) 15%, transparent), transparent 76%),
+        radial-gradient(ellipse 40% 45% at 6% 85%, color-mix(in srgb, var(--palette-brand) 4.5%, transparent), transparent 75%),
         linear-gradient(var(--public-bg), var(--public-bg));
     border-bottom: 1px solid var(--public-border);
 }
@@ -105,14 +101,14 @@
     padding: 0 8px 0 18px;
     border: 1px solid var(--public-border);
     border-radius: 4px;
-    background: var(--bg-selected, #fffdf8);
-    box-shadow: 0 12px 32px rgba(43, 37, 35, .07);
+    background: var(--bg-selected);
+    box-shadow: 0 12px 32px color-mix(in srgb, var(--shadow-ink) 7%, transparent);
     color: var(--public-muted);
     transition: border-color .2s ease, box-shadow .2s ease;
 }
 .doctrine-search-field:focus-within {
     border-color: var(--public-brand-ink);
-    box-shadow: 0 10px 30px rgba(43, 37, 35, .12), 0 0 0 3px rgba(122, 46, 58, .15);
+    box-shadow: 0 10px 30px color-mix(in srgb, var(--shadow-ink) 12%, transparent), 0 0 0 3px color-mix(in srgb, var(--palette-brand) 15%, transparent);
 }
 .doctrine-search-field input {
     flex: 1;
@@ -190,20 +186,20 @@
     position: relative;
     width: min(100% - 2 * var(--public-gutter), var(--public-width));
     margin: clamp(56px, 7vw, 88px) auto 0;
-    border: 1px solid rgba(107, 54, 49, .35);
+    border: 1px solid color-mix(in srgb, var(--doctrine-featured-border) 35%, transparent);
     border-radius: 4px;
     background:
-        radial-gradient(ellipse at 100% 0%, rgba(204, 151, 99, .16), transparent 48%),
-        linear-gradient(120deg, #702e3a 0%, #57212c 55%, var(--doctrine-maroon-deep) 100%);
+        radial-gradient(ellipse at 100% 0%, color-mix(in srgb, var(--doctrine-featured-glow) 16%, transparent), transparent 48%),
+        linear-gradient(120deg, var(--doctrine-featured-from) 0%, var(--doctrine-featured-via) 55%, var(--doctrine-featured-to) 100%);
     color: var(--doctrine-ivory);
-    box-shadow: 0 22px 50px rgba(43, 26, 28, .18);
+    box-shadow: 0 22px 50px color-mix(in srgb, var(--shadow-wine) 18%, transparent);
     overflow: hidden;
 }
 .doctrine-featured::before {
     content: "";
     position: absolute;
     inset: 11px;
-    border: 1px solid rgba(235, 207, 168, .17);
+    border: 1px solid color-mix(in srgb, var(--doctrine-featured-inset) 17%, transparent);
     pointer-events: none;
 }
 .doctrine-featured-inner {
@@ -226,7 +222,7 @@
     margin: 0 0 20px;
     font-size: .98rem;
     line-height: 1.85;
-    color: rgba(255, 253, 248, .88);
+    color: color-mix(in srgb, var(--palette-warm-white) 88%, transparent);
 }
 .doctrine-featured-soon {
     display: flex;
@@ -237,7 +233,7 @@
     margin: 0 0 30px;
     font-size: .85rem;
     line-height: 1.7;
-    color: rgba(255, 253, 248, .75);
+    color: color-mix(in srgb, var(--palette-warm-white) 75%, transparent);
 }
 .doctrine-pill {
     display: inline-flex;
@@ -255,7 +251,7 @@
     white-space: nowrap;
 }
 .doctrine-pill--light {
-    border-color: rgba(255, 253, 248, .45);
+    border-color: color-mix(in srgb, var(--palette-warm-white) 45%, transparent);
     background: transparent;
     color: var(--doctrine-ivory);
 }
@@ -274,10 +270,10 @@
 }
 .doctrine-featured-action:hover {
     transform: translateY(-2px);
-    box-shadow: 0 10px 24px rgba(0, 0, 0, .28);
+    box-shadow: 0 10px 24px color-mix(in srgb, var(--shadow-neutral) 28%, transparent);
 }
 .doctrine-featured-traced {
-    border-left: 1px solid rgba(255, 253, 248, .22);
+    border-left: 1px solid color-mix(in srgb, var(--palette-warm-white) 22%, transparent);
     padding-left: clamp(30px, 4vw, 56px);
 }
 .doctrine-featured-traced-kicker {
@@ -292,9 +288,9 @@
     display: flex;
     gap: 18px;
     padding: 16px 0;
-    border-top: 1px solid rgba(255, 253, 248, .16);
+    border-top: 1px solid color-mix(in srgb, var(--palette-warm-white) 16%, transparent);
 }
-.doctrine-featured-traced li:last-child { border-bottom: 1px solid rgba(255, 253, 248, .16); }
+.doctrine-featured-traced li:last-child { border-bottom: 1px solid color-mix(in srgb, var(--palette-warm-white) 16%, transparent); }
 .doctrine-traced-numeral {
     min-width: 24px;
     font-family: var(--public-font-literary);
@@ -308,7 +304,7 @@
     font-weight: 600;
     color: var(--doctrine-ivory);
     text-decoration: none;
-    border-bottom: 1px solid rgba(255, 253, 248, .4);
+    border-bottom: 1px solid color-mix(in srgb, var(--palette-warm-white) 40%, transparent);
 }
 .doctrine-featured-traced a:hover { border-bottom-color: var(--doctrine-ivory); }
 .doctrine-featured-traced strong {
@@ -316,7 +312,7 @@
     font-size: 1.15rem;
     font-weight: 600;
 }
-.doctrine-featured-traced p { margin: 4px 0 0; font-size: .86rem; line-height: 1.65; color: rgba(255, 253, 248, .72); }
+.doctrine-featured-traced p { margin: 4px 0 0; font-size: .86rem; line-height: 1.65; color: color-mix(in srgb, var(--palette-warm-white) 72%, transparent); }
 
 /* ---------- Directory ---------- */
 .doctrine-directory {
@@ -435,7 +431,7 @@
 }
 @media (max-width: 768px) {
     .doctrine-featured-inner { grid-template-columns: 1fr; }
-    .doctrine-featured-traced { border-left: 0; border-top: 1px solid rgba(255, 253, 248, .22); padding: 28px 0 0; }
+    .doctrine-featured-traced { border-left: 0; border-top: 1px solid color-mix(in srgb, var(--palette-warm-white) 22%, transparent); padding: 28px 0 0; }
     .doctrine-thread-era { letter-spacing: .08em; }
 }
 @media (max-width: 560px) {
