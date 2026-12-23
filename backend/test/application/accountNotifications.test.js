@@ -20,6 +20,10 @@ const PASSWORD = 'synthetic-notify-password';
 // because it runs isolated; production always uses api.resend.com.
 let stubMode = 'ok'; // 'ok' | 'fail'
 const delivered = [];
+// Every send attempt, including provider failures, so a test whose
+// send dispatches after the response can wait for the attempt to
+// land before restoring stubMode.
+const attempted = [];
 let database;
 let worker;
 let stub;
@@ -47,6 +51,7 @@ test.before(async () => {
         req.on('data', chunk => { body += chunk; });
         req.on('end', () => {
             const payload = JSON.parse(body);
+            attempted.push({ to: payload.to, subject: payload.subject });
             if (stubMode === 'fail') {
                 res.writeHead(500, { 'Content-Type': 'application/json' });
                 res.end(JSON.stringify({ error: 'synthetic provider failure' }));
@@ -172,6 +177,14 @@ async function waitDeliveredTo(email, atLeast) {
     }
     return deliveredTo(email);
 }
+async function waitAttemptedTo(email, atLeast) {
+    const deadline = Date.now() + 5000;
+    const count = () => attempted.filter((message) => message.to === email).length;
+    while (count() < atLeast && Date.now() < deadline) {
+        await new Promise((resolve) => setTimeout(resolve, 25));
+    }
+    return attempted.filter((message) => message.to === email);
+}
 async function seedResetToken(userId) {
     const token = crypto.randomBytes(32).toString('base64url');
     await database.pool.query(
@@ -294,10 +307,15 @@ test('a completion-notification provider failure keeps the reset at 200 and the 
             { token, password: 'synthetic-notify-reset-final' });
         assert.equal(done.status, 200, 'a failed notification must never break password reset');
         assert.deepEqual(done.json, { reset: true });
+        // The notice dispatches after the response: keep the stub
+        // failing until the attempt actually lands, or it would
+        // succeed after stubMode is restored.
+        const attempts = await waitAttemptedTo(email, 1);
+        assert.equal(attempts.length, 1);
+        assert.equal(attempts[0].subject, 'Your Gnosis password was reset');
     } finally {
         stubMode = 'ok';
     }
-    await new Promise((resolve) => setTimeout(resolve, 300));
     assert.equal(deliveredTo(email).length, 0);
     const login = await post('/api/auth/login',
         { email, password: 'synthetic-notify-reset-final' }, { 'User-Agent': 'NotifyTest/1.0' });
