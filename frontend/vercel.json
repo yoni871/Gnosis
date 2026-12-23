@@ -1639,6 +1639,26 @@
       "source": "/biblical-history/micah",
       "destination": "/biblical-history/micah-the-lord-is-come-forth-out-of-his-place",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/nahum/nahum-art-thou-better-than-populous-no",
+      "destination": "/biblical-history/nahum-art-thou-better-than-populous-no",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nahum/nahum-the-burden-of-nineveh",
+      "destination": "/biblical-history/nahum-the-burden-of-nineveh",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nahum/nahum-where-is-the-dwelling-of-the-lions",
+      "destination": "/biblical-history/nahum-where-is-the-dwelling-of-the-lions",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nahum",
+      "destination": "/biblical-history/nahum-the-burden-of-nineveh",
+      "permanent": true
     }
   ],
   "rewrites": [
