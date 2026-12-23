@@ -22,11 +22,11 @@
     "endVerse": 31
   },
   "date": {
-    "type": "unknown",
-    "label": "Undated 1 Samuel narrative",
-    "yearStart": null,
-    "yearEnd": null,
-    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+    "type": "proposed",
+    "label": "c. 1050–1010 BCE (anchor: conventional reign of Saul)",
+    "yearStart": -1050,
+    "yearEnd": -1010,
+    "note": "Proposed anchor placement from the conventional chronology in the category's probable claims; it is not an independently established date for the whole category."
   },
   "locations": [],
   "topics": [],
