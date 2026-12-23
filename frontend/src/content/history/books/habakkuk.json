@@ -1,0 +1,26 @@
+{
+  "entries": [
+    {
+      "bookNote": "Habakkuk 1 examines O LORD, How Long Shall I Cry as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-habakkuk-o-lord-how-long-shall-i-cry",
+      "kind": "category",
+      "narrativeOrder": 284
+    },
+    {
+      "bookNote": "Habakkuk 2 examines The Just Shall Live by His Faith as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-habakkuk-the-just-shall-live-by-his-faith",
+      "kind": "category",
+      "narrativeOrder": 285
+    },
+    {
+      "bookNote": "Habakkuk 3 examines Although the Fig Tree Shall Not Blossom as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-habakkuk-although-the-fig-tree-shall-not-blossom",
+      "kind": "category",
+      "narrativeOrder": 286
+    }
+  ],
+  "id": "habakkuk",
+  "introduction": "Habakkuk opens with the prophet's complaint at violence and injustice, receives the announcement of the Chaldeans, and answers with watchful waiting, woes on the proud, and a closing prayer of trust when the fig tree does not blossom. These three studies follow the book's chapters; they do not claim three independently dated historical events. Proposals for the book's authorship, date, and unity, the identity and horizon of the Chaldeans, the rendering and later reception of 'the just shall live by his faith', and the theophany geography of the closing prayer are carried as debated where the evidence is contested, and biblical testimony is distinguished from later interpretation.",
+  "testament": "OT",
+  "title": "Habakkuk"
+}
