@@ -817,13 +817,13 @@ const STEP_UP_INVALID_BODY = {
     error: "Invalid verification code.",
     code: "INVALID_STEP_UP_CODE",
 };
-router.post("/step-up/verify", (req, res, next) => {
+function requireTrustedOrigin(req, res, next) {
     if (req.headers.origin && req.headers.origin !== new URL(process.env.FRONTEND_URL).origin) {
         return res.status(403).json({ error: "Invalid session request.", code: "SESSION_REQUEST_INVALID" });
     }
-    next();
-}, validateStepUpVerify, resolveStepUpChallengeUser, stepUpVerifyRateLimit, // codeql[js/missing-rate-limiting]
-withRateLimitFinalize(async (req, res) => { // codeql[js/missing-rate-limiting]
+    return next();
+}
+router.post("/step-up/verify", requireTrustedOrigin, validateStepUpVerify, resolveStepUpChallengeUser, stepUpVerifyRateLimit, withRateLimitFinalize(async (req, res) => { // codeql[js/missing-rate-limiting]
     res.set("Cache-Control", "no-store");
     let result;
     try {
@@ -851,13 +851,7 @@ withRateLimitFinalize(async (req, res) => { // codeql[js/missing-rate-limiting]
 // browser to continue with. Generic 401 for an unknown/expired/used
 // challenge. Every structurally valid request counts (the resend
 // pattern: it sends email), success or failure.
-router.post("/step-up/resend", (req, res, next) => {
-    if (req.headers.origin && req.headers.origin !== new URL(process.env.FRONTEND_URL).origin) {
-        return res.status(403).json({ error: "Invalid session request.", code: "SESSION_REQUEST_INVALID" });
-    }
-    next();
-}, validateStepUpResend, stepUpResendRateLimit, // codeql[js/missing-rate-limiting]
-withRateLimitFinalize(async (req, res) => { // codeql[js/missing-rate-limiting]
+router.post("/step-up/resend", requireTrustedOrigin, validateStepUpResend, stepUpResendRateLimit, withRateLimitFinalize(async (req, res) => { // codeql[js/missing-rate-limiting]
     res.set("Cache-Control", "no-store");
     let issued;
     try {

@@ -20,12 +20,12 @@ const STEP_UP_MAX_ATTEMPTS = 5;
 const STEP_UP_TOKEN_PATTERN = /^[A-Za-z0-9_-]{43}$/;
 const STEP_UP_CODE_PATTERN = /^[0-9]{6}$/;
 
-function hashStepUpToken(token) {
-    // SHA-256 of a 32-byte random token, not a password: the input is
-    // high-entropy, so a fast hash is the correct storage shape (the
-    // same pattern as mfaChallenge/passwordReset token hashes).
-    return crypto.createHash("sha256").update(token, "utf8").digest(); // codeql[js/insufficient-password-hash]
-}
+// SHA-256 of a 32-byte random token, not a password: the input is
+// high-entropy, so a fast hash is the correct storage shape. Reuses
+// the MFA challenge token hash so there is one implementation (and
+// one already-reviewed CodeQL false positive) for the pattern.
+const { hashMfaChallengeToken } = require("./mfaChallenge");
+const hashStepUpToken = hashMfaChallengeToken;
 
 function generateStepUpToken() {
     const token = crypto.randomBytes(STEP_UP_TOKEN_BYTES).toString("base64url");
