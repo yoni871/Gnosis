@@ -1,11 +1,5 @@
 /* Shared public navigation: transparent on the hero, warm and opaque on About. */
 .public-page .landing-header-hero {
-    --nav-ivory: #fff9ed;
-    --nav-gold: #e4c990;
-    --nav-ink: #382b28;
-    --nav-muted: #71625b;
-    --nav-warm: #342725;
-    --nav-burgundy: #783540;
     z-index: 40;
     padding-bottom: 0;
     background: transparent;
@@ -18,31 +12,31 @@
 .public-page .landing-header-hero .landing-logo-word { font-family: "Gnosis Hero Cormorant", "Gnosis Hero Georgia Fallback", Georgia, serif; font-size: 30px; font-weight: 600; line-height: 1; letter-spacing: -.025em; }
 .public-page .landing-header-hero .landing-logo,
 .public-page .landing-header-hero .landing-link,
-.public-page .landing-header-hero .landing-explore-trigger { text-shadow: 0 1px 6px #21171399; }
+.public-page .landing-header-hero .landing-explore-trigger { text-shadow: 0 1px 6px color-mix(in srgb, var(--shadow-umber) 60%, transparent); }
 .public-page .landing-header-hero .landing-link,
 .landing-explore-trigger { font-family: inherit; font-size: .83rem; font-weight: 500; letter-spacing: .015em; color: var(--nav-ivory); transition: color 160ms ease; }
 .public-page .landing-header-hero .landing-link:hover { color: var(--nav-gold); text-decoration: none; }
 .public-page .landing-header-hero .landing-nav-center { position: absolute; left: 50%; transform: translateX(-50%); gap: 28px; }
 .public-page .landing-header-hero .landing-nav-actions { margin-left: auto; gap: 16px; min-height: 44px; }
 .public-page .landing-header-hero .landing-btn-primary { color: var(--nav-ink); background: var(--nav-ivory); border: 1px solid transparent; border-radius: 6px; min-height: 44px; padding: 8px 16px; font-size: .8rem; font-weight: 600; text-shadow: none; transition: background-color 160ms ease, box-shadow 160ms ease; }
-.public-page .landing-header-hero .landing-btn-primary:hover { background: #f0e3c9; box-shadow: 0 3px 12px #2117131a; }
+.public-page .landing-header-hero .landing-btn-primary:hover { background: var(--nav-button-hover); box-shadow: 0 3px 12px color-mix(in srgb, var(--shadow-umber) 10%, transparent); }
 .public-page .landing-header-hero .landing-menu-button { background: transparent; border: 0; color: var(--nav-ivory); }
 /* Dark mode: the dropdowns (Explore options, account menu) are ivory in
    light mode; on a dark page they become warm panels. The hero header
    itself stays ivory-on-dark in both themes (it sits over the photo). */
 [data-theme="dark"] .public-page .landing-nav-popover {
-    background: #29221d; color: #f0e7d9;
-    border-color: #473b31;
-    box-shadow: 0 4px 10px #0000001f, 0 14px 32px #00000059;
+    background: var(--bg-panel); color: var(--text-primary);
+    border-color: var(--border);
+    box-shadow: 0 4px 10px color-mix(in srgb, var(--shadow-neutral) 12%, transparent), 0 14px 32px color-mix(in srgb, var(--shadow-neutral) 35%, transparent);
 }
 [data-theme="dark"] .public-page .landing-nav-popover a:hover,
-[data-theme="dark"] .public-page .landing-nav-popover button:hover { background: #e4c9901f; }
-[data-theme="dark"] .landing-explore-description { color: #b8aa99; }
-[data-theme="dark"] .public-page .landing-account-signout button { color: #c96a72; }
-[data-theme="dark"] .public-page .landing-header-hero .landing-nav-popover :focus-visible { outline-color: #c45a64; }
+[data-theme="dark"] .public-page .landing-nav-popover button:hover { background: color-mix(in srgb, var(--nav-gold) 12%, transparent); }
+[data-theme="dark"] .landing-explore-description { color: var(--text-muted); }
+[data-theme="dark"] .public-page .landing-account-signout button { color: var(--color-burgundy); }
+[data-theme="dark"] .public-page .landing-header-hero .landing-nav-popover :focus-visible { outline-color: var(--color-brand); }
 .public-page .landing-header-hero .landing-account { width: max-content; max-width: 100%; flex-shrink: 0; }
 .public-page .landing-header-hero .landing-account-chip { display: inline-grid; grid-template-columns: 28px minmax(0, 1fr) 13px; width: max-content; max-width: 224px; min-height: 44px; gap: 8px; padding: 6px 10px 6px 6px; font-family: inherit; font-size: .8125rem; background: var(--nav-ivory); color: var(--nav-ink); }
-.public-page .landing-header-hero .landing-account-initials { flex-basis: 28px; height: 28px; background: #eee1cc; }
+.public-page .landing-header-hero .landing-account-initials { flex-basis: 28px; height: 28px; background: var(--nav-initials); }
 .landing-account-name { min-width: 0; }
 .landing-account-chevron { flex-shrink: 0; opacity: .7; }
 .public-page .landing-header-hero :focus-visible { outline: 2px solid var(--nav-gold); outline-offset: 3px; box-shadow: none; }
@@ -57,8 +51,8 @@
     max-width: calc(100vw - 2 * var(--public-gutter));
     margin: 0; padding: 6px; list-style: none;
     background: var(--nav-ivory); color: var(--nav-ink);
-    border: 1px solid #d8c9b9; border-radius: 8px;
-    box-shadow: 0 4px 10px #2117130a, 0 14px 32px #21171324;
+    border: 1px solid var(--nav-popover-border); border-radius: 8px;
+    box-shadow: 0 4px 10px color-mix(in srgb, var(--shadow-umber) 4%, transparent), 0 14px 32px color-mix(in srgb, var(--shadow-umber) 14%, transparent);
     font-family: "Gnosis Hero Inter", var(--public-font-ui); text-shadow: none;
     animation: landing-popover-reveal 140ms ease-out;
 }
@@ -68,7 +62,7 @@
 .public-page .landing-nav-popover button { display: flex; align-items: center; width: 100%; min-height: 44px; padding: 10px 12px; border: 0; border-radius: 4px; background: transparent; color: inherit; font: inherit; font-size: .8125rem; line-height: 1.5; text-align: left; text-decoration: none; overflow-wrap: anywhere; cursor: pointer; transition: background-color 140ms ease; }
 .public-page .landing-explore-options a { flex-direction: column; align-items: flex-start; gap: 4px; padding: 12px; }
 .public-page .landing-nav-popover a:hover,
-.public-page .landing-nav-popover button:hover { background: #e4c99033; }
+.public-page .landing-nav-popover button:hover { background: color-mix(in srgb, var(--nav-gold) 20%, transparent); }
 .public-page .landing-header-hero .landing-nav-popover :focus-visible { outline: 2px solid var(--nav-burgundy); outline-offset: -2px; box-shadow: none; }
 .landing-explore-title { font-size: .875rem; font-weight: 600; line-height: 1.5; }
 .landing-explore-description { font-size: .78125rem; font-weight: 400; line-height: 1.55; color: var(--nav-muted); }
@@ -96,7 +90,7 @@
         display: flex; gap: 4px; width: min(340px, calc(100vw - 2 * var(--public-gutter)));
         max-height: calc(100dvh - 80px); overflow-y: auto;
         margin: 0; padding: 12px; background: var(--nav-warm); color: var(--nav-ivory);
-        border: 1px solid #e4c99040; border-radius: 10px; box-shadow: 0 12px 28px #21171333;
+        border: 1px solid color-mix(in srgb, var(--nav-gold) 25%, transparent); border-radius: 10px; box-shadow: 0 12px 28px color-mix(in srgb, var(--shadow-umber) 20%, transparent);
     }
     .public-page .landing-header-hero .landing-nav-mobile > a,
     .public-page .landing-header-hero .landing-nav-mobile .landing-explore-trigger { font-size: .85rem; min-height: 44px; text-shadow: none; }

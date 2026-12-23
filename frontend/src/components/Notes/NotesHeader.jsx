@@ -87,7 +87,7 @@ export default function NotesHeader({
                     px-3
                     text-[13px]
                     font-semibold
-                    text-white
+                    text-[var(--text-on-brand)]
                     shadow-sm
                     transition
                     hover:bg-[var(--color-brand-dark)]

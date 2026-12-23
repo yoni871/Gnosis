@@ -124,7 +124,7 @@ export default function MobileMenu({ showSearch, variant, translation }) {
                                 rounded-full
                                 bg-[var(--color-brand)]
                                 text-xs font-bold
-                                text-white
+                                text-[var(--text-on-brand)]
                             ">
                                 {`${user.first_name[0]}${user.last_name[0]}`}
                             </div>

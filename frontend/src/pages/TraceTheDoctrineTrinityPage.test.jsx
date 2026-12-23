@@ -496,7 +496,7 @@ describe("TraceTheDoctrineTrinityPage", () => {
         expect(css).toContain("overflow-x: auto");
         expect(css).toContain("scroll-snap-type: x proximity");
         expect(css).toContain("prefers-reduced-motion");
-        expect(css).toContain("--doctrine-band-rgb");
+        expect(css).toContain("color-mix(in srgb, var(--doctrine-band)");
         const mobile = css.slice(css.indexOf("@media (max-width: 1023px)"));
         expect(mobile).toContain("background: transparent");
         expect(mobile).toContain("box-shadow: none");

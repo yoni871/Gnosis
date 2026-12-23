@@ -38,7 +38,7 @@ export default function AuthActions() {
                     font-serif
                     text-[10px]
                     font-semibold
-                    text-white
+                    text-[var(--text-on-brand)]
                     shadow-sm
                     transition-all duration-200
                     hover:bg-[var(--color-brand-dark)]

@@ -62,7 +62,7 @@ export default function ProfileMenu() {
                 rounded-md
                 bg-[var(--color-brand)]
                 text-[8px] font-bold
-                tracking-[0.5px] text-white
+                tracking-[0.5px] text-[var(--text-on-brand)]
                 "
             >
                 {`${user.first_name[0]}${user.last_name[0]}`}

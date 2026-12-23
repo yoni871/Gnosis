@@ -206,7 +206,7 @@ export default function PasskeysPage({ embedded = false }) {
                                                     <button
                                                         type="button"
                                                         onClick={() => handleRemove(passkey)}
-                                                        className="shrink-0 rounded-md bg-[var(--color-brand)] px-3 py-2 text-[12px] font-semibold text-white"
+                                                        className="shrink-0 rounded-md bg-[var(--color-brand)] px-3 py-2 text-[12px] font-semibold text-[var(--text-on-brand)]"
                                                     >
                                                         Remove passkey
                                                     </button>
@@ -256,7 +256,7 @@ export default function PasskeysPage({ embedded = false }) {
                         <button
                             type="submit"
                             disabled={formStatus === "registering" || !password}
-                            className="rounded-md bg-[var(--color-brand)] px-4 py-2.5 text-[13px] font-semibold text-white disabled:opacity-50"
+                            className="rounded-md bg-[var(--color-brand)] px-4 py-2.5 text-[13px] font-semibold text-[var(--text-on-brand)] disabled:opacity-50"
                         >
                             {formStatus === "registering" ? "Waiting for your device…" : "Add passkey"}
                         </button>

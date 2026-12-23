@@ -45,7 +45,7 @@ export default function NotesEditorArea({ notesState, books, editorRef, onFormat
                     <button type="button" onClick={() => cancelDocument(note.id)} disabled={!dirty || locked}
                         className="rounded-md border border-[var(--border)] px-3 py-2 text-xs font-semibold text-[var(--text-primary)] disabled:opacity-40">Cancel</button>
                     <button type="button" onClick={() => saveDocument(note.id)} disabled={!dirty || locked}
-                        className="rounded-md bg-[var(--color-brand)] px-4 py-2 text-xs font-semibold text-white disabled:opacity-40">Save</button>
+                        className="rounded-md bg-[var(--color-brand)] px-4 py-2 text-xs font-semibold text-[var(--text-on-brand)] disabled:opacity-40">Save</button>
                 </div>
             </div>
         </> : <div className="flex flex-1 flex-col items-center justify-center px-8 text-center">

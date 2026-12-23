@@ -23,7 +23,7 @@ const menuStyle = `
     overflow-hidden rounded-xl
     border border-[var(--border-control)]
     bg-[var(--bg-panel)]
-    shadow-[0_12px_32px_rgba(50,35,25,0.18)]
+    shadow-[0_12px_32px_var(--shadow-menu)]
 `;
 
 
