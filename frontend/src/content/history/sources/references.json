@@ -7867,5 +7867,61 @@
     "verification": "verified",
     "verificationDetail": "Verified (2026-12-23): 3 dossier keys folded (ZENN-S01-06, ZENN-S02-06, ZENN-S03-06), per-key title and venue forms preserved, not flattened. ZENN-S01-06 title Matthew Henry's Commentary on the Whole Bible — Zephaniah 1, venue Internet Sacred Text Archive: chapter 1 read in full, title and verses 1-18 in its three sections, at https://archive.sacred-texts.com/bib/cmt/henry/zep001.htm; chapters 2-3 not read under that key. ZENN-S02-06 title Matthew Henry's Commentary on the Whole Bible — Zephaniah 2, venue BibleHub: chapter 2 exposition read in full, verses 1-15, at https://Biblehub.com/commentaries/mhcw/zephaniah/2.htm; chapters 1 and 3 not read under that key. ZENN-S03-06 title Matthew Henry Commentary on the Whole Bible (Complete) — Zephaniah 3, venue Bible Study Tools: chapter 3 read in full, verses 1-20 in all three sections, at https://www.biblestudytools.com/commentaries/matthew-henry-complete/zephaniah/3.html; chapters 1-2 not read under that key. Union widens nothing; Needs-checking scopes named in the dossiers are excluded and not cleared.",
     "licenseNote": "Citation only; no licensed-translation wording reproduced."
+  },
+  "source-mechon-mamre-haggai-masoretic-text": {
+    "id": "source-mechon-mamre-haggai-masoretic-text",
+    "author": "Mechon Mamre (Masoretic text; JPS 1917 English)",
+    "title": "Hebrew Bible: Haggai (Masoretic text with JPS 1917 English)",
+    "publisher": "Mechon Mamre (mechon-mamre.org)",
+    "year": "n.d. (accessed 2026-12-23)",
+    "pagesOrSection": "The stored King James text of Haggai 1:1–2:23 (38 verses) with the King James wording of the other passages cited alongside it, and the Hebrew–English presentation of Haggai chapter 1 (1:1–15) and chapter 2 (2:1–23), each read in full for the pages that cite them; Hebrew wording and verse numbering were checked there. No translation text is reproduced.",
+    "url": "https://www.mechon-mamre.org/p/pt/pt2201.htm",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-23): 6 dossier keys folded (HGNN-S01-01, HGNN-S01-02, HGNN-S02-01, HGNN-S02-02, HGNN-S01-07, HGNN-S02-07). Per-key exact scope/exclusions load-bearing: HGNN-S01-01 (HG01): Haggai 1:1–15, stored KJV text — Haggai 1:1–15 read in full (15 verses); whole-book stored text 38 verses verified [(Stored record; no public URL)] Venue: Gnosis stored text, haggai/kjv-haggai.txt. Year: n.d. (accessed 2026-12-23). Author as recorded: (Stored text). Basis: Verified — read in full. | HGNN-S01-02 (HG01): KJV wordings of related passages cited — Ezra 5:1; Ezra 5:2; Ezra 6:14; Zechariah 1:1; Amos 4:9; Deuteronomy 28:22 [(Stored record)] Venue: Gnosis stored text, haggai/kjv-related.txt. Year: n.d. (accessed 2026-12-23). Author as recorded: (Stored text). Basis: Verified — read directly. | HGNN-S02-01 (HG02): Haggai 2:1–23, stored KJV text — Haggai 2:1–23 read in full (23 verses); whole-book stored text 38 verses verified [(Stored record; no public URL)] Venue: Gnosis stored text, haggai/kjv-haggai.txt. Year: n.d. (accessed 2026-12-23). Author as recorded: (Stored text). Basis: Verified — read in full. | HGNN-S02-02 (HG02): KJV wordings of related passages cited — Hebrews 12:26; Ezra 3:12; Ezra 3:8; Exodus 40:34; Isaiah 60:7; Jeremiah 22:24; Zechariah 4:9; Zechariah 8:9; Numbers 19:11; Amos 4:9; 1 Chronicles 3:17; 1 Chronicles 3:19; Matthew 1:12; Luke 3:27 [(Stored record)] Venue: Gnosis stored text, haggai/kjv-related.txt. Year: n.d. (accessed 2026-12-23). Author as recorded: (Stored text). Basis: Verified — read directly. | HGNN-S01-07 (HG01): Haggai 1, Hebrew–English Bible — Haggai chapter 1 read in full as presented, Hebrew with English, 1:1–15; chapter 2 not read [https://www.mechon-mamre.org/p/pt/pt2201.htm] Venue: Mechon Mamre. Year: n.d. (accessed 2026-12-23). Author as recorded: Mechon Mamre. Basis: Verified for scope stated — Hebrew wording and numbering checked; no translation text reproduced. | HGNN-S02-07 (HG02): Haggai 2, Hebrew–English Bible — Haggai chapter 2 read in full as presented, Hebrew with English, 2:1–23 [https://www.mechon-mamre.org/p/pt/pt2202.htm] Venue: Mechon Mamre. Year: n.d. (accessed 2026-12-23). Author as recorded: Mechon Mamre. Basis: Verified for scope stated — Hebrew wording and numbering checked; no translation text reproduced."
+  },
+  "source-wikipedia-book-of-haggai": {
+    "id": "source-wikipedia-book-of-haggai",
+    "author": "Wikipedia contributors",
+    "title": "Book of Haggai",
+    "publisher": "Wikipedia",
+    "year": "n.d. (accessed 2026-12-23)",
+    "pagesOrSection": "The article body read in full: the lead, Authorship, Date, Early surviving manuscripts, Synopsis, and Musical usage. The notes, references, works cited, see-also, and external-links lists were not relied on, and modern translations quoted inside the article are not reproduced here.",
+    "url": "https://en.wikipedia.org/wiki/Book_of_Haggai",
+    "verification": "verified",
+    "licenseNote": "CC BY-SA; paraphrase-only. Revision pin owed; none invented.",
+    "verificationDetail": "Verified (2026-12-23): 2 dossier keys folded (HGNN-S01-03, HGNN-S02-03). Per-key exact scope/exclusions load-bearing: HGNN-S01-03 (HG01): Book of Haggai — Article body read in full: lead, Authorship, Date, Early surviving manuscripts, Synopsis, Musical usage; notes, references, works cited, see-also, and external links not relied on [https://en.wikipedia.org/wiki/Book_of_Haggai] Venue: Wikipedia. Year: n.d. (accessed 2026-12-23). Author as recorded: Wikipedia contributors. Basis: Verified for scope stated — paraphrase-only; licensed quotations inside article excluded. Revision pin owed before registry; none invented. | HGNN-S02-03 (HG02): Book of Haggai — Article body read in full: lead, Authorship, Date, Early surviving manuscripts, Synopsis, Musical usage; notes, references, works cited, see-also, and external links not relied on [https://en.wikipedia.org/wiki/Book_of_Haggai] Venue: Wikipedia. Year: n.d. (accessed 2026-12-23). Author as recorded: Wikipedia contributors. Basis: Verified for scope stated — paraphrase-only; licensed quotations inside article excluded. Revision pin owed before registry; none invented."
+  },
+  "source-barnes-notes-haggai": {
+    "id": "source-barnes-notes-haggai",
+    "author": "Albert Barnes",
+    "title": "Barnes' Notes on the Bible — Haggai",
+    "publisher": "StudyLight and Bible Hub for the introduction and Haggai 1; SermonIndex for Haggai 2 (public-domain reprints)",
+    "year": "19th c. (accessed 2026-12-23)",
+    "pagesOrSection": "The introduction to Haggai and the notes on Haggai 1 (1:1–15, including the closing lines on the twenty-three days of preparation) read in full, and the notes on Haggai 2 as presented — on 2:1, 2:3–9, 2:11, 2:15, 2:17–18, 2:21, and 2:23, including verses given no separate note. The venue differs per key and is preserved in the verification detail.",
+    "url": "https://studylight.org/commentaries/eng/bnb/haggai.html",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-23): 2 dossier keys folded (HGNN-S01-04, HGNN-S02-04). Per-key exact scope/exclusions load-bearing: HGNN-S01-04 (HG01): Barnes' Notes on the Bible — Introduction to Haggai; Haggai 1 — Introduction read in full; chapter 1 notes on 1:1–15 read in full, including the closing lines on the twenty-three days' preparation [https://Studylight.org/commentaries/eng/bnb/haggai.html and https://BibleHub.com/commentaries/barnes/haggai/1.htm] Venue: StudyLight and Bible Hub (public-domain reprints). Year: 19th c. (accessed 2026-12-23). Author as recorded: Albert Barnes. Basis: Verified for scope stated — Darius Hystaspis reading, paraphrased. | HGNN-S02-04 (HG02): Barnes' Notes on the Bible — Haggai 2 — Chapter 2 notes read in full as presented: notes on 2:1, 2:3–9, 2:11, 2:15, 2:17–18, 2:21, and 2:23, including verses given no separate note; introduction and chapter 1 not read [https://www.sermonindex.net/commentary/barnes/HAG/2/] Venue: SermonIndex (public-domain reprint). Year: 19th c. (accessed 2026-12-23). Author as recorded: Albert Barnes. Basis: Verified for scope stated — singular-desire and signet-reversal reading, paraphrased."
+  },
+  "source-ellicott-commentary-haggai": {
+    "id": "source-ellicott-commentary-haggai",
+    "author": "Charles John Ellicott (ed.)",
+    "title": "Ellicott's Commentary for English Readers — Haggai",
+    "publisher": "Truth According to Scripture (public-domain reprint)",
+    "year": "1905 ed. (accessed 2026-12-23)",
+    "pagesOrSection": "The notes on Haggai 1 (1:1–15) and Haggai 2 (2:1–23) as presented, each read in full for the pages that cite them, including verses given no separate note.",
+    "url": "https://www.truthaccordingtoscripture.com/commentaries/ebc/haggai-1.php",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-23): 2 dossier keys folded (HGNN-S01-05, HGNN-S02-05). Per-key exact scope/exclusions load-bearing: HGNN-S01-05 (HG01): Ellicott's Commentary for English Readers — Haggai 1 — Notes on 1:1–15 read in full as presented, including verses given no separate note; chapter 2 not read [https://www.truthaccordingtoscripture.com/commentaries/ebc/haggai-1.php] Venue: Truth According to Scripture (public-domain reprint). Year: 1905 ed. (accessed 2026-12-23). Author as recorded: Charles John Ellicott (ed.). Basis: Verified for scope stated — verse-by-verse reading, paraphrased. | HGNN-S02-05 (HG02): Ellicott's Commentary for English Readers — Haggai 2 — Notes on 2:1–23 read in full as presented, including verses given no separate note; chapter 1 not read [https://www.truthaccordingtoscripture.com/commentaries/ebc/haggai-2.php] Venue: Truth According to Scripture (public-domain reprint). Year: 1905 ed. (accessed 2026-12-23). Author as recorded: Charles John Ellicott (ed.). Basis: Verified for scope stated — verse-by-verse reading, paraphrased."
+  },
+  "source-henry-commentary-haggai": {
+    "id": "source-henry-commentary-haggai",
+    "author": "Matthew Henry",
+    "title": "Matthew Henry's Commentary on the Whole Bible — Haggai",
+    "publisher": "Bible Study Tools (public-domain reprint)",
+    "year": "1706 (accessed 2026-12-23)",
+    "pagesOrSection": "The exposition of Haggai 1 (chapter summary and 1:1–11, 1:12–15) and Haggai 2 (chapter summary and 2:1–9, 2:10–19, 2:20–23), each read in full for the pages that cite them.",
+    "url": "https://www.biblestudytools.com/commentaries/matthew-henry-complete/haggai/1.html",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-23): 2 dossier keys folded (HGNN-S01-06, HGNN-S02-06). Per-key exact scope/exclusions load-bearing: HGNN-S01-06 (HG01): Matthew Henry's Commentary on the Whole Bible (Complete) — Haggai 1 — Chapter 1 exposition read in full as presented: chapter summary and the expositions of 1:1–11 and 1:12–15 [https://www.biblestudytools.com/commentaries/matthew-henry-complete/Haggai/1.html] Venue: Bible Study Tools (public-domain reprint). Year: 1706 (accessed 2026-12-23). Author as recorded: Matthew Henry. Basis: Verified for scope stated — B.C. 520 reading, paraphrased. | HGNN-S02-06 (HG02): Matthew Henry's Commentary on the Whole Bible (Complete) — Haggai 2 — Chapter 2 exposition read in full as presented: chapter summary and the expositions of 2:1–9, 2:10–19, and 2:20–23 [https://www.biblestudytools.com/commentaries/matthew-henry-complete/haggai/2.html] Venue: Bible Study Tools (public-domain reprint). Year: 1706 (accessed 2026-12-23). Author as recorded: Matthew Henry. Basis: Verified for scope stated — three-sermons reading, paraphrased."
   }
 }
