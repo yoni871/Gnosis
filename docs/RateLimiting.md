@@ -52,7 +52,34 @@ Responses: a blocked request gets exactly
 `{ "error": "Too many attempts. Please try again later.", "code": "RATE_LIMITED" }`
 with a `Retry-After` header in whole seconds (the maximum over the
 blocking policies). The body is identical regardless of policy or
-account. `GET /api/auth/profile` is intentionally unthrottled.
+account.
+
+### Authenticated private-data aggregates
+
+The authenticated private-data routes share three aggregate per-user
+buckets (one reservation per request, every request counts, including
+malformed ones that reach the limiter):
+
+| Routes | Policy | Limit | Window | Key |
+| --- | --- | --- | --- | --- |
+| Notes/bookmarks/highlights and reading-state GETs, `GET /api/auth/profile`, `GET /api/auth/mfa/status` | per user, aggregate across all of them | 300 requests | 1 minute | HMAC of user id |
+| `PUT /api/reading-state` | per user | 120 requests | 1 minute | HMAC of user id |
+| Notes/bookmarks/highlights create/update/delete, `POST /api/auth/logout-all` | per user, aggregate across all of them | 60 requests | 1 minute | HMAC of user id |
+
+Authentication runs first, then the limiter, then the controller, so
+unauthenticated requests keep answering 401/403 and never touch the
+limiter store. There is deliberately no per-IP bucket for these
+routes: the account is known, so the per-user key is the precise
+bound, IP rotation cannot evade it, and shared-NAT users never spend
+each other's quota. Rotating across endpoints in the same class
+spends the same bucket. The reading-state PUT has its own bucket so
+position saves neither spend nor are starved by the mutation budget.
+Profile reads joining the read aggregate reverses the earlier
+intentionally-unthrottled exception. Notes consent routes keep their
+own per-user bucket (30/15 minutes) and are not double-counted. A
+store failure fails closed with a generic 500, never a bypass, and a
+blocked request gets the same generic 429 body and `Retry-After`
+header as every other policy.
 
 ## Keys and storage
 

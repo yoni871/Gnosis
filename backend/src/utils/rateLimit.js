@@ -178,6 +178,26 @@ const POLICIES = {
     // are also edge-cached for five minutes) while capping a single
     // address at one search per second sustained. Every request counts.
     search_ip: { windowMs: 60 * 1000, limit: 60 },
+    // Authenticated private-data routes (notes/bookmarks/highlights
+    // CRUD, reading state, profile, MFA status, logout-all): three
+    // aggregate per-user buckets, one reservation per request, shared
+    // across every route in the class so rotating endpoints cannot
+    // multiply the budget. Per-user only, no per-IP bucket: the
+    // account is known after authenticateToken, so the user key is
+    // the precise bound, IP rotation cannot evade it, and shared-NAT
+    // users never spend each other's quota. Every request counts,
+    // including malformed ones that reach the limiter (the handlers
+    // never finalize the reservation, so it stands). Reads allow
+    // 300/min (5/second sustained, far above page-load list/profile/
+    // status reads); mutations allow 60/min; the reading-state PUT
+    // has its own 120/min bucket so position saves neither spend
+    // nor are starved by the mutation budget. Profile reads join
+    // the read aggregate, reversing the earlier unthrottled
+    // exception. Notes consent keeps its own sensitive_consent_user
+    // bucket and is not double-counted here.
+    private_read_user: { windowMs: 60 * 1000, limit: 300 },
+    reading_state_write_user: { windowMs: 60 * 1000, limit: 120 },
+    private_mutation_user: { windowMs: 60 * 1000, limit: 60 },
 };
 
 // The longest window above. The sweep deletes rows older than this, since
@@ -473,7 +493,16 @@ function createRateLimitMiddleware(policySpecs, endpoint) {
             return next();
         } catch (error) {
             await releaseReservations(pool, reservations);
-            logAuthFailure(`POST /api/auth/${endpoint}`, "rate-limit", error);
+            // The endpoint label doubles as the log route. Labels
+            // containing " /" are already a full "METHOD /path" (or
+            // aggregate) label and log verbatim; bare labels are the
+            // legacy auth endpoint names and keep their historical
+            // "POST /api/auth/<label>" form. New non-auth limiters
+            // (search, consent, private-data aggregates) pass a full
+            // label so their failures never log as an auth route.
+            logAuthFailure(
+                endpoint.includes(" /") ? endpoint : `POST /api/auth/${endpoint}`,
+                "rate-limit", error);
             return res.status(500).json(internalErrorBody(endpoint));
         }
     };

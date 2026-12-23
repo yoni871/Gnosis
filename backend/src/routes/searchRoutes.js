@@ -12,7 +12,7 @@ const router = express.Router();
 // same as the auth/retention routes.
 const searchRateLimit = createRateLimitMiddleware([
     { policy: "search_ip", fields: (req, ip) => [ip] },
-], "search");
+], "GET /api/search/*");
 
 // Search results are public and deterministic for a given query, and
 // the data changes only on import — so a repeated search for a common
