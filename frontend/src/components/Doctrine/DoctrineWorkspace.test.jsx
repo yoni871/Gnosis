@@ -161,7 +161,7 @@ describe("DoctrineWorkspace study wiring", () => {
         expect(screen.getByText("Prototype")).toBeInTheDocument();
         expect(screen.getAllByText("Demonstration data").length).toBeGreaterThanOrEqual(1);
         expect(screen.getAllByText(/Demonstration data — the theologian entries are placeholders pending research/).length).toBeGreaterThanOrEqual(1);
-        expect(screen.getByLabelText("Passage")).toHaveValue("gen-1-26");
+        expect(screen.getByRole("button", { name: "Passage: Genesis 1:26" })).toBeInTheDocument();
         expect(await screen.findByText("Genesis 1 verse 26.")).toBeInTheDocument();
         expect(screen.getByRole("heading", { name: "Justin Martyr" })).toBeInTheDocument();
         expect(screen.getByText(/Quotation pending verification/)).toBeInTheDocument();
@@ -179,7 +179,7 @@ describe("DoctrineWorkspace study wiring", () => {
         expect(screen.queryByText("Demonstration data")).toBeNull();
         expect(screen.queryByText("Verified research")).toBeNull();
         expect(screen.queryByText(/Verified research — quotations, titles, and dates checked/)).toBeNull();
-        expect(screen.getByLabelText("Passage")).toHaveValue("gen-1-26");
+        expect(screen.getByRole("button", { name: "Passage: Genesis 1:26" })).toBeInTheDocument();
         expect(await screen.findByText("Genesis 1 verse 26.")).toBeInTheDocument();
         expect(screen.getByRole("heading", { name: "Justin Martyr" })).toBeInTheDocument();
         expect(screen.getByText("Synthetic quotation text for testing only.")).toBeInTheDocument();
@@ -197,7 +197,7 @@ describe("DoctrineWorkspace study wiring", () => {
         expect(screen.getByText("Prototype")).toBeInTheDocument();
         expect(screen.getAllByText("Demonstration data").length).toBeGreaterThanOrEqual(1);
         expect(screen.queryByText("Verified research")).toBeNull();
-        expect(screen.getByLabelText("Passage")).toHaveValue("gen-1-26");
+        expect(screen.getByRole("button", { name: "Passage: Genesis 1:26" })).toBeInTheDocument();
         expect(await screen.findByText("Genesis 1 verse 26.")).toBeInTheDocument();
     });
 });

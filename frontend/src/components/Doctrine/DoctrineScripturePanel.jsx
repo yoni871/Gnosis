@@ -14,6 +14,7 @@ import { Link } from "react-router-dom";
 import { getBibleChapter } from "../../services/bibleService";
 import { readerLinkFor } from "../../services/historyService";
 import { scrollExpandedIntoView } from "./scrollExpandedIntoView";
+import DoctrineTranslationPicker from "./DoctrineTranslationPicker";
 
 function versesInRange(chapterVerses, chapter, ref) {
     const picked = [];
@@ -43,6 +44,7 @@ export default function DoctrineScripturePanel({
     translations = [],
     onTranslationChange,
     focusHeadingSignal = 0,
+    focusTranslationSignal = 0,
     children,
 }) {
     const [verses, setVerses] = useState(null);
@@ -50,6 +52,7 @@ export default function DoctrineScripturePanel({
     const [isLoading, setIsLoading] = useState(true);
     const [retryKey, setRetryKey] = useState(0);
     const headingRef = useRef(null);
+    const translationTriggerRef = useRef(null);
     // Mobile: the verse is a disclosure, closed by default. Desktop
     // (>=1024px, matching the CSS grid) always shows it open.
     const [verseOpen, setVerseOpen] = useState(false);
@@ -81,6 +84,9 @@ export default function DoctrineScripturePanel({
     useEffect(() => {
         if (focusHeadingSignal > 0) headingRef.current?.focus();
     }, [focusHeadingSignal]);
+    useEffect(() => {
+        if (focusTranslationSignal > 0) translationTriggerRef.current?.focus();
+    }, [focusTranslationSignal]);
 
     const readerLink = readerLinkFor(passage);
     const selectedTranslation = translations.find((item) => item.abbreviation === translation);
@@ -136,28 +142,8 @@ export default function DoctrineScripturePanel({
                         <span>{expanded ? "Hide verse" : "Show verse"}</span>
                         <span className="doctrine-toggle-chevron" aria-hidden="true">▾</span>
                     </button>
-                    {/* The label stays associated for assistive tech and
-                        tests (getByLabelText) but is visually hidden: the
-                        selector sits beside the reference, not under it. */}
-                    <label className="sr-only" htmlFor="doctrine-translation-select">
-                        Translation
-                    </label>
-                    <select
-                        id="doctrine-translation-select"
-                        className="doctrine-translation-select"
-                        value={translation}
-                        onChange={(event) => onTranslationChange?.(event.target.value)}
-                    >
-                        {translations.length === 0 ? (
-                            <option value="KJV">KJV</option>
-                        ) : (
-                            translations.map((item) => (
-                                <option key={item.abbreviation} value={item.abbreviation}>
-                                    {item.abbreviation}
-                                </option>
-                            ))
-                        )}
-                    </select>
+                    <DoctrineTranslationPicker translation={translation} translations={translations}
+                        onChange={onTranslationChange} triggerRef={translationTriggerRef} />
                 </div>
             </header>
             <div
