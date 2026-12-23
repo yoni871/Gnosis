@@ -22,11 +22,11 @@
     "endVerse": 34
   },
   "date": {
-    "type": "unknown",
-    "label": "Undated 1 Kings narrative",
-    "yearStart": null,
-    "yearEnd": null,
-    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+    "type": "proposed",
+    "label": "c. 880–853 BCE (anchor window: Samaria founded; Qarqar anchor)",
+    "yearStart": -880,
+    "yearEnd": -853,
+    "note": "Proposed anchor placement from the conventional chronology in the category's probable claims; it is not an independently established date for the whole category."
   },
   "locations": [],
   "topics": [],
