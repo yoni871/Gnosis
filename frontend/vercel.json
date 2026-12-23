@@ -1539,6 +1539,26 @@
       "source": "/biblical-history/hosea",
       "destination": "/biblical-history/hosea-a-marriage-and-three-named-children",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/joel/joel-rend-your-heart-and-the-spirit-poured-out",
+      "destination": "/biblical-history/joel-rend-your-heart-and-the-spirit-poured-out",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/joel/joel-the-locusts-and-the-lament",
+      "destination": "/biblical-history/joel-the-locusts-and-the-lament",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/joel/joel-the-valley-of-decision",
+      "destination": "/biblical-history/joel-the-valley-of-decision",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/joel",
+      "destination": "/biblical-history/joel-the-locusts-and-the-lament",
+      "permanent": true
     }
   ],
   "rewrites": [
