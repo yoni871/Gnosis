@@ -1659,6 +1659,26 @@
       "source": "/biblical-history/nahum",
       "destination": "/biblical-history/nahum-the-burden-of-nineveh",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/habakkuk/habakkuk-although-the-fig-tree-shall-not-blossom",
+      "destination": "/biblical-history/habakkuk-although-the-fig-tree-shall-not-blossom",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/habakkuk/habakkuk-o-lord-how-long-shall-i-cry",
+      "destination": "/biblical-history/habakkuk-o-lord-how-long-shall-i-cry",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/habakkuk/habakkuk-the-just-shall-live-by-his-faith",
+      "destination": "/biblical-history/habakkuk-the-just-shall-live-by-his-faith",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/habakkuk",
+      "destination": "/biblical-history/habakkuk-o-lord-how-long-shall-i-cry",
+      "permanent": true
     }
   ],
   "rewrites": [
