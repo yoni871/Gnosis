@@ -1559,6 +1559,31 @@
       "source": "/biblical-history/joel",
       "destination": "/biblical-history/joel-the-locusts-and-the-lament",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/amos/amos-for-three-transgressions-and-for-four",
+      "destination": "/biblical-history/amos-for-three-transgressions-and-for-four",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/amos/amos-let-judgment-run-down-as-waters",
+      "destination": "/biblical-history/amos-let-judgment-run-down-as-waters",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/amos/amos-the-plumbline-and-the-tabernacle-of-david",
+      "destination": "/biblical-history/amos-the-plumbline-and-the-tabernacle-of-david",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/amos/amos-you-only-have-i-known",
+      "destination": "/biblical-history/amos-you-only-have-i-known",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/amos",
+      "destination": "/biblical-history/amos-for-three-transgressions-and-for-four",
+      "permanent": true
     }
   ],
   "rewrites": [
