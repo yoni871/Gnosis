@@ -2,8 +2,9 @@
 //
 // One email per security event that changes what can sign in to an
 // account: a first login from a new device, a password change, a
-// two-factor authentication change (enrolled or removed), and a
-// passkey change (registered or removed). The email is
+// completed password reset, a two-factor authentication change
+// (enrolled or removed), and a passkey change (registered or
+// removed). The email is
 // the user's own notice — plain language, what happened and when, and
 // what to do if it was not them.
 //
@@ -37,10 +38,14 @@
 // services/mfaService.js enrol, disable, regenerate, and
 // recovery-code login; routes/passkeyRoutes.js register-verify and
 // remove), immediately after the audit call and after the
-// transaction committed. This
-// module never re-emits
-// password_reset.completed: a password reset already notifies the
-// user through its own reset email.
+// transaction committed. The password-reset-completion email is sent
+// from routes/authRoutes.js reset-password, only after the reset
+// transaction committed and the password_reset.completed audit, and
+// is dispatched after the response (dispatchEmailAfterResponse) so
+// provider latency or failure can neither delay nor fail the reset;
+// invalid/expired-token paths return before that point and send
+// nothing. The reset-link email alone is not a completion notice:
+// it is sent when a reset is requested, not when one succeeds.
 
 const { validateEmailConfig } = require("../config/emailConfig");
 const { validateEmailAddress } = require("../utils/authValidation");
@@ -55,6 +60,7 @@ const { renderGnosisEmail } = require("../utils/emailTemplate");
 const NOTIFICATION_KINDS = Object.freeze({
     "login.new_device": "newDevice",
     "password.changed": "passwordChanged",
+    "password_reset.completed": "passwordResetCompleted",
     "mfa.enrolled": "mfaEnrolled",
     "mfa.removed": "mfaRemoved",
     "recovery_code.used": "recoveryCodeUsed",
@@ -105,6 +111,10 @@ function renderAccountSecurityEmail(kind, { when, frontendUrl } = {}) {
         case "passwordChanged":
             heading = "Your Gnosis password was changed";
             intro = `Your Gnosis password was changed at ${at}. If you made this change, you don't need to do anything.`;
+            break;
+        case "passwordResetCompleted":
+            heading = "Your Gnosis password was reset";
+            intro = `Your Gnosis password was reset at ${at}. All signed-in sessions were signed out. If you made this change, you don't need to do anything.`;
             break;
         case "mfaEnrolled":
             heading = "Two-factor authentication was turned on for your Gnosis account";
