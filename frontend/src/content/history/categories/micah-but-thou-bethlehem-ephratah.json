@@ -1,0 +1,292 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, and unity are unsettled. The superscription (Micah 1:1) names Micah the Morasthite under Jotham, Ahaz, and Hezekiah, but no oracle in this range is assigned to a reign. Barnes receives the whole as Micah's own prophecy, collected early in Hezekiah's reign, its three divisions each moving from upbraiding to promise; Henry's exposition of chapters 5–6, the chapters read here, likewise proceeds on the oracles as Micah's, without a whole-book statement being relied on. Wikipedia's *Book of Micah* article reports scholarly consensus on a long formation whose final stage was Persian or Hellenistic, contested whether formed then or only finalized; some but not all scholars accept only chapters 1–3 as the eighth-century prophet's material, chapters 4–5 and 6–7 are probably exilic and post-exilic, and the Bethlehem passage is usually dated to the exile. Neither side is settled here and no date is assigned.",
+      "evidence": "Stored text for the range and Micah 1:1; positions paraphrased from Wikipedia, Barnes, and Henry as read.",
+      "id": "clm-micah-03-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Troops gather under siege and the judge of Israel is smitten with a rod upon the cheek: \"Now gather thyself in troops, O daughter of troops: he hath laid siege against us: they shall smite the judge of Israel with a rod upon the cheek.\" Which siege and which judge are unsettled in the readings: Barnes finds no fulfilment before Sennacherib and reads the siege as Roman, the judge no longer a king; Henry prefers the Chaldean besieging of Jerusalem fulfilled in indignities to Zedekiah and the princes, recording the Roman reading as some held; Ellicott notes the verse coheres with the former chapter, to which Hebrew numbering attaches it as 4:14, and finds the smiting fulfilled in indignities to King Zedekiah. No siege and no judge is identified here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Henry, and Ellicott as read.",
+      "id": "clm-micah-03-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Bethlehem Ephratah, little among the thousands of Judah, is addressed: out of her shall come forth the one to be ruler in Israel, whose goings forth have been from of old, from everlasting: \"But thou, Bethlehem Ephratah, though thou be little among the thousands of Judah, yet out of thee shall he come forth unto me that is to be ruler in Israel; whose goings forth have been from of old, from everlasting.\" The ruler's identity and the sense of the goings forth are debated. Barnes, Henry, and Ellicott read the Messiah, the goings forth as an eternal going forth set against the coming forth from Bethlehem, and the thousands as tribal divisions Bethlehem was too small to form one of; Wikipedia reports the passage usually dated to the exile, predicting a coming Messiah from Bethlehem, the traditional home of the Davidic monarchy, to restore Israel, within a book looking to a new Davidic monarch. Matthew 2:6's wording differs in the town's name, the littleness, and the ruler phrase, and has no counterpart to the goings forth; the two wordings are not harmonized. No identity is asserted and no date for the oracle is assigned.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read; Matthew wording from stored text.",
+      "id": "clm-micah-03-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] They are given up until she who travails has brought forth, then the remnant of his brethren returns to the children of Israel: \"Therefore will he give them up, until the time that she which travaileth hath brought forth: then the remnant of his brethren shall return unto the children of Israel.\" Who she is and whose brethren return are unsettled: Henry reads the mother of the Messiah and a returning remnant, with some taking the brethren as all believers; Ellicott sees a parable of small Bethlehem giving birth to the mighty ruler. The text names neither the woman nor the brethren, and neither identification is asserted here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Ellicott and Henry as read.",
+      "id": "clm-micah-03-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "The ruler stands and feeds in the strength of the LORD, in the majesty of the name of the LORD his God; they abide, and he is great to the ends of the earth: \"And he shall stand and feed in the strength of the LORD, in the majesty of the name of the LORD his God; and they shall abide: for now shall he be great unto the ends of the earth.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-micah-03-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] This man is the peace when the Assyrian comes into the land and treads in the palaces; seven shepherds and eight principal men are raised against him, waste Assyria and the land of Nimrod with the sword, and deliverance from the Assyrian follows: \"And this man shall be the peace, when the Assyrian shall come into our land: and when he shall tread in our palaces, then shall we raise against him seven shepherds, and eight principal men.\" \"And they shall waste the land of Assyria with the sword, and the land of Nimrod in the entrances thereof: thus shall he deliver us from the Assyrian, when he cometh into our land, and when he treadeth within our borders.\" Which invasion is envisaged, and whether the Assyrian is a named king or a type, are unsettled: Henry reads Sennacherib's invasion of Hezekiah's kingdom in the type and thence a standing promise, seven and eight as a competent number; Barnes reads the Assyrian not as the literal people but as a standing foe, and the land of Nimrod as Babylon and the succeeding world-empire; Ellicott allows apprehension of Sennacherib's invasion or a later Maccabean setting, and reads the land of Nimrod as the opposing world-power; Wikipedia sets the book against Tiglath-Pileser III's campaigns, Samaria's fall, and the 701 attack on Judah, notes some renderings make the invasion conditional, and dates the passage usually to the exile. No invasion, king, or type-reading is asserted here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-micah-03-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "The remnant of Jacob in the midst of many people is as dew from the LORD, as showers on the grass, that tarries not for man nor waits for the sons of men: \"And the remnant of Jacob shall be in the midst of many people as a dew from the LORD, as the showers upon the grass, that tarrieth not for man, nor waiteth for the sons of men.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-micah-03-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "The same remnant among the Gentiles is as a lion among the beasts of the forest and a young lion among flocks, treading down and tearing with none to deliver; its hand is lifted on its adversaries and its enemies are cut off: \"And the remnant of Jacob shall be among the Gentiles in the midst of many people as a lion among the beasts of the forest, as a young lion among the flocks of sheep: who, if he go through, both treadeth down, and teareth in pieces, and none can deliver.\" \"Thine hand shall be lifted up upon thine adversaries, and all thine enemies shall be cut off.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-micah-03-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "In that day the LORD cuts off horses and destroys chariots, cuts off the cities of the land and throws down all strongholds: \"And it shall come to pass in that day, saith the LORD, that I will cut off thy horses out of the midst of thee, and I will destroy thy chariots:\" \"And I will cut off the cities of thy land, and throw down all thy strong holds:\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-micah-03-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "Witchcrafts are cut off so there are no more soothsayers, and graven and standing images are cut off so the work of their hands is no more worshipped: \"And I will cut off witchcrafts out of thine hand; and thou shalt have no more soothsayers:\" \"Thy graven images also will I cut off, and thy standing images out of the midst of thee; and thou shalt no more worship the work of thine hands.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-micah-03-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The groves are plucked up and the cities destroyed, and vengeance is executed in anger and fury on the heathen: \"And I will pluck up thy groves out of the midst of thee: so will I destroy thy cities.\" \"And I will execute vengeance in anger and fury upon the heathen, such as they have not heard.\" Mechon Mamre's English for the corresponding Hebrew verses differs in sense at both points — enemies rather than cities destroyed, and vengeance because the nations did not hearken.",
+      "evidence": "Stored KJV text, read in full; Mechon Mamre scope as the source list states.",
+      "id": "clm-micah-03-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "The controversy opens: an unnamed addressee is told to contend before the mountains, and mountains and strong foundations of the earth are summoned to hear the LORD's controversy, for he has a controversy with his people and will plead with Israel: \"Hear ye now what the LORD saith; Arise, contend thou before the mountains, and let the hills hear thy voice.\" \"Hear ye, O mountains, the LORD's controversy, and ye strong foundations of the earth: for the LORD hath a controversy with his people, and he will plead with Israel.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-micah-03-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "God asks what he has done and wherein he has wearied them, and rehearses the bringing up from Egypt, redemption from the house of servants, and Moses, Aaron, and Miriam sent before them: \"O my people, what have I done unto thee? and wherein have I wearied thee? testify against me.\" \"For I brought thee up out of the land of Egypt, and redeemed thee out of the house of servants; and I sent before thee Moses, Aaron, and Miriam.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-micah-03-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "They are to remember what Balak king of Moab consulted and what Balaam son of Beor answered him from Shittim to Gilgal, that they may know the righteousness of the LORD: \"O my people, remember now what Balak king of Moab consulted, and what Balaam the son of Beor answered him from Shittim unto Gilgal; that ye may know the righteousness of the LORD.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-micah-03-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The approach question escalates from burnt offerings and calves of a year old to thousands of rams, ten thousands of rivers of oil, and the firstborn given for transgression: \"Wherewith shall I come before the LORD, and bow myself before the high God? shall I come before him with burnt offerings, with calves of a year old?\" \"Will the LORD be pleased with thousands of rams, or with ten thousands of rivers of oil? shall I give my firstborn for my transgression, the fruit of my body for the sin of my soul?\" Who speaks is unsettled: Ellicott records some taking this as Balak's question to Balaam answered in 6:8, and prefers the conscience-stricken people's reply; Barnes and Henry read the people's own escalating offers. Wikipedia notes the passage declares animal and human burnt offering unnecessary, the latter possibly practised under Ahaz and Manasseh. No speaker is asserted here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-micah-03-015"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The answer states what has already been showed: to do justly, love mercy, and walk humbly with thy God: \"He hath shewed thee, O man, what is good; and what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?\" Barnes and Henry read this as the law's own requirement restated, nothing new revealed; Ellicott glosses it as God setting more by mercy than by sacrifice. Wikipedia's *Book of Micah* article body illustrates the verse with an image captioned as a demonstrator at a 2020 George Floyd protest in Columbus, Ohio, quoting Micah 6:8; that later reception neither dates the verse nor settles its speaker.",
+      "evidence": "Stored KJV text, read in full; readings and reception paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-micah-03-016"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The LORD's voice cries to the city, the man of wisdom shall see his name, and they are to hear the rod and who has appointed it: \"The LORD's voice crieth unto the city, and the man of wisdom shall see thy name: hear ye the rod, and who hath appointed it.\" The city is unnamed in the verse; Barnes and Ellicott identify Jerusalem, Henry Jerusalem or Samaria; no identification is asserted in this claim.",
+      "evidence": "Stored KJV text, read in full; identifications paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-micah-03-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "Treasures of wickedness and the scant measure remain in the house of the wicked; the question is asked whether they can be counted pure with wicked balances and a bag of deceitful weights; the rich are full of violence and the inhabitants speak lies with deceitful tongues: \"Are there yet the treasures of wickedness in the house of the wicked, and the scant measure that is abominable?\" \"Shall I count them pure with the wicked balances, and with the bag of deceitful weights?\" \"For the rich men thereof are full of violence, and the inhabitants thereof have spoken lies, and their tongue is deceitful in their mouth.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-micah-03-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "Therefore God makes them sick in smiting and desolate because of their sins; they eat without satisfaction, take hold without delivering, sow without reaping, tread olives without anointing, and make sweet wine without drinking: \"Therefore also will I make thee sick in smiting thee, in making thee desolate because of thy sins.\" \"Thou shalt eat, but not be satisfied; and thy casting down shall be in the midst of thee; and thou shalt take hold, but shalt not deliver; and that which thou deliverest will I give up to the sword.\" \"Thou shalt sow, but thou shalt not reap; thou shalt tread the olives, but thou shalt not anoint thee with oil; and sweet wine, but shalt not drink wine.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-micah-03-019"
+    },
+    {
+      "assessment": "established",
+      "claim": "The statutes of Omri are kept and all the works of the house of Ahab done, walking in their counsels; therefore desolation, hissing, and bearing the reproach of God's people are pronounced: \"For the statutes of Omri are kept, and all the works of the house of Ahab, and ye walk in their counsels; that I should make thee a desolation, and the inhabitants thereof an hissing: therefore ye shall bear the reproach of my people.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-micah-03-020"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 6,
+      "id": "conn-micah-03-001",
+      "note": "Targets Matthew 2:6 (\"And thou Bethlehem, in the land of Juda, art not the least among the princes of Juda: for out of thee shall come a Governor, that shall rule my people Israel.\"). The scribes' answer to Herod, presented in Matthew as the prophetic answer and typed thematic here because the wording is paraphrased rather than exact, beside Micah 5:2. Wording differences stated exactly, not harmonized: Micah has Bethlehem Ephratah, Matthew Bethlehem in the land of Juda; Micah little among the thousands of Judah, Matthew not the least among the princes of Juda; Micah out of thee shall he come forth unto me that is to be ruler in Israel, Matthew out of thee shall come a Governor, that shall rule my people Israel; Micah's whose goings forth have been from of old, from everlasting has no counterpart in Matthew 2:6. Barnes reads substance rather than exact words, with the not-the-least variation remarkable; Henry reads Matthew's form as honour conferred. Limits: later reception; it settles neither the ruler's identity nor the oracle's date here.",
+      "startChapter": 2,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "debated",
+      "endChapter": 7,
+      "endVerse": 42,
+      "id": "conn-micah-03-002",
+      "note": "Targets John 7:42 (\"Hath not the scripture said, That Christ cometh of the seed of David, and out of the town of Bethlehem, where David was?\"). Bethlehem and David's seed as received expectation, beside Micah 5:2. Limits: no quotation of Micah claimed; the verse names neither Micah nor Ephratah.",
+      "startChapter": 7,
+      "startVerse": 42,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 35,
+      "endVerse": 19,
+      "id": "conn-micah-03-003",
+      "note": "Targets Genesis 35:19 (\"And Rachel died, and was buried in the way to Ephrath, which is Bethlehem.\"). Ephrath identified with Bethlehem, beside the double name of Micah 5:2. Limits: name background only.",
+      "startChapter": 35,
+      "startVerse": 19,
+      "type": "background"
+    },
+    {
+      "book": "1 Samuel",
+      "bookId": "1-samuel",
+      "confidence": "probable",
+      "endChapter": 17,
+      "endVerse": 12,
+      "id": "conn-micah-03-004",
+      "note": "Targets 1 Samuel 17:12 (\"Now David was the son of that Ephrathite of Bethlehemjudah, whose name was Jesse; and he had eight sons: and the man went among men for an old man in the days of Saul.\"). David's house from Bethlehemjudah, beside a ruler from Bethlehem. Limits: background for the Davidic association only; it does not identify Micah's ruler.",
+      "startChapter": 17,
+      "startVerse": 12,
+      "type": "background"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "probable",
+      "endChapter": 18,
+      "endVerse": 13,
+      "id": "conn-micah-03-005",
+      "note": "Targets 2 Kings 18:13 (\"Now in the fourteenth year of king Hezekiah did Sennacherib king of Assyria come up against all the fenced cities of Judah, and took them.\"). An Assyrian king coming into Judah under Hezekiah, beside Micah 5:5–6. Limits: background only; this verse does not establish that Sennacherib, 701, or any one invasion is the invasion of Micah 5:5–6.",
+      "startChapter": 18,
+      "startVerse": 13,
+      "type": "background"
+    },
+    {
+      "book": "Numbers",
+      "bookId": "numbers",
+      "confidence": "debated",
+      "endChapter": 23,
+      "endVerse": 20,
+      "id": "conn-micah-03-006",
+      "note": "Targets Numbers 23:20 (\"Behold, I have received commandment to bless: and he hath blessed; and I cannot reverse it.\"). Balaam constrained to bless, beside what Balaam answered Balak in Micah 6:5. Limits: one verse of the Numbers 22–24 account; Micah names neither this oracle nor its wording.",
+      "startChapter": 23,
+      "startVerse": 20,
+      "type": "background"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 12,
+      "id": "conn-micah-03-007",
+      "note": "Targets Deuteronomy 10:12 (\"And now, Israel, what doth the LORD thy God require of thee, but to fear the LORD thy God, to walk in all his ways, and to love him, and to serve the LORD thy God with all thy heart and with all thy soul,\"). The require-of-thee form beside Micah 6:8, a parallel Barnes notes on Micah 6. Limits: shared form, different content list; no quotation and no direction of dependence claimed.",
+      "startChapter": 10,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "Hosea",
+      "bookId": "hosea",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 6,
+      "id": "conn-micah-03-008",
+      "note": "Targets Hosea 6:6 (\"For I desired mercy, and not sacrifice; and the knowledge of God more than burnt offerings.\"). Mercy over sacrifice, beside Micah 6:6–8. Limits: thematic parallel only; direction of dependence not asserted.",
+      "startChapter": 6,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 11,
+      "endVerse": 1,
+      "id": "conn-micah-03-009",
+      "note": "Targets Proverbs 11:1 (\"A false balance is abomination to the LORD: but a just weight is his delight.\"). False balance as abomination, beside the wicked balances and scant measure of Micah 6:10–11. Limits: wisdom parallel only.",
+      "startChapter": 11,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "confidence": "debated",
+      "endChapter": 16,
+      "endVerse": 31,
+      "id": "conn-micah-03-010",
+      "note": "Targets 1 Kings 16:31 (\"And it came to pass, as if it had been a light thing for him to walk in the sins of Jeroboam the son of Nebat, that he took to wife Jezebel the daughter of Ethbaal king of the Zidonians, and went and served Baal, and worshipped him.\"). Ahab's Baal service, beside the works of the house of Ahab in Micah 6:16. Limits: background for the house's character only; Micah 6:16 does not name Baal, and its statutes of Omri are not itemized in this verse.",
+      "startChapter": 16,
+      "startVerse": 31,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Date debated (Micah 5:1–6:16)",
+    "note": "Authorship, date, and unity are debated, from an eighth-century Micah of Moresheth in the days of Jotham, Ahaz, and Hezekiah to editorial-growth proposals assigning parts of the book later. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "micah",
+  "fullRange": {
+    "book": "Micah",
+    "bookId": "micah",
+    "endChapter": 6,
+    "endVerse": 16,
+    "startChapter": 5,
+    "startVerse": 1
+  },
+  "id": "category-micah-but-thou-bethlehem-ephratah",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Micah",
+    "bookId": "micah",
+    "endChapter": 6,
+    "endVerse": 16,
+    "startChapter": 5,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-23",
+    "notes": "Micah category 03 (narrativeOrder 279) built from the approved research after source registration. 20 claims ({'debated': 6, 'established': 11, 'probable': 3}), 10 connection objects from 10 connection rows (exact-target), coverage Micah 5:1–6:16. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James wording carries descriptive attribution only. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-micah",
+    "source-ellicott-commentary-micah",
+    "source-henry-commentary-micah",
+    "source-mechon-mamre-micah-masoretic-text",
+    "source-wikipedia-book-of-micah"
+  ],
+  "status": "in-review",
+  "title": "But Thou, Bethlehem Ephratah",
+  "topics": []
+}

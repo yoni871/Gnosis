@@ -1,0 +1,256 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] The unity, date, speakers, enemy, and liturgical setting of chapter 7 are unsettled. The chapter names no king or datable event; the superscription (Micah 1:1) names Jotham, Ahaz, and Hezekiah without assigning this chapter to a reign. Barnes takes the whole book as Micah's, collected early in Hezekiah's reign from preaching under Jotham and Ahaz, the social dislocation of chapter 7 fitting Ahaz's decay, and reads 7:7–10 as the prophet making himself one with the penitent people against Babylon and Edom. Henry likewise has the prophet speaking in the name of the church, allowing Ahaz or early Hezekiah and recording that some took the bad times as a prediction of Manasseh. Ellicott's notes read demoralised Judah at 7:1, a collective female enemy probably Babylon and Edom at 7:8, and a remnant returned from captivity at 7:18. Wikipedia's *Book of Micah* article reports formation debated with a long history and a Persian or Hellenistic final stage, some scholars allowing only chapters 1–3 to the eighth-century Micah, chapters 6–7 probably exilic and post-exilic, 7:1–7 a first-person lament whose attribution to Micah is disputed with 7:7 possibly the original book's conclusion, 7:8–10 the voice of fallen Jerusalem, 7:11–13 restoration promised to her, 7:14–17 words of prayer and promise, and a ritual-text or festival theory for the chapter attributed to named scholars. Whether the speaker shifts at 7:7–10 mark prophet, community, or personified city, who the enemy is, and whether any liturgy lies behind the chapter are all left open here; no date, speaker, enemy, or festival is asserted.",
+      "evidence": "Stored text for the range and Micah 1:1; positions paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-micah-04-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "The speaker laments as one gleaning after the harvest with nothing to eat, and says the good and upright have perished while all lie in wait for blood and hunt a brother with a net: \"Woe is me! for I am as when they have gathered the summer fruits, as the grapegleanings of the vintage: there is no cluster to eat: my soul desired the firstripe fruit.\" \"The good man is perished out of the earth: and there is none upright among men: they all lie in wait for blood; they hunt every man his brother with a net.\"",
+      "evidence": "Stored KJV workbook, read in full.",
+      "id": "clm-micah-04-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "Evil is done with both hands earnestly; prince and judge ask for a reward and the great man utters his mischievous desire, so they wrap it up; the best is as a brier and the most upright sharper than a thorn hedge, and the day of the watchmen and visitation comes with perplexity: \"That they may do evil with both hands earnestly, the prince asketh, and the judge asketh for a reward; and the great man, he uttereth his mischievous desire: so they wrap it up.\" \"The best of them is as a brier: the most upright is sharper than a thorn hedge: the day of thy watchmen and thy visitation cometh; now shall be their perplexity.\"",
+      "evidence": "Stored KJV workbook, read in full.",
+      "id": "clm-micah-04-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Trust is withdrawn from friend, guide, and her that lieth in thy bosom, whom the verse does not name by relationship, for the household itself is divided and a man's enemies are the men of his own house: \"Trust ye not in a friend, put ye not confidence in a guide: keep the doors of thy mouth from her that lieth in thy bosom.\" \"For the son dishonoureth the father, the daughter riseth up against her mother, the daughter in law against her mother in law; a man's enemies are the men of his own house.\"",
+      "evidence": "Stored KJV workbook, read in full.",
+      "id": "clm-micah-04-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Against that collapse the voice of the verse resolves to look to the LORD and wait for the God of salvation, saying that God will hear: \"Therefore I will look unto the LORD; I will wait for the God of my salvation: my God will hear me.\" Who is speaking, and whether this voice continues the preceding lament, are not settled by the verse itself.",
+      "evidence": "Stored KJV workbook, read in full.",
+      "id": "clm-micah-04-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The fallen speaker tells a female enemy not to rejoice, confesses sin and bears the LORD's indignation until God pleads the cause and brings the speaker to light, and promises the taunting enemy shame and trampling: \"Rejoice not against me, O mine enemy: when I fall, I shall arise; when I sit in darkness, the LORD shall be a light unto me.\" \"I will bear the indignation of the LORD, because I have sinned against him, until he plead my cause, and execute judgment for me: he will bring me forth to the light, and I shall behold his righteousness.\" \"Then she that is mine enemy shall see it, and shame shall cover her which said unto me, Where is the LORD thy God? mine eyes shall behold her: now shall she be trodden down as the mire of the streets.\" The enemy's identity is unsettled in the readings: Barnes and Ellicott name Babylon and Edom, Ellicott noting the feminine form used collectively and comparing Sennacherib's taunt, Henry leaves the enemies of God's people unnamed, and Wikipedia's *Book of Micah* article hears fallen Jerusalem speaking to her foe. No identification is asserted here.",
+      "evidence": "Stored KJV workbook, read in full; identifications paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-micah-04-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A day of wall-building and a far-removed decree, a coming from Assyria and the fortified cities from sea to sea and mountain to mountain, is set beside a land desolate for the fruit of its dwellers' doings: \"In the day that thy walls are to be built, in that day shall the decree be far removed.\" \"In that day also he shall come even to thee from Assyria, and from the fortified cities, and from the fortress even to the river, and from sea to sea, and from mountain to mountain.\" \"Notwithstanding the land shall be desolate because of them that dwell therein, for the fruit of their doings.\" The wording and horizon are unsettled: Mechon Mamre's rendering makes the day itself far removed and the comers arrive from Assyria to the cities of Egypt and from Egypt to the River; Ellicott likewise reads Egypt where the KJV has fortified cities and takes the decree variously; Barnes reads a captor's decree removed and a gathering from Assyria and Egypt widening to the world; Henry reads deliverance from Babylon under Cyrus with the land long desolate first; Wikipedia's *Book of Micah* article hears fallen Jerusalem promised rebuilding and greater power. Which decree, which cities, who comes, and which restoration, if any single one, is meant are left open here.",
+      "evidence": "Stored KJV workbook, read in full; renderings and horizons paraphrased from Wikipedia, Barnes, Ellicott, Henry, and Mechon Mamre as read.",
+      "id": "clm-micah-04-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Words of prayer ask God to feed his people with his rod, the flock of his heritage dwelling solitarily in the wood in the midst of Carmel, feeding in Bashan and Gilead as in days of old; the speaker is not named in the verse: \"Feed thy people with thy rod, the flock of thine heritage, which dwell solitarily in the wood, in the midst of Carmel: let them feed in Bashan and Gilead, as in the days of old.\"",
+      "evidence": "Stored KJV workbook, read in full.",
+      "id": "clm-micah-04-008"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The following words promise marvellous things as in the coming out of Egypt, without the verses themselves settling whether the speaker has changed; the nations are confounded at their might, hand on mouth and ears deaf, licking dust like a serpent, moving from their holes like worms, afraid of the LORD: \"According to the days of thy coming out of the land of Egypt will I shew unto him marvellous things.\" \"The nations shall see and be confounded at all their might: they shall lay their hand upon their mouth, their ears shall be deaf.\" \"They shall lick the dust like a serpent, they shall move out of their holes like worms of the earth: they shall be afraid of the LORD our God, and shall fear because of thee.\"",
+      "evidence": "Stored KJV workbook, read in full.",
+      "id": "clm-micah-04-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "The chapter closes hymning a God who pardons iniquity and passes by the remnant's transgression, does not retain anger for ever because he delighteth in mercy, turns again in compassion, subdues iniquities, casts all their sins into the depths of the sea, and performs truth to Jacob and mercy to Abraham as sworn to the fathers: \"Who is a God like unto thee, that pardoneth iniquity, and passeth by the transgression of the remnant of his heritage? he retaineth not his anger for ever, because he delighteth in mercy.\" \"He will turn again, he will have compassion upon us; he will subdue our iniquities; and thou wilt cast all their sins into the depths of the sea.\" \"Thou wilt perform the truth to Jacob, and the mercy to Abraham, which thou hast sworn unto our fathers from the days of old.\"",
+      "evidence": "Stored KJV workbook, read in full.",
+      "id": "clm-micah-04-010"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Micah",
+      "bookId": "micah",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 1,
+      "id": "conn-micah-04-001",
+      "note": "Targets Micah 1:1 (\"The word of the LORD that came to Micah the Morasthite in the days of Jotham, Ahaz, and Hezekiah, kings of Judah, which he saw concerning Samaria and Jerusalem.\"). The book's superscription behind chapter 7. Limits: it names three reigns and two capitals but assigns chapter 7 to none of them; it settles neither authorship nor date here.",
+      "startChapter": 1,
+      "startVerse": 1,
+      "type": "background"
+    },
+    {
+      "book": "Micah",
+      "bookId": "micah",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 4,
+      "id": "conn-micah-04-002",
+      "note": "Targets Micah 5:4 (\"And he shall stand and feed in the strength of the LORD, in the majesty of the name of the LORD his God; and they shall abide: for now shall he be great unto the ends of the earth.\"). Feeding the flock, beside the shepherd prayer of Micah 7:14. Limits: there a ruler feeds, here God is asked to feed; shared feeding image only — no identity between the ruler and God, no direction of dependence, and no link beyond the shared image is asserted; the confidence covers the resemblance only.",
+      "startChapter": 5,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 15,
+      "endVerse": 11,
+      "id": "conn-micah-04-003",
+      "note": "Targets Exodus 15:11 (\"Who is like unto thee, O LORD, among the gods? who is like thee, glorious in holiness, fearful in praises, doing wonders?\"). The incomparability question after the sea crossing, beside Micah 7:18. Limits: Exodus hymns holiness and wonders, Micah pardon; echo of form, not quotation.",
+      "startChapter": 15,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 34,
+      "endVerse": 6,
+      "id": "conn-micah-04-004",
+      "note": "Targets Exodus 34:6 (\"And the LORD passed by before him, and proclaimed, The LORD, The LORD God, merciful and gracious, longsuffering, and abundant in goodness and truth,\"). The proclaimed character beside delighting in mercy and performing truth in Micah 7:18–20. Limits: single verse only; Micah does not quote the proclamation, direct dependence on this verse is not asserted, and verse 7 must be read beside it.",
+      "startChapter": 34,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 34,
+      "endVerse": 7,
+      "id": "conn-micah-04-005",
+      "note": "Targets Exodus 34:7 (\"Keeping mercy for thousands, forgiving iniquity and transgression and sin, and that will by no means clear the guilty; visiting the iniquity of the fathers upon the children, and upon the children's children, unto the third and to the fourth generation.\"). Forgiving iniquity and transgression, beside Micah 7:18. Limits: the same verse refuses to clear the guilty and visits iniquity across generations; Micah 7:18 sets pardon in similar words without reproducing the whole, and direct dependence on this verse is not asserted.",
+      "startChapter": 34,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 42,
+      "endVerse": 10,
+      "id": "conn-micah-04-006",
+      "note": "Targets Psalms 42:10 (\"As with a sword in my bones, mine enemies reproach me; while they say daily unto me, Where is thy God?\"). The enemy taunt beside Micah 7:10. Limits: a psalmist's reproach, not Micah's enemy identified; wording differs, the LORD named in Micah.",
+      "startChapter": 42,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 103,
+      "endVerse": 9,
+      "id": "conn-micah-04-007",
+      "note": "Targets Psalms 103:9 (\"He will not always chide: neither will he keep his anger for ever.\"). Anger not kept for ever, beside Micah 7:18. Limits: shared confession, direction of dependence not asserted.",
+      "startChapter": 103,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 103,
+      "endVerse": 12,
+      "id": "conn-micah-04-008",
+      "note": "Targets Psalms 103:12 (\"As far as the east is from the west, so far hath he removed our transgressions from us.\"). Transgressions removed to an unmeasurable distance, beside sins cast into the depths of the sea in Micah 7:19. Limits: different image, removal across the sky against sinking in the sea; no quotation claimed.",
+      "startChapter": 103,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 35,
+      "id": "conn-micah-04-009",
+      "note": "Targets Matthew 10:35 (\"For I am come to set a man at variance against his father, and the daughter against her mother, and the daughter in law against her mother in law.\"). Later reception of the household-division saying beside Micah 7:6, not resemblance alone. Limits: later application in Jesus' teaching; wording differs — set at variance against dishonoureth and riseth up — and the son–father pair is reordered; the thematic type used here must not be read as denying that reception relationship.",
+      "startChapter": 10,
+      "startVerse": 35,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 36,
+      "id": "conn-micah-04-010",
+      "note": "Targets Matthew 10:36 (\"And a man's foes shall be they of his own household.\"). Later reception of the household-foes saying, beside a man's enemies the men of his own house in Micah 7:6, not resemblance alone. Limits: sense carried over, words changed; it does not settle Micah's setting; the thematic type used here must not be read as denying that reception relationship.",
+      "startChapter": 10,
+      "startVerse": 36,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 72,
+      "id": "conn-micah-04-011",
+      "note": "Targets Luke 1:72 (\"To perform the mercy promised to our fathers, and to remember his holy covenant;\"). Mercy performed to the fathers, beside Micah 7:20. Limits: Zechariah's hymn, with closely related mercy-and-covenant wording; truth to Jacob is not reproduced here, and direct dependence on Micah 7:20 specifically is not asserted; the confidence covers the shared wording only.",
+      "startChapter": 1,
+      "startVerse": 72,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 73,
+      "id": "conn-micah-04-012",
+      "note": "Targets Luke 1:73 (\"The oath which he sware to our father Abraham,\"). The oath sworn to Abraham, beside Micah 7:20. Limits: single verse; Luke names Abraham alone where Micah pairs Jacob and Abraham, and direct dependence on Micah 7:20 specifically is not asserted; the confidence covers the shared oath wording only.",
+      "startChapter": 1,
+      "startVerse": 73,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Date debated (Micah 7:1–7:20)",
+    "note": "Authorship, date, and unity are debated, from an eighth-century Micah of Moresheth in the days of Jotham, Ahaz, and Hezekiah to editorial-growth proposals assigning parts of the book later. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "micah",
+  "fullRange": {
+    "book": "Micah",
+    "bookId": "micah",
+    "endChapter": 7,
+    "endVerse": 20,
+    "startChapter": 7,
+    "startVerse": 1
+  },
+  "id": "category-micah-who-is-a-god-like-unto-thee",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Micah",
+    "bookId": "micah",
+    "endChapter": 7,
+    "endVerse": 20,
+    "startChapter": 7,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-23",
+    "notes": "Micah category 04 (narrativeOrder 280) built from the approved research after source registration. 10 claims ({'debated': 3, 'established': 3, 'probable': 4}), 12 connection objects from 12 connection rows (exact-target), coverage Micah 7:1–7:20. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James wording carries descriptive attribution only. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-micah",
+    "source-ellicott-commentary-micah",
+    "source-henry-commentary-micah",
+    "source-mechon-mamre-micah-masoretic-text",
+    "source-wikipedia-book-of-micah"
+  ],
+  "status": "in-review",
+  "title": "Who Is a God Like unto Thee",
+  "topics": []
+}

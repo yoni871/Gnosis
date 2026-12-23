@@ -1,0 +1,232 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Unity and date are unsettled, above all for chapter 4. The range itself names no king or date; Micah 1:1 names Jotham, Ahaz, and Hezekiah, and Jeremiah 26:18 places the 3:12 saying in Hezekiah's days. Barnes and Henry, in introductions read in full, receive the whole as the eighth-century Micah's, Barnes arguing the book's three divisions, its abrupt judgment-to-mercy transitions, and its Babylon prediction fit that setting. Wikipedia's *Book of Micah* article reports formation debated, a consensus final stage in the Persian or Hellenistic period with formation-versus-finalisation contested, some but not all scholars accepting only chapters 1–3 as late eighth-century material, chapters 4–5 as probably exilic and post-exilic, and the latest material post-exilic after 515 BCE. The question remains open and no date is assigned.",
+      "evidence": "Stored text for the range and Micah 1:1; positions paraphrased from Wikipedia, Barnes, and Henry as read.",
+      "id": "clm-micah-02-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Micah summons the heads of Jacob and princes of the house of Israel, whose office is to know judgment, charges them with hating good and loving evil and devouring the people as flesh for the pot, and warns that when they cry to the LORD he will not hear but hide his face: \"Hear, I pray you, O heads of Jacob, and ye princes of the house of Israel; Is it not for you to know judgment?\" \"Who also eat the flesh of my people, and flay their skin from off them; and they break their bones, and chop them in pieces, as for the pot, and as flesh within the caldron.\" \"Then shall they cry unto the LORD, but he will not hear them: he will even hide his face from them at that time, as they have behaved themselves ill in their doings.\"",
+      "evidence": "Stored KJV text, read in full; naming the speaker as Micah is a gloss on the unnamed voice, hence probable.",
+      "id": "clm-micah-02-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "The prophets who make the people err bite with their teeth and cry peace to those who feed them, preparing war against whoever puts nothing in their mouths; therefore night and darkness come on them, the seers are ashamed and cover their lips, for there is no answer of God: \"Thus saith the LORD concerning the prophets that make my people err, that bite with their teeth, and cry, Peace; and he that putteth not into their mouths, they even prepare war against him.\" \"Therefore night shall be unto you, that ye shall not have a vision; and it shall be dark unto you, that ye shall not divine; and the sun shall go down over the prophets, and the day shall be dark over them.\" \"Then shall the seers be ashamed, and the diviners confounded: yea, they shall all cover their lips; for there is no answer of God.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-micah-02-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Against the silenced prophets Micah declares himself full of power by the spirit of the LORD, and of judgment and might, to declare to Jacob his transgression and to Israel his sin: \"But truly I am full of power by the spirit of the LORD, and of judgment, and of might, to declare unto Jacob his transgression, and to Israel his sin.\"",
+      "evidence": "Stored KJV text, read in full; naming the speaker as Micah is a gloss on the unnamed voice, hence probable.",
+      "id": "clm-micah-02-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "The heads abhor judgment and pervert all equity, build Zion with blood and Jerusalem with iniquity; heads judge for reward, priests teach for hire, and prophets divine for money, yet lean on the LORD saying he is among them and none evil can come: \"Hear this, I pray you, ye heads of the house of Jacob, and princes of the house of Israel, that abhor judgment, and pervert all equity.\" \"They build up Zion with blood, and Jerusalem with iniquity.\" \"The heads thereof judge for reward, and the priests thereof teach for hire, and the prophets thereof divine for money: yet will they lean upon the LORD, and say, Is not the LORD among us? none evil can come upon us.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-micah-02-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "Therefore, for their sake, Zion shall be plowed as a field, Jerusalem become heaps, and the mountain of the house as the high places of the forest: \"Therefore shall Zion for your sake be plowed as a field, and Jerusalem shall become heaps, and the mountain of the house as the high places of the forest.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-micah-02-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] In the last days the mountain of the house of the LORD is established above the hills, peoples flow to it, many nations come to be taught his ways as law goes forth from Zion, and under his judgment they beat swords into plowshares and spears into pruninghooks and learn war no more: \"But in the last days it shall come to pass, that the mountain of the house of the LORD shall be established in the top of the mountains, and it shall be exalted above the hills; and people shall flow unto it.\" \"And he shall judge among many people, and rebuke strong nations afar off; and they shall beat their swords into plowshares, and their spears into pruninghooks: nation shall not lift up a sword against nation, neither shall they learn war any more.\" The wording is near-identical to Isaiah 2:2–4, and dependence is unsettled: Barnes and Pusey, quoted by Ellicott, hold the prophecy originally Micah's, prefixed by Isaiah to his second chapter, arguing its close join to 3:12 in Micah and its marked displacement in Isaiah; Ellicott calls Pusey's verdict too sweeping, records Micah-first, Isaiah-first, and common older prophecy as live options with preponderance then favouring Micah; Henry treats the two prophets as contemporary witnesses saying the same thing; Wikipedia describes 4:1–5 as a later passage almost identical to Isaiah 2:2–4 within probably exilic and post-exilic restoration material. Direction of dependence remains open.",
+      "evidence": "Stored KJV text, read in full; positions paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-micah-02-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Each sits under his vine and fig tree and none makes them afraid, for the mouth of the LORD of hosts has spoken it; and while all people walk in the name of their god, the speakers will walk in the name of the LORD their God for ever and ever: \"But they shall sit every man under his vine and under his fig tree; and none shall make them afraid: for the mouth of the LORD of hosts hath spoken it.\" \"For all people will walk every one in the name of his god, and we will walk in the name of the LORD our God for ever and ever.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-micah-02-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "In that day the LORD assembles her that halteth, gathers her that is driven out and afflicted, makes the halted a remnant and the cast far off a strong nation, and reigns over them in mount Zion from henceforth even for ever: \"In that day, saith the LORD, will I assemble her that halteth, and I will gather her that is driven out, and her that I have afflicted;\" \"And I will make her that halted a remnant, and her that was cast far off a strong nation: and the LORD shall reign over them in mount Zion from henceforth, even for ever.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-micah-02-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] To the tower of the flock, the strong hold of the daughter of Zion, it shall come, even the first dominion, and the kingdom shall come to the daughter of Jerusalem: \"And thou, O tower of the flock, the strong hold of the daughter of Zion, unto thee shall it come, even the first dominion; the kingdom shall come to the daughter of Jerusalem.\" What the tower and the first dominion denote is unsettled in the readings: Ellicott takes the tower as Jerusalem itself, protection of the flock, with the ancient dominion returning in Messiah, preferring this to Migdol-Edar near Bethlehem; Barnes holds both the shepherd tower near Bethlehem and Ophel, Jerusalem's stronghold, in view as images of lowliness, and reads \"first\" as former — the Davidic line's dominion returning, not necessarily David-and-Solomon temporal greatness; Henry records tower-of-Edar, Bethlehem, sheep-gate, and Jerusalem/Zion proposals, and reads the first dominion as Davidic dignity restored in Messiah's kingdom rather than under Zerubbabel. Mechon Mamre's Hebrew–English presentation names the tower Migdal-eder and renders the dominion as former, without settling either identification. No identification is asserted.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, Henry, and Mechon Mamre as read.",
+      "id": "clm-micah-02-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Daughter Zion cries aloud in travail as though no king or counsellor remained, must go forth out of the city, dwell in the field, and go even to Babylon, and there be delivered and redeemed from her enemies: \"Now why dost thou cry out aloud? is there no king in thee? is thy counsellor perished? for pangs have taken thee as a woman in travail.\" \"Be in pain, and labour to bring forth, O daughter of Zion, like a woman in travail: for now shalt thou go forth out of the city, and thou shalt dwell in the field, and thou shalt go even to Babylon; there shalt thou be delivered; there the LORD shall redeem thee from the hand of thine enemies.\" What the Babylon reference implies for date is unsettled: Barnes and Ellicott note Assyria, not Babylon, was the scourge in Micah's time and Babylon then scarcely considered, and receive the verse as prediction of Judah's later captivity and deliverance there; Henry likewise reads captivity in Babylon ended under Cyrus; Wikipedia reports the Babylon references and likeness to Isaiah 41:15–16 suggesting a later period for 4:9 onward, unclear whether during or after the siege of 586. The dating implication remains open.",
+      "evidence": "Stored KJV text, read in full; positions paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-micah-02-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "Many nations gather against Zion saying let her be defiled and let their eye look on her, not knowing the LORD's thoughts or counsel, who gathers them as sheaves into the floor; Zion is to arise and thresh with horn of iron and hoofs of brass, beating many people in pieces, their gain consecrated to the LORD: \"Now also many nations are gathered against thee, that say, Let her be defiled, and let our eye look upon Zion.\" \"But they know not the thoughts of the LORD, neither understand they his counsel: for he shall gather them as the sheaves into the floor.\" \"Arise and thresh, O daughter of Zion: for I will make thine horn iron, and I will make thy hoofs brass: and thou shalt beat in pieces many people: and I will consecrate their gain unto the LORD, and their substance unto the Lord of the whole earth.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-micah-02-012"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 26,
+      "endVerse": 18,
+      "id": "conn-micah-02-001",
+      "note": "Targets Jeremiah 26:18 (\"Micah the Morasthite prophesied in the days of Hezekiah king of Judah, and spake to all the people of Judah, saying, Thus saith the LORD of hosts; Zion shall be plowed like a field, and Jerusalem shall become heaps, and the mountain of the house as the high places of a forest.\"). The elders quote Micah 3:12, with \"like\" for \"as\" and without \"for your sake\" — quotation and reception, not merely a shared theme. Limits: reception of 3:12 only; it places that saying in Hezekiah's days and settles neither chapter 4's date nor the whole book's unity.",
+      "startChapter": 26,
+      "startVerse": 18,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 26,
+      "endVerse": 19,
+      "id": "conn-micah-02-002",
+      "note": "Targets Jeremiah 26:19 (\"Did Hezekiah king of Judah and all Judah put him at all to death? did he not fear the LORD, and besought the LORD, and the LORD repented him of the evil which he had pronounced against them? Thus might we procure great evil against our souls.\"). Hezekiah's response to the 3:12 saying, beside the doom of Micah 3:12. Limits: the elders' precedent argument in Jeremiah's trial; no quotation of Micah claimed.",
+      "startChapter": 26,
+      "startVerse": 19,
+      "type": "background"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 2,
+      "id": "conn-micah-02-003",
+      "note": "Targets Isaiah 2:2 (\"And it shall come to pass in the last days, that the mountain of the LORD's house shall be established in the top of the mountains, and shall be exalted above the hills; and all nations shall flow unto it.\"). Near-identical to Micah 4:1, with \"all nations\" where Micah has \"people\". Limits: direction of dependence remains debated; neither priority nor a common source is asserted.",
+      "startChapter": 2,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 4,
+      "id": "conn-micah-02-004",
+      "note": "Targets Isaiah 2:4 (\"And he shall judge among the nations, and shall rebuke many people: and they shall beat their swords into plowshares, and their spears into pruninghooks: nation shall not lift up sword against nation, neither shall they learn war any more.\"). Near-identical to Micah 4:3, with small wording differences in the judging clause. Limits: direction of dependence remains debated; the shared wording alone settles nothing.",
+      "startChapter": 2,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Joel",
+      "bookId": "joel",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 10,
+      "id": "conn-micah-02-005",
+      "note": "Targets Joel 3:10 (\"Beat your plowshares into swords, and your pruninghooks into spears: let the weak say, I am strong.\"). The plowshares image reversed for war, beside Micah 4:3. Limits: reversal of a shared image; which text, if either, answers the other is not asserted.",
+      "startChapter": 3,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 25,
+      "id": "conn-micah-02-006",
+      "note": "Targets 1 Kings 4:25 (\"And Judah and Israel dwelt safely, every man under his vine and under his fig tree, from Dan even to Beersheba, all the days of Solomon.\"). The vine-and-fig-tree security of Micah 4:4 in Solomon's days. Limits: idiom background only; no quotation claimed.",
+      "startChapter": 4,
+      "startVerse": 25,
+      "type": "background"
+    },
+    {
+      "book": "Zephaniah",
+      "bookId": "zephaniah",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 19,
+      "id": "conn-micah-02-007",
+      "note": "Targets Zephaniah 3:19 (\"Behold, at that time I will undo all that afflict thee: and I will save her that halteth, and gather her that was driven out; and I will get them praise and fame in every land where they have been put to shame.\"). Her that halteth saved and the driven out gathered, beside Micah 4:6–7. Limits: shared remnant language; dependence either way is not asserted.",
+      "startChapter": 3,
+      "startVerse": 19,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "debated",
+      "endChapter": 35,
+      "endVerse": 21,
+      "id": "conn-micah-02-008",
+      "note": "Targets Genesis 35:21 (\"And Israel journeyed, and spread his tent beyond the tower of Edar.\"). The tower of Edar, one proposed identification for the tower of the flock at Micah 4:8. Limits: the identification remains debated; this verse does not settle it.",
+      "startChapter": 35,
+      "startVerse": 21,
+      "type": "background"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 41,
+      "endVerse": 15,
+      "id": "conn-micah-02-009",
+      "note": "Targets Isaiah 41:15 (\"Behold, I will make thee a new sharp threshing instrument having teeth: thou shalt thresh the mountains, and beat them small, and shalt make the hills as chaff.\"). Threshing the nations, beside Micah 4:12–13. Limits: shared threshing image only; dependence either way is not asserted.",
+      "startChapter": 41,
+      "startVerse": 15,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Date debated (Micah 3:1–4:13)",
+    "note": "Authorship, date, and unity are debated, from an eighth-century Micah of Moresheth in the days of Jotham, Ahaz, and Hezekiah to editorial-growth proposals assigning parts of the book later. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "micah",
+  "fullRange": {
+    "book": "Micah",
+    "bookId": "micah",
+    "endChapter": 4,
+    "endVerse": 13,
+    "startChapter": 3,
+    "startVerse": 1
+  },
+  "id": "category-micah-hear-i-pray-you-o-heads-of-jacob",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Micah",
+    "bookId": "micah",
+    "endChapter": 4,
+    "endVerse": 13,
+    "startChapter": 3,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-23",
+    "notes": "Micah category 02 (narrativeOrder 278) built from the approved research after source registration. 12 claims ({'debated': 4, 'probable': 2, 'established': 6}), 9 connection objects from 9 connection rows (exact-target), coverage Micah 3:1–4:13. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James wording carries descriptive attribution only. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-micah",
+    "source-ellicott-commentary-micah",
+    "source-henry-commentary-micah",
+    "source-mechon-mamre-micah-masoretic-text",
+    "source-wikipedia-book-of-micah"
+  ],
+  "status": "in-review",
+  "title": "Hear, I Pray You, O Heads of Jacob",
+  "topics": []
+}
