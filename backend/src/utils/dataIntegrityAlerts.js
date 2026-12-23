@@ -14,6 +14,7 @@
 // endpoint (docs/DataIntegrity.md) — this module covers failures
 // the endpoint itself observes.
 const { DEFAULT_EMAIL_FROM } = require("./emailTemplate");
+const { sendEscalation } = require("./escalationAlerts");
 
 const ALERT_KINDS = {
     "checks-failed": "the daily data-integrity run found failing or errored checks",
@@ -29,6 +30,7 @@ async function sendDataIntegrityAlert(kind, { fetchImpl = globalThis.fetch, env 
     const to = env.DATA_INTEGRITY_ALERT_EMAIL || "studygnosis.general@gmail.com";
     if (!apiKey || !from) {
         console.error(`[data-integrity] alert ${kind} (email not configured)`);
+        await sendEscalation(kind, detail, { fetchImpl, env });
         return { sent: false, reason: "not-configured" };
     }
     try {
@@ -49,9 +51,11 @@ async function sendDataIntegrityAlert(kind, { fetchImpl = globalThis.fetch, env 
             signal: AbortSignal.timeout(5000),
         });
         if (!response.ok) throw new Error("provider rejected");
+        await sendEscalation(kind, detail, { fetchImpl, env });
         return { sent: true };
     } catch {
         console.error(`[data-integrity] alert ${kind} (email delivery failed)`);
+        await sendEscalation(kind, detail, { fetchImpl, env });
         return { sent: false, reason: "delivery-failed" };
     }
 }

@@ -224,3 +224,21 @@ DELETE FROM known_login_devices WHERE last_seen_at < now() - interval '12 months
   They landed in the follow-up PR3 — see `docs/AccountNotifications.md`;
   the new-device email is wired into `services/loginDevices.js`.
 - No acknowledgement workflow beyond the window semantics above.
+
+## Durable push escalation (webhook)
+
+All three operational alert senders (data-integrity, refresh-reuse,
+retention) also attempt one generic HTTPS webhook POST via
+`backend/src/utils/escalationAlerts.js`, after the email attempt and
+regardless of its outcome. The payload is fixed and sanitized —
+`{source, environment, kind, detail, at}` only; no user ids, counts,
+row data, or secrets. The channel is **inert until the owner sets
+`ALERT_ESCALATION_WEBHOOK_URL`** (https only, no embedded credentials
+or fragment; redirects are not followed), with optional
+`ALERT_ESCALATION_WEBHOOK_TOKEN` bearer and `ALERT_ENVIRONMENT`
+label (`preview`/`production`). The owner chooses and provisions the
+destination (e.g. an ntfy topic or Pushover gateway subscribed on
+their phone); merging this code creates no account and changes no
+behaviour. Activation per environment (separate approval): set the
+URL/token/label, redeploy, force one alert, confirm phone receipt
+with the correct environment label. Rollback: unset the URL.

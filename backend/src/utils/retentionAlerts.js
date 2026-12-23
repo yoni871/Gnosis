@@ -16,6 +16,7 @@
 // endpoint (docs/SecurityEvents.md) — this module covers failures
 // the endpoint itself observes.
 const { DEFAULT_EMAIL_FROM } = require("./emailTemplate");
+const { sendEscalation } = require("./escalationAlerts");
 
 const ALERT_KINDS = {
     "missed-run": "the daily sweep found a previous-success gap over 36 hours",
@@ -39,6 +40,7 @@ async function sendRetentionAlert(kind, { fetchImpl = globalThis.fetch, env = pr
     const to = env.SECURITY_EVENT_RETENTION_ALERT_EMAIL || "studygnosis.general@gmail.com";
     if (!apiKey || !from) {
         console.error(`[retention] alert ${kind} (email not configured)`);
+        await sendEscalation(kind, detail, { fetchImpl, env });
         return { sent: false, reason: "not-configured" };
     }
     try {
@@ -59,9 +61,11 @@ async function sendRetentionAlert(kind, { fetchImpl = globalThis.fetch, env = pr
             signal: AbortSignal.timeout(5000),
         });
         if (!response.ok) throw new Error("provider rejected");
+        await sendEscalation(kind, detail, { fetchImpl, env });
         return { sent: true };
     } catch {
         console.error(`[retention] alert ${kind} (email delivery failed)`);
+        await sendEscalation(kind, detail, { fetchImpl, env });
         return { sent: false, reason: "delivery-failed" };
     }
 }
