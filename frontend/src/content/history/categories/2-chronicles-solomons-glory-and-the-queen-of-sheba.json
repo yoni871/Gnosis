@@ -22,11 +22,11 @@
     "endVerse": 31
   },
   "date": {
-    "type": "unknown",
-    "label": "Undated 2 Chronicles narrative",
-    "yearStart": null,
-    "yearEnd": null,
-    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+    "type": "approximate",
+    "label": "c. 970–930 BCE (conventional reign of Solomon)",
+    "yearStart": -970,
+    "yearEnd": -930,
+    "note": "Approximate conventional dating from the category's probable claims; individual episodes are not independently dated to a specific year within this range."
   },
   "locations": [],
   "topics": [],
