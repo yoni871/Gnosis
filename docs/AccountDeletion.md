@@ -45,12 +45,13 @@ docs/PasswordReset.md).
 ### Security events
 
 After commit, the endpoint writes an `account_deletion.completed` event
-through the allowlisted `audit()` helper. The event contains the deleted
-account's historical user ID. `security_events` has no foreign key to
-`users`, so account deletion does not remove earlier events for that ID.
-The runtime role cannot delete audit rows. See `docs/SecurityEvents.md`
-for the currently documented operator purge; no scheduled purge is
-configured in this repository.
+through the allowlisted `audit()` helper with `user_id = NULL`. During
+the deletion transaction, the `users_anonymize_security_events` trigger
+sets `user_id = NULL` on that account's earlier security events. Event
+kinds and timestamps remain until the scheduled retention purge; the
+runtime role cannot update or delete those rows. The schedule has been
+verified in Preview, but Production activation and verification remain
+separate. See `docs/SecurityEvents.md`.
 
 ## Expired-auth purge
 
@@ -92,12 +93,53 @@ only, and a re-run finds nothing left to delete.
   Their actual retention and deletion timing cannot be verified from
   this repository; see `docs/EncryptedBackupsAndRecovery.md`.
 
+### Phase 9 Production verification and recovery risk
+
+The application deletion and retention tests from Phases 3–8 are reusable;
+they do not prove the deployed Production database grants, triggers, or
+schedules. Before closing Phase 9 item #12, obtain independent QA review
+of sanitized Production evidence for:
+
+1. The deployed frontend/backend revisions and published Terms and Privacy
+   versions. Confirm the Privacy Policy still accurately describes active
+   deletion, security-event anonymization, pseudonymous legal evidence,
+   and the limits of provider backup/log deletion. Obtain the actual Neon
+   recovery-window and retention facts for each Production project and
+   branch from the operator; do not substitute an older six-hour claim or
+   the proposed independent-backup retention schedule.
+2. The App runtime role's `DELETE ON users` grant, user-data cascade
+   relationships, `users_anonymize_security_events` trigger, and legal
+   evidence deletion-stamp trigger. Verify the role cannot directly alter
+   security or legal evidence. These checks follow the separately approved
+   Production migration and environment verification.
+3. One separately authorized synthetic-account deletion in Production:
+   correct password succeeds; a wrong password changes nothing; owned
+   active rows and sessions disappear; another synthetic account remains;
+   earlier security events and the completion event have no user ID; and
+   pseudonymous legal evidence remains with its deletion timestamp. Record
+   counts and booleans only, never private content or credentials.
+4. Successful Production security-event and legal-evidence retention
+   schedule runs, ledger rows, health checks, and external failure alerts.
+   Preview activation is not Production evidence. Do not repeat the full
+   local integration suites without a specific code or schema change.
+
+Owner decision for Phase 9: recovery uses Neon point-in-time recovery;
+independent off-site backups remain dormant and item #10 is deferred, not
+passed. The external deletion ledger and post-restore re-deletion system
+are deferred until independent backups are implemented. A Neon restore
+to a point before an account deletion can reintroduce that account's data.
+Therefore a recovered branch must not serve users until the owner approves
+its privacy impact and a case-specific reconciliation plan. Registration
+remains closed during recovery. This deferral is a residual recovery risk,
+not evidence that restored deletions are automatically replayed.
+
 ### Legal evidence after deletion
 
-Account deletion removes the account-linked Terms acceptance row, but
-minimal pseudonymous acceptance evidence (accepted version, acceptance
-time, random subject reference; no name, email, IP address, or study
-content) is retained for 4 years after deletion and then automatically
-deleted by the daily legal-evidence sweep, unless a narrowly scoped
-legal hold applies to that specific record. See
+Account deletion removes the account-linked Terms acceptance and sensitive
+data consent state rows, but minimal pseudonymous acceptance and consent
+evidence remains for 4 years after deletion. Notice evidence remains for
+4 years from the notice. The daily legal-evidence sweep then deletes
+unheld expired records; a narrowly scoped legal hold may retain a specific
+record longer. These evidence tables contain no name, email, IP address,
+or study content. See
 `docs/LegalPolicyVersionsAndNotices.md`.
