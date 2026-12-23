@@ -122,7 +122,7 @@
     },
     {
       "kind": "constraint",
-      "name": "login_step_up_challenges.login_step_up_challenges_attempts_check",
+      "name": "login_step_up_challenges.login_step_up_challenges_attempts_chec",
       "definition": {
         "sql": "CHECK (((attempts >= 0) AND (attempts <= 5)))",
         "validated": true
@@ -130,7 +130,7 @@
     },
     {
       "kind": "constraint",
-      "name": "login_step_up_challenges.login_step_up_challenges_consumed_reason_check",
+      "name": "login_step_up_challenges.login_step_up_challenges_consumed_reas",
       "definition": {
         "sql": "CHECK ((consumed_reason = ANY (ARRAY['used'::text, 'superseded'::text, 'attempts_exceeded'::text])))",
         "validated": true
@@ -146,7 +146,7 @@
     },
     {
       "kind": "constraint",
-      "name": "login_step_up_challenges.login_step_up_challenges_token_hash_key",
+      "name": "login_step_up_challenges.login_step_up_challenges_token_hash_ke",
       "definition": {
         "sql": "UNIQUE (token_hash)",
         "validated": true
