@@ -1,0 +1,190 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, and genre are unsettled. The text names only Jonah son of Amittai and no king or datable event. Barnes and Henry take Jonah himself as author, the prophet of 2 Kings 14:25 under Jeroboam II, and the book as history; Ellicott records literal history, fiction, parable, allegory, myth, dream, and enlarged historical basis without settling, and gives up authorship and date for want of data. Wikipedia's *Book of Jonah* article reports most scholars dating composition long after the events, postexilic on Aramaic-linked words and motifs, generally fictional and often partly satirical, with a Hellenistic proposal and a recorded dissent. Neither side is settled here and no date is assigned.",
+      "evidence": "Stored text for the range; positions paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-jonah-01-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "The word of the LORD came to Jonah son of Amittai, commanding him to arise, go to Nineveh, that great city, and cry against it, for their wickedness is come up before God: \"Now the word of the LORD came unto Jonah the son of Amittai, saying,\" \"Arise, go to Nineveh, that great city, and cry against it; for their wickedness is come up before me.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-jonah-01-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jonah rose to flee to Tarshish from the presence of the LORD, went down to Joppa, found a ship going to Tarshish, paid the fare, and went down into it: \"But Jonah rose up to flee unto Tarshish from the presence of the LORD, and went down to Joppa; and he found a ship going to Tarshish: so he paid the fare thereof, and went down into it, to go with them unto Tarshish from the presence of the LORD.\" Where Tarshish was is unsettled in the readings: Barnes and Ellicott identify it with Tartessus in south-west Spain, the far west opposite Nineveh in the north-east, while Henry records Tarsus in Cilicia as some held and the sea itself, no port intended, as another reading. Joppa is read as the coastal port, now Jaffa. No identification is asserted here.",
+      "evidence": "Stored KJV text, read in full; identifications paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-jonah-01-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD sent a great wind and mighty tempest so the ship was like to be broken; the mariners were afraid, cried every man to his god, and cast the wares into the sea to lighten it, while Jonah had gone down into the sides of the ship and was fast asleep: \"But the LORD sent out a great wind into the sea, and there was a mighty tempest in the sea, so that the ship was like to be broken.\" \"But Jonah was gone down into the sides of the ship; and he lay, and was fast asleep.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-jonah-01-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "The shipmaster came to Jonah and rebuked his sleep, bidding him arise and call on his God, if so be God would think on them that they perish not: \"What meanest thou, O sleeper? arise, call upon thy God, if so be that God will think upon us, that we perish not.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-jonah-01-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "The mariners cast lots to know for whose cause the evil was on them, and the lot fell on Jonah: \"Come, and let us cast lots, that we may know for whose cause this evil is upon us. So they cast lots, and the lot fell upon Jonah.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-jonah-01-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "Questioned on cause, occupation, origin, country, and people, Jonah confessed he was a Hebrew who feared the LORD, God of heaven, maker of sea and dry land; the men were exceedingly afraid and asked why he had done this, knowing he fled from the LORD's presence because he had told them: \"I am an Hebrew; and I fear the LORD, the God of heaven, which hath made the sea and the dry land.\" \"Why hast thou done this? For the men knew that he fled from the presence of the LORD, because he had told them.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-jonah-01-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Asked what to do to him that the sea might be calm, Jonah told them to take him up and cast him into the sea, for he knew the great tempest was on them for his sake: \"Take me up, and cast me forth into the sea; so shall the sea be calm unto you: for I know that for my sake this great tempest is upon you.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-jonah-01-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "The men nevertheless rowed hard to bring the ship to land and could not, for the sea wrought and was tempestuous; then they cried to the LORD not to let them perish for this man's life or lay innocent blood on them, for he had done as it pleased him: \"Nevertheless the men rowed hard to bring it to the land; but they could not: for the sea wrought, and was tempestuous against them.\" \"We beseech thee, O LORD, we beseech thee, let us not perish for this man's life, and lay not upon us innocent blood: for thou, O LORD, hast done as it pleased thee.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-jonah-01-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "They took up Jonah and cast him into the sea, and the sea ceased from her raging; the men feared the LORD exceedingly, offered a sacrifice, and made vows: \"So they took up Jonah, and cast him forth into the sea: and the sea ceased from her raging.\" \"Then the men feared the LORD exceedingly, and offered a sacrifice unto the LORD, and made vows.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-jonah-01-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The LORD had prepared a great fish to swallow Jonah, and Jonah was in its belly three days and three nights: \"Now the LORD had prepared a great fish to swallow up Jonah. And Jonah was in the belly of the fish three days and three nights.\" The text names no species: the Hebrew is read in the sources as great fish, the Greek rendering as a huge sea creature, and whale as a later English rendering. Ellicott lists whale, shark, ship or inn sign, specially created fish, and dragon in early art without settling; Barnes argues a great fish, possibly a white shark, and literal preservation; Henry reads a whale and miraculous preservation. Whether the episode is literal history, parable, or another genre, what creature is meant, and how the three days and nights are to be reckoned are all left open here; no species and no historicity verdict is asserted.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-jonah-01-011"
+    }
+  ],
+  "connections": [
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "probable",
+      "endChapter": 14,
+      "endVerse": 25,
+      "id": "conn-jonah-01-001",
+      "note": "Targets 2 Kings 14:25 (\"He restored the coast of Israel from the entering of Hamath unto the sea of the plain, according to the word of the LORD God of Israel, which he spake by the hand of his servant Jonah, the son of Amittai, the prophet, which was of Gathhepher.\"). The same name and patronymic as Jonah 1:1, placed under Jeroboam II. Limits: background for the figure only; it does not settle the book's authorship or date.",
+      "startChapter": 14,
+      "startVerse": 25,
+      "type": "background"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 11,
+      "id": "conn-jonah-01-002",
+      "note": "Targets Genesis 10:11 (\"Out of that land went forth Asshur, and builded Nineveh, and the city Rehoboth, and Calah,\"). Nineveh's building in the table of nations, behind the great city of Jonah 1:2. Limits: origin notice only; nothing about the city's state in Jonah's narrative.",
+      "startChapter": 10,
+      "startVerse": 11,
+      "type": "background"
+    },
+    {
+      "book": "Nahum",
+      "bookId": "nahum",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 1,
+      "id": "conn-jonah-01-003",
+      "note": "Targets Nahum 3:1 (\"Woe to the bloody city! it is all full of lies and robbery; the prey departeth not;\"). Nineveh's violence, beside the wickedness come up before God in Jonah 1:2. Limits: Nahum addresses a later, unrepentant Nineveh; no quotation claimed.",
+      "startChapter": 3,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 23,
+      "endVerse": 6,
+      "id": "conn-jonah-01-004",
+      "note": "Targets Isaiah 23:6 (\"Pass ye over to Tarshish; howl, ye inhabitants of the isle.\"). Tarshish as a destination reached by sea, beside the ship of Jonah 1:3. Limits: the verse does not locate Tarshish.",
+      "startChapter": 23,
+      "startVerse": 6,
+      "type": "background"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "probable",
+      "endChapter": 27,
+      "endVerse": 12,
+      "id": "conn-jonah-01-005",
+      "note": "Targets Ezekiel 27:12 (\"Tarshish was thy merchant by reason of the multitude of all kind of riches; with silver, iron, tin, and lead, they traded in thy fairs.\"). Tarshish as a far trading partner in metals, beside the fare-paying voyage of Jonah 1:3. Limits: trade background only; identification with any one port is not settled by this verse.",
+      "startChapter": 27,
+      "startVerse": 12,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 40,
+      "id": "conn-jonah-01-006",
+      "note": "Targets Matthew 12:40 (\"For as Jonas was three days and three nights in the whale's belly; so shall the Son of man be three days and three nights in the heart of the earth.\"). The three days and nights of Jonah 1:17 taken up as a sign. Limits: later interpretation, not a quotation of Jonah; its whale wording differs from Jonah's great fish, and it settles neither species nor genre here.",
+      "startChapter": 12,
+      "startVerse": 40,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Date debated (Jonah 1:1–1:17)",
+    "note": "Authorship, date, and genre are debated, from an eighth-century prophet under Jeroboam II to postexilic composition proposals. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "jonah",
+  "fullRange": {
+    "book": "Jonah",
+    "bookId": "jonah",
+    "endChapter": 1,
+    "endVerse": 17,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-jonah-arise-go-to-nineveh",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Jonah",
+    "bookId": "jonah",
+    "endChapter": 1,
+    "endVerse": 17,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-22",
+    "notes": "Jonah category 01 (narrativeOrder 274) built from the approved research after source registration. 11 claims ({'debated': 3, 'established': 8}), 6 connection objects from 6 connection rows (exact-target), coverage Jonah 1:1–1:17. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James wording carries descriptive attribution only. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-jonah",
+    "source-ellicott-commentary-jonah",
+    "source-henry-commentary-jonah",
+    "source-mechon-mamre-jonah-masoretic-text",
+    "source-wikipedia-book-of-jonah"
+  ],
+  "status": "in-review",
+  "title": "Arise, Go to Nineveh",
+  "topics": []
+}
