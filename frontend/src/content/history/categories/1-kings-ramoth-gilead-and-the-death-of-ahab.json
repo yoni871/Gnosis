@@ -22,11 +22,11 @@
     "endVerse": 53
   },
   "date": {
-    "type": "unknown",
-    "label": "Undated 1 Kings narrative",
-    "yearStart": null,
-    "yearEnd": null,
-    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+    "type": "proposed",
+    "label": "853 BCE (anchor: Qarqar)",
+    "yearStart": -853,
+    "yearEnd": -853,
+    "note": "Proposed single-year anchor placement (Qarqar), not a span date for the whole category and not an independently established date."
   },
   "locations": [],
   "topics": [],

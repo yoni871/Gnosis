@@ -22,11 +22,11 @@
     "endVerse": 30
   },
   "date": {
-    "type": "unknown",
-    "label": "Undated 2 Kings narrative",
-    "yearStart": null,
-    "yearEnd": null,
-    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+    "type": "proposed",
+    "label": "597 BCE (anchor: first capture of Jerusalem)",
+    "yearStart": -597,
+    "yearEnd": -597,
+    "note": "Proposed single-year anchor placement at the first capture of Jerusalem; the final destruction is not dated by this anchor."
   },
   "locations": [],
   "topics": [],

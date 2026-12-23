@@ -209,11 +209,11 @@
     }
   ],
   "date": {
-    "type": "unknown",
-    "label": "Undated Esther narrative",
-    "yearStart": null,
-    "yearEnd": null,
-    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+    "type": "proposed",
+    "label": "c. 474 BCE (anchor: twelfth year, on the Ahasuerus = Xerxes I reconstruction)",
+    "yearStart": -474,
+    "yearEnd": -474,
+    "note": "Proposed single-year anchor placement: the twelfth year, on the reconstruction identifying Ahasuerus with Xerxes I; not an independently established date."
   },
   "era": "esther",
   "fullRange": {

@@ -22,11 +22,11 @@
     "endVerse": 37
   },
   "date": {
-    "type": "unknown",
-    "label": "Undated 2 Kings narrative",
-    "yearStart": null,
-    "yearEnd": null,
-    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+    "type": "proposed",
+    "label": "609 BCE (anchor: Josiah's death)",
+    "yearStart": -609,
+    "yearEnd": -609,
+    "note": "Proposed single-year anchor placement at Josiah's death; the reform narrative leading to it is not dated to this single year."
   },
   "locations": [],
   "topics": [],

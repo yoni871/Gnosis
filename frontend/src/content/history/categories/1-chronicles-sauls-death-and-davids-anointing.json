@@ -22,11 +22,11 @@
     "endVerse": 40
   },
   "date": {
-    "type": "unknown",
-    "label": "Undated 1 Chronicles narrative",
-    "yearStart": null,
-    "yearEnd": null,
-    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+    "type": "approximate",
+    "label": "c. 1050–970 BCE (conventional reigns of Saul and David)",
+    "yearStart": -1050,
+    "yearEnd": -970,
+    "note": "Approximate conventional dating from the category's probable claims; individual episodes are not independently dated to a specific year within this range."
   },
   "locations": [],
   "topics": [],

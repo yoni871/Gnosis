@@ -22,11 +22,11 @@
     "endVerse": 22
   },
   "date": {
-    "type": "unknown",
-    "label": "Undated Ezra narrative",
-    "yearStart": null,
-    "yearEnd": null,
-    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+    "type": "approximate",
+    "label": "c. 516–515 BCE (temple finished in 515 BCE)",
+    "yearStart": -516,
+    "yearEnd": -515,
+    "note": "Approximate conventional mapping: the temple was finished in 515 BCE, with a circa allowance for the preceding year."
   },
   "locations": [],
   "topics": [],

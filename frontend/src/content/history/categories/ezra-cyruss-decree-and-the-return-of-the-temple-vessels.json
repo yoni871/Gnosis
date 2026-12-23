@@ -22,11 +22,11 @@
     "endVerse": 11
   },
   "date": {
-    "type": "unknown",
-    "label": "Undated Ezra narrative",
-    "yearStart": null,
-    "yearEnd": null,
-    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+    "type": "established",
+    "label": "539 BCE (Cyrus takes Babylon; first-year decree)",
+    "yearStart": -539,
+    "yearEnd": -539,
+    "note": "Established date: Cyrus takes Babylon and issues the first-year decree in 539 BCE."
   },
   "locations": [],
   "topics": [],

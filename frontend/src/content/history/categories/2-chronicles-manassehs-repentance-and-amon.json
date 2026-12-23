@@ -22,11 +22,11 @@
     "endVerse": 25
   },
   "date": {
-    "type": "unknown",
-    "label": "Undated 2 Chronicles narrative",
-    "yearStart": null,
-    "yearEnd": null,
-    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+    "type": "proposed",
+    "label": "c. 652–648 BCE (anchor window: suggested Shamash-shum-ukin link)",
+    "yearStart": -652,
+    "yearEnd": -648,
+    "note": "Proposed anchor window resting on an explicitly suggested Shamash-shum-ukin link only; it is not an independently established date."
   },
   "locations": [],
   "topics": [],

@@ -161,11 +161,11 @@
     }
   ],
   "date": {
-    "type": "unknown",
-    "label": "Undated Nehemiah narrative",
-    "yearStart": null,
-    "yearEnd": null,
-    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+    "type": "approximate",
+    "label": "445–444 BCE (seventh month, twentieth year)",
+    "yearStart": -445,
+    "yearEnd": -444,
+    "note": "Approximate conventional dating from the category's probable claims; individual episodes are not independently dated to a specific year within this range."
   },
   "era": "nehemiah",
   "fullRange": {

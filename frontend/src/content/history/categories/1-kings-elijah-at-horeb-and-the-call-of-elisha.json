@@ -22,11 +22,11 @@
     "endVerse": 21
   },
   "date": {
-    "type": "unknown",
-    "label": "Undated 1 Kings narrative",
-    "yearStart": null,
-    "yearEnd": null,
-    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+    "type": "approximate",
+    "label": "c. 874–853 BCE (conventional reign of Ahab)",
+    "yearStart": -874,
+    "yearEnd": -853,
+    "note": "Approximate conventional dating from the category's probable claims; individual episodes are not independently dated to a specific year within this range."
   },
   "locations": [],
   "topics": [],

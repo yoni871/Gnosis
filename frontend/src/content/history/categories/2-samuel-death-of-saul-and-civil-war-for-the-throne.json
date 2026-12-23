@@ -22,11 +22,11 @@
     "endVerse": 12
   },
   "date": {
-    "type": "unknown",
-    "label": "Undated 2 Samuel narrative",
-    "yearStart": null,
-    "yearEnd": null,
-    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+    "type": "approximate",
+    "label": "c. 1010–970 BCE (conventional reign of David)",
+    "yearStart": -1010,
+    "yearEnd": -970,
+    "note": "Approximate conventional dating from the category's probable claims; individual episodes are not independently dated to a specific year within this range."
   },
   "locations": [],
   "topics": [],
