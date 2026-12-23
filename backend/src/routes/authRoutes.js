@@ -57,7 +57,14 @@ const { createResendClient } = require("../utils/resendClient");
 const { dispatchEmailAfterResponse } = require("../utils/emailDispatch");
 const { isBreachedPassword } = require("../utils/breachedPasswords");
 const { audit } = require("../utils/auditLog");
-const { recordLoginDevice } = require("../services/loginDevices");
+const { recordLoginDevice, isKnownDevice } = require("../services/loginDevices");
+const stepUpService = require("../services/stepUpService");
+const {
+    stepUpEnabled,
+    isValidStepUpTokenFormat,
+    isValidStepUpCodeFormat,
+    hashStepUpToken,
+} = require("../utils/stepUpChallenge");
 const { notifyAccountSecurityEvent } = require("../services/accountNotifications");
 const { isAdminEmail } = require("../utils/adminAuth");
 const { createMfaEnrollToken } = require("../utils/mfaEnrollToken");
@@ -236,6 +243,63 @@ const sessionListRateLimit = createRateLimitMiddleware([
 const sessionRevokeRateLimit = createRateLimitMiddleware([
     { policy: "session_revoke_user", fields: req => [String(req.user.userId)] },
 ], "sessions");
+
+// Phase 9 new-device step-up: verify mirrors MFA verify (see the
+// policy comments in rateLimit.js); resend is keyed on the challenge
+// token so a stolen token cannot mail-bomb the account. Validation
+// runs first, so malformed input never counts.
+function validateStepUpVerify(req, res, next) {
+    if (req.body === null || typeof req.body !== "object" || Array.isArray(req.body)
+        || !isValidStepUpTokenFormat(req.body.challenge)
+        || !isValidStepUpCodeFormat(req.body.code)) {
+        return res.status(400).json({ error: "Invalid verification request.", code: VALIDATION_CODE });
+    }
+    req.validated = { challenge: req.body.challenge, code: req.body.code };
+    return next();
+}
+
+function validateStepUpResend(req, res, next) {
+    if (req.body === null || typeof req.body !== "object" || Array.isArray(req.body)
+        || !isValidStepUpTokenFormat(req.body.challenge)) {
+        return res.status(400).json({ error: "Invalid verification request.", code: VALIDATION_CODE });
+    }
+    req.validated = { challenge: req.body.challenge };
+    return next();
+}
+
+// Resolves the challenge's user id for the per-user buckets, the
+// same pre-resolution pattern as mfaRoutes.resolveMfaChallengeUser:
+// an unresolvable challenge keys on "unknown" and stays bounded by
+// the per-IP bucket.
+async function resolveStepUpChallengeUser(req, res, next) {
+    let userId = "unknown";
+    try {
+        const result = await pool.query(
+            "SELECT user_id FROM login_step_up_challenges WHERE token_hash = $1",
+            [hashStepUpToken(req.validated.challenge)]);
+        if (result.rows[0]) {
+            userId = String(result.rows[0].user_id);
+        }
+    } catch {
+        // Lookup failure leaves "unknown"; the limiter and handler
+        // fail closed on their own if the store is down.
+    }
+    req.stepUpChallengeUserId = userId;
+    return next();
+}
+
+const stepUpVerifyRateLimit = createRateLimitMiddleware([
+    { policy: "step_up_verify_ip", fields: (req, ip) => [ip] },
+    { policy: "step_up_verify_ip_challenge", fields: (req, ip) => [ip, req.validated.challenge] },
+    { policy: "step_up_verify_ip_user", fields: (req, ip) => [ip, req.stepUpChallengeUserId] },
+    { policy: "step_up_verify_user", fields: (req) => [req.stepUpChallengeUserId] },
+    { policy: "step_up_verify_challenge", fields: (req) => [req.validated.challenge] },
+], "step-up");
+
+const stepUpResendRateLimit = createRateLimitMiddleware([
+    { policy: "step_up_resend_ip", fields: (req, ip) => [ip] },
+    { policy: "step_up_resend_challenge", fields: (req) => [req.validated.challenge] },
+], "step-up");
 
 // Guarantees a reservation is always settled. Handlers finalize
 // explicitly on every path; this wrapper covers the rest: an unexpected
@@ -618,6 +682,72 @@ router.post("/login", (req, res, next) => {
         });
     }
 
+    // Phase 9 suspicious-login step-up: with NEW_DEVICE_STEP_UP_ENABLED
+    // exactly "true", a password login for a non-MFA, non-admin account
+    // from an unseen device receives no session until the emailed code
+    // is presented. MFA accounts stepped up above; admins were routed
+    // to enrollment above. The known-device check failing (null) fails
+    // closed to a challenge, never to a bare session. With the flag
+    // off this whole branch is skipped and login is unchanged.
+    if (stepUpEnabled()) {
+        const known = await isKnownDevice(pool, user.id, req.ip, req.get("user-agent"));
+        if (known !== true) {
+            // Same Argon2id migration discipline as the MFA branch:
+            // migrate before issuing, bind the challenge to the hash
+            // login verified, fail as a wrong password if a concurrent
+            // credential change won the compare-and-swap.
+            let verifiedHash = user.password_hash;
+            if (passwordHash.isBcryptHash(user.password_hash)) {
+                try {
+                    const migratedHash = await passwordHash.hashPassword(password);
+                    const migrated = await pool.query(
+                        "UPDATE users SET password_hash = $1 WHERE id = $2 AND password_hash = $3",
+                        [migratedHash, user.id, user.password_hash]
+                    );
+                    if (migrated.rowCount === 1) {
+                        verifiedHash = migratedHash;
+                    } else {
+                        await req.rateLimit.finalize("count");
+                        await audit(pool, "login.failure", user.id);
+                        return res.status(401).json({ error: "Invalid email or password.", code: "INVALID_CREDENTIALS" });
+                    }
+                } catch (error) {
+                    logAuthFailure("POST /api/auth/login", "rehash", error);
+                }
+            }
+            let issued;
+            try {
+                issued = await stepUpService.issueStepUpChallenge(pool, user.id, verifiedHash);
+            } catch (error) {
+                logAuthFailure("POST /api/auth/login", "session", error);
+                await req.rateLimit.finalize("release");
+                return res.status(500).json(internalErrorBody("login"));
+            }
+            if (!issued) {
+                await req.rateLimit.finalize("count");
+                await audit(pool, "login.failure", user.id);
+                return res.status(401).json({ error: "Invalid email or password.", code: "INVALID_CREDENTIALS" });
+            }
+            try {
+                await createResendClient().sendStepUpCodeEmail({ to: user.email, code: issued.code });
+            } catch (error) {
+                // No session and no lingering guessable challenge: the
+                // code never arrived, so cancel and fail generically.
+                logAuthFailure("POST /api/auth/login", "email", error);
+                await stepUpService.cancelStepUpChallenge(pool, issued.challenge).catch(() => {});
+                await req.rateLimit.finalize("release");
+                return res.status(500).json(internalErrorBody("login"));
+            }
+            await req.rateLimit.finalize("release");
+            await audit(pool, "login.step_up_required", user.id);
+            return res.status(401).json({
+                error: "We sent a sign-in code to your email. Enter it to finish signing in.",
+                code: "STEP_UP_REQUIRED",
+                challenge: issued.challenge,
+            });
+        }
+    }
+
     let session;
     try {
         session = await sessions.createSession(user.id, user.password_hash);
@@ -666,13 +796,93 @@ router.post("/login", (req, res, next) => {
     // so a failed insert cannot change the 200 response.
     await audit(pool, "login.success", user.id);
     // T2.6: best-effort new-device detection; never changes the 200
-    // response and never blocks the login (step-up MFA is deferred).
+    // response. (With step-up enabled, an unseen device was already
+    // challenged above and never reaches this line without the code.)
     await recordLoginDevice(pool, user.id, req.ip, req.get("user-agent"));
     res.json({
         token: session.token, expiresIn: sessions.ACCESS_SECONDS
     });
 }));
 
+
+// Phase 9 step-up completion: challenge + emailed code. One generic
+// 401 for every failure (unknown/expired/used/attempts-exceeded
+// challenge and wrong code are indistinguishable). A wrong code
+// counts against the verify buckets; a success releases. On success
+// the session is issued exactly like password login, the device is
+// recorded (audit + new-device email as today), and the refresh
+// cookie is set. Rate-limited by stepUpVerifyRateLimit; CodeQL does
+// not recognize the custom limiter middleware.
+const STEP_UP_INVALID_BODY = {
+    error: "Invalid verification code.",
+    code: "INVALID_STEP_UP_CODE",
+};
+router.post("/step-up/verify", (req, res, next) => {
+    if (req.headers.origin && req.headers.origin !== new URL(process.env.FRONTEND_URL).origin) {
+        return res.status(403).json({ error: "Invalid session request.", code: "SESSION_REQUEST_INVALID" });
+    }
+    next();
+}, validateStepUpVerify, resolveStepUpChallengeUser, stepUpVerifyRateLimit,
+withRateLimitFinalize(async (req, res) => { // codeql[js/missing-rate-limiting]
+    res.set("Cache-Control", "no-store");
+    let result;
+    try {
+        result = await stepUpService.verifyStepUpChallenge(
+            pool, req.validated.challenge, req.validated.code);
+    } catch (error) {
+        logAuthFailure("POST /api/auth/step-up/verify", "database", error);
+        await req.rateLimit.finalize("release");
+        return res.status(500).json(internalErrorBody("login"));
+    }
+    if (!result.ok) {
+        await req.rateLimit.finalize("count");
+        return res.status(401).json(STEP_UP_INVALID_BODY);
+    }
+    sessions.setCookie(res, result.session.refresh);
+    await req.rateLimit.finalize("release");
+    await recordLoginDevice(pool, result.userId, req.ip, req.get("user-agent"));
+    return res.json({
+        token: result.session.token, expiresIn: sessions.ACCESS_SECONDS
+    });
+}));
+
+// Phase 9 step-up resend: supersedes the presented challenge and
+// emails a fresh code, returning the fresh challenge token for the
+// browser to continue with. Generic 401 for an unknown/expired/used
+// challenge. Every structurally valid request counts (the resend
+// pattern: it sends email), success or failure.
+router.post("/step-up/resend", (req, res, next) => {
+    if (req.headers.origin && req.headers.origin !== new URL(process.env.FRONTEND_URL).origin) {
+        return res.status(403).json({ error: "Invalid session request.", code: "SESSION_REQUEST_INVALID" });
+    }
+    next();
+}, validateStepUpResend, stepUpResendRateLimit,
+withRateLimitFinalize(async (req, res) => { // codeql[js/missing-rate-limiting]
+    res.set("Cache-Control", "no-store");
+    let issued;
+    try {
+        issued = await stepUpService.resendStepUpChallenge(pool, req.validated.challenge);
+    } catch (error) {
+        logAuthFailure("POST /api/auth/step-up/resend", "database", error);
+        await req.rateLimit.finalize("release");
+        return res.status(500).json(internalErrorBody("login"));
+    }
+    if (!issued) {
+        await req.rateLimit.finalize("count");
+        return res.status(401).json(STEP_UP_INVALID_BODY);
+    }
+    try {
+        await createResendClient().sendStepUpCodeEmail({ to: issued.email, code: issued.code });
+    } catch (error) {
+        logAuthFailure("POST /api/auth/step-up/resend", "email", error);
+        await stepUpService.cancelStepUpChallenge(pool, issued.challenge).catch(() => {});
+        await req.rateLimit.finalize("release");
+        return res.status(500).json(internalErrorBody("login"));
+    }
+    await req.rateLimit.finalize("count");
+    await audit(pool, "login.step_up_required", issued.userId);
+    return res.json({ challenge: issued.challenge });
+}));
 
 // Cookie endpoints require an explicit browser session request and a trusted origin.
 // PR #90: validate the refresh cookie before touching the store (absent or

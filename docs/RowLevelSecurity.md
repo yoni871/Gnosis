@@ -87,6 +87,11 @@ the other seven are deliberately NOT covered:
   oversight: the challenge must be resolvable before authentication,
   and the application's own checks (hash + single-use + expiry) are
   the control there.
+- **`login_step_up_challenges`.** Same rationale as `mfa_challenges`:
+  the emailed-code step-up challenge is resolved by token hash
+  (`backend/src/services/stepUpService.js`) before the user is known.
+  It likewise holds a copy of `users.password_hash` plus the code
+  hash; hash + single-use + expiry + attempts cap are the controls.
 - **`user_passkeys`.** Looked up by `credential_id` before the user is
   known — `getPasskeyByCredentialId` in
   `backend/src/services/passkeyService.js` resolves the owner from the

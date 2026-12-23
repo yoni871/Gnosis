@@ -9,10 +9,13 @@
 // the device is recorded and the audit
 // event `login.new_device` is emitted (see docs/SecurityEvents.md);
 // if it has been seen, only its last_seen_at is refreshed and nothing
-// is emitted. The login is never blocked or challenged here: step-up
-// MFA step-up on new device remains deferred by design (Phase 2
-// closure: detection + notification, no blocking), and a new device
-// alone is not proof of compromise.
+// is emitted. Recording itself never blocks or challenges a login.
+// The Phase 9 email-code step-up (services/stepUpService.js) splits
+// detection from recording via isKnownDevice() below: with
+// NEW_DEVICE_STEP_UP_ENABLED exactly "true", a password login for a
+// non-MFA account from an unseen device must prove mailbox control
+// before a session is issued. With the flag off (the default), the
+// Phase 2 closure behaviour stands: detection + notification only.
 //
 // A new device also notifies the user by email (roadmap PR3,
 // services/accountNotifications.js): notifyNewDeviceLogin runs after
@@ -107,4 +110,35 @@ async function recordLoginDevice(db, userId, ip, userAgent, { notifyNewDevice = 
     }
 }
 
-module.exports = { DEVICE_KEY_POLICY, computeDeviceKey, recordLoginDevice };
+// Read-only known-device check for the step-up gate, split from
+// recording so the login route can decide BEFORE issuing a session
+// (recordLoginDevice runs after issuance and must stay best-effort).
+// Returns true when this (user, device key) has been seen, false
+// when it has not, and null when the check cannot be made (no client
+// address, missing secret, database failure). The caller owns the
+// failure discipline: with step-up enabled, null must fail closed to
+// a challenge, never to a bare session — an attacker who can break
+// detection must not thereby skip the second factor. Never throws;
+// failures log one safe line (code only), like recording.
+async function isKnownDevice(db, userId, ip, userAgent) {
+    try {
+        if (!Number.isInteger(userId)) return null;
+        if (typeof ip !== "string" || ip === "") return null;
+        const secret = getRateLimitSecret();
+        const deviceKey = computeDeviceKey(ip, typeof userAgent === "string" ? userAgent : "", secret);
+        // RLS: known_login_devices is a FORCE RLS table; read under
+        // the user's context exactly like the recording queries.
+        const found = await withUser(db, userId, (client) => client.query(
+            `SELECT 1 FROM known_login_devices
+             WHERE user_id = $1 AND device_key = $2`,
+            [userId, deviceKey]
+        ));
+        return found.rows.length === 1;
+    } catch (error) {
+        const code = error && typeof error.code === "string" ? error.code : "none";
+        console.error(`[login-devices] known check failed code=${code}`);
+        return null;
+    }
+}
+
+module.exports = { DEVICE_KEY_POLICY, computeDeviceKey, recordLoginDevice, isKnownDevice };

@@ -69,6 +69,18 @@ export async function loginUser(credentials) {
     return sessionRequest(() => postJson("/auth/login", credentials, "Unable to login."));
 }
 
+// Phase 9 new-device step-up: completes a login the backend answered
+// with STEP_UP_REQUIRED (challenge token on the thrown error, like
+// MFA_REQUIRED). Verify sets the refresh cookie, so it goes through
+// the session queue; resend returns a fresh challenge token.
+export async function verifyStepUpChallenge(challenge, code) {
+    return sessionRequest(() => postJson("/auth/step-up/verify", { challenge, code }, "Unable to verify your code."));
+}
+
+export async function resendStepUpCode(challenge) {
+    return postJson("/auth/step-up/resend", { challenge }, "Unable to send a new code.");
+}
+
 export async function getProfile(token) {
     const response = await fetch(`${AUTH_API_URL}/auth/profile`, {
         method: "GET",

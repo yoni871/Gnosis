@@ -1,0 +1,204 @@
+{
+  "added": [
+    {
+      "kind": "column",
+      "name": "login_step_up_challenges.attempts",
+      "definition": {
+        "type": "integer",
+        "default": "0",
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "login_step_up_challenges.code_hash",
+      "definition": {
+        "type": "bytea",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "login_step_up_challenges.consumed_reason",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "login_step_up_challenges.created_at",
+      "definition": {
+        "type": "timestamp with time zone",
+        "default": "now()",
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "login_step_up_challenges.expires_at",
+      "definition": {
+        "type": "timestamp with time zone",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "login_step_up_challenges.id",
+      "definition": {
+        "type": "uuid",
+        "default": "gen_random_uuid()",
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "login_step_up_challenges.password_hash",
+      "definition": {
+        "type": "text",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": "default",
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "login_step_up_challenges.token_hash",
+      "definition": {
+        "type": "bytea",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "login_step_up_challenges.used_at",
+      "definition": {
+        "type": "timestamp with time zone",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "login_step_up_challenges.user_id",
+      "definition": {
+        "type": "integer",
+        "default": null,
+        "notNull": true,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "login_step_up_challenges.login_step_up_challenges_attempts_check",
+      "definition": {
+        "sql": "CHECK (((attempts >= 0) AND (attempts <= 5)))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "login_step_up_challenges.login_step_up_challenges_consumed_reason_check",
+      "definition": {
+        "sql": "CHECK ((consumed_reason = ANY (ARRAY['used'::text, 'superseded'::text, 'attempts_exceeded'::text])))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "login_step_up_challenges.login_step_up_challenges_pkey",
+      "definition": {
+        "sql": "PRIMARY KEY (id)",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "login_step_up_challenges.login_step_up_challenges_token_hash_key",
+      "definition": {
+        "sql": "UNIQUE (token_hash)",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "login_step_up_challenges.login_step_up_challenges_user_id_fkey",
+      "definition": {
+        "sql": "FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE",
+        "validated": true
+      }
+    },
+    {
+      "kind": "index",
+      "name": "login_step_up_challenges_pkey",
+      "definition": {
+        "sql": "CREATE UNIQUE INDEX login_step_up_challenges_pkey ON public.login_step_up_challenges USING btree (id)",
+        "ready": true,
+        "valid": true
+      }
+    },
+    {
+      "kind": "index",
+      "name": "login_step_up_challenges_token_hash_key",
+      "definition": {
+        "sql": "CREATE UNIQUE INDEX login_step_up_challenges_token_hash_key ON public.login_step_up_challenges USING btree (token_hash)",
+        "ready": true,
+        "valid": true
+      }
+    },
+    {
+      "kind": "index",
+      "name": "login_step_up_challenges_user_id_idx",
+      "definition": {
+        "sql": "CREATE INDEX login_step_up_challenges_user_id_idx ON public.login_step_up_challenges USING btree (user_id)",
+        "ready": true,
+        "valid": true
+      }
+    },
+    {
+      "kind": "relation",
+      "name": "login_step_up_challenges",
+      "definition": {
+        "rls": false,
+        "kind": "r",
+        "view": null,
+        "options": null,
+        "forceRls": false,
+        "persistence": "p"
+      }
+    }
+  ],
+  "removed": []
+}

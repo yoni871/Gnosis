@@ -125,6 +125,24 @@ const POLICIES = {
     mfa_verify_ip_user: { windowMs: 15 * 60 * 1000, limit: 5 },
     mfa_verify_user: { windowMs: 15 * 60 * 1000, limit: 5 },
     mfa_verify_challenge: { windowMs: 15 * 60 * 1000, limit: 5 },
+    // Phase 9 new-device email-code step-up: the verify endpoint
+    // mirrors MFA verify exactly (per-IP aggregate, per-IP+challenge,
+    // per-IP+user, and the IP-independent per-account and
+    // per-challenge buckets), because the guessing problem is the
+    // same 6-digit code. The database attempts cap (5 per challenge)
+    // is the second bound. Resend is an email-sending endpoint keyed
+    // on the challenge: 3/hour per challenge and 10/hour per IP, so
+    // a stolen challenge token cannot mail-bomb the account, and a
+    // resend never resets the attempts cap (it supersedes the
+    // challenge and issues a fresh one; the per-account verify
+    // bucket still bounds total guesses).
+    step_up_verify_ip: { windowMs: 15 * 60 * 1000, limit: 30 },
+    step_up_verify_ip_challenge: { windowMs: 15 * 60 * 1000, limit: 5 },
+    step_up_verify_ip_user: { windowMs: 15 * 60 * 1000, limit: 5 },
+    step_up_verify_user: { windowMs: 15 * 60 * 1000, limit: 5 },
+    step_up_verify_challenge: { windowMs: 15 * 60 * 1000, limit: 5 },
+    step_up_resend_ip: { windowMs: 60 * 60 * 1000, limit: 10 },
+    step_up_resend_challenge: { windowMs: 60 * 60 * 1000, limit: 3 },
     mfa_enroll_ip_user: { windowMs: 15 * 60 * 1000, limit: 5 },
     mfa_code_ip_user: { windowMs: 15 * 60 * 1000, limit: 5 },
     mfa_code_user: { windowMs: 15 * 60 * 1000, limit: 5 },

@@ -65,6 +65,8 @@ async function main() {
             GRANT DELETE ON mfa_challenges TO gnosis_reader;
             GRANT UPDATE(enrolled,enrolled_at,secret_encrypted,key_version,last_totp_step,mfa_generation,updated_at) ON user_mfa TO gnosis_reader;
             GRANT UPDATE(used_at,consumed_reason) ON mfa_challenges TO gnosis_reader;
+            GRANT SELECT,INSERT,DELETE ON login_step_up_challenges TO gnosis_reader;
+            GRANT UPDATE(used_at,consumed_reason,attempts) ON login_step_up_challenges TO gnosis_reader;
             GRANT UPDATE(used_at) ON mfa_recovery_codes TO gnosis_reader;
             GRANT SELECT,INSERT ON known_login_devices TO gnosis_reader;
             GRANT UPDATE(last_seen_at) ON known_login_devices TO gnosis_reader;

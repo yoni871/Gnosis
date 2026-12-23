@@ -51,6 +51,7 @@ const SENSITIVE_TABLES = [
     'email_verification_tokens',
     'password_reset_tokens',
     'mfa_challenges',
+    'login_step_up_challenges',
     'user_mfa',
     'mfa_recovery_codes',
     'known_login_devices',
@@ -71,6 +72,9 @@ const EXPECTED_SENSITIVE_UPDATE_PAIRS = new Set([
     'password_reset_tokens.consumed_reason',
     'mfa_challenges.used_at',
     'mfa_challenges.consumed_reason',
+    'login_step_up_challenges.used_at',
+    'login_step_up_challenges.consumed_reason',
+    'login_step_up_challenges.attempts',
     'user_mfa.enrolled',
     'user_mfa.enrolled_at',
     'user_mfa.secret_encrypted',
@@ -84,6 +88,7 @@ const EXPECTED_SENSITIVE_UPDATE_PAIRS = new Set([
 
 const FORBIDDEN_UPDATE_TABLES = new Set([
     'mfa_challenges',
+    'login_step_up_challenges',
     'auth_refresh_tokens',
     'email_verification_tokens',
     'password_reset_tokens',
@@ -533,7 +538,7 @@ function evaluateSnapshot(snapshot, target) {
             }
         } else {
             results.push(pass(scope, 'sensitive UPDATE pairs',
-                `${found.length} of 17 expected pairs present; none outside the Q4b set`));
+                `${found.length} of ${EXPECTED_SENSITIVE_UPDATE_PAIRS.size} expected pairs present; none outside the Q4b set`));
         }
     }
 

@@ -151,10 +151,32 @@ runs, so the state is never silently assumed fixed.
 
 Production grant state was not inspected (no Production connection).
 The Production activation runbook must include, before traffic:
-audit Q4b = 17 pairs, Q4c = 0, Q10 = 0, Q11 = 0 (or the operator
+audit Q4b = 17 pairs (20 once the step-up grants below land),
+Q4c = 0, Q10 = 0, Q11 = 0 (or the operator
 step scheduled), so Production does not inherit the table-level
 UPDATE shape. The conversion migration is environment-conditional and
 covers `gnosis_app` there.
+
+## Step-up challenge grants (Phase 9)
+
+Migration `20261226000000_login-step-up-challenges` adds
+`login_step_up_challenges` (RLS exclusion, like `mfa_challenges`).
+Operator grant step per environment, after the migration and before
+enabling `NEW_DEVICE_STEP_UP_ENABLED` there:
+
+```sql
+GRANT SELECT, INSERT, DELETE ON login_step_up_challenges TO <runtime role>;
+GRANT UPDATE (used_at, consumed_reason, attempts)
+  ON login_step_up_challenges TO <runtime role>;
+```
+
+No UPDATE on `token_hash`, `code_hash`, `password_hash`, or
+`expires_at` (resend supersedes and re-inserts). Once these grants
+land, the Q4b expectation is **20 pairs** (17 + used_at +
+consumed_reason + attempts on the new table); the audit SQL and
+`db:verify-security` in this change already encode 20, so an
+environment without the migration/grants yet reports the three
+missing pairs as a subset, not a finding.
 
 ## Owner decisions
 

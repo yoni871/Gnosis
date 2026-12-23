@@ -222,6 +222,36 @@ test('a wrong MFA code shows an error and keeps the code step open', async () =>
     state(null, null, false);
 });
 
+test('STEP_UP_REQUIRED login shows the emailed-code step, resend swaps the challenge, and a valid code completes login', async () => {
+    const login = deferred(), resend = deferred(), verify = deferred(), requestProfile = deferred(), readingState = deferred();
+    const fetchMock = vi.fn()
+        .mockReturnValueOnce(login.promise)
+        .mockReturnValueOnce(resend.promise)
+        .mockReturnValueOnce(verify.promise)
+        .mockReturnValueOnce(requestProfile.promise)
+        .mockReturnValueOnce(readingState.promise);
+    vi.stubGlobal('fetch', fetchMock);
+    mount();
+    const user = await submit();
+    await settle(login, response({ error: 'We sent a sign-in code to your email. Enter it to finish signing in.', code: 'STEP_UP_REQUIRED', challenge: 'step-up-challenge-token' }, 401));
+    expect(screen.getByLabelText('Sign-in code')).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: /^sign in$/i })).not.toBeInTheDocument();
+    expect(screen.getByTestId('location')).toHaveTextContent('/login');
+    await user.click(screen.getByRole('button', { name: /resend code/i }));
+    await settle(resend, response({ challenge: 'step-up-challenge-token-2' }));
+    expect(fetchMock.mock.calls[1][0]).toMatch(/\/auth\/step-up\/resend$/);
+    expect(JSON.parse(fetchMock.mock.calls[1][1].body)).toEqual({ challenge: 'step-up-challenge-token' });
+    await user.type(screen.getByLabelText('Sign-in code'), '123456');
+    await user.click(screen.getByRole('button', { name: /verify and sign in/i }));
+    await settle(verify, response({ token: 'access-token' }));
+    await settle(requestProfile, response(profile));
+    await settle(readingState, response({ error: 'No saved reading position.' }, 404));
+    state(profile, 'access-token', false);
+    expect(screen.getByTestId('location')).toHaveTextContent('/bible/Genesis/1');
+    expect(fetchMock.mock.calls[2][0]).toMatch(/\/auth\/step-up\/verify$/);
+    expect(JSON.parse(fetchMock.mock.calls[2][1].body)).toEqual({ challenge: 'step-up-challenge-token-2', code: '123456' });
+});
+
 test('the login page links to the forgot-password page', async () => {
     vi.stubGlobal('fetch', vi.fn());
     mount();

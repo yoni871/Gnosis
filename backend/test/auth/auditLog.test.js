@@ -29,6 +29,9 @@ const EXPECTED_KINDS = [
     'passkey.removed',
     'breached_password.rejected',
     'secret_strength.boot_failed',
+    'login.step_up_required',
+    'login.step_up_verified',
+    'login.step_up_failed',
 ];
 
 test('the kind allowlist holds exactly the documented kinds', () => {

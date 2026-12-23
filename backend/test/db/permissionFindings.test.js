@@ -97,7 +97,7 @@ test("PostgreSQL-default PUBLIC database/schema rights are findings", () => {
     assert.match(found[2].detail, /USAGE on schema public/);
 });
 
-test("the 24-pair Preview shape fails Q4b; the converted 17-pair shape passes", () => {
+test("the excess-pair Preview shape fails Q4b; the converted 20-pair shape passes", () => {
     const excess = [
         "user_mfa.created_at",
         "user_mfa.user_id",
@@ -122,7 +122,7 @@ test("the 24-pair Preview shape fails Q4b; the converted 17-pair shape passes", 
     }), target(["app"]));
     assert.equal(failures(after).length, 0);
     const entry = after.find((row) => row.check === "sensitive UPDATE pairs");
-    assert.match(entry.detail, /17 of 17 expected pairs present/);
+    assert.match(entry.detail, /20 of 20 expected pairs present/);
 });
 
 test("conversion migration grants exactly the Q4b user_mfa/recovery columns", () => {

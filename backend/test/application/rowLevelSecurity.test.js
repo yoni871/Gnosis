@@ -55,7 +55,8 @@ const UNPROTECTED = ['users', 'email_verification_tokens', 'password_reset_token
     // user_passkeys and webauthn_challenges are the same: their lookups
     // (by credential_id, by challenge) discover the user before any
     // context exists, so RLS there would break login.
-    'mfa_challenges', 'user_passkeys', 'webauthn_challenges'];
+    // login_step_up_challenges is the same token-derived lookup.
+    'mfa_challenges', 'login_step_up_challenges', 'user_passkeys', 'webauthn_challenges'];
 
 test('the app role cannot bypass RLS; all protected user tables are forced', async () => {
     const { pool } = database;

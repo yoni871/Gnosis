@@ -65,6 +65,9 @@ the kind strings do not change.
 | `passkey.removed` | PR10 (auth hardening) | A passkey was removed. |
 | `breached_password.rejected` | PR3 (auth hardening) | A breached password was rejected. |
 | `secret_strength.boot_failed` | PR3 (auth hardening) | The server refused to boot on a weak secret. |
+| `login.step_up_required` | Phase 9 step-up | A password login from an unseen device was challenged with an emailed code (`NEW_DEVICE_STEP_UP_ENABLED`); no session issued yet. Also emitted on code resend. |
+| `login.step_up_verified` | Phase 9 step-up | The emailed step-up code was presented correctly and the session issued (followed by `login.success`). |
+| `login.step_up_failed` | Phase 9 step-up | A wrong step-up code was presented against a live challenge. |
 
 ## Schema
 

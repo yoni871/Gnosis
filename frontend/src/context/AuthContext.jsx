@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, createContext } from "react";
-import { getProfile, loginUser, registerUser, refreshSession, logoutSession } from "../services/authService";
+import { getProfile, loginUser, registerUser, refreshSession, logoutSession, verifyStepUpChallenge } from "../services/authService";
 import { loginWithPasskey } from "../services/passkeyService";
 import { verifyMfaChallenge } from "../services/mfaService";
 import { createAuthSessionGuard } from "./authSession";
@@ -182,6 +182,47 @@ export function AuthProvider({ children }) {
         return loginMfaWithTicket(challenge, code, ticket);
     }, [authGuard, loginMfaWithTicket]);
 
+    // Second step of a login challenged by new-device step-up: the
+    // login call verified the password and returned a step-up
+    // challenge instead of a session. Completing it with the emailed
+    // code issues the session exactly like loginMfa, under the same
+    // epoch guard.
+    const loginStepUp = useCallback(async (challenge, code) => {
+        const ticket = authGuard.begin();
+        if (!authGuard.isCurrent(ticket)) {
+            return null;
+        }
+        setIsAuthLoading(true);
+
+        try {
+            const { token: newToken } = await verifyStepUpChallenge(challenge, code);
+            if (!authGuard.isCurrent(ticket)) {
+                return null;
+            }
+            updateToken(newToken);
+
+            const profile = await getProfile(newToken);
+            if (!authGuard.isCurrent(ticket)) {
+                return null;
+            }
+            setUser(profile);
+
+            return profile;
+        } catch (error) {
+            if (!authGuard.isCurrent(ticket)) {
+                return null;
+            }
+            updateToken(null);
+            setUser(null);
+
+            throw error;
+        } finally {
+            if (authGuard.isCurrent(ticket)) {
+                setIsAuthLoading(false);
+            }
+        }
+    }, [authGuard, updateToken]);
+
     const loginPasskey = useCallback(async (email) => {
         const ticket = authGuard.begin();
         setIsAuthLoading(true);
@@ -295,6 +336,7 @@ export function AuthProvider({ children }) {
         isAuthLoading,
         login,
         loginMfa,
+        loginStepUp,
         loginPasskey,
         register,
         logout
@@ -307,6 +349,7 @@ export function AuthProvider({ children }) {
         isAuthLoading,
         login,
         loginMfa,
+        loginStepUp,
         loginPasskey,
         register,
         logout

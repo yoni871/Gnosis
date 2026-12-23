@@ -181,7 +181,7 @@ test("a clean App snapshot passes privilege, TLS, and RLS checks", () => {
     const results = evaluateSnapshot(cleanSnapshot(), target(["app"]));
     assert.deepEqual(failures(results), []);
     assert.ok(results.some((entry) =>
-        entry.check === "sensitive UPDATE pairs" && /2 of 17/.test(entry.detail)));
+        entry.check === "sensitive UPDATE pairs" && /2 of 20/.test(entry.detail)));
 });
 
 test("privilege findings cover role attributes, memberships, PUBLIC, defaults, and UPDATE pairs", () => {
