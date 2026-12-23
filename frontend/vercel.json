@@ -1504,6 +1504,41 @@
       "source": "/biblical-history/daniel",
       "destination": "/biblical-history/daniel-the-captives-and-the-kings-dream",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/hosea/hosea-a-marriage-and-three-named-children",
+      "destination": "/biblical-history/hosea-a-marriage-and-three-named-children",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/hosea/hosea-feasts-ceased-and-the-calf-broken",
+      "destination": "/biblical-history/hosea-feasts-ceased-and-the-calf-broken",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/hosea/hosea-no-knowledge-of-god-in-the-land",
+      "destination": "/biblical-history/hosea-no-knowledge-of-god-in-the-land",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/hosea/hosea-ransom-from-death-and-healing-for-backsliding",
+      "destination": "/biblical-history/hosea-ransom-from-death-and-healing-for-backsliding",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/hosea/hosea-return-at-dawn-and-the-sown-wind",
+      "destination": "/biblical-history/hosea-return-at-dawn-and-the-sown-wind",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/hosea/hosea-the-loved-son-and-jacobs-striving",
+      "destination": "/biblical-history/hosea-the-loved-son-and-jacobs-striving",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/hosea",
+      "destination": "/biblical-history/hosea-a-marriage-and-three-named-children",
+      "permanent": true
     }
   ],
   "rewrites": [
