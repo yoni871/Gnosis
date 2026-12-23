@@ -17,8 +17,12 @@
 // the request), so this is not an open proxy: a caller cannot make the
 // function fetch an arbitrary host.
 //
-// The incoming X-Forwarded-For is forwarded unchanged so the backend's
-// IP-based rate limiting still sees the real client address.
+// Raw forwarding headers are NOT forwarded: the backend deployment's
+// edge overwrites x-forwarded-for / x-real-ip / x-vercel-forwarded-for
+// with the connecting address (this function's egress), so forwarding
+// them never delivered the browser address to the backend -- it only
+// risked a future reader trusting them. Per-IP identity instead
+// travels in the signed client-IP assertion below (Package B).
 //
 // This module is a helper, not a route: Vercel ignores files starting with
 // "_" in api/, so it is never invoked directly. The catch-all [...path].js
@@ -39,8 +43,24 @@
 // sent and the backend fails closed (registration blocked). The raw
 // platform header is not forwarded: the backend never reads it, and
 // forwarding it would only invite a future reader to trust it.
+//
+// Package B (signed client-IP assertion): same pattern for per-IP
+// rate-limit identity. For every auth-prefix request this proxy signs
+// the platform-asserted browser address (x-vercel-forwarded-for as
+// received at the frontend edge, which the platform overwrites with
+// the connecting client address) with CLIENT_IP_ASSERTION_SECRET
+// (shared with the backend project; format contract in
+// backend/src/utils/clientIpAssertion.js) and forwards
+// x-gnosis-client-ip/-timestamp/-signature. Client-supplied copies of
+// those headers and the raw platform IP headers are always stripped,
+// on every prefix. When the secret or a single well-formed platform
+// address is missing, no assertion is sent and the backend falls back
+// to req.ip (the egress identity) -- degraded, never spoofable.
+// Non-auth prefixes mint nothing: their per-IP policies (search) keep
+// req.ip identity, a documented residual.
 
 import { createHmac } from "node:crypto";
+import { isIP } from "node:net";
 
 const GEO_ASSERTION_HEADERS = new Set([
     "x-gnosis-geo-country",
@@ -73,6 +93,116 @@ function signGeoAssertionHeaders(reqHeaders) {
         "x-gnosis-geo-country": country,
         "x-gnosis-geo-timestamp": String(timestamp),
         "x-gnosis-geo-signature": signature,
+    };
+}
+
+const CLIENT_IP_ASSERTION_HEADERS = new Set([
+    "x-gnosis-client-ip",
+    "x-gnosis-client-timestamp",
+    "x-gnosis-client-signature",
+]);
+
+// Raw platform/forwarding IP headers: stripped on every prefix, never
+// forwarded (see the header comment). The backend edge writes its own
+// values for the connecting address, which is what req.ip falls back
+// to when no assertion verifies.
+const RAW_IP_HEADERS = new Set([
+    "x-forwarded-for",
+    "x-real-ip",
+    "x-vercel-forwarded-for",
+    "forwarded",
+    "cf-connecting-ip",
+    "true-client-ip",
+]);
+
+// Mirror of the backend canonicalization (clientIpAssertion.js): the
+// signed string must be byte-identical on both sides. Dotted decimal
+// for IPv4 (including IPv4-mapped IPv6), compressed lowercase IPv6,
+// zone ids rejected. Keep the two implementations in lockstep; both
+// test suites pin the same vectors.
+function canonicalizeClientIp(value) {
+    if (typeof value !== "string") return null;
+    const trimmed = value.trim();
+    if (trimmed.includes("%")) return null;
+    const version = isIP(trimmed);
+    if (version === 4) return trimmed.split(".").map(Number).join(".");
+    if (version !== 6) return null;
+    let rest = trimmed.toLowerCase();
+    let tailGroups = [];
+    if (rest.includes(".")) {
+        const lastColon = rest.lastIndexOf(":");
+        const octets = rest.slice(lastColon + 1).split(".").map(Number);
+        tailGroups = [(octets[0] << 8) | octets[1], (octets[2] << 8) | octets[3]];
+        rest = rest.slice(0, lastColon);
+        if (rest.endsWith(":")) rest += ":";
+    }
+    const halves = rest.split("::");
+    if (halves.length > 2) return null;
+    const parseHalf = (half) => (half === "" ? [] : half.split(":").map((g) => parseInt(g, 16)));
+    let groups;
+    if (halves.length === 2) {
+        const left = parseHalf(halves[0]);
+        const right = parseHalf(halves[1]);
+        const missing = 8 - tailGroups.length - left.length - right.length;
+        if (missing < 1) return null;
+        groups = [...left, ...Array(missing).fill(0), ...right, ...tailGroups];
+    } else {
+        groups = [...parseHalf(halves[0]), ...tailGroups];
+    }
+    if (groups.length !== 8 || groups.some((g) => !Number.isInteger(g) || g < 0 || g > 0xffff)) {
+        return null;
+    }
+    if (groups.slice(0, 5).every((g) => g === 0) && groups[5] === 0xffff) {
+        return [groups[6] >> 8, groups[6] & 0xff, groups[7] >> 8, groups[7] & 0xff].join(".");
+    }
+    let bestStart = -1;
+    let bestLength = 0;
+    for (let i = 0; i < 8;) {
+        if (groups[i] !== 0) { i += 1; continue; }
+        let j = i;
+        while (j < 8 && groups[j] === 0) j += 1;
+        if (j - i > bestLength) { bestStart = i; bestLength = j - i; }
+        i = j;
+    }
+    const hex = groups.map((g) => g.toString(16));
+    if (bestLength < 2) return hex.join(":");
+    return `${hex.slice(0, bestStart).join(":")}::${hex.slice(bestStart + bestLength).join(":")}`;
+}
+
+// The platform-asserted browser address as received at the frontend
+// edge. The platform overwrites these headers with the single
+// connecting client address; anything else -- a chain, a duplicate
+// (comma-joined by Node), a malformed value -- is not platform
+// assertion and mints nothing. x-vercel-forwarded-for is preferred
+// (it survives an upstream proxy overwriting x-forwarded-for); the
+// first header present decides, so a malformed preferred header
+// never falls through to a weaker one.
+function platformClientIp(reqHeaders) {
+    for (const name of ["x-vercel-forwarded-for", "x-real-ip", "x-forwarded-for"]) {
+        const value = reqHeaders?.[name];
+        if (value === undefined) continue;
+        if (typeof value !== "string" || value.includes(",")) return null;
+        return canonicalizeClientIp(value);
+    }
+    return null;
+}
+
+function signClientIpAssertionHeaders(reqHeaders) {
+    const secret = process.env.CLIENT_IP_ASSERTION_SECRET;
+    // Same length floor as the geo assertion: the backend rejects
+    // weak secrets fail-closed, this only avoids minting assertions
+    // that can never verify.
+    if (typeof secret !== "string" || secret.length < 43) return null;
+    const clientIp = platformClientIp(reqHeaders);
+    if (clientIp === null) return null;
+    const timestamp = Math.floor(Date.now() / 1000);
+    const signature = createHmac("sha256", secret)
+        .update(`v1.${clientIp}.${timestamp}`)
+        .digest("hex");
+    return {
+        "x-gnosis-client-ip": clientIp,
+        "x-gnosis-client-timestamp": String(timestamp),
+        "x-gnosis-client-signature": signature,
     };
 }
 
@@ -273,7 +403,11 @@ export async function handleProxy(req, res, prefix, subPath, unavailableMessage)
         // Step 7 PR B: never forward client-supplied geo assertion
         // headers (only this proxy may mint them, below) or the raw
         // platform geo header (the backend must never trust it).
-        if (GEO_ASSERTION_HEADERS.has(lower) || lower === "x-vercel-ip-country") {
+        // Package B: same for client-IP assertion headers and the raw
+        // platform IP headers -- identity travels only in the signed
+        // assertion minted below.
+        if (GEO_ASSERTION_HEADERS.has(lower) || lower === "x-vercel-ip-country"
+            || CLIENT_IP_ASSERTION_HEADERS.has(lower) || RAW_IP_HEADERS.has(lower)) {
             continue;
         }
         headers[name] = value;
@@ -282,6 +416,16 @@ export async function handleProxy(req, res, prefix, subPath, unavailableMessage)
     // Mint the signed geo assertion for registration attempts only.
     if (prefix === "auth" && subPath === "register" && req.method === "POST") {
         const assertion = signGeoAssertionHeaders(req.headers);
+        if (assertion) Object.assign(headers, assertion);
+    }
+
+    // Package B: mint the signed client-IP assertion on every auth
+    // request, so every per-IP auth policy (login, register, forgot,
+    // resend, verify, reset, refresh, MFA, passkey, delete-account,
+    // change-password) keys on the browser address instead of this
+    // function's egress. Non-auth prefixes mint nothing.
+    if (prefix === "auth") {
+        const assertion = signClientIpAssertionHeaders(req.headers);
         if (assertion) Object.assign(headers, assertion);
     }
 

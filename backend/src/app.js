@@ -48,7 +48,18 @@ app.use("/api", standardizeApiErrors);
 // chain when the backend host is chosen, and an invalid value fails fast.
 // Issue #115: "true" is rejected at boot — it trusts every hop and lets
 // a client spoof its IP; use a hop count (1 on Vercel) or CIDRs instead.
-app.set("trust proxy", resolveTrustProxy(process.env.TRUST_PROXY));
+const trustProxy = resolveTrustProxy(process.env.TRUST_PROXY);
+app.set("trust proxy", trustProxy);
+
+// Package B boot hygiene: warn (never fail fast) when the signed
+// client-IP assertion cannot verify -- secret unset/weak/reused -- or
+// when a hosted deployment runs with trust proxy disabled. Per-IP
+// limits then degrade to req.ip identity instead of the browser's;
+// public registration must not open in that state.
+for (const warning of require("./utils/clientIpAssertion")
+    .clientIpAssertionBootWarnings(process.env, trustProxy)) {
+    console.warn(`[rate-limit] ${warning}`);
+}
 
 const frontendOrigin = new URL(process.env.FRONTEND_URL).origin;
 app.use(cors({

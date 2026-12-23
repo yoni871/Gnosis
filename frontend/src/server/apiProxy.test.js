@@ -594,3 +594,32 @@ describe('proxy request-body byte limit (Phase 4)', () => {
     });
 
 });
+
+// Package B: the client-IP assertion mints on the auth prefix only.
+// Non-auth prefixes strip client-supplied assertion and raw platform
+// IP headers and mint nothing (search keeps req.ip identity).
+test('non-auth prefix strips assertion/IP headers and mints nothing', async () => {
+    vi.stubEnv('CLIENT_IP_ASSERTION_SECRET', 'a'.repeat(64));
+    const fetchMock = vi.fn().mockResolvedValue(upstreamResponse({ ok: true }));
+    vi.stubGlobal('fetch', fetchMock);
+    const res = mockRes();
+    await catchAllHandler(mockReq({
+        url: '/api/search/bible?q=grace',
+        headers: {
+            'x-vercel-forwarded-for': '192.0.2.1',
+            'x-forwarded-for': '192.0.2.1',
+            'x-real-ip': '192.0.2.1',
+            'x-gnosis-client-ip': '192.0.2.1',
+            'x-gnosis-client-timestamp': '1',
+            'x-gnosis-client-signature': '0'.repeat(64),
+        },
+    }), res);
+    const headers = fetchMock.mock.calls[0][1].headers;
+    expect(headers['x-gnosis-client-ip']).toBeUndefined();
+    expect(headers['x-gnosis-client-timestamp']).toBeUndefined();
+    expect(headers['x-gnosis-client-signature']).toBeUndefined();
+    expect(headers['x-vercel-forwarded-for']).toBeUndefined();
+    expect(headers['x-forwarded-for']).toBeUndefined();
+    expect(headers['x-real-ip']).toBeUndefined();
+    expect(res.statusCode).toBe(200);
+});
