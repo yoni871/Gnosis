@@ -1082,7 +1082,6 @@
     .history-study-eyebrow { margin-bottom: 3px; }
     .history-study-title { font-size: clamp(18px, 5.4vw, 23px); }
     .history-study-meta { margin-top: 3px; font-size: 12px; }
-    .history-study-meta .history-date-label { display: none; }
     .history-connection-chips { max-height: 40px; overflow-x: auto; overflow-y: hidden; white-space: nowrap; }
     .history-event-nav--mobile {
         position: sticky;
