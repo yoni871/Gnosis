@@ -1584,6 +1584,16 @@
       "source": "/biblical-history/amos",
       "destination": "/biblical-history/amos-for-three-transgressions-and-for-four",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/obadiah/obadiah-edom-brought-down-and-zion-delivered",
+      "destination": "/biblical-history/obadiah-edom-brought-down-and-zion-delivered",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/obadiah",
+      "destination": "/biblical-history/obadiah-edom-brought-down-and-zion-delivered",
+      "permanent": true
     }
   ],
   "rewrites": [

@@ -17,9 +17,9 @@ test("renders nothing while closed", () => {
 test("shows one canonical testament at a time, book names only, with a scroll hint", async () => {
     const user = userEvent.setup();
     mount();
-    expect(screen.getAllByRole("link")).toHaveLength(30);
+    expect(screen.getAllByRole("link")).toHaveLength(31);
     expect(screen.getByRole("link", { name: "Genesis" })).toHaveAttribute("href", "/biblical-history/creation");
-    expect(screen.getAllByText("Coming Soon")).toHaveLength(9);
+    expect(screen.getAllByText("Coming Soon")).toHaveLength(8);
     const exodusChip = document.querySelector('[data-history-book="exodus"]');
     expect(exodusChip).not.toBeNull();
     expect(exodusChip).toHaveAttribute("href", "/biblical-history/oppression-and-moses-early-life");
@@ -48,6 +48,7 @@ test("shows one canonical testament at a time, book names only, with a scroll hi
     expect(document.querySelector('[data-history-book="lamentations"]')).toHaveAttribute("href", "/biblical-history/lamentations-the-widowed-city");
     expect(document.querySelector('[data-history-book="ezekiel"]')).toHaveAttribute("href", "/biblical-history/ezekiel-the-glory-by-the-river-chebar");
     expect(document.querySelector('[data-history-book="hosea"]')).toHaveAttribute("href", "/biblical-history/hosea-a-marriage-and-three-named-children");
+    expect(document.querySelector('[data-history-book="obadiah"]')).toHaveAttribute("href", "/biblical-history/obadiah-edom-brought-down-and-zion-delivered");
     expect(screen.queryByText("Upcoming")).toBeNull();
     expect(screen.queryByText(/4 categories · 10 events/)).toBeNull();
     expect(screen.getByText(/Scroll for more books/)).toBeInTheDocument();
