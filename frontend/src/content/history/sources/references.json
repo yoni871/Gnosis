@@ -7679,5 +7679,77 @@
     "url": "https://matthewhenry.uk/mic_chap_1.html",
     "verification": "verified",
     "verificationDetail": "Verified (2026-12-23): 4 dossier keys folded (MCNN-S01-06, MCNN-S02-06, MCNN-S03-06, MCNN-S04-06). Per-key exact scope/exclusions load-bearing: MCNN-S01-06 (MC01): Matthew Henry's Commentary on the Whole Bible — Micah 1–2 — Chapter 1 exposition read in full (1:1–7 and 1:8–16) and chapter 2 exposition read in full (2:1–5, 2:6–11, and 2:12–13), completing the earlier partial read [https://matthewhenry.uk/mic_chap_1.html and https://matthewhenry.uk/mic_chap_2.html] Venue: The Virtual Bible, matthewhenry.uk (public-domain reprint). Year: 1706 (accessed 2026-12-23). Author as recorded: Matthew Henry. Basis: Verified for scope stated — early, eighth-century reading, paraphrased. | MCNN-S02-06 (MC02): Matthew Henry's Commentary on the Whole Bible — Introduction to Micah; Micah 3; Micah 4 — Book introduction read in full (Micah contemporary with Isaiah; sermons preached during the reigns of three kings; scope of the whole; the Jeremiah 26 elders' quotation of 3:12); entries Micah 3:1–7, 3:8–12, 4:1–7, and 4:8–13 read in full; other chapters not read; BibleHub chapter pages not relied on [https://ebook.isroot.in/library/matthew-henry-commentary-on-the-whole-bible/micah/ and (stored record for Micah 3–4 entries; no public URL claimed for those)] Venue: Introduction at ebook.isroot.in (public-domain reprint); Micah 3–4 entries in stored restructured text, `~/workspace/qa451/clone/matthew-henry-restructured/micah.json`. Year: 1706 (accessed 2026-12-23). Author as recorded: Matthew Henry. Basis: Verified for scope stated — early, eighth-century reading, paraphrased. | MCNN-S03-06 (MC03): Matthew Henry's Commentary on the Whole Bible — Micah 5; Micah 6 — Chapter 5 read in full, verses 1–15; chapter 6 read in full, verses 1–16; other chapters not read [https://biblehub.com/commentaries/mhcw/micah/5.htm and https://biblehub.com/commentaries/mhcw/micah/6.htm] Venue: BibleHub (public-domain reprint). Year: 1706 (accessed 2026-12-23). Author as recorded: Matthew Henry. Basis: Verified for scope stated — early, messianic reading, paraphrased. | MCNN-S04-06 (MC04): Matthew Henry's Commentary on the Whole Bible — Micah 7 — Chapter 7 read in full, chapter outline and verses 1–6, 7–13, and 14–20; chapters 1–6 not read [https://biblehub.com/commentaries/mhcw/micah/7.htm] Venue: BibleHub (public-domain reprint). Year: 1706 (accessed 2026-12-23). Author as recorded: Matthew Henry. Basis: Verified for scope stated — early reading, paraphrased."
+  },
+  "source-mechon-mamre-nahum-masoretic-text": {
+    "id": "source-mechon-mamre-nahum-masoretic-text",
+    "author": "Mechon Mamre (Masoretic text; JPS 1917 English)",
+    "title": "Hebrew Bible: Nahum (Masoretic text with JPS 1917 English)",
+    "publisher": "Mechon Mamre (mechon-mamre.org)",
+    "year": "n.d. (accessed 2026-12-23)",
+    "pagesOrSection": "Nahum 1:1-3:19 in the King James Version (47 verses); Mechon Mamre chapter pages checked for verse numbering only, chapter 1 presenting verses 1-14 with the good-tidings verse opening its chapter 2, and chapter 3 numbering matching the King James Version.",
+    "url": "https://www.mechon-mamre.org/p/pt/pt1901.htm",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-23): 6 dossier keys folded (NANN-S01-01, NANN-S01-07, NANN-S02-01, NANN-S02-07, NANN-S03-01, NANN-S03-07); 3 related-passage workbook rows (NANN-S01-02, NANN-S02-02, NANN-S03-02) receive no separate entry and are recorded here. Per-key exact scope/exclusions: NANN-S01-01 Nahum 1:1-15 read in full, Nahum 3:8-10 checked for the Thebes dating comparison in NACL-01-001; NANN-S02-01 Nahum 2:1-13 read in full, Nahum 1:1 checked for the superscription in NACL-02-001; NANN-S03-01 Nahum 3:1-19 read in full, Nahum 1:1 read for the superscription. Related-passage wordings checked directly: NANN-S01-02 Exodus 34:6, Exodus 34:7, Exodus 20:5, Jonah 1:2, Jonah 3:10, Isaiah 52:7, Romans 10:15, 2 Kings 19:36, 2 Kings 19:37; NANN-S02-02 Genesis 10:11, 2 Kings 19:36, Isaiah 10:12, Zephaniah 2:13; NANN-S03-02 Jonah 3:10, Zephaniah 2:13, Zephaniah 2:14, Zephaniah 2:15, Isaiah 37:37. Mechon Mamre numbering-only: NANN-S01-07 chapter 1 verses 1-14 as presented, good-tidings verse as verse 1 of its chapter 2 page (https://www.mechon-mamre.org/p/pt/pt1901.htm and https://new.mechon-mamre.org/p/pt/pt1902.htm); NANN-S02-07 chapter 2 verses 1-14 as presented, verse 1 being King James Nahum 1:15 and verses 2-14 being King James Nahum 2:1-13 (https://new.mechon-mamre.org/p/pt/pt1902.htm); NANN-S03-07 chapter 3 verses 1-19, numbering matching the King James Version (https://mechon-mamre.org/p/pt/pt1903.htm). No Mechon Mamre English wording is reproduced; all quotations are King James Version wording. Needs-checking, named not cleared (1 of 2): whether Nahum 1:2-8 is built as a partial alphabetic acrostic and whether that hymn is original or a later framing addition, which needs a source arguing the case on either side at registered scope; excluded from registry and rendered scopes, cited nowhere in the appendix, and not cleared by the numbering check. Union widens nothing.",
+    "licenseNote": "Citation only; no licensed-translation wording reproduced."
+  },
+  "source-wikipedia-book-of-nahum": {
+    "id": "source-wikipedia-book-of-nahum",
+    "author": "Wikipedia contributors",
+    "title": "Book of Nahum",
+    "publisher": "Wikipedia",
+    "year": "n.d. (accessed 2026-12-23)",
+    "pagesOrSection": "Lead, Background including Author and Historical context, Overview, Surviving early manuscripts, Themes, and Importance sections of the article.",
+    "url": "https://en.wikipedia.org/wiki/Book_of_Nahum",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-23): 3 dossier keys folded (NANN-S01-03, NANN-S02-03, NANN-S03-03). Per-key exact scope/exclusions: NANN-S01-03 article body read in full, lead, Background (Author, Historical context), Overview, Surviving early manuscripts, Themes, Importance; references list, sources list, and external links not relied on. NANN-S02-03 article body read in full, lead, Background including Author and Historical context, Overview, Surviving early manuscripts, Themes, Importance, See also; references list, sources list, and external links not relied on. NANN-S03-03 article body read in full, lead, Background, Author, Historical context, Overview, Surviving early manuscripts, Themes, Importance; notes, references list, sources list, and external links not relied on. Licensed quotations inside the article are excluded and no licensed wording is reproduced. Revision pin owed before registry push; none invented. Needs-checking, named not cleared (1 of 2): a liturgy-specific dating proposal, composition as liturgy after Nineveh's fall, which needs a source arguing it at registered scope; excluded from registry and rendered scopes, cited nowhere in the appendix, and not part of this article's scope as read. Union widens nothing.",
+    "licenseNote": "Citation only; no licensed-translation wording reproduced."
+  },
+  "source-barnes-notes-nahum": {
+    "id": "source-barnes-notes-nahum",
+    "author": "Albert Barnes (E. B. Pusey)",
+    "title": "Barnes' Notes on the Bible — Nahum",
+    "publisher": "StudyLight, King James Bible Online, and BibleHub (public-domain reprints)",
+    "year": "19th c. (accessed 2026-12-23)",
+    "pagesOrSection": "Introduction to Nahum and chapter 1, 2, and 3 notes.",
+    "url": "https://www.studylight.org/commentaries/eng/bnb/nahum.html",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-23): 3 dossier keys folded (NANN-S01-04, NANN-S02-04, NANN-S03-04). Per-key exact scope/exclusions and venue/URL: NANN-S01-04 author form Albert Barnes (E. B. Pusey), introduction read in full at StudyLight https://www.studylight.org/commentaries/eng/bnb/nahum.html and chapter 1 notes read in full at King James Bible Online https://m.kingjamesbibleonline.org/commentary/Nahum-Chapter-1, two venues for one key; notes on chapters 2-3 not read under that key. NANN-S02-04 author form Albert Barnes, chapter 2 notes read in full at BibleHub https://biblehub.com/commentaries/barnes/nahum/2.htm; notes on chapters 1 and 3 not read under that key. NANN-S03-04 author form Albert Barnes, chapter 3 notes read in full at BibleHub https://biblehub.com/commentaries/barnes/nahum/3.htm; introduction and chapters 1-2 not read under that key. Union widens nothing; Needs-checking scopes named in the dossiers are excluded and not cleared.",
+    "licenseNote": "Citation only; no licensed-translation wording reproduced."
+  },
+  "source-ellicott-commentary-nahum": {
+    "id": "source-ellicott-commentary-nahum",
+    "author": "A. C. Jennings; C. J. Ellicott (ed.)",
+    "title": "Ellicott's Commentary for English Readers — Nahum",
+    "publisher": "BibleHub and StudyLight (public-domain reprints)",
+    "year": "1905 ed. (accessed 2026-12-23)",
+    "pagesOrSection": "Introduction and chapter 1, 2, and 3 notes.",
+    "url": "http://biblehub.com/commentaries/ellicott/nahum/1.htm",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-23): 3 dossier keys folded (NANN-S01-05, NANN-S02-05, NANN-S03-05), editor and chapter-author forms not flattened. Per-key exact scope/exclusions and venue/URL: NANN-S01-05 author A. C. Jennings (ed. C. J. Ellicott), introduction read in full and notes on 1:1-15 read in full as presented at BibleHub http://biblehub.com/commentaries/ellicott/nahum/1.htm; notes on chapters 2-3 not read under that key. NANN-S02-05 C. J. Ellicott (ed.), chapter author not named on the page as read, chapter introduction and notes on 2:1-13 read in full at BibleHub https://biblehub.com/commentaries/ellicott/nahum/2.htm; notes on chapters 1 and 3 not read under that key. NANN-S03-05 C. J. Ellicott (ed.), chapter author not named on the page as read, chapter 3 notes read in full at StudyLight https://www.studylight.org/commentaries/eng/ebc/nahum-3.html; introduction and chapters 1-2 not read under that key. Union widens nothing; Needs-checking scopes named in the dossiers are excluded and not cleared.",
+    "licenseNote": "Citation only; no licensed-translation wording reproduced."
+  },
+  "source-henry-commentary-nahum": {
+    "id": "source-henry-commentary-nahum",
+    "author": "Matthew Henry",
+    "title": "Matthew Henry's Commentary on the Whole Bible — Nahum",
+    "publisher": "BibleHub and Bible Study Tools (public-domain reprints)",
+    "year": "1706 (accessed 2026-12-23)",
+    "pagesOrSection": "Exposition of the prophecy and chapter 1, 2, and 3 expositions.",
+    "url": "https://biblehub.com/commentaries/mhcw/nahum/1.htm",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-23): 3 dossier keys folded (NANN-S01-06, NANN-S02-06, NANN-S03-06). Per-key exact scope/exclusions and venue/URL: NANN-S01-06 exposition of the prophecy and chapter 1 read in full, verses 1-15, at BibleHub https://biblehub.com/commentaries/mhcw/nahum/1.htm; chapters 2-3 not read under that key. NANN-S02-06 chapter 2 exposition read in full, verses 1-13, at BibleHub https://biblehub.com/commentaries/mhcw/nahum/2.htm; chapters 1 and 3 not read under that key. NANN-S03-06 chapter 3 read in full, verses 1-19 in both sections, at Bible Study Tools https://www.biblestudytools.com/commentaries/matthew-henry-complete/nahum/3.html under the title form Matthew Henry Commentary on the Whole Bible (Complete) — Nahum 3; chapters 1-2 not read under that key. Union widens nothing; Needs-checking scopes named in the dossiers are excluded and not cleared.",
+    "licenseNote": "Citation only; no licensed-translation wording reproduced."
+  },
+  "source-johnson-quotations-old-testament-new-testament": {
+    "id": "source-johnson-quotations-old-testament-new-testament",
+    "author": "Barton Warren Johnson",
+    "title": "People's New Testament — Quotations from the Old Testament in the New Testament",
+    "publisher": "Christian Classics Ethereal Library",
+    "year": "n.d. (accessed 2026-12-23)",
+    "pagesOrSection": "The quotations page, including the list of Old Testament books not quoted and the per-book table.",
+    "url": "https://www.ccel.org/ccel/johnson_bw/pnt.pnt00k.html",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-23): 1 dossier key folded (NANN-S03-08). Exact scope/exclusions: quotations page read in full, including the list of Old Testament books not quoted and the per-book table; Johnson's quotation and allusion counts rest on his definitions, and the Nahum absence conclusion is graded probable on those definitions. No wider People's New Testament scope is cleared. Union widens nothing; Needs-checking scopes named in the dossiers are excluded and not cleared.",
+    "licenseNote": "Citation only; no licensed-translation wording reproduced."
   }
 }
