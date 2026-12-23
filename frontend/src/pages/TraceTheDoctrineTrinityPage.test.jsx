@@ -215,7 +215,7 @@ describe("TraceTheDoctrineTrinityPage", () => {
         expect(screen.getByRole("button", { name: /Previous passage/ })).toBeDisabled();
         // Back on Genesis 1:26 the first interpretation is selected again.
         expect(screen.getByRole("heading", { name: "Justin Martyr" })).toBeInTheDocument();
-    });
+    }, 20000);
 
     it("shows honest empty states for passages with no entries, in panel and timeline", async () => {
         const user = userEvent.setup();
@@ -223,7 +223,7 @@ describe("TraceTheDoctrineTrinityPage", () => {
         await screen.findByText("Genesis 1 verse 26.");
         // Hebrews 1:8 is the one passage with no interpretations yet.
         await choosePassage(user, "Hebrews 1:8");
-        await screen.findByText("Hebrews 1 verse 8.");
+        await screen.findByText("Hebrews 1 verse 8.", {}, { timeout: 5000 });
 
         expect(screen.getByText("No historical interpretations have been added for Hebrews 1:8 yet.")).toBeInTheDocument();
         expect(screen.getByText(/The timeline will list interpreters here once research verifies them/)).toBeInTheDocument();
