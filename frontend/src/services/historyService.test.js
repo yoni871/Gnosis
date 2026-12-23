@@ -189,8 +189,11 @@ describe("listBooks", () => {
         const jonah = books.find((book) => book.id === "jonah");
         expect(jonah.categoryCount).toBe(3);
         expect(jonah.hasCategories).toBe(true);
-        const rest = books.filter((book) => book.id !== "genesis" && book.id !== "exodus" && book.id !== "leviticus" && book.id !== "numbers" && book.id !== "deuteronomy" && book.id !== "joshua" && book.id !== "judges" && book.id !== "ruth" && book.id !== "1-samuel" && book.id !== "2-samuel" && book.id !== "1-kings" && book.id !== "2-kings" && book.id !== "1-chronicles" && book.id !== "2-chronicles" && book.id !== "ezra" && book.id !== "nehemiah" && book.id !== "esther" && book.id !== "job" && book.id !== "psalms" && book.id !== "proverbs" && book.id !== "ecclesiastes" && book.id !== "song-of-solomon" && book.id !== "isaiah" && book.id !== "jeremiah" && book.id !== "lamentations" && book.id !== "ezekiel" && book.id !== "daniel" && book.id !== "hosea" && book.id !== "joel" && book.id !== "amos" && book.id !== "obadiah" && book.id !== "jonah");
-        expect(rest).toHaveLength(34);
+        const micah = books.find((book) => book.id === "micah");
+        expect(micah.categoryCount).toBe(4);
+        expect(micah.hasCategories).toBe(true);
+        const rest = books.filter((book) => book.id !== "genesis" && book.id !== "exodus" && book.id !== "leviticus" && book.id !== "numbers" && book.id !== "deuteronomy" && book.id !== "joshua" && book.id !== "judges" && book.id !== "ruth" && book.id !== "1-samuel" && book.id !== "2-samuel" && book.id !== "1-kings" && book.id !== "2-kings" && book.id !== "1-chronicles" && book.id !== "2-chronicles" && book.id !== "ezra" && book.id !== "nehemiah" && book.id !== "esther" && book.id !== "job" && book.id !== "psalms" && book.id !== "proverbs" && book.id !== "ecclesiastes" && book.id !== "song-of-solomon" && book.id !== "isaiah" && book.id !== "jeremiah" && book.id !== "lamentations" && book.id !== "ezekiel" && book.id !== "daniel" && book.id !== "hosea" && book.id !== "joel" && book.id !== "amos" && book.id !== "obadiah" && book.id !== "jonah" && book.id !== "micah");
+        expect(rest).toHaveLength(33);
         expect(rest.every((book) => book.categoryCount === 0 && !book.hasCategories)).toBe(true);
     });
 });

@@ -1614,6 +1614,31 @@
       "source": "/biblical-history/jonah",
       "destination": "/biblical-history/jonah-arise-go-to-nineveh",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/micah/micah-but-thou-bethlehem-ephratah",
+      "destination": "/biblical-history/micah-but-thou-bethlehem-ephratah",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/micah/micah-hear-i-pray-you-o-heads-of-jacob",
+      "destination": "/biblical-history/micah-hear-i-pray-you-o-heads-of-jacob",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/micah/micah-the-lord-is-come-forth-out-of-his-place",
+      "destination": "/biblical-history/micah-the-lord-is-come-forth-out-of-his-place",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/micah/micah-who-is-a-god-like-unto-thee",
+      "destination": "/biblical-history/micah-who-is-a-god-like-unto-thee",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/micah",
+      "destination": "/biblical-history/micah-but-thou-bethlehem-ephratah",
+      "permanent": true
     }
   ],
   "rewrites": [
