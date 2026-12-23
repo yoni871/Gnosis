@@ -22,11 +22,11 @@
     "endVerse": 36
   },
   "date": {
-    "type": "unknown",
-    "label": "Undated 2 Kings narrative",
-    "yearStart": null,
-    "yearEnd": null,
-    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+    "type": "proposed",
+    "label": "841 BCE (anchor: Jehu's tribute)",
+    "yearStart": -841,
+    "yearEnd": -841,
+    "note": "Proposed single-year anchor placement (Jehu's tribute), not a span date for the whole category and not an independently established date."
   },
   "locations": [],
   "topics": [],

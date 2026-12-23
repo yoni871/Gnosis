@@ -22,11 +22,11 @@
     "endVerse": 20
   },
   "date": {
-    "type": "unknown",
-    "label": "Undated 2 Kings narrative",
-    "yearStart": null,
-    "yearEnd": null,
-    "note": "Biblical narrative chronology is not independently established as an absolute BCE date."
+    "type": "proposed",
+    "label": "c. 738–732 BCE (anchor window: Menahem's tribute and Tiglath-pileser's campaigns)",
+    "yearStart": -738,
+    "yearEnd": -732,
+    "note": "Proposed anchor placement from the conventional chronology in the category's probable claims; it is not an independently established date for the whole category."
   },
   "locations": [],
   "topics": [],
