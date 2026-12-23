@@ -98,13 +98,20 @@ test.before(async () => {
         req.on("data", (chunk) => { body += chunk; });
         req.on("end", () => {
             stubEmails.push({ url: req.url, body });
-            if (stubMode === "fail") {
-                res.writeHead(500, { "Content-Type": "application/json" });
-                res.end("{}");
-            } else {
-                res.writeHead(200, { "Content-Type": "application/json" });
-                res.end("{}");
-            }
+            const mode = stubMode;
+            const respond = () => {
+                if (mode === "fail") {
+                    res.writeHead(500, { "Content-Type": "application/json" });
+                    res.end("{}");
+                } else {
+                    res.writeHead(200, { "Content-Type": "application/json" });
+                    res.end("{}");
+                }
+            };
+            // Slow mode holds the provider response open so a test
+            // can prove the handler did not wait for it.
+            if (mode === "slow") setTimeout(respond, 4000);
+            else respond();
         });
     });
     await new Promise((resolve) => stubServer.listen(0, "127.0.0.1", resolve));
@@ -174,6 +181,43 @@ async function waitStubEmails(count) {
         await new Promise((resolve) => setTimeout(resolve, 25));
     }
     return stubEmails;
+}
+
+// Give a wrongly-dispatched send time to arrive before asserting
+// none did; loopback delivery lands in milliseconds.
+async function assertStubEmailCount(count) {
+    await new Promise((resolve) => setTimeout(resolve, 300));
+    assert.equal(stubEmails.length, count);
+}
+
+// Arm the mocks for one successful reset for user 5, whose stored
+// address the completion notification resolves from the users table.
+function armSuccessfulReset() {
+    const future = new Date(Date.now() + 60 * 60 * 1000);
+    queryBehavior = async (...args) => {
+        if (/SELECT email FROM users/.test(args[0])) {
+            return { rows: [{ email: "owner@example.com" }] };
+        }
+        if (/INSERT INTO security_events/.test(args[0])) return { rows: [] };
+        return {
+            rows: [{
+                id: "00000000-0000-0000-0000-000000000003", user_id: 5,
+                expires_at: future, used_at: null, consumed_reason: null,
+            }],
+        };
+    };
+    clientBehavior = async (...args) => {
+        if (/FROM users/.test(args[0])) return { rows: [{ id: 5 }] };
+        if (/FROM password_reset_tokens/.test(args[0])) {
+            return {
+                rows: [{
+                    id: "00000000-0000-0000-0000-000000000003",
+                    expires_at: future, used_at: null, consumed_reason: null,
+                }],
+            };
+        }
+        return { rows: [] };
+    };
 }
 
 test("forgot rejects invalid input before the limiter and database", async () => {
@@ -317,15 +361,22 @@ test("reset returns the generic body for unknown, superseded, expired, and used 
         assert.equal(result.response.status, 400);
         assert.deepEqual(result.json, GENERIC_RESET);
     }
+    await assertStubEmailCount(0);
 });
 
 test("reset succeeds for a valid token, updates the password, and cannot be replayed", async () => {
     resetBehaviors();
     const token = "e".repeat(43);
     const future = new Date(Date.now() + 60 * 60 * 1000);
-    queryBehavior = async () => ({
-        rows: [{ id: "00000000-0000-0000-0000-000000000003", user_id: 5, expires_at: future, used_at: null, consumed_reason: null }],
-    });
+    queryBehavior = async (...args) => {
+        if (/SELECT email FROM users/.test(args[0])) {
+            return { rows: [{ email: "owner@example.com" }] };
+        }
+        if (/INSERT INTO security_events/.test(args[0])) return { rows: [] };
+        return {
+            rows: [{ id: "00000000-0000-0000-0000-000000000003", user_id: 5, expires_at: future, used_at: null, consumed_reason: null }],
+        };
+    };
     let state = "unused";
     let passwordParams;
     const clientQueries = [];
@@ -367,11 +418,49 @@ test("reset succeeds for a valid token, updates the password, and cannot be repl
         "the stored hash must match the new password");
     assert.equal(await verifyPassword("the-old-password", passwordParams[0]), false,
         "the stored hash must not match the old password");
+    // Exactly one completion notice, to the account owner, with no
+    // token or password in it (Phase 8 reset-completion residual).
+    assert.equal((await waitStubEmails(1)).length, 1);
+    const notice = JSON.parse(stubEmails[0].body);
+    assert.equal(notice.to, "owner@example.com");
+    assert.equal(notice.subject, "Your Gnosis password was reset");
+    assert.match(notice.text, /Your Gnosis password was reset at /);
+    assert.ok(notice.text.includes("https://frontend.example.invalid/forgot-password"));
+    assert.ok(!`${notice.html}\n${notice.text}`.includes(token));
+    assert.ok(!`${notice.html}\n${notice.text}`.includes("a-new-password"));
     clientQueries.length = 0;
     const replay = await post("/api/auth/reset-password", { token, password: "another-password" });
     assert.equal(replay.response.status, 400);
     assert.deepEqual(replay.json, GENERIC_RESET);
     assert.ok(!clientQueries.some((sql) => sql.trim().startsWith("UPDATE")), "a replay must write nothing");
+    await assertStubEmailCount(1);
+});
+
+test("a completion-notification provider failure does not fail the reset", async () => {
+    resetBehaviors();
+    stubMode = "fail";
+    armSuccessfulReset();
+    const result = await post("/api/auth/reset-password",
+        { token: "e".repeat(43), password: "a-new-password" });
+    assert.equal(result.response.status, 200);
+    assert.deepEqual(result.json, { reset: true });
+    assert.equal((await waitStubEmails(1)).length, 1, "the attempt was made; the failure changed nothing");
+    assert.equal(JSON.parse(stubEmails[0].body).subject, "Your Gnosis password was reset");
+});
+
+test("a slow completion notification does not delay the reset response", async () => {
+    resetBehaviors();
+    stubMode = "slow";
+    armSuccessfulReset();
+    const started = Date.now();
+    const result = await post("/api/auth/reset-password",
+        { token: "e".repeat(43), password: "a-new-password" });
+    const elapsed = Date.now() - started;
+    assert.equal(result.response.status, 200);
+    assert.deepEqual(result.json, { reset: true });
+    assert.ok(elapsed < 3000,
+        `reset must not wait for the dispatched notification, took ${elapsed}ms`);
+    assert.equal((await waitStubEmails(1)).length, 1);
 });
 
 test("reset rejects a breached password before hashing or updating", async () => {
@@ -416,6 +505,7 @@ test("reset rejects a breached password before hashing or updating", async () =>
     } finally {
         breachedRange = null;
     }
+    await assertStubEmailCount(0);
 });
 
 test("reset and forgot database failures are controlled 500s", async () => {
