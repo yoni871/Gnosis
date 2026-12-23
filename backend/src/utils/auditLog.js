@@ -1,11 +1,13 @@
 // Audit logging baseline for roadmap T1.16 (audit §4).
 //
 // One append-only table, `security_events`, records that a security
-// event happened — kind, user, timestamp — and nothing else. It never
-// stores passwords, tokens, hashes, PII, IP addresses, or request
-// data. The helper is the only writer in application code; the kind
-// allowlist below is the contract other PRs build on, so keep the
-// strings stable and extend them only with a new kind entry plus its
+// event happened — kind, subject user, timestamp, and, for an action
+// performed by another account, the actor user id and an optional
+// aggregate count. It never stores passwords, tokens, hashes, email
+// addresses, IP addresses, or request data. The helper is the only
+// writer in application code; the kind allowlist below is the
+// contract other PRs build on, so keep the strings stable and extend
+// them only with a new kind entry plus its
 // owner PR (see docs/SecurityEvents.md).
 //
 // Failure discipline follows backend/src/utils/authErrors.js: logs
@@ -28,8 +30,8 @@ const AUDIT_EVENT_KINDS = Object.freeze([
     "password.changed",
     // Wired Phase 7 operator containment: an authorized operator
     // revoked every live session of the target account. The row is
-    // recorded against the target; operator id + count are in the
-    // route's safe log line (the table stores kind + user + time).
+    // recorded against the target, with the operator in
+    // actor_user_id and the revoked-session count in event_count.
     "operator.sessions_revoked",
     // Wired Phase 7 Req 1-2: TOTP enrol/verify/fail/remove, recovery codes.
     "mfa.enrolled",
@@ -59,24 +61,65 @@ function isValidAuditKind(kind) {
 
 // Record one security event. `db` is a pg Pool or Client (uses
 // db.query); `kind` must be in AUDIT_EVENT_KINDS or this throws;
-// `userId` is an integer user id, or null when no account is known
-// (for example a login failure for an unknown email). Resolves once
-// the row is written. NEVER throws on a database failure: the failure
-// is logged as one safe line (kind + code only) and the caller
-// continues with its original response.
-async function audit(db, kind, userId) {
+// `userId` is the subject account's integer user id, or null when no
+// account is known (for example a login failure for an unknown
+// email). For an action performed by another account, `details` may
+// carry that account's positive integer `actorUserId` and a
+// non-negative integer aggregate `eventCount`; both default to null.
+// Resolves once the row is written. NEVER throws on a database
+// failure: the failure is logged as one safe line (kind + code only)
+// and the caller continues with its original response.
+async function audit(db, kind, userId, details = {}) {
     if (!isValidAuditKind(kind)) {
         throw new Error("Unknown audit event kind.");
     }
     if (userId !== null && !Number.isInteger(userId)) {
         throw new TypeError("Audit userId must be an integer or null.");
     }
+    if (!details || typeof details !== "object" || Array.isArray(details)) {
+        throw new TypeError("Audit details must be an object.");
+    }
+    const actorUserId = details.actorUserId ?? null;
+    const eventCount = details.eventCount ?? null;
+    if (actorUserId !== null
+        && (!Number.isInteger(actorUserId) || actorUserId <= 0)) {
+        throw new TypeError("Audit actorUserId must be a positive integer or null.");
+    }
+    if (eventCount !== null
+        && (!Number.isInteger(eventCount) || eventCount < 0)) {
+        throw new TypeError("Audit eventCount must be a non-negative integer or null.");
+    }
+
+    const insertSubjectOnly = () => db.query(
+        "INSERT INTO security_events(kind, user_id) VALUES ($1, $2)",
+        [kind, userId]
+    );
     try {
-        await db.query(
-            "INSERT INTO security_events(kind, user_id) VALUES ($1, $2)",
-            [kind, userId]
-        );
+        if (actorUserId === null && eventCount === null) {
+            await insertSubjectOnly();
+        } else {
+            await db.query(
+                `INSERT INTO security_events(kind, user_id, actor_user_id, event_count)
+                 VALUES ($1, $2, $3, $4)`,
+                [kind, userId, actorUserId, eventCount]
+            );
+        }
     } catch (error) {
+        // Deployment compatibility: code can reach Preview before the
+        // attribution migration is applied there. Preserve the prior
+        // subject-only audit row (and the route's safe log line) rather
+        // than losing the event entirely; once the columns exist, the
+        // attributed insert above is the durable record.
+        if (error && error.code === "42703"
+            && (actorUserId !== null || eventCount !== null)) {
+            try {
+                await insertSubjectOnly();
+                console.error(`[audit] attribution unavailable kind=${kind} code=42703`);
+                return;
+            } catch (fallbackError) {
+                error = fallbackError;
+            }
+        }
         const code = error && typeof error.code === "string" ? error.code : "none";
         console.error(`[audit] insert failed kind=${kind} code=${code}`);
     }

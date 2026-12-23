@@ -1,0 +1,61 @@
+{
+  "added": [
+    {
+      "kind": "column",
+      "name": "security_events.actor_user_id",
+      "definition": {
+        "type": "integer",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "column",
+      "name": "security_events.event_count",
+      "definition": {
+        "type": "integer",
+        "default": null,
+        "notNull": false,
+        "identity": "",
+        "collation": null,
+        "generated": ""
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "security_events.security_events_actor_user_id_check",
+      "definition": {
+        "sql": "CHECK (((actor_user_id IS NULL) OR (actor_user_id > 0)))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "constraint",
+      "name": "security_events.security_events_event_count_check",
+      "definition": {
+        "sql": "CHECK (((event_count IS NULL) OR (event_count >= 0)))",
+        "validated": true
+      }
+    },
+    {
+      "kind": "function",
+      "name": "anonymize_deleted_user_security_events()",
+      "definition": {
+        "sql": "CREATE OR REPLACE FUNCTION public.anonymize_deleted_user_security_events()\n RETURNS trigger\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\nBEGIN\n    UPDATE security_events\n    SET user_id = CASE WHEN user_id = OLD.id THEN NULL ELSE user_id END,\n        actor_user_id = CASE\n            WHEN actor_user_id = OLD.id THEN NULL\n            ELSE actor_user_id\n        END\n    WHERE user_id = OLD.id OR actor_user_id = OLD.id;\n    RETURN OLD;\nEND;\n$function$\n"
+      }
+    },
+    {
+      "kind": "index",
+      "name": "security_events_actor_created_idx",
+      "definition": {
+        "sql": "CREATE INDEX security_events_actor_created_idx ON public.security_events USING btree (actor_user_id, created_at) WHERE (actor_user_id IS NOT NULL)",
+        "ready": true,
+        "valid": true
+      }
+    }
+  ],
+  "removed": []
+}

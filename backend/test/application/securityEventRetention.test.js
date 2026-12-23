@@ -8,10 +8,11 @@ let database;
 test.before(async () => { database = await createTestPool(context); });
 test.after(async () => { await database.pool.end(); });
 
-async function seed(kind, ageSql, userId = null) {
+async function seed(kind, ageSql, userId = null, actorUserId = null, eventCount = null) {
     await database.pool.query(
-        `INSERT INTO security_events(kind, user_id, created_at) VALUES ($1, $2, now() - (${ageSql}))`,
-        [kind, userId]);
+        `INSERT INTO security_events(kind, user_id, actor_user_id, event_count, created_at)
+         VALUES ($1, $2, $3, $4, now() - (${ageSql}))`,
+        [kind, userId, actorUserId, eventCount]);
 }
 
 test('purge deletes only rows older than 11 months, flags 12-month breach, is idempotent', async () => {
@@ -51,6 +52,8 @@ test('deletion trigger anonymizes only the deleted user; runtime cannot anonymiz
     const kept = await mkUser('retention-kept@example.invalid');
     await seed('login.success', "interval '1 hour'", gone);
     await seed('login.success', "interval '1 hour'", kept);
+    await seed('operator.sessions_revoked', "interval '1 hour'", kept, gone, 2);
+    await seed('operator.sessions_revoked', "interval '1 hour'", gone, kept, 3);
 
     // Compromised-runtime model: no callable anonymize function exists,
     // and direct UPDATE/DELETE are denied (asserted above).
@@ -67,7 +70,17 @@ test('deletion trigger anonymizes only the deleted user; runtime cannot anonymiz
     assert.equal(goneRows.rows[0].n, 0, 'deleted user id stripped by trigger');
     const keptRows = await database.pool.query(
         'SELECT count(*)::int AS n FROM security_events WHERE user_id = $1', [kept]);
-    assert.equal(keptRows.rows[0].n, 1, 'other user untouched');
+    assert.equal(keptRows.rows[0].n, 2, 'other user untouched');
+    const goneActorRows = await database.pool.query(
+        'SELECT count(*)::int AS n FROM security_events WHERE actor_user_id = $1', [gone]);
+    assert.equal(goneActorRows.rows[0].n, 0, 'deleted actor id stripped by trigger');
+    const attributed = await database.pool.query(
+        `SELECT user_id, actor_user_id, event_count FROM security_events
+         WHERE kind = 'operator.sessions_revoked' ORDER BY event_count`);
+    assert.deepEqual(attributed.rows, [
+        { user_id: kept, actor_user_id: null, event_count: 2 },
+        { user_id: null, actor_user_id: kept, event_count: 3 },
+    ], 'subject/actor identifiers strip independently; counts remain');
     const anon = await database.pool.query(
         `SELECT count(*)::int AS n FROM security_events
          WHERE user_id IS NULL AND kind = 'login.success'`);

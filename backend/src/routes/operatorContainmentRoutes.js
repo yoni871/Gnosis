@@ -18,11 +18,13 @@
 //   3. The body must carry the exact confirmation string, so a stray
 //      or replayed request shape cannot revoke by accident.
 //
-// Least privilege: the only write is auth_sessions.revoked_at for the
-// target's live sessions — the same column the app role already
-// updates for logout-all, so no migration or grant change is needed.
-// No account deletion, password reset, MFA change, or data read. The
-// target is identified by integer user id only; no email lookup, so
+// Least privilege: the containment write is auth_sessions.revoked_at
+// for the target's live sessions — the same column the app role
+// already updates for logout-all. Durable attribution uses the
+// existing security_events INSERT privilege; its actor/count columns
+// arrive by migration, with no grant change. No account deletion,
+// password reset, MFA change, or data read. The target is identified
+// by integer user id only; no email lookup, so
 // the endpoint is not an account-enumeration oracle for anyone who is
 // not already an authorized operator.
 //
@@ -35,12 +37,13 @@
 // access both recheck revoked_at, so revocation is immediate.
 //
 // Audit: one `operator.sessions_revoked` security_events row against
-// the TARGET account (the table stores kind + user_id + time only),
-// plus one safe log line carrying operator id, target id, and the
-// revoked count — ids and a count, never emails, tokens, or request
-// data. The audit insert is best-effort after the revocation commits
-// (audit() never throws); the revocation itself is never rolled back
-// by an audit failure.
+// the TARGET account, with the operator id in actor_user_id and the
+// revoked-session count in event_count — durable attribution, not
+// log-only. One safe log line repeats those ids/count for immediate
+// operator visibility; never emails, tokens, or request data. The
+// audit insert is best-effort after the revocation commits (audit()
+// never throws); the revocation itself is never rolled back by an
+// audit failure.
 const express = require("express");
 const pool = require("../db/db");
 const authenticateToken = require("../middleware/authMiddleware");
@@ -119,7 +122,10 @@ function createOperatorContainmentRouter({
                 });
             }
             const revokedSessions = await revokeAll(targetId);
-            await auditEvent(db, "operator.sessions_revoked", targetId);
+            await auditEvent(db, "operator.sessions_revoked", targetId, {
+                actorUserId: operatorId,
+                eventCount: revokedSessions,
+            });
             // Numeric formatting only: ids/count, no request data.
             console.info("[operator-containment] operator=%d target=%d revoked=%d",
                 Number(operatorId), Number(targetId), Number(revokedSessions));

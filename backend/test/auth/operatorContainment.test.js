@@ -49,7 +49,9 @@ async function call({
         db,
         authenticate: (req, res, next) => { req.user = { userId: operatorId, sid: "s" }; next(); },
         revokeAll: async (userId) => { revoked.push(userId); return revokeResult; },
-        auditEvent: async (auditDb, kind, userId) => { audited.push({ kind, userId }); },
+        auditEvent: async (auditDb, kind, userId, details) => {
+            audited.push({ kind, userId, details });
+        },
         operatorEmails: () => new Set((adminEmails || "").split(",")
             .map(entry => entry.trim().toLowerCase()).filter(Boolean)),
         rateLimit: (req, res, next) => {
@@ -87,12 +89,16 @@ test("audit kind and rate-limit policies are registered", () => {
     assert.deepEqual(POLICIES.operator_containment_ip, { windowMs: 60 * 60 * 1000, limit: 10 });
 });
 
-test("authorized operator revokes target sessions and audits against the target", async () => {
+test("authorized operator revokes target sessions and durably attributes the audit row", async () => {
     const result = await call();
     assert.equal(result.status, 200);
     assert.deepEqual(result.data, { ok: true, targetUserId: TARGET_ID, revokedSessions: 3 });
     assert.deepEqual(result.revoked, [TARGET_ID]);
-    assert.deepEqual(result.audited, [{ kind: "operator.sessions_revoked", userId: TARGET_ID }]);
+    assert.deepEqual(result.audited, [{
+        kind: "operator.sessions_revoked",
+        userId: TARGET_ID,
+        details: { actorUserId: OPERATOR_ID, eventCount: 3 },
+    }]);
     assert.equal(result.finalized, "count");
 });
 
@@ -103,6 +109,11 @@ test("unavailable user: containment needs no target credential or session", asyn
     assert.equal(result.status, 200);
     assert.equal(result.data.revokedSessions, 0);
     assert.deepEqual(result.revoked, [TARGET_ID]);
+    assert.deepEqual(result.audited, [{
+        kind: "operator.sessions_revoked",
+        userId: TARGET_ID,
+        details: { actorUserId: OPERATOR_ID, eventCount: 0 },
+    }]);
 });
 
 test("non-operator authenticated user is refused and nothing is revoked", async () => {

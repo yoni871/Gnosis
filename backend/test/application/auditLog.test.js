@@ -114,11 +114,13 @@ async function profileStatus(token) {
     return response.status;
 }
 
-test('security_events stores exactly kind, user_id, and created_at', async () => {
+test('security_events stores only kind, subject, time, actor, and count', async () => {
     const result = await database.pool.query(
         `SELECT column_name FROM information_schema.columns
          WHERE table_schema = 'public' AND table_name = 'security_events' ORDER BY ordinal_position`);
-    assert.deepEqual(result.rows.map(row => row.column_name), ['id', 'kind', 'user_id', 'created_at']);
+    assert.deepEqual(result.rows.map(row => row.column_name), [
+        'id', 'kind', 'user_id', 'created_at', 'actor_user_id', 'event_count',
+    ]);
 });
 
 test('successful and failed logins each write exactly one audit row', async () => {
