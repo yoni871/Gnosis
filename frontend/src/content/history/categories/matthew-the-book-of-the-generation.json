@@ -1,0 +1,322 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, dating, and synoptic relations are not settled. The text itself is anonymous; church tradition originating with Papias of Hierapolis (c. 60–130) attributes the gospel to Matthew, an apostle and companion of Jesus, while most scholars in the Wikipedia *Gospel of Matthew* article view it as an anonymous composition, possibly incorporating a prior source from Matthew, with traditional authorship still defended. That article reports a last-quarter-first-century setting as the predominant view, other scholars arguing for the 40s–50s, most scholars holding Matthew used Mark and the Q source, and a growing number advocating the Farrer hypothesis or Matthean Posteriority instead, with Luke's use of Matthew also increasingly argued. Barnes reports an older consensus that Matthew wrote first, in a Hebrew dialect for Christians in Palestine, with many critics of his day holding instead that he wrote in Greek. No author, calendar date, or direction of dependence is asserted; the date remains unknown.",
+      "evidence": "King James text of the range; positions from the Wikipedia article and Barnes introduction.",
+      "id": "clm-matthew-01-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "The opening line presents Jesus Christ as \"the son of David, the son of Abraham\" under the heading of the book of the generation.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-01-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "The genealogy runs from Abraham through Isaac, Jacob, and Judas to David the king and Solomon, naming Thamar, Rachab, Ruth, and her that had been the wife of Urias along the way.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-01-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "The line continues from Solomon through the kings to Josias and Jechonias, about the time they were carried away to Babylon.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-01-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "After Babylon the line runs through Salathiel and Zorobabel to Jacob, who begat Joseph the husband of Mary, of whom was born Jesus, who is called Christ; Joseph is not presented as begetting Jesus.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-01-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The generations are summed as fourteen from Abraham to David, fourteen from David to the carrying away into Babylon, and fourteen from Babylon to Christ. Barnes notes names omitted against the older records, a differing table in Luke especially from David to Christ, and several explanations — mistakes in the tables, Joseph's line here and Mary's in Luke, or a legal-son reckoning — none perfectly satisfactory in his judgment; Henry likewise notes three kings omitted between Joram and Ozias and treats the table as selective descent rather than a complete list. How the counting and the two tables are to be reconciled is debated and not settled.",
+      "evidence": "King James text of the range; Barnes on chapter 1 and Henry on chapter 1.",
+      "id": "clm-matthew-01-006"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Mary, espoused to Joseph, is found with child of the Holy Ghost before they came together, and Joseph, being a just man and unwilling to make her a public example, is minded to put her away privily. Barnes and Henry converge in reading espousal as a binding betrothal and Joseph's justice as mercy that shrinks from public shame.",
+      "evidence": "King James text of the range; Barnes and Henry on chapter 1.",
+      "id": "clm-matthew-01-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "In a dream the angel of the LORD tells Joseph, son of David, not to fear taking Mary, for that which is conceived in her is of the Holy Ghost, and to call the son JESUS, for he shall save his people from their sins.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-01-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The birth is presented as fulfilling the prophet's words, \"Behold, a virgin shall be with child, and shall bring forth a son, and they shall call his name Emmanuel, which being interpreted is, God with us.\" Barnes reads the Isaiah sign as spoken first to Ahaz with a near deliverance in view and Matthew applying its language in a fuller sense, without affirming that was its meaning for the first child; Henry reads the sign as looking beyond Ahaz's day to the Messiah and the house of David not abandoned. The cited passage's original referent is debated and is not settled here.",
+      "evidence": "King James text of the range; King James text of the related passages; Barnes and Henry on chapter 1.",
+      "id": "clm-matthew-01-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Joseph rises from sleep, does as the angel bade him, takes his wife, knows her not till she has brought forth her firstborn son, and calls his name JESUS. Barnes and Henry converge that firstborn need not imply later children and that the text does not settle whether there were any.",
+      "evidence": "King James text of the range; Barnes and Henry on chapter 1.",
+      "id": "clm-matthew-01-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus is born in Bethlehem of Judaea in the days of Herod the king, and wise men from the east come to Jerusalem asking where he that is born King of the Jews is, having seen his star in the east and come to worship him. Ellicott holds their origin cannot be told — Persian priestly caste, Chaldean heaven-watchers, and other proposals all remain open — and that what the star was cannot be answered, whether conjunction or something beyond ordinary sight; Henry likewise leaves them Gentile scholars from the east, Arabia among his proposals, and the star an extraordinary sign. Identity, homeland, and star are debated and not settled.",
+      "evidence": "King James text of the range; Ellicott and Henry on chapter 2.",
+      "id": "clm-matthew-01-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Herod is troubled, and all Jerusalem with him, and gathers the chief priests and scribes to demand where Christ should be born. Ellicott reads the chief priests as probably heads of the priestly courses and the scribes as interpreters of the law, in a meeting not necessarily a formal council; Henry reads the trouble as fear of a rival king spreading through a city content under Herod.",
+      "evidence": "King James text of the range; Ellicott and Henry on chapter 2.",
+      "id": "clm-matthew-01-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The answer given is Bethlehem of Judaea, in the prophet's words as Matthew presents them: \"thou Bethlehem, in the land of Juda, art not the least among the princes of Juda: for out of thee shall come a Governor, that shall rule my people Israel.\" Ellicott notes the quotation is a free rendering, neither the Greek version nor the Hebrew exactly, where Micah calls Bethlehem little among the thousands of Judah; Henry reads the honour as lying in the prince born there rather than in size. The wording relation to Micah and the cited passage's original referent are debated and not settled.",
+      "evidence": "King James text of the range; King James text of the related passages; Ellicott and Henry on chapter 2.",
+      "id": "clm-matthew-01-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "Herod privily calls the wise men, enquires diligently what time the star appeared, and sends them to Bethlehem to search for the young child and bring word again, professing that he may come and worship him also.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-01-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "The star seen in the east goes before them till it stands over where the young child was, and they rejoice with exceeding great joy.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-01-015"
+    },
+    {
+      "assessment": "probable",
+      "claim": "In the house they see the young child with Mary his mother, fall down and worship him, present gold, frankincense, and myrrh, and, warned of God in a dream not to return to Herod, depart into their own country another way. Ellicott and Henry converge that the scene is a house rather than the manger and the gifts the homage of eastern visitors, while later symbolic readings of the three gifts cannot be assumed to be in the narrator's mind.",
+      "evidence": "King James text of the range; Ellicott and Henry on chapter 2.",
+      "id": "clm-matthew-01-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "Warned in a dream that Herod will seek the young child to destroy him, Joseph arises, takes the young child and his mother by night, and departs into Egypt.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-01-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The stay in Egypt until Herod's death is presented as fulfilling the prophet's words, \"Out of Egypt have I called my son.\" Ellicott and Henry converge that in Hosea the words refer to Israel's deliverance from Egypt, God's firstborn son, and that Matthew applies them by analogy to the greater Son who retraces Israel's path. Whether that analogy exhausts the citation's force is debated, and the cited passage's original referent in Israel's history is carried as those readers state it, not settled beyond them.",
+      "evidence": "King James text of the range; King James text of the related passages; Ellicott and Henry on chapter 2.",
+      "id": "clm-matthew-01-018"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Herod, seeing he was mocked of the wise men, is exceeding wroth and slays all the children in Bethlehem and its coasts from two years old and under, according to the time he had enquired. Ellicott notes the act is mentioned by no other writer he cites and has been questioned on that ground, while judging it harmonious with Herod's presented character and the numbers in a small town perhaps twenty or thirty; Henry likewise notes the silence of Josephus and argues from Herod's known cruelty. The event is presented as it stands; its corroboration beyond this account is debated and not settled.",
+      "evidence": "King James text of the range; Ellicott and Henry on chapter 2.",
+      "id": "clm-matthew-01-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The slaying is presented as fulfilling Jeremy's words: \"In Rama was there a voice heard, lamentation, and weeping, and great mourning, Rachel weeping for her children, and would not be comforted, because they are not.\" Ellicott reads Jeremiah's picture as captives at Ramah reproduced in Bethlehem's grief, with Rachel's tomb near Bethlehem; Henry reads an earlier fulfilment in the captivity and a further one here. The geography of Rama and the citation's original referent are debated and not settled.",
+      "evidence": "King James text of the range; King James text of the related passages; Ellicott and Henry on chapter 2.",
+      "id": "clm-matthew-01-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "When Herod is dead, an angel in a dream in Egypt directs Joseph to take the young child and his mother into the land of Israel, for they are dead which sought the young child's life, and he arises and comes.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-01-021"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Hearing Archelaus reigns in Judaea in the room of his father Herod, Joseph is afraid to go there and, warned of God in a dream, turns aside into the parts of Galilee. Ellicott reads Archelaus as ethnarch over Judaea, Samaria, and Idumaea, cruel and later deposed, which makes the fear and the Galilean turn intelligible as presented.",
+      "evidence": "King James text of the range; Ellicott on chapter 2.",
+      "id": "clm-matthew-01-022"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] He dwells in a city called Nazareth, presented as fulfilling what was spoken by the prophets, \"He shall be called a Nazarene.\" Ellicott notes no such words stand in the older scriptures and explains the saying by the Branch wordplay of Isaiah and kindred prophets, rejecting a Nazarite-vow reference; Henry allows the Branch, a Nazarite type, or the reproach of a despised place, alone or together. What the saying cites is debated and not settled.",
+      "evidence": "King James text of the range; King James text of the related passages; Ellicott and Henry on chapter 2.",
+      "id": "clm-matthew-01-023"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Later reception made the wise men three in number, kings, and bearers of set names and races; Ellicott calls these apocryphal additions, probably from drama and art, and Henry calls the traditions of three, or fourteen, and of kings buried at Cologne frivolous. The text itself gives neither number, crown, nor name, and the reception is carried as reception only.",
+      "evidence": "King James text of the range; Ellicott and Henry on chapter 2.",
+      "id": "clm-matthew-01-024"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "The exact date and season of the birth, the nature of the star, how far into Egypt the family went and how long they stayed, and the interval between the birth and the wise men's coming are not established; Ellicott expressly leaves season, star, and Egyptian extent unknown, and the presented sequence is carried without a calendar.",
+      "evidence": "King James text of the range; Ellicott on chapter 2.",
+      "id": "clm-matthew-01-025"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 7,
+      "endVerse": 14,
+      "id": "conn-matthew-01-001",
+      "note": "Isaiah 7:14 reads, \"a virgin shall conceive, and bear a son, and shall call his name Immanuel\". Matthew 1:23 presents the birth under closely related words; the sign's original referent in Isaiah's setting is debated and not settled.",
+      "startChapter": 7,
+      "startVerse": 14,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Micah",
+      "bookId": "micah",
+      "confidence": "debated",
+      "endChapter": 5,
+      "endVerse": 2,
+      "id": "conn-matthew-01-002",
+      "note": "Micah 5:2 reads, \"though thou be little among the thousands of Judah, yet out of thee shall he come forth unto me that is to be ruler in Israel\". Matthew 2:6 answers Herod with Bethlehem not least among the princes; the wording relation and original referent are debated.",
+      "startChapter": 5,
+      "startVerse": 2,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Hosea",
+      "bookId": "hosea",
+      "confidence": "debated",
+      "endChapter": 11,
+      "endVerse": 1,
+      "id": "conn-matthew-01-003",
+      "note": "Hosea 11:1 reads, \"When Israel was a child, then I loved him, and called my son out of Egypt\". Matthew 2:15 applies the calling to the return from Egypt; readers converge that Hosea first speaks of Israel, and the analogy's full force remains debated.",
+      "startChapter": 11,
+      "startVerse": 1,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "debated",
+      "endChapter": 31,
+      "endVerse": 15,
+      "id": "conn-matthew-01-004",
+      "note": "Jeremiah 31:15 reads, \"A voice was heard in Ramah, lamentation, and bitter weeping; Rahel weeping for her children\". Matthew 2:18 sets Rachel's weeping over Bethlehem; Rama's geography and the original referent are debated.",
+      "startChapter": 31,
+      "startVerse": 15,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 11,
+      "endVerse": 1,
+      "id": "conn-matthew-01-005",
+      "note": "Isaiah 11:1 reads, \"there shall come forth a rod out of the stem of Jesse, and a Branch shall grow out of his roots\". The Branch wordplay is one proposed key to \"He shall be called a Nazarene\" in Matthew 2:23; it is not quoted there and the proposal is debated.",
+      "startChapter": 11,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Numbers",
+      "bookId": "numbers",
+      "confidence": "debated",
+      "endChapter": 24,
+      "endVerse": 17,
+      "id": "conn-matthew-01-006",
+      "note": "Numbers 24:17 reads, \"there shall come a Star out of Jacob, and a Sceptre shall rise out of Israel\". A star-and-ruler association is sometimes brought beside the wise men's star in Matthew 2:2; Matthew does not cite it, and the link is debated.",
+      "startChapter": 24,
+      "startVerse": 17,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 49,
+      "endVerse": 10,
+      "id": "conn-matthew-01-007",
+      "note": "Genesis 49:10 reads, \"The sceptre shall not depart from Judah, nor a lawgiver from between his feet, until Shiloh come\". It stands behind the Judah line of the genealogy and a ruler sought in Bethlehem of Judaea; its own referent is not settled here.",
+      "startChapter": 49,
+      "startVerse": 10,
+      "type": "background"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 22,
+      "id": "conn-matthew-01-008",
+      "note": "Exodus 4:22 reads, \"Israel is my son, even my firstborn\". It gives the sonship Hosea recalls and Matthew 2:15 retraces; it is background to the citation, not itself quoted in Matthew 2.",
+      "startChapter": 4,
+      "startVerse": 22,
+      "type": "background"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 7,
+      "id": "conn-matthew-01-009",
+      "note": "Luke 2:7 reads, \"she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger\". It parallels the firstborn of Matthew 1:25 and the house of Matthew 2:11 without settling sequence or dependence between the accounts.",
+      "startChapter": 2,
+      "startVerse": 7,
+      "type": "background"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 3,
+      "endVerse": 23,
+      "id": "conn-matthew-01-010",
+      "note": "Luke 3:23 reads, \"being (as was supposed) the son of Joseph, which was the son of Heli\". Luke's line through Heli stands beside Matthew's through Jacob in 1:16; reconciliations are debated and dependence is not settled.",
+      "startChapter": 3,
+      "startVerse": 23,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Undated Matthew 1:1–2:23",
+    "note": "The text is anonymous, with traditional attribution to Matthew the apostle carried as reception; dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "matthew",
+  "fullRange": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 2,
+    "endVerse": 23,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-matthew-the-book-of-the-generation",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 2,
+    "endVerse": 23,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "Category MT01 (narrativeOrder 302) built from dossier 01_the-book-of-the-generation.md. 25 claims (9 established / 5 probable / 9 debated / 1 unknown / 1 traditional), 10 connection objects from 10 rows under exact-target splitting (3 probable, 7 debated preserved), coverage Matthew 1:1-2:23 (48 verses). primaryScripture Matthew 1:1-2:23 is the full range; fullRange 1:1-2:23. Sources 5, appendix-cited only, in first-citation order. The other-book King James key (14 appendix sites) stripped with no registry citation, prose already naming Luke, Isaiah, Micah, Hosea, Exodus, and Jeremiah at every site, no attribution insertion needed. Authorship, dating, and synoptic relations, the genealogy counting and the two tables, each fulfilment citation's original referent per site, the wise men and the star, the Bethlehem slaughter's corroboration, Rama's geography, and the Nazarene saying preserved debated, never settled; birth date and season, star, and Egyptian extent held unknown, magi reception traditional. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-matthew",
+    "source-barnes-notes-matthew",
+    "source-henry-commentary-matthew",
+    "source-ellicott-commentary-matthew",
+    "source-wikipedia-gospel-of-matthew"
+  ],
+  "status": "in-review",
+  "title": "The Book of the Generation",
+  "topics": []
+}
