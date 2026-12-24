@@ -178,6 +178,21 @@ consumed_reason + attempts on the new table); the audit SQL and
 environment without the migration/grants yet reports the three
 missing pairs as a subset, not a finding.
 
+Activation sequence per environment (each step its own approval):
+1. Apply migration `20261226000000_login-step-up-challenges`.
+2. Apply the grants above to the verified runtime role.
+3. Verify: audit Q4b = 20 pairs, Q4c = 0, `db:verify-security`
+   clean for the new table.
+4. Only then set `NEW_DEVICE_STEP_UP_ENABLED=true` and redeploy.
+5. Synthetic proof: unseen-device password login is challenged,
+   emailed code completes, wrong code is the generic 401.
+Rollback is flag-first: unset `NEW_DEVICE_STEP_UP_ENABLED` (login
+returns to detection-only and the verify/resend endpoints fail
+closed with the generic 401, no database access); the table and
+grants may remain. Enabling the flag before steps 1-2 is safe but
+useless: login challenges would fail, and verify/resend return the
+generic counted 401 pre-migration rather than a 500.
+
 ## Owner decisions
 
 1. Approve applying migration `20261223000000_permission-findings`

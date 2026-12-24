@@ -244,6 +244,25 @@ const sessionRevokeRateLimit = createRateLimitMiddleware([
     { policy: "session_revoke_user", fields: req => [String(req.user.userId)] },
 ], "sessions");
 
+const STEP_UP_INVALID_BODY = {
+    error: "Invalid verification code.",
+    code: "INVALID_STEP_UP_CODE",
+};
+
+// Flag gate for the completion endpoints: while step-up is off
+// (the merge default) or not yet enabled in an environment, verify
+// and resend fail closed with the same generic 401 as an invalid
+// challenge -- before validation, resolution, limiting, or any
+// database access -- so the endpoints are inert and reveal nothing
+// about challenge validity or migration state.
+function requireStepUpEnabled(req, res, next) {
+    if (!stepUpEnabled()) {
+        res.set("Cache-Control", "no-store");
+        return res.status(401).json(STEP_UP_INVALID_BODY);
+    }
+    return next();
+}
+
 // Phase 9 new-device step-up: verify mirrors MFA verify (see the
 // policy comments in rateLimit.js); resend is keyed on the challenge
 // token so a stolen token cannot mail-bomb the account. Validation
@@ -813,23 +832,26 @@ router.post("/login", (req, res, next) => {
 // recorded (audit + new-device email as today), and the refresh
 // cookie is set. Rate-limited by stepUpVerifyRateLimit; CodeQL does
 // not recognize the custom limiter middleware.
-const STEP_UP_INVALID_BODY = {
-    error: "Invalid verification code.",
-    code: "INVALID_STEP_UP_CODE",
-};
 function requireTrustedOrigin(req, res, next) {
     if (req.headers.origin && req.headers.origin !== new URL(process.env.FRONTEND_URL).origin) {
         return res.status(403).json({ error: "Invalid session request.", code: "SESSION_REQUEST_INVALID" });
     }
     return next();
 }
-router.post("/step-up/verify", requireTrustedOrigin, validateStepUpVerify, resolveStepUpChallengeUser, stepUpVerifyRateLimit, withRateLimitFinalize(async (req, res) => { // codeql[js/missing-rate-limiting]
+router.post("/step-up/verify", requireTrustedOrigin, requireStepUpEnabled, validateStepUpVerify, resolveStepUpChallengeUser, stepUpVerifyRateLimit, withRateLimitFinalize(async (req, res) => { // codeql[js/missing-rate-limiting]
     res.set("Cache-Control", "no-store");
     let result;
     try {
         result = await stepUpService.verifyStepUpChallenge(
             pool, req.validated.challenge, req.validated.code);
     } catch (error) {
+        // Pre-migration environment (challenge table absent): fail
+        // closed with the generic invalid body, counted like a wrong
+        // code, instead of a distinguishable 500.
+        if (error && error.code === "42P01") {
+            await req.rateLimit.finalize("count");
+            return res.status(401).json(STEP_UP_INVALID_BODY);
+        }
         logAuthFailure("POST /api/auth/step-up/verify", "database", error);
         await req.rateLimit.finalize("release");
         return res.status(500).json(internalErrorBody("login"));
@@ -851,12 +873,16 @@ router.post("/step-up/verify", requireTrustedOrigin, validateStepUpVerify, resol
 // browser to continue with. Generic 401 for an unknown/expired/used
 // challenge. Every structurally valid request counts (the resend
 // pattern: it sends email), success or failure.
-router.post("/step-up/resend", requireTrustedOrigin, validateStepUpResend, stepUpResendRateLimit, withRateLimitFinalize(async (req, res) => { // codeql[js/missing-rate-limiting]
+router.post("/step-up/resend", requireTrustedOrigin, requireStepUpEnabled, validateStepUpResend, stepUpResendRateLimit, withRateLimitFinalize(async (req, res) => { // codeql[js/missing-rate-limiting]
     res.set("Cache-Control", "no-store");
     let issued;
     try {
         issued = await stepUpService.resendStepUpChallenge(pool, req.validated.challenge);
     } catch (error) {
+        if (error && error.code === "42P01") {
+            await req.rateLimit.finalize("count");
+            return res.status(401).json(STEP_UP_INVALID_BODY);
+        }
         logAuthFailure("POST /api/auth/step-up/resend", "database", error);
         await req.rateLimit.finalize("release");
         return res.status(500).json(internalErrorBody("login"));
