@@ -1,0 +1,346 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Who wrote these chapters, when, and how they relate to Mark and Luke are debated. The text itself names no author. The Wikipedia *Gospel of Matthew* article reports an anonymous Jewish author in the last quarter of the first century in the majority view it describes, Papias of Hierapolis first attributing the book to Matthew, Matthew using Mark and a sayings source in that view, and Farrer and Matthean Posteriority minorities rejecting that sayings source. Barnes instead holds Matthew the publican wrote before Jerusalem's destruction, about 63 AD on Epiphanius's report, the book placed first in all copies. Traditional attribution is therefore dated reception, not a name given in the text, and no calendar date is asserted.",
+      "evidence": "King James text; positions from the Wikipedia article and Barnes.",
+      "id": "clm-matthew-06-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Twelve disciples receive power and are named: \"he gave them power against unclean spirits, to cast them out, and to heal all manner of sickness and all manner of disease.\" \"The first, Simon, who is called Peter, and Andrew his brother; James the son of Zebedee, and John his brother;\" \"Philip, and Bartholomew; Thomas, and Matthew the publican; James the son of Alphaeus, and Lebbaeus, whose surname was Thaddaeus;\" \"Simon the Canaanite, and Judas Iscariot, who also betrayed him.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-06-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] How the names relate across the apostle lists is debated. Barnes and the Ellicott commentary both note Peter first and Judas last and groups of four, while Lebbaeus, Thaddaeus, and Judas of James appear in different forms, Simon is Canaanite here and Zelotes elsewhere, Bartholomew is absent from John where Nathanael appears, and James son of Alphaeus raises brother and cousin questions around Alphaeus and Clopas. The Ellicott commentary takes Bartholomew and Nathanael as probably one man and Simon's epithet as zealot rather than a place; Barnes allows Cana or zeal for Simon and Carioth for Iscariot. Identifications beyond the names given are not settled.",
+      "evidence": "King James text; positions from Barnes and the Ellicott commentary.",
+      "id": "clm-matthew-06-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes and the Ellicott commentary converge that the first sending is bounded and ordered: \"Go not into the way of the Gentiles, and into any city of the Samaritans enter ye not:\" \"But go rather to the lost sheep of the house of Israel.\" \"And as ye go, preach, saying, The kingdom of heaven is at hand.\" Both read Israel first for this mission, not a permanent boundary, the wider sending lying later.",
+      "evidence": "King James text; positions from Barnes and the Ellicott commentary.",
+      "id": "clm-matthew-06-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Whether raise the dead belonged in the commission is debated. The King James Version reads, \"Heal the sick, cleanse the lepers, raise the dead, cast out devils: freely ye have received, freely give.\" The Ellicott commentary reports the words omitted by the best witnesses it cites, with no disciple raising the dead during the ministry recorded, insertion perhaps covering later cases. Barnes treats freely give as no selling of miracles while support remains allowed. The wording's earliest form is not settled here.",
+      "evidence": "King James text; positions from Barnes and the Ellicott commentary.",
+      "id": "clm-matthew-06-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Staff and shoes across the accounts are debated. Matthew reads, \"Provide neither gold, nor silver, nor brass in your purses,\" \"Nor scrip for your journey, neither two coats, neither shoes, nor yet staves: for the workman is worthy of his meat.\" Barnes harmonises Mark's staff and sandals as not procuring more than already had. The Ellicott commentary likewise reads no second staff or second pair of shoes, the command binding for this mission in letter and enduring in spirit. Whether the reports differ in wording or only in reserve equipment is not settled.",
+      "evidence": "King James text; King James text of the related passages; positions from Barnes and the Ellicott commentary.",
+      "id": "clm-matthew-06-006"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes and the Ellicott commentary converge on the house rule: enquire who is worthy and abide there, salute the house, peace coming or returning, dust shaken off where messengers are not received, and \"It shall be more tolerable for the land of Sodom and Gomorrha in the day of judgment, than for that city.\" Dust carried Gentile defilement associations in both readings, and judgment is proportioned to light refused.",
+      "evidence": "King James text; King James text of the related passages; positions from Barnes and the Ellicott commentary.",
+      "id": "clm-matthew-06-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes and the Ellicott commentary converge on the persecution setting: \"I send you forth as sheep in the midst of wolves: be ye therefore wise as serpents, and harmless as doves,\" delivery to councils, scourging in synagogues, being brought before governors and kings, and speech given in that hour because \"it is not ye that speak, but the Spirit of your Father which speaketh in you.\" Councils are local synagogue tribunals in the Ellicott reading, scourging bounded in Barnes.",
+      "evidence": "King James text; positions from Barnes and the Ellicott commentary.",
+      "id": "clm-matthew-06-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Till the Son of man be come is debated. Brother delivers brother and children rise against parents, the hated must endure to the end, and flight from city to city is commanded, \"for verily I say unto you, Ye shall not have gone over the cities of Israel, till the Son of man be come.\" Barnes takes the coming probably as Jerusalem's destruction about thirty years later. The Ellicott commentary sets final advent beside destruction as a day of the Lord and type, and asks openly what was known of the interval, citing the Son not knowing day or hour elsewhere. Timing and referent are not settled.",
+      "evidence": "King James text; positions from Barnes and the Ellicott commentary.",
+      "id": "clm-matthew-06-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The master of the house name is debated in form and meaning. \"If they have called the master of the house Beelzebub, how much more shall they call them of his household?\" Barnes discusses Beelzebub and Beelzebul readings, god of flies or dung as contempt. The Ellicott commentary gives the Greek form Beel-zebul, tracing Baal-zebub of Ekron through later scornful reshaping to lord of dung or lord of the dwelling, the latter fitting master of the house. Which form and sense stood first is not settled.",
+      "evidence": "King James text; positions from Barnes and the Ellicott commentary.",
+      "id": "clm-matthew-06-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes and the Ellicott commentary converge on disclosure and care: \"there is nothing covered, that shall not be revealed; and hid, that shall not be known,\" what is heard in the ear preached upon housetops, sparrows sold for a farthing yet not falling without the Father, hairs numbered, and \"ye are of more value than many sparrows.\" Flat roofs used by criers make housetops a figure for open proclamation in the Ellicott reading.",
+      "evidence": "King James text; positions from Barnes and the Ellicott commentary.",
+      "id": "clm-matthew-06-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Whom to fear is debated in interpretation. \"And fear not them which kill the body, but are not able to kill the soul: but rather fear him which is able to destroy both soul and body in hell.\" Barnes reads fear of God who destroys soul and body. The Ellicott commentary reports devout commentators taking the destroyer as the evil adversary, then rejects that reading, since Scripture teaches resisting the devil and James uses like language of the one Lawgiver. The contrasted readings are recorded; the verse is not settled by assertion here.",
+      "evidence": "King James text; positions from Barnes and the Ellicott commentary.",
+      "id": "clm-matthew-06-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "Confession and denial answer each other: \"Whosoever therefore shall confess me before men, him will I confess also before my Father which is in heaven.\" \"But whosoever shall deny me before men, him will I also deny before my Father which is in heaven.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-06-013"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes and the Ellicott commentary converge that sword names effect and division, not a programme of violence: \"Think not that I am come to send peace on earth: I came not to send peace, but a sword,\" a man at variance against his father and foes of his own household, loving father or mother more making one not worthy, taking the cross, and finding life by losing it. Both hear Micah behind the household variance, and cross-carrying as the familiar Roman procession to execution.",
+      "evidence": "King James text; King James text of the related passages; positions from Barnes and the Ellicott commentary.",
+      "id": "clm-matthew-06-014"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes and the Ellicott commentary converge on receiving: \"He that receiveth you receiveth me, and he that receiveth me receiveth him that sent me,\" a prophet's reward and a righteous man's reward, and a cup of cold water given to one of these little ones in the name of a disciple not losing reward. Little ones are read as humble disciples, scholars of the master sent.",
+      "evidence": "King James text; positions from Barnes and the Ellicott commentary.",
+      "id": "clm-matthew-06-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "The discourse closes and teaching resumes: \"And it came to pass, when Jesus had made an end of commanding his twelve disciples, he departed thence to teach and to preach in their cities.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-06-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Why John sent from prison is debated. He heard the works of Christ and sent two disciples asking, \"Art thou he that should come, or do we look for another?\" Barnes holds it not certainly known, satisfaction for his disciples or for himself. The Ellicott commentary rejects reducing it to the disciples' doubts, reading impatience and deferred hope in John himself at Machaerus. Henry allows both, mixture of unbelief under long imprisonment for John, or instruction and transfer for his disciples. Motive is not settled.",
+      "evidence": "King James text; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-06-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes, the Ellicott commentary, and Henry converge that the answer points to works and poor hearers: \"Go and shew John again those things which ye do hear and see:\" \"The blind receive their sight, and the lame walk, the lepers are cleansed, and the deaf hear, the dead are raised up, and the poor have the gospel preached to them.\" \"And blessed is he, whosoever shall not be offended in me.\" All three hear older promises of opened eyes and good tidings to the poor behind the list.",
+      "evidence": "King James text; King James text of the related passages; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-06-018"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes, the Ellicott commentary, and Henry converge on the testimony's steps: not a reed shaken with the wind, not soft raiment in kings' houses, a prophet and more than a prophet, \"Behold, I send my messenger before thy face, which shall prepare thy way before thee.\" The Ellicott commentary notes the Greek is a free rendering from the Hebrew rather than the Greek Malachi form, before me becoming before thee; Barnes joins Malachi with Isaiah's prepare the way.",
+      "evidence": "King James text; King James text of the related passages; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-06-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Least in the kingdom greater than John is debated. \"Among them that are born of women there hath not risen a greater than John the Baptist: notwithstanding he that is least in the kingdom of heaven is greater than he.\" Barnes takes the least as the first preachers with clearer apprehensions than John. The Ellicott commentary takes the least disciple, rejecting a reference to Jesus himself. Henry allows kingdom of glory, kingdom of grace with apostles and ministers, and reports some taking Christ himself, younger and esteemed less. Who the least is remains open.",
+      "evidence": "King James text; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-06-020"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Kingdom suffereth violence is debated in voice and sense. \"And from the days of John the Baptist until now the kingdom of heaven suffereth violence, and the violent take it by force.\" \"For all the prophets and the law prophesied until John.\" The Ellicott commentary allows a middle sense, forces its way, but prefers passive, eager crowds rushing first to John then to Jesus, no hostile purpose. Barnes likewise reads a rush pressing to hear, not individual striving. Henry reads an improbable and importunate multitude, holy violence of desire and endeavour. The rendering and its force are not settled.",
+      "evidence": "King James text; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-06-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] This is Elias is debated against expectation. \"And if ye will receive it, this is Elias, which was for to come.\" \"He that hath ears to hear, let him hear.\" Barnes and Henry read spirit and power of Elijah, not Elijah in person, against a common expectation of personal return. The Ellicott commentary traces scribal teaching and a vacant chair for Elijah lingering in tradition, with some Christian interpreters still expecting Elijah in person before a second advent. How Malachi's Elijah is fulfilled is not settled here, and the older passage's own referent is not settled by the saying.",
+      "evidence": "King James text; King James text of the related passages; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-06-022"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Who pipes and mourns in the market children is debated. \"We have piped unto you, and ye have not danced; we have mourned unto you, and ye have not lamented.\" John came neither eating nor drinking and is said to have a devil; the Son of man came eating and drinking and is called gluttonous and a winebibber, friend of publicans and sinners; \"But wisdom is justified of her children.\" The Ellicott commentary identifies the inviting children with the condemned generation, against the more common inversion making John and Jesus the inviters. Barnes reads sullen children whom nothing pleases. Henry reads piping promises and mourning threatenings refused in both ministries. The comparison's mapping is not settled.",
+      "evidence": "King James text; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-06-023"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes, the Ellicott commentary, and Henry converge that woes proportion judgment to works refused: Chorazin and Bethsaida would have seen Tyre and Sidon repent in sackcloth and ashes, Capernaum exalted to heaven brought down, Sodom remaining had it seen such works, more tolerable for Tyre, Sidon, and Sodom than for these cities. The Ellicott commentary notes no miracles are recorded at Chorazin or Bethsaida and Luke places the woes with the Seventy, sayings perhaps repeated; Barnes holds Chorazin and Bethsaida's precise situation unknown.",
+      "evidence": "King James text; King James text of the related passages; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-06-024"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes, the Ellicott commentary, and Henry converge on thanksgiving and mutual knowledge: \"I thank thee, O Father, Lord of heaven and earth, because thou hast hid these things from the wise and prudent, and hast revealed them unto babes.\" \"Even so, Father: for so it seemed good in thy sight.\" \"All things are delivered unto me of my Father: and no man knoweth the Son, but the Father; neither knoweth any man the Father, save the Son, and he to whomsoever the Son will reveal him.\" Wise and prudent are read as self-thought wise scribes and Pharisees, babes as humble disciples.",
+      "evidence": "King James text; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-06-025"
+    },
+    {
+      "assessment": "established",
+      "claim": "The invitation is presented in full: \"Come unto me, all ye that labour and are heavy laden, and I will give you rest.\" \"Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls.\" \"For my yoke is easy, and my burden is light.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-06-026"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] What burden and yoke chiefly name is debated. Barnes allows Jews groaning under ceremonial laws and traditions, but chiefly the sinner burdened by transgression, yoke as embracing a system of religion whose restraints are mild. The Ellicott commentary makes traditions and ordinances imposed by scribes and Pharisees most prominent at the time, within wider sin and sorrow, yoke as teaching and rule of life, rest for souls echoing Jeremiah, easy carrying good, helpful, and kind senses. Henry allows ceremonial burden, rather sin's guilt and power, yoke as commands and cross drawn with help. Which burden is foremost is not settled.",
+      "evidence": "King James text; King James text of the related passages; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-06-027"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Early reception placed this book first and attached Matthew's name, as dated tradition only. The Wikipedia article reports Papias first attributing it to Matthew, early patristic scholars regarding it earliest and placing it first, and the early church quoting it most. Barnes likewise reports it placed first in all copies and translations, probably because published first. Reception order and attribution are not a signature in the text.",
+      "evidence": "Positions from the Wikipedia article and Barnes.",
+      "id": "clm-matthew-06-028"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "Whether every textual variant, every reception, and every site identification for these chapters has been catalogued is not established by the accounts and commentaries cited here, which name variants and places only at scattered sites such as raise the dead, Beelzebub, and Chorazin.",
+      "evidence": "Wikipedia article, Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-06-029"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 7,
+      "id": "conn-matthew-06-001",
+      "note": "Mark 6:7 reads, \"And he called unto him the twelve, and began to send them forth by two and two; and gave them power over unclean spirits;\". Its sending by two and two stands beside the twelve sent in Matthew 10:5. The parallel is recorded without settling dependence direction.",
+      "startChapter": 6,
+      "startVerse": 7,
+      "type": "background"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "debated",
+      "endChapter": 6,
+      "endVerse": 8,
+      "id": "conn-matthew-06-002",
+      "note": "Mark 6:8 reads, \"that they should take nothing for their journey, save a staff only; no scrip, no bread, no money in their purse:\". Its staff only stands beside neither shoes, nor yet staves in Matthew 10:10. Whether reserve equipment or wording differs is debated.",
+      "startChapter": 6,
+      "startVerse": 8,
+      "type": "background"
+    },
+    {
+      "book": "Micah",
+      "bookId": "micah",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 6,
+      "id": "conn-matthew-06-003",
+      "note": "Micah 7:6 reads, \"a man's enemies are the men of his own house.\". Its household enemies stand behind a man's foes shall be they of his own household in Matthew 10:36. Shared wording does not settle how Micah first meant the variance.",
+      "startChapter": 7,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 12,
+      "id": "conn-matthew-06-004",
+      "note": "Luke 10:12 reads, \"But I say unto you, that it shall be more tolerable in that day for Sodom, than for that city.\". The same Sodom comparison stands in Matthew 10:15 for a city refusing the messengers. Placement differs between the accounts; dependence is not settled.",
+      "startChapter": 10,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 35,
+      "endVerse": 5,
+      "id": "conn-matthew-06-005",
+      "note": "Isaiah 35:5 reads, \"Then the eyes of the blind shall be opened, and the ears of the deaf shall be unstopped.\". Its opened eyes and unstopped ears stand behind the blind receive sight and deaf hear in Matthew 11:5. The older passage's own referent is not settled by the echo.",
+      "startChapter": 35,
+      "startVerse": 5,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Malachi",
+      "bookId": "malachi",
+      "confidence": "debated",
+      "endChapter": 3,
+      "endVerse": 1,
+      "id": "conn-matthew-06-006",
+      "note": "Malachi 3:1 reads, \"Behold, I will send my messenger, and he shall prepare the way before me\". Matthew 11:10 presents it as prepare thy way before thee, a free rendering in the Ellicott reading. How messenger and coming Lord relate in Malachi is not settled here.",
+      "startChapter": 3,
+      "startVerse": 1,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Malachi",
+      "bookId": "malachi",
+      "confidence": "debated",
+      "endChapter": 4,
+      "endVerse": 5,
+      "id": "conn-matthew-06-007",
+      "note": "Malachi 4:5 reads, \"Behold, I will send you Elijah the prophet before the coming of the great and dreadful day of the LORD:\". Its Elijah stands behind this is Elias, which was for to come in Matthew 11:14. Personal return against spirit and power remains debated.",
+      "startChapter": 4,
+      "startVerse": 5,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 22,
+      "id": "conn-matthew-06-008",
+      "note": "Luke 7:22 reads, \"tell John what things ye have seen and heard; how that the blind see, the lame walk, the lepers are cleansed, the deaf hear\". The same report to John stands in Matthew 11:4–5. The parallel is recorded without settling dependence direction.",
+      "startChapter": 7,
+      "startVerse": 22,
+      "type": "background"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 10,
+      "endVerse": 13,
+      "id": "conn-matthew-06-009",
+      "note": "Luke 10:13 reads, \"Woe unto thee, Chorazin! woe unto thee, Bethsaida! for if the mighty works had been done in Tyre and Sidon\". The same woes stand in Matthew 11:21, placed with the Seventy in Luke. Repeated utterance against compilation is debated.",
+      "startChapter": 10,
+      "startVerse": 13,
+      "type": "background"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 16,
+      "id": "conn-matthew-06-010",
+      "note": "Jeremiah 6:16 reads, \"ask for the old paths, where is the good way, and walk therein, and ye shall find rest for your souls\". Its rest for your souls stands behind ye shall find rest unto your souls in Matthew 11:29. Shared rest language does not settle the yoke's full sense.",
+      "startChapter": 6,
+      "startVerse": 16,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Matthew 10:1–11:30",
+    "note": "The text is anonymous, with traditional attribution to Matthew the apostle carried as reception; dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "matthew",
+  "fullRange": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 11,
+    "endVerse": 30,
+    "startChapter": 10,
+    "startVerse": 1
+  },
+  "id": "category-matthew-come-unto-me",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 11,
+    "endVerse": 30,
+    "startChapter": 10,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "Category MT06 (narrativeOrder 307) built from dossier 06_come-unto-me.md. 29 claims (4 established / 10 probable / 13 debated / 1 unknown / 1 traditional), 10 connection objects from 10 rows under exact-target splitting (5 probable, 5 debated preserved), coverage Matthew 10:1-11:30 (72 verses). primaryScripture Matthew 10:1-11:30 is the full range; fullRange 10:1-11:30. Sources 5, appendix-cited only, in first-citation order; Henry cited for chapter 11 only, chapter 10 not read in full and cited nowhere for that scope. The other-book King James key (9 appendix sites) stripped with no registry citation, strip-only, prose already naming Mark, Micah, Isaiah, Luke, Malachi, and Jeremiah at every site. Authorship, dating, and synoptic relations, apostle-list identifications, raise the dead at 10:8, staff and shoes, till the Son of man be come, Beelzebub's form, fear him at 10:28, John's question, least in the kingdom, kingdom suffereth violence, Elias, the market children, and burden and yoke preserved debated, never settled; variant, reception, and site completeness held unknown, first placement and Matthew's name traditional. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-matthew",
+    "source-barnes-notes-matthew",
+    "source-ellicott-commentary-matthew",
+    "source-henry-commentary-matthew",
+    "source-wikipedia-gospel-of-matthew"
+  ],
+  "status": "in-review",
+  "title": "Come Unto Me",
+  "topics": []
+}

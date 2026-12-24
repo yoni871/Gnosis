@@ -1,0 +1,358 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Who wrote this chapter, when, and how it relates to Mark and Luke are debated. The text itself names no author. The Wikipedia *Gospel of Matthew* article reports an anonymous Jewish author in the last quarter of the first century in the majority view it describes, Papias of Hierapolis first attributing the book to Matthew, Matthew using Mark and a sayings source in that view, and Farrer and Matthean Posteriority minorities rejecting that sayings source. Barnes instead holds Matthew the publican wrote before Jerusalem's destruction, about 63 AD on Epiphanius's report, the book placed first in all copies. Traditional attribution is therefore dated reception, not a name given in the text, and no calendar date is asserted.",
+      "evidence": "King James text; positions from the Wikipedia article and Barnes.",
+      "id": "clm-matthew-07-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "The sabbath charge is presented plainly: \"At that time Jesus went on the sabbath day through the corn; and his disciples were an hungred, and began to pluck the ears of corn, and to eat.\" \"Behold, thy disciples do that which is not lawful to do upon the sabbath day.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-07-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes, the Ellicott commentary, and Henry converge that plucking itself was allowed and sabbath interpretation was the offence: corn is grain such as barley or wheat in Barnes, rubbing separates grain from chaff, and plucking counted as reaping and rubbing as threshing in the Pharisees' reading in the Ellicott commentary. Henry calls it a kind of reaping forbidden by tradition of the elders, while the law allowed taking ears by hand.",
+      "evidence": "King James text; King James text of the related passages; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-07-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] David and the shewbread precedent is debated in its reach. \"Have ye not read what David did, when he was an hungred, and they that were with him;\" \"did eat the shewbread, which was not lawful for him to eat, neither for them which were with him, but only for the priests?\" Barnes and Henry read necessity excusing a ceremonial breach, hunger not dignity bearing David out. The Ellicott commentary presses an argument from the stronger case, urgent need setting aside a twofold ordinance, and notes Nob and Ahimelech, with Abiathar named in Mark. How far necessity dispenses, and which priest stood there, are not settled here.",
+      "evidence": "King James text; King James text of the related passages; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-07-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes, the Ellicott commentary, and Henry converge on the priests: \"how that on the sabbath days the priests in the temple profane the sabbath, and are blameless?\" Sabbath offerings added lambs, and slaying, fire, skinning, and placing shewbread would break sabbath in common work yet were commanded temple service.",
+      "evidence": "King James text; King James text of the related passages; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-07-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Greater than the temple is debated in wording and reach. The King James Version reads, \"That in this place is one greater than the temple.\" Barnes and Henry take Jesus himself, greater in dignity and power, able to dispense, service of Christ justifying disciples as temple service justified priests. The Ellicott commentary prefers something greater, the Greek adjective neuter in better witnesses as it states them, the body of the Son of man as truest temple, widening to human bodies and works of love. Person, presence, and wider humanity are not settled into one reading here.",
+      "evidence": "King James text; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-07-006"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes, the Ellicott commentary, and Henry converge that mercy governs the sabbath claim: \"I will have mercy, and not sacrifice, ye would not have condemned the guiltless.\" \"For the Son of man is Lord even of the sabbath day.\" Moral duty before ceremonial precision, sabbath for human welfare, and authority to judge its use stand together, though Barnes and Henry stress divine right and the Ellicott commentary representative humanity.",
+      "evidence": "King James text; King James text of the related passages; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-07-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Whether the withered hand belongs to the same sabbath is debated. \"And when he was departed thence, he went into their synagogue:\" \"there was a man which had his hand withered. And they asked him, saying, Is it lawful to heal on the sabbath days? that they might accuse him.\" Matthew and Mark give the impression of the same sabbath in the Ellicott reading, Luke's careful inquiry another sabbath, without direct contradiction. Henry puts two passages together for one law, happening at some distance of time. Barnes treats the synagogue case as its own sabbath question. Sequence is not settled.",
+      "evidence": "King James text; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-07-008"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes, the Ellicott commentary, and Henry converge on lawful mercy: \"What man shall there be among you, that shall have one sheep, and if it fall into a pit on the sabbath day, will he not lay hold on it, and lift it out?\" \"How much then is a man better than a sheep? Wherefore it is lawful to do well on the sabbath days.\" \"Stretch forth thine hand. And he stretched it forth; and it was restored whole, like as the other.\" The Ellicott commentary notes rabbinic discussion undecided, some compromise feeding until sabbath ended; all three read leaving good undone as no neutrality.",
+      "evidence": "King James text; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-07-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes, the Ellicott commentary, and Henry converge on council, withdrawal, and quiet healing: \"Then the Pharisees went out, and held a council against him, how they might destroy him.\" Jesus withdrew, great multitudes followed, \"he healed them all,\" and charged them not to make him known. Mark adds Herodians in Barnes and the Ellicott commentary, a coalition hastening conflict before its hour; prudence, humility, and judgment on hardened hearers are all allowed by Henry.",
+      "evidence": "King James text; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-07-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The Esaias servant citation is debated at this site. \"That it might be fulfilled which was spoken by Esaias the prophet, saying,\" \"Behold my servant, whom I have chosen; my beloved, in whom my soul is well pleased: I will put my spirit upon him, and he shall shew judgment to the Gentiles.\" Barnes and Henry read the servant as Messiah, peaceful and retiring, judgment as gospel shown to Gentiles. The Ellicott commentary notes a free rendering from Hebrew rather than the Greek form, servant shifting between representative Israel and a solitary figure in the older chapters, and reserve seeming short of the citation's full meaning. The older passage's own referent is not settled by this use.",
+      "evidence": "King James text; King James text of the related passages; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-07-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "The servant portrait is presented in full: \"He shall not strive, nor cry; neither shall any man hear his voice in the streets.\" \"A bruised reed shall he not break, and smoking flax shall he not quench, till he send forth judgment unto victory.\" \"And in his name shall the Gentiles trust.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-07-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Bruised reed, smoking flax, and Gentiles trust are debated in application and wording. Barnes and the Ellicott commentary read feeble, sorrowful, dimly burning souls cherished not extinguished; Henry allows patience toward wicked Pharisees beside support of weak grace. Till judgment unto victory answers Hebrew unto truth in the Ellicott commentary and Henry, citation apparently from memory in the Ellicott reading; Gentiles trust, better hope, follows the Greek form against Hebrew in his law. Which hearers are first meant is not settled.",
+      "evidence": "King James text; King James text of the related passages; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-07-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The blind and dumb healing and its placement are debated. \"Then was brought unto him one possessed with a devil, blind, and dumb: and he healed him, insomuch that the blind and dumb both spake and saw.\" People ask, \"Is not this the son of David?\" Pharisees answer, \"This fellow doth not cast out devils, but by Beelzebub the prince of the devils.\" The Ellicott commentary calls arrangement a stumbling-block, Luke after feeding five thousand, Mark after mission of Twelve, a like narrative earlier with dumb only, charge perhaps repeated. Barnes and Henry read son of David as Messiah inferred and Beelzebub as contempt conceding superhuman power. One event, repeated charge, or compiled placement is not settled.",
+      "evidence": "King James text; King James text of the related passages; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-07-014"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes, the Ellicott commentary, and Henry converge on divided kingdom and children judges: \"Every kingdom divided against itself is brought to desolation,\" \"if Satan cast out Satan, he is divided against himself; how shall then his kingdom stand?\" \"by whom do your children cast them out? therefore they shall be your judges.\" Children are disciples practising exorcism; Barnes leaves their power claim unproved, the Ellicott commentary requires real casting out not by Beelzebub for the argument, Henry cites Jewish exorcists invoking God's name.",
+      "evidence": "King James text; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-07-015"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes, the Ellicott commentary, and Henry converge on Spirit, strong man, and no neutrality: \"But if I cast out devils by the Spirit of God, then the kingdom of God is come unto you.\" \"how can one enter into a strong man's house, and spoil his goods, except he first bind the strong man?\" \"He that is not with me is against me; and he that gathereth not with me scattereth abroad.\" Luke's finger of God stands beside Spirit of God in Barnes and the Ellicott commentary; spoiling is plunder taken from Satan's dominion.",
+      "evidence": "King James text; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-07-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Blasphemy against the Holy Ghost is debated and is carried here through the readings, not settled by assertion. Barnes defines the sin then as charging Jesus in league with the devil, miracles by prince of devils not Spirit and power of God, Holy Ghost probably divine nature and power of Christ in that phrase. The Ellicott commentary prefers against the Spirit, Holy not in witnesses of authority as it states them, seeing deliverance and ascribing it to evil destroying capacity for repentance, yet warns Pharisees were drifting toward it, not declared to have committed it, and reads this world and world to come as ages. Henry narrows the exception, impenitency leaving no remedy, fear of having committed it a sign against it, later blasphemy of Spirit gifts in view. Nature, timing, and who has crossed the line remain open.",
+      "evidence": "King James text; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-07-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes, the Ellicott commentary, and Henry converge on tree, vipers, and treasure: \"for the tree is known by his fruit.\" \"O generation of vipers, how can ye, being evil, speak good things? for out of the abundance of the heart the mouth speaketh.\" \"A good man out of the good treasure of the heart bringeth forth good things.\" Works and words must be reckoned from one source; heart store accumulates and passes out in speech.",
+      "evidence": "King James text; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-07-018"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Idle words are debated in scope. \"That every idle word that men shall speak, they shall give account thereof in the day of judgment.\" \"For by thy words thou shalt be justified, and by thy words thou shalt be condemned.\" Barnes reads idle here as wicked, injurious, false, malicious words in context. The Ellicott commentary reads useless and purposeless random utterances betraying character, account given rather than condemnation for each alone, justified as acquitted. Henry reads vain, impertinent talk tending to no edifying purpose, much more wicked Pharisee words. Random, useless, or malicious first sense is not settled.",
+      "evidence": "King James text; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-07-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The sign of Jonas is debated and is carried here through the readings. Scribes and Pharisees say, \"Master, we would see a sign from thee,\" after many signs already in Barnes and Henry, a heaven sign demanded in Barnes. Barnes reads Jonas preserved and commissioned, resurrection after three days, part of a day reckoned whole, great fish unspecified, whale word for large fish. The Ellicott commentary reports critics taking Matthew's explanation as addition and preaching repentance as sign, answers that preaching was no sign and difficulty argues against insertion after the event, allows familiar history used as symbol without letter of details, whale as sea-monster, heart of earth as descent to world of dead. Henry reads resurrection reserved as crowning sign, part of three natural days. Fish, chronology, and sign's first sense remain open.",
+      "evidence": "King James text; King James text of the related passages; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-07-020"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes, the Ellicott commentary, and Henry converge on Nineveh and queen comparisons: \"The men of Nineveh shall rise in judgment with this generation, and shall condemn it: because they repented at the preaching of Jonas; and, behold, a greater than Jonas is here.\" \"The queen of the south shall rise up in the judgment with this generation, and shall condemn it: for she came from the uttermost parts of the earth to hear the wisdom of Solomon; and, behold, a greater than Solomon is here.\" Rise is standing as witnesses in the Ellicott reading; poorer opportunity repenting and travelling shames refusal.",
+      "evidence": "King James text; King James text of the related passages; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-07-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The unclean spirit returning is debated in application. \"When the unclean spirit is gone out of a man, he walketh through dry places, seeking rest, and findeth none,\" finds house \"empty, swept, and garnished,\" takes seven more wicked, last state worse, \"Even so shall it be also unto this wicked generation.\" Barnes allows individual temporary reform and generation returning worse, dry places as popular opinion of desert haunts. The Ellicott commentary reads parable of Jewish history, idolatry expelled, house garnished by ceremonial religion and hypocrisy, worse state ahead. Henry allows possessed relapse and national apostasy after captivity reform. Individual, nation, or both first meant is not settled.",
+      "evidence": "King James text; King James text of the related passages; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-07-022"
+    },
+    {
+      "assessment": "established",
+      "claim": "Mother and brethren outside are presented plainly: \"behold, his mother and his brethren stood without, desiring to speak with him.\" \"Behold, thy mother and thy brethren stand without, desiring to speak with thee.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-07-023"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Who the brethren were and why they came are debated. Barnes takes natural meaning children of Mary against cousins through Mary wife of Cleophas or Alphaeus, Jewish custom calling cousins brethren. The Ellicott commentary says facts do not decide children of Mary and Joseph, Joseph by former or levirate marriage, or Mary's sister's children, inclining to cousins adopted into household, motive alarm at open antagonism and counsel against his life. Henry leaves which brethren and business needless to enquire, perhaps unbelieving, fatigue or offence feared. Identity and motive are not settled.",
+      "evidence": "King James text; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-07-024"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes, the Ellicott commentary, and Henry converge on spiritual kindred: \"Who is my mother? and who are my brethren?\" \"Behold my mother and my brethren!\" \"For whosoever shall do the will of my Father which is in heaven, the same is my brother, and sister, and mother.\" Natural duties are not denied, but doing God's will outranks interruption and flesh relation when they clash.",
+      "evidence": "King James text; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-07-025"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Early reception placed this book first and attached Matthew's name, as dated tradition only. The Wikipedia article reports Papias first attributing it to Matthew, early patristic scholars regarding it earliest and placing it first, and the early church quoting it most. Barnes likewise reports it placed first in all copies and translations, probably because published first. Reception order and attribution are not a signature in the text.",
+      "evidence": "Positions from the Wikipedia article and Barnes.",
+      "id": "clm-matthew-07-026"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "Whether every textual variant, every reception, and every site identification for this chapter has been catalogued is not established by the accounts and commentaries cited here, which name variants and places only at scattered sites such as greater than the temple, Holy Ghost wording, and their synagogue.",
+      "evidence": "Wikipedia article, Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-07-027"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 23,
+      "endVerse": 25,
+      "id": "conn-matthew-07-001",
+      "note": "Deuteronomy 23:25 reads, \"then thou mayest pluck the ears with thine hand; but thou shalt not move a sickle\". Its hand-plucking stands behind disciples plucking ears in Matthew 12:1. Permission to take does not settle sabbath interpretation.",
+      "startChapter": 23,
+      "startVerse": 25,
+      "type": "background"
+    },
+    {
+      "book": "1 Samuel",
+      "bookId": "1-samuel",
+      "confidence": "probable",
+      "endChapter": 21,
+      "endVerse": 6,
+      "id": "conn-matthew-07-002",
+      "note": "1 Samuel 21:6 reads, \"So the priest gave him hallowed bread: for there was no bread there but the shewbread\". Its hallowed bread stands behind David eating shewbread in Matthew 12:4. The precedent does not settle how far necessity dispenses.",
+      "startChapter": 21,
+      "startVerse": 6,
+      "type": "background"
+    },
+    {
+      "book": "Numbers",
+      "bookId": "numbers",
+      "confidence": "probable",
+      "endChapter": 28,
+      "endVerse": 9,
+      "id": "conn-matthew-07-003",
+      "note": "Numbers 28:9 reads, \"And on the sabbath day two lambs of the first year without spot\". Its sabbath lambs stand behind priests profaning sabbath blameless in Matthew 12:5. Commanded offerings do not settle every sabbath work.",
+      "startChapter": 28,
+      "startVerse": 9,
+      "type": "background"
+    },
+    {
+      "book": "Hosea",
+      "bookId": "hosea",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 6,
+      "id": "conn-matthew-07-004",
+      "note": "Hosea 6:6 reads, \"For I desired mercy, and not sacrifice; and the knowledge of God more than burnt offerings.\" Its mercy stands behind I will have mercy, and not sacrifice in Matthew 12:7. Shared wording does not settle Hosea's first setting.",
+      "startChapter": 6,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 42,
+      "endVerse": 1,
+      "id": "conn-matthew-07-005",
+      "note": "Isaiah 42:1 reads, \"Behold my servant, whom I uphold; mine elect, in whom my soul delighteth\". Its servant stands behind Behold my servant, whom I have chosen in Matthew 12:18. The older passage's own referent is not settled by the citation.",
+      "startChapter": 42,
+      "startVerse": 1,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 42,
+      "endVerse": 3,
+      "id": "conn-matthew-07-006",
+      "note": "Isaiah 42:3 reads, \"A bruised reed shall he not break, and the smoking flax shall he not quench\". Its reed and flax stand in Matthew 12:20, judgment unto victory answering unto truth. Wording difference keeps application debated.",
+      "startChapter": 42,
+      "startVerse": 3,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 2,
+      "id": "conn-matthew-07-007",
+      "note": "2 Kings 1:2 reads, \"Go, enquire of Baalzebub the god of Ekron whether I shall recover\". Its Baalzebub stands behind Beelzebub prince of devils in Matthew 12:24. Name history from Ekron god to devil prince is debated.",
+      "startChapter": 1,
+      "startVerse": 2,
+      "type": "background"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 22,
+      "id": "conn-matthew-07-008",
+      "note": "Mark 3:22 reads, \"And the scribes which came down from Jerusalem said, He hath Beelzebub\". Its Jerusalem scribes stand beside Pharisees charging Beelzebub in Matthew 12:24. The parallel is recorded without settling dependence direction.",
+      "startChapter": 3,
+      "startVerse": 22,
+      "type": "background"
+    },
+    {
+      "book": "Jonah",
+      "bookId": "jonah",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 17,
+      "id": "conn-matthew-07-009",
+      "note": "Jonah 1:17 reads, \"Now the LORD had prepared a great fish to swallow up Jonah.\" Its great fish and three days stand behind sign of Jonas in Matthew 12:40. Fish kind and day reckoning remain debated.",
+      "startChapter": 1,
+      "startVerse": 17,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Jonah",
+      "bookId": "jonah",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 5,
+      "id": "conn-matthew-07-010",
+      "note": "Jonah 3:5 reads, \"So the people of Nineveh believed God, and proclaimed a fast, and put on sackcloth\". Its repenting Nineveh stands behind men of Nineveh condemning this generation in Matthew 12:41. Repentance there does not settle judgment form here.",
+      "startChapter": 3,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 1,
+      "id": "conn-matthew-07-011",
+      "note": "1 Kings 10:1 reads, \"And when the queen of Sheba heard of the fame of Solomon\". Its travelling queen stands behind queen of the south in Matthew 12:42. Her journey does not settle Solomon comparison's full reach.",
+      "startChapter": 10,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 11,
+      "endVerse": 24,
+      "id": "conn-matthew-07-012",
+      "note": "Luke 11:24 reads, \"When the unclean spirit is gone out of a man, he walketh through dry places, seeking rest\". The same returning spirit stands in Matthew 12:43. Placement and application differ in discussion; dependence is not settled.",
+      "startChapter": 11,
+      "startVerse": 24,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Undated Matthew 12:1–50",
+    "note": "The text is anonymous, with traditional attribution to Matthew the apostle carried as reception; dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "matthew",
+  "fullRange": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 12,
+    "endVerse": 50,
+    "startChapter": 12,
+    "startVerse": 1
+  },
+  "id": "category-matthew-the-son-of-man-is-lord",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 12,
+    "endVerse": 50,
+    "startChapter": 12,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "Category MT07 (narrativeOrder 308) built from dossier 07_the-son-of-man-is-lord.md. 27 claims (3 established / 10 probable / 12 debated / 1 unknown / 1 traditional), 12 connection objects from 12 rows under exact-target splitting (7 probable, 5 debated preserved), coverage Matthew 12:1-50 (50 verses). primaryScripture Matthew 12:1-50 is the full range; fullRange 12:1-50. Sources 5, appendix-cited only, in first-citation order. The other-book King James key (12 appendix sites) stripped with no registry citation; prose already naming Hosea, Mark, Jonah, and Luke at 4 sites, descriptive attribution inserted at 8 sites (Deuteronomy, 1 Samuel, Numbers, Isaiah twice, Jonah, 1 Kings, 2 Kings). Authorship, dating, and synoptic relations, the shewbread precedent's reach, greater than the temple, the withered hand's sabbath, the Esaias servant citation and bruised reed at this site, the blind and dumb healing's placement, blasphemy against the Holy Ghost, idle words, the sign of Jonas, the returning unclean spirit, and the brethren's identity preserved debated, never settled; variant and reception completeness held unknown, first placement and Matthew's name traditional. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-matthew",
+    "source-ellicott-commentary-matthew",
+    "source-henry-commentary-matthew",
+    "source-barnes-notes-matthew",
+    "source-wikipedia-gospel-of-matthew"
+  ],
+  "status": "in-review",
+  "title": "The Son of Man Is Lord",
+  "topics": []
+}
