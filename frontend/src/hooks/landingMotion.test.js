@@ -1,5 +1,6 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
+import process from "node:process";
 import { afterEach, expect, test, vi } from "vitest";
 const mock = vi.hoisted(() => ({ conditions: {}, timelines: [], cleanup: null, revert: vi.fn(), refresh: vi.fn(), fail: false }));
 vi.mock('gsap/ScrollTrigger', () => ({ ScrollTrigger: { refresh: mock.refresh } }));
@@ -20,12 +21,12 @@ import { mountLandingMotion } from './landingMotion';
 afterEach(() => { mock.conditions = {}; mock.timelines = []; mock.cleanup = null; mock.fail = false; vi.clearAllMocks(); document.body.innerHTML = ''; });
 function page(desktop = true) {
     mock.conditions = { desktop, mobile: !desktop, reduce: false };
-    document.body.innerHTML = `<main><div class="landing-hero-shell"><div class="landing-hero-copy"><a href="/">Explore</a></div><img class="landing-hero-img" /></div><section class="landing-purpose"><h2 id="landing-purpose-heading">Purpose</h2><div class="landing-purpose-pillar"><span class="landing-purpose-icon"></span></div></section><section class="landing-bible-inner"><div class="landing-device-showcase"></div><div class="landing-bible-copy"></div></section><section class="landing-beyond-inner"><div class="landing-beyond-copy"></div><div class="knowledge-diagram-hub"></div><svg class="knowledge-lines"><path d="M 50 50 L 80 70" /></svg><div class="knowledge-diagram-node"></div></section><section class="landing-explore-final"><h2 id="landing-explore-heading">Explore</h2><ul class="closing-passages"><li><a href="/bible/Genesis/1">Genesis</a></li></ul><div class="closing-invitation"></div><a class="closing-explore-button"></a></section></main>`;
+    document.body.innerHTML = `<main><div class="landing-hero-shell"><div class="landing-hero-copy"><a href="/">Explore</a></div><img class="landing-hero-img" /></div><section class="landing-study-showcase"><div class="landing-study-showcase-intro"></div><div class="landing-study-showcase-column"><a href="/bible/Genesis/1">Scripture</a></div><div class="landing-study-showcase-column"><a href="/biblical-history">History</a></div><div class="landing-study-showcase-column"><a href="/trace-the-doctrine">Doctrine</a></div></section><section class="landing-explore-final"><h2 id="landing-explore-heading">Explore</h2><ul class="closing-passages"><li><a href="/bible/Genesis/1">Genesis</a></li></ul><div class="closing-invitation"></div><a class="closing-explore-button"></a></section></main>`;
     return document.querySelector('main');
 }
-test('only hero and network pin on suitable desktops; every chapter scrubs', () => {
+test('only the hero pins on suitable desktops; every chapter scrubs', () => {
     const stop = mountLandingMotion(page());
-    expect(mock.timelines.filter(t => t.options.scrollTrigger.pin)).toHaveLength(2);
+    expect(mock.timelines.filter(t => t.options.scrollTrigger.pin)).toHaveLength(1);
     expect(mock.timelines.every(t => t.options.scrollTrigger.scrub)).toBe(true);
     expect(mock.queries.desktop).toContain('min-height: 900px');
     expect(mock.queries.desktop).toContain('pointer: fine'); stop();
@@ -38,14 +39,12 @@ test('mobile and reduced motion never create pins', () => {
     expect(mock.timelines).toHaveLength(0);
     expect(document.querySelector('main')).not.toHaveAttribute('data-scroll-narrative'); stop();
 });
-test('SVG paths grow from the real hub to their unchanged endpoints', () => {
+test('the unified showcase animates its three columns without a pin', () => {
     const stop = mountLandingMotion(page());
-    const path = document.querySelector('path');
-    const draw = mock.timelines.flatMap(t => t.calls).find(c => c[1] === path);
-    expect(draw[2]).toMatchObject({ attr: { d: 'M 50 50 L 50 50' }, strokeWidth: 1.45 });
-    expect(draw[3].strokeWidth).toBe(1);
-    expect(draw[3].attr.d).toBe('M 50 50 L 80 70'); stop();
-    expect(path.getAttribute('d')).toBe('M 50 50 L 80 70');
+    const showcase = mock.timelines.find(t => t.options.scrollTrigger.trigger.classList.contains('landing-study-showcase'));
+    expect(showcase.options.scrollTrigger.pin).toBeUndefined();
+    expect(showcase.calls.filter(call => call[0] === 'fromTo' && call[1].classList?.contains('landing-study-showcase-column'))).toHaveLength(3);
+    stop();
 });
 test('keyboard focus releases the relevant pin and makes controls readable', () => {
     const stop = mountLandingMotion(page());

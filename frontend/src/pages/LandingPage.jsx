@@ -8,9 +8,7 @@ import Seo from "../components/Seo";
 import LandingHeader from "../components/LandingHeader";
 import LandingFooter from "../components/LandingFooter";
 import LandingExplore from "../components/LandingExplore";
-import LandingPurpose from "../components/LandingPurpose";
-import LandingBibleCommentary from "../components/LandingBibleCommentary";
-import LandingBeyondText from "../components/LandingBeyondText";
+import LandingStudyShowcase from "../components/LandingStudyShowcase";
 import {
     LANDING_TITLE,
     LANDING_DESCRIPTION,
@@ -163,10 +161,7 @@ export default function LandingPage() {
                         <p className="landing-hero-invitation">AN INVITATION TO DEEPER STUDY ↓</p>
                     </section>
                 </div>
-                <LandingPurpose />
-                <LandingBibleCommentary />
-                <LandingBeyondText />
-
+                <LandingStudyShowcase />
                 <LandingExplore />
             </main>
 
