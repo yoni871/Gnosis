@@ -1,0 +1,328 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, dating, and synoptic relations are not settled. The text itself is anonymous; church tradition originating with Papias of Hierapolis (c. 60–130) attributes the gospel to Matthew, an apostle and companion of Jesus, while most scholars in the Wikipedia *Gospel of Matthew* article view it as an anonymous composition, possibly incorporating a prior source from Matthew, with traditional authorship still defended. That article reports a last-quarter-first-century, c. 80–90 setting as the predominant view, other scholars arguing for the 40s–50s, most scholars holding Matthew used Mark and the Q source, and a growing number advocating the Farrer hypothesis or Matthean Posteriority instead, with Luke's use of Matthew also increasingly argued. No author, calendar date, or direction of dependence is asserted; the date remains unknown. Barnes instead defends Matthew the publican as author, writing before Jerusalem's destruction, about 63 on Epiphanius's report, while Plumptre, in Ellicott's Commentary, likewise treats Matthean authorship as probable, reports Papias on oracles or sayings without proving identity with the extant Greek gospel, and notes the tradition of a Hebrew or Aramaic original of which none survives.",
+      "evidence": "King James text; positions from the Wikipedia article, Barnes, and Plumptre in Ellicott's Commentary.",
+      "id": "clm-matthew-10-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "At Caesarea Philippi Jesus asks whom men say the Son of man is; answers given are John the Baptist, Elias, Jeremias, or one of the prophets. Barnes, Plumptre, and Henry place the scene at Caesarea Philippi, Paneas or Banias at Hermon's foot, away from the crowds.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-10-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "Peter answers, \"Thou art the Christ, the Son of the living God,\" and is blessed as Simon Barjona, flesh and blood not having revealed it but the Father in heaven. The commentators read Peter as answering representatively for the company, flesh and blood as human agency or appearance rather than revelation's source.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-10-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"…That thou art Peter, and upon this rock I will build my church; and the gates of hell shall not prevail against it,\" with keys of the kingdom and binding and loosing on earth and in heaven. Whether rock denotes Peter himself, his confession, or Christ confessed, and how keys and binding/loosing relate to Peter alone or to the wider company addressed in 18:18, are debated and not settled. The three readings diverge and are carried open: Barnes takes Peter himself as the obvious meaning, first opener to Jews and then Gentiles, with no supremacy, infallibility, or successors, binding and loosing shared in chapter 18 as Jewish prohibit and permit; Plumptre judges the balance favours Christ himself, citing the petros and petra wording, the identical Aramaic, and rock language elsewhere, keys as steward and teacher rather than priest, binding and loosing as scribal and legislative; Henry leans to Christ or the confession, lists three views, and denies Roman headship even if Peter is meant, keys belonging to all the apostles ministerially in doctrine and discipline. Gates of hell are read as death's powers not prevailing. None of this is settled here.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-10-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "The disciples are charged to tell no man that Jesus is the Christ.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-10-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "From that time Jesus begins to show he must go to Jerusalem, suffer many things from elders, chief priests, and scribes, be killed, and be raised again the third day. The commentators mark this as the first clear passion prediction, elders, chief priests, and scribes named as the suffering's agents.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-10-006"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Peter rebukes the prediction, \"Be it far from thee, Lord,\" and is answered, \"Get thee behind me, Satan: thou art an offence unto me,\" savouring things of men rather than of God. Barnes, Plumptre, and Henry read Satan here as adversary and stumbling-block, the confessor become hindrance.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-10-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Following requires denying self, taking up the cross, losing life to find it; gaining the whole world and losing the soul profits nothing, and no exchange for the soul is named.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-10-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The Son of man shall come in his Father's glory with angels and reward every man according to his works, and some standing there shall not taste death till they see the Son of man coming in his kingdom. The timing and referent of the coming saying are debated and not settled. Barnes reads the kingdom saying of the church enlarged, Pentecost, and some living to see Jerusalem's destruction; Plumptre finds the transfiguration too soon and reads a partial judgment in destruction with the church's march, an earnest of a far-off event; Henry allows a specimen in the transfiguration, the Spirit, the church planted, Jerusalem destroyed, and John living after. Timing and referent remain open.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-10-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "After six days Peter, James, and John are brought up a high mountain apart; Jesus is transfigured, face shining as the sun and raiment white as light, and Moses and Elias appear talking with him. Six days, Luke's about eight inclusively, and the three taken apart are noted by all three; the mountain is unnamed, Tabor tradition uncertain, Plumptre preferring Hermon heights near Caesarea Philippi; Moses and Elias talk of the decease to be accomplished at Jerusalem in Luke's wording.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-10-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "Peter proposes three tabernacles; a bright cloud overshadows them and a voice says, \"This is my beloved Son, in whom I am well pleased; hear ye him\"; the disciples fall on their faces sore afraid. Tabernacles, bright cloud, and the voice are read by the commentators as presence redirecting building to hearing.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-10-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jesus touches them, \"Arise, and be not afraid\"; they see Jesus only, and descending are charged to tell the vision to no man until the Son of man is risen from the dead.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-10-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Elias must first come, say the scribes; Elias truly shall first come and restore all things, yet Elias is come already, unrecognised and mistreated, as the Son of man shall suffer; the disciples understand John the Baptist is meant. Plumptre treats John in Elijah's spirit and power as decisively fulfilling Malachi, with no other personal appearance expected and a deeper recurring Elijah ministry; Barnes and Henry likewise identify John, unrecognised and mistreated, as the presented fulfilment, its grading still open.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-10-013"
+    },
+    {
+      "assessment": "probable",
+      "claim": "A kneeling man begs mercy for his lunatick son, sore vexed, falling often into fire and water, whom the disciples could not cure. Barnes, Plumptre, and Henry describe lunatic or epileptic phenomena while affirming possession as presented, Plumptre noting the difficulties and that Jesus assumes the demoniac reality.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-10-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jesus rebukes the faithless and perverse generation, the devil departs, and the child is cured from that very hour.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-10-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The disciples ask why they could not cast him out; unbelief is named, mustard-seed faith moving a mountain is promised, and the text as it stands adds, \"Howbeit this kind goeth not out but by prayer and fasting.\" The textual standing of verse 21 is not established and is carried as an open variant site, with Mark 9:29 as the parallel wording. The commentators attribute the disciples' failure to unbelief or little faith and read mountain-moving as hyperbole; Plumptre notes the variant readings at the unbelief saying. Verse 21's standing remains unestablished, and no complete register of variants is claimed.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-10-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "In Galilee Jesus says the Son of man shall be betrayed into men's hands, killed, and raised the third day; the disciples are exceeding sorry.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-10-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "At Capernaum tribute collectors ask Peter; kings take custom from strangers, so children are free, yet lest offence be given a fish's mouth will yield a piece of money for Jesus and Peter. Barnes, Plumptre, and Henry identify the tribute as the didrachma or half-shekel temple rate, not a Roman tax: children free, the Son not liable in his Father's house, Plumptre widening freedom to children of the kingdom, payment made to avoid offence; the coin in the fish is read as omniscience or omnipotence, Plumptre noting no record that a miracle was wrought and taking the words most literally.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-10-018"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Who is greatest is answered by a little child set in the midst: conversion and becoming as little children enter the kingdom, humility as the child is greatest, and receiving such a child receives Jesus. The commentators trace the greatness dispute to temporal-kingdom ambition and read conversion as turning from ambition to childlike humility, receiving a child as receiving Christ.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-10-019"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Offending little ones who believe merits a millstone and drowning in the sea's depth; offences must come, but woe to the man by whom the offence comes. Plumptre specifies the ass-mill's stone; Barnes reads hell fire as eternal; woe and offence stand as presented.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-10-020"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Hand, foot, or eye offending are to be cut off or plucked out, entering life halt, maimed, or one-eyed rather than cast whole into everlasting or hell fire.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-10-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Little ones are not to be despised, their angels beholding the Father's face; the text as it stands adds, \"For the Son of man is come to save that which was lost,\" before the hundred sheep, the straying one sought in the mountains, rejoicing over it, and the Father's will that none of these little ones perish. The textual standing of verse 11 is not established and is carried as an open variant site, with Luke 19:10 as parallel wording. Plumptre states verse 11 is wanting in many of the best manuscripts, while Barnes and Henry expound the words as they stand; on angels Plumptre affirms guardian angels beholding the Father's face definitely, Barnes general guards not necessarily one to each, Henry angels as theirs and prime ministers. No complete register of variants is claimed, and the lost sheep is read as the Father's will that none perish.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-10-022"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A trespassing brother is told his fault alone, then with one or two more that every word be established by two or three witnesses, then told to the church, and if he neglects the church is as a heathen man and publican. How this discipline sequence relates to the keys saying in 16:19 is debated and not settled. Barnes, Plumptre, and Henry trace private reproof to Leviticus and witnesses to Deuteronomy; Plumptre reads church as the congregation itself, not rulers alone, the offender practically excluding himself while courtesy and kind offices continue, and notes extension problems; Barnes reads heathen and publican as ceasing religious communion, not kindness. Relation to the keys remains debated.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-10-023"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Binding and loosing are now addressed in the plural, agreement of two in asking is promised, and where two or three gather in Jesus' name he is in the midst. All three extend binding and loosing beyond Peter to the apostles or society, Plumptre conditioning it on a true church guided by the Spirit; Barnes restricts the agreement promise mainly to apostles organising, Plumptre and Henry read prayer and presence more broadly.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-10-024"
+    },
+    {
+      "assessment": "established",
+      "claim": "Peter asks forgiving till seven times; the answer is not seven times but seventy times seven. Seventy times seven is read by the commentators as no limit set to forgiveness.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-10-025"
+    },
+    {
+      "assessment": "established",
+      "claim": "The kingdom is likened to a king reckoning with servants; one owing ten thousand talents, unable to pay and facing sale with wife, children, and all, begs patience and is loosed and forgiven the debt in compassion. Ten thousand talents is read as an immense, unpayable sum against the hundred pence's smallness.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-10-026"
+    },
+    {
+      "assessment": "established",
+      "claim": "The forgiven servant throttles a fellowservant owing a hundred pence, refuses his plea for patience, and imprisons him till payment; fellowservants, very sorry, tell their lord.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-10-027"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The lord rebukes the wicked servant for withholding the compassion shown him, delivers him to tormentors till all is paid, and the heavenly Father likewise does to those who do not from their hearts forgive their brother. Plumptre and Henry read unforgiveness from the heart as the debt returning; Barnes warns the parable's details are not to be pressed.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-10-028"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Reception is traditional and dated: attribution to Matthew was very early, the gospel was highly popular in the early church, early patristic scholars regarded Matthew as the earliest gospel and placed it first in the canon, and the early church mostly quoted from Matthew. This reception does not settle authorship, dating, or synoptic dependence. Barnes likewise reports the book placed first in all copies, probably because published first; Plumptre stresses its Jewish-facing features beside a universal, Gentile horizon. Reception still settles nothing above.",
+      "evidence": "Positions from the Wikipedia article, Barnes, and Plumptre in Ellicott's Commentary.",
+      "id": "clm-matthew-10-029"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "The exact high mountain of the transfiguration is not named or established; Caesarea Philippi is the last place named before it. Tabor is the traditional identification the commentators report as uncertain, Plumptre preferring Hermon heights; no identification is established here.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-10-030"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 29,
+      "id": "conn-matthew-10-001",
+      "note": "Mark 8:29 reads, \"Thou art the Christ\". It parallels Peter's fuller confession in Matthew 16:16 without settling dependence between the accounts.",
+      "startChapter": 8,
+      "startVerse": 29,
+      "type": "background"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 22,
+      "endVerse": 22,
+      "id": "conn-matthew-10-002",
+      "note": "Isaiah 22:22 reads, \"the key of the house of David will I lay upon his shoulder\". Key-bearing stewardship stands beside the keys in Matthew 16:19; whether Isaiah is directly invoked there is debated.",
+      "startChapter": 22,
+      "startVerse": 22,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 13,
+      "id": "conn-matthew-10-003",
+      "note": "Daniel 7:13 reads, \"one like the Son of man came with the clouds of heaven\". Son of man coming language stands beside Matthew 16:27–28; timing and referent there remain debated.",
+      "startChapter": 7,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "Malachi",
+      "bookId": "malachi",
+      "confidence": "debated",
+      "endChapter": 4,
+      "endVerse": 5,
+      "id": "conn-matthew-10-004",
+      "note": "Malachi 4:5 reads, \"I will send you Elijah the prophet before the coming of the great and dreadful day of the LORD\". It stands behind Elias must first come in Matthew 17:10–13; fulfilment identification with John is presented, its grading debated.",
+      "startChapter": 4,
+      "startVerse": 5,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "debated",
+      "endChapter": 9,
+      "endVerse": 29,
+      "id": "conn-matthew-10-005",
+      "note": "Mark 9:29 reads, \"This kind can come forth by nothing, but by prayer and fasting\". It parallels Matthew 17:21, whose textual standing in Matthew is not established.",
+      "startChapter": 9,
+      "startVerse": 29,
+      "type": "background"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 15,
+      "endVerse": 4,
+      "id": "conn-matthew-10-006",
+      "note": "Luke 15:4 reads, \"doth not leave the ninety and nine in the wilderness, and go after that which is lost\". It parallels the straying sheep in Matthew 18:12–14 without settling dependence.",
+      "startChapter": 15,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 19,
+      "endVerse": 15,
+      "id": "conn-matthew-10-007",
+      "note": "Deuteronomy 19:15 reads, \"at the mouth of two witnesses, or at the mouth of three witnesses, shall the matter be established\". It underlies the witness step in Matthew 18:16; church discipline's wider scope remains debated.",
+      "startChapter": 19,
+      "startVerse": 15,
+      "type": "background"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 19,
+      "endVerse": 10,
+      "id": "conn-matthew-10-008",
+      "note": "Luke 19:10 reads, \"the Son of man is come to seek and to save that which was lost\". It parallels Matthew 18:11, whose textual standing in Matthew is not established.",
+      "startChapter": 19,
+      "startVerse": 10,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Undated Matthew 16:13–18:35",
+    "note": "The text is anonymous, with traditional attribution to Matthew the apostle carried as reception; dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "matthew",
+  "fullRange": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 18,
+    "endVerse": 35,
+    "startChapter": 16,
+    "startVerse": 13
+  },
+  "id": "category-matthew-upon-this-rock",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 18,
+    "endVerse": 35,
+    "startChapter": 17,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "Category MT10 (narrativeOrder 311) built from dossier 10_upon-this-rock.md. 30 claims (10 established / 12 probable / 6 debated / 1 unknown / 1 traditional), 8 connection objects from 8 rows under exact-target splitting (4 probable, 4 debated preserved), coverage Matthew 16:13-18:35 (78 verses). primaryScripture Matthew 17:1-18:35 is the representative span, not the category scope; fullRange 16:13-18:35. Sources 5, appendix-cited only, in first-citation order. The other-book King James key (14 appendix sites) stripped with no registry citation; prose already naming Mark, Isaiah, Daniel, Malachi, Luke, and Deuteronomy at 13 sites, descriptive attribution inserted at 1 Why site (prayer-and-fasting Mark, lost-saving Luke). Authorship, dating, and synoptic relations, rock and keys and binding and loosing, coming timing and some standing there, prayer-and-fasting and lost-saving variant sites, and the trespassing brother sequence preserved debated, never settled; transfiguration mountain held unknown, first placement and Matthew's name traditional. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-matthew",
+    "source-barnes-notes-matthew",
+    "source-ellicott-commentary-matthew",
+    "source-henry-commentary-matthew",
+    "source-wikipedia-gospel-of-matthew"
+  ],
+  "status": "in-review",
+  "title": "Upon This Rock",
+  "topics": []
+}
