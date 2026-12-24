@@ -35,7 +35,10 @@ describe("LandingPage", () => {
     test("the editorial showcase replaces the three feature sections with three working paths", () => {
         renderLanding(LOGGED_OUT);
         const section = screen.getByRole("region", { name: "A deeper way to study." });
-        expect(document.querySelector(".landing-hero-shell").nextElementSibling).toBe(section);
+        const architecture = document.querySelector(".landing-architecture");
+        expect(architecture).toHaveAttribute("aria-hidden", "true");
+        expect(architecture.nextElementSibling).toBe(section);
+        expect(document.querySelector(".landing-hero-shell").nextElementSibling).toBe(architecture);
         expect(section.nextElementSibling).toHaveClass("landing-why-gnosis");
         expect(within(section).getByText("Scripture, history, and theology in one place.")).toBeInTheDocument();
         const columns = section.querySelectorAll(".landing-study-showcase-column");
