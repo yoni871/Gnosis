@@ -32,47 +32,28 @@ function renderLanding(authValue) {
 }
 
 describe("LandingPage", () => {
-    test("introduces the purpose immediately after the hero with the approved pillars", () => {
+    test("the editorial showcase replaces the three feature sections with three working paths", () => {
         renderLanding(LOGGED_OUT);
-        const purpose = screen.getByRole("region", { name: "A Deeper Way to Explore Christian Knowledge." });
-        expect(document.querySelector(".landing-hero-shell").nextElementSibling).toBe(purpose);
-        expect(within(purpose).getByText("THE PURPOSE BEHIND GNOSIS")).toBeInTheDocument();
-        expect(within(purpose).getByText("Scripture is our starting point. Gnosis seeks to bring together biblical study, theology, and history—making centuries of Christian knowledge more accessible and interconnected.")).toBeInTheDocument();
-        for (const name of ["01 — SCRIPTURE", "02 — THEOLOGY", "03 — HISTORY"]) {
-            expect(within(purpose).getByRole("heading", { level: 3, name })).toBeInTheDocument();
-        }
-        for (const text of ["The foundation of everything we explore.", "Understanding the faith through Scripture and centuries of Christian thought.", "Discovering the people, events, and civilizations that shaped the biblical world and the history of Christianity."]) {
-            expect(within(purpose).getByText(text)).toBeInTheDocument();
-        }
-        expect(within(purpose).queryByRole("img")).toBeNull();
-    });
-
-    test("Bible and commentary follows the purpose section and links to the real reader", () => {
-        renderLanding(LOGGED_OUT);
-        const section = screen.getByRole("region", { name: "Read with understanding." });
-        expect(document.querySelector(".landing-purpose").nextElementSibling).toBe(section);
-        expect(within(section).getByText("SCRIPTURE & COMMENTARY")).toBeInTheDocument();
-        expect(within(section).getByText("Experience Scripture and Christian commentary side by side, with tools designed for focused study.")).toBeInTheDocument();
-        expect(within(section).getByRole("link", { name: "Explore Scripture →" })).toHaveAttribute("href", "/bible/Genesis/1");
-        expect(within(section).getByRole("img", { name: /actual Gnosis reader/ })).toHaveAttribute("loading", "lazy");
-        expect(within(section).getByRole("img", { name: "Gnosis mobile Scripture view showing John 1 in the KJV" })).toHaveAttribute("src", "/images/landing/bible-commentary/mobile-scripture-856.jpg");
-        expect(within(section).queryByRole("listitem")).toBeNull();
-        expect(within(section).queryByText(/Matthew Henry|Jamieson|Fausset|Brown/i)).toBeNull();
-        const devices = within(section).getByRole("figure", { name: "Gnosis on one laptop and one smartphone" });
-        expect(within(devices).getAllByRole("img")).toHaveLength(2);
-        for (const badge of ["KJV Bible", "Trusted Commentaries", "Smooth Study Experience"]) expect(within(section).queryByText(badge)).toBeNull();
-    });
-
-    test("Beyond the Text follows the showcase and labels its connections as planned", () => {
-        renderLanding(LOGGED_OUT);
-        const section = screen.getByRole("region", { name: "One Passage. A World of Understanding." });
-        expect(document.querySelector(".landing-bible").nextElementSibling).toBe(section);
-        expect(within(section).getByText("BEYOND THE TEXT")).toBeInTheDocument();
-        expect(within(section).getByText("Explore the connections between Scripture, the historical world, and centuries of Christian thought.")).toBeInTheDocument();
-        expect(within(section).getByText("The Gnosis Vision")).toBeInTheDocument();
-        expect(within(section).getByText("Planned connections")).toBeInTheDocument();
-        expect(within(section).queryByRole("link")).toBeNull();
-        expect(within(section).queryByRole("button")).toBeNull();
+        const section = screen.getByRole("region", { name: "A deeper way to study." });
+        expect(document.querySelector(".landing-hero-shell").nextElementSibling).toBe(section);
+        expect(section.nextElementSibling).toHaveClass("landing-explore-final");
+        expect(within(section).getByText("Scripture, history, and theology in one place.")).toBeInTheDocument();
+        const columns = section.querySelectorAll(".landing-study-showcase-column");
+        expect(columns).toHaveLength(3);
+        const content = [
+            ["01", "SCRIPTURE & COMMENTARY", "Read with understanding.", "Experience Scripture and Christian commentary side by side, with tools designed for focused study.", "Explore Scripture →", "/bible/Genesis/1"],
+            ["02", "BIBLICAL HISTORY", "The World Behind the Word.", "Explore biblical events, historical context, and their connections to Scripture.", "Explore History →", "/biblical-history"],
+            ["03", "TRACE THE DOCTRINE", "From Scripture Through the Centuries.", "Discover how Christian doctrine was understood and articulated throughout history.", "Trace the Doctrine →", "/trace-the-doctrine"],
+        ];
+        content.forEach(([number, label, heading, description, link, route], index) => {
+            const column = within(columns[index]);
+            expect(column.getByText(number)).toBeInTheDocument();
+            expect(columns[index].querySelector(".landing-study-showcase-label")).toHaveTextContent(label);
+            expect(column.getByRole("heading", { level: 3, name: heading })).toBeInTheDocument();
+            expect(column.getByText(description)).toBeInTheDocument();
+            expect(column.getByRole("link", { name: link })).toHaveAttribute("href", route);
+        });
+        expect(section.querySelector("img, svg, picture, figure")).toBeNull();
     });
 
     test("renders the hero with the approved copy and CTA destinations", () => {
@@ -188,9 +169,7 @@ describe("LandingPage", () => {
         ).toHaveLength(1);
 
         for (const heading of [
-            "Read with understanding.",
-            "A Deeper Way to Explore Christian Knowledge.",
-            "One Passage. A World of Understanding.",
+            "A deeper way to study.",
             "Every Journey Begins with a Passage.",
         ]) {
             expect(
@@ -198,7 +177,7 @@ describe("LandingPage", () => {
             ).toBeInTheDocument();
         }
 
-        expect(screen.queryByRole("heading", { level: 3, name: "Explore Different Perspectives" })).toBeNull();
+        expect(screen.getAllByRole("heading", { level: 3 })).toHaveLength(9);
     });
 
     test("logged-out header shows About, Sign In, Start Exploring →, and a working mobile menu", async () => {
@@ -482,10 +461,10 @@ describe("LandingPage", () => {
         expect(list.querySelectorAll("img, svg")).toHaveLength(0);
         expect(within(explore).getByText("Or begin wherever Scripture leads you.")).toBeInTheDocument();
         expect(within(explore).getByRole("link", { name: "Explore the Bible →" })).toHaveAttribute("href", "/bible/Genesis/1");
-        expect(document.querySelector(".landing-beyond").nextElementSibling).toBe(explore);
+        expect(document.querySelector(".landing-study-showcase").nextElementSibling).toBe(explore);
         expect(explore.nextElementSibling).toBeNull();
         expect(document.querySelectorAll(".landing-passages, .landing-final-cta, .landing-commentaries, .landing-about, .landing-how")).toHaveLength(0);
-        expect(document.getElementById("how-it-works")).toHaveClass("landing-bible");
+        expect(document.getElementById("how-it-works")).toHaveClass("landing-study-showcase");
     });
 
     test("footer links to the Privacy Policy and draft Terms page", () => {
