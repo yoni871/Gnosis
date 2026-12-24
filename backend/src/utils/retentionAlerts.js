@@ -16,7 +16,8 @@
 // endpoint (docs/SecurityEvents.md) — this module covers failures
 // the endpoint itself observes.
 const { DEFAULT_EMAIL_FROM } = require("./emailTemplate");
-const { sendEscalation } = require("./escalationAlerts");
+const { sendEscalation, escalationEnvironment } = require("./escalationAlerts");
+const { sendAlertEmail } = require("./alertEmail");
 
 const ALERT_KINDS = {
     "missed-run": "the daily sweep found a previous-success gap over 36 hours",
@@ -28,7 +29,7 @@ const ALERT_KINDS = {
     "legal-sweep-failed": "the daily legal-evidence retention sweep failed",
 };
 
-async function sendRetentionAlert(kind, { fetchImpl = globalThis.fetch, env = process.env } = {}) {
+async function sendRetentionAlert(kind, { fetchImpl = globalThis.fetch, env = process.env, delayImpl } = {}) {
     const detail = ALERT_KINDS[kind];
     if (!detail) return { sent: false, reason: "unknown-kind" };
     const legal = kind.startsWith("legal-");
@@ -43,31 +44,21 @@ async function sendRetentionAlert(kind, { fetchImpl = globalThis.fetch, env = pr
         await sendEscalation(kind, detail, { fetchImpl, env });
         return { sent: false, reason: "not-configured" };
     }
-    try {
-        const response = await fetchImpl("https://api.resend.com/emails", {
-            method: "POST",
-            headers: {
-                Authorization: `Bearer ${apiKey}`,
-                "Content-Type": "application/json",
-            },
-            body: JSON.stringify({
-                from,
-                to: [to],
-                subject: `[Gnosis] ${legal ? "Legal-evidence" : "Security-event"} retention alert: ${kind}`,
-                text: `Gnosis ${label} alert (${kind}): ${detail}. ` +
-                    "Check the Preview deployment schedule, the retention run ledger, " +
-                    `and ${doc}. This message contains no ${dataNoun} data.`,
-            }),
-            signal: AbortSignal.timeout(5000),
-        });
-        if (!response.ok) throw new Error("provider rejected");
-        await sendEscalation(kind, detail, { fetchImpl, env });
-        return { sent: true };
-    } catch {
-        console.error(`[retention] alert ${kind} (email delivery failed)`);
-        await sendEscalation(kind, detail, { fetchImpl, env });
-        return { sent: false, reason: "delivery-failed" };
-    }
+    const environment = escalationEnvironment(env);
+    const result = await sendAlertEmail({
+        prefix: "retention",
+        kind,
+        apiKey,
+        from,
+        to,
+        subject: `[Gnosis][${environment}] ${legal ? "Legal-evidence" : "Security-event"} retention alert: ${kind}`,
+        text: `Gnosis ${label} alert (${kind}): ${detail}. ` +
+            `Environment: ${environment}. ` +
+            "Check the deployment schedule for this environment, the retention run ledger, " +
+            `and ${doc}. This message contains no ${dataNoun} data.`,
+    }, { fetchImpl, delayImpl });
+    await sendEscalation(kind, detail, { fetchImpl, env });
+    return result;
 }
 
 module.exports = { sendRetentionAlert, ALERT_KINDS };

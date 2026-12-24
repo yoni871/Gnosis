@@ -66,7 +66,7 @@ test("wiring: email success then escalation, counts never escalated", async () =
         env: { RESEND_API_KEY: "k", ALERT_ESCALATION_WEBHOOK_URL: "https://push.example.com/t" },
         fetchImpl: async (url, opts) => { bodies.push([url, opts.body]); return { ok: true }; },
     });
-    assert.deepEqual(r, { sent: true });
+    assert.deepEqual(r, { sent: true, attempts: 1 });
     assert.equal(bodies.length, 2);
     assert.ok(!bodies[1][1].includes("Reuse events"));
 });
@@ -79,4 +79,63 @@ test("wiring: retention alert escalates with fixed kind/detail only", async () =
     });
     assert.equal(r.sent, false);
     assert.equal(calls[0].kind, "sweep-failed");
+});
+
+// --- email-only delivery (alertEmail via the senders) ---------------
+
+test("email label: environment in subject/body, neutral wording", async () => {
+    let body;
+    const fetchImpl = async (url, opts) => { body = JSON.parse(opts.body); return { ok: true }; };
+    await sendDataIntegrityAlert("checks-failed", {
+        env: { RESEND_API_KEY: "k", ALERT_ENVIRONMENT: "production" }, fetchImpl });
+    assert.match(body.subject, /^\[Gnosis\]\[production\] Data-integrity alert: checks-failed$/);
+    assert.match(body.text, /Environment: production\./);
+    assert.doesNotMatch(body.text, /Preview deployment/);
+    await sendRetentionAlert("legal-overdue", {
+        env: { RESEND_API_KEY: "k" }, fetchImpl });
+    assert.match(body.subject, /^\[Gnosis\]\[unknown\] Legal-evidence retention alert: legal-overdue$/);
+    assert.match(body.text, /Environment: unknown\./);
+    assert.doesNotMatch(body.text, /Preview deployment/);
+});
+
+test("email retry: transient failure retried once, message id returned/logged", async () => {
+    let calls = 0;
+    const logs = [];
+    const origLog = console.log;
+    console.log = (line) => logs.push(line);
+    try {
+        const r = await sendDataIntegrityAlert("run-failed", {
+            env: { RESEND_API_KEY: "k", ALERT_ENVIRONMENT: "preview" },
+            delayImpl: async () => {},
+            fetchImpl: async () => {
+                calls += 1;
+                if (calls === 1) return { ok: false, status: 503 };
+                return { ok: true, json: async () => ({ id: "msg_abc-123" }) };
+            },
+        });
+        assert.deepEqual(r, { sent: true, attempts: 2, messageId: "msg_abc-123" });
+    } finally {
+        console.log = origLog;
+    }
+    assert.equal(calls, 2);
+    assert.ok(logs.some((l) => l.includes("email accepted id=msg_abc-123 attempts=2")));
+});
+
+test("email retry: no retry on 4xx, bounded failure after 2 attempts", async () => {
+    let calls = 0;
+    const rejected = await sendRetentionAlert("sweep-failed", {
+        env: { RESEND_API_KEY: "k" },
+        delayImpl: async () => {},
+        fetchImpl: async () => { calls += 1; return { ok: false, status: 422 }; },
+    });
+    assert.deepEqual(rejected, { sent: false, reason: "delivery-failed", attempts: 1 });
+    assert.equal(calls, 1);
+    calls = 0;
+    const down = await sendRefreshReuseAlert("run-failed", {}, {
+        env: { RESEND_API_KEY: "k" },
+        delayImpl: async () => {},
+        fetchImpl: async () => { calls += 1; throw new Error("down"); },
+    });
+    assert.deepEqual(down, { sent: false, reason: "delivery-failed", attempts: 2 });
+    assert.equal(calls, 2);
 });

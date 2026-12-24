@@ -1,5 +1,7 @@
-// Durable external escalation channel for operational alerts
-// (Phase 9 #11 pre-registration gate: escalation beyond email+chat).
+// Optional external escalation channel for operational alerts.
+// Owner decision 2026-12-23: escalation is EMAIL-ONLY (no
+// Pushover/ntfy/paid push); this webhook stays unset and inert,
+// retained only as a dormant future option.
 //
 // Every existing alert sender (dataIntegrityAlerts,
 // refreshReuseAlerts, retentionAlerts) delivers by Resend email to
@@ -7,8 +9,8 @@
 // chat. Both depend on a human reading a mailbox/chat. This module
 // adds ONE generic, provider-agnostic push channel: an HTTPS POST
 // of a fixed, sanitized payload to an owner-configured webhook URL
-// (ALERT_ESCALATION_WEBHOOK_URL) — e.g. an ntfy topic, a Pushover
-// gateway, or any HTTPS endpoint the owner controls. No new
+// (ALERT_ESCALATION_WEBHOOK_URL) — any HTTPS endpoint the owner
+// controls, if that decision is ever revisited. No new
 // third-party account is created by this code; the owner chooses
 // and provisions the destination, then sets the URL (and optional
 // bearer token) in hosted config. Until then the channel is inert:

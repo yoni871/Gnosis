@@ -437,7 +437,7 @@ test("alerts: fixed text, counts only, fallback sender, override, log-only", asy
         fetchImpl,
         env: { RESEND_API_KEY: "test-key" },
     });
-    assert.deepEqual(result, { sent: true });
+    assert.deepEqual(result, { sent: true, attempts: 1 });
     const payload = JSON.parse(sent.options.body);
     assert.ok(payload.from, "DEFAULT_EMAIL_FROM fallback");
     assert.deepEqual(payload.to, ["studygnosis.general@gmail.com"]);
@@ -453,7 +453,7 @@ test("alerts: fixed text, counts only, fallback sender, override, log-only", asy
                 REFRESH_REUSE_ALERT_EMAIL: "ops@example.com",
             },
         });
-        assert.deepEqual(sentKind, { sent: true }, kind);
+        assert.deepEqual(sentKind, { sent: true, attempts: 1 }, kind);
         const payloadKind = JSON.parse(sent.options.body);
         assert.equal(payloadKind.from, "alerts@example.com");
         assert.deepEqual(payloadKind.to, ["ops@example.com"]);
@@ -472,7 +472,7 @@ test("alerts: fixed text, counts only, fallback sender, override, log-only", asy
             fetchImpl: async () => { throw new Error("down"); },
             env: { RESEND_API_KEY: "k" },
         }),
-        { sent: false, reason: "delivery-failed" });
+        { sent: false, reason: "delivery-failed", attempts: 2 });
 });
 
 test("migration is definer-scoped, sanitized, and records all outcomes", () => {

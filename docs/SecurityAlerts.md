@@ -225,20 +225,36 @@ DELETE FROM known_login_devices WHERE last_seen_at < now() - interval '12 months
   the new-device email is wired into `services/loginDevices.js`.
 - No acknowledgement workflow beyond the window semantics above.
 
-## Durable push escalation (webhook)
+## Escalation: email-only (owner decision 2026-12-23)
+
+Operational alert escalation is **email-only**: no Pushover, ntfy,
+or other paid/third-party push destination. The durable legs are
+the run ledgers, the persisting health-endpoint failure, the
+external health checkers, and the operations mailbox record.
 
 All three operational alert senders (data-integrity, refresh-reuse,
-retention) also attempt one generic HTTPS webhook POST via
-`backend/src/utils/escalationAlerts.js`, after the email attempt and
-regardless of its outcome. The payload is fixed and sanitized —
-`{source, environment, kind, detail, at}` only; no user ids, counts,
-row data, or secrets. The channel is **inert until the owner sets
-`ALERT_ESCALATION_WEBHOOK_URL`** (https only, no embedded credentials
-or fragment; redirects are not followed), with optional
-`ALERT_ESCALATION_WEBHOOK_TOKEN` bearer and `ALERT_ENVIRONMENT`
-label (`preview`/`production`). The owner chooses and provisions the
-destination (e.g. an ntfy topic or Pushover gateway subscribed on
-their phone); merging this code creates no account and changes no
-behaviour. Activation per environment (separate approval): set the
-URL/token/label, redeploy, force one alert, confirm phone receipt
-with the correct environment label. Rollback: unset the URL.
+retention) deliver fixed, sanitized Resend email via
+`backend/src/utils/alertEmail.js`:
+
+- **Environment label:** subject `[Gnosis][<environment>] …` and an
+  `Environment: <environment>.` body line, from
+  `ALERT_ENVIRONMENT` (`preview`/`production`, allowlisted; unset
+  or invalid reads `unknown` — set it per environment so Preview
+  and Production mail to the shared mailbox is distinguishable).
+  Wording is environment-neutral (no "Preview deployment" text).
+- **Bounded retry:** at most 2 attempts, retrying only transient
+  failures (network error, HTTP 429/5xx), never other 4xx.
+- **Delivery outcome:** on provider acceptance the sanitized
+  Resend message id and attempt count are logged on one safe line
+  and returned (`{ sent, messageId?, attempts }`); failure logs
+  the attempt count. No outbox table — the ledger + health-checker
+  legs already cover a lost email.
+- Never throws; a failed alert never masks the monitored 500.
+
+The generic HTTPS webhook in `backend/src/utils/escalationAlerts.js`
+remains in code but **dormant**: `ALERT_ESCALATION_WEBHOOK_URL`
+stays unset (fully inert — one safe log line, no fetch), retained
+only as a future option if the email-only decision is revisited.
+Activation per environment (separate approval): set
+`ALERT_ENVIRONMENT`, redeploy, force one alert, confirm mailbox
+receipt with the correct environment label and the checker leg.
