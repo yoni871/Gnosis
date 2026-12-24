@@ -4,6 +4,7 @@ import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router-dom";
 import AuthContext from "../context/AuthContext";
 import { ThemeProvider } from "../context/ThemeContext";
+import { STUDY_DOCTRINE_IDS } from "../data/doctrines";
 import TraceTheDoctrinePage from "./TraceTheDoctrinePage";
 
 function renderPage() {
@@ -19,81 +20,63 @@ function renderPage() {
 }
 
 describe("TraceTheDoctrinePage", () => {
-    it("renders the exact hero copy, the search field, and the era thread", () => {
+    it("renders the two-column hero: copy on the left, the Path of Doctrine on the right", () => {
         renderPage();
         // The light parchment hero needs the solid header band: the
         // plain hero header is ivory-on-transparent for dark heroes.
         expect(document.querySelector(".landing-header")).toHaveClass("landing-header-solid");
-        expect(screen.getByRole("heading", { level: 1, name: "Trace the Doctrine" })).toBeInTheDocument();
-        expect(screen.getByText("Gnosis · Theology Through History")).toBeInTheDocument();
+        const h1 = screen.getByRole("heading", { level: 1, name: "Trace the Doctrine" });
+        // "Doctrine" is uppercased in CSS, so assistive tech reads the word.
+        expect(h1.querySelector("em")).toHaveTextContent(/^Doctrine$/);
         expect(screen.getByText("From Scripture, through centuries of Christian thought.")).toBeInTheDocument();
-        expect(screen.getByText("Explore how Christian doctrines have been understood, explained, and debated throughout church history — beginning with the biblical text.")).toBeInTheDocument();
-        expect(screen.getByRole("searchbox", { name: "Search planned doctrines" })).toHaveAttribute(
-            "placeholder",
-            "Search the twenty-seven planned doctrines…",
-        );
-        expect(screen.getByText("Search covers the planned doctrines below — no studies are published yet.")).toBeInTheDocument();
-        for (const era of ["Scripture", "Early Church", "Councils", "Reformation", "Today"]) {
-            expect(screen.getByText(era)).toBeInTheDocument();
-        }
+        expect(screen.getByText("Explore how Christian doctrines have been understood, explained, and debated throughout church history, with Scripture at the center.")).toBeInTheDocument();
+        const path = screen.getByRole("complementary", { name: "The Path of Doctrine" });
+        const steps = within(path).getAllByRole("listitem");
+        expect(steps.map((step) => within(step).getByRole("heading", { level: 3 }).textContent)).toEqual(["Scripture", "Interpretation", "History"]);
+        expect(screen.queryByText("Gnosis · Theology Through History")).toBeNull();
     });
 
-    it("features the Trinity with its passages, timeline, and a Preview workspace link", () => {
+    it("drops the featured panel, the closing note, and the directory heading copy", () => {
         renderPage();
-        expect(screen.getByRole("heading", { level: 2, name: "The Trinity" })).toBeInTheDocument();
-        expect(screen.getByText("Trace biblical passages and their interpretation from the early Church through major theological controversies and councils.")).toBeInTheDocument();
-        expect(screen.getByRole("link", { name: "Genesis 1:26" })).toHaveAttribute("href", "/bible/Genesis/1");
-        expect(screen.getByRole("link", { name: "Matthew 28:19" })).toHaveAttribute("href", "/bible/Matthew/28");
-        expect(screen.getByText("Historical Timeline")).toBeInTheDocument();
-        const action = screen.getAllByRole("link", { name: /Begin Exploring/ })[0];
-        expect(action).toHaveAttribute("href", "/trace-the-doctrine/trinity");
-        expect(screen.getByText("The Trinity study workspace is available as a preview — its historical entries are demonstration data pending research.")).toBeInTheDocument();
+        expect(screen.queryByText("Featured Doctrine")).toBeNull();
+        expect(screen.queryByText("Featured above")).toBeNull();
+        expect(screen.queryByRole("heading", { name: "What You Can Explore Today" })).toBeNull();
+        expect(screen.queryByRole("heading", { name: "Twenty-Seven Doctrines, One Thread" })).toBeNull();
+        expect(screen.queryByText(/Planned categories for future studies/)).toBeNull();
+        expect(within(screen.getByRole("main")).getAllByRole("heading", { level: 2 }).map((h) => h.textContent)).toEqual(["The Path of Doctrine", "Explore Doctrines"]);
     });
 
-    it("lists all twenty-seven doctrines, Trinity + Salvation + Christology + Ecclesiology + Pneumatology + Eschatology + Scripture + Angels + Prayer and Worship + God and His Attributes + Imago Dei + Law and Covenants + Sin + Creation + Atonement + Mission + Humanity + Providence + Kingdom + Ethics + Resurrection + Sabbath + Marriage and Family as Preview and the other four Coming Soon", () => {
+    it("lists all twenty-seven doctrines, the four without a study marked Coming Soon", () => {
         renderPage();
         const directory = document.getElementById("doctrines");
-        for (const title of ["The Trinity", "The Incarnation", "Salvation", "The Holy Spirit", "The Church", "The Resurrection", "Christology", "The Church (Ecclesiology)", "The Holy Spirit (Pneumatology)", "The Last Things (Eschatology)", "Scripture (Bibliology)", "Angels (Angelology)", "Prayer and Worship", "God and His Attributes", "Imago Dei: The Image of God", "Law and Covenants", "Sin (Hamartiology)", "Creation", "Atonement: The Death of Christ", "Mission: Sent to the Nations", "Humanity: Dust and Breath", "Providence: God Governs All Things", "Kingdom: God Reigns, Christ Announces", "Ethics: Love God, Love Neighbour", "Resurrection: Raised to Life", "Sabbath: God's Rest and the Seventh Day", "Marriage and Family: One Flesh, One Household"]) {
-            expect(within(directory).getByRole("heading", { level: 3, name: title })).toBeInTheDocument();
-        }
-        // Featured panel + Trinity/Salvation/Christology cards Preview;
-        // Coming Soon for the four planned doctrines (Incarnation II
-        // stays planned, separate from Christology VII).
-        expect(screen.getByRole("heading", { level: 2, name: "Twenty-Seven Doctrines, One Thread" })).toBeInTheDocument();
-        expect(screen.getAllByText("Preview")).toHaveLength(24);
-        expect(screen.getAllByText("Coming Soon")).toHaveLength(4);
-        expect(screen.getByText("Planned categories for future studies. Each will trace its doctrine from the biblical text through centuries of Christian thought — none is published yet.")).toBeInTheDocument();
+        const titles = ["The Trinity", "The Incarnation", "Salvation", "The Holy Spirit", "The Church", "The Resurrection", "Christology", "The Church (Ecclesiology)", "The Holy Spirit (Pneumatology)", "The Last Things (Eschatology)", "Scripture (Bibliology)", "Angels (Angelology)", "Prayer and Worship", "God and His Attributes", "Imago Dei: The Image of God", "Law and Covenants", "Sin (Hamartiology)", "Creation", "Atonement: The Death of Christ", "Mission: Sent to the Nations", "Humanity: Dust and Breath", "Providence: God Governs All Things", "Kingdom: God Reigns, Christ Announces", "Ethics: Love God, Love Neighbour", "Resurrection: Raised to Life", "Sabbath: God's Rest and the Seventh Day", "Marriage and Family: One Flesh, One Household"];
+        expect(within(directory).getAllByRole("heading", { level: 3 }).map((h) => h.textContent)).toEqual(titles);
+        expect(screen.queryByText("Preview")).toBeNull();
+        const planned = screen.getAllByText("Coming Soon").map((pill) => within(pill.closest("li")).getByRole("heading").textContent);
+        expect(planned).toEqual(["The Incarnation", "The Holy Spirit", "The Church", "The Resurrection"]);
+        expect(screen.getByText("27 doctrines, 23 with a study to explore now.")).toBeInTheDocument();
     });
 
-    it("filters the directory by search and restores it on clear, with an honest empty state", async () => {
+    it("makes the whole Trinity card a keyboard-reachable link to the Trinity study", async () => {
         const user = userEvent.setup();
         renderPage();
-        const directory = () => document.getElementById("doctrines");
-        const search = screen.getByRole("searchbox", { name: "Search planned doctrines" });
-        await user.type(search, "pentecost");
-        expect(screen.getByText("Showing 2 of 27 planned doctrines.")).toBeInTheDocument();
-        expect(within(directory()).getByRole("heading", { name: "The Holy Spirit" })).toBeInTheDocument();
-        expect(within(directory()).getByRole("heading", { name: "The Holy Spirit (Pneumatology)" })).toBeInTheDocument();
-        expect(within(directory()).queryByRole("heading", { name: "The Trinity" })).toBeNull();
-        expect(within(directory()).queryByRole("heading", { name: "Salvation" })).toBeNull();
-
-        await user.clear(search);
-        await user.type(search, "zzz-no-such-doctrine");
-        expect(screen.getByText("No planned doctrines match “zzz-no-such-doctrine”.")).toBeInTheDocument();
-        expect(screen.getByRole("status")).toHaveTextContent("No planned doctrines match your search.");
-        await user.click(screen.getByRole("button", { name: "Show all planned doctrines" }));
-        expect(within(directory()).getByRole("heading", { name: "The Trinity" })).toBeInTheDocument();
-        expect(within(directory()).getByRole("heading", { name: "The Resurrection" })).toBeInTheDocument();
-        expect(screen.getByText("Search covers the planned doctrines below — no studies are published yet.")).toBeInTheDocument();
-    });
-
-    it("matches a search against descriptions and keywords, not only titles", async () => {
-        const user = userEvent.setup();
-        renderPage();
-        await user.type(screen.getByRole("searchbox", { name: "Search planned doctrines" }), "grace");
         const directory = document.getElementById("doctrines");
-        expect(within(directory).getByRole("heading", { name: "Salvation" })).toBeInTheDocument();
-        expect(within(directory).queryByRole("heading", { name: "The Church" })).toBeNull();
+        const card = within(directory).getByRole("link", { name: /The Trinity/ });
+        expect(card).toHaveAttribute("href", "/trace-the-doctrine/trinity");
+        expect(card).toHaveClass("doctrine-card", "doctrine-card--link");
+        expect(within(card).getByRole("heading", { level: 3, name: "The Trinity" })).toBeInTheDocument();
+        expect(within(card).queryByText(/Preview|Coming Soon/)).toBeNull();
+        expect(card).toHaveTextContent("Begin Exploring");
+        // Reachable by keyboard: tab until focus lands on the card.
+        for (let i = 0; i < 40 && document.activeElement !== card; i += 1) await user.tab();
+        expect(card).toHaveFocus();
+    });
+
+    it("ends with the shared site footer", () => {
+        renderPage();
+        const footer = screen.getByRole("contentinfo");
+        expect(footer).toHaveClass("landing-closing-footer");
+        expect(within(footer).getByRole("navigation", { name: "Footer" })).toBeInTheDocument();
     });
 
     it("exposes Trace the Doctrine through the Explore dropdown and sets indexable metadata", async () => {
@@ -111,32 +94,79 @@ describe("TraceTheDoctrinePage", () => {
         expect(within(menu).getByRole("link", { name: /Biblical History/ })).toBeInTheDocument();
     });
 
-    it("directory links only to preview workspaces (Salvation, Christology, Ecclesiology, Pneumatology, Eschatology, Scripture, Angels, Prayer and Worship, God, Imago Dei, Law and Covenants, Sin, Creation, Atonement, Mission, Humanity, Providence, Kingdom, Ethics, Resurrection, Sabbath, Marriage and Family), never planned studies", () => {
+    it("links all twenty-three available studies and never a planned one", () => {
         renderPage();
         const directory = document.getElementById("doctrines");
-        const cardLinks = within(directory).queryAllByRole("link");
-        expect(cardLinks).toHaveLength(22);
-        expect(cardLinks[0]).toHaveAttribute("href", "/trace-the-doctrine/salvation");
-        expect(cardLinks[1]).toHaveAttribute("href", "/trace-the-doctrine/christology");
-        expect(cardLinks[2]).toHaveAttribute("href", "/trace-the-doctrine/ecclesiology");
-        expect(cardLinks[3]).toHaveAttribute("href", "/trace-the-doctrine/pneumatology");
-        expect(cardLinks[4]).toHaveAttribute("href", "/trace-the-doctrine/eschatology");
-        expect(cardLinks[5]).toHaveAttribute("href", "/trace-the-doctrine/scripture");
-        expect(cardLinks[6]).toHaveAttribute("href", "/trace-the-doctrine/angels");
-        expect(cardLinks[7]).toHaveAttribute("href", "/trace-the-doctrine/prayer-worship");
-        expect(cardLinks[8]).toHaveAttribute("href", "/trace-the-doctrine/god");
-        expect(cardLinks[9]).toHaveAttribute("href", "/trace-the-doctrine/imago-dei");
-        expect(cardLinks[10]).toHaveAttribute("href", "/trace-the-doctrine/law-covenants");
-        expect(cardLinks[11]).toHaveAttribute("href", "/trace-the-doctrine/sin");
-        expect(cardLinks[12]).toHaveAttribute("href", "/trace-the-doctrine/creation");
-        expect(cardLinks[13]).toHaveAttribute("href", "/trace-the-doctrine/atonement");
-        expect(cardLinks[14]).toHaveAttribute("href", "/trace-the-doctrine/mission");
-        expect(cardLinks[15]).toHaveAttribute("href", "/trace-the-doctrine/humanity");
-        expect(cardLinks[16]).toHaveAttribute("href", "/trace-the-doctrine/providence");
-        expect(cardLinks[17]).toHaveAttribute("href", "/trace-the-doctrine/kingdom");
-        expect(cardLinks[18]).toHaveAttribute("href", "/trace-the-doctrine/ethics");
-        expect(cardLinks[19]).toHaveAttribute("href", "/trace-the-doctrine/resurrection");
-        expect(cardLinks[20]).toHaveAttribute("href", "/trace-the-doctrine/sabbath");
-        expect(cardLinks[21]).toHaveAttribute("href", "/trace-the-doctrine/marriage-family");
+        const ids = ["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin", "creation", "atonement", "mission", "humanity", "providence", "kingdom", "ethics", "resurrection", "sabbath", "marriage-family"];
+        const cardLinks = within(directory).getAllByRole("link");
+        expect(cardLinks.map((link) => link.getAttribute("href"))).toEqual(ids.map((id) => `/trace-the-doctrine/${id}`));
+        for (const link of cardLinks) expect(within(link).queryByText("Coming Soon")).toBeNull();
+        // The links match the studies the app can actually open.
+        expect(ids).toEqual(STUDY_DOCTRINE_IDS);
+    });
+
+    it("filters the directory by search and restores it on clear, with an honest empty state", async () => {
+        const user = userEvent.setup();
+        renderPage();
+        const directory = document.getElementById("doctrines");
+        const titles = () => within(directory).queryAllByRole("heading", { level: 3 }).map((h) => h.textContent);
+        expect(within(directory).getByRole("search")).toBeInTheDocument();
+        const search = screen.getByRole("searchbox", { name: "Search doctrines" });
+        expect(search).toHaveAttribute("placeholder", "Search doctrines…");
+
+        await user.type(search, "pentecost");
+        expect(screen.getByText("Showing 2 of 27 doctrines.")).toHaveAttribute("aria-live", "polite");
+        expect(titles()).toEqual(["The Holy Spirit", "The Holy Spirit (Pneumatology)"]);
+
+        await user.click(screen.getByRole("button", { name: "Clear search" }));
+        expect(search).toHaveValue("");
+        expect(search).toHaveFocus();
+        expect(titles()).toHaveLength(27);
+        expect(screen.queryByRole("button", { name: "Clear search" })).toBeNull();
+
+        await user.type(search, "zzz-no-such-doctrine");
+        expect(screen.getByText("No doctrines match “zzz-no-such-doctrine”.")).toHaveAttribute("aria-live", "polite");
+        expect(titles()).toEqual([]);
+        await user.click(screen.getByRole("button", { name: "Show all doctrines" }));
+        expect(titles()).toHaveLength(27);
+        expect(search).toHaveFocus();
+        expect(screen.getByText("27 doctrines, 23 with a study to explore now.")).toBeInTheDocument();
+    });
+
+    it("matches a search against descriptions and keywords, not only titles", async () => {
+        const user = userEvent.setup();
+        renderPage();
+        await user.type(screen.getByRole("searchbox", { name: "Search doctrines" }), "grace");
+        const directory = document.getElementById("doctrines");
+        expect(within(directory).getByRole("heading", { name: "Salvation" })).toBeInTheDocument();
+        expect(within(directory).queryByRole("heading", { name: "The Church" })).toBeNull();
+    });
+
+    it("finds the newest doctrines by title and by keyword, linked to their studies", async () => {
+        const user = userEvent.setup();
+        renderPage();
+        const directory = document.getElementById("doctrines");
+        const search = screen.getByRole("searchbox", { name: "Search doctrines" });
+        for (const [term, name, id] of [
+            ["ethics", /Ethics: Love God, Love Neighbour/, "ethics"],
+            ["truthful speech", /Ethics: Love God, Love Neighbour/, "ethics"],
+            ["raised to life", /Resurrection: Raised to Life/, "resurrection"],
+            ["firstfruits", /Resurrection: Raised to Life/, "resurrection"],
+            ["sabbath", /Sabbath: God's Rest and the Seventh Day/, "sabbath"],
+            ["lord's day", /Sabbath: God's Rest and the Seventh Day/, "sabbath"],
+            ["marriage", /Marriage and Family: One Flesh, One Household/, "marriage-family"],
+            ["one flesh", /Marriage and Family: One Flesh, One Household/, "marriage-family"],
+            ["singleness and widowhood", /Marriage and Family: One Flesh, One Household/, "marriage-family"],
+        ]) {
+            await user.clear(search);
+            await user.type(search, term);
+            expect(within(directory).getByRole("link", { name }), term).toHaveAttribute("href", `/trace-the-doctrine/${id}`);
+        }
+    });
+
+    it("never puts the doctrine list inside a scroll reveal, which could leave it hidden", () => {
+        renderPage();
+        expect(document.querySelectorAll("[data-doctrine-reveal]").length).toBeGreaterThan(0);
+        expect(document.querySelector("[data-doctrine-reveal] .doctrine-card")).toBeNull();
     });
 });
