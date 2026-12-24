@@ -73,7 +73,7 @@ test('main migration history upgrades with the reviewed late MFA migrations', as
     // TOTP. The genuinely late MFA migrations — the ones a database
     // with the rest of history can still gain — are the key-version
     // and session-assurance migrations.
-    const missing = new Set(['20261112180000_add-mfa-key-version.sql', '20261113000000_mfa-session-assurance.sql', '20261217000000_add-user-terms-acceptances.sql', '20261218000000_security-event-retention.sql', '20261219000000_legal-evidence-retention.sql', '20261220000000_registration-eligibility-evidence.sql', '20261221000000_sensitive-data-consent.sql', '20261222000000_data-integrity-runs.sql', '20261223000000_permission-findings.sql', '20261224000000_data-integrity-search-path.sql', '20261225000000_refresh-reuse-runs.sql', '20261227000000_operator-attribution.sql']);    for (const name of await fs.readdir(projectDir('app'))) {
+    const missing = new Set(['20261112180000_add-mfa-key-version.sql', '20261113000000_mfa-session-assurance.sql', '20261217000000_add-user-terms-acceptances.sql', '20261218000000_security-event-retention.sql', '20261219000000_legal-evidence-retention.sql', '20261220000000_registration-eligibility-evidence.sql', '20261221000000_sensitive-data-consent.sql', '20261222000000_data-integrity-runs.sql', '20261223000000_permission-findings.sql', '20261224000000_data-integrity-search-path.sql', '20261225000000_refresh-reuse-runs.sql', '20261226000000_login-step-up-challenges.sql', '20261227000000_operator-attribution.sql']);    for (const name of await fs.readdir(projectDir('app'))) {
         if (name.endsWith('.sql') && !missing.has(name)) await fs.copyFile(path.join(projectDir('app'), name), path.join(dir, name));
     }
     await run('app', 'up', { dir });
@@ -124,7 +124,7 @@ test('exact hosted Preview history (combined late shapes) gains the three late m
     // assurance, and passkeys/RLS/Terms still missing (16 rows).
     // Reproduce that exact physical history in two stages, then
     // prove check passes, the three apply appended in dependency
-    // order (28 rows with the Step 5/6/7, Phase 5, Phase 7 and Phase 9 migrations), re-up is a no-op, and rollback is refused.
+    // order (29 rows with the Step 5/6/7, Phase 5, Phase 7 and Phase 9 migrations), re-up is a no-op, and rollback is refused.
     const late = ['20261109215600_add-passkeys', '20261109220000_add-row-level-security',
         '20261217000000_add-user-terms-acceptances'];
     const mfaStage = ['20261109150000_add-totp-mfa', '20261112180000_add-mfa-key-version',
@@ -148,7 +148,7 @@ test('exact hosted Preview history (combined late shapes) gains the three late m
     assert.equal(checkedBefore.baselineMatches, true);
     assert.deepEqual((await run('app', 'up')).migrations, pending);
     const physicalHistory = (await db.query('SELECT name FROM pgmigrations_app ORDER BY id')).rows.map(row => row.name);
-    assert.equal(physicalHistory.length, 28);
+    assert.equal(physicalHistory.length, 29);
     assert.deepEqual(physicalHistory.slice(0, oldHistory.length), oldHistory);
     assert.deepEqual(physicalHistory.slice(oldHistory.length), pending);
     const checked = await run('app', 'check');
