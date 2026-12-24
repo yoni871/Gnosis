@@ -1,0 +1,280 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Dating and unity are unsettled. These chapters carry no superscription date of their own; the vision sequence they close is dated as presented at Zechariah 1:7 to the second year of Darius, and the next dated word opens at 7:1 in his fourth year. The Wikipedia *Book of Zechariah* article reports chapters 1–8 as contemporary with Haggai in the reign of Darius the Great and most modern scholars as holding the book was written by at least two people, chapters 9–14 being a later Second Zechariah of the fifth century or later, sometimes further divided. Barnes and Henry, by contrast, treat Zechariah himself as the prophet of these visions without a second hand. The Darius frame is presented, never converted into a settled composition date, and the date remains unknown.",
+      "evidence": "King James text of the range and of Zechariah 1:7; positions from Wikipedia, Barnes, and Henry.",
+      "id": "clm-zechariah-03-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "The range opens with a flying roll of stated size: \"Then I turned, and lifted up mine eyes, and looked, and behold a flying roll.\" \"I see a flying roll; the length thereof is twenty cubits, and the breadth thereof ten cubits.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-zechariah-03-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] How the visions of chapters 5–6 are counted is debated. The Wikipedia article reports eight visions in one night, listing the flying scroll, the woman in the basket, and the four chariots among them, and reports Keil and Delitzsch enumerating seven by treating the sixth and seventh as one. Ellicott counts seven visions in all and reads chapter 5 as essentially one vision in three dissolving views. Henry expounds chapter 5 as two visions, of particular wicked persons and then of the body of the nation. Eight, seven, and one-in-three remain in play; no count is adopted.",
+      "evidence": "Positions from Wikipedia, Ellicott, and Henry; Henry on chapter 5 in part only.",
+      "id": "clm-zechariah-03-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "The roll is interpreted as a curse against thief and false swearer that enters and consumes the house: \"This is the curse that goeth forth over the face of the whole earth: for every one that stealeth shall be cut off as on this side according to it; and every one that sweareth shall be cut off as on that side according to it.\" \"it shall enter into the house of the thief, and into the house of him that sweareth falsely by my name: and it shall remain in the midst of his house, and shall consume it with the timber thereof and the stones thereof.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-zechariah-03-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The scope and wording of 5:3 are debated. Barnes takes the whole earth as primarily the land and Judah, widening ultimately to church and world, with stealing and false swearing as heads comprehending sins against neighbour and God. Ellicott prefers the whole land of Israel and finds the this-side/that-side construction hard to bear in the Hebrew, preferring a rendering of certain destruction on the one hand and the other. Henry reads the curse over the whole earth and world. Mechon Mamre presents the scope in terms of the land and the curse as sweeping away on the one side and the other. Land or earth, and the exact force of the two sides, remain open.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry (in part), and Mechon Mamre.",
+      "id": "clm-zechariah-03-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The roll's twenty-by-ten-cubit measure is probably a sanctuary measure. Barnes compares the dimensions with the tabernacle and reads judgment proportioned to nearness to God's house; Ellicott compares them with the holy place of the tabernacle and the porch of Solomon's temple, and, if the measure is symbolical, takes the sanctuary as the standard by which the land's sin is measured. The comparison is shared; what the measure signifies is not settled by it.",
+      "evidence": "Readings from Barnes and Ellicott.",
+      "id": "clm-zechariah-03-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "An ephah goes forth containing a woman named wickedness, sealed under lead: \"This is an ephah that goeth forth. He said moreover, This is their resemblance through all the earth.\" \"there was lifted up a talent of lead: and this is a woman that sitteth in the midst of the ephah.\" \"This is wickedness. And he cast it into the midst of the ephah; and he cast the weight of lead upon the mouth thereof.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-zechariah-03-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] What the ephah and its resemblance mean is debated. Barnes reads a measure of iniquity filling up, from individual sinners to the whole people, the woman personifying wickedness settled in sin and the lead sealing the measure. Ellicott notes renderings of the key word as resemblance, as an eye, and, by a one-letter difference in an ancient version, as iniquity, and reads a climax from classes of sinners to one woman impersonating wickedness. Henry takes the ephah as a corn measure and the woman as the sinful nation in a later degenerate state, with commerce fraud perhaps in view. Mechon Mamre presents the vessel as a measuring container and the key word in terms of sight over all the land. Measure of iniquity, national portrait, and the underlying word itself remain open.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry (in part), and Mechon Mamre.",
+      "id": "clm-zechariah-03-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "Two winged women carry the ephah to Shinar: \"behold, there came out two women, and the wind was in their wings; for they had wings like the wings of a stork: and they lifted up the ephah between the earth and the heaven.\" \"To build it an house in the land of Shinar: and it shall be established, and set there upon her own base.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-zechariah-03-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The destination and the house in Shinar are debated. Barnes takes Shinar strictly as Babylonia yet also as the older Babel symbol of world empire, the house as a temple for wickedness established on its base like an idol, and the two women perhaps as evil spirits with unclean, strong wings. Ellicott links Shinar with the first rebellion and with the captivity in Babylonia, and reads the vision as symbolising the removal of the land's iniquity, a remission of punishment joined to an exhortation to leave iniquity behind in Babylon. Removal of wickedness from the land, its enthronement elsewhere, or both together remain in play. No reading of the end of this scene is attributed to Henry.",
+      "evidence": "King James text of the range; readings from Barnes and Ellicott.",
+      "id": "clm-zechariah-03-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "Four chariots come out between mountains of brass, drawn by horses of stated colours: \"behold, there came four chariots out from between two mountains; and the mountains were mountains of brass.\" \"In the first chariot were red horses; and in the second chariot black horses;\" \"And in the third chariot white horses; and in the fourth chariot grisled and bay horses.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-zechariah-03-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The chariots are interpreted as the four spirits of the heavens, sent north, south, and through the earth, and the north country is quieted: \"These are the four spirits of the heavens, which go forth from standing before the LORD of all the earth.\" \"The black horses which are therein go forth into the north country; and the white go forth after them; and the grisled go forth toward the south country.\" \"Behold, these that go toward the north country have quieted my spirit in the north country.\" Mechon Mamre presents the four in terms of moving air of heaven rather than spirits.",
+      "evidence": "King James text of the range; Mechon Mamre rendering given in descriptive words only.",
+      "id": "clm-zechariah-03-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] What the chariots, colours, and destinations identify is debated. Barnes reads four empires on the pattern of Daniel, assigning the colours and quarters to successive powers from Babylon to Rome. Henry inclines instead to a general administration of providence by angels, the colours marking war, mourning or famine, peace, and mixed events, while reporting the four-monarchies reading. Ellicott rejects colour symbolism drawn from Revelation as without warrant, takes the colours as distinctness only, explains two chariots to the north by two northern powers, and discusses the grisled-and-bay wording of 6:3 as possibly a copyist's blunder or the writer's carelessness, since red horses are not named again in 6:6–7 and a conjectural emendation has been proposed. Empire identifications, providential generality, and the text of the fourth team all remain open.",
+      "evidence": "King James text of the range; readings from Barnes, Henry, and Ellicott.",
+      "id": "clm-zechariah-03-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "Silver and gold from named men come from Babylon are made into crowns set on Joshua the high priest: \"Take of them of the captivity, even of Heldai, of Tobijah, and of Jedaiah, which are come from Babylon, and come thou the same day, and go into the house of Josiah the son of Zephaniah;\" \"Then take silver and gold, and make crowns, and set them upon the head of Joshua the son of Josedech, the high priest;\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-zechariah-03-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The crowning's recipient is debated and is not settled. As presented, the crowns are set on Joshua son of Josedech, the high priest, and Zerubbabel is not named in 6:9–15. Ellicott records and rejects as arbitrary Ewald's proposal to insert a crowning of Zerubbabel alongside Joshua, and argues no crown was placed on Zerubbabel lest a restoration of the kingdom seem intended. Barnes likewise insists no crown was placed on Zerubbabel, since that would have confused the sign and seemed to restore the kingdom, the crown having been taken away until the rightful one should come. Henry explains the choice of Joshua as prudence, giving Zerubbabel no affront and Persia no umbrage. A Joshua-only sign, a lost or suppressed Zerubbabel crowning, and the reasons offered for the presentation all remain in play between the text as presented and the proposals recorded.",
+      "evidence": "King James text of the range; proposals and rejections from Ellicott, Barnes, and Henry.",
+      "id": "clm-zechariah-03-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Whether one crown or two are made is debated. The text speaks of crowns in both 6:11 and 6:14. Ellicott prefers a single composite crown, citing the singular verb that follows. Barnes leaves one royal or composite crown or two crowns uncertain. Henry supposes two crowns, priestly and kingly, or both royal for an earthly and an exalted kingdom. Mechon Mamre presents a single crown set on Joshua's head in 6:11 while keeping crowns plural in 6:14. One composite crown and two crowns remain in play.",
+      "evidence": "King James text of the range; readings from Ellicott, Barnes, Henry, and Mechon Mamre.",
+      "id": "clm-zechariah-03-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "Joshua is addressed with the promise of the Branch who builds the temple and unites rule and priesthood: \"Behold the man whose name is The BRANCH; and he shall grow up out of his place, and he shall build the temple of the LORD:\" \"Even he shall build the temple of the LORD; and he shall bear the glory, and shall sit and rule upon his throne; and he shall be a priest upon his throne: and the counsel of peace shall be between them both.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-zechariah-03-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Who the Branch is, what temple he builds, and between whom the counsel of peace stands are debated. Mechon Mamre presents the name in terms of new growth and the priest as standing in front of the throne rather than seated upon it. Ellicott argues the building is figurative, since Zerubbabel is not mentioned and hearers would not think merely of the material temple, and surveys readings of the counsel of peace as between two persons, between the Branch and the LORD, or between two offices, finding the original hearers left with an enigma. Barnes reads a new and spiritual temple rather than the material one Zerubbabel finishes, and prefers the counsel as between the Son and the Father while recording the two-offices reading. Henry reads a master-builder of a spiritual temple, the counsel as between Father and Son or between priestly and kingly offices, and reports a further reading alluding to Zerubbabel and Joshua in separate counsel. A contemporary figure, a future priest-king, and the dated Christian readings of later centuries remain in play; none is adopted.",
+      "evidence": "King James text of the range; readings from Mechon Mamre, Ellicott, Barnes, and Henry.",
+      "id": "clm-zechariah-03-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "The crowns become a memorial under partly different names, those far off build, and obedience conditions the outcome: \"And the crowns shall be to Helem, and to Tobijah, and to Jedaiah, and to Hen the son of Zephaniah, for a memorial in the temple of the LORD.\" \"And they that are far off shall come and build in the temple of the LORD, and ye shall know that the LORD of hosts hath sent me unto you. And this shall come to pass, if ye will diligently obey the voice of the LORD your God.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-zechariah-03-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The name changes and the far-off builders are debated. Heldai in 6:10 appears as Helem in 6:14 and Josiah son of Zephaniah as Hen son of Zephaniah; Ellicott takes Heldai and Helem as the same man and Josiah as apparently Hen, multiple names being common, while Barnes leaves the variation unexplained, the persons the same and the second names perhaps honourable ones. On those far off, Ellicott holds the phrase can hardly mean dispersed Jews only and includes non-Jews; Barnes reads the Babylon givers as types of Gentiles yet to build; Henry includes Babylon Jews, proselytes, and Gentiles, with later royal contributions. Ellicott further supposes the ending of 6:15 may be incomplete, with no tradition for a lost remainder. Same persons under second names, the reach of far off, and the completeness of the ending remain open.",
+      "evidence": "King James text of the range; readings from Ellicott, Barnes, and Henry.",
+      "id": "clm-zechariah-03-020"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Christian reception of these chapters in Barnes, Henry, and the Wikipedia article is dated and attributed, and settles nothing in the preceding claims. Henry (1706) reads the crowning of Joshua as a type of Christ the priest-king after the order of Melchizedek, the Branch growing up in lowliness to build a spiritual temple, and those far off as including Gentiles gathered in. Barnes (1834) reads the royal crown on the high priest as picturing the union of priest and king in Christ, the Branch building a new temple or church rather than the material one, and a later anti-Christian application of the ephah's house in Shinar. The Wikipedia article reports purity, temple, and priesthood as themes of the book, with the governor's influence yielding to the high priest. These are reception readings of their dates, standing as tradition only.",
+      "evidence": "Reception from Henry, Barnes, and Wikipedia.",
+      "id": "clm-zechariah-03-021"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "Whether any New Testament writer quotes Zechariah 5–6 directly is unknown. None of Barnes, Ellicott, Henry, or the Wikipedia *Book of Zechariah* article, states a direct quotation of these chapters or its absence; the article's named Gospel quotations fall in chapters 9 and 12, outside this range. The question remains open.",
+      "evidence": "Barnes, Ellicott, Henry, and Wikipedia.",
+      "id": "clm-zechariah-03-022"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 9,
+      "id": "conn-zechariah-03-001",
+      "note": "Ezekiel 2:9 reads, \"And when I looked, behold, an hand was sent unto me; and, lo, a roll of a book was therein;\". A roll presented to the prophet stands beside the flying roll of Zechariah 5:1–2, as Barnes and Ellicott both note. Shared roll imagery is not a quotation in either direction and dates neither passage.",
+      "startChapter": 2,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 10,
+      "id": "conn-zechariah-03-002",
+      "note": "Ezekiel 2:10 reads, \"And he spread it before me; and it was written within and without: and there was written therein lamentations, and mourning, and woe.\". Writing on both sides stands beside the curse on this side and that side in Zechariah 5:3, whose exact construction Ellicott finds difficult. The parallel does not settle the wording of 5:3.",
+      "startChapter": 2,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "Zechariah",
+      "bookId": "zechariah",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 8,
+      "id": "conn-zechariah-03-003",
+      "note": "Zechariah 3:8 reads, \"Hear now, O Joshua the high priest, thou, and thy fellows that sit before thee: for they are men wondered at: for, behold, I will bring forth my servant the BRANCH.\". Joshua and the Branch are already joined before the crowning of 6:11–12. The earlier promise does not by itself identify the Branch or settle the crowning's recipient.",
+      "startChapter": 3,
+      "startVerse": 8,
+      "type": "background"
+    },
+    {
+      "book": "Zechariah",
+      "bookId": "zechariah",
+      "confidence": "debated",
+      "endChapter": 4,
+      "endVerse": 9,
+      "id": "conn-zechariah-03-004",
+      "note": "Zechariah 4:9 reads, \"The hands of Zerubbabel have laid the foundation of this house; his hands shall also finish it; and thou shalt know that the LORD of hosts hath sent me unto you.\". Zerubbabel finishing this house stands in tension or in sequence with the Branch building the temple in 6:12–13 and with the crowning presented on Joshua alone. Whether the two building sayings concern one temple, two, or a sign and its fulfilment is debated and is not settled by this verse.",
+      "startChapter": 4,
+      "startVerse": 9,
+      "type": "background"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 23,
+      "endVerse": 5,
+      "id": "conn-zechariah-03-005",
+      "note": "Jeremiah 23:5 reads, \"Behold, the days come, saith the LORD, that I will raise unto David a righteous Branch, and a King shall reign and prosper, and shall execute judgment and justice in the earth.\". A righteous Branch who reigns as king stands beside the Branch of Zechariah 6:12–13 who sits and rules. Shared Branch language does not prove quotation, identity, or date.",
+      "startChapter": 23,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 33,
+      "endVerse": 15,
+      "id": "conn-zechariah-03-006",
+      "note": "Jeremiah 33:15 reads, \"In those days, and at that time, will I cause the Branch of righteousness to grow up unto David; and he shall execute judgment and righteousness in the land.\". A Branch caused to grow up stands beside the Branch who shall grow up out of his place in Zechariah 6:12. The shared growing language does not settle who either Branch is.",
+      "startChapter": 33,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 11,
+      "endVerse": 1,
+      "id": "conn-zechariah-03-007",
+      "note": "Isaiah 11:1 reads, \"And there shall come forth a rod out of the stem of Jesse, and a Branch shall grow out of his roots:\". A Branch growing from Jesse's roots stands behind the growing Branch of Zechariah 6:12. The image's path between the passages, and any referent, remain open.",
+      "startChapter": 11,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 2,
+      "id": "conn-zechariah-03-008",
+      "note": "Ezra 5:2 reads, \"Then rose up Zerubbabel the son of Shealtiel, and Jeshua the son of Jozadak, and began to build the house of God which is at Jerusalem: and with them were the prophets of God helping them.\". Governor and priest building together, under the name forms Jeshua and Jozadak, stand behind the crowning scene where Joshua son of Josedech alone is crowned and Zerubbabel goes unnamed. This verse does not settle whether a Zerubbabel crowning was lost, suppressed, or never intended.",
+      "startChapter": 5,
+      "startVerse": 2,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Undated Zechariah 5:1–6:15",
+    "note": "These chapters carry no superscription date of their own; dating, unity, the crowning recipient, and the Branch's identity are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "zechariah",
+  "fullRange": {
+    "book": "Zechariah",
+    "bookId": "zechariah",
+    "endChapter": 6,
+    "endVerse": 15,
+    "startChapter": 5,
+    "startVerse": 1
+  },
+  "id": "category-zechariah-the-flying-roll",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Zechariah",
+    "bookId": "zechariah",
+    "endChapter": 6,
+    "endVerse": 15,
+    "startChapter": 5,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-23",
+    "notes": "Category ZA03 (narrativeOrder 294) built from dossier 03_the-flying-roll.md. 22 claims (8 established / 2 probable / 10 debated / 1 unknown / 1 traditional), 8 connection objects from 8 rows under exact-target splitting (7 probable, 1 debated preserved), coverage Zechariah 5:1-6:15 (26 verses). primaryScripture Zechariah 5:1-6:15 is the full range; fullRange 5:1-6:15. Sources 5, appendix-cited only, in first-citation order. Range text and Mechon Mamre numbering cited as the registered Mechon Mamre Zechariah entry; the other-book King James key (6 appendix sites) stripped with no registry citation, prose already naming Ezekiel, Isaiah, and Jeremiah, or Zechariah itself, at every site, no attribution insertion needed. Dating and unity, the vision count, the curse's scope, the ephah and Shinar, the chariots, the crowning recipient Joshua as presented against Zerubbabel proposals, one crown or two, the Branch's identity, and the name changes preserved debated, never settled; direct New Testament quotation held unknown. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-zechariah-masoretic-text",
+    "source-wikipedia-book-of-zechariah",
+    "source-barnes-notes-zechariah",
+    "source-henry-commentary-zechariah",
+    "source-ellicott-commentary-zechariah"
+  ],
+  "status": "in-review",
+  "title": "The Flying Roll",
+  "topics": []
+}
