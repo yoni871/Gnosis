@@ -1,0 +1,322 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, dating, and synoptic relations are not settled. The text itself is anonymous; church tradition originating with Papias of Hierapolis (c. 60–130) attributes the gospel to Matthew, an apostle and companion of Jesus, while most scholars in the Wikipedia *Gospel of Matthew* article view it as an anonymous composition, possibly incorporating a prior source from Matthew, with traditional authorship still defended. That article reports a last-quarter-first-century setting as the predominant view, other scholars arguing for the 40s–50s, most scholars holding Matthew used Mark and the Q source, and a growing number advocating the Farrer hypothesis or Matthean Posteriority instead, with Luke's use of Matthew also increasingly argued. Barnes reports an older consensus that Matthew wrote first, in a Hebrew dialect for Christians in Palestine, with many critics of his day holding instead that he wrote in Greek. No author, calendar date, or direction of dependence is asserted; the date remains unknown.",
+      "evidence": "King James text of the range; positions from the Wikipedia article and Barnes introduction.",
+      "id": "clm-matthew-02-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "John the Baptist preaches in the wilderness of Judaea, \"Repent ye: for the kingdom of heaven is at hand.\" Ellicott reads repentance as change of mind and purpose, not sorrow alone, and kingdom of heaven as this gospel's characteristic phrase; Henry reads the same call as preparation for a kingdom now opening.",
+      "evidence": "King James text of the range; Ellicott and Henry on chapter 3.",
+      "id": "clm-matthew-02-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] John is presented as the one spoken of by Esaias: \"The voice of one crying in the wilderness, Prepare ye the way of the Lord, make his paths straight.\" Ellicott reads Isaiah as blending return from Babylon under Cyrus with an ideal polity not then realised, the highway imagery taken up spiritually; Henry reads the words as directed to gospel times and John's forerunner office. The cited passage's original referent is debated and not settled.",
+      "evidence": "King James text of the range; King James text of the related passages; Ellicott and Henry on chapter 3.",
+      "id": "clm-matthew-02-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "John's raiment is camel's hair with a leathern girdle about his loins, and his meat locusts and wild honey.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-02-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jerusalem, all Judaea, and the region round about Jordan go out and are baptized in Jordan, confessing their sins. Barnes reads the washing against proselyte baptism and argues the word neither proves immersion exclusively nor sprinkling exclusively; Ellicott reads immersion, commonly in running water, as the symbolism of cleansing; Henry reads a washing sealing repentance. The mode is debated and not settled.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on chapter 3.",
+      "id": "clm-matthew-02-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Many Pharisees and Sadducees come to his baptism and are met with, \"O generation of vipers, who hath warned you to flee from the wrath to come?\" Barnes, Ellicott, and Henry converge in background: Pharisees zealous for traditions and resurrection, Sadducees denying resurrection, angel, and spirit and holding to the written law, the two parties otherwise opposed.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on chapter 3.",
+      "id": "clm-matthew-02-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "Fruits meet for repentance are demanded; Abrahamic descent is no shelter, for God is able of stones to raise up children unto Abraham; the axe is laid to the root, and every tree not bringing forth good fruit is hewn down and cast into the fire.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-02-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] John baptizes with water unto repentance; he that cometh after is mightier, whose shoes John is not worthy to bear, and shall baptize with the Holy Ghost and with fire, his fan purging the floor, wheat gathered into the garner, chaff burned with unquenchable fire. Barnes leaves fire variously understood — affliction, judgment on the wicked, refining — and hard to ascertain precisely; Ellicott reads destroying evil and purifying good together; Henry reads the Spirit's enlightening, warming, and consuming work. What fire denotes here is debated and not settled.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on chapter 3.",
+      "id": "clm-matthew-02-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus comes from Galilee to Jordan to be baptized; John forbids him, \"I have need to be baptized of thee, and comest thou to me?\"; Jesus answers, \"Suffer it to be so now: for thus it becometh us to fulfil all righteousness.\" Barnes reads a public setting apart and sanction of John's ordinance, not personal repentance; Ellicott reads fellowship with sinners and a righteousness capable of increase, and notes the tension over what John knew beforehand; Henry reads owning every divine institution. Why this baptism, and what John already knew, are debated and not settled.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on chapter 3.",
+      "id": "clm-matthew-02-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus goes up straightway out of the water, the heavens are opened, the Spirit descends like a dove and lights upon him, and a voice from heaven says, \"This is my beloved Son, in whom I am well pleased.\" Barnes reads a public declaration probably heard by all present; Ellicott reads the seeing and hearing as probably confined to Jesus and John; Henry reads a public inauguration probably seen by the standers-by. Who saw and heard is debated and not settled.",
+      "evidence": "King James text of the range; King James text of the related passages; Barnes, Ellicott, and Henry on chapter 3.",
+      "id": "clm-matthew-02-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jesus is led up of the Spirit into the wilderness to be tempted of the devil, fasts forty days and forty nights, and afterward is an hungred.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-02-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "The tempter bids the Son of God command stones to be made bread; the answer is written: \"Man shall not live by bread alone, but by every word that proceedeth out of the mouth of God.\"",
+      "evidence": "King James text of the range; King James text of the related passages.",
+      "id": "clm-matthew-02-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "On a pinnacle of the temple in the holy city the tempter quotes the angels' charge and bids him cast himself down; the answer is written again: \"Thou shalt not tempt the Lord thy God.\" Barnes, Ellicott, and Henry converge that the promise is perverted into presumption — the psalm's keeping in all thy ways dropped — and met by Scripture rightly applied, though the pinnacle's exact structure is not identified.",
+      "evidence": "King James text of the range; King James text of the related passages; Barnes, Ellicott, and Henry on chapter 4.",
+      "id": "clm-matthew-02-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] From an exceeding high mountain all the kingdoms of the world and their glory are shown, offered if he will fall down and worship; the answer dismisses Satan with worship and service due to God only. Barnes reads the kingdoms probably as the kingdoms of the surrounding region and the mountain near Jerusalem; Ellicott reads a spiritual showing no literal mount could give, Luke adding in a moment of time; Henry reads a representation framed to strike the fancy. The scene's manner and scope are debated and not settled, and the order of the last two temptations differs in Luke.",
+      "evidence": "King James text of the range; King James text of the related passages; Barnes, Ellicott, and Henry on chapter 4.",
+      "id": "clm-matthew-02-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "The devil leaveth him, and angels come and minister unto him.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-02-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "Hearing John is cast into prison, Jesus departs into Galilee, leaves Nazareth, and dwells in Capernaum upon the sea coast in the borders of Zabulon and Nephthalim.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-02-016"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Capernaum is presented as the new base on the sea. Barnes leaves its site uncertain between rival identifications; Ellicott reports a Tell-Hum identification with a Roman building supposed a synagogue, a fishing and customs centre; Henry reads a great city of much resort where he was welcome after Nazareth. The base is probable as presented; the exact site is carried in the unknown claim below.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on chapter 4.",
+      "id": "clm-matthew-02-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The Galilean settlement is presented as fulfilling Esaias: the land of Zabulon and Nephthalim, by the way of the sea, beyond Jordan, Galilee of the Gentiles, where the people which sat in darkness saw great light. Ellicott notes the citation dwells on local imagery, in a form neither true Hebrew nor correct Greek; Henry reads Isaiah's darkness of captivity turned to reviving light and applied to the gospel's appearing; Barnes reads darkness as ignorance and sin and the light as the Messiah springing up there. The wording relation and original referent are debated and not settled.",
+      "evidence": "King James text of the range; King James text of the related passages; Barnes, Ellicott, and Henry on chapter 4.",
+      "id": "clm-matthew-02-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "From that time Jesus begins to preach, \"Repent: for the kingdom of heaven is at hand\" — John's own sentence now on Jesus' lips.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-02-019"
+    },
+    {
+      "assessment": "established",
+      "claim": "Walking by the sea of Galilee he sees Simon called Peter and Andrew casting a net, for they were fishers, says, \"Follow me, and I will make you fishers of men,\" and they straightway leave their nets and follow him.",
+      "evidence": "King James text of the range; King James text of the related passages.",
+      "id": "clm-matthew-02-020"
+    },
+    {
+      "assessment": "probable",
+      "claim": "James and John, in a ship with Zebedee their father mending their nets, are called and immediately leave the ship and their father and follow him. Ellicott and Henry converge that prior acquaintance lies behind the call in other accounts, making this a call to close attendance rather than first meeting; dependence between accounts is not settled.",
+      "evidence": "King James text of the range; Ellicott and Henry on chapter 4.",
+      "id": "clm-matthew-02-021"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus goes about all Galilee teaching in their synagogues, preaching the gospel of the kingdom, and healing all manner of sickness and disease among the people. Barnes reads synagogues as the local assemblies where law and prophets were read and expounded, the natural place for such teaching.",
+      "evidence": "King James text of the range; Barnes on chapter 4.",
+      "id": "clm-matthew-02-022"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] His fame goes throughout all Syria; the sick, those possessed with devils, lunatick, and palsied are brought and healed; great multitudes follow from Galilee, Decapolis, Jerusalem, Judaea, and beyond Jordan. Barnes argues the possessed are really possessed by evil spirits against a melancholy-or-epilepsy reading, and takes lunatick as probably falling-sickness; Ellicott distinguishes possessed and moonstruck as separate presented classes; Henry takes possession as the greatest misery of body and mind together. How the presented classes are to be understood is debated and not settled.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on chapter 4.",
+      "id": "clm-matthew-02-023"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Later reception fixed the temptation at a traditional site, Quarantania near Jericho in Ellicott's report, while he judges the scene probably near the baptism east of Jordan and Sinai unlikely. The text names only the wilderness, and the site is carried as reception only.",
+      "evidence": "King James text of the range; Ellicott on chapter 4.",
+      "id": "clm-matthew-02-024"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "The exact wilderness place of John's preaching and of the temptation, the pinnacle's structure, the high mountain, and Capernaum's site are not established; the presented names are carried as they stand, and the interval between baptism, temptation, and Galilean preaching is not calendared here.",
+      "evidence": "King James text of the range; Barnes and Ellicott on chapters 3–4.",
+      "id": "clm-matthew-02-025"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 40,
+      "endVerse": 3,
+      "id": "conn-matthew-02-001",
+      "note": "Isaiah 40:3 reads, \"The voice of him that crieth in the wilderness, Prepare ye the way of the LORD\". Matthew 3:3 sets John under the voice; return from Babylon and an unrealised ideal both stand in readings of Isaiah, and the referent is debated.",
+      "startChapter": 40,
+      "startVerse": 3,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 9,
+      "id": "conn-matthew-02-002",
+      "note": "Mark 1:9 reads, \"Jesus came from Nazareth of Galilee, and was baptized of John in Jordan\". It parallels Matthew 3:13 without the dialogue about fulfilling all righteousness; dependence is not settled.",
+      "startChapter": 1,
+      "startVerse": 9,
+      "type": "background"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 22,
+      "id": "conn-matthew-02-003",
+      "note": "Luke 3:22 reads, \"the Holy Ghost descended in a bodily shape like a dove upon him, and a voice came from heaven\". It parallels Matthew 3:16–17; who saw and heard remains debated.",
+      "startChapter": 3,
+      "startVerse": 22,
+      "type": "background"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 4,
+      "endVerse": 5,
+      "id": "conn-matthew-02-004",
+      "note": "Luke 4:5 reads, \"the devil, taking him up into an high mountain, shewed unto him all the kingdoms of the world in a moment of time\". Luke's order and moment-of-time showing stand beside Matthew 4:8; order and manner are debated, dependence not settled.",
+      "startChapter": 4,
+      "startVerse": 5,
+      "type": "background"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 3,
+      "id": "conn-matthew-02-005",
+      "note": "Deuteronomy 8:3 reads, \"man doth not live by bread only, but by every word that proceedeth out of the mouth of the LORD doth man live\", spoken of manna in hunger. It is the written answer of Matthew 4:4; the manna setting is background, not quoted in full there.",
+      "startChapter": 8,
+      "startVerse": 3,
+      "type": "background"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 91,
+      "endVerse": 11,
+      "id": "conn-matthew-02-006",
+      "note": "Psalms 91:11 reads, \"he shall give his angels charge over thee, to keep thee in all thy ways\". The tempter's quotation in Matthew 4:6 drops the keeping in all thy ways; the psalm stands as the promise perverted, not as a command to presume.",
+      "startChapter": 91,
+      "startVerse": 11,
+      "type": "background"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 16,
+      "id": "conn-matthew-02-007",
+      "note": "Deuteronomy 6:16 reads, \"Ye shall not tempt the LORD your God, as ye tempted him in Massah\". It is the written answer of Matthew 4:7; Massah's demanding of proof is the background the answer invokes.",
+      "startChapter": 6,
+      "startVerse": 16,
+      "type": "background"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 13,
+      "id": "conn-matthew-02-008",
+      "note": "Deuteronomy 6:13 reads, \"Thou shalt fear the LORD thy God, and serve him, and shalt swear by his name\". Matthew 4:10 answers the offered kingdoms with worship and service to God only; the swearing clause is not taken up there.",
+      "startChapter": 6,
+      "startVerse": 13,
+      "type": "background"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 9,
+      "endVerse": 2,
+      "id": "conn-matthew-02-009",
+      "note": "Isaiah 9:2 reads, \"The people that walked in darkness have seen a great light\". Matthew 4:16 sets that light over Zabulon and Nephthalim; wording relation and original referent are debated.",
+      "startChapter": 9,
+      "startVerse": 2,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 17,
+      "id": "conn-matthew-02-010",
+      "note": "Mark 1:17 reads, \"Come ye after me, and I will make you to become fishers of men\". It parallels Matthew 4:19 at the sea of Galilee; dependence between the accounts is not settled.",
+      "startChapter": 1,
+      "startVerse": 17,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Undated Matthew 3:1–4:25",
+    "note": "The text is anonymous, with traditional attribution to Matthew the apostle carried as reception; dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "matthew",
+  "fullRange": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 4,
+    "endVerse": 25,
+    "startChapter": 3,
+    "startVerse": 1
+  },
+  "id": "category-matthew-fishers-of-men",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 4,
+    "endVerse": 25,
+    "startChapter": 3,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "Category MT02 (narrativeOrder 303) built from dossier 02_fishers-of-men.md. 25 claims (8 established / 6 probable / 9 debated / 1 unknown / 1 traditional), 10 connection objects from 10 rows under exact-target splitting (7 probable, 3 debated preserved), coverage Matthew 3:1-4:25 (42 verses). primaryScripture Matthew 3:1-4:25 is the full range; fullRange 3:1-4:25. Sources 5, appendix-cited only, in first-citation order. The other-book King James key (11 appendix sites) stripped with no registry citation, prose already naming Isaiah, Mark, Luke, Deuteronomy, and the Psalms at every site, no attribution insertion needed. Authorship, dating, and synoptic relations, Isaiah's voice and its first referent, John's baptism and the fire, the baptism of Jesus and the dove and voice, the high mountain, the Galilee fulfilment citation per site, and the fame and healings preserved debated, never settled; exact places held unknown, temptation site traditional. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-matthew",
+    "source-ellicott-commentary-matthew",
+    "source-henry-commentary-matthew",
+    "source-barnes-notes-matthew",
+    "source-wikipedia-gospel-of-matthew"
+  ],
+  "status": "in-review",
+  "title": "Fishers of Men",
+  "topics": []
+}
