@@ -47,9 +47,11 @@ docs/PasswordReset.md).
 After commit, the endpoint writes an `account_deletion.completed` event
 through the allowlisted `audit()` helper with `user_id = NULL`. During
 the deletion transaction, the `users_anonymize_security_events` trigger
-sets `user_id = NULL` on that account's earlier security events. Event
-kinds and timestamps remain until the scheduled retention purge; the
-runtime role cannot update or delete those rows. The schedule has been
+sets `user_id = NULL` where that account was the subject and
+`actor_user_id = NULL` where it was the actor. Event kinds,
+timestamps, and aggregate counts remain until the scheduled retention
+purge; the runtime role cannot update or delete those rows. The
+schedule has been
 verified in Preview, but Production activation and verification remain
 separate. See `docs/SecurityEvents.md`.
 

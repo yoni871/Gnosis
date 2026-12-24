@@ -53,6 +53,49 @@ test('audit() inserts exactly kind + user_id and nothing else', async () => {
     assert.ok(!/password|token|hash|email|ip|agent|message|stack/i.test(sql));
 });
 
+test('audit() records actor and aggregate count for operator actions', async () => {
+    const calls = [];
+    const db = { query: async (sql, params) => { calls.push([sql, params]); return { rowCount: 1 }; } };
+    await audit(db, 'operator.sessions_revoked', 42, {
+        actorUserId: 7,
+        eventCount: 3,
+    });
+    assert.equal(calls.length, 1);
+    const [sql, params] = calls[0];
+    assert.match(sql, /INSERT INTO security_events\(kind, user_id, actor_user_id, event_count\)/);
+    assert.deepEqual(params, ['operator.sessions_revoked', 42, 7, 3]);
+    assert.ok(!/password|token|hash|email|ip|agent|message|stack/i.test(sql));
+});
+
+test('audit() preserves the subject event before the attribution migration', async () => {
+    const calls = [];
+    const db = {
+        query: async (sql, params) => {
+            calls.push([sql, params]);
+            if (/actor_user_id/.test(sql)) {
+                throw Object.assign(new Error('column does not exist'), { code: '42703' });
+            }
+            return { rowCount: 1 };
+        },
+    };
+    const lines = [];
+    const original = console.error;
+    console.error = (...args) => { lines.push(args.join(' ')); };
+    try {
+        await audit(db, 'operator.sessions_revoked', 42, {
+            actorUserId: 7,
+            eventCount: 0,
+        });
+    } finally {
+        console.error = original;
+    }
+    assert.equal(calls.length, 2);
+    assert.deepEqual(calls[1][1], ['operator.sessions_revoked', 42]);
+    assert.deepEqual(lines, [
+        '[audit] attribution unavailable kind=operator.sessions_revoked code=42703',
+    ]);
+});
+
 test('audit() accepts a null user for unknown-account events', async () => {
     const calls = [];
     const db = { query: async (sql, params) => { calls.push([sql, params]); return { rowCount: 1 }; } };
@@ -74,6 +117,26 @@ test('audit() throws on a non-integer userId without touching the database', asy
     const db = { query: async () => { calls.push(true); return { rowCount: 1 }; } };
     for (const userId of ['7', 7.5, true, {}, undefined]) {
         await assert.rejects(audit(db, 'login.success', userId), /integer or null/);
+    }
+    assert.equal(calls.length, 0);
+});
+
+test('audit() throws on invalid actor/count details without touching the database', async () => {
+    const calls = [];
+    const db = { query: async () => { calls.push(true); return { rowCount: 1 }; } };
+    for (const details of [
+        null,
+        [],
+        { actorUserId: 0 },
+        { actorUserId: -1 },
+        { actorUserId: '7' },
+        { eventCount: -1 },
+        { eventCount: 1.5 },
+        { eventCount: '3' },
+    ]) {
+        await assert.rejects(
+            audit(db, 'operator.sessions_revoked', 42, details),
+            /Audit (details|actorUserId|eventCount)/);
     }
     assert.equal(calls.length, 0);
 });

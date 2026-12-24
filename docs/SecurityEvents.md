@@ -2,22 +2,29 @@
 
 `security_events` is the append-only audit log for account-security
 events (audit §4 fix gate). One row records that an event happened —
-its kind, the user, and the time — and nothing else. It exists so a
-later monitoring step (roadmap T2.6: suspicious-login and
+its kind, subject user, and time, plus the actor user id and an
+aggregate count when another account performed the action. It exists
+so a later monitoring step (roadmap T2.6: suspicious-login and
 token-replay alerts) can query recent events instead of scraping
 logs.
 
 ## The helper contract (stable)
 
-`backend/src/utils/auditLog.js` exports `audit(db, kind, userId)`:
+`backend/src/utils/auditLog.js` exports
+`audit(db, kind, userId, details = {})`:
 
 - `db` is a pg Pool or Client; the helper uses `db.query` only.
 - `kind` must be in `AUDIT_EVENT_KINDS` (below) or `audit()` throws
   before touching the database. Kind strings are stable: never
   rename one, and add new kinds only as new entries with an owner PR.
-- `userId` is an integer user id, or `null` when no account is known
-  (for example a login failure for an unknown email). Any other value
-  throws.
+- `userId` is the subject account's integer user id, or `null` when
+  no account is known (for example a login failure for an unknown
+  email). Any other value throws.
+- `details.actorUserId` is the positive integer id of another account
+  that performed the action, and `details.eventCount` is a
+  non-negative integer aggregate count. Both default to `null`;
+  ordinary self-account events leave them unset. Invalid values
+  throw before touching the database.
 - `audit()` NEVER throws on a database failure: the failure is logged
   as one safe line (`[audit] insert failed kind=<kind> code=<code>`,
   following the `logAuthFailure` discipline — no messages, stacks,
@@ -28,7 +35,7 @@ logs.
 
 This helper follows the shared safe-logger discipline from PR2 (#80,
 merged): it logs route + kind + code only, never messages, stacks,
-tokens, or request data. The `audit(db, kind, userId)` signature and
+tokens, or request data. Existing three-argument calls remain valid;
 the kind strings do not change.
 
 ## Kind allowlist and owners
@@ -42,7 +49,7 @@ the kind strings do not change.
 | `logout.all` | This PR (T1.16) | The logout-all revocation ran for the account. |
 | `login.new_device` | This PR (T2.6) | First login from a device key (HMAC of IP + user-agent) not previously seen for this user. |
 | `session.revoked` | PR8 (auth hardening) | A single session was revoked. |
-| `operator.sessions_revoked` | Phase 7 operator containment | An authorized operator (`ADMIN_EMAILS`, MFA-verified session) revoked every live session of the target account. Recorded against the target; operator id and revoked count are in the route's safe log line. |
+| `operator.sessions_revoked` | Phase 7 operator containment | An authorized operator (`ADMIN_EMAILS`, MFA-verified session) revoked every live session of the target account. `user_id` is the target, `actor_user_id` is the operator, and `event_count` is the number of sessions revoked. |
 | `password.changed` | PR8 (auth hardening) | An authenticated password change completed. |
 | `mfa.enrolled` | PR7 (auth hardening) | TOTP enrolled. |
 | `mfa.verified` | PR7 (auth hardening) | TOTP verification succeeded. |
@@ -62,24 +69,42 @@ the kind strings do not change.
 ## Schema
 
 Migration `database/migrations/app/20261109194138_add-security-events.sql`
-(App project) creates:
+(App project) creates the table, and
+`20261227000000_operator-attribution.sql` adds durable actor/count
+attribution:
 
 ```sql
 CREATE TABLE security_events (
     id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     kind TEXT NOT NULL,
     user_id INTEGER NULL,
-    created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+    created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+    actor_user_id INTEGER NULL
+        CHECK (actor_user_id IS NULL OR actor_user_id > 0),
+    event_count INTEGER NULL
+        CHECK (event_count IS NULL OR event_count >= 0)
 );
 ```
 
-Indexes on `(kind, created_at)` and `(user_id, created_at)` cover
-the monitoring queries (recent events of a kind; events for a user).
-There is deliberately NO foreign key from `user_id` to `users(id)`:
-audit rows are evidence independent of the account, so deleting an
-account (including after `account_deletion.completed`) must neither
-delete its audit trail nor be blocked by it. The migration contains
-no GRANT statements (repo convention); the operator applies them.
+Indexes on `(kind, created_at)`, `(user_id, created_at)`, and
+`(actor_user_id, created_at)` for attributed rows cover the
+monitoring queries (recent events of a kind; events for a subject or
+actor). There are deliberately NO foreign keys from `user_id` or
+`actor_user_id` to `users(id)`: audit rows are evidence independent
+of either account, so deleting an account (including after
+`account_deletion.completed`) must neither delete its audit trail
+nor be blocked by it. The migrations contain no GRANT statements
+(repo convention); the operator applies them. The existing
+table-level `SELECT, INSERT` grant covers the attribution columns,
+so no grant change is needed when the migration is applied.
+
+Deployment compatibility: if code reaches an environment before the
+attribution migration, an attributed insert that fails with
+undefined-column (`42703`) retries once with the prior subject-only
+shape and logs `[audit] attribution unavailable ... code=42703`.
+That preserves the event and the route's safe log line, but durable
+attribution begins only after the migration is applied in that
+environment.
 
 ## Operator grants (apply once, per environment)
 
@@ -186,10 +211,12 @@ Monitoring (two layers):
 Account deletion de-identifies audit rows via the
 `users_anonymize_security_events` BEFORE DELETE trigger on `users`
 (SECURITY DEFINER, EXECUTE revoked from PUBLIC, no runtime grant):
-inside the deletion transaction it sets `user_id = NULL` on that
-account's rows, and `account_deletion.completed` is recorded with
-`user_id = NULL`. Kind + timestamp remain for aggregate abuse
-statistics until the retention sweep removes them. A compromised
+inside the deletion transaction it sets `user_id = NULL` where the
+deleted account was the subject and `actor_user_id = NULL` where it
+was the actor, independently. `account_deletion.completed` is
+recorded with `user_id = NULL`. Kind, timestamp, and any aggregate
+`event_count` remain for abuse statistics until the retention sweep
+removes them. A compromised
 runtime role cannot anonymize arbitrary ids: there is no callable
 anonymize function, and direct UPDATE/DELETE on `security_events`
 remain denied. (Owner-approved 2026-12-18.)
@@ -213,10 +240,11 @@ restored — restore from the pre-activation snapshot if ever needed).
 
 ## What is NEVER stored
 
-Only `kind`, `user_id`, and `created_at` are stored. The table never
-holds passwords, password hashes, tokens, token hashes, email
-addresses, IP addresses, user agents, request bodies, error messages,
-or stack traces. A `login.failure` for an unknown email records
-`user_id = NULL`, never the submitted address. Nothing in this table
-can be used to log in, reset a password, or identify a person beyond
-the user id already known to the account system.
+Only `kind`, `user_id`, `created_at`, `actor_user_id`, and
+`event_count` are stored. The table never holds passwords, password
+hashes, tokens, token hashes, email addresses, IP addresses, user
+agents, request bodies, error messages, or stack traces. A
+`login.failure` for an unknown email records `user_id = NULL`, never
+the submitted address. Nothing in this table can be used to log in,
+reset a password, or identify a person beyond the subject/actor user
+ids already known to the account system.

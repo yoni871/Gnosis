@@ -73,9 +73,11 @@ Do these in order; stop the bleeding before diagnosing the cause.
    the authorization basis first; execute once from the operator's own
    MFA-verified session; verify from the response (status and revoked
    count) and, where safe, that the target's refresh is rejected;
-   preserve evidence — the `operator.sessions_revoked` audit event, the
-   route's safe log line (operator id, target id, count), exact times,
-   and the incident-register entry. Never record or transmit operator
+   preserve evidence — the `operator.sessions_revoked` audit event
+   (`user_id` target, `actor_user_id` operator, `event_count` revoked
+   sessions, once the attribution migration is applied in that
+   environment), the route's safe log line, exact times, and the
+   incident-register entry. Never record or transmit operator
    or target credentials, tokens, or secret values in the incident
    record, logs, or messages. Live Preview verification of this path
    (2026-12-22, QA PASS) is recorded in

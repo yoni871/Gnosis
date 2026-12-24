@@ -156,6 +156,19 @@ test('retention migration is execute-only, definer-scoped, and records runs', ()
     });
 });
 
+test('operator attribution migration adds actor/count and strips either identifier', () => {
+    const sql = fs.readFileSync(path.join(__dirname,
+        '../../../database/migrations/app/20261227000000_operator-attribution.sql'), 'utf8');
+    assert.match(sql, /ADD COLUMN actor_user_id INTEGER/);
+    assert.match(sql, /ADD COLUMN event_count INTEGER/);
+    assert.match(sql, /CHECK \(actor_user_id IS NULL OR actor_user_id > 0\)/);
+    assert.match(sql, /CHECK \(event_count IS NULL OR event_count >= 0\)/);
+    assert.match(sql, /WHERE user_id = OLD\.id OR actor_user_id = OLD\.id/);
+    assert.match(sql, /REVOKE ALL ON FUNCTION anonymize_deleted_user_security_events\(\) FROM PUBLIC/);
+    assert.doesNotMatch(sql, /GRANT .* ON security_events/);
+    assert.doesNotMatch(sql, /REFERENCES users/);
+});
+
 const { sendRetentionAlert } = require('../../src/utils/retentionAlerts');
 const { POLICIES } = require('../../src/utils/rateLimit');
 
