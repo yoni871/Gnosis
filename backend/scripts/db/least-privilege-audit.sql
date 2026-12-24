@@ -57,7 +57,7 @@ ORDER BY 1, 2, 3;
 -- therefore far above seventeen and is NOT itself a finding; use it as
 -- the full inventory and judge it against the staged grant set
 -- (NeonInfrastructureSetup.md §5.4/§10.2). The binding expectations are
--- Q4b (exactly seventeen sensitive pairs) and Q4c (zero forbidden
+-- Q4b (exactly twenty sensitive pairs) and Q4c (zero forbidden
 -- pairs). Note role_column_grants lists direct grants per grantee:
 -- gnosis_preview_app_next also inherits gnosis_app's grants, so count
 -- distinct (table, column) pairs across both grantees.
@@ -67,11 +67,12 @@ FROM information_schema.role_column_grants
 WHERE privilege_type = 'UPDATE'
 ORDER BY 1, 2, 3, 4;
 
--- Q4b — Sensitive-table UPDATE pairs. Expect exactly seventeen distinct
+-- Q4b — Sensitive-table UPDATE pairs. Expect exactly twenty distinct
 -- (table, column) pairs for the App runtime role (direct plus inherited
 -- via gnosis_app): users email_verified_at + password_hash;
 -- email_verification_tokens, password_reset_tokens and mfa_challenges
--- used_at + consumed_reason; user_mfa enrolled, enrolled_at,
+-- used_at + consumed_reason; login_step_up_challenges used_at +
+-- consumed_reason + attempts; user_mfa enrolled, enrolled_at,
 -- secret_encrypted, key_version, last_totp_step, mfa_generation,
 -- updated_at; mfa_recovery_codes used_at; known_login_devices
 -- last_seen_at. Any other pair here is a finding. (Preview showed 24
@@ -85,7 +86,8 @@ SELECT grantee, table_schema, table_name, column_name
 FROM information_schema.role_column_grants
 WHERE privilege_type = 'UPDATE'
   AND table_name IN ('users', 'email_verification_tokens',
-    'password_reset_tokens', 'mfa_challenges', 'user_mfa',
+    'password_reset_tokens', 'mfa_challenges', 'login_step_up_challenges',
+    'user_mfa',
     'mfa_recovery_codes', 'known_login_devices')
 ORDER BY 1, 2, 3, 4;
 
@@ -99,7 +101,8 @@ ORDER BY 1, 2, 3, 4;
 SELECT grantee, table_schema, table_name, column_name
 FROM information_schema.role_column_grants
 WHERE privilege_type = 'UPDATE'
-  AND ((table_name IN ('mfa_challenges', 'auth_refresh_tokens',
+  AND ((table_name IN ('mfa_challenges', 'login_step_up_challenges',
+        'auth_refresh_tokens',
         'email_verification_tokens', 'password_reset_tokens')
         AND column_name IN ('token_hash', 'expires_at', 'password_hash'))
        OR (table_name = 'users' AND column_name = 'email'))

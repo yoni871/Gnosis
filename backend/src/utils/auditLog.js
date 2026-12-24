@@ -51,6 +51,11 @@ const AUDIT_EVENT_KINDS = Object.freeze([
     // PR3 (auth hardening): breached-password rejection, boot secret check.
     "breached_password.rejected",
     "secret_strength.boot_failed",
+    // Phase 9 suspicious-login step-up: email-code challenge issued /
+    // verified / failed for a password login from an unseen device.
+    "login.step_up_required",
+    "login.step_up_verified",
+    "login.step_up_failed",
 ]);
 
 const AUDIT_KINDS = new Set(AUDIT_EVENT_KINDS);

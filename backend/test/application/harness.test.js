@@ -87,6 +87,8 @@ test('migrated application schema permits only the approved runtime grants', asy
         for (const privilege of ['SELECT', 'INSERT']) expected.push(`${table}:${privilege}`);
     }
     expected.push('mfa_challenges:DELETE');
+    // Phase 9 step-up challenges: same shape as mfa_challenges.
+    for (const privilege of ['SELECT', 'INSERT', 'DELETE']) expected.push(`login_step_up_challenges:${privilege}`);
     for (const table of ['user_passkeys', 'webauthn_challenges']) {
         for (const privilege of ['SELECT', 'INSERT', 'DELETE']) expected.push(`${table}:${privilege}`);
     }
@@ -131,6 +133,9 @@ test('migrated application schema permits only the approved runtime grants', asy
         'UPDATE user_mfa SET user_id=999999', "UPDATE user_mfa SET created_at=now()",
         "UPDATE mfa_challenges SET token_hash='\\x00'", 'UPDATE mfa_challenges SET user_id=999999',
         "UPDATE mfa_challenges SET expires_at=now()", "UPDATE mfa_challenges SET created_at=now()",
+        "UPDATE login_step_up_challenges SET token_hash='\\x00'", 'UPDATE login_step_up_challenges SET user_id=999999',
+        "UPDATE login_step_up_challenges SET code_hash='\\x00'",
+        "UPDATE login_step_up_challenges SET expires_at=now()", "UPDATE login_step_up_challenges SET created_at=now()",
         "UPDATE mfa_recovery_codes SET code_hash='synthetic'", "UPDATE mfa_recovery_codes SET code_salt='synthetic'",
         'UPDATE mfa_recovery_codes SET user_id=999999', "UPDATE mfa_recovery_codes SET created_at=now()",
         "UPDATE auth_sessions SET expires_at=now()", 'UPDATE auth_sessions SET user_id=999999',
@@ -145,13 +150,15 @@ test('issue #9 and #10 column grants allow exactly the approved column updates',
     const { pool } = database;
     const columns = await pool.query(`SELECT table_name,column_name,privilege_type FROM information_schema.role_column_grants
         WHERE grantee=current_user AND table_schema='public' AND privilege_type='UPDATE'
-        AND table_name IN ('users','email_verification_tokens','password_reset_tokens','user_mfa','mfa_challenges','mfa_recovery_codes','user_passkeys','webauthn_challenges','auth_sessions','auth_refresh_tokens') ORDER BY table_name,column_name`);
+        AND table_name IN ('users','email_verification_tokens','password_reset_tokens','user_mfa','mfa_challenges','login_step_up_challenges','mfa_recovery_codes','user_passkeys','webauthn_challenges','auth_sessions','auth_refresh_tokens') ORDER BY table_name,column_name`);
     assert.deepEqual(
         columns.rows.map(row => `${row.table_name}.${row.column_name}:${row.privilege_type}`),
         ['auth_refresh_tokens.used_at:UPDATE',
             'auth_sessions.mfa_generation:UPDATE', 'auth_sessions.mfa_verified:UPDATE',
             'auth_sessions.revoked_at:UPDATE',
             'email_verification_tokens.consumed_reason:UPDATE', 'email_verification_tokens.used_at:UPDATE',
+            'login_step_up_challenges.attempts:UPDATE',
+            'login_step_up_challenges.consumed_reason:UPDATE', 'login_step_up_challenges.used_at:UPDATE',
             'mfa_challenges.consumed_reason:UPDATE', 'mfa_challenges.used_at:UPDATE',
             'mfa_recovery_codes.used_at:UPDATE',
             'password_reset_tokens.consumed_reason:UPDATE', 'password_reset_tokens.used_at:UPDATE',
@@ -171,6 +178,9 @@ test('issue #9 and #10 column grants allow exactly the approved column updates',
         ['user_mfa', 'user_id'], ['user_mfa', 'created_at'],
         ['mfa_challenges', 'token_hash'], ['mfa_challenges', 'user_id'],
         ['mfa_challenges', 'expires_at'], ['mfa_challenges', 'created_at'],
+        ['login_step_up_challenges', 'token_hash'], ['login_step_up_challenges', 'user_id'],
+        ['login_step_up_challenges', 'code_hash'], ['login_step_up_challenges', 'password_hash'],
+        ['login_step_up_challenges', 'expires_at'], ['login_step_up_challenges', 'created_at'],
         ['mfa_recovery_codes', 'code_hash'], ['mfa_recovery_codes', 'code_salt'],
         ['mfa_recovery_codes', 'user_id'], ['mfa_recovery_codes', 'created_at'],
         ['user_passkeys', 'user_id'], ['user_passkeys', 'credential_id'], ['user_passkeys', 'public_key'],
