@@ -14,7 +14,8 @@
 // endpoint (docs/DataIntegrity.md) — this module covers failures
 // the endpoint itself observes.
 const { DEFAULT_EMAIL_FROM } = require("./emailTemplate");
-const { sendEscalation } = require("./escalationAlerts");
+const { sendEscalation, escalationEnvironment } = require("./escalationAlerts");
+const { sendAlertEmail } = require("./alertEmail");
 
 const ALERT_KINDS = {
     "checks-failed": "the daily data-integrity run found failing or errored checks",
@@ -22,7 +23,7 @@ const ALERT_KINDS = {
     "run-failed": "the daily data-integrity run failed before recording a result",
 };
 
-async function sendDataIntegrityAlert(kind, { fetchImpl = globalThis.fetch, env = process.env } = {}) {
+async function sendDataIntegrityAlert(kind, { fetchImpl = globalThis.fetch, env = process.env, delayImpl } = {}) {
     const detail = ALERT_KINDS[kind];
     if (!detail) return { sent: false, reason: "unknown-kind" };
     const apiKey = env.RESEND_API_KEY;
@@ -33,31 +34,21 @@ async function sendDataIntegrityAlert(kind, { fetchImpl = globalThis.fetch, env 
         await sendEscalation(kind, detail, { fetchImpl, env });
         return { sent: false, reason: "not-configured" };
     }
-    try {
-        const response = await fetchImpl("https://api.resend.com/emails", {
-            method: "POST",
-            headers: {
-                Authorization: `Bearer ${apiKey}`,
-                "Content-Type": "application/json",
-            },
-            body: JSON.stringify({
-                from,
-                to: [to],
-                subject: `[Gnosis] Data-integrity alert: ${kind}`,
-                text: `Gnosis data-integrity alert (${kind}): ${detail}. ` +
-                    "Check the Preview deployment schedule, the data_integrity_runs ledger, " +
-                    "and docs/DataIntegrity.md. This message contains no user data.",
-            }),
-            signal: AbortSignal.timeout(5000),
-        });
-        if (!response.ok) throw new Error("provider rejected");
-        await sendEscalation(kind, detail, { fetchImpl, env });
-        return { sent: true };
-    } catch {
-        console.error(`[data-integrity] alert ${kind} (email delivery failed)`);
-        await sendEscalation(kind, detail, { fetchImpl, env });
-        return { sent: false, reason: "delivery-failed" };
-    }
+    const environment = escalationEnvironment(env);
+    const result = await sendAlertEmail({
+        prefix: "data-integrity",
+        kind,
+        apiKey,
+        from,
+        to,
+        subject: `[Gnosis][${environment}] Data-integrity alert: ${kind}`,
+        text: `Gnosis data-integrity alert (${kind}): ${detail}. ` +
+            `Environment: ${environment}. ` +
+            "Check the deployment schedule for this environment, the data_integrity_runs ledger, " +
+            "and docs/DataIntegrity.md. This message contains no user data.",
+    }, { fetchImpl, delayImpl });
+    await sendEscalation(kind, detail, { fetchImpl, env });
+    return result;
 }
 
 module.exports = { sendDataIntegrityAlert, ALERT_KINDS };

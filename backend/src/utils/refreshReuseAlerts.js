@@ -8,7 +8,8 @@
 // Never throws: a failed alert is logged as one safe line and must
 // not mask the monitor's own result.
 const { DEFAULT_EMAIL_FROM } = require("./emailTemplate");
-const { sendEscalation } = require("./escalationAlerts");
+const { sendEscalation, escalationEnvironment } = require("./escalationAlerts");
+const { sendAlertEmail } = require("./alertEmail");
 
 const ALERT_KINDS = {
     "reuse-detected": "the daily refresh-token reuse check found reuse events in its lookback window",
@@ -16,7 +17,7 @@ const ALERT_KINDS = {
     "run-failed": "the daily refresh-token reuse check failed before completing",
 };
 
-async function sendRefreshReuseAlert(kind, summary = {}, { fetchImpl = globalThis.fetch, env = process.env } = {}) {
+async function sendRefreshReuseAlert(kind, summary = {}, { fetchImpl = globalThis.fetch, env = process.env, delayImpl } = {}) {
     const detail = ALERT_KINDS[kind];
     if (!detail) return { sent: false, reason: "unknown-kind" };
     const apiKey = env.RESEND_API_KEY;
@@ -30,33 +31,23 @@ async function sendRefreshReuseAlert(kind, summary = {}, { fetchImpl = globalThi
         await sendEscalation(kind, detail, { fetchImpl, env });
         return { sent: false, reason: "not-configured" };
     }
-    try {
-        const response = await fetchImpl("https://api.resend.com/emails", {
-            method: "POST",
-            headers: {
-                Authorization: `Bearer ${apiKey}`,
-                "Content-Type": "application/json",
-            },
-            body: JSON.stringify({
-                from,
-                to: [to],
-                subject: `[Gnosis] Refresh-token reuse alert: ${kind}`,
-                text: `Gnosis refresh-token reuse alert (${kind}): ${detail}.${counts} ` +
-                    "Session families were already revoked when reuse was recorded. " +
-                    "Check the schedule, the refresh_reuse_runs ledger, and the health endpoint. " +
-                    "Investigate via backend/scripts/security-alerts.js and docs/SecurityAlerts.md. " +
-                    "This message contains no user data.",
-            }),
-            signal: AbortSignal.timeout(5000),
-        });
-        if (!response.ok) throw new Error("provider rejected");
-        await sendEscalation(kind, detail, { fetchImpl, env });
-        return { sent: true };
-    } catch {
-        console.error(`[refresh-reuse] alert ${kind} (email delivery failed)`);
-        await sendEscalation(kind, detail, { fetchImpl, env });
-        return { sent: false, reason: "delivery-failed" };
-    }
+    const environment = escalationEnvironment(env);
+    const result = await sendAlertEmail({
+        prefix: "refresh-reuse",
+        kind,
+        apiKey,
+        from,
+        to,
+        subject: `[Gnosis][${environment}] Refresh-token reuse alert: ${kind}`,
+        text: `Gnosis refresh-token reuse alert (${kind}): ${detail}.${counts} ` +
+            `Environment: ${environment}. ` +
+            "Session families were already revoked when reuse was recorded. " +
+            "Check the deployment schedule for this environment, the refresh_reuse_runs ledger, and the health endpoint. " +
+            "Investigate via backend/scripts/security-alerts.js and docs/SecurityAlerts.md. " +
+            "This message contains no user data.",
+    }, { fetchImpl, delayImpl });
+    await sendEscalation(kind, detail, { fetchImpl, env });
+    return result;
 }
 
 module.exports = { sendRefreshReuseAlert, ALERT_KINDS };

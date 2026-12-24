@@ -347,7 +347,7 @@ test("data-integrity alert email is sanitized; unknown/unconfigured never throw"
         { sent: false, reason: "unknown-kind" });
     const failingFetch = async () => { throw new Error("down"); };
     assert.deepEqual(await sendDataIntegrityAlert("run-failed", { fetchImpl: failingFetch, env }),
-        { sent: false, reason: "delivery-failed" });
+        { sent: false, reason: "delivery-failed", attempts: 2 });
 });
 
 test("migration is definer-scoped, fail-closed on RLS, and records sanitized runs", () => {
