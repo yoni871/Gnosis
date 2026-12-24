@@ -36,7 +36,7 @@ describe("LandingPage", () => {
         renderLanding(LOGGED_OUT);
         const section = screen.getByRole("region", { name: "A deeper way to study." });
         expect(document.querySelector(".landing-hero-shell").nextElementSibling).toBe(section);
-        expect(section.nextElementSibling).toHaveClass("landing-explore-final");
+        expect(section.nextElementSibling).toHaveClass("landing-why-gnosis");
         expect(within(section).getByText("Scripture, history, and theology in one place.")).toBeInTheDocument();
         const columns = section.querySelectorAll(".landing-study-showcase-column");
         expect(columns).toHaveLength(3);
@@ -71,29 +71,26 @@ describe("LandingPage", () => {
             ),
         ).toBeInTheDocument();
 
-        // The hero action and remaining study links all lead to the reader.
-        expect(screen.getByRole("link", { name: "Explore the Bible →" })).toHaveAttribute("href", "/bible/Genesis/1");
-        expect(within(screen.getByRole("region", { name: "Study Scripture. Understand it deeply." })).getByRole("link", { name: "Explore Scripture ↗" })).toHaveAttribute("href", "/bible/Genesis/1");
+        expect(within(screen.getByRole("region", { name: "Study Scripture. Understand it deeply." })).getByRole("link", { name: "Explore Scripture ↗" })).toHaveAttribute("href", "/#how-it-works");
         expect(screen.getByText("SCRIPTURE · THEOLOGY · HISTORY")).toBeInTheDocument();
         expect(screen.getByText("AN INVITATION TO DEEPER STUDY ↓")).toBeInTheDocument();
-
-        const howLink = screen.getByRole("link", {
-            name: "Discover Gnosis →",
-        });
-        expect(howLink).toHaveAttribute("href", "#how-it-works");
+        expect(screen.queryByRole("link", { name: "Discover Gnosis →" })).toBeNull();
         expect(
             document.getElementById("how-it-works"),
         ).not.toBeNull();
     });
 
-    test.each([false, true])("hero anchor respects motion preference (%s) and preserves its destination", async reduce => {
+    test.each([false, true])("hero and header showcase actions respect motion preference (%s)", async reduce => {
         const scrollIntoView = vi.fn();
         vi.stubGlobal("matchMedia", vi.fn(() => ({ matches: reduce, addEventListener: vi.fn(), removeEventListener: vi.fn() })));
         renderLanding(LOGGED_OUT);
         document.getElementById("how-it-works").scrollIntoView = scrollIntoView;
-        await userEvent.setup().click(screen.getByRole("link", { name: "Discover Gnosis →" }));
+        await userEvent.setup().click(screen.getByRole("link", { name: "Explore Scripture ↗" }));
         expect(scrollIntoView).toHaveBeenCalledWith({ behavior: reduce ? "instant" : "smooth", block: "start" });
         expect(window.location.hash).toBe("#how-it-works");
+        scrollIntoView.mockClear();
+        await userEvent.setup().click(within(screen.getByRole("navigation", { name: "Account" })).getByRole("link", { name: "Start Exploring →" }));
+        expect(scrollIntoView).toHaveBeenCalledWith({ behavior: reduce ? "instant" : "smooth", block: "start" });
     });
 
     test("hero image and copy share a stage inside main, with navigation outside main", () => {
@@ -170,14 +167,14 @@ describe("LandingPage", () => {
 
         for (const heading of [
             "A deeper way to study.",
-            "Every Journey Begins with a Passage.",
+            "More than reading. Understanding.",
         ]) {
             expect(
                 screen.getByRole("heading", { level: 2, name: heading }),
             ).toBeInTheDocument();
         }
 
-        expect(screen.getAllByRole("heading", { level: 3 })).toHaveLength(9);
+        expect(screen.getAllByRole("heading", { level: 3 })).toHaveLength(3);
     });
 
     test("logged-out header shows About, Sign In, Start Exploring →, and a working mobile menu", async () => {
@@ -193,7 +190,7 @@ describe("LandingPage", () => {
         ).toHaveAttribute("href", "/login");
         expect(
             within(header).getByRole("link", { name: "Start Exploring →" }),
-        ).toHaveAttribute("href", "/bible/Genesis/1");
+        ).toHaveAttribute("href", "/#how-it-works");
         expect(
             within(header).queryByLabelText(/Account menu/),
         ).toBeNull();
@@ -248,7 +245,7 @@ describe("LandingPage", () => {
             within(header).getByRole("link", {
                 name: "Start Exploring →",
             }),
-        ).toHaveAttribute("href", "/bible/Genesis/1");
+        ).toHaveAttribute("href", "/#how-it-works");
         expect(
             within(header).getByText("Sample Reader"),
         ).toBeInTheDocument();
@@ -445,26 +442,15 @@ describe("LandingPage", () => {
         expect(jsonLd.url).toBe("https://studygnosis.com/");
     });
 
-    test("the six closing passage cards use valid chapter routes, with one integrated CTA", () => {
+    test("Why Gnosis follows the showcase and replaces the passage cards", () => {
         renderLanding(LOGGED_OUT);
-        const explore = screen.getByRole("region", { name: "Every Journey Begins with a Passage." });
-        const list = within(explore).getByRole("list", { name: "Choose a passage" });
-        const links = within(list).getAllByRole("link");
-        expect(links).toHaveLength(6);
-        expect(links.map(link => link.getAttribute("href"))).toEqual([
-            "/bible/Genesis/1", "/bible/Psalms/23", "/bible/Isaiah/53",
-            "/bible/John/1", "/bible/Romans/8", "/bible/Revelation/21",
-        ]);
-        for (const subtitle of ["In the Beginning", "The Lord Is My Shepherd", "The Suffering Servant", "The Word Became Flesh", "Life in the Spirit", "All Things Made New"]) {
-            expect(within(list).getByText(subtitle)).toBeInTheDocument();
-        }
-        expect(list.querySelectorAll("img, svg")).toHaveLength(0);
-        expect(within(explore).getByText("Or begin wherever Scripture leads you.")).toBeInTheDocument();
-        expect(within(explore).getByRole("link", { name: "Explore the Bible →" })).toHaveAttribute("href", "/bible/Genesis/1");
-        expect(document.querySelector(".landing-study-showcase").nextElementSibling).toBe(explore);
-        expect(explore.nextElementSibling).toBeNull();
-        expect(document.querySelectorAll(".landing-passages, .landing-final-cta, .landing-commentaries, .landing-about, .landing-how")).toHaveLength(0);
-        expect(document.getElementById("how-it-works")).toHaveClass("landing-study-showcase");
+        const section = screen.getByRole("region", { name: "More than reading. Understanding." });
+        expect(document.querySelector(".landing-study-showcase").nextElementSibling).toBe(section);
+        expect(within(section).getByText("THE PURPOSE BEHIND GNOSIS")).toBeInTheDocument();
+        expect(within(section).getByText("Scripture was not given to be studied in isolation from its context, its history, or the generations of Christians who have sought to understand it.")).toBeInTheDocument();
+        expect(within(section).getByText("Gnosis brings these dimensions of study together, making it easier to read carefully, explore thoughtfully, and grow in understanding of God's Word.")).toBeInTheDocument();
+        expect(within(section).getByRole("link", { name: "Learn more about Gnosis →" })).toHaveAttribute("href", "/about");
+        expect(document.querySelector(".landing-explore-final, .closing-passages")).toBeNull();
     });
 
     test("footer links to the Privacy Policy and draft Terms page", () => {
@@ -611,7 +597,7 @@ describe("LandingPage Continue reading", () => {
 
         expect(
             await within(hero()).findByRole("link", { name: "Explore Scripture ↗" }),
-        ).toHaveAttribute("href", "/bible/Genesis/1");
+        ).toHaveAttribute("href", "/#how-it-works");
         expect(
             within(hero()).queryByRole("link", { name: "Continue Reading →" }),
         ).toBeNull();
@@ -627,7 +613,7 @@ describe("LandingPage Continue reading", () => {
 
         expect(
             await within(hero()).findByRole("link", { name: "Explore Scripture ↗" }),
-        ).toHaveAttribute("href", "/bible/Genesis/1");
+        ).toHaveAttribute("href", "/#how-it-works");
         expect(
             within(hero()).queryByRole("link", { name: "Continue Reading →" }),
         ).toBeNull();

@@ -60,14 +60,15 @@ export function mountLandingMotion(root) {
                 showcase.fromTo(column, { y: mobile ? 20 : 36 }, { y: 0, duration: .5, ease: "power2.out" }, .2 + index * .15);
             });
 
-            const closing = timeline(select(".landing-explore-final"), { start: "top 82%", end: "bottom 90%" });
-            closing.fromTo(select("#landing-explore-heading"), { y: 50, clipPath: "inset(100% 0 0 0)" }, { y: 0, clipPath: "inset(0% 0 0 0)", duration: .45, ease: "power2.out" }, 0)
-                .fromTo(all(".closing-passages > li"), { y: mobile ? 34 : 84, scale: .89 }, { y: 0, scale: 1, stagger: .11, duration: .6, ease: "power1.out" }, .3)
-                .fromTo([select(".closing-invitation"), select(".closing-explore-button")], { y: 28 }, { y: 0, duration: .4, stagger: .1 }, 1.10);
-
             // Preserve native focus/anchor navigation. Focused controls must never
             // inherit a scrubbed opacity/transform from an offscreen chapter.
+            let pointerFocus = false;
+            const pointerDown = () => { pointerFocus = true; };
+            const pointerEnd = () => { pointerFocus = false; };
             const focus = event => {
+                // Pointer focus happens before click. Killing the pinned hero
+                // here moves its link away and cancels the user's click.
+                if (pointerFocus) return;
                 chapters.forEach(({ trigger, timeline: chapter }) => {
                     if (trigger.contains(event.target)) {
                         chapter.scrollTrigger?.kill(true);
@@ -80,9 +81,15 @@ export function mountLandingMotion(root) {
                 });
                 refresh();
             };
+            root.addEventListener("pointerdown", pointerDown, true);
+            root.addEventListener("pointerup", pointerEnd, true);
+            root.addEventListener("pointercancel", pointerEnd, true);
             root.addEventListener("focusin", focus);
             refresh();
             return () => {
+                root.removeEventListener("pointerdown", pointerDown, true);
+                root.removeEventListener("pointerup", pointerEnd, true);
+                root.removeEventListener("pointercancel", pointerEnd, true);
                 root.removeEventListener("focusin", focus);
                 delete root.dataset.scrollNarrative;
             };

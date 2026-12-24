@@ -7,6 +7,7 @@ import ThemeContext from "../context/ThemeContext";
 import useClickOutside from "../hooks/useClickOutside";
 import { shouldCloseDisclosureOnBlur } from "../utils/disclosureFocus";
 import ExploreDropdown from "./ExploreDropdown";
+import ShowcaseScrollLink from "./ShowcaseScrollLink";
 import "./LandingNavbar.css";
 
 // Shared public navigation. The hero layout also supports a solid background
@@ -36,13 +37,16 @@ function AuthLinks({ closeAll, hero = false, hideExploreAction = false }) {
 
     return user ? (
         <>
-            {!hideExploreAction && <Link
+            {!hideExploreAction && (hero ? <ShowcaseScrollLink
+                className="landing-btn landing-btn-primary"
+                onNavigate={closeAll}
+            >
+                Start Exploring →
+            </ShowcaseScrollLink> : <Link
                 to="/bible/Genesis/1"
                 className="landing-btn landing-btn-primary"
                 onClick={closeAll}
-            >
-                {hero ? "Start Exploring →" : "Start Studying"}
-            </Link>}
+            >Start Studying</Link>)}
             <div ref={accountRef} className="landing-account"
                 onBlur={(event) => {
                     if (shouldCloseDisclosureOnBlur(event)) setAccountOpen(false);
@@ -108,13 +112,16 @@ function AuthLinks({ closeAll, hero = false, hideExploreAction = false }) {
             <Link to="/login" className="landing-link" onClick={closeAll}>
                 {hero ? "Sign In" : "Sign in"}
             </Link>
-            {!hideExploreAction && <Link
-                to={hero ? "/bible/Genesis/1" : "/register"}
+            {!hideExploreAction && (hero ? <ShowcaseScrollLink
+                className="landing-btn landing-btn-primary"
+                onNavigate={closeAll}
+            >
+                Start Exploring →
+            </ShowcaseScrollLink> : <Link
+                to="/register"
                 className="landing-btn landing-btn-primary"
                 onClick={closeAll}
-            >
-                {hero ? "Start Exploring →" : "Create account"}
-            </Link>}
+            >Create account</Link>)}
         </>
     );
 

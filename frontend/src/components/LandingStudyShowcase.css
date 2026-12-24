@@ -1,5 +1,5 @@
 .landing-study-showcase {
-    scroll-margin-top: 24px;
+    scroll-margin-top: 96px;
     padding: clamp(3.5rem, 4.8vw, 5rem) 0;
     background: #faf7ef;
     color: #383a35;
@@ -59,6 +59,7 @@
 .landing-study-showcase-column > a:hover { text-decoration: underline; }
 .landing-study-showcase-column > a:focus-visible { outline: 2px solid #783440; outline-offset: 4px; }
 @media (max-width: 900px) {
+    .landing-study-showcase { scroll-margin-top: 80px; }
     .landing-study-showcase { padding-block: 3.5rem 4rem; }
     .landing-study-showcase-inner { width: calc(100% - 2 * var(--public-gutter)); }
     .landing-study-showcase-intro { margin-bottom: 1.5rem; }
