@@ -1679,6 +1679,26 @@
       "source": "/biblical-history/habakkuk",
       "destination": "/biblical-history/habakkuk-o-lord-how-long-shall-i-cry",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/zephaniah/zephaniah-seek-righteousness-seek-meekness",
+      "destination": "/biblical-history/zephaniah-seek-righteousness-seek-meekness",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/zephaniah/zephaniah-sing-o-daughter-of-zion",
+      "destination": "/biblical-history/zephaniah-sing-o-daughter-of-zion",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/zephaniah/zephaniah-the-great-day-of-the-lord-is-near",
+      "destination": "/biblical-history/zephaniah-the-great-day-of-the-lord-is-near",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/zephaniah",
+      "destination": "/biblical-history/zephaniah-the-great-day-of-the-lord-is-near",
+      "permanent": true
     }
   ],
   "rewrites": [
