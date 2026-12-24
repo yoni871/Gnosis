@@ -1,0 +1,334 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, and synoptic relations are unsettled for this range as for the whole gospel. The text names no author. Wikipedia's article reports the Papias tradition of John Mark recording Peter's preaching beside scholars denying anyone named Mark wrote it, others accepting John Mark, and others arguing for another Mark unconnected to Peter; a date around 70 CE, most scholars in the war's buildup (65–70), a plurality shortly after (71–75); and Markan priority held by most scholars since the nineteenth century, Mark used by Matthew, Luke, and John, with reliability debated and material unique to Mark, including the Sabbath saying and the madness charge in this range, claimed as presented. Barnes treats Mark as Peter's companion writing at Rome between 56 and 63 under Peter's approbation, Henry as Peter's disciple and interpreter largely repeating Matthew. Parallels in this range therefore record agreement and difference without settling direction of dependence, and no date is assigned.",
+      "evidence": "Positions paraphrased from Wikipedia, Barnes, and Henry as read.",
+      "id": "clm-mark-02-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Again he entered into Capernaum after some days, and it was noised that he was in the house; and straightway many were gathered together, insomuch that there was no room to receive them, no, not so much as about the door, and he preached the word unto them: \"And again he entered into Capernaum after some days; and it was noised that he was in the house.\" \"And straightway many were gathered together, insomuch that there was no room to receive them, no, not so much as about the door: and he preached the word unto them.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-mark-02-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "They come unto him, bringing one sick of the palsy, which was borne of four; and when they could not come nigh unto him for the press, they uncovered the roof where he was, and when they had broken it up, they let down the bed wherein the sick of the palsy lay: \"And they come unto him, bringing one sick of the palsy, which was borne of four.\" \"And when they could not come nigh unto him for the press, they uncovered the roof where he was: and when they had broken it up, they let down the bed wherein the sick of the palsy lay.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-mark-02-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] When Jesus saw their faith, he said unto the sick of the palsy, son, thy sins be forgiven thee; but there were certain of the scribes sitting there, and reasoning in their hearts, why doth this man thus speak blasphemies, who can forgive sins but God only: \"When Jesus saw their faith, he said unto the sick of the palsy, Son, thy sins be forgiven thee.\" \"But there were certain of the scribes sitting there, and reasoning in their hearts,\" \"Why doth this man thus speak blasphemies? who can forgive sins but God only?\" Whose faith is seen, and what the forgiveness claim asserts, is unsettled in the readings: Barnes takes their faith as confidence he could heal, and son as an endearing word of consolation; Henry takes the faith as chiefly the bearers', the distemper hindering the man's own exercise, sin as the cause and disease the effect, and the scribes' doctrine as true in itself — none can forgive but God — with a false application to Christ; Ellicott notes the better manuscripts' sharper wording of the blasphemy charge and Mark alone naming Capernaum and the four bearers. The faith, the wording, and the claim's force are not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-02-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Immediately when Jesus perceived in his spirit that they so reasoned within themselves, he said, why reason ye these things in your hearts; whether is it easier to say, thy sins be forgiven thee, or to say, arise, and take up thy bed, and walk: \"And immediately when Jesus perceived in his spirit that they so reasoned within themselves, he said unto them, Why reason ye these things in your hearts?\" \"Whether is it easier to say to the sick of the palsy, Thy sins be forgiven thee; or to say, Arise, and take up thy bed, and walk?\" Perceived in his spirit probably marks the spirit as the region of consciousness, peculiar to Mark here: Ellicott glosses it so, bearing on the reality and completeness of the human nature; Henry reads knowing thoughts as proving the authority to forgive, God's royalties inseparable.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Ellicott and Henry as read.",
+      "id": "clm-mark-02-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] That ye may know that the Son of man hath power on earth to forgive sins, he saith to the sick of the palsy, I say unto thee, arise, and take up thy bed, and go thy way into thine house; and immediately he arose, took up the bed, and went forth before them all, insomuch that they were all amazed, and glorified God, saying, we never saw it on this fashion: \"But that ye may know that the Son of man hath power on earth to forgive sins, (he saith to the sick of the palsy,)\" \"I say unto thee, Arise, and take up thy bed, and go thy way into thine house.\" \"And immediately he arose, took up the bed, and went forth before them all; insomuch that they were all amazed, and glorified God, saying, We never saw it on this fashion.\" What Son of man denotes here is unsettled in the readings: Wikipedia roots the title in Ezekiel, Enoch, and especially Daniel's figure assigned dominion, kingship, and glory, the three titles Christ, Son of God, and Son of Man sharing reference to kingly power, while its precise force for Mark's audience remains unclear; Henry reads the cure as proof of the power to forgive, the sign demonstrating the thing signified, he who could remove the effect able to take away the cause; Ellicott notes Matthew gives the substance of the amazement without the words and Luke a different saying. The title's denotation is not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia, Ellicott, and Henry as read.",
+      "id": "clm-mark-02-006"
+    },
+    {
+      "assessment": "probable",
+      "claim": "He went forth again by the sea side, and all the multitude resorted unto him, and he taught them; and as he passed by, he saw Levi the son of Alphaeus sitting at the receipt of custom, and said, follow me, and he arose and followed him: \"And he went forth again by the sea side; and all the multitude resorted unto him, and he taught them.\" \"And as he passed by, he saw Levi the son of Alphaeus sitting at the receipt of custom, and said unto him, Follow me. And he arose and followed him.\" Levi is probably the Matthew of the other accounts, a man of two names at the custom receipt: Barnes takes him as undoubtedly Matthew, two names being common; Ellicott notes Mark and Luke agree on Levi, Mark alone adding son of Alphaeus; Henry likewise identifies him with Matthew and speculates on his kinship and character, which is not adopted.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-02-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "As Jesus sat at meat in his house, many publicans and sinners sat also together with Jesus and his disciples, for there were many, and they followed him; and when the scribes and Pharisees saw him eat with publicans and sinners, they said unto his disciples, how is it that he eateth and drinketh with publicans and sinners; when Jesus heard it, he saith, they that are whole have no need of the physician, but they that are sick: I came not to call the righteous, but sinners to repentance: \"And it came to pass, that, as Jesus sat at meat in his house, many publicans and sinners sat also together with Jesus and his disciples: for there were many, and they followed him.\" \"And when the scribes and Pharisees saw him eat with publicans and sinners, they said unto his disciples, How is it that he eateth and drinketh with publicans and sinners?\" \"When Jesus heard it, he saith unto them, They that are whole have no need of the physician, but they that are sick: I came not to call the righteous, but sinners to repentance.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-mark-02-008"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The disciples of John and of the Pharisees used to fast, and they come and say, why do the disciples of John and of the Pharisees fast, but thy disciples fast not; and Jesus said, can the children of the bridechamber fast, while the bridegroom is with them, as long as they have the bridegroom with them, they cannot fast; but the days will come, when the bridegroom shall be taken away from them, and then shall they fast in those days: \"And the disciples of John and of the Pharisees used to fast: and they come and say unto him, Why do the disciples of John and of the Pharisees fast, but thy disciples fast not?\" \"And Jesus said unto them, Can the children of the bridechamber fast, while the bridegroom is with them? as long as they have the bridegroom with them, they cannot fast.\" \"But the days will come, when the bridegroom shall be taken away from them, and then shall they fast in those days.\" Used to fast probably means were fasting, a present fast day sharpening the question, and the bridegroom saying probably makes fasting unseasonable while he is present: Ellicott prefers were fasting; Henry takes these as easy days, fasting not so seasonable now as hereafter, the nuptials still in celebrating.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Ellicott and Henry as read.",
+      "id": "clm-mark-02-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "No man seweth a piece of new cloth on an old garment, else the new piece that filled it up taketh away from the old, and the rent is made worse; and no man putteth new wine into old bottles, else the new wine doth burst the bottles, and the wine is spilled, and the bottles will be marred, but new wine must be put into new bottles: \"No man also seweth a piece of new cloth on an old garment: else the new piece that filled it up taketh away from the old, and the rent is made worse.\" \"And no man putteth new wine into old bottles: else the new wine doth burst the bottles, and the wine is spilled, and the bottles will be marred: but new wine must be put into new bottles.\" The cloth and bottles probably picture early disciples not yet able for severe exercises: Henry reads easy and early days together, young Christians not to be over-tasked, new wine in old casks bursting both; the sayings are carried as that gloss, not as a settled programme.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Henry as read.",
+      "id": "clm-mark-02-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "He went through the corn fields on the sabbath day, and his disciples began, as they went, to pluck the ears of corn; and the Pharisees said, behold, why do they on the sabbath day that which is not lawful: \"And it came to pass, that he went through the corn fields on the sabbath day; and his disciples began, as they went, to pluck the ears of corn.\" \"And the Pharisees said unto him, Behold, why do they on the sabbath day that which is not lawful?\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-mark-02-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Have ye never read what David did, when he had need, and was an hungred, he, and they that were with him; how he went into the house of God in the days of Abiathar the high priest, and did eat the shewbread, which is not lawful to eat but for the priests, and gave also to them which were with him: \"And he said unto them, Have ye never read what David did, when he had need, and was an hungred, he, and they that were with him?\" \"How he went into the house of God in the days of Abiathar the high priest, and did eat the shewbread, which is not lawful to eat but for the priests, and gave also to them which were with him?\" The Abiathar naming creates an historical difficulty unsettled in the readings: Ellicott notes Mark alone gives the high priest's name, Ahimelech exercising the office at Nob in the Samuel account, and offers two conjectures — the more famous priest named though not then high priest, or Abiathar acting as his father's coadjutor and chief agent; Barnes likewise takes Abiathar as better known, associated in the office and afterward known by the title, as a later title is used of an earlier presence; Henry takes it as in or just before Abiathar's days, probably his father's deputy who escaped and brought the ephod. The explanation is not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-02-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The sabbath was made for man, and not man for the sabbath; therefore the Son of man is Lord also of the sabbath: \"And he said unto them, The sabbath was made for man, and not man for the sabbath:\" \"Therefore the Son of man is Lord also of the sabbath.\" The saying's presence and force are unsettled in the readings: Wikipedia lists the Sabbath saying as unique to Mark, absent from the Matthew and Luke parallels, and as a Western non-interpolation not found in the Western text of Mark, beside a similar rabbinical saying; Barnes reads the Sabbath as made for man's rest, welfare, and worship, not to be interpreted against real good, yet no warrant for what God's law forbids; Henry reads it as privilege not drudgery, ritual observance giving way to moral obligation and necessity, and the Son of man as Lord of the day who will not see its kind intentions frustrated. The text and the lordship claim are not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia, Barnes, and Henry as read.",
+      "id": "clm-mark-02-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "He entered again into the synagogue, and there was a man there which had a withered hand; and they watched him, whether he would heal him on the sabbath day, that they might accuse him; and he saith unto the man, stand forth: \"And he entered again into the synagogue; and there was a man there which had a withered hand.\" \"And they watched him, whether he would heal him on the sabbath day; that they might accuse him.\" \"And he saith unto the man which had the withered hand, Stand forth.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-mark-02-014"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Is it lawful to do good on the sabbath days, or to do evil, to save life, or to kill, but they held their peace; and when he had looked round about on them with anger, being grieved for the hardness of their hearts, he saith unto the man, stretch forth thine hand, and he stretched it out, and his hand was restored whole as the other; and the Pharisees went forth, and straightway took counsel with the Herodians against him, how they might destroy him: \"And he saith unto them, Is it lawful to do good on the sabbath days, or to do evil? to save life, or to kill? But they held their peace.\" \"And when he had looked round about on them with anger, being grieved for the hardness of their hearts, he saith unto the man, Stretch forth thine hand. And he stretched it out: and his hand was restored whole as the other.\" \"And the Pharisees went forth, and straightway took counsel with the Herodians against him, how they might destroy him.\" The anger is probably indignation tempered with grief, and the Herodians' joining Mark's own note: Barnes takes not doing good as doing evil by a Jewish maxim, and anger as stern indignation at hypocrisy joined with extreme grief, never lawful untempered; Ellicott notes Mark omits the sheep in the pit, gives the looking round with anger and pitying grief, and alone names the Herodians in the plot; Henry reads spectators hindering a cure wrought by a word, and opposite interests combining to destroy.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-02-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jesus withdrew himself with his disciples to the sea, and a great multitude from Galilee followed him, and from Judaea, and from Jerusalem, and from Idumaea, and from beyond Jordan, and they about Tyre and Sidon, a great multitude, when they had heard what great things he did, came unto him; and he spake to his disciples, that a small ship should wait on him because of the multitude, lest they should throng him: \"But Jesus withdrew himself with his disciples to the sea: and a great multitude from Galilee followed him, and from Judaea,\" \"And from Jerusalem, and from Idumaea, and from beyond Jordan; and they about Tyre and Sidon, a great multitude, when they had heard what great things he did, came unto him.\" \"And he spake to his disciples, that a small ship should wait on him because of the multitude, lest they should throng him.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-mark-02-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] He had healed many, insomuch that they pressed upon him for to touch him, as many as had plagues; and unclean spirits, when they saw him, fell down before him, and cried, thou art the Son of God; and he straitly charged them that they should not make him known: \"For he had healed many; insomuch that they pressed upon him for to touch him, as many as had plagues.\" \"And unclean spirits, when they saw him, fell down before him, and cried, saying, Thou art the Son of God.\" \"And he straitly charged them that they should not make him known.\" Why the confession is silenced is unsettled in the readings: Barnes takes Son of God here as equivalent to Messiah and the charge as unwillingness to have it blazoned abroad before his claims were established, poor and unhonoured as he was; Ellicott takes the testimony as become general yet in a form that could not be received, the frenzied cry tending to set men against the teacher; Henry reads the charge as refusing industrious spreading of the cures, works left to praise him; Wikipedia carries the silencing within the debated messianic-secret framework. The reason is not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-02-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "He goeth up into a mountain, and calleth unto him whom he would, and they came unto him; and he ordained twelve, that they should be with him, and that he might send them forth to preach, and to have power to heal sicknesses, and to cast out devils: \"And he goeth up into a mountain, and calleth unto him whom he would: and they came unto him.\" \"And he ordained twelve, that they should be with him, and that he might send them forth to preach,\" \"And to have power to heal sicknesses, and to cast out devils:\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-mark-02-018"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Simon he surnamed Peter; and James the son of Zebedee, and John the brother of James, he surnamed them Boanerges, which is, the sons of thunder; and Andrew, and Philip, and Bartholomew, and Matthew, and Thomas, and James the son of Alphaeus, and Thaddaeus, and Simon the Canaanite, and Judas Iscariot, which also betrayed him, and they went into an house: \"And Simon he surnamed Peter;\" \"And James the son of Zebedee, and John the brother of James; and he surnamed them Boanerges, which is, The sons of thunder:\" \"And Andrew, and Philip, and Bartholomew, and Matthew, and Thomas, and James the son of Alphaeus, and Thaddaeus, and Simon the Canaanite,\" \"And Judas Iscariot, which also betrayed him: and they went into an house.\" Ordained probably means appointed, twelve probably answering to the tribes and to competent witness, Boanerges an Aramaic compound for sons of thunder, and Canaanite probably Cananaean, the Aramaic equivalent of zealot: Barnes glosses ordained and twelve so, the thunder name's reason unknown, perhaps fervid eloquence; Ellicott glosses Boanerges and Simon so, tracing fiery zeal in the brothers; Henry reads twelve according to the tribes, Peter first and Judas last, Matthew before Thomas here.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-02-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The multitude cometh together again, so that they could not so much as eat bread; and when his friends heard of it, they went out to lay hold on him, for they said, he is beside himself: \"And the multitude cometh together again, so that they could not so much as eat bread.\" \"And when his friends heard of it, they went out to lay hold on him: for they said, He is beside himself.\" Who the friends are and what beside himself means is unsettled in the readings: Wikipedia lists people saying he has gone out of his mind as material unique to Mark; Ellicott takes those from him, from his home, as some sent by mother and brethren, the new course seeming over-excitement recklessly rushing into danger, perhaps occasioning the scribes' taunt; Barnes takes relatives or neighbours, not apostles, persuaded by common report, the charge gaining belief from his carpenter past and sudden claims; Henry carries both a reproachful reading, kindred concluding him crazed, and a well-meaning care reading, strength failing for want of food and rest. The persons and sense are not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-02-020"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The scribes which came down from Jerusalem said, he hath Beelzebub, and by the prince of the devils casteth he out devils; and he called them unto him, and said in parables, how can Satan cast out Satan; if a kingdom be divided against itself, that kingdom cannot stand; if a house be divided against itself, that house cannot stand; if Satan rise up against himself, and be divided, he cannot stand, but hath an end; no man can enter into a strong man's house, and spoil his goods, except he will first bind the strong man, and then he will spoil his house: \"And the scribes which came down from Jerusalem said, He hath Beelzebub, and by the prince of the devils casteth he out devils.\" \"And he called them unto him, and said unto them in parables, How can Satan cast out Satan?\" \"And if a kingdom be divided against itself, that kingdom cannot stand.\" \"And if a house be divided against itself, that house cannot stand.\" \"And if Satan rise up against himself, and be divided, he cannot stand, but hath an end.\" \"No man can enter into a strong man's house, and spoil his goods, except he will first bind the strong man; and then he will spoil his house.\" What the charge and answer establish is unsettled in the readings: Wikipedia reports the Beelzebub incident's point as setting forth Jesus as God's instrument not Satan's, against a magician charge that in the Roman empire could carry penalties from exile to death, his healings' methods resembling a magician's; Barnes takes Jerusalem scribes charging a compact with the prince of devils to evade conviction; Henry reads Satan never voluntarily quitting possession, a divided kingdom unable to stand, and the strong man bound and spoiled; Ellicott takes parables in the wider sense of argument from analogy, Mark briefer than Matthew in discourse. The charge's origin and the answer's force are not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-02-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Verily I say unto you, all sins shall be forgiven unto the sons of men, and blasphemies wherewith soever they shall blaspheme; but he that shall blaspheme against the Holy Ghost hath never forgiveness, but is in danger of eternal damnation, because they said, he hath an unclean spirit: \"Verily I say unto you, All sins shall be forgiven unto the sons of men, and blasphemies wherewith soever they shall blaspheme:\" \"But he that shall blaspheme against the Holy Ghost hath never forgiveness, but is in danger of eternal damnation:\" \"Because they said, He hath an unclean spirit.\" The saying's wording and scope are unsettled in the readings: Ellicott's long note takes never forgiveness as not forgiveness unto the age, the received word rendered damnation as judgment where the original manuscripts are now allowed to read sin, guilty of an eternal sin, and the offence as attributing the Spirit's works to Satanic agency, a stubborn unwillingness that becomes inability to fulfil pardon's conditions; Henry reads blaspheming the Holy Ghost by whose power devils were cast out as outfacing all later conviction, leaving no more proof; Barnes refers the whole to the Matthew notes without settling it here. The wording and scope are not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-02-022"
+    },
+    {
+      "assessment": "established",
+      "claim": "There came then his brethren and his mother, and, standing without, sent unto him, calling him; and the multitude sat about him, and they said, behold, thy mother and thy brethren without seek for thee; and he answered, who is my mother, or my brethren; and he looked round about on them which sat about him, and said, behold my mother and my brethren; for whosoever shall do the will of God, the same is my brother, and my sister, and mother: \"There came then his brethren and his mother, and, standing without, sent unto him, calling him.\" \"And the multitude sat about him, and they said unto him, Behold, thy mother and thy brethren without seek for thee.\" \"And he answered them, saying, Who is my mother, or my brethren?\" \"And he looked round about on them which sat about him, and said, Behold my mother and my brethren!\" \"For whosoever shall do the will of God, the same is my brother, and my sister, and mother.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-mark-02-023"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 9,
+      "endVerse": 2,
+      "id": "conn-mark-02-001",
+      "note": "Targets Matthew 9:2 (\"And, behold, they brought to him a man sick of the palsy, lying on a bed: and Jesus seeing their faith said unto the sick of the palsy; Son, be of good cheer; thy sins be forgiven thee.\"). A man sick of the palsy on a bed, sins forgiven at the sight of their faith, beside Mark 2:3–5. Limits: parallel account only, direction of dependence debated; the target lacks the four bearers, the roof, and the scribes' reasoning as Mark gives them.",
+      "startChapter": 9,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 43,
+      "endVerse": 25,
+      "id": "conn-mark-02-002",
+      "note": "Targets Isaiah 43:25 (\"I, even I, am he that blotteth out thy transgressions for mine own sake, and will not remember thy sins.\"). God blotting out transgressions for his own sake, beside who can forgive sins but God only in Mark 2:7. Limits: background for forgiveness as God's prerogative only; the target does not address the Son of man claim of Mark 2:10, which remains debated.",
+      "startChapter": 43,
+      "startVerse": 25,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 9,
+      "endVerse": 9,
+      "id": "conn-mark-02-003",
+      "note": "Targets Matthew 9:9 (\"And as Jesus passed forth from thence, he saw a man, named Matthew, sitting at the receipt of custom: and he saith unto him, Follow me. And he arose, and followed him.\"). A man named Matthew at the receipt of custom called to follow, beside Levi son of Alphaeus in Mark 2:14. Limits: parallel call only, direction of dependence debated; whether Levi and Matthew are one man of two names is probable in the readings, not settled here.",
+      "startChapter": 9,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Hosea",
+      "bookId": "hosea",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 6,
+      "id": "conn-mark-02-004",
+      "note": "Targets Hosea 6:6 (\"For I desired mercy, and not sacrifice; and the knowledge of God more than burnt offerings.\"). Mercy desired and not sacrifice, beside eating with publicans and sinners in Mark 2:15–17. Limits: thematic mercy parallel only; Mark does not quote this verse where the Matthew parallel does, and no quotation is claimed for Mark.",
+      "startChapter": 6,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 23,
+      "endVerse": 25,
+      "id": "conn-mark-02-005",
+      "note": "Targets Deuteronomy 23:25 (\"When thou comest into the standing corn of thy neighbour, then thou mayest pluck the ears with thine hand; but thou shalt not move a sickle unto thy neighbour's standing corn.\"). Plucking ears of corn with the hand in a neighbour's standing corn, beside the disciples plucking ears in Mark 2:23. Limits: background for hand-plucking as lawful only; the target says nothing of the Sabbath, which is the Pharisees' charge in Mark 2:24.",
+      "startChapter": 23,
+      "startVerse": 25,
+      "type": "background"
+    },
+    {
+      "book": "1 Samuel",
+      "bookId": "1-samuel",
+      "confidence": "debated",
+      "endChapter": 21,
+      "endVerse": 6,
+      "id": "conn-mark-02-006",
+      "note": "Targets 1 Samuel 21:6 (\"So the priest gave him hallowed bread: for there was no bread there but the shewbread, that was taken from before the LORD, to put hot bread in the day when it was taken away.\"). The priest giving hallowed shewbread, beside David eating the shewbread in Mark 2:26. Limits: background for the bread given only; the target names no priest in this verse, and Mark's Abiathar naming against Ahimelech's office remains debated and is not settled here.",
+      "startChapter": 21,
+      "startVerse": 6,
+      "type": "background"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "debated",
+      "endChapter": 7,
+      "endVerse": 13,
+      "id": "conn-mark-02-007",
+      "note": "Targets Daniel 7:13 (\"I saw in the night visions, and, behold, one like the Son of man came with the clouds of heaven, and came to the Ancient of days, and they brought him near before him.\"). One like the Son of man coming with clouds to the Ancient of days, beside the Son of man claims of Mark 2:10 and 2:28. Limits: thematic title parallel only; the target is a night vision of dominion received, and what the title denotes in Mark's controversies remains debated.",
+      "startChapter": 7,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 20,
+      "endVerse": 8,
+      "id": "conn-mark-02-008",
+      "note": "Targets Exodus 20:8 (\"Remember the sabbath day, to keep it holy.\"). Remember the sabbath day, to keep it holy, beside the Sabbath controversies of Mark 2:23–3:6. Limits: background for the commandment only; the target does not define plucking, healing, or doing good, which are the questions Mark presents.",
+      "startChapter": 20,
+      "startVerse": 8,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 12,
+      "endVerse": 24,
+      "id": "conn-mark-02-009",
+      "note": "Targets Matthew 12:24 (\"But when the Pharisees heard it, they said, This fellow doth not cast out devils, but by Beelzebub the prince of the devils.\"). Casting out devils by Beelzebub the prince of the devils, beside Mark 3:22. Limits: parallel charge only, direction of dependence debated; the target names Pharisees where Mark names scribes come down from Jerusalem.",
+      "startChapter": 12,
+      "startVerse": 24,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 12,
+      "endVerse": 31,
+      "id": "conn-mark-02-010",
+      "note": "Targets Matthew 12:31 (\"Wherefore I say unto you, All manner of sin and blasphemy shall be forgiven unto men: but the blasphemy against the Holy Ghost shall not be forgiven unto men.\"). All sin and blasphemy forgiven, blasphemy against the Holy Ghost not forgiven, beside Mark 3:28–29. Limits: parallel saying only, direction of dependence debated; Mark's wording on eternal damnation and its manuscript alternative remain debated and are not settled here.",
+      "startChapter": 12,
+      "startVerse": 31,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 8,
+      "endVerse": 21,
+      "id": "conn-mark-02-011",
+      "note": "Targets Luke 8:21 (\"And he answered and said unto them, My mother and my brethren are these which hear the word of God, and do it.\"). My mother and my brethren are these which hear the word of God, and do it, beside Mark 3:34–35. Limits: parallel saying only, direction of dependence debated; Mark frames it with mother and brethren standing without and adds sister, which the target lacks.",
+      "startChapter": 8,
+      "startVerse": 21,
+      "type": "thematic"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "debated",
+      "endChapter": 7,
+      "endVerse": 5,
+      "id": "conn-mark-02-012",
+      "note": "Targets John 7:5 (\"For neither did his brethren believe in him.\"). Neither did his brethren believe in him, beside the friends and family of Mark 3:21 and 3:31. Limits: thematic family-unbelief parallel only; the target speaks of brethren at a later feast, and who Mark's friends are and what beside himself means remain debated.",
+      "startChapter": 7,
+      "startVerse": 5,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Mark 2:1–3:35",
+    "note": "The text is anonymous, with traditional attribution to Mark the Evangelist, companion and interpreter of Peter in the Papias tradition, carried as reception; dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "mark",
+  "fullRange": {
+    "book": "Mark",
+    "bookId": "mark",
+    "endChapter": 3,
+    "endVerse": 35,
+    "startChapter": 2,
+    "startVerse": 1
+  },
+  "id": "category-mark-who-can-forgive-sins",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Mark",
+    "bookId": "mark",
+    "endChapter": 3,
+    "endVerse": 35,
+    "startChapter": 2,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "Mark category 02 (narrativeOrder 319) built from the approved research after source registration. 23 claims ({'debated': 9, 'established': 8, 'probable': 6}), 12 connection objects from 12 connection rows (exact-target), coverage Mark 2:1–3:35. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (10) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-mark",
+    "source-ellicott-commentary-mark",
+    "source-henry-commentary-mark",
+    "source-king-james-version-mark",
+    "source-wikipedia-gospel-of-mark"
+  ],
+  "status": "in-review",
+  "title": "Who Can Forgive Sins",
+  "topics": []
+}
