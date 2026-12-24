@@ -1754,6 +1754,26 @@
       "source": "/biblical-history/zechariah",
       "destination": "/biblical-history/zechariah-turn-ye-unto-me",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/malachi/malachi-have-we-not-all-one-father",
+      "destination": "/biblical-history/malachi-have-we-not-all-one-father",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/malachi/malachi-i-have-loved-you-saith-the-lord",
+      "destination": "/biblical-history/malachi-i-have-loved-you-saith-the-lord",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/malachi/malachi-will-a-man-rob-god",
+      "destination": "/biblical-history/malachi-will-a-man-rob-god",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/malachi",
+      "destination": "/biblical-history/malachi-i-have-loved-you-saith-the-lord",
+      "permanent": true
     }
   ],
   "rewrites": [
