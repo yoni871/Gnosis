@@ -10,6 +10,7 @@ import LandingFooter from "../components/LandingFooter";
 import LandingStudyShowcase from "../components/LandingStudyShowcase";
 import LandingWhyGnosis from "../components/LandingWhyGnosis";
 import ShowcaseScrollLink from "../components/ShowcaseScrollLink";
+import ArchitecturalBackdrop from "../components/ArchitecturalBackdrop";
 import {
     LANDING_TITLE,
     LANDING_DESCRIPTION,
@@ -141,6 +142,7 @@ export default function LandingPage() {
                         <p className="landing-hero-invitation">AN INVITATION TO DEEPER STUDY ↓</p>
                     </section>
                 </div>
+                <ArchitecturalBackdrop />
                 <LandingStudyShowcase />
                 <LandingWhyGnosis />
             </main>

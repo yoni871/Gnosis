@@ -1,0 +1,28 @@
+.landing-page #landing-main { position: relative; isolation: isolate; }
+.landing-architecture {
+    position: absolute;
+    inset-inline: 0;
+    bottom: 0;
+    z-index: 1;
+    opacity: .38;
+    overflow: hidden;
+    pointer-events: none;
+    mask-image: linear-gradient(to bottom, transparent, #000 15%, #000 78%, transparent);
+}
+.landing-architecture-art {
+    display: block;
+    width: 100%;
+    height: 100%;
+    transform: scale(var(--architecture-scale, 1.16));
+    transform-origin: 50% 32%;
+    will-change: transform;
+}
+.landing-study-showcase-inner,
+.landing-why-gnosis-inner { position: relative; z-index: 2; }
+@media (max-width: 767px) {
+    .landing-architecture-art { transform: scale(var(--architecture-scale, 1.05)); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .landing-architecture-art { transform: none; will-change: auto; }
+}
+[data-theme="dark"] .landing-architecture { opacity: .16; }
