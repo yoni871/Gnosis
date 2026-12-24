@@ -1,0 +1,370 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, dating, and synoptic relations are not settled. The text itself is anonymous; church tradition originating with Papias of Hierapolis (c. 60–130) attributes the gospel to Matthew, an apostle and companion of Jesus, while most scholars in the Wikipedia *Gospel of Matthew* article view it as an anonymous composition, possibly incorporating a prior source from Matthew, with traditional authorship still defended. That article reports a last-quarter-first-century, c. 80–90 setting as the predominant view, other scholars arguing for the 40s–50s, most scholars holding Matthew used Mark and the Q source, and a growing number advocating the Farrer hypothesis or Matthean Posteriority instead, with Luke's use of Matthew also increasingly argued. No author, calendar date, or direction of dependence is asserted; the date remains unknown. Barnes instead defends Matthew the publican as author, writing before Jerusalem's destruction, about 63 on Epiphanius's report, while Plumptre, in Ellicott's Commentary, likewise treats Matthean authorship as probable, reports Papias on oracles or sayings without proving identity with the extant Greek gospel, and notes the tradition of a Hebrew or Aramaic original of which none survives.",
+      "evidence": "King James text; positions from the Wikipedia article, Barnes, and Plumptre in Ellicott's Commentary.",
+      "id": "clm-matthew-12-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Near Jerusalem at Bethphage by the mount of Olives, two disciples are sent to find an ass tied and a colt with her, loose them, and answer any challenge with the Lord's need. Barnes reads riding the ass as peace and kingly dignity, not degradation, Henry recalling judges' white asses; on the Lord's need Plumptre prefers the disciples' Lord with owners likely disciples, Barnes a master or title of respect. Owners remain unnamed below.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-12-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"All this was done, that it might be fulfilled which was spoken by the prophet, saying, Tell ye the daughter of Sion, Behold, thy King cometh unto thee, meek, and sitting upon an ass, and a colt the foal of an ass.\" The citation joins daughter-of-Sion address with Zechariah 9:9's king; wording relation, the ass-and-colt presentation, and Zechariah's original referent are debated and not settled, consistent with Zechariah's unsettled points. Barnes holds the prophecy was always applied by Jews to Messiah, meek as peaceful; Plumptre reads citation from memory, the Hebrew just and having salvation, an ideal peace-king against chariot, horse, and bow, deliberate fulfilment as concession and protest against expectations, disciples understanding later, Mark and Luke omitting the prophecy; Henry reads scripture punctually fulfilled in a meek King. Wording, animals, and Zechariah's referent remain debated, not settled.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-12-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "Disciples bring ass and colt, put clothes on them, set Jesus thereon; a very great multitude spreads garments and branches in the way.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-12-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Multitudes before and following cry, \"Hosanna to the son of David: Blessed is he that cometh in the name of the Lord; Hosanna in the highest\"; Jerusalem asks who this is, and the multitude answers Jesus the prophet of Nazareth of Galilee. Hosanna is read by the commentators as save now, from the psalm's liturgy, Son of David as recognition, garments and palm branches as homage like Jehu's.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-12-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] In the temple sellers and buyers are cast out, moneychangers' tables and dove seats overthrown, with \"My house shall be called the house of prayer; but ye have made it a den of thieves.\" How the two cited phrases combine and what practice exactly is condemned are debated; the presented action and charge are clear. Barnes and Plumptre place the cleansing probably the day after entry from Mark, Matthew's order compressed; traffic is located in the court of the Gentiles, money-changers exchanging for the half-shekel, doves sold for offerings; Plumptre and Henry join Isaiah and Jeremiah in the charge, Barnes attributing the second half to Jesus' addition; Plumptre and Henry accept an earlier cleansing in John beside critics' misplacement. Combination and practice remain debated.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-12-006"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Blind and lame are healed in the temple; chief priests and scribes, displeased at wonderful things and children crying Hosanna to the son of David, are answered from babes and sucklings perfecting praise. Children's hosannas and the psalm answer from the Greek are noted by the commentators, blind and lame healed in the temple itself.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-12-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus lodges at Bethany, returns hungry in the morning, finds a fig tree with leaves only, says no fruit grow henceforward for ever, and it presently withers. Mark's order and timing, leaves without fruit, and the season difficulty occupy the commentators: Barnes holding figs ripe at Passover with gathering not passed, Plumptre a forward tree where first-ripe fruit could be expected.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-12-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Disciples marvel at the withering; faith without doubt, mountain removed into sea, and asking in prayer believing are promised. How fig-tree sign and prayer promise relate is debated beyond their presented sequence. Henry and Plumptre read the tree as symbol of Israel or hypocrites, Barnes warning there is no evidence Jesus intended a Jewish-destruction meaning; mountain faith is hyperbole and prayer conditioned, in their readings. Sign and promise relation remains debated.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-12-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Chief priests and elders demand authority for these things; Jesus asks whether John's baptism was from heaven or men, their reasoning about belief and fearing the people ends in cannot tell, and he refuses his authority's source in return. Chief priests, elders, and scribes demand authority Jesus lacked by rabbinic ordination in Plumptre's reading; John's baptism counter-question, fear of the people, and cannot tell as falsehood or abdication are the commentators' shared analysis.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-12-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Two sons, one refusing then repenting and going, one promising and not going, are judged by doing the father's will; publicans and harlots go into God's kingdom before the questioners, John having come in righteousness unbelieved by them and believed by publicans and harlots. The parable's exact application beyond that presented verdict is debated. Publicans and harlots against Pharisees, repentance as regretful change, and Plumptre's note that manuscripts invert the sons and answer, are carried with application still debated beyond the verdict.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-12-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "A householder plants and hedges a vineyard, digs winepress, builds tower, lets it to husbandmen, and sends servants for fruit, who are beaten, killed, and stoned, then more servants likewise. Isaiah's vineyard, house of Israel, stands behind hedge, wine-vat, and tower in Plumptre's detailed reading, Barnes warning details are not to be pressed; servants are read as prophets.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-12-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Last the son is sent, seized as heir, cast out of the vineyard, and slain; the questioners themselves say the lord will miserably destroy those husbandmen and let the vineyard to others rendering fruits. The son killed outside the vineyard is read beside crucifixion outside the city, hearers condemning themselves in their answer.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-12-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The rejected stone become head of the corner, the Lord's doing marvellous in eyes, kingdom taken and given to a fruit-bearing nation, and falling on or under the stone breaking and grinding are spoken. Stone identification and nation referent are debated and not settled. Barnes reads the stone of David then Jesus the cornerstone; Plumptre makes David or Israel primary, here also Gentile converts and the church, Christ identifying with the church; Henry reads rejection by Jews and embrace by Gentiles, kingdom given to a fruit-bearing nation, stone falling and grinding from Isaiah and Daniel. Identification and nation remain debated.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-12-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "Chief priests and Pharisees perceive the parables speak of them, seek to lay hands, and fear the multitude who take Jesus for a prophet.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-12-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "The kingdom is like a king's marriage for his son; bidden guests refuse, make light, go to farm and merchandise, and the remnant spitefully entreat and slay servants. King, son, and servants from the prophets to the Baptist are the commentators' mapping of the feast's opening.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-12-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The king sends armies, destroys murderers, and burns their city; bidden guests unworthy, highways gather bad and good until the wedding is furnished. Whether the burned city reflects Jerusalem's destruction in 70 and thus dating is debated, other readings holding prediction; no date is settled from it. Barnes, Plumptre, and Henry read armies as Jerusalem's destruction and then wider judgments, highways as Gentiles, bad and good the mixed visible church; whether the burned city dates the gospel remains debated and no date is settled from it.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-12-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A guest without wedding garment is speechless, bound hand and foot, cast into outer darkness with weeping and gnashing of teeth; many are called, few chosen. Garment meaning and called/chosen relation are debated. The garment is read as provided robe refused, the hypocrite's own righteousness, by Barnes; holiness imparted by Christ, not merely baptism or imputed righteousness, by Plumptre; frame of heart, holiness, and Christ's righteousness by Henry. Many called and few chosen: Barnes a whole-parable inference, Plumptre chosen as accepting and complying with election's foreknowledge beyond the parable, Henry few chosen to salvation. Both matters remain debated.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-12-018"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Pharisees counsel entanglement and send disciples with Herodians, flattering truth-teaching without respect of persons, to ask whether tribute to Caesar is lawful. Pharisees with Herodians form the trap; Herodian identity is conjectural in the commentators, Plumptre giving two theories drifting to submission to the emperor, Barnes subjection with adopted customs allied to Sadducees, Henry cheerful subjection as a tax party.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-12-019"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Wickedness perceived, hypocrites named, tribute penny shown, image and superscription Caesar's, and render to Caesar Caesar's and to God God's leaves them marvelling and departing. The census poll-tax denarius, Tiberius's image and inscription, and acceptance admitting de facto sovereignty frame the answer; Barnes renders God temple tribute or hearts and lives, Plumptre tithes and offerings with faith, love, and obedience, secular obedience limited by conscience and no direct answer for collisions, Henry civil duty with God's dues and obedience to God in conflict. Boundaries remain as presented.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-12-020"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Sadducees, saying no resurrection, pose Moses' brother-marriage rule through seven brethren and one wife, asking whose wife she shall be in resurrection. Sadducees deny resurrection, future state, angels, and spirits, holding the Law only, in the commentators' background; the seven brethren are a levirate reductio.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-12-021"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Error is charged to not knowing scriptures or God's power; resurrection life neither marries nor is given in marriage, as angels, and God of Abraham, Isaac, and Jacob is God of the living, not dead; multitudes are astonished. Error is ignorance of scripture and God's power; no marriage, as angels, Plumptre allowing relations subsisting transformed, Barnes equality in existence not intellect; the Exodus words prove souls alive and a future state with body by consequence for Barnes, permanent relation meeting Sadducees on the Law for Plumptre, future happiness and immortality inferring body for Henry.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-12-022"
+    },
+    {
+      "assessment": "established",
+      "claim": "Pharisees gather after Sadducees are silenced, and a lawyer tempting asks the great commandment in the law. Schools debated circumcision, Sabbath, sacrifice, tithes, and washings as greatest; the lawyer is read as a candid scribe, not far from the kingdom in Mark.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-12-023"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Love of God with heart, soul, and mind is first and great, love of neighbour as self second and like it, and on these two hang all law and prophets. How the pair's hanging relation orders particular commandments is debated beyond the summary given. Barnes makes love of God first in importance and fountain of all; Plumptre notes Pharisees had grasped it intellectually, its source a ceremonial book, the rest expanding, symbolising, or limiting these two; Henry makes love spring and foundation, heart, soul, and mind its powers, neighbour as self its measure. Ordering of particulars remains debated beyond the summary.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-12-024"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus asks whose son Christ is; son of David is answered, David in spirit calling him Lord from the psalm is pressed, how then is he his son receives no answer, and none dares ask more questions. Psalm speaker, lord referent, and sonship relation are debated and not settled. Barnes reads lord as superior, the only answer divine and human, pre-existent lord and descendant; Plumptre assumes Davidic authorship, inspiration, and Christ as subject with Jewish consensus in Targums and Talmud, notes the alternative written not by but of David, and concludes more than natural descent; Henry reads Messiah God and man, root and offspring. Speaker, referent, and sonship remain debated, not settled.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-12-025"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Reception is traditional and dated: attribution to Matthew was very early, the gospel was highly popular in the early church, early patristic scholars regarded Matthew as the earliest gospel and placed it first in the canon, and the early church mostly quoted from Matthew. This reception does not settle authorship, dating, or synoptic dependence. Barnes likewise reports the book placed first in all copies, probably because published first; Plumptre stresses its Jewish-facing features beside a universal, Gentile horizon. Reception still settles nothing above.",
+      "evidence": "Positions from the Wikipedia article, Barnes, and Plumptre in Ellicott's Commentary.",
+      "id": "clm-matthew-12-026"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "The village over against Bethphage and the ass and colt owners are not named or established; presented need and sending are carried as they stand. Plumptre judges the owners likely disciples and Barnes reads the need saying as master or respect; village and owners still are not named or established here.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-12-027"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Zechariah",
+      "bookId": "zechariah",
+      "confidence": "debated",
+      "endChapter": 9,
+      "endVerse": 9,
+      "id": "conn-matthew-12-001",
+      "note": "Zechariah 9:9 reads, \"thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass\". Matthew 21:5 presents meek king on ass and colt; wording, animals, and original referent are debated, Zechariah's unsettled points preserved.",
+      "startChapter": 9,
+      "startVerse": 9,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 62,
+      "endVerse": 11,
+      "id": "conn-matthew-12-002",
+      "note": "Isaiah 62:11 reads, \"Say ye to the daughter of Zion, Behold, thy salvation cometh\". Daughter-of-Zion address stands beside Matthew 21:5; how the citations combine is debated.",
+      "startChapter": 62,
+      "startVerse": 11,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 118,
+      "endVerse": 26,
+      "id": "conn-matthew-12-003",
+      "note": "Psalms 118:26 reads, \"Blessed be he that cometh in the name of the LORD\". It underlies the Hosanna cry in Matthew 21:9; crowd intent beyond the presented cry is not settled.",
+      "startChapter": 118,
+      "startVerse": 26,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 56,
+      "endVerse": 7,
+      "id": "conn-matthew-12-004",
+      "note": "Isaiah 56:7 reads, \"mine house shall be called an house of prayer for all people\", and Jeremiah 7:11 reads, \"become a den of robbers in your eyes?\" Together they stand beside house of prayer and den of thieves in Matthew 21:13; combination, condemned practice, and original referents are debated.",
+      "startChapter": 56,
+      "startVerse": 7,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "debated",
+      "endChapter": 7,
+      "endVerse": 11,
+      "id": "conn-matthew-12-005",
+      "note": "Isaiah 56:7 reads, \"mine house shall be called an house of prayer for all people\", and Jeremiah 7:11 reads, \"become a den of robbers in your eyes?\" Together they stand beside house of prayer and den of thieves in Matthew 21:13; combination, condemned practice, and original referents are debated.",
+      "startChapter": 7,
+      "startVerse": 11,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 2,
+      "id": "conn-matthew-12-006",
+      "note": "Psalms 8:2 reads, \"Out of the mouth of babes and sucklings hast thou ordained strength\". Matthew 21:16 presents perfected praise from babes and sucklings against displeased priests and scribes.",
+      "startChapter": 8,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 2,
+      "id": "conn-matthew-12-007",
+      "note": "Isaiah 5:2 reads, \"he fenced it, and gathered out the stones thereof, and planted it with the choicest vine\". Vineyard planting stands behind Matthew 21:33; husbandmen application is presented in the parable, wider referents debated.",
+      "startChapter": 5,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 118,
+      "endVerse": 22,
+      "id": "conn-matthew-12-008",
+      "note": "Psalms 118:22 reads, \"The stone which the builders refused is become the head stone of the corner\". Matthew 21:42 cites it after the tenants; stone identification is debated, not settled.",
+      "startChapter": 118,
+      "startVerse": 22,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 5,
+      "id": "conn-matthew-12-009",
+      "note": "Deuteronomy 25:5 reads, \"her husband's brother shall go in unto her, and take her to him to wife\". It underlies the Sadducees' seven-brethren case in Matthew 22:24–28.",
+      "startChapter": 25,
+      "startVerse": 5,
+      "type": "background"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 6,
+      "id": "conn-matthew-12-010",
+      "note": "Exodus 3:6 reads, \"I am the God of thy father, the God of Abraham, the God of Isaac, and the God of Jacob\". It grounds God of the living in Matthew 22:32 against Sadducee denial.",
+      "startChapter": 3,
+      "startVerse": 6,
+      "type": "background"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 5,
+      "id": "conn-matthew-12-011",
+      "note": "Deuteronomy 6:5 reads, \"thou shalt love the LORD thy God with all thine heart\" and Leviticus 19:18 reads, \"thou shalt love thy neighbour as thyself\". They stand behind the two commandments in Matthew 22:37–39; ordering by the pair remains debated.",
+      "startChapter": 6,
+      "startVerse": 5,
+      "type": "background"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 19,
+      "endVerse": 18,
+      "id": "conn-matthew-12-012",
+      "note": "Deuteronomy 6:5 reads, \"thou shalt love the LORD thy God with all thine heart\" and Leviticus 19:18 reads, \"thou shalt love thy neighbour as thyself\". They stand behind the two commandments in Matthew 22:37–39; ordering by the pair remains debated.",
+      "startChapter": 19,
+      "startVerse": 18,
+      "type": "background"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 110,
+      "endVerse": 1,
+      "id": "conn-matthew-12-013",
+      "note": "Psalms 110:1 reads, \"The LORD said unto my Lord, Sit thou at my right hand\". Matthew 22:44 presses David calling Christ Lord; speaker, referent, and sonship relation are debated.",
+      "startChapter": 110,
+      "startVerse": 1,
+      "type": "prophetic-reference"
+    }
+  ],
+  "date": {
+    "label": "Undated Matthew 21:1–22:46",
+    "note": "The text is anonymous, with traditional attribution to Matthew the apostle carried as reception; dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "matthew",
+  "fullRange": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 22,
+    "endVerse": 46,
+    "startChapter": 21,
+    "startVerse": 1
+  },
+  "id": "category-matthew-hosanna-to-the-son-of-david",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 22,
+    "endVerse": 46,
+    "startChapter": 21,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "Category MT12 (narrativeOrder 313) built from dossier 12_hosanna-to-the-son-of-david.md. 27 claims (4 established / 11 probable / 10 debated / 1 unknown / 1 traditional), 13 connection objects from 11 rows under exact-target splitting (comma targets Isaiah 56:7 / Jeremiah 7:11 and Deuteronomy 6:5 / Leviticus 19:18 as separate objects, note verbatim; 7 probable, 6 debated preserved), coverage Matthew 21:1-22:46 (92 verses). primaryScripture Matthew 21:1-22:46 is the full range; fullRange 21:1-22:46. Sources 5, appendix-cited only, in first-citation order. The other-book King James key (22 appendix sites) stripped with no registry citation; prose already naming Zechariah, Isaiah, Jeremiah, Deuteronomy, Leviticus, or the psalm descriptively at 19 sites, descriptive attribution inserted at 3 sites (Exodus's God of Abraham; house of prayer in Isaiah and den of thieves in Jeremiah; rejected stone and David's Lord in the Psalms). Authorship, dating, and synoptic relations, Zechariah wording and two animals, house of prayer and den of thieves combination, fig-tree sign and prayer, two sons and publicans and harlots, rejected stone and fruit-bearing nation, burned city, wedding garment and called and chosen, great commandment hanging relation, and David's son and Lord preserved debated, never settled; village and ass and colt owners held unknown, first placement and Matthew's name traditional. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-matthew",
+    "source-barnes-notes-matthew",
+    "source-ellicott-commentary-matthew",
+    "source-henry-commentary-matthew",
+    "source-wikipedia-gospel-of-matthew"
+  ],
+  "status": "in-review",
+  "title": "Hosanna to the Son of David",
+  "topics": []
+}
