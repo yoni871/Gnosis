@@ -1,34 +1,34 @@
 .landing-study-showcase {
     scroll-margin-top: 24px;
-    padding: clamp(5rem, 9vw, 8.5rem) var(--public-gutter);
+    padding: clamp(3.5rem, 4.8vw, 5rem) 0;
     background: #faf7ef;
     color: #383a35;
     font-family: "Gnosis Hero Inter", var(--public-font-ui);
 }
-.landing-study-showcase-inner { max-width: 1200px; margin-inline: auto; }
-.landing-study-showcase-intro { margin: 0 auto clamp(3.5rem, 6vw, 5.5rem); text-align: center; }
+.landing-study-showcase-inner { width: min(94%, 1500px); margin-inline: auto; }
+.landing-study-showcase-intro { margin: 0 auto clamp(2.25rem, 3.4vw, 3.25rem); text-align: center; }
 .landing-page .landing-study-showcase h2 {
     margin: 0 0 14px;
     color: #233e34;
     font-family: "Gnosis Hero Cormorant", "Gnosis Hero Georgia Fallback", Georgia, serif;
-    font-size: clamp(3rem, 5vw, 4.6rem);
+    font-size: clamp(2.8rem, 4vw, 3.6rem);
     font-weight: 600;
-    line-height: 1.05;
+    line-height: 1.08;
     letter-spacing: -.025em;
 }
-.landing-study-showcase-intro > p { margin: 0; font-size: clamp(1rem, 1.3vw, 1.13rem); line-height: 1.7; }
+.landing-study-showcase-intro > p { margin: 0; font-size: clamp(1rem, 1.35vw, 1.2rem); line-height: 1.6; }
 .landing-study-showcase-columns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; }
 .landing-study-showcase-column {
     display: flex;
     flex-direction: column;
     min-width: 0;
-    padding: 6px clamp(1.75rem, 3.5vw, 3.5rem);
+    padding: 4px clamp(.9rem, 1.35vw, 1.5rem);
 }
 .landing-study-showcase-column:first-child { padding-left: 0; }
 .landing-study-showcase-column:last-child { padding-right: 0; }
 .landing-study-showcase-column + .landing-study-showcase-column { border-left: 1px solid #d4c6b8; }
 .landing-study-showcase-label {
-    margin: 0 0 28px;
+    margin: 0 0 20px;
     color: #785b4c;
     font-size: .66rem;
     font-weight: 600;
@@ -37,16 +37,15 @@
 }
 .landing-study-showcase-label span { margin-right: 12px; color: #783440; }
 .landing-page .landing-study-showcase h3 {
-    max-width: 11ch;
-    margin: 0 0 20px;
+    margin: 0 0 18px;
     color: #233e34;
     font-family: "Gnosis Hero Cormorant", "Gnosis Hero Georgia Fallback", Georgia, serif;
-    font-size: clamp(2.1rem, 2.65vw, 2.8rem);
+    font-size: clamp(2rem, 2.6vw, 2.7rem);
     font-weight: 600;
-    line-height: 1.08;
+    line-height: 1.12;
     letter-spacing: -.025em;
 }
-.landing-study-showcase-description { max-width: 33ch; margin: 0 0 38px; font-size: .95rem; line-height: 1.8; }
+.landing-study-showcase-description { margin: 0 0 26px; font-size: .98rem; line-height: 1.7; }
 .landing-study-showcase-column > a {
     align-self: flex-start;
     margin-top: auto;
@@ -59,16 +58,16 @@
 }
 .landing-study-showcase-column > a:hover { text-decoration: underline; }
 .landing-study-showcase-column > a:focus-visible { outline: 2px solid #783440; outline-offset: 4px; }
-@media (max-width: 767px) {
-    .landing-study-showcase { padding-block: 4.5rem 5rem; }
-    .landing-study-showcase-intro { margin-bottom: 2.5rem; }
+@media (max-width: 900px) {
+    .landing-study-showcase { padding-block: 3.5rem 4rem; }
+    .landing-study-showcase-inner { width: calc(100% - 2 * var(--public-gutter)); }
+    .landing-study-showcase-intro { margin-bottom: 1.5rem; }
     .landing-study-showcase-columns { grid-template-columns: 1fr; }
     .landing-study-showcase-column,
     .landing-study-showcase-column:first-child,
-    .landing-study-showcase-column:last-child { padding: 2rem 0; }
+    .landing-study-showcase-column:last-child { padding: 1.75rem 0; }
     .landing-study-showcase-column + .landing-study-showcase-column { border-left: 0; border-top: 1px solid #d4c6b8; }
     .landing-study-showcase-label { margin-bottom: 18px; }
-    .landing-page .landing-study-showcase h3 { max-width: none; }
     .landing-study-showcase-description { margin-bottom: 16px; }
 }
 [data-theme="dark"] .landing-study-showcase { background: #171310; color: #f0e7d9; }
