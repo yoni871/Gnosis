@@ -1,0 +1,298 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, and synoptic relations are unsettled. The text names no author. Wikipedia's *Gospel of Mark* article reports traditional attribution to Mark the Evangelist, companion of Peter, on an early tradition deriving from Papias of Hierapolis that the gospel rests on Peter's preaching as recorded by John Mark his companion and interpreter, while scholars debate the identity: some denying anyone named Mark wrote it, others accepting John Mark, others arguing for a Mark not mentioned in the Bible or connected to Peter, with the superscription according to Mark uniformly carried in surviving manuscripts. The same article dates the book around 70 CE through the discourse of ch. 13 read against the First Jewish–Roman War and the temple's destruction in 70, most placing it in the war's buildup, a plurality shortly after, a growing consensus for the early to mid-70s, and a minority much earlier; it reports most scholars since the 19th century holding Mark earliest and used by Matthew, Luke, and John, while the messianic secret, the disciples' failure, and how far either reflects the historical Jesus remain debated. Barnes, Ellicott, and Henry read the chapters as the evangelist's own record, Ellicott repeatedly noting what is peculiar to Mark and Henry what Mark relates more fully than Matthew, without arguing authorship or date in these chapters. Neither side is settled and no date is assigned.",
+      "evidence": "Stored text for the range; positions paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-03-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "He began again to teach by the sea side, entered into a ship and sat in the sea while the whole multitude was by the sea on the land, and taught many things by parables: a sower sowed, and seed fell by the way side and was devoured, on stony ground with no depth of earth and withered under the sun for no root, among thorns that choked it fruitless, and on good ground yielding thirty, sixty, and an hundred; he that hath ears to hear, let him hear: \"And he began again to teach by the sea side: and there was gathered unto him a great multitude, so that he entered into a ship, and sat in the sea; and the whole multitude was by the sea on the land.\" \"Hearken; Behold, there went out a sower to sow:\" \"He that hath ears to hear, let him hear.\" Ellicott notes the ascending thirty, sixty, hundred against a descending scale elsewhere as a measure of independence in the telling, and Henry that the parable begins with hearken and concludes with ears to hear.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Ellicott and Henry as read.",
+      "id": "clm-mark-03-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] When he was alone, they that were about him with the twelve asked of him the parable; unto you it is given to know the mystery of the kingdom of God, but unto them that are without all these things are done in parables, that seeing they may see and not perceive, and hearing hear and not understand, lest they should be converted and their sins forgiven: \"And he said unto them, Unto you it is given to know the mystery of the kingdom of God: but unto them that are without, all these things are done in parables:\" \"That seeing they may see, and not perceive; and hearing they may hear, and not understand; lest at any time they should be converted, and their sins should be forgiven them.\" What the that clause denotes is unsettled in the readings: Ellicott says the form at first sight suggests a purpose to produce blindness and deafness, but the real meaning is result, the wilful blindness of those who rejected him, a foreseen result expressed in Hebrew forms of thought as intention, the Isaiah words given not as a quotation and perhaps in less accurate form; Henry holds both edges, parables tempting careless hearers to retain a comparison, yet justly a dark lantern for those who wilfully shut their eyes, it being just to say of those who will not see that they shall not see; Barnes sends the verse to notes elsewhere and, on the candle that follows, insists the preaching by parables is not designed to obscure the truth but to throw light on it; Wikipedia reports the concealment of truth inside parables as one element of the messianic secret, debated as to how far it originated with Mark, with tradition, or with Jesus himself. Purpose, result, and origin are not settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-03-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Know ye not this parable, and how then will ye know all parables? The sower soweth the word: way-side hearers have the word taken by Satan immediately; stony-ground hearers receive it with gladness, have no root, endure but for a time, and are offended when affliction or persecution ariseth; thorn hearers are choked by cares of this world, deceitfulness of riches, and lusts of other things; good-ground hearers receive and bring forth thirtyfold, sixty, and an hundred: \"The sower soweth the word.\" \"And these are they which are sown on good ground; such as hear the word, and receive it, and bring forth fruit, some thirtyfold, some sixty, and some an hundred.\" Ellicott calls the question peculiar to Mark, a first lesson in interpreting, and notes better manuscripts read simply in them where the King James Version text has in their hearts at 4:15; Henry reads the exposition as direction in hearing, fruit the thing expected.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Ellicott and Henry as read.",
+      "id": "clm-mark-03-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "A candle is not brought to be put under a bushel or under a bed, but to be set on a candlestick; nothing hid shall not be manifested, nor anything kept secret but that it should come abroad; take heed what ye hear, with what measure ye mete it shall be measured to you and more given to you that hear; he that hath shall have more, and he that hath not shall lose even that he hath: \"Is a candle brought to be put under a bushel, or under a bed? and not to be set on a candlestick?\" \"Take heed what ye hear: with what measure ye mete, it shall be measured to you: and unto you that hear shall more be given.\" The sayings are probably proverbial teaching gathered here rather than a second parable: Ellicott notes Mark connects sayings found in different contexts elsewhere, the measure here working in the region of knowledge, more given to those who mete knowledge out; Barnes takes the bushel as a grain measure of about twelve quarts and the bed as a reclining couch, the candle's design being light imparted to others; Henry reads gifts lodged to be communicated, use increasing and disuse forfeiting. Wikipedia notes the combination of 4:24–25 is Mark's alone, the other gospels splitting the verses between contexts.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-03-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] So is the kingdom of God, as if a man should cast seed into the ground, and sleep and rise night and day while the seed springs and grows up, he knoweth not how; the earth bringeth forth fruit of herself, first the blade, then the ear, after that the full corn in the ear, and when the fruit is brought forth immediately he putteth in the sickle, because the harvest is come: \"And should sleep, and rise night and day, and the seed should spring and grow up, he knoweth not how.\" \"But when the fruit is brought forth, immediately he putteth in the sickle, because the harvest is come.\" The parable's standing and its harvest are unsettled in the readings: Barnes and Ellicott both call it recorded only by Mark, Ellicott the only parable peculiar to him, escaped from the eagerness of the others to gather such teaching, and Wikipedia lists the growing seed as content unique to Mark; Barnes offers two readings, grace in the heart growing gradually he knoweth not how, the harvest not to be pressed literally, or the gospel sown in Judea, left with the disciples, and gathered at a return; Ellicott likewise gives harvest as the end of the world and coming to judge from one point of view, and the end of each life from the other; Henry reads seed in world and heart producing effects by degrees without noise, perfection at last in acceptance now and reward hereafter. Neither the harvest referent nor the parable's bearing on synoptic relations is settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-03-006"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Whereunto shall we liken the kingdom of God? It is like a grain of mustard seed, less than all the seeds in the earth, which when sown groweth up greater than all herbs and shooteth out great branches, so that the fowls of the air may lodge under the shadow of it: \"It is like a grain of mustard seed, which, when it is sown in the earth, is less than all the seeds that be in the earth:\" \"But when it is sown, it groweth up, and becometh greater than all herbs, and shooteth out great branches; so that the fowls of the air may lodge under the shadow of it.\" The likening question is probably a hearer-stretching introduction, found in Mark and Luke but not Matthew on Ellicott's note, with great branches and lodging under the shadow as Mark's variations; Henry reads small beginnings and great perfection in kingdom and soul alike. Botany and scale beyond the comparison as presented are not asserted.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Ellicott and Henry as read.",
+      "id": "clm-mark-03-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "With many such parables he spake the word unto them as they were able to hear it, and without a parable spake he not unto them, expounding all things to his disciples when they were alone: \"And with many such parables spake he the word unto them, as they were able to hear it.\" \"But without a parable spake he not unto them: and when they were alone, he expounded all things to his disciples.\" Ellicott notes the omission of the Psalms reference found elsewhere and the addition as they were able to hear it as characteristic, the many such parables implying a larger series; Barnes limits without a parable to the things of the kingdom, other subjects spoken plainly.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes and Ellicott as read.",
+      "id": "clm-mark-03-008"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The same day, when the even was come, he saith, let us pass over unto the other side; the multitude sent away, they took him even as he was in the ship, other little ships also with him; a great storm of wind beat waves into the ship so that it was now full, and he was in the hinder part asleep on a pillow; they awake him, Master, carest thou not that we perish: \"And when they had sent away the multitude, they took him even as he was in the ship. And there were also with him other little ships.\" \"Master, carest thou not that we perish?\" Ellicott takes even as he was as pointing to exhaustion after the long day, the pillow as the boat's stern cushion, and the cry as Mark's alone, a despairing expostulation; Henry reads the sleep as trying faith and stirring prayer, the cry as harsh familiarity in fright.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Ellicott and Henry as read.",
+      "id": "clm-mark-03-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] He arose, rebuked the wind, and said unto the sea, peace, be still; the wind ceased and there was a great calm; why are ye so fearful, how is it that ye have no faith; and they feared exceedingly, saying, what manner of man is this, that even the wind and the sea obey him: \"And he arose, and rebuked the wind, and said unto the sea, Peace, be still. And the wind ceased, and there was a great calm.\" \"And they feared exceedingly, and said one to another, What manner of man is this, that even the wind and the sea obey him?\" The deed is presented; its order and its bearing are unsettled in the readings: Ellicott says the connection of events as Mark gives it seems precise enough but differs widely from Matthew and Luke, and it must remain uncertain which was the actual order, the voyage from the west to the east side of the lake; Barnes reads the command as authoritative and majestic, none but the God of storms able so to awe the elements, quoting a traveller on the lake lying low with funnelling winds for sudden tempests; Henry likewise reads the word as proof of deity, stilling the noise of the sea, and the fear as rectified, fearing him more and the winds less. Wikipedia reports miracle accounts as presented evidence of God's rule, with historicity and the disciples' incomprehension much discussed. Order and historical bearing are not settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-03-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] They came over unto the other side of the sea, into the country of the Gadarenes, and immediately out of the tombs a man with an unclean spirit met him, dwelling among the tombs, no man able to bind him with chains, fetters and chains plucked asunder and broken, neither could any man tame him, always night and day in mountains and tombs crying and cutting himself with stones: \"And they came over unto the other side of the sea, into the country of the Gadarenes.\" \"And always, night and day, he was in the mountains, and in the tombs, crying, and cutting himself with stones.\" Place name and number are unsettled in the readings: Ellicott reports better manuscripts giving Gerasenes, some Gergesenes, against the stored Gadarenes, and notes Mark and Luke speak of one man, Matthew of two, the cutting with stones given only by Mark; Henry harmonises, if there were two there was one, Mark not saying but one, probably one much more remarkable than the other; Barnes reads strength increased by malady, the marks of a madman, the madness caused by an unclean spirit; Wikipedia notes problematic geographical details at 5:1 and 5:13 among clues argued for an author living outside Palestine, against others discounting that he did not know Palestine. Name, number, and geography are not settled, and no landing is pinned.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-03-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Seeing Jesus afar off he ran and worshipped him, crying, what have I to do with thee, Jesus, thou Son of the most high God, I adjure thee by God that thou torment me not, for he said, come out of the man, thou unclean spirit; asked his name he answered, my name is Legion, for we are many, and besought him much not to send them away out of the country: \"What have I to do with thee, Jesus, thou Son of the most high God? I adjure thee by God, that thou torment me not.\" \"My name is Legion: for we are many.\" Ellicott traces most high God from patriarchal worship through Greek-speaking Jewish use to a formula of exorcism on demoniacs' lips, adjure as the verb behind exorcise, and the man half-conscious, half-identifying with the forces tormenting him; Henry reads Legion as military, numerous, unanimous, powerful, and ordered, a legion's number varying.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Ellicott and Henry as read.",
+      "id": "clm-mark-03-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "There was nigh unto the mountains a great herd of swine feeding; all the devils besought him, send us into the swine, and forthwith he gave them leave; the unclean spirits entered the swine, and the herd ran violently down a steep place into the sea, about two thousand, and were choked in the sea: \"Send us into the swine, that we may enter into them.\" \"And forthwith Jesus gave them leave. And the unclean spirits went out, and entered into the swine: and the herd ran violently down a steep place into the sea, (they were about two thousand;) and were choked in the sea.\" Ellicott calls the number peculiar to Mark, graphic accuracy in detail; Wikipedia notes only Mark counts the possessed swine; Henry reads the permission as letting the country see the enemies' spite, the man restrained from the self-destruction the swine completed.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Ellicott, and Henry as read.",
+      "id": "clm-mark-03-013"
+    },
+    {
+      "assessment": "probable",
+      "claim": "They that fed the swine fled and told it in the city and in the country, and people went out to see; they see him that had the legion sitting, clothed, and in his right mind, and were afraid; witnesses told how it befell him and concerning the swine, and they began to pray him to depart out of their coasts: \"And they come to Jesus, and see him that was possessed with the devil, and had the legion, sitting, and clothed, and in his right mind: and they were afraid.\" Motive is probably mixed awe and loss: Barnes takes the fear as awe in God's presence, not expectation of evil, and the sitting clothed as proof no doubt could survive; Henry holds both, veneration at the cure and dislike at the lost swine, choosing rather to abandon the healer than part with sins or swine.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Barnes and Henry as read.",
+      "id": "clm-mark-03-014"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Come into the ship, he that had been possessed prayed that he might be with him; Jesus suffered him not, but saith, go home to thy friends and tell them how great things the Lord hath done for thee and hath had compassion on thee; he departed and began to publish in Decapolis how great things Jesus had done for him, and all men did marvel: \"Go home to thy friends, and tell them how great things the Lord hath done for thee, and hath had compassion on thee.\" \"And he departed, and began to publish in Decapolis how great things Jesus had done for him: and all men did marvel.\" The refusal's reason is probably conjectured, not stated: Barnes lists leaving conclusive evidence among the people, showing the cure complete in absence, and, as probable, restoring him to family and friends without delaying their joy; Henry adds avoiding ostentation and work to do at home, compassion rather than power to be told; Ellicott notes Lord here in its older sense, with God as the parallel's equivalent.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-03-015"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Passed over again by ship unto the other side, much people gathered unto him nigh the sea; Jairus, one of the rulers of the synagogue, fell at his feet and besought him greatly, my little daughter lieth at the point of death, come and lay thy hands on her that she may be healed and live; Jesus went with him, much people following and thronging: \"My little daughter lieth at the point of death: I pray thee, come and lay thy hands on her, that she may be healed; and she shall live.\" Ellicott notes the name given by Mark and Luke only, a Graecised Jair, and the narrative in a different connection elsewhere; Barnes glosses at the point of death as dying, in the last agonies; Henry reads a ruler addressing him with humility and importunity.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-03-016"
+    },
+    {
+      "assessment": "probable",
+      "claim": "A certain woman, which had an issue of blood twelve years, had suffered many things of many physicians, spent all that she had, and was nothing bettered but rather grew worse; hearing of Jesus she came in the press behind and touched his garment, saying, if I may touch but his clothes, I shall be whole; straightway the fountain of her blood was dried up, and she felt in her body that she was healed of that plague: \"And a certain woman, which had an issue of blood twelve years,\" \"For she said, If I may touch but his clothes, I shall be whole.\" Ellicott notes grew worse and felt in her body as graphic touches, consciousness as well as fact; Barnes reads the touch behind as avoiding notice, confidence with trembling; Henry reads physicians kept in hope while she had anything to give, then giving her up incurable. Wikipedia notes the two consecutive healings of women both using twelve.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-03-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus, immediately knowing in himself that virtue had gone out of him, turned in the press and said, who touched my clothes; the disciples answer, thou seest the multitude thronging thee, and sayest thou, who touched me; he looked round to see her, and she fearing and trembling, knowing what was done in her, fell down and told him all the truth; daughter, thy faith hath made thee whole, go in peace, and be whole of thy plague: \"Who touched my clothes?\" \"Daughter, thy faith hath made thee whole; go in peace, and be whole of thy plague.\" The question is probably purposeful disclosure, not information sought: Barnes says it was asked that she might confess the whole matter and the faith be manifested, virtue as power to heal, daughter as kindness dissipating fear; Ellicott takes virtue in the old medical sense of effective power, the looking round as continued, go in peace as go into peace; Henry reads no deficiency of spirits but pleasure in doing good, the cure warranted and ratified to her.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-03-018"
+    },
+    {
+      "assessment": "probable",
+      "claim": "While he yet spake, certain from the ruler of the synagogue's house said, thy daughter is dead, why troublest thou the Master any further; Jesus saith unto the ruler, be not afraid, only believe; and he suffered no man to follow him save Peter, and James, and John the brother of James: \"Thy daughter is dead: why troublest thou the Master any further?\" \"Be not afraid, only believe.\" Barnes reads the messengers as supposing power ended at death, not yet having seen the dead raised; Henry supposes the father at a pause, faith the remedy against disquieting grief and fear.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes and Henry as read.",
+      "id": "clm-mark-03-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] He cometh to the house and seeth the tumult, and them that wept and wailed greatly; why make ye this ado and weep, the damsel is not dead, but sleepeth; and they laughed him to scorn; putting them all out, he taketh the father and mother and them that were with him into where the damsel was lying: \"Why make ye this ado, and weep? the damsel is not dead, but sleepeth.\" \"And they laughed him to scorn.\" Whether sleepeth qualifies the death report or renames death is unsettled in the readings: Henry insists it was evident beyond dispute the child was really and truly dead, the laughing itself serving as proof, the noisy put out as unworthy witnesses; Barnes sends sleepeth to notes elsewhere without glossing it here, having read the messengers as taking her dead and his power at an end; Ellicott notes wailing as inarticulate cries and laughing as continuous action, likewise without settling the state. The King James Version text carries both dead (5:35) and sleepeth (5:39) unreconciled, and neither reading is adopted.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-03-020"
+    },
+    {
+      "assessment": "probable",
+      "claim": "He took the damsel by the hand and said unto her, Talitha cumi, which is, being interpreted, damsel, I say unto thee, arise; straightway the damsel arose and walked, for she was of the age of twelve years, and they were astonished with a great astonishment; he charged them straitly that no man should know it, and commanded that something should be given her to eat: \"Talitha cumi; which is, being interpreted, Damsel, I say unto thee, arise.\" \"And he charged them straitly that no man should know it; and commanded that something should be given her to eat.\" Ellicott takes the Aramaic syllables as the very words preserved, attracting special notice, the age given at the narrative's end against the beginning elsewhere as independence in handling materials, and the food as a fuller report from one present in the chamber; Barnes reads food as ordinary means sustaining what extraordinary power raised, full evidence of restored life; Henry reads concealment as reserving the proof till a greater instance. Wikipedia lists the Aramaic healing command among Mark's peculiar material.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-03-021"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 13,
+      "endVerse": 3,
+      "id": "conn-mark-03-001",
+      "note": "Targets Matthew 13:3 (\"And he spake many things unto them in parables, saying, Behold, a sower went forth to sow;\"). A sower going forth to sow in parables, beside the sower of Mark 4:3. Limits: parallel parable opening only; wording, setting, and the ascending yield scale differ in detail, and direction of dependence is not settled here.",
+      "startChapter": 13,
+      "startVerse": 3,
+      "type": "background"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 6,
+      "endVerse": 9,
+      "id": "conn-mark-03-002",
+      "note": "Targets Isaiah 6:9 (\"And he said, Go, and tell this people, Hear ye indeed, but understand not; and see ye indeed, but perceive not.\"). Hearing without understanding and seeing without perceiving, behind Mark 4:12. Limits: Mark gives the words without a quotation formula; whether purpose or result is meant, and the saying's original referent, remain debated and are not settled here.",
+      "startChapter": 6,
+      "startVerse": 9,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 15,
+      "id": "conn-mark-03-003",
+      "note": "Targets Matthew 5:15 (\"Neither do men light a candle, and put it under a bushel, but on a candlestick; and it giveth light unto all that are in the house.\"). A candle on a candlestick, not under a bushel, beside Mark 4:21. Limits: shared proverbial image only; the settings differ, house light there and parable disclosure here, and no dependence is claimed.",
+      "startChapter": 5,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "probable",
+      "endChapter": 11,
+      "endVerse": 6,
+      "id": "conn-mark-03-004",
+      "note": "Targets Ecclesiastes 11:6 (\"In the morning sow thy seed, and in the evening withhold not thine hand: for thou knowest not whether shall prosper, either this or that, or whether they both shall be alike good.\"). Sowing without knowing what shall prosper, beside seed growing he knoweth not how in Mark 4:27. Limits: thematic parallel for unknowing sowing only; the target counsels diligence across outcomes, Mark 4 describes kingdom growth, and no quotation is claimed.",
+      "startChapter": 11,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 13,
+      "endVerse": 31,
+      "id": "conn-mark-03-005",
+      "note": "Targets Matthew 13:31 (\"Another parable put he forth unto them, saying, The kingdom of heaven is like to a grain of mustard seed, which a man took, and sowed in his field:\"). Kingdom like a grain of mustard seed, beside Mark 4:30–31. Limits: parallel likeness only; Mark's likening question, great branches, and shadow differ in detail, kingdom of heaven stands against kingdom of God, and dependence direction is not settled.",
+      "startChapter": 13,
+      "startVerse": 31,
+      "type": "background"
+    },
+    {
+      "book": "Jonah",
+      "bookId": "jonah",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 16,
+      "id": "conn-mark-03-006",
+      "note": "Targets Jonah 1:16 (\"Then the men feared the LORD exceedingly, and offered a sacrifice unto the LORD, and made vows.\"). Men fearing exceedingly when the sea is stilled, beside they feared exceedingly in Mark 4:41. Limits: parallel fear after a stilled sea only; the target adds sacrifice and vows, Mark adds the question what manner of man, and no quotation is claimed.",
+      "startChapter": 1,
+      "startVerse": 16,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 8,
+      "endVerse": 28,
+      "id": "conn-mark-03-007",
+      "note": "Targets Matthew 8:28 (\"And when he was come to the other side into the country of the Gergesenes, there met him two possessed with devils, coming out of the tombs, exceeding fierce, so that no man might pass by that way.\"). Two possessed with devils from the tombs in the country of the Gergesenes, beside one man in the country of the Gadarenes in Mark 5:1–2. Limits: parallel encounter only; number and place name differ and remain debated, and neither telling is corrected from the other here.",
+      "startChapter": 8,
+      "startVerse": 28,
+      "type": "background"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 30,
+      "id": "conn-mark-03-008",
+      "note": "Targets Luke 8:30 (\"And Jesus asked him, saying, What is thy name? And he said, Legion: because many devils were entered into him.\"). The name Legion because many devils, beside my name is Legion, for we are many, in Mark 5:9. Limits: parallel naming only; what Legion denotes beyond multitude is not settled here.",
+      "startChapter": 8,
+      "startVerse": 30,
+      "type": "background"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 15,
+      "endVerse": 25,
+      "id": "conn-mark-03-009",
+      "note": "Targets Leviticus 15:25 (\"And if a woman have an issue of her blood many days out of the time of her separation, or if it run beyond the time of her separation; all the days of the issue of her uncleanness shall be as the days of her separation: she shall be unclean.\"). An issue of blood many days and uncleanness, beside the woman's twelve years in Mark 5:25. Limits: background for the condition's standing only; Mark names no uncleanness charge against her, and no enforcement history is imported.",
+      "startChapter": 15,
+      "startVerse": 25,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 9,
+      "endVerse": 24,
+      "id": "conn-mark-03-010",
+      "note": "Targets Matthew 9:24 (\"He said unto them, Give place: for the maid is not dead, but sleepeth. And they laughed him to scorn.\"). Not dead but sleepeth, and laughing to scorn, beside Mark 5:39–40. Limits: parallel saying only; whether sleepeth qualifies or renames death remains debated in Mark 5:35–40 and is not settled by the parallel.",
+      "startChapter": 9,
+      "startVerse": 24,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Undated Mark 4:1–5:43",
+    "note": "The text is anonymous, with traditional attribution to Mark the Evangelist, companion and interpreter of Peter in the Papias tradition, carried as reception; dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "mark",
+  "fullRange": {
+    "book": "Mark",
+    "bookId": "mark",
+    "endChapter": 5,
+    "endVerse": 43,
+    "startChapter": 4,
+    "startVerse": 1
+  },
+  "id": "category-mark-he-that-hath-ears-to-hear",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Mark",
+    "bookId": "mark",
+    "endChapter": 5,
+    "endVerse": 43,
+    "startChapter": 4,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "Mark category 03 (narrativeOrder 320) built from the approved research after source registration. 21 claims ({'debated': 6, 'probable': 15}), 10 connection objects from 10 connection rows (exact-target), coverage Mark 4:1–5:43. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (3) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-mark",
+    "source-ellicott-commentary-mark",
+    "source-henry-commentary-mark",
+    "source-king-james-version-mark",
+    "source-wikipedia-gospel-of-mark"
+  ],
+  "status": "in-review",
+  "title": "He That Hath Ears to Hear",
+  "topics": []
+}

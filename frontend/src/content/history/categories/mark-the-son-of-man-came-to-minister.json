@@ -1,0 +1,280 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, and synoptic relations are unsettled. The text names no author in this range. Wikipedia's *Gospel of Mark* article reports traditional attribution to Mark the Evangelist, a companion of Peter, with Papias tradition that John Mark recorded Peter's preaching as his interpreter, the author unnamed in the text as was common for ancient biography, and scholars divided between denying anyone named Mark wrote it, accepting John Mark, and positing a Mark unconnected to Peter; the same article dates the Gospel around 70 CE, usually through the chapter 13 discourse pointing to the First Jewish–Roman War and the temple's destruction, most placing it in the war's buildup, a plurality shortly after, Rome most often posited for a Gentile audience and Syria increasingly favoured, and most scholars since the nineteenth century holding Markan priority, Mark first and used by Matthew, Luke, and John, while its reliability for the historical Jesus and Wrede's messianic-secret reading remain debated. Barnes and Henry, by contrast, treat the narrative as settled history, Barnes repeatedly deferring to his Matthew notes and Henry supplying Matthew's and John's details into Mark. Neither side is settled and no date is assigned.",
+      "evidence": "Stored text for the range; positions paraphrased from Wikipedia, Barnes, and Henry as read.",
+      "id": "clm-mark-07-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Into the coasts of Judaea by the farther side of Jordan crowds resort and he teaches as he was wont; Pharisees tempt him on putting away a wife, Moses suffered a bill of divorcement, and the precept is ascribed to hardness of heart: \"Is it lawful for a man to put away his wife? tempting him.\" \"For the hardness of your heart he wrote you this precept.\" What the exchange settles is unsettled in the readings: Ellicott places a long harmonized interval, including Luke's journey material, between chapters 9 and 10, the farther side of Jordan implying a Peraean ministry related only by Luke, and notes Mark omitting Matthew's eunuch saying as ill-suited to Gentile readers; Henry reads a question well framed but ill meant, Moses permitting divorce lest worse follow, so that none should use the permission without owning the hardness; Barnes defers the whole question to his Matthew notes. The interval and the ruling's scope are not settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-07-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "From the beginning of the creation God made them male and female; a man shall leave father and mother and cleave to his wife; twain one flesh; what God hath joined together let not man put asunder: \"But from the beginning of the creation God made them male and female.\" \"What therefore God hath joined together, let not man put asunder.\" Henry probably reads the creation account as the controlling word against the temporary permission, one male and one female, cleaving as perpetuity, the union a divine institution not lightly untied.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Henry as read.",
+      "id": "clm-mark-07-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] In the house the disciples ask again, and the ruling is given for both sexes without exception stated: \"Whosoever shall put away his wife, and marry another, committeth adultery against her.\" \"And if a woman shall put away her husband, and be married to another, she committeth adultery.\" How this stands beside Matthew is unsettled: Ellicott calls the house detail and the woman's case peculiar to Mark, the only place the wife who divorces is distinctly sentenced, on grounds of indissolubility with one cause only permitting dissolution and further permission a concession to hardness; Barnes notes a Jewish wife's separation is not given by Moses' law, cases had occurred including Herod's wife, and the saying shows such separation no freedom from adultery, apt for apostles going to pagan nations; Henry imports Matthew's except-for-fornication clause into Mark's ruling and reads the woman's case as elopement by consent, no excuse. Mark's text states no exception, and none is imported here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-07-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Children are brought to be touched, disciples rebuke the bringers, he is much displeased and blesses them: \"Suffer the little children to come unto me, and forbid them not: for of such is the kingdom of God.\" \"Whosoever shall not receive the kingdom of God as a little child, he shall not enter therein.\" Ellicott probably reads Mark's much displeased, the receiving saying shared with Luke, and the folding in arms with definite blessing as Mark's own touches, receiving as simplicity, faith, humility, and love; Barnes takes touch as hands laid on in prayer and blessing, the child-spirit as teachable and humble; Henry takes the children as brought for their souls' good, not bodily cure.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-07-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] One runs and kneels, Good Master, what shall I do to inherit eternal life; none good but God; commandments named with defraud not; all observed from youth; beholding him Jesus loved him, one thing lacking, sell and give to the poor, take up the cross and follow; he goes away grieved, having great possessions: \"Why callest thou me good? there is none good but one, that is, God.\" \"One thing thou lackest: go thy way, sell whatsoever thou hast, and give to the poor, and thou shalt have treasure in heaven: and come, take up the cross, and follow me.\" Identity and demand are unsettled in the readings: Mark names neither youth nor ruler, Henry supplying both from Matthew and Luke and reading a hopeful meeting and sorrowful parting, the command a trial of whether riches or eternal life held the heart; Ellicott marks running and kneeling, inherit, defraud not as a special application of the tenth commandment, the loving look, and take up the cross as Mark's peculiar details, the good question forcing the seeker back on absolute goodness; Barnes reads the love as natural affection for amiable morality, the one thing a test whether God or wealth was loved supremely. Neither identity nor the demand's universality is settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-07-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] How hardly shall they that have riches enter the kingdom; disciples astonished; children, how hard for them that trust in riches; camel through a needle's eye; who then can be saved; with men impossible, with God all things possible: \"It is easier for a camel to go through the eye of a needle, than for a rich man to enter into the kingdom of God.\" \"With men it is impossible, but not with God: for with God all things are possible.\" The saying's edge is unsettled: Ellicott argues the trust-in-riches words are wanting in the best manuscripts, added to tone down the warning, leaving how hard it is to enter, hardest for the rich; Henry keeps them, danger lying not in having but trusting, and reports attempts to narrow camel and needle — a strait wicket-gate a camel must kneel unloaded through, or a cable-rope untwisted thread by thread — without the text naming either; Barnes reads children as affection with reproof for slowness. Text and image are not settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-07-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Peter has left all; no man leaving house, kin, wife, children, or lands for his sake and the gospel's but receives a hundredfold now in this time, with persecutions, and in the world to come eternal life; many first shall be last: \"But he shall receive an hundredfold now in this time, houses, and brethren, and sisters, and mothers, and children, and lands, with persecutions; and in the world to come eternal life.\" Barnes probably reads the hundredfold not literally but as compensation in pardon, favour, peace, and spiritual kin, persecutions necessarily met amid it; Ellicott notes Mark omitting Peter's what-shall-we-have question, the thrones promise, and the labourers parable, with persecutions peculiar to Mark; Henry reads equivalent comfort now, persecutions among the receivings, eternal life beyond.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-07-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] In the way going up to Jerusalem Jesus goes before, they are amazed and afraid, and the Twelve are told what shall happen: \"Behold, we go up to Jerusalem; and the Son of man shall be delivered unto the chief priests, and unto the scribes; and they shall condemn him to death, and shall deliver him to the Gentiles:\" \"And they shall mock him, and shall scourge him, and shall spit upon him, and shall kill him: and the third day he shall rise again.\" What the prediction evidences is unsettled: Henry reads perfect foresight of death and its aggravating circumstances, boldly met; Barnes reads a fearless leader exposing himself rather than his followers, their amazement that knowing he persevered; Ellicott reads a vivid reproduction of remembered feeling, other disciples beyond the Twelve implied, spitting shared with Luke against Matthew; Wikipedia's article reports scholars divided over prediction and dating, some arguing the historical Jesus predicted the temple's destruction, the discourse usually dating the Gospel around the war. Prediction as presented is not converted into a dating proof here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-07-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] James and John ask whatsoever they desire, seats right and left in glory; ye know not what ye ask, cup and baptism they shall share, seats for whom prepared: \"Grant unto us that we may sit, one on thy right hand, and the other on thy left hand, in thy glory.\" \"Ye shall indeed drink of the cup that I drink of; and with the baptism that I am baptized withal shall ye be baptized:\" Who asks and what is promised are unsettled: Mark has the brothers come themselves, Barnes supplying their mother as intermediary from Matthew and Henry harmonizing mother presenting and sons seconding; Ellicott notes the baptism clause originally Mark's, added by Matthew's transcribers, and the seats saying better read without the interpolated words, disclaiming arbitrary giving, not power. The reports are recorded, not harmonized.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-07-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The ten are displeased; Gentile rulers exercise lordship, but among you greatness is ministry and chiefest servant of all, for the Son of man came to minister and give his life a ransom for many: \"But so shall it not be among you: but whosoever will be great among you, shall be your minister:\" \"For even the Son of man came not to be ministered unto, but to minister, and to give his life a ransom for many.\" The ransom's mechanism is unsettled in the readings: Henry reads form of a servant and obedience to death, dying for the benefit of good people as pattern for living for theirs; Ellicott notes shall-be minister and servant against let-him-be; Wikipedia's article reports the suffering-servant frame, disciples failing to understand, and titles whose first-century meaning is not clear, Son of Man rooted in Daniel's dominion and glory. No atonement theory is asserted from the saying here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Ellicott, and Henry as read.",
+      "id": "clm-mark-07-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] At Jericho blind Bartimaeus begs, cries Son of David have mercy against charges to hold his peace, is called, casts away his garment, asks sight, and follows in the way: \"Jesus, thou son of David, have mercy on me.\" \"Go thy way; thy faith hath made thee whole. And immediately he received his sight, and followed Jesus in the way.\" Number and detail are unsettled: Barnes notes Matthew says two, Mark one well-known man, not denying another, the garment cast off in joy to run unimpeded; Henry agrees two in Matthew, one here and in Luke, if two there was one, the name perhaps son of a blind man; Ellicott notes Mark and Matthew placing it leaving Jericho, one named man, Greek name with Aramaic Bar, call him and leaping up in better manuscripts, Rabboni as reverent address, and following reasonably inferred into the Jerusalem company. One or two is not settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-07-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Near Bethphage and Bethany at the mount of Olives two disciples find a colt tied whereon never man sat, loose him on the Lord's need, and are let go: \"Go your way into the village over against you: and as soon as ye be entered into it, ye shall find a colt tied, whereon never man sat; loose him, and bring him.\" Ellicott probably reads better manuscripts giving Bethany only, Mark with Luke and John omitting Matthew's she-ass and its Zechariah stress, never-sat shared with Luke, and the crossroads door as characteristic personal-observation detail; Barnes takes two ways met as a public crossroads, the bystanders' question as one of authority; Henry reads knowledge of things distant and power over wills.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-07-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Garments on the colt and in the way, branches strawed, Hosanna and kingdom of David cried, Jesus enters temple, looks round, eventide come, withdraws to Bethany: \"Hosanna; Blessed is he that cometh in the name of the Lord:\" \"Blessed be the kingdom of our father David, that cometh in the name of the Lord: Hosanna in the highest.\" Chronology is unsettled: Ellicott marks branches word and kingdom shout as Mark's alone, better manuscripts reading from the fields and omitting strawed, and an apparent discrepancy with Matthew and Luke on eventide, Mark's precision prima facie in its favour, eventide covering hours before sunset; Henry reads a mean outside and great inside, borrowed colt, hosannas as welcome and good wishes, temple viewed in silence with reform deferred to morning; Barnes takes temple as courts, looking round as examining abuses corrected next day, eventide after the evening sacrifice. Same-day or next-day cleansing is not settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-07-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] On the morrow, hungry from Bethany, he finds leaves only on a fig tree afar off, for the time of figs was not yet, and says no man eat fruit of thee hereafter for ever, disciples hearing: \"And seeing a fig tree afar off having leaves, he came, if haply he might find any thing thereon: and when he came to it, he found nothing but leaves; for the time of figs was not yet.\" Season and sense are unsettled: Ellicott argues precocious foliage suggested early figs, yet season even of earliest fruit had not come, afar off implying keener hunger, with a chronological difficulty beside Matthew; Henry reads leaves without one fig, an example to the men of that generation, type of the Jewish church's doom, curse reversing be fruitful; Barnes takes curse as devote to destruction, not blame. Symbolic referent is not settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-07-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] In the temple sellers and buyers are cast out, tables and seats overthrown, no vessel suffered through, house of prayer of all nations against den of thieves taught, scribes and chief priests seek destruction fearing him, at even he leaves the city: \"Is it not written, My house shall be called of all nations the house of prayer? but ye have made it a den of thieves.\" One cleansing or two is unsettled: Henry reads this as a second clearing, John recording an earlier house-of-merchandise charge at the ministry's beginning, now den of thieves after attempts to stone him and traders cheating country people, all nations against Jews only; Ellicott marks vessel and feared him as Mark's alone, with Matthew's temple healings and children omitted; Barnes takes vessel as merchandise implements, astonished people making him popular and authorities envious. Mark presents one cleansing here, and no second is imported as settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-07-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] In the morning the fig tree is dried up from the roots, Peter remembers, and faith, mountain, prayer, and forgiveness are taught, closing if ye do not forgive neither will your Father forgive: \"Have faith in God.\" \"And when ye stand praying, forgive, if ye have ought against any: that your Father also which is in heaven may forgive you your trespasses.\" Wording and scope are unsettled: Ellicott notes Peter and have-faith-in-God as Mark's alone, better manuscripts reading the thing cometh to pass and believe ye received, promise chiefly for spiritual blessings yet psychologically true, forgiveness excluding vindictive prayer; Henry applies mountain to apostolic miracle-faith and to spiritual mountains of guilt and corruption, standing as customary posture, unforgiveness a bar to pardon; Barnes reads faith of God as strong confidence, posture secondary to heart. Verse 11:26 is a saying present in some witnesses, and its textual status remains unsettled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-07-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Again in Jerusalem, walking in the temple, chief priests, scribes, and elders ask by what authority; John's baptism from heaven or of men is counter-asked; they reason, fear the people counting John a prophet indeed, answer we cannot tell, and are refused an answer: \"By what authority doest thou these things? and who gave thee this authority to do these things?\" \"The baptism of John, was it from heaven, or of men? answer me.\" \"Neither do I tell you by what authority I do these things.\" Ellicott probably reads walking as Mark's peculiar detail, prophet indeed as graphic emphasis, we do not know as the better rendering with stress on I; Henry reads a Sanhedrim examination, doctrine and baptism near akin to John's, dilemma confounding men contending not for truth but victory.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Ellicott and Henry as read.",
+      "id": "clm-mark-07-018"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 27,
+      "id": "conn-mark-07-001",
+      "note": "Targets Genesis 1:27 (\"So God created man in his own image, in the image of God created he him; male and female created he them.\"). Male and female created, beside from the beginning God made them male and female in Mark 10:6. Limits: background for the creation wording only; the target states image and sexes without marriage or divorce, and no ruling is imported from it.",
+      "startChapter": 1,
+      "startVerse": 27,
+      "type": "background"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 24,
+      "id": "conn-mark-07-002",
+      "note": "Targets Genesis 2:24 (\"Therefore shall a man leave his father and his mother, and shall cleave unto his wife: and they shall be one flesh.\"). Leave, cleave, one flesh, beside Mark 10:7–8. Limits: the target is quoted in substance in Mark; its original setting is not settled by Mark's use, and no exception or case law is imported.",
+      "startChapter": 2,
+      "startVerse": 24,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 24,
+      "endVerse": 1,
+      "id": "conn-mark-07-003",
+      "note": "Targets Deuteronomy 24:1 (\"When a man hath taken a wife, and married her, and it come to pass that she find no favour in his eyes, because he hath found some uncleanness in her: then let him write her a bill of divorcement, and give it in her hand, and send her out of his house.\"). Bill of divorcement, beside Moses suffered in Mark 10:4. Limits: background for the permission named only; uncleanness, remarriage, and enforcement are not imported into Mark 10:2–12.",
+      "startChapter": 24,
+      "startVerse": 1,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 19,
+      "endVerse": 9,
+      "id": "conn-mark-07-004",
+      "note": "Targets Matthew 19:9 (\"And I say unto you, Whosoever shall put away his wife, except it be for fornication, and shall marry another, committeth adultery: and whoso marrieth her which is put away doth commit adultery.\"). The exception stated, beside Mark 10:11 stating none and adding the woman's case. Limits: parallel recorded without harmonizing; direction of dependence and whether the exception qualifies Mark remain debated and are not settled here.",
+      "startChapter": 19,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 20,
+      "endVerse": 28,
+      "id": "conn-mark-07-005",
+      "note": "Targets Matthew 20:28 (\"Even as the Son of man came not to be ministered unto, but to minister, and to give his life a ransom for many.\"). Ransom saying in parallel, beside Mark 10:45. Limits: agreement of wording only; no atonement mechanism is imported from either passage into the other.",
+      "startChapter": 20,
+      "startVerse": 28,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 18,
+      "endVerse": 38,
+      "id": "conn-mark-07-006",
+      "note": "Targets Luke 18:38 (\"And he cried, saying, Jesus, thou son of David, have mercy on me.\"). Son of David cry, beside Bartimaeus in Mark 10:47–48. Limits: parallel cry only; one blind man or two, and entering or leaving Jericho, remain debated and are not settled here.",
+      "startChapter": 18,
+      "startVerse": 38,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 118,
+      "endVerse": 26,
+      "id": "conn-mark-07-007",
+      "note": "Targets Psalms 118:26 (\"Blessed be he that cometh in the name of the LORD: we have blessed you out of the house of the LORD.\"). Blessed is he that cometh, beside Mark 11:9. Limits: the psalm wording is claimed as presented in Mark; the psalm's original referent is not settled by the entry shout.",
+      "startChapter": 118,
+      "startVerse": 26,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Zechariah",
+      "bookId": "zechariah",
+      "confidence": "debated",
+      "endChapter": 9,
+      "endVerse": 9,
+      "id": "conn-mark-07-008",
+      "note": "Targets Zechariah 9:9 (\"Rejoice greatly, O daughter of Zion; shout, O daughter of Jerusalem: behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.\"). King lowly on a colt, beside Mark 11:2–7, where no fulfilment citation is stated. Limits: thematic parallel only; Mark does not quote the verse, Matthew's she-ass stress is not imported, and Zechariah's referent remains as graded for Zechariah itself.",
+      "startChapter": 9,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 56,
+      "endVerse": 7,
+      "id": "conn-mark-07-009",
+      "note": "Targets Isaiah 56:7 (\"Even them will I bring to my holy mountain, and make them joyful in my house of prayer: their burnt offerings and their sacrifices shall be accepted upon mine altar; for mine house shall be called an house of prayer for all people.\"). House of prayer for all people, beside of all nations in Mark 11:17. Limits: wording relation claimed as presented; Isaiah's original horizon is not settled by Mark's temple charge.",
+      "startChapter": 56,
+      "startVerse": 7,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 11,
+      "id": "conn-mark-07-010",
+      "note": "Targets Jeremiah 7:11 (\"Is this house, which is called by my name, become a den of robbers in your eyes? Behold, even I have seen it, saith the LORD.\"). Den of robbers, beside den of thieves in Mark 11:17. Limits: the charge's wording only; Jeremiah's temple sermon setting is not imported as Mark's chronology.",
+      "startChapter": 7,
+      "startVerse": 11,
+      "type": "prophetic-reference"
+    }
+  ],
+  "date": {
+    "label": "Undated Mark 10:1–11:33",
+    "note": "The text is anonymous, with traditional attribution to Mark the Evangelist, companion and interpreter of Peter in the Papias tradition, carried as reception; dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "mark",
+  "fullRange": {
+    "book": "Mark",
+    "bookId": "mark",
+    "endChapter": 11,
+    "endVerse": 33,
+    "startChapter": 10,
+    "startVerse": 1
+  },
+  "id": "category-mark-the-son-of-man-came-to-minister",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Mark",
+    "bookId": "mark",
+    "endChapter": 11,
+    "endVerse": 33,
+    "startChapter": 10,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "Mark category 07 (narrativeOrder 324) built from the approved research after source registration. 18 claims ({'debated': 13, 'probable': 5}), 10 connection objects from 10 connection rows (exact-target), coverage Mark 10:1–11:33. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (10) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-mark",
+    "source-ellicott-commentary-mark",
+    "source-henry-commentary-mark",
+    "source-king-james-version-mark",
+    "source-wikipedia-gospel-of-mark"
+  ],
+  "status": "in-review",
+  "title": "The Son of Man Came to Minister",
+  "topics": []
+}

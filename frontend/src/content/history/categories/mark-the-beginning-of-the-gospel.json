@@ -1,0 +1,292 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, and synoptic relations are unsettled. The text names no author. Wikipedia's article reports the traditional attribution to Mark the Evangelist, companion and interpreter of Peter in the Papias tradition, beside scholars who deny the gospel was written by anyone named Mark, others who accept John Mark, and others who argue for a Mark not mentioned in the Bible or connected to Peter; it dates the gospel around 70 CE, most scholars placing it in the buildup of the First Jewish-Roman War (65–70) and a plurality shortly afterwards (71–75), with a growing consensus for the early to mid-70s, and reports that most scholars since the nineteenth century have held Markan priority, Mark first and used by Matthew, Luke, and John, while the reliability and direction questions remain debated. Barnes, by contrast, treats Mark as Peter's companion writing under Peter's eye with his approbation, at Rome between 56 and 63, and Henry likewise presents Mark as Peter's disciple and interpreter writing a concise gospel, largely repeating Matthew with added circumstances. Neither side is settled and no date is assigned.",
+      "evidence": "Positions paraphrased from Wikipedia, Barnes, and Henry as read.",
+      "id": "clm-mark-01-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The beginning of the gospel of Jesus Christ, the Son of God, as it is written in the prophets, behold, I send my messenger before thy face, and the voice of one crying in the wilderness, prepare ye the way of the Lord: \"The beginning of the gospel of Jesus Christ, the Son of God;\" \"As it is written in the prophets, Behold, I send my messenger before thy face, which shall prepare thy way before thee.\" \"The voice of one crying in the wilderness, Prepare ye the way of the Lord, make his paths straight.\" What the title and citation denote is unsettled in the readings: Ellicott takes the opening as a transition stage in the word gospel, between good news of the kingdom and a book recording the Lord's life, and notes the better manuscripts give the more accurate reference in Esaias the prophet, while judging it more probable that a transcriber specialised a general reference than the reverse, the quotation being composite; Barnes takes gospel as the good tidings respecting salvation, with reference to John's preaching rather than a history, mentions prophets without specifying which, and finds the places in Malachi and Isaiah; Henry reads quotations borrowed from two prophecies, Isaiah the longest and Malachi the latest, both speaking to the beginning of the gospel in John's ministry, and the Son of God as the foundation truth the gospel is written to demonstrate; Wikipedia reports Son of God as the most important title in Mark, appearing at the baptism and transfiguration, while what it meant to Mark and his first-century audience is not clear. The wording and the title's force are not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-01-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "John did baptize in the wilderness, and preach the baptism of repentance for the remission of sins; and there went out unto him all the land of Judaea, and they of Jerusalem, and were all baptized of him in the river of Jordan, confessing their sins: \"John did baptize in the wilderness, and preach the baptism of repentance for the remission of sins.\" \"And there went out unto him all the land of Judaea, and they of Jerusalem, and were all baptized of him in the river of Jordan, confessing their sins.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-mark-01-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "John was clothed with camel's hair, and with a girdle of a skin about his loins, and he did eat locusts and wild honey; and preached, there cometh one mightier than I after me, the latchet of whose shoes I am not worthy to stoop down and unloose; I indeed have baptized you with water, but he shall baptize you with the Holy Ghost: \"And John was clothed with camel's hair, and with a girdle of a skin about his loins; and he did eat locusts and wild honey;\" \"And preached, saying, There cometh one mightier than I after me, the latchet of whose shoes I am not worthy to stoop down and unloose.\" \"I indeed have baptized you with water: but he shall baptize you with the Holy Ghost.\" The latchet is probably the thong or lace fastening the sandal, stooping to loosen it being a servant's menial act, and the baptism of repentance probably the sign presupposing repentance: Ellicott glosses latchet so, notes Mark omits the fire Matthew joins with the Holy Ghost, possibly as less intelligible to Gentile readers, and takes the phrase as the sign connected with repentance; Henry reads John's dress and food as self-denial and contempt of dainties, and the mightier one as able to baptize with the Holy Ghost and purify by his graces.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Ellicott and Henry as read.",
+      "id": "clm-mark-01-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus came from Nazareth of Galilee, and was baptized of John in Jordan; and straightway coming up out of the water, he saw the heavens opened, and the Spirit like a dove descending upon him; and there came a voice from heaven, thou art my beloved Son, in whom I am well pleased: \"And it came to pass in those days, that Jesus came from Nazareth of Galilee, and was baptized of John in Jordan.\" \"And straightway coming up out of the water, he saw the heavens opened, and the Spirit like a dove descending upon him:\" \"And there came a voice from heaven, saying, Thou art my beloved Son, in whom I am well pleased.\" When and in what sense sonship is presented is unsettled in the readings: Wikipedia reports that Mark does not explicitly state what Son of God means nor when the sonship was conferred, one reading taking Jesus to become God's son at his baptism and others disputing this and holding he is already presented as God's son before it, with the title's Jewish meanings ranging from angel, nation, suffering righteous man, or earthly king adopted at enthronement; Ellicott connects the title in the gospel's heading with Peter's confession and takes the voice as recognising the Messiah as God's Son in the Old Testament sense, with complete understanding between Father and Son; Henry reads the voice as encouragement, the beloved Son emptied and made of no reputation yet beloved still, and the dove as the Spirit descending and working. The timing and sense are not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia, Ellicott, and Henry as read.",
+      "id": "clm-mark-01-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Immediately the Spirit driveth him into the wilderness; and he was there forty days, tempted of Satan, and was with the wild beasts, and the angels ministered unto him: \"And immediately the Spirit driveth him into the wilderness.\" \"And he was there in the wilderness forty days, tempted of Satan; and was with the wild beasts; and the angels ministered unto him.\" The wild beasts probably mark desolation and danger, and the angels' ministry probably follows the forty days: Barnes takes the beasts as showing the desolation and danger of the dwelling, the temptations stronger amid want and perils, and the ministry as after the days of temptation expired; Ellicott notes Mark's characteristic immediately and stronger driveth, without the three separate acts Matthew and Luke give, the beasts adding terror and protection alike; Henry reads preservation from the beasts as the Father's care and a foretaste of the inhumanity of the generation.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-01-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "Now after that John was put in prison, Jesus came into Galilee, preaching the gospel of the kingdom of God, and saying, the time is fulfilled, and the kingdom of God is at hand: repent ye, and believe the gospel: \"Now after that John was put in prison, Jesus came into Galilee, preaching the gospel of the kingdom of God,\" \"And saying, The time is fulfilled, and the kingdom of God is at hand: repent ye, and believe the gospel.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-mark-01-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "As he walked by the sea of Galilee, he saw Simon and Andrew his brother casting a net into the sea, for they were fishers; and Jesus said, come ye after me, and I will make you to become fishers of men; and straightway they forsook their nets, and followed him: \"Now as he walked by the sea of Galilee, he saw Simon and Andrew his brother casting a net into the sea: for they were fishers.\" \"And Jesus said unto them, Come ye after me, and I will make you to become fishers of men.\" \"And straightway they forsook their nets, and followed him.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-mark-01-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "He saw James the son of Zebedee, and John his brother, who also were in the ship mending their nets; and straightway he called them, and they left their father Zebedee in the ship with the hired servants, and went after him: \"And when he had gone a little farther thence, he saw James the son of Zebedee, and John his brother, who also were in the ship mending their nets.\" \"And straightway he called them: and they left their father Zebedee in the ship with the hired servants, and went after him.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-mark-01-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "They went into Capernaum, and straightway on the sabbath day he entered into the synagogue, and taught; and they were astonished at his doctrine, for he taught them as one that had authority, and not as the scribes: \"And they went into Capernaum; and straightway on the sabbath day he entered into the synagogue, and taught.\" \"And they were astonished at his doctrine: for he taught them as one that had authority, and not as the scribes.\" The teaching probably came by the synagogue custom of inviting a visitor to address the people after the reading: Barnes describes the presiding elder inviting anyone who chose to address the people, Jesus often using the privilege though neither Levitical priest nor synagogue officer; Henry contrasts scribes expounding by rote with teaching from knowledge of God's mind and commission to declare it.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes and Henry as read.",
+      "id": "clm-mark-01-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "There was in their synagogue a man with an unclean spirit, and he cried out, let us alone, what have we to do with thee, thou Jesus of Nazareth, art thou come to destroy us, I know thee who thou art, the Holy One of God; and Jesus rebuked him, hold thy peace, and come out of him; and when the unclean spirit had torn him, and cried with a loud voice, he came out of him: \"And there was in their synagogue a man with an unclean spirit; and he cried out,\" \"Saying, Let us alone; what have we to do with thee, thou Jesus of Nazareth? art thou come to destroy us? I know thee who thou art, the Holy One of God.\" \"And Jesus rebuked him, saying, Hold thy peace, and come out of him.\" \"And when the unclean spirit had torn him, and cried with a loud voice, he came out of him.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-mark-01-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] They were all amazed, insomuch that they questioned among themselves, what thing is this, what new doctrine is this, for with authority commandeth he even the unclean spirits, and they do obey him; and immediately his fame spread abroad throughout all the region round about Galilee: \"And they were all amazed, insomuch that they questioned among themselves, saying, What thing is this? what new doctrine is this? for with authority commandeth he even the unclean spirits, and they do obey him.\" \"And immediately his fame spread abroad throughout all the region round about Galilee.\" Why recognition comes from the spirit and amazement from the crowd, and what the silencing means, is unsettled in the readings: Wikipedia reports the messianic secret identified by Wrede in 1901 — silencing of demons, obtuseness of disciples, concealment in parables — as fictions arising from tension between post-resurrection belief and historical reality, with continuing debate over how far the secret originated with Mark, how far from tradition, and how far it represents Jesus' self-understanding; Barnes takes the power as new to them, done by a word in Jesus' own name and authority, the impression spreading that he was the Messiah; Henry reads the confession as extorted, knowledge without faith or love, and the muzzle as disdaining such acknowledgment. The function of the secrecy is not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia, Barnes, and Henry as read.",
+      "id": "clm-mark-01-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "Forthwith, when they were come out of the synagogue, they entered into the house of Simon and Andrew, with James and John; but Simon's wife's mother lay sick of a fever, and anon they tell him of her; and he came and took her by the hand, and lifted her up, and immediately the fever left her, and she ministered unto them: \"And forthwith, when they were come out of the synagogue, they entered into the house of Simon and Andrew, with James and John.\" \"But Simon's wife's mother lay sick of a fever, and anon they tell him of her.\" \"And he came and took her by the hand, and lifted her up; and immediately the fever left her, and she ministered unto them.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-mark-01-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] At even, when the sun did set, they brought unto him all that were diseased, and them that were possessed with devils; and all the city was gathered together at the door; and he healed many that were sick of divers diseases, and cast out many devils, and suffered not the devils to speak, because they knew him: \"And at even, when the sun did set, they brought unto him all that were diseased, and them that were possessed with devils.\" \"And all the city was gathered together at the door.\" \"And he healed many that were sick of divers diseases, and cast out many devils; and suffered not the devils to speak, because they knew him.\" The reason for the silencing is unsettled in the readings: Barnes takes the devils to know he was the Messiah and Jesus not desirous at that time that it be publicly known, the time not yet come to promulgate it; Henry reads the silencing as refusing a confession that would cloak malicious designs, or as not permitting them to say they knew him; Wikipedia carries the same silencing inside the debated messianic-secret framework, its origin in Mark, tradition, or Jesus' practice remaining open. The reason is not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia, Barnes, and Henry as read.",
+      "id": "clm-mark-01-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "In the morning, rising up a great while before day, he went out, and departed into a solitary place, and there prayed; and Simon and they that were with him followed after him; and when they had found him, they said, all men seek for thee: \"And in the morning, rising up a great while before day, he went out, and departed into a solitary place, and there prayed.\" \"And Simon and they that were with him followed after him.\" \"And when they had found him, they said unto him, All men seek for thee.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-mark-01-015"
+    },
+    {
+      "assessment": "probable",
+      "claim": "He said, let us go into the next towns, that I may preach there also, for therefore came I forth; and he preached in their synagogues throughout all Galilee, and cast out devils: \"And he said unto them, Let us go into the next towns, that I may preach there also: for therefore came I forth.\" \"And he preached in their synagogues throughout all Galilee, and cast out devils.\" Came I forth probably means sent forth to preach beyond one town: Barnes takes it as came forth from God, sent not to preach at Capernaum only but throughout the region, the next towns being unwalled places between cities and villages; Henry reads Capernaum as not to have the monopoly of the preaching and miracles, the villages about sharing the work.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes and Henry as read.",
+      "id": "clm-mark-01-016"
+    },
+    {
+      "assessment": "probable",
+      "claim": "There came a leper to him, beseeching him, and kneeling down to him, and saying, if thou wilt, thou canst make me clean; and Jesus, moved with compassion, put forth his hand, and touched him, and saith, I will, be thou clean: \"And there came a leper to him, beseeching him, and kneeling down to him, and saying unto him, If thou wilt, thou canst make me clean.\" \"And Jesus, moved with compassion, put forth his hand, and touched him, and saith unto him, I will; be thou clean.\" Make me clean probably means heal and restore to legal cleanness and the congregation's privileges, the touch crossing the law's uncleanness: Barnes glosses it so, the touch evidencing power already put forth and the man regarded as already clean; Henry reads kneeling humility, firm belief in power applied to his own case, submission to Christ's will, and compassion as power employed by pity.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes and Henry as read.",
+      "id": "clm-mark-01-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "As soon as he had spoken, immediately the leprosy departed from him, and he was cleansed; and he straitly charged him, and forthwith sent him away, and saith, see thou say nothing to any man, but go thy way, shew thyself to the priest, and offer for thy cleansing those things which Moses commanded, for a testimony unto them: \"And as soon as he had spoken, immediately the leprosy departed from him, and he was cleansed.\" \"And he straitly charged him, and forthwith sent him away;\" \"And saith unto him, See thou say nothing to any man: but go thy way, shew thyself to the priest, and offer for thy cleansing those things which Moses commanded, for a testimony unto them.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-mark-01-018"
+    },
+    {
+      "assessment": "probable",
+      "claim": "He went out, and began to publish it much, and to blaze abroad the matter, insomuch that Jesus could no more openly enter into the city, but was without in desert places, and they came to him from every quarter: \"But he went out, and began to publish it much, and to blaze abroad the matter, insomuch that Jesus could no more openly enter into the city, but was without in desert places: and they came to him from every quarter.\" Could no more probably denotes difficulty and impropriety from the crowds rather than natural inability: Barnes glosses it so, the city drawing crowds too great to accommodate or apt to excite rulers' opposition; Henry likewise takes the streets as unable to hold the multitudes, obliging desert places, not persecution.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes and Henry as read.",
+      "id": "clm-mark-01-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The strait charge, the silence commanded, and the publishing that followed are presented together: \"And he straitly charged him, and forthwith sent him away;\" \"And saith unto him, See thou say nothing to any man: but go thy way, shew thyself to the priest, and offer for thy cleansing those things which Moses commanded, for a testimony unto them.\" \"But he went out, and began to publish it much, and to blaze abroad the matter, insomuch that Jesus could no more openly enter into the city, but was without in desert places: and they came to him from every quarter.\" Why silence was commanded, and how the publishing is to be judged, is unsettled in the readings: Barnes takes the testimony as evidence to the people of a real cure, the priest's judgment decisive, and the leper as following natural feeling rather than the command; Henry reads the silence as humility and self-denial, avoiding noise, offence to government, and ostentation, while leaving the publishing uncertain — good design, yet orders that ought to have been observed, its only ill effect the crowd; Wikipedia's debated secrecy framework leaves whether such charges come from Mark, tradition, or Jesus' practice open. The purpose and judgment are not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia, Barnes, and Henry as read.",
+      "id": "clm-mark-01-020"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 1,
+      "id": "conn-mark-01-001",
+      "note": "Targets Genesis 1:1 (\"In the beginning God created the heaven and the earth.\"). Beginning answering beginning, beside the beginning of the gospel in Mark 1:1. Limits: thematic echo of the opening word only; the target speaks of creation, Mark 1:1 of the gospel of Jesus Christ, and no quotation is claimed.",
+      "startChapter": 1,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Malachi",
+      "bookId": "malachi",
+      "confidence": "debated",
+      "endChapter": 3,
+      "endVerse": 1,
+      "id": "conn-mark-01-002",
+      "note": "Targets Malachi 3:1 (\"Behold, I will send my messenger, and he shall prepare the way before me: and the LORD, whom ye seek, shall suddenly come to his temple, even the messenger of the covenant, whom ye delight in: behold, he shall come, saith the LORD of hosts.\"). A messenger sent to prepare the way, beside the messenger saying quoted in Mark 1:2. Limits: the target's messenger and temple coming are not imported whole, the citation in Mark is composite, and identifying the messenger with John is the gospel's presentation, debated in the readings and not settled here.",
+      "startChapter": 3,
+      "startVerse": 1,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 40,
+      "endVerse": 3,
+      "id": "conn-mark-01-003",
+      "note": "Targets Isaiah 40:3 (\"The voice of him that crieth in the wilderness, Prepare ye the way of the LORD, make straight in the desert a highway for our God.\"). The voice crying in the wilderness preparing the way, beside Mark 1:3. Limits: the target continues with a highway in the desert for our God where Mark has straight paths for the Lord, the attribution wording at Mark 1:2 varies in the readings, and the original referent is not settled here.",
+      "startChapter": 40,
+      "startVerse": 3,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 2,
+      "endVerse": 7,
+      "id": "conn-mark-01-004",
+      "note": "Targets Psalms 2:7 (\"I will declare the decree: the LORD hath said unto me, Thou art my Son; this day have I begotten thee.\"). Thou art my Son, beside the heavenly voice of Mark 1:11. Limits: thematic sonship parallel only; the target is a royal decree with begetting language, and when and in what sense Mark presents sonship remains debated and is not settled here.",
+      "startChapter": 2,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 3,
+      "endVerse": 11,
+      "id": "conn-mark-01-005",
+      "note": "Targets Matthew 3:11 (\"I indeed baptize you with water unto repentance: but he that cometh after me is mightier than I, whose shoes I am not worthy to bear: he shall baptize you with the Holy Ghost, and with fire:\"). Baptism with water, a mightier one coming, and baptism with the Holy Ghost, beside Mark 1:7–8. Limits: parallel account only, direction of dependence debated and not settled; the target adds repentance and fire and bearing shoes where Mark has stooping to unloose the latchet.",
+      "startChapter": 3,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 3,
+      "endVerse": 16,
+      "id": "conn-mark-01-006",
+      "note": "Targets Matthew 3:16 (\"And Jesus, when he was baptized, went up straightway out of the water: and, lo, the heavens were opened unto him, and he saw the Spirit of God descending like a dove, and lighting upon him:\"). Heavens opened and the Spirit descending like a dove, beside Mark 1:10. Limits: parallel account only, direction of dependence debated; the target has heavens opened unto him and lighting upon him where Mark has him seeing them opened.",
+      "startChapter": 3,
+      "startVerse": 16,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 4,
+      "endVerse": 19,
+      "id": "conn-mark-01-007",
+      "note": "Targets Matthew 4:19 (\"And he saith unto them, Follow me, and I will make you fishers of men.\"). Follow me, and I will make you fishers of men, beside Mark 1:17. Limits: parallel call saying only, direction of dependence debated; the target does not name Simon and Andrew in this verse or record the nets forsaken.",
+      "startChapter": 4,
+      "startVerse": 19,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 4,
+      "endVerse": 34,
+      "id": "conn-mark-01-008",
+      "note": "Targets Luke 4:34 (\"Saying, Let us alone; what have we to do with thee, thou Jesus of Nazareth? art thou come to destroy us? I know thee who thou art; the Holy One of God.\"). Let us alone, Jesus of Nazareth, the Holy One of God, beside Mark 1:24. Limits: parallel account only, direction of dependence debated; the target is the same synagogue cry without Mark's amazement and fame verses.",
+      "startChapter": 4,
+      "startVerse": 34,
+      "type": "thematic"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 14,
+      "endVerse": 2,
+      "id": "conn-mark-01-009",
+      "note": "Targets Leviticus 14:2 (\"This shall be the law of the leper in the day of his cleansing: He shall be brought unto the priest:\"). The law of the leper in the day of his cleansing, brought unto the priest, beside the charge to shew himself to the priest in Mark 1:44. Limits: background for the priestly showing only; the target opens the cleansing law without the offering details Mark summarises as what Moses commanded.",
+      "startChapter": 14,
+      "startVerse": 2,
+      "type": "background"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 13,
+      "endVerse": 45,
+      "id": "conn-mark-01-010",
+      "note": "Targets Leviticus 13:45 (\"And the leper in whom the plague is, his clothes shall be rent, and his head bare, and he shall put a covering upon his upper lip, and shall cry, Unclean, unclean.\"). The leper crying unclean, unclean, beside the leper who comes kneeling in Mark 1:40. Limits: background for the leper's separation and cry only; Mark's leper approaches and speaks of willingness and cleanness, and no diagnosis is imported.",
+      "startChapter": 13,
+      "startVerse": 45,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Undated Mark 1:1–1:45",
+    "note": "The text is anonymous, with traditional attribution to Mark the Evangelist, companion and interpreter of Peter in the Papias tradition, carried as reception; dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "mark",
+  "fullRange": {
+    "book": "Mark",
+    "bookId": "mark",
+    "endChapter": 1,
+    "endVerse": 45,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-mark-the-beginning-of-the-gospel",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Mark",
+    "bookId": "mark",
+    "endChapter": 1,
+    "endVerse": 45,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "Mark category 01 (narrativeOrder 318) built from the approved research after source registration. 20 claims ({'debated': 6, 'established': 8, 'probable': 6}), 10 connection objects from 10 connection rows (exact-target), coverage Mark 1:1–1:45. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (6) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-mark",
+    "source-ellicott-commentary-mark",
+    "source-henry-commentary-mark",
+    "source-king-james-version-mark",
+    "source-wikipedia-gospel-of-mark"
+  ],
+  "status": "in-review",
+  "title": "The Beginning of the Gospel",
+  "topics": []
+}

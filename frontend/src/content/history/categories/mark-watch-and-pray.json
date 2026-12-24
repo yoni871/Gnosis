@@ -1,0 +1,304 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, setting, and synoptic relations are unsettled. The text names no author. Wikipedia's article reports traditional attribution to Mark the Evangelist, Peter's companion, and a Papias tradition that John Mark, Peter's interpreter, recorded his preaching, beside scholars denying the Gospel was written by anyone named Mark, others accepting John Mark, and others arguing for a Mark neither mentioned in the Bible nor connected to Peter; manuscripts carry the superscription the Gospel according to Mark without variance, which Hengel is reported to take as early attachment of the title. The same article dates the Gospel around 70 CE through Mark 13 read against the First Jewish–Roman War and the temple's destruction in 70, most scholars placing it in the war's buildup, a plurality shortly after, and a growing consensus reported for the early to mid-70s; it reports probable Rome for a Gentile audience, with Galilee, Antioch, southern Syria, and Libya also suggested, and most scholars since the nineteenth century holding Markan priority, Mark first and used by Matthew, Luke, and John. Henry, by contrast, speaks of this evangelist and of Mark as supposed to have written by Peter's direction when he reaches Peter's weeping, and Ellicott repeatedly reads Mark's explanations as written for Gentile readers and his Latin-tinged details as evidence of connection with Rome. Neither side is settled and no date is assigned.",
+      "evidence": "Stored text for the range; positions paraphrased from Wikipedia, Ellicott, and Henry as read.",
+      "id": "clm-mark-09-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "After two days was the feast of the passover, and of unleavened bread, and the chief priests and scribes sought how they might take him by craft and put him to death, but said not on the feast day, lest there be an uproar of the people: \"After two days was the feast of the passover, and of unleavened bread: and the chief priests and the scribes sought how they might take him by craft, and put him to death.\" \"But they said, Not on the feast day, lest there be an uproar of the people.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-mark-09-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "In Bethany, in Simon the leper's house, a woman broke an alabaster box of ointment of spikenard very precious and poured it on his head, and some had indignation, for it might have been sold for more than three hundred pence and given to the poor: \"there came a woman having an alabaster box of ointment of spikenard very precious; and she brake the box, and poured it on his head.\" \"For it might have been sold for more than three hundred pence, and have been given to the poor.\" The wording is probably liquid perfume rather than ointment in the modern sense, and the breaking probably total rather than a seal only: Barnes takes it as a liquid perfume, the nard plant's best perfume from its root, breaking perhaps no more than breaking the seal, and three hundred pence at about forty dollars; Ellicott calls the Greek word of doubtful import, the crushing of the jar in its entirety a vivid touch found in Mark only, some murmurers an intermediate stage between Matthew's disciples and John's Judas, and the specific sum a point common to Mark and John; Henry allows she shook, knocked, rubbed, or scraped the box rather than breaking alabaster easily.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-09-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Let her alone, why trouble ye her, she hath wrought a good work on me; ye have the poor always, but me ye have not always; she hath done what she could, she is come aforehand to anoint my body to the burying; wheresoever this gospel shall be preached throughout the whole world, this also shall be spoken of for a memorial of her: \"she is come aforehand to anoint my body to the burying.\" \"Wheresoever this gospel shall be preached throughout the whole world, this also that she hath done shall be spoken of for a memorial of her.\" Who she was and what she intended are unsettled in the readings: Mark leaves her simply a woman, while Ellicott's young-man note speaks of the sister of Lazarus who poured the ointment, known to the evangelists yet mentioned only as a woman, with lips sealed as to the Bethany family; Henry reads her intention probably as honour at table, with Christ putting a better construction on it, an act of faith toward burial, perhaps foreseeing resurrection would prevent anointing afterward; Barnes takes she hath done what she could as the highest attachment in her power, sufficient against any real waste. The identity and intention are not settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-09-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "Judas Iscariot, one of the twelve, went to the chief priests to betray him; they were glad and promised to give him money, and he sought how he might conveniently betray him, no sum being named in Mark: \"And Judas Iscariot, one of the twelve, went unto the chief priests, to betray him unto them.\" \"they were glad, and promised to give him money. And he sought how he might conveniently betray him.\"",
+      "evidence": "Stored KJV text, read in full; no-sum observation paraphrased from Ellicott as read.",
+      "id": "clm-mark-09-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "On the first day of unleavened bread, when they killed the passover, two disciples are sent to follow a man bearing a pitcher of water to a large upper room furnished and prepared, and they find as he had said and make ready the passover: \"there shall meet you a man bearing a pitcher of water: follow him.\" \"he will shew you a large upper room furnished and prepared: there make ready for us.\" The sign is probably read either as foreknowledge or as a hired lodging arranged for the feast, and the room probably couches spread for reclining: Barnes takes the pitcher meeting as known only by Christ's infinite knowledge, with no concert, Bethany about two miles from the city, goodman as simply master, and furnished as spread with carpet or couches; Ellicott notes the number two in Mark and the names Peter and John in Luke only, better manuscripts reading my guest-chamber and implying the owner's discipleship, guest-chamber as the generic term for a hired lodging, and furnished as cushions or divans with prepared as specially arranged for the Paschal supper; Henry takes Jerusalem rooms as fitted to let for the feast, perhaps a house where he was not known, the sign perhaps concealing the place from Judas, and the Passover eaten at the usual time.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-09-006"
+    },
+    {
+      "assessment": "probable",
+      "claim": "In the evening he comes with the twelve, and as they eat says one of you which eateth with me shall betray me; they ask one by one, is it I; it is one of the twelve, that dippeth with me in the dish; the Son of man goeth as it is written of him, but woe to that man by whom he is betrayed: \"One of you which eateth with me shall betray me.\" \"It is one of the twelve, that dippeth with me in the dish.\" \"The Son of man indeed goeth, as it is written of him: but woe to that man by whom the Son of man is betrayed!\" The warning probably addresses Judas's conscience while the others examine themselves: Henry reads the saying as meant if possible to startle Judas, the rest sorrowful and suspicious of themselves rather than one another, and the woe as no shelter in decree or prophecy; Ellicott notes Mark omits Matthew's last is it I from the traitor and reclining for sat.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Ellicott and Henry as read.",
+      "id": "clm-mark-09-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] As they eat, Jesus takes bread, blesses, breaks, gives, and says take, eat, this is my body; takes the cup, gives thanks, they all drink, and he says this is my blood of the new testament, shed for many; he will drink no more of the fruit of the vine until he drinks it new in the kingdom of God: \"Take, eat: this is my body.\" \"This is my blood of the new testament, which is shed for many.\" \"I will drink no more of the fruit of the vine, until that day that I drink it new in the kingdom of God.\" What the words effect and signify is unsettled in the readings: Henry reads no bodily repast intended, food for the soul only, a little of the body as a sign, the Passover supper evangelized and superseded, a memorial of death, blood of the new testament as covenant become testament by the testator's death, shed for many, and fruit of the vine refused until new in the kingdom; Ellicott notes eat wanting in many best manuscripts, blessing of bread and giving thanks of cup, shed better as being shed in the present participle, and kingdom of God here against kingdom of my Father in Matthew; Barnes refers the passage to his Matthew notes without a Mark gloss. No doctrine of the supper is settled here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-09-008"
+    },
+    {
+      "assessment": "probable",
+      "claim": "After a hymn they go out to the mount of Olives; all ye shall be offended because of me this night, for it is written, I will smite the shepherd and the sheep shall be scattered; after I am risen, I will go before you into Galilee: \"And when they had sung an hymn, they went out into the mount of Olives.\" \"it is written, I will smite the shepherd, and the sheep shall be scattered.\" \"But after that I am risen, I will go before you into Galilee.\" The hymn is probably the customary Passover singing and the promise probably a rallying after scattering: Henry takes the hymn probably as Psalms 113 to 118, the shepherd smitten and sheep scattered, and Galilee as gathering in those scattered.",
+      "evidence": "Stored KJV text, read in full; reading paraphrased from Henry as read.",
+      "id": "clm-mark-09-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Peter says although all shall be offended, yet will not I; Jesus answers, this day, even in this night, before the cock crow twice, thou shalt deny me thrice; Peter speaks more vehemently, if I should die with thee I will not deny thee, and so say they all: \"before the cock crow twice, thou shalt deny me thrice.\" \"If I should die with thee, I will not deny thee in any wise. Likewise also said they all.\" The twice wording is unsettled among the witnesses: Ellicott reports twice omitted in many manuscripts, yet agreeing with the second time in 14:72 and fairly regarded as the true reading, the omission accidental; Wikipedia lists the cock crowing twice as unique to Mark, other Gospels simply recording the cock crew, with early codices and most Western texts having the simpler version; Henry reads Peter confident he would stand alone and then doing worse than the rest, denial against desertion, Judas sinning by contrivance and Peter by surprise. The wording is not settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Ellicott, and Henry as read.",
+      "id": "clm-mark-09-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "They come to Gethsemane; he takes Peter, James, and John and begins to be sore amazed and very heavy; my soul is exceeding sorrowful unto death, tarry ye here, and watch: \"And they came to a place which was named Gethsemane:\" \"My soul is exceeding sorrowful unto death: tarry ye here, and watch.\" The amazement is probably a stronger word than Matthew's sorrow and the three probably witnesses taken to see the struggle: Ellicott notes Mark's stronger word; Henry calls sore amazed a word not used in Matthew, bespeaking horror of great darkness, the three competent witnesses who had boasted most, and tarry and watch expected of these three beyond sit ye here to the rest.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Ellicott and Henry as read.",
+      "id": "clm-mark-09-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] He goes forward a little, falls on the ground, and prays that if it were possible the hour might pass from him: Abba, Father, all things are possible unto thee, take away this cup from me, nevertheless not what I will, but what thou wilt: \"Abba, Father, all things are possible unto thee; take away this cup from me: nevertheless not what I will, but what thou wilt.\" How the two wills and the cup are read is unsettled in the readings: Henry distinguishes deprecation as man, that salvation if possible be accomplished without this hour, from acquiescence as mediator, the matter settled and the suffering welcomed, Abba retained for emphasis; Barnes takes Abba as father, a Syriac word of filial affection and tenderness; Ellicott notes the record of Abba as actually uttered peculiar to Mark, with traces in Romans and Galatians. No account of the wills is settled here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-09-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "He comes and finds them sleeping, and says to Peter, Simon, sleepest thou, couldest not thou watch one hour; watch ye and pray, lest ye enter into temptation; the spirit truly is ready, but the flesh is weak: \"Simon, sleepest thou? couldest not thou watch one hour?\" \"Watch ye and pray, lest ye enter into temptation. The spirit truly is ready, but the flesh is weak.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-mark-09-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Again he goes away and prays, speaking the same words; returning, he finds them asleep again, their eyes heavy, neither wist they what to answer him; the third time, sleep on now and take your rest, it is enough, the hour is come, the Son of man is betrayed into the hands of sinners; rise up, let us go, he that betrayeth me is at hand: \"Sleep on now, and take your rest: it is enough, the hour is come;\" \"Rise up, let us go; lo, he that betrayeth me is at hand.\" It is enough is unsettled in the readings: Barnes calls it much difficulty, reporting a rendering all is over, the time for service gone, and himself suggesting an interval after the agony in which watching was no longer required and sleep allowed until Judas approached; Ellicott takes it probably as transition from half-reproachful permission to the startled hour is come, notes Mark's omission of the third repetition of the prayer, and is betrayed as present, at this moment; Henry allows warning enough, or discharge from further attendance, with rise and meet the enemy. The phrase is not settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-09-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "Immediately Judas, one of the twelve, comes with a great multitude with swords and staves from the chief priests, scribes, and elders, having given the kiss token; he says master, master, and kisses him, and they lay hands on him and take him: \"And immediately, while he yet spake, cometh Judas, one of the twelve, and with him a great multitude with swords and staves, from the chief priests and the scribes and the elders.\" \"Whomsoever I shall kiss, that same is he; take him, and lead him away safely.\" \"Master, master; and kissed him.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-mark-09-015"
+    },
+    {
+      "assessment": "probable",
+      "claim": "One standing by draws a sword, smites the high priest's servant, and cuts off his ear; are ye come out as against a thief with swords and staves; I was daily with you in the temple teaching and ye took me not, but the scriptures must be fulfilled; all forsake him and flee: \"one of them that stood by drew a sword, and smote a servant of the high priest, and cut off his ear.\" \"I was daily with you in the temple teaching, and ye took me not: but the scriptures must be fulfilled.\" \"And they all forsook him, and fled.\" The swordsman is probably Peter on Henry's reading and the charge probably robber rather than thief: Henry names Peter, aiming perhaps at the head and missing to the ear, easier to fight for Christ than to die for him; Ellicott renders thief better as robber, the bolder theft, and seized for took; Mark himself names neither swordsman nor servant.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Ellicott and Henry as read.",
+      "id": "clm-mark-09-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A certain young man follows, having a linen cloth cast about his naked body; the young men lay hold on him; he leaves the linen cloth and flees naked: \"And there followed him a certain young man, having a linen cloth cast about his naked body; and the young men laid hold on him:\" \"he left the linen cloth, and fled from them naked.\" Who he was is unsettled in the readings: Barnes says we have no means of determining, not an apostle, perhaps the garden's owner roused from sleep in linen bed-clothes, recorded perhaps to show instructions to take the apostles or in contrast with the fleeing disciples; Ellicott leaves identity to conjecture, rejects Mark himself as groundless beyond sole record, and argues at length for Lazarus — young, sleeping near Gethsemane, loving enough to follow, eager to be seized under the priests' command against Lazarus, the linen sheet as a kept winding-sheet, the name suppressed as with his sister; Henry takes a neighbour near the garden frightened from bed, no disciple, curiosity rather than faith; Wikipedia lists the naked young man fleeing as unique to Mark, with a young man in a robe again at 16:5–7. The identity is not settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-09-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "They lead Jesus to the high priest, with whom chief priests, elders, and scribes assemble; Peter follows afar off into the palace, sits with the servants, and warms himself at the fire: \"they led Jesus away to the high priest: and with him were assembled all the chief priests and the elders and the scribes.\" \"Peter followed him afar off, even into the palace of the high priest: and he sat with the servants, and warmed himself at the fire.\" The fire is probably a charcoal glare lighting Peter's face and the servants probably officers: Ellicott renders was sitting and warming himself, with the officers, at the light; Henry reads following afar off as cowardice dwindled from courage, the fire-side an entrance into temptation. Mark does not name the high priest.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Ellicott, and Henry as read.",
+      "id": "clm-mark-09-018"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The chief priests and all the council seek witness against Jesus to put him to death and find none; many bear false witness and their witness agrees not together; certain arise saying we heard him say, I will destroy this temple made with hands and within three days build another made without hands; neither so does their witness agree together: \"many bare false witness against him, but their witness agreed not together.\" \"I will destroy this temple that is made with hands, and within three days I will build another made without hands.\" \"But neither so did their witness agree together.\" What the disagreement was and what the saying meant are unsettled in the readings: Ellicott notes Mark gives the cause Matthew only implies, certain less definite than Matthew's two witnesses, temple as sanctuary, made with and without hands an antithesis peculiar to Mark, and the respects of disagreement untold, perhaps time and place or the words themselves; Henry reconstructs one witness as able to destroy and build it, another as will destroy and build another, testimony not sufficient for a capital charge; Wikipedia lists witness testimony not agreeing as unique to Mark. Neither is settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Ellicott, and Henry as read.",
+      "id": "clm-mark-09-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The high priest asks, answerest thou nothing; he holds his peace and answers nothing; again, art thou the Christ, the Son of the Blessed; Jesus says I am, and ye shall see the Son of man sitting on the right hand of power and coming in the clouds of heaven: \"Art thou the Christ, the Son of the Blessed?\" \"I am: and ye shall see the Son of man sitting on the right hand of power, and coming in the clouds of heaven.\" What the confession claims and why it is blasphemy are unsettled in the readings: Wikipedia reports Son of God as Mark's most important title yet its meaning to Mark and his audience unclear, with Jewish senses from angel and Israel to righteous man and adopted king, Son of Man rooted in Daniel 7, and 14:62 combining seated at God's right hand with coming on clouds; Ellicott notes the Blessed as a common name of God in doxologies against Matthew and Luke's Son of God; Henry reads silence as patience and prudence, then confession binding proof to the second coming, the mean Son of man shortly seen and trembled before. The claim's force is not settled here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Ellicott, and Henry as read.",
+      "id": "clm-mark-09-020"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The high priest rents his clothes, what need we any further witnesses; ye have heard the blasphemy; all condemn him guilty of death; some spit, cover his face, buffet him, and say prophesy, and the servants strike him with the palms of their hands: \"Ye have heard the blasphemy: what think ye? And they all condemned him to be guilty of death.\" \"And some began to spit on him, and to cover his face, and to buffet him, and to say unto him, Prophesy:\" The covering probably gives point to the taunt and guilty probably attaches to punishment: Ellicott notes inner garment in Mark against outer in Matthew, guilty connected with punishment liable, blindfolding the Prophet to call for supernatural vision, and fist and palm both specified; Henry reads judgment given before voting and abuse while waiting for morning.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Ellicott and Henry as read.",
+      "id": "clm-mark-09-021"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Peter beneath in the palace is charged by a maid, thou also wast with Jesus of Nazareth, and denies, I know not neither understand I what thou sayest, and goes to the porch and the cock crows; a maid says this is one of them, he denies again; bystanders say surely thou art one of them, thou art a Galilaean and thy speech agreeth thereto; he curses and swears, I know not this man; the second time the cock crows, Peter remembers the word, and weeps: \"I know not this man of whom ye speak.\" \"the second time the cock crew. And Peter called to mind the word that Jesus said unto him, Before the cock crow twice, thou shalt deny me thrice. And when he thought thereon, he wept.\" The speech clause is probably an interpretative addition and the weeping probably casting the mind on the word: Ellicott reports thy speech agreeth thereto wanting in many best manuscripts, possibly an interpretative addition, possibly Mark's own in a revised edition, the maid as the same maid, and when he thought thereon probably casting mind or thoughts, with conjectures of casting himself down lacking authority; Henry reads denial beginning in distance and company, temptation only a maid's casual charge, repentance speedy, and weeping supplied variously, more thought more weeping.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Ellicott and Henry as read.",
+      "id": "clm-mark-09-022"
+    }
+  ],
+  "connections": [
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "debated",
+      "endChapter": 12,
+      "endVerse": 3,
+      "id": "conn-mark-09-001",
+      "note": "Targets John 12:3 (\"Then took Mary a pound of ointment of spikenard, very costly, and anointed the feet of Jesus, and wiped his feet with her hair: and the house was filled with the odour of the ointment.\"). Mary named, spikenard, feet and hair, beside Mark's unnamed woman, head, and broken box in 14:3. Limits: parallel anointing only; identity, head against feet, and timing are debated and are not settled here, and no harmonization is claimed.",
+      "startChapter": 12,
+      "startVerse": 3,
+      "type": "background"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 8,
+      "id": "conn-mark-09-002",
+      "note": "Targets Exodus 12:8 (\"And they shall eat the flesh in that night, roast with fire, and unleavened bread; and with bitter herbs they shall eat it.\"). Passover flesh eaten that night with unleavened bread, beside the feast and preparation of Mark 14:1–2 and 14:12–16. Limits: background for the feast only; the target legislates the meal, Mark narrates a night in Jerusalem, and Passover timing against other accounts is not settled here.",
+      "startChapter": 12,
+      "startVerse": 8,
+      "type": "background"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 41,
+      "endVerse": 9,
+      "id": "conn-mark-09-003",
+      "note": "Targets Psalms 41:9 (\"Yea, mine own familiar friend, in whom I trusted, which did eat of my bread, hath lifted up his heel against me.\"). A familiar friend eating bread and lifting his heel, beside one eating and dipping in the dish in Mark 14:18–20. Limits: thematic parallel only; Mark 14 does not quote the psalm, and its original referent is not settled here.",
+      "startChapter": 41,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "debated",
+      "endChapter": 24,
+      "endVerse": 8,
+      "id": "conn-mark-09-004",
+      "note": "Targets Exodus 24:8 (\"And Moses took the blood, and sprinkled it on the people, and said, Behold the blood of the covenant, which the LORD hath made with you concerning all these words.\"). Blood of the covenant sprinkled on the people, beside blood of the new testament shed for many in Mark 14:24. Limits: covenant-blood background only; sprinkling against drinking, old against new, and the supper's doctrine remain debated and are not settled here.",
+      "startChapter": 24,
+      "startVerse": 8,
+      "type": "background"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "debated",
+      "endChapter": 31,
+      "endVerse": 31,
+      "id": "conn-mark-09-005",
+      "note": "Targets Jeremiah 31:31 (\"Behold, the days come, saith the LORD, that I will make a new covenant with the house of Israel, and with the house of Judah:\"). A new covenant promised to Israel and Judah, beside new testament in Mark 14:24. Limits: wording parallel only; Mark does not quote Jeremiah here, testament against covenant rendering is not settled, and Jeremiah's referent is not settled by this connection.",
+      "startChapter": 31,
+      "startVerse": 31,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Zechariah",
+      "bookId": "zechariah",
+      "confidence": "debated",
+      "endChapter": 13,
+      "endVerse": 7,
+      "id": "conn-mark-09-006",
+      "note": "Targets Zechariah 13:7 (\"Awake, O sword, against my shepherd, and against the man that is my fellow, saith the LORD of hosts: smite the shepherd, and the sheep shall be scattered: and I will turn mine hand upon the little ones.\"). Smite the shepherd and sheep scattered, quoted in Mark 14:27 for this night. Limits: Mark's citation is claimed as presented; Zechariah's original shepherd, the sword, and the little ones are not settled here.",
+      "startChapter": 13,
+      "startVerse": 7,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "debated",
+      "endChapter": 7,
+      "endVerse": 13,
+      "id": "conn-mark-09-007",
+      "note": "Targets Daniel 7:13 (\"I saw in the night visions, and, behold, one like the Son of man came with the clouds of heaven, and came to the Ancient of days, and they brought him near before him.\"). One like the Son of man coming with clouds, beside coming in the clouds of heaven in Mark 14:62. Limits: cloud-coming parallel only; Daniel's figure, direction of coming, and Mark's claim remain debated and are not settled here.",
+      "startChapter": 7,
+      "startVerse": 13,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 110,
+      "endVerse": 1,
+      "id": "conn-mark-09-008",
+      "note": "Targets Psalms 110:1 (\"The LORD said unto my Lord, Sit thou at my right hand, until I make thine enemies thy footstool.\"). Sit at my right hand, beside sitting on the right hand of power in Mark 14:62. Limits: right-hand parallel only; Mark does not quote the psalm here, its lord and enemies are not identified here, and the confession's force remains debated.",
+      "startChapter": 110,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "debated",
+      "endChapter": 18,
+      "endVerse": 10,
+      "id": "conn-mark-09-009",
+      "note": "Targets John 18:10 (\"Then Simon Peter having a sword drew it, and smote the high priest's servant, and cut off his right ear. The servant's name was Malchus.\"). Peter named, right ear, Malchus named, beside Mark's unnamed one standing by and unnamed servant in 14:47. Limits: parallel sword stroke only; Mark names neither man, and importing John's names into Mark is an identification, not a Markan statement.",
+      "startChapter": 18,
+      "startVerse": 10,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 26,
+      "endVerse": 38,
+      "id": "conn-mark-09-010",
+      "note": "Targets Matthew 26:38 (\"Then saith he unto them, My soul is exceeding sorrowful, even unto death: tarry ye here, and watch with me.\"). Sorrowful unto death and watch with me, beside exceeding sorrowful and tarry and watch in Mark 14:34. Limits: parallel wording only; direction of dependence between the Gospels is debated and is not settled here.",
+      "startChapter": 26,
+      "startVerse": 38,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Mark 14:1–14:72",
+    "note": "The text is anonymous, with traditional attribution to Mark the Evangelist, companion and interpreter of Peter in the Papias tradition, carried as reception; dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "mark",
+  "fullRange": {
+    "book": "Mark",
+    "bookId": "mark",
+    "endChapter": 14,
+    "endVerse": 72,
+    "startChapter": 14,
+    "startVerse": 1
+  },
+  "id": "category-mark-watch-and-pray",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Mark",
+    "bookId": "mark",
+    "endChapter": 14,
+    "endVerse": 72,
+    "startChapter": 14,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "Mark category 09 (narrativeOrder 326) built from the approved research after source registration. 22 claims ({'debated': 9, 'established': 4, 'probable': 9}), 10 connection objects from 10 connection rows (exact-target), coverage Mark 14:1–14:72. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (10) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-mark",
+    "source-ellicott-commentary-mark",
+    "source-henry-commentary-mark",
+    "source-king-james-version-mark",
+    "source-wikipedia-gospel-of-mark"
+  ],
+  "status": "in-review",
+  "title": "Watch and Pray",
+  "topics": []
+}
