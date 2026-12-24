@@ -1,0 +1,322 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, dating, and synoptic relations are not settled. The text itself is anonymous; church tradition originating with Papias of Hierapolis (c. 60–130) attributes the gospel to Matthew, an apostle and companion of Jesus, while most scholars in the Wikipedia *Gospel of Matthew* article view it as an anonymous composition, possibly incorporating a prior source from Matthew, with traditional authorship still defended. That article reports a last-quarter-first-century, c. 80–90 setting as the predominant view, other scholars arguing for the 40s–50s, most scholars holding Matthew used Mark and the Q source, and a growing number advocating the Farrer hypothesis or Matthean Posteriority instead, with Luke's use of Matthew also increasingly argued. No author, calendar date, or direction of dependence is asserted; the date remains unknown. Barnes instead defends Matthew the publican as author, writing before Jerusalem's destruction, about 63 on Epiphanius's report, while Plumptre, in Ellicott's Commentary, likewise treats Matthean authorship as probable, reports Papias on oracles or sayings without proving identity with the extant Greek gospel, and notes the tradition of a Hebrew or Aramaic original of which none survives.",
+      "evidence": "King James text; positions from the Wikipedia article, Barnes, and Plumptre in Ellicott's Commentary.",
+      "id": "clm-matthew-11-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Finished sayings, departure from Galilee to the coasts of Judaea beyond Jordan, great multitudes following, and healing there open the journey. The commentators place the movement beyond Jordan in Perea, the interval filled differently in their harmonies from Luke and John.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-11-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Pharisees tempt Jesus: \"Is it lawful for a man to put away his wife for every cause?\" Barnes, Plumptre, and Henry set the question between the schools: Hillel allowing divorce for any cause, Shammai for adultery only.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-11-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Creation answers: male and female made at the beginning, man leaves father and mother and cleaves to his wife, twain one flesh, and what God joined man must not put asunder. All three read the appeal to creation, male and female and one flesh, as the governing pattern against later practice.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-11-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Moses' writing of divorcement is explained by hardness of hearts; Moses suffered putting away, but from the beginning it was not so. Moses is read by the commentators as permitting for hardness of hearts, not commanding; Plumptre calls it concessive legislation against an indissoluble ideal.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-11-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Whosoever shall put away his wife, except it be for fornication, and shall marry another, committeth adultery: and whoso marrieth her which is put away doth commit adultery.\" The exception's scope, and its relation to parallel wording without the exception, are debated and not settled. Barnes holds only adultery makes divorce lawful and remarriage after other divorce adultery; Plumptre distinguishes separation from dissolution of the bond and notes cases in Paul beyond the letter; Henry affirms the adultery exception while reporting Whitby's alternative that the exception word denotes premarital uncleanness. The exception's scope is not settled here.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-11-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The disciples conclude it is not good to marry; not all can receive the saying, and eunuchs born so, made so by men, and self-made for the kingdom's sake are distinguished, with reception urged for the able. How the eunuch saying applies beyond its presented categories is debated. Plumptre and Henry read celibacy as gift, not imposed rule or vow, Plumptre criticising monastic imposition; application beyond the categories remains open.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-11-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Little children are brought for hands and prayer, disciples rebuke them, Jesus says suffer them and forbid them not, for of such is the kingdom, lays hands on them, and departs. Plumptre judges any infant-baptism warrant from this scene doubtful in Acts and the Epistles; Barnes and Henry read the welcome and blessing as presented.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-11-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Good Master, what good thing shall I do, that I may have eternal life?\" is answered, \"Why callest thou me good? there is none good but one, that is, God,\" with keeping the commandments for entering life. How the good saying bears on Jesus' presented identity is debated and not settled. Barnes holds the reply does not disclaim divinity; Plumptre notes better manuscripts omitting the good wording, why ask concerning good, with one who is Good; Henry reads the challenge as directing the ruler to God. Identity bearing remains debated.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-11-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "Commandments named are no murder, adultery, stealing, or false witness, honour of father and mother, and love of neighbour as self.",
+      "evidence": "King James text of the range; King James text of the related passages.",
+      "id": "clm-matthew-11-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The young man claims keeping from youth and asks what he lacks; selling, giving to the poor, treasure in heaven, and following are required, and he departs sorrowful for great possessions. Barnes, Plumptre, and Henry agree in substance that sell and give tests and remedies this man's possessions, not a universal letter for all.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-11-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "A rich man hardly enters the kingdom; a camel through a needle's eye is easier than a rich man entering God's kingdom. Plumptre rejects cable and gate explanations of camel and needle, reading hyperbole of impossibility, with a Talmudic elephant parallel; Barnes and Henry likewise refuse softening.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-11-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "Amazed disciples ask who then can be saved; with men impossible, with God all things possible. The rich are saved, in the commentators' reading, only by God, impossibility with men standing.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-11-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Peter's forsaken-all question receives twelve thrones judging Israel's twelve tribes in the regeneration, hundredfold for forsaken houses and kin, and everlasting life. Timing and form of the regeneration and thrones are debated and not settled. Barnes reads thrones figuratively as honour, judging as rank not sentencing; Plumptre reads restitution with adequate fulfilment in the apostles' guiding honour, Judas's vacancy implying faithfulness required; Henry allows several accomplishments, Pentecost authority, Jerusalem's destruction, a future Jewish conversion in Whitby's reading, and assessors at the second coming. Timing and form remain open.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-11-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "Many first shall be last, and the last first.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-11-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "The kingdom is like a householder hiring labourers early, agreeing a penny a day, and sending them into his vineyard.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-11-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "At third, sixth, ninth, and eleventh hours others stand idle, unhired; sent into the vineyard, they are promised whatsoever is right.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-11-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "At even hire is paid beginning from last to first; eleventh-hour labourers receive a penny, and the first, supposing more, likewise receive a penny.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-11-018"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Murmuring over one hour made equal to burden and heat of the day is answered: no wrong done, agreement kept, the householder may do what he will with his own, and the evil eye at his goodness is exposed. The penny is a denarius, a day's wage, hours running nine, noon, three, and five, payment last to first, and the evil eye envy at goodness, in the commentators' shared background.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-11-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"So the last shall be first, and the first last: for many be called, but few chosen.\" How called and chosen relate to the parable's equal penny is debated and not settled. Interpretation diverges and stays open: Barnes reads rewards among the saved, differing usefulness and reward, with no reference to Gentile call or election, few chosen for higher stations; Plumptre makes disciples' reward-jealousy primary, the penny eternal life qualitatively, degrees by temper not duration, Jews and Gentiles secondary, better manuscripts omitting many called here, with latent reference to the rich ruler and Judas; Henry makes Jews first and Gentiles equal in privilege the principal scope, with ages of conversion, reward by grace not seniority, and called and chosen as election.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-11-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "Going up to Jerusalem, the twelve apart hear betrayal to chief priests and scribes, condemnation, delivery to Gentiles to mock, scourge, and crucify, and third-day rising. The commentators call this the most definite passion prediction: mocking, scourging, crucifixion, delivery to Gentiles as Pilate and the Romans, chief priests lacking capital power.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-11-021"
+    },
+    {
+      "assessment": "established",
+      "claim": "Zebedee's children's mother worships with her sons and asks right-hand and left-hand seats for them in the kingdom. The mother is named Salome by the commentators, the request read as temporal-kingdom ambition.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-11-022"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Cup and baptism are asked and affirmed; the sons shall drink the cup and be baptized with the baptism, but right and left seats are not Jesus' to give, prepared by the Father. The cup and baptism imagery's full referent is debated beyond the suffering context presented. Cup and baptism are read as suffering, James martyred and John long-lived in the commentators' sequel; Plumptre notes the baptism clause absent in many best manuscripts and harmonised from Mark, and all three note the seats saying's translation point, not mine to give except as prepared. Referent remains as debated above.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-11-023"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The ten are indignant; Gentile princes exercise dominion, but among disciples greatness is minister and chief is servant. Greatness as service and slave, against Gentile dominion, is the commentators' shared reading.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-11-024"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Even as the Son of man came not to be ministered unto, but to minister, and to give his life a ransom for many.\" How ransom language relates to the passion predictions and older servant imagery is debated and not settled. Barnes reads ransom as price for captives, a death in sinners' place with atonement reasons; Plumptre reads price of deliverance from Exodus and Leviticus usage, instead-of as representative and vicarious, no theory stated, many indefinite beside all in Timothy; Henry reads atonement in our stead, sufficient for all and effectual for many. Servant imagery's invocation and referent remain debated, not settled.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-11-025"
+    },
+    {
+      "assessment": "established",
+      "claim": "Departing Jericho with a great multitude, two blind men cry, \"Have mercy on us, O Lord, thou son of David,\" are rebuked to hold peace, and cry the more. Son of David is read by the commentators as Messiah's title on the blind men's lips.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-11-026"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus stands, asks what they will, hears \"Lord, that our eyes may be opened,\" has compassion, touches their eyes, sight is received immediately, and they follow him. Barnes and Plumptre reconcile two blind men with Mark and Luke's one, Bartimaeus, as the conspicuous one named, Plumptre noting Luke's entry against departure difficulty and needlessness of a different miracle; Henry reads faith, compassion, and touch as presented. Number and placement remain debated, not harmonised here.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-11-027"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Reception is traditional and dated: attribution to Matthew was very early, the gospel was highly popular in the early church, early patristic scholars regarded Matthew as the earliest gospel and placed it first in the canon, and the early church mostly quoted from Matthew. This reception does not settle authorship, dating, or synoptic dependence. Barnes likewise reports the book placed first in all copies, probably because published first; Plumptre stresses its Jewish-facing features beside a universal, Gentile horizon. Reception still settles nothing above.",
+      "evidence": "Positions from the Wikipedia article, Barnes, and Plumptre in Ellicott's Commentary.",
+      "id": "clm-matthew-11-028"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "Whether the blind men's healing is presented on departing Jericho in a way that settles parallel placement questions is not established; Matthew's presented departure is carried as it stands. Plumptre allows Luke possibly misinformed or more accurate on entry against departure; Matthew's presented departure still settles nothing here.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-11-029"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 27,
+      "id": "conn-matthew-11-001",
+      "note": "Genesis 1:27 reads, \"male and female created he them\". It underlies made male and female at the beginning in Matthew 19:4; creation's use against divorce practice is presented, its wider application debated.",
+      "startChapter": 1,
+      "startVerse": 27,
+      "type": "background"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 24,
+      "id": "conn-matthew-11-002",
+      "note": "Genesis 2:24 reads, \"shall cleave unto his wife: and they shall be one flesh\". It is quoted in substance in Matthew 19:5 and grounds what God joined in 19:6.",
+      "startChapter": 2,
+      "startVerse": 24,
+      "type": "background"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "debated",
+      "endChapter": 24,
+      "endVerse": 1,
+      "id": "conn-matthew-11-003",
+      "note": "Deuteronomy 24:1 reads, \"let him write her a bill of divorcement\". It stands behind Moses' writing in Matthew 19:7–8; whether command or concession is debated in the exchange itself.",
+      "startChapter": 24,
+      "startVerse": 1,
+      "type": "background"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "debated",
+      "endChapter": 10,
+      "endVerse": 11,
+      "id": "conn-matthew-11-004",
+      "note": "Mark 10:11 reads, \"Whosoever shall put away his wife, and marry another, committeth adultery against her\". Its wording lacks Matthew 19:9's exception; scope and relation are debated, dependence not settled.",
+      "startChapter": 10,
+      "startVerse": 11,
+      "type": "background"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 19,
+      "endVerse": 18,
+      "id": "conn-matthew-11-005",
+      "note": "Leviticus 19:18 reads, \"thou shalt love thy neighbour as thyself\". It closes the commandments named to the young man in Matthew 19:19.",
+      "startChapter": 19,
+      "startVerse": 18,
+      "type": "background"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 45,
+      "id": "conn-matthew-11-006",
+      "note": "Mark 10:45 reads, \"the Son of man came not to be ministered unto, but to minister\". It parallels Matthew 20:28 closely; dependence is not settled.",
+      "startChapter": 10,
+      "startVerse": 45,
+      "type": "background"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 53,
+      "endVerse": 11,
+      "id": "conn-matthew-11-007",
+      "note": "Isaiah 53:11 reads, \"by his knowledge shall my righteous servant justify many\". Servant and many language stands beside ransom for many in Matthew 20:28; direct invocation and referent are debated, not settled.",
+      "startChapter": 53,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 18,
+      "endVerse": 35,
+      "id": "conn-matthew-11-008",
+      "note": "Luke 18:35 reads, \"as he was come nigh unto Jericho, a certain blind man sat by the way side begging\". Matthew 20:29–34 presents two blind men departing Jericho; number and placement differences are debated, not harmonised.",
+      "startChapter": 18,
+      "startVerse": 35,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Undated Matthew 19:1–20:34",
+    "note": "The text is anonymous, with traditional attribution to Matthew the apostle carried as reception; dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "matthew",
+  "fullRange": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 20,
+    "endVerse": 34,
+    "startChapter": 19,
+    "startVerse": 1
+  },
+  "id": "category-matthew-the-first-shall-be-last",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 20,
+    "endVerse": 34,
+    "startChapter": 19,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "Category MT11 (narrativeOrder 312) built from dossier 11_the-first-shall-be-last.md. 29 claims (10 established / 9 probable / 8 debated / 1 unknown / 1 traditional), 8 connection objects from 8 rows under exact-target splitting (4 probable, 4 debated preserved), coverage Matthew 19:1-20:34 (64 verses). primaryScripture Matthew 19:1-20:34 is the full range; fullRange 19:1-20:34. Sources 5, appendix-cited only, in first-citation order. The other-book King James key (16 appendix sites) stripped with no registry citation; prose already naming Genesis, Deuteronomy, Mark, Leviticus, Isaiah, and Luke at 13 sites, descriptive attribution inserted at 3 sites (Mark's parallel wording in Overview; exception scope against Mark and ransom background in Isaiah in Why). Authorship, dating, and synoptic relations, the exception's scope, eunuch application, Good Master, regeneration thrones, called and chosen, cup and baptism imagery, and ransom background preserved debated, never settled; Jericho departure placement held unknown, first placement and Matthew's name traditional. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-matthew",
+    "source-barnes-notes-matthew",
+    "source-ellicott-commentary-matthew",
+    "source-henry-commentary-matthew",
+    "source-wikipedia-gospel-of-matthew"
+  ],
+  "status": "in-review",
+  "title": "The First Shall Be Last",
+  "topics": []
+}
