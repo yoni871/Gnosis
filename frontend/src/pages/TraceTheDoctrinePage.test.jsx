@@ -19,7 +19,7 @@ function renderPage() {
 }
 
 describe("TraceTheDoctrinePage", () => {
-    it("renders the exact hero copy, the search field, and the era thread", () => {
+    it("renders the exact hero copy and the era thread, with no search", () => {
         renderPage();
         // The light parchment hero needs the solid header band: the
         // plain hero header is ivory-on-transparent for dark heroes.
@@ -28,26 +28,19 @@ describe("TraceTheDoctrinePage", () => {
         expect(screen.getByText("Gnosis · Theology Through History")).toBeInTheDocument();
         expect(screen.getByText("From Scripture, through centuries of Christian thought.")).toBeInTheDocument();
         expect(screen.getByText("Explore how Christian doctrines have been understood, explained, and debated throughout church history — beginning with the biblical text.")).toBeInTheDocument();
-        expect(screen.getByRole("searchbox", { name: "Search planned doctrines" })).toHaveAttribute(
-            "placeholder",
-            "Search the six planned doctrines…",
-        );
-        expect(screen.getByText("Search covers the planned doctrines below — no studies are published yet.")).toBeInTheDocument();
         for (const era of ["Scripture", "Early Church", "Councils", "Reformation", "Today"]) {
             expect(screen.getByText(era)).toBeInTheDocument();
         }
+        expect(screen.queryByRole("searchbox")).toBeNull();
+        expect(screen.queryByRole("search")).toBeNull();
     });
 
-    it("features the Trinity with its passages, timeline, and a Preview workspace link", () => {
+    it("drops the featured panel and the closing note", () => {
         renderPage();
-        expect(screen.getByRole("heading", { level: 2, name: "The Trinity" })).toBeInTheDocument();
-        expect(screen.getByText("Trace biblical passages and their interpretation from the early Church through major theological controversies and councils.")).toBeInTheDocument();
-        expect(screen.getByRole("link", { name: "Genesis 1:26" })).toHaveAttribute("href", "/bible/Genesis/1");
-        expect(screen.getByRole("link", { name: "Matthew 28:19" })).toHaveAttribute("href", "/bible/Matthew/28");
-        expect(screen.getByText("Historical Timeline")).toBeInTheDocument();
-        const action = screen.getByRole("link", { name: /Begin Exploring/ });
-        expect(action).toHaveAttribute("href", "/trace-the-doctrine/trinity");
-        expect(screen.getByText("The Trinity study workspace is available as a preview — its historical entries are demonstration data pending research.")).toBeInTheDocument();
+        expect(screen.queryByText("Featured Doctrine")).toBeNull();
+        expect(screen.queryByText("Featured above")).toBeNull();
+        expect(screen.queryByRole("heading", { name: "What You Can Explore Today" })).toBeNull();
+        expect(screen.getAllByRole("heading", { level: 2 }).map((h) => h.textContent)).toEqual(["Six Doctrines, One Thread"]);
     });
 
     it("lists all six planned doctrines, the Trinity as Preview and the other five Coming Soon", () => {
@@ -56,41 +49,24 @@ describe("TraceTheDoctrinePage", () => {
         for (const title of ["The Trinity", "The Incarnation", "Salvation", "The Holy Spirit", "The Church", "The Resurrection"]) {
             expect(within(directory).getByRole("heading", { level: 3, name: title })).toBeInTheDocument();
         }
-        // One Preview pill on the featured panel, one on the Trinity
-        // card, and one Coming Soon pill per remaining directory card.
-        expect(screen.getAllByText("Preview")).toHaveLength(2);
+        expect(screen.getAllByText("Preview")).toHaveLength(1);
         expect(screen.getAllByText("Coming Soon")).toHaveLength(5);
         expect(screen.getByText("Planned categories for future studies. Each will trace its doctrine from the biblical text through centuries of Christian thought — none is published yet.")).toBeInTheDocument();
     });
 
-    it("filters the directory by search and restores it on clear, with an honest empty state", async () => {
+    it("makes the whole Trinity card a keyboard-reachable link to the Trinity study", async () => {
         const user = userEvent.setup();
         renderPage();
-        const directory = () => document.getElementById("doctrines");
-        const search = screen.getByRole("searchbox", { name: "Search planned doctrines" });
-        await user.type(search, "pentecost");
-        expect(screen.getByText("Showing 1 of 6 planned doctrines.")).toBeInTheDocument();
-        expect(within(directory()).getByRole("heading", { name: "The Holy Spirit" })).toBeInTheDocument();
-        expect(within(directory()).queryByRole("heading", { name: "The Trinity" })).toBeNull();
-        expect(within(directory()).queryByRole("heading", { name: "Salvation" })).toBeNull();
-
-        await user.clear(search);
-        await user.type(search, "zzz-no-such-doctrine");
-        expect(screen.getByText("No planned doctrines match “zzz-no-such-doctrine”.")).toBeInTheDocument();
-        expect(screen.getByRole("status")).toHaveTextContent("No planned doctrines match your search.");
-        await user.click(screen.getByRole("button", { name: "Show all planned doctrines" }));
-        expect(within(directory()).getByRole("heading", { name: "The Trinity" })).toBeInTheDocument();
-        expect(within(directory()).getByRole("heading", { name: "The Resurrection" })).toBeInTheDocument();
-        expect(screen.getByText("Search covers the planned doctrines below — no studies are published yet.")).toBeInTheDocument();
-    });
-
-    it("matches a search against descriptions and keywords, not only titles", async () => {
-        const user = userEvent.setup();
-        renderPage();
-        await user.type(screen.getByRole("searchbox", { name: "Search planned doctrines" }), "grace");
         const directory = document.getElementById("doctrines");
-        expect(within(directory).getByRole("heading", { name: "Salvation" })).toBeInTheDocument();
-        expect(within(directory).queryByRole("heading", { name: "The Church" })).toBeNull();
+        const card = within(directory).getByRole("link", { name: /The Trinity/ });
+        expect(card).toHaveAttribute("href", "/trace-the-doctrine/trinity");
+        expect(card).toHaveClass("doctrine-card", "doctrine-card--link");
+        expect(within(card).getByRole("heading", { level: 3, name: "The Trinity" })).toBeInTheDocument();
+        expect(within(card).getByText("Preview")).toBeInTheDocument();
+        expect(card).toHaveTextContent("Begin Exploring");
+        // Reachable by keyboard: tab until focus lands on the card.
+        for (let i = 0; i < 40 && document.activeElement !== card; i += 1) await user.tab();
+        expect(card).toHaveFocus();
     });
 
     it("exposes Trace the Doctrine through the Explore dropdown and sets indexable metadata", async () => {
@@ -108,11 +84,12 @@ describe("TraceTheDoctrinePage", () => {
         expect(within(menu).getByRole("link", { name: /Biblical History/ })).toBeInTheDocument();
     });
 
-    it("keeps the directory cards non-interactive: no dead links imply a published study", () => {
+    it("keeps the Coming Soon cards non-interactive: no dead links imply a published study", () => {
         renderPage();
         const directory = document.getElementById("doctrines");
         expect(directory).not.toBeNull();
         const cardLinks = within(directory).queryAllByRole("link");
-        expect(cardLinks).toHaveLength(0);
+        expect(cardLinks).toHaveLength(1);
+        expect(cardLinks[0]).toHaveAttribute("href", "/trace-the-doctrine/trinity");
     });
 });
