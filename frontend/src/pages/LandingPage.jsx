@@ -7,8 +7,9 @@ import { Link } from "react-router-dom";
 import Seo from "../components/Seo";
 import LandingHeader from "../components/LandingHeader";
 import LandingFooter from "../components/LandingFooter";
-import LandingExplore from "../components/LandingExplore";
 import LandingStudyShowcase from "../components/LandingStudyShowcase";
+import LandingWhyGnosis from "../components/LandingWhyGnosis";
+import ShowcaseScrollLink from "../components/ShowcaseScrollLink";
 import {
     LANDING_TITLE,
     LANDING_DESCRIPTION,
@@ -28,24 +29,11 @@ import "./LandingHero.css";
 // and social preview, while the homepage now shows a CSS parchment scene.
 // Headings, actions, and navigation remain semantic HTML below.
 
-const STUDY_DESTINATION = "/bible/Genesis/1";
-
 const HERO_BASE = "/images/landing/sunset-hero-images/hero";
 const HERO_WIDTH = 1672;
 const HERO_HEIGHT = 941;
 const HERO_ALT =
     "A laptop and a phone showing the Gnosis Bible study app, resting on desert sand at sunset";
-
-function scrollToHowItWorks(event) {
-    // Preserve normal anchor behavior for modified clicks and URL/history.
-    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
-    const target = document.getElementById("how-it-works");
-    if (!target?.scrollIntoView) return;
-    event.preventDefault();
-    if (window.location.hash !== "#how-it-works") window.history.pushState(null, "", "#how-it-works");
-    const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
-    target.scrollIntoView({ behavior: reduce ? "instant" : "smooth", block: "start" });
-}
 
 export default function LandingPage() {
     const pageRef = useRef(null);
@@ -142,27 +130,19 @@ export default function LandingPage() {
                                         </span>
                                     </Link>
                                 ) : (
-                                    <Link
-                                        to={STUDY_DESTINATION}
+                                    <ShowcaseScrollLink
                                         className="landing-btn landing-btn-primary landing-btn-large"
                                     >
                                         Explore Scripture ↗
-                                    </Link>
+                                    </ShowcaseScrollLink>
                                 )}
-                                <a
-                                    href="#how-it-works"
-                                    onClick={scrollToHowItWorks}
-                                    className="landing-btn landing-btn-secondary landing-btn-large"
-                                >
-                                    Discover Gnosis →
-                                </a>
                             </div>
                         </div>
                         <p className="landing-hero-invitation">AN INVITATION TO DEEPER STUDY ↓</p>
                     </section>
                 </div>
                 <LandingStudyShowcase />
-                <LandingExplore />
+                <LandingWhyGnosis />
             </main>
 
             <LandingFooter />

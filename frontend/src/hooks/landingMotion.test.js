@@ -21,7 +21,7 @@ import { mountLandingMotion } from './landingMotion';
 afterEach(() => { mock.conditions = {}; mock.timelines = []; mock.cleanup = null; mock.fail = false; vi.clearAllMocks(); document.body.innerHTML = ''; });
 function page(desktop = true) {
     mock.conditions = { desktop, mobile: !desktop, reduce: false };
-    document.body.innerHTML = `<main><div class="landing-hero-shell"><div class="landing-hero-copy"><a href="/">Explore</a></div><img class="landing-hero-img" /></div><section class="landing-study-showcase"><div class="landing-study-showcase-intro"></div><div class="landing-study-showcase-column"><a href="/bible/Genesis/1">Scripture</a></div><div class="landing-study-showcase-column"><a href="/biblical-history">History</a></div><div class="landing-study-showcase-column"><a href="/trace-the-doctrine">Doctrine</a></div></section><section class="landing-explore-final"><h2 id="landing-explore-heading">Explore</h2><ul class="closing-passages"><li><a href="/bible/Genesis/1">Genesis</a></li></ul><div class="closing-invitation"></div><a class="closing-explore-button"></a></section></main>`;
+    document.body.innerHTML = `<main><div class="landing-hero-shell"><div class="landing-hero-copy"><a href="/">Explore</a></div><img class="landing-hero-img" /></div><section class="landing-study-showcase"><div class="landing-study-showcase-intro"></div><div class="landing-study-showcase-column"><a href="/bible/Genesis/1">Scripture</a></div><div class="landing-study-showcase-column"><a href="/biblical-history">History</a></div><div class="landing-study-showcase-column"><a href="/trace-the-doctrine">Doctrine</a></div></section></main>`;
     return document.querySelector('main');
 }
 test('only the hero pins on suitable desktops; every chapter scrubs', () => {

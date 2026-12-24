@@ -138,7 +138,7 @@ test("About reuses the landing navbar's centered Explore/About and account actio
     expect(within(primary).getByRole('link',{name:'About'})).toHaveAttribute('href','/about');
     const actions = within(header).getByRole('navigation',{name:'Account'});
     expect(within(actions).getByRole('link',{name:'Sign In'})).toHaveAttribute('href','/login');
-    expect(within(actions).getByRole('link',{name:'Start Exploring →'})).toHaveAttribute('href','/bible/Genesis/1');
+    expect(within(actions).getByRole('link',{name:'Start Exploring →'})).toHaveAttribute('href','/#how-it-works');
     const explore=within(primary).getByRole('button',{name:'Explore'});
     await user.click(explore);
     expect(within(primary).getByRole('link',{name:/Bible & Commentary/})).toHaveAttribute('href','/bible/Genesis/1');

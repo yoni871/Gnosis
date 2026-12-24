@@ -1,4 +1,4 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { Link, MemoryRouter, Navigate, Route, Routes } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, test, vi } from "vitest";
@@ -9,8 +9,8 @@ function TestRoutes() {
         <>
             <ScrollManager />
             <Routes>
-                <Route path="/" element={<Link to="/about">About</Link>} />
-                <Route path="/about" element={<><Link to="/about?tab=mission">Tab</Link><Link to="/#explore">Explore</Link></>} />
+                <Route path="/" element={<><Link to="/about">About</Link><section id="how-it-works">Showcase</section></>} />
+                <Route path="/about" element={<><Link to="/about?tab=mission">Tab</Link><Link to="/#explore">Explore</Link><Link to="/#how-it-works" state={{ smoothHash: true }}>Start Exploring</Link></>} />
                 <Route path="/biblical-history" element={<section id="history-books"><h2>Explore by Scripture</h2></section>} />
                 <Route path="/biblical-history/books" element={<Navigate to="/biblical-history#history-books" replace />} />
                 <Route path="/biblical-history/:book" element={<Link to="/biblical-history#history-books">All books</Link>} />
@@ -69,6 +69,14 @@ describe("ScrollManager", () => {
             block: "start",
         });
         expect(window.scrollTo).not.toHaveBeenCalled();
+    });
+
+    test.each([false, true])("navigates home and scrolls to the showcase with reduced motion %s", async reduce => {
+        vi.stubGlobal("matchMedia", vi.fn(query => ({ matches: reduce && query === "(prefers-reduced-motion: reduce)", addEventListener: vi.fn(), removeEventListener: vi.fn() })));
+        render(<MemoryRouter initialEntries={["/about"]}><TestRoutes /></MemoryRouter>);
+        await userEvent.click(screen.getByRole("link", { name: "Start Exploring" }));
+        expect(screen.getByText("Showcase")).toBeInTheDocument();
+        await waitFor(() => expect(window.HTMLElement.prototype.scrollIntoView).toHaveBeenCalledWith({ behavior: reduce ? "instant" : "smooth", block: "start" }), { timeout: 2000 });
     });
 
     test("scrolls to #history-books through the retired /books redirect", () => {
