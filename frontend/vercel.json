@@ -1714,6 +1714,46 @@
       "source": "/biblical-history/haggai",
       "destination": "/biblical-history/haggai-consider-your-ways",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/zechariah/zechariah-a-brand-plucked-out-of-the-fire",
+      "destination": "/biblical-history/zechariah-a-brand-plucked-out-of-the-fire",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/zechariah/zechariah-a-fountain-opened",
+      "destination": "/biblical-history/zechariah-a-fountain-opened",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/zechariah/zechariah-execute-true-judgment",
+      "destination": "/biblical-history/zechariah-execute-true-judgment",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/zechariah/zechariah-holiness-unto-the-lord",
+      "destination": "/biblical-history/zechariah-holiness-unto-the-lord",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/zechariah/zechariah-prisoners-of-hope",
+      "destination": "/biblical-history/zechariah-prisoners-of-hope",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/zechariah/zechariah-the-flying-roll",
+      "destination": "/biblical-history/zechariah-the-flying-roll",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/zechariah/zechariah-turn-ye-unto-me",
+      "destination": "/biblical-history/zechariah-turn-ye-unto-me",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/zechariah",
+      "destination": "/biblical-history/zechariah-turn-ye-unto-me",
+      "permanent": true
     }
   ],
   "rewrites": [
