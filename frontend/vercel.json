@@ -1699,6 +1699,21 @@
       "source": "/biblical-history/zephaniah",
       "destination": "/biblical-history/zephaniah-the-great-day-of-the-lord-is-near",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/haggai/haggai-consider-your-ways",
+      "destination": "/biblical-history/haggai-consider-your-ways",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/haggai/haggai-the-glory-of-this-latter-house",
+      "destination": "/biblical-history/haggai-the-glory-of-this-latter-house",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/haggai",
+      "destination": "/biblical-history/haggai-consider-your-ways",
+      "permanent": true
     }
   ],
   "rewrites": [
