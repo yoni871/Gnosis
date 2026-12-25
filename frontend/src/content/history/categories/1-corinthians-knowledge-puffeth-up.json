@@ -1,0 +1,310 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship as presented, date, and the letter's integrity, including partition proposals around chapters 8–10, remain debated, even where the sources read here report strong agreement on authorship. The letter as presented names Paul with Sosthenes (1:1, outside the range) and Paul's own hand at the close. Wikipedia's article reports Pauline authorship as undisputed consensus, Sosthenes as co-sender with precise role uncertain and amanuensis not excluded, an earlier letter referred to at 5:9 and a later severe letter, and composition at Ephesus usually dated 53–57 CE, possibly early 54 on a first brief stay but more likely during the extended stay, Barrett connecting the Timothy journey with Acts 19:22. On integrity it reports partition proposals: Weiss in 1910, Schmithals dividing first into two and later into as many as thirteen, and an analysis associated with Héring on which 10:1–22 takes a rigorist line on idol food conflicting with the more permissive 8:1–13 and 10:23–11:1, the passages assigned to different letters; no manuscript attests any such division, Barrett holding that this carries no weight since manuscripts cannot show the text before publication. Against partition it reports most commentators defending unity: Fee holding alleged contradictions resolvable, the idol-food tension arising from distinct matters, sacrificial feasts forbidden and market or house food permitted, within a recurring A-B-A argument pattern; Fee and Collins noting partition theories disagree with one another and their authors changed their minds; Collins concluding the language must be viewed as a single composition; Barrett recording no partition theory as more probable than Paul writing the letter through; and others arguing specifically for the unity of 8:1–11:1. Barnes's chapter introductions, Ellicott's chapter 8 notes and chapter 9 introduction excerpt, and Henry's chapter 8 exposition and excerpted chapter 9 sections all simply present Paul answering the congregation and vindicating his conduct, without raising partition. No date is assigned, and neither unity nor the relation of chapter 8's liberty to chapter 10's prohibition is settled by assertion.",
+      "evidence": "The authorship, dating, and unity positions reported in the Wikipedia article body, with the presentations in Barnes's chapter introductions, Ellicott's chapter 8 notes and chapter 9 introduction excerpt, and Henry's concise exposition of chapters 8–9.",
+      "id": "clm-1-corinthians-05-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "As touching things offered unto idols, we know that we all have knowledge; knowledge puffeth up but charity edifieth, thinking one knoweth anything is knowing nothing yet as one ought, and loving God is being known of him: \"Now as touching things offered unto idols, we know that we all have knowledge. Knowledge puffeth up, but charity edifieth.\" \"And if any man think that he knoweth any thing, he knoweth nothing yet as he ought to know.\" \"But if any man love God, the same is known of him.\" Charity probably means love building up the whole communion against knowledge inflating its possessor: Barnes takes we know as probably the Corinthians' own words, perhaps from their letter, answered in a parenthesis at 8:1–3, charity as love and the safer guide; Ellicott likewise takes Paul taking up their letter's words, the last clause of 8:1 with 8:2–3 a parenthesis, knowledge puffing up the man and love building up the Church, known of him as the source of knowing; Henry takes conceit of knowledge as proof of ignorance, knowledge right in content yet dangerous when it puffs up, worthless without holy affections. Whether we all have knowledge is quotation, concession, or irony remains debated.",
+      "evidence": "The King James wording of 1 Corinthians 8:1-3. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-05-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Concerning eating things offered in sacrifice unto idols, an idol is nothing in the world and there is none other God but one, though there be called gods in heaven or earth, gods many and lords many; but to us one God the Father, of whom are all things and we in him, and one Lord Jesus Christ, by whom are all things and we by him: \"As concerning therefore the eating of those things that are offered in sacrifice unto idols, we know that an idol is nothing in the world, and that there is none other God but one.\" \"For though there be that are called gods, whether in heaven or in earth, (as there be gods many, and lords many,)\" \"But to us there is but one God, the Father, of whom are all things, and we in him; and one Lord Jesus Christ, by whom are all things, and we by him.\" What nothing, gods many, and the one God / one Lord pairing claim remains debated: Ellicott takes the idol as wood or metal representing nothing, other inserted in later manuscripts, 8:5 as hypothetical supposition even granting called gods, and 8:6 as one God the Father from and for whom all things exist and one Lord through whom all things are created and Christians spiritually re-created, sweeping away pantheism; Barnes's introduction takes 8:4–6 as the Corinthians' argument conceded in part, one God known by the majority, before 8:7 qualifies it; Henry takes gods many and lords many as so called but not such in truth, the Father as Godhead sole object of worship and the Lord Jesus Christ as Emmanuel, Mediator, one with the Father. Whether 8:6 reformulates a confession, divides creation and redemption between Father and Lord, or subordinates either, and whether gods many are nullities, demons, or conceded beings, is not settled.",
+      "evidence": "The King James wording of 1 Corinthians 8:4-6. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-05-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] There is not in every man that knowledge, for some with conscience of the idol unto this hour eat it as a thing offered unto an idol, and their conscience being weak is defiled: \"Howbeit there is not in every man that knowledge: for some with conscience of the idol unto this hour eat it as a thing offered unto an idol; and their conscience being weak is defiled.\" Who the weak are and what defilement is remain debated: Ellicott takes some as not practically attaining the knowledge, the manuscript weight favouring familiarity with the idol over conscience of the idol, heathen converts from lifelong belief regarding the meat as offered to some reality, even a demon, defilement arising from weakness; Barnes's introduction takes some still regarding an idol as a real existence and god, so that countenancing that idea is improper; Henry takes the weak as made bold to eat not as common food but as sacrifice, thereby guilty of idolatry. Whether weak names recent converts, Jewish scruple, a social class, or a rhetorical figure, and whether defiled is subjective guilt or objective pollution, is not settled.",
+      "evidence": "The King James wording of 1 Corinthians 8:7. Commentary gloss from the sources cited on this verse.",
+      "id": "clm-1-corinthians-05-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Meat commendeth us not to God, neither better if we eat nor worse if we eat not; yet take heed lest this liberty become a stumblingblock to them that are weak: \"But meat commendeth us not to God: for neither, if we eat, are we the better; neither, if we eat not, are we the worse.\" \"But take heed lest by any means this liberty of yours become a stumblingblock to them that are weak.\" Indifference and its limit remain debated together: Ellicott takes eating as indifferent, meat not affecting relation to God, the verse's clauses inverted in later manuscripts, and precisely because the matter is indifferent conduct must be regulated by effect on others, liberty becoming cause of a false step; Barnes's introduction takes 8:8 as a second Corinthian argument, true as an abstract proposition, answered by the danger of leading others into sin; Henry takes eating and abstaining as having nothing to recommend a person to God, with caution against a stumbling-block. Whether commendeth not states Paul's own principle or a slogan he qualifies, and how far liberty extends to temple, market, and house, is not settled here.",
+      "evidence": "The King James wording of 1 Corinthians 8:8-9. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-05-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] If a man see thee which hast knowledge sit at meat in the idol's temple, shall not the weak conscience be emboldened to eat things offered to idols; through thy knowledge shall the weak brother perish, for whom Christ died; sinning so against brethren and wounding their weak conscience is sin against Christ; wherefore if meat make my brother to offend, I will eat no flesh while the world standeth: \"For if any man see thee which hast knowledge sit at meat in the idol's temple, shall not the conscience of him which is weak be emboldened to eat those things which are offered to idols;\" \"And through thy knowledge shall the weak brother perish, for whom Christ died?\" \"But when ye sin so against the brethren, and wound their weak conscience, ye sin against Christ.\" \"Wherefore, if meat make my brother to offend, I will eat no flesh while the world standeth, lest I make my brother to offend.\" Perish, wound, and the vow's scope remain debated: Ellicott takes emboldened as built up with irony, to do what the weak cannot do without sin, perish as statement not question on the weight of readings, a sacrifice of conscience destroying spiritual life, wounding as striking a blow on weak consciences and wounding a member of Christ's body, and 8:13 as solemn determination never again to eat flesh if food causes a brother to fall, noting no appeal to the Jerusalem decree; Barnes's introduction takes the weak confirmed in supposing an idol something, drawn away and perishing, abstinence a far less evil than destruction of a soul; Henry takes injuries to Christians as done to Christ, entangling in guilt most of all, tenderness required even in innocent things. Whether perish is final loss, present ruin, or rhetorical heightening, and whether the vow is universal rule or personal example, is not settled.",
+      "evidence": "The King James wording of 1 Corinthians 8:10-13. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-05-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Am I not an apostle, am I not free, have I not seen Jesus Christ our Lord, are not ye my work in the Lord; if not an apostle unto others, yet doubtless to you, for the seal of mine apostleship are ye in the Lord: \"Am I not an apostle? am I not free? have I not seen Jesus Christ our Lord? are not ye my work in the Lord?\" \"If I be not an apostle unto others, yet doubtless I am to you: for the seal of mine apostleship are ye in the Lord.\" Seen, free, and seal remain debated: Barnes's chapter 9 introduction takes objections that he had not seen Jesus and so could not be an apostle, did not live like other apostles, and laboured for support, answered by self-denial rather than lack of sending; Ellicott's introduction excerpt takes another self-sacrifice made ground for depreciating apostolic dignity, probably by Jewish Christians, and the better manuscripts ordering free before apostle so the thought grows from chapter 8; Henry's concise excerpt takes success among them as testimony to apostolical mission. What seeing the Lord was, when, and whether it was a necessary qualification, and whether the congregation as seal authenticates office or only local fruit, is not settled.",
+      "evidence": "The King James wording of 1 Corinthians 9:1-2. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-05-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, mine answer to them that do examine me is this: \"Mine answer to them that do examine me is this,\" The presented transition to the defence that follows is claimed as stated.",
+      "evidence": "The King James wording of 1 Corinthians 9:3.",
+      "id": "clm-1-corinthians-05-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Have we not power to eat and to drink, to lead about a sister, a wife, as well as other apostles and the brethren of the Lord and Cephas, or only I and Barnabas not power to forbear working: \"Have we not power to eat and to drink?\" \"Have we not power to lead about a sister, a wife, as well as other apostles, and as the brethren of the Lord, and Cephas?\" \"Or I only and Barnabas, have not we power to forbear working?\" Power as right, and sister a wife, remain debated: Wikipedia reports 9:5 as possible evidence for marriage as apostolic practice concurring with Peter's mother-in-law, while the word for wife is also woman, Tertullian, Jerome, and Augustine taking the women as ministering women not wives who left marriage offices, and Fredriksen taking the verse as evidence women were embedded in travelling missionary networks; Henry's concise excerpt takes a right to marry and claim needful support for wife and children without labouring; Barnes's introduction takes unmarried solitary wandering and compelled labour as objections answered by waived right. Whether eat and drink is maintenance at church expense or table liberty, whether the women are wives, sisters, or coworkers, and what Barnabas's shared practice proves, is not settled.",
+      "evidence": "The King James wording of 1 Corinthians 9:4-6. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-05-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, who goeth a warfare at his own charges, planteth a vineyard and eateth not its fruit, or feedeth a flock and eateth not the milk of the flock: \"Who goeth a warfare any time at his own charges? who planteth a vineyard, and eateth not of the fruit thereof? or who feedeth a flock, and eateth not of the milk of the flock?\" The presented analogies are claimed as stated.",
+      "evidence": "The King James wording of 1 Corinthians 9:7.",
+      "id": "clm-1-corinthians-05-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Say I these things as a man, or saith not the law the same also, for it is written in the law of Moses, thou shalt not muzzle the mouth of the ox that treadeth out the corn; doth God take care for oxen, or saith he it altogether for our sakes, that ploughman and thresher partake in hope: \"Say I these things as a man? or saith not the law the same also?\" \"For it is written in the law of Moses, Thou shalt not muzzle the mouth of the ox that treadeth out the corn. Doth God take care for oxen?\" \"Or saith he it altogether for our sakes? For our sakes, no doubt, this is written: that he that ploweth should plow in hope; and that he that thresheth in hope should be partaker of his hope.\" The quotation and its application are graded at this site and remain debated: Deuteronomy's wording, thou shalt not muzzle the ox when he treadeth out the corn, differs from the form here, mouth of the ox that treadeth, so wording relation is close paraphrase or variant form, not exact reproduction; Ellicott's introduction excerpt places 9:8 as argument from authority after induction and analogy; Henry's concise excerpt takes the claim defended from natural reason and the Mosaical law. Whether altogether for our sakes excludes care for oxen, extends an animal rule by lesser-to-greater reasoning, or reads the law allegorically, and what the ox rule originally governed, is not settled by this use.",
+      "evidence": "The King James wording of 1 Corinthians 9:8-10, beside Deuteronomy 25:4. Commentary gloss from the sources cited.",
+      "id": "clm-1-corinthians-05-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] If spiritual things are sown, is reaping carnal things great; others partaking this power, are not we rather, yet we have not used it but suffer all things lest we hinder the gospel; temple ministers live of the temple and altar waiters partake with the altar; even so the Lord ordained gospel preachers to live of the gospel: \"If we have sown unto you spiritual things, is it a great thing if we shall reap your carnal things?\" \"If others be partakers of this power over you, are not we rather? Nevertheless we have not used this power; but suffer all things, lest we should hinder the gospel of Christ.\" \"Do ye not know that they which minister about holy things live of the things of the temple? and they which wait at the altar are partakers with the altar?\" \"Even so hath the Lord ordained that they which preach the gospel should live of the gospel.\" Support as right and ordination remain debated: Barnes's introduction takes a right to maintenance whose non-use proves self-denying principle, not unsent status; Henry's concise excerpt takes maintaining the minister as the people's duty and Christ's precept, the minister free to waive his right while withholders transgress; Ellicott's introduction excerpt arranges 9:4–14 as right to be supported asserted and not availed of. Who the others are, whether carnal things are money, food, or lodging, and which Lord-saying ordains the rule, is not settled.",
+      "evidence": "The King James wording of 1 Corinthians 9:11-14. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-05-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] I have used none of these things and have not written that it should be so done, better to die than glorying made void; preaching gives nothing to glory of, necessity laid upon me and woe if I preach not; willingly a reward, unwillingly a dispensation committed; the reward is making the gospel of Christ without charge, not abusing power in the gospel: \"But I have used none of these things: neither have I written these things, that it should be so done unto me: for it were better for me to die, than that any man should make my glorying void.\" \"For though I preach the gospel, I have nothing to glory of: for necessity is laid upon me; yea, woe is unto me, if I preach not the gospel!\" \"For if I do this thing willingly, I have a reward: but if against my will, a dispensation of the gospel is committed unto me.\" \"What is my reward then? Verily that, when I preach the gospel, I may make the gospel of Christ without charge, that I abuse not my power in the gospel.\" Without charge, necessity, and reward remain debated: Ellicott's excerpt on 9:18 prefers omitting the interrogation, reward inducing preaching without charge to hearers and not using the right to support; Henry's concise excerpt takes waiving the right as beyond office demand, preaching freely showing zeal and love with comfort and hope; Barnes's introduction takes not urging maintenance as proof of high principle actuating the office. Whether without charge is a universal ministerial norm, a Corinth-specific refusal, or a boast against rivals, and how necessity and willingness cohere, is not settled.",
+      "evidence": "The King James wording of 1 Corinthians 9:15-18. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-05-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Though free from all men, I made myself servant unto all to gain the more; unto Jews as a Jew, to them under the law as under the law, to them without law as without law, being not without law to God but under the law to Christ, to gain each: \"For though I be free from all men, yet have I made myself servant unto all, that I might gain the more.\" \"And unto the Jews I became as a Jew, that I might gain the Jews; to them that are under the law, as under the law, that I might gain them that are under the law;\" \"To them that are without law, as without law, (being not without law to God, but under the law to Christ,) that I might gain them that are without law.\" All things to all men in its Jewish, law, and lawless forms, and the law of Christ, remain debated: Ellicott's excerpt on 9:19 takes the reward as gaining more converts, Jews, Gentiles, and weak in turn; Henry's concise excerpt frames 9:15–23 as waiving liberty for the good of others and serving to save souls. Whether becoming as is accommodation in indifferent practices, rhetorical self-presentation, or compromise, who under and without law are, and whether law to Christ names a new code, Christ's example, or love's rule, is not settled.",
+      "evidence": "The King James wording of 1 Corinthians 9:19-21. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-05-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] To the weak I became as weak to gain the weak; I am made all things to all men, that by all means I might save some; and this for the gospel's sake, to be partaker thereof with you: \"To the weak became I as weak, that I might gain the weak: I am made all things to all men, that I might by all means save some.\" \"And this I do for the gospel's sake, that I might be partaker thereof with you.\" Weak, save some, and partaker remain debated: Ellicott's introduction excerpt arranges 9:19–27 as regard for others in other matters too, its forms for their sakes and its bearing on himself; Henry's concise excerpt takes self-denial in service of Christ and saving souls as a minister's glory. Whether the weak here are chapter 8's weak-conscienced, the socially powerless, or both, whether save some limits or hopes, and whether partaker is shared blessing or shared reward, is not settled; neither chapter's weak settles the other's by assertion.",
+      "evidence": "The King James wording of 1 Corinthians 9:22-23. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-05-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] They which run in a race run all but one receiveth the prize, so run that ye may obtain; every man striving for mastery is temperate in all things, they for a corruptible crown, we an incorruptible; I so run not uncertainly, so fight not beating air, but keep under my body and bring it into subjection, lest having preached to others I myself be a castaway: \"Know ye not that they which run in a race run all, but one receiveth the prize? So run, that ye may obtain.\" \"And every man that striveth for the mastery is temperate in all things. Now they do it to obtain a corruptible crown; but we an incorruptible.\" \"I therefore so run, not as uncertainly; so fight I, not as one that beateth the air:\" \"But I keep under my body, and bring it into subjection: lest that by any means, when I have preached to others, I myself should be a castaway.\" Race, prize, crown, and castaway remain debated: Henry's concise excerpt takes racers and combatants in the Isthmian games well known by the Corinthians, yet in the Christian race all may run so as to obtain, the body not suffered to rule, danger in fleshly desires and pampering; Barnes's introduction takes the athlete keeping body under, temperate, foregoing comforts, the object's grandeur justifying self-denial. Whether one prize restricts obtain, whether crown is reward, honour, or salvation itself, and whether castaway is disqualification from prize, ministry, or final salvation, is not settled.",
+      "evidence": "The King James wording of 1 Corinthians 9:24-27. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-05-016"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The defence transition and the soldier, vineyard, and flock questions probably carry the glosses the commentators give them: Ellicott's introduction excerpt arranges the vindication as assertion of rights and voluntary abnegation, induction, analogy, then authority; Henry's concise excerpt takes the right defended by natural reason before Mosaical law and Christ's constitution. Whether the analogies prove a right or only illustrate fitness remains a matter of interpretation.",
+      "evidence": "Commentary gloss from Ellicott and Henry on 1 Corinthians 9:3 and 9:7, on the introduction, excerpt, or verse-note warrant stated for each source.",
+      "id": "clm-1-corinthians-05-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Whether chapter 9 functions as the apostolic example of chapter 8's principle, as defence, or as digression remains debated on introduction warrant only: Barnes's introduction takes 8:13's willingness to deny himself as leading to further illustration in Paul's own case and meeting objections to his apostleship; Ellicott's introduction excerpt likewise takes the last verse of chapter 8 as reminding the apostle that another self-sacrifice had been made ground for depreciating his dignity. Whether example, defence, or digression is primary remains debated, and the structural gloss does not settle integrity.",
+      "evidence": "Commentary gloss from Barnes's and Ellicott's chapter 9 introduction excerpts, on the introduction, excerpt, or verse-note warrant stated for each source.",
+      "id": "clm-1-corinthians-05-018"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The sacrificial-meat social description remains debated, on Barnes's chapter 8 introduction and Ellicott's chapter 8 notes: Barnes's introduction divides the animal among priest, altar, and offerer, the offerer's part eaten at home, at an idol feast, or sold in the market, partaking risking countenancing idolatry; Ellicott takes meat sold by priests or offerers, eaten unconsciously at a friend's house or bought in the shambles, some joining repasts in a temple's outer court, others, heathen converts and Jews, scrupling. How common each setting was at Corinth remains a matter of interpretation.",
+      "evidence": "Commentary gloss from Barnes's chapter 8 introduction and Ellicott on 1 Corinthians 8, on the introduction, excerpt, or verse-note warrant stated for each source.",
+      "id": "clm-1-corinthians-05-019"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "debated",
+      "endChapter": 6,
+      "endVerse": 4,
+      "id": "conn-1-corinthians-05-001",
+      "note": "Targets Deuteronomy 6:4 (\"Hear, O Israel: The LORD our God is one LORD:\"). One LORD confessed, beside one God the Father and one Lord Jesus Christ in 1 Corinthians 8:6. Limits: thematic confession background only; how 8:6 relates Father and Lord to the one LORD remains debated and is not settled by the parallel.",
+      "startChapter": 6,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "debated",
+      "endChapter": 10,
+      "endVerse": 17,
+      "id": "conn-1-corinthians-05-002",
+      "note": "Targets Deuteronomy 10:17 (\"For the LORD your God is God of gods, and Lord of lords, a great God, a mighty, and a terrible, which regardeth not persons, nor taketh reward:\"). God of gods and Lord of lords, beside gods many and lords many in 1 Corinthians 8:5. Limits: thematic background only; whether called gods there are beings, nullities, or supposition remains debated.",
+      "startChapter": 10,
+      "startVerse": 17,
+      "type": "thematic"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "debated",
+      "endChapter": 15,
+      "endVerse": 29,
+      "id": "conn-1-corinthians-05-003",
+      "note": "Targets Acts 15:29 (\"That ye abstain from meats offered to idols, and from blood, and from things strangled, and from fornication: from which if ye keep yourselves, ye shall do well. Fare ye well.\"). Abstain from meats offered to idols, beside chapter 8's argument from knowledge and charity with no appeal to that decree. Limits: parallel ruling only, agreement and difference recorded without harmonising; dating and authority of either account remain debated.",
+      "startChapter": 15,
+      "startVerse": 29,
+      "type": "direct-account"
+    },
+    {
+      "book": "Romans",
+      "bookId": "romans",
+      "confidence": "debated",
+      "endChapter": 14,
+      "endVerse": 13,
+      "id": "conn-1-corinthians-05-004",
+      "note": "Targets Romans 14:13 (\"Let us not therefore judge one another any more: but judge this rather, that no man put a stumblingblock or an occasion to fall in his brother's way.\"). No stumblingblock in a brother's way, beside liberty become a stumblingblock to the weak in 1 Corinthians 8:9. Limits: thematic parallel only; the weak and the foods in each letter are not identified by assertion.",
+      "startChapter": 14,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 8,
+      "endVerse": 14,
+      "id": "conn-1-corinthians-05-005",
+      "note": "Targets Matthew 8:14 (\"And when Jesus was come into Peter's house, he saw his wife's mother laid, and sick of a fever.\"). Peter's wife's mother, beside leading about a sister, a wife, as Cephas in 1 Corinthians 9:5. Limits: inference to a wife there only; whether 9:5's women are wives or ministering women remains debated.",
+      "startChapter": 8,
+      "startVerse": 14,
+      "type": "direct-account"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "debated",
+      "endChapter": 25,
+      "endVerse": 4,
+      "id": "conn-1-corinthians-05-006",
+      "note": "Targets Deuteronomy 25:4 (\"Thou shalt not muzzle the ox when he treadeth out the corn.\"). Ox unmuzzled when treading corn, beside the law-of-Moses quotation in 1 Corinthians 9:9, whose wording adds mouth and alters when to that. Limits: quotation graded at this site, close but not exact wording; the rule's original referent and whether application to preachers excludes oxen remain debated and are not settled by the quotation.",
+      "startChapter": 25,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Timothy",
+      "bookId": "1-timothy",
+      "confidence": "debated",
+      "endChapter": 5,
+      "endVerse": 18,
+      "id": "conn-1-corinthians-05-007",
+      "note": "Targets 1 Timothy 5:18 (\"For the scripture saith, Thou shalt not muzzle the ox that treadeth out the corn. And, The labourer is worthy of his reward.\"). Unmuzzled ox and labourer worthy, beside the ox quotation and support right in 1 Corinthians 9:9-14. Limits: parallel citation only; authorship and dating of either letter remain debated, and neither settles the other's application.",
+      "startChapter": 5,
+      "startVerse": 18,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 10,
+      "endVerse": 7,
+      "id": "conn-1-corinthians-05-008",
+      "note": "Targets Luke 10:7 (\"And in the same house remain, eating and drinking such things as they give: for the labourer is worthy of his hire. Go not from house to house.\"). Labourer worthy of hire, beside the Lord ordaining gospel preachers to live of the gospel in 1 Corinthians 9:14. Limits: candidate saying only; which saying 9:14 invokes remains debated and is not settled by the parallel.",
+      "startChapter": 10,
+      "startVerse": 7,
+      "type": "direct-account"
+    },
+    {
+      "book": "Galatians",
+      "bookId": "galatians",
+      "confidence": "debated",
+      "endChapter": 6,
+      "endVerse": 2,
+      "id": "conn-1-corinthians-05-009",
+      "note": "Targets Galatians 6:2 (\"Bear ye one another's burdens, and so fulfil the law of Christ.\"). Fulfilling the law of Christ by burden-bearing, beside under the law to Christ in 1 Corinthians 9:21. Limits: thematic phrase parallel only; what law of Christ names in either place remains debated.",
+      "startChapter": 6,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "debated",
+      "endChapter": 18,
+      "endVerse": 3,
+      "id": "conn-1-corinthians-05-010",
+      "note": "Targets Acts 18:3 (\"And because he was of the same craft, he abode with them, and wrought: for by their occupation they were tentmakers.\"). Working as tentmakers at Corinth, beside power to forbear working in 1 Corinthians 9:6. Limits: parallel labour account only, agreement and difference recorded without harmonising; chronology remains debated.",
+      "startChapter": 18,
+      "startVerse": 3,
+      "type": "direct-account"
+    },
+    {
+      "book": "Philippians",
+      "bookId": "philippians",
+      "confidence": "debated",
+      "endChapter": 3,
+      "endVerse": 14,
+      "id": "conn-1-corinthians-05-011",
+      "note": "Targets Philippians 3:14 (\"I press toward the mark for the prize of the high calling of God in Christ Jesus.\"). Pressing toward the prize, beside one receiveth the prize and so run to obtain in 1 Corinthians 9:24. Limits: thematic race parallel only; what prize and obtain name remains debated.",
+      "startChapter": 3,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Timothy",
+      "bookId": "2-timothy",
+      "confidence": "debated",
+      "endChapter": 4,
+      "endVerse": 8,
+      "id": "conn-1-corinthians-05-012",
+      "note": "Targets 2 Timothy 4:8 (\"Henceforth there is laid up for me a crown of righteousness, which the Lord, the righteous judge, shall give me at that day: and not to me only, but unto all them also that love his appearing.\"). Crown of righteousness laid up, beside incorruptible crown in 1 Corinthians 9:25. Limits: thematic crown parallel only; authorship and dating remain debated, and whether crown is reward or salvation is not settled.",
+      "startChapter": 4,
+      "startVerse": 8,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated 1 Corinthians 8:1–9:27",
+    "note": "The letter names Paul and Sosthenes as senders as presented; authorship as presented beside unity and partition proposals, dating and occasion, and destination are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "1-corinthians",
+  "fullRange": {
+    "book": "1 Corinthians",
+    "bookId": "1-corinthians",
+    "endChapter": 9,
+    "endVerse": 27,
+    "startChapter": 8,
+    "startVerse": 1
+  },
+  "id": "category-1-corinthians-knowledge-puffeth-up",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "1 Corinthians",
+    "bookId": "1-corinthians",
+    "endChapter": 9,
+    "endVerse": 27,
+    "startChapter": 8,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "1 Corinthians category 05 (narrativeOrder 385) built from the approved research after source registration. 19 claims ({'debated': 15, 'probable': 2, 'established': 2}), 12 connection objects from 12 connection rows (exact-target), coverage 1 Corinthians 8:1–9:27. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (6) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-1-corinthians",
+    "source-ellicott-commentary-1-corinthians",
+    "source-henry-commentary-1-corinthians",
+    "source-king-james-version-1-corinthians",
+    "source-wikipedia-first-epistle-to-the-corinthians"
+  ],
+  "status": "in-review",
+  "title": "Knowledge Puffeth Up",
+  "topics": []
+}

@@ -1,0 +1,436 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship as presented, date, place, integrity, and the resurrection argument's historical claims remain debated, even where the sources read here report agreement. The letter as presented names Paul with Sosthenes in its opening (1:1, outside this range) and addresses the church at Corinth. Wikipedia excerpts read report Pauline authorship as undisputed in scholarly consensus, certain passages regarded as later interpolations (14:34-35 chiefly, outside this range), Sosthenes named as co-sender with precise role uncertain, composition at Ephesus usually in the range 53-57 CE beside a possible first brief Ephesus stay about early 54 CE, and an earlier warning letter behind 5:9. Barnes's chapter introduction treats the chapter as a connected argument for the main truth of Christianity against resurrection denial that had gained footing in the church, its grounds and party unknown, Sadducean influence, philosophy, Greek mockery, or an already-past spiritual resurrection all canvassed as possibilities. Ellicott's opening analysis likewise takes the occasion as denial, not merely perversion, by some Corinthian members, with Sadducean and Athenian/Epicurean elements as possible sources, and analyses doctrine (15:1-34) then method and principle (15:35-58) as chapter outline, not as verse notes on the whole chapter. Henry's concise exposition presents the apostle proving Christ's resurrection, answering deniers, and ending in triumph and exhortation. No date is assigned, no place of writing is pinned from this chapter (Ephesus is named at 15:32 for the beasts saying, not as writing place), and neither authorship consensus as reported, nor the appearance list, nor the resurrection of the dead is settled by assertion here.",
+      "evidence": "Authorship, dating, and occasion positions in the Wikipedia excerpts, Barnes introduction, Ellicott opening analysis, and Henry concise exposition on the warrant stated for each source.",
+      "id": "clm-1-corinthians-10-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The gospel preached, received, wherein ye stand, by which ye are saved if ye keep in memory, unless ye have believed in vain: \"Moreover, brethren, I declare unto you the gospel which I preached unto you, which also ye have received, and wherein ye stand;\" \"By which also ye are saved, if ye keep in memory what I preached unto you, unless ye have believed in vain.\" What stand, saved, keep in memory, and believed in vain claim remains debated. Barnes, in his opening notes on 15:1–3, takes declare as reminding, not new truth, gospel centred here on resurrection with death and burial included, received and stand as the church's foundation, saved as hopes resting on it, keep in memory as hold fast with delicate doubt whether they still adhered, and believed in vain as the doctrine turning out false. Ellicott takes original gospel, being saved rather than simply are saved, and hold fast with what word, unless the whole gospel be false. Henry takes holding truth firm as standing in trial and keeping in the faith as the condition of not believing in vain. Whether the condition warns of possible loss, tests genuineness, or presses adherence against denial is not settled.",
+      "evidence": "King James wording of 15:1-2; commentary gloss as cited.",
+      "id": "clm-1-corinthians-10-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Delivered first of all that which was also received: Christ died for our sins according to the scriptures, was buried, and rose again the third day according to the scriptures: \"For I delivered unto you first of all that which I also received, how that Christ died for our sins according to the scriptures;\" \"And that he was buried, and that he rose again the third day according to the scriptures:\" Source, form, and scriptural referents remain debated. Ellicott takes first importance, the first creed of Christendom, death for sins as atonement revealed not evolved, burial emphasising real death, has been raised, and according to the scriptures as Old Testament unity, citing Psalms 2:7 and 16:10, Isaiah 53:9-10 and 55:3, and Hosea 6:2 as the predictive horizon. Henry takes Old Testament prophecies and types confirming, naming in the wider exposition Psalms 16:10, Isaiah 53, Daniel 9, Hosea 6:2, Jonah, and Isaac. Which passages the formula intends, whether died/buried/rose is a received creed, Paul's summary, or both, and how third day is reckoned remain debated; no single Old Testament referent is settled by the formula.",
+      "evidence": "King James wording of 15:3-4; commentary gloss as cited.",
+      "id": "clm-1-corinthians-10-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Seen of Cephas, then of the twelve; after that seen of above five hundred brethren at once, greater part remaining, some fallen asleep: \"And that he was seen of Cephas, then of the twelve:\" \"After that, he was seen of above five hundred brethren at once; of whom the greater part remain unto this present, but some are fallen asleep.\" The appearance list beside the Gospel accounts, without harmonising, remains debated. Ellicott arranges the appearances chronologically, Cephas beside Luke 24:34, the twelve as corporate body not exact number present beside Luke 24:36 and John 20:19, probably ten apostles, and five hundred probably in Galilee beside Matthew 28:16-17 since Jerusalem numbered about one hundred twenty in Acts 1:15, appealing to living witnesses some twenty-five or thirty years after. Those identifications are Ellicott's reconstruction, not stated in 15:5-6: the verse names no place, no women, no tomb, and no words spoken, and the Gospel accounts name appearances this list does not. Agreement and difference are recorded beside the Gospel accounts; neither list is rewritten to match the other, and what seen claims (bodily, visionary, or otherwise) remains debated.",
+      "evidence": "King James wording of 15:5-6; Ellicott gloss as cited.",
+      "id": "clm-1-corinthians-10-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] After that, seen of James; then of all the apostles: \"After that, he was seen of James; then of all the apostles.\" Which James, and how all the apostles relates to the twelve, remain debated. Ellicott takes James's appearance as recorded only here and in the Gospel of the Hebrews quoted by Jerome, with its table-and-bread saying, and all the apostles as the appearance with Thomas present beside John 20:26, distinguished from the twelve. The verse itself gives no patronymic, place, or saying, and no Gospel account narrates a James appearance in these terms; the Hebrews tradition as Ellicott reports it is reception, not a second presented account here. Identity and sequence are not settled.",
+      "evidence": "King James wording of 15:7; Ellicott gloss as cited.",
+      "id": "clm-1-corinthians-10-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Last of all seen of me also, as of one born out of due time; least of the apostles, not meet to be called an apostle, because I persecuted the church of God; by the grace of God I am what I am, grace not in vain, laboured more abundantly than they all, yet not I but grace; whether I or they, so we preach and so ye believed: \"And last of all he was seen of me also, as of one born out of due time.\" \"For I am the least of the apostles, that am not meet to be called an apostle, because I persecuted the church of God.\" \"But by the grace of God I am what I am: and his grace which was bestowed upon me was not in vain; but I laboured more abundantly than they all: yet not I, but the grace of God which was with me.\" \"Therefore whether it were I or they, so we preach, and so ye believed.\" Born out of due time, least, and grace not in vain remain debated. Ellicott takes untimely born, seeing the Lord at conversion as really as Peter and others, least (Paulus Minimus) mingling nothingness and grace-given greatness, persecuting the church of God, and 15:11 recalling the argument from personal feeling to common preaching. Henry takes low self-opinion, former sins remembered making humble and diligent, all valuable ascribed to grace, and all apostles agreeing in the same testimony. Whether Paul's seeing is presented as same in kind as the earlier seeings, what untimely birth images (miscarriage, late birth, abnormal timing), and how least beside laboured more abundantly cohere remain debated.",
+      "evidence": "King James wording of 15:8-11; commentary gloss as cited.",
+      "id": "clm-1-corinthians-10-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] If Christ be preached that he rose from the dead, how say some among you there is no resurrection of the dead? If no resurrection, Christ not risen; preaching and faith vain; false witnesses of God, testifying he raised Christ whom he raised not, if the dead rise not: \"Now if Christ be preached that he rose from the dead, how say some among you that there is no resurrection of the dead?\" \"But if there be no resurrection of the dead, then is Christ not risen:\" \"And if Christ be not risen, then is our preaching vain, and your faith is also vain.\" \"Yea, and we are found false witnesses of God; because we have testified of God that he raised up Christ: whom he raised not up, if so be that the dead rise not.\" Who some are, and what they denied, remain debated. Barnes, in his chapter introduction, takes denial gaining footing in the church, grounds and party unknown; Ellicott takes denial not perversion, illogical beside a man raised, preaching and faith vain, apostles not mistaken but false witnesses, deceivers not deceived. Henry takes flat denial of resurrection of the body, no justification or salvation if Christ not risen. Whether some denied any future resurrection, bodily resurrection while affirming a spiritual one, or resurrection for ordinary dead while affirming Christ's, and whether the consequence chain is logic, rhetoric, or both, remain debated.",
+      "evidence": "King James wording of 15:12-15; commentary gloss as cited.",
+      "id": "clm-1-corinthians-10-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] If the dead rise not, Christ not raised; faith vain, yet in sins; fallen asleep in Christ perished; hope in this life only, of all men most miserable: \"For if the dead rise not, then is not Christ raised:\" \"And if Christ be not raised, your faith is vain; ye are yet in your sins.\" \"Then they also which are fallen asleep in Christ are perished.\" \"If in this life only we have hope in Christ, we are of all men most miserable.\" The consequences remain debated as argument. Ellicott takes a reductio: still slaves of sin, noblest dead perished like brutes, hope unfulfilled leaving atheism as alternative on his reading. Henry takes dead in faith perished in sins if Christ not risen, hope only in this life worse than others amid hatred and persecution, yet Christians enjoying comfort in difficulty. Whether yet in sins, perished, and most miserable state doctrinal entailments, pastoral pressure, or both, and how they bear on those outside the presented faith, is not settled.",
+      "evidence": "King James wording of 15:16-19; commentary gloss as cited.",
+      "id": "clm-1-corinthians-10-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Now Christ risen, firstfruits of them that slept; by man death, by man resurrection; in Adam all die, in Christ all made alive; every man in his own order, Christ the firstfruits, afterward they that are Christ's at his coming: \"But now is Christ risen from the dead, and become the firstfruits of them that slept.\" \"For since by man came death, by man came also the resurrection of the dead.\" \"For as in Adam all die, even so in Christ shall all be made alive.\" \"But every man in his own order: Christ the firstfruits; afterward they that are Christ's at his coming.\" Firstfruits, all, and order remain debated. Ellicott, in his notes into 15:20 and the excerpted note on 15:22 (no Ellicott verse notes on 15:21 or 15:23 are claimed), takes firstfruits typical of whole harvest beside Leviticus 23:10-11, Christ not excluding but heading others, and in the Adam/in the Christ as heads of humanity. Henry takes union by faith assuring believers' resurrection, mortality from first Adam's sinful nature, revival through partaking of the Spirit, order with Christ first, redeemed at his coming before others, wicked last. Whether all made alive is coextensive with all die, whether order names ranks, stages, or both, and what interval coming implies remain debated; Henry's wicked-last stage is not stated in 15:23 and is not imported as presented text.",
+      "evidence": "King James wording of 15:20-23; commentary gloss as cited.",
+      "id": "clm-1-corinthians-10-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Then cometh the end, kingdom delivered up to God the Father, all rule authority power put down; he must reign till enemies under feet; last enemy destroyed is death: \"Then cometh the end, when he shall have delivered up the kingdom to God, even the Father; when he shall have put down all rule and all authority and power.\" \"For he must reign, till he hath put all enemies under his feet.\" \"The last enemy that shall be destroyed is death.\" End, delivered kingdom, reign, and last enemy remain debated. Henry takes end of this present state, submission to Christ's rule now, and God receiving whole glory. Whether end is a stage after the coming of 15:23 or the coming itself, whether delivering the kingdom ends, transforms, or consummates the reign, which enemies rule/authority/power name, and how death destroyed relates to deaths still occurring, remain debated and are not settled by a millennial or other scheme imported here.",
+      "evidence": "King James wording of 15:24-26; Henry gloss as cited.",
+      "id": "clm-1-corinthians-10-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] All things under his feet, with the exception manifest of him who put all things under him; when all subdued, the Son also subject to him who put all things under him, that God may be all in all: \"For he hath put all things under his feet. But when he saith all things are put under him, it is manifest that he is excepted, which did put all things under him.\" \"And when all things shall be subdued unto him, then shall the Son also himself be subject unto him that put all things under him, that God may be all in all.\" The quotation at 15:27, graded per site, remains debated: Psalms 8:6 as stored reads of dominion over works of hands, all things under his feet, in a psalm whose presented subject is man; here all things under him is applied to Christ with an explicit exception for God. Original referent, wording relation, and the Son's subjection (functional, eschatological, ontological readings) remain debated; Henry's God receiving whole glory and saints for ever serving and enjoying him is exposition, not a settlement of subjection or all in all.",
+      "evidence": "King James wording of 15:27-28 and Psalms 8:6 in stored related text; Henry gloss as cited.",
+      "id": "clm-1-corinthians-10-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Else what shall they do which are baptized for the dead, if the dead rise not at all? why are they then baptized for the dead? \"Else what shall they do which are baptized for the dead, if the dead rise not at all? why are they then baptized for the dead?\" Baptized for the dead remains among the most debated verses in the letter. Barnes, in the excerpted note on 15:29, catalogues greater variety of interpretation than almost any New Testament passage: washing the dead, baptized as dead into Christ, vicarious baptism for one dead unbaptized (Grotius, Michaelis, Tertullian, Ambrose as he reports), baptized as overwhelmed with calamities in hope of resurrection (Lightfoot and others as he reports), and baptism on the ground of belief Christ rose and hope of rising; he objects to vicarious practice that no evidence shows it in Paul's time and Paul would not countenance it as argument foundation. Ellicott, in the excerpted note on 15:29, takes the only tenable reading as living persons baptised in stead of converts dead before baptism, practised among second-century Marcionites and earlier a sect called Corinthians as he reports, Chrysostom's bedside description quoted in his note, Paul not sanctioning it, they not we, an argument ad hominem. Henry takes perhaps baptism figuratively for afflictions, sufferings, martyrdom beside Matthew 20:22-23, meaning understood by Corinthians whatever it was. Wikipedia search-result excerpts report the Latter Day Saint movement interpreting the passage to support baptism for the dead. Practice, metaphor, approval, and later use are preserved unsettled; no reading is adopted.",
+      "evidence": "King James wording of 15:29; Barnes, Ellicott, Henry, and Wikipedia-excerpt positions as cited.",
+      "id": "clm-1-corinthians-10-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Why stand we in jeopardy every hour? I protest by your rejoicing in Christ Jesus our Lord, I die daily. If after the manner of men I have fought with beasts at Ephesus, what advantageth it if the dead rise not? let us eat and drink; for to morrow we die: \"And why stand we in jeopardy every hour?\" \"I protest by your rejoicing which I have in Christ Jesus our LORD, I die daily.\" \"If after the manner of men I have fought with beasts at Ephesus, what advantageth it me, if the dead rise not? let us eat and drink; for to morrow we die.\" Jeopardy, die daily, and beasts at Ephesus remain debated. Henry takes foolish profession if advantage were only in this life, fruit to holiness and end everlasting life, not living like beasts. Whether beasts are literal arena animals, human opponents imaged as beasts, or a proverbial struggle, whether die daily is mortal danger, self-denial, or both, and how protest by your rejoicing functions (oath, appeal, irony), remain debated; no Ephesian arena event is asserted as excavated or narrated fact, and Acts narrates Ephesian uproar without this saying in these terms. The eat-and-drink saying stands beside Isaiah 22:13, its original referent debated and not settled by this use.",
+      "evidence": "King James wording of 15:30-32; Henry gloss as cited.",
+      "id": "clm-1-corinthians-10-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Be not deceived: evil communications corrupt good manners. Awake to righteousness, and sin not; some have not the knowledge of God: I speak this to your shame: \"Be not deceived: evil communications corrupt good manners.\" \"Awake to righteousness, and sin not; for some have not the knowledge of God: I speak this to your shame.\" Evil communications, awake, and knowledge of God remain debated. Henry takes not joining ungodly men, warning children and young persons, ignorance of God leading to disbelief in resurrection and future life, providence setting things right, awake to righteousness and not sin. Whether evil communications quotes a known proverb or play line, names company, conversation, or both, whether awake addresses deniers, the whole church, or the morally asleep, and whose shame some not knowing God carries, remain debated; no source for the quotation beyond the presented saying is asserted from the read sources.",
+      "evidence": "King James wording of 15:33-34; Henry gloss as cited.",
+      "id": "clm-1-corinthians-10-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Some man will say, How are the dead raised up? and with what body do they come? Thou fool, that which thou sowest is not quickened, except it die: \"But some man will say, How are the dead raised up? and with what body do they come?\" \"Thou fool, that which thou sowest is not quickened, except it die:\" The objector and the seed remain debated. Ellicott's excerpted note on 15:36 (no Ellicott verse note on 15:35 is claimed) takes fool as senseless one without Matthew 5:22 opprobrium, analogy showing difficulty not insuperable rather than proving resurrection, identity preserved under variation of form. Henry takes how by divine power seen yearly in corn's death and revival, seed dying while part springs to new life, how not fully understood. Whether some man is a real Corinthian, a rhetorical interlocutor, or both, and whether seed death is literal botany, analogy, or both, remain debated.",
+      "evidence": "King James wording of 15:35-36; commentary gloss as cited.",
+      "id": "clm-1-corinthians-10-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] That which thou sowest, not that body that shall be, but bare grain, wheat or other; God giveth it a body as it pleased him, to every seed his own body: \"And that which thou sowest, thou sowest not that body that shall be, but bare grain, it may chance of wheat, or of some other grain:\" \"But God giveth it a body as it hath pleased him, and to every seed his own body.\" Continuity and discontinuity remain debated. Henry takes grain undergoing great change, dead rising so, creation and providence teaching humility, burying like committing seed to earth. Whether his own body preserves material identity, form, personhood, or a God-given correspondence without material continuity, and how bare grain beside body that shall be bears on identity, remain debated.",
+      "evidence": "King James wording of 15:37-38; Henry gloss as cited.",
+      "id": "clm-1-corinthians-10-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, flesh kinds differ (men, beasts, fishes, birds), celestial and terrestrial bodies differ in glory, and sun, moon, and stars differ, star from star in glory: \"All flesh is not the same flesh: but there is one kind of flesh of men, another flesh of beasts, another of fishes, and another of birds.\" \"There are also celestial bodies, and bodies terrestrial: but the glory of the celestial is one, and the glory of the terrestrial is another.\" \"There is one glory of the sun, and another glory of the moon, and another glory of the stars: for one star differeth from another star in glory.\" The presented catalogue of differing flesh and glories is claimed as stated; what it proves by analogy is carried in the gloss claim below, not here.",
+      "evidence": "King James wording of 15:39-41.",
+      "id": "clm-1-corinthians-10-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] So also resurrection of the dead: sown in corruption, raised in incorruption; sown in dishonour, raised in glory; sown in weakness, raised in power; sown a natural body, raised a spiritual body; there is natural and spiritual body: \"So also is the resurrection of the dead. It is sown in corruption; it is raised in incorruption:\" \"It is sown in dishonour; it is raised in glory: it is sown in weakness; it is raised in power:\" \"It is sown a natural body; it is raised a spiritual body. There is a natural body, and there is a spiritual body.\" Sown/raised pairs and natural/spiritual remain debated. Henry takes loathsome buried body, believers' bodies fit for everlasting union with perfected spirits, glorious spiritual bodies fitted for heavenly world and state, variety of glories. Whether spiritual body means body animated by Spirit, immaterial existence, transformed materiality, or another account, whether sown names burial, birth, present life, or all, and how dishonour/weakness describe the dead, remain debated.",
+      "evidence": "King James wording of 15:42-44; Henry gloss as cited.",
+      "id": "clm-1-corinthians-10-018"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] So it is written, first man Adam made a living soul; last Adam made a quickening spirit; not first spiritual but natural, afterward spiritual: \"And so it is written, The first man Adam was made a living soul; the last Adam was made a quickening spirit.\" \"Howbeit that was not first which is spiritual, but that which is natural; and afterward that which is spiritual.\" The quotation at 15:45, graded per site, remains debated: Genesis 2:7 as stored reads man formed of dust, breath of life breathed, man became a living soul; here first man Adam was made a living soul is set beside last Adam made a quickening spirit, for which Genesis 2:7 as stored gives no counterpart clause. Wording relation, original referent, last Adam identity and scope, quickening spirit, and natural-then-spiritual order (individual, historical, eschatological readings) remain debated.",
+      "evidence": "King James wording of 15:45-46 and Genesis 2:7 in stored related text.",
+      "id": "clm-1-corinthians-10-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] First man of earth, earthy; second man the Lord from heaven; as earthy such are earthy, as heavenly such are heavenly; borne image of earthy, shall bear image of heavenly: \"The first man is of the earth, earthy: the second man is the Lord from heaven.\" \"As is the earthy, such are they also that are earthy: and as is the heavenly, such are they also that are heavenly.\" \"And as we have borne the image of the earthy, we shall also bear the image of the heavenly.\" Earthy/heavenly, second man, and image remain debated. Henry takes bodies changed, glorious and spiritual, fitted for heavenly state. Variants at 15:47-49 are stated only as the read sources state them: none of the sources read for this range states a variant reading for these verses, so no variant is asserted here. Whether shall bear is future certainty, exhortation in some witnesses as unread sources might state, or both, is therefore not claimed; image, Lord from heaven, and earthy/heavenly likeness remain debated.",
+      "evidence": "King James wording of 15:47-49; Henry gloss as cited; variant silence in read scopes.",
+      "id": "clm-1-corinthians-10-020"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Flesh and blood cannot inherit the kingdom of God; neither corruption inherit incorruption: \"Now this I say, brethren, that flesh and blood cannot inherit the kingdom of God; neither doth corruption inherit incorruption.\" Flesh and blood remains debated. Ellicott's excerpted note on 15:50 takes flesh and blood as corruption, blood as type of lower animal life beside Genesis 9:4 and Hebrews 9:22, resurrection body bloodless, flesh and bones not flesh and blood in the risen showing. Henry takes human body in present form, wants and weaknesses, cannot enter or enjoy God's kingdom, not sowing to flesh reaping corruption. Whether flesh and blood names mortal humanity, sinful nature, untransformed body, or a bloodless physiology, and how cannot inherit relates to raised spiritual body, remain debated; Ellicott's bloodless inference is not presented text.",
+      "evidence": "King James wording of 15:50; commentary gloss as cited.",
+      "id": "clm-1-corinthians-10-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Behold, I shew you a mystery; not all sleep, all changed, in a moment, twinkling of an eye, at last trump, trumpet sound, dead raised incorruptible, we changed; corruptible put on incorruption, mortal immortality: \"Behold, I shew you a mystery; We shall not all sleep, but we shall all be changed,\" \"In a moment, in the twinkling of an eye, at the last trump: for the trumpet shall sound, and the dead shall be raised incorruptible, and we shall be changed.\" \"For this corruptible must put on incorruption, and this mortal must put on immortality.\" Mystery, sleep, change, and trumpet remain debated. Henry takes all saints not dying but all changed, truths before hidden in mystery made known, changed at second coming in his heading, raised incorruptible and immortal. Whether mystery is new revelation, disclosed secret, or both, who we includes, whether trumpet is literal sound, eschatological signal, or both, and how living change relates to dead raised in order, remain debated; no date or imminence timetable is assigned.",
+      "evidence": "King James wording of 15:51-53; Henry gloss as cited.",
+      "id": "clm-1-corinthians-10-022"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] When corruptible put on incorruption and mortal immortality, then saying written brought to pass, Death swallowed up in victory; O death, where is thy sting? O grave, where is thy victory? \"So when this corruptible shall have put on incorruption, and this mortal shall have put on immortality, then shall be brought to pass the saying that is written, Death is swallowed up in victory.\" \"O death, where is thy sting? O grave, where is thy victory?\" The quotations at 15:54-55, graded per site, remain debated: Isaiah 25:8 as stored reads he will swallow up death in victory and wipe tears from faces; Hosea 13:14 as stored reads ransom from grave, redeem from death, O death I will be thy plagues, O grave I will be thy destruction. Here death swallowed, sting, and grave victory are taunt after transformation, wording and speaker shifted from both stored passages. Original referents, composite citation, grave/hell wording, and whether victory is accomplished, future, or proleptic remain debated. Henry takes death never appearing in regions to which risen saints are borne.",
+      "evidence": "King James wording of 15:54-55, Isaiah 25:8 and Hosea 13:14 in stored related text; Henry gloss as cited.",
+      "id": "clm-1-corinthians-10-023"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Sting of death is sin, strength of sin law; thanks to God giving victory through Lord Jesus Christ; therefore stedfast, unmoveable, always abounding in work of Lord, labour not in vain in Lord: \"The sting of death is sin; and the strength of sin is the law.\" \"But thanks be to God, which giveth us the victory through our Lord Jesus Christ.\" \"Therefore, my beloved brethren, be ye stedfast, unmoveable, always abounding in the work of the Lord, forasmuch as ye know that your labour is not in vain in the Lord.\" Sting, law, victory, and steadfast abounding remain debated. Henry takes sin giving death hurtful power, Christ by dying taking sting and making atonement, law demands none can answer, exhortation to stedfast firm faith, unmoveable hope of incorruptible immortality, abounding service, labour not in vain. Whether sting/strength are definition, metaphor, or both, how law strengthens sin here beside other Pauline uses, and whether abounding is consequence, evidence, or exhortation grounded in resurrection, remain debated.",
+      "evidence": "King James wording of 15:56-58; Henry gloss as cited.",
+      "id": "clm-1-corinthians-10-024"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The gospel-and-appearances opening and the commentators' shared foundation gloss remain debated, on Barnes's introduction and opening notes and the opening of Ellicott's notes on 15:1–20 as scoped: Barnes, in his chapter introduction, takes connected argument for Christianity itself, Ellicott, in the opening of his notes on 15:1–20, historical fact appealed to with living witnesses, Henry death and resurrection foundation of Christianity, apostles agreeing in testimony. That shared apologetic gloss is recorded as these commentators' position, not as settlement of the appearances.",
+      "evidence": "Commentary gloss from Barnes, Ellicott, and Henry on 15:1-11 on the warrant stated for each source.",
+      "id": "clm-1-corinthians-10-025"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The seed-and-body analogy gloss remains debated, Ellicott's part resting on the excerpted notes on 15:36 and 15:50 only: Ellicott, in the excerpted notes on 15:36 and 15:50 only, takes analogy showing difficulty not insuperable and identity under variation; Henry takes divine power in corn, variety among bodies and glories, spiritual bodies fitted for heavenly state. Analogy as illustration rather than proof is recorded as their reading; the body's nature remains debated in the verse claims.",
+      "evidence": "Commentary gloss from Ellicott excerpt on 15:36 and Henry on 15:35-50.",
+      "id": "clm-1-corinthians-10-026"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The closing probably carries Henry's gloss of mystery made known, sting removed by Christ's dying, and stedfast abounding exhortation grounded in labour not in vain. That is probable as Henry's concise reading; trumpet, sting, and law remain debated in the verse claims.",
+      "evidence": "Henry concise gloss on 15:51-58.",
+      "id": "clm-1-corinthians-10-027"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Reception apologetic and critical, dated and attributed to their holders, remains debated and settles nothing presented. Henry's concise exposition (early eighteenth-century author, concise reprint as read) takes resurrection as foundation, deniers answered, triumph over death. Barnes (nineteenth-century notes, chapter introduction and excerpted 15:29 catalogue) takes unanswerable argument for Christianity and catalogues vicarious, metaphorical, and other readings of baptized for the dead with named earlier expositors. Ellicott (commentary for English readers, opening notes and excerpted notes on 15:22, 15:29, 15:36, and 15:50) takes historical testimony overwhelming if produced so shortly after, Marcionite and Chrysostom material on baptism for the dead in the excerpted 15:29 note, and analogy not proof for the body in the excerpted 15:36 note. Wikipedia search-result excerpts report modern consensus on Pauline authorship beside interpolation debate at 14:34-35, Ephesus dating proposals, Chrysostom's forty-four homilies on the letter, and Latter Day Saint use of 15:29. Apologetic confidence, critical consensus as reported, and confessional practice are reception positions with dates and holders, not conclusions of this study.",
+      "evidence": "Reception positions in Henry, Barnes, Ellicott, and Wikipedia excerpts on the warrant stated for each source.",
+      "id": "clm-1-corinthians-10-028"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 16,
+      "endVerse": 10,
+      "id": "conn-1-corinthians-10-001",
+      "note": "Targets Psalms 16:10 (\"For thou wilt not leave my soul in hell; neither wilt thou suffer thine Holy One to see corruption.\"). Soul not left in hell nor Holy One seeing corruption, beside rose third day according to scriptures in 15:4 as Ellicott cites it. Limits: cited by commentator, not named in 15:4; original referent remains debated and is not settled by the formula.",
+      "startChapter": 16,
+      "startVerse": 10,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Hosea",
+      "bookId": "hosea",
+      "confidence": "debated",
+      "endChapter": 6,
+      "endVerse": 2,
+      "id": "conn-1-corinthians-10-002",
+      "note": "Targets Hosea 6:2 (\"After two days will he revive us: in the third day he will raise us up, and we shall live in his sight.\"). After two days revive, third day raise up and live in his sight, beside rose again third day in 15:4 as Ellicott cites it. Limits: us there, Christ here; original referent remains debated.",
+      "startChapter": 6,
+      "startVerse": 2,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 53,
+      "endVerse": 5,
+      "id": "conn-1-corinthians-10-003",
+      "note": "Targets Isaiah 53:5 (\"But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed.\"). Wounded for transgressions, bruised for iniquities, beside died for our sins according to scriptures in 15:3. Limits: not named in 15:3; servant referent remains debated and is not settled here.",
+      "startChapter": 53,
+      "startVerse": 5,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 24,
+      "endVerse": 34,
+      "id": "conn-1-corinthians-10-004",
+      "note": "Targets Luke 24:34 (\"Saying, The Lord is risen indeed, and hath appeared to Simon.\"). Lord risen indeed and appeared to Simon, beside seen of Cephas in 15:5. Limits: Simon there, Cephas here, no place or words in 15:5; agreement and difference recorded without harmonising.",
+      "startChapter": 24,
+      "startVerse": 34,
+      "type": "direct-account"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "debated",
+      "endChapter": 20,
+      "endVerse": 19,
+      "id": "conn-1-corinthians-10-005",
+      "note": "Targets John 20:19 (\"Then the same day at evening, being the first day of the week, when the doors were shut where the disciples were assembled for fear of the Jews, came Jesus and stood in the midst, and saith unto them, Peace be unto you.\"). Jesus standing midst, peace be unto you, doors shut, beside seen of the twelve in 15:5 as Ellicott identifies it. Limits: twelve not numbered there, Thomas absent in that account's sequel; identification is Ellicott's, not stated in 15:5.",
+      "startChapter": 20,
+      "startVerse": 19,
+      "type": "direct-account"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 28,
+      "endVerse": 17,
+      "id": "conn-1-corinthians-10-006",
+      "note": "Targets Matthew 28:17 (\"And when they saw him, they worshipped him: but some doubted.\"). They worshipped him but some doubted, beside above five hundred brethren at once in 15:6 as Ellicott locates it in Galilee. Limits: no five hundred, no brethren count there; place identification debated.",
+      "startChapter": 28,
+      "startVerse": 17,
+      "type": "direct-account"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "debated",
+      "endChapter": 20,
+      "endVerse": 26,
+      "id": "conn-1-corinthians-10-007",
+      "note": "Targets John 20:26 (\"And after eight days again his disciples were within, and Thomas with them: then came Jesus, the doors being shut, and stood in the midst, and said, Peace be unto you.\"). After eight days disciples within, Thomas with them, peace, beside seen of all the apostles in 15:7 as Ellicott identifies it. Limits: all apostles not that phrase there; sequence beside the twelve remains debated.",
+      "startChapter": 20,
+      "startVerse": 26,
+      "type": "direct-account"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "debated",
+      "endChapter": 9,
+      "endVerse": 5,
+      "id": "conn-1-corinthians-10-008",
+      "note": "Targets Acts 9:5 (\"And he said, Who art thou, Lord? And the Lord said, I am Jesus whom thou persecutest: it is hard for thee to kick against the pricks.\"). I am Jesus whom thou persecutest, beside last of all seen of me and persecuted church in 15:8-9. Limits: voice and light narrative there, seen-of list here; kind of seeing remains debated.",
+      "startChapter": 9,
+      "startVerse": 5,
+      "type": "direct-account"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 23,
+      "endVerse": 10,
+      "id": "conn-1-corinthians-10-009",
+      "note": "Targets Leviticus 23:10 (\"Speak unto the children of Israel, and say unto them, When ye be come into the land which I give unto you, and shall reap the harvest thereof, then ye shall bring a sheaf of the firstfruits of your harvest unto the priest:\"). Sheaf of firstfruits brought to priest, beside Christ firstfruits of them that slept in 15:20. Limits: harvest sheaf there, risen Christ here; thematic firstfruits background only, no quotation claimed, and the sheaf command's original referent remains debated and is not settled by this use.",
+      "startChapter": 23,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 8,
+      "endVerse": 6,
+      "id": "conn-1-corinthians-10-010",
+      "note": "Targets Psalms 8:6 (\"Thou madest him to have dominion over the works of thy hands; thou hast put all things under his feet:\"). Dominion over works of hands, all things under his feet, beside all things under his feet in 15:27. Limits: man in psalm as presented, Christ here with God excepted; original referent and application remain debated.",
+      "startChapter": 8,
+      "startVerse": 6,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 22,
+      "endVerse": 13,
+      "id": "conn-1-corinthians-10-011",
+      "note": "Targets Isaiah 22:13 (\"And behold joy and gladness, slaying oxen, and killing sheep, eating flesh, and drinking wine: let us eat and drink; for to morrow we shall die.\"). Eat flesh drink wine, let us eat and drink for to morrow we shall die, beside let us eat and drink for to morrow we die in 15:32. Limits: joy and gladness under judgment there, conditional consequence here; wording relation per site, original referent debated.",
+      "startChapter": 22,
+      "startVerse": 13,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "debated",
+      "endChapter": 2,
+      "endVerse": 7,
+      "id": "conn-1-corinthians-10-012",
+      "note": "Targets Genesis 2:7 (\"And the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.\"). Formed of dust, breath of life, became living soul, beside first man Adam made living soul in 15:45. Limits: no last Adam or quickening spirit clause there; quotation relation debated.",
+      "startChapter": 2,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 19,
+      "id": "conn-1-corinthians-10-013",
+      "note": "Targets Genesis 3:19 (\"In the sweat of thy face shalt thou eat bread, till thou return unto the ground; for out of it wast thou taken: for dust thou art, and unto dust shalt thou return.\"). Dust thou art and unto dust return, beside first man earthy and sown in corruption in 15:42-47. Limits: thematic dust background only; no quotation claimed in 15:47, and the dust saying's original referent remains debated and is not settled by this use.",
+      "startChapter": 3,
+      "startVerse": 19,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 25,
+      "endVerse": 8,
+      "id": "conn-1-corinthians-10-014",
+      "note": "Targets Isaiah 25:8 (\"He will swallow up death in victory; and the Lord GOD will wipe away tears from off all faces; and the rebuke of his people shall he take away from off all the earth: for the LORD hath spoken it.\"). Swallow up death in victory, wipe tears, beside death swallowed up in victory in 15:54. Limits: future divine act and tears there, then brought to pass after transformation here; original referent debated.",
+      "startChapter": 25,
+      "startVerse": 8,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Hosea",
+      "bookId": "hosea",
+      "confidence": "debated",
+      "endChapter": 13,
+      "endVerse": 14,
+      "id": "conn-1-corinthians-10-015",
+      "note": "Targets Hosea 13:14 (\"I will ransom them from the power of the grave; I will redeem them from death: O death, I will be thy plagues; O grave, I will be thy destruction: repentance shall be hid from mine eyes.\"). Ransom from grave, O death thy plagues, O grave thy destruction, beside O death where sting, O grave where victory in 15:55. Limits: plagues/destruction there, sting/victory taunt here; composite wording debated.",
+      "startChapter": 13,
+      "startVerse": 14,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "1 Thessalonians",
+      "bookId": "1-thessalonians",
+      "confidence": "debated",
+      "endChapter": 4,
+      "endVerse": 16,
+      "id": "conn-1-corinthians-10-016",
+      "note": "Targets 1 Thessalonians 4:16 (\"For the Lord himself shall descend from heaven with a shout, with the voice of the archangel, and with the trump of God: and the dead in Christ shall rise first:\"). Lord descend, trump of God, dead in Christ rise first, beside last trump, dead raised incorruptible in 15:52. Limits: descent and shout there, mystery and change here; order and timing remain debated, no timetable assigned.",
+      "startChapter": 4,
+      "startVerse": 16,
+      "type": "direct-account"
+    },
+    {
+      "book": "Romans",
+      "bookId": "romans",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 12,
+      "id": "conn-1-corinthians-10-017",
+      "note": "Targets Romans 5:12 (\"Wherefore, as by one man sin entered into the world, and death by sin; and so death passed upon all men, for that all have sinned:\"). By one man sin and death entered, death passed upon all, beside by man death and in Adam all die in 15:21-22. Limits: thematic Adam background only; all-scope in each place remains debated.",
+      "startChapter": 5,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "debated",
+      "endChapter": 12,
+      "endVerse": 2,
+      "id": "conn-1-corinthians-10-018",
+      "note": "Targets Daniel 12:2 (\"And many of them that sleep in the dust of the earth shall awake, some to everlasting life, and some to shame and everlasting contempt.\"). Many sleeping in dust awake, some everlasting life, some shame, beside fallen asleep and raised incorruptible in 15:18-52. Limits: many and two outcomes there, Christ's order here; original referent debated.",
+      "startChapter": 12,
+      "startVerse": 2,
+      "type": "prophetic-reference"
+    }
+  ],
+  "date": {
+    "label": "Undated 1 Corinthians 15:1–15:58",
+    "note": "The letter names Paul and Sosthenes as senders as presented; authorship as presented beside unity and partition proposals, dating and occasion, and destination are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "1-corinthians",
+  "fullRange": {
+    "book": "1 Corinthians",
+    "bookId": "1-corinthians",
+    "endChapter": 15,
+    "endVerse": 58,
+    "startChapter": 15,
+    "startVerse": 1
+  },
+  "id": "category-1-corinthians-by-the-grace-of-god-i-am-what-i-am",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "1 Corinthians",
+    "bookId": "1-corinthians",
+    "endChapter": 15,
+    "endVerse": 58,
+    "startChapter": 15,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "1 Corinthians category 10 (narrativeOrder 390) built from the approved research after source registration. 28 claims ({'debated': 26, 'established': 1, 'probable': 1}), 18 connection objects from 18 connection rows (exact-target), coverage 1 Corinthians 15:1–15:58. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (9) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-1-corinthians",
+    "source-ellicott-commentary-1-corinthians",
+    "source-henry-commentary-1-corinthians",
+    "source-king-james-version-1-corinthians",
+    "source-wikipedia-first-epistle-to-the-corinthians"
+  ],
+  "status": "in-review",
+  "title": "By the Grace of God I Am What I Am",
+  "topics": []
+}
