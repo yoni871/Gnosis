@@ -1,0 +1,316 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, dating, Luke-Acts unity, and synoptic relations are not settled. The text does not name its author; tradition identifies the writer as Luke the Evangelist, a doctor who travelled with Paul, and the same author is presented for Luke and Acts as a two-volume work. The Wikipedia article reports most critical scholars maintaining the author was a travelling companion of Paul, others citing differences with the Pauline epistles, Luke using Mark with the two-source hypothesis also positing Q, a growing number contending Luke used Matthew instead, and the most common dating around AD 80-90, with a number of recent scholars supporting a second-century date and arguments against late dating also reported. Marcion's shorter gospel in the second century, and whether it edited Luke or Luke expanded it, likewise remain debated in that account, the majority view there treating Marcion's gospel as a later edited form. No author, calendar date, unity conclusion, or direction of dependence is asserted; the date remains unknown.",
+      "evidence": "The King James text of this passage; the related King James wordings are quoted alongside this passage; Wikipedia's positions are attributed in the claim.",
+      "id": "clm-luke-14-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jesus enters and passes through Jericho, where Zacchaeus, chief among the publicans and rich, is introduced.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-14-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Zacchaeus seeks to see who Jesus is, cannot for the press being little of stature, runs before, and climbs a sycomore tree where Jesus is to pass.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-14-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "At the place Jesus looks up, calls Zacchaeus by name to make haste and come down, for today he must abide at his house; Zacchaeus comes down and receives him joyfully.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-14-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Onlookers murmur that Jesus is gone to be guest with a man that is a sinner. Ellicott notes the murmur as coming from the whole crowd rather than a special section of rigorous Pharisees. Whether the murmur came from the whole crowd or from a narrower section remains debated rather than settled.",
+      "evidence": "The King James text of this passage; reading from Ellicott on these verses.",
+      "id": "clm-luke-14-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Zacchaeus stands and says, \"Behold, Lord, the half of my goods I give to the poor; and if I have taken any thing from any man by false accusation, I restore him fourfold.\" Whether the giving and restoring are new resolve, existing practice defended, or both, and how fourfold relates to older restitution measures, are debated cruxes and not settled. Barnes and Ellicott both read the words as a purpose then formed rather than a past practice proclaimed, Barnes tying fourfold to the theft measure of Exodus 22:1 with a fifth added where confession preceded detection, and Ellicott to the fifth required in voluntary restitution.",
+      "evidence": "The King James text of this passage; the related King James wording is quoted alongside this passage; readings from Barnes and Ellicott on these verses.",
+      "id": "clm-luke-14-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"This day is salvation come to this house, forsomuch as he also is a son of Abraham\", for the Son of man came to seek and save the lost. How son of Abraham, house, and salvation today relate to the giving and restoring just spoken are debated and not settled. Barnes reads the household as receiving the blessings of the gospel and becoming interested in the Messiah's kingdom, son of Abraham in both descent and resemblance; Ellicott reads salvation as already completed in the tense and contrasts seek and save here with the earlier form spoken over a little child in Matthew; Henry reads Zacchaeus as a true convert whose works show the sincerity of repentance, sought by one who came to seek and save a lost world.",
+      "evidence": "The King James text of this passage; readings from Barnes, Ellicott, and Henry on these verses.",
+      "id": "clm-luke-14-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Because Jesus is nigh to Jerusalem and hearers think the kingdom should immediately appear, a parable is added; its stated occasion is expectation of immediacy.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-14-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A nobleman goes to a far country to receive a kingdom and return, calling ten servants and delivering ten pounds to occupy till he comes. Whether a historical claimant stands behind the nobleman, and how pounds and servants map beyond the story, are debated; no claimant is named in the text and none is asserted. Barnes and Ellicott both point to Herodian princes going to Rome for confirmation of title, Archelaus in particular, as the recent history making the parable intelligible, Barnes taking the nobleman as representing the Messiah; Henry reads the equal pound as pointing to the gift of the gospel common to all hearers, against talents distributed by differing capacity.",
+      "evidence": "The King James text of this passage; the related King James wording is quoted alongside this passage; readings from Barnes, Ellicott, and Henry on these verses.",
+      "id": "clm-luke-14-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "Citizens hate the nobleman and send a message after him: \"We will not have this man to reign over us.\"",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-14-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Returned having received the kingdom, the nobleman commands the servants called to know how much each gained by trading.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-14-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "One pound gains ten and its servant receives authority over ten cities for faithfulness in very little; a second gains five and is set over five cities.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-14-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Another keeps his pound in a napkin for fear of an austere man taking up what he laid not down and reaping what he did not sow; judged from his own mouth, he is asked why the money was not in the bank for usury. Whether austere describes the master, the servant's fear, or a test the master turns back is debated and not settled. Barnes reads austere as the sinner's view of God, God himself not to be supposed unjust or austere; Ellicott reads the word as literally dry, hard and stiff.",
+      "evidence": "The King James text of this passage; readings from Barnes and Ellicott on these verses.",
+      "id": "clm-luke-14-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The pound is taken and given to him with ten, over the bystanders' protest that he has ten pounds; to everyone who has shall be given, and from him who has not even what he has taken away. How the transfer and maxim relate to faithfulness and need are debated and not settled.",
+      "evidence": "The King James text of this passage; the related King James wording is quoted alongside this passage.",
+      "id": "clm-luke-14-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Enemies who would not have the nobleman reign are to be brought and slain before him. The saying's referent, timing, and relation to the kingdom expectation of 19:11 are debated and not settled. Ellicott notes the enemies feature as peculiar to Luke's report with a historical groundwork in Archelaus's return; Barnes reads the punishment as denoting ruin coming on the Jewish nation for rejecting the Messiah and on all who will not receive him as king.",
+      "evidence": "The King James text of this passage; readings from Barnes and Ellicott on these verses.",
+      "id": "clm-luke-14-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jesus goes before ascending to Jerusalem and, nigh to Bethphage and Bethany at the mount of Olives, sends two disciples.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-14-016"
+    },
+    {
+      "assessment": "probable",
+      "claim": "In the village over against them a colt tied, never sat upon, is to be loosed and brought; if asked, the answer is \"Because the Lord hath need of him.\"",
+      "evidence": "The King James text of this passage; the related King James wording is quoted alongside this passage.",
+      "id": "clm-luke-14-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "The sent find as said, loose the colt against owners' questioning with the Lord's need, bring it, cast garments on it, and set Jesus thereon.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-14-018"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Clothes are spread in the way and, at the descent of Olives, disciples rejoice and praise God for mighty works: \"Blessed be the King that cometh in the name of the Lord: peace in heaven, and glory in the highest.\"",
+      "evidence": "The King James text of this passage; the related King James wording is quoted alongside this passage.",
+      "id": "clm-luke-14-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Pharisees ask Jesus to rebuke his disciples and hear that if these held peace, the stones would immediately cry out. How the stones saying is to be taken, and what praise it protects, are debated and not settled. Barnes reads the expression as proverbial, not literal consciousness in the stones; Ellicott points to Habakkuk's crying stone as precedent for the imagery.",
+      "evidence": "The King James text of this passage; the related King James wording is quoted alongside this passage; readings from Barnes and Ellicott on these verses.",
+      "id": "clm-luke-14-020"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Near the city Jesus beholds and weeps over it: had it known in this its day the things belonging to its peace, now hid from its eyes. What day, peace, and hiding denote, and how they relate to the entry praise, are debated and not settled.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-14-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Days are foretold of enemies casting a trench, compassing and keeping the city in, laying it and its children even with the ground, leaving no stone upon another, because it knew not the time of visitation. How the siege words relate to Jerusalem's destruction and to the gospel's dating are debated and not settled; no date is asserted from them. Barnes reads the trench and levelling as fulfilled under Titus in AD 70, a circumvallation wall built to starve the city; Ellicott reads the visitation as including both a message of peace first and discipline after.",
+      "evidence": "The King James text of this passage; Wikipedia's positions are attributed in the claim; readings from Barnes and Ellicott on these verses.",
+      "id": "clm-luke-14-022"
+    },
+    {
+      "assessment": "probable",
+      "claim": "In the temple Jesus casts out sellers and buyers, saying \"My house is the house of prayer: but ye have made it a den of thieves\", joining house-of-prayer and den-of-robbers wordings.",
+      "evidence": "The King James text of this passage; the related King James wording is quoted alongside this passage.",
+      "id": "clm-luke-14-023"
+    },
+    {
+      "assessment": "established",
+      "claim": "Teaching daily in the temple, Jesus is sought for destruction by chief priests, scribes, and chief of the people, who cannot find what to do because all the people are very attentive to hear him.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-14-024"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Reception is traditional and dated: a church tradition first recorded by Irenaeus identifies the author with the Luke named as Paul's companion, early attestation is reported as possible in Ignatius and as argued for the Didache, the Second Epistle of Clement, and the Gospel of Thomas, and Marcion in the second century used a gospel very similar to but shorter than canonical Luke. This reception does not settle authorship, dating, Luke-Acts unity, or synoptic dependence.",
+      "evidence": "Positions from Wikipedia's Gospel of Luke article are attributed in the claim.",
+      "id": "clm-luke-14-025"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "Zacchaeus' standing, household, and later course beyond the presented day in Jericho are not established here; chief publican, rich, and son of Abraham are carried as presented.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-14-026"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "debated",
+      "endChapter": 22,
+      "endVerse": 1,
+      "id": "conn-luke-14-001",
+      "note": "Exodus 22:1 reads, \"he shall restore five oxen for an ox, and four sheep for a sheep\". Fourfold restitution stands in older law beside Zacchaeus' fourfold in Luke 19:8; direct invocation is debated.",
+      "startChapter": 22,
+      "startVerse": 1,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 25,
+      "endVerse": 15,
+      "id": "conn-luke-14-002",
+      "note": "Matthew 25:15 reads, \"And unto one he gave five talents, to another two, and to another one\". Talents by ability there and equal pounds here frame entrusted money differently; relation is debated, not merged.",
+      "startChapter": 25,
+      "startVerse": 15,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 29,
+      "id": "conn-luke-14-003",
+      "note": "Matthew 25:29 reads, \"For unto every one that hath shall be given\". It parallels the maxim in Luke 19:26 closely; dependence is not settled.",
+      "startChapter": 25,
+      "startVerse": 29,
+      "type": "background"
+    },
+    {
+      "book": "Zechariah",
+      "bookId": "zechariah",
+      "confidence": "debated",
+      "endChapter": 9,
+      "endVerse": 9,
+      "id": "conn-luke-14-004",
+      "note": "Zechariah 9:9 reads, \"behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass\". King and colt stand beside Luke 19:30-38 without Luke quoting the verse; invocation and Zechariah's referent are debated, not settled here.",
+      "startChapter": 9,
+      "startVerse": 9,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 118,
+      "endVerse": 26,
+      "id": "conn-luke-14-005",
+      "note": "Psalms 118:26 reads, \"Blessed be he that cometh in the name of the LORD\". Luke 19:38 takes the blessing up with King, peace in heaven, and glory in the highest; the psalm's original referent is not settled here.",
+      "startChapter": 118,
+      "startVerse": 26,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 56,
+      "endVerse": 7,
+      "id": "conn-luke-14-006",
+      "note": "Isaiah 56:7 reads, \"mine house shall be called an house of prayer for all people\". Luke 19:46 cites house of prayer in the temple action; Isaiah's wider scope is carried as presented there.",
+      "startChapter": 56,
+      "startVerse": 7,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 11,
+      "id": "conn-luke-14-007",
+      "note": "Jeremiah 7:11 reads, \"Is this house, which is called by my name, become a den of robbers in your eyes?\" Luke 19:46 joins den of thieves to house of prayer; Jeremiah's referent is not settled by the joining.",
+      "startChapter": 7,
+      "startVerse": 11,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Habakkuk",
+      "bookId": "habakkuk",
+      "confidence": "debated",
+      "endChapter": 2,
+      "endVerse": 11,
+      "id": "conn-luke-14-008",
+      "note": "Habakkuk 2:11 reads, \"For the stone shall cry out of the wall\". Crying stone language stands beside stones crying out in Luke 19:40; direct invocation is debated.",
+      "startChapter": 2,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 21,
+      "endVerse": 9,
+      "id": "conn-luke-14-009",
+      "note": "Matthew 21:9 reads, \"Hosanna to the son of David: Blessed is he that cometh in the name of the Lord\". Entry praise differs in wording and speakers from Luke 19:37-38; dependence is not settled.",
+      "startChapter": 21,
+      "startVerse": 9,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Undated Luke 19:1–48",
+    "note": "The text is anonymous, with traditional attribution to Luke, a doctor who travelled with Paul in the Irenaeus tradition, carried as reception; dating, Luke–Acts unity, and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "luke",
+  "fullRange": {
+    "book": "Luke",
+    "bookId": "luke",
+    "endChapter": 19,
+    "endVerse": 48,
+    "startChapter": 19,
+    "startVerse": 1
+  },
+  "id": "category-luke-this-day-is-salvation-come",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Luke",
+    "bookId": "luke",
+    "endChapter": 19,
+    "endVerse": 48,
+    "startChapter": 19,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "Category LK14 (narrativeOrder 341) built from dossier 14_this-day-is-salvation-come.md. 26 claims (6 established / 7 probable / 11 debated / 1 unknown / 1 traditional), 9 connection objects from 9 rows under exact-target splitting (4 probable, 5 debated preserved), coverage Luke 19:1-48 (48 verses). primaryScripture Luke 19:1-48 is the full range; fullRange 19:1-19:48. Sources 5, appendix-cited only, in first-citation order. The other-book King James key (18 appendix sites) stripped with no registry citation; prose already naming Exodus, Matthew, Zechariah, the psalm, Habakkuk, Isaiah, or Jeremiah, or Luke-only, at every site, so strip-only throughout. Authorship, dating, Luke–Acts unity, and synoptic relations, the murmuring crowd, half goods and fourfold restoration, salvation come and son of Abraham, the nobleman and pounds, the napkin servant and austere man, the taken pound, enemies slain, the colt loosed, the King blessing, stones crying out, weeping over the city and its peace, and trench, compassing, and no stone upon another preserved debated, never settled; Zacchaeus' standing, household, and later course held unknown, author reception traditional. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-luke",
+    "source-barnes-notes-luke",
+    "source-ellicott-commentary-luke",
+    "source-henry-commentary-luke",
+    "source-wikipedia-gospel-of-luke"
+  ],
+  "status": "in-review",
+  "title": "This Day Is Salvation Come",
+  "topics": []
+}

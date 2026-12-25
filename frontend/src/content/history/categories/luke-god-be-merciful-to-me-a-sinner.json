@@ -1,0 +1,346 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, dating, Luke-Acts unity, and synoptic relations are not settled. The text does not name its author; tradition identifies the writer as Luke the Evangelist, a doctor who travelled with Paul, and the same author is presented for Luke and Acts as a two-volume work. The Wikipedia article reports most critical scholars maintaining the author was a travelling companion of Paul, others citing differences with the Pauline epistles, Luke using Mark with the two-source hypothesis also positing Q, a growing number contending Luke used Matthew instead, and the most common dating around AD 80-90, with a number of recent scholars supporting a second-century date and arguments against late dating also reported. Marcion's shorter gospel in the second century, and whether it edited Luke or Luke expanded it, likewise remain debated in that account, the majority view there treating Marcion's gospel as a later edited form. No author, calendar date, unity conclusion, or direction of dependence is asserted; the date remains unknown.",
+      "evidence": "The King James text of this passage; the related King James wordings are quoted alongside this passage; Wikipedia's positions are attributed in the claim.",
+      "id": "clm-luke-13-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Offences will come, with woe to him through whom they come; a millstone about the neck and casting into the sea are better than offending one of these little ones.",
+      "evidence": "The King James text of this passage; the related King James wording is quoted alongside this passage.",
+      "id": "clm-luke-13-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A trespassing brother is rebuked and, repenting, forgiven, even seven times in a day turning again saying I repent. Whether seven times is a limit, a daily measure, or a figure for repeated forgiveness is debated and not settled. Ellicott notes that the better manuscripts omit against thee at 17:4, making the command more general, and reads seven times in a day as the same unlimited measure as seventy times seven.",
+      "evidence": "The King James text of this passage; the related King James wording is quoted alongside this passage; variant site and reading from Ellicott on these verses.",
+      "id": "clm-luke-13-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Apostles ask increase of faith and hear that faith as a grain of mustard seed could say to a sycamine tree be plucked up and planted in the sea, and it should obey. How the image measures faith, littleness, and effect is debated and not settled.",
+      "evidence": "The King James text of this passage; the related King James wording is quoted alongside this passage.",
+      "id": "clm-luke-13-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A servant plowing or feeding cattle is not told to sit down to meat but to make ready and serve first, without thanks for commanded things; disciples likewise say \"We are unprofitable servants\". How duty, thanks, and reward relate in the comparison is debated and not settled.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-13-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Going to Jerusalem through the midst of Samaria and Galilee, ten lepers standing afar off cry for mercy and are sent to shew themselves to the priests; as they went, they were cleansed. Ellicott notes the narrative as peculiar to Luke and the sending as not necessarily a journey to Jerusalem, any priest being qualified to inspect the cure.",
+      "evidence": "The King James text of this passage; the related King James wording is quoted alongside this passage; reading from Ellicott on these verses.",
+      "id": "clm-luke-13-006"
+    },
+    {
+      "assessment": "probable",
+      "claim": "One healed leper turns back glorifying God, falls at Jesus' feet giving thanks, and is a Samaritan; ten cleansed and nine absent are asked after, and the stranger hears \"thy faith hath made thee whole.\"",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-13-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Asked by Pharisees when the kingdom should come, Jesus answers it cometh not with observation, nor with Lo here or lo there, \"for, behold, the kingdom of God is within you.\" Whether within, among, or in the midst best carries the saying, and to whom it is addressed, are debated cruxes and are not settled. Barnes gives two interpretations, the reign of God in the heart and the new dispensation even now among the hearers, most critics in his account inclining to the latter and the ancient versions chiefly to the former, and takes the Pharisees' question as possibly asked in contempt; Ellicott takes the among rendering as adopted somewhat hastily by most commentators and the preposition as all but decisive for within, the question carrying taunt from some Pharisees and impatience from others; Henry reads the kingdom as among the Jews, or rather within some of them, a spiritual kingdom set up in the heart.",
+      "evidence": "The King James text of this passage; readings from Barnes, Ellicott, and Henry on these verses.",
+      "id": "clm-luke-13-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Days will come when disciples desire to see one of the days of the Son of man and shall not see it; See here and see there are not to be followed, for the Son of man in his day is as lightning across heaven. The timing and visibility of that day are debated and not settled.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-13-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "First the Son of man must suffer many things and be rejected of this generation, set before the days sayings that follow.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-13-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "As in the days of Noe, eating, drinking, marrying, and giving in marriage run until Noah enters the ark and the flood destroys them all; so in the days of the Son of man.",
+      "evidence": "The King James text of this passage; the related King James wording is quoted alongside this passage.",
+      "id": "clm-luke-13-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "As in Lot's days, eating, drinking, buying, selling, planting, and building run until Lot leaves Sodom and fire and brimstone destroy them all; so when the Son of man is revealed. Ordinary life runs until the day of departure and destruction, suddenness marking the comparison.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-13-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Housetop and field are not to be left for stuff or turning back; Lot's wife is remembered; seeking to save life loses it and losing life preserves it. The saying's occasion and application are debated and not settled.",
+      "evidence": "The King James text of this passage; the related King James wording is quoted alongside this passage.",
+      "id": "clm-luke-13-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Two in one bed, two grinding, and two in the field are divided taken and left; asked Where, Lord, the answer is \"Wheresoever the body is, thither will the eagles be gathered together.\" Who is taken, to what, and what body and eagles denote are debated and not settled. Ellicott takes the one taken as probably the man rescued from destruction.",
+      "evidence": "The King James text of this passage; the related King James wording is quoted alongside this passage; reading from Ellicott on these verses.",
+      "id": "clm-luke-13-014"
+    },
+    {
+      "assessment": "probable",
+      "claim": "A parable that men ought always to pray and not faint sets a widow before a judge fearing not God nor regarding man, who at last avenges her lest continual coming weary him.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-13-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Hear what the unjust judge saith: God will avenge his elect crying day and night, though he bear long, and will avenge speedily; yet when the Son of man cometh, shall he find faith on the earth? How speedily and bearing long, and the closing faith question, relate are debated and not settled. Barnes reads speedily as suddenly and unexpectedly and the faith sought as persevering belief that God will avenge his people; Ellicott notes the better manuscripts reading and bear long with them, long-suffering shown over the elect rather than toleration of them.",
+      "evidence": "The King James text of this passage; variant site and readings from Barnes and Ellicott on these verses.",
+      "id": "clm-luke-13-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] To some trusting in themselves that they were righteous and despising others, a Pharisee in the temple thanks God he is not as extortioners, unjust, adulterers, or the publican, fasting twice weekly and tithing all he possesses. The prayer is presented with himself, its contrast with the publican carried into the verdict that follows. Ellicott reads the phrase as praying to himself rather than to God, silent prayer not being customary among the Jews in his account. Whether the phrase means praying with himself or praying to himself remains debated rather than settled.",
+      "evidence": "The King James text of this passage; reading from Ellicott on these verses.",
+      "id": "clm-luke-13-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The publican afar off will not lift eyes to heaven but smites his breast: \"God be merciful to me a sinner.\" He goes down justified rather than the other, exaltation abased and humility exalted. What justified denotes here and how it relates to the two prayers are debated and not settled. Barnes reads justified as accepted or approved of God, the one prayer approved and the other not; Henry reads the self-condemned, not the self-righteous, as justified before God.",
+      "evidence": "The King James text of this passage; readings from Barnes and Henry on these verses.",
+      "id": "clm-luke-13-018"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Infants brought for touch are rebuked by disciples and called by Jesus: suffer little children, for of such is the kingdom, and whoever does not receive it as a little child shall not enter.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-13-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A ruler asks, \"Good Master, what shall I do to inherit eternal life?\" and hears, \"Why callest thou me good? none is good, save one, that is, God.\" How the good saying bears on presented identity is debated and not settled.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-13-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "Commandments named are adultery, killing, stealing, false witness, and honour of father and mother; the ruler says he has kept them from his youth.",
+      "evidence": "The King James text of this passage; the related King James wording is quoted alongside this passage.",
+      "id": "clm-luke-13-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Yet lacking one thing, the ruler is told to sell all, distribute to the poor, have treasure in heaven, and follow; he is very sorrowful, for very rich. Whether sell all is this man's test or a general rule is debated and not settled. Henry reads the ruler as unable to bear terms that would part him from his estate.",
+      "evidence": "The King James text of this passage; reading from Henry on these verses.",
+      "id": "clm-luke-13-022"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Riches hardly enter the kingdom, a camel through a needle's eye being easier; who then can be saved is answered by impossibility with men and possibility with God.",
+      "evidence": "The King James text of this passage; the related King James wording is quoted alongside this passage.",
+      "id": "clm-luke-13-023"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Peter's left-all claim receives manifold more in this present time for house, parents, brethren, wife, or children left for the kingdom, and life everlasting in the world to come. What manifold more denotes and when it is received are debated and not settled.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-13-024"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Going up to Jerusalem, the twelve hear all things written by the prophets concerning the Son of man accomplished in delivery to Gentiles, mocking, spiteful treatment, spitting, scourging, death, and third-day rising; they understand none, the saying hid from them.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-13-025"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Nigh to Jericho a blind man begging hears Jesus of Nazareth passes, cries \"Jesus, thou son of David, have mercy on me\", is rebuked to hold peace, and cries the more. Number and placement beside a parallel with two blind men are debated and not harmonised. Ellicott reads the healing here as wrought on the approach to Jericho, not on the departure from it.",
+      "evidence": "The King James text of this passage; the related King James wording is quoted alongside this passage; reading from Ellicott on these verses.",
+      "id": "clm-luke-13-026"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jesus stands, has the man brought, asks what he wills, hears Lord, that I may receive my sight, and says \"Receive thy sight: thy faith hath saved thee\"; sight is immediate, and he follows glorifying God amid the people's praise.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-13-027"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Reception is traditional and dated: a church tradition first recorded by Irenaeus identifies the author with the Luke named as Paul's companion, early attestation is reported as possible in Ignatius and as argued for the Didache, the Second Epistle of Clement, and the Gospel of Thomas, and Marcion in the second century used a gospel very similar to but shorter than canonical Luke. This reception does not settle authorship, dating, Luke-Acts unity, or synoptic dependence.",
+      "evidence": "Positions from Wikipedia's Gospel of Luke article are attributed in the claim.",
+      "id": "clm-luke-13-028"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "The village, exact route through Samaria and Galilee, and the nine lepers beyond their absence are not established beyond the presented journey; no location is asserted for the cleansing.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-13-029"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 18,
+      "endVerse": 6,
+      "id": "conn-luke-13-001",
+      "note": "Matthew 18:6 reads, \"whoso shall offend one of these little ones which believe in me\". Its millstone saying parallels Luke 17:1-2; dependence is not settled.",
+      "startChapter": 18,
+      "startVerse": 6,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 18,
+      "endVerse": 21,
+      "id": "conn-luke-13-002",
+      "note": "Matthew 18:21 reads, \"Lord, how oft shall my brother sin against me, and I forgive him? till seven times?\" Seven in Luke 17:4 is in a day; how the measures relate is debated.",
+      "startChapter": 18,
+      "startVerse": 21,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 17,
+      "endVerse": 20,
+      "id": "conn-luke-13-003",
+      "note": "Matthew 17:20 reads, \"If ye have faith as a grain of mustard seed\". Mountain there and sycamine tree in Luke 17:6 carry the image differently; dependence is not settled.",
+      "startChapter": 17,
+      "startVerse": 20,
+      "type": "background"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 14,
+      "endVerse": 2,
+      "id": "conn-luke-13-004",
+      "note": "Leviticus 14:2 reads, \"This shall be the law of the leper in the day of his cleansing: He shall be brought unto the priest\". It is background to shewing to priests in Luke 17:14.",
+      "startChapter": 14,
+      "startVerse": 2,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 24,
+      "endVerse": 37,
+      "id": "conn-luke-13-005",
+      "note": "Matthew 24:37 reads, \"But as the days of Noe were, so shall also the coming of the Son of man be\". It parallels Luke 17:26-27; dependence is not settled.",
+      "startChapter": 24,
+      "startVerse": 37,
+      "type": "background"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 19,
+      "endVerse": 26,
+      "id": "conn-luke-13-006",
+      "note": "Genesis 19:26 reads, \"But his wife looked back from behind him, and she became a pillar of salt\". Remember Lot's wife in Luke 17:32 invokes the presented turning back.",
+      "startChapter": 19,
+      "startVerse": 26,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 24,
+      "endVerse": 40,
+      "id": "conn-luke-13-007",
+      "note": "Matthew 24:40 reads, \"Then shall two be in the field; the one shall be taken, and the other left\". It parallels Luke 17:34-36; who is taken is debated in both settings.",
+      "startChapter": 24,
+      "startVerse": 40,
+      "type": "background"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 20,
+      "endVerse": 12,
+      "id": "conn-luke-13-008",
+      "note": "Exodus 20:12 reads, \"Honour thy father and thy mother\". It closes the commandments named to the ruler in Luke 18:20.",
+      "startChapter": 20,
+      "startVerse": 12,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 19,
+      "endVerse": 24,
+      "id": "conn-luke-13-009",
+      "note": "Matthew 19:24 reads, \"It is easier for a camel to go through the eye of a needle\". It parallels Luke 18:25 closely; dependence is not settled.",
+      "startChapter": 19,
+      "startVerse": 24,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 20,
+      "endVerse": 30,
+      "id": "conn-luke-13-010",
+      "note": "Matthew 20:30 reads, \"two blind men sitting by the way side\". Matthew presents two departing Jericho where Luke 18:35 presents one nigh to Jericho; number and placement are debated, not harmonised.",
+      "startChapter": 20,
+      "startVerse": 30,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Undated Luke 17:1–18:43",
+    "note": "The text is anonymous, with traditional attribution to Luke, a doctor who travelled with Paul in the Irenaeus tradition, carried as reception; dating, Luke–Acts unity, and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "luke",
+  "fullRange": {
+    "book": "Luke",
+    "bookId": "luke",
+    "endChapter": 18,
+    "endVerse": 43,
+    "startChapter": 17,
+    "startVerse": 1
+  },
+  "id": "category-luke-god-be-merciful-to-me-a-sinner",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Luke",
+    "bookId": "luke",
+    "endChapter": 18,
+    "endVerse": 43,
+    "startChapter": 17,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "Category LK13 (narrativeOrder 340) built from dossier 13_god-be-merciful-to-me-a-sinner.md. 29 claims (3 established / 9 probable / 15 debated / 1 unknown / 1 traditional), 10 connection objects from 10 rows under exact-target splitting (6 probable, 4 debated preserved), coverage Luke 17:1-18:43 (80 verses). primaryScripture Luke 17:1-18:43 is the full range; fullRange 17:1-18:43. Sources 5, appendix-cited only, in first-citation order; Barnes, Ellicott, and Henry chapter keys for Luke 17 and Luke 18 each fold to the one registry entry per commentator. The other-book King James key (21 appendix sites) stripped with no registry citation; prose already naming Matthew, Leviticus, Genesis, or Exodus, or Luke-only, at every site, so strip-only throughout. Authorship, dating, Luke–Acts unity, and synoptic relations, seven-times forgiveness, mustard-seed faith and the sycamine tree, the unprofitable servant, kingdom within and not with observation, the days of the Son of man, housetop and Lot's wife, taken and left and the body saying, the unjust judge and speedy avenging, the Pharisee praying with himself, the publican justified, why callest thou me good, sell all, left-all manifold more, and the blind man's Son of David cry preserved debated, never settled; the lepers' village, route, and the nine beyond their absence held unknown, author reception traditional. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-luke",
+    "source-barnes-notes-luke",
+    "source-ellicott-commentary-luke",
+    "source-henry-commentary-luke",
+    "source-wikipedia-gospel-of-luke"
+  ],
+  "status": "in-review",
+  "title": "God Be Merciful to Me a Sinner",
+  "topics": []
+}
