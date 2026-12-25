@@ -219,8 +219,11 @@ describe("listBooks", () => {
         const luke = books.find((book) => book.id === "luke");
         expect(luke.categoryCount).toBe(18);
         expect(luke.hasCategories).toBe(true);
-        const rest = books.filter((book) => book.id !== "genesis" && book.id !== "exodus" && book.id !== "leviticus" && book.id !== "numbers" && book.id !== "deuteronomy" && book.id !== "joshua" && book.id !== "judges" && book.id !== "ruth" && book.id !== "1-samuel" && book.id !== "2-samuel" && book.id !== "1-kings" && book.id !== "2-kings" && book.id !== "1-chronicles" && book.id !== "2-chronicles" && book.id !== "ezra" && book.id !== "nehemiah" && book.id !== "esther" && book.id !== "job" && book.id !== "psalms" && book.id !== "proverbs" && book.id !== "ecclesiastes" && book.id !== "song-of-solomon" && book.id !== "isaiah" && book.id !== "jeremiah" && book.id !== "lamentations" && book.id !== "ezekiel" && book.id !== "daniel" && book.id !== "hosea" && book.id !== "joel" && book.id !== "amos" && book.id !== "obadiah" && book.id !== "jonah" && book.id !== "micah" && book.id !== "nahum" && book.id !== "habakkuk" && book.id !== "zephaniah" && book.id !== "haggai" && book.id !== "zechariah" && book.id !== "malachi" && book.id !== "matthew" && book.id !== "mark" && book.id !== "luke");
-        expect(rest).toHaveLength(24);
+        const john = books.find((book) => book.id === "john");
+        expect(john.categoryCount).toBe(12);
+        expect(john.hasCategories).toBe(true);
+        const rest = books.filter((book) => book.id !== "genesis" && book.id !== "exodus" && book.id !== "leviticus" && book.id !== "numbers" && book.id !== "deuteronomy" && book.id !== "joshua" && book.id !== "judges" && book.id !== "ruth" && book.id !== "1-samuel" && book.id !== "2-samuel" && book.id !== "1-kings" && book.id !== "2-kings" && book.id !== "1-chronicles" && book.id !== "2-chronicles" && book.id !== "ezra" && book.id !== "nehemiah" && book.id !== "esther" && book.id !== "job" && book.id !== "psalms" && book.id !== "proverbs" && book.id !== "ecclesiastes" && book.id !== "song-of-solomon" && book.id !== "isaiah" && book.id !== "jeremiah" && book.id !== "lamentations" && book.id !== "ezekiel" && book.id !== "daniel" && book.id !== "hosea" && book.id !== "joel" && book.id !== "amos" && book.id !== "obadiah" && book.id !== "jonah" && book.id !== "micah" && book.id !== "nahum" && book.id !== "habakkuk" && book.id !== "zephaniah" && book.id !== "haggai" && book.id !== "zechariah" && book.id !== "malachi" && book.id !== "matthew" && book.id !== "mark" && book.id !== "luke" && book.id !== "john");
+        expect(rest).toHaveLength(23);
         expect(rest.every((book) => book.categoryCount === 0 && !book.hasCategories)).toBe(true);
     });
 });
