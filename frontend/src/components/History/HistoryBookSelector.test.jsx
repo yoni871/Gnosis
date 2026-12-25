@@ -55,11 +55,11 @@ test("shows one canonical testament at a time, book names only, with a scroll hi
     expect(screen.getByText(/Scroll for more books/)).toBeInTheDocument();
     expect(screen.queryByText("Matthew")).toBeNull();
     await user.click(screen.getByRole("tab", { name: /New Testament/ }));
-    // No New Testament book has published events yet: no links at all,
-    // 27 Coming Soon chips.
-    expect(screen.queryAllByRole("link")).toHaveLength(0);
-    expect(screen.getAllByText("Coming Soon")).toHaveLength(27);
-    expect(screen.queryByRole("link", { name: "Matthew" })).toBeNull();
+    // Matthew is the first published New Testament book: one link,
+    // 26 Coming Soon chips.
+    expect(screen.queryAllByRole("link")).toHaveLength(1);
+    expect(screen.getAllByText("Coming Soon")).toHaveLength(26);
+    expect(screen.getByRole("link", { name: "Matthew" })).toHaveAttribute("href", "/biblical-history/matthew-the-book-of-the-generation");
     expect(screen.queryByRole("link", { name: "Revelation" })).toBeNull();
     expect(screen.queryByText("Genesis")).toBeNull();
 });
@@ -67,10 +67,10 @@ test("shows one canonical testament at a time, book names only, with a scroll hi
 test("starts on the testament given by initialTestament", () => {
     mount({ initialTestament: "NT" });
     expect(screen.getByRole("tab", { name: /New Testament/ })).toHaveAttribute("aria-selected", "true");
-    // Matthew has no published events, so it is a Coming Soon chip,
-    // not a link.
-    expect(screen.queryByRole("link", { name: "Matthew" })).toBeNull();
-    expect(document.querySelector('[data-history-book="matthew"]')).toHaveTextContent("Coming Soon");
+    // Matthew is published, so it is a link to its first category,
+    // not a Coming Soon chip.
+    expect(screen.getByRole("link", { name: "Matthew" })).toHaveAttribute("href", "/biblical-history/matthew-the-book-of-the-generation");
+    expect(document.querySelector('[data-history-book="matthew"]')).toHaveAttribute("href", "/biblical-history/matthew-the-book-of-the-generation");
     expect(screen.queryByText("Genesis")).toBeNull();
 });
 
