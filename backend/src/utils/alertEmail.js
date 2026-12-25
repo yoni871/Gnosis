@@ -12,6 +12,37 @@
 
 const MAX_ATTEMPTS = 2;
 const RETRY_DELAY_MS = 250;
+const MAX_RECIPIENTS = 5;
+const DEFAULT_ALERT_RECIPIENT = "studygnosis.general@gmail.com";
+// Deliberately conservative address shape: operator configuration,
+// not user input. Anything else is dropped rather than handed to
+// the provider as one invalid "address" (the pre-list behaviour
+// when a comma-separated value was set).
+const EMAIL_SHAPE = /^[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]+$/;
+
+// Recipient routing (owner decision 2026-12-25): each sender's
+// *_ALERT_EMAIL accepts a comma-separated list so CRITICAL alerts
+// (refresh-reuse, data-integrity) reach BOTH the primary and the
+// backup security inbox in one send. Backward compatible: a single
+// address behaves exactly as before, and an unset/blank value (or
+// one with no valid address) falls back to the operations mailbox
+// so a config typo degrades to the old single-recipient behaviour
+// instead of losing the alert. Duplicates are removed
+// case-insensitively; the list is capped.
+function parseAlertRecipients(raw, fallback = DEFAULT_ALERT_RECIPIENT) {
+    const seen = new Set();
+    const recipients = [];
+    for (const part of String(raw ?? "").split(",")) {
+        const address = part.trim();
+        if (!EMAIL_SHAPE.test(address)) continue;
+        const key = address.toLowerCase();
+        if (seen.has(key)) continue;
+        seen.add(key);
+        recipients.push(address);
+        if (recipients.length === MAX_RECIPIENTS) break;
+    }
+    return recipients.length > 0 ? recipients : [fallback];
+}
 
 function sanitizeMessageId(raw) {
     return typeof raw === "string" && /^[A-Za-z0-9_-]{1,128}$/.test(raw) ? raw : null;
@@ -39,7 +70,7 @@ async function sendAlertEmail({ prefix, kind, apiKey, from, to, subject, text },
                     Authorization: `Bearer ${apiKey}`,
                     "Content-Type": "application/json",
                 },
-                body: JSON.stringify({ from, to: [to], subject, text }),
+                body: JSON.stringify({ from, to: Array.isArray(to) ? to : [to], subject, text }),
                 signal: AbortSignal.timeout(5000),
             });
             if (response.ok) {
@@ -64,4 +95,4 @@ async function sendAlertEmail({ prefix, kind, apiKey, from, to, subject, text },
     return { sent: false, reason: "delivery-failed", attempts: MAX_ATTEMPTS };
 }
 
-module.exports = { sendAlertEmail, sanitizeMessageId, MAX_ATTEMPTS };
+module.exports = { sendAlertEmail, sanitizeMessageId, parseAlertRecipients, MAX_ATTEMPTS, DEFAULT_ALERT_RECIPIENT };
