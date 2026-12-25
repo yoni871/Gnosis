@@ -1,0 +1,328 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D]  Authorship, date, and synoptic relations are unsettled. The text names no author. Wikipedia's article reports the traditional attribution to John the Apostle, first found in Irenaeus, beside most modern scholars rejecting that attribution while viewing the beloved disciple as the source of much of the content, many others affirming the traditional attribution, and no consensus on who the beloved disciple was; it dates the gospel between 90 and 100, reports that most scholars now accept the Synoptics as sources for John where an earlier consensus held John independent of them, and reports the twentieth-century Johannine-community reading — a community excommunicated from the synagogue — as increasingly challenged, with the social and historical context considerably debated. Barnes, Ellicott, and Henry, by contrast, read the chapters as a continuous record, Barnes taking the shepherd discourse as continuing the blind man's controversy and Henry debating only whether it belongs at the Dedication or continues the parley with the Pharisees. Neither side is settled and no date is assigned.",
+      "evidence": "Positions paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-06-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] As Jesus passed by he saw a man blind from his birth; his disciples ask master, who did sin, this man or his parents, that he was born blind; neither hath this man sinned nor his parents, but that the works of God should be made manifest in him: \"And as Jesus passed by, he saw a man which was blind from his birth.\" \"And his disciples asked him, saying, Master, who did sin, this man, or his parents, that he was born blind?\" \"Jesus answered, Neither hath this man sinned, nor his parents: but that the works of God should be made manifest in him.\" The question's presupposition and the sign's standing are unsettled in the readings: Barnes takes it as a universal opinion that calamities were effects of sin, the disciples unable to determine whether the fault was the man's or his parents', and the answer as denying that the blindness is traced to either's fault; Ellicott puts the two alternatives on precisely the same grounds, the fact of sin stated as beyond question, and suggests the questioners may have thought the life in this body was not the first stage of existence; Wikipedia reports the signs as proving the authenticity of the teachings in the gospel's presentation, scholarship turning against a single signs source, and the discourses and incidents without Synoptic parallel as debated in historical value. The presupposition and the episode's historicity are not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia, Barnes, and Ellicott as read.",
+      "id": "clm-john-06-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "I must work the works of him that sent me while it is day, the night cometh when no man can work; as long as I am in the world I am the light of the world; he spat on the ground, made clay of the spittle, anointed the blind man's eyes, and said go wash in the pool of Siloam, which is by interpretation Sent; he went and washed and came seeing: \"I must work the works of him that sent me, while it is day: the night cometh, when no man can work.\" \"As long as I am in the world, I am the light of the world.\" \"When he had thus spoken, he spat on the ground, and made clay of the spittle, and he anointed the eyes of the blind man with the clay,\" \"And said unto him, Go, wash in the pool of Siloam, (which is by interpretation, Sent.) He went his way therefore, and washed, and came seeing.\" Day probably means the opportunity of Jesus' life and work, and the place probably near the temple as he left it: Barnes glosses day and night so; Ellicott connects the passing by with leaving the temple after the stones of 8:59, the day as the sabbath of the preceding discourse drawing to its close, and the place as probably some spot near the temple, perhaps one of its gates; Henry presents sight given to a poor beggar blind from birth, enabling him to work for his living.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-06-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "The neighbours and those who had seen him blind ask is not this he that sat and begged; some say this is he, others he is like him, but he says I am he; how were thine eyes opened; a man called Jesus made clay, anointed mine eyes, and said go to the pool of Siloam and wash, and I went and washed and received sight; where is he, they ask, and he says I know not: \"The neighbours therefore, and they which before had seen him that he was blind, said, Is not this he that sat and begged?\" \"Some said, This is he: others said, He is like him: but he said, I am he.\" \"Therefore said they unto him, How were thine eyes opened?\" \"He answered and said, A man that is called Jesus made clay, and anointed mine eyes, and said unto me, Go to the pool of Siloam, and wash: and I went and washed, and I received sight.\" \"Then said they unto him, Where is he? He said, I know not.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-06-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "They bring him that aforetime was blind to the Pharisees, and it was the sabbath day when Jesus made the clay and opened his eyes; the Pharisees ask how he received his sight, and he says he put clay upon mine eyes and I washed and do see; some Pharisees say this man is not of God because he keepeth not the sabbath, others how can a man that is a sinner do such miracles, and there is a division among them; what sayest thou of him, they ask, and he says he is a prophet: \"They brought to the Pharisees him that aforetime was blind.\" \"And it was the sabbath day when Jesus made the clay, and opened his eyes.\" \"Then again the Pharisees also asked him how he had received his sight. He said unto them, He put clay upon mine eyes, and I washed, and do see.\" \"Therefore said some of the Pharisees, This man is not of God, because he keepeth not the sabbath day. Others said, How can a man that is a sinner do such miracles? And there was a division among them.\" \"They say unto the blind man again, What sayest thou of him, that he hath opened thine eyes? He said, He is a prophet.\" The sabbath probably is the last, great day of the feast, the narrative following in unbroken order: Ellicott glosses it so and orders the chapter as miracle, objections and witness, then light and darkness; Henry likewise divides the cure from the discourses it occasioned, the Pharisees prosecuting as a criminal the man whose cure might have settled the reputation.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Ellicott and Henry as read.",
+      "id": "clm-john-06-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "The Jews do not believe he had been blind and received his sight until they call his parents and ask is this your son, who ye say was born blind, how then doth he now see; his parents answer we know this is our son and that he was born blind, but by what means he now seeth we know not, or who hath opened his eyes we know not; he is of age, ask him, he shall speak for himself: \"But the Jews did not believe concerning him, that he had been blind, and received his sight, until they called the parents of him that had received his sight.\" \"And they asked them, saying, Is this your son, who ye say was born blind? how then doth he now see?\" \"His parents answered them and said, We know that this is our son, and that he was born blind:\" \"But by what means he now seeth, we know not; or who hath opened his eyes, we know not: he is of age; ask him: he shall speak for himself.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-06-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] These words spake his parents because they feared the Jews, for the Jews had agreed already that if any man did confess that he was Christ he should be put out of the synagogue; therefore said his parents he is of age, ask him: \"These words spake his parents, because they feared the Jews: for the Jews had agreed already, that if any man did confess that he was Christ, he should be put out of the synagogue.\" \"Therefore said his parents, He is of age; ask him.\" What putting out of the synagogue denotes, and whether it reflects the scene's own time or the gospel's later setting, is unsettled in the readings: Barnes takes it as excommunication, distinguishing a thirty-day exclusion for lighter offences from a solemn exclusion for ever with curses and exclusion from all intercourse, and judges the latter probably intended, its fear deterring the parents; Wikipedia reports the older reading of the gospel as reflecting a late-first-century community excommunicated from the synagogue for belief in Jesus as messiah as increasingly challenged, with considerable debate over the gospel's social and historical context. The formality, date, and reference of the expulsion are not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia and Barnes as read.",
+      "id": "clm-john-06-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Again they call the man that was blind and say give God the praise, we know this man is a sinner; whether he be a sinner or no I know not, one thing I know, whereas I was blind now I see; what did he to thee, how opened he thine eyes; I have told you already and ye did not hear, wherefore would ye hear it again, will ye also be his disciples: \"Then again called they the man that was blind, and said unto him, Give God the praise: we know that this man is a sinner.\" \"He answered and said, Whether he be a sinner or no, I know not: one thing I know, that, whereas I was blind, now I see.\" \"Then said they to him again, What did he to thee? how opened he thine eyes?\" \"He answered them, I have told you already, and ye did not hear: wherefore would ye hear it again? will ye also be his disciples?\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-06-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "They revile him, thou art his disciple but we are Moses' disciples; we know God spake unto Moses, as for this fellow we know not from whence he is; herein is a marvellous thing, that ye know not from whence he is and yet he hath opened mine eyes; God heareth not sinners, but if any man be a worshipper of God and doeth his will, him he heareth: \"Then they reviled him, and said, Thou art his disciple; but we are Moses' disciples.\" \"We know that God spake unto Moses: as for this fellow, we know not from whence he is.\" \"The man answered and said unto them, Why herein is a marvellous thing, that ye know not from whence he is, and yet he hath opened mine eyes.\" \"Now we know that God heareth not sinners: but if any man be a worshipper of God, and doeth his will, him he heareth.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-06-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "Since the world began was it not heard that any man opened the eyes of one born blind; if this man were not of God he could do nothing; thou wast altogether born in sins and dost thou teach us, they answer, and they cast him out: \"Since the world began was it not heard that any man opened the eyes of one that was born blind.\" \"If this man were not of God, he could do nothing.\" \"They answered and said unto him, Thou wast altogether born in sins, and dost thou teach us? And they cast him out.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-06-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jesus heard they had cast him out, and when he had found him he said dost thou believe on the Son of God; who is he, Lord, that I might believe on him; thou hast both seen him and it is he that talketh with thee; Lord, I believe, and he worshipped him: \"Jesus heard that they had cast him out; and when he had found him, he said unto him, Dost thou believe on the Son of God?\" \"He answered and said, Who is he, Lord, that I might believe on him?\" \"And Jesus said unto him, Thou hast both seen him, and it is he that talketh with thee.\" \"And he said, Lord, I believe. And he worshipped him.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-06-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "For judgment I am come into this world, that they which see not might see and that they which see might be made blind; some Pharisees ask are we blind also; if ye were blind ye should have no sin, but now ye say we see, therefore your sin remaineth: \"And Jesus said, For judgment I am come into this world, that they which see not might see; and that they which see might be made blind.\" \"And some of the Pharisees which were with him heard these words, and said unto him, Are we blind also?\" \"Jesus said unto them, If ye were blind, ye should have no sin: but now ye say, We see; therefore your sin remaineth.\" The exchange probably closes the light section by reversing physical and spiritual sight: Ellicott orders 9:35–41 as physical light and darkness, spiritual light and darkness; Henry likewise closes the chapter with Christ's words to the man and his reproof of the Pharisees.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Ellicott and Henry as read.",
+      "id": "clm-john-06-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "He that entereth not by the door into the sheepfold but climbeth up some other way is a thief and a robber; he that entereth in by the door is the shepherd of the sheep; to him the porter openeth, the sheep hear his voice, he calleth his own sheep by name and leadeth them out: \"Verily, verily, I say unto you, He that entereth not by the door into the sheepfold, but climbeth up some other way, the same is a thief and a robber.\" \"But he that entereth in by the door is the shepherd of the sheep.\" \"To him the porter openeth; and the sheep hear his voice: and he calleth his own sheep by name, and leadeth them out.\" The sheepfold probably is a field enclosure where sheep were collected by night against robbers and wolves, and the figure probably addressed to teachers claiming to guide the people: Barnes glosses both so, taking the discourse as continuing the charge that the Pharisees were blind guides; Ellicott takes the door-entrant as characterised simply as a shepherd in opposition to the robber who climbs the fence.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes and Ellicott as read.",
+      "id": "clm-john-06-013"
+    },
+    {
+      "assessment": "probable",
+      "claim": "When he putteth forth his own sheep he goeth before them and the sheep follow him, for they know his voice; a stranger will they not follow but will flee from him, for they know not the voice of strangers; this parable spake Jesus unto them, but they understood not what things they were which he spake unto them: \"And when he putteth forth his own sheep, he goeth before them, and the sheep follow him: for they know his voice.\" \"And a stranger will they not follow, but will flee from him: for they know not the voice of strangers.\" \"This parable spake Jesus unto them: but they understood not what things they were which he spake unto them.\" Parable probably renders a wider word for figurative speech, an allegory: Ellicott glosses it so, noting the majority of better manuscripts add all to the putting forth, the shepherd counting his flock that none be missing.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Ellicott as read.",
+      "id": "clm-john-06-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] I am the door of the sheep; all that ever came before me are thieves and robbers, but the sheep did not hear them; I am the door, by me if any man enter in he shall be saved and shall go in and out and find pasture; the thief cometh not but to steal, kill, and destroy, I am come that they might have life and have it more abundantly: \"Then said Jesus unto them again, Verily, verily, I say unto you, I am the door of the sheep.\" \"All that ever came before me are thieves and robbers: but the sheep did not hear them.\" \"I am the door: by me if any man enter in, he shall be saved, and shall go in and out, and find pasture.\" \"The thief cometh not, but for to steal, and to kill, and to destroy: I am come that they might have life, and that they might have it more abundantly.\" The wording and reference are unsettled in the readings: Ellicott notes that some early witnesses read 10:8 without before me, takes the door thought as parallel to the strait gate, and orders the allegory's centre as passing from door to shepherd through 10:10; Wikipedia reports the good shepherd among metaphorical stories or allegories in which each element corresponds to a person, group, or thing, others considering such stories parables, and the I am sayings as echoing the Exodus name. Who the thieves are and whether before me stood in the text are not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia and Ellicott as read.",
+      "id": "clm-john-06-015"
+    },
+    {
+      "assessment": "probable",
+      "claim": "I am the good shepherd, the good shepherd giveth his life for the sheep; the hireling, whose own the sheep are not, seeth the wolf coming and leaveth the sheep and fleeth, and the wolf catcheth them and scattereth the sheep; the hireling fleeth because he is a hireling and careth not for the sheep: \"I am the good shepherd: the good shepherd giveth his life for the sheep.\" \"But he that is an hireling, and not the shepherd, whose own the sheep are not, seeth the wolf coming, and leaveth the sheep, and fleeth: and the wolf catcheth them, and scattereth the sheep.\" \"The hireling fleeth, because he is an hireling, and careth not for the sheep.\" The hireling probably is one employed and paid for his pains, with neither profit nor loss in the sheep: Henry glosses him so, setting the good shepherd, that shepherd promised, against careless hirelings; Ellicott takes 10:11 as the allegory's centre now reached.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Ellicott and Henry as read.",
+      "id": "clm-john-06-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] I am the good shepherd and know my sheep and am known of mine; as the Father knoweth me, even so know I the Father, and I lay down my life for the sheep; other sheep I have which are not of this fold, them also I must bring, and they shall hear my voice, and there shall be one fold and one shepherd: \"I am the good shepherd, and know my sheep, and am known of mine.\" \"As the Father knoweth me, even so know I the Father: and I lay down my life for the sheep.\" \"And other sheep I have, which are not of this fold: them also I must bring, and they shall hear my voice; and there shall be one fold, and one shepherd.\" Who the other sheep are is unsettled in the readings: Ellicott takes the other sheep as Gentiles who are not of the Jewish fold, already possessed, to be brought in through the mission-work of the Church into one flock; Henry presents the other sheep and the one fold within the shepherd discourse without fixing their identity in the portion read; Wikipedia reports the allegory's elements as corresponding to persons or groups on one reading. The other sheep's identity is not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia, Ellicott, and Henry as read.",
+      "id": "clm-john-06-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "Therefore doth my Father love me, because I lay down my life that I might take it again; no man taketh it from me, I lay it down of myself, I have power to lay it down and power to take it again, this commandment have I received of my Father: \"Therefore doth my Father love me, because I lay down my life, that I might take it again.\" \"No man taketh it from me, but I lay it down of myself. I have power to lay it down, and I have power to take it again. This commandment have I received of my Father.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-06-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "There is a division again among the Jews for these sayings; many say he hath a devil and is mad, why hear ye him; others say these are not the words of him that hath a devil, can a devil open the eyes of the blind: \"There was a division therefore again among the Jews for these sayings.\" \"And many of them said, He hath a devil, and is mad; why hear ye him?\" \"Others said, These are not the words of him that hath a devil. Can a devil open the eyes of the blind?\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-06-019"
+    },
+    {
+      "assessment": "probable",
+      "claim": "It was at Jerusalem the feast of the dedication, and it was winter; Jesus walked in the temple in Solomon's porch; the Jews came round about him and said how long dost thou make us to doubt, if thou be the Christ tell us plainly: \"And it was at Jerusalem the feast of the dedication, and it was winter.\" \"And Jesus walked in the temple in Solomon's porch.\" \"Then came the Jews round about him, and said unto him, How long dost thou make us to doubt? If thou be the Christ, tell us plainly.\" The dedication probably is the feast instituted by Judas Maccabaeus in 164 BC commemorating the temple's cleansing after its profanation, kept eight days from the twenty-fifth of Kislev in winter, the porch a covered way on the temple's east: Barnes and Ellicott gloss it so, Ellicott warning against taking it for Solomon's or Zerubbabel's dedication and reckoning roughly two months since Tabernacles; Henry takes the feast as annually observed in remembrance of the new altar and purging of the temple by Judas Maccabaeus, not confined to Jerusalem.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-06-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "I told you and ye believed not, the works I do in my Father's name bear witness of me; ye believe not because ye are not of my sheep; my sheep hear my voice, I know them and they follow me, I give them eternal life and they shall never perish, neither shall any man pluck them out of my hand; my Father which gave them me is greater than all, and no man is able to pluck them out of my Father's hand: \"Jesus answered them, I told you, and ye believed not: the works that I do in my Father's name, they bear witness of me.\" \"But ye believe not, because ye are not of my sheep, as I said unto you.\" \"My sheep hear my voice, and I know them, and they follow me:\" \"And I give unto them eternal life; and they shall never perish, neither shall any man pluck them out of my hand.\" \"My Father, which gave them me, is greater than all; and no man is able to pluck them out of my Father's hand.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-06-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] I and my Father are one; then the Jews took up stones again to stone him; many good works have I shewed you from my Father, for which of those works do ye stone me; for a good work we stone thee not, but for blasphemy, because thou, being a man, makest thyself God: \"I and my Father are one.\" \"Then the Jews took up stones again to stone him.\" \"Jesus answered them, Many good works have I shewed you from my Father; for which of those works do ye stone me?\" \"The Jews answered him, saying, For a good work we stone thee not; but for blasphemy; and because that thou, being a man, makest thyself God.\" What one denotes is unsettled in the readings: Barnes takes the word as neuter, expressing union but not the precise nature of the union; Ellicott takes the words as an assertion in the infinity of almighty power, identifying the Father's hand with his own; Henry takes the Father as so in the Son that in him dwelt all the fulness of the Godhead, and the Son as perfectly acquainted with the Father's mind; Wikipedia reports Jesus subordinated to God at times and at other times somehow one with God, the gospel displaying high Christology with clear identifications of Jesus with God. The nature of the oneness is not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-06-022"
+    },
+    {
+      "assessment": "established",
+      "claim": "Is it not written in your law, I said ye are gods; if he called them gods unto whom the word of God came, and the scripture cannot be broken, say ye of him whom the Father hath sanctified and sent into the world thou blasphemest, because I said I am the Son of God; if I do not the works of my Father believe me not, but if I do, though ye believe not me, believe the works, that ye may know and believe the Father is in me and I in him: \"Jesus answered them, Is it not written in your law, I said, Ye are gods?\" \"If he called them gods, unto whom the word of God came, and the scripture cannot be broken;\" \"Say ye of him, whom the Father hath sanctified, and sent into the world, Thou blasphemest; because I said, I am the Son of God?\" \"If I do not the works of my Father, believe me not.\" \"But if I do, though ye believe not me, believe the works: that ye may know, and believe, that the Father is in me, and I in him.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-06-023"
+    },
+    {
+      "assessment": "established",
+      "claim": "They sought again to take him, but he escaped out of their hand and went away again beyond Jordan into the place where John at first baptized, and there he abode; many resorted unto him and said John did no miracle, but all things John spake of this man were true; and many believed on him there: \"Therefore they sought again to take him: but he escaped out of their hand,\" \"And went away again beyond Jordan into the place where John at first baptized; and there he abode.\" \"And many resorted unto him, and said, John did no miracle: but all things that John spake of this man were true.\" \"And many believed on him there.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-06-024"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 35,
+      "endVerse": 5,
+      "id": "conn-john-06-001",
+      "note": "Targets Isaiah 35:5 (\"Then the eyes of the blind shall be opened, and the ears of the deaf shall be unstopped.\"). The eyes of the blind shall be opened, beside the man born blind coming seeing in John 9:7. Limits: the target's deaf ears and its own horizon are not imported, and applying it to this healing is debated, not settled here.",
+      "startChapter": 35,
+      "startVerse": 5,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 42,
+      "endVerse": 7,
+      "id": "conn-john-06-002",
+      "note": "Targets Isaiah 42:7 (\"To open the blind eyes, to bring out the prisoners from the prison, and them that sit in darkness out of the prison house.\"). To open the blind eyes and bring out prisoners from darkness, beside sight given and judgment on seeing and blindness in John 9:7 and 9:39. Limits: the target's prisoners and prison house are not imported whole, and the servant's identity is not settled here.",
+      "startChapter": 42,
+      "startVerse": 7,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 11,
+      "id": "conn-john-06-003",
+      "note": "Targets Exodus 4:11 (\"And the LORD said unto him, Who hath made man's mouth? or who maketh the dumb, or deaf, or the seeing, or the blind? have not I the LORD?\"). Who maketh the seeing or the blind, have not I the LORD, beside neither this man nor his parents sinned in John 9:3. Limits: thematic parallel on blindness and divine making only; the target answers Moses' speech objection, John the disciples' sin question.",
+      "startChapter": 4,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 23,
+      "endVerse": 1,
+      "id": "conn-john-06-004",
+      "note": "Targets Psalms 23:1 (\"The LORD is my shepherd; I shall not want.\"). The LORD is my shepherd, I shall not want, beside I am the good shepherd in John 10:11. Limits: thematic shepherd parallel only; the target is a confession of provision, John a discourse of door, hireling, and life laid down.",
+      "startChapter": 23,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 40,
+      "endVerse": 11,
+      "id": "conn-john-06-005",
+      "note": "Targets Isaiah 40:11 (\"He shall feed his flock like a shepherd: he shall gather the lambs with his arm, and carry them in his bosom, and shall gently lead those that are with young.\"). He shall feed his flock like a shepherd and gather the lambs, beside the shepherd leading out and giving life in John 10:3 and 10:11. Limits: the target's lambs in the bosom are not imported, and identifying its shepherd with Jesus is debated here.",
+      "startChapter": 40,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "debated",
+      "endChapter": 34,
+      "endVerse": 23,
+      "id": "conn-john-06-006",
+      "note": "Targets Ezekiel 34:23 (\"And I will set up one shepherd over them, and he shall feed them, even my servant David; he shall feed them, and he shall be their shepherd.\"). One shepherd set up, my servant David, he shall feed them, beside one fold and one shepherd in John 10:16. Limits: the target names David as shepherd, John names Jesus; the identification is not settled here.",
+      "startChapter": 34,
+      "startVerse": 23,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Zechariah",
+      "bookId": "zechariah",
+      "confidence": "debated",
+      "endChapter": 13,
+      "endVerse": 7,
+      "id": "conn-john-06-007",
+      "note": "Targets Zechariah 13:7 (\"Awake, O sword, against my shepherd, and against the man that is my fellow, saith the LORD of hosts: smite the shepherd, and the sheep shall be scattered: and I will turn mine hand upon the little ones.\"). Smite the shepherd and the sheep shall be scattered, beside the hireling fleeing and the wolf scattering in John 10:12. Limits: the target's sword and little ones are not imported, and its shepherd is not identified with Jesus here.",
+      "startChapter": 13,
+      "startVerse": 7,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 9,
+      "endVerse": 36,
+      "id": "conn-john-06-008",
+      "note": "Targets Matthew 9:36 (\"But when he saw the multitudes, he was moved with compassion on them, because they fainted, and were scattered abroad, as sheep having no shepherd.\"). Scattered abroad as sheep having no shepherd, beside thieves, hireling, and the good shepherd in John 10:8–13. Limits: parallel shepherd image only, direction of dependence debated; the target is compassion on multitudes, John a discourse in controversy.",
+      "startChapter": 9,
+      "startVerse": 36,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 82,
+      "endVerse": 6,
+      "id": "conn-john-06-009",
+      "note": "Targets Psalms 82:6 (\"I have said, Ye are gods; and all of you are children of the most High.\"). I have said ye are gods, children of the most High, beside I said ye are gods quoted in John 10:34. Limits: the target's gods and most High are carried as quoted; who they are in the psalm is not settled by John's use.",
+      "startChapter": 82,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "debated",
+      "endChapter": 6,
+      "endVerse": 4,
+      "id": "conn-john-06-010",
+      "note": "Targets Deuteronomy 6:4 (\"Hear, O Israel: The LORD our God is one LORD:\"). The LORD our God is one LORD, beside I and my Father are one in John 10:30. Limits: thematic oneness parallel only; the target confesses Israel's God as one, and what one denotes in John remains debated.",
+      "startChapter": 6,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 29,
+      "id": "conn-john-06-011",
+      "note": "Targets John 1:29 (\"The next day John seeth Jesus coming unto him, and saith, Behold the Lamb of God, which taketh away the sin of the world.\"). Behold the Lamb of God which taketh away the sin of the world, beside the shepherd giving his life for the sheep in John 10:11. Limits: same-gospel thematic parallel only; the target is the Baptist's witness, John 10 Jesus' own shepherd saying.",
+      "startChapter": 1,
+      "startVerse": 29,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated John 9:1–10:42",
+    "note": "The text names no author; traditional attribution to John the Apostle and identifications of the beloved disciple are carried as reception, and dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "john",
+  "fullRange": {
+    "book": "John",
+    "bookId": "john",
+    "endChapter": 10,
+    "endVerse": 42,
+    "startChapter": 9,
+    "startVerse": 1
+  },
+  "id": "category-john-i-am-the-good-shepherd",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "John",
+    "bookId": "john",
+    "endChapter": 10,
+    "endVerse": 42,
+    "startChapter": 9,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "John category 06 (narrativeOrder 351) built from the approved research after source registration. 24 claims ({'debated': 6, 'probable': 7, 'established': 11}), 11 connection objects from 11 connection rows (exact-target), coverage John 9:1–10:42. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (10) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-john",
+    "source-ellicott-commentary-john",
+    "source-henry-commentary-john",
+    "source-king-james-version-john",
+    "source-wikipedia-gospel-of-john"
+  ],
+  "status": "in-review",
+  "title": "I Am the Good Shepherd",
+  "topics": []
+}
