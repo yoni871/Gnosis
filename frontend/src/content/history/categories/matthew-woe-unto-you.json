@@ -1,0 +1,310 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, dating, and synoptic relations are not settled. The text is anonymous; tradition originating with Papias attributes the gospel to Matthew the apostle, while the Wikipedia *Gospel of Matthew* article reports most scholars viewing an anonymous composition, possibly incorporating a prior source from Matthew, traditional authorship still defended, a last-quarter-first-century setting predominant, others arguing the 40s–50s, and Matthew's use of Mark and Q held by most with Farrer and Matthean Posteriority alternatives growing. Barnes defends Matthew the publican as author, a Hebrew or Syro-Chaldaic original asserted by the fathers against Greek-original critics, and composition about 63 and before Jerusalem's destruction because destruction is foretold without intimation it had happened. No author, calendar date, or direction of dependence is asserted; the date remains unknown.",
+      "evidence": "Positions from Wikipedia and Barnes.",
+      "id": "clm-matthew-13-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus speaks to the multitude and his disciples: \"The scribes and the Pharisees sit in Moses' seat:\" Barnes reads the seat as authority to teach the Law; Ellicott reads collective authority, Henry the public teachers and interpreters in Moses' place.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry.",
+      "id": "clm-matthew-13-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "\"All therefore whatsoever they bid you observe, that observe and do; but do not ye after their works: for they say, and do not.\" Barnes, Ellicott, and Henry alike carry an implied limitation to teaching consistent with Moses and the written word, office distinguished from the holders' works.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry.",
+      "id": "clm-matthew-13-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Heavy burdens bound and not moved with a finger, works done to be seen, broad phylacteries and enlarged borders, uppermost rooms and chief seats, greetings and Rabbi, Rabbi are charged. Barnes reads burdens as ceremonies rigorously exacted and explains phylacteries, borders, and seats; Ellicott explains tephillin, fringes, and Rabbi titles; Henry reads additions stricter than God required and love of preeminence.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry; King James text of the related passages.",
+      "id": "clm-matthew-13-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Be not called Rabbi, call no man father, neither be called masters, for one is your Master, even Christ, and one your Father in heaven. Ellicott states variant sites here: better manuscripts read teacher wording, even Christ is wanting in the best manuscripts and likely a marginal gloss from verse 10, and all ye are brethren stands in different positions in some manuscripts with preponderance for its present place. Barnes and Henry read the titles as forbidding assumed authority rather than civil respect; Ellicott likewise rejects slavish literal prohibition. Wording and exact scope are debated.",
+      "evidence": "King James text of the range; variant sites and readings from Ellicott, Barnes, Henry.",
+      "id": "clm-matthew-13-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"But he that is greatest among you shall be your servant.\" \"And whosoever shall exalt himself shall be abased; and he that shall humble himself shall be exalted.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-13-006"
+    },
+    {
+      "assessment": "probable",
+      "claim": "\"But woe unto you, scribes and Pharisees, hypocrites! for ye shut up the kingdom of heaven against men: for ye neither go in yourselves, neither suffer ye them that are entering to go in.\" Barnes, Ellicott, and Henry read leaders keeping others from entering while not entering themselves; Luke's key of knowledge stands beside it without settling dependence.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry; King James text of the related passages.",
+      "id": "clm-matthew-13-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Woe unto you, scribes and Pharisees, hypocrites! for ye devour widows' houses, and for a pretence make long prayer: therefore ye shall receive the greater damnation.\" Ellicott states the whole verse is wanting in many manuscripts and may have been inserted from Mark 12:40 or Luke 20:47. Barnes and Henry expound the verse as it stands, Henry counting eight woes. Whether the verse stood in Matthew originally is debated; it is left standing in the text with the variant site noted.",
+      "evidence": "King James text of the range; variant site from Ellicott, readings from Barnes and Henry; King James text of the related passages.",
+      "id": "clm-matthew-13-008"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The scribes and Pharisees are charged with compassing sea and land to make one proselyte, who is then made twofold more the child of hell than themselves. Barnes, Ellicott, and Henry read zeal for converts to their own party producing a worse disciple, Henry noting proselytes could outdo their teachers in bigotry.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry.",
+      "id": "clm-matthew-13-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The blind guides distinguish swearing by the temple from swearing by the gold of the temple, and swearing by the altar from swearing by the gift upon it; the answer asks whether the gold or the temple that sanctifies it is greater, and whether the gift or the altar that sanctifies it is greater, and it carries an oath by the altar, the temple, and heaven to all that is thereon, to him that dwelleth therein, and to the throne of God. Barnes, Ellicott, and Henry read casuistry evading oaths, preferring gold and gift where gain lay.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry.",
+      "id": "clm-matthew-13-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Tithe of mint, anise, and cummin paid while weightier matters, judgment, mercy, and faith, are omitted; these ought to have been done and the other not left undone; blind guides strain at a gnat and swallow a camel. Barnes calls strain at a mistranslation for strain out; Ellicott states the printer's-blunder claim lacks sufficient evidence. The weightier-matters charge is convergent; the gnat wording explanation is not settled.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry; King James text of the related passages.",
+      "id": "clm-matthew-13-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The outside of the cup and platter is made clean while the inside remains full of extortion and excess; the charge is to cleanse first that which is within, so that the outside may be clean also. Barnes, Ellicott, and Henry read outward observance covering inward greed, cleansing beginning within.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry.",
+      "id": "clm-matthew-13-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "They are like whited sepulchres, which appear beautiful outward but are within full of dead men's bones and of all uncleanness; outwardly they appear righteous, but within they are full of hypocrisy and iniquity. Ellicott notes graves whitewashed on 15 Adar to warn of pollution; Barnes and Henry read fair appearance over foul inward state.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry.",
+      "id": "clm-matthew-13-013"
+    },
+    {
+      "assessment": "probable",
+      "claim": "They build the tombs of the prophets and garnish the sepulchres of the righteous while saying that, if they had been in their fathers' days, they would not have partaken in the prophets' blood; in so saying they witness to themselves that they are children of the killers, and they are told to fill up the measure of their fathers and asked, as serpents and a generation of vipers, how they can escape the damnation of hell. Barnes, Ellicott, and Henry read honouring dead prophets while repeating their killers' spirit.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry.",
+      "id": "clm-matthew-13-014"
+    },
+    {
+      "assessment": "probable",
+      "claim": "\"Wherefore, behold, I send unto you prophets, and wise men, and scribes: and some of them ye shall kill and crucify; and some of them shall ye scourge in your synagogues, and persecute them from city to city:\" Barnes, Ellicott, and Henry read messengers sent after the woes and ill used as the prophets were.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry.",
+      "id": "clm-matthew-13-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"That upon you may come all the righteous blood shed upon the earth, from the blood of righteous Abel unto the blood of Zacharias son of Barachias, whom ye slew between the temple and the altar.\" Which Zacharias is meant is debated. Barnes states it is not certainly known, offering Zechariah son of Jehoiada in 2 Chronicles 24 with a two-name explanation, or the prophet Zechariah massacred by unrecorded tradition. Ellicott canvasses son of Jehoiada, the minor prophet son of Berechiah whose death is unknown, a transcriber's Barachias for Jehoiada, the Sinaitic manuscript omitting son of Barachiah, second-name and grandfather hypotheses without evidence, Josephus's Zecharias son of Baruch murdered before the destruction, and the Baptist's father. Henry prefers son of Jehoiada, Barachias and Jehoiada signifying much the same, while reporting a Josephus allusion. No identification is settled, consistent with Zechariah's unsettled genealogy.",
+      "evidence": "King James text of the range; positions from Barnes, Ellicott, Henry; King James text of the related passages.",
+      "id": "clm-matthew-13-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Verily I say unto you, All these things shall come upon this generation.\" Barnes reads destruction about forty years later; Henry reads guilt and punishment coming on that generation with a wider reckoning behind it. What all these things covers, and how this generation here relates to the same phrase in Matthew 24:34, are debated and not settled.",
+      "evidence": "King James text of the range; readings from Barnes and Henry.",
+      "id": "clm-matthew-13-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"O Jerusalem, Jerusalem, thou that killest the prophets, and stonest them which are sent unto thee, how often would I have gathered thy children together, even as a hen gathereth her chickens under her wings, and ye would not!\" Ellicott notes the lament stands earlier in Luke 13:34–35 and a bird image in Deuteronomy 32:11; Barnes and Henry read repeated offers refused. Placement and dependence between the gospel accounts are debated, not settled.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry; King James text of the related passages.",
+      "id": "clm-matthew-13-018"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Behold, your house is left unto you desolate.\" \"For I say unto you, Ye shall not see me henceforth, till ye shall say, Blessed is he that cometh in the name of the Lord.\" Ellicott states desolate is omitted in some of the best manuscripts and reads the blessed saying from Psalms 118:26 toward a second advent; Barnes reads house as temple and the future saying not yet accomplished; Henry reads city and temple deserted and a final manifestation. Wording, house referent, and saying horizon are debated.",
+      "evidence": "King James text of the range; variant site and readings from Ellicott, Barnes, Henry; King James text of the related passages.",
+      "id": "clm-matthew-13-019"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Reception is traditional and dated: attribution to Matthew was very early, the gospel highly popular in the early church, early patristic scholars regarded Matthew as earliest and placed it first in the canon, and the early church mostly quoted from Matthew, as the Wikipedia article reports; Barnes likewise defends Matthew first in all copies and translations. This reception does not settle authorship, dating, or dependence.",
+      "evidence": "Positions from Wikipedia and Barnes.",
+      "id": "clm-matthew-13-020"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "The exact occasion, place within Jerusalem, and composition of the multitude beyond multitude and disciples as presented are not established.",
+      "evidence": "King James text of the range; positions from Wikipedia, Barnes, Ellicott, Henry.",
+      "id": "clm-matthew-13-021"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 11,
+      "endVerse": 52,
+      "id": "conn-matthew-13-001",
+      "note": "Luke 11:52 reads, \"ye have taken away the key of knowledge: ye entered not in yourselves, and them that were entering in ye hindered\". It stands beside shutting the kingdom in Matthew 23:13. Shared charge does not settle direction of dependence.",
+      "startChapter": 11,
+      "startVerse": 52,
+      "type": "thematic"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "debated",
+      "endChapter": 12,
+      "endVerse": 40,
+      "id": "conn-matthew-13-002",
+      "note": "Mark 12:40 and Luke 20:47 each read of devouring widows' houses and long prayers receiving greater damnation. Ellicott states Matthew 23:14 is wanting in many manuscripts and may have been inserted from one of these. Originality in Matthew is debated.",
+      "startChapter": 12,
+      "startVerse": 40,
+      "type": "background"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 20,
+      "endVerse": 47,
+      "id": "conn-matthew-13-003",
+      "note": "Mark 12:40 and Luke 20:47 each read of devouring widows' houses and long prayers receiving greater damnation. Ellicott states Matthew 23:14 is wanting in many manuscripts and may have been inserted from one of these. Originality in Matthew is debated.",
+      "startChapter": 20,
+      "startVerse": 47,
+      "type": "background"
+    },
+    {
+      "book": "Micah",
+      "bookId": "micah",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 8,
+      "id": "conn-matthew-13-004",
+      "note": "Micah 6:8 reads, \"what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?\" It stands beside judgment, mercy, and faith omitted in Matthew 23:23. The pairing is thematic, not a quotation claim.",
+      "startChapter": 6,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 10,
+      "id": "conn-matthew-13-005",
+      "note": "Genesis 4:10 reads, \"the voice of thy brother's blood crieth unto me from the ground\". Abel opens the righteous-blood span in Matthew 23:35. The verse does not identify Zacharias at the span's close.",
+      "startChapter": 4,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "confidence": "debated",
+      "endChapter": 24,
+      "endVerse": 21,
+      "id": "conn-matthew-13-006",
+      "note": "2 Chronicles 24:21 reads, \"they conspired against him, and stoned him with stones at the commandment of the king in the court of the house of the LORD\". Barnes, Ellicott, and Henry canvass this Zechariah son of Jehoiada for Matthew 23:35. The identification is debated.",
+      "startChapter": 24,
+      "startVerse": 21,
+      "type": "background"
+    },
+    {
+      "book": "Zechariah",
+      "bookId": "zechariah",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 1,
+      "id": "conn-matthew-13-007",
+      "note": "Zechariah 1:1 reads, \"Zechariah, the son of Berechiah, the son of Iddo the prophet\". Its Berechiah stands beside Barachias in Matthew 23:35. Whether the prophet is the Zacharias slain is debated, Zechariah's unsettled points preserved.",
+      "startChapter": 1,
+      "startVerse": 1,
+      "type": "background"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 13,
+      "endVerse": 34,
+      "id": "conn-matthew-13-008",
+      "note": "Luke 13:34 reads, \"O Jerusalem, Jerusalem, which killest the prophets, and stonest them that are sent unto thee; how often would I have gathered thy children together, as a hen doth gather her brood under her wings, and ye would not!\" Ellicott notes the lament earlier in Luke. Placement and dependence are debated.",
+      "startChapter": 13,
+      "startVerse": 34,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 118,
+      "endVerse": 26,
+      "id": "conn-matthew-13-009",
+      "note": "Psalms 118:26 reads, \"Blessed be he that cometh in the name of the LORD\". It underlies the closing saying in Matthew 23:39. The horizon of the future saying is debated.",
+      "startChapter": 118,
+      "startVerse": 26,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 32,
+      "endVerse": 11,
+      "id": "conn-matthew-13-010",
+      "note": "Deuteronomy 32:11 reads, \"As an eagle stirreth up her nest, fluttereth over her young, spreadeth abroad her wings, taketh them, beareth them on her wings\". Ellicott notes the bird image behind hen and chickens in Matthew 23:37. Shared imagery is not a full quotation.",
+      "startChapter": 32,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Numbers",
+      "bookId": "numbers",
+      "confidence": "probable",
+      "endChapter": 15,
+      "endVerse": 38,
+      "id": "conn-matthew-13-011",
+      "note": "Numbers 15:38 reads, \"make them fringes in the borders of their garments throughout their generations\". It backgrounds enlarged borders in Matthew 23:5, explained by Barnes, Ellicott, and Henry. The verse does not condemn the fringe itself.",
+      "startChapter": 15,
+      "startVerse": 38,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Undated Matthew 23:1–39",
+    "note": "The text is anonymous, with traditional attribution to Matthew the apostle carried as reception; dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "matthew",
+  "fullRange": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 23,
+    "endVerse": 39,
+    "startChapter": 23,
+    "startVerse": 1
+  },
+  "id": "category-matthew-woe-unto-you",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 23,
+    "endVerse": 39,
+    "startChapter": 23,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "Category MT13 (narrativeOrder 314) built from dossier 13_woe-unto-you.md. 21 claims (1 established / 11 probable / 7 debated / 1 unknown / 1 traditional), 11 connection objects from 10 rows under exact-target splitting (comma targets Mark 12:40 / Luke 20:47 as separate objects, note verbatim; 5 probable, 6 debated preserved), coverage Matthew 23:1-39 (39 verses). primaryScripture Matthew 23:1-39 is the full range; fullRange 23:1-39. Sources 5, appendix-cited only, in first-citation order. The other-book King James key (10 appendix sites) stripped with no registry citation; prose already naming Luke at 1 site, descriptive attribution inserted at 9 sites (Numbers fringes, Luke key of knowledge, Mark and Luke widows houses, Micah weightier matters, Genesis Abel, Chronicles Jehoiada, Zechariah son of Berechiah, Deuteronomy eagle, the psalm blessed is he). Authorship, dating, and synoptic relations, Rabbi and father and master wording, the widows houses woe, Zacharias son of Barachias, this generation, the lament placement, and the desolate house preserved debated, never settled; exact occasion, place, and multitude composition held unknown, first placement and Matthew's name traditional. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-matthew",
+    "source-barnes-notes-matthew",
+    "source-ellicott-commentary-matthew",
+    "source-henry-commentary-matthew",
+    "source-wikipedia-gospel-of-matthew"
+  ],
+  "status": "in-review",
+  "title": "Woe Unto You",
+  "topics": []
+}
