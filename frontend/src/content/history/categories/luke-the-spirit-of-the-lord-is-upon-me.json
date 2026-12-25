@@ -1,0 +1,436 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, dating, Luke–Acts unity, and synoptic relations are not settled. The text itself is anonymous and does not name its author; tradition first recorded by Irenaeus identifies the writer as Luke, a doctor who travelled with Paul, and scholars largely agree the Gospel and Acts share an author, while most critical scholars in the Wikipedia *Gospel of Luke* article maintain the author was a travelling companion of Paul and others cite differences with the Pauline epistles. That article reports a most common dating around AD 80–90, a number of recent scholars supporting a second-century date, and arguments against late dating from silence about Rome's burning, persecution, and Jerusalem's destruction. It reports Luke used Mark, the two-source hypothesis positing Q as well, and a growing number contending Luke used Matthew instead, with Farrer and Matthean Posteriority alternatives dispensing with Q. No author, calendar date, unity verdict, or direction of dependence is asserted; the date remains unknown.",
+      "evidence": "King James text of the range; positions from the Wikipedia article.",
+      "id": "clm-luke-03-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] In the fifteenth year of Tiberius Caesar, Pontius Pilate being governor of Judaea, Herod tetrarch of Galilee, Philip tetrarch of Ituraea and Trachonitis, Lysanias tetrarch of Abilene, Annas and Caiaphas being the high priests, the word of God came unto John the son of Zacharias in the wilderness. Ellicott reads the opening as a historian's naming of rulers, Tiberius succeeding Augustus in AD 14 giving AD 29 for John's commencement and Pilate entering office in AD 26; Barnes reckons the fifteenth year from Tiberius's sharing empire with Augustus, making it the thirteenth of sole reign, and reads Annas as a former high priest still holding office beside Caiaphas; Henry reads two high priests where God appointed one, by turns or as high priest and deputy. How the fifteenth year is reckoned, who Lysanias of Abilene was across the generations Ellicott notes, and how Annas and Caiaphas both bear the title are debated and not settled.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on 3:1–2.",
+      "id": "clm-luke-03-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] John came into all the country about Jordan, preaching the baptism of repentance for the remission of sins, as written in the book of the words of Esaias the prophet: the voice of one crying in the wilderness, prepare ye the way of the Lord, every valley filled and mountain brought low, crooked made straight and rough ways smooth, and all flesh shall see the salvation of God. Ellicott notes Luke paints John's mission-work more vividly than Matthew and Mark and agrees verbally with Mark on the baptism of repentance; Henry notes Luke carries the Isaiah quotation further than Matthew and Mark, to all flesh, Jews and Gentiles. How Isaiah's voice first spoke, and how the extended quotation is related to its source wording, are debated and not settled.",
+      "evidence": "King James text of the range; King James text of the related passages; Ellicott and Henry on 3:3–6.",
+      "id": "clm-luke-03-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] To the multitude that came forth to be baptized John says, O generation of vipers, who hath warned you to flee from the wrath to come, bring forth fruits worthy of repentance, begin not to say we have Abraham to our father, for God is able of these stones to raise up children unto Abraham, and now also the axe is laid unto the root of the trees. Ellicott judges Matthew probably more accurate in addressing the vipers saying specifically to Pharisees and Sadducees, where Luke gives it to the multitudes; Henry reads Luke's multitude and Matthew's Pharisees and Sadducees as the same purport preached to all without flattery. To whom the warning was first addressed, and how the two presentations relate, are debated; no harmonization is made.",
+      "evidence": "King James text of the range; Ellicott and Henry on 3:7–9.",
+      "id": "clm-luke-03-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The people ask, What shall we do then, and John answers that he that hath two coats impart to him that hath none, and he that hath meat do likewise. Ellicott notes these questions are peculiar to Luke, showing guidance for conscience following confession; Barnes reads the answer as aiding the poor according to ability, benevolence proving repentance genuine.",
+      "evidence": "King James text of the range; Barnes and Ellicott on 3:10–11.",
+      "id": "clm-luke-03-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Publicans come to be baptized and are told, Exact no more than that which is appointed you; soldiers likewise are told, Do violence to no man, neither accuse any falsely, and be content with your wages. Ellicott reads the exacting against Rome's tax-farming system, the soldiers probably as Antipas's troops rather than Romans, and wages as a soldier's pay or rations; Barnes reads John as condemning neither the tax office nor soldiering itself, but oppression and false accusation within them.",
+      "evidence": "King James text of the range; Barnes and Ellicott on 3:12–14.",
+      "id": "clm-luke-03-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] As the people are in expectation and muse whether John were the Christ or not, John answers that he baptizes with water but one mightier cometh, the latchet of whose shoes he is not worthy to unloose, who shall baptize with the Holy Ghost and with fire, whose fan is in his hand to purge his floor, gather wheat into his garner, and burn chaff with fire unquenchable; and many other things in his exhortation preached he unto the people. Ellicott notes the musing is not in Matthew or Mark but agrees with John's Gospel, and that Luke omits Mark's stooping down to unloose; Henry reads John as disowning Messiahship while consigning hearers to the mightier one. What baptism with fire denotes, and how the expectation arose, are debated and not settled.",
+      "evidence": "King James text of the range; King James text of the related passages; Ellicott and Henry on 3:15–18.",
+      "id": "clm-luke-03-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Herod the tetrarch, reproved by John for Herodias his brother Philip's wife and for all the evils Herod had done, added yet this above all, that he shut up John in prison. Ellicott reads Luke as deliberately anticipating the close of John's history here rather than bringing in the imprisonment later; Barnes likewise reads the event as mentioned here, though it took place some time after, to fill out the account of John; Henry reads it as added though it happened after what follows. Which Philip Herodias had been married to, and the imprisonment's place in sequence against the baptism that follows in the text, are debated and not settled.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on 3:19–20.",
+      "id": "clm-luke-03-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] When all the people were baptized, Jesus also being baptized and praying, the heaven was opened, the Holy Ghost descended in a bodily shape like a dove upon him, and a voice came from heaven, Thou art my beloved Son; in thee I am well pleased. Ellicott notes Luke's account is the shortest of the three, adds Jesus praying, and leaves open whether the bodily shape is dove-formed or a descent after a dove's manner in undefined bodily form; Henry reads the voice as spoken to Christ here and in Mark, of him in Matthew, and the descent as sensible evidence of the Spirit; Barnes reads the bodily shape as a real visible appearance, the dove emblematic of purity. How the voice, dove, and praying are to be understood, and how the presentations relate, are debated; no harmonization is made.",
+      "evidence": "King James text of the range; King James text of the related passages; Barnes, Ellicott, and Henry on 3:21–22.",
+      "id": "clm-luke-03-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus himself began to be about thirty years of age. Ellicott sets thirty beside Levites entering full work, with probationary ages of twenty-five or twenty, and infers manhood's completeness; Barnes notes priests entered office at that age but finds no evidence Jesus delayed his work with reference to it, prophets and teachers not being bound to begin then; Henry reads about thirty with Joseph before Pharaoh and David beginning to reign.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on 3:23.",
+      "id": "clm-luke-03-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Being as was supposed the son of Joseph, which was the son of Heli, the line runs through Matthat, Levi, Melchi, and the names presented to Zorobabel son of Salathiel son of Neri, and on through Matthat, Levi, Simeon, Juda, Joseph, Jonan, Eliakim, Melea, Menan, Mattatha, Nathan, son of David. Matthew presents Jacob as Joseph's father and the line through Solomon's kings; Luke presents Heli and the line through Nathan outside the kings. Ellicott sets out three explanations — adoption either way, half-brothers Jacob and Heli with a levirate marriage, or, as he judges more probable, Mary's genealogy with the Joseph clause parenthetical — and a conjectural transfer of inheritance at Salathiel son of Neri when Solomon's line expired in Jeconiah; Henry likewise reads Heli as Mary's father, not Joseph's, the legal right transferred to Nathan's house; Barnes reads as was supposed as commonly thought or legally reckoned and refers readers for the genealogy to his notes on Matthew. Whose genealogy this is and how it relates to Matthew's are debated; no harmonization is made.",
+      "evidence": "King James text of the range; King James text of the related passages; Barnes, Ellicott, and Henry on 3:23–31.",
+      "id": "clm-luke-03-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "From David the line is presented through Jesse, Obed, Booz, Salmon, Naasson, Aminadab, Aram, Esrom, Phares, Juda, Jacob, Isaac, Abraham, Thara, Nachor, Saruch, Ragau, Phalec, Heber, and Sala.",
+      "evidence": "King James text of the range.",
+      "id": "clm-luke-03-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Sala is presented as son of Cainan, son of Arphaxad, son of Sem, son of Noe, and the line closes through Lamech, Mathusala, Enoch, Jared, Maleleel, Cainan, Enos, Seth, Adam, which was the son of God. Genesis presents Arphaxad begetting Salah with no Cainan between; Ellicott notes Cainan agrees with the Greek Genesis text, may imply an older Hebrew text or insertion into Greek copies for Christian use, is absent from Vulgate, Syriac, and Samaritan Pentateuch and wanting in Codex Bezae here, and reads son of God as applied to Adam, humanity by immediate creation; Henry reads the Seventy as inserting Cainan, Luke following that translation among Hellenist Jews, and reports son of God referred by some to Adam, by others to Christ. Cainan's standing and the closing son of God's referent are debated and not settled.",
+      "evidence": "King James text of the range; King James text of the related passages; Ellicott and Henry on 3:36–38.",
+      "id": "clm-luke-03-013"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus, full of the Holy Ghost, returned from Jordan and was led by the Spirit into the wilderness, being forty days tempted of the devil, eating nothing in those days and afterward hungering. Barnes reads the forty days as trial throughout, the recorded temptations falling when they were finished; Henry reads the fast as miraculous, like Moses' and Elijah's.",
+      "evidence": "King James text of the range; Barnes and Henry on 4:1–2.",
+      "id": "clm-luke-03-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "The devil says, If thou be the Son of God, command this stone that it be made bread, and Jesus answers, It is written, That man shall not live by bread alone, but by every word of God.",
+      "evidence": "King James text of the range; King James text of the related passages.",
+      "id": "clm-luke-03-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The devil, taking him up into an high mountain, shews him all the kingdoms of the world in a moment of time and offers all this power and glory, for that is delivered unto me, if he will worship him; Jesus answers, Get thee behind me, Satan: it is written, Thou shalt worship the Lord thy God, and him only shalt thou serve. Luke places the kingdoms second where Matthew places them last; Henry reads Luke as hastening to the blackest temptation, or ordering by food then sight as in Eden; Ellicott reads the delivered claim as peculiar in form to Luke, a lying boast with no foundation, the earth being the Lord's. The order of the temptations and what delivered unto me claims are debated; no harmonization of order is made.",
+      "evidence": "King James text of the range; King James text of the related passages; Ellicott and Henry on 4:5–8.",
+      "id": "clm-luke-03-016"
+    },
+    {
+      "assessment": "probable",
+      "claim": "He is brought to Jerusalem, set on a pinnacle of the temple, and urged, If thou be the Son of God, cast thyself down, for it is written he shall give his angels charge over thee and in their hands bear thee up lest thou dash thy foot against a stone; Jesus answers, It is said, Thou shalt not tempt the Lord thy God. Henry reads the psalm promise as guarding the way appointed, not presumption, and the answer as refusing a further sign where sufficient proof was given.",
+      "evidence": "King James text of the range; King James text of the related passages; Henry on 4:9–12.",
+      "id": "clm-luke-03-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "When the devil had ended all the temptation, he departed from him for a season. Ellicott reads every kind of temptation completed and the season as until the power of darkness; Barnes reads departure for a time, with later temptation in Gethsemane in his reading; Henry reads departure until the season of persecution rather than allurement.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on 4:13.",
+      "id": "clm-luke-03-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jesus returned in the power of the Spirit into Galilee, fame of him went through all the region round about, and he taught in their synagogues, being glorified of all.",
+      "evidence": "King James text of the range.",
+      "id": "clm-luke-03-019"
+    },
+    {
+      "assessment": "probable",
+      "claim": "He came to Nazareth, where he had been brought up, and as his custom was went into the synagogue on the sabbath day and stood up for to read; there was delivered unto him the book of the prophet Esaias, and when he had opened the book he found the place where it was written. Ellicott reads the narrative as peculiar to Luke, Jesus not beginning his ministry at Nazareth but coming with fame already established, synagogue reading open to a qualified layman with the ruler's sanction, and Isaiah as a roll by itself, perhaps the day's prophetic lesson; Barnes reads regular synagogue attendance, Scripture read, prayers offered, and the word explained, and judges it intimated Jesus selected a lesson not regular for that day; Henry reads seven readers each sabbath and the Isaiah portion as that day's second lesson found in course.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on 4:16–17.",
+      "id": "clm-luke-03-020"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The Spirit of the Lord is upon me, because he hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty them that are bruised, to preach the acceptable year of the Lord. Ellicott reads the passage as reproducing the Greek Isaiah 61 with variations, heal the brokenhearted not in the best manuscripts, set at liberty them that are bruised not in Isaiah's present text, and the acceptable year as Jubilee type, not a one-year ministry; Henry, citing Lightfoot, reads the bruised clause as added from Isaiah 58 by a reader's liberty to compare scripture with scripture, and the year as release and jubilee; Barnes reads anointed as set apart rather than literally oiled, poor as destitute, poor in spirit, and afflicted, and the year as God's acceptable time with jubilee allusion. The reading's exact wording against Isaiah, its lesson standing, and the acceptable year's sense are debated and not settled; no licensed rendering is quoted.",
+      "evidence": "King James text of the range; King James text of the related passages; Barnes, Ellicott, and Henry on 4:18–19.",
+      "id": "clm-luke-03-021"
+    },
+    {
+      "assessment": "probable",
+      "claim": "He closed the book, gave it again to the minister, and sat down, the eyes of all in the synagogue fastened on him, and began to say, This day is this scripture fulfilled in your ears; all bare him witness and wondered at the gracious words, and said, Is not this Joseph's son. Ellicott reads only the sermon's opening preserved, sitting as assuming the preacher's chair, and gracious words as words of grace; Barnes reads Luke as preserving the discourse's substance, probably much more said; Henry reads application to himself with more following than recorded.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on 4:20–22.",
+      "id": "clm-luke-03-022"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] He anticipates the proverb, Physician, heal thyself: whatsoever we have heard done in Capernaum, do also here in thy country, and answers, No prophet is accepted in his own country. Barnes and Ellicott both read Capernaum deeds as already done and heard of before this Nazareth visit, though not yet narrated; Ellicott reads the prophet proverb as quoted certainly twice, here and on a second Nazareth visit in Matthew and Mark, perhaps oftener. The sequence of Nazareth and Capernaum deeds, and whether this visit is the same as Matthew's and Mark's, are debated; no harmonization is made.",
+      "evidence": "King James text of the range; Barnes and Ellicott on 4:23–24.",
+      "id": "clm-luke-03-023"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Many widows were in Israel in Elias's days, heaven shut three years and six months and great famine throughout the land, yet Elias was sent to none save Sarepta, a city of Sidon, to a widow woman; many lepers were in Israel in Eliseus's time, and none cleansed saving Naaman the Syrian. Ellicott reads Sarepta as Phoenician Zarephath between Tyre and Sidon and the examples as implying the Gentiles' future calling; Barnes reckons three years and six months by rain seasons and Sarepta as a Gentile town; Henry reads the favour to foreigners as by divine direction, not private respect.",
+      "evidence": "King James text of the range; King James text of the related passages; Barnes, Ellicott, and Henry on 4:25–27.",
+      "id": "clm-luke-03-024"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] All in the synagogue, hearing these things, are filled with wrath, thrust him out of the city, and lead him to the brow of the hill whereon their city was built to cast him down headlong; but he, passing through the midst of them, went his way. Ellicott reads the shown Mount of Precipitation as too distant, a nearer cliff instead, the casting down as improvised rather than a recognized punishment, and the escape as not necessarily supernatural, calm moral power baffling a mob; Barnes sets out rescue by other Nazarenes or, more probably in his judgment, divine stilling of passions; Henry reads eyes blinded or hands bound, his hour not yet come. The hill, the act's legal standing, and the manner of escape are debated and not settled.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on 4:28–30.",
+      "id": "clm-luke-03-025"
+    },
+    {
+      "assessment": "probable",
+      "claim": "He came down to Capernaum and taught on the sabbath days, they astonished at his doctrine, his word with power; a man with a spirit of an unclean devil cries, Let us alone, what have we to do with thee, thou Jesus of Nazareth, I know thee who thou art, the Holy One of God, and Jesus rebukes him, Hold thy peace and come out of him, the devil throwing him in the midst and coming out hurting him not; amazement spreads, authority and power commanding unclean spirits, and fame goes into every place round about. Ellicott reads the narrative as common to Luke and Mark, absent from Matthew; Henry reads the rebuke as muzzling, the confession extorted and not admitted.",
+      "evidence": "King James text of the range; Ellicott and Henry on 4:31–37.",
+      "id": "clm-luke-03-026"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Arising from the synagogue he enters Simon's house, where Simon's wife's mother is taken with a great fever; he stands over her, rebukes the fever, it leaves her, and immediately she arises and ministers; at sun setting the sick with divers diseases are brought, he lays hands on every one and heals them, and devils come out of many crying Thou art Christ the Son of God, he rebuking them and suffering them not to speak, for they knew he was Christ. Ellicott notes Luke's peculiar great fever, rebuking, and immediate rising, and the silencing common to Luke and Mark with the Son of God cry peculiar to Luke; Henry reads sun setting as that sabbath's evening and the confessions as on the rack, not admitted in evidence.",
+      "evidence": "King James text of the range; King James text of the related passages; Ellicott and Henry on 4:38–41.",
+      "id": "clm-luke-03-027"
+    },
+    {
+      "assessment": "established",
+      "claim": "When it was day he departed into a desert place; the people sought him, came to him, and stayed him that he should not depart; he said, I must preach the kingdom of God to other cities also, for therefore am I sent; and he preached in the synagogues of Galilee.",
+      "evidence": "King James text of the range.",
+      "id": "clm-luke-03-028"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Later reception made the Nazareth sermon the charter of Jesus's ministry, its Spirit-anointed preaching to the poor, captives, blind, and bruised read as a programme and its acceptable year sung and preached as jubilee; the presented sermon carries that as reception only, settling neither its wording against Isaiah nor its place in sequence.",
+      "evidence": "King James text of the range; the Wikipedia article.",
+      "id": "clm-luke-03-029"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "The exact calendar year of John's appearing, the wilderness and mountain and pinnacle sites, the synagogue lesson for that sabbath, the full sermon beyond its opening, and the names' bearers across the genealogy's middle generations are not established; the presented sequence is carried without a calendar or map.",
+      "evidence": "King James text of the range.",
+      "id": "clm-luke-03-030"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 40,
+      "endVerse": 3,
+      "id": "conn-luke-03-001",
+      "note": "Isaiah 40:3 reads, \"The voice of him that crieth in the wilderness, Prepare ye the way of the LORD, make straight in the desert a highway for our God\". Luke 3:4–6 sets John's preaching under that voice and extends the quotation to all flesh seeing God's salvation; the voice's first referent is debated.",
+      "startChapter": 40,
+      "startVerse": 3,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Malachi",
+      "bookId": "malachi",
+      "confidence": "debated",
+      "endChapter": 3,
+      "endVerse": 1,
+      "id": "conn-luke-03-002",
+      "note": "Malachi 3:1 reads, \"Behold, I will send my messenger, and he shall prepare the way before me\". John's preparing the Lord's way in Luke 3:4 stands beside the messenger promise; its first referent is debated.",
+      "startChapter": 3,
+      "startVerse": 1,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 3,
+      "endVerse": 11,
+      "id": "conn-luke-03-003",
+      "note": "Matthew 3:11 reads, \"I indeed baptize you with water unto repentance: but he that cometh after me is mightier than I, whose shoes I am not worthy to bear: he shall baptize you with the Holy Ghost, and with fire\". Luke 3:16 presents the mightier one and the latchet without unto repentance or bearing shoes; agreement and difference are recorded, not harmonized.",
+      "startChapter": 3,
+      "startVerse": 11,
+      "type": "background"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 11,
+      "id": "conn-luke-03-004",
+      "note": "Mark 1:11 reads, \"Thou art my beloved Son, in whom I am well pleased\"; Psalms 2:7 reads, \"Thou art my Son; this day have I begotten thee\". Luke 3:22's voice, in thee I am well pleased, stands beside Mark's wording and the psalm decree; the decree's first referent is debated.",
+      "startChapter": 1,
+      "startVerse": 11,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 2,
+      "endVerse": 7,
+      "id": "conn-luke-03-005",
+      "note": "Mark 1:11 reads, \"Thou art my beloved Son, in whom I am well pleased\"; Psalms 2:7 reads, \"Thou art my Son; this day have I begotten thee\". Luke 3:22's voice, in thee I am well pleased, stands beside Mark's wording and the psalm decree; the decree's first referent is debated.",
+      "startChapter": 2,
+      "startVerse": 7,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 16,
+      "id": "conn-luke-03-006",
+      "note": "Matthew 1:16 reads, \"And Jacob begat Joseph the husband of Mary, of whom was born Jesus, who is called Christ\". Luke 3:23 presents Joseph as son of Heli where Matthew presents Jacob begetting Joseph; the two genealogies are recorded side by side, not harmonized.",
+      "startChapter": 1,
+      "startVerse": 16,
+      "type": "background"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "debated",
+      "endChapter": 11,
+      "endVerse": 12,
+      "id": "conn-luke-03-007",
+      "note": "Genesis 11:12 reads, \"And Arphaxad lived five and thirty years, and begat Salah\". Luke 3:36 inserts Cainan between Sala and Arphaxad; Cainan's standing in the Greek and Hebrew texts is debated.",
+      "startChapter": 11,
+      "startVerse": 12,
+      "type": "background"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "debated",
+      "endChapter": 5,
+      "endVerse": 3,
+      "id": "conn-luke-03-008",
+      "note": "Genesis 5:3 reads, \"And Adam lived an hundred and thirty years, and begat a son in his own likeness, after his image; and called his name Seth\". Luke's genealogy closes through Seth to Adam, which was the son of God, beyond Abraham; whether son of God there refers to Adam or to Christ is debated and not settled.",
+      "startChapter": 5,
+      "startVerse": 3,
+      "type": "background"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 3,
+      "id": "conn-luke-03-009",
+      "note": "Deuteronomy 8:3 reads, \"man doth not live by bread only, but by every word that proceedeth out of the mouth of the LORD doth man live\". Jesus answers the stone-bread temptation in Luke 4:4 with that wilderness lesson.",
+      "startChapter": 8,
+      "startVerse": 3,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 13,
+      "id": "conn-luke-03-010",
+      "note": "Deuteronomy 6:13 reads, \"Thou shalt fear the LORD thy God, and serve him\". Luke 4:8 answers the kingdoms offer with worship and service of God only.",
+      "startChapter": 6,
+      "startVerse": 13,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 91,
+      "endVerse": 11,
+      "id": "conn-luke-03-011",
+      "note": "Psalms 91:11 reads, \"For he shall give his angels charge over thee, to keep thee in all thy ways\"; Deuteronomy 6:16 reads, \"Ye shall not tempt the LORD your God, as ye tempted him in Massah\". The pinnacle temptation quotes the psalm without in all thy ways and is answered from Deuteronomy; the psalm's first horizon is debated.",
+      "startChapter": 91,
+      "startVerse": 11,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "debated",
+      "endChapter": 6,
+      "endVerse": 16,
+      "id": "conn-luke-03-012",
+      "note": "Psalms 91:11 reads, \"For he shall give his angels charge over thee, to keep thee in all thy ways\"; Deuteronomy 6:16 reads, \"Ye shall not tempt the LORD your God, as ye tempted him in Massah\". The pinnacle temptation quotes the psalm without in all thy ways and is answered from Deuteronomy; the psalm's first horizon is debated.",
+      "startChapter": 6,
+      "startVerse": 16,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 61,
+      "endVerse": 1,
+      "id": "conn-luke-03-013",
+      "note": "Isaiah 61:1 reads, \"The Spirit of the Lord GOD is upon me; because the LORD hath anointed me to preach good tidings unto the meek; he hath sent me to bind up the brokenhearted, to proclaim liberty to the captives, and the opening of the prison to them that are bound\"; Isaiah 58:6 reads, \"to let the oppressed go free, and that ye break every yoke\". Luke 4:18–19 reads recovering of sight to the blind and liberty to the bruised across both passages; wording and first referents are debated.",
+      "startChapter": 61,
+      "startVerse": 1,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 58,
+      "endVerse": 6,
+      "id": "conn-luke-03-014",
+      "note": "Isaiah 61:1 reads, \"The Spirit of the Lord GOD is upon me; because the LORD hath anointed me to preach good tidings unto the meek; he hath sent me to bind up the brokenhearted, to proclaim liberty to the captives, and the opening of the prison to them that are bound\"; Isaiah 58:6 reads, \"to let the oppressed go free, and that ye break every yoke\". Luke 4:18–19 reads recovering of sight to the blind and liberty to the bruised across both passages; wording and first referents are debated.",
+      "startChapter": 58,
+      "startVerse": 6,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "confidence": "probable",
+      "endChapter": 17,
+      "endVerse": 9,
+      "id": "conn-luke-03-015",
+      "note": "1 Kings 17:9 reads, \"Arise, get thee to Zarephath, which belongeth to Zidon, and dwell there: behold, I have commanded a widow woman there to sustain thee\". Luke 4:26 presents Elias sent to Sarepta's widow, Zarephath of Zidon, past Israel's many widows.",
+      "startChapter": 17,
+      "startVerse": 9,
+      "type": "background"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 14,
+      "id": "conn-luke-03-016",
+      "note": "2 Kings 5:14 reads, \"Then went he down, and dipped himself seven times in Jordan, according to the saying of the man of God: and his flesh came again like unto the flesh of a little child, and he was clean\". Luke 4:27 presents Naaman the Syrian cleansed past Israel's many lepers.",
+      "startChapter": 5,
+      "startVerse": 14,
+      "type": "background"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 34,
+      "id": "conn-luke-03-017",
+      "note": "Mark 1:34 reads, \"And he healed many that were sick of divers diseases, and cast out many devils; and suffered not the devils to speak, because they knew him\". Luke 4:40–41 presents hands laid on every one and devils crying Thou art Christ the Son of God before silencing; agreement and difference are recorded, not harmonized.",
+      "startChapter": 1,
+      "startVerse": 34,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Undated Luke 3:1–4:44",
+    "note": "The text is anonymous, with traditional attribution to Luke, a doctor who travelled with Paul in the Irenaeus tradition, carried as reception; dating, Luke–Acts unity, and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "luke",
+  "fullRange": {
+    "book": "Luke",
+    "bookId": "luke",
+    "endChapter": 4,
+    "endVerse": 44,
+    "startChapter": 3,
+    "startVerse": 1
+  },
+  "id": "category-luke-the-spirit-of-the-lord-is-upon-me",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Luke",
+    "bookId": "luke",
+    "endChapter": 4,
+    "endVerse": 44,
+    "startChapter": 3,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "Category LK03 (narrativeOrder 330) built from dossier 03_the-spirit-of-the-lord-is-upon-me.md. 30 claims (4 established / 11 probable / 13 debated / 1 unknown / 1 traditional), 17 connection objects from 14 rows under exact-target splitting (comma targets Mark 1:11 / Psalms 2:7, Psalms 91:11 / Deuteronomy 6:16, and Isaiah 61:1 / Isaiah 58:6 as separate objects, note verbatim; 4 probable, 13 debated preserved), coverage Luke 3:1-4:44 (82 verses). primaryScripture Luke 3:1-4:44 is the full range; fullRange 3:1-4:44. Sources 5, appendix-cited only, in first-citation order. The other-book King James key (13 appendix sites) stripped with no registry citation; prose already naming Isaiah, Deuteronomy, Mark and the psalm, Matthew, Genesis, Deuteronomy, Isaiah, and Mark at 8 sites, descriptive attribution inserted at 5 sites (Genesis, Deuteronomy twice, 1 Kings and 2 Kings, Matthew and Genesis in Why). Authorship, dating, Luke–Acts unity, and synoptic relations, the synchronism's reckoning and Lysanias and the two high priests, Isaiah's voice, the vipers' audience, baptism with fire, Herodias's Philip and imprisonment sequence, voice and dove, Heli against Jacob, Cainan, temptation order and the delivered claim, the Isaiah reading's wording and acceptable year, Nazareth and Capernaum sequence, and the hill and escape preserved debated, never settled; calendar year, sites, synagogue lesson, full sermon, and middle-generation bearers held unknown, Nazareth charter reception traditional. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-luke",
+    "source-henry-commentary-luke",
+    "source-ellicott-commentary-luke",
+    "source-barnes-notes-luke",
+    "source-wikipedia-gospel-of-luke"
+  ],
+  "status": "in-review",
+  "title": "The Spirit of the Lord Is Upon Me",
+  "topics": []
+}
