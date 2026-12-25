@@ -17,7 +17,7 @@
 // the endpoint itself observes.
 const { DEFAULT_EMAIL_FROM } = require("./emailTemplate");
 const { sendEscalation, escalationEnvironment } = require("./escalationAlerts");
-const { sendAlertEmail } = require("./alertEmail");
+const { sendAlertEmail, parseAlertRecipients } = require("./alertEmail");
 
 const ALERT_KINDS = {
     "missed-run": "the daily sweep found a previous-success gap over 36 hours",
@@ -38,7 +38,9 @@ async function sendRetentionAlert(kind, { fetchImpl = globalThis.fetch, env = pr
     const dataNoun = legal ? "evidence" : "event";
     const apiKey = env.RESEND_API_KEY;
     const from = env.EMAIL_FROM || DEFAULT_EMAIL_FROM;
-    const to = env.SECURITY_EVENT_RETENTION_ALERT_EMAIL || "studygnosis.general@gmail.com";
+    // ROUTINE: single primary inbox by approved routing; the list
+    // parser is shared so config shape stays uniform (see alertEmail.js).
+    const to = parseAlertRecipients(env.SECURITY_EVENT_RETENTION_ALERT_EMAIL);
     if (!apiKey || !from) {
         console.error(`[retention] alert ${kind} (email not configured)`);
         await sendEscalation(kind, detail, { fetchImpl, env });
@@ -51,9 +53,9 @@ async function sendRetentionAlert(kind, { fetchImpl = globalThis.fetch, env = pr
         apiKey,
         from,
         to,
-        subject: `[Gnosis][${environment}] ${legal ? "Legal-evidence" : "Security-event"} retention alert: ${kind}`,
+        subject: `[Gnosis][${environment}][ROUTINE] ${legal ? "Legal-evidence" : "Security-event"} retention alert: ${kind}`,
         text: `Gnosis ${label} alert (${kind}): ${detail}. ` +
-            `Environment: ${environment}. ` +
+            `Severity: ROUTINE. Environment: ${environment}. ` +
             "Check the deployment schedule for this environment, the retention run ledger, " +
             `and ${doc}. This message contains no ${dataNoun} data.`,
     }, { fetchImpl, delayImpl });

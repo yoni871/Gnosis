@@ -236,6 +236,22 @@ All three operational alert senders (data-integrity, refresh-reuse,
 retention) deliver fixed, sanitized Resend email via
 `backend/src/utils/alertEmail.js`:
 
+- **Severity + routing (owner decision 2026-12-25):** refresh-reuse
+  and data-integrity alerts are **CRITICAL**; retention alerts are
+  **ROUTINE**. The subject carries the marker —
+  `[Gnosis][<environment>][CRITICAL] …` / `[ROUTINE]` — and the
+  body a `Severity: CRITICAL|ROUTINE.` line, so Gmail filters can
+  star/important-label critical mail and keep routine mail quiet.
+  Each sender's `*_ALERT_EMAIL`
+  (`DATA_INTEGRITY_ALERT_EMAIL`, `REFRESH_REUSE_ALERT_EMAIL`,
+  `SECURITY_EVENT_RETENTION_ALERT_EMAIL`) accepts a
+  **comma-separated recipient list**: set the two critical vars to
+  `primary,backup` so critical alerts reach both security inboxes
+  in one send, and the retention var to the primary inbox only.
+  Backward compatible — a single address behaves as before, and an
+  unset/blank/invalid value falls back to the operations mailbox
+  rather than losing the alert (invalid list entries are dropped,
+  duplicates removed, list capped at 5).
 - **Environment label:** subject `[Gnosis][<environment>] …` and an
   `Environment: <environment>.` body line, from
   `ALERT_ENVIRONMENT` (`preview`/`production`, allowlisted; unset
@@ -256,5 +272,26 @@ remains in code but **dormant**: `ALERT_ESCALATION_WEBHOOK_URL`
 stays unset (fully inert — one safe log line, no fetch), retained
 only as a future option if the email-only decision is revisited.
 Activation per environment (separate approval): set
-`ALERT_ENVIRONMENT`, redeploy, force one alert, confirm mailbox
-receipt with the correct environment label and the checker leg.
+`ALERT_ENVIRONMENT` and the `*_ALERT_EMAIL` routing above,
+redeploy, force one alert, confirm receipt in **both** inboxes for
+a critical alert (primary only for routine) with the correct
+environment/severity labels and the checker leg. Priority phone
+notification for critical mail (Gmail notifications + filter,
+iOS Focus allowing Gmail / Time Sensitive) is owner device
+configuration, not code; routine mail must not be given the same
+treatment.
+
+### Acknowledgment deadlines (owner decision 2026-12-25)
+
+- **CRITICAL** (refresh-reuse, data-integrity): acknowledge
+  **same day**; escalate immediately on discovery — do not wait
+  for the deadline to start investigating.
+- **ROUTINE** (retention): acknowledge by the **next business
+  day**.
+- Acknowledgment is recorded in the private incident log
+  (access-restricted, in the security evidence directory; no
+  credentials or unnecessary personal data) and, where the alert
+  email is answered, in-thread. The window-as-ack behaviour above
+  still applies: an unacknowledged condition re-alerts on the
+  next run while inside its lookback and health stays 500, so a
+  missed deadline surfaces rather than expiring silently.

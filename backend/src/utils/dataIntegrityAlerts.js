@@ -15,7 +15,7 @@
 // the endpoint itself observes.
 const { DEFAULT_EMAIL_FROM } = require("./emailTemplate");
 const { sendEscalation, escalationEnvironment } = require("./escalationAlerts");
-const { sendAlertEmail } = require("./alertEmail");
+const { sendAlertEmail, parseAlertRecipients } = require("./alertEmail");
 
 const ALERT_KINDS = {
     "checks-failed": "the daily data-integrity run found failing or errored checks",
@@ -28,7 +28,8 @@ async function sendDataIntegrityAlert(kind, { fetchImpl = globalThis.fetch, env 
     if (!detail) return { sent: false, reason: "unknown-kind" };
     const apiKey = env.RESEND_API_KEY;
     const from = env.EMAIL_FROM || DEFAULT_EMAIL_FROM;
-    const to = env.DATA_INTEGRITY_ALERT_EMAIL || "studygnosis.general@gmail.com";
+    // CRITICAL: comma-separated primary,backup list (see alertEmail.js).
+    const to = parseAlertRecipients(env.DATA_INTEGRITY_ALERT_EMAIL);
     if (!apiKey || !from) {
         console.error(`[data-integrity] alert ${kind} (email not configured)`);
         await sendEscalation(kind, detail, { fetchImpl, env });
@@ -41,9 +42,9 @@ async function sendDataIntegrityAlert(kind, { fetchImpl = globalThis.fetch, env 
         apiKey,
         from,
         to,
-        subject: `[Gnosis][${environment}] Data-integrity alert: ${kind}`,
+        subject: `[Gnosis][${environment}][CRITICAL] Data-integrity alert: ${kind}`,
         text: `Gnosis data-integrity alert (${kind}): ${detail}. ` +
-            `Environment: ${environment}. ` +
+            `Severity: CRITICAL. Environment: ${environment}. ` +
             "Check the deployment schedule for this environment, the data_integrity_runs ledger, " +
             "and docs/DataIntegrity.md. This message contains no user data.",
     }, { fetchImpl, delayImpl });

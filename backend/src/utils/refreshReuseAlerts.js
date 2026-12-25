@@ -9,7 +9,7 @@
 // not mask the monitor's own result.
 const { DEFAULT_EMAIL_FROM } = require("./emailTemplate");
 const { sendEscalation, escalationEnvironment } = require("./escalationAlerts");
-const { sendAlertEmail } = require("./alertEmail");
+const { sendAlertEmail, parseAlertRecipients } = require("./alertEmail");
 
 const ALERT_KINDS = {
     "reuse-detected": "the daily refresh-token reuse check found reuse events in its lookback window",
@@ -22,7 +22,8 @@ async function sendRefreshReuseAlert(kind, summary = {}, { fetchImpl = globalThi
     if (!detail) return { sent: false, reason: "unknown-kind" };
     const apiKey = env.RESEND_API_KEY;
     const from = env.EMAIL_FROM || DEFAULT_EMAIL_FROM;
-    const to = env.REFRESH_REUSE_ALERT_EMAIL || "studygnosis.general@gmail.com";
+    // CRITICAL: comma-separated primary,backup list (see alertEmail.js).
+    const to = parseAlertRecipients(env.REFRESH_REUSE_ALERT_EMAIL);
     const counts = kind === "reuse-detected"
         ? ` Reuse events: ${summary.reuseCount || 0}; affected users: ${summary.affectedUsers || 0}; latest: ${summary.latestAt || "unknown"}.`
         : "";
@@ -38,9 +39,9 @@ async function sendRefreshReuseAlert(kind, summary = {}, { fetchImpl = globalThi
         apiKey,
         from,
         to,
-        subject: `[Gnosis][${environment}] Refresh-token reuse alert: ${kind}`,
+        subject: `[Gnosis][${environment}][CRITICAL] Refresh-token reuse alert: ${kind}`,
         text: `Gnosis refresh-token reuse alert (${kind}): ${detail}.${counts} ` +
-            `Environment: ${environment}. ` +
+            `Severity: CRITICAL. Environment: ${environment}. ` +
             "Session families were already revoked when reuse was recorded. " +
             "Check the deployment schedule for this environment, the refresh_reuse_runs ledger, and the health endpoint. " +
             "Investigate via backend/scripts/security-alerts.js and docs/SecurityAlerts.md. " +

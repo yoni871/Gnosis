@@ -88,12 +88,12 @@ test("email label: environment in subject/body, neutral wording", async () => {
     const fetchImpl = async (url, opts) => { body = JSON.parse(opts.body); return { ok: true }; };
     await sendDataIntegrityAlert("checks-failed", {
         env: { RESEND_API_KEY: "k", ALERT_ENVIRONMENT: "production" }, fetchImpl });
-    assert.match(body.subject, /^\[Gnosis\]\[production\] Data-integrity alert: checks-failed$/);
+    assert.match(body.subject, /^\[Gnosis\]\[production\]\[CRITICAL\] Data-integrity alert: checks-failed$/);
     assert.match(body.text, /Environment: production\./);
     assert.doesNotMatch(body.text, /Preview deployment/);
     await sendRetentionAlert("legal-overdue", {
         env: { RESEND_API_KEY: "k" }, fetchImpl });
-    assert.match(body.subject, /^\[Gnosis\]\[unknown\] Legal-evidence retention alert: legal-overdue$/);
+    assert.match(body.subject, /^\[Gnosis\]\[unknown\]\[ROUTINE\] Legal-evidence retention alert: legal-overdue$/);
     assert.match(body.text, /Environment: unknown\./);
     assert.doesNotMatch(body.text, /Preview deployment/);
 });
@@ -138,4 +138,65 @@ test("email retry: no retry on 4xx, bounded failure after 2 attempts", async () 
     });
     assert.deepEqual(down, { sent: false, reason: "delivery-failed", attempts: 2 });
     assert.equal(calls, 2);
+});
+
+// --- dual-recipient routing + severity markers (2026-12-25) -------
+
+const { parseAlertRecipients } = require("../../src/utils/alertEmail");
+
+test("recipients: list parsing, dedupe, invalid dropped, fallback", () => {
+    assert.deepEqual(parseAlertRecipients("primary@example.com, backup@example.com"),
+        ["primary@example.com", "backup@example.com"]);
+    assert.deepEqual(parseAlertRecipients("primary@example.com"),
+        ["primary@example.com"]);
+    assert.deepEqual(parseAlertRecipients("a@example.com,A@example.com,not-an-address, b@example.com"),
+        ["a@example.com", "b@example.com"]);
+    assert.deepEqual(parseAlertRecipients(""), ["studygnosis.general@gmail.com"]);
+    assert.deepEqual(parseAlertRecipients(undefined), ["studygnosis.general@gmail.com"]);
+    assert.deepEqual(parseAlertRecipients("garbage,, "), ["studygnosis.general@gmail.com"]);
+});
+
+test("critical alerts go to primary+backup with CRITICAL marker", async () => {
+    const bodies = [];
+    const fetchImpl = async (url, opts) => { bodies.push(JSON.parse(opts.body)); return { ok: true }; };
+    const env = {
+        RESEND_API_KEY: "k", ALERT_ENVIRONMENT: "preview",
+        DATA_INTEGRITY_ALERT_EMAIL: "primary@example.com,backup@example.com",
+        REFRESH_REUSE_ALERT_EMAIL: "primary@example.com, backup@example.com",
+    };
+    await sendDataIntegrityAlert("checks-failed", { env, fetchImpl });
+    await sendRefreshReuseAlert("reuse-detected", { reuseCount: 1, affectedUsers: 1 }, { env, fetchImpl });
+    assert.equal(bodies.length, 2);
+    for (const body of bodies) {
+        assert.deepEqual(body.to, ["primary@example.com", "backup@example.com"]);
+        assert.match(body.subject, /\[CRITICAL\]/);
+        assert.match(body.text, /Severity: CRITICAL\./);
+    }
+});
+
+test("routine retention: ROUTINE marker, configured recipient only", async () => {
+    let body;
+    await sendRetentionAlert("sweep-failed", {
+        env: { RESEND_API_KEY: "k", SECURITY_EVENT_RETENTION_ALERT_EMAIL: "primary@example.com" },
+        fetchImpl: async (url, opts) => { body = JSON.parse(opts.body); return { ok: true }; },
+    });
+    assert.deepEqual(body.to, ["primary@example.com"]);
+    assert.match(body.subject, /\[ROUTINE\]/);
+    assert.match(body.text, /Severity: ROUTINE\./);
+});
+
+test("unset backup falls back to single recipient, never fails", async () => {
+    let body;
+    const r = await sendDataIntegrityAlert("missed-run", {
+        env: { RESEND_API_KEY: "k", DATA_INTEGRITY_ALERT_EMAIL: "primary@example.com" },
+        fetchImpl: async (url, opts) => { body = JSON.parse(opts.body); return { ok: true }; },
+    });
+    assert.equal(r.sent, true);
+    assert.deepEqual(body.to, ["primary@example.com"]);
+    const r2 = await sendRefreshReuseAlert("missed-run", {}, {
+        env: { RESEND_API_KEY: "k" },
+        fetchImpl: async (url, opts) => { body = JSON.parse(opts.body); return { ok: true }; },
+    });
+    assert.equal(r2.sent, true);
+    assert.deepEqual(body.to, ["studygnosis.general@gmail.com"]);
 });
