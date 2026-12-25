@@ -1,0 +1,316 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, and synoptic relations are unsettled. The text names no author in this range. Wikipedia's article reports the traditional attribution to John the Apostle, first found in Irenaeus, beside no consensus on the beloved disciple, a plurality opting for John the Elder as evangelist with the beloved disciple as source of much content, and a growing minority treating the beloved disciple as a literary creation; it reports a scholarly consensus dating completion between 90 and 100, most critical commentaries placing composition likely at Ephesus, and scholars increasingly accepting John's knowledge and interaction with the Synoptics beside others arguing Mark and John are parallel autonomous traditions. Barnes and Henry, by contrast, read the chapters straightforwardly as the evangelist's testimony to the eternal Word, the Lamb, the first sign, and an opening temple cleansing, without the late-date or source questions. Neither side is settled and no date is assigned.",
+      "evidence": "Positions paraphrased from Wikipedia, Barnes, and Henry as read.",
+      "id": "clm-john-01-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] In the beginning was the Word, and the Word was with God, and the Word was God; all things were made by him; in him was life, and the life was the light of men, shining in darkness uncomprehended: \"In the beginning was the Word, and the Word was with God, and the Word was God.\" \"The same was in the beginning with God.\" \"All things were made by him; and without him was not any thing made that was made.\" \"In him was life; and the life was the light of men.\" \"And the light shineth in darkness; and the darkness comprehended it not.\" What background the Word carries is unsettled in the readings: Wikipedia reports the clearest identifications of Jesus with God in this gospel, the Logos paralleled in Greek philosophy as cosmic reason, in Philo as creator and mediator, in Targumic divine Word concepts, and in Hebrew Wisdom, with interpreters stressing revelation, incarnation, or ready-made triadic patterns, and most scholars treating a Gnostic origin as closed in favour of Jewish backgrounds; Barnes takes beginning as before creation, the Word uncreated, eternal, and divine, the term already used in Targumic and Greek settings; Ellicott takes beginning against Genesis, pre-existence before creation, with God as coexistence and communion, was God as oneness of essence; Henry takes the plainest reason for the name as the Son sent to reveal his Father's mind, existence in the beginning and coexistence proving he is God. The background and force are not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-01-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "There was a man sent from God, whose name was John, come for a witness to bear witness of the Light, not himself that Light; that was the true Light, which lighteth every man that cometh into the world: \"There was a man sent from God, whose name was John.\" \"The same came for a witness, to bear witness of the Light, that all men through him might believe.\" \"He was not that Light, but was sent to bear witness of that Light.\" \"That was the true Light, which lighteth every man that cometh into the world.\" Witness probably names testimony directing belief to another, and true Light probably the ideally true light against every lesser light: Ellicott glosses witness as the keynote, purpose that all might believe, and true as ideally true with rendering uncertain; Barnes takes John as sent to show Jesus as Christ, possibly against later followers of John; Henry reads the need of a witness as showing the darkness of men's minds when the Light had appeared.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-01-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "He was in the world, and the world was made by him, and the world knew him not; he came unto his own, and his own received him not; but as many as received him, to them gave he power to become the sons of God, born not of blood, nor of the will of the flesh, nor of the will of man, but of God: \"He was in the world, and the world was made by him, and the world knew him not.\" \"He came unto his own, and his own received him not.\" \"But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name:\" \"Which were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-01-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The Word was made flesh, and dwelt among us, glory as of the only begotten of the Father, full of grace and truth; John bare witness, he that cometh after me is preferred before me, for he was before me; of his fulness grace for grace; law by Moses, grace and truth by Jesus Christ; no man hath seen God, the only begotten Son in the bosom of the Father hath declared him: \"And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.\" \"John bare witness of him, and cried, saying, This was he of whom I spake, He that cometh after me is preferred before me: for he was before me.\" \"And of his fulness have all we received, and grace for grace.\" \"For the law was given by Moses, but grace and truth came by Jesus Christ.\" \"No man hath seen God at any time; the only begotten Son, which is in the bosom of the Father, he hath declared him.\" How flesh, only begotten, and grace for grace are to be read is unsettled in the readings: Ellicott takes made flesh against mere appearance, dwelt as tabernacled with Shekinah and Memra echoes, only begotten as eternal generation, grace for grace as exchange and increase, and notes the oldest manuscripts read only begotten God at 1:18; Barnes takes incarnation, tabernacling, only-begotten as unique and beloved, and fulness with grace for grace as abundance among several interpretations; Henry takes divine glory darting through the veil of flesh, all fulness dwelling in him, and no knowledge of God except as made known in the only begotten Son; Wikipedia reports the first-person we of 1:14 revealing a narrator who is a participant, gradually identified with the beloved disciple. Wording and sense are not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-01-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "This is the record of John, when the Jews sent priests and Levites from Jerusalem to ask him, who art thou; he confessed, I am not the Christ; art thou Elias, I am not; art thou that prophet, no: \"And this is the record of John, when the Jews sent priests and Levites from Jerusalem to ask him, Who art thou?\" \"And he confessed, and denied not; but confessed, I am not the Christ.\" \"And they asked him, What then? Art thou Elias? And he saith, I am not. Art thou that prophet? And he answered, No.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-01-006"
+    },
+    {
+      "assessment": "probable",
+      "claim": "They ask who art thou, that we may give an answer to them that sent us; he said, I am the voice of one crying in the wilderness, make straight the way of the Lord, as said the prophet Esaias; and they which were sent were of the Pharisees: \"Then said they unto him, Who art thou? that we may give an answer to them that sent us. What sayest thou of thyself?\" \"He said, I am the voice of one crying in the wilderness, Make straight the way of the Lord, as said the prophet Esaias.\" \"And they which were sent were of the Pharisees.\" Voice probably effaces the speaker before the message, and the Pharisees probably stand for the guardians of rite and authority behind the inquiry: Ellicott glosses the voice as personality nothing, the sent ones in better manuscripts sent from the Pharisees, near the Sanhedrin itself; Barnes takes an official inquiry expecting Christ, Elias, or that prophet; Henry reads a self-account meant to awaken hearers to hearken, Elias in spirit and power but not in person.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-01-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Why baptizest thou then, if thou be not that Christ, nor Elias, neither that prophet; I baptize with water, but there standeth one among you, whom ye know not, whose shoe's latchet I am not worthy to unloose; these things were done in Bethabara beyond Jordan: \"And they asked him, and said unto him, Why baptizest thou then, if thou be not that Christ, nor Elias, neither that prophet?\" \"John answered them, saying, I baptize with water: but there standeth one among you, whom ye know not;\" \"He it is, who coming after me is preferred before me, whose shoe's latchet I am not worthy to unloose.\" \"These things were done in Bethabara beyond Jordan, where John was baptizing.\" The baptizing's authority and the place-name are unsettled in the readings: Barnes takes proselyte baptism as the known rite and baptizing Jews as the offence, the latchet as a servant's menial office, and Bethabara as Origen's conjecture where almost all ancient manuscripts and versions read Bethany; Ellicott likewise takes Bethabara as to be corrected to Bethany, the site unknown, and baptizing Jews as treating them as impure and needing cleansing, authority belonging to Christ, Elias, or the prophet; Henry takes water baptism as profession of repentance and outward sign of blessings the Messiah in their midst would confer. Place and authority are not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-01-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The next day John seeth Jesus coming unto him, and saith, behold the Lamb of God, which taketh away the sin of the world; after me cometh a man preferred before me, for he was before me; and I knew him not, but that he should be made manifest to Israel, therefore am I come baptizing with water: \"The next day John seeth Jesus coming unto him, and saith, Behold the Lamb of God, which taketh away the sin of the world.\" \"This is he of whom I said, After me cometh a man which is preferred before me: for he was before me.\" \"And I knew him not: but that he should be made manifest to Israel, therefore am I come baptizing with water.\" What Lamb of God gathers up is unsettled in the readings: Barnes joins Passover lamb, daily offering, and Isaiah's lamb, with patience and bearing and taking away sin for Jew and Gentile, and knew him not as no personal collusion; Ellicott joins Isaiah's servant and Paschal lamb, taketh away and beareth held together in a wider word; Henry takes paschal lamb and morning and evening lambs as representing salvation and referring to Christ slain as sacrifice; Wikipedia lists Lamb of God among this gospel's distinctive titles without a Synoptic parallel. The title's exact background is not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-01-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] John bare record, I saw the Spirit descending from heaven like a dove, and it abode upon him; I knew him not, but he that sent me to baptize with water said, upon whom thou shalt see the Spirit descending and remaining, the same is he which baptizeth with the Holy Ghost; and I saw, and bare record that this is the Son of God: \"And John bare record, saying, I saw the Spirit descending from heaven like a dove, and it abode upon him.\" \"And I knew him not: but he that sent me to baptize with water, the same said unto me, Upon whom thou shalt see the Spirit descending, and remaining on him, the same is he which baptizeth with the Holy Ghost.\" \"And I saw, and bare record that this is the Son of God.\" How this witness stands beside a baptism scene is unsettled in the readings: Wikipedia reports Jesus' baptism is not explicitly mentioned in this gospel, John not called the Baptist, his ministry overlapping Jesus' and subordinated as witness, the evangelist likely knowing the baptism story, possibly answering a continuing John movement; Barnes takes the descending Spirit as the infallible sign identifying the Son of God; Henry takes the appearance at his baptism as God himself bearing witness, the end of John's testimony that Jesus was the promised Messiah. Scene and function are not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia, Barnes, and Henry as read.",
+      "id": "clm-john-01-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Again the next day John stood, and two of his disciples, and looking upon Jesus as he walked, saith, behold the Lamb of God; the two disciples heard and followed Jesus; Rabbi, where dwellest thou; come and see; and they abode with him that day, for it was about the tenth hour: \"Again the next day after John stood, and two of his disciples;\" \"And looking upon Jesus as he walked, he saith, Behold the Lamb of God!\" \"And the two disciples heard him speak, and they followed Jesus.\" \"Then Jesus turned, and saw them following, and saith unto them, What seek ye? They said unto him, Rabbi, (which is to say, being interpreted, Master,) where dwellest thou?\" \"He saith unto them, Come and see. They came and saw where he dwelt, and abode with him that day: for it was about the tenth hour.\" The unnamed disciple and the hour probably carry remembered detail, their identification and reckoning remaining gloss: Barnes takes the other disciple as probably the gospel writer, Rabbi interpreted for non-Hebrew readers, and the tenth hour as uncertain between Jewish afternoon and Roman morning reckoning; Ellicott takes two disciples of the inner circle, the veil left on the other name, and the tenth hour as afternoon by Jewish counting; Henry reads following as begun by Christ's own question, what seek ye.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-01-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "One of the two was Andrew, Simon Peter's brother; he first findeth his own brother Simon and saith, we have found the Messias, which is, being interpreted, the Christ; and he brought him to Jesus, who said, thou art Simon the son of Jona, thou shalt be called Cephas, which is by interpretation, a stone: \"One of the two which heard John speak, and followed him, was Andrew, Simon Peter's brother.\" \"He first findeth his own brother Simon, and saith unto him, We have found the Messias, which is, being interpreted, the Christ.\" \"And he brought him to Jesus. And when Jesus beheld him, he said, Thou art Simon the son of Jona: thou shalt be called Cephas, which is by interpretation, A stone.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-01-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The day following Jesus would go forth into Galilee, and findeth Philip, and saith, follow me; Philip was of Bethsaida, the city of Andrew and Peter; Philip findeth Nathanael, we have found him of whom Moses in the law and the prophets did write, Jesus of Nazareth, the son of Joseph; can there any good thing come out of Nazareth; come and see: \"The day following Jesus would go forth into Galilee, and findeth Philip, and saith unto him, Follow me.\" \"Now Philip was of Bethsaida, the city of Andrew and Peter.\" \"Philip findeth Nathanael, and saith unto him, We have found him, of whom Moses in the law, and the prophets, did write, Jesus of Nazareth, the son of Joseph.\" \"And Nathanael said unto him, Can there any good thing come out of Nazareth? Philip saith unto him, Come and see.\" Follow me here probably begins discipleship rather than the later apostolic calling, and the Nazareth question probably local prejudice: Barnes glosses the call so, finding no contradiction with Matthew, and Nazareth as proverbially ill-reputed; Ellicott takes follow me as lifelong, Bethsaida detail as local knowledge, Nathanael perhaps Bartholomew, and Jesus of Nazareth as common belief rather than the writer's ignorance; Henry warns against prejudice against places and denominations, to be answered by examination.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-01-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus saw Nathanael coming and saith, behold an Israelite indeed, in whom is no guile; before Philip called thee, when thou wast under the fig tree, I saw thee; Rabbi, thou art the Son of God, thou art the King of Israel; thou shalt see greater things, heaven open, and the angels of God ascending and descending upon the Son of man: \"Jesus saw Nathanael coming to him, and saith of him, Behold an Israelite indeed, in whom is no guile!\" \"Nathanael saith unto him, Whence knowest thou me? Jesus answered and said unto him, Before that Philip called thee, when thou wast under the fig tree, I saw thee.\" \"Nathanael answered and saith unto him, Rabbi, thou art the Son of God; thou art the King of Israel.\" \"Jesus answered and said unto him, Because I said unto thee, I saw thee under the fig tree, believest thou? thou shalt see greater things than these.\" \"And he saith unto him, Verily, verily, I say unto you, Hereafter ye shall see heaven open, and the angels of God ascending and descending upon the Son of man.\" What the titles and the open heaven present is unsettled in the readings: Barnes takes no guile as sincere Israelite character, the fig tree as probable private devotion, Son of God and King of Israel as Messiah titles, and heaven open as figurative, Jacob's ladder with angelic aid; Ellicott takes no Jacob-like guile, fig tree prayer within Jacob's history, verily verily as this gospel's idiom, and the ladder as the Word made flesh joining heaven and earth; Henry takes no guile as sound, unhypocritical character and the fig tree as probably fervent prayer unseen; Wikipedia notes Nathanael has no Synoptic parallel and overt messianism among this gospel's distinctives. Titles and image are not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-01-014"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The third day there was a marriage in Cana of Galilee, and the mother of Jesus was there; both Jesus was called, and his disciples, to the marriage; they wanted wine, and his mother saith, they have no wine; Jesus saith, woman, what have I to do with thee, mine hour is not yet come: \"And the third day there was a marriage in Cana of Galilee; and the mother of Jesus was there:\" \"And both Jesus was called, and his disciples, to the marriage.\" \"And when they wanted wine, the mother of Jesus saith unto him, They have no wine.\" \"Jesus saith unto her, Woman, what have I to do with thee? mine hour is not yet come.\" Third day probably counts from the Nathanael day, woman probably carries reverence without disrespect, and hour probably the appointed time of open manifestation: Ellicott glosses the days so, Cana's identification as disputed between sites with late tradition, and the hour as open manifestation; Barnes takes the mother as probably related to the household, disciples not yet apostles, woman without disrespect, and delay as not refusal; Henry takes no disrespect in the reply and delays of mercy as not denials.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-01-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "His mother saith unto the servants, whatsoever he saith unto you, do it; and there were set there six waterpots of stone, after the manner of the purifying of the Jews, containing two or three firkins apiece; Jesus saith, fill the waterpots with water, and they filled them up to the brim; draw out now, and bear unto the governor of the feast, and they bare it: \"His mother saith unto the servants, Whatsoever he saith unto you, do it.\" \"And there were set there six waterpots of stone, after the manner of the purifying of the Jews, containing two or three firkins apiece.\" \"Jesus saith unto them, Fill the waterpots with water. And they filled them up to the brim.\" \"And he saith unto them, Draw out now, and bear unto the governor of the feast. And they bare it.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-01-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] When the ruler of the feast had tasted the water that was made wine, and knew not whence it was, but the servants which drew the water knew, he saith, every man at the beginning doth set forth good wine, and when men have well drunk, then that which is worse, but thou hast kept the good wine until now; this beginning of miracles did Jesus in Cana of Galilee, and manifested forth his glory, and his disciples believed on him: \"When the ruler of the feast had tasted the water that was made wine, and knew not whence it was: (but the servants which drew the water knew;) the governor of the feast called the bridegroom,\" \"And saith unto him, Every man at the beginning doth set forth good wine; and when men have well drunk, then that which is worse: but thou hast kept the good wine until now.\" \"This beginning of miracles did Jesus in Cana of Galilee, and manifested forth his glory; and his disciples believed on him.\" What kind of sign this beginning is, and when the water became wine, is unsettled in the readings: Ellicott takes beginning of signs as absolutely first, signs and works rather than mighty works, the change perhaps only in the portion drawn and needed, economy against luxury, and well drunk as general custom without reference to this feast; Barnes takes first public miracle, glory as Messiahship and divine power, believed as strengthened, and the governor's ignorance as unbiased testimony; Henry contrasts Moses turning water to blood with Christ turning water to wine, law and gospel, the best wine commending the work; Wikipedia counts seven signs unveiling divine identity, Cana without Synoptic parallel. Sign and detail are not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-01-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "After this he went down to Capernaum, he, and his mother, and his brethren, and his disciples, and they continued there not many days: \"After this he went down to Capernaum, he, and his mother, and his brethren, and his disciples: and they continued there not many days.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-01-018"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The Jews' passover was at hand, and Jesus went up to Jerusalem, and found in the temple those that sold oxen and sheep and doves, and the changers of money sitting; when he had made a scourge of small cords, he drove them all out of the temple, and the sheep, and the oxen, and poured out the changers' money, and overthrew the tables, and said to them that sold doves, take these things hence, make not my Father's house an house of merchandise: \"And the Jews' passover was at hand, and Jesus went up to Jerusalem,\" \"And found in the temple those that sold oxen and sheep and doves, and the changers of money sitting:\" \"And when he had made a scourge of small cords, he drove them all out of the temple, and the sheep, and the oxen; and poured out the changers' money, and overthrew the tables;\" \"And said unto them that sold doves, Take these things hence; make not my Father's house an house of merchandise.\" Where this cleansing stands in the ministry is unsettled in the readings: Wikipedia reports the temple cleansing at the beginning here against near the end in the Synoptics among the structural differences, the arrest's trigger differing likewise; Barnes takes a transaction similar to Matthew 21 repeated after three years, at commencement and close, the scourge an emblem driving cattle without evidence of violence to men, and Passover as the first of the ministry within about three and a half years; Ellicott takes graphic eyewitness touches, Passover leaven-cleansing bearing on a repetition question, driving animals rather than all men, and my Father's house as public Messianic claim after Cana's private sign; Henry takes the first public work as driving traders whom covetous priests encouraged to make the courts a market-place. Chronology and repetition are not settled and are not harmonised here.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-01-019"
+    },
+    {
+      "assessment": "probable",
+      "claim": "His disciples remembered that it was written, the zeal of thine house hath eaten me up; then answered the Jews, what sign shewest thou unto us, seeing that thou doest these things; Jesus answered, destroy this temple, and in three days I will raise it up: \"And his disciples remembered that it was written, The zeal of thine house hath eaten me up.\" \"Then answered the Jews and said unto him, What sign shewest thou unto us, seeing that thou doest these things?\" \"Jesus answered and said unto them, Destroy this temple, and in three days I will raise it up.\" Zeal probably names consuming devotion for the house, and the sign demanded probably a test of authority answered in enigma: Ellicott glosses the psalm as a typical sufferer's words rather than a directly Messianic prediction, tense pointing forward, and destroy this temple as double sense, shrine and body, resurrection as the sign; Barnes takes zeal from the psalm and the saying as prediction of death and resurrection proof; Henry takes destroy as permission, I will permit you to destroy it, and raising in three days by his own power, figure mistaken for letter.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-01-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "Then said the Jews, forty and six years was this temple in building, and wilt thou rear it up in three days; but he spake of the temple of his body; when therefore he was risen from the dead, his disciples remembered that he had said this unto them, and they believed the scripture, and the word which Jesus had said: \"Then said the Jews, Forty and six years was this temple in building, and wilt thou rear it up in three days?\" \"But he spake of the temple of his body.\" \"When therefore he was risen from the dead, his disciples remembered that he had said this unto them; and they believed the scripture, and the word which Jesus had said.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-01-021"
+    },
+    {
+      "assessment": "probable",
+      "claim": "When he was in Jerusalem at the passover, in the feast day, many believed in his name, when they saw the miracles which he did; but Jesus did not commit himself unto them, because he knew all men, and needed not that any should testify of man, for he knew what was in man: \"Now when he was in Jerusalem at the passover, in the feast day, many believed in his name, when they saw the miracles which he did.\" \"But Jesus did not commit himself unto them, because he knew all men,\" \"And needed not that any should testify of man: for he knew what was in man.\" Believed here probably names a shallower sign-faith than the disciples' believing at Cana, and commit the same trusting turned back: Ellicott glosses the same Greek for believed and commit, shallow impulsive faith between disciples and Pharisees, knowing of himself without need of testimony; Barnes takes did not commit as did not trust, caution before fickleness, and knew what was in man as omniscience; Henry takes knowledge of nature, dispositions, designs, false friends and true characters, the heart tried.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-01-022"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 1,
+      "id": "conn-john-01-001",
+      "note": "Targets Genesis 1:1 (\"In the beginning God created the heaven and the earth.\"). In the beginning answering in the beginning, beside the Word already was in John 1:1. Limits: thematic echo of the opening words only; the target speaks of God creating heaven and earth, John 1:1 of the Word with God and was God, and no quotation is claimed.",
+      "startChapter": 1,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "debated",
+      "endChapter": 8,
+      "endVerse": 22,
+      "id": "conn-john-01-002",
+      "note": "Targets Proverbs 8:22 (\"The LORD possessed me in the beginning of his way, before his works of old.\"). Wisdom possessed in the beginning of his way, beside the Word in the beginning in John 1:1–2. Limits: thematic background only; whether the Logos draws on Hebrew Wisdom, Greek philosophy, Philo, or Targumic Word is debated in the readings and not settled here.",
+      "startChapter": 8,
+      "startVerse": 22,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 40,
+      "endVerse": 3,
+      "id": "conn-john-01-003",
+      "note": "Targets Isaiah 40:3 (\"The voice of him that crieth in the wilderness, Prepare ye the way of the LORD, make straight in the desert a highway for our God.\"). The voice crying in the wilderness preparing the way, beside John's self-account in John 1:23. Limits: the target continues with a highway in the desert for our God where John has make straight the way of the Lord, and the original referent is not settled here.",
+      "startChapter": 40,
+      "startVerse": 3,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "debated",
+      "endChapter": 18,
+      "endVerse": 15,
+      "id": "conn-john-01-004",
+      "note": "Targets Deuteronomy 18:15 (\"The LORD thy God will raise up unto thee a Prophet from the midst of thee, of thy brethren, like unto me; unto him ye shall hearken;\"). A Prophet like Moses to be hearkened to, beside art thou that prophet in John 1:21. Limits: identifying that prophet with this promise, with Jeremiah, or with the Messiah himself varies in the readings and is not settled here.",
+      "startChapter": 18,
+      "startVerse": 15,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "debated",
+      "endChapter": 12,
+      "endVerse": 5,
+      "id": "conn-john-01-005",
+      "note": "Targets Exodus 12:5 (\"Your lamb shall be without blemish, a male of the first year: ye shall take it out from the sheep, or from the goats:\"). The lamb without blemish taken from sheep or goats, beside behold the Lamb of God in John 1:29. Limits: background for Paschal lamb language only; the target gives selection of a lamb, and whether Passover, daily offering, or Isaiah's lamb governs the title is debated.",
+      "startChapter": 12,
+      "startVerse": 5,
+      "type": "background"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 53,
+      "endVerse": 7,
+      "id": "conn-john-01-006",
+      "note": "Targets Isaiah 53:7 (\"He was oppressed, and he was afflicted, yet he opened not his mouth: he is brought as a lamb to the slaughter, and as a sheep before her shearers is dumb, so he openeth not his mouth.\"). Brought as a lamb to the slaughter, beside the Lamb which taketh away the sin of the world in John 1:29. Limits: the target's silence under oppression is not imported whole, and the title's exact background remains debated.",
+      "startChapter": 53,
+      "startVerse": 7,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "debated",
+      "endChapter": 28,
+      "endVerse": 12,
+      "id": "conn-john-01-007",
+      "note": "Targets Genesis 28:12 (\"And he dreamed, and behold a ladder set up on the earth, and the top of it reached to heaven: and behold the angels of God ascending and descending on it.\"). A ladder to heaven with angels ascending and descending, beside heaven open and angels upon the Son of man in John 1:51. Limits: thematic image only; the target is Jacob's dream of a ladder, John 1:51 names no ladder, and figurative or literal force is debated.",
+      "startChapter": 28,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 20,
+      "id": "conn-john-01-008",
+      "note": "Targets Exodus 7:20 (\"And Moses and Aaron did so, as the LORD commanded; and he lifted up the rod, and smote the waters that were in the river, in the sight of Pharaoh, and in the sight of his servants; and all the waters that were in the river were turned to blood.\"). Waters in the river turned to blood at Moses' rod, beside water made wine at Cana in John 2:9–11. Limits: thematic contrast of beginnings only, as Henry draws it; the target is judgment on Egypt, Cana a marriage feast, and no quotation is claimed.",
+      "startChapter": 7,
+      "startVerse": 20,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 69,
+      "endVerse": 9,
+      "id": "conn-john-01-009",
+      "note": "Targets Psalms 69:9 (\"For the zeal of thine house hath eaten me up; and the reproaches of them that reproached thee are fallen upon me.\"). Zeal of thine house hath eaten me up, beside the disciples' remembrance in John 2:17. Limits: the target continues with reproaches fallen upon me, and whether the psalm is directly Messianic or a typical sufferer's words is debated in the readings.",
+      "startChapter": 69,
+      "startVerse": 9,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 21,
+      "endVerse": 12,
+      "id": "conn-john-01-010",
+      "note": "Targets Matthew 21:12 (\"And Jesus went into the temple of God, and cast out all them that sold and bought in the temple, and overthrew the tables of the moneychangers, and the seats of them that sold doves,\"). Jesus in the temple casting out sellers and buyers and overthrowing moneychangers' tables, beside John 2:14–16. Limits: parallel account only, placed late in Matthew and early here; one cleansing or two, and direction of dependence, are debated and not harmonised.",
+      "startChapter": 21,
+      "startVerse": 12,
+      "type": "direct-account"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 11,
+      "id": "conn-john-01-011",
+      "note": "Targets Mark 1:11 (\"And there came a voice from heaven, saying, Thou art my beloved Son, in whom I am well pleased.\"). A voice from heaven, thou art my beloved Son, beside the Spirit descending and abiding and the Son of God record in John 1:32–34. Limits: parallel baptism witness only; John gives no baptism scene or voice in this range, and synoptic relation is debated.",
+      "startChapter": 1,
+      "startVerse": 11,
+      "type": "direct-account"
+    }
+  ],
+  "date": {
+    "label": "Undated John 1:1–2:25",
+    "note": "The text names no author; traditional attribution to John the Apostle and identifications of the beloved disciple are carried as reception, and dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "john",
+  "fullRange": {
+    "book": "John",
+    "bookId": "john",
+    "endChapter": 2,
+    "endVerse": 25,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-john-in-the-beginning-was-the-word",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "John",
+    "bookId": "john",
+    "endChapter": 2,
+    "endVerse": 25,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "John category 01 (narrativeOrder 346) built from the approved research after source registration. 22 claims ({'debated': 9, 'probable': 7, 'established': 6}), 11 connection objects from 11 connection rows (exact-target), coverage John 1:1–2:25. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (10) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-john",
+    "source-ellicott-commentary-john",
+    "source-henry-commentary-john",
+    "source-king-james-version-john",
+    "source-wikipedia-gospel-of-john"
+  ],
+  "status": "in-review",
+  "title": "In the Beginning Was the Word",
+  "topics": []
+}
