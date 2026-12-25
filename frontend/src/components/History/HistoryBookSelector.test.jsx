@@ -55,13 +55,14 @@ test("shows one canonical testament at a time, book names only, with a scroll hi
     expect(screen.getByText(/Scroll for more books/)).toBeInTheDocument();
     expect(screen.queryByText("Matthew")).toBeNull();
     await user.click(screen.getByRole("tab", { name: /New Testament/ }));
-    // Matthew, Mark, Luke and John are the published New Testament books:
-    // four links, 22 Coming Soon chips.
-    expect(screen.getAllByRole("link")).toHaveLength(5);
-    expect(screen.getAllByText("Coming Soon")).toHaveLength(22);
+    // Matthew, Mark, Luke, John, Acts and Romans are the published
+    // New Testament books: six links, 21 Coming Soon chips.
+    expect(screen.getAllByRole("link")).toHaveLength(6);
+    expect(screen.getAllByText("Coming Soon")).toHaveLength(21);
     expect(screen.getByRole("link", { name: "Matthew" })).toHaveAttribute("href", "/biblical-history/matthew-the-book-of-the-generation");
     expect(screen.getByRole("link", { name: "Luke" })).toHaveAttribute("href", "/biblical-history/luke-my-soul-doth-magnify-the-lord");
     expect(screen.getByRole("link", { name: "John" })).toHaveAttribute("href", "/biblical-history/john-in-the-beginning-was-the-word");
+    expect(screen.getByRole("link", { name: "Romans" })).toHaveAttribute("href", "/biblical-history/romans-not-ashamed-of-the-gospel");
     expect(screen.queryByRole("link", { name: "Revelation" })).toBeNull();
     expect(screen.queryByText("Genesis")).toBeNull();
 });
