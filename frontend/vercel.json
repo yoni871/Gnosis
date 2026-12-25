@@ -2074,6 +2074,81 @@
       "source": "/biblical-history/john",
       "destination": "/biblical-history/john-in-the-beginning-was-the-word",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-almost-thou-persuadest-me-to-be-a-christian",
+      "destination": "/biblical-history/acts-almost-thou-persuadest-me-to-be-a-christian",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-be-of-good-cheer-paul",
+      "destination": "/biblical-history/acts-be-of-good-cheer-paul",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-come-over-into-macedonia-and-help-us",
+      "destination": "/biblical-history/acts-come-over-into-macedonia-and-help-us",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-god-is-no-respecter-of-persons",
+      "destination": "/biblical-history/acts-god-is-no-respecter-of-persons",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-i-have-much-people-in-this-city",
+      "destination": "/biblical-history/acts-i-have-much-people-in-this-city",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-lord-lay-not-this-sin-to-their-charge",
+      "destination": "/biblical-history/acts-lord-lay-not-this-sin-to-their-charge",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-no-greater-burden-than-these-necessary-things",
+      "destination": "/biblical-history/acts-no-greater-burden-than-these-necessary-things",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-no-man-forbidding-him",
+      "destination": "/biblical-history/acts-no-man-forbidding-him",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-saul-saul-why-persecutest-thou-me",
+      "destination": "/biblical-history/acts-saul-saul-why-persecutest-thou-me",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-separate-me-barnabas-and-saul",
+      "destination": "/biblical-history/acts-separate-me-barnabas-and-saul",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-silver-and-gold-have-i-none",
+      "destination": "/biblical-history/acts-silver-and-gold-have-i-none",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-take-heed-therefore-unto-yourselves",
+      "destination": "/biblical-history/acts-take-heed-therefore-unto-yourselves",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-we-ought-to-obey-god-rather-than-men",
+      "destination": "/biblical-history/acts-we-ought-to-obey-god-rather-than-men",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-ye-shall-receive-power",
+      "destination": "/biblical-history/acts-ye-shall-receive-power",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts",
+      "destination": "/biblical-history/acts-ye-shall-receive-power",
+      "permanent": true
     }
   ],
   "rewrites": [
