@@ -1914,6 +1914,101 @@
       "source": "/biblical-history/mark",
       "destination": "/biblical-history/mark-the-beginning-of-the-gospel",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-ask-and-it-shall-be-given-you",
+      "destination": "/biblical-history/luke-ask-and-it-shall-be-given-you",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-blessed-be-ye-poor",
+      "destination": "/biblical-history/luke-blessed-be-ye-poor",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-did-not-our-heart-burn-within-us",
+      "destination": "/biblical-history/luke-did-not-our-heart-burn-within-us",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-father-into-thy-hands",
+      "destination": "/biblical-history/luke-father-into-thy-hands",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-fear-not-little-flock",
+      "destination": "/biblical-history/luke-fear-not-little-flock",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-glory-to-god-in-the-highest",
+      "destination": "/biblical-history/luke-glory-to-god-in-the-highest",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-go-and-do-thou-likewise",
+      "destination": "/biblical-history/luke-go-and-do-thou-likewise",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-god-be-merciful-to-me-a-sinner",
+      "destination": "/biblical-history/luke-god-be-merciful-to-me-a-sinner",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-look-up-and-lift-up-your-heads",
+      "destination": "/biblical-history/luke-look-up-and-lift-up-your-heads",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-my-soul-doth-magnify-the-lord",
+      "destination": "/biblical-history/luke-my-soul-doth-magnify-the-lord",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-strive-to-enter-in",
+      "destination": "/biblical-history/luke-strive-to-enter-in",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-the-spirit-of-the-lord-is-upon-me",
+      "destination": "/biblical-history/luke-the-spirit-of-the-lord-is-upon-me",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-this-day-is-salvation-come",
+      "destination": "/biblical-history/luke-this-day-is-salvation-come",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-this-do-in-remembrance-of-me",
+      "destination": "/biblical-history/luke-this-do-in-remembrance-of-me",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-this-is-my-beloved-son",
+      "destination": "/biblical-history/luke-this-is-my-beloved-son",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-this-thy-brother-was-dead",
+      "destination": "/biblical-history/luke-this-thy-brother-was-dead",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-thy-faith-hath-saved-thee",
+      "destination": "/biblical-history/luke-thy-faith-hath-saved-thee",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-where-is-your-faith",
+      "destination": "/biblical-history/luke-where-is-your-faith",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke",
+      "destination": "/biblical-history/luke-my-soul-doth-magnify-the-lord",
+      "permanent": true
     }
   ],
   "rewrites": [
