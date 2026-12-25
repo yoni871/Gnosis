@@ -199,13 +199,22 @@ privacy-extension rotation inside one /64 cannot dilute a bucket).
 Non-auth prefixes mint nothing, so proxied search keeps `req.ip`
 identity — a documented residual; direct search binds per client.
 
-`register_ip` stays **5/hour** (Package B shared-NAT review): campus,
-dorm, and CGNAT egresses share one bucket, so a shared network can
-exhaust it legitimately, but raising it weakens the only pre-account
-registration bound while registration is closed/invite-only. The
-limit is launch-acceptable only with the owner's explicit
-confirmation at the registration-opening gate; if shared-NAT
-exhaustion is a launch concern, raise or combo-key it then, with
+Direct backend requests (owner decision, 2026-12-25): direct
+requests to the backend project are permitted. They are not required
+to pass through the frontend proxy, provided the backend itself
+enforces authentication, authorization, and rate limiting keyed on
+the real client IP (`TRUST_PROXY=1`; see above). Direct callers carry
+no valid assertion, so they key on `req.ip` and cannot choose their
+bucket.
+
+`register_ip` stays **5/hour** per network (owner decision,
+2026-12-25, Package B shared-NAT review): IPv4 shared NAT (campus,
+dorm, CGNAT) shares one bucket per public address, and IPv6 shares
+one bucket per /64. A shared network can exhaust it legitimately;
+that is accepted as the initial launch limit, because raising it
+weakens the only pre-account registration bound. Legitimate-user
+false positives must be monitored (see the monitoring requirement
+below). Any later change to the limit (raise or combo-key) needs
 owner approval — not silently here.
 
 Gate discipline: this implementation satisfies condition 1 of the
@@ -214,10 +223,20 @@ regression-test half of condition 2. Registration must not open
 until the remaining conditions are recorded as satisfied — secret
 provisioned on both projects, live proxied-path probe showing
 per-client buckets bind without global lockout (QA-verified at the
-exact head), `register_ip` confirmation, and a registration-opening
+exact head), and a registration-opening
 approval that explicitly references the deferral — or the owner
 explicitly accepts the Medium residual in their place. Silence is
 not acceptance.
+
+Registration-block monitoring (owner requirement, 2026-12-25):
+public registration must also not open until privacy-safe
+monitoring of `register_ip` blocks (429 responses) is in place, so
+legitimate-user false positives on shared networks can be detected.
+Privacy-safe means the signal records that a block happened (policy
+and time) and never a raw IP address, /64 prefix, email address, or
+any other value that identifies the person or network. Not yet
+implemented: the limiter does not currently log or record a 429.
+The mechanism is a separate change that needs its own approval.
 
 ## Issue #9 integration
 
