@@ -1,0 +1,257 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, dating, Luke-Acts unity, and synoptic relations are not settled. The text does not name its author; tradition identifies the writer as Luke the Evangelist, a doctor who travelled with Paul, and the same author is presented for Luke and Acts as a two-volume work. The Wikipedia article reports most critical scholars maintaining the author was a travelling companion of Paul, others citing differences with the Pauline epistles, Luke using Mark with the two-source hypothesis also positing Q, a growing number contending Luke used Matthew instead, and the most common dating around AD 80-90, with a number of recent scholars supporting a second-century date and arguments against late dating also reported. Marcion's shorter gospel in the second century, and whether it edited Luke or Luke expanded it, likewise remain debated in that account, the majority view there treating Marcion's gospel as a later edited form. No author, calendar date, unity conclusion, or direction of dependence is asserted; the date remains unknown.",
+      "evidence": "The King James text of this passage and the related King James wordings quoted alongside this passage; Wikipedia's positions are attributed in the claim.",
+      "id": "clm-luke-17-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The whole multitude leads Jesus to Pilate, accusing him of perverting the nation, forbidding tribute to Caesar, and saying he himself is Christ a King; Pilate asks, \"Art thou the King of the Jews?\", hears, \"Thou sayest it\", and tells chief priests and people, \"I find no fault in this man\"; they are more fierce, saying he stirs up the people teaching throughout all Jewry from Galilee to this place. Ellicott reads Luke's form of the accusation as more definite than the other accounts, with the tribute charge enlarged from one tax to taxes in general; Barnes reads perverting as sedition charge, forbidding tribute as inference from king profession not taught, Caesar as Tiberius and common imperial name, no fault after examination; Henry reads blasphemy before the spiritual court recast as disaffection before Rome, tribute taught yet accused, kingship spiritual not civil disturbance. Charge, kingship sense, and thou sayest are debated and not settled.",
+      "evidence": "The King James text of this passage; readings from Ellicott, Barnes, and Henry on these verses.",
+      "id": "clm-luke-17-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Hearing Galilee, Pilate asks whether the man is a Galilaean and sends him to Herod, whose jurisdiction it is and who is at Jerusalem; Herod is exceeding glad, desirous long to see him and hoping for a miracle, questions in many words and is answered nothing, chief priests and scribes vehemently accuse, Herod with his men of war sets him at nought, mocks him, arrays him in a gorgeous robe, sends him again to Pilate, and Pilate and Herod are made friends that day, before at enmity. Barnes reads Herod Antipas, son of Herod the Great, proper jurisdiction, robe colour and custom distinctions, friendship as civility with quarrel cause unknown, commonly supposed Pilate's slaying of Galileans; Henry reads Pilate glad to be rid of the cause, curiosity denied a miracle, silence before a proud prince, mock kingship, friendship through shared handling. Motive, robe, silence, and quarrel cause are debated; Isaiah's lamb dumb before shearers does not settle the silence.",
+      "evidence": "The King James text of this passage; readings from Barnes and Henry on these verses; the related King James wording is quoted alongside this passage.",
+      "id": "clm-luke-17-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Pilate calls chief priests, rulers, and people and says examination found no fault touching the accusations, no, nor yet Herod, nothing worthy of death being done, so he will chastise and release him. Barnes reads two trials as best evidence of innocence in his judgment, chastising as scourging unjust if innocent, meant to conciliate accusers and move pity; Henry reads protest of innocence against release by consent, chastising no-fault injustice to satisfy clamour. Chastise-and-release logic is debated and not settled.",
+      "evidence": "The King James text of this passage; readings from Barnes and Henry on these verses.",
+      "id": "clm-luke-17-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Of necessity one must be released at the feast, in the form of the passage presented here; Ellicott states that the better manuscripts are divided over this verse, most omitting it and one placing it after the Barabbas verse, and judges it probably a marginal explanation that entered the text, so the release custom's wording here is itself a variant site; they cry all at once, \"Away with this man, and release unto us Barabbas\", Barabbas cast into prison for sedition and murder; Pilate willing to release speaks again, they cry crucify, a third time he asks what evil he has done, finding no cause of death and offering chastise and let go, they are instant with loud voices, voices of them and chief priests prevail, sentence is given as required, Barabbas released, Jesus delivered to their will. Henry reads mob storm, chief priests as agents, Pilate fearing emperor and people, Barabbas least pardonable preferred, voices prevailing as stream against conviction, justice backward in the sentence. Custom origin, crowd composition, and responsibility scope are debated; actors are carried as presented and no blanket collective guilt is asserted.",
+      "evidence": "The King James text of this passage; variant site and readings from Ellicott and Henry on these verses.",
+      "id": "clm-luke-17-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] As they lead him away, Simon a Cyrenian coming out of the country has the cross laid on him to bear after Jesus; a great company of people and women bewail and lament; Jesus turns: \"Daughters of Jerusalem, weep not for me, but weep for yourselves, and for your children\", days coming when barren, wombs that never bare, and paps that never gave suck are called blessed, mountains and hills are asked to fall and cover, \"For if they do these things in a green tree, what shall be done in the dry?\" Barnes reads Simon bearing one end, Jesus feeble unable alone, weeping for Roman desolation calamities, green and dry as innocent against guilty nation with future application; Henry reads Simon probably a friend bearing after lest Jesus faint, tears diverted to selves and children, barren blessed in siege distress, green and dry several ways including Romans abusing the innocent and Jerusalem provoking judgment. Referents, horizon, and green-dry sense are debated; Hosea's fall on us and cover us does not settle its referent here.",
+      "evidence": "The King James text of this passage; readings from Barnes and Henry on these verses; the related King James wording is quoted alongside this passage.",
+      "id": "clm-luke-17-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Two other malefactors are led with him to be put to death; at the place called Calvary he is crucified, malefactors one on the right hand and other on the left; \"Then said Jesus, Father, forgive them; for they know not what they do. And they parted his raiment, and cast lots.\" The Tyndale House article states the forgiveness words are omitted in P75, a Sinaiticus corrector, Vaticanus, Bezae first hand, and other early witnesses, present in Sinaiticus first hand and later corrector, Alexandrinus, and the majority, printed in the Tyndale House text as original with a diamond signalling problems and in NA26-28 in white square brackets as certainly not original but early inserted; arguments run from earliest omission and agraphon insertion for seven sayings to harmonisation by omission, Lukan thematic fit, and speculative anti-Jewish excision. Barnes reads intercession fulfilling Isaiah, referent Jews, Roman soldiers, or both uncertain, ignorance diminishing not excusing; Henry reads first of seven words in his count, mediatorial intercession for transgressors, ignorance part excuse, answered in conversions. Presence in the earliest text, referent, and ignorance scope are debated and not settled; garments and lots beside the psalm do not settle its referent.",
+      "evidence": "The King James text of this passage; the variant site reported in the Tyndale House article and readings from Barnes and Henry on these verses; the related King James wordings are quoted alongside this passage.",
+      "id": "clm-luke-17-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "People stand beholding, rulers deride: \"He saved others; let him save himself, if he be Christ, the chosen of God\"; soldiers mock, offering vinegar: \"If thou be the king of the Jews, save thyself\"; a superscription in Greek, Latin, and Hebrew letters reads, \"THIS IS THE KING OF THE JEWS.\" Barnes reads save himself as temporal rescue taunt; Henry reads rulers deriding saved others, soldiers mocking king of the Jews, superscription as pretended crime and, in his reading, declaration of real kingship in learned languages. Title forms across accounts are carried as presented, not merged.",
+      "evidence": "The King James text of this passage; readings from Barnes and Henry on these verses.",
+      "id": "clm-luke-17-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] One malefactor rails, \"If thou be Christ, save thyself and us\"; the other rebukes him: \"Dost not thou fear God, seeing thou art in the same condemnation?\" and \"but this man hath done nothing amiss\"; then, \"Lord, remember me when thou comest into thy kingdom\", answered, \"Verily I say unto thee, To day shalt thou be with me in paradise.\" Barnes reads remember me as favour in a coming kingdom whose precise idea, resurrection, judgment, or immediate kingdom, is impossible to fix, today as immediate, paradise as Persian garden of pleasure and abode of the blessed, place and condition unspecified beyond blessed and with me; Henry reads faith, humility, and importunity in remember me, paradise as garden of pleasure and being with Christ immediate upon death, one departing with curse and other with blessing. Paradise, today, and kingdom horizon are debated and not settled.",
+      "evidence": "The King James text of this passage; readings from Barnes and Henry on these verses.",
+      "id": "clm-luke-17-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] About the sixth hour darkness is over all the earth until the ninth hour, the sun is darkened, the veil of the temple is rent in the midst, and Jesus cries with a loud voice, \"Father, into thy hands I commend my spirit\", and gives up the ghost. Henry reads sixth hour as noon, sun eclipsed and air clouded concurring in three hours' darkness, veil rent signifying ceremonial partition taken away, cry borrowed from David's psalm, Father against Eli in the forsaken cry, spirit deposited and commended for resurrection reunion; Matthew and Mark's forsaken cry and John's it is finished stand beside Luke's commendation without merging sequence. Darkness, veil, and cry relation across accounts are debated and not harmonised; the psalm's original referent is not settled here.",
+      "evidence": "The King James text of this passage; reading from Henry on these verses; the related King James wordings are quoted alongside this passage.",
+      "id": "clm-luke-17-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The centurion, seeing what is done, glorifies God: \"Certainly this was a righteous man\"; all the people gathered to the sight, beholding, smite their breasts and return; all his acquaintance and the women who followed from Galilee stand afar off beholding. Barnes reads breast-smiting as alarm, fear, and guilt under darkness and sufferings; Henry reads Roman centurion testifying innocence, righteous man beside Matthew and Mark's Son of God, spectators terrified and remorseful yet returning, friends at distance for fear. Righteous man is carried as Luke's wording, not merged with Son of God.",
+      "evidence": "The King James text of this passage; readings from Barnes and Henry on these verses.",
+      "id": "clm-luke-17-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Joseph, a counsellor, good and just, not consenting to their counsel and deed, of Arimathaea a city of the Jews, waiting for the kingdom of God, begs the body from Pilate, takes it down, wraps it in linen, lays it in a sepulchre hewn in stone wherein never man before was laid, on preparation day as sabbath draws on; women from Galilee follow, behold sepulchre and how the body is laid, return, prepare spices and ointments, and rest the sabbath according to the commandment. Ellicott notes that good and just are peculiar to Luke's description of Joseph, that the sepulchre word implies a higher degree of finish, and that the women's spices here sit in tension with buying spices after the sabbath, which he leaves with possible explanations rather than a settlement; Barnes offers no separate exposition of these burial verses, referring readers instead to his notes on other accounts. Henry reads counsellor and senator dissenting from majority, waiting for kingdom, regular course with Pilate, linen rolling, unused stone sepulchre, haste before sabbath, women attending in affection, spices as love more than faith, sabbath rest kept. Grave with the wicked and rich in death stands beside the burial without settling Isaiah's referent. The relation between preparing spices here and buying spices after the sabbath remains debated rather than settled.",
+      "evidence": "The King James text of this passage; readings from Ellicott and Henry on these verses, Barnes referring readers at these verses to his notes on other accounts; the related King James wording is quoted alongside this passage.",
+      "id": "clm-luke-17-012"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Reception is traditional and dated: a church tradition first recorded by Irenaeus identifies the author with the Luke named as Paul's companion, early attestation is reported as possible in Ignatius and as argued for the Didache, the Second Epistle of Clement, and the Gospel of Thomas, and Marcion in the second century used a gospel very similar to but shorter than canonical Luke. This reception does not settle authorship, dating, Luke-Acts unity, or synoptic dependence.",
+      "evidence": "Positions from Wikipedia's Gospel of Luke article are attributed in the claim.",
+      "id": "clm-luke-17-013"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "The exact site of the place called Calvary, and the malefactors' names and offences beyond malefactors led to be put to death, are not established here; place and persons are carried as presented.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-17-014"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 53,
+      "endVerse": 7,
+      "id": "conn-luke-17-001",
+      "note": "Isaiah 53:7 reads, \"he is brought as a lamb to the slaughter, and as a sheep before her shearers is dumb, so he openeth not his mouth\". Silence before Herod in Luke 23:9 stands beside the dumb lamb; direct invocation and Isaiah's referent are debated.",
+      "startChapter": 53,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Hosea",
+      "bookId": "hosea",
+      "confidence": "debated",
+      "endChapter": 10,
+      "endVerse": 8,
+      "id": "conn-luke-17-002",
+      "note": "Hosea 10:8 reads, \"they shall say to the mountains, Cover us; and to the hills, Fall on us\". Luke 23:30 reverses hills and mountains in fall and cover wording; Hosea's referent is not settled here.",
+      "startChapter": 10,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 53,
+      "endVerse": 12,
+      "id": "conn-luke-17-003",
+      "note": "Isaiah 53:12 reads, \"he was numbered with the transgressors; and he bare the sin of many, and made intercession for the transgressors\". Forgiveness prayer in Luke 23:34 is read as intercession beside it; variant presence and Isaiah's referent are debated.",
+      "startChapter": 53,
+      "startVerse": 12,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 22,
+      "endVerse": 18,
+      "id": "conn-luke-17-004",
+      "note": "Psalms 22:18 reads, \"They part my garments among them, and cast lots upon my vesture\". Parted raiment and lots in Luke 23:34 stand beside the psalm; original referent is not settled here.",
+      "startChapter": 22,
+      "startVerse": 18,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "probable",
+      "endChapter": 15,
+      "endVerse": 24,
+      "id": "conn-luke-17-005",
+      "note": "Mark 15:24 reads, \"they parted his garments, casting lots upon them, what every man should take\". Garments and lots parallel Luke 23:34; dependence is not settled.",
+      "startChapter": 15,
+      "startVerse": 24,
+      "type": "background"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 31,
+      "endVerse": 5,
+      "id": "conn-luke-17-006",
+      "note": "Psalms 31:5 reads, \"Into thine hand I commit my spirit: thou hast redeemed me, O LORD God of truth\". Luke 23:46 cries Father, into thy hands I commend my spirit; the psalm's original referent is not settled by the cry.",
+      "startChapter": 31,
+      "startVerse": 5,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 22,
+      "endVerse": 1,
+      "id": "conn-luke-17-007",
+      "note": "Psalms 22:1 reads, \"My God, my God, why hast thou forsaken me? why art thou so far from helping me, and from the words of my roaring?\" Forsaken wording stands beside Luke's commendation cry without Luke quoting it; relation is debated, not merged.",
+      "startChapter": 22,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 27,
+      "endVerse": 46,
+      "id": "conn-luke-17-008",
+      "note": "Matthew 27:46 reads, \"My God, my God, why hast thou forsaken me?\" The forsaken cry there and Father, into thy hands in Luke 23:46 differ in wording and sequence; neither is harmonised into the other.",
+      "startChapter": 27,
+      "startVerse": 46,
+      "type": "background"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "debated",
+      "endChapter": 19,
+      "endVerse": 30,
+      "id": "conn-luke-17-009",
+      "note": "John 19:30 reads, \"It is finished: and he bowed his head, and gave up the ghost\". Finished and gave up the ghost stand beside Luke 23:46 commendation and gave up the ghost; sequence is debated.",
+      "startChapter": 19,
+      "startVerse": 30,
+      "type": "background"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 53,
+      "endVerse": 9,
+      "id": "conn-luke-17-010",
+      "note": "Isaiah 53:9 reads, \"he made his grave with the wicked, and with the rich in his death; because he had done no violence, neither was any deceit in his mouth\". Unused stone sepulchre and nothing amiss stand beside grave and innocence wording; Isaiah's referent is debated.",
+      "startChapter": 53,
+      "startVerse": 9,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Luke 23:1–56",
+    "note": "The text is anonymous, with traditional attribution to Luke, a doctor who travelled with Paul in the Irenaeus tradition, carried as reception; dating, Luke–Acts unity, and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "luke",
+  "fullRange": {
+    "book": "Luke",
+    "bookId": "luke",
+    "endChapter": 23,
+    "endVerse": 56,
+    "startChapter": 23,
+    "startVerse": 1
+  },
+  "id": "category-luke-father-into-thy-hands",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Luke",
+    "bookId": "luke",
+    "endChapter": 23,
+    "endVerse": 56,
+    "startChapter": 23,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "Category LK17 (narrativeOrder 344) built from dossier 17_father-into-thy-hands.md. 14 claims (0 established / 2 probable / 10 debated / 1 unknown / 1 traditional), 10 connection objects from 10 rows under exact-target splitting (2 probable, 8 debated preserved), coverage Luke 23:1-56 (56 verses). primaryScripture Luke 23:1-56 is the full range; fullRange 23:1-23:56. Sources 6, appendix-cited only, in first-citation order, including the Tyndale House article on the variant at 23:34a. The other-book King James key (1 appendix site) stripped with no registry citation; descriptive attribution inserted at that site (the forsaken cry in Matthew and Mark and the saying that it is finished in John). Authorship, dating, Luke–Acts unity, and synoptic relations, the accusations before Pilate, the sending to Herod, Pilate finding no fault, the release at the feast and its form at 23:17, Simon bearing the cross and the daughters of Jerusalem, Calvary and Father forgive them at 23:34a, the malefactors and paradise today, the darkness, the rent veil, and Father into thy hands, and Joseph of Arimathaea and the burial preserved debated, never settled; the exact site of Calvary and the malefactors' names and offences held unknown, author reception traditional. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-luke",
+    "source-tyndale-house-luke-23-34a",
+    "source-henry-commentary-luke",
+    "source-ellicott-commentary-luke",
+    "source-barnes-notes-luke",
+    "source-wikipedia-gospel-of-luke"
+  ],
+  "status": "in-review",
+  "title": "Father, Into Thy Hands",
+  "topics": []
+}
