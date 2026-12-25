@@ -928,6 +928,13 @@ const TITLE_COLLISION_ALLOWLIST = new Set([
     // deviation: one allowlist line in the shared gate lib, added by
     // the Jeremiah Batch 3 PR.)
     "source-wikipedia-jeremiah-33",
+    // John JH01–JH12: "Gospel of John" is ordinary published prose — the
+    // published Leviticus category leviticus-festivals-worship.md uses
+    // the phrase "The Gospel of John places scenes during the festival
+    // of Booths" — not a citation of the Wikipedia Gospel of John
+    // source. The id check still applies. (Flagged C1 deviation: one
+    // allowlist line in the shared gate lib, added by the John batch PR.)
+    "source-wikipedia-gospel-of-john",
 ]);
 
 // A non-published title is a leak signal only as a whole phrase on word
