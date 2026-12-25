@@ -1,0 +1,298 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] The Gospel text is anonymous; traditional reception identifies its author as Luke, evangelist, doctor, and travelling companion of Paul, first recorded, in Wikipedia's account, by Irenaeus, while scholars largely agree Gospel and Acts share an author, most critical scholars in that account maintain a travelling companion of Paul and others cite differences with the Pauline epistles, Barnes arguing companion authorship from the we passages and Acts 1:1 and a date before Paul's death, dating most commonly placed AD 80–90 in Wikipedia's account with some second-century proposals, and synoptic relations argued between use of Mark with a second source, use of Matthew, and Farrer or Matthean Posteriority alternatives; none of authorship, Luke–Acts unity, dating, or synoptic dependence is settled here.",
+      "evidence": "Wikipedia's account and Barnes's preface supply the positions attributed in the claim, and no author named in the range itself.",
+      "id": "clm-luke-06-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The passage says that Jesus went through every city and village with the twelve and that certain women who had been healed ministered to him of their substance, naming Mary called Magdalene, Joanna the wife of Chuza, Susanna, and many others. Ellicott reads the opening as a sequence in order, treats the seven devils as aggravated possession, and describes Joanna as an upper-class convert and Susanna as otherwise unknown, while Henry presents the women as healed patients who ministered in return. Barnes likewise says that there is no evidence for the common supposition that Mary Magdalene had been a woman of abandoned character. Whether Mary is the sinner of chapter 7, Mary the sister of Lazarus, or neither remains debated, and the later Marseilles and Ephesus legends reported by Ellicott are reception rather than identification.",
+      "evidence": "The evidence is the presented company, and identities and legends attributed and left open.",
+      "id": "clm-luke-06-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The parable presents much people gathered out of every city and seed falling by the way side, on a rock, among thorns, and on good ground that bore fruit an hundredfold. Ellicott suggests that the sower teaching may have been repeated, notes the trodden-down way side and the lack of moisture on the rock, and observes that Luke gives the hundredfold yield without a graduated scale. Henry reads the soils as a rule for hearing across the tellings.",
+      "evidence": "The evidence is the presented parable, and commentary notes attributed.",
+      "id": "clm-luke-06-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The disciples ask what the parable might be, and the answer distinguishes mysteries given to them from parables spoken to others who see without seeing and hear without understanding. The related Isaiah wording differs in address and outcome, and Ellicott notes the difficulty in the seeing and hearing saying. Whether parable speech conceals, reveals to hearers, or does both under judgment remains debated, and its referent and purpose are not settled by later reception.",
+      "evidence": "The evidence is the presented question and answer, and the related Isaiah wording is quoted alongside this passage.",
+      "id": "clm-luke-06-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The interpretation says that the seed is the word of God, that the devil takes the word away lest hearers should believe and be saved, and that rock, thorn, and good-ground hearers differ in root, choking cares, and fruit borne with patience. Ellicott contrasts word of God with word of the kingdom, devil with Satan or the wicked one, and explains temptation as trial, pleasures of this life, fruit brought to perfection, an honest or noble heart, and patience as perseverance. Henry adds readings of rock as hypocrisy, thorn pleasures as a distinctive Lukan emphasis, and seeming grace that does not keep the word.",
+      "evidence": "The evidence is the presented interpretation with attributed glosses.",
+      "id": "clm-luke-06-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The sayings present a candle set on a candlestick so that those who enter in may see the light, nothing secret that shall not be made manifest, and a warning to take heed how one hears because what a person seemeth to have may be taken away. Ellicott reads lamp rather than candle, vessel rather than bushel, and entering in as wider than a house, and he notes that the secret maxim recurs in other contexts. Whether these sayings belong here, were repeated on several occasions, or were placed by arrangement remains debated, and they are not harmonized with the related Matthew wording.",
+      "evidence": "The evidence is the presented sayings, and placement open.",
+      "id": "clm-luke-06-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus' mother and brethren come to him but cannot reach him for the press, stand without desiring to see him, and are answered with a wider kindred of those who hear the word of God and do it. Ellicott contrasts word of God with will of God or of the Father, treats this as the same incident placed after the parables here and before them elsewhere, and judges the evidence to preponderate for the latter sequence, while Henry stresses the preference for obedient hearers. The order of the incident and who the brethren are beyond the presented word remain debated.",
+      "evidence": "The evidence is the presented arrival and redefinition, and order attributed.",
+      "id": "clm-luke-06-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "On a certain day Jesus crosses the lake with his disciples, falls asleep, and is woken by their cry, Master, master, we perish, before he rebukes the wind and raging water and asks where their faith is. Ellicott notes the vagueness of the day, lake rather than sea, the direction toward the eastern shore, the technical colouring he finds in the sleeping and filling words, and Master as a title peculiar to Luke in this form. Henry reads the sleep as trying the disciples' faith and the calm as God stilling the seas.",
+      "evidence": "The evidence is the presented crossing and calm.",
+      "id": "clm-luke-06-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The crossing reaches the country of the Gadarenes over against Galilee, where a man who had devils for a long time, wore no clothes, and lived in the tombs meets Jesus. Ellicott reports Gerasenes or Gergesenes in better manuscripts, notes the order of Mark and Luke against Matthew, explains over against as a description for a foreigner, and observes one demoniac here and in Mark against the Matthew parallel. The place identification and the number of demoniacs remain debated and are neither harmonized nor mapped.",
+      "evidence": "The evidence is the presented arrival, and readings and parallel difference open.",
+      "id": "clm-luke-06-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The man cries out to Jesus as Son of God most high and asks not to be tormented, and the passage recalls chains and fetters broken, driving into the wilderness, the name Legion because many devils had entered him, and a plea not to be commanded into the deep. Ellicott explains the deep as abyss or bottomless pit, and Henry reads Legion as numerous and strong. What Legion, the deep, and torment name beyond the presented speech remains debated, and no demonology is settled here.",
+      "evidence": "The evidence is the presented encounter and names.",
+      "id": "clm-luke-06-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "A herd of many swine feeding on the mountain receives the devils when they come out of the man, and the herd runs violently down a steep place into the lake and is choked. Ellicott explains the steep place as a cliff and the country as farms, while Henry reads the swine loss as lying behind the later plea for Jesus to depart. Those who fed the swine flee and tell what happened in the city and country.",
+      "evidence": "The evidence is the presented transfer and report.",
+      "id": "clm-luke-06-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The people come out and find the man sitting at the feet of Jesus, clothed and in his right mind, and they are afraid when witnesses tell how he was healed. Ellicott calls sitting at the feet a distinctive detail and compares Mary at the feet later in the Gospel, and he reads the great fear as oppressing the multitude that besought Jesus to depart. Henry contrasts the seated, right-minded man with his former life among the tombs and links the fear with the loss of the swine.",
+      "evidence": "The evidence is the presented finding and plea.",
+      "id": "clm-luke-06-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The healed man besought Jesus that he might be with him, but he is sent away to return to his own house and shew how great things God had done for him, and he publishes through the whole city how great things Jesus had done. Henry reads the man sent home as a monument and monitor to his own people.",
+      "evidence": "The evidence is the presented sending and publishing.",
+      "id": "clm-luke-06-013"
+    },
+    {
+      "assessment": "probable",
+      "claim": "When Jesus returns, the people gladly receive him because they were waiting for him, and Jairus, a ruler of the synagogue, falls at his feet and besought him to come to his house because his only daughter, about twelve years old, lay dying. Ellicott notes that the age is given at the start here and at the end in Mark and that the narrative is closer to Mark, while Henry reads Jairus as a humble ruler whose weak faith is not rejected. The crowd throngs Jesus as he goes.",
+      "evidence": "The evidence is the presented return and plea.",
+      "id": "clm-luke-06-014"
+    },
+    {
+      "assessment": "probable",
+      "claim": "A woman who had an issue of blood for twelve years and had spent all her living upon physicians, neither could be healed of any, comes behind Jesus, touches the border of his garment, and her issue is immediately stanched. Ellicott notes that Luke records the physicians' failure without saying she grew worse, and Henry reads the touch as secret and costly after her living was spent.",
+      "evidence": "The evidence is the presented approach and stanched issue.",
+      "id": "clm-luke-06-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus asks who touched him, Peter points to the multitude thronging and pressing him, and Jesus says that somebody has touched him because virtue has gone out of him. The woman, seeing she is not hid, comes trembling, falls down, and declares before all the people why she touched him and how she was healed immediately, and she is dismissed as daughter with the words that her faith has made her whole. Ellicott treats virtue as a technical term in a reported utterance and Henry says it was not grudged, but how virtue, touch, and faith relate and why a public declaration is drawn out remain debated.",
+      "evidence": "The evidence is the presented question, declaration, dismissal.",
+      "id": "clm-luke-06-016"
+    },
+    {
+      "assessment": "probable",
+      "claim": "While Jesus yet speaks, one comes from the ruler of the synagogue's house saying that his daughter is dead and the Master should not be troubled, and Jesus answers, Fear not: believe only, and she shall be made whole. Ellicott contrasts believe only as an immediate act here with the more permanent form he finds in Mark.",
+      "evidence": "The evidence is the presented message and answer.",
+      "id": "clm-luke-06-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus allows no one to enter the house except Peter, James, John, and the father and mother of the maiden, finds all weeping and bewailing her, and says, Weep not; she is not dead, but sleepeth, at which they laugh him to scorn knowing that she was dead. Ellicott notes the named witnesses with Mark, and Henry reads the mourners as knowing she was dead and the witnesses as deliberately restricted. Whether sleep is euphemism, diagnosis, or faith speech over known death remains debated, and the related Matthew wording is recorded without harmonizing the tellings.",
+      "evidence": "The evidence is the presented restriction and laughter.",
+      "id": "clm-luke-06-018"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus puts the mourners out, takes the maiden by the hand, and calls, Maid, arise, without the Aramaic words that Mark preserves, and her spirit comes again and she arises straightway. Ellicott calls spirit came again a distinctive physician-like phrase, and Henry reads the command to give her meat in terms of returning appetite and the charge to tell no man in terms of humility. Her parents are astonished at what has happened.",
+      "evidence": "The evidence is the presented arising and charge.",
+      "id": "clm-luke-06-019"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Traditional reception carried Mary Magdalene into later legends and identifications, including Marseilles and Ephesus in Ellicott and arguments about the sinner, her hair, melancholy, and Mary the sister of Lazarus in Henry, and it carried Joanna into a possible nobleman link in Ellicott. Barnes, by contrast, says there is no evidence that Mary Magdalene had been a woman of abandoned character. These positions are carried as dated reception only and never as identification of the women presented in the passage.",
+      "evidence": "The evidence is the reception positions attributed, and text gives names and substance only.",
+      "id": "clm-luke-06-020"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "Unknown: the dates and named cities of the tour, Susanna beyond her name, the exact site of the Gadarenes country, the place of Jairus's house, the woman's name, and complete variant, reception, and site registers are not given in Luke's account or in Wikipedia's account of the Gospel.",
+      "evidence": "Neither Luke's account nor Wikipedia's account of the Gospel gives these particulars.",
+      "id": "clm-luke-06-021"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "debated",
+      "endChapter": 4,
+      "endVerse": 3,
+      "id": "conn-luke-06-001",
+      "note": "Mark 4:3 reads, \"Hearken; Behold, there went out a sower to sow\". Luke 8:5 presents a sower and seed with a trodden-down way side, and the agreement and difference are recorded while repetition or dependence remains debated.",
+      "startChapter": 4,
+      "startVerse": 3,
+      "type": "background"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 6,
+      "endVerse": 9,
+      "id": "conn-luke-06-002",
+      "note": "Isaiah 6:9 reads, \"Hear ye indeed, but understand not; and see ye indeed, but perceive not\". Luke 8:10 presents seeing without seeing and hearing without understanding among parable hearers, and the cited referent is not settled by reception.",
+      "startChapter": 6,
+      "startVerse": 9,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 5,
+      "endVerse": 15,
+      "id": "conn-luke-06-003",
+      "note": "Matthew 5:15 reads, \"Neither do men light a candle, and put it under a bushel, but on a candlestick\". Luke 8:16 presents a vessel, a bed, a candlestick, and those who enter in, and placement and repetition remain debated.",
+      "startChapter": 5,
+      "startVerse": 15,
+      "type": "background"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "debated",
+      "endChapter": 3,
+      "endVerse": 31,
+      "id": "conn-luke-06-004",
+      "note": "Mark 3:31 reads, \"There came then his brethren and his mother, and, standing without, sent unto him, calling him\". Luke 8:19–21 presents mother and brethren without because of the press and kindred defined by hearing and doing, and the order remains debated.",
+      "startChapter": 3,
+      "startVerse": 31,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 8,
+      "endVerse": 26,
+      "id": "conn-luke-06-005",
+      "note": "Matthew 8:26 reads, \"Why are ye fearful, O ye of little faith? Then he arose, and rebuked the winds and the sea\". Luke 8:24–25 presents the cry Master, master, we perish, the rebuke, the calm, and the question where is your faith, and the wording difference is recorded.",
+      "startChapter": 8,
+      "startVerse": 26,
+      "type": "background"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 9,
+      "id": "conn-luke-06-006",
+      "note": "Mark 5:9 reads, \"My name is Legion: for we are many\". Luke 8:30 presents Legion because many devils had entered him, and the agreement is recorded without demonology being settled.",
+      "startChapter": 5,
+      "startVerse": 9,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 8,
+      "endVerse": 32,
+      "id": "conn-luke-06-007",
+      "note": "Matthew 8:32 reads, \"the whole herd of swine ran violently down a steep place into the sea, and perished in the waters\". Luke 8:33 presents a steep place into the lake where the herd was choked after the Gadarenes arrival, and the place and number differences are recorded.",
+      "startChapter": 8,
+      "startVerse": 32,
+      "type": "background"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 34,
+      "id": "conn-luke-06-008",
+      "note": "Mark 5:34 reads, \"Daughter, thy faith hath made thee whole; go in peace, and be whole of thy plague\". Luke 8:48 presents daughter, good comfort, faith made whole, and go in peace, and the agreement is recorded.",
+      "startChapter": 5,
+      "startVerse": 34,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 9,
+      "endVerse": 24,
+      "id": "conn-luke-06-009",
+      "note": "Matthew 9:24 reads, \"the maid is not dead, but sleepeth. And they laughed him to scorn\". Luke 8:52–53 presents not dead but sleepeth and laughter from those knowing she was dead, and the sense of sleep remains debated.",
+      "startChapter": 9,
+      "startVerse": 24,
+      "type": "background"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "debated",
+      "endChapter": 5,
+      "endVerse": 41,
+      "id": "conn-luke-06-010",
+      "note": "Mark 5:41 reads, \"Talitha cumi; which is, being interpreted, Damsel, I say unto thee, arise\". Luke 8:54 presents a hand taken, maid arise, and spirit come again, and the absence of the Aramaic words is recorded.",
+      "startChapter": 5,
+      "startVerse": 41,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Undated Luke 8:1–56",
+    "note": "The text is anonymous, with traditional attribution to Luke, a doctor who travelled with Paul in the Irenaeus tradition, carried as reception; dating, Luke–Acts unity, and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "luke",
+  "fullRange": {
+    "book": "Luke",
+    "bookId": "luke",
+    "endChapter": 8,
+    "endVerse": 56,
+    "startChapter": 8,
+    "startVerse": 1
+  },
+  "id": "category-luke-where-is-your-faith",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Luke",
+    "bookId": "luke",
+    "endChapter": 8,
+    "endVerse": 56,
+    "startChapter": 8,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "Category LK06 (narrativeOrder 333) built from dossier 06_where-is-your-faith.md. 21 claims (0 established / 10 probable / 9 debated / 1 unknown / 1 traditional), 10 connection objects from 10 rows under exact-target splitting (2 probable, 8 debated preserved), coverage Luke 8:1-56 (56 verses). primaryScripture Luke 8:1-56 is the full range; fullRange 8:1-8:56. Sources 5, appendix-cited only, in first-citation order; Barnes preface and chapter keys fold to the one Barnes registry entry. The other-book King James key (13 appendix sites) stripped with no registry citation; prose already naming Mark, Isaiah, Matthew, Matthew, Matthew, Mark, Matthew, and Mark, or Luke-only, at 12 sites, descriptive attribution inserted at 1 site (Mark for the kindred order). Authorship, dating, Luke–Acts unity, and synoptic relations, the women and their substance, parable purpose and Isaiah hearing, lamp and secret sayings, kindred order, Gadarenes place and demoniac number, Legion and the deep, virtue and touch, and sleep against death preserved debated, never settled; tour cities, Susanna, Gadarenes site, Jairus's house, and the woman's name held unknown, Magdalene and Joanna reception traditional. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-luke",
+    "source-ellicott-commentary-luke",
+    "source-henry-commentary-luke",
+    "source-barnes-notes-luke",
+    "source-wikipedia-gospel-of-luke"
+  ],
+  "status": "in-review",
+  "title": "Where Is Your Faith",
+  "topics": []
+}
