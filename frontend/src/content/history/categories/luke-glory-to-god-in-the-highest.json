@@ -1,0 +1,334 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, dating, Luke–Acts unity, and synoptic relations are not settled. The text is anonymous; tradition first recorded by Irenaeus identifies Luke, Paul's travelling companion and a doctor, scholars largely agreeing Gospel and Acts share an author while others cite differences with Paul's letters. The Wikipedia article reports a most common dating around AD 80–90, second-century proposals, and arguments against late dating; Luke using Mark, the two-source hypothesis adding Q, and a growing number contending Luke used Matthew instead. No author, date, unity verdict, or dependence direction is asserted.",
+      "evidence": "King James text of the range; the Wikipedia article.",
+      "id": "clm-luke-02-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] In those days a decree goes out from Caesar Augustus that all the world should be taxed. Ellicott reads taxed in its older sense of registration, the world as the Roman empire, and a general census decreed, while admitting no Roman or Jewish historian speaks distinctly of such a census at this time, though Augustan statistical returns recur and Josephus's oath agitation before Herod's death may reflect it. Barnes reads the whole land of Palestine rather than the whole empire, no such taxing of all the world being mentioned by ancient writers. The decree's scope and corroboration are debated and not settled.",
+      "evidence": "King James text of the range; Ellicott and Barnes on 2:1.",
+      "id": "clm-luke-02-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] This taxing was first made when Cyrenius was governor of Syria. Ellicott notes Quirinus is not named governor of Syria till after Archelaus's deposition in AD 6, when his census provoked Judas's revolt, and canvasses first as before, an imperfect governor list with Varus improbably holding office twelve years, and Quirinus in eastern authority between BC 4 and 1, concluding the enrolment was the first under his government, distinct from the later taxing. Barnes calls the verse as perplexing as any in the New Testament, Quirinus governing twelve or fifteen years after the birth under Herod, and follows Lardner: the first census of Cyrenius, named by the title he later bore, sent by Augustus as senator before governing. Henry simply places Judea tributary under Cyrenius the Roman governor. The census and Cyrenius are debated and not settled, and no harmonization is made.",
+      "evidence": "King James text of the range; Ellicott, Barnes, and Henry on 2:2.",
+      "id": "clm-luke-02-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "All go to be taxed, every one into his own city, and Joseph goes up from Nazareth to Bethlehem, the city of David, because he is of David's house and lineage, to be taxed with Mary his espoused wife, great with child. Ellicott reads registration by residence probably modified in Palestine in deference to the people, Bethlehem glorying as David's city, and Mary travelling not necessarily to register but in dependence on Joseph. Henry conjectures particular exactness for David's family, the royal house whose number Augustus might wish to know.",
+      "evidence": "King James text of the range; Ellicott and Henry on 2:3–5.",
+      "id": "clm-luke-02-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] While they are there the days are accomplished, and she brings forth her firstborn son, wraps him in swaddling clothes, and lays him in a manger, because there is no room for them in the inn. Barnes holds whether Mary had other children has been controversy, the obvious meaning in his judgment being that she had; Ellicott refers the firstborn inference to his Matthew note and reads the inn as a khan or caravanserai crowded with registrants, the cave tradition and ox and ass as later legend. Henry reads a stable birth in poverty and humiliation, no friend lodging the mother in David's city. Firstborn, inn, and manger are debated in their inferences and not settled.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on 2:6–7.",
+      "id": "clm-luke-02-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Shepherds abide in the field, keeping watch over their flock by night. Ellicott notes winter folding has been urged against a December 25 nativity, grass greenest before Passover making spring most probable in his judgment, the traditional season appearing only in the fourth century; Henry likewise supposes summer, cattle out all night, and devout shepherds at their calling.",
+      "evidence": "King James text of the range; Ellicott and Henry on 2:8.",
+      "id": "clm-luke-02-006"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The angel of the Lord comes upon them, the glory of the Lord shines round about, and they are sore afraid; fear not, for good tidings of great joy to all people: born this day in the city of David a Saviour, which is Christ the Lord, the sign a babe wrapped in swaddling clothes lying in a manger. Ellicott reads the glory as Shechinah brightness granted to shepherds, fear not as the normal angelic accompaniment, and the sign as exceptional in a Davidic heir found in a manger.",
+      "evidence": "King James text of the range; Ellicott on 2:9–12.",
+      "id": "clm-luke-02-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Suddenly a multitude of the heavenly host praises God, saying, Glory to God in the highest, and on earth peace, good will toward men. Ellicott reads the better manuscripts as peace among men of good will, objects of God's approval and love, the words without a verb, proclamation or prayer, peace between man and God rather than Rome's closed Janus gates. Henry reads God's good-will in sending the Messiah introducing peace, noting some copies read to men of good-will, whether willing to be reconciled or objects of his favour. Barnes reads good will toward men as the gift of the Saviour expressing God's love. The song's wording and construction are debated and not settled; licensed renderings are not quoted.",
+      "evidence": "King James text of the range; Ellicott, Henry, and Barnes on 2:13–14.",
+      "id": "clm-luke-02-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "When the angels are gone, the shepherds say, Let us now go even unto Bethlehem, come with haste, find Mary and Joseph and the babe lying in a manger, and make known abroad the saying told them concerning this child.",
+      "evidence": "King James text of the range.",
+      "id": "clm-luke-02-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "All who hear wonder; Mary keeps all these things and ponders them in her heart; the shepherds return glorifying and praising God for all they have heard and seen, as it was told them. Ellicott reads Mary's keeping, on the assumption the narrative traces to her, as faith waiting for clarity; Henry contrasts her private meditation with the shepherds' public praise and the hearers' wonder that enquired no further.",
+      "evidence": "King James text of the range; Ellicott and Henry on 2:18–20.",
+      "id": "clm-luke-02-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "When eight days are accomplished for circumcising the child, his name is called JESUS, so named of the angel before he was conceived in the womb. Ellicott notes no friends and neighbours as at John's circumcision, poor strangers far from home; Henry reads submission to the law, made under it, the name common and significant of a Saviour.",
+      "evidence": "King James text of the range; Ellicott and Henry on 2:21.",
+      "id": "clm-luke-02-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "When the days of her purification according to the law of Moses are accomplished, they bring him to Jerusalem to present him to the Lord, as written, Every male that openeth the womb shall be called holy to the Lord, and to offer a pair of turtledoves or two young pigeons. Ellicott reads purification over forty days, presentation under the firstborn law with redemption by five shekels, and the doves, allowed when a lamb is beyond reach, as an indication of poverty. Henry converges on the poor offering, a lamb beyond her ability.",
+      "evidence": "King James text of the range; King James text of the related passages; Ellicott and Henry on 2:22–24.",
+      "id": "clm-luke-02-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Simeon in Jerusalem, just and devout, waiting for the consolation of Israel, the Holy Ghost upon him, has it revealed he shall not see death before he has seen the Lord's Christ, and comes by the Spirit into the temple as the parents bring in the child. Ellicott canvasses Simeon son of Hillel, president of the Sanhedrin from AD 13 and passed over in the Mishna, and an aged Essene Simeon, judging all conjectures precarious given the common name. Henry reports the Hillel conjecture and its objections, Hillel living and Simeon living years after. Who Simeon was is debated and not settled.",
+      "evidence": "King James text of the range; Ellicott and Henry on 2:25–27.",
+      "id": "clm-luke-02-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Simeon takes him in his arms, blesses God, and asks to depart in peace according to his word, for his eyes have seen God's salvation prepared before the face of all people, a light to lighten the Gentiles and the glory of thy people Israel. Ellicott reads depart as a slave's manumission, the Lord as master, salvation as that which works deliverance, and the light as revelation to the Gentiles. The light language reaches back to Isaiah's servant given for a light to the Gentiles; that passage's first referent is debated and not settled.",
+      "evidence": "King James text of the range; King James text of the related passages; Ellicott on 2:28–32.",
+      "id": "clm-luke-02-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Joseph and his mother marvel, and Simeon blesses them and tells Mary this child is set for the fall and rising again of many in Israel, a sign spoken against, a sword piercing her own soul also, that the thoughts of many hearts may be revealed. Ellicott reads the stone of Isaiah on which some fall and others rise, the sign echoing Isaiah's Immanuel sign, and the sword's fulfilments from Nazareth's brow to the cross. Henry reads fall in order to rising, humbling before exaltation, and the sword as sympathy and possibly martyrdom in some ancients. The sayings' reach is debated and not settled.",
+      "evidence": "King James text of the range; Ellicott and Henry on 2:33–35.",
+      "id": "clm-luke-02-015"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Anna, a prophetess, daughter of Phanuel of the tribe of Aser, of great age, married seven years and a widow about fourscore and four years, departs not from the temple, serving with fastings and prayers night and day, and at that instant gives thanks and speaks of him to all who look for redemption in Jerusalem. Ellicott reads eighty-four years as possibly her widowhood's duration, placing her past a hundred, a chamber in the precincts, and Aser surviving exile with genealogies cherished. Henry leaves age or widowhood open and reads constant temple attendance, perhaps lodgings in the courts.",
+      "evidence": "King James text of the range; Ellicott and Henry on 2:36–38.",
+      "id": "clm-luke-02-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] When they have performed all things according to the law of the Lord, they return into Galilee, to their own city Nazareth. Ellicott holds filling up from Matthew inserts the Magi, massacre, and flight into Egypt after the presentation, judges Luke probably unacquainted with Matthew's narrative and Matthew with Luke's, each from incomplete sources not readily harmonized, and allows a thought of settling at Bethlehem deterred by Herod. Henry likewise inserts Bethlehem, the wise men, Egypt, and return after Herod's death. The relation of the infancy accounts is debated; neither is harmonized into the other here.",
+      "evidence": "King James text of the range; King James text of the related passages; Ellicott and Henry on 2:39.",
+      "id": "clm-luke-02-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The child grows and waxes strong in spirit, filled with wisdom, and the grace of God is upon him. Ellicott reads continuous being filled, a human soul learning as others learn; Henry reads strong spirit and wisdom above his years with grace manifest.",
+      "evidence": "King James text of the range; Ellicott and Henry on 2:40.",
+      "id": "clm-luke-02-018"
+    },
+    {
+      "assessment": "probable",
+      "claim": "His parents go to Jerusalem every year at Passover, and when he is twelve they go up after the custom of the feast. Ellicott reads yearly attendance as devout obedience, twelve as transition toward responsibility under the Law at thirteen; Henry notes poor parents straitening themselves for the journey and children beginning to fast at twelve in the doctors' saying.",
+      "evidence": "King James text of the range; Ellicott and Henry on 2:41–42.",
+      "id": "clm-luke-02-019"
+    },
+    {
+      "assessment": "probable",
+      "claim": "When they have fulfilled the days and return, the child tarries behind in Jerusalem unknown to them; supposing him in the company they go a day's journey, seek him among kinsfolk and acquaintance, and finding him not turn back seeking him. Ellicott reads no intentional staying implied, the boy habitually with the teachers while parents assume he travels with Nazareth boys.",
+      "evidence": "King James text of the range; Ellicott on 2:43–45.",
+      "id": "clm-luke-02-020"
+    },
+    {
+      "assessment": "probable",
+      "claim": "After three days they find him in the temple, sitting in the midst of the doctors, hearing them and asking questions, and all who hear are astonished at his understanding and answers. Ellicott reads a temple chamber as open school, doctors in Moses' seat, catechetical method, perhaps Hillel, Simeon, Gamaliel, and Shammai among them; Henry reads him admitted to sit as fellow, hearing, asking, and answering.",
+      "evidence": "King James text of the range; Ellicott and Henry on 2:46–47.",
+      "id": "clm-luke-02-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Amazed, his mother asks why he has dealt so with them, thy father and I seeking sorrowing; he answers, How is it that ye sought me? wist ye not that I must be about my Father's business? and they understand not the saying. Ellicott reads literally in the things that are my Father's, covering perhaps my Father's house, first recorded utterance of direct Sonship against thy father, and twelve ordinary years dulling the annunciation's impressions. Henry reads in my Father's house in some copies, under his care and at his work, parents expecting a throne rather than a temple office. The saying's exact force is debated and not settled.",
+      "evidence": "King James text of the range; Ellicott and Henry on 2:48–50.",
+      "id": "clm-luke-02-022"
+    },
+    {
+      "assessment": "probable",
+      "claim": "He goes down with them to Nazareth and is subject unto them, his mother keeping all these sayings in her heart, and Jesus increases in wisdom and stature and in favour with God and man. Ellicott reads normal orderly development, wisdom through instruction and synagogue, subjection involving workshop toil; Henry reads subjection to poor parents and growth manifested by degrees.",
+      "evidence": "King James text of the range; Ellicott and Henry on 2:51–52.",
+      "id": "clm-luke-02-023"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Later reception fixed the birth at December 25, peopled the manger with ox and ass, and made shepherds and angels' song central to Christmas liturgy and art; Ellicott dates the traditional season no earlier than the fourth century, perhaps displacing Saturnalia, and traces ox and ass to apocryphal legend and a fanciful reading of Isaiah. The reception is carried as reception only.",
+      "evidence": "King James text of the range; Ellicott on 2:7–8, 16.",
+      "id": "clm-luke-02-024"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "The exact date and season of the birth, the inn's identity, Simeon's identity, Anna's age, and the years between twelve and the public ministry are not established; the presented sequence is carried without a calendar.",
+      "evidence": "King James text of the range; Ellicott on 2:8, 25, 37.",
+      "id": "clm-luke-02-025"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Micah",
+      "bookId": "micah",
+      "confidence": "debated",
+      "endChapter": 5,
+      "endVerse": 2,
+      "id": "conn-luke-02-001",
+      "note": "Micah 5:2 reads, \"though thou be little among the thousands of Judah, yet out of thee shall he come forth unto me that is to be ruler in Israel\". Luke 2:4–7 presents the birth at Bethlehem, city of David, without quoting Micah; the passage's first referent is debated.",
+      "startChapter": 5,
+      "startVerse": 2,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 2,
+      "endVerse": 1,
+      "id": "conn-luke-02-002",
+      "note": "Matthew 2:1 reads, \"Now when Jesus was born in Bethlehem of Judaea in the days of Herod the king, behold, there came wise men from the east to Jerusalem\". Matthew's wise men, flight, and massacre stand beside Luke's shepherds, presentation, and return to Nazareth; sequence and dependence are debated and not harmonized.",
+      "startChapter": 2,
+      "startVerse": 1,
+      "type": "background"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "debated",
+      "endChapter": 49,
+      "endVerse": 10,
+      "id": "conn-luke-02-003",
+      "note": "Genesis 49:10 reads, \"The sceptre shall not depart from Judah, nor a lawgiver from between his feet, until Shiloh come\". Henry reads the taxing under a foreign governor as the sceptre departed and Shiloh due; the blessing's first referent is debated and not settled.",
+      "startChapter": 49,
+      "startVerse": 10,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 13,
+      "endVerse": 2,
+      "id": "conn-luke-02-004",
+      "note": "Exodus 13:2 reads, \"Sanctify unto me all the firstborn, whatsoever openeth the womb among the children of Israel, both of man and of beast: it is mine\". It is the law Luke 2:23 cites for presenting the firstborn holy to the Lord.",
+      "startChapter": 13,
+      "startVerse": 2,
+      "type": "background"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 8,
+      "id": "conn-luke-02-005",
+      "note": "Leviticus 12:8 reads, \"if she be not able to bring a lamb, then she shall bring two turtles, or two young pigeons\". It is the poor offering of Luke 2:24, a pair of turtledoves or two young pigeons.",
+      "startChapter": 12,
+      "startVerse": 8,
+      "type": "background"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 42,
+      "endVerse": 6,
+      "id": "conn-luke-02-006",
+      "note": "Isaiah 42:6 reads, \"give thee for a covenant of the people, for a light of the Gentiles\"; Isaiah 49:6 reads, \"I will also give thee for a light to the Gentiles, that thou mayest be my salvation unto the end of the earth\". Simeon's light to lighten the Gentiles in Luke 2:32 stands in that servant language; the passages' first referents are debated.",
+      "startChapter": 42,
+      "startVerse": 6,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 49,
+      "endVerse": 6,
+      "id": "conn-luke-02-007",
+      "note": "Isaiah 42:6 reads, \"give thee for a covenant of the people, for a light of the Gentiles\"; Isaiah 49:6 reads, \"I will also give thee for a light to the Gentiles, that thou mayest be my salvation unto the end of the earth\". Simeon's light to lighten the Gentiles in Luke 2:32 stands in that servant language; the passages' first referents are debated.",
+      "startChapter": 49,
+      "startVerse": 6,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 7,
+      "endVerse": 14,
+      "id": "conn-luke-02-008",
+      "note": "Isaiah 7:14 reads, \"Behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel\". Ellicott hears its sign echoed in the sign spoken against of Luke 2:34; the sign's original referent is debated and not settled.",
+      "startChapter": 7,
+      "startVerse": 14,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 9,
+      "endVerse": 7,
+      "id": "conn-luke-02-009",
+      "note": "Isaiah 9:7 reads, \"Of the increase of his government and peace there shall be no end, upon the throne of David\". The angels' peace on earth and a Saviour born in David's city stand beside the prince of peace language; the passage's first referent is debated.",
+      "startChapter": 9,
+      "startVerse": 7,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 132,
+      "endVerse": 11,
+      "id": "conn-luke-02-010",
+      "note": "Psalms 132:11 reads, \"Of the fruit of thy body will I set upon thy throne\". Bethlehem as city of David and Joseph of David's house and lineage carry the oath into the birth's setting.",
+      "startChapter": 132,
+      "startVerse": 11,
+      "type": "background"
+    },
+    {
+      "book": "1 Samuel",
+      "bookId": "1-samuel",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 1,
+      "id": "conn-luke-02-011",
+      "note": "1 Samuel 2:1 reads, \"My heart rejoiceth in the LORD, mine horn is exalted in the LORD\". Hannah's song stands behind the temple songs of Mary, Zacharias, and Simeon, a child presented where Hannah presented hers.",
+      "startChapter": 2,
+      "startVerse": 1,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Luke 2:1–52",
+    "note": "The text is anonymous, with traditional attribution to Luke, a doctor who travelled with Paul in the Irenaeus tradition, carried as reception; dating, Luke–Acts unity, and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "luke",
+  "fullRange": {
+    "book": "Luke",
+    "bookId": "luke",
+    "endChapter": 2,
+    "endVerse": 52,
+    "startChapter": 2,
+    "startVerse": 1
+  },
+  "id": "category-luke-glory-to-god-in-the-highest",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Luke",
+    "bookId": "luke",
+    "endChapter": 2,
+    "endVerse": 52,
+    "startChapter": 2,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "Category LK02 (narrativeOrder 329) built from dossier 02_glory-to-god-in-the-highest.md. 25 claims (1 established / 12 probable / 10 debated / 1 unknown / 1 traditional), 11 connection objects from 10 rows under exact-target splitting (comma targets Isaiah 42:6 / Isaiah 49:6 as separate objects, note verbatim; 4 probable, 7 debated preserved), coverage Luke 2:1-52 (52 verses). primaryScripture Luke 2:1-52 is the full range; fullRange 2:1-2:52. Sources 5, appendix-cited only, in first-citation order. The other-book King James key (7 appendix sites) stripped with no registry citation; prose already naming Micah, Isaiah twice, and Matthew twice at 5 sites, descriptive attribution inserted at 2 sites (Genesis and Isaiah, Exodus). Barnes cited only within his read scope (Luke 2:1-2, 7, 14, 32). Authorship, dating, Luke–Acts unity, and synoptic relations, the decree's scope and Cyrenius, firstborn and inn and manger, the angels' song wording, Simeon's identity, the light and sign sayings per site, the infancy accounts' relation, and my Father's business preserved debated, never settled; birth date and season, inn, Simeon, Anna's age, and the hidden years held unknown, December 25 and manger reception traditional. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-luke",
+    "source-ellicott-commentary-luke",
+    "source-barnes-notes-luke",
+    "source-henry-commentary-luke",
+    "source-wikipedia-gospel-of-luke"
+  ],
+  "status": "in-review",
+  "title": "Glory to God in the Highest",
+  "topics": []
+}
