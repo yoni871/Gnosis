@@ -1,0 +1,322 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, and the speeches are unsettled. Acts names no author. Wikipedia's article reports Acts as the second part of Luke-Acts sharing Luke's author, tradition identifying Luke the Evangelist, a doctor who travelled with Paul, though the text does not name its author, critical opinion evenly divided on Luke the physician, most scholars still regarding the author as a companion of Paul beside tensions with the Pauline epistles, and the book usually dated 80–90, with earliest possible date around 62 and some arguing early second century from awareness of Paul's letters or Josephus; it treats Acts as historiography focused on the author's aims, most speeches responding to Jewish concerns while Roman officials arbitrate. In the notes cited for these hearings, Barnes, Ellicott, and Henry treat them as Paul’s defences before Felix, Festus, and Agrippa; Barnes takes Tertullus’s address as a correct summary or outline rather than a full rhetorician’s speech. Whether the speeches are summaries, reconstructions, or compositions in ancient historiographic manner, and who wrote and when, are not settled and no date is assigned.",
+      "evidence": "The positions are paraphrased from Wikipedia, Barnes, Ellicott, and Henry, as attributed in the claim.",
+      "id": "clm-acts-13-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "After five days Ananias the high priest descended with the elders and Tertullus, who informed the governor against Paul, opening with great quietness and worthy deeds by Felix's providence, accepted with all thankfulness, asking to be heard of his clemency a few words: \"And after five days Ananias the high priest descended with the elders, and with a certain orator named Tertullus, who informed the governor against Paul.\" \"And when he was called forth, Tertullus began to accuse him, saying, Seeing that by thee we enjoy great quietness, and that very worthy deeds are done unto this nation by thy providence,\" \"We accept it always, and in all places, most noble Felix, with all thankfulness.\" \"Notwithstanding, that I be not further tedious unto thee, I pray thee that thou wouldest hear us of thy clemency a few words.\" The opening probably flatters to conciliate the judge: Barnes glosses great quietness as the customary style of flatterers and orators against Paul's straighter reply, Felix energetic yet proud, avaricious, and cruel in other witnesses he cites; Henry reads great men praised beyond measure and hardened, Felix so treated.",
+      "evidence": "The King James wording of the passage, with the commentators' explanations paraphrased and attributed in the claim.",
+      "id": "clm-acts-13-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] They have found this man a pestilent fellow, a mover of sedition among all the Jews throughout the world, a ringleader of the sect of the Nazarenes, who went about to profane the temple, whom they took and would have judged by their law, but Lysias with great violence took him away, commanding his accusers to come to Felix, by examining whom he may know these things, and the Jews assented: \"For we have found this man a pestilent fellow, and a mover of sedition among all the Jews throughout the world, and a ringleader of the sect of the Nazarenes:\" \"Who also hath gone about to profane the temple: whom we took, and would have judged according to our law.\" \"But the chief captain Lysias came upon us, and with great violence took him away out of our hands,\" \"Commanding his accusers to come unto thee: by examining of whom thyself mayest take knowledge of all these things, whereof we accuse him.\" \"And the Jews also assented, saying that these things were so.\" The wording from according to our law to come unto thee is unsettled: Ellicott reports those words omitted in many manuscripts, either a scribe's interpolation or a later addition from the writer's hand, turning the tables on Lysias as the real disturber if genuine, and the relative in verse 8 pointing to Paul or, if verse 7 is genuine, possibly Lysias; Barnes and Henry read the passage as presented, Barnes taking pestilent as the very pestilence itself, profaning as a serious but unfounded charge, and Tertullus pretending a righteous judging where, in Barnes's reading, they would have murdered Paul. The King James verse numbering is retained, and whether the disputed words are original remains unsettled.",
+      "evidence": "The King James wording of the passage, with the differing interpretations paraphrased and attributed in the claim.",
+      "id": "clm-acts-13-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Paul answers cheerfully, Felix having been many years a judge to this nation, that there are yet but twelve days since he went up to Jerusalem to worship, found neither disputing nor raising the people in temple, synagogues, or city, and they cannot prove the accusations: \"Then Paul, after that the governor had beckoned unto him to speak, answered, Forasmuch as I know that thou hast been of many years a judge unto this nation, I do the more cheerfully answer for myself:\" \"Because that thou mayest understand, that there are yet but twelve days since I went up to Jerusalem for to worship.\" \"And they neither found me in the temple disputing with any man, neither raising up the people, neither in the synagogues, nor in the city:\" \"Neither can they prove the things whereof they now accuse me.\" Twelve days probably argues improbability of sedition in so short a time: Barnes reckons the days from arrival through the tumult, council, plot, and removal, and takes the denial as answering mover of sedition directly.",
+      "evidence": "The King James wording of the passage, with the commentators' explanations paraphrased and attributed in the claim.",
+      "id": "clm-acts-13-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "This he confesses, that after the way which they call heresy so he worships the God of his fathers, believing all things written in the law and prophets, having hope toward God of a resurrection of the dead, both just and unjust, exercising himself to have a conscience void of offence toward God and men: \"But this I confess unto thee, that after the way which they call heresy, so worship I the God of my fathers, believing all things which are written in the law and in the prophets:\" \"And have hope toward God, which they themselves also allow, that there shall be a resurrection of the dead, both of the just and unjust.\" \"And herein do I exercise myself, to have always a conscience void of offence toward God, and toward men.\" Way and heresy probably name a sect or party rather than the later force of heresy: Barnes glosses the word so at verse 5 and takes Paul as admitting he is a Christian while still worshipping his fathers' God; Henry reads worship by Scripture as rule and a conscience void of offence as Paul's aim.",
+      "evidence": "The King James wording of the passage, with the commentators' explanations paraphrased and attributed in the claim.",
+      "id": "clm-acts-13-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "In his defence as presented, Paul says that after many years he came to bring alms to his nation and offerings, found purified in the temple by certain Jews from Asia, neither with multitude nor tumult, who ought to have objected here, or let these say what evil doing they found before the council, except this one voice, touching the resurrection of the dead I am called in question: \"Now after many years I came to bring alms to my nation, and offerings.\" \"Whereupon certain Jews from Asia found me purified in the temple, neither with multitude, nor with tumult.\" \"Who ought to have been here before thee, and object, if they had ought against me.\" \"Or else let these same here say, if they have found any evil doing in me, while I stood before the council,\" \"Except it be for this one voice, that I cried standing among them, Touching the resurrection of the dead I am called in question by you this day.\"",
+      "evidence": "The King James wording of the passage as presented.",
+      "id": "clm-acts-13-006"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Felix, having more perfect knowledge of that way, deferred them until Lysias should come down, commanding a centurion to keep Paul with liberty, forbidding none of his acquaintance to minister or come to him: \"And when Felix heard these things, having more perfect knowledge of that way, he deferred them, and said, When Lysias the chief captain shall come down, I will know the uttermost of your matter.\" \"And he commanded a centurion to keep Paul, and to let him have liberty, and that he should forbid none of his acquaintance to minister or come unto him.\" Deferral probably leaves the case formally open while custody softens: Henry's section reads Felix trembling yet delaying, and the liberty to acquaintance sits beside continued keeping, neither release nor condemnation.",
+      "evidence": "The King James wording of the passage, with the commentators' explanations paraphrased and attributed in the claim.",
+      "id": "clm-acts-13-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] After certain days Felix with Drusilla his wife, a Jewess, heard Paul concerning faith in Christ, and as he reasoned of righteousness, temperance, and judgment to come Felix trembled and put him off to a convenient season, hoping money should be given him to loose Paul and sending oftener, but after two years Porcius Festus came into Felix's room and Felix, willing to shew the Jews a pleasure, left Paul bound: \"And after certain days, when Felix came with his wife Drusilla, which was a Jewess, he sent for Paul, and heard him concerning the faith in Christ.\" \"And as he reasoned of righteousness, temperance, and judgment to come, Felix trembled, and answered, Go thy way for this time; when I have a convenient season, I will call for thee.\" \"He hoped also that money should have been given him of Paul, that he might loose him: wherefore he sent for him the oftener, and communed with him.\" \"But after two years Porcius Festus came into Felix' room: and Felix, willing to shew the Jews a pleasure, left Paul bound.\" Felix's motives and the two years as a dating anchor are unsettled: Henry reads trembling without change, delays dangerous and the convenient season never found to come; Wikipedia sets Felix's desire for a bribe among points of conflict with Rome beside the broader picture of Roman protection and officials clearing the missionaries. Whether delay is conscience, avarice, favour-seeking, or the author's shaping, and what absolute date the succession fixes, are not settled.",
+      "evidence": "The King James wording of the passage, with the differing interpretations paraphrased and attributed in the claim.",
+      "id": "clm-acts-13-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "The narrative presents Festus coming into the province and ascending after three days from Caesarea to Jerusalem, where the high priest and chief of the Jews informed him against Paul and desired the favour of having him sent to Jerusalem, with an ambush laid to kill him on the way. Festus is presented as answering that Paul should be kept at Caesarea and that those who were able should go down and accuse him if there was any wickedness in him: \"Now when Festus was come into the province, after three days he ascended from Caesarea to Jerusalem.\" \"Then the high priest and the chief of the Jews informed him against Paul, and besought him,\" \"And desired favour against him, that he would send for him to Jerusalem, laying wait in the way to kill him.\" \"But Festus answered, that Paul should be kept at Caesarea, and that he himself would depart shortly thither.\" \"Let them therefore, said he, which among you are able, go down with me, and accuse this man, if there be any wickedness in him.\"",
+      "evidence": "The King James wording of the passage as presented.",
+      "id": "clm-acts-13-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "After more than ten days Festus went down to Caesarea and next day on the judgment seat commanded Paul brought, the Jews laying many grievous complaints they could not prove, while he answered, neither against the law of the Jews, neither against the temple, nor yet against Caesar have I offended any thing at all: \"And when he had tarried among them more than ten days, he went down unto Caesarea; and the next day sitting on the judgment seat commanded Paul to be brought.\" \"And when he was come, the Jews which came down from Jerusalem stood round about, and laid many and grievous complaints against Paul, which they could not prove.\" \"While he answered for himself, Neither against the law of the Jews, neither against the temple, nor yet against Caesar, have I offended any thing at all.\" The threefold denial probably maps three counts: Ellicott glosses them as breaking Israel's law, profaning the temple, and disturbing the empire by teaching another king than Caesar.",
+      "evidence": "The King James wording of the passage, with the commentators' explanations paraphrased and attributed in the claim.",
+      "id": "clm-acts-13-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Festus, willing to do the Jews a pleasure, asked wilt thou go up to Jerusalem and there be judged before me, and Paul said I stand at Caesar's judgment seat where I ought to be judged, to the Jews have I done no wrong as thou very well knowest, if worthy of death I refuse not to die but none may deliver me to them, I appeal unto Caesar, and Festus conferred and answered, hast thou appealed unto Caesar, unto Caesar shalt thou go: \"But Festus, willing to do the Jews a pleasure, answered Paul, and said, Wilt thou go up to Jerusalem, and there be judged of these things before me?\" \"Then said Paul, I stand at Caesar's judgment seat, where I ought to be judged: to the Jews have I done no wrong, as thou very well knowest.\" \"For if I be an offender, or have committed any thing worthy of death, I refuse not to die: but if there be none of these things whereof these accuse me, no man may deliver me unto them. I appeal unto Caesar.\" \"Then Festus, when he had conferred with the council, answered, Hast thou appealed unto Caesar? unto Caesar shalt thou go.\" The appeal probably exercises a citizen's right against a biased transfer: Barnes takes Jerusalem as offering neither justice nor favour after plots on Paul's life; Ellicott takes no man may deliver as give up as a favour, Paul preferring the secular to the ecclesiastical tribunal and appealing to the emperor himself. Whether Festus intended a biased transfer or a plausible national tribunal under his own check remains debated; the citizen’s-right reading is probable, not settled.",
+      "evidence": "The King James wording of the passage, with the commentators' explanations paraphrased and attributed in the claim.",
+      "id": "clm-acts-13-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "The narrative presents Agrippa and Bernice coming to Caesarea after some days to salute Festus, and Festus declaring Paul’s cause to the king: a certain man left in bonds by Felix, against whom the chief priests and elders at Jerusalem had informed him, desiring judgment against him. Festus is presented as answering that it was not the manner of the Romans to deliver any man to die before the accused had the accusers face to face and licence to answer for himself: \"And after certain days king Agrippa and Bernice came unto Caesarea to salute Festus.\" \"And when they had been there many days, Festus declared Paul's cause unto the king, saying, There is a certain man left in bonds by Felix:\" \"About whom, when I was at Jerusalem, the chief priests and the elders of the Jews informed me, desiring to have judgment against him.\" \"To whom I answered, It is not the manner of the Romans to deliver any man to die, before that he which is accused have the accusers face to face, and have licence to answer for himself concerning the crime laid against him.\"",
+      "evidence": "The King James wording of the passage as presented.",
+      "id": "clm-acts-13-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Without delay Festus sat and commanded the man brought, the accusers bringing none accusation of such things as he supposed but questions of their own superstition and of one Jesus dead whom Paul affirmed alive, and doubting such questions he asked of Jerusalem, but Paul appealed to Augustus, and Agrippa said I would also hear the man myself, tomorrow thou shalt hear him: \"Therefore, when they were come hither, without any delay on the morrow I sat on the judgment seat, and commanded the man to be brought forth.\" \"Against whom when the accusers stood up, they brought none accusation of such things as I supposed:\" \"But had certain questions against him of their own superstition, and of one Jesus, which was dead, whom Paul affirmed to be alive.\" \"And because I doubted of such manner of questions, I asked him whether he would go to Jerusalem, and there be judged of these matters.\" \"But when Paul had appealed to be reserved unto the hearing of Augustus, I commanded him to be kept till I might send him to Caesar.\" \"Then Agrippa said unto Festus, I would also hear the man myself. To morrow, said he, thou shalt hear him.\" Superstition probably need not be a sneer in Festus's mouth before a Jewish king: Ellicott, on Acts 25:19, glosses Festus as not knowingly using an offensive term to Agrippa, and, on Acts 25:13, takes the salute as formal recognition of the new procurator.",
+      "evidence": "The King James wording of the passage, with the commentators' explanations paraphrased and attributed in the claim.",
+      "id": "clm-acts-13-013"
+    },
+    {
+      "assessment": "probable",
+      "claim": "On the morrow Agrippa and Bernice with great pomp entered the place of hearing with chief captains and principal men, Paul brought forth, and Festus said the multitude of the Jews dealt with him crying he ought not to live, but he found nothing worthy of death and Paul appealed to Augustus, yet he had no certain thing to write to his lord and brought him before Agrippa to have somewhat to write, unreasonable to send a prisoner without signifying the crimes: \"And on the morrow, when Agrippa was come, and Bernice, with great pomp, and was entered into the place of hearing, with the chief captains, and principal men of the city, at Festus' commandment Paul was brought forth.\" \"And Festus said, King Agrippa, and all men which are here present with us, ye see this man, about whom all the multitude of the Jews have dealt with me, both at Jerusalem, and also here, crying that he ought not to live any longer.\" \"But when I found that he had committed nothing worthy of death, and that he himself hath appealed to Augustus, I have determined to send him.\" \"Of whom I have no certain thing to write unto my lord. Wherefore I have brought him forth before you, and specially before thee, O king Agrippa, that, after examination had, I might have somewhat to write.\" \"For it seemeth to me unreasonable to send a prisoner, and not withal to signify the crimes laid against him.\" Great pomp probably carries observed ceremony and the writing problem the hearing's purpose: Ellicott notes the description as probably from an eyewitness of the parade and Festus's nothing worthy of death as an emphatic declaration the indictment had failed. Ellicott’s eyewitness suggestion for the description remains debated, as does any claim about the hearing’s underlying purpose beyond Festus’s stated need for something to write.",
+      "evidence": "The King James wording of the passage, with the commentators' explanations paraphrased and attributed in the claim.",
+      "id": "clm-acts-13-014"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Agrippa permitted Paul to speak for himself, and Paul stretched forth the hand, thinking himself happy to answer before Agrippa, expert in all customs and questions among the Jews, beseeching him to hear patiently: \"Then Agrippa said unto Paul, Thou art permitted to speak for thyself. Then Paul stretched forth the hand, and answered for himself:\" \"I think myself happy, king Agrippa, because I shall answer for myself this day before thee touching all the things whereof I am accused of the Jews:\" \"Especially because I know thee to be expert in all customs and questions which are among the Jews: wherefore I beseech thee to hear me patiently.\" Happy probably joins courtesy without flattery to a strategic aim: Barnes takes the design as vindicating character, helping Festus's report to the emperor, and preaching to Agrippa's household; Ellicott notes frankness with courtesy before one who knew Sadducee and Pharisee expectations. Paul’s inward aim in the courtesy—vindication, help with Festus’s report, preaching, or some mixture—remains debated.",
+      "evidence": "The King James wording of the passage, with the commentators' explanations paraphrased and attributed in the claim.",
+      "id": "clm-acts-13-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] His manner of life from youth at Jerusalem all the Jews know, after the most straitest sect of our religion he lived a Pharisee, and now stands judged for the hope of the promise to the fathers, to which the twelve tribes serving God day and night hope to come, for which hope he is accused, why should it be thought incredible that God should raise the dead: \"My manner of life from my youth, which was at the first among mine own nation at Jerusalem, know all the Jews;\" \"Which knew me from the beginning, if they would testify, that after the most straitest sect of our religion I lived a Pharisee.\" \"And now I stand and am judged for the hope of the promise made of God unto our fathers:\" \"Unto which promise our twelve tribes, instantly serving God day and night, hope to come. For which hope's sake, king Agrippa, I am accused of the Jews.\" \"Why should it be thought a thing incredible with you, that God should raise the dead?\" Hope and resurrection here are unsettled in force: Ellicott takes straitest as most rigid or precise, the same sect word as at 24:5 and 24:14, the promise gathering kingdom expectation and resurrection, and Agrippa as probably allied with Sadducean high priests likely to reject both; Henry reads Paul keeping to the good of his first education and honour given without flattery. How far Agrippa shared the hope Paul claims is not settled.",
+      "evidence": "The King James wording of the passage, with the differing interpretations paraphrased and attributed in the claim.",
+      "id": "clm-acts-13-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "In his defence as presented, Paul says that he had thought he ought to do many things contrary to the name of Jesus of Nazareth, shutting many saints in prison by authority from the chief priests, giving his voice against them when they were put to death, punishing them often in every synagogue, compelling them to blaspheme, and persecuting them even to strange cities: \"I verily thought with myself, that I ought to do many things contrary to the name of Jesus of Nazareth.\" \"Which thing I also did in Jerusalem: and many of the saints did I shut up in prison, having received authority from the chief priests; and when they were put to death, I gave my voice against them.\" \"And I punished them oft in every synagogue, and compelled them to blaspheme; and being exceedingly mad against them, I persecuted them even unto strange cities.\"",
+      "evidence": "The King James wording of the passage as presented.",
+      "id": "clm-acts-13-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Going to Damascus with authority and commission from the chief priests, at midday he saw a light from heaven above the sun shining round about him and them that journeyed with him, all fallen to earth, a voice in the Hebrew tongue, Saul, Saul, why persecutest thou me, it is hard to kick against the pricks, and he said who art thou, Lord, and he said I am Jesus whom thou persecutest: \"Whereupon as I went to Damascus with authority and commission from the chief priests,\" \"At midday, O king, I saw in the way a light from heaven, above the brightness of the sun, shining round about me and them which journeyed with me.\" \"And when we were all fallen to the earth, I heard a voice speaking unto me, and saying in the Hebrew tongue, Saul, Saul, why persecutest thou me? it is hard for thee to kick against the pricks.\" \"And I said, Who art thou, Lord? And he said, I am Jesus whom thou persecutest.\" This conversion retelling beside the accounts in chapters 9 and 22 is unsettled: Wikipedia notes Luke relates the conversion three times as a turning point, the outline grouping 9, 22, and 26 together; Henry reads Paul made a Christian by divine power in full career of sin. Details present here and shaped for Agrippa — midday light above the sun, Hebrew tongue, pricks in the voice itself — are recorded as presented and not harmonised with the other tellings.",
+      "evidence": "The King James wording of the passage, with the differing interpretations paraphrased and attributed in the claim.",
+      "id": "clm-acts-13-018"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Rise and stand, for I have appeared to make thee a minister and witness of things seen and to be shewn, delivering thee from the people and Gentiles to whom now I send thee, to open their eyes and turn them from darkness to light and Satan's power to God, to receive forgiveness and inheritance among the sanctified by faith in me: \"But rise, and stand upon thy feet: for I have appeared unto thee for this purpose, to make thee a minister and a witness both of these things which thou hast seen, and of those things in the which I will appear unto thee;\" \"Delivering thee from the people, and from the Gentiles, unto whom now I send thee,\" \"To open their eyes, and to turn them from darkness to light, and from the power of Satan unto God, that they may receive forgiveness of sins, and inheritance among them which are sanctified by faith that is in me.\" The Gentile commission in the vision itself is unsettled beside Paul's letters: Wikipedia reports agreement on the major outline of Paul's career beside differences over congregations, the Jerusalem offering, Christology, and apostleship, with recent work finding Paul and the author less different than once thought; Henry reads minister by divine authority ordered to preach to the Gentiles. Neither corpus is used to override the other.",
+      "evidence": "The King James wording of the passage, with the differing interpretations paraphrased and attributed in the claim.",
+      "id": "clm-acts-13-019"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Not disobedient to the heavenly vision, he shewed first at Damascus, Jerusalem, Judaea, then to the Gentiles, that they should repent and turn to God with works meet for repentance, for which the Jews caught him in the temple, but helped by God he continues witnessing to small and great, saying none other than prophets and Moses said should come, that Christ should suffer and first rise from the dead and shew light to people and Gentiles: \"Whereupon, O king Agrippa, I was not disobedient unto the heavenly vision:\" \"But shewed first unto them of Damascus, and at Jerusalem, and throughout all the coasts of Judaea, and then to the Gentiles, that they should repent and turn to God, and do works meet for repentance.\" \"For these causes the Jews caught me in the temple, and went about to kill me.\" \"Having therefore obtained help of God, I continue unto this day, witnessing both to small and great, saying none other things than those which the prophets and Moses did say should come:\" \"That Christ should suffer, and that he should be the first that should rise from the dead, and should shew light unto the people, and to the Gentiles.\" Small and great probably bites before Festus and Agrippa: Ellicott takes the English as the best-supported reading, significant spoken before two such men, and not disobedient as not becoming disobedient. The textual reading behind “small and great” and the force of the phrase before Festus and Agrippa remain debated.",
+      "evidence": "The King James wording of the passage, with the commentators' explanations paraphrased and attributed in the claim.",
+      "id": "clm-acts-13-020"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Festus cried Paul thou art beside thyself, much learning doth make thee mad, and Paul said I am not mad most noble Festus but speak words of truth and soberness, the king knoweth these things, none hidden, not done in a corner, king Agrippa believest thou the prophets, I know thou believest: \"And as he thus spake for himself, Festus said with a loud voice, Paul, thou art beside thyself; much learning doth make thee mad.\" \"But he said, I am not mad, most noble Festus; but speak forth the words of truth and soberness.\" \"For the king knoweth of these things, before whom also I speak freely: for I am persuaded that none of these things are hidden from him; for this thing was not done in a corner.\" \"King Agrippa, believest thou the prophets? I know that thou believest.\" Mad probably dismisses learning Festus cannot follow while the appeal shifts to Agrippa's knowledge: Henry reads truth and soberness against unjust censures; Ellicott takes the king's knowledge as twofold, prophets and a movement of more than a quarter century. What Festus meant by madness and what Agrippa already knew, and the motives behind the exchange, remain debated rather than settled.",
+      "evidence": "The King James wording of the passage, with the commentators' explanations paraphrased and attributed in the claim.",
+      "id": "clm-acts-13-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Agrippa said almost thou persuadest me to be a Christian, and Paul said I would to God not only thou but all that hear me this day were both almost and altogether such as I am, except these bonds: \"Then Agrippa said unto Paul, Almost thou persuadest me to be a Christian.\" \"And Paul said, I would to God, that not only thou, but also all that hear me this day, were both almost, and altogether such as I am, except these bonds.\" The sense of “almost” is unsettled: Barnes takes except a very little, Agrippa nearly convinced and candidly avowing the impression, never quite persuaded; Henry reads understanding convinced but heart unchanged, almost far from altogether; Ellicott, at the cost of a familiar text, takes the Greek as in or with a little — little speech, labour, or evidence — a cynical, evasive sneer rather than half-belief, Paul accepting in one sense what was spoken in another. The King James wording stands as printed, and the sense of Agrippa’s reply remains unsettled.",
+      "evidence": "The King James wording of the passage, with the differing interpretations paraphrased and attributed in the claim.",
+      "id": "clm-acts-13-022"
+    },
+    {
+      "assessment": "established",
+      "claim": "The narrative presents the king, the governor, Bernice, and those who sat with them rising and going aside to talk among themselves, saying that Paul did nothing worthy of death or bonds, and Agrippa saying to Festus that he might have been set at liberty if he had not appealed to Caesar: \"And when he had thus spoken, the king rose up, and the governor, and Bernice, and they that sat with them:\" \"And when they were gone aside, they talked between themselves, saying, This man doeth nothing worthy of death or of bonds.\" \"Then said Agrippa unto Festus, This man might have been set at liberty, if he had not appealed unto Caesar.\"",
+      "evidence": "The King James wording of the passage as presented.",
+      "id": "clm-acts-13-023"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "probable",
+      "endChapter": 21,
+      "endVerse": 28,
+      "id": "conn-acts-13-001",
+      "note": "Targets Acts 21:28 (\"Crying out, Men of Israel, help: This is the man, that teacheth all men every where against the people, and the law, and this place: and further brought Greeks also into the temple, and hath polluted this holy place.\"). Greeks brought into the temple and this holy place polluted, beside profane the temple in Acts 24:6. Limits: the earlier cry as presented only; the charge's truth is denied in Acts 24 and unsettled.",
+      "startChapter": 21,
+      "startVerse": 28,
+      "type": "direct-account"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "probable",
+      "endChapter": 23,
+      "endVerse": 6,
+      "id": "conn-acts-13-002",
+      "note": "Targets Acts 23:6 (\"But when Paul perceived that the one part were Sadducees, and the other Pharisees, he cried out in the council, Men and brethren, I am a Pharisee, the son of a Pharisee: of the hope and resurrection of the dead I am called in question.\"). I am a Pharisee, of the hope and resurrection called in question, beside resurrection the one voice in Acts 24:21 and hope in 26:6-8. Limits: council cry only; Sadducee and Pharisee division there is not imported whole.",
+      "startChapter": 23,
+      "startVerse": 6,
+      "type": "direct-account"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "debated",
+      "endChapter": 12,
+      "endVerse": 2,
+      "id": "conn-acts-13-003",
+      "note": "Targets Daniel 12:2 (\"And many of them that sleep in the dust of the earth shall awake, some to everlasting life, and some to shame and everlasting contempt.\"). Many sleeping in dust awake to life or contempt, beside resurrection of just and unjust in Acts 24:15. Limits: thematic background only; Daniel's referent and timing remain unsettled.",
+      "startChapter": 12,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 10,
+      "endVerse": 18,
+      "id": "conn-acts-13-004",
+      "note": "Targets Matthew 10:18 (\"And ye shall be brought before governors and kings for my sake, for a testimony against them and the Gentiles.\"). Brought before governors and kings for a testimony, beside Felix, Festus, and Agrippa in Acts 24-26. Limits: thematic pattern only; no quotation is claimed and the saying's setting remains unsettled.",
+      "startChapter": 10,
+      "startVerse": 18,
+      "type": "thematic"
+    },
+    {
+      "book": "Philippians",
+      "bookId": "philippians",
+      "confidence": "debated",
+      "endChapter": 3,
+      "endVerse": 5,
+      "id": "conn-acts-13-005",
+      "note": "Targets Philippians 3:5 (\"Circumcised the eighth day, of the stock of Israel, of the tribe of Benjamin, an Hebrew of the Hebrews; as touching the law, a Pharisee;\"). As touching the law, a Pharisee, beside straitest sect I lived a Pharisee in Acts 26:5. Limits: Paul's letter self-account only; Acts and letters are not merged into one portrait.",
+      "startChapter": 3,
+      "startVerse": 5,
+      "type": "direct-account"
+    },
+    {
+      "book": "Galatians",
+      "bookId": "galatians",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 13,
+      "id": "conn-acts-13-006",
+      "note": "Targets Galatians 1:13 (\"For ye have heard of my conversation in time past in the Jews' religion, how that beyond measure I persecuted the church of God, and wasted it:\"). Beyond measure I persecuted the church and wasted it, beside saints imprisoned and compelled to blaspheme in Acts 26:10-11. Limits: letter account only; scale and detail beside Acts remain debated.",
+      "startChapter": 1,
+      "startVerse": 13,
+      "type": "direct-account"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "debated",
+      "endChapter": 9,
+      "endVerse": 5,
+      "id": "conn-acts-13-007",
+      "note": "Targets Acts 9:5 (\"And he said, Who art thou, Lord? And the Lord said, I am Jesus whom thou persecutest: it is hard for thee to kick against the pricks.\"). I am Jesus whom thou persecutest, it is hard to kick against the pricks, beside the same words in the voice in Acts 26:14-15. Limits: parallel telling only; placement of the pricks saying differs and tellings are not harmonised.",
+      "startChapter": 9,
+      "startVerse": 5,
+      "type": "direct-account"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "debated",
+      "endChapter": 22,
+      "endVerse": 7,
+      "id": "conn-acts-13-008",
+      "note": "Targets Acts 22:7 (\"And I fell unto the ground, and heard a voice saying unto me, Saul, Saul, why persecutest thou me?\"). I fell to the ground and heard Saul, Saul, why persecutest thou me, beside all fallen and the Hebrew voice in Acts 26:14. Limits: parallel telling only; who fell and what was heard differ in presentation.",
+      "startChapter": 22,
+      "startVerse": 7,
+      "type": "direct-account"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "debated",
+      "endChapter": 9,
+      "endVerse": 15,
+      "id": "conn-acts-13-009",
+      "note": "Targets Acts 9:15 (\"But the Lord said unto him, Go thy way: for he is a chosen vessel unto me, to bear my name before the Gentiles, and kings, and the children of Israel:\"). A chosen vessel to bear my name before Gentiles and kings, beside send thee to the Gentiles in Acts 26:17 and Agrippa hearing. Limits: Ananias is told this in chapter 9 where chapter 26 puts commission in the vision; not harmonised.",
+      "startChapter": 9,
+      "startVerse": 15,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "probable",
+      "endChapter": 11,
+      "endVerse": 26,
+      "id": "conn-acts-13-010",
+      "note": "Targets Acts 11:26 (\"And when he had found him, he brought him unto Antioch. And it came to pass, that a whole year they assembled themselves with the church, and taught much people. And the disciples were called Christians first in Antioch.\"). Disciples called Christians first in Antioch, beside to be a Christian in Acts 26:28. Limits: background for the name only; Agrippa's tone in using it is debated.",
+      "startChapter": 11,
+      "startVerse": 26,
+      "type": "background"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 49,
+      "endVerse": 6,
+      "id": "conn-acts-13-011",
+      "note": "Targets Isaiah 49:6 (\"And he said, It is a light thing that thou shouldest be my servant to raise up the tribes of Jacob, and to restore the preserved of Israel: I will also give thee for a light to the Gentiles, that thou mayest be my salvation unto the end of the earth.\"). A light to the Gentiles, salvation to the end of the earth, beside shew light to people and Gentiles in Acts 26:23. Limits: thematic-prophetic background only; no quotation is claimed in Acts 26 and Isaiah's servant referent remains unsettled.",
+      "startChapter": 49,
+      "startVerse": 6,
+      "type": "prophetic-reference"
+    }
+  ],
+  "date": {
+    "label": "Undated Acts 24:1–26:32",
+    "note": "The text names no author; traditional attribution to Luke the physician and Paul's companion is carried as reception, and dating, the speeches, the we-passages, and the ending are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "acts",
+  "fullRange": {
+    "book": "Acts",
+    "bookId": "acts",
+    "endChapter": 26,
+    "endVerse": 32,
+    "startChapter": 24,
+    "startVerse": 1
+  },
+  "id": "category-acts-almost-thou-persuadest-me-to-be-a-christian",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Acts",
+    "bookId": "acts",
+    "endChapter": 26,
+    "endVerse": 32,
+    "startChapter": 24,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "Acts category 13 (narrativeOrder 370) built from the approved research after source registration. 23 claims ({'debated': 7, 'probable': 11, 'established': 5}), 11 connection objects from 11 connection rows (exact-target), coverage Acts 24:1–26:32. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (7) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-acts",
+    "source-ellicott-commentary-acts",
+    "source-henry-commentary-acts",
+    "source-king-james-version-acts",
+    "source-wikipedia-acts-of-the-apostles"
+  ],
+  "status": "in-review",
+  "title": "Almost Thou Persuadest Me to Be a Christian",
+  "topics": []
+}
