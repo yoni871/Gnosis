@@ -2009,6 +2009,71 @@
       "source": "/biblical-history/luke",
       "destination": "/biblical-history/luke-my-soul-doth-magnify-the-lord",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/john/john-before-abraham-was-i-am",
+      "destination": "/biblical-history/john-before-abraham-was-i-am",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/john/john-except-a-corn-of-wheat-fall",
+      "destination": "/biblical-history/john-except-a-corn-of-wheat-fall",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/john/john-i-am-the-bread-of-life",
+      "destination": "/biblical-history/john-i-am-the-bread-of-life",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/john/john-i-am-the-good-shepherd",
+      "destination": "/biblical-history/john-i-am-the-good-shepherd",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/john/john-i-am-the-resurrection-and-the-life",
+      "destination": "/biblical-history/john-i-am-the-resurrection-and-the-life",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/john/john-i-am-the-way-the-truth-and-the-life",
+      "destination": "/biblical-history/john-i-am-the-way-the-truth-and-the-life",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/john/john-in-the-beginning-was-the-word",
+      "destination": "/biblical-history/john-in-the-beginning-was-the-word",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/john/john-it-is-expedient-for-you-that-i-go-away",
+      "destination": "/biblical-history/john-it-is-expedient-for-you-that-i-go-away",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/john/john-it-is-finished",
+      "destination": "/biblical-history/john-it-is-finished",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/john/john-peace-be-unto-you",
+      "destination": "/biblical-history/john-peace-be-unto-you",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/john/john-wilt-thou-be-made-whole",
+      "destination": "/biblical-history/john-wilt-thou-be-made-whole",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/john/john-ye-must-be-born-again",
+      "destination": "/biblical-history/john-ye-must-be-born-again",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/john",
+      "destination": "/biblical-history/john-in-the-beginning-was-the-word",
+      "permanent": true
     }
   ],
   "rewrites": [
