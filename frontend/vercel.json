@@ -1774,6 +1774,91 @@
       "source": "/biblical-history/malachi",
       "destination": "/biblical-history/malachi-i-have-loved-you-saith-the-lord",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-blessed-are-the-poor-in-spirit",
+      "destination": "/biblical-history/matthew-blessed-are-the-poor-in-spirit",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-come-unto-me",
+      "destination": "/biblical-history/matthew-come-unto-me",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-fishers-of-men",
+      "destination": "/biblical-history/matthew-fishers-of-men",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-five-loaves-and-two-fishes",
+      "destination": "/biblical-history/matthew-five-loaves-and-two-fishes",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-he-is-risen",
+      "destination": "/biblical-history/matthew-he-is-risen",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-hosanna-to-the-son-of-david",
+      "destination": "/biblical-history/matthew-hosanna-to-the-son-of-david",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-not-as-i-will",
+      "destination": "/biblical-history/matthew-not-as-i-will",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-seek-ye-first",
+      "destination": "/biblical-history/matthew-seek-ye-first",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-the-book-of-the-generation",
+      "destination": "/biblical-history/matthew-the-book-of-the-generation",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-the-first-shall-be-last",
+      "destination": "/biblical-history/matthew-the-first-shall-be-last",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-the-kingdom-of-heaven-is-like",
+      "destination": "/biblical-history/matthew-the-kingdom-of-heaven-is-like",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-the-least-of-these",
+      "destination": "/biblical-history/matthew-the-least-of-these",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-the-son-of-man-is-lord",
+      "destination": "/biblical-history/matthew-the-son-of-man-is-lord",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-thy-faith-hath-made-thee-whole",
+      "destination": "/biblical-history/matthew-thy-faith-hath-made-thee-whole",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-upon-this-rock",
+      "destination": "/biblical-history/matthew-upon-this-rock",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-woe-unto-you",
+      "destination": "/biblical-history/matthew-woe-unto-you",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew",
+      "destination": "/biblical-history/matthew-the-book-of-the-generation",
+      "permanent": true
     }
   ],
   "rewrites": [
