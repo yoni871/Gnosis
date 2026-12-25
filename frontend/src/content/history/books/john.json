@@ -1,0 +1,80 @@
+{
+  "entries": [
+    {
+      "bookNote": "John 1:1-2:25 examines In the Beginning Was the Word as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-john-in-the-beginning-was-the-word",
+      "kind": "category",
+      "narrativeOrder": 346
+    },
+    {
+      "bookNote": "John 3:1-4:54 examines Ye Must Be Born Again as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-john-ye-must-be-born-again",
+      "kind": "category",
+      "narrativeOrder": 347
+    },
+    {
+      "bookNote": "John 5:1-6:21 examines Wilt Thou Be Made Whole as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-john-wilt-thou-be-made-whole",
+      "kind": "category",
+      "narrativeOrder": 348
+    },
+    {
+      "bookNote": "John 6:22-7:24 examines I Am the Bread of Life as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-john-i-am-the-bread-of-life",
+      "kind": "category",
+      "narrativeOrder": 349
+    },
+    {
+      "bookNote": "John 7:25-8:59 examines Before Abraham Was, I Am as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-john-before-abraham-was-i-am",
+      "kind": "category",
+      "narrativeOrder": 350
+    },
+    {
+      "bookNote": "John 9:1-10:42 examines I Am the Good Shepherd as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-john-i-am-the-good-shepherd",
+      "kind": "category",
+      "narrativeOrder": 351
+    },
+    {
+      "bookNote": "John 11:1-12:19 examines I Am the Resurrection and the Life as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-john-i-am-the-resurrection-and-the-life",
+      "kind": "category",
+      "narrativeOrder": 352
+    },
+    {
+      "bookNote": "John 12:20-13:38 examines Except a Corn of Wheat Fall as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-john-except-a-corn-of-wheat-fall",
+      "kind": "category",
+      "narrativeOrder": 353
+    },
+    {
+      "bookNote": "John 14:1-15:27 examines I Am the Way, the Truth, and the Life as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-john-i-am-the-way-the-truth-and-the-life",
+      "kind": "category",
+      "narrativeOrder": 354
+    },
+    {
+      "bookNote": "John 16:1-17:26 examines It Is Expedient for You That I Go Away as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-john-it-is-expedient-for-you-that-i-go-away",
+      "kind": "category",
+      "narrativeOrder": 355
+    },
+    {
+      "bookNote": "John 18:1-19:42 examines My Kingdom Is Not of This World as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-john-it-is-finished",
+      "kind": "category",
+      "narrativeOrder": 356
+    },
+    {
+      "bookNote": "John 20:1-21:25 examines These Are Written, That Ye Might Believe as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-john-peace-be-unto-you",
+      "kind": "category",
+      "narrativeOrder": 357
+    }
+  ],
+  "id": "john",
+  "introduction": "John presents the Word made flesh through the Baptist's witness and the first signs, Nicodemus and the Samaritan woman, the pool and the bread of life, the feast disputes and the man born blind, Lazarus and the entry into Jerusalem, the farewell discourses and prayer, the arrest, trials, crucifixion and burial, and the resurrection appearances with the epilogue by the sea. These twelve studies follow the book's narrative movement; they do not claim twelve independently dated historical events. Proposals for the book's authorship and the beloved disciple's identity, its date, its relations to the other Gospels, the signs, the woman taken in adultery at 7:53-8:11, and chapter 21 are carried as debated where the evidence is contested, and biblical testimony is distinguished from later interpretation.",
+  "testament": "NT",
+  "title": "John"
+}
