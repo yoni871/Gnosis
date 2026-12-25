@@ -1,0 +1,328 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, speeches, the we-passage, and the ending are unsettled. Acts names no author, and the “we” voice sails from Acts 27:1 to Rome at Acts 28:16 before giving way to Paul in the third person. Wikipedia's article reports tradition identifying Luke the Evangelist, a doctor who travelled with Paul, though the text does not name its author, critical opinion evenly divided, most scholars regarding the author as Paul's companion beside tensions with the letters, the we passages as eyewitness remaining the most influential interpretation beside objections from differences with Paul's letters, the book usually dated 80–90 with earliest possible date around 62 and some arguing early second century, and Acts ending abruptly without the outcome of Paul's legal troubles, Paul proclaiming under Roman protection. In the notes cited for the voyage and Rome, Barnes, Ellicott, and Henry treat them as Paul’s journey on his appeal; Henry takes the determination to sail as God’s counsel before Festus’s. Eyewitness, source, or literary device for we, and design, interruption, or sequel for the ending, are not settled and no date is assigned.",
+      "evidence": "The positions are paraphrased from Wikipedia, Barnes, Ellicott, and Henry, as attributed in the claim.",
+      "id": "clm-acts-14-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Determined that we should sail into Italy, Paul and certain other prisoners were delivered to Julius, a centurion of Augustus' band, entering a ship of Adramyttium to sail by Asia, Aristarchus a Macedonian of Thessalonica with us, next day touching Sidon where Julius courteously gave Paul liberty to go to friends to refresh himself: \"And when it was determined that we should sail into Italy, they delivered Paul and certain other prisoners unto one named Julius, a centurion of Augustus' band.\" \"And entering into a ship of Adramyttium, we launched, meaning to sail by the coasts of Asia; one Aristarchus, a Macedonian of Thessalonica, being with us.\" \"And the next day we touched at Sidon. And Julius courteously entreated Paul, and gave him liberty to go unto his friends to refresh himself.\" Other prisoners probably differ in class and courteously probably renders a humane adverb: Ellicott glosses both so, Augustus' band as the Sebaste, and Aristarchus as reasonably inferred to have remained through the imprisonment. Aristarchus’s remaining through the imprisonment is Ellicott’s inference and remains debated, as does the precise class distinction among the prisoners.",
+      "evidence": "The King James wording of the passage, with the commentators' explanations paraphrased and attributed in the claim.",
+      "id": "clm-acts-14-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "The voyage narrative, in its “we” voice, presents the party launching from Sidon and sailing under Cyprus because the winds were contrary, crossing the sea of Cilicia and Pamphylia to Myra in Lycia, where the centurion found a ship of Alexandria sailing into Italy and put them aboard. It presents them sailing slowly many days, scarce coming over against Cnidus, sailing under Crete over against Salmone, and hardly passing to the fair havens near Lasea: \"And when we had launched from thence, we sailed under Cyprus, because the winds were contrary.\" \"And when we had sailed over the sea of Cilicia and Pamphylia, we came to Myra, a city of Lycia.\" \"And there the centurion found a ship of Alexandria sailing into Italy; and he put us therein.\" \"And when we had sailed slowly many days, and scarce were come over against Cnidus, the wind not suffering us, we sailed under Crete, over against Salmone;\" \"And, hardly passing it, came unto a place which is called The fair havens; nigh whereunto was the city of Lasea.\"",
+      "evidence": "The King James wording of the passage as presented.",
+      "id": "clm-acts-14-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Much time spent and sailing dangerous, the fast already past, Paul admonished that the voyage would be with hurt and much damage to lading, ship, and lives, but the centurion believed master and owner more, and the haven not commodious to winter, the more part advised to attain Phenice, a haven of Crete toward south west and north west: \"Now when much time was spent, and when sailing was now dangerous, because the fast was now already past, Paul admonished them,\" \"And said unto them, Sirs, I perceive that this voyage will be with hurt and much damage, not only of the lading and ship, but also of our lives.\" \"Nevertheless the centurion believed the master and the owner of the ship, more than those things which were spoken by Paul.\" \"And because the haven was not commodious to winter in, the more part advised to depart thence also, if by any means they might attain to Phenice, and there to winter; which is an haven of Crete, and lieth toward the south west and north west.\" Perceive probably speaks foresight from observation before any angel word: Ellicott takes the tone so, hurt as violent calamity, cargo probably Alexandrian corn for Rome; Henry reads the counsel of God determining Rome before Festus. Whether Paul’s perception was observation, foresight of another kind, or narration shaped toward the later assurance remains debated.",
+      "evidence": "The King James wording of the passage, with the commentators' explanations paraphrased and attributed in the claim.",
+      "id": "clm-acts-14-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The south wind blowing softly, supposing they had obtained their purpose, they loosed and sailed close by Crete, but not long after arose a tempestuous wind called Euroclydon, the ship caught and unable to bear up, let drive, running under Clauda with much work to come by the boat, undergirding the ship, fearing quicksands, strake sail and driven: \"And when the south wind blew softly, supposing that they had obtained their purpose, loosing thence, they sailed close by Crete.\" \"But not long after there arose against it a tempestuous wind, called Euroclydon.\" \"And when the ship was caught, and could not bear up into the wind, we let her drive.\" \"And running under a certain island which is called Clauda, we had much work to come by the boat:\" \"Which when they had taken up, they used helps, undergirding the ship; and, fearing lest they should fall into the quicksands, strake sail, and so were driven.\" Euroclydon is unsettled: Ellicott reports the name nowhere else, wide-wave or broad-billow if genuine and reported from sailors, some best manuscripts giving Euro-aquilo, north-east or east by north, fitting the phenomena, earlier English giving north-east; Barnes takes interpreters much perplexed, probably a hurricane veering about, Mediterranean Levanters, wind and wave in the name. The King James name “Euroclydon” is retained, and which reading is original remains unsettled.",
+      "evidence": "The King James wording of the passage, with the differing interpretations paraphrased and attributed in the claim.",
+      "id": "clm-acts-14-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "The voyage narrative, in its “we” voice, presents the party exceedingly tossed by the tempest, lightening the ship the next day, casting out the tackling with their own hands on the third day, and, with neither sun nor stars appearing for many days and no small tempest lying on them, losing all hope of being saved: \"And we being exceedingly tossed with a tempest, the next day they lightened the ship;\" \"And the third day we cast out with our own hands the tackling of the ship.\" \"And when neither sun nor stars in many days appeared, and no small tempest lay on us, all hope that we should be saved was then taken away.\"",
+      "evidence": "The King James wording of the passage as presented.",
+      "id": "clm-acts-14-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] After long abstinence Paul stood forth, ye should have hearkened and not loosed from Crete, be of good cheer, no loss of life but of the ship, for the angel of God whose I am and whom I serve stood by me saying fear not, thou must be brought before Caesar and God hath given thee all that sail with thee, I believe God it shall be as told me, howbeit we must be cast on a certain island: \"But after long abstinence Paul stood forth in the midst of them, and said, Sirs, ye should have hearkened unto me, and not have loosed from Crete, and to have gained this harm and loss.\" \"And now I exhort you to be of good cheer: for there shall be no loss of any man's life among you, but of the ship.\" \"For there stood by me this night the angel of God, whose I am, and whom I serve,\" \"Saying, Fear not, Paul; thou must be brought before Caesar: and, lo, God hath given thee all them that sail with thee.\" \"Wherefore, sirs, be of good cheer: for I believe God, that it shall be even as it was told me.\" \"Howbeit we must be cast upon a certain island.\" The angel assurance is unsettled in kind: Henry reads divine assurance of safety to those who had not hearkened; Wikipedia treats Acts as historiography with theological aims, focus on the author's programme more than settling historicity, Paul's Rome destination echoing Jesus' Jerusalem. Ellicott's abstinence gloss — reduced rations, cooking near impossible — sits beside the assurance without settling it.",
+      "evidence": "The King James wording of the passage, with the differing interpretations paraphrased and attributed in the claim.",
+      "id": "clm-acts-14-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The fourteenth night come, driven up and down in Adria, about midnight shipmen deemed they drew near country, sounded twenty fathoms and again fifteen, fearing rocks cast four anchors out of the stern and wished for day: \"But when the fourteenth night was come, as we were driven up and down in Adria, about midnight the shipmen deemed that they drew near to some country;\" \"And sounded, and found it twenty fathoms: and when they had gone a little further, they sounded again, and found it fifteen fathoms.\" \"Then fearing lest we should have fallen upon rocks, they cast four anchors out of the stern, and wished for the day.\" Fourteenth probably reckons from leaving the fair havens or the tempest's start, and Adria a wider ancient sea than the modern gulf: Ellicott and Barnes gloss the reckoning and the name so, Barnes placing them near Malta rather than in the Adriatic Gulf. Placing the ship near Malta anticipates the debated identification of Melita in Acts 28:1–2, and the reckoning and the placing remain debated with it.",
+      "evidence": "The King James wording of the passage, with the commentators' explanations paraphrased and attributed in the claim.",
+      "id": "clm-acts-14-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "The narrative presents the shipmen about to flee, letting down the boat under colour of casting anchors from the foreship, Paul warning the centurion and soldiers that unless the shipmen stayed aboard they could not be saved, and the soldiers cutting off the boat’s ropes and letting her fall: \"And as the shipmen were about to flee out of the ship, when they had let down the boat into the sea, under colour as though they would have cast anchors out of the foreship,\" \"Paul said to the centurion and to the soldiers, Except these abide in the ship, ye cannot be saved.\" \"Then the soldiers cut off the ropes of the boat, and let her fall off.\"",
+      "evidence": "The King James wording of the passage as presented.",
+      "id": "clm-acts-14-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Day coming on Paul besought them take meat, this fourteenth day fasting having taken nothing, take meat for your health, not an hair shall fall from any head, took bread, gave thanks to God before all, broke and began to eat, all of good cheer took meat, in all two hundred threescore and sixteen souls, and eaten enough lightened the ship casting wheat into the sea: \"And while the day was coming on, Paul besought them all to take meat, saying, This day is the fourteenth day that ye have tarried and continued fasting, having taken nothing.\" \"Wherefore I pray you to take some meat: for this is for your health: for there shall not an hair fall from the head of any of you.\" \"And when he had thus spoken, he took bread, and gave thanks to God in presence of them all: and when he had broken it, he began to eat.\" \"Then were they all of good cheer, and they also took some meat.\" \"And we were in all in the ship two hundred threescore and sixteen souls.\" \"And when they had eaten enough, they lightened the ship, and cast out the wheat into the sea.\" Health probably means safety or preservation, and the meal probably appointed means beside promised end: Ellicott glosses health so; Henry reads God appointing means, saved by the shipmen's help, beside the end.",
+      "evidence": "The King James wording of the passage, with the commentators' explanations paraphrased and attributed in the claim.",
+      "id": "clm-acts-14-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Day come they knew not the land but discovered a creek with shore to thrust in the ship, took up anchors, loosed rudder bands, hoised mainsail toward shore, falling where two seas met ran aground, forepart stuck, hinder broken by waves, soldiers counselled kill prisoners lest they swim out, but the centurion willing to save Paul kept them, swimmers first to land, rest on boards and broken pieces, all escaped safe: \"And when it was day, they knew not the land: but they discovered a certain creek with a shore, into the which they were minded, if it were possible, to thrust in the ship.\" \"And when they had taken up the anchors, they committed themselves unto the sea, and loosed the rudder bands, and hoised up the mainsail to the wind, and made toward shore.\" \"And falling into a place where two seas met, they ran the ship aground; and the forepart stuck fast, and remained unmoveable, but the hinder part was broken with the violence of the waves.\" \"And the soldiers' counsel was to kill the prisoners, lest any of them should swim out, and escape.\" \"But the centurion, willing to save Paul, kept them from their purpose; and commanded that they which could swim should cast themselves first into the sea, and get to land:\" \"And the rest, some on boards, and some on broken pieces of the ship. And so it came to pass, that they escaped all safe to land.\" Killing prisoners probably reflects guards' liability for escapes: Ellicott notes capital punishment for those in charge who suffered prisoners to escape, explaining the proposal, and the centurion's purpose saving Paul.",
+      "evidence": "The King James wording of the passage, with the commentators' explanations paraphrased and attributed in the claim.",
+      "id": "clm-acts-14-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Escaped, they knew the island was called Melita, and the barbarous people shewed no little kindness, kindling a fire and receiving every one because of present rain and cold: \"And when they were escaped, then they knew that the island was called Melita.\" \"And the barbarous people shewed us no little kindness: for they kindled a fire, and received us every one, because of the present rain, and because of the cold.\" Melita's identity is unsettled, although both commentators cited reject the rival identification: Ellicott takes modern Malta, only island so known to Greeks and Romans, St Paul's Bay agreeing, against Meleda in the Gulf of Venice with no shadow beyond name and Adria; Barnes likewise takes Malta, honey-named, tradition uniform and Syracuse-Rhegium-Puteoli a direct course, the other Melita far out of track. No site is pinned beyond the name given.",
+      "evidence": "The King James wording of the passage, with the differing interpretations paraphrased and attributed in the claim.",
+      "id": "clm-acts-14-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Paul gathering sticks laid them on the fire, a viper out of the heat fastened on his hand, barbarians seeing the venomous beast hang said no doubt this man is a murderer whom vengeance suffereth not to live, he shook it into the fire and felt no harm, and after looking long for swelling or sudden death and seeing none, they changed and said he was a god: \"And when Paul had gathered a bundle of sticks, and laid them on the fire, there came a viper out of the heat, and fastened on his hand.\" \"And when the barbarians saw the venomous beast hang on his hand, they said among themselves, No doubt this man is a murderer, whom, though he hath escaped the sea, yet vengeance suffereth not to live.\" \"And he shook off the beast into the fire, and felt no harm.\" \"Howbeit they looked when he should have swollen, or fallen down dead suddenly: but after they had looked a great while, and saw no harm come to him, they changed their minds, and said that he was a god.\" Viper and verdicts are unsettled: Ellicott notes venomous is not in the Greek, the islanders knowing Paul a prisoner and reading divine government roughly; Barnes takes a torpid viper in the sticks warmed to fasten; Henry reads providence, evil pursuing sinners yet affliction of good men, shaking off temptation. Murderer to god is recorded as presented, neither verdict adopted.",
+      "evidence": "The King James wording of the passage, with the differing interpretations paraphrased and attributed in the claim.",
+      "id": "clm-acts-14-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The narrative presents Publius, the chief man of the island, receiving and lodging the party courteously for three days, his father lying sick of a fever and bloody flux and being healed when Paul entered, prayed, and laid his hands on him, others with diseases coming and being healed, and the islanders honouring them and lading them at departure with necessaries: \"In the same quarters were possessions of the chief man of the island, whose name was Publius; who received us, and lodged us three days courteously.\" \"And it came to pass, that the father of Publius lay sick of a fever and of a bloody flux: to whom Paul entered in, and prayed, and laid his hands on him, and healed him.\" \"So when this was done, others also, which had diseases in the island, came, and were healed:\" \"Who also honoured us with many honours; and when we departed, they laded us with such things as were necessary.\" Whether these healings are historical events, presented signs, or shaped narration remains debated, as with the viper episode immediately before them.",
+      "evidence": "The King James wording of the passage as presented.",
+      "id": "clm-acts-14-014"
+    },
+    {
+      "assessment": "probable",
+      "claim": "After three months they departed in a ship of Alexandria wintered in the isle, whose sign was Castor and Pollux, landing at Syracuse tarried three days, fetched a compass to Rhegium, after one day south wind and next day Puteoli, finding brethren desired to tarry seven days, so toward Rome: \"And after three months we departed in a ship of Alexandria, which had wintered in the isle, whose sign was Castor and Pollux.\" \"And landing at Syracuse, we tarried there three days.\" \"And from thence we fetched a compass, and came to Rhegium: and after one day the south wind blew, and we came the next day to Puteoli:\" \"Where we found brethren, and were desired to tarry with them seven days: and so we went toward Rome.\" Brethren at Puteoli probably shew silent spread beyond record: Ellicott glosses the fact so, and the three months as approximately datable from the fast and fourteen days, and no absolute date is adopted. How the brethren at Puteoli came to be there, and any absolute dating built on the three months, remain debated.",
+      "evidence": "The King James wording of the passage, with the commentators' explanations paraphrased and attributed in the claim.",
+      "id": "clm-acts-14-015"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Brethren hearing came to meet as far as Appii forum and the three taverns, Paul thanked God and took courage, and at Rome the centurion delivered prisoners to the captain of the guard, Paul suffered to dwell by himself with a soldier that kept him: \"And from thence, when the brethren heard of us, they came to meet us as far as Appii forum, and The three taverns: whom when Paul saw, he thanked God, and took courage.\" \"And when we came to Rome, the centurion delivered the prisoners to the captain of the guard: but Paul was suffered to dwell by himself with a soldier that kept him.\" The meeting probably answers news carried during seven days at Puteoli: Ellicott, on Acts 28:15, glosses the seven days as ample time for word to reach Rome and the brethren as perhaps including some greeted in Romans, and, on Acts 28:16, takes Paul’s dwelling by himself with a soldier as a form of free custody; Henry reads Roman Christians unashamed of a prisoner. We ends at Rome as presented. Whether any of the brethren who met Paul were among those greeted in Romans, and how the news travelled, remain debated; the “we” voice ends at Rome as presented, without settling who the narrator was.",
+      "evidence": "The King James wording of the passage, with the commentators' explanations paraphrased and attributed in the claim.",
+      "id": "clm-acts-14-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "In his speech as presented, Paul tells the chief of the Jews that although he had committed nothing against the people or the customs of the fathers he was delivered prisoner from Jerusalem into Roman hands, that the Romans who examined him would have let him go because there was no cause of death in him, that Jewish opposition constrained him to appeal to Caesar without accusing his nation, and that he was bound with his chain for the hope of Israel: \"And it came to pass, that after three days Paul called the chief of the Jews together: and when they were come together, he said unto them, Men and brethren, though I have committed nothing against the people, or customs of our fathers, yet was I delivered prisoner from Jerusalem into the hands of the Romans.\" \"Who, when they had examined me, would have let me go, because there was no cause of death in me.\" \"But when the Jews spake against it, I was constrained to appeal unto Caesar; not that I had ought to accuse my nation of.\" \"For this cause therefore have I called for you, to see you, and to speak with you: because that for the hope of Israel I am bound with this chain.\"",
+      "evidence": "The King James wording of the passage as presented.",
+      "id": "clm-acts-14-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "They said neither letters from Judaea nor brethren shewed harm of thee, but we desire to hear what thou thinkest, for concerning this sect we know every where it is spoken against: \"And they said unto him, We neither received letters out of Judaea concerning thee, neither any of the brethren that came shewed or spake any harm of thee.\" \"But we desire to hear of thee what thou thinkest: for as concerning this sect, we know that every where it is spoken against.\" Sect probably carries the reproach of a party spoken against: Henry glosses true religion called a sect and party, everywhere spoken against, beside Paul's appeal seeking only to clear himself. The exact reproach carried by “sect” in the speakers’ mouths remains debated.",
+      "evidence": "The King James wording of the passage, with the commentators' explanations paraphrased and attributed in the claim.",
+      "id": "clm-acts-14-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "The narrative presents Paul appointing a day on which many came to his lodging, and his expounding and testifying the kingdom of God and persuading them concerning Jesus from the law of Moses and the prophets from morning until evening, with some believing the things spoken and some not believing: \"And when they had appointed him a day, there came many to him into his lodging; to whom he expounded and testified the kingdom of God, persuading them concerning Jesus, both out of the law of Moses, and out of the prophets, from morning till evening.\" \"And some believed the things which were spoken, and some believed not.\"",
+      "evidence": "The King James wording of the passage as presented.",
+      "id": "clm-acts-14-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Agreed not among themselves they departed after Paul spoke one word, well spake the Holy Ghost by Esaias to our fathers, go to this people, hearing ye shall hear and not understand, seeing ye shall see and not perceive, heart waxed gross, ears dull, eyes closed, lest they understand and be converted and healed, be it known salvation of God is sent to Gentiles and they will hear it: \"And when they agreed not among themselves, they departed, after that Paul had spoken one word, Well spake the Holy Ghost by Esaias the prophet unto our fathers,\" \"Saying, Go unto this people, and say, Hearing ye shall hear, and shall not understand; and seeing ye shall see, and not perceive:\" \"For the heart of this people is waxed gross, and their ears are dull of hearing, and their eyes have they closed; lest they should see with their eyes, and hear with their ears, and understand with their heart, and should be converted, and I should heal them.\" \"Be it known therefore unto you, that the salvation of God is sent unto the Gentiles, and that they will hear it.\" The Isaiah word and Gentile turn are unsettled in scope: Wikipedia takes Luke-Acts' central theme as message sent to Gentiles because of Jewish rejection, introduced early and repeated to the end of the earth, beside ambivalence affirming Jesus' Jewish identity; Henry reads some wrought upon and others hardened, shutting their eyes. The quotation's original referent is not settled by its use here.",
+      "evidence": "The King James wording of the passage, with the differing interpretations paraphrased and attributed in the claim.",
+      "id": "clm-acts-14-020"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] When he had said these words, the Jews departed and had great reasoning among themselves: \"And when he had said these words, the Jews departed, and had great reasoning among themselves.\" This verse's textual standing is unsettled: Ellicott reports the whole verse wanting in many earliest manuscripts and versions, inserted either by a transcriber or by the historian in a revised copy to avoid abruptness from verse 28 to 30, confirming some converted; Barnes notes it missing in the Syriac and some Greek manuscripts and supposed spurious by some editors, taking great reasoning as believers and unbelievers debating; Henry reads reasoning among themselves without reasoning aright. The King James verse numbering is retained, and whether the disputed words are original remains unsettled.",
+      "evidence": "The King James wording of the passage, with the differing interpretations paraphrased and attributed in the claim.",
+      "id": "clm-acts-14-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Paul dwelt two whole years in his own hired house, received all that came in, preaching the kingdom of God and teaching things concerning the Lord Jesus Christ with all confidence, no man forbidding him: \"And Paul dwelt two whole years in his own hired house, and received all that came in unto him,\" \"Preaching the kingdom of God, and teaching those things which concern the Lord Jesus Christ, with all confidence, no man forbidding him.\" The ending as a whole remains debated: Wikipedia reports Acts concluding with imprisonment awaiting trial, ending abruptly without outcome of Paul's legal troubles, proclaiming under Roman protection; Henry reads taking leave of Paul in bonds yet undisturbed liberty two years, no man forbidding, Jews without authority here and Rome not yet treating Christianity as crime. Design, interruption, or intended sequel, and any trial outcome or death beyond Rome, are not settled and none is supplied.",
+      "evidence": "The King James wording of the passage, with the differing interpretations paraphrased and attributed in the claim.",
+      "id": "clm-acts-14-022"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "debated",
+      "endChapter": 16,
+      "endVerse": 10,
+      "id": "conn-acts-14-001",
+      "note": "Targets Acts 16:10 (\"And after he had seen the vision, immediately we endeavoured to go into Macedonia, assuredly gathering that the Lord had called us for to preach the gospel unto them.\"). Immediately we endeavoured to go into Macedonia, beside we should sail into Italy in Acts 27:1. Limits: earlier we-passage only; eyewitness, source, or device is debated and not settled by repetition.",
+      "startChapter": 16,
+      "startVerse": 10,
+      "type": "direct-account"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 8,
+      "id": "conn-acts-14-002",
+      "note": "Targets Acts 1:8 (\"But ye shall receive power, after that the Holy Ghost is come upon you: and ye shall be witnesses unto me both in Jerusalem, and in all Judaea, and in Samaria, and unto the uttermost part of the earth.\"). Witnesses in Jerusalem, Judaea, Samaria, and uttermost earth, beside Rome reached in Acts 28:16. Limits: programme echo only; whether Rome fulfils uttermost part is debated.",
+      "startChapter": 1,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Jonah",
+      "bookId": "jonah",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 4,
+      "id": "conn-acts-14-003",
+      "note": "Targets Jonah 1:4 (\"But the LORD sent out a great wind into the sea, and there was a mighty tempest in the sea, so that the ship was like to be broken.\"). Great wind and mighty tempest, ship like to be broken, beside Euroclydon and ship broken in Acts 27:14,41. Limits: thematic storm echo only; Jonah's flight and lots are not imported.",
+      "startChapter": 1,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 107,
+      "endVerse": 25,
+      "id": "conn-acts-14-004",
+      "note": "Targets Psalms 107:25 (\"For he commandeth, and raiseth the stormy wind, which lifteth up the waves thereof.\"). He commandeth and raiseth the stormy wind lifting waves, beside tempest and waves breaking the hinder part in Acts 27. Limits: thematic background only; no quotation is claimed.",
+      "startChapter": 107,
+      "startVerse": 25,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Corinthians",
+      "bookId": "2-corinthians",
+      "confidence": "debated",
+      "endChapter": 11,
+      "endVerse": 25,
+      "id": "conn-acts-14-005",
+      "note": "Targets 2 Corinthians 11:25 (\"Thrice was I beaten with rods, once was I stoned, thrice I suffered shipwreck, a night and a day I have been in the deep;\"). Thrice suffered shipwreck, a night and day in deep, beside this shipwreck in Acts 27. Limits: letter catalogue only; whether this wreck is among the three is not settled and chronology is not harmonised.",
+      "startChapter": 11,
+      "startVerse": 25,
+      "type": "direct-account"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "debated",
+      "endChapter": 16,
+      "endVerse": 18,
+      "id": "conn-acts-14-006",
+      "note": "Targets Mark 16:18 (\"They shall take up serpents; and if they drink any deadly thing, it shall not hurt them; they shall lay hands on the sick, and they shall recover.\"). They shall take up serpents and not be hurt, lay hands on sick and recover, beside viper shaken off and healings in Acts 28:5-9. Limits: thematic parallel only; the target's own textual standing remains unsettled.",
+      "startChapter": 16,
+      "startVerse": 18,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 10,
+      "endVerse": 19,
+      "id": "conn-acts-14-007",
+      "note": "Targets Luke 10:19 (\"Behold, I give unto you power to tread on serpents and scorpions, and over all the power of the enemy: and nothing shall by any means hurt you.\"). Power to tread on serpents and scorpions, nothing hurt you, beside felt no harm in Acts 28:5. Limits: thematic echo only; no quotation is claimed.",
+      "startChapter": 10,
+      "startVerse": 19,
+      "type": "thematic"
+    },
+    {
+      "book": "Romans",
+      "bookId": "romans",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 15,
+      "id": "conn-acts-14-008",
+      "note": "Targets Romans 1:15 (\"So, as much as in me is, I am ready to preach the gospel to you that are at Rome also.\"). Ready to preach the gospel to you at Rome also, beside preaching in hired house in Acts 28:30-31. Limits: letter intention only; arrival as prisoner beside ready coming is not harmonised.",
+      "startChapter": 1,
+      "startVerse": 15,
+      "type": "direct-account"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 6,
+      "endVerse": 9,
+      "id": "conn-acts-14-009",
+      "note": "Targets Isaiah 6:9 (\"And he said, Go, and tell this people, Hear ye indeed, but understand not; and see ye indeed, but perceive not.\"). Hear ye indeed but understand not, see but perceive not, beside hearing ye shall hear and not understand in Acts 28:26. Limits: cited source as presented; wording differs and original referent remains unsettled.",
+      "startChapter": 6,
+      "startVerse": 9,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 6,
+      "endVerse": 10,
+      "id": "conn-acts-14-010",
+      "note": "Targets Isaiah 6:10 (\"Make the heart of this people fat, and make their ears heavy, and shut their eyes; lest they see with their eyes, and hear with their ears, and understand with their heart, and convert, and be healed.\"). Heart fat, ears heavy, eyes shut, lest convert and be healed, beside heart waxed gross in Acts 28:27. Limits: cited source as presented; gross for fat and closed eyes differ, referent not settled.",
+      "startChapter": 6,
+      "startVerse": 10,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "debated",
+      "endChapter": 13,
+      "endVerse": 46,
+      "id": "conn-acts-14-011",
+      "note": "Targets Acts 13:46 (\"Then Paul and Barnabas waxed bold, and said, It was necessary that the word of God should first have been spoken to you: but seeing ye put it from you, and judge yourselves unworthy of everlasting life, lo, we turn to the Gentiles.\"). Seeing ye put it from you, lo we turn to the Gentiles, beside salvation sent to Gentiles in Acts 28:28. Limits: earlier turn at Pisidian Antioch only; pattern and finality are debated.",
+      "startChapter": 13,
+      "startVerse": 46,
+      "type": "direct-account"
+    },
+    {
+      "book": "Colossians",
+      "bookId": "colossians",
+      "confidence": "debated",
+      "endChapter": 4,
+      "endVerse": 14,
+      "id": "conn-acts-14-012",
+      "note": "Targets Colossians 4:14 (\"Luke, the beloved physician, and Demas, greet you.\"). Luke, the beloved physician, greet you, beside unnamed we in Acts 27:1-28:16. Limits: background for traditional identification only; authorship is debated and we does not name Luke.",
+      "startChapter": 4,
+      "startVerse": 14,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Undated Acts 27:1–28:31",
+    "note": "The text names no author; traditional attribution to Luke the physician and Paul's companion is carried as reception, and dating, the speeches, the we-passages, and the ending are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "acts",
+  "fullRange": {
+    "book": "Acts",
+    "bookId": "acts",
+    "endChapter": 28,
+    "endVerse": 31,
+    "startChapter": 27,
+    "startVerse": 1
+  },
+  "id": "category-acts-no-man-forbidding-him",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Acts",
+    "bookId": "acts",
+    "endChapter": 28,
+    "endVerse": 31,
+    "startChapter": 27,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "Acts category 14 (narrativeOrder 371) built from the approved research after source registration. 22 claims ({'debated': 10, 'probable': 7, 'established': 5}), 12 connection objects from 12 connection rows (exact-target), coverage Acts 27:1–28:31. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (11) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-acts",
+    "source-ellicott-commentary-acts",
+    "source-henry-commentary-acts",
+    "source-king-james-version-acts",
+    "source-wikipedia-acts-of-the-apostles"
+  ],
+  "status": "in-review",
+  "title": "No Man Forbidding Him",
+  "topics": []
+}
