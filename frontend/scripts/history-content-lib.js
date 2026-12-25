@@ -935,6 +935,11 @@ const TITLE_COLLISION_ALLOWLIST = new Set([
     // source. The id check still applies. (Flagged C1 deviation: one
     // allowlist line in the shared gate lib, added by the John batch PR.)
     "source-wikipedia-gospel-of-john",
+    // Acts: "Acts of the Apostles" is ordinary published prose naming the
+    // book — not a citation of the Wikipedia Acts of the Apostles source.
+    // The id check still applies. (Flagged C1 deviation: one allowlist
+    // line in the shared gate lib, added by the Acts batch PR.)
+    "source-wikipedia-acts-of-the-apostles",
 ]);
 
 // A non-published title is a leak signal only as a whole phrase on word
