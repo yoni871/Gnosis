@@ -1,0 +1,280 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] The Gospel text is anonymous, and traditional reception identifies its author as Luke, evangelist, doctor, and travelling companion of Paul, first recorded, in Wikipedia's account, by Irenaeus. Scholars in that account largely agree that the Gospel and Acts share an author, most critical scholars maintain a travelling companion while others cite differences with the Pauline epistles, and Barnes argues companion authorship from the we passages and Acts 1:1 with a date before Paul's death. Dating is most commonly placed at AD 80–90 with some second-century proposals, and synoptic relations are argued between Mark with a second source, use of Matthew, and Farrer or Matthean Posteriority alternatives. None of these questions is settled here.",
+      "evidence": "Wikipedia's account and Barnes's preface supply the positions attributed in the claim, and the passage itself names no author.",
+      "id": "clm-luke-08-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] After these things Jesus appoints other seventy also and sends them two and two before his face into every city and place where he himself would come. Ellicott reports manuscript evidence preponderating for seventy over seventy-two and canvasses significance in elders, the Sanhedrin, the nations, and Gentiles, while Henry canvasses elders, Elim, translators, and the Sanhedrin, and Barnes reads the seventy as appointed for a temporary object of preparing places for Jesus' coming, perhaps with reference to the seventy elders under Moses. Ellicott also notes the omission of any ban on Gentile or Samaritan entry and the omission of this mission by Matthew and Mark. The number, its significance, and the omissions remain debated.",
+      "evidence": "The evidence is the presented sending, and positions attributed.",
+      "id": "clm-luke-08-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus says that the harvest is great and the labourers few, so the seventy are to pray the Lord of the harvest to send labourers, and he sends them as lambs among wolves with neither purse nor scrip nor shoes and with a charge to salute no man by the way. Ellicott treats the harvest saying as repeated teaching, Henry reads the salute charge through haste and the business in hand, and Barnes explains that oriental salutations were long and formal and would delay an urgent mission. Henry also presents the seventy as harbingers sent to places where Jesus would come, to heal and to publish the kingdom.",
+      "evidence": "The evidence is the presented charge.",
+      "id": "clm-luke-08-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Into whatever house the seventy enter they are first to say, Peace be to this house, and if the son of peace is there their peace rests on it and otherwise returns to them, and in the same house they are to eat and drink what is given because the labourer is worthy of his hire and they are not to go from house to house. Ellicott calls the peace form peculiar and infers from Paul's later quotation of the labourer saying as scripture an early recognition of Luke's writing, while Henry reads the hire as justice rather than charity and the eating as without niceness about diet. That early-recognition inference is Ellicott's and remains debated rather than settled.",
+      "evidence": "The evidence is the presented hospitality wage.",
+      "id": "clm-luke-08-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Into whatever city receives them the seventy are to eat what is set before them, heal the sick, and say that the kingdom of God is come nigh, and where a city does not receive them they are to wipe off even its dust in the streets while still saying that the kingdom is come nigh. Ellicott calls the kingdom come nigh form peculiar, and Henry reads the dust as a witness and the eating against traditions about meat. Reception and rejection therefore carry the same announcement in different forms.",
+      "evidence": "The evidence is the presented reception rejection.",
+      "id": "clm-luke-08-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus says it shall be more tolerable in that day for Sodom than for a rejecting city, pronounces woe on Chorazin and Bethsaida because Tyre and Sidon would have repented in sackcloth and ashes, and says Capernaum exalted to heaven shall be thrust down to hell. Ellicott prefers repeated teaching to a single saying misplaced, Henry stresses privileges making exaltation and thrusting down answerable, and the related Matthew woes on Sodom and Chorazin stand in a different setting. Whether the woes were spoken once, misplaced, or repeated remains debated.",
+      "evidence": "The evidence is the presented woes, and placement open.",
+      "id": "clm-luke-08-006"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus says that whoever hears the seventy hears him, whoever despises them despises him, and whoever despises him despises the one who sent him. Henry reads the saying as a chain of ambassadors who are heard or despised in the person of their sender.",
+      "evidence": "The evidence is the presented saying.",
+      "id": "clm-luke-08-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The seventy return again with joy saying that even the devils are subject to them through Jesus' name, and he answers that he beheld Satan as lightning fall from heaven. Ellicott canvasses a continuous beginning of conquest, a Jewish belief, and a possible fall, Henry canvasses a sudden visible earnest, idolatry, angels, pride, and caution, and Barnes reads the lightning as rapidity, with devils departing immediately at the disciples' command. The timing and literal sense of Satan's fall remain debated.",
+      "evidence": "The evidence is the presented return saying.",
+      "id": "clm-luke-08-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus gives the seventy power to tread on serpents and scorpions and over all the power of the enemy so that nothing shall hurt them, yet he redirects their rejoicing from spirits being subject to their names being written in heaven. Ellicott associates the treading with a psalm, weighs literal and spiritual senses with Paul's viper as the only literal kernel, reports better manuscripts omitting rather, and leaves forfeiture of written names open, while Henry reads offensive and defensive power and rejoicing in election, adoption, gifts, and grace with Judas remembered. Barnes reads serpents and scorpions as preservation from danger and names written in heaven as citizenship in a register. The literal scope and the names saying remain debated.",
+      "evidence": "The evidence is the presented power rejoicing correction.",
+      "id": "clm-luke-08-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] In that hour Jesus rejoices in spirit and thanks the Father that these things are hid from the wise and prudent and revealed to babes, and he says that all things are delivered to him by the Father and that Father and Son know one another and the Son reveals the Father to whom he will. Ellicott notes a distinctive rejoicing word shared with the Magnificat, a common source with Matthew, and sovereignty against philosophers and rabbis, while Henry reads the delivered things through trusteeship. The source relation of the thanksgiving remains debated.",
+      "evidence": "The evidence is the presented thanksgiving.",
+      "id": "clm-luke-08-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus turns to his disciples and says privately that blessed are the eyes that see the things they see, because many prophets and kings desired to see and hear those things and did not. Ellicott treats the saying as repeated teaching with a form difference between prophets and righteous, and Henry stresses the desire of those who went before. The blessing is therefore presented as a private word to the disciples after the return of the seventy.",
+      "evidence": "The evidence is the presented private blessing.",
+      "id": "clm-luke-08-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A certain lawyer stands up and tempts Jesus, asking what he shall do to inherit eternal life, and Jesus turns him to what is written in the law and how he reads it. The lawyer answers with love of the Lord with heart, soul, strength, and mind and love of neighbour as self, and Jesus says he has answered right and that doing this he shall live. Ellicott reads the test as not necessarily hostile and perhaps Socratic, Henry reads tempting more sharply, and Barnes reads it as feigned desire to be instructed in order to perplex. The Deuteronomy and Leviticus wording behind the answer and Matthew's second commandment stand in the related passages, and the lawyer's motive remains debated.",
+      "evidence": "The evidence is the presented question answer.",
+      "id": "clm-luke-08-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The lawyer, willing to justify himself, asks who his neighbour is. Ellicott reports limits drawn at village, synagogue, Pharisees, and Israelites and a conscience at work in the question, Henry reports teachers who made neighbour exclude Gentiles, and Barnes reads a Pharisaic restriction of neighbour to Jews only with the lawyer ready to affirm his own discharge of duty. The scope of neighbour in the question therefore remains debated.",
+      "evidence": "The evidence is the presented self-justifying question.",
+      "id": "clm-luke-08-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A certain man goes down from Jerusalem to Jericho, falls among thieves who strip and wound him and leave him half dead, and a priest and then a Levite see him and pass by on the other side. Ellicott allows that the story may be actual history, describes a rocky road of miles with robber caves and a bloody way in Jerome, and canvasses priestly service at Jericho, trouble, peril, and corpse defilement as motives, while Henry treats it as a matter of fact lately happened with resident courses of priests. Ellicott also notes the Levite as found only in this Gospel here and as coming and looking, better and worse than the priest. Whether the story is fact or parable and what motives moved the passers-by remain debated.",
+      "evidence": "The evidence is the presented road passers, and motives attributed.",
+      "id": "clm-luke-08-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A certain Samaritan on his journey comes where the wounded man is, has compassion, binds his wounds pouring in oil and wine, sets him on his own beast, brings him to an inn, takes care of him, and next day gives the host two pence with a promise to repay whatever more is spent. Ellicott reads the Samaritan as a hated alien whose human feeling crosses heresy and enmity, explains oil and wine as primitive surgery, the inn as hostelry rather than caravanserai, and two pence as denarii with open credit, while Henry reads active surgery, business, sacrifice, and mercy. Barnes likewise stresses that a Samaritan, of a nation most hateful to the Jews in his phrasing, overcame hostility and shewed neighbourly kindness. The identifications built on these details remain debated, and the related Chronicles wording about anointing and carrying the feeble on asses to Jericho is thematic rather than an event identification.",
+      "evidence": "The evidence is the presented mercy care credit.",
+      "id": "clm-luke-08-015"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus asks which of the three was neighbour to the man who fell among thieves, the lawyer answers the one who shewed mercy, and Jesus says, Go, and do thou likewise. Ellicott reads the question as reversed, so that the Samaritan becomes neighbour to the Jew reciprocally after the village repulse, and takes the main lesson as refusing casuistry, while Henry notes that the lawyer would not say Samaritan and Barnes reads the same reluctance as Jewish prejudice that would not name him. The allegorical reading of Christ as Samaritan with traveller, inn, host, and pence in Ellicott and Henry is attributed reception only and is not adopted.",
+      "evidence": "The evidence is the presented reversal command.",
+      "id": "clm-luke-08-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] As they go, Jesus enters a certain village where a woman named Martha receives him into her house, and her sister Mary sits at his feet and hears his word while Martha is cumbered about much serving and asks whether he does not care that her sister has left her to serve alone. Ellicott infers Bethany from reticence about Lazarus, explains Martha's name from Aramaic, and reads cumbered as distracted by an honoured guest and servants, while Henry and Barnes both present Martha as housekeeper or mistress of the house, Barnes adding that she was possibly a widow with Lazarus and Mary living with her. The village identity and the household reconstruction remain debated beyond the presented village and sisters.",
+      "evidence": "The evidence is the presented house sisters.",
+      "id": "clm-luke-08-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus answers, Martha, Martha, thou art careful and troubled about many things, but one thing is needful, and Mary has chosen that good part which shall not be taken away from her. Ellicott canvasses a variant of few things or one, a literal dish against spiritual love, and an active and contemplative reception that he calls only partly true because Martha's activity was not Christian activity and Mary's contemplation had singleness, while Henry reads not one dish but oneness of love to Christ and Barnes reads the one thing as religion or piety and the good part as an interest in the kingdom. The related psalm of one thing desired and Matthew's seek first the kingdom are thematic, and the reading and its reception remain debated rather than settled as active against contemplative.",
+      "evidence": "The evidence is the presented answer variant.",
+      "id": "clm-luke-08-018"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Traditional reception includes Wikipedia's report that Marcion's shorter gospel omitted the Good Samaritan while the majority view there treats Marcion as editing Luke, together with the allegorical Samaritan reception in Ellicott and Henry. These are carried as dated reception only, because the presented lesson is mercy and the omission is not an identification of the parable's figures.",
+      "evidence": "Wikipedia's account and the commentaries on this chapter supply the reception attributed in the claim.",
+      "id": "clm-luke-08-019"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "Unknown: the names of the seventy and their cities, the lawyer's name, the names of the man, priest, Levite, and Samaritan, the place of the inn, the village name as presented, the dates, and complete variant, reception, and site registers are not given in Luke's account or in Wikipedia's account of the Gospel.",
+      "evidence": "Neither Luke's account nor Wikipedia's account of the Gospel gives these particulars.",
+      "id": "clm-luke-08-020"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 10,
+      "endVerse": 15,
+      "id": "conn-luke-08-001",
+      "note": "Matthew 10:15 reads, \"It shall be more tolerable for the land of Sodom and Gomorrha in the day of judgment, than for that city\". Luke 10:12 presents it as more tolerable for Sodom in that day, and the placement of the woe remains debated.",
+      "startChapter": 10,
+      "startVerse": 15,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 11,
+      "endVerse": 21,
+      "id": "conn-luke-08-002",
+      "note": "Matthew 11:21 reads, \"Woe unto thee, Chorazin! woe unto thee, Bethsaida! for if the mighty works, which were done in you, had been done in Tyre and Sidon, they would have repented\". Luke 10:13 presents the same woes inside the mission charge, and whether they were repeated or misplaced remains debated.",
+      "startChapter": 11,
+      "startVerse": 21,
+      "type": "background"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 5,
+      "id": "conn-luke-08-003",
+      "note": "Deuteronomy 6:5 reads, \"thou shalt love the LORD thy God with all thine heart, and with all thy soul, and with all thy might\". Luke 10:27 adds strength and mind and joins neighbour to the command, and the lawyer's wording is recorded against the law he reads.",
+      "startChapter": 6,
+      "startVerse": 5,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "debated",
+      "endChapter": 19,
+      "endVerse": 18,
+      "id": "conn-luke-08-004",
+      "note": "Leviticus 19:18 reads, \"thou shalt love thy neighbour as thyself: I am the LORD\". Luke 10:27–29 joins neighbour love to the lawyer's self-justifying question about who his neighbour is, and that scope remains debated.",
+      "startChapter": 19,
+      "startVerse": 18,
+      "type": "thematic"
+    },
+    {
+      "book": "Hosea",
+      "bookId": "hosea",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 6,
+      "id": "conn-luke-08-005",
+      "note": "Hosea 6:6 reads, \"I desired mercy, and not sacrifice; and the knowledge of God more than burnt offerings\". Luke 10:37 presents the one who shewed mercy and the command to go and do likewise, and the connection is thematic through mercy.",
+      "startChapter": 6,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "confidence": "probable",
+      "endChapter": 28,
+      "endVerse": 15,
+      "id": "conn-luke-08-006",
+      "note": "2 Chronicles 28:15 reads, \"anointed them, and carried all the feeble of them upon asses, and brought them to Jericho\". Luke 10:34 presents oil and wine, the Samaritan's own beast, and an inn, and the echo is thematic rather than an event identity.",
+      "startChapter": 28,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 22,
+      "endVerse": 39,
+      "id": "conn-luke-08-007",
+      "note": "Matthew 22:39 reads, \"Thou shalt love thy neighbour as thyself\". Luke's lawyer joins neighbour love to the eternal life question, and the setting difference is recorded.",
+      "startChapter": 22,
+      "startVerse": 39,
+      "type": "background"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 27,
+      "endVerse": 4,
+      "id": "conn-luke-08-008",
+      "note": "Psalms 27:4 reads, \"One thing have I desired of the LORD, that will I seek after; that I may dwell in the house of the LORD\". Luke 10:42 presents one thing needful and the good part, and the connection is thematic.",
+      "startChapter": 27,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 33,
+      "id": "conn-luke-08-009",
+      "note": "Matthew 6:33 reads, \"seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you\". Luke 10:41–42 presents many things against one thing needful, and the connection is a thematic priority.",
+      "startChapter": 6,
+      "startVerse": 33,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Luke 10:1–42",
+    "note": "The text is anonymous, with traditional attribution to Luke, a doctor who travelled with Paul in the Irenaeus tradition, carried as reception; dating, Luke–Acts unity, and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "luke",
+  "fullRange": {
+    "book": "Luke",
+    "bookId": "luke",
+    "endChapter": 10,
+    "endVerse": 42,
+    "startChapter": 10,
+    "startVerse": 1
+  },
+  "id": "category-luke-go-and-do-thou-likewise",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Luke",
+    "bookId": "luke",
+    "endChapter": 10,
+    "endVerse": 42,
+    "startChapter": 10,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "Category LK08 (narrativeOrder 335) built from dossier 08_go-and-do-thou-likewise.md. 20 claims (0 established / 5 probable / 13 debated / 1 unknown / 1 traditional), 9 connection objects from 9 rows under exact-target splitting (5 probable, 4 debated preserved), coverage Luke 10:1-42 (42 verses). primaryScripture Luke 10:1-42 is the full range; fullRange 10:1-10:42. Sources 5, appendix-cited only, in first-citation order; Barnes preface and chapter keys fold to the one Barnes registry entry. The other-book King James key (12 appendix sites) stripped with no registry citation; prose already naming Matthew, Deuteronomy and Leviticus and Matthew, the psalm and Matthew, Matthew, and Hosea, or Luke-only, at 10 sites, descriptive attribution inserted at 2 sites (2 Chronicles twice). Authorship, dating, Luke–Acts unity, and synoptic relations, seventy against seventy-two, son of peace and hire, woes placement, Satan falling, serpents and names written, thanksgiving source relation, lawyer's intent and neighbour scope, fact or parable and motives, Samaritan mercy details, village identity, and one thing variant preserved debated, never settled; names of the seventy, lawyer, road figures, inn, and village held unknown, Marcion and allegorical Samaritan reception traditional. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-luke",
+    "source-ellicott-commentary-luke",
+    "source-henry-commentary-luke",
+    "source-barnes-notes-luke",
+    "source-wikipedia-gospel-of-luke"
+  ],
+  "status": "in-review",
+  "title": "Go, and Do Thou Likewise",
+  "topics": []
+}
