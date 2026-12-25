@@ -1,0 +1,370 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, dating, Luke–Acts unity, and synoptic relations are not settled. The text itself is anonymous and does not name its author; tradition first recorded by Irenaeus identifies the writer as Luke, a doctor who travelled with Paul, and scholars largely agree the Gospel and Acts share an author, while most critical scholars in the Wikipedia *Gospel of Luke* article maintain the author was a travelling companion of Paul and others cite differences with the Pauline epistles. That article reports a most common dating around AD 80–90, a number of recent scholars supporting a second-century date, and arguments against late dating from silence about Rome's burning, persecution, and Jerusalem's destruction. It reports Luke used Mark, the two-source hypothesis positing Q as well, and a growing number contending Luke used Matthew instead, with Farrer and Matthean Posteriority alternatives dispensing with Q. Barnes's preface, as presented, holds little is certainly known of time, place, or author, while arguing the writer was Paul's companion and wrote before Paul's death. No author, calendar date, unity verdict, or direction of dependence is asserted; the date remains unknown.",
+      "evidence": "King James text of the range; positions from the Wikipedia article and Barnes preface.",
+      "id": "clm-luke-01-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The prologue presents many who have taken in hand to set forth in order a declaration of things most surely believed, delivered by eyewitnesses and ministers of the word, and the writer, having had perfect understanding of all things from the very first, writing in order to most excellent Theophilus that he might know the certainty of the things wherein he had been instructed. Barnes reads the many as writers of fragmentary accounts rather than the other evangelists, the writer tracing everything to its source without professing to have seen it, and Theophilus as a real individual of rank, probably a distinguished Roman or Greek convert, whose identity is unknown; the Wikipedia article reports the name means lover of God, could refer to any Christian, and is most often taken as a convert and literary patron. Who Theophilus was, and what the many wrote, are debated and not settled.",
+      "evidence": "King James text of the range; Barnes on 1:1–4 and the the Wikipedia article.",
+      "id": "clm-luke-01-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "In the days of Herod, king of Judaea, Zacharias of the course of Abia and his wife Elisabeth, of the daughters of Aaron, are both righteous before God, walking blameless, yet childless, Elisabeth barren and both well stricken in years. Barnes reads the course of Abia as the eighth of David's twenty-four priestly classes, each officiating for a week, and John as descended from priests on both sides.",
+      "evidence": "King James text of the range; Barnes on 1:5–7.",
+      "id": "clm-luke-01-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "While Zacharias executes the priest's office in the order of his course, his lot is to burn incense in the temple, and the whole multitude prays without at the time of incense. Barnes reads the incense as burned morning and evening on the altar in the holy place, emblematic of prayer, its compound lawful nowhere else.",
+      "evidence": "King James text of the range; Barnes on 1:8–10.",
+      "id": "clm-luke-01-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "An angel of the Lord appears standing on the right side of the altar of incense, and Zacharias is troubled and fear falls on him. Barnes places the altar close by the veil between holy and most holy, the angel toward the table of showbread, after about four hundred years since Malachi without divine revelation in his reckoning.",
+      "evidence": "King James text of the range; Barnes on 1:11–12.",
+      "id": "clm-luke-01-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The angel bids him fear not, for his prayer is heard: Elisabeth shall bear a son, to be called John, and many shall rejoice at his birth. Barnes reads the prayer as prayer for offspring, childlessness being a gloomy prospect lest the family name perish; Ellicott reads it otherwise, as prayer that the kingdom of God might come, that hope of a son having died out long before, the child given beyond the asking; Henry leaves the prayer open between former prayer for a son, prayer at the incense for Israel and the Messiah's coming, and prayer in general accepted before God. Which prayer is heard is debated and not settled.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on 1:13–14.",
+      "id": "clm-luke-01-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The child shall be great in the sight of the Lord, drink neither wine nor strong drink, be filled with the Holy Ghost even from his mother's womb, turn many of the children of Israel to the Lord their God, and go before him in the spirit and power of Elias, turning the hearts of the fathers to the children. Barnes reads the abstinence as a Nazarite character and the strong drink as fermented liquor rather than distilled spirits, unknown in that age; Ellicott reads the child growing up as a Nazarite keeping the vow all his life, as Samson had been and probably Samuel, and Henry likewise a Nazarite for life, set apart from everything polluting. Whether a formal Nazarite vow is presented, and how the Elias promise first spoke in Malachi, are debated and not settled.",
+      "evidence": "King James text of the range; King James text of the related passages; Barnes, Ellicott, and Henry on 1:15–17.",
+      "id": "clm-luke-01-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Zacharias asks whereby he shall know this, being old, and Gabriel, who stands in the presence of God, answers that he shall be dumb and not able to speak until the day these things are performed, because he believed not the words which shall be fulfilled in their season.",
+      "evidence": "King James text of the range.",
+      "id": "clm-luke-01-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "The people marvel that he tarries, perceive he has seen a vision when he beckons speechless, and after his ministration he departs home; Elisabeth conceives, hides herself five months, and says the Lord has taken away her reproach among men.",
+      "evidence": "King James text of the range.",
+      "id": "clm-luke-01-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "In the sixth month Gabriel is sent to Nazareth, to a virgin espoused to Joseph, of the house of David, named Mary, and greets her as highly favoured, the Lord with her, blessed among women.",
+      "evidence": "King James text of the range.",
+      "id": "clm-luke-01-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Troubled at the saying, Mary is told to fear not, for she has found favour with God and shall conceive and bring forth a son called JESUS, who shall be great, called the Son of the Highest, given the throne of his father David, reigning over the house of Jacob for ever, of whose kingdom there shall be no end. The Davidic throne language reaches back to Nathan's promise and the psalm oath; how those passages first spoke, and how the endless kingdom is to be understood, are debated and not settled.",
+      "evidence": "King James text of the range; King James text of the related passages.",
+      "id": "clm-luke-01-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Mary asks how this shall be, seeing she knows not a man, and the angel answers that the Holy Ghost shall come upon her and the power of the Highest overshadow her, therefore also that holy thing born of her shall be called the Son of God. The manner of the conception as presented, and its relation to Isaiah's sign of a virgin conceiving, are debated and not settled; no harmonization with Matthew's account is made.",
+      "evidence": "King James text of the range; King James text of the related passages.",
+      "id": "clm-luke-01-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "Elisabeth her cousin has also conceived a son in her old age, this the sixth month with her who was called barren, for with God nothing shall be impossible; Mary answers as the handmaid of the Lord, be it unto her according to his word, and the angel departs.",
+      "evidence": "King James text of the range.",
+      "id": "clm-luke-01-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "Mary goes with haste into the hill country to Zacharias's house; at her salutation the babe leaps in Elisabeth's womb, Elisabeth is filled with the Holy Ghost and blesses Mary and the fruit of her womb, asks whence it is that the mother of her Lord should come to her, and blesses her that believed there shall be a performance of the things told her from the Lord.",
+      "evidence": "King James text of the range.",
+      "id": "clm-luke-01-014"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Mary sings that her soul doth magnify the Lord and her spirit has rejoiced in God her Saviour, who has regarded the low estate of his handmaiden so all generations shall call her blessed, for he that is mighty has done great things and holy is his name. The song's opening stands beside Hannah's rejoicing in the Lord; the weaving is presented, its composition debated in the next claim.",
+      "evidence": "King James text of the range; King James text of the related passages.",
+      "id": "clm-luke-01-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] His mercy is on them that fear him from generation to generation; he has shewed strength with his arm, scattered the proud, put down the mighty from their seats and exalted them of low degree, filled the hungry with good things and sent the rich empty away. The reversal language echoes the psalm of the poor raised from the dust. Whether the song is Mary's own composition, a hymn of the early community placed on her lips, or woven by the writer from older scriptural song, is debated and not settled.",
+      "evidence": "King James text of the range; King James text of the related passages.",
+      "id": "clm-luke-01-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "He has holpen his servant Israel in remembrance of his mercy, as he spoke to the fathers, to Abraham and his seed for ever; Mary abides about three months and returns to her own house.",
+      "evidence": "King James text of the range.",
+      "id": "clm-luke-01-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "Elisabeth's full time comes and she brings forth a son; neighbours and cousins rejoice at the Lord's great mercy, and on the eighth day, when they would circumcise the child and call him Zacharias after his father, his mother answers, Not so; but he shall be called John, though none of the kindred bears the name.",
+      "evidence": "King James text of the range.",
+      "id": "clm-luke-01-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "Signs are made to the father, who asks a writing table and writes, His name is John; immediately his mouth is opened, his tongue loosed, and he praises God, fear falls round about, the sayings are noised abroad through the hill country, and hearers ask what manner of child this shall be, the hand of the Lord with him.",
+      "evidence": "King James text of the range.",
+      "id": "clm-luke-01-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Zacharias, filled with the Holy Ghost, prophesies blessing the Lord God of Israel, who has visited and redeemed his people and raised up an horn of salvation in the house of his servant David, as he spoke by his holy prophets since the world began, that they should be saved from their enemies and from the hand of all that hate them. Who the enemies are in the song's first horizon, and how the horn of David first spoke in the psalms, are debated and not settled.",
+      "evidence": "King James text of the range; King James text of the related passages.",
+      "id": "clm-luke-01-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "The mercy promised to the fathers and the holy covenant, the oath sworn to Abraham, are performed so that, delivered from enemies, they might serve him without fear in holiness and righteousness all the days of their life.",
+      "evidence": "King James text of the range.",
+      "id": "clm-luke-01-021"
+    },
+    {
+      "assessment": "established",
+      "claim": "The child shall be called the prophet of the Highest, going before the face of the Lord to prepare his ways, giving knowledge of salvation by remission of sins through the tender mercy of God, whereby the dayspring from on high has visited them, to give light to them that sit in darkness and the shadow of death and guide their feet into the way of peace.",
+      "evidence": "King James text of the range.",
+      "id": "clm-luke-01-022"
+    },
+    {
+      "assessment": "established",
+      "claim": "The child grows and waxes strong in spirit, and is in the deserts till the day of his shewing unto Israel.",
+      "evidence": "King James text of the range.",
+      "id": "clm-luke-01-023"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Later reception took Mary's song and Zacharias's song into the church's public worship, Ellicott tracing the canticles' introduction there to Caesarius of Arles in the sixth century and their place since among the hymnal treasures of Western Christendom; that reception is carried as reception only, settling neither composition nor authorship.",
+      "evidence": "King James text of the range; Wikipedia article and Ellicott on 1:46 and 1:68.",
+      "id": "clm-luke-01-024"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "The exact identity of Theophilus, the city of Juda Mary visited, the interval and route of her journey, where John spent the desert years, and the calendar dates of the annunciations and births are not established; the presented sequence is carried without a calendar.",
+      "evidence": "King James text of the range.",
+      "id": "clm-luke-01-025"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 1,
+      "id": "conn-luke-01-001",
+      "note": "Acts 1:1 reads, \"The former treatise have I made, O Theophilus, of all that Jesus began both to do and teach\". The shared addressee frames Luke and Acts as two volumes; common authorship and the seam between them are debated and not settled.",
+      "startChapter": 1,
+      "startVerse": 1,
+      "type": "background"
+    },
+    {
+      "book": "Colossians",
+      "bookId": "colossians",
+      "confidence": "debated",
+      "endChapter": 4,
+      "endVerse": 14,
+      "id": "conn-luke-01-002",
+      "note": "Colossians 4:14 reads, \"Luke, the beloved physician, and Demas, greet you\". Tradition identifies this Luke with the anonymous writer; the identification and the letter's own standing are debated and not settled.",
+      "startChapter": 4,
+      "startVerse": 14,
+      "type": "background"
+    },
+    {
+      "book": "Malachi",
+      "bookId": "malachi",
+      "confidence": "debated",
+      "endChapter": 4,
+      "endVerse": 6,
+      "id": "conn-luke-01-003",
+      "note": "Malachi 4:6 reads, \"And he shall turn the heart of the fathers to the children, and the heart of the children to their fathers\". Luke 1:17 sets John's work in that turning, in the spirit and power of Elias; the promise's first referent is debated.",
+      "startChapter": 4,
+      "startVerse": 6,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 21,
+      "id": "conn-luke-01-004",
+      "note": "Daniel 9:21 reads, \"even the man Gabriel, whom I had seen in the vision at the beginning, being caused to fly swiftly, touched me about the time of the evening oblation\". Gabriel's earlier appearing at the evening offering stands behind his coming at the incense hour in Luke 1:11 and to Mary in 1:26.",
+      "startChapter": 9,
+      "startVerse": 21,
+      "type": "background"
+    },
+    {
+      "book": "Numbers",
+      "bookId": "numbers",
+      "confidence": "debated",
+      "endChapter": 6,
+      "endVerse": 3,
+      "id": "conn-luke-01-005",
+      "note": "Numbers 6:3 reads, \"He shall separate himself from wine and strong drink\"; Judges 13:5 reads, \"the child shall be a Nazarite unto God from the womb\". John's abstinence from wine and strong drink in Luke 1:15 stands beside the Nazarite separation; whether a formal vow is presented is debated.",
+      "startChapter": 6,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Judges",
+      "bookId": "judges",
+      "confidence": "debated",
+      "endChapter": 13,
+      "endVerse": 5,
+      "id": "conn-luke-01-006",
+      "note": "Numbers 6:3 reads, \"He shall separate himself from wine and strong drink\"; Judges 13:5 reads, \"the child shall be a Nazarite unto God from the womb\". John's abstinence from wine and strong drink in Luke 1:15 stands beside the Nazarite separation; whether a formal vow is presented is debated.",
+      "startChapter": 13,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Samuel",
+      "bookId": "1-samuel",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 11,
+      "id": "conn-luke-01-007",
+      "note": "1 Samuel 1:11 reads, \"if thou wilt indeed look on the affliction of thine handmaid, and remember me, and not forget thine handmaid, but wilt give unto thine handmaid a man child\". Hannah's barrenness and prayer stand behind Elisabeth's reproach taken away and Mary's handmaid language.",
+      "startChapter": 1,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Samuel",
+      "bookId": "1-samuel",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 1,
+      "id": "conn-luke-01-008",
+      "note": "1 Samuel 2:1 reads, \"My heart rejoiceth in the LORD, mine horn is exalted in the LORD\". Hannah's song of reversal stands behind Mary's magnifying and Zacharias's horn of salvation; composition is debated.",
+      "startChapter": 2,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 113,
+      "endVerse": 7,
+      "id": "conn-luke-01-009",
+      "note": "Psalms 113:7 reads, \"He raiseth up the poor out of the dust, and lifteth the needy out of the dunghill\". The mighty put down and lowly exalted in Luke 1:52 echo the psalm's reversal.",
+      "startChapter": 113,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 7,
+      "endVerse": 14,
+      "id": "conn-luke-01-010",
+      "note": "Isaiah 7:14 reads, \"Behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel\". Luke 1:27–35 presents a virgin conceiving without quoting the sign; the sign's original referent is debated and not settled.",
+      "startChapter": 7,
+      "startVerse": 14,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "debated",
+      "endChapter": 22,
+      "endVerse": 18,
+      "id": "conn-luke-01-011",
+      "note": "Genesis 22:18 reads, \"And in thy seed shall all the nations of the earth be blessed\". The mercy to Abraham and his seed for ever in Luke 1:55 and the oath of 1:73 reach back to the promise; its first referent is not settled here.",
+      "startChapter": 22,
+      "startVerse": 18,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 132,
+      "endVerse": 11,
+      "id": "conn-luke-01-012",
+      "note": "Psalms 132:11 reads, \"Of the fruit of thy body will I set upon thy throne\"; 2 Samuel 7:12 reads, \"I will set up thy seed after thee, which shall proceed out of thy bowels, and I will establish his kingdom\". The throne of David and endless reign of Luke 1:32–33 stand on that promise; its first referent is debated.",
+      "startChapter": 132,
+      "startVerse": 11,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "confidence": "debated",
+      "endChapter": 7,
+      "endVerse": 12,
+      "id": "conn-luke-01-013",
+      "note": "Psalms 132:11 reads, \"Of the fruit of thy body will I set upon thy throne\"; 2 Samuel 7:12 reads, \"I will set up thy seed after thee, which shall proceed out of thy bowels, and I will establish his kingdom\". The throne of David and endless reign of Luke 1:32–33 stand on that promise; its first referent is debated.",
+      "startChapter": 7,
+      "startVerse": 12,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 9,
+      "endVerse": 7,
+      "id": "conn-luke-01-014",
+      "note": "Isaiah 9:7 reads, \"Of the increase of his government and peace there shall be no end, upon the throne of David\". Luke 1:33 presents a kingdom of which there shall be no end; the cited passage's original referent is debated and not settled.",
+      "startChapter": 9,
+      "startVerse": 7,
+      "type": "prophetic-reference"
+    }
+  ],
+  "date": {
+    "label": "Undated Luke 1:1–80",
+    "note": "The text is anonymous, with traditional attribution to Luke, a doctor who travelled with Paul in the Irenaeus tradition, carried as reception; dating, Luke–Acts unity, and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "luke",
+  "fullRange": {
+    "book": "Luke",
+    "bookId": "luke",
+    "endChapter": 1,
+    "endVerse": 80,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-luke-my-soul-doth-magnify-the-lord",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Luke",
+    "bookId": "luke",
+    "endChapter": 1,
+    "endVerse": 80,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "Category LK01 (narrativeOrder 328) built from dossier 01_my-soul-doth-magnify-the-lord.md. 25 claims (11 established / 4 probable / 8 debated / 1 unknown / 1 traditional), 14 connection objects from 12 rows under exact-target splitting (comma targets Numbers 6:3 / Judges 13:5 and Psalms 132:11 / 2 Samuel 7:12 as separate objects, note verbatim; 4 probable, 10 debated preserved), coverage Luke 1:1-80 (80 verses). primaryScripture Luke 1:1-80 is the full range; fullRange 1:1-1:80. Sources 5, appendix-cited only, in first-citation order. The other-book King James key (11 appendix sites) stripped with no registry citation; prose already naming Daniel, Malachi, Isaiah, and the psalm descriptively at 4 sites, descriptive attribution inserted at 7 sites (Colossians, Acts, Numbers and Judges, 2 Samuel, 1 Samuel, Genesis, the older promises behind the songs). Authorship, dating, Luke–Acts unity, and synoptic relations, Theophilus and the many, which prayer of Zacharias was heard, the Nazarite question and the Elias promise's first referent, the Davidic throne and virgin sign per site, the songs' composition, and the enemies of Zacharias's song preserved debated, never settled; Theophilus, the city of Juda, the desert years, and calendar dates held unknown, canticle reception traditional. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-luke",
+    "source-wikipedia-gospel-of-luke",
+    "source-barnes-notes-luke",
+    "source-henry-commentary-luke",
+    "source-ellicott-commentary-luke"
+  ],
+  "status": "in-review",
+  "title": "My Soul Doth Magnify the Lord",
+  "topics": []
+}
