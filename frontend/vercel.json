@@ -1859,6 +1859,61 @@
       "source": "/biblical-history/matthew",
       "destination": "/biblical-history/matthew-the-book-of-the-generation",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/mark/mark-be-not-affrighted",
+      "destination": "/biblical-history/mark-be-not-affrighted",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/mark/mark-come-ye-yourselves-apart",
+      "destination": "/biblical-history/mark-come-ye-yourselves-apart",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/mark/mark-ephphatha",
+      "destination": "/biblical-history/mark-ephphatha",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/mark/mark-he-that-hath-ears-to-hear",
+      "destination": "/biblical-history/mark-he-that-hath-ears-to-hear",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/mark/mark-heaven-and-earth-shall-pass-away",
+      "destination": "/biblical-history/mark-heaven-and-earth-shall-pass-away",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/mark/mark-the-beginning-of-the-gospel",
+      "destination": "/biblical-history/mark-the-beginning-of-the-gospel",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/mark/mark-the-son-of-man-came-to-minister",
+      "destination": "/biblical-history/mark-the-son-of-man-came-to-minister",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/mark/mark-thou-art-the-christ",
+      "destination": "/biblical-history/mark-thou-art-the-christ",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/mark/mark-watch-and-pray",
+      "destination": "/biblical-history/mark-watch-and-pray",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/mark/mark-who-can-forgive-sins",
+      "destination": "/biblical-history/mark-who-can-forgive-sins",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/mark",
+      "destination": "/biblical-history/mark-the-beginning-of-the-gospel",
+      "permanent": true
     }
   ],
   "rewrites": [

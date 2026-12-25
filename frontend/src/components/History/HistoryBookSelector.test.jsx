@@ -56,9 +56,9 @@ test("shows one canonical testament at a time, book names only, with a scroll hi
     expect(screen.queryByText("Matthew")).toBeNull();
     await user.click(screen.getByRole("tab", { name: /New Testament/ }));
     // Matthew is the first published New Testament book: one link,
-    // 26 Coming Soon chips.
-    expect(screen.queryAllByRole("link")).toHaveLength(1);
-    expect(screen.getAllByText("Coming Soon")).toHaveLength(26);
+    // 25 Coming Soon chips.
+    expect(screen.getAllByRole("link")).toHaveLength(2);
+    expect(screen.getAllByText("Coming Soon")).toHaveLength(25);
     expect(screen.getByRole("link", { name: "Matthew" })).toHaveAttribute("href", "/biblical-history/matthew-the-book-of-the-generation");
     expect(screen.queryByRole("link", { name: "Revelation" })).toBeNull();
     expect(screen.queryByText("Genesis")).toBeNull();
