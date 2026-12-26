@@ -749,6 +749,29 @@ describe("researchAdapter salvation content shapes", () => {
             .toEqual([["confession", "paraphrase", null], ["controversy", "summary-only", null]]);
     });
 
+    it("labels fathers key passages from the published passage label, never undefined fields", () => {
+        const bundle = publishableBundle();
+        bundle.passages = [
+            passageRecord(),
+            passageRecord({
+                id: "rom-11-5-7-28-29", book: "Romans", chapter: 11,
+                verseStart: 5, verseEnd: 29, canonicalOrder: 45,
+                reference: "Romans 11:5-7, 28-29",
+            }),
+        ];
+        bundle.interpretations = [interpretationRecord({
+            timeline: {
+                set: "fathers", order: 0, dateLabel: "AD 426-427", entryKind: "father",
+                passageIds: ["gen-1-26", "rom-11-5-7-28-29"],
+            },
+        })];
+        const result = adaptResearchData(bundle);
+        expect(result.published.fathersTimelineEntries[0].keyPassages).toEqual([
+            { id: "gen-1-26", label: "Genesis 1:26" },
+            { id: "rom-11-5-7-28-29", label: "Romans 11:5-7, 28-29" },
+        ]);
+    });
+
     it("publishes a fathers timeline entry with no asserted passage link", () => {
         const bundle = publishableBundle();
         bundle.interpretations = [interpretationRecord({
