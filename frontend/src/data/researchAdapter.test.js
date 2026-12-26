@@ -696,6 +696,22 @@ describe("researchAdapter christology doctrine enum", () => {
     });
 });
 
+describe("researchAdapter ecclesiology doctrine enum", () => {
+    it("publishes an ecclesiology passage with a generic e-category id", () => {
+        const bundle = publishableBundle();
+        bundle.doctrine = "ecclesiology";
+        bundle.passages = [passageRecord({
+            id: "matt-16-13-20", doctrine: "ecclesiology", book: "Matthew", chapter: 16,
+            verseStart: 13, verseEnd: 20, canonicalOrder: 40, inventoryOrder: 1,
+            categoryId: "e2",
+        })];
+        bundle.interpretations = [];
+        const result = adaptResearchData(bundle);
+        expect(result.issues.filter((entry) => entry.severity === "error")).toEqual([]);
+        expect(result.published.passages[0]).toMatchObject({ categoryId: "e2" });
+    });
+});
+
 describe("researchAdapter salvation content shapes", () => {
     it("publishes category, reference, and split-range segments in inventory order", () => {
         const bundle = publishableBundle();
