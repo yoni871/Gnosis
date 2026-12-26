@@ -1,0 +1,316 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] The letter presents its writer as Paul (5:2) addressing churches of Galatia, and the Wikipedia article \"Epistle to the Galatians\" reports broad scholarly agreement that the letter is genuinely Paul's in style and themes, while its audience is debated between the Roman province of Galatia in southern Anatolia and the ethnic Celtic region of central or northern Anatolia, and its date is debated between the late 40s and early 50s, some placing it about 50-60, with north Galatian proposals in the mid-to-late 50s and south Galatian or earliest-epistle proposals before the Jerusalem council about 47-49; the same discussion asks whether the argument flowed from the Jerusalem council's decision or helped shape it, and notes that the council decision is never cited in the letter. The same article reports that at 6:11 the writer is understood by Lightfoot and others to take the pen from an amanuensis for the concluding paragraph in large characters, while commentators debate whether the large letters reflect eyesight, hands, education, authority, emphasis, or normal autographic subscription practice. Barnes reads 6:11 as an entire letter in the writer's own hand or, in other interpreters, large rude characters, while Ellicott reads only the concluding paragraphs as autographic. No date is assigned in this account.",
+      "evidence": "Wikipedia \"Epistle to the Galatians\", Authorship and date, Audience, Paul's opponents, and Contents (handwriting at 6:11); Barnes and Ellicott notes on 6:11.",
+      "id": "clm-galatians-04-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Standing fast in liberty and not being entangled again with the yoke of bondage opens the exhortation, and readings differ at the verse's head: Ellicott reports external evidence, which he describes in strong terms, for a different reading, rendered in paraphrase as Christ freeing them for or with liberty, then standing fast, and takes the yoke as Judaising restraints; Barnes takes the verse as belonging with the previous chapter, firmness in Christian liberty from rites and ceremonies, not again becoming slaves to rites, customs, and habits, the yoke being servitude to Jewish laws beside the yoke saying in Acts; Henry, in concise exposition of 5:1-6, urges steadfastness in the doctrine and liberty of the gospel. Liberty is accordingly read as a state already given, as the purpose of being freed, or as both together. \"Stand fast therefore in the liberty wherewith Christ hath made us free, and be not entangled again with the yoke of bondage.\"",
+      "evidence": "Stored KJV Galatians 5:1; Barnes and Ellicott notes on 5:1; Henry's concise exposition of 5:1-6.",
+      "id": "clm-galatians-04-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Circumcision accepted on the teachers' terms making Christ profit nothing, and the circumcised man becoming debtor to the whole law, probably present circumcision as a pledge to an entire system rather than an isolated rite: Barnes takes the warning as addressed to circumcision sought for justification in whole or part, amounting to rejection of justification by Christ, not, in Barnes's exception, to circumcision before conversion or for prudential access as he reads the case of Timothy, and the debtor as bound to all the special laws as a professor of that religion; Ellicott takes no compromise between the two systems, circumcision as engagement to live by the law taken as a whole, profit as justification and release from wrath into divine favour; Henry takes no outward privilege or profession availing without sincere faith, and ceremonies observable or disregarded only where not depended upon. \"Behold, I Paul say unto you, that if ye be circumcised, Christ shall profit you nothing.\" \"For I testify again to every man that is circumcised, that he is a debtor to do the whole law.\"",
+      "evidence": "Stored KJV Galatians 5:2-3, with Barnes and Ellicott notes on 5:2-3 and Henry's concise exposition of 5:1-6.",
+      "id": "clm-galatians-04-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Christ become of no effect to those seeking justification by law, fallen from grace, waiting through the Spirit for the hope of righteousness by faith, and neither circumcision nor uncircumcision availing but faith which worketh by love, set the alternative systems side by side, while the sense of falling from grace is read in different ways: Barnes takes the falling as the consequence of a supposition, not an affirmation that any true Christian has in fact fallen, grace naming the system of salvation by grace against merit; Ellicott takes relations to Christ as cancelled, seeking to be justified, grace as divine act or relation rather than a state in the believer, the Spirit making faith effectual, and faith as motive power regulated by love; Henry takes waiting for eternal life as gift by faith not works, and true faith as a working grace working by love to God and brethren. The falling is read as a hypothetical system-switch, as actual loss, or as both in different senses. \"Christ is become of no effect unto you, whosoever of you are justified by the law; ye are fallen from grace.\" \"For we through the Spirit wait for the hope of righteousness by faith.\" \"For in Jesus Christ neither circumcision availeth any thing, nor uncircumcision; but faith which worketh by love.\"",
+      "evidence": "Barnes and Ellicott notes on 5:4-6 and Henry's concise exposition of 5:1-6, beside stored KJV Galatians 5:4-6.",
+      "id": "clm-galatians-04-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Running well yet hindered from obeying the truth, persuasion not from him that calleth, and a little leaven leavening the whole lump picture a good start checked by an intruding influence: Barnes takes the race begun with ardour, hindered as driven back, persuasion as mixing law-observance with faith for salvation, and leaven most probably as a few teachers whose doctrines pervaded the churches; Ellicott takes a foot-race metaphor, truth as the teaching opposed to Judaising tenets, the caller as God, and leaven more probably as a few seceders than a little bad doctrine; Henry takes many setting out fairly yet hindered, the persuasion as mixing works of law with faith in justification, and first beginnings of leaven to be opposed, leaders distinguished from led. Leaven is read as a few people, as a little bad doctrine, or as a slight tendency spreading through the lump. \"Ye did run well; who did hinder you that ye should not obey the truth?\" \"This persuasion cometh not of him that calleth you.\" \"A little leaven leaveneth the whole lump.\"",
+      "evidence": "Stored KJV Galatians 5:7-9; Barnes and Ellicott notes on 5:7-9; Henry's concise exposition of 5:7-12.",
+      "id": "clm-galatians-04-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Confidence through the Lord that they will be none otherwise minded, with the troubler bearing his judgment whosoever he be, probably softens severity toward the many while isolating responsibility: Barnes takes confidence in their piety and return to the truth, the troubler responsible for leading into error and to be disowned, no names accused; Ellicott takes confidence with reference to the main body, judgment as sentence passed by God rather than simple condemnation, and no particular person fixed upon as cause; Henry takes those persisting in disturbing the church bearing judgment, with leaders and led distinguished in reproof. \"I have confidence in you through the Lord, that ye will be none otherwise minded: but he that troubleth you shall bear his judgment, whosoever he be.\"",
+      "evidence": "Barnes and Ellicott notes on 5:10 and Henry's concise exposition of 5:7-12, beside stored KJV Galatians 5:10.",
+      "id": "clm-galatians-04-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] If circumcision were still preached, persecution would cease and the offence of the cross would be removed, and the wish that the troublers were even cut off follows; what cut off means, and who the opponents were, are read in different ways: Barnes vindicates the writer from enjoining circumcision as necessary, persecution by Jews proving he did not preach it so as to satisfy them, the offence removed if salvation by conformity replaced dependence on the cross, and cut off as excluded from the communion of the church, rejecting the self-mutilation reading adopted by several ancient and later interpreters; Ellicott infers the writer had at one time seemed to permit circumcision, as at the Jerusalem conference and with Timothy, persecution from the Judaising party answering the charge, circumcision and cross as alternatives, and cut off taken, with ancient Greek interpreters and many modern commentators, as carrying self-mutilation further, illustrating the image from priests of Cybele whom he describes as familiar in their country; Henry takes Jews offended because Christ was preached as only salvation, and law joined to faith as a way believers might have avoided sufferings. The readings divide between exclusion from communion and self-mutilation, and the opponents are identified in different ways. \"And I, brethren, if I yet preach circumcision, why do I yet suffer persecution? then is the offence of the cross ceased.\" \"I would they were even cut off which trouble you.\"",
+      "evidence": "Stored KJV Galatians 5:11-12, with Barnes and Ellicott notes on 5:11-12 and Henry's concise exposition of 5:7-12.",
+      "id": "clm-galatians-04-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Called unto liberty yet not to use liberty for an occasion to the flesh, serving one another by love, all the law fulfilled in loving neighbour as self, and biting and devouring risking mutual consumption probably turn freedom toward service: Barnes takes liberty from Jewish rites and servitude of sin, not from virtuous restraints, love governing duty, the neighbour command expressing the substance of duty to fellow-men, and biting read by Barnes as contending between Jewish and Gentile parties; Ellicott takes freedom not as pretext for sensual excess, the one permitted servitude being love, neighbour read by Ellicott as widened beyond fellow Israelite, and dissension fatal to all parties; Henry takes the gospel as doctrine according to godliness, quarrelling Christians risking the departure of the Spirit of love, and setting against sin in themselves rather than biting one another over opinions. \"For, brethren, ye have been called unto liberty; only use not liberty for an occasion to the flesh, but by love serve one another.\" \"For all the law is fulfilled in one word, even in this; Thou shalt love thy neighbour as thyself.\" \"But if ye bite and devour one another, take heed that ye be not consumed one of another.\"",
+      "evidence": "Barnes and Ellicott notes on 5:13-15 and Henry's concise exposition of 5:13-15, beside stored KJV Galatians 5:13-15.",
+      "id": "clm-galatians-04-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Walking in the Spirit and not fulfilling the lust of the flesh, flesh and Spirit lusting against each other so that ye cannot do the things that ye would, and being led of the Spirit and not under the law, frame the conflict, while the cannot and the senses of flesh and law are read in different ways: Barnes takes walking as living under the Holy Spirit's influences, the cannot as stronger than the original, which states the fact of not doing what one would under contrary influences without affirming inability either way, and not under law as a different dispensation; Ellicott takes walking by the Spirit's rule, flesh as body animated by an evil principle rather than matter as evil in itself, opposition preventing the will acting freely, and not under law in the abstract, the law fulfilled as its domination is abolished; Henry takes guidance by the Spirit without freedom from stirrings of corrupt nature, conflict desiring victory, and not under law as covenant of works or its curse. The cannot is read as inability, as restrained fact, or as evil restrained by the Spirit, and flesh as corrupt nature, as the body's seat, or as both. \"This I say then, Walk in the Spirit, and ye shall not fulfil the lust of the flesh.\" \"For the flesh lusteth against the Spirit, and the Spirit against the flesh: and these are contrary the one to the other: so that ye cannot do the things that ye would.\" \"But if ye be led of the Spirit, ye are not under the law.\"",
+      "evidence": "Stored KJV Galatians 5:16-18; Barnes and Ellicott notes on 5:16-18; Henry's concise exposition of 5:16-26.",
+      "id": "clm-galatians-04-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The works of the flesh are manifest in the catalogue from adultery and fornication through idolatry, hatred, strife, and heresies to envyings, murders, drunkenness, and revellings, with such as do such things not inheriting the kingdom of God; the catalogue's exact wording differs among witnesses at points: Ellicott divides the catalogue roughly into sensuality, superstition, temper, and excess. He notes a form of the text without adultery, and a form without murders in two early manuscripts he cites and some other authorities, with internal considerations both ways; he also notes singular and plural forms at emulations, and reads seditions and heresies as divisions and parties rather than state factions or church heresy in the later technical sense. Barnes takes flesh as corrupt human nature, not merely body, since wrath, strife, heresies, and envyings are passions of mind, witchcraft as pretended sorcery or magic art, and the warning as solemn exclusion; Henry takes the works as many and manifest, shutting men out of heaven. The presence of adultery and murders, and the form at emulations, differ among the witnesses Ellicott cites. \"Now the works of the flesh are manifest, which are these; Adultery, fornication, uncleanness, lasciviousness,\" \"Idolatry, witchcraft, hatred, variance, emulations, wrath, strife, seditions, heresies,\" \"Envyings, murders, drunkenness, revellings, and such like: of the which I tell you before, as I have also told you in time past, that they which do such things shall not inherit the kingdom of God.\"",
+      "evidence": "Ellicott and Barnes notes on 5:19-21 and Henry's concise exposition of 5:16-26, beside stored KJV Galatians 5:19-21.",
+      "id": "clm-galatians-04-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The fruit of the Spirit as love, joy, peace, longsuffering, gentleness, goodness, faith, meekness, and temperance, against such there is no law, probably sets Spirit-produced character against flesh-produced works: Barnes takes virtues produced by the Holy Spirit rather than flowing from human nature, faith probably as fidelity or trustworthiness toward people, temperance as self-control over all evil propensities, and no law as no condemning sentence against such persons; Ellicott takes fruit as naturally growing from the Spirit's operation, love as moving principle, peace possibly peaceableness toward men, faith as faithfulness, meekness toward God and men, temperance as self-control, and no law as law having no condemnation and being unable to produce such graces; Henry takes fruits of the renewed nature showing persons led by the Spirit, chiefly such as make Christians agreeable and happy to one another. \"But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith,\" \"Meekness, temperance: against such there is no law.\"",
+      "evidence": "Stored KJV Galatians 5:22-23, with Barnes and Ellicott notes on 5:22-23 and Henry's concise exposition of 5:16-26.",
+      "id": "clm-galatians-04-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] They that are Christ's having crucified the flesh with affections and lusts, living in the Spirit and so walking in the Spirit, and not desiring vain glory, provoking, or envying one another draw the practical conclusion: Barnes takes corrupt passions put to death, professed life by the Spirit shown in conduct, and vain glory as pride in birth, property, eloquence, or learning levelling Christians before God; Ellicott takes crucifixion of flesh in union with a crucified Saviour and in baptism, living by the Spirit requiring human co-operation, and the warning hitting fickleness, vanity, and quarrelsomeness; Henry takes mortifying deeds of the body, walking in newness of life, and seeking fruit rather than vain-glory, provoking, or envying. Ellicott also notes an early-manuscript reading at 5:24, of Christ Jesus, beside the received wording quoted here. \"And they that are Christ's have crucified the flesh with the affections and lusts.\" \"If we live in the Spirit, let us also walk in the Spirit.\" \"Let us not be desirous of vain glory, provoking one another, envying one another.\"",
+      "evidence": "Barnes and Ellicott notes on 5:24-26 and Henry's concise exposition of 5:16-26, beside stored KJV Galatians 5:24-26.",
+      "id": "clm-galatians-04-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "A man overtaken in a fault being restored by the spiritual in meekness, each considering himself lest he also be tempted, probably requires gentle recovery rather than triumph. Barnes takes overtaken as surprised by sudden temptation rather than deliberate plan, the spiritual as those under the Holy Spirit's influences, and restore as setting right and recovering by admonition, instruction, and prayer rather than exclusion, in kind and forgiving meekness. Ellicott instead takes overtaken as caught in the act, restore as mending or setting a dislocated limb with a single eye to amendment, and meekness as a state produced by the Spirit. \"Brethren, if a man be overtaken in a fault, ye which are spiritual, restore such an one in the spirit of meekness; considering thyself, lest thou also be tempted.\"",
+      "evidence": "Stored KJV Galatians 6:1, with Barnes and Ellicott notes on 6:1.",
+      "id": "clm-galatians-04-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Bearing one another's burdens and so fulfilling the law of Christ is stated as the rule, while what law of Christ means, and the exact fulfilment wording, are read in different ways: the Wikipedia article \"Epistle to the Galatians\" reports debate over the phrase, occurring once in the letters, as sum of Jesus's words and new Torah, as the law which is Christ, in relation to the Decalogue, as Zion Torah, or, in Schreiner's view reported there, as equivalent to the law of love in 5:13-14; Barnes takes the special law of Christ as requiring love to one another, aiding each other in the divine life without reproach; Ellicott takes kindly sympathy fulfilling the new commandment and law of love, while noting the reading ye shall fulfil in Vatican and other authorities against the received so fulfil; Henry takes bearing burdens as fulfilling the law of Christ in mutual forbearance and compassion after his example. The phrase is read as new Torah, as Christ himself, in relation to the Decalogue, or as the law of love. \"Bear ye one another's burdens, and so fulfil the law of Christ.\"",
+      "evidence": "Wikipedia \"Epistle to the Galatians\", Law of Christ; Barnes and Ellicott notes on 6:2; Henry's concise exposition of 6:1-5; stored KJV Galatians 6:2.",
+      "id": "clm-galatians-04-014"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Thinking oneself something when nothing as self-deception, proving one's own work for rejoicing in oneself alone, and every man bearing his own burden probably check superiority without cancelling mutual bearing: Barnes takes the self-estimate as deception about strength and moral worth, proving as examining by God's word, and own burden as proper reward and responsibility at judgment; Ellicott takes severe self-criticism by an absolute standard rather than comparison, and own load as answering directly to God, responsibility not shifted to others; Henry takes proving one's own work, knowing one's heart, and sin's burden as heavy when reckoned with God. \"For if a man think himself to be something, when he is nothing, he deceiveth himself.\" \"But let every man prove his own work, and then shall he have rejoicing in himself alone, and not in another.\" \"For every man shall bear his own burden.\"",
+      "evidence": "Stored KJV Galatians 6:3-5; Barnes and Ellicott notes on 6:3-5; Henry's concise exposition of 6:1-5.",
+      "id": "clm-galatians-04-015"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Him that is taught in the word communicating unto him that teacheth in all good things probably directs sharing toward teachers. Barnes takes the one taught in the gospel as sharing with the teacher in everything needful for comfortable subsistence. Ellicott reconstructs an early organised instruction with teaching as a separate function, in which the teacher depended on scholars' alms and presents often in kind, with no settled regular payment; that reconstruction of the arrangement is Ellicott's, beside Barnes's simpler subsistence reading. \"Let him that is taught in the word communicate unto him that teacheth in all good things.\"",
+      "evidence": "Barnes and Ellicott notes on 6:6, beside stored KJV Galatians 6:6.",
+      "id": "clm-galatians-04-016"
+    },
+    {
+      "assessment": "probable",
+      "claim": "God not mocked, whatsoever a man soweth that shall he also reap, sowing to flesh reaping corruption and sowing to Spirit reaping life everlasting, probably generalises the teacher-sharing exhortation into a harvest rule beside sowing sparingly and bountifully elsewhere: Barnes takes mocking as treating divine principles with contempt or evading them, sowing as grain producing its like, liberal and righteous dealing rewarded accordingly, and corruption in disease, grave, and world to come; Ellicott takes large professions without action as self-deception, seed as actions, flesh as lower carnal self, and the same metaphor used for liberality in almsgiving in the Corinthian passage; Henry takes present time as seed time and the other world as reaping as sown, carnal life yielding misery and ruin, Spirit-guided faith reaping life everlasting. \"Be not deceived; God is not mocked: for whatsoever a man soweth, that shall he also reap.\" \"For he that soweth to his flesh shall of the flesh reap corruption; but he that soweth to the Spirit shall of the Spirit reap life everlasting.\"",
+      "evidence": "Stored KJV Galatians 6:7-8, with Barnes and Ellicott notes on 6:7-8 and Henry's concise exposition of 6:6-11.",
+      "id": "clm-galatians-04-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Not wearying in well doing, reaping in due season if faint not, and doing good unto all men as opportunity serves, especially the household of faith, probably press perseverance with ordered breadth: Barnes takes weariness from opposition, ingratitude, and demands, due season as day of judgment, opportunity imposing obligation, and household priority as family-like special claims within good to all mankind; Ellicott takes faint-heartedness, opportunity emphasised, and household retained as church as household of God; Henry takes tiring in duty, reward promised to perseverance, and doing good in one's place and lifetime, especially when fresh occasions offer. \"And let us not be weary in well doing: for in due season we shall reap, if we faint not.\" \"As we have therefore opportunity, let us do good unto all men, especially unto them who are of the household of faith.\"",
+      "evidence": "Barnes and Ellicott notes on 6:9-10 and Henry's concise exposition of 6:6-11, beside stored KJV Galatians 6:9-10.",
+      "id": "clm-galatians-04-018"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Seeing how large a letter has been written with the writer's own hand draws attention to the handwriting, while large letters against large letter, whole epistle against concluding paragraph, and the reason for the size are explained in different ways: Barnes reports interpreters taking size and crudeness of characters from unfamiliarity with Greek writing or infirmity, others taking size of the epistle written wholly in his own hand contrary to usual amanuensis custom, and Jerome taking what follows to the end as autographic; Ellicott takes large letters as characters, not an epistle, size probably expressing emphasis and authority, the concluding paragraphs added in bold strokes after an amanuensis, and the verb as I write against I have written dividing authorities. The Wikipedia article \"Epistle to the Galatians\" likewise reports eyesight, hands, education, authority, emphasis, and normal subscription practice as explanations. The writing in view is read as the whole letter or as its concluding paragraph, and the large characters are explained in the several ways just named. \"Ye see how large a letter I have written unto you with mine own hand.\"",
+      "evidence": "Stored KJV Galatians 6:11; Barnes and Ellicott notes on 6:11; Wikipedia \"Epistle to the Galatians\", Contents, on the large letters and explanations offered for them.",
+      "id": "clm-galatians-04-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Those desiring to make a fair shew in the flesh constraining circumcision lest they suffer persecution for the cross, themselves not keeping the law but desiring circumcised converts to glory in their flesh, assign motive to the opponents, while their identity and the accuracy of the motive charge are disputed: Barnes takes Jewish teachers seeking distinction for external rites, insisting circumcision as indispensable, avoiding Jewish persecution by blending law-dependence with Messiah-confession, and glorying in converts as proof of zeal; Ellicott takes reputation for external religiousness, keeping in with Jewish countrymen by winning proselytes, antagonism aroused chiefly by declared abolition of the law, and insincerity shown by carelessness about the rest of the law; Henry takes proud, vain, carnal hearts content with religion enough for a fair show. The Wikipedia article \"Epistle to the Galatians\" reports opponent identity as disputed, traditionally Judaizers, also called Agitators, possibly Jerusalem travellers or community insiders, with mirror-reading limits on reconstructing their arguments from a polemical representation. The motive charged in the letter and other reconstructions of the opponents' reasons stand side by side. \"As many as desire to make a fair shew in the flesh, they constrain you to be circumcised; only lest they should suffer persecution for the cross of Christ.\" \"For neither they themselves who are circumcised keep the law; but desire to have you circumcised, that they may glory in your flesh.\"",
+      "evidence": "Wikipedia \"Epistle to the Galatians\", Paul's opponents; Barnes and Ellicott notes on 6:12-13; Henry's concise exposition of 6:12-15; stored KJV Galatians 6:12-13.",
+      "id": "clm-galatians-04-020"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Glorying only in the cross, by which the world is crucified to the writer and he to the world, and neither circumcision nor uncircumcision availing but a new creature, close the argument, while the opening phrase of 6:15 differs among witnesses and the sense of new creature is read in different ways: Ellicott notes in Christ Jesus omitted by the Vatican manuscript and in the editions he prefers, and reads the phrase as probably imported from 5:6; he also takes whereby rather than by whom, world as sphere of sense and external rites, and new creature as act of new creation or person newly created, the latter perhaps preferred; Barnes takes glorying as boasting or relying, the cross as crucified Messiah, and new creature as created anew or born again constituting the real difference; Henry takes glory in sufferings and death of the cross, world crucified to believer and believer to world, and new creation under regenerating influences of the Holy Spirit. The wording at 6:15 differs among witnesses, and new creature is read as the act of new creation or as the person newly created. \"But God forbid that I should glory, save in the cross of our Lord Jesus Christ, by whom the world is crucified unto me, and I unto the world.\" \"For in Christ Jesus neither circumcision availeth any thing, nor uncircumcision, but a new creature.\"",
+      "evidence": "Ellicott and Barnes notes on 6:14-15 and Henry's concise exposition of 6:12-15, beside stored KJV Galatians 6:14-15.",
+      "id": "clm-galatians-04-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Peace and mercy on as many as walk according to this rule, and upon the Israel of God, pronounce the benediction, while who the Israel of God are is read in different ways: Ellicott takes rule as carpenter's line or standard, benediction confined to holders of justification by faith, and Israel of God as the same persons described again, spiritual Israel of all with Abraham-like faith, not converts from Judaism alone; Barnes takes walk as live, rule as canon, and Israel of God as true church of God, all his true worshippers; Henry, in concise exposition of 6:16-18, takes peace as peace with God and conscience, mercy as free love and favour, and the written word as the rule. The Wikipedia article \"Epistle to the Galatians\" reports debate between ethnically Jewish believers within the church and the church as a whole of Jews and Gentiles, with peace and mercy order and Isaiah backdrop argued on different sides. The benediction is read as naming Jewish believers only, or the whole church of Jews and Gentiles. \"And as many as walk according to this rule, peace be on them, and mercy, and upon the Israel of God.\"",
+      "evidence": "Stored KJV Galatians 6:16; Ellicott and Barnes notes on 6:16; Henry's concise exposition of 6:16-18; Wikipedia \"Epistle to the Galatians\", Meaning of \"Israel of God\".",
+      "id": "clm-galatians-04-022"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Letting no man trouble him henceforth, for he bears in his body the marks of the Lord Jesus, appeals to the marks as credentials, read as suffered wounds by the commentators named here: Barnes takes trouble as molestation over apostolic call and authority, marks as weals from repeated scourging rather than a branded name, proving apostleship by sufferings; Ellicott takes scars of wounds in the Master's service, branding-irons as slave or temple-devotee marks familiar from Cybele worship, credentials claiming exemption from attacks, and the true text as of Jesus; Henry takes marks as scars of wounds from persecuting enemies for cleaving to Christ and his doctrine. \"From henceforth let no man trouble me: for I bear in my body the marks of the Lord Jesus.\"",
+      "evidence": "Barnes and Ellicott notes on 6:17 and Henry's concise exposition of 6:16-18, beside stored KJV Galatians 6:17.",
+      "id": "clm-galatians-04-023"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, brethren are addressed and the grace of our Lord Jesus Christ is wished to be with their spirit, closing with Amen. \"Brethren, the grace of our Lord Jesus Christ be with your spirit. Amen.\"",
+      "evidence": "Stored KJV wording of Galatians 6:18 only.",
+      "id": "clm-galatians-04-024"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 19,
+      "endVerse": 18,
+      "id": "conn-galatians-04-001",
+      "note": "Leviticus 19:18 reads \"Thou shalt not avenge, nor bear any grudge against the children of thy people, but thou shalt love thy neighbour as thyself: I am the LORD.\". Galatians 5:14 quotes this command as the one word in which all the law is fulfilled. In Leviticus the neighbour is named among the children of thy people, with vengeance and grudge refused; how far the neighbour extends in Galatians is read differently, Ellicott taking the scope as widened beyond fellow Israelite.",
+      "startChapter": 19,
+      "startVerse": 18,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 22,
+      "endVerse": 39,
+      "id": "conn-galatians-04-002",
+      "note": "Matthew 22:39 reads \"And the second is like unto it, Thou shalt love thy neighbour as thyself.\". Matthew ranks loving neighbour as oneself as the second commandment; Galatians 5:14 presents the same command as the one word in which all the law is fulfilled. Neither passage is treated here as quoting the other.",
+      "startChapter": 22,
+      "startVerse": 39,
+      "type": "thematic"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "debated",
+      "endChapter": 15,
+      "endVerse": 10,
+      "id": "conn-galatians-04-003",
+      "note": "Acts 15:10 reads \"Now therefore why tempt ye God, to put a yoke upon the neck of the disciples, which neither our fathers nor we were able to bear?\". Acts speaks of a yoke on the neck of the disciples which neither fathers nor we could bear; Galatians 5:1 warns against being entangled again with the yoke of bondage. Galatians is dated both before and after the Jerusalem council behind Acts 15, so the yoke sayings are compared without a sequence between them.",
+      "startChapter": 15,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "Romans",
+      "bookId": "romans",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 4,
+      "id": "conn-galatians-04-004",
+      "note": "Romans 8:4 reads \"That the righteousness of the law might be fulfilled in us, who walk not after the flesh, but after the Spirit.\". Romans speaks of the righteousness of the law fulfilled in those who walk not after the flesh but after the Spirit; Galatians 5:16-18 speaks of walking in the Spirit, not fulfilling the lust of the flesh, and being led of the Spirit. The fulfilment language and the settings differ.",
+      "startChapter": 8,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Romans",
+      "bookId": "romans",
+      "confidence": "probable",
+      "endChapter": 13,
+      "endVerse": 8,
+      "id": "conn-galatians-04-005",
+      "note": "Romans 13:8 reads \"Owe no man any thing, but to love one another: for he that loveth another hath fulfilled the law.\". Romans frames loving another as fulfilling the law, with nothing owed but love; Galatians 5:14 frames all the law as fulfilled in loving neighbour, within liberty expressed in service.",
+      "startChapter": 13,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Corinthians",
+      "bookId": "2-corinthians",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 6,
+      "id": "conn-galatians-04-006",
+      "note": "2 Corinthians 9:6 reads \"But this I say, He which soweth sparingly shall reap also sparingly; and he which soweth bountifully shall reap also bountifully.\". The Corinthian sowing, sparingly or bountifully, concerns giving; Galatians 6:7-8 uses whatsoever a man soweth for sowing to flesh or to Spirit more broadly. The agricultural figure is shared, the subjects differ.",
+      "startChapter": 9,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Corinthians",
+      "bookId": "1-corinthians",
+      "confidence": "debated",
+      "endChapter": 16,
+      "endVerse": 21,
+      "id": "conn-galatians-04-007",
+      "note": "1 Corinthians 16:21 reads \"The salutation of me Paul with mine own hand.\". A brief salutation in Paul's own hand is a smaller claim than Galatians 6:11 as read either as a whole letter in his own hand or as an autographic concluding paragraph in large characters.",
+      "startChapter": 16,
+      "startVerse": 21,
+      "type": "background"
+    },
+    {
+      "book": "Colossians",
+      "bookId": "colossians",
+      "confidence": "debated",
+      "endChapter": 4,
+      "endVerse": 18,
+      "id": "conn-galatians-04-008",
+      "note": "Colossians 4:18 reads \"The salutation by the hand of me Paul. Remember my bonds. Grace be with you. Amen.\". The Colossian salutation by Paul's hand, with remembering bonds and grace, is brief; Galatians 6:11 and 6:18 join an own-hand notice whose extent is read in different ways to a closing grace benediction.",
+      "startChapter": 4,
+      "startVerse": 18,
+      "type": "background"
+    },
+    {
+      "book": "Romans",
+      "bookId": "romans",
+      "confidence": "debated",
+      "endChapter": 2,
+      "endVerse": 29,
+      "id": "conn-galatians-04-009",
+      "note": "Romans 2:29 reads \"But he is a Jew, which is one inwardly; and circumcision is that of the heart, in the spirit, and not in the letter; whose praise is not of men, but of God.\". Romans redefines circumcision inwardly, of the heart, in the spirit and not in the letter. Galatians 5:6 and 6:15 set circumcision and uncircumcision alike aside for faith working by love and new creature, without using the heart-circumcision phrase; the link is a thematic contrast, not a statement Galatians makes.",
+      "startChapter": 2,
+      "startVerse": 29,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "debated",
+      "endChapter": 10,
+      "endVerse": 16,
+      "id": "conn-galatians-04-010",
+      "note": "Deuteronomy 10:16 reads \"Circumcise therefore the foreskin of your heart, and be no more stiffnecked.\". Deuteronomy commands circumcising the foreskin of the heart within Israel. Galatians 5:2-6 and 6:12-15 refuse fleshly circumcision as a justification requirement for its readers and never take up the heart-circumcision command; the passages are set in contrast, not joined by a link Galatians states.",
+      "startChapter": 10,
+      "startVerse": 16,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Galatians 5:1–6:18",
+    "note": "The letter names Paul as sender as presented; the north or south Galatian audience, the early or mid-50s dating and the Jerusalem-visit sequence, and the opponents are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "galatians",
+  "fullRange": {
+    "book": "Galatians",
+    "bookId": "galatians",
+    "endChapter": 6,
+    "endVerse": 18,
+    "startChapter": 5,
+    "startVerse": 1
+  },
+  "id": "category-galatians-walk-in-the-spirit",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Galatians",
+    "bookId": "galatians",
+    "endChapter": 6,
+    "endVerse": 18,
+    "startChapter": 5,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "Galatians category 04 (narrativeOrder 401) built from the approved research after source registration. 24 claims ({'debated': 14, 'probable': 9, 'established': 1}), 10 connection objects from 10 connection rows (exact-target), coverage Galatians 5:1–6:18. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (9) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-galatians",
+    "source-ellicott-commentary-galatians",
+    "source-henry-commentary-galatians",
+    "source-king-james-version-galatians",
+    "source-wikipedia-epistle-to-the-galatians"
+  ],
+  "status": "in-review",
+  "title": "Walk in the Spirit",
+  "topics": []
+}
