@@ -1271,5 +1271,105 @@
     "title": "A Treatise Concerning Religious Affections",
     "translator": null,
     "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "ignatius-of-antioch"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "ignatius-of-antioch-epistle-to-the-smyrnaeans",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Christology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Epistle to the Smyrnaeans",
+    "status": "verification-pending",
+    "title": "Epistle to the Smyrnaeans",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "gregory-of-nazianzus"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "gregory-of-nazianzus-epistle-101-to-cledonius",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Christology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Epistle 101 to Cledonius",
+    "status": "verification-pending",
+    "title": "Epistle 101 to Cledonius",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "cyril-alexandria"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "cyril-alexandria-five-tomes-against-nestorius",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Christology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Five Tomes Against Nestorius",
+    "status": "verification-pending",
+    "title": "Five Tomes Against Nestorius",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "leo-i"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "leo-i-letter-28-tome-to-flavian",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Christology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Letter 28 (Tome to Flavian)",
+    "status": "verification-pending",
+    "title": "Letter 28 (Tome to Flavian)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "maximus-the-confessor"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "maximus-the-confessor-disputation-with-pyrrhus",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Christology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Disputation with Pyrrhus",
+    "status": "verification-pending",
+    "title": "Disputation with Pyrrhus",
+    "translator": null,
+    "verificationRecordIds": []
   }
 ]

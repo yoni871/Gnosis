@@ -1,0 +1,7 @@
+# Council of Nicaea (325) — The Son of One Substance with the Father
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(D) Nicaea confessed the Son as only-begotten, of the substance of the Father, God of God, Light of Light, very God of very God, begotten not made, of one substance (homoousios) with the Father, who for us and our salvation came down, was incarnate, was made man, suffered, rose, and will come to judge; it anathematized sayings that there was a time when the Son was not, that he was made from nothing, is of a different substance, a creature, or subject to change. The 325 form ends its confession of the Spirit with the short clause 'And in the Holy Ghost' and attaches the anathemas; both features differ from the 381 form. It did not decide how the incarnate Son is both God and man in the later two-natures vocabulary, the Spirit's full confession, or the canon of Scripture. Dissenting party: Arius and the bishops who refused the homoousios, condemned and exiled; Eusebius of Caesarea signed with an explanatory letter, showing signature did not mean one agreed interpretation. Boundary: shared with Trinity; this is the Christology record (the Son's deity and incarnation), cross-referenced, not duplicated.
+
+Citation: Creed of Nicaea (325 form), trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), via Fordham Internet Medieval Sourcebook, https://sourcebooks.web.fordham.edu/basis/nicea1.txt

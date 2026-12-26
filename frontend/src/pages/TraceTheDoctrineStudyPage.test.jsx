@@ -33,8 +33,9 @@ describe("doctrine registry", () => {
         const christology = DOCTRINES.find((d) => d.id === "christology");
         expect(christology.numeral).toBe("VII");
         expect(christology.status).toBe("preview");
-        // No approved category packet yet: categories stay empty.
-        expect(christology.categories).toEqual([]);
+        expect(christology.categories).toHaveLength(10);
+        expect(christology.categories[0].id).toBe("c1");
+        expect(christology.categories[9].id).toBe("c10");
         // Incarnation II remains planned, separate from Christology.
         const incarnation = DOCTRINES.find((d) => d.id === "incarnation");
         expect(incarnation.numeral).toBe("II");
@@ -63,18 +64,21 @@ describe("TraceTheDoctrineStudyPage", () => {
         expect(screen.getAllByText(/Pelagian Controversy/).length).toBeGreaterThan(0);
     });
 
-    it("renders Christology honest empty state, no category dropdown yet, no demo leak", () => {
+    it("renders Christology content with C1-C10 category dropdown and both timeline sets", async () => {
+        const user = userEvent.setup();
         renderAt("/trace-the-doctrine/christology");
         expect(screen.getByRole("heading", { level: 1, name: "Christology" })).toBeInTheDocument();
-        expect(screen.getByText(/in preparation/)).toBeInTheDocument();
-        // Categories unapproved: generic dropdown stays hidden until
-        // an approved packet populates the registry.
-        expect(screen.queryByLabelText("Category")).toBeNull();
-        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: /C1 · Pre-existence/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /C10 · Return and judgment/ })).toBeInTheDocument();
+        await user.selectOptions(select, "c2");
+        expect(select).toHaveValue("c2");
+        expect(screen.getByRole("heading", { name: "Genesis 3:15" })).toBeInTheDocument();
         expect(screen.queryByText(/Demonstration data/)).toBeNull();
-        expect(screen.queryByText(/Justin Martyr/)).toBeNull();
-        expect(screen.queryByText(/Irenaeus/)).toBeNull();
-        expect(screen.queryByText(/Pelagian/)).toBeNull();
+        expect(screen.getByText(/Ignatius/)).toBeInTheDocument();
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.getAllByText(/Docetism Controversy/).length).toBeGreaterThan(0);
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {
