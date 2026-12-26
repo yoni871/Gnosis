@@ -11,7 +11,7 @@ import "./TraceTheDoctrinePage.css";
 // Trace the Doctrine homepage. Preview doctrines (Trinity,
 // Salvation, Christology) link to their study workspaces
 // (/trace-the-doctrine/<id>); planned doctrines carry a Coming Soon
-// state and no link. The search covers the nine doctrines listed
+// state and no link. The search covers the ten doctrines listed
 // on this page.
 
 const ERAS = ["Scripture", "Early Church", "Councils", "Reformation", "Today"];
@@ -83,7 +83,7 @@ export default function TraceTheDoctrinePage() {
                                     type="search"
                                     value={query}
                                     onChange={(event) => setQuery(event.target.value)}
-                                    placeholder="Search the nine planned doctrines…"
+                                    placeholder="Search the ten planned doctrines…"
                                     autoComplete="off"
                                 />
                                 {searching && (
@@ -153,7 +153,7 @@ export default function TraceTheDoctrinePage() {
                 <section id="doctrines" className="doctrine-directory" aria-labelledby="doctrine-directory-heading" data-doctrine-reveal>
                     <header className="doctrine-directory-head">
                         <p className="doctrine-eyebrow">Explore Doctrines</p>
-                        <h2 id="doctrine-directory-heading">Nine Doctrines, One Thread</h2>
+                        <h2 id="doctrine-directory-heading">Ten Doctrines, One Thread</h2>
                         <p>Planned categories for future studies. Each will trace its doctrine from the biblical text through centuries of Christian thought — none is published yet.</p>
                     </header>
                     {results.length === 0 ? (

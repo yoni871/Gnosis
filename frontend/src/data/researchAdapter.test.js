@@ -749,6 +749,22 @@ describe("researchAdapter pneumatology doctrine enum", () => {
     });
 });
 
+describe("researchAdapter eschatology doctrine enum", () => {
+    it("publishes an eschatology passage with a generic l-category id", () => {
+        const bundle = publishableBundle();
+        bundle.doctrine = "eschatology";
+        bundle.passages = [passageRecord({
+            id: "rev-21-1-8", doctrine: "eschatology", book: "Revelation", chapter: 21,
+            verseStart: 1, verseEnd: 8, canonicalOrder: 66, inventoryOrder: 1,
+            categoryId: "l9",
+        })];
+        bundle.interpretations = [];
+        const result = adaptResearchData(bundle);
+        expect(result.issues.filter((entry) => entry.severity === "error")).toEqual([]);
+        expect(result.published.passages[0]).toMatchObject({ categoryId: "l9" });
+    });
+});
+
 describe("researchAdapter salvation content shapes", () => {
     it("publishes category, reference, and split-range segments in inventory order", () => {
         const bundle = publishableBundle();
