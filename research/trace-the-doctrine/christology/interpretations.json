@@ -1,1 +1,442 @@
-[]
+[
+  {
+    "alternativeReadings": [],
+    "authorId": "ignatius-of-antioch",
+    "citation": "Ignatius of Antioch, Epistle to the Smyrnaeans, ch. 2 (shorter/middle recension), trans. Alexander Roberts and James Donaldson, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0109.htm",
+    "explanation": "Writing on his way to martyrdom, Ignatius insists against docetic teachers — those who said Christ only seemed to suffer — that the passion and resurrection were real: Christ truly suffered and truly raised himself. The surrounding chapters confess him truly of David's line according to the flesh, truly born of the Virgin, truly crucified, and still possessed of flesh after the resurrection, eating and drinking with the disciples. The dissenting position is recorded in his own terms: a Christ whose body and suffering are appearance only, whose adherents in his polemic also abstain from the eucharist because they do not confess it to be the flesh that suffered.",
+    "historicalContext": "c. AD 107–110",
+    "id": "christology-fathers-ignatius-of-antioch",
+    "notes": "Packet entryKind: new.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Ignatius of Antioch, Epistle to the Smyrnaeans, ch. 2 (shorter/middle recension), trans. Alexander Roberts and James Donaldson, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0109.htm",
+      "language": "English",
+      "location": "Epistle to the Smyrnaeans, ch. 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "And He suffered truly, even as also He truly raised up Himself, not, as certain unbelievers maintain, that He only seemed to suffer, as they themselves only seem to be [Christians].",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) This is Ignatius's early historical confession against docetism, not a statement of any single biblical text (A) and not yet two-natures vocabulary. (D) Chalcedon's 'truly God and truly man' formulation (451) is a later, dated formulation and must not be projected back onto Ignatius, though his 'truly' language is part of the reception history that led toward it. No passageId is asserted pending inventory freeze.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 107–110",
+      "entryKind": "father",
+      "order": 0,
+      "passageIds": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-christology-fathers-ignatius-of-antioch-001"
+    ],
+    "workId": "ignatius-of-antioch-epistle-to-the-smyrnaeans"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "justin-martyr",
+    "citation": "Justin Martyr, Dialogue with Trypho, ch. 61, trans. Marcus Dods and George Reith, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://ccel.org/ccel/schaff/anf01.viii.iv.lxi.html",
+    "explanation": "Arguing from the Scriptures with Trypho, Justin presents the one who became incarnate as the pre-existent Word: begotten of the Father before all creatures, called Son, Wisdom, Angel, God, Lord, and Logos, ministering to the Father's will, begotten by an act of will yet not by abscission — as a word given out does not lessen the word remaining in the speaker, and fire kindled from fire does not diminish its source. Elsewhere in the Dialogue he reads the Old Testament theophanies (to Abraham, Moses, Joshua) as appearances of this same Word, and insists in ch. 128 that the Word is numerically distinct, not a merely inseparable power. Trypho's dissent — that Jesus was a man elected Christ for law-observance and that the virgin-birth reading is mistaken — is the dialogue's stated counter-position and is recorded, not adjudicated, here.",
+    "historicalContext": "c. AD 155–160",
+    "id": "christology-fathers-justin-martyr",
+    "notes": "Packet entryKind: new.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Justin Martyr, Dialogue with Trypho, ch. 61, trans. Marcus Dods and George Reith, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://ccel.org/ccel/schaff/anf01.viii.iv.lxi.html",
+      "language": "English",
+      "location": "Dialogue with Trypho, ch. 61",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "God begat before all creatures a Beginning, [who was] a certain rational power [proceeding] from Himself, who is called by the Holy Spirit, now the Glory of the Lord, now the Son, again Wisdom, again an Angel, then God, and then Lord and Logos",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Justin's Logos Christology and his theophany readings are reception (historically-interpreted material for the Old Testament passages), not asserted as those texts' plain meaning (A). His 'begotten by an act of will' and 'another God' language carries subordinationist tension relative to later Nicene terms. (D) Homoousios (325) and the later eternal-generation formulation are dated developments and must not be read back into Justin as if he taught them in those terms. No passageId is asserted pending inventory freeze.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 155–160",
+      "entryKind": "father",
+      "order": 1,
+      "passageIds": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-christology-fathers-justin-martyr-001"
+    ],
+    "workId": "justin-martyr-dialogue-with-trypho"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies, Book III, ch. 18, §1, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103318.htm",
+    "explanation": "Against Gnostic systems that split the heavenly Christ from the man Jesus, and against ebionite reduction of Jesus to a mere man, Irenaeus argues recapitulation: the Word who existed in the beginning with God and was always present with mankind was in the last days united to his own workmanship and became a man liable to suffering, commencing afresh the long line of human beings so that what was lost in Adam — being according to God's image and likeness — might be recovered in Christ Jesus. The same chapter insists the redeemer had to be made the very thing that was bound, a true man born of a virgin, whose obedience answers Adam's disobedience; what he appeared, that he also was.",
+    "historicalContext": "c. AD 175–185",
+    "id": "christology-fathers-irenaeus",
+    "notes": "Packet entryKind: new.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies, Book III, ch. 18, §1, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103318.htm",
+      "language": "English",
+      "location": "Against Heresies, Book III, ch. 18, §1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "when He became incarnate, and was made man, He commenced afresh the long line of human beings, and furnished us, in a brief, comprehensive manner, with salvation; so that what we had lost in Adam — namely, to be according to the image and likeness of God — that we might recover in Christ Jesus.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Recapitulation is Irenaeus's historical reading and summary of the Adam–Christ pattern, not a statement of any single biblical text (A). (D) Later atonement-model taxonomies and Chalcedonian nature/person vocabulary are dated formulations and must not be projected back onto the second century. No passageId is asserted pending inventory freeze, though III.18 demonstrably treats Adam–Christ and virgin-birth material (see batch note).",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 175–185",
+      "entryKind": "father",
+      "order": 2,
+      "passageIds": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-christology-fathers-irenaeus-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": "Tertullian, Against Praxeas, ch. 27, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_III/Anti-Marcion/Against_Praxeas/XXVII",
+    "explanation": "Against Praxeas's monarchianism — which, in Tertullian's account, made Father and Son one person by identifying the Son with the flesh and the Father with the Spirit in Christ — Tertullian argues the Word became flesh not by transfiguration or change of substance, which would produce a third, compounded substance neither God nor man (his electrum analogy), but by really clothing himself in flesh. Christ is expressly set forth as both God and man, differing according to each substance in its own property, the Word nothing else but God and the flesh nothing else but man, the twofold state not confounded but conjoined in one person, each nature's property preserved in its own operations and sufferings.",
+    "historicalContext": "c. AD 213",
+    "id": "christology-fathers-tertullian",
+    "notes": "Packet entryKind: new.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Tertullian, Against Praxeas, ch. 27, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_III/Anti-Marcion/Against_Praxeas/XXVII",
+      "language": "English",
+      "location": "Against Praxeas, ch. 27",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We see plainly the twofold state, which is not confounded, but conjoined in One Person—Jesus, God and Man.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Tertullian's two-substances/one-person language is his historical formulation in Latin, forged against modalist dissent, not a biblical text's own wording (A). (D) It anticipates but is not identical to Chalcedon (451): his substantia/persona terms, and his wider subordinationist-sounding statements about the Son's derivation, belong to his own early-third-century frame and must not be renamed as the later formulation without dating. No passageId is asserted pending inventory freeze.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 213",
+      "entryKind": "father",
+      "order": 3,
+      "passageIds": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-christology-fathers-tertullian-001"
+    ],
+    "workId": "tertullian-against-praxeas"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": "Origen, De Principiis (On First Principles), Book II, ch. 6, §2, trans. Frederick Crombie from Rufinus's Latin, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) — most of the work survives only in Rufinus's Latin version (c. 398), which by his own account softened some passages; https://www.newadvent.org/fathers/04122.htm",
+    "explanation": "Origen presents the incarnation as the point where human understanding fails: the Word and Wisdom of God, in whom all things were created, entered the womb of a woman, was born an infant, and suffered a shameful death, so that some things in him appear wholly human and others wholly divine, and the truth of both natures must be shown in one and the same being without the divine substance being diminished or the human acts reduced to illusion. Recorded fairly alongside this are the tensions later readers found in his system: the Son as mediator and first-born, with the Father alone as his head; language of the Son's derived and lesser divinity in some passages; and a pre-existent soul of Christ united to the Word — positions later centuries partly received (eternal generation) and partly condemned. This record does not harmonise them.",
+    "historicalContext": "c. AD 220–230",
+    "id": "christology-fathers-origen",
+    "notes": "Packet entryKind: new.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Origen, De Principiis (On First Principles), Book II, ch. 6, §2, trans. Frederick Crombie from Rufinus's Latin, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) — most of the work survives only in Rufinus's Latin version (c. 398), which by his own account softened some passages; https://www.newadvent.org/fathers/04122.htm",
+      "language": "English",
+      "location": "On First Principles (De Principiis), Book II, ch. 6, §2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the truth of both natures may be clearly shown to exist in one and the same Being; so that nothing unworthy or unbecoming may be perceived in that divine and ineffable substance, nor yet those things which were done be supposed to be the illusions of imaginary appearances",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Origen's account is historical interpretation, transmitted largely through Rufinus's Latin, not the plain meaning of the passages he treats asserted in this record's own voice (A). (D) Nicene homoousios, Chalcedonian two-natures language, and the later labels 'subordinationism' and 'Origenism' are dated formulations/judgments; his eternal-generation teaching and his subordinationist tensions must both be stated in his own terms before any later label is applied. No passageId is asserted pending inventory freeze.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 220–230",
+      "entryKind": "father",
+      "order": 4,
+      "passageIds": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-christology-fathers-origen-001"
+    ],
+    "workId": "origen-de-principiis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": "Athanasius, On the Incarnation of the Word, §20.6, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892; public domain); https://archive.sacred-texts.com/chr/ecf/204/2040117.htm",
+    "explanation": "Athanasius argues the incarnation from creation and corruption: humanity, made from nothing by the Word, was sliding back toward non-existence, and repentance alone could not undo corruption or pay the debt of death. Only the Creator Word, the Father's own Image and Life, could renew the likeness; and since the immortal Word could not die, he took a body such as could die, offered it in the stead of all, and by the union displayed it incorruptible as first-fruits of the resurrection, so that death was accomplished in the Lord's body and corruption done away by the Word united with it. The treatise's date is disputed: traditionally placed c. 318, before the Arian controversy, it is also dated by later scholarship to the years after Nicaea (c. 325–335); the entry carries the range and does not settle it.",
+    "historicalContext": "c. AD 318–335 (date disputed)",
+    "id": "christology-fathers-athanasius",
+    "notes": "Packet entryKind: new.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Athanasius, On the Incarnation of the Word, §20.6, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892; public domain); https://archive.sacred-texts.com/chr/ecf/204/2040117.htm",
+      "language": "English",
+      "location": "On the Incarnation of the Word, §20.6",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the Word, since it was not possible for Him to die, as He was immortal, took to Himself a body such as could die, that He might offer it as His own in the stead of all",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) This is Athanasius's historical formulation of why the Word became flesh; the objective incarnation-and-death argument is Christology's primary home (the Salvation timeline records the same treatise for its application element). (D) Reading the treatise as a product of the Arian controversy, or its exchange language (§54) as a developed later deification system, depends on the disputed date and on later formulations, and must be dated rather than assumed. No passageId is asserted pending inventory freeze.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 318–335 (date disputed)",
+      "entryKind": "father",
+      "order": 5,
+      "passageIds": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-christology-fathers-athanasius-001"
+    ],
+    "workId": "athanasius-on-the-incarnation"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-of-nazianzus",
+    "citation": "Gregory of Nazianzus, Epistle 101, To Cledonius the Priest Against Apollinarius, trans. Charles Gordon Browne and James Edward Swallow, in Nicene and Post-Nicene Fathers, Second Series, vol. 7, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894; public domain); https://old.orthodoxchurchfathers.com/fathers/npnf207/npnf2058.htm",
+    "explanation": "Against Apollinarius, who taught that Christ had a human body and sensitive soul but that the divine Word took the place of a human rational mind, Gregory lays down the unity and identity of person — the same one, formerly not man but God, in the last days assumed manhood also, passible in flesh and impassible in Godhead, perfect man and also God — and argues from salvation: what Christ has not assumed he has not healed, so if the whole of Adam's nature fell, the whole must be united to the begotten one and saved as a whole, mind included, since the mind was first affected and most in need of salvation. The verified wording of the rule in this translation is 'that which He has not assumed He has not healed', not the looser modern paraphrase.",
+    "historicalContext": "c. AD 382",
+    "id": "christology-fathers-gregory-of-nazianzus",
+    "notes": "Packet entryKind: new.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Gregory of Nazianzus, Epistle 101, To Cledonius the Priest Against Apollinarius, trans. Charles Gordon Browne and James Edward Swallow, in Nicene and Post-Nicene Fathers, Second Series, vol. 7, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894; public domain); https://old.orthodoxchurchfathers.com/fathers/npnf207/npnf2058.htm",
+      "language": "English",
+      "location": "Epistle 101, To Cledonius the Priest Against Apollinarius",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For that which He has not assumed He has not healed; but that which is united to His Godhead is also saved.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Gregory's rule is his historical argument against Apollinarian dissent, recorded with that dissent stated in its own terms; it is not a biblical text's wording (A). (D) The completeness-of-humanity point as confessed at Constantinople (381, just before this letter) and later at Chalcedon (451), and the rule's later career as a free-standing axiom, are dated formulations; Gregory's letter (382) must not be described as quoting them. No passageId is asserted pending inventory freeze.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 382",
+      "entryKind": "father",
+      "order": 6,
+      "passageIds": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-christology-fathers-gregory-of-nazianzus-001"
+    ],
+    "workId": "gregory-of-nazianzus-epistle-101-to-cledonius"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "cyril-alexandria",
+    "citation": "Cyril of Alexandria, Five Tomes Against Nestorius, Tome II, trans. P. E. Pusey, in Library of the Fathers, vol. 47 (Oxford: James Parker, 1881; public domain), pp. 38–80; https://historicalchristian.faith/by_father.php?file=Cyril%2520of%2520Alexandria%2FFive%2520tomes%2520against%2520Nestorius%2FBook%25202.html",
+    "explanation": "Against Nestorius, who in Cyril's account would not call the holy Virgin Mother of God (theotokos) and made Christ a God-bearing man associated with God by equality of rank — a connection, not a true union — Cyril confesses one subject: the very Word sprung from God the Father was incarnate and made man, took a body from the holy Virgin and made it his own, so that he is truly one Lord Jesus Christ, worshipped as one, not putting apart man and God but believing him one and the same in Godhead and manhood. The theotokos title is thus a claim about Christ's person — the one born of Mary is God the Word incarnate — not a claim that the Godhead originated from her. Nestorius's stated fear, that the title implies mixture of the natures, is recorded as his dissent and not adjudicated here.",
+    "historicalContext": "Spring AD 430",
+    "id": "christology-fathers-cyril-alexandria",
+    "notes": "Packet entryKind: new.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Cyril of Alexandria, Five Tomes Against Nestorius, Tome II, trans. P. E. Pusey, in Library of the Fathers, vol. 47 (Oxford: James Parker, 1881; public domain), pp. 38–80; https://historicalchristian.faith/by_father.php?file=Cyril%2520of%2520Alexandria%2FFive%2520tomes%2520against%2520Nestorius%2FBook%25202.html",
+      "language": "English",
+      "location": "Five Tomes Against Nestorius, Tome II (opening confession)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "we say that the Very Word Essentially sprung from forth God the Father, was made as we and was Incarnate and made Man, that is, took to Himself a Body from forth the holy Virgin, and made it His Own: for thus will He be truly One Lord Jesus Christ, thus let us worship Him as One, not putting apart Man and God, but believing that He is One and the Same, in Godhead and in Manhood, that is, God alike and Man.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Cyril's one-subject account and his defence of theotokos are historical interpretation against Nestorian dissent; the title is recorded here only as a Christological person-claim, with later Marian development excluded per scope §2. (D) Ephesus (431) approving his Second Letter, and Chalcedon's later two-natures settlement read through Cyril at Constantinople II (553), are dated formulations and must not be collapsed into Cyril's own spring-430 wording, including his 'one incarnate nature' idiom. No passageId is asserted pending inventory freeze.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "Spring AD 430",
+      "entryKind": "father",
+      "order": 7,
+      "passageIds": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-christology-fathers-cyril-alexandria-001"
+    ],
+    "workId": "cyril-alexandria-five-tomes-against-nestorius"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "leo-i",
+    "citation": "Leo I, Letter 28, To Flavian, commonly called the Tome, §4, trans. Charles Lett Feltoe, in Nicene and Post-Nicene Fathers, Second Series, vol. 12, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1895; public domain); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XII/Leo_the_Great/Letters/Letter_28",
+    "explanation": "Writing to Flavian against Eutyches, who confessed two natures before the union but only one after it, Leo holds that without detriment to the properties of either nature or substance, which came together in one person, majesty took on humility and eternity mortality, so that one and the same Mediator could both die with the one nature and not die with the other: true God born in the whole and perfect nature of true man, complete in what was his own and complete in what was ours. Each form does what is proper to it with the co-operation of the other — the Word performing what appertains to the Word, the flesh carrying out what appertains to the flesh — a sentence many Eastern readers heard as two acting subjects, a reception tension recorded here rather than resolved.",
+    "historicalContext": "AD 449",
+    "id": "christology-fathers-leo-i",
+    "notes": "Packet entryKind: new.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Leo I, Letter 28, To Flavian, commonly called the Tome, §4, trans. Charles Lett Feltoe, in Nicene and Post-Nicene Fathers, Second Series, vol. 12, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1895; public domain); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XII/Leo_the_Great/Letters/Letter_28",
+      "language": "English",
+      "location": "Letter 28 (the Tome), §4",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For each form does what is proper to it with the co-operation of the other; that is the Word performing what appertains to the Word, and the flesh carrying out what appertains to the flesh. One of them sparkles with miracles, the other succumbs to injuries.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Leo's Tome is a historical formulation against Eutychian dissent, not a biblical text's wording (A); embedded scriptural phrases elsewhere in §4 are Leo's cited text in this public-domain translation and are not quoted here. (D) Chalcedon's Definition (451), which received the Tome, is a separate dated formulation; Leo in 449 must not be described as teaching Chalcedon's four adverbs in their conciliar form. No passageId is asserted pending inventory freeze.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "AD 449",
+      "entryKind": "father",
+      "order": 8,
+      "passageIds": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-christology-fathers-leo-i-001"
+    ],
+    "workId": "leo-i-letter-28-tome-to-flavian"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "maximus-the-confessor",
+    "citation": "Maximus the Confessor, Disputation with Pyrrhus (645), Greek text in J.-P. Migne, Patrologia Graeca, vol. 91 (Paris, 1865). No public-domain English translation verified in this batch — the widely circulated English renderings are modern and unattributed or under copyright — so no verbatim quotation is given; the explanation is an own-words summary only.",
+    "explanation": "Summary only (quote null, see citation): in public disputation with the former patriarch Pyrrhus, Maximus argues that will and operation belong to nature, not to person, so that Christ, being God and man by nature and one and the same subject, wills and acts in a twofold manner according to each nature — two natural wills and energies, neither nature being without will or energy — without the number of wills dividing Christ, just as the number of natures does not divide him but shows their difference preserved in the union. The monothelite dissent he answers held that one Christ must have one will, lest two wills imply two willing persons and conflict, a concern sharpened by the Gethsemane prayer; Maximus replies that his human will is complete and freely conformed, not abolished. He died in exile in 662, before the council that later confessed his position.",
+    "historicalContext": "AD 645 (Disputation with Pyrrhus)",
+    "id": "christology-fathers-maximus-the-confessor",
+    "notes": "Packet entryKind: new. Quote-null: no PD English Disputation located (packet).",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Maximus's two-wills argument is historical interpretation against monothelite dissent, summarised here in own words because no public-domain English wording was verified; nothing in quotation marks is attributed to him. (D) Constantinople III (680–681) confessing two wills and two energies is a later, dated formulation after his death and must not be projected back as his own conciliar claim. No passageId is asserted pending inventory freeze, though the Gethsemane prayer is the demonstrable exegetical battleground (see batch note).",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "AD 645 (Disputation with Pyrrhus)",
+      "entryKind": "father",
+      "order": 9,
+      "passageIds": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-christology-fathers-maximus-the-confessor-001"
+    ],
+    "workId": "maximus-the-confessor-disputation-with-pyrrhus"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": "John of Damascus, An Exact Exposition of the Orthodox Faith, Book III, ch. 7, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1898; public domain); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IX/John_of_Damascus/An_Exact_Exposition_of_the_Orthodox_Faith/Book_III/Chapter_7",
+    "explanation": "John gathers the preceding centuries into a synthesis: the divine subsistence of God the Word, eternal and uncompound, in the last days took the first-fruits of our compound nature — flesh animated with a rational soul — so that the one subsistence of the Word became compound of two perfect natures, divinity and humanity, bearing the properties of both. He confesses one Son, one Christ, one Lord, with two generations, from the Father before time and from the Virgin in time, not God only devoid of humanity, nor man only stripped of divinity, nor two distinct persons, but one and the same, at once God and man, perfect God and perfect man — the framework within which properties of either nature are predicated of the one subject (the communicatio idiomatum) while the natures remain unconfused.",
+    "historicalContext": "c. AD 730s–740s",
+    "id": "christology-fathers-john-of-damascus",
+    "notes": "Packet entryKind: new.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John of Damascus, An Exact Exposition of the Orthodox Faith, Book III, ch. 7, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1898; public domain); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IX/John_of_Damascus/An_Exact_Exposition_of_the_Orthodox_Faith/Book_III/Chapter_7",
+      "language": "English",
+      "location": "An Exact Exposition of the Orthodox Faith, Book III, ch. 7",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We proclaim Him not as God only, devoid of our humanity, nor yet as man only, stripping Him of His divinity, nor as two distinct persons, but as one and the same, at once God and man, perfect God and perfect man, wholly God and wholly man",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) John's exposition is a historical synthesis of earlier fathers and councils, not a biblical text's wording (A) and not an independent eighth-century innovation claim. (D) His subsistence/nature distinctions systematise Chalcedon (451) and Constantinople III (680–681) after the fact; that systematisation is itself dated and must not be read back into the earlier writers he summarises. No passageId is asserted pending inventory freeze.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 730s–740s",
+      "entryKind": "father",
+      "order": 10,
+      "passageIds": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-christology-fathers-john-of-damascus-001"
+    ],
+    "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "anselm-of-canterbury",
+    "citation": "Anselm of Canterbury, Cur Deus Homo, Book II, ch. 6, trans. James Gardiner Vose (first published in Bibliotheca Sacra, 1854–1855), in Saint Anselm: Proslogium; Monologium; An Appendix in Behalf of the Fool by Gaunilon; and Cur Deus Homo (Chicago: Open Court Publishing Co., 1903; public domain) — the volume's introduction credits Cur Deus Homo to Vose, though some reproductions credit Sidney Norton Deane, translator of the volume's other works; https://www.logoslibrary.org/anselm/cur/206.html",
+    "explanation": "In dialogue with Boso, Anselm argues why the redeemer must be God-man: the satisfaction for sin must be something greater than all the universe besides God, which none but God can give, yet none but a man ought to make it, otherwise man does not make the satisfaction — so it is necessary for the God-man to make it, the same being perfect God and perfect man (II.7), who freely gives his life, which he does not owe, and whose reward passes to humanity. This is recorded here for its Christological claim — who Christ must be — with the application element held in the Salvation timeline's Anselm entry; Abelard's contemporary moral-influence alternative, and the older ransom-to-the-devil account Anselm rejects, stand as the dissenting/alternative readings of the same death.",
+    "historicalContext": "AD 1098",
+    "id": "christology-fathers-anselm-of-canterbury",
+    "notes": "Packet entryKind: new.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Anselm of Canterbury, Cur Deus Homo, Book II, ch. 6, trans. James Gardiner Vose (first published in Bibliotheca Sacra, 1854–1855), in Saint Anselm: Proslogium; Monologium; An Appendix in Behalf of the Fool by Gaunilon; and Cur Deus Homo (Chicago: Open Court Publishing Co., 1903; public domain) — the volume's introduction credits Cur Deus Homo to Vose, though some reproductions credit Sidney Norton Deane, translator of the volume's other works; https://www.logoslibrary.org/anselm/cur/206.html",
+      "language": "English",
+      "location": "Cur Deus Homo, Book II, ch. 6",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "If it be necessary, therefore, as it appears, that the heavenly kingdom be made up of men, and this cannot be effected unless the aforesaid satisfaction be made, which none but God can make and none but man ought to make, it is necessary for the God-man to make it.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Anselm's satisfaction argument is his historical formulation of the objective work; it is not a biblical text's wording (A). (D) 'Satisfaction theory' and 'penal substitution' as named atonement models are later taxonomic labels, dated; Anselm's category is honour restored, with satisfaction and punishment as alternatives, and must not be renamed as a later system without that dating. No passageId is asserted pending inventory freeze.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "AD 1098",
+      "entryKind": "father",
+      "order": 11,
+      "passageIds": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-christology-fathers-anselm-of-canterbury-001"
+    ],
+    "workId": "anselm-of-canterbury-cur-deus-homo"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae, Part III, q. 2, a. 6, trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1911–1925; second and revised edition, 1920; public domain); https://saintapedia.org/wiki/Source:Summa_Theologiae_III,_q._2,_a._6",
+    "explanation": "Aquinas orders the mode of the incarnate Word's union with scholastic precision: against the Eutychian confusion of the natures into one and the Nestorian separation of the persons, and against accounts making the union merely accidental or a matter of dignity, he holds the mean — the union of God and man took place neither in the essence or nature nor in something accidental, but in a subsistence or hypostasis, so that Christ is one suppositum in two complete natures, his soul truly united to his body without a second human hypostasis resulting. His vocabulary of suppositum, hypostasis, and grace of union is a thirteenth-century systematisation of Chalcedon and Constantinople II, labelled as such here.",
+    "historicalContext": "AD 1265–1274 (Part III, 1272–1273)",
+    "id": "christology-fathers-thomas-aquinas",
+    "notes": "Packet entryKind: new.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae, Part III, q. 2, a. 6, trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1911–1925; second and revised edition, 1920; public domain); https://saintapedia.org/wiki/Source:Summa_Theologiae_III,_q._2,_a._6",
+      "language": "English",
+      "location": "Summa Theologiae, Part III, q. 2, a. 6",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Now the Catholic faith, holding the mean between the aforesaid positions, does not affirm that the union of God and man took place in the essence or nature, nor yet in something accidental, but midway, in a subsistence or hypostasis.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Aquinas's account is a historical formulation, and (D) explicitly a later formulation relative to the biblical texts and the councils: 'hypostatic union' in his technical sense, 'suppositum', and 'grace of union' are dated thirteenth-century terms and must never be described as what the passages themselves teach (A) or as Chalcedon's own wording. No passageId is asserted pending inventory freeze.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "AD 1265–1274 (Part III, 1272–1273)",
+      "entryKind": "father",
+      "order": 12,
+      "passageIds": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-christology-fathers-thomas-aquinas-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": "John Calvin, Institutes of the Christian Religion, Book II, ch. 15, §1, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iv.xvi.html",
+    "explanation": "Calvin organises Christ's work by the office he received from the Father, consisting of three parts — Prophet, King, and Priest — the name Christ itself referring to the three anointed offices under the law. As Prophet he is the final teacher and witness of the Father's grace; as King his rule is spiritual, defending and governing the church and finally judging; as Priest, a Mediator free from all taint, he appeases God's wrath by the sacrifice of his death and ever lives to intercede, believers sharing a derivative priesthood in him. The threefold scheme is Calvin's structural formulation, with antecedents in earlier writers, not a scheme any single passage states.",
+    "historicalContext": "AD 1559",
+    "id": "christology-fathers-john-calvin",
+    "notes": "Packet entryKind: new.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion, Book II, ch. 15, §1, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iv.xvi.html",
+      "language": "English",
+      "location": "Institutes of the Christian Religion, Book II, ch. 15, §1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Therefore, that faith may find in Christ a solid ground of salvation, and so rest in him, we must set out with this principle, that the office which he received from the Father consists of three parts. For he was appointed both Prophet, King, and Priest; though little were gained by holding the names unaccompanied by a knowledge of the end and use.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Calvin's readings are reception, and (D) the prophet/priest/king scheme (munus triplex) as an organising system is a later formulation, dated to Calvin and his successors (Westminster Confession ch. VIII, 1646, is a further dated formulation); it must never be projected back onto the biblical passages (A) or onto earlier fathers as their scheme, and Socinian dissent from the Mediator's deity stands as the contemporary counter-reading. No passageId is asserted pending inventory freeze.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "AD 1559",
+      "entryKind": "father",
+      "order": 13,
+      "passageIds": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-christology-fathers-john-calvin-001"
+    ],
+    "workId": "john-calvin-institutes"
+  }
+]

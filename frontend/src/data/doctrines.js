@@ -82,13 +82,18 @@ export const DOCTRINES = [
         keywords: ["christology", "jesus christ", "person of christ", "two natures"],
         featured: false,
         status: "preview",
-        // No approved category packet yet: the scope proposal's
-        // C1-C10 shape is still awaiting approval, so categories
-        // stay empty (honest in-preparation state) rather than
-        // surfacing unapproved theological categories. The generic
-        // category dropdown renders automatically once approved
-        // categories land here.
-        categories: [],
+        categories: [
+            { id: "c1", label: "C1 · Pre-existence and deity of the Son" },
+            { id: "c2", label: "C2 · Messianic promise and anticipation" },
+            { id: "c3", label: "C3 · Incarnation and virgin birth" },
+            { id: "c4", label: "C4 · True humanity and sinlessness" },
+            { id: "c5", label: "C5 · Two natures, one person" },
+            { id: "c6", label: "C6 · Offices: prophet, priest, and king" },
+            { id: "c7", label: "C7 · Atonement: the death of Christ" },
+            { id: "c8", label: "C8 · Resurrection and appearances" },
+            { id: "c9", label: "C9 · Ascension, session, and intercession" },
+            { id: "c10", label: "C10 · Return and judgment" },
+        ],
     },
 ];
 

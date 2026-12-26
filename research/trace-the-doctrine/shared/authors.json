@@ -561,5 +561,77 @@
     "notes": "Named in the Salvation councils packet (Lordship salvation node, summary-only; modern sources in copyright, not quoted); no work stub created in this pass. Life dates not asserted (null) per RESEARCH-STANDARDS.md §5; stub created 2026-12-26 for the Salvation fathers/councils timeline packets, pending verification.",
     "status": "verification-pending",
     "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Apollinaris Of Laodicea",
+    "id": "apollinaris-of-laodicea",
+    "notes": "Stub created 2026-12-26 for Christology timeline; life dates null per standards s5, pending verification.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Nestorius",
+    "id": "nestorius",
+    "notes": "Stub created 2026-12-26 for Christology timeline; life dates null per standards s5, pending verification.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Eutyches",
+    "id": "eutyches",
+    "notes": "Stub created 2026-12-26 for Christology timeline; life dates null per standards s5, pending verification.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Sergius I",
+    "id": "sergius-i",
+    "notes": "Stub created 2026-12-26 for Christology timeline; life dates null per standards s5, pending verification.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Honorius I",
+    "id": "honorius-i",
+    "notes": "Stub created 2026-12-26 for Christology timeline; life dates null per standards s5, pending verification.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Maximus The Confessor",
+    "id": "maximus-the-confessor",
+    "notes": "Stub created 2026-12-26 for Christology timeline; life dates null per standards s5, pending verification.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Constantine V",
+    "id": "constantine-v",
+    "notes": "Stub created 2026-12-26 for Christology timeline; life dates null per standards s5, pending verification.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Peter Abelard",
+    "id": "peter-abelard",
+    "notes": "Stub created 2026-12-26 for Christology timeline; life dates null per standards s5, pending verification.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
   }
 ]

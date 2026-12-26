@@ -394,9 +394,18 @@ test('timeline uses direct repositioning for distant and rapid selections', asyn
         };
     });
     const pageY = await page.evaluate(() => scrollY);
-    for (const [key, slug] of [['End', 'joseph-and-israel-in-egypt'], ['Home', 'creation'], ['End', 'joseph-and-israel-in-egypt']]) {
+    for (const [key, slug, title] of [
+        ['End', 'joseph-and-israel-in-egypt', 'Joseph and Israel in Egypt'],
+        ['Home', 'creation', 'Creation'],
+        ['End', 'joseph-and-israel-in-egypt', 'Joseph and Israel in Egypt'],
+    ]) {
         await page.locator('.history-timeline-node--current').press(key);
         await expect(page).toHaveURL(new RegExp(`/biblical-history/${slug}$`));
+        // The URL updates before the keyed study remount commits, so the
+        // --current node can still be the previous entry's (soon detached)
+        // DOM node. Wait for the committed current entry before the next
+        // key press, or the press can land on the detached node and be lost.
+        await expect(page.locator('.history-timeline-node--current')).toContainText(title);
         await expect(page.locator('.history-timeline-node--current')).toBeVisible();
         expect(Math.abs((await page.evaluate(() => scrollY)) - pageY)).toBeLessThanOrEqual(1);
     }
@@ -442,8 +451,13 @@ test('book buttons open first published studies and old links keep their destina
         await page.goto(`${fixture.origin}/biblical-history#history-books`);
         await expect(page.locator('.landing-header').getByRole('link', { name: /Start Exploring/ })).toHaveCount(0);
         const browse = page.locator('.history-browse-books');
-        await browse.click();
-        await expect(browse).toHaveAttribute('aria-expanded', 'true');
+        // A click can be lost while the page is still settling under load
+        // (reveal motion moving the button); retry until expanded, checking
+        // state first so a landed click is never toggled back closed.
+        await expect(async () => {
+            if (await browse.getAttribute('aria-expanded') !== 'true') await browse.click();
+            await expect(browse).toHaveAttribute('aria-expanded', 'true', { timeout: 1000 });
+        }).toPass({ timeout: 10000 });
         const link = page.locator(`[data-history-book="${book}"]`);
         await expect(link).toHaveText(book[0].toUpperCase() + book.slice(1));
         await link.click();

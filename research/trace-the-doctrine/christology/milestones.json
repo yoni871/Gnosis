@@ -1,1 +1,500 @@
-[]
+[
+  {
+    "authorIds": [
+      "ignatius-of-antioch",
+      "irenaeus"
+    ],
+    "citation": "Ignatius of Antioch, Epistle to the Smyrnaeans, ch. 2, trans. Alexander Roberts and James Donaldson, Ante-Nicene Fathers vol. 1, ed. Roberts, Donaldson, and A. Cleveland Coxe (Buffalo: Christian Literature Publishing Co., 1885), https://www.newadvent.org/fathers/0109.htm",
+    "date": {
+      "certainty": "range",
+      "earliest": 100,
+      "latest": 180,
+      "note": "Conventional span from Ignatius of Antioch (c. 107–110, dating approximate) through Irenaeus, Against Heresies (c. 180); no single council or decree. Displayed text is Ignatius, To the Smyrnaeans ch. 2."
+    },
+    "displayRole": "primary",
+    "id": "docetism-controversy-c100-180",
+    "notes": "Hostile-witness caution: docetic positions are known mainly through opponents. No passage is explicitly cited in the displayed excerpt; 1 John 4:2–3 is thematically anti-docetic in the scope proposal but is not evidenced in this text and grounds no link. passageIds [] per batch instruction; evidenced references, where any, are recorded in notes only. Primary-text flags: Ignatius's side only; docetic teachers are known largely through opponents — dissent stated in milestone summary, not in left column; Bracketed '[Christians]' is the translators', retained",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Ignatius of Antioch, Epistle to the Smyrnaeans, ch. 2, trans. Alexander Roberts and James Donaldson, Ante-Nicene Fathers vol. 1 (1885), https://www.newadvent.org/fathers/0109.htm",
+      "displayMode": "quote",
+      "edition": "Ignatius of Antioch, Epistle to the Smyrnaeans, ch. 2, trans. Alexander Roberts and James Donaldson, Ante-Nicene Fathers vol. 1 (1885), https://www.newadvent.org/fathers/0109.htm",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1885 translation",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Now, He suffered all these things for our sakes, that we might be saved. And He suffered truly, even as also He truly raised up Himself, not, as certain unbelievers maintain, that He only seemed to suffer, as they themselves only seem to be [Christians]. And as they believe, so shall it happen unto them, when they shall be divested of their bodies, and be mere evil spirits."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The earliest post-apostolic controversy over Christ's person concerned whether his humanity was real or only apparent (from the Greek for seeming). Ignatius and, later, Irenaeus formulated the reply that Christ was truly born, truly suffered, truly died, and truly rose in flesh, so that salvation is not an appearance answering an appearance. It did not decide the later vocabulary of nature and person, how divinity and humanity are united, or the completeness of Christ's human mind. Dissenting party: the docetic teachers Ignatius opposes, who in his report held that Christ only seemed to suffer; their own writings survive fragmentarily and largely through opponents, so their variety (some denying real flesh, others separating a heavenly Christ from the man Jesus) must not be flattened into one system. Boundary: recorded for the person of Christ; Gnostic systems as such are excluded.",
+    "timelineSet": "councils",
+    "title": "Docetism Controversy (c. 100–180) — True Flesh, True Suffering",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-docetism-controversy-c100-180-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "arius",
+      "athanasius"
+    ],
+    "citation": "Arius, Letter to Eusebius of Nicomedia, preserved in Theodoret, Ecclesiastical History I.5 (ch. IV in the NPNF arrangement), trans. Blomfield Jackson, Nicene and Post-Nicene Fathers, Second Series, vol. 3 (1892), https://www.ccel.org/ccel/schaff/npnf203.iv.viii.i.v.html",
+    "date": {
+      "certainty": "range",
+      "earliest": 318,
+      "latest": 325,
+      "note": "Dispute between Arius and Alexander of Alexandria from c. 318 to the Council of Nicaea in 325. Displayed text is Arius's letter to Eusebius of Nicomedia (c. 318–321), preserved by Theodoret."
+    },
+    "displayRole": "primary",
+    "id": "arian-controversy-318-325",
+    "notes": "Transmission caution: no complete work of Arius survives; this letter is among the least mediated witnesses, preserved by Theodoret and Epiphanius. No passage is explicitly cited in the displayed excerpt (Prov 8:22 and John 1 were invoked in the wider controversy, not in this excerpt), so no passage link is grounded. passageIds []. Primary-text flags: Arius's own words, preserved by Theodoret — the dissenting party speaks in the left column; the Nicene reply is the next node; Pronoun capitalization ('His own will') is the translator's; do not build a claim about whose will is meant on the capital letter — verify against the Greek at verification",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Arius, Letter to Eusebius of Nicomedia, in Theodoret, Ecclesiastical History I.5, trans. Blomfield Jackson, Nicene and Post-Nicene Fathers, Second Series, vol. 3 (1892), https://www.ccel.org/ccel/schaff/npnf203.iv.viii.i.v.html",
+      "displayMode": "quote",
+      "edition": "Arius, Letter to Eusebius of Nicomedia, in Theodoret, Ecclesiastical History I.5, trans. Blomfield Jackson, Nicene and Post-Nicene Fathers, Second Series, vol. 3 (1892), https://www.ccel.org/ccel/schaff/npnf203.iv.viii.i.v.html",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1892 translation",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "But we say and believe, and have taught, and do teach, that the Son is not unbegotten, nor in any way part of the unbegotten; and that He does not derive His subsistence from any matter; but that by His own will and counsel He has subsisted before time, and before ages, as perfect God, only begotten and unchangeable, and that before He was begotten, or created, or purposed, or established, He was not. For He was not unbegotten. We are persecuted, because we say that the Son has a beginning, but that God is without beginning."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The controversy forced the question whether the Son is eternal God or the first and greatest of creatures. Arius argued, to protect the Father's sole unbegottenness, that the Son was begotten/created by the Father's will before the ages, has a beginning, is from nothing, and is God by participation and grace rather than by nature; Alexander and Athanasius replied that a creature cannot save creatures and that the Son is eternal and of the Father's substance. The controversy itself decided nothing finally; that is Nicaea's node, next. It did not decide the Spirit's status or the later nature/person vocabulary for the incarnation. Dissenting party: Arius and his supporters, whose position is stated here from Arius's own letter, not only from hostile summary; later 'Arian' parties differed among themselves and must not all be read back into Arius.",
+    "timelineSet": "councils",
+    "title": "Arian Controversy (318–325) — A Beginning for the Son?",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-arian-controversy-318-325-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "athanasius",
+      "arius"
+    ],
+    "citation": "Creed of Nicaea (325 form), trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), via Fordham Internet Medieval Sourcebook, https://sourcebooks.web.fordham.edu/basis/nicea1.txt",
+    "date": {
+      "certainty": "exact",
+      "earliest": 325,
+      "latest": null,
+      "note": "Council met at Nicaea in 325 under Constantine. Displayed text is the creed in its 325 form, not the expanded 381 form."
+    },
+    "displayRole": "primary",
+    "id": "council-of-nicaea-325-christology",
+    "notes": "Distinct Christology record from the Trinity council-of-nicaea-325 milestone; coordinator dedupe decision needed (one display node, two doctrinal readings, or two nodes). Parenthetical Greek in the edition omitted in display, as in the Trinity packet. The creed cites no passage; passageIds []. Primary-text flags: 325 form: short Spirit clause + anathemas, both changed in 381 — never display as the 381 creed; Parenthetical Greek in edition omitted; brackets are Percival's, retained; Same displayed text as the Trinity packet's council-of-nicaea-325 primary text; coordinator dedupe decision needed",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Creed of Nicaea (325 form), trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), via Fordham https://sourcebooks.web.fordham.edu/basis/nicea1.txt",
+      "displayMode": "quote",
+      "edition": "Creed of Nicaea (325 form), trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), via Fordham https://sourcebooks.web.fordham.edu/basis/nicea1.txt",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1900 translation",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We believe in one God, the Father Almighty, maker of all things visible and invisible; and in one Lord Jesus Christ, the Son of God, the only-begotten of his Father, of the substance of the Father, God of God, Light of Light, very God of very God, begotten, not made, being of one substance with the Father. By whom all things were made, both which be in heaven and in earth. Who for us men and for our salvation came down [from heaven] and was incarnate and was made man. He suffered and the third day he rose again, and ascended into heaven. And he shall come again to judge both the quick and the dead. And [we believe] in the Holy Ghost. And whosoever shall say that there was a time when the Son of God was not, or that before he was begotten he was not, or that he was made of things that were not, or that he is of a different substance or essence [from the Father] or that he is a creature, or subject to change or conversion — all that so say, the Catholic and Apostolic Church anathematizes them."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Nicaea confessed the Son as only-begotten, of the substance of the Father, God of God, Light of Light, very God of very God, begotten not made, of one substance (homoousios) with the Father, who for us and our salvation came down, was incarnate, was made man, suffered, rose, and will come to judge; it anathematized sayings that there was a time when the Son was not, that he was made from nothing, is of a different substance, a creature, or subject to change. The 325 form ends its confession of the Spirit with the short clause 'And in the Holy Ghost' and attaches the anathemas; both features differ from the 381 form. It did not decide how the incarnate Son is both God and man in the later two-natures vocabulary, the Spirit's full confession, or the canon of Scripture. Dissenting party: Arius and the bishops who refused the homoousios, condemned and exiled; Eusebius of Caesarea signed with an explanatory letter, showing signature did not mean one agreed interpretation. Boundary: shared with Trinity; this is the Christology record (the Son's deity and incarnation), cross-referenced, not duplicated.",
+    "timelineSet": "councils",
+    "title": "Council of Nicaea (325) — The Son of One Substance with the Father",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-council-of-nicaea-325-christology-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "gregory-of-nazianzus",
+      "apollinaris-of-laodicea"
+    ],
+    "citation": "Gregory of Nazianzus, Epistle 101 (First Letter to Cledonius, against Apollinarius), trans. Charles Gordon Browne and James Edward Swallow, Nicene and Post-Nicene Fathers, Second Series, vol. 7 (1894), https://old.orthodoxchurchfathers.com/fathers/npnf207/npnf2058.htm",
+    "date": {
+      "certainty": "range",
+      "earliest": 370,
+      "latest": 382,
+      "note": "Apollinaris of Laodicea's teaching was condemned at Rome (374/377), Antioch (379), and Constantinople (381, canon 1 names Apollinarians); Gregory of Nazianzus's First Letter to Cledonius (Epistle 101), the displayed text, is c. 382, just after the 370s core of the controversy."
+    },
+    "displayRole": "primary",
+    "id": "apollinarian-controversy-370s-382",
+    "notes": "Date flag: the milestone span extends to 382 for Gregory's letter; do not date the letter to the 370s. No passage is explicitly cited in the displayed excerpt; passageIds []. Primary-text flags: Gregory's side only; Apollinaris survives mainly in fragments and hostile quotation — dissent stated in milestone summary; Letter is c. 382, after the 370s condemnations; do not date the displayed wording to the 370s",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Gregory of Nazianzus, Epistle 101 (First Letter to Cledonius), trans. Charles Gordon Browne and James Edward Swallow, Nicene and Post-Nicene Fathers, Second Series, vol. 7 (1894), https://old.orthodoxchurchfathers.com/fathers/npnf207/npnf2058.htm",
+      "displayMode": "quote",
+      "edition": "Gregory of Nazianzus, Epistle 101 (First Letter to Cledonius), trans. Charles Gordon Browne and James Edward Swallow, Nicene and Post-Nicene Fathers, Second Series, vol. 7 (1894), https://old.orthodoxchurchfathers.com/fathers/npnf207/npnf2058.htm",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1894 translation",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "If anyone has put his trust in Him as a Man without a human mind, he is really bereft of mind, and quite unworthy of salvation. For that which He has not assumed He has not healed; but that which is united to His Godhead is also saved. If only half Adam fell, then that which Christ assumes and saves may be half also; but if the whole of his nature fell, it must be united to the whole nature of Him that was begotten, and so be saved as a whole."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Apollinaris, seeking to secure Christ's unity and sinlessness, taught that the divine Word took a human body and animal soul but that the Word himself served as Christ's rational mind. Gregory's reply formulated the completeness rule: what Christ has not assumed he has not healed, so the human mind, where the fall began, must itself be assumed and saved; a Christ without a human mind would not be fully man and could not save the whole human being. It did not decide the later one-person/two-natures formula or how a complete humanity and complete divinity cohere without two Sons. Dissenting party: Apollinaris and his followers, who argued that two complete natures or two minds would make two Christs and that a fallible human mind would endanger Christ's sinlessness; their works survive mainly in fragments and hostile quotation. Author stub needed: apollinaris-of-laodicea.",
+    "timelineSet": "councils",
+    "title": "Apollinarian Controversy (370s–382) — A Complete Humanity, Mind Included",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-apollinarian-controversy-370s-382-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "cyril-alexandria",
+      "nestorius"
+    ],
+    "citation": "Cyril of Alexandria, Third Letter to Nestorius, Anathematisms I–II, and Council of Ephesus, Canon VII, trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900); Canon VII at https://ccel.org/ccel/schaff/npnf214/npnf214.x.xvi.x.html",
+    "date": {
+      "certainty": "exact",
+      "earliest": 431,
+      "latest": null,
+      "note": "Council met at Ephesus in 431; Cyril's Third Letter to Nestorius with the Twelve Anathemas is late 430 and was read in the acts. Canon VII, on composing a different faith, is in the acts (Actio VI)."
+    },
+    "displayRole": "primary",
+    "id": "council-of-ephesus-431-theotokos",
+    "notes": "Distinct Christology record from the Trinity council-of-ephesus-431-canon-7 milestone (Canon VII as creed-addition rule); coordinator dedupe decision needed. Evidenced reference in the displayed text: John 1:14, in Percival's bracketed gloss to Anathematism I. passageIds [] per batch instruction, reference recorded here only. Primary-text flags: Cyril's anathemas, read in the acts of Ephesus; not promulgated by the council as a separate free-standing rule of faith — status must travel with the text; Embedded John 1:14 wording is Percival's public-domain rendering in his bracket, not a licensed translation; Canon VII (different-faith rule) is summarized in the milestone, not displayed; the Trinity packet displays Canon VII for its own node; Anathematisms I and II are joined directly; in Percival's layout Nestorius's counter-anathematisms are interleaved between them and are omitted here",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Cyril of Alexandria, Third Letter to Nestorius, Anathematisms I–II, trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900)",
+      "displayMode": "quote",
+      "edition": "Cyril of Alexandria, Third Letter to Nestorius, Anathematisms I–II, trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900)",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1900 translation",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "If anyone will not confess that the Emmanuel is very God, and that therefore the Holy Virgin is the Mother of God (Θεοτόκος), inasmuch as in the flesh she bore the Word of God made flesh [as it is written, \"The Word was made flesh\"]: let him be anathema. If anyone shall not confess that the Word of God the Father is united hypostatically to flesh, and that with that flesh of his own, he is one only Christ both God and man at the same time: let him be anathema."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Ephesus deposed Nestorius and affirmed Cyril's teaching that the one born of Mary is God the Word himself incarnate, so Mary is rightly called Theotokos (Mother of God) — a claim about who Christ is, not that Mary originates his divinity. Cyril's first anathema makes the logic explicit: Emmanuel is very God, therefore the Virgin who bore the Word made flesh is Mother of God; the second requires the Word's hypostatic union with flesh, one Christ, God and man at once. The council issued no new creed; Canon VII forbade composing a different faith as a rival to Nicaea's, with deposition or anathema for offenders, its scope (only contradictory creeds, or any addition) remaining disputed. It did not decide the two-natures vocabulary in Chalcedon's form, and the Twelve Anathemas, though read and received in the acts, were not promulgated as a separate free-standing rule of faith. Dissenting party: Nestorius and the Antiochene bishops, who feared Theotokos confused the natures or made divinity born and passible, preferred 'Mother of Christ', and objected to Cyril's procedure and anathemas; a counter-synod deposed Cyril in turn. Boundary: theotokos recorded as a Christological person-claim per scope §2; later Marian dogmas excluded. Author stub needed: nestorius.",
+    "timelineSet": "councils",
+    "title": "Nestorian Controversy and Council of Ephesus (431) — Theotokos as a Claim about Christ",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-council-of-ephesus-431-theotokos-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "eutyches",
+      "leo-i"
+    ],
+    "citation": "Summary of the 448 proceedings and Eutyches' formula as transmitted in the acts read at Chalcedon; Leo I, Letter 28 (the Tome) to Flavian (449), trans. William Bright (1886), in Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), https://www.ccel.org/ccel/schaff/npnf214.xi.vii.html",
+    "date": {
+      "certainty": "range",
+      "earliest": 448,
+      "latest": 451,
+      "note": "Eutyches condemned at Constantinople under Flavian in November 448; Leo's Tome to Flavian 13 June 449; the Ephesus synod of 449 rehabilitated Eutyches and deposed Flavian; Chalcedon reversed it in 451 (next node)."
+    },
+    "displayRole": "primary",
+    "id": "eutychian-controversy-448-451",
+    "notes": "Quote display: Eutyches' formula is quoted from Hefele, History of the Councils vol. III, trans. Clark (1883), a public-domain rendering of the 448 acts as read at Chalcedon; it is a hostile-witness record and that status must travel with it. Eutyches appealed to the Nicene faith and to Cyril/Athanasius; no passage is explicitly cited in the paraphrased formula. passageIds []. Primary-text flags: Hostile-witness record: Eutyches' words survive in the acts of the synod that condemned him, read at Chalcedon; the parenthetical '(of the Godhead and manhood)' is Hefele/Clark's gloss and the Greek given by Hefele is omitted; Leo's Tome (Bright 1886, in Percival 1900) is the opposing side and is cited in the milestone, not displayed here",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Eutyches' answer to Florentius at the Constantinople synod of November 448, as transmitted in the acts read at Chalcedon, in Charles Joseph Hefele, A History of the Councils of the Church, vol. III (AD 431-451), trans. and ed. William R. Clark (Edinburgh: T. & T. Clark, 1883), ch. II, sec. 172, https://www.ecatholic2000.com/councils/untitled-34.shtml",
+      "displayMode": "quote",
+      "edition": "Eutyches' answer to Florentius at the Constantinople synod of November 448, as transmitted in the acts read at Chalcedon, in Charles Joseph Hefele, A History of the Councils of the Church, vol. III (AD 431-451), trans. and ed. William R. Clark (Edinburgh: T. & T. Clark, 1883), ch. II, sec. 172, https://www.ecatholic2000.com/councils/untitled-34.shtml",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1883 translation (Hefele, trans. Clark)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "I confess that before the union (of the Godhead and manhood) He was of two natures, but after the union I confess only one nature"
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Eutyches, an elderly Constantinopolitan archimandrite reacting against Nestorian division, confessed two natures before the union but only one after it, and resisted confessing Christ's flesh as consubstantial with ours; Flavian's synod condemned him, Leo's Tome answered that each nature retains its proper character and acts in communion with the other in the one Christ, and the 449 Ephesus synod, dominated by Dioscorus, reversed the condemnation amid coercion that Leo branded a robber synod. The controversy itself settled nothing durably; Chalcedon is the settlement node. It did not decide whether Cyril's 'one incarnate nature' language could be used orthodoxly — that ambiguity drove the next century. Dissenting party: Eutyches and, after 449, the party of Dioscorus, who held that 'in two natures' after the union divides Christ as Nestorius had; Eutyches appealed to Cyril and Athanasius for his formula. Author stub needed: eutyches.",
+    "timelineSet": "councils",
+    "title": "Eutychian Controversy (448–451) — One Nature after the Union?",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-eutychian-controversy-448-451-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "leo-i",
+      "cyril-alexandria"
+    ],
+    "citation": "Council of Chalcedon, Definition of Faith (22 October 451), trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), https://diadoche.org/document/chalcedon-451-definition ; Leo's Tome, trans. William Bright (1886), in the same volume, https://www.ccel.org/ccel/schaff/npnf214.xi.vii.html",
+    "date": {
+      "certainty": "exact",
+      "earliest": 451,
+      "latest": null,
+      "note": "Council met at Chalcedon in October 451; the Definition of Faith was adopted at the fifth session, 22 October 451. Leo's Tome (449) was read and acclaimed at the second session."
+    },
+    "displayRole": "primary",
+    "id": "council-of-chalcedon-451",
+    "notes": "Percival's adverbs are 'unconfusedly, immutably, indivisibly, inseparably'; the familiar 'without confusion, without change, without division, without separation' is a different rendering of the same Greek and must not be substituted into the displayed text. The Definition cites no specific passage (its close appeals generally to the prophets, Christ's teaching, and the creed); passageIds []. Primary-text flags: Dogmatic paragraph of the Definition only; the creeds it ratifies and the different-faith prohibition that follows are summarized in the milestone; Four adverbs in Percival's rendering: unconfusedly, immutably, indivisibly, inseparably — do not substitute the 'without confusion...' rendering into this text; Brackets are Percival's, retained; transcription to be proofread against the scanned 1900 edition before publication",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Council of Chalcedon, Definition of Faith (22 October 451), trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), https://diadoche.org/document/chalcedon-451-definition",
+      "displayMode": "quote",
+      "edition": "Council of Chalcedon, Definition of Faith (22 October 451), trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), https://diadoche.org/document/chalcedon-451-definition",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1900 translation",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Following the holy Fathers we teach with one voice that the Son [of God] and our Lord Jesus Christ is to be confessed as one and the same [Person], that he is perfect in Godhead and perfect in manhood, very God and very man, of a reasonable soul and [human] body consisting, consubstantial with the Father as touching his Godhead, and consubstantial with us as touching his manhood; made in all things like unto us, sin only excepted; begotten of his Father before the worlds according to his Godhead; but in these last days for us men and for our salvation born [into the world] of the Virgin Mary, the Mother of God according to his manhood. This one and the same Jesus Christ, the only-begotten Son [of God] must be confessed to be in two natures, unconfusedly, immutably, indivisibly, inseparably [united], and that without the distinction of natures being taken away by such union, but rather the peculiar property of each nature being preserved and being united in one Person and subsistence, not separated or divided into two persons, but one and the same Son and only-begotten, God the Word, our Lord Jesus Christ, as the Prophets of old time have spoken concerning him, and as the Lord Jesus Christ hath taught us, and as the Creed of the Fathers hath delivered to us."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Chalcedon defined one and the same Son, perfect in Godhead and perfect in manhood, very God and very man, of a reasonable soul and body, consubstantial with the Father in Godhead and with us in manhood, like us in all things except sin, born of the Virgin Mary, the Mother of God, according to the manhood, to be confessed in two natures unconfusedly, immutably, indivisibly, inseparably — the four adverbs excluding both confusion/change (against Eutyches) and division/separation (against Nestorius) — the distinction of natures preserved and united in one Person and subsistence, not two persons. It received Nicaea, Constantinople, Cyril's synodical letters, and Leo's Tome as consonant. It did not explain the manner of union beyond those boundary adverbs, did not adopt Cyril's 'one incarnate nature' phrase, and did not reconcile the many Eastern Christians who heard 'in two natures' as Nestorian and separated. Dissenting party: Dioscorus (deposed) and the non-Chalcedonian churches, who confessed one incarnate nature of God the Word with Cyril and judged Chalcedon a betrayal of Ephesus; their dissent was Christological, not a denial of Christ's full humanity as Eutyches was charged with.",
+    "timelineSet": "councils",
+    "title": "Council of Chalcedon (451) — One Person in Two Natures",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-council-of-chalcedon-451-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "citation": "Second Council of Constantinople (553), Capitula of the Council, Capitulum X, trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), via Fordham Internet Medieval Sourcebook, https://sourcebooks.fordham.edu/basis/const2.asp",
+    "date": {
+      "certainty": "exact",
+      "earliest": 553,
+      "latest": null,
+      "note": "Council met at Constantinople in May 553 under Justinian, initially without Pope Vigilius's assent; fourteen Capitula (anathematisms) were issued against the Three Chapters. Displayed text is Capitulum X."
+    },
+    "displayRole": "primary",
+    "id": "second-council-of-constantinople-553",
+    "notes": "Corporate council node, authorIds [] as in Trinity/Salvation practice; Justinian's role is recorded in the summary, no author stub created by this batch. Evidenced references in the full Capitula (not the displayed excerpt) include 1 Cor 8:6 in Capitulum I; Capitulum X's 'Lord of Glory' echoes 1 Cor 2:8 without explicit citation and grounds no link. passageIds []. Primary-text flags: Capitulum X only, the theopaschite capitulum; the other thirteen capitula and the Three Chapters condemnations are summarized in the milestone; Capitalization of the opening 'If' normalized from the Fordham transcription's display caps; proofread against the scanned 1900 edition before publication",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Second Council of Constantinople (553), Capitula of the Council, Capitulum X, trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), via Fordham https://sourcebooks.fordham.edu/basis/const2.asp",
+      "displayMode": "quote",
+      "edition": "Second Council of Constantinople (553), Capitula of the Council, Capitulum X, trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), via Fordham https://sourcebooks.fordham.edu/basis/const2.asp",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1900 translation",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "If anyone does not confess that our Lord Jesus Christ who was crucified in the flesh is true God and the Lord of Glory and one of the Holy Trinity: let him be anathema."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Constantinople II read Chalcedon through Cyril: it condemned the Three Chapters (Theodore of Mopsuestia and his writings, Theodoret's writings against Cyril, and Ibas's letter), confessed the Word's hypostatic union with flesh animated by a rational soul as one Person, one of the Holy Trinity, allowed 'of two natures' and 'one incarnate nature' only in senses that neither confuse nor divide, and in Capitulum X required confession that our Lord Jesus Christ who was crucified in the flesh is true God, Lord of Glory, and one of the Holy Trinity — the theopaschite point that the sufferer is none other than God the Word, suffering in the flesh, not in his divinity as divinity. It did not repudiate Chalcedon or Leo, did not reunite the non-Chalcedonian churches it courted, and its condemnation of long-dead men and of texts Chalcedon had not condemned remained contested in the West. Dissenting party: defenders of the Three Chapters and of Chalcedon's sufficiency, including Vigilius before his eventual assent and Western bishops who saw the council as imperial coercion; non-Chalcedonians still found it insufficient.",
+    "timelineSet": "councils",
+    "title": "Second Council of Constantinople (553) — One of the Trinity Crucified in the Flesh",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-second-council-of-constantinople-553-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "sergius-i",
+      "honorius-i",
+      "maximus-the-confessor"
+    ],
+    "citation": "Honorius I, First Letter to Sergius (c. 634), in Charles Joseph Hefele, A History of the Councils of the Church, vol. V (A.D. 626–787), trans. and ed. William R. Clark (Edinburgh: T. & T. Clark, 1896), pp. 28–32, https://archive.org/details/ahistoryofthecou05hefeuoft",
+    "date": {
+      "certainty": "range",
+      "earliest": 633,
+      "latest": 680,
+      "note": "From the Pact of Union at Alexandria (633) and Sergius–Honorius correspondence (c. 634), through Heraclius's Ecthesis (638, drafted by Sergius), the Typos (648), the Lateran Synod (649), and Maximus the Confessor's resistance and death (662), to the eve of Constantinople III (680). Displayed text is Honorius's first letter to Sergius."
+    },
+    "displayRole": "primary",
+    "id": "monothelite-controversy-630s-680",
+    "notes": "Honorius intent flag: the displayed sentence must always travel with its explanation (faultless assumed nature) and with the note that his meaning is disputed; never display the one-will clause alone as a settled monothelite confession. Greek/Latin parenthetical in Hefele omitted in display. Evidenced references in the full letter (outside the excerpt) include John 3:13 and 1 Cor 2:8. passageIds []. Primary-text flags: Honorius's intent is disputed: defenders say he denied only a contrary fallen will, the 680–681 council condemned his letters; the explanation clause must always be displayed with the one-will clause; Greek/Latin parenthetical in Hefele omitted; '(human)' is Clark's parenthetical insertion, retained; The Ecthesis (638) itself is summarized in the milestone, not displayed",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Honorius I, First Letter to Sergius (c. 634), in Charles Joseph Hefele, A History of the Councils of the Church, vol. V, trans. and ed. William R. Clark (Edinburgh: T. & T. Clark, 1896), pp. 28–32, https://archive.org/details/ahistoryofthecou05hefeuoft",
+      "displayMode": "quote",
+      "edition": "Honorius I, First Letter to Sergius (c. 634), in Charles Joseph Hefele, A History of the Councils of the Church, vol. V, trans. and ed. William R. Clark (Edinburgh: T. & T. Clark, 1896), pp. 28–32, https://archive.org/details/ahistoryofthecou05hefeuoft",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1896 translation (Hefele, trans. Clark)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Whence, also, we confess one will of our Lord Jesus Christ, since our (human) nature was plainly assumed by the Godhead, and this being faultless, as it was before the Fall."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Seeking reunion with non-Chalcedonians, Sergius promoted first one operation (energy) and then, with imperial backing in the Ecthesis, confession of one will in Christ, forbidding talk of one or two operations; Honorius replied confessing one will while explaining that Christ assumed faultless, unfallen human nature, and urged silence on the new expressions. Sophronius, the Lateran Synod, and Maximus answered that will belongs to nature, so a Christ with two complete natures has a divine and a human will, the human freely following the divine, and that one-will language empties the humanity Chalcedon confessed. The controversy decided nothing until 680–681; the Typos tried to impose silence and failed. It did not decide the later gnomic/natural will distinction in full or Honorius's personal intent, still disputed. Dissenting party: the monothelite party of Sergius, Cyrus, Pyrrhus, and their successors, who argued two wills would mean two willing subjects in conflict, as if the manhood resisted the Word; Honorius's defenders, then and since, say he denied only a contrary, fallen will. Author stubs needed: sergius-i, honorius-i, maximus-the-confessor.",
+    "timelineSet": "councils",
+    "title": "Monothelite Controversy (630s–680) — One Will or Two?",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-monothelite-controversy-630s-680-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "maximus-the-confessor"
+    ],
+    "citation": "Third Council of Constantinople, Definition of Faith (Session XVIII, 681), trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/The_Sixth_Ecumenical_Council/The_Definition_of_Faith",
+    "date": {
+      "certainty": "range",
+      "earliest": 680,
+      "latest": 681,
+      "note": "Council met at Constantinople from 7 November 680 to 16 September 681 under Constantine IV; Definition of Faith adopted at the eighteenth session. It received Agatho's letter and the Roman synod's suggestion."
+    },
+    "displayRole": "primary",
+    "id": "third-council-of-constantinople-680-681",
+    "notes": "Displayed excerpt begins mid-sentence; ellipsis is editorial. Evidenced reference in the full Definition immediately after the excerpt: John 6:38, in Percival's rendering; not displayed, recorded here only. passageIds []. Primary-text flags: Excerpt begins mid-sentence; leading ellipsis is editorial; The Definition's embedded John 6:38 quotation follows the excerpt and is not displayed; 'Impious heretics' is the council's wording, retained in quotation; the milestone summary states the monothelite position in neutral terms",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Third Council of Constantinople, Definition of Faith (Session XVIII, 681), trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/The_Sixth_Ecumenical_Council/The_Definition_of_Faith",
+      "displayMode": "quote",
+      "edition": "Third Council of Constantinople, Definition of Faith (Session XVIII, 681), trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/The_Sixth_Ecumenical_Council/The_Definition_of_Faith",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1900 translation",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "… defining all this we likewise declare that in him are two natural wills and two natural operations indivisibly, inconvertibly, inseparably, inconfusedly, according to the teaching of the holy Fathers. And these two natural wills are not contrary the one to the other (God forbid!) as the impious heretics assert, but his human will follows and that not as resisting and reluctant, but rather as subject to his divine and omnipotent will."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Constantinople III defined, following Chalcedon, that in the one Christ there are two natural wills and two natural operations, indivisibly, inconvertibly, inseparably, inconfusedly, the two wills not contrary: his human will follows, not resisting or reluctant, but subject to his divine and omnipotent will, each nature willing and doing what is proper to it in communion with the other. It anathematized the monothelite leaders by name, including Honorius of Rome, and forbade a different faith. It did not adopt a psychology of Christ's willing beyond the natural/gnomic distinctions Maximus had argued, did not settle every question about Christ's human knowledge, and its condemnation of a pope remained a lasting Western difficulty, confirmed by Leo II in terms whose scope is still discussed. Dissenting party: the monothelites condemned by name (Sergius, Cyrus, Pyrrhus, Paul, Peter, Macarius, and Honorius as the council judged his letters), who held one will safeguards the one subject. Maximus, dead since 662, is listed as the controversy's theological witness, not a council author.",
+    "timelineSet": "councils",
+    "title": "Third Council of Constantinople (680–681) — Two Natural Wills",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-third-council-of-constantinople-680-681-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "john-of-damascus",
+      "constantine-v"
+    ],
+    "citation": "Second Council of Nicaea (787), Decree (Definition), trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), pp. 549–551, via Fordham Internet Medieval Sourcebook, https://sourcebooks.web.fordham.edu/source/nicea2-dec.asp",
+    "date": {
+      "certainty": "range",
+      "earliest": 726,
+      "latest": 787,
+      "note": "First iconoclasm from Leo III (c. 726) through Constantine V and the Council of Hieria (754) to the Second Council of Nicaea (787), whose decree is displayed. A second iconoclasm (815–843) followed and is noted, not separately noded."
+    },
+    "displayRole": "primary",
+    "id": "iconoclasm-second-council-of-nicaea-787",
+    "notes": "Hostile-witness caution for Constantine V's Peuseis and the Hieria horos, known through Nicaea II's acts and Nikephoros's refutations. Evidenced references: Exod 20:4–5 in the iconoclast argument as transmitted; the displayed decree excerpt cites no passage (the full decree quotes Matt 28:20 in Percival's rendering, outside the excerpt). Boundary: recorded for the Christological image argument; veneration of saints/relics as such is excluded. passageIds []. Primary-text flags: Ellipsis joins the incarnation-real paragraph to the defining paragraph, omitting intervening material; Greek terms in parentheses in the edition omitted; Iconoclast argument (circumscription dilemma) is stated in the milestone summary from hostile transmission, not in the left column; Excerpt avoids the decree's embedded scriptural quotations",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Second Council of Nicaea (787), Decree (Definition), trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), pp. 549–551, via Fordham https://sourcebooks.web.fordham.edu/source/nicea2-dec.asp",
+      "displayMode": "quote",
+      "edition": "Second Council of Nicaea (787), Decree (Definition), trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), pp. 549–551, via Fordham https://sourcebooks.web.fordham.edu/source/nicea2-dec.asp",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1900 translation",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "To make our confession short, we keep unchanged all the ecclesiastical traditions handed down to us, whether in writing or verbally, one of which is the making of pictorial representations, agreeable to the history of the preaching of the Gospel, a tradition useful in many respects, but especially in this, that so the incarnation of the Word of God is shown forth as real and not merely phantastic, for these have mutual indications and without doubt have also mutual significations. … We, therefore, following the royal pathway and the divinely inspired authority of our Holy Fathers and the traditions of the Catholic Church (for, as we all know, the Holy Spirit indwells her), define with all certitude and accuracy that just as the figure of the precious and life-giving Cross, so also the venerable and holy images, as well in painting and mosaic as of other fit materials, should be set forth in the holy churches of God, and on the sacred vessels and on the vestments and on hangings and in pictures both in houses and by the wayside, to wit, the figure of our Lord God and Saviour Jesus Christ, of our spotless Lady, the Mother of God, of the honourable Angels, of all Saints and of all pious people. For by so much more frequently as they are seen in artistic representation, by so much more readily are men lifted up to the memory of their prototypes, and to a longing after them; and to these should be given due salutation and honourable reverence, not indeed that true worship of faith which pertains alone to the divine nature; but to these, as to the figure of the precious and life-giving Cross and to the Book of the Gospels and to the other holy objects, incense and lights may be offered according to ancient pious custom. For the honour which is paid to the image passes on to that which the image represents, and he who reveres the image reveres in it the subject represented."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The iconoclast case was Christological, not merely aesthetic: Constantine V and Hieria argued that an image of Christ either circumscribes his uncircumscribable divinity, confusing the natures, or depicts his humanity alone, dividing them — Nestorian or Eutychian either way — with the Eucharist as the only true image Christ instituted, and the commandment against images (Exod 20:4–5) behind them. John of Damascus and Nicaea II answered that because the Word truly became visible flesh, pictorial representation shows the incarnation as real and not phantastic; the image depicts the person, not a nature in isolation, and the honour paid to the image passes to the prototype, reverence (proskynesis) being distinguished from the worship (latreia) due to God alone. Evaluated as an argument, the decree answers the dilemma by relocating depiction from nature to hypostasis and by the relative-honour distinction; it does not by itself prove the antiquity of every practice it protects, nor did it end the dispute, which resumed in 815–843, nor persuade the Frankish West, whose Libri Carolini rejected its reception. It did not define a general theory of art or mandate images in every setting. Dissenting party: the iconoclast emperors, Hieria's bishops, and later Western critics, whose idolatry and circumscription arguments are stated above in their strong form; iconoclast writings survive largely through refutation. Author stub needed: constantine-v.",
+    "timelineSet": "councils",
+    "title": "Iconoclasm and Second Council of Nicaea (726–787) — Can Christ Be Depicted?",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-iconoclasm-second-council-of-nicaea-787-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "anselm-of-canterbury",
+      "peter-abelard"
+    ],
+    "citation": "Anselm of Canterbury, Cur Deus Homo, Book I, chs. 12-13, trans. James Gardiner Vose (Bibliotheca Sacra, 1854-1855), in Proslogium; Monologium; An Appendix, In Behalf of the Fool, by Gaunilon; and Cur Deus Homo (Chicago: Open Court, 1903), https://ccel.org/ccel/anselm/basic_works/basic_works.all.html ; Abelard, Commentary on Romans, on Rom 3:24–26, summarized from the standard account in Paul Fiddes, Jesus as the Pattern of Love in Atonement, https://www.saet.ac.uk/Christianity/JesusasthePatternofLoveinAtonement (modern translations of Abelard are in copyright and are not quoted)",
+    "date": {
+      "certainty": "range",
+      "earliest": 1098,
+      "latest": 1137,
+      "note": "Anselm, Cur Deus Homo, completed 1098 (begun c. 1094); Abelard, Commentary on Romans, c. 1133–1137 (dating approximate). A models/controversy node: no council defined between them, and Abelard does not name Anselm in the Romans excursus."
+    },
+    "displayRole": "primary",
+    "id": "anselm-abelard-atonement-models-1098-1130s",
+    "notes": "One-sided display flag: the left column quotes Anselm only, because no checked public-domain English translation of Abelard's Romans commentary was located; Abelard's position is paraphrased in the summary and must not be put in quotation marks. Evidenced reference: Rom 3:24–26, the passage Abelard is commenting on. passageIds []. Primary-text flags: Anselm's side only in the left column; Abelard's Romans commentary is paraphrased in the milestone summary because checked English translations are in copyright — never put the Abelard paraphrase in quotation marks; Ellipsis spans the end of I.12 and the opening argument of I.13; 'honor' spelling is the American edition's; Satisfaction is not penal substitution in Anselm: satisfaction or punishment are alternatives, and the displayed text must not be glossed as the Father punishing the Son",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Anselm of Canterbury, Cur Deus Homo, Book I, chs. 12-13, trans. James Gardiner Vose (first published Bibliotheca Sacra, 1854-1855), in St. Anselm: Proslogium; Monologium; An Appendix in Behalf of the Fool by Gaunilon; and Cur Deus Homo (Chicago: Open Court, 1903), https://ccel.org/ccel/anselm/basic_works/basic_works.all.html",
+      "displayMode": "quote",
+      "edition": "Anselm of Canterbury, Cur Deus Homo, Book I, chs. 12-13, trans. James Gardiner Vose (first published Bibliotheca Sacra, 1854-1855), in St. Anselm: Proslogium; Monologium; An Appendix in Behalf of the Fool by Gaunilon; and Cur Deus Homo (Chicago: Open Court, 1903), https://ccel.org/ccel/anselm/basic_works/basic_works.all.html",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1854-1855 translation (Vose), reprinted 1903",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "To remit sin in this manner is nothing else than not to punish; and since it is not right to cancel sin without compensation or punishment; if it be not punished, then is it passed by undischarged. … Therefore the honor taken away must be repaid, or punishment must follow; otherwise, either God will not be just to himself, or he will be weak in respect to both parties; and this it is impious even to think of."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Two medieval models of why the God-man died stand in tension. Anselm argued by necessary reasons, leaving Christ out of view at the start, that sin withholds God's due honour, that God cannot fittingly remit it by compassion alone without satisfaction or punishment, that satisfaction must outweigh the offence and so only God can make it while only man ought to, hence the God-man; the devil has no rights in the transaction. Abelard, commenting on Romans 3, asked why an innocent death should be required before a merciful God forgives, and located justification and reconciliation in the matchless grace shown in the Son's assuming our nature, teaching by word and example, and persevering to death, binding believers to himself through love so kindled charity fears nothing for his sake. Neither model was conciliarly defined; 'satisfaction' and 'moral influence' are later labels, and Abelard retained redemption language, so exemplarist-only summaries of him are disputed. It did not decide penal substitution in its Reformation form, which is not Anselm's account, nor the objective/subjective balance later theology argued over. Dissenting party: each model dissents from the other and from older ransom-from-the-devil accounts both rejected; Bernard of Clairvaux procured Abelard's condemnation at Sens (1141) on other propositions, not a definition against a named atonement theory. Boundary: objective work of Christ only; application to the believer is Soteriology. Author stub needed: peter-abelard.",
+    "timelineSet": "councils",
+    "title": "Anselm and Abelard (1098 / 1130s) — Satisfaction and Kindled Love",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-anselm-abelard-atonement-models-1098-1130s-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "polish-brethren",
+      "faustus-socrinus"
+    ],
+    "citation": "The Racovian Catechism, Section IV, ch. 1 (Of the Person of Christ), trans. Thomas Rees (London: Longman, Hurst, Rees, Orme and Brown, 1818), pp. 51–52, translated from the revised Amsterdam Latin edition of 1680; the catechism was first published in Polish at Rakow in 1605 and in Latin in 1609, and the 1680 Latin is a corrected and enlarged revision, so the displayed wording is version-exact to Rees 1818 / Latin 1680, not to the 1605 Polish text. Scanned copy: https://archive.org/stream/racoviancatechi00reesgoog/racoviancatechi00reesgoog_djvu.txt",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1605,
+      "latest": null,
+      "note": "Milestone and sort date 1605: first publication in Polish at Rakow (Latin edition 1609). Displayed-text dates are later and must always travel with the quotation: revised Latin edition, Amsterdam 1680 (printed by Christopher Pezold under a Stauropolis imprint; revision chain through John Crell, Jonas Schlichting, and Martin Ruarus, finally Andrzej Wiszowaty, with notes also by Benedykt Wiszowaty, whom Rees suspected was the last editor), in Thomas Rees's English translation, London 1818. Sort the node chronologically at 1605, before Westminster (1646); never date the displayed wording to 1605."
+    },
+    "displayRole": "primary",
+    "id": "racovian-catechism-1605-person-of-christ",
+    "notes": "Distinct Christology record from the Trinity racovian-catechism-1605 and Salvation racovian-catechism-1605-satisfaction milestones; coordinator dedupe decision needed. Version-exact label required wherever the text is shown: 'Racovian Catechism (1605), Section IV, ch. 1, as revised in the Amsterdam Latin edition of 1680, trans. Thomas Rees (1818)'. The 1680/Rees opening answer is materially expanded from the earlier form quoted by Owen (1655) from the pre-1680 Latin; Owen's wording must not be substituted. Rees did not catalogue all alterations from the first edition, so no sentence may be attributed to the 1605 Polish wording without separate collation. Faustus Socinus died in 1604, before first publication; authorIds record the tradition, not sole authorship. Evidenced references in the full answer, omitted by the display ellipsis: 1 Tim 2:5; 1 Cor 15:21–22; Rom 5:15; John 8:40; Heb 5:1. passageIds []. Primary-text flags: Version-exact to Rees 1818, translating the revised and enlarged Amsterdam Latin text of 1680 — not the 1605 Polish original and not the 1609 Latin; label must read 'Racovian Catechism (1605), Section IV, ch. 1, as revised in the Amsterdam Latin edition of 1680, trans. Thomas Rees (1818)' wherever shown; Milestone sort date is 1605 (first Polish publication), placing the node before Westminster (1646); the displayed wording itself dates to 1680/1818 and must never be dated 1605; Ellipsis omits the whole intervening proof — the scriptural testimony that Christ was a real man (including 1 Tim 2:5; 1 Cor 15:21-22; Rom 5:15; John 8:40; Heb 5:1), the promised-person and Apostles' Creed material — and crosses into the next question; transcription from the scanned 1818 edition to be proofread against the page image before publication; The 1680/Rees answer is expanded from the earlier form; Owen's 1655 rendering of the pre-1680 Latin must not be substituted",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "The Racovian Catechism (first published in Polish, Rakow 1605; Latin 1609), Section IV, ch. 1 (Of the Person of Christ), as revised in the Amsterdam Latin edition of 1680, trans. Thomas Rees (London: Longman, Hurst, Rees, Orme and Brown, 1818), pp. 51–52, https://archive.org/stream/racoviancatechi00reesgoog/racoviancatechi00reesgoog_djvu.txt",
+      "displayMode": "quote",
+      "edition": "The Racovian Catechism (first published in Polish, Rakow 1605; Latin 1609), Section IV, ch. 1 (Of the Person of Christ), as revised in the Amsterdam Latin edition of 1680, trans. Thomas Rees (London: Longman, Hurst, Rees, Orme and Brown, 1818), pp. 51–52, https://archive.org/stream/racoviancatechi00reesgoog/racoviancatechi00reesgoog_djvu.txt",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1818 translation",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "What are the things relating to his Person, which I ought to know? This one particular alone, — that by nature he was truly a man; a mortal man while he lived on earth, but now immortal. … Was, then, the Lord Jesus a mere or common man? By no means: because, first, though by nature he was a man, he was nevertheless, at the same time, and even from his earliest origin, the only begotten Son of God."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The Polish Brethren's catechism formulated the Socinian dissent on Christ's person: by nature he was truly a man, mortal on earth and now immortal, yet no mere or common man, since conceived of the Holy Spirit and born of a virgin he was from his earliest origin the only-begotten Son of God, later exalted to supreme authority; he has no divine nature in the sense of God's very essence, no personal pre-existence, and two substances with opposite properties cannot, they argued, combine in one person. His prophetic, priestly, and kingly offices (Sections V–VII) are exercised as the exalted man, not as eternal God. It did not persuade the magisterial Reformation churches, which condemned Socinianism, and its account depends on its prior denial of the Trinity (recorded in that doctrine, cross-referenced not duplicated). Dissenting party: the Socinian/Polish Brethren themselves, dissenting from Catholic, Lutheran, and Reformed two-natures formulations alike, while insisting Christ is to be worshipped and obeyed as God's appointed Lord.",
+    "timelineSet": "councils",
+    "title": "Socinian Dissent — Racovian Catechism on the Person of Christ (1605; displayed text from the revised Latin of 1680, in Rees's English of 1818)",
+    "type": "confession",
+    "verificationRecordIds": [
+      "ver-racovian-catechism-1605-person-of-christ-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "citation": "Westminster Confession of Faith, Chapter VIII, sections 1–2, CCEL text, https://www.ccel.org/creeds/westminster.htm; cf. Philip Schaff, The Creeds of Christendom vol. III (1877)",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1646,
+      "latest": null,
+      "note": "Confession completed by the Westminster Assembly and presented to Parliament in December 1646; first printed at London Dec 1646 (1647 imprint) for Parliament and Assembly, Edinburgh reprint Aug 1647. Node scope chapter VIII; displayed text sections 1-2."
+    },
+    "displayRole": "primary",
+    "id": "westminster-confession-1646-chapter-viii",
+    "notes": "Distinct Christology record from the Trinity westminster-confession-1646 milestone (II.3) and the Salvation westminster-confession-1646-chapter-xi milestone; coordinator dedupe decision needed. Edition disposition as in the Salvation packet: displayed text follows the CCEL text (one flagged normalization: 'IT PLEASED' set as 'It pleased') and must be cited as that edition only (CCEL VIII.1 reads 'between God and man', 'only-begotten', 'Savior'; other printings vary in hyphenation, capitalization, 'Saviour', 'fulness', and punctuation); do not mix editions. Scripture proof texts are not part of the confession, are not displayed, and ground no passage links. passageIds []. Primary-text flags: Sections 1–2 of VIII only; sections 3–8 summarized in the milestone; Edition disposition: CCEL text, cited as that edition only, with one flagged normalization (CCEL '1. IT PLEASED' set as '1. It pleased'); Schaff and other printings vary in hyphenation, capitalization, 'Savior/Saviour', 'fulness/fullness', and punctuation after 'sin' and 'very God' — do not mix editions; Scripture proof texts are not part of the confession and are not displayed",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Westminster Confession of Faith, Chapter VIII, sections 1–2, CCEL text, https://www.ccel.org/creeds/westminster.htm",
+      "displayMode": "quote",
+      "edition": "Westminster Confession of Faith, Chapter VIII, sections 1–2, CCEL text, https://www.ccel.org/creeds/westminster.htm",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1646 text",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "1. It pleased God, in his eternal purpose, to choose and ordain the Lord Jesus, his only-begotten Son, to be the Mediator between God and man; the prophet, priest, and king; the head and Savior of his Church; the heir of all things, and judge of the world; unto whom he did, from all eternity, give a people to be his seed, and to be by him in time redeemed, called, justified, sanctified, and glorified. 2. The Son of God, the second Person in the Trinity, being very and eternal God, of one substance, and equal with the Father, did, when the fullness of time was come, take upon him man's nature, with all the essential properties, and common infirmities thereof, yet without sin: being conceived by the power of the Holy Ghost, in the womb of the Virgin Mary, of her substance. So that two whole, perfect, and distinct natures, the Godhead and the manhood, were inseparably joined together in one person, without conversion, composition, or confusion. Which person is very God and very man, yet one Christ, the only Mediator between God and man."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Chapter VIII formulated the Reformed confession of Christ's person and office together: God chose and ordained the Lord Jesus, his only-begotten Son, to be Mediator between God and man, prophet, priest, and king, head and Saviour of the church, heir of all things, and judge of the world; the Son, very and eternal God, of one substance and equal with the Father, took man's nature with its essential properties and common infirmities, yet without sin, conceived by the Holy Ghost in the Virgin Mary's womb of her substance, so two whole, perfect, and distinct natures were inseparably joined in one person without conversion, composition, or confusion, very God and very man, yet one Christ. The chapter goes on to his anointing, willing undertaking, obedience, death, resurrection, ascension, intercession, and application of redemption. The threefold office as a scheme is a later formulation (D), traced through Calvin; the confession does not claim any single passage states the scheme. It did not settle the extent of the atonement in later Amyraldian form or bind churches that revised other chapters. Dissenting party: Socinian/Unitarian dissent (next node in file order, earlier in date) rejects the eternal deity and two natures confessed here; Roman Catholic and Arminian traditions dissent on mediation and application as confessed. Boundary: mediator and offices as Christology; application of redemption (VIII.8) cross-referenced to Soteriology, not developed.",
+    "timelineSet": "councils",
+    "title": "Westminster Confession (1646), Chapter VIII — Christ the Mediator",
+    "type": "confession",
+    "verificationRecordIds": [
+      "ver-westminster-confession-1646-chapter-viii-001"
+    ]
+  }
+]
