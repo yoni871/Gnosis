@@ -358,55 +358,55 @@
   {
     "id": "gregory-of-nyssa",
     "displayName": "Gregory of Nyssa",
-    "status": "not-started",
+    "status": "verification-pending",
     "bio": null,
     "dates": null,
     "verificationRecordIds": [],
-    "notes": "Registry stub created for Trinity timeline content packet 2026-12-25; no biographical claim is published from this record."
+    "notes": "Cappadocian father; author of On 'Not Three Gods' (to Ablabius), displayed c. AD 390 (usually assigned 375, later date probably 390). Life dates not asserted (RESEARCH-STANDARDS.md §5)."
   },
   {
     "id": "sabellius",
     "displayName": "Sabellius",
-    "status": "not-started",
+    "status": "verification-pending",
     "bio": null,
     "dates": null,
     "verificationRecordIds": [],
-    "notes": "Registry stub created for Trinity timeline content packet 2026-12-25; no biographical claim is published from this record."
+    "notes": "Modalist teacher in Rome under Zephyrinus and Callistus, excommunicated c. AD 220. No writing survives; known only through opponents (Hippolytus, Tertullian). Life dates not asserted (§5)."
   },
   {
     "id": "hippolytus",
     "displayName": "Hippolytus",
-    "status": "not-started",
+    "status": "verification-pending",
     "bio": null,
     "dates": null,
     "verificationRecordIds": [],
-    "notes": "Registry stub created for Trinity timeline content packet 2026-12-25; no biographical claim is published from this record."
+    "notes": "Author of Refutation of All Heresies (Philosophumena), hostile witness to Sabellius (IX.2, 5–6, ANF vol. 5, 1886, public domain). Life dates not asserted (§5)."
   },
   {
     "id": "photius",
     "displayName": "Photius",
-    "status": "not-started",
+    "status": "verification-pending",
     "bio": null,
     "dates": null,
     "verificationRecordIds": [],
-    "notes": "Registry stub created for Trinity timeline content packet 2026-12-25; no biographical claim is published from this record."
+    "notes": "Patriarch of Constantinople; Encyclical to the Eastern Patriarchs (867) against the filioque addition (Greek, Migne PG 102). Display summary-only: no public-domain English verified. Life dates not asserted (§5)."
   },
   {
     "id": "humbert-of-silva-candida",
     "displayName": "Humbert of Silva Candida",
-    "status": "not-started",
+    "status": "verification-pending",
     "bio": null,
     "dates": null,
     "verificationRecordIds": [],
-    "notes": "Registry stub created for Trinity timeline content packet 2026-12-25; no biographical claim is published from this record."
+    "notes": "Papal legate; author of the 16 July 1054 bull against Michael Cerularius (Latin in Will, Acta et Scripta, 1861). Display summary-only. Life dates not asserted (§5)."
   },
   {
     "id": "michael-cerularius",
     "displayName": "Michael Cerularius",
-    "status": "not-started",
+    "status": "verification-pending",
     "bio": null,
     "dates": null,
     "verificationRecordIds": [],
-    "notes": "Registry stub created for Trinity timeline content packet 2026-12-25; no biographical claim is published from this record."
+    "notes": "Patriarch of Constantinople, excommunicated by Humbert's legates 16 July 1054; counter-anathema followed. Life dates not asserted (§5)."
   }
 ]

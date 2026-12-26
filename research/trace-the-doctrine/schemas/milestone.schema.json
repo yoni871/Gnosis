@@ -90,13 +90,21 @@
     },
     "primaryText": {
       "additionalProperties": false,
-      "description": "Version-exact primary text for the milestone, when researched. Publishable only with edition/citation/public-domain basis named; gloss is an editorial translation and must be labelled as such.",
+      "description": "Left-column primary text. displayMode quote = PD text shown; paraphrase = ancient text + labelled editorial paraphrase; summary-only = no primary text or gloss displayed, summary only.",
       "properties": {
         "citation": {
           "type": [
             "string",
             "null"
           ]
+        },
+        "displayMode": {
+          "enum": [
+            "quote",
+            "paraphrase",
+            "summary-only"
+          ],
+          "type": "string"
         },
         "edition": {
           "type": [
@@ -135,6 +143,12 @@
             "null"
           ]
         },
+        "summary": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
         "text": {
           "type": [
             "string",
@@ -143,7 +157,9 @@
         }
       },
       "required": [
+        "displayMode",
         "text",
+        "summary",
         "language",
         "edition",
         "citation",
@@ -174,6 +190,13 @@
         "string",
         "null"
       ]
+    },
+    "suppressMilestoneIds": {
+      "description": "Milestone ids suppressed as separate timeline nodes (creed duplicating its council); records remain for passage/verification links.",
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
     },
     "timelineSet": {
       "description": "Timeline dropdown set membership.",

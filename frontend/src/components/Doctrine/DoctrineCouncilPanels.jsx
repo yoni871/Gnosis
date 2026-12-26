@@ -29,16 +29,29 @@ export function DoctrineCouncilPrimaryPanel({ milestone }) {
             aria-label={`Primary text: ${milestone.title}`}
         >
             <header className="doctrine-panel-header">
-                <p className="doctrine-panel-eyebrow">Primary Text</p>
+                <p className="doctrine-panel-eyebrow">{primaryText?.displayMode === "summary-only" ? "Summary" : "Primary Text"}</p>
                 <h2 className="doctrine-panel-title">{milestone.title}</h2>
                 <p className="doctrine-council-meta">{milestoneMeta(milestone)}</p>
             </header>
             <div className="doctrine-council-body">
                 {primaryText ? (
                     <figure className="doctrine-council-primary-text">
-                        <blockquote>
-                            <p>{primaryText.text}</p>
-                        </blockquote>
+                        {primaryText.displayMode === "summary-only" ? (
+                            <p className="doctrine-council-summary">
+                                <span>Summary — no primary text displayed: </span>
+                                {primaryText.summary}
+                            </p>
+                        ) : (
+                            <blockquote>
+                                <p>{primaryText.text}</p>
+                            </blockquote>
+                        )}
+                        {primaryText.displayMode === "paraphrase" && primaryText.summary && (
+                            <p className="doctrine-council-gloss">
+                                <span>Editorial paraphrase: </span>
+                                {primaryText.summary}
+                            </p>
+                        )}
                         {primaryText.gloss && (
                             <p className="doctrine-council-gloss">
                                 <span>Editorial gloss: </span>

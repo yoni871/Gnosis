@@ -23,6 +23,7 @@ publication. Schema: `../schemas/milestone.schema.json`. Standards:
   "primaryText": null,
   "timelineSet": "councils",
   "displayRole": "primary",
+  "suppressMilestoneIds": [],
   "verificationRecordIds": [],
   "notes": null,
   "status": "not-started"

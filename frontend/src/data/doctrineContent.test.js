@@ -151,6 +151,8 @@ function milestoneRecord(overrides = {}) {
         summary: "Synthetic published council explanation, written for the gate test.",
         citation: "Synthetic published council source, written for the gate test.",
         primaryText: {
+            displayMode: "quote",
+            summary: null,
             text: "Synthetic published primary text for the gate test.",
             edition: "Synthetic Version 1",
             citation: "Synthetic citation",
@@ -224,6 +226,8 @@ function mixedTree() {
                 summary: "Synthetic unpublished council explanation that must never appear.",
                 citation: "Synthetic unpublished council source that must never appear.",
                 primaryText: {
+                    displayMode: "quote",
+                    summary: null,
                     text: "Synthetic unpublished primary text that must never appear.",
                     edition: "Synthetic Version 1",
             citation: "Synthetic citation",

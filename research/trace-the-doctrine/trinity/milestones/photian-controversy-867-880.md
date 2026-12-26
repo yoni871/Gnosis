@@ -4,7 +4,7 @@
 - Type: controversy
 - Date: 867–880 (range)
 - Passages: none verified
-- Authors: none linked
+- Authors: `photius`
 - Status: verification-pending
 
 ## Summary
@@ -13,7 +13,7 @@
 
 ## Citation
 
-Photius, Encyclical to the Eastern Patriarchs (867), Greek in Migne PG 102 (public domain). Schaff, History IV §70, https://ccel.org/ccel/schaff/hcc4/hcc4.i.v.iv.html. FLAG: no PD English verified; Farrell Mystagogy 1987 copyrighted; unattributed online English not PD. Left column Greek + gloss.
+Photius, Encyclical to the Eastern Patriarchs (867), Greek in Migne PG 102 (public domain). Schaff, History IV §70, https://ccel.org/ccel/schaff/hcc4/hcc4.i.v.iv.html. Display is SUMMARY-ONLY: no PD English verified, Farrell Mystagogy 1987 copyrighted, unattributed online English not PD; no Greek text or editorial gloss is displayed.
 
 ## Verification records
 
@@ -21,4 +21,4 @@ Photius, Encyclical to the Eastern Patriarchs (867), Greek in Migne PG 102 (publ
 
 ## Notes
 
-authorIds empty until photius record. passageIds empty: 867 text names no verse; John 15:26 in later Mystagogy, outside range. Primary-text flags: No PD English verified; unattributed online English not PD
+Author record for photius supplied in trinity-timeline-authors-new.json (verification-pending). passageIds empty: 867 text names no verse; John 15:26 in later Mystagogy, outside range. Left column summary-only per QA resolution. Primary-text flags: SUMMARY-ONLY per QA resolution: no PD English verified; Greek thesis and editorial gloss removed from display; Farrell Mystagogy 1987 copyrighted; unattributed online English not PD

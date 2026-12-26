@@ -385,7 +385,7 @@ export function validateRecord(kind, record) {
         checkUnknownFields(record, new Set([
             "id", "title", "type", "status", "date", "passageIds", "authorIds",
             "summary", "citation", "primaryText", "verificationRecordIds", "notes",
-            "timelineSet", "displayRole",
+            "timelineSet", "displayRole", "suppressMilestoneIds",
         ]), issues, kind);
         checkString(record, "title", issues, kind, { required: true, allowNull: true });
         checkEnum(record, "type", MILESTONE_TYPES, issues, kind, { required: true });
@@ -399,12 +399,13 @@ export function validateRecord(kind, record) {
         checkStringArray(record, "verificationRecordIds", issues, kind);
         checkEnum(record, "timelineSet", ["councils"], issues, kind);
         checkEnum(record, "displayRole", ["primary", "supporting"], issues, kind);
+        checkStringArray(record, "suppressMilestoneIds", issues, kind);
         const primaryText = record.primaryText;
         if (primaryText !== null && primaryText !== undefined) {
             if (!isPlainObject(primaryText)) {
                 issues.push(issue("error", kind, record.id, "wrong-type", `Field "primaryText" must be an object or null.`));
             } else {
-                for (const field of ["text", "language", "edition", "citation", "publicDomainBasis", "gloss"]) {
+                for (const field of ["displayMode", "text", "summary", "language", "edition", "citation", "publicDomainBasis", "gloss"]) {
                     if (primaryText[field] === undefined) {
                         issues.push(issue("error", kind, record.id, "missing-field", `Missing required field "primaryText.${field}".`));
                     } else if (primaryText[field] !== null && typeof primaryText[field] !== "string") {
@@ -416,6 +417,13 @@ export function validateRecord(kind, record) {
                         || !isNonEmptyString(primaryText.citation)
                         || !isNonEmptyString(primaryText.publicDomainBasis))) {
                     issues.push(issue("error", kind, record.id, "missing-field", `Fields "primaryText.edition", "primaryText.citation", and "primaryText.publicDomainBasis" are required when primary text is present.`));
+                }
+                checkEnum({ ...primaryText, id: record.id }, "displayMode", ["quote", "paraphrase", "summary-only"], issues, kind, { required: true });
+                if (primaryText.displayMode === "summary-only" && isNonEmptyString(primaryText.text)) {
+                    issues.push(issue("error", kind, record.id, "invalid-combination", `Field "primaryText.text" must be null when displayMode is "summary-only".`));
+                }
+                if (["paraphrase", "summary-only"].includes(primaryText.displayMode) && !isNonEmptyString(primaryText.summary)) {
+                    issues.push(issue("error", kind, record.id, "missing-field", `Field "primaryText.summary" is required for displayMode "${primaryText.displayMode}".`));
                 }
                 checkEnum({ ...primaryText, id: record.id }, "reproducibilityStatus", [...REPRODUCIBLE_STATUSES, "not-reproducible"], issues, kind, { allowNull: true });
             }
@@ -862,14 +870,20 @@ export function adaptResearchData(bundle = {}, options = {}) {
     // reproducible status. Key passages are limited to published
     // passages so an unpublished passage id never reaches the UI.
     const publishedPassageById = new Map(publishedPassages.map((passage) => [passage.id, passage]));
+    // Dedupe decided 2026-12-25: council nodes suppress their creed
+    // milestones as separate nodes (325/381); creed records remain in
+    // data for passage/verification links. 16 records -> 14 nodes.
+    const suppressedMilestoneIds = new Set(
+        [...milestonesById.values()].flatMap((milestone) => milestone.suppressMilestoneIds ?? []),
+    );
     const councilMilestones = [...milestonesById.values()]
         .filter((milestone) => {
             if (!isPublishable(milestone, verificationRecordsById)) {
                 excluded.push({ kind: "milestone", id: milestone.id, reason: "not-publishable" });
                 return false;
             }
-            if (milestone.displayRole === "supporting") {
-                excluded.push({ kind: "milestone", id: milestone.id, reason: "supporting-duplicate" });
+            if (milestone.displayRole === "supporting" || suppressedMilestoneIds.has(milestone.id)) {
+                excluded.push({ kind: "milestone", id: milestone.id, reason: "suppressed-duplicate" });
                 return false;
             }
             return true;
@@ -883,13 +897,18 @@ export function adaptResearchData(bundle = {}, options = {}) {
         .map((milestone) => {
             const primaryText = milestone.primaryText;
             const trustedPrimaryText = primaryText
-                && isNonEmptyString(primaryText.text)
+                && ["quote", "paraphrase", "summary-only"].includes(primaryText.displayMode)
+                && (primaryText.displayMode === "summary-only"
+                    ? isNonEmptyString(primaryText.summary)
+                    : isNonEmptyString(primaryText.text))
                 && isNonEmptyString(primaryText.edition)
                 && isNonEmptyString(primaryText.citation)
                 && isNonEmptyString(primaryText.publicDomainBasis)
                 && REPRODUCIBLE_STATUSES.includes(primaryText.reproducibilityStatus)
                 ? {
-                    text: primaryText.text,
+                    displayMode: primaryText.displayMode,
+                    text: primaryText.displayMode === "summary-only" ? null : primaryText.text,
+                    summary: primaryText.summary ?? null,
                     language: primaryText.language ?? null,
                     edition: primaryText.edition,
                     citation: primaryText.citation,

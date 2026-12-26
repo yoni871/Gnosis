@@ -136,6 +136,8 @@ function milestoneRecord(overrides = {}) {
         summary: "Synthetic council explanation for testing only.",
         citation: "Synthetic council source for testing only.",
         primaryText: {
+            displayMode: "quote",
+            summary: null,
             text: "Synthetic primary text for testing only.",
             edition: "Synthetic Version 1",
             citation: "Synthetic citation",
@@ -628,6 +630,8 @@ describe("researchAdapter council milestones", () => {
                 type: "council",
                 date: { status: "verified", label: "AD 325", certainty: "exact" },
                 primaryText: {
+                    displayMode: "quote",
+                    summary: null,
                     text: "Synthetic primary text for testing only.",
                     edition: "Synthetic Version 1",
             citation: "Synthetic citation",
@@ -654,6 +658,8 @@ describe("researchAdapter council milestones", () => {
         bundle.milestones = [
             milestoneRecord({
                 primaryText: {
+                    displayMode: "quote",
+                    summary: null,
                     text: "Synthetic primary text for testing only.",
                     edition: null,
                     citation: null,

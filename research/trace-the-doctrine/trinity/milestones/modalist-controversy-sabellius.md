@@ -4,7 +4,7 @@
 - Type: controversy
 - Date: 213–220 (range)
 - Passages: `john-10-30`
-- Authors: `tertullian`
+- Authors: `tertullian`, `sabellius`, `hippolytus`
 - Status: verification-pending
 
 ## Summary
@@ -21,4 +21,4 @@ Tertullian, Against Praxeas, chs. 2 and 25, trans. Peter Holmes, Ante-Nicene Fat
 
 ## Notes
 
-Hostile-witness milestone. authorIds only tertullian until sabellius/hippolytus records created. John 10:30 cited expressly Against Praxeas ch. 25. Primary-text flags: Opponent witness; Sabellius own words do not survive; Hippolytus Refutation IX.5 second witness in packet
+Hostile-witness milestone. Author records for sabellius/hippolytus now supplied in trinity-timeline-authors-new.json (verification-pending). John 10:30 cited expressly Against Praxeas ch. 25. Primary-text flags: Opponent witness; Sabellius own words do not survive; Hippolytus Refutation IX.5 second witness in packet

@@ -145,6 +145,8 @@ function researchBundle(overrides = {}) {
                 summary: "Synthetic council explanation for testing only.",
                 citation: "Synthetic council source for testing only.",
                 primaryText: {
+                    displayMode: "quote",
+                    summary: null,
                     text: "Synthetic primary text for testing only.",
                     edition: "Synthetic Version 1",
             citation: "Synthetic citation",

@@ -1,7 +1,9 @@
 [
   {
     "authorIds": [
-      "tertullian"
+      "tertullian",
+      "sabellius",
+      "hippolytus"
     ],
     "citation": "Tertullian, Against Praxeas, chs. 2 and 25, trans. Peter Holmes, Ante-Nicene Fathers vol. 3 (1885), public domain, https://ccel.org/ccel/tertullian/against_praxeas/anf03.v.ix.ii.html. Hippolytus, Refutation of All Heresies IX.2, 5-6, trans. J. H. MacMahon, ANF vol. 5 (1886), https://www.newadvent.org/fathers/050109.htm",
     "date": {
@@ -11,7 +13,7 @@
       "note": "Tertullian's Against Praxeas c. 213; Sabellius taught in Rome under Zephyrinus and Callistus, excommunicated by Callistus c. 220. No writing of Sabellius survives; known from opponents."
     },
     "id": "modalist-controversy-sabellius",
-    "notes": "Hostile-witness milestone. authorIds only tertullian until sabellius/hippolytus records created. John 10:30 cited expressly Against Praxeas ch. 25. Primary-text flags: Opponent witness; Sabellius own words do not survive; Hippolytus Refutation IX.5 second witness in packet",
+    "notes": "Hostile-witness milestone. Author records for sabellius/hippolytus now supplied in trinity-timeline-authors-new.json (verification-pending). John 10:30 cited expressly Against Praxeas ch. 25. Primary-text flags: Opponent witness; Sabellius own words do not survive; Hippolytus Refutation IX.5 second witness in packet",
     "passageIds": [
       "john-10-30"
     ],
@@ -23,7 +25,9 @@
     "timelineSet": "councils",
     "displayRole": "primary",
     "primaryText": {
+      "displayMode": "quote",
       "text": "…this heresy, which supposes itself to possess the pure truth, in thinking that one cannot believe in One Only God in any other way than by saying that the Father, the Son, and the Holy Ghost are the very selfsame Person. As if in this way also one were not All, in that All are of One, by unity (that is) of substance; while the mystery of the dispensation is still guarded, which distributes the Unity into a Trinity, placing in their order the three Persons — the Father, the Son, and the Holy Ghost: three, however, not in condition, but in degree; not in substance, but in form; not in power, but in aspect; yet of one substance, and of one condition, and of one power, inasmuch as He is one God…",
+      "summary": null,
       "language": "English",
       "edition": "Tertullian, Against Praxeas ch. 2, Holmes, ANF vol. 3 (1885), CCEL",
       "citation": "Tertullian, Against Praxeas ch. 2, Holmes, ANF vol. 3 (1885), CCEL",
@@ -87,14 +91,19 @@
     "timelineSet": "councils",
     "displayRole": "primary",
     "primaryText": {
+      "displayMode": "quote",
       "text": "We believe in one God, the Father Almighty, maker of all things visible and invisible; and in one Lord Jesus Christ, the Son of God, the only-begotten of his Father, of the substance of the Father, God of God, Light of Light, very God of very God, begotten, not made, being of one substance with the Father. By whom all things were made, both which be in heaven and in earth. Who for us men and for our salvation came down [from heaven] and was incarnate and was made man. He suffered and the third day he rose again, and ascended into heaven. And he shall come again to judge both the quick and the dead. And [we believe] in the Holy Ghost. And whosoever shall say that there was a time when the Son of God was not, or that before he was begotten he was not, or that he was made of things that were not, or that he is of a different substance or essence [from the Father] or that he is a creature, or subject to change or conversion — all that so say, the Catholic and Apostolic Church anathematizes them.",
+      "summary": null,
       "language": "English",
       "edition": "Percival, NPNF2 vol. 14 (1900), via Fordham https://sourcebooks.web.fordham.edu/basis/nicea1.txt",
       "citation": "Percival, NPNF2 vol. 14 (1900), via Fordham https://sourcebooks.web.fordham.edu/basis/nicea1.txt",
       "publicDomainBasis": "1900 translation",
       "gloss": null,
       "reproducibilityStatus": "public-domain"
-    }
+    },
+    "suppressMilestoneIds": [
+      "nicene-creed-325"
+    ]
   },
   {
     "id": "nicene-creed-325",
@@ -146,7 +155,9 @@
     "timelineSet": "councils",
     "displayRole": "primary",
     "primaryText": {
+      "displayMode": "quote",
       "text": "The Faith of the Three Hundred and Eighteen Fathers assembled at Nice in Bithynia shall not be set aside, but shall remain firm. And every heresy shall be anathematized, particularly that of the Eunomians or [Anomæans, the Arians or] Eudoxians, and that of the Semi-Arians or Pneumatomachi, and that of the Sabellians, and that of the Marcellians, and that of the Photinians, and that of the Apollinarians.",
+      "summary": null,
       "language": "English",
       "edition": "Constantinople (381) Canon I, Percival NPNF2 vol. 14, New Advent/Fordham",
       "citation": "Constantinople (381) Canon I, Percival NPNF2 vol. 14, New Advent/Fordham",
@@ -206,14 +217,19 @@
     "timelineSet": "councils",
     "displayRole": "primary",
     "primaryText": {
+      "displayMode": "quote",
       "text": "We believe in one God, the Father Almighty, maker of heaven and earth and of all things visible and invisible. And in one Lord Jesus Christ, the only begotten Son of God, begotten of his Father before all worlds, Light of Light, very God of very God, begotten not made, being of one substance with the Father, by whom all things were made. Who for us men and for our salvation came down from heaven and was incarnate by the Holy Ghost and the Virgin Mary, and was made man, and was crucified also for us under Pontius Pilate. He suffered and was buried, and the third day he rose again according to the Scriptures, and ascended into heaven, and sitteth at the Right Hand of the Father. And he shall come again with glory to judge both the quick and the dead. Whose kingdom shall have no end. And [we believe] in the Holy Ghost, the Lord and Giver-of-Life, who proceedeth from the Father, who with the Father and the Son together is worshipped and glorified, who spake by the prophets. And [we believe] in one, holy, Catholic and Apostolic Church. We acknowledge one Baptism for the remission of sins, [and] we look for the resurrection of the dead and the life of the world to come. Amen.",
+      "summary": null,
       "language": "English",
       "edition": "Percival, NPNF2 vol. 14 (1900), via Fordham https://sourcebooks.fordham.edu/basis/const1.txt",
       "citation": "Percival, NPNF2 vol. 14 (1900), via Fordham https://sourcebooks.fordham.edu/basis/const1.txt",
       "publicDomainBasis": "1900 translation",
       "gloss": null,
       "reproducibilityStatus": "public-domain"
-    }
+    },
+    "suppressMilestoneIds": [
+      "constantinopolitan-creed-381"
+    ]
   },
   {
     "authorIds": [
@@ -237,7 +253,9 @@
     "timelineSet": "councils",
     "displayRole": "primary",
     "primaryText": {
+      "displayMode": "quote",
       "text": "When these things had been read, the holy Synod decreed that it is unlawful for any man to bring forward, or to write, or to compose a different (ἑτέραν) Faith as a rival to that established by the holy Fathers assembled with the Holy Ghost in Nicæa. But those who shall dare to compose a different faith, or to introduce or offer it to persons desiring to turn to the acknowledgment of the truth, whether from Heathenism or from Judaism, or from any heresy whatsoever, shall be deposed, if they be bishops or clergymen; bishops from the episcopate and clergymen from the clergy; and if they be laymen, they shall be anathematized.",
+      "summary": null,
       "language": "English",
       "edition": "Ephesus Canon VII (first part), Percival NPNF2 vol. 14, CCEL",
       "citation": "Ephesus Canon VII (first part), Percival NPNF2 vol. 14, CCEL",
@@ -264,23 +282,27 @@
       "ver-p3-e3-council-of-toledo-589-milestone-001",
       "ver-p3-e4-council-of-toledo-589-milestone-001"
     ],
-    "notes": "CAVEAT: the transmitted acts are disputed — some scholarship holds the Filioque in the Toledo III acts may be a later interpolation. Schaff argues the council itself had no suspicion it was using anything but the unaltered Constantinopolitan creed, and that 589 is the earliest date at which the words are found in the Creed. The milestone is therefore recorded with its verification record marked partially-verified. No passage is listed as invoked at the council, because no specific passage was verified as cited in the acts; do not pad passageIds. (D) The Filioque is a later formulation, not part of the biblical text or of the creed as adopted at Constantinople in 381. The Councils of Ephesus (431), Chalcedon (451), and Constantinople II (553) were checked as candidates in Era 3 and omitted: they are primarily Christological, and no direct bearing on the doctrine of the Trinity was established from a checked source in that pass. Coordinator note 2026-11-21: Era 3 and Era 4 independently researched this council under different ids (third-council-of-toledo-589 / council-of-toledo-589); the entries are merged here into one, keeping both verification records. Primary-text flags: No PD English acts verified; Profession ex Patre et Filio vs recited Filioque; 589 vs 653 interpolation dispute visible",
+    "notes": "CAVEAT: the transmitted acts are disputed — some scholarship holds the Filioque in the Toledo III acts may be a later interpolation. Schaff argues the council itself had no suspicion it was using anything but the unaltered Constantinopolitan creed, and that 589 is the earliest date at which the words are found in the Creed. The milestone is therefore recorded with its verification record marked partially-verified. No passage is listed as invoked at the council, because no specific passage was verified as cited in the acts; do not pad passageIds. (D) The Filioque is a later formulation, not part of the biblical text or of the creed as adopted at Constantinople in 381. The Councils of Ephesus (431), Chalcedon (451), and Constantinople II (553) were checked as candidates in Era 3 and omitted: they are primarily Christological, and no direct bearing on the doctrine of the Trinity was established from a checked source in that pass. Coordinator note 2026-11-21: Era 3 and Era 4 independently researched this council under different ids (third-council-of-toledo-589 / council-of-toledo-589); the entries are merged here into one, keeping both verification records. Primary-text flags: SUMMARY-ONLY per QA resolution: no PD English acts verified; Latin clause and editorial gloss removed from display; Profession ex Patre et Filio vs recited Filioque (recorded in summary); 589 vs 653 interpolation dispute stated in summary",
     "status": "verification-pending",
     "timelineSet": "councils",
     "displayRole": "primary",
     "primaryText": {
-      "text": "Credo in Spiritum Sanctum qui ex Patre Filioque procedit.",
-      "language": "Latin",
+      "displayMode": "summary-only",
+      "text": null,
+      "summary": "Summary (no primary text displayed): at Toledo III the Visigothic converts professed the creed with the Spirit confessed as proceeding from the Father and the Son — the earliest conciliar appearance of the filioque in the creed, though whether the addition stood in the 589 acts or entered the transmitted acts later (by 653) is disputed, and the council appears to have believed it was reciting the unaltered Constantinopolitan creed.",
+      "language": null,
       "edition": "Received Latin creed as professed at Toledo III, canon 2; Schaff Creeds of Christendom vol. 1; Percival excursus https://www.ccel.org/ccel/schaff/npnf214.ix.iv.html",
       "citation": "Received Latin creed as professed at Toledo III, canon 2; Schaff Creeds of Christendom vol. 1; Percival excursus https://www.ccel.org/ccel/schaff/npnf214.ix.iv.html",
       "publicDomainBasis": "ancient text",
-      "gloss": "I believe in the Holy Spirit, who proceeds from the Father and the Son. (editorial gloss)",
+      "gloss": null,
       "reproducibilityStatus": "public-domain"
     }
   },
   {
-    "authorIds": [],
-    "citation": "Photius, Encyclical to the Eastern Patriarchs (867), Greek in Migne PG 102 (public domain). Schaff, History IV §70, https://ccel.org/ccel/schaff/hcc4/hcc4.i.v.iv.html. FLAG: no PD English verified; Farrell Mystagogy 1987 copyrighted; unattributed online English not PD. Left column Greek + gloss.",
+    "authorIds": [
+      "photius"
+    ],
+    "citation": "Photius, Encyclical to the Eastern Patriarchs (867), Greek in Migne PG 102 (public domain). Schaff, History IV §70, https://ccel.org/ccel/schaff/hcc4/hcc4.i.v.iv.html. Display is SUMMARY-ONLY: no PD English verified, Farrell Mystagogy 1987 copyrighted, unattributed online English not PD; no Greek text or editorial gloss is displayed.",
     "date": {
       "certainty": "range",
       "earliest": 867,
@@ -288,7 +310,7 @@
       "note": "Photius Encyclical + counter-synod 867; Constantinople Nov. 879-Mar. 880 readopting creed, anathema vs addition/omission. Mystagogy c. 884-886 later, not milestone text."
     },
     "id": "photian-controversy-867-880",
-    "notes": "authorIds empty until photius record. passageIds empty: 867 text names no verse; John 15:26 in later Mystagogy, outside range. Primary-text flags: No PD English verified; unattributed online English not PD",
+    "notes": "Author record for photius supplied in trinity-timeline-authors-new.json (verification-pending). passageIds empty: 867 text names no verse; John 15:26 in later Mystagogy, outside range. Left column summary-only per QA resolution. Primary-text flags: SUMMARY-ONLY per QA resolution: no PD English verified; Greek thesis and editorial gloss removed from display; Farrell Mystagogy 1987 copyrighted; unattributed online English not PD",
     "passageIds": [],
     "status": "verification-pending",
     "summary": "(D) Photius charged the West with corrupting the Nicene Creed by inserting the Filioque, introducing two principles into the Trinity: Spirit proceeds from Father alone; second source destroys Father's monarchy/unity. 879-880 readopted creed with anathema vs addition/omission, filioque unnamed in decree. (A) 381 text: Spirit 'who proceedeth from the Father'; Western addition and 'from the Father alone' are later formulations (D), disagreement recorded not harmonised.",
@@ -298,18 +320,23 @@
     "timelineSet": "councils",
     "displayRole": "primary",
     "primaryText": {
-      "text": "οὐ χρὴ λέγειν, ἐκ τοῦ Πατρὸς, καὶ τοῦ Υἱοῦ, τὸ Πνεῦμα προέρχεσθαι, ἀλλ' ἐκ τοῦ Πατρὸς μόνον",
-      "language": "Greek",
+      "displayMode": "summary-only",
+      "text": null,
+      "summary": "Summary (no primary text displayed): Photius charged the West with corrupting the creed by inserting the filioque, thereby introducing two principles into the Trinity; in his formulation the Spirit proceeds from the Father alone, and a second source would destroy the Father's monarchy and the unity of the Godhead. The 879–880 council readopted the creed with an anathema against addition or omission, without naming the filioque in the decree.",
+      "language": null,
       "edition": "Photius, Encyclical (867) title thesis, Migne PG 102",
       "citation": "Photius, Encyclical (867) title thesis, Migne PG 102",
       "publicDomainBasis": "ancient text",
-      "gloss": "One must not say that the Spirit proceeds from the Father and from the Son, but from the Father alone. (editorial gloss)",
+      "gloss": null,
       "reproducibilityStatus": "public-domain"
     }
   },
   {
-    "authorIds": [],
-    "citation": "Humbert et al., bull 16 July 1054, Latin in Commemoratio, Will, Acta et Scripta (1861) docs. VIII-X, https://ancientlibrary.net/humbert-of-silva-candida-commemoratio-eorum-quae-gesserunt-apocrisarii/. Schaff History IV §71. FLAG: English checked modern/copyrighted; left column Latin + gloss.",
+    "authorIds": [
+      "humbert-of-silva-candida",
+      "michael-cerularius"
+    ],
+    "citation": "Humbert et al., bull 16 July 1054, Latin in Commemoratio, Will, Acta et Scripta (1861) docs. VIII–X. Schaff History IV §71. Display is SUMMARY-ONLY: English checked modern/copyrighted; no Latin text or editorial gloss is displayed.",
     "date": {
       "certainty": "exact",
       "earliest": 1054,
@@ -317,22 +344,24 @@
       "note": "Bull laid on Hagia Sophia altar 16 July 1054; Cerularius counter-anathema. Leo IX already dead."
     },
     "id": "schism-of-1054",
-    "notes": "Lowest priority; rupture not formulation, first cut if shrink. authorIds empty until humbert/cerularius records. Primary-text flags: English checked modern/copyrighted; uel/Theumachi spelling as transcribed",
+    "notes": "Lowest priority; rupture not formulation, first cut if shrink. Author records for humbert-of-silva-candida/michael-cerularius supplied in trinity-timeline-authors-new.json (verification-pending). Left column summary-only per QA resolution. Primary-text flags: SUMMARY-ONLY per QA resolution: English checked modern/copyrighted; Latin clause and editorial gloss removed from display",
     "passageIds": [],
     "status": "verification-pending",
-    "summary": "(D) Humbert's legates excommunicated Cerularius on charges incl. that, 'like Pneumatomachi or Theomachi, they have cut out from the Symbol the procession of the Holy Spirit from the Son' — Latin creed-form now treated as original, mirror of Eastern addition charge. No new formulation defined; rupture + filioque charge among primacy/azymes/marriage. (A) No passage cited; both creed-forms later formulations (D) of 381 text.",
+    "summary": "(D) Humbert's legates excommunicated Cerularius on charges including, in paraphrase, that the Greeks had removed the Spirit's procession from the Son from the creed — the Latin creed-form now treated as original, mirror image of the Eastern addition charge. No new formulation was defined; this is rupture, with the filioque charge listed among primacy, azymes, and clerical marriage. (A) No passage cited; both creed-forms are later formulations (D) of the 381 text.",
     "title": "Schism of 1054 — the Filioque in the Mutual Anathemas",
     "type": "controversy",
     "verificationRecordIds": [],
     "timelineSet": "councils",
     "displayRole": "primary",
     "primaryText": {
-      "text": "…sicut Pneumatomachi uel Theumachi absciderunt a symbolo Spiritus sancti processionem a Filio…",
-      "language": "Latin",
+      "displayMode": "summary-only",
+      "text": null,
+      "summary": "Summary (no primary text displayed): Humbert's legates laid a bull excommunicating Patriarch Michael Cerularius on Hagia Sophia's altar on 16 July 1054 (Leo IX already dead; a counter-anathema followed). Among the charges, in paraphrase, was that the Greeks had cut the Spirit's procession from the Son out of the creed — treating the Latin form as original. No new Trinitarian formulation was defined; the milestone marks rupture.",
+      "language": null,
       "edition": "Humbert bull 16 July 1054, Commemoratio, Will (1861) docs VIII-X",
       "citation": "Humbert bull 16 July 1054, Commemoratio, Will (1861) docs VIII-X",
       "publicDomainBasis": "ancient text, 1861 edition",
-      "gloss": "…like Pneumatomachi or Theomachi, they have cut out from the Symbol the procession of the Holy Spirit from the Son… (editorial gloss)",
+      "gloss": null,
       "reproducibilityStatus": "public-domain"
     }
   },
@@ -346,7 +375,7 @@
       "note": "Fourth Lateran Council met in Rome, 11-30 November 1215, under Pope Innocent III; Canon 1 is the Firmiter credimus profession of faith."
     },
     "id": "fourth-lateran-council-1215",
-    "notes": "Canon 2 also condemns Abbot Joachim's tract against Peter Lombard and confesses with Lombard that there is one supreme entity which is truly Father, Son, and Holy Ghost, 'three persons and each one of them singly', so that in God there is only Trinity, not quaternity. Canon 2 quotes 1 John 5:7-8 (including the Johannine Comma) and John 10:29 and John 17:22 in the course of its argument; only 1john-5-7 is listed in passageIds, because it is the only one of the three that is in the 60-passage inventory (John 10:29 and John 17:22 are not). Coordinator correction 2026-11-21: thomas-aquinas removed from authorIds — Aquinas (born 1225) was not involved in the 1215 council; the link was an error in the era draft. The milestone's verification record does not assert his involvement. Primary-text flags: essense spelling sic; normalize only with note",
+    "notes": "Canon 2 also condemns Abbot Joachim's tract against Peter Lombard and confesses with Lombard that there is one supreme entity which is truly Father, Son, and Holy Ghost, 'three persons and each one of them singly', so that in God there is only Trinity, not quaternity. Canon 2 quotes 1 John 5:7-8 (including the Johannine Comma) and John 10:29 and John 17:22 in the course of its argument; only 1john-5-7 is listed in passageIds, because it is the only one of the three that is in the 60-passage inventory (John 10:29 and John 17:22 are not). Coordinator correction 2026-11-21: thomas-aquinas removed from authorIds — Aquinas (born 1225) was not involved in the 1215 council; the link was an error in the era draft. The milestone's verification record does not assert his involvement. Primary-text flags: essense spelling [sic] in Schroeder/Fordham text — reproduce with [sic], never silently correct; PD basis recorded (US non-renewal, TAN confirmation via Fordham)",
     "passageIds": [
       "1john-5-7"
     ],
@@ -360,18 +389,20 @@
     "timelineSet": "councils",
     "displayRole": "primary",
     "primaryText": {
+      "displayMode": "quote",
       "text": "We firmly believe and openly confess that there is only one true God, eternal and immense, omnipotent, unchangeable, incomprehensible, and ineffable, Father, Son, and Holy Ghost; three Persons indeed but one essense [sic], substance, or nature absolutely simple; the Father (proceeding) from no one, but the Son from the Father only, and the Holy Ghost equally from both, always without beginning and end. The Father begetting, the Son begotten, and the Holy Ghost proceeding; consubstantial and coequal, co-omnipotent and coeternal, the one principle of the universe, Creator of all things invisible and visible, spiritual and corporeal…",
+      "summary": null,
       "language": "English",
       "edition": "Schroeder, Disciplinary Decrees (1937), via Fordham https://sourcebooks.fordham.edu/basis/lateran4.asp",
       "citation": "Schroeder, Disciplinary Decrees (1937), via Fordham https://sourcebooks.fordham.edu/basis/lateran4.asp",
-      "publicDomainBasis": "US copyright non-renewal per Fordham/TAN — record basis",
+      "publicDomainBasis": "US public domain by copyright non-renewal: H. J. Schroeder, Disciplinary Decrees of the General Councils (St. Louis: B. Herder, 1937); B. Herder's list was bought by TAN Books, which confirmed (Jan 1996, recorded by Fordham Internet Medieval Sourcebook) that US copyright was not renewed after the statutory 28 years. Basis is US-specific; other jurisdictions may differ. Fordham: https://sourcebooks.fordham.edu/basis/lateran4.asp",
       "gloss": null,
       "reproducibilityStatus": "public-domain"
     }
   },
   {
     "authorIds": [],
-    "citation": "Council of Florence, Session 6, 6 July 1439, Laetentur Caeli (Decree of Union with the Greeks), trans. in the Decrees of the Ecumenical Councils, as reproduced at Catholic Library, https://catholiclibrary.org/library/view?docId=/Magisterium-EN/XCT.285.html&chunk.id=00000065 (accessed 2026-11-20). Print: Norman P. Tanner, ed., Decrees of the Ecumenical Councils, vol. 1 (London: Sheed & Ward, 1990).",
+    "citation": "Laetentur Caeli, decree of union, 6 July 1439, DS 1300-1302 (Latin ancient text); editorial paraphrase in primaryText.summary. Tanner 1990 English translation is copyrighted and not quoted.",
     "date": {
       "certainty": "exact",
       "earliest": 1439,
@@ -379,10 +410,10 @@
       "note": "Laetentur Caeli was signed 5 July 1439 and promulgated 6 July 1439 at the Council of Florence (Session 6)."
     },
     "id": "council-of-florence-1439",
-    "notes": "The decree states that 'texts were produced from divine scriptures' in the debate, but the checked text names no specific biblical passage by reference, so no passage is listed in passageIds; do not pad. The union was rejected in the East and did not hold; Mark of Ephesus refused to sign. The decree's definition is recorded here as the Latin West's position, with the Eastern disagreement noted in the summary. Primary-text flags: Existing Tanner 1990 translation copyrighted, not PD — replace/re-credit",
+    "notes": "The decree states that 'texts were produced from divine scriptures' in the debate, but the checked text names no specific biblical passage by reference, so no passage is listed in passageIds; do not pad. The union was rejected in the East and did not hold; Mark of Ephesus refused to sign. The decree's definition is recorded here as the Latin West's position, with the Eastern disagreement noted in the summary. Primary-text flags: Tanner 1990 translation copyrighted — removed; display is Latin ancient text + labelled editorial paraphrase only; Existing milestone summary quotation must be replaced with replacementMilestoneSummary at integration",
     "passageIds": [],
     "status": "editorially-approved",
-    "summary": "The Council of Florence (1439), in the decree of union Laetentur Caeli, defined the Latin position that the Holy Spirit is eternally from the Father and the Son, has essence and subsistent being from the Father together with the Son, and proceeds from both eternally as from one principle and a single spiration; it also held the addition of \"and from the Son\" (Filioque) to the creed licit and reasonable, and explained the Greek \"through the Son\" as naming the Son, like the Father, as cause/principle of the Spirit's subsistence. (D) This is a fifteenth-century conciliar formulation of the filioque, not a statement of any biblical text; the Eastern churches rejected the union, and the disagreement is recorded, not harmonised. The left-column primary text is the Latin decree with an editorial gloss; the Tanner 1990 English translation is copyrighted and is not reproduced.",
+    "summary": "The Council of Florence (1439), in the union decree Laetentur Caeli, defined in paraphrase that the Spirit is eternally from Father and Son, has his essence and subsistent being from the Father together with the Son, and proceeds from both as one principle by a single spiration; the creed addition was declared licit and reasonable, and the Greek 'through the Son' was explained as making the Son, like the Father, a principle of the Spirit's subsistence. (D) Fifteenth-century Latin formulation of the filioque, not a biblical statement; the Eastern churches rejected the union, and the disagreement is recorded, not harmonised. No Tanner (1990) wording is quoted anywhere in this entry.",
     "title": "Council of Florence (1439) — Laetentur Caeli on the Filioque",
     "type": "council",
     "verificationRecordIds": [
@@ -391,7 +422,9 @@
     "timelineSet": "councils",
     "displayRole": "primary",
     "primaryText": {
+      "displayMode": "paraphrase",
       "text": "In nomine sanctae Trinitatis, Patris et Filii et Spiritus Sancti, hoc sacro universali approbante Florentino Concilio diffinimus, ut haec fidei veritas ab omnibus Christianis credatur et suscipiatur, sicque omnes profiteantur, quod Spiritus Sanctus ex Patre et Filio aeternaliter est, et essentiam suam suumque esse subsistens habet ex Patre simul et Filio, et ex utroque aeternaliter tanquam ab uno principio et unica spiratione procedit… Diffinimus insuper, explicationem verborum illorum «Filioque» veritatis declarandae gratia, et imminente tunc necessitate, licite ac rationabiliter Symbolo fuisse appositam.",
+      "summary": "Editorial paraphrase of the Latin decree (Laetentur Caeli, 6 July 1439), not a quotation: the council defined that the Holy Spirit is eternally from the Father and the Son, receiving his essence and subsistent being from the Father together with the Son and proceeding from both as from a single principle by a single spiration; it further defined that adding the filioque wording to the creed had been done licitly and reasonably to declare the truth. The union was rejected in the East and did not hold.",
       "language": "Latin",
       "edition": "Laetentur Caeli, DS 1300-1302; checked catecharium.com Florence archive",
       "citation": "Laetentur Caeli, DS 1300-1302; checked catecharium.com Florence archive",
@@ -427,7 +460,9 @@
     "timelineSet": "councils",
     "displayRole": "primary",
     "primaryText": {
+      "displayMode": "quote",
       "text": "Our Churches, with common consent, do teach that the decree of the Council of Nicaea concerning the Unity of the Divine Essence and concerning the Three Persons, is true and to be believed without any doubting; that is to say, there is one Divine Essence which is called and which is God: eternal, without body, without parts, of infinite power, wisdom, and goodness, the Maker and Preserver of all things, visible and invisible; and yet there are three Persons, of the same essence and power, who also are coeternal, the Father the Son, and the Holy Ghost. And the term \"person\" they use as the Fathers have used it, to signify, not a part or quality in another, but that which subsists of itself.",
+      "summary": null,
       "language": "English",
       "edition": "Triglot Concordia, Bente & Dau (1921), Article I, https://christian.net/pub/resources/text/wittenberg/concord/web/augs-001.html",
       "citation": "Triglot Concordia, Bente & Dau (1921), Article I, https://christian.net/pub/resources/text/wittenberg/concord/web/augs-001.html",
@@ -496,7 +531,9 @@
     "timelineSet": "councils",
     "displayRole": "primary",
     "primaryText": {
+      "displayMode": "quote",
       "text": "3. In the unity of the Godhead there be three Persons of one substance, power, and eternity: God the Father, God the Son, and God the Holy Ghost. The Father is of none, neither begotten nor proceeding; the Son is eternally begotten of the Father; the Holy Ghost eternally proceeding from the Father and the Son.",
+      "summary": null,
       "language": "English",
       "edition": "Westminster Confession II.3, CCEL https://www.ccel.org/creeds/westminster.htm",
       "citation": "Westminster Confession II.3, CCEL https://www.ccel.org/creeds/westminster.htm",

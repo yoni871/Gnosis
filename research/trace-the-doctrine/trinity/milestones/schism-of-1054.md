@@ -4,16 +4,16 @@
 - Type: controversy
 - Date: 1054 (exact)
 - Passages: none verified
-- Authors: none linked
+- Authors: `humbert-of-silva-candida`, `michael-cerularius`
 - Status: verification-pending
 
 ## Summary
 
-(D) Humbert's legates excommunicated Cerularius on charges incl. that, 'like Pneumatomachi or Theomachi, they have cut out from the Symbol the procession of the Holy Spirit from the Son' — Latin creed-form now treated as original, mirror of Eastern addition charge. No new formulation defined; rupture + filioque charge among primacy/azymes/marriage. (A) No passage cited; both creed-forms later formulations (D) of 381 text.
+(D) Humbert's legates excommunicated Cerularius on charges including, in paraphrase, that the Greeks had removed the Spirit's procession from the Son from the creed — the Latin creed-form now treated as original, mirror image of the Eastern addition charge. No new formulation was defined; this is rupture, with the filioque charge listed among primacy, azymes, and clerical marriage. (A) No passage cited; both creed-forms are later formulations (D) of the 381 text.
 
 ## Citation
 
-Humbert et al., bull 16 July 1054, Latin in Commemoratio, Will, Acta et Scripta (1861) docs. VIII-X, https://ancientlibrary.net/humbert-of-silva-candida-commemoratio-eorum-quae-gesserunt-apocrisarii/. Schaff History IV §71. FLAG: English checked modern/copyrighted; left column Latin + gloss.
+Humbert et al., bull 16 July 1054, Latin in Commemoratio, Will, Acta et Scripta (1861) docs. VIII–X. Schaff History IV §71. Display is SUMMARY-ONLY: English checked modern/copyrighted; no Latin text or editorial gloss is displayed.
 
 ## Verification records
 
@@ -21,4 +21,4 @@ Humbert et al., bull 16 July 1054, Latin in Commemoratio, Will, Acta et Scripta 
 
 ## Notes
 
-Lowest priority; rupture not formulation, first cut if shrink. authorIds empty until humbert/cerularius records. Primary-text flags: English checked modern/copyrighted; uel/Theumachi spelling as transcribed
+Lowest priority; rupture not formulation, first cut if shrink. Author records for humbert-of-silva-candida/michael-cerularius supplied in trinity-timeline-authors-new.json (verification-pending). Left column summary-only per QA resolution. Primary-text flags: SUMMARY-ONLY per QA resolution: English checked modern/copyrighted; Latin clause and editorial gloss removed from display
