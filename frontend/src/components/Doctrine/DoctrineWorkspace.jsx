@@ -101,9 +101,14 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
     const visiblePassages = categoryId === "all"
         ? passages
         : passages.filter((item) => item.categoryId === categoryId);
-    const visiblePassageIndex = Math.max(0, visiblePassages.findIndex(
+    const requestedVisibleIndex = visiblePassages.findIndex(
         (item) => item.id === searchParams.get("passage"),
-    ));
+    );
+    const visiblePassageIndex = requestedVisibleIndex >= 0
+        ? requestedVisibleIndex
+        : Math.max(0, visiblePassages.findIndex(
+            (item) => item.id === passages[passageIndex]?.id,
+        ));
     const passage = visiblePassages[visiblePassageIndex];
     const interpretations = passage ? getInterpretationsForPassage(passage.id) : [];
     // Auto-select the first available interpretation for the passage;
