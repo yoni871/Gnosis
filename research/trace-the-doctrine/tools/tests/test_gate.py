@@ -233,8 +233,8 @@ class GateTest(unittest.TestCase):
         data = load_tree(TREE)
         self.assertEqual(len(data["passages"]), 60)
         self.assertEqual(len(data["interpretations"]), 103)
-        self.assertEqual(len(data["works"]), 34)
-        self.assertEqual(len(data["authors"]), 35)
+        self.assertEqual(len(data["works"]), 43)
+        self.assertEqual(len(data["authors"]), 52)
         self.assertEqual(len(data["milestones"]), 16)
         self.assertEqual(len(data["records"]), 772)
         results = {}

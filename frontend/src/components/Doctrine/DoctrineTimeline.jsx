@@ -204,7 +204,7 @@ export default function DoctrineTimeline({
                                         <span className="doctrine-timeline-node-dot" aria-hidden="true" />
                                         <span className="doctrine-timeline-node-name">{entry.figure.name}</span>
                                         <span className="doctrine-timeline-node-date">
-                                            {getWorkDateLabel(entry.work)}
+                                            {entry.dateLabel ?? getWorkDateLabel(entry.work)}
                                         </span>
                                     </button>
                                 </li>

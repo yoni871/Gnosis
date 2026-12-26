@@ -255,7 +255,7 @@ def load_json(path, errors, label):
 
 LOCATION_KEYWORDS = (
     "chapter", "section", "book", "letter", "discourse", "oration",
-    "part", "verse", "line", "page", "canon", "article",
+    "part", "verse", "line", "page", "canon", "article", "decree",
 )
 _ROMAN_RE = re.compile(r"\b[IVXLCDM]+\b")
 _URL_RE = re.compile(r"https?://\S+")
@@ -539,7 +539,22 @@ def validate(root):
                 )
                 continue
             max_verse = book["chapters"][chapter - 1]
-            for field in ("verseStart", "verseEnd"):
+            for seg in p.get("segments") or []:
+                if not isinstance(seg, dict):
+                    continue
+                seg_chapter = seg.get("chapter")
+                if _is_integer(seg_chapter) and 1 <= seg_chapter <= len(book["chapters"]):
+                    seg_max = book["chapters"][seg_chapter - 1]
+                    for field in ("verseStart", "verseEnd"):
+                        value = seg.get(field)
+                        if _is_integer(value) and not 1 <= value <= seg_max:
+                            errors.append(
+                                "[canon] %s: segment %s %s is out of range for %s %s (1-%d)"
+                                % (label, field, value, p.get("book"), seg_chapter, seg_max)
+                            )
+                elif _is_integer(seg_chapter):
+                    errors.append("[canon] %s: segment chapter %s out of range" % (label, seg_chapter))
+            for field in ("verseStart", "verseEnd") if not p.get("segments") else ("verseStart",):
                 value = p.get(field)
                 if _is_integer(value) and not 1 <= value <= max_verse:
                     errors.append(
@@ -567,7 +582,7 @@ def validate(root):
         if not isinstance(interp, dict):
             continue
         label = "interpretation %s" % interp.get("id")
-        if interp.get("passageId") not in passage_ids:
+        if interp.get("passageId") is not None and interp.get("passageId") not in passage_ids:
             errors.append(
                 "[refs] %s: passageId %r does not exist"
                 % (label, interp.get("passageId"))
@@ -723,22 +738,24 @@ def validate(root):
             check_date_object(
                 work.get("dateWritten"), "work %s" % work.get("id"), errors
             )
-    previous_earliest = None
-    for ms in milestones:
-        if not isinstance(ms, dict):
-            continue
-        check_date_object(ms.get("date"), "milestone %s" % ms.get("id"), errors)
-        date = ms.get("date")
-        earliest = date.get("earliest") if isinstance(date, dict) else None
-        if _is_integer(earliest):
-            if previous_earliest is not None and earliest < previous_earliest:
-                errors.append(
-                    "[dates] milestone %s: earliest year %s comes before the "
-                    "previous milestone's %s; milestones must be in "
-                    "non-decreasing date order"
-                    % (ms.get("id"), earliest, previous_earliest)
-                )
-            previous_earliest = earliest
+    milestone_groups = [own.get("milestones", []) for own in per_doctrine.values()] or [milestones]
+    for group in milestone_groups:
+     previous_earliest = None
+     for ms in group:
+         if not isinstance(ms, dict):
+             continue
+         check_date_object(ms.get("date"), "milestone %s" % ms.get("id"), errors)
+         date = ms.get("date")
+         earliest = date.get("earliest") if isinstance(date, dict) else None
+         if _is_integer(earliest):
+             if previous_earliest is not None and earliest < previous_earliest:
+                 errors.append(
+                     "[dates] milestone %s: earliest year %s comes before the "
+                     "previous milestone's %s; milestones must be in "
+                     "non-decreasing date order"
+                     % (ms.get("id"), earliest, previous_earliest)
+                 )
+             previous_earliest = earliest
 
     # --- Publication status / editorial approval (check 9) ---
     for label, collection in (

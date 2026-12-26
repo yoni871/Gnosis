@@ -1,0 +1,5 @@
+# Reformation Justification Controversy — Augsburg Confession, Article IV (1530)
+
+Status: editorially-approved. Integrated from the verified Salvation content packet (2026-12-25/26).
+
+(D) Article IV formulated the Lutheran position: people cannot be justified before God by their own strength, merits, or works, but are freely justified for Christ's sake through faith, believing they are received into favor and their sins forgiven for the sake of Christ, who by his death made satisfaction for sins; this faith God imputes for righteousness, citing Romans 3 and 4. Read with Articles V–VI and XX, good works follow as fruit, not as the ground of justification. It did not settle the later intra-Lutheran disputes over synergism and the necessity of good works, nor define sanctification exhaustively. Dissenting party: the Roman Catholic respondents (the Confutation of 1530) rejected justification by faith alone so stated, a position later defined at Trent; radical reformers dissented on other grounds.

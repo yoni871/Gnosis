@@ -1,7 +1,7 @@
 {
   "$id": "https://gnosis.example/research/trace-the-doctrine/schemas/interpretation.schema.json",
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$title": "Trace the Doctrine — Historical Interpretation",
+  "$title": "Trace the Doctrine \u2014 Historical Interpretation",
   "additionalProperties": false,
   "description": "One historical writer's interpretation of one passage. Quotation, explanation, context, and citation. See RESEARCH-STANDARDS.md sections 2, 3, 4, 5 and 6.",
   "properties": {
@@ -75,8 +75,11 @@
       ]
     },
     "passageId": {
-      "description": "Id of the passage being interpreted. Must exist in the doctrine's passages file, or be explicitly marked pending in notes — never silently invented.",
-      "type": "string"
+      "description": "Id of the passage being interpreted, or null for a timeline entry with no asserted passage link.",
+      "type": [
+        "string",
+        "null"
+      ]
     },
     "quotation": {
       "description": "The verified quotation. Null until a quotation has been checked against a primary source. If the quotation is not legally reproducible, text is null and summary is used instead (standards section 3.4).",

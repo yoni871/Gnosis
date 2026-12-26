@@ -52,12 +52,13 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
     const passages = [
         ...activeStudy.passages,
         ...fathersTimelineEntries
-            .map((entry) => entry.passage)
+            .map((entry) => entry.passage).filter(Boolean)
             .filter((item) => !activeStudy.passages.some((passage) => passage.id === item.id)),
     ]
         .filter((item, index, all) => all.findIndex((passage) => passage.id === item.id) === index);
     if (fathersTimelineEntries.length > 0) {
-        passages.sort((a, b) => (a.canonicalOrder ?? 0) - (b.canonicalOrder ?? 0)
+        passages.sort((a, b) => (a.inventoryOrder ?? Infinity) - (b.inventoryOrder ?? Infinity)
+            || (a.canonicalOrder ?? 0) - (b.canonicalOrder ?? 0)
             || a.startChapter - b.startChapter
             || a.startVerse - b.startVerse);
     }
@@ -99,8 +100,16 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
 
     const visiblePassages = categoryId === "all"
         ? passages
-        : passages.filter((item) => !item.categoryId || item.categoryId === categoryId);
-    const passage = visiblePassages[Math.min(passageIndex, Math.max(0, visiblePassages.length - 1))];
+        : passages.filter((item) => item.categoryId === categoryId);
+    const requestedVisibleIndex = visiblePassages.findIndex(
+        (item) => item.id === searchParams.get("passage"),
+    );
+    const visiblePassageIndex = requestedVisibleIndex >= 0
+        ? requestedVisibleIndex
+        : Math.max(0, visiblePassages.findIndex(
+            (item) => item.id === passages[passageIndex]?.id,
+        ));
+    const passage = visiblePassages[visiblePassageIndex];
     const interpretations = passage ? getInterpretationsForPassage(passage.id) : [];
     // Auto-select the first available interpretation for the passage;
     // a passage with no entries yields the empty state. A selection
@@ -168,7 +177,7 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
     const selectInterpretation = (id) => {
         const fatherEntry = fathersTimelineEntries.find((entry) => entry.id === id);
         const next = new URLSearchParams(searchParams);
-        next.set("passage", fatherEntry?.passage.id ?? passage?.id ?? "");
+        next.set("passage", fatherEntry?.passage?.id ?? passage?.id ?? "");
         next.set("interpretation", id);
         setSearchParams(next, { replace: true });
     };
@@ -188,7 +197,14 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
                     <select
                         id="doctrine-category-select"
                         value={categoryId}
-                        onChange={(event) => setCategoryId(event.target.value)}
+                        onChange={(event) => {
+                            const nextCategory = event.target.value;
+                            setCategoryId(nextCategory);
+                            const first = nextCategory === "all"
+                                ? passages[0]
+                                : passages.find((item) => item.categoryId === nextCategory);
+                            if (first) selectPassage(first.id);
+                        }}
                     >
                         <option value="all">All categories</option>
                         {categories.map((category) => (
@@ -235,15 +251,15 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
                     focusTranslationSignal={translationFocusSignal}
                 >
                     <DoctrineScriptureNav
-                        passageIndex={passageIndex}
-                        passageCount={passages.length}
-                        previousLabel={passageIndex > 0 ? passages[passageIndex - 1].label : null}
-                        nextLabel={passageIndex < passages.length - 1 ? passages[passageIndex + 1].label : null}
-                        passages={passages}
+                        passageIndex={visiblePassageIndex}
+                        passageCount={visiblePassages.length}
+                        previousLabel={visiblePassageIndex > 0 ? visiblePassages[visiblePassageIndex - 1].label : null}
+                        nextLabel={visiblePassageIndex < visiblePassages.length - 1 ? visiblePassages[visiblePassageIndex + 1].label : null}
+                        passages={visiblePassages}
                         passageId={passage.id}
                         onSelectPassage={selectPassage}
-                        onPrevious={() => goToPassage(passageIndex - 1)}
-                        onNext={() => goToPassage(passageIndex + 1)}
+                        onPrevious={() => selectPassage(visiblePassages[visiblePassageIndex - 1]?.id)}
+                        onNext={() => selectPassage(visiblePassages[visiblePassageIndex + 1]?.id)}
                     />
                 </DoctrineScripturePanel>
                 </>

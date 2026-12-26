@@ -1,1 +1,472 @@
-[]
+[
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies, Book V, Preface, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885); https://www.newadvent.org/fathers/0103500.htm",
+    "explanation": "Opening the fifth book, Irenaeus states the exchange at the heart of his account of salvation: Christ became what human beings are so that they might be brought to be what he is. In the argument that follows this is recapitulation — the Word takes flesh, sums up Adam's story in himself, redeems his own property from the apostasy not by violence but by persuasion, and bestows immortality through communion with God. Salvation is restoration of the created human being, not escape from creation.",
+    "historicalContext": "AD 175–185",
+    "id": "salvation-fathers-irenaeus",
+    "notes": "Packet entryKind: new.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies, Book V, Preface, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885); https://www.newadvent.org/fathers/0103500.htm",
+      "language": "English",
+      "location": "Against Heresies, Book V, Preface",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "our Lord Jesus Christ, who did, through His transcendent love, become what we are, that He might bring us to be even what He is Himself.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) This is Irenaeus's historical reading and summary, not a statement of any single biblical text (A). No passageId is asserted: the Preface sentence itself treats no one inventory passage demonstrably, and recapitulation language elsewhere in the work must not be linked without a checked location. (D) Later labels for his account, and later atonement-model taxonomies, are dated formulations and must not be projected back onto the second century.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "AD 175–185",
+      "entryKind": "father",
+      "order": 0,
+      "passageIds": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-salvation-fathers-irenaeus-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": "Origen, De Principiis, Book III, ch. 1, §5, translated from the Greek by Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885) — ANF prints this chapter twice, from Rufinus's Latin and from the Greek; the quotation is from the Greek version; https://www.newadvent.org/fathers/04123.htm",
+    "explanation": "Origen opens his treatise on freedom of the will from the church's preaching of just judgment: praise and blame imply that rational creatures determine their own use of the impressions that strike them. In the same chapter he works through the Romans 9 statements that appear to nullify free will — mercy, hardening, and the vessels — arguing that God's action and the human will's own inclination both stand, so that no one is formed for honour or dishonour by the divine will alone apart from the will's variation toward better or worse. His wider system, including its restoration tensions, is recorded fairly and not harmonised here.",
+    "historicalContext": "c. AD 220–230",
+    "id": "salvation-fathers-origen",
+    "notes": "Packet entryKind: new.",
+    "passageId": "rom-9-6-24",
+    "quotation": {
+      "edition": "Origen, De Principiis, Book III, ch. 1, §5, translated from the Greek by Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885) — ANF prints this chapter twice, from Rufinus's Latin and from the Greek; the quotation is from the Greek version; https://www.newadvent.org/fathers/04123.htm",
+      "language": "English",
+      "location": "On First Principles (De Principiis), Book III, ch. 1, §5 (Greek text, preserved as Philocalia ch. 21)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Such being the case, to say that we are moved from without, and to put away the blame from ourselves, by declaring that we are like to pieces of wood and stones, which are dragged about by those causes that act upon them from without, is neither true nor in conformity with reason, but is the statement of him who wishes to destroy the conception of free-will.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Origen's reading of Romans 9:6–24 (the passageId asserted, since III.1 demonstrably treats that text) is reception, not the text's plain meaning asserted in this record's own voice (A). (D) The later Augustinian and Reformation predestination formulations, and the later label 'universalism' for his restoration hope, are dated and must not be read back into him; nor may his free-will account be presented as the later Arminian formulation.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 220–230",
+      "entryKind": "father",
+      "order": 1,
+      "passageIds": [
+        "rom-9-6-24"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-salvation-fathers-origen-001"
+    ],
+    "workId": "origen-de-principiis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": "Athanasius, On the Incarnation of the Word, §54, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IV/Incarnation_of_the_Word/On_the_Incarnation_of_the_Word/Chapter_54",
+    "explanation": "Athanasius sums up the treatise in an exchange formula: the Word was made man so that human beings might be made God, manifested in a body so that the unseen Father might be known, and endured human insolence so that they might inherit immortality. Earlier he argues repentance alone could not undo corruption, since the debt of death still stood; the immortal Word therefore took a body capable of death, died in the stead of all, and by the grace of the resurrection stayed corruption. The benefit applied to believers is renewal of the image, incorruption, and immortality. The treatise's date is disputed: traditionally placed c. 318, before the Arian controversy, it is also dated by later scholarship to the years after Nicaea (c. 325–335).",
+    "historicalContext": "c. AD 318–335 (date disputed)",
+    "id": "salvation-fathers-athanasius",
+    "notes": "Packet entryKind: new.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Athanasius, On the Incarnation of the Word, §54, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IV/Incarnation_of_the_Word/On_the_Incarnation_of_the_Word/Chapter_54",
+      "language": "English",
+      "location": "On the Incarnation of the Word, §54.3",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For He was made man that we might be made God; and He manifested Himself by a body that we might receive the idea of the unseen Father; and He endured the insolence of men that we might inherit immortality.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) This is Athanasius's historical formulation of the saving exchange. The objective incarnation-and-death argument belongs primarily to Christology; it is recorded here only for its application element — what believers receive (renewal, immortality). No passageId is asserted for §54. (D) 'Deification' as a developed later system, and any reading of 'made God' as becoming God by nature rather than by grace and adoption, are later formulations and must be dated, not projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 318–335 (date disputed)",
+      "entryKind": "father",
+      "order": 2,
+      "passageIds": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-salvation-fathers-athanasius-001"
+    ],
+    "workId": "athanasius-on-the-incarnation"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-of-nyssa",
+    "citation": "Gregory of Nyssa, The Great Catechism, ch. XXII, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Second Series, vol. 5, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1893); https://www.newadvent.org/fathers/2908.htm",
+    "explanation": "Gregory asks why God did not simply seize humanity back from the enemy who had enslaved it through pleasure. Justice, he argues, forbade arbitrary force against one who held his captives by their own voluntary sale of freedom; the just method of recovery was ransom — handing over to the master whatever he would accept in exchange. In ch. XXIII the enemy, seeing Christ's miracles, chooses him as the ransom for those shut up in the prison of death, the Deity veiled in flesh like a hook in bait, so that life enters death and destroys it. Salvation is thus rescue by exchange, exhibiting God's goodness, justice, wisdom, and power together.",
+    "historicalContext": "c. AD 385–390",
+    "id": "salvation-fathers-gregory-of-nyssa",
+    "notes": "Packet entryKind: new.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Gregory of Nyssa, The Great Catechism, ch. XXII, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Second Series, vol. 5, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1893); https://www.newadvent.org/fathers/2908.htm",
+      "language": "English",
+      "location": "The Great Catechism, ch. XXII",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Now this method is in a measure this; to make over to the master of the slave whatever ransom he may agree to accept for the person in his possession.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Gregory's ransom-to-the-enemy account is his historical reading, recorded with the same care as readings that give the ransom to the Father; this record does not adjudicate between them. No passageId is asserted for ch. XXII. (D) 'Ransom theory' as a named atonement model in a later taxonomy is a dated label; Gregory did not teach a later system, and his restoration hope must likewise not be renamed with later labels without dates.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 385–390",
+      "entryKind": "father",
+      "order": 3,
+      "passageIds": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-salvation-fathers-gregory-of-nyssa-001"
+    ],
+    "workId": "gregory-of-nyssa-great-catechism"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": "Augustine, On Grace and Free Will, ch. 27, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887); https://www.newadvent.org/fathers/1510.htm",
+    "explanation": "Writing to the monks of Adrumetum against the Pelagians, Augustine holds grace and free will together while insisting grace is not given according to merits: it precedes, assists, and itself makes all good desert. Eternal life is both reward rendered to works and grace, because the good life to which it is rendered is itself grace — 'grace for grace' (chs. 19–21, treating Rom 6:23 and the remnant according to the election of grace, Rom 11:5–7). Grace is therefore not law-knowledge, created nature, or bare remission, but the gift through Christ that fulfils the law, liberates nature, and removes sin's dominion. This anti-Pelagian corpus (412–430) is the West's turning point on original sin, grace, and predestination.",
+    "historicalContext": "AD 426–427",
+    "id": "salvation-fathers-augustine",
+    "notes": "Packet entryKind: new.",
+    "passageId": "rom-11-5-7-28-29",
+    "quotation": {
+      "edition": "Augustine, On Grace and Free Will, ch. 27, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887); https://www.newadvent.org/fathers/1510.htm",
+      "language": "English",
+      "location": "On Grace and Free Will, ch. 27",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Neither the knowledge of God's law, nor nature, nor the mere remission of sins is that grace which is given to us through our Lord Jesus Christ; but it is this very grace which accomplishes the fulfilment of the law, and the liberation of nature, and the removal of the dominion of sin.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Augustine's readings of Rom 6:23 and Rom 11:5–7 are reception, asserted as passageIds only because chs. 19–20 demonstrably treat those texts. (D) Later systems built on him — medieval, Reformation, and Jansenist formulations alike, and terms such as 'total depravity' and 'irresistible grace' in their later senses — are dated formulations, not Augustine's own vocabulary, and must not be projected back. Cassian's dissent (next entry) is recorded with the same care.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "AD 426–427",
+      "entryKind": "father",
+      "order": 4,
+      "passageIds": [
+        "rom-11-5-7-28-29"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-salvation-fathers-augustine-001"
+    ],
+    "workId": "augustine-on-grace-and-free-will"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-cassian",
+    "citation": "John Cassian, Conferences, Conference XIII, ch. 11, trans. Edgar C. S. Gibson, in Nicene and Post-Nicene Fathers, Second Series, vol. 11, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XI/John_Cassian/Conferences_of_John_Cassian,_Part_II/Conference_XIII/Chapter_11",
+    "explanation": "In the mouth of Abbot Chaeremon, Cassian argues at full strength both that without God's help no good can be begun, continued, or completed, and that the will remains free to neglect or delight in grace. He pairs the command to work out salvation with the statement that God works in the believer to will and to do (Phil 2:12–13), and appeals to God's will that all be saved (1 Tim 2:4–6 element). Sometimes grace precedes and stirs a cold will; sometimes God, seeing beginnings of good will, meets, enlightens, and strengthens them — as with Zacchaeus and the thief, set against Paul and Matthew drawn unseeking. The completion never belongs to the human being alone, and no labour earns grace by desert.",
+    "historicalContext": "c. AD 426",
+    "id": "salvation-fathers-john-cassian",
+    "notes": "Packet entryKind: new.",
+    "passageId": "1-tim-2-4-6",
+    "quotation": {
+      "edition": "John Cassian, Conferences, Conference XIII, ch. 11, trans. Edgar C. S. Gibson, in Nicene and Post-Nicene Fathers, Second Series, vol. 11, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XI/John_Cassian/Conferences_of_John_Cassian,_Part_II/Conference_XIII/Chapter_11",
+      "language": "English",
+      "location": "Conferences, Conference XIII, ch. 11",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "These two then; viz., the grace of God and free will seem opposed to each other, but really are in harmony, and we gather from the system of goodness that we ought to have both alike, lest if we withdraw one of them from man, we may seem to have broken the rule of the Church's faith",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Cassian's is the dissenting historical reading against Augustine's late anti-Pelagian position, recorded with the same care (standards §6); this record does not referee between them. PassageIds are asserted only for Phil 2:12–13 and 1 Tim 2:4–6, which Conference XIII demonstrably treats. (D) 'Semi-Pelagian' is a later label (sixteenth century in its polemical use) and must be dated whenever used; Cassian condemned Pelagius by name and did not teach salvation by unaided effort.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 426",
+      "entryKind": "father",
+      "order": 5,
+      "passageIds": [
+        "1-tim-2-4-6",
+        "phil-2-12-13"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-salvation-fathers-john-cassian-001"
+    ],
+    "workId": "john-cassian-conferences"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "anselm-of-canterbury",
+    "citation": "Anselm of Canterbury, Cur Deus Homo, Book I, ch. 21, trans. James Gardiner Vose (first published in Bibliotheca Sacra, 1854–1855), in Saint Anselm: Proslogium; Monologium; An Appendix in Behalf of the Fool by Gaunilon; and Cur Deus Homo (Chicago: Open Court Publishing Co., 1903) — the volume's introduction credits Cur Deus Homo to Vose; Sidney Norton Deane translated the other works in the volume; https://www.logoslibrary.org/anselm/cur/121.html",
+    "explanation": "In dialogue with Boso, Anselm argues that sin is not rendering God his due, that the honour taken away must be repaid or punishment follow, and that satisfaction must exceed the obligation — which no mere human being can render, since everything already owed cannot pay the debt and even one look against God's will carries a burden beyond measure. Hence only one who is both God and man can make the satisfaction by which human beings are reconciled and raised to happiness. Recorded here only for the application/forgiveness element: the sinner's debt, inability, and reconciliation.",
+    "historicalContext": "AD 1098",
+    "id": "salvation-fathers-anselm-of-canterbury",
+    "notes": "Packet entryKind: new.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Anselm of Canterbury, Cur Deus Homo, Book I, ch. 21, trans. James Gardiner Vose (first published in Bibliotheca Sacra, 1854–1855), in Saint Anselm: Proslogium; Monologium; An Appendix in Behalf of the Fool by Gaunilon; and Cur Deus Homo (Chicago: Open Court Publishing Co., 1903) — the volume's introduction credits Cur Deus Homo to Vose; Sidney Norton Deane translated the other works in the volume; https://www.logoslibrary.org/anselm/cur/121.html",
+      "language": "English",
+      "location": "Cur Deus Homo, Book I, ch. 21",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Therefore you make no satisfaction unless you restore something greater than the amount of that obligation, which should restrain you from committing the sin.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Anselm's satisfaction account is his historical formulation. Christology fence: the objective work of Christ (why the God-man, the satisfaction offered) is Christology's primary home; this entry claims only the application element and asserts no passageId. (D) 'Satisfaction theory' and 'penal substitution' as named models are later taxonomic labels, dated; Anselm's category is honour restored, with satisfaction and punishment as alternatives, and must not be renamed as a later system without that dating.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "AD 1098",
+      "entryKind": "father",
+      "order": 6,
+      "passageIds": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-salvation-fathers-anselm-of-canterbury-001"
+    ],
+    "workId": "anselm-of-canterbury-cur-deus-homo"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "bernard-of-clairvaux",
+    "citation": "Bernard of Clairvaux, The Treatise of St. Bernard, Abbat of Clairvaux, Concerning Grace and Free Will, Addressed to William, Abbat of St. Thierry, ch. I, trans. Watkin W. Williams (London: Society for Promoting Christian Knowledge; New York: Macmillan, 1920; public domain in the United States); https://ia800505.us.archive.org/32/items/treatiseofstber00bern/treatiseofstber00bern.pdf",
+    "explanation": "Asked what free will does if God does everything, Bernard answers: it is saved. God is the author of salvation and free will merely receptive of it; salvation given by God alone to free will alone can no more happen without the receiver's consent than without the giver's grace, and to consent is to be saved. He distinguishes freedom from necessity (by nature, never lost), freedom from sin (restored in part by grace), and freedom from misery (kept for glory), and concludes that grace and free choice do not each do part of the work but each the whole — all of it in free choice, all of it from grace. Chapter I sets this against the Rom 9:16 element, that it is not of the one who wills or runs.",
+    "historicalContext": "shortly before AD 1128",
+    "id": "salvation-fathers-bernard-of-clairvaux",
+    "notes": "Packet entryKind: new.",
+    "passageId": "rom-9-6-24",
+    "quotation": {
+      "edition": "Bernard of Clairvaux, The Treatise of St. Bernard, Abbat of Clairvaux, Concerning Grace and Free Will, Addressed to William, Abbat of St. Thierry, ch. I, trans. Watkin W. Williams (London: Society for Promoting Christian Knowledge; New York: Macmillan, 1920; public domain in the United States); https://ia800505.us.archive.org/32/items/treatiseofstber00bern/treatiseofstber00bern.pdf",
+      "language": "English",
+      "location": "Concerning Grace and Free Will, ch. I, §2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "What, therefore, thou askest, doth free will do? I answer in a word: It is saved. Take away free will and there remaineth nothing to be saved; take away grace and there is no means whereby it can be saved.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Bernard's consent account is his historical reading; the passageId rom-9-6-24 is asserted only because ch. I demonstrably invokes the Rom 9:16 element within that range. (D) Later 'synergism'/'monergism' labels and Reformation-era formulations of cooperation are dated and must not be projected back onto Bernard, whose merit language belongs to his own twelfth-century frame.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "shortly before AD 1128",
+      "entryKind": "father",
+      "order": 7,
+      "passageIds": [
+        "rom-9-6-24"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-salvation-fathers-bernard-of-clairvaux-001"
+    ],
+    "workId": "bernard-of-clairvaux-on-grace-and-free-choice"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae, I-II, qq. 109–114 (q. 113, a. 6 quoted), trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1911–1925); https://www.newadvent.org/summa/2113.htm",
+    "explanation": "In the treatise on grace (I-II qq. 109–114) Aquinas orders the whole application of salvation: grace's necessity and kinds, its cause, justification of the ungodly as its effect, and merit. Justification is a movement from the state of injustice to justice, requiring infusion of grace, the free will's movement toward God by faith, its movement against sin, and remission of sins; q. 113 a. 1 argues the point from the Rom 8:30 chain (called, justified) and a. 4 from being justified by faith (Rom 5:1 element). Merit (q. 114) is itself grounded in grace, so that eternal life is both gift and reward.",
+    "historicalContext": "AD 1265–1274",
+    "id": "salvation-fathers-thomas-aquinas",
+    "notes": "Packet entryKind: new.",
+    "passageId": "rom-5-1-11",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae, I-II, qq. 109–114 (q. 113, a. 6 quoted), trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1911–1925); https://www.newadvent.org/summa/2113.htm",
+      "language": "English",
+      "location": "Summa Theologiae, I-II, q. 113, a. 6",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "I answer that, There are four things which are accounted to be necessary for the justification of the ungodly, viz. the infusion of grace, the movement of the free-will towards God by faith, the movement of the free-will towards sin, and the remission of sins.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Aquinas's account is a historical formulation, and (D) a later formulation relative to the biblical texts: 'infused grace', 'operating/cooperating grace', and his merit vocabulary are dated thirteenth-century terms and must never be described as what Rom 5 or Rom 8 themselves teach (A). PassageIds are asserted only where q. 113 demonstrably treats those texts. Trent's later use of Aquinas is a further dated formulation, not Aquinas's own claim.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "AD 1265–1274",
+      "entryKind": "later-formulation",
+      "order": 8,
+      "passageIds": [
+        "rom-5-1-11",
+        "rom-8-28-30"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-salvation-fathers-thomas-aquinas-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": "Martin Luther, A Commentary on St. Paul's Epistle to the Galatians (lectures delivered 1531; Latin commentary published 1535), on Gal 2:16, in the abridged, modernising English translation of Theodore Graebner (Grand Rapids, MI: Zondervan; public domain in the United States by copyright non-renewal, per CCEL); the sentence renders the same statement found in the first English translation (1575) at this location; https://www.ccel.org/ccel/luther/galatians.v.html",
+    "explanation": "On Galatians 2:16 Luther states the article on which, for him, the church stands: a person is pronounced righteous by faith only in Christ and not by works, good works being taught in their proper turn but never dragged into the article of justification. Faith justifies because it apprehends Christ the Redeemer and is itself the gift and work of God in the heart; the law, judicial, ceremonial, and moral, cannot justify, and the believer is merely beneficiary and recipient of Christ's treasures. The same bound-will argument drives The Bondage of the Will (1525), the proposal's alternative work for this entry.",
+    "historicalContext": "AD 1531–1535",
+    "id": "salvation-fathers-martin-luther",
+    "notes": "Packet entryKind: new.",
+    "passageId": "gal-2-15-21",
+    "quotation": {
+      "edition": "Martin Luther, A Commentary on St. Paul's Epistle to the Galatians (lectures delivered 1531; Latin commentary published 1535), on Gal 2:16, in the abridged, modernising English translation of Theodore Graebner (Grand Rapids, MI: Zondervan; public domain in the United States by copyright non-renewal, per CCEL); the sentence renders the same statement found in the first English translation (1575) at this location; https://www.ccel.org/ccel/luther/galatians.v.html",
+      "language": "English",
+      "location": "Commentary on St. Paul's Epistle to the Galatians, on Gal 2:16",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The true way of becoming a Christian is to be justified by faith in Jesus Christ, and not by the works of the Law.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Luther's reading of Gal 2:15–21 is reception, asserted as passageId because the commentary demonstrably treats that text verse by verse. (D) 'Justification by faith alone' as a confessional formula, and the later imputed/infused antithesis in its developed form, are dated Reformation formulations; they must not be described as the wording of Galatians itself (A), and Trent's contrary formulation is recorded in the councils set with the same care.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "AD 1531–1535",
+      "entryKind": "later-formulation",
+      "order": 9,
+      "passageIds": [
+        "gal-2-15-21"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-salvation-fathers-martin-luther-001"
+    ],
+    "workId": "martin-luther-commentary-galatians"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": "John Calvin, Institutes of the Christian Religion, Book III, ch. 11, §2, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845); https://ccel.org/ccel/calvin/institutes.v.xii.html",
+    "explanation": "Book III of the final Institutes orders the application of redemption: faith, regeneration and repentance, justification, Christian liberty, prayer, election, and final resurrection, all as benefits received in union with Christ. Justification is defined as acceptance into God's favour as righteous, consisting in forgiveness of sins and imputation of Christ's righteousness, confirmed from Paul's acceptance language in Ephesians 1 and the reckoning argument of Romans 4; sanctification follows as the inseparable second benefit, and election (III.21–24) and perseverance are formulated within the same union. The twofold benefit — righteousness and sanctification together in Christ — is Calvin's structural contribution.",
+    "historicalContext": "AD 1559",
+    "id": "salvation-fathers-john-calvin",
+    "notes": "Packet entryKind: new.",
+    "passageId": "eph-1-3-14",
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion, Book III, ch. 11, §2, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845); https://ccel.org/ccel/calvin/institutes.v.xii.html",
+      "language": "English",
+      "location": "Institutes of the Christian Religion, Book III, ch. 11, §2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Thus we simply interpret justification, as the acceptance with which God receives us into his favor as if we were righteous; and we say that this justification consists in the forgiveness of sins and the imputation of the righteousness of Christ.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Calvin's readings are reception; passageIds eph-1-3-14 and rom-4-1-8 are asserted only because III.11 demonstrably treats the acceptance and reckoning elements of those texts. (D) 'Imputed righteousness', 'effectual calling', 'perseverance of the saints', and the ordo salutis scheme are later formulations, dated to Calvin and his successors, and must never be projected back onto the biblical passages (A) or onto earlier fathers. Arminius's dissent (next entry) is recorded with the same care.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "AD 1559",
+      "entryKind": "later-formulation",
+      "order": 10,
+      "passageIds": [
+        "eph-1-3-14",
+        "rom-4-1-8-22-25"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-salvation-fathers-john-calvin-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "jacobus-arminius",
+    "citation": "Jacobus Arminius, A Declaration of the Sentiments of Arminius (delivered before the States of Holland, The Hague, 30 October 1608), On Predestination, in The Works of James Arminius, vol. 1, trans. James Nichols (London: Longman, Hurst, Rees, Orme, Brown, and Green, 1825); https://www.ccel.org/ccel/arminius/works1.iii.vi.i.html",
+    "explanation": "Arminius first states the predestination scheme taught in the churches and at Leiden, gives his reasons for rejecting it, then declares his own sentiments in four decrees: appointing Christ as Mediator; receiving into favour those who repent and believe and persevere; administering the means of repentance and faith; and, fourth, saving and damning particular persons on the foundation of God's foreknowledge of who would, through preventing and subsequent grace, believe and persevere. Grace remains the commencement, continuance, and consummation of all good — even the regenerate can do no good without it — but it is resistible, and election of particular persons is conditional on foreknown faith. His argument is conducted substantially over Romans 9.",
+    "historicalContext": "AD 1608",
+    "id": "salvation-fathers-jacobus-arminius",
+    "notes": "Packet entryKind: new.",
+    "passageId": "rom-9-6-24",
+    "quotation": {
+      "edition": "Jacobus Arminius, A Declaration of the Sentiments of Arminius (delivered before the States of Holland, The Hague, 30 October 1608), On Predestination, in The Works of James Arminius, vol. 1, trans. James Nichols (London: Longman, Hurst, Rees, Orme, Brown, and Green, 1825); https://www.ccel.org/ccel/arminius/works1.iii.vi.i.html",
+      "language": "English",
+      "location": "Declaration of Sentiments, On Predestination, the fourth decree",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "To these succeeds the fourth decree, by which God decreed to save and damn certain particular persons. This decree has its foundation in the foreknowledge of God, by which he knew from all eternity those individuals who would, through his preventing grace, believe, and, through his subsequent grace would persevere, according to the before described administration of those means which are suitable and proper for conversion and faith; and, by which foreknowledge, he likewise knew those who would not believe and persevere.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Arminius's is the dissenting historical reading against the unconditional-election formulation, recorded with the same care as Calvin's (standards §6); this record does not adjudicate. The passageId rom-9-6-24 is asserted because the Declaration's predestination argument demonstrably treats that text. (D) 'Conditional election' and 'prevenient grace' as system terms are dated formulations (Arminius and his successors, including Wesley); they must not be read back into Romans 9 (A) or into Cassian.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "AD 1608",
+      "entryKind": "later-formulation",
+      "order": 11,
+      "passageIds": [
+        "rom-9-6-24"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-salvation-fathers-jacobus-arminius-001"
+    ],
+    "workId": "jacobus-arminius-declaration-of-sentiments"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wesley",
+    "citation": "John Wesley, Sermon 5, Justification by Faith (Sermons on Several Occasions, first volume, 1746), §II.5, in The Works of John Wesley, ed. Thomas Jackson, 3rd ed. (London: Wesleyan Methodist Book Room, 1872), Sermons on Several Occasions; https://www.ccel.org/ccel/wesley/sermons.v.v.html",
+    "explanation": "Preaching on Rom 4:5, Wesley defines justification as pardon — the act of God the Father, for the sake of the propitiation made by the blood of his Son, remitting past sins, so that God will not impute sin to the justified person's condemnation (the Ps 32:1–2 element as Paul cites it in Rom 4). Justification is distinct from sanctification: it is what God does for us through his Son, sanctification what he works in us by his Spirit, and faith — a sure trust that Christ died for my sins — is its only condition. Across the 1740s–1770s sermons he adds assurance by the Spirit's witness and entire sanctification, perfection in love, as further dated formulations.",
+    "historicalContext": "AD 1746",
+    "id": "salvation-fathers-john-wesley",
+    "notes": "Packet entryKind: new.",
+    "passageId": "ps-32-1-2",
+    "quotation": {
+      "edition": "John Wesley, Sermon 5, Justification by Faith (Sermons on Several Occasions, first volume, 1746), §II.5, in The Works of John Wesley, ed. Thomas Jackson, 3rd ed. (London: Wesleyan Methodist Book Room, 1872), Sermons on Several Occasions; https://www.ccel.org/ccel/wesley/sermons.v.v.html",
+      "language": "English",
+      "location": "Sermon 5, Justification by Faith, §II.5",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The plain scriptural notion of justification is pardon, the forgiveness of sins.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Wesley's readings of Rom 4:1–8 and Ps 32:1–2 are reception, asserted as passageIds because the sermon demonstrably treats both. (D) 'Entire sanctification' / Christian perfection and his assurance formulation are later formulations, dated to the 1740s–1770s, and must not be projected back onto Paul or the fathers; his conditional-election inheritance from Arminius is likewise a dated lineage, not a claim about the text itself (A).",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "AD 1746",
+      "entryKind": "later-formulation",
+      "order": 12,
+      "passageIds": [
+        "ps-32-1-2",
+        "rom-4-1-8-22-25"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-salvation-fathers-john-wesley-001"
+    ],
+    "workId": "john-wesley-justification-by-faith-sermon"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "jonathan-edwards",
+    "citation": "Jonathan Edwards, A Treatise Concerning Religious Affections (Boston: S. Kneeland and T. Green, 1746), Part III, sign VI; https://ccel.org/ccel/edwards/affections.vi.v.html",
+    "explanation": "Edwards distinguishes true gracious affections from counterfeits after the revivals: intensity, bodily effects, fluency, texts coming to mind, and even confidence of being in a good estate are no certain signs either way (Part II). Distinguishing signs (Part III) include affections arising from supernatural divine operation, founded on the excellency of divine things rather than self-interest, attended with evangelical humiliation — a voluntary self-renunciation, as opposed to legal humiliation's despair of self-help — change of nature, Christlike temper, and, chiefly, fruit in Christian practice. Assurance is thus tested by evidences over time, not by the strength of an experience.",
+    "historicalContext": "AD 1746",
+    "id": "salvation-fathers-jonathan-edwards",
+    "notes": "Packet entryKind: new.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Jonathan Edwards, A Treatise Concerning Religious Affections (Boston: S. Kneeland and T. Green, 1746), Part III, sign VI; https://ccel.org/ccel/edwards/affections.vi.v.html",
+      "language": "English",
+      "location": "Religious Affections, Part III, sign VI",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "In legal humiliation, men are brought to despair of helping themselves; in evangelical, they are brought voluntarily to deny and renounce themselves",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Edwards's evidences account is his historical formulation of assurance within a Calvinist frame; no passageId is asserted, since the quoted sign treats no single inventory passage demonstrably. (D) 'Evidences' testing and the later revivalist and anti-revivalist uses of Edwards are dated formulations; his signs must not be projected back as a biblical checklist (A), and Wesley's contemporaneous assurance formulation stands beside his as a differing reading, neither adjudicated here.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "AD 1746",
+      "entryKind": "later-formulation",
+      "order": 13,
+      "passageIds": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-salvation-fathers-jonathan-edwards-001"
+    ],
+    "workId": "jonathan-edwards-religious-affections"
+  }
+]

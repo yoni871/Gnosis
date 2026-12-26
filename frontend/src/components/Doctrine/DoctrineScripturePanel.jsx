@@ -17,6 +17,13 @@ import { scrollExpandedIntoView } from "./scrollExpandedIntoView";
 import DoctrineTranslationPicker from "./DoctrineTranslationPicker";
 
 function versesInRange(chapterVerses, chapter, ref) {
+    if (Array.isArray(ref.segments) && ref.segments.length > 0) {
+        return (chapterVerses ?? [])
+            .map((verse) => ({ chapter, number: verse.verse_number ?? verse.verse, text: verse.text }))
+            .filter((verse) => typeof verse.number === "number"
+                && ref.segments.some((seg) => seg.chapter === chapter
+                    && verse.number >= seg.verseStart && verse.number <= seg.verseEnd));
+    }
     const picked = [];
     for (const verse of chapterVerses ?? []) {
         const number = verse.verse_number ?? verse.verse;

@@ -408,5 +408,158 @@
     "dates": null,
     "verificationRecordIds": [],
     "notes": "Patriarch of Constantinople, excommunicated by Humbert's legates 16 July 1054; counter-anathema followed. Life dates not asserted (§5)."
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "John Cassian",
+    "id": "john-cassian",
+    "notes": "Author of the Conferences (Conference XIII on grace and free will) as cited in the Salvation fathers timeline. Life dates not asserted (null) per RESEARCH-STANDARDS.md §5; stub created 2026-12-26 for the Salvation fathers/councils timeline packets, pending verification.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Bernard of Clairvaux",
+    "id": "bernard-of-clairvaux",
+    "notes": "Author of Concerning Grace and Free Will (De gratia et libero arbitrio), addressed to William of St Thierry, as cited in the Salvation fathers timeline. Life dates not asserted (null) per RESEARCH-STANDARDS.md §5; stub created 2026-12-26 for the Salvation fathers/councils timeline packets, pending verification.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Jacobus Arminius",
+    "id": "jacobus-arminius",
+    "notes": "Author of the Declaration of Sentiments (1608) as cited in the Salvation fathers timeline; also required by the councils packet. Life dates not asserted (null) per RESEARCH-STANDARDS.md §5; stub created 2026-12-26 for the Salvation fathers/councils timeline packets, pending verification.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "John Wesley",
+    "id": "john-wesley",
+    "notes": "Author of Sermon 5, Justification by Faith, as cited in the Salvation fathers timeline; also required by the councils packet. Life dates not asserted (null) per RESEARCH-STANDARDS.md §5; stub created 2026-12-26 for the Salvation fathers/councils timeline packets, pending verification.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Pelagius",
+    "id": "pelagius",
+    "notes": "Named in the Salvation councils packet (Pelagian controversy node); no work stub created in this pass. Life dates not asserted (null) per RESEARCH-STANDARDS.md §5; stub created 2026-12-26 for the Salvation fathers/councils timeline packets, pending verification.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Caelestius",
+    "id": "caelestius",
+    "notes": "Named in the Salvation councils packet (Pelagian controversy node); no work stub created in this pass. Life dates not asserted (null) per RESEARCH-STANDARDS.md §5; stub created 2026-12-26 for the Salvation fathers/councils timeline packets, pending verification.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Caesarius of Arles",
+    "id": "caesarius-of-arles",
+    "notes": "Named in the Salvation councils packet (Orange 529 node); no work stub created in this pass. Life dates not asserted (null) per RESEARCH-STANDARDS.md §5; stub created 2026-12-26 for the Salvation fathers/councils timeline packets, pending verification.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Jan Uytenbogaert",
+    "id": "jan-uytenbogaert",
+    "notes": "Named in the Salvation councils packet (Remonstrance node); no work stub created in this pass. Life dates not asserted (null) per RESEARCH-STANDARDS.md §5; stub created 2026-12-26 for the Salvation fathers/councils timeline packets, pending verification.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Anne Hutchinson",
+    "id": "anne-hutchinson",
+    "notes": "Named in the Salvation councils packet (Antinomian controversy node, summary-only); no work stub created in this pass. Life dates not asserted (null) per RESEARCH-STANDARDS.md §5; stub created 2026-12-26 for the Salvation fathers/councils timeline packets, pending verification.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "John Cotton",
+    "id": "john-cotton",
+    "notes": "Named in the Salvation councils packet (Antinomian controversy node, summary-only); no work stub created in this pass. Life dates not asserted (null) per RESEARCH-STANDARDS.md §5; stub created 2026-12-26 for the Salvation fathers/councils timeline packets, pending verification.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "John Wheelwright",
+    "id": "john-wheelwright",
+    "notes": "Named in the Salvation councils packet (Antinomian controversy node, summary-only); no work stub created in this pass. Life dates not asserted (null) per RESEARCH-STANDARDS.md §5; stub created 2026-12-26 for the Salvation fathers/councils timeline packets, pending verification.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Hosea Ballou",
+    "id": "hosea-ballou",
+    "notes": "Named in the Salvation councils packet (Universalism node, summary-only); no work stub created in this pass. Life dates not asserted (null) per RESEARCH-STANDARDS.md §5; stub created 2026-12-26 for the Salvation fathers/councils timeline packets, pending verification.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "John Murray",
+    "id": "john-murray",
+    "notes": "Named in the Salvation councils packet (Universalism node, summary-only); no work stub created in this pass. Life dates not asserted (null) per RESEARCH-STANDARDS.md §5; stub created 2026-12-26 for the Salvation fathers/councils timeline packets, pending verification.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Elhanan Winchester",
+    "id": "elhanan-winchester",
+    "notes": "Named in the Salvation councils packet (Universalism node, summary-only); no work stub created in this pass. Life dates not asserted (null) per RESEARCH-STANDARDS.md §5; stub created 2026-12-26 for the Salvation fathers/councils timeline packets, pending verification.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "John MacArthur",
+    "id": "john-macarthur",
+    "notes": "Named in the Salvation councils packet (Lordship salvation node, summary-only; modern sources in copyright, not quoted); no work stub created in this pass. Life dates not asserted (null) per RESEARCH-STANDARDS.md §5; stub created 2026-12-26 for the Salvation fathers/councils timeline packets, pending verification.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Zane Hodges",
+    "id": "zane-hodges",
+    "notes": "Named in the Salvation councils packet (Lordship salvation node, summary-only; modern sources in copyright, not quoted); no work stub created in this pass. Life dates not asserted (null) per RESEARCH-STANDARDS.md §5; stub created 2026-12-26 for the Salvation fathers/councils timeline packets, pending verification.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Charles Ryrie",
+    "id": "charles-ryrie",
+    "notes": "Named in the Salvation councils packet (Lordship salvation node, summary-only; modern sources in copyright, not quoted); no work stub created in this pass. Life dates not asserted (null) per RESEARCH-STANDARDS.md §5; stub created 2026-12-26 for the Salvation fathers/councils timeline packets, pending verification.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
   }
 ]
