@@ -2344,6 +2344,26 @@
       "source": "/biblical-history/ephesians",
       "destination": "/biblical-history/ephesians-by-grace-are-ye-saved",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/philippians/philippians-rejoice-in-the-lord-alway",
+      "destination": "/biblical-history/philippians-rejoice-in-the-lord-alway",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/philippians/philippians-that-i-may-win-christ",
+      "destination": "/biblical-history/philippians-that-i-may-win-christ",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/philippians/philippians-to-live-is-christ",
+      "destination": "/biblical-history/philippians-to-live-is-christ",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/philippians",
+      "destination": "/biblical-history/philippians-to-live-is-christ",
+      "permanent": true
     }
   ],
   "rewrites": [
