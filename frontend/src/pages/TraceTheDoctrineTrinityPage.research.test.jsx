@@ -119,7 +119,7 @@ vi.mock("../data/doctrineStudy.js", async (importOriginal) => {
     };
     const adapted = adaptResearchData(bundle);
     const study = actual.studyFromPublished(adapted.published);
-    return { ...actual, getGeneratedTrinityStudy: () => study };
+    return { ...actual, getGeneratedStudy: () => study };
 });
 
 const { getBibleChapter, getTranslations } = vi.hoisted(() => ({

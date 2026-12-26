@@ -24,23 +24,26 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 import process from "node:process";
 
-import { generateDoctrineContent } from "./doctrine-content-lib.js";
+import { generateAllDoctrineContent } from "./doctrine-content-lib.js";
+import { STUDY_DOCTRINE_IDS } from "../src/data/doctrines.js";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const researchDir = path.join(root, "..", "research", "trace-the-doctrine");
 const outputDir = path.join(root, "src", "generated", "doctrine");
 
-const result = generateDoctrineContent({ researchDir, outputDir, doctrine: "trinity" });
-console.log(
-    `Doctrine content: ${result.publishedPassages} published passage(s), ` +
-        `${result.publishedInterpretations} published interpretation(s), ` +
-        `${result.publishedWorks} work(s), ${result.publishedFigures} figure(s), ` +
-        `${result.publishedCouncilMilestones} council milestone(s), ${result.publishedFathersTimelineEntries} fathers timeline entr(ies) for ${result.doctrine}.`,
-);
-if (result.excluded.length > 0) {
-    console.log(`Doctrine content: ${result.excluded.length} record(s) withheld by the publication gate.`);
-}
-for (const entry of result.issues) {
-    console.log(`Doctrine content ${entry.severity}: [${entry.kind} ${entry.id ?? "?"}] ${entry.message}`);
+const results = generateAllDoctrineContent({ researchDir, outputDir, doctrines: STUDY_DOCTRINE_IDS });
+for (const result of results) {
+    console.log(
+        `Doctrine content: ${result.publishedPassages} published passage(s), ` +
+            `${result.publishedInterpretations} published interpretation(s), ` +
+            `${result.publishedWorks} work(s), ${result.publishedFigures} figure(s), ` +
+            `${result.publishedCouncilMilestones} council milestone(s), ${result.publishedFathersTimelineEntries} fathers timeline entr(ies) for ${result.doctrine}.`,
+    );
+    if (result.excluded.length > 0) {
+        console.log(`Doctrine content: ${result.excluded.length} record(s) withheld by the publication gate for ${result.doctrine}.`);
+    }
+    for (const entry of result.issues) {
+        console.log(`Doctrine content ${entry.severity}: [${entry.kind} ${entry.id ?? "?"}] ${entry.message}`);
+    }
 }
 process.exit(0);

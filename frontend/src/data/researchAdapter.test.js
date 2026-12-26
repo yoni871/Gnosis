@@ -475,12 +475,10 @@ describe("researchAdapter fallbacks for incomplete and missing data", () => {
     });
 
     it("returns an honest empty view for missing data instead of crashing", () => {
-        expect(adaptResearchData({})).toEqual({
-            doctrine: "trinity",
-            published: { passages: [], figures: [], works: [], interpretations: [], passageInterpretations: {}, councilMilestones: [], fathersTimelineEntries: [] },
-            excluded: [],
-            issues: [],
-        });
+        const missing = adaptResearchData({});
+        expect(missing.doctrine).toBeNull();
+        expect(missing.published.passages).toEqual([]);
+        expect(missing.issues[0].code).toBe("missing-doctrine");
         expect(adaptResearchData({ doctrine: "trinity", passages: [], authors: [], works: [], interpretations: [], verificationRecords: [] }).published.passages).toEqual([]);
         const nullBundle = adaptResearchData(null);
         expect(nullBundle.published.passages).toEqual([]);

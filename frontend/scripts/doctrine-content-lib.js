@@ -120,7 +120,8 @@ function indexValidVerificationRecords(records) {
 // excluded, issues }`. With nothing publishable — the state of the
 // research today — the file is still written, with empty published
 // arrays, so the page keeps rendering the demonstration study.
-export function generateDoctrineContent({ researchDir, outputDir, doctrine = "trinity" }) {
+export function generateDoctrineContent({ researchDir, outputDir, doctrine, clearOutputDir = true }) {
+    if (!doctrine) throw new Error("Doctrine content: doctrine must be named explicitly.");
     const bundle = readDoctrineBundle({ researchDir, doctrine });
     const adapted = adaptResearchData(bundle);
     const errors = adapted.issues.filter((entry) => entry.severity === "error");
@@ -131,7 +132,7 @@ export function generateDoctrineContent({ researchDir, outputDir, doctrine = "tr
                 .join("\n")}`,
         );
     }
-    rmSync(outputDir, { recursive: true, force: true });
+    if (clearOutputDir) rmSync(outputDir, { recursive: true, force: true });
     mkdirSync(outputDir, { recursive: true });
     const generated = {
         doctrine,
@@ -161,7 +162,7 @@ export function generateDoctrineContent({ researchDir, outputDir, doctrine = "tr
 // structurally valid author as a figure, so names appear in the
 // published output by design. Passage labels are public Scripture
 // references, not research content, and are likewise not checked.
-export function findNonPublishedDoctrineRecords({ researchDir, doctrine = "trinity" }) {
+export function findNonPublishedDoctrineRecords({ researchDir, doctrine }) {
     const bundle = readDoctrineBundle({ researchDir, doctrine });
     const adapted = adaptResearchData(bundle);
     const verificationRecordsById = indexValidVerificationRecords(bundle.verificationRecords);
@@ -244,7 +245,7 @@ export function findNonPublishedDoctrineRecords({ researchDir, doctrine = "trini
 // — a title too generic to match safely, or a string that also
 // appears in published content (its presence is explained by the
 // published record) — and never clear a failure.
-export function checkDoctrineGate({ researchDir, generatedDir, distDir, doctrine = "trinity", demoFile = null }) {
+export function checkDoctrineGate({ researchDir, generatedDir, distDir, doctrine, demoFile = null, extraExplainedText = "" }) {
     const failures = [];
     const warnings = [];
     const generatedPath = path.join(generatedDir, `${doctrine}.json`);
@@ -352,8 +353,43 @@ export function checkDoctrineGate({ researchDir, generatedDir, distDir, doctrine
             } catch {
                 continue;
             }
-            checkText(`dist/${path.relative(distDir, file)}`, text, `${publishedText}\n${demoText}`, true);
+            checkText(`dist/${path.relative(distDir, file)}`, text, `${publishedText}\n${demoText}\n${extraExplainedText}`, true);
         }
+    }
+    return { failures, warnings };
+}
+
+// Generate every study doctrine, clearing the output directory
+// exactly once so later doctrines never wipe earlier ones.
+export function generateAllDoctrineContent({ researchDir, outputDir, doctrines }) {
+    if (!Array.isArray(doctrines) || doctrines.length === 0) {
+        throw new Error("Doctrine content: doctrines list must be non-empty.");
+    }
+    return doctrines.map((doctrine, index) =>
+        generateDoctrineContent({ researchDir, outputDir, doctrine, clearOutputDir: index === 0 }));
+}
+
+// Gate every study doctrine. The demonstration explainer applies
+// only to the doctrine whose demo it is (Trinity); other doctrines
+// get no demo explainer, so their leak scan stays strict.
+export function checkAllDoctrineGates({ researchDir, generatedDir, distDir, doctrines, demoFile = null, demoDoctrine = "trinity" }) {
+    const failures = [];
+    const warnings = [];
+    // Shared authors/works pool: a string published under one
+    // doctrine legitimately appears in dist/ for every doctrine's
+    // scan. Explain by the union of all generated published output.
+    const unionPublishedText = doctrines.map((doctrine) => {
+        const file = path.join(generatedDir, `${doctrine}.json`);
+        return existsSync(file) ? readFileSync(file, "utf8") : "";
+    }).join("\n");
+    for (const doctrine of doctrines) {
+        const result = checkDoctrineGate({
+            researchDir, generatedDir, distDir, doctrine,
+            demoFile: doctrine === demoDoctrine ? demoFile : null,
+            extraExplainedText: unionPublishedText,
+        });
+        failures.push(...result.failures);
+        warnings.push(...result.warnings);
     }
     return { failures, warnings };
 }

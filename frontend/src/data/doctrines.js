@@ -16,6 +16,7 @@ export const DOCTRINES = [
         description: "One God in three persons — Father, Son, and Holy Spirit.",
         keywords: ["god", "three persons", "father", "son", "holy spirit", "nicene", "council"],
         featured: true,
+        status: "preview",
     },
     {
         id: "incarnation",
@@ -24,14 +25,28 @@ export const DOCTRINES = [
         description: "The Son of God taking on human nature in Jesus Christ.",
         keywords: ["jesus", "christ", "human nature", "son of god", "nativity"],
         featured: false,
+        status: "planned",
     },
     {
         id: "salvation",
         numeral: "III",
         title: "Salvation",
         description: "How God rescues and restores humanity through Christ.",
-        keywords: ["grace", "faith", "redemption", "atonement", "justification"],
+        keywords: ["grace", "faith", "redemption", "atonement", "justification", "soteriology"],
         featured: false,
+        status: "preview",
+        categories: [
+            { id: "s1", label: "S1 · The need: sin, death, and wrath" },
+            { id: "s2", label: "S2 · Election and predestination" },
+            { id: "s3", label: "S3 · Grace and calling" },
+            { id: "s4", label: "S4 · Regeneration: new birth, new creation" },
+            { id: "s5", label: "S5 · Repentance and faith" },
+            { id: "s6", label: "S6 · Justification" },
+            { id: "s7", label: "S7 · Adoption and union with Christ" },
+            { id: "s8", label: "S8 · Sanctification" },
+            { id: "s9", label: "S9 · Perseverance, assurance, and warning" },
+            { id: "s10", label: "S10 · Glorification and final salvation" },
+        ],
     },
     {
         id: "holy-spirit",
@@ -40,6 +55,7 @@ export const DOCTRINES = [
         description: "The Spirit's person and work in Scripture and the Church.",
         keywords: ["spirit", "pentecost", "gifts", "sanctification"],
         featured: false,
+        status: "planned",
     },
     {
         id: "church",
@@ -48,6 +64,7 @@ export const DOCTRINES = [
         description: "The people of God gathered, sent, and sustained through history.",
         keywords: ["ecclesiology", "congregation", "sacraments", "mission"],
         featured: false,
+        status: "planned",
     },
     {
         id: "resurrection",
@@ -56,6 +73,7 @@ export const DOCTRINES = [
         description: "Christ's rising from the dead and the hope it gives believers.",
         keywords: ["easter", "empty tomb", "eternal life", "hope"],
         featured: false,
+        status: "planned",
     },
 ];
 
@@ -68,4 +86,15 @@ export function searchDoctrines(query) {
             .toLowerCase()
             .includes(needle),
     );
+}
+
+// Doctrines with a study workspace (preview or published), in
+// registry order. Single source for the build pipeline, routes, and
+// homepage availability.
+export const STUDY_DOCTRINE_IDS = DOCTRINES
+    .filter((doctrine) => doctrine.status === "preview" || doctrine.status === "published")
+    .map((doctrine) => doctrine.id);
+
+export function getDoctrine(id) {
+    return DOCTRINES.find((doctrine) => doctrine.id === id) ?? null;
 }

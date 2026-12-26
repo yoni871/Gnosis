@@ -39,7 +39,7 @@ import DoctrineTimeline from "./DoctrineTimeline";
 // Scripture companion.
 const DOCTRINE_DEFAULT_TRANSLATION = "KJV";
 
-export default function DoctrineWorkspace({ study }) {
+export default function DoctrineWorkspace({ study, doctrine = null }) {
     // The study this render uses: the one passed in, or the
     // demonstration study. The page passes nothing today, so the
     // workspace renders the labeled demonstration data.
@@ -76,6 +76,8 @@ export default function DoctrineWorkspace({ study }) {
     const [passageFocusSignal, setPassageFocusSignal] = useState(0);
     const [translationFocusSignal, setTranslationFocusSignal] = useState(0);
     const [timelineMode, setTimelineMode] = useState("fathers");
+    const [categoryId, setCategoryId] = useState("all");
+    const categories = doctrine?.categories ?? [];
     const [selectedCouncilMilestoneId, setSelectedCouncilMilestoneId] = useState(null);
 
     // The translation catalog (GET /api/translations, the same call the
@@ -95,8 +97,11 @@ export default function DoctrineWorkspace({ study }) {
         };
     }, []);
 
-    const passage = passages[passageIndex];
-    const interpretations = getInterpretationsForPassage(passage.id);
+    const visiblePassages = categoryId === "all"
+        ? passages
+        : passages.filter((item) => !item.categoryId || item.categoryId === categoryId);
+    const passage = visiblePassages[Math.min(passageIndex, Math.max(0, visiblePassages.length - 1))];
+    const interpretations = passage ? getInterpretationsForPassage(passage.id) : [];
     // Auto-select the first available interpretation for the passage;
     // a passage with no entries yields the empty state. A selection
     // from another passage never leaks across: if the stored id is not
@@ -163,7 +168,7 @@ export default function DoctrineWorkspace({ study }) {
     const selectInterpretation = (id) => {
         const fatherEntry = fathersTimelineEntries.find((entry) => entry.id === id);
         const next = new URLSearchParams(searchParams);
-        next.set("passage", fatherEntry?.passage.id ?? passage.id);
+        next.set("passage", fatherEntry?.passage.id ?? passage?.id ?? "");
         next.set("interpretation", id);
         setSearchParams(next, { replace: true });
     };
@@ -177,6 +182,25 @@ export default function DoctrineWorkspace({ study }) {
                     <span>{activeStudy.notice}</span>
                 </p>
             )}
+            {categories.length > 0 && (
+                <div className="doctrine-category-mode">
+                    <label htmlFor="doctrine-category-select">Category</label>
+                    <select
+                        id="doctrine-category-select"
+                        value={categoryId}
+                        onChange={(event) => setCategoryId(event.target.value)}
+                    >
+                        <option value="all">All categories</option>
+                        {categories.map((category) => (
+                            <option key={category.id} value={category.id}>{category.label}</option>
+                        ))}
+                    </select>
+                </div>
+            )}
+            {!passage ? (
+                <p className="doctrine-workspace-empty" role="note">{activeStudy.notice}</p>
+            ) : (
+            <>
             <div className="doctrine-workspace-interpretation">
                 {isCouncilMode ? (
                     <DoctrineCouncilExplanationPanel milestone={selectedCouncilMilestone} />
@@ -225,6 +249,8 @@ export default function DoctrineWorkspace({ study }) {
                 </>
                 )}
             </div>
+            </>
+            )}
             <div className="doctrine-timeline-mode">
                 <label htmlFor="doctrine-timeline-mode-select">Timeline</label>
                 <select

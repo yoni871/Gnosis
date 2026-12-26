@@ -24,7 +24,8 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 import process from "node:process";
 
-import { checkDoctrineGate } from "./doctrine-content-lib.js";
+import { checkAllDoctrineGates } from "./doctrine-content-lib.js";
+import { STUDY_DOCTRINE_IDS } from "../src/data/doctrines.js";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const researchDir = path.join(root, "..", "research", "trace-the-doctrine");
@@ -36,7 +37,7 @@ const distDir = path.join(root, "dist");
 // passages' ids, and the demo ships in the bundle by design.
 const demoFile = path.join(root, "src", "data", "doctrineStudies.js");
 
-const { failures, warnings } = checkDoctrineGate({ researchDir, generatedDir, distDir, demoFile });
+const { failures, warnings } = checkAllDoctrineGates({ researchDir, generatedDir, distDir, doctrines: STUDY_DOCTRINE_IDS, demoFile });
 
 if (!existsSync(distDir)) {
     console.log("Doctrine gate: dist/ not present — skipping the bundle scan (generated-file check only).");

@@ -204,15 +204,36 @@ def check_canon_table(books, errors):
 # Loading
 # ---------------------------------------------------------------------------
 
-# (relative path, schema name, human label)
-DATA_FILES = [
+SHARED_FILES = [
     ("shared/authors.json", "author", "authors"),
     ("shared/works.json", "work", "works"),
-    ("trinity/passages.json", "passage", "passages"),
-    ("trinity/interpretations.json", "interpretation", "interpretations"),
-    ("trinity/milestones.json", "milestone", "milestones"),
-    ("trinity/verification-records.json", "verification-record", "records"),
 ]
+DOCTRINE_FILES = [
+    ("passages.json", "passage", "passages"),
+    ("interpretations.json", "interpretation", "interpretations"),
+    ("milestones.json", "milestone", "milestones"),
+    ("verification-records.json", "verification-record", "records"),
+]
+NON_DOCTRINE_DIRS = {"shared", "schemas", "templates", "tools"}
+
+
+def discover_doctrine_dirs(root):
+    """Doctrine directories: subdirs holding passages.json."""
+    if not root.is_dir():
+        return []
+    return sorted(
+        entry.name for entry in root.iterdir()
+        if entry.is_dir() and entry.name not in NON_DOCTRINE_DIRS
+        and (entry / "passages.json").is_file()
+    )
+
+
+def data_files(root):
+    files = list(SHARED_FILES)
+    for doctrine in discover_doctrine_dirs(root):
+        for name, schema_name, label in DOCTRINE_FILES:
+            files.append(("%s/%s" % (doctrine, name), schema_name, label))
+    return files
 
 
 def load_json(path, errors, label):
@@ -400,19 +421,22 @@ def validate(root):
 
     # Data files.
     collections = {}
+    per_doctrine = {}
     loads_ok = True
-    for rel, schema_name, label in DATA_FILES:
+    for rel, schema_name, label in data_files(root):
         data = load_json(root / rel, errors, rel)
         if data is None:
             loads_ok = False
-            collections[label] = []
+            collections.setdefault(label, [])
             continue
         if not isinstance(data, list):
             errors.append("[load] %s must contain a JSON array" % rel)
             loads_ok = False
-            collections[label] = []
+            collections.setdefault(label, [])
             continue
-        collections[label] = data
+        collections.setdefault(label, []).extend(data)
+        if "/" in rel and not rel.startswith("shared/"):
+            per_doctrine.setdefault(rel.split("/")[0], {}).setdefault(label, []).extend(data)
         schema = schemas.get(schema_name)
         if schema is not None:
             for i, item in enumerate(data):
@@ -477,10 +501,12 @@ def validate(root):
                 )
             seen[item["id"]] = True
 
-    # Note files present, no orphans.
-    check_note_files(root, passages, "trinity/passages", errors)
-    check_note_files(root, interpretations, "trinity/interpretations", errors)
-    check_note_files(root, milestones, "trinity/milestones", errors)
+    # Note files present, no orphans — per doctrine directory.
+    for doctrine in discover_doctrine_dirs(root):
+        own = per_doctrine.get(doctrine, {})
+        for label in ("passages", "interpretations", "milestones"):
+            if own.get(label):
+                check_note_files(root, own[label], "%s/%s" % (doctrine, label), errors)
 
     if not loads_ok:
         # Cross-reference checks would cascade noise from the failed load;

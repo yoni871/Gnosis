@@ -34,7 +34,7 @@ const BiblicalHistoryEventPage = lazy(() => import('./pages/BiblicalHistoryEvent
 const TraceTheDoctrinePage = lazy(() => import('./pages/TraceTheDoctrinePage'));
 // Trace the Doctrine study workspace: the Trinity preview study. The
 // workspace page is noindex and never listed in the sitemap.
-const TraceTheDoctrineTrinityPage = lazy(() => import('./pages/TraceTheDoctrineTrinityPage'));
+const TraceTheDoctrineStudyPage = lazy(() => import('./pages/TraceTheDoctrineStudyPage'));
 const SessionsPage = lazy(() => import('./pages/SessionsPage'));
 
 function RouteLoading() {
@@ -152,8 +152,8 @@ function App() {
             />
 
             <Route
-              path='/trace-the-doctrine/trinity'
-              element={<TraceTheDoctrineTrinityPage />}
+              path='/trace-the-doctrine/:doctrineId'
+              element={<TraceTheDoctrineStudyPage />}
             />
 
             <Route

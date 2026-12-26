@@ -148,16 +148,39 @@ function eagerValues(modules) {
     }));
 }
 
-export function getGeneratedTrinityStudy() {
+export function getGeneratedStudy(doctrineId) {
     for (const { value } of eagerValues(
         import.meta.glob("../generated/doctrine/*.json", { eager: true }),
     )) {
-        if (value && value.doctrine === "trinity" && value.published) {
+        if (value && value.doctrine === doctrineId && value.published) {
             return studyFromPublished(value.published);
         }
     }
     return null;
 }
+
+export function getGeneratedTrinityStudy() {
+    return getGeneratedStudy("trinity");
+}
+
+// An honest empty study for a preview doctrine with nothing
+// publishable yet — never another doctrine's demonstration data.
+export const emptyStudy = {
+    source: "empty",
+    notice: "This study is in preparation — verified research will appear here as it is approved.",
+    passages: [],
+    figures: [],
+    works: [],
+    interpretations: [],
+    passageInterpretations: {},
+    councilMilestones: [],
+    fathersTimelineEntries: [],
+    getPassage: () => null,
+    getFigure: () => null,
+    getWork: () => null,
+    getInterpretation: () => null,
+    getInterpretationsForPassage: () => [],
+};
 
 // Resolve the study the workspace should render for a research bundle:
 // the research study when the bundle yields at least one publishable
