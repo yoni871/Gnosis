@@ -940,6 +940,11 @@ const TITLE_COLLISION_ALLOWLIST = new Set([
     // The id check still applies. (Flagged C1 deviation: one allowlist
     // line in the shared gate lib, added by the Acts batch PR.)
     "source-wikipedia-acts-of-the-apostles",
+    // Galatians: "Epistle to the Galatians" is ordinary published prose
+    // naming the letter — not a citation of the Wikipedia source.
+    // The id check still applies. (Flagged C1 deviation: one allowlist
+    // line in the shared gate lib, added by the Galatians batch PR.)
+    "source-wikipedia-epistle-to-the-galatians",
 ]);
 
 // A non-published title is a leak signal only as a whole phrase on word
