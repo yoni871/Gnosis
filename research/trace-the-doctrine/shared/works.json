@@ -1876,5 +1876,33 @@
     "title": "John Owen Pneumatologia",
     "translator": null,
     "verificationRecordIds": []
+  },
+  {
+    "id": "gregory-of-nyssa-on-not-three-gods",
+    "authorIds": [
+      "gregory-of-nyssa"
+    ],
+    "title": "On 'Not Three Gods.' To Ablabius",
+    "shortTitle": "On Not Three Gods",
+    "edition": "Nicene and Post-Nicene Fathers, Second Series, vol. 5, ed. Philip Schaff and Henry Wace",
+    "editor": "Philip Schaff and Henry Wace",
+    "translator": "Henry Austin Wilson",
+    "originalLanguage": "Greek",
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": 390,
+      "latest": null,
+      "note": "Treatise usually assigned to 375; later date probably 390 preferred (Gregory presents himself as an old man; Quasten). Display 'c. AD 390'. See Dev 1 father-links packet dateNote."
+    },
+    "disputedAuthorship": null,
+    "publicationInfo": "New York: Christian Literature Publishing Co., 1893",
+    "locator": {
+      "printCitation": "Gregory of Nyssa, On 'Not Three Gods.' To Ablabius, trans. Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Second Series, vol. 5 (New York: Christian Literature Publishing Co., 1893), p. CCCXXXII.",
+      "url": "https://sacred-texts.com/book/nicene-and-post-nicene-fathers-ser-ii-vol-v/on-not-three-gods"
+    },
+    "publicDomainStatus": "public-domain",
+    "status": "verification-pending",
+    "verificationRecordIds": [],
+    "notes": "Stub added 2026-12-26 with Trinity fathers timeline entry gregory-of-nyssa-deut-6-4-001; work record was missing from shared/works.json (Dev 1 packet flag 3)."
   }
 ]

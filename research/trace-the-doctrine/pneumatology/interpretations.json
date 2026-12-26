@@ -20,20 +20,83 @@
     "relationshipToDoctrine": "(C) Irenaeus's descent, anointing, Pentecost, and renewal reading is second-century historical reception within his recapitulation argument, not a statement of any single biblical text (A). (D) Later personhood and procession formulae, and later Spirit-baptism terminology, are dated formulations and must not be projected back: Irenaeus names the Spirit with Father and Son and describes his indwelling work without the later technical grammar. Asserted passageIds: isa-11-1-5, isa-61-1-3, matt-3-16-17-mark-1-10-11-luke-3-21-22-john-1-32-34, acts-2-1-21, john-16-7; candidate-only: rom-8-11.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [],
       "dateLabel": "c. AD 175-185",
       "entryKind": "father",
       "order": 0,
       "passageIds": [
         "isa-11-1-5",
         "isa-61-1-3",
+        "ezek-37-1-14",
+        "joel-2-28-32",
         "matt-3-16-17-mark-1-10-11-luke-3-21-22-john-1-32-34",
+        "john-16-7",
         "pneumatology-acts-2-1-21",
-        "john-16-7"
+        "rom-8-11"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "partial: v.2 element explicitly quoted",
+          "evidenceLocator": "Against Heresies III.17.1, III.17.3",
+          "linkStatus": "asserted",
+          "passageId": "isa-11-1-5",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: v.1 explicitly quoted",
+          "evidenceLocator": "III.17.1",
+          "linkStatus": "asserted",
+          "passageId": "isa-61-1-3",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "Ezekiel 37 dry-bones passage extensively quoted, including breath/Spirit entering and God putting his Spirit in them",
+          "evidenceLocator": "V.15.1",
+          "linkStatus": "asserted",
+          "passageId": "ezek-37-1-14",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: Joel 2:28 pouring-out/prophesying element explicitly quoted in Pentecost discussion",
+          "evidenceLocator": "III.12",
+          "linkStatus": "asserted",
+          "passageId": "joel-2-28-32",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: dove-descent element distinctively treated, no citation formula",
+          "evidenceLocator": "III.17.1",
+          "linkStatus": "asserted",
+          "passageId": "matt-3-16-17-mark-1-10-11-luke-3-21-22-john-1-32-34",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "Comforter-promise element explicitly invoked",
+          "evidenceLocator": "III.17.2",
+          "linkStatus": "asserted",
+          "passageId": "john-16-7",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: Pentecost descent/languages element distinctively treated",
+          "evidenceLocator": "III.17.2",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-acts-2-1-21",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "Romans 8:11 quickening/indwelling element explicitly quoted and treated",
+          "evidenceLocator": "Against Heresies III.16; V.7.1",
+          "linkStatus": "asserted",
+          "passageId": "rom-8-11",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        }
       ],
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-pneumatology-fathers-irenaeus-001"
+      "ver-pneumatology-fathers-irenaeus-001",
+      "ver-pneumatology-father-links-irenaeus-001"
     ],
     "workId": "irenaeus-against-heresies"
   },
@@ -58,16 +121,83 @@
     "relationshipToDoctrine": "(C) Tertullian's economy, degree, and person language is his early third-century anti-modalist formulation, coloured by his Montanist-period Paraclete allegiance, which is flagged and neither endorsed nor used to dismiss the entry. It is not a statement of any single biblical text (A), and his degree language carries subordinationist tension relative to later Nicene terms. (D) Homoousios, the developed doctrine of procession, and later cessationist or continuationist labels for Montanism are dated formulations, never projected back. Asserted passageIds: john-14-16-17-26; candidate-only: john-15-26, john-16-7, matt-28-19; candidate references with no frozen id: Acts 2:33.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [],
       "dateLabel": "c. AD 207-213",
       "entryKind": "father",
       "order": 1,
       "passageIds": [
-        "john-14-16-17-26"
+        "isa-42-1",
+        "isa-61-1-3",
+        "matt-1-18-20-luke-1-35",
+        "pneumatology-matt-28-19",
+        "john-14-16-17-26",
+        "pneumatology-john-15-26",
+        "john-16-7",
+        "john-16-13-15"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Isaiah 42:1 chosen-Servant/Spirit element explicitly quoted",
+          "evidenceLocator": "ch. 11",
+          "linkStatus": "asserted",
+          "passageId": "isa-42-1",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: Isaiah 61:1 anointing/preaching element explicitly invoked",
+          "evidenceLocator": "ch. 11",
+          "linkStatus": "asserted",
+          "passageId": "isa-61-1-3",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: Luke 1:35 conception/overshadowing element explicitly treated",
+          "evidenceLocator": "ch. 26-27",
+          "linkStatus": "asserted",
+          "passageId": "matt-1-18-20-luke-1-35",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "baptize-into-Father-Son-and-Holy-Ghost command element explicitly treated",
+          "evidenceLocator": "Against Praxeas ch. 26",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-matt-28-19",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: John 14:16 another-Comforter element explicitly treated",
+          "evidenceLocator": "Against Praxeas ch.9 (invoked in explanation)",
+          "linkStatus": "asserted",
+          "passageId": "john-14-16-17-26",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "distinctive treatment, no citation formula: Spirit proceeds from the Father through the Son",
+          "evidenceLocator": "ch. 4",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-john-15-26",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial/distinctive: Paraclete promised and sent after the Son ascension/departure",
+          "evidenceLocator": "ch. 2; ch. 25",
+          "linkStatus": "asserted",
+          "passageId": "john-16-7",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: John 16:14 Spirit-receiving-from-Christ element explicitly cited",
+          "evidenceLocator": "ch. 25",
+          "linkStatus": "asserted",
+          "passageId": "john-16-13-15",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        }
       ],
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-pneumatology-fathers-tertullian-001"
+      "ver-pneumatology-fathers-tertullian-001",
+      "ver-pneumatology-father-links-tertullian-001"
     ],
     "workId": "tertullian-against-praxeas"
   },
@@ -92,22 +222,83 @@
     "relationshipToDoctrine": "(C) Origen's systematic ordering, his saints-only participation distinction, and his graded derivation are third-century historical formulation, not a statement of any single biblical text (A); the subordination flag and the Rufinus transmission flag travel with the entry. (D) Nicene homoousios applied to the Spirit, Constantinople's 381 clause, and later procession formulae are dated developments and must not be read back into Origen as if he taught them in those terms, nor may his later condemnations be treated as his own position. Asserted passageIds: gen-1-2, ps-51-11, matt-28-19, john-20-21-23, acts-1-4-8, 1-cor-2-10-13, gal-5-16-25; candidate-only: none.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [],
       "dateLabel": "c. AD 220-230",
       "entryKind": "father",
       "order": 2,
       "passageIds": [
         "gen-1-2",
         "ps-51-11",
+        "joel-2-28-32",
         "pneumatology-matt-28-19",
         "john-20-21-23",
         "acts-1-4-8",
         "1-cor-2-10-13",
         "pneumatology-gal-5-16-25"
       ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Spirit-on-the-waters element explicitly treated",
+          "evidenceLocator": "De Principiis I.3.3",
+          "linkStatus": "asserted",
+          "passageId": "gen-1-2",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "fifty-first Psalm element explicitly quoted",
+          "evidenceLocator": "I.3.2",
+          "linkStatus": "asserted",
+          "passageId": "ps-51-11",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: Joel 2:28 pouring-out/prophesying element explicitly quoted",
+          "evidenceLocator": "De Principiis II.7.2",
+          "linkStatus": "asserted",
+          "passageId": "joel-2-28-32",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial/distinctive: baptismal naming of Father, Son and Holy Spirit",
+          "evidenceLocator": "I.3.2",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-matt-28-19",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: v.22 element",
+          "evidenceLocator": "I.3.2, I.3.7",
+          "linkStatus": "asserted",
+          "passageId": "john-20-21-23",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: v.8 element",
+          "evidenceLocator": "I.3.7",
+          "linkStatus": "asserted",
+          "passageId": "acts-1-4-8",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: v.10 element",
+          "evidenceLocator": "I.3.4",
+          "linkStatus": "asserted",
+          "passageId": "1-cor-2-10-13",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: fruit-of-the-Spirit element, 5:22",
+          "evidenceLocator": "I.3.4",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-gal-5-16-25",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        }
+      ],
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-pneumatology-fathers-origen-001"
+      "ver-pneumatology-fathers-origen-001",
+      "ver-pneumatology-father-links-origen-001"
     ],
     "workId": "origen-de-principiis"
   },
@@ -124,19 +315,123 @@
     "relationshipToDoctrine": "(C) Athanasius's not-a-creature argument is fourth-century historical formulation against the Tropici, whose position is stated in its own terms and not adjudicated here; it is not a statement of any single biblical text (A). (D) Constantinople's 381 Spirit clause and later filioque formulae are dated developments: Athanasius's proper-relationship argument must not be renamed as either side's later procession doctrine without dating. Quote-null sustained: no complete public-domain English translation was verified, and modern translation wording is not lifted. Asserted passageIds: matt-28-19, gal-4-6, 1-cor-12-4-6-11, ps-104-30; candidate-only: john-15-26, eph-1-13-14; candidate references with no frozen id: 1 Corinthians 3:16; Psalm 139:7.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [],
       "dateLabel": "c. AD 359-361",
       "entryKind": "father",
       "order": 3,
       "passageIds": [
+        "ps-104-30",
+        "isa-61-1-3",
         "pneumatology-matt-28-19",
-        "gal-4-6",
+        "john-14-16-17-26",
+        "pneumatology-john-15-26",
+        "john-16-7",
+        "john-16-13-15",
+        "rom-8-11",
         "1-cor-12-4-6-11",
-        "ps-104-30"
+        "gal-4-6",
+        "eph-1-13-14",
+        "eph-4-30",
+        "1-john-2-20-27"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "send-forth/renewal element explicitly treated (LXX psalm numbering in source)",
+          "evidenceLocator": "Letter I",
+          "linkStatus": "asserted",
+          "passageId": "ps-104-30",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: Isaiah 61:1 anointing element explicitly invoked",
+          "evidenceLocator": "I.23",
+          "linkStatus": "asserted",
+          "passageId": "isa-61-1-3",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "baptismal-formula element explicitly treated",
+          "evidenceLocator": "Letters to Serapion I.28",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-matt-28-19",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: John 14:26 Father sending the Spirit in the Son name element explicitly invoked",
+          "evidenceLocator": "I.20",
+          "linkStatus": "asserted",
+          "passageId": "john-14-16-17-26",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "procession saying explicitly invoked",
+          "evidenceLocator": "Letters to Serapion I.20",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-john-15-26",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "Son sending the Paraclete on his departure explicitly invoked",
+          "evidenceLocator": "I.20",
+          "linkStatus": "asserted",
+          "passageId": "john-16-7",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: John 16:14-15 glorifying/taking-and-declaring element explicitly invoked",
+          "evidenceLocator": "I.20",
+          "linkStatus": "asserted",
+          "passageId": "john-16-13-15",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "Romans 8:11 quickening-through-indwelling-Spirit element explicitly invoked; broader rom-8-9-11 not also asserted",
+          "evidenceLocator": "I.23",
+          "linkStatus": "asserted",
+          "passageId": "rom-8-11",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: v.11 distributing-as-he-wills element; overlapping 1-cor-12-1-11 not also asserted",
+          "evidenceLocator": "Letter I",
+          "linkStatus": "asserted",
+          "passageId": "1-cor-12-4-6-11",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "Spirit-of-the-Son element explicitly treated",
+          "evidenceLocator": "Letter I",
+          "linkStatus": "asserted",
+          "passageId": "gal-4-6",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: Ephesians 1:13 sealing element explicitly treated",
+          "evidenceLocator": "I.23",
+          "linkStatus": "asserted",
+          "passageId": "eph-1-13-14",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "grieving/sealing saying explicitly invoked",
+          "evidenceLocator": "I.23",
+          "linkStatus": "asserted",
+          "passageId": "eph-4-30",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: 1 John 2:27 anointing-abiding/teaching element explicitly treated",
+          "evidenceLocator": "I.23",
+          "linkStatus": "asserted",
+          "passageId": "1-john-2-20-27",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        }
       ],
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-pneumatology-fathers-athanasius-001"
+      "ver-pneumatology-fathers-athanasius-001",
+      "ver-pneumatology-father-links-athanasius-001"
     ],
     "workId": "athanasius-letters-to-serapion"
   },
@@ -161,17 +456,69 @@
     "relationshipToDoctrine": "(C) Basil's doxology and baptismal-name argument is fourth-century historical formulation against the Pneumatomachi, not a statement of any single biblical text (A); his terminological reserve is part of the record. (D) Constantinople's 381 clause, later consubstantiality formulae for the Spirit, and later East-West procession doctrines are dated developments and must not be projected back onto Basil's reserve or his with-the-Spirit doxology. Asserted passageIds: matt-28-19, john-15-26; candidate-only: ps-51-11, 1-cor-12-1-11, rom-8-9-11.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "ps-51-11"
+      ],
       "dateLabel": "c. AD 375",
       "entryKind": "father",
       "order": 4,
       "passageIds": [
         "pneumatology-matt-28-19",
-        "pneumatology-john-15-26"
+        "pneumatology-john-15-26",
+        "acts-5-3-4",
+        "rom-8-9-11",
+        "1-cor-12-4-6-11",
+        "1-cor-14-1-25"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "baptismal-command element explicitly treated",
+          "evidenceLocator": "On the Holy Spirit 10.24 (adjacent, invoked in explanation)",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-matt-28-19",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "procession/title element cited in quoted unit",
+          "evidenceLocator": "9.22",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-john-15-26",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: Ananias/Sapphira lying-to/tempting-the-Spirit element explicitly treated",
+          "evidenceLocator": "16.37",
+          "linkStatus": "asserted",
+          "passageId": "acts-5-3-4",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: Romans 8:10-11 element explicitly quoted; subset ids not also asserted",
+          "evidenceLocator": "24.56",
+          "linkStatus": "asserted",
+          "passageId": "rom-8-9-11",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "1 Corinthians 12:4-6 and 12:11 explicitly quoted; overlapping 1-cor-12-1-11 candidate superseded by this narrower asserted id",
+          "evidenceLocator": "On the Holy Spirit 16.37",
+          "linkStatus": "asserted",
+          "passageId": "1-cor-12-4-6-11",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: 1 Corinthians 14:24-25 prophesying/conviction element explicitly quoted",
+          "evidenceLocator": "16.37",
+          "linkStatus": "asserted",
+          "passageId": "1-cor-14-1-25",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        }
       ],
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-pneumatology-fathers-basil-of-caesarea-001"
+      "ver-pneumatology-fathers-basil-of-caesarea-001",
+      "ver-pneumatology-father-links-basil-of-caesarea-001"
     ],
     "workId": "basil-on-the-holy-spirit"
   },
@@ -196,19 +543,62 @@
     "relationshipToDoctrine": "(C) Gregory's explicit deity and personhood confession is his c. 380 historical formulation, going beyond Basil's reserve, not a statement of any single biblical text (A); the objectors' argument from scriptural silence is recorded in its own terms. (D) Constantinople's 381 clause is the near-contemporary dated settlement and later procession formulae are later still; Gregory's ekporeusis language must not be renamed as either side's filioque doctrine without dating. Asserted passageIds: john-14-16-17-26, john-15-26, eph-4-30, acts-5-3-4; candidate-only: matt-28-19, john-16-13-15.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "pneumatology-matt-28-19",
+        "matt-4-1-luke-4-1-14"
+      ],
       "dateLabel": "c. AD 380",
       "entryKind": "father",
       "order": 5,
       "passageIds": [
         "john-14-16-17-26",
         "pneumatology-john-15-26",
-        "eph-4-30",
-        "acts-5-3-4"
+        "john-16-13-15",
+        "acts-5-3-4",
+        "eph-4-30"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "partial: John 14:16 element",
+          "evidenceLocator": "Oration 31.26",
+          "linkStatus": "asserted",
+          "passageId": "john-14-16-17-26",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "procession-from-the-Father element treated",
+          "evidenceLocator": "Oration 31.8",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-john-15-26",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial/distinctive: Spirit coming to teach/guide into truth element treated, no full citation formula",
+          "evidenceLocator": "Oration 31.27; 31.29",
+          "linkStatus": "asserted",
+          "passageId": "john-16-13-15",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "Ananias/Sapphira element distinctively treated",
+          "evidenceLocator": "Oration 31.30",
+          "linkStatus": "asserted",
+          "passageId": "acts-5-3-4",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "distinctive grieved-Spirit element",
+          "evidenceLocator": "Oration 31.6",
+          "linkStatus": "asserted",
+          "passageId": "eph-4-30",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        }
       ],
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-pneumatology-fathers-gregory-of-nazianzus-001"
+      "ver-pneumatology-fathers-gregory-of-nazianzus-001",
+      "ver-pneumatology-father-links-gregory-of-nazianzus-001"
     ],
     "workId": "gregory-nazianzus-fifth-theological-oration"
   },
@@ -225,16 +615,171 @@
     "relationshipToDoctrine": "(C) Didymus's unity-of-substance argument is fourth-century Alexandrian formulation against those who made the Spirit a creature or a mere activity, received through Jerome's Latin, not a statement of any single biblical text (A). (D) Later procession and filioque doctrines, East and West, are dated developments and must not be projected back onto Didymus or onto Jerome's translation choices. Quote-null sustained: no public-domain English translation was verified, and modern translation wording is not lifted. Asserted passageIds: matt-12-28; candidate-only: john-16-13-15, 1-cor-12-1-11, eph-4-30; candidate references with no frozen id: Luke 11:20.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [],
       "dateLabel": "c. AD 360-380 (Greek; Jerome's Latin c. AD 387-391)",
       "entryKind": "father",
       "order": 6,
       "passageIds": [
-        "matt-12-28"
+        "ps-51-11",
+        "isa-63-10-14",
+        "joel-2-28-32",
+        "matt-1-18-20-luke-1-35",
+        "matt-12-28",
+        "pneumatology-matt-28-19",
+        "john-14-16-17-26",
+        "pneumatology-john-15-26",
+        "john-16-13-15",
+        "john-20-21-23",
+        "acts-5-3-4",
+        "rom-8-1-8",
+        "pneumatology-rom-8-9",
+        "rom-8-12-14",
+        "rom-8-15-17",
+        "1-cor-12-1-11",
+        "eph-1-13-14",
+        "eph-4-30",
+        "eph-5-18"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "David prayer element explicitly invoked (Psalm 50 in LXX numbering)",
+          "evidenceLocator": "§2",
+          "linkStatus": "asserted",
+          "passageId": "ps-51-11",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "Isaiah 63:7-11 provoking/grieving-the-Holy-Spirit element introduced and expounded",
+          "evidenceLocator": "§43-49",
+          "linkStatus": "asserted",
+          "passageId": "isa-63-10-14",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial/distinctive: Spirit poured out on all flesh element treated",
+          "evidenceLocator": "§11-12",
+          "linkStatus": "asserted",
+          "passageId": "joel-2-28-32",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: Luke 1:35 power-of-the-Most-High forming Christ body in the Virgin element treated",
+          "evidenceLocator": "§31",
+          "linkStatus": "asserted",
+          "passageId": "matt-1-18-20-luke-1-35",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "finger/Spirit-of-God exorcism-saying element explicitly treated; Luke parallel has no frozen id",
+          "evidenceLocator": "On the Holy Spirit §20 (Jerome's Latin)",
+          "linkStatus": "asserted",
+          "passageId": "matt-12-28",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "baptism in the threefold name element explicitly treated",
+          "evidenceLocator": "§23-24",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-matt-28-19",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: another-Paraclete (14:16) and sent-in-my-name/teaching (14:26) elements explicitly treated",
+          "evidenceLocator": "§27; §30",
+          "linkStatus": "asserted",
+          "passageId": "john-14-16-17-26",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "Spirit going forth/proceeding from the Father element explicitly treated",
+          "evidenceLocator": "§25-26",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-john-15-26",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "John 16:12-15 guiding-into-truth/receiving/glorifying elements explicitly quoted and expounded",
+          "evidenceLocator": "On the Holy Spirit §§32-38 (Jerome's Latin)",
+          "linkStatus": "asserted",
+          "passageId": "john-16-13-15",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: John 20:22 breathing/receive-the-Spirit element explicitly invoked",
+          "evidenceLocator": "§2",
+          "linkStatus": "asserted",
+          "passageId": "john-20-21-23",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: Ananias lying-to-the-Spirit element explicitly treated",
+          "evidenceLocator": "§18",
+          "linkStatus": "asserted",
+          "passageId": "acts-5-3-4",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: Romans 8:4-8 walking-by-the-Spirit element expounded",
+          "evidenceLocator": "§39",
+          "linkStatus": "asserted",
+          "passageId": "rom-8-1-8",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "Spirit-of-God/Spirit-of-Christ element expounded; broader rom-8-9-11 not also asserted",
+          "evidenceLocator": "§39-40",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-rom-8-9",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: Romans 8:13-14 mortifying-by-the-Spirit/led-by-the-Spirit element expounded",
+          "evidenceLocator": "§42",
+          "linkStatus": "asserted",
+          "passageId": "rom-8-12-14",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: Romans 8:15-17 adoption/heirs element expounded",
+          "evidenceLocator": "§42",
+          "linkStatus": "asserted",
+          "passageId": "rom-8-15-17",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: 1 Corinthians 12:3 confession element and gift-distributing element treated",
+          "evidenceLocator": "§4; §22",
+          "linkStatus": "asserted",
+          "passageId": "1-cor-12-1-11",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: Ephesians 1:13 sealing/pledge element explicitly cited",
+          "evidenceLocator": "§5",
+          "linkStatus": "asserted",
+          "passageId": "eph-1-13-14",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "grieving/sealing saying explicitly invoked",
+          "evidenceLocator": "§5",
+          "linkStatus": "asserted",
+          "passageId": "eph-4-30",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "being-filled-with-the-Spirit element explicitly invoked",
+          "evidenceLocator": "§8",
+          "linkStatus": "asserted",
+          "passageId": "eph-5-18",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        }
       ],
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-pneumatology-fathers-didymus-the-blind-001"
+      "ver-pneumatology-fathers-didymus-the-blind-001",
+      "ver-pneumatology-father-links-didymus-the-blind-001"
     ],
     "workId": "didymus-the-blind-on-the-holy-spirit"
   },
@@ -259,17 +804,75 @@
     "relationshipToDoctrine": "(C) Augustine's Gift, Love, and principally-proceeds account is his early fifth-century Western formulation, not a statement of any single biblical text (A); sending in time and proceeding eternally are distinguished in his argument and must stay distinguished in the record. (D) The filioque as a creedal addition (Toledo 589 and after), Photius's response, and later scholastic spiration doctrine are dated formulations: Augustine is their labelled seed, not their author, and neither side may quote him as if he had settled the later controversy in its later terms. Asserted passageIds: john-15-26, john-20-21-23; candidate-only: john-16-7, rom-8-9, gal-4-6; candidate references with no frozen id: Acts 2:33; Romans 5:5.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [],
       "dateLabel": "c. AD 399-422 (Book XV late in the range)",
       "entryKind": "father",
       "order": 7,
       "passageIds": [
+        "john-14-16-17-26",
         "pneumatology-john-15-26",
-        "john-20-21-23"
+        "john-16-7",
+        "john-20-21-23",
+        "pneumatology-acts-2-1-21",
+        "pneumatology-rom-8-9",
+        "gal-4-6"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "partial: John 14:26 Father sending in the Son name element explicitly cited",
+          "evidenceLocator": "XV.26.45",
+          "linkStatus": "asserted",
+          "passageId": "john-14-16-17-26",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "procession element explicitly treated",
+          "evidenceLocator": "On the Trinity XV.26 (invoked in explanation)",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-john-15-26",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "departure/Paraclete-coming element explicitly treated",
+          "evidenceLocator": "I.9",
+          "linkStatus": "asserted",
+          "passageId": "john-16-7",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: v.22 breathed-on-disciples element; Romans 5:5 is explicit at XV.17.31 but has no frozen id",
+          "evidenceLocator": "XV.26",
+          "linkStatus": "asserted",
+          "passageId": "john-20-21-23",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: Acts 2 Pentecost sending-from-heaven element explicitly treated",
+          "evidenceLocator": "XV.26.46",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-acts-2-1-21",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "Romans 8:9 Spirit-of-Christ element explicitly cited",
+          "evidenceLocator": "V.11",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-rom-8-9",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "Galatians 4:6 Spirit-of-his-Son-sent-into-hearts element explicitly quoted",
+          "evidenceLocator": "On the Trinity XV.26.45",
+          "linkStatus": "asserted",
+          "passageId": "gal-4-6",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        }
       ],
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-pneumatology-fathers-augustine-001"
+      "ver-pneumatology-fathers-augustine-001",
+      "ver-pneumatology-father-links-augustine-001"
     ],
     "workId": "augustine-de-trinitate"
   },
@@ -294,17 +897,59 @@
     "relationshipToDoctrine": "(C) John's procession-from-the-Father, resting-in-the-Son synthesis is eighth-century Eastern formulation systematising the Cappadocians, not a statement of any single biblical text (A). (D) The later Byzantine anti-filioque controversial literature, Photius included, and the Latin scholastic response are dated developments; John's Spirit-of-the-Son language must not be renamed as either side's later doctrine without dating. Asserted passageIds: matt-28-19, rom-8-9; candidate-only: john-15-26, gal-4-6; candidate references with no frozen id: Philippians 1:19.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [],
       "dateLabel": "AD 730-743",
       "entryKind": "father",
       "order": 8,
       "passageIds": [
         "pneumatology-matt-28-19",
-        "pneumatology-rom-8-9"
+        "pneumatology-john-15-26",
+        "john-20-21-23",
+        "pneumatology-rom-8-9",
+        "gal-4-6"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "baptismal-name element explicitly treated",
+          "evidenceLocator": "Exact Exposition I.8",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-matt-28-19",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "distinctive treatment: Spirit proceeding from the Father, not generated, simply proceeding",
+          "evidenceLocator": "Exact Exposition I.8",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-john-15-26",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: John 20:22 breathing/receive-the-Spirit element explicitly invoked",
+          "evidenceLocator": "I.8",
+          "linkStatus": "asserted",
+          "passageId": "john-20-21-23",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "Spirit-of-Christ element explicitly treated",
+          "evidenceLocator": "I.8",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-rom-8-9",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial/distinctive: Spirit-of-the-Son title element treated",
+          "evidenceLocator": "I.8",
+          "linkStatus": "asserted",
+          "passageId": "gal-4-6",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        }
       ],
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-pneumatology-fathers-john-of-damascus-001"
+      "ver-pneumatology-fathers-john-of-damascus-001",
+      "ver-pneumatology-father-links-john-of-damascus-001"
     ],
     "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
   },
@@ -321,16 +966,83 @@
     "relationshipToDoctrine": "(C) Photius's one-cause argument is ninth-century Byzantine controversial formulation, stated in his own terms, not a statement of any single biblical text (A) and not adjudicated here. (D) The 1054 schism, Florence 1439, and modern ecumenical procession statements are dated developments; Photius must not be described as teaching a modern denominational position, nor his opponents in his polemical shorthand. Quote-null sustained: no public-domain English translation was verified, and modern translation wording is not lifted. Asserted passageIds: john-15-26; candidate-only: john-16-13-15, rom-8-9, gal-4-6.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [],
       "dateLabel": "c. AD 884-886 (867 encyclical separate)",
       "entryKind": "father",
       "order": 9,
       "passageIds": [
-        "pneumatology-john-15-26"
+        "isa-61-1-3",
+        "matt-3-16-17-mark-1-10-11-luke-3-21-22-john-1-32-34",
+        "luke-4-18-21",
+        "pneumatology-john-15-26",
+        "john-16-13-15",
+        "pneumatology-rom-8-9",
+        "rom-8-11",
+        "gal-4-6"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "partial: Isaiah 61:1 anointing element explicitly invoked",
+          "evidenceLocator": "§85-86",
+          "linkStatus": "asserted",
+          "passageId": "isa-61-1-3",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: John 1:32 Spirit descending/abiding on the Son element explicitly invoked",
+          "evidenceLocator": "§85",
+          "linkStatus": "asserted",
+          "passageId": "matt-3-16-17-mark-1-10-11-luke-3-21-22-john-1-32-34",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: Luke 4:18 anointing element explicitly invoked",
+          "evidenceLocator": "§85",
+          "linkStatus": "asserted",
+          "passageId": "luke-4-18-21",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "opening argument from the Lord's procession saying",
+          "evidenceLocator": "Mystagogy §§1-4",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-john-15-26",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "John 16:13-15 receiving/glorifying element explicitly quoted and refuted as procession proof",
+          "evidenceLocator": "Mystagogy §§20-24",
+          "linkStatus": "asserted",
+          "passageId": "john-16-13-15",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "Romans 8:9 Spirit-of-Christ element explicitly quoted",
+          "evidenceLocator": "§86",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-rom-8-9",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "Romans 8:11 Spirit-of-him-that-raised-Christ element explicitly quoted; broader rom-8-9-11 not also asserted",
+          "evidenceLocator": "§86",
+          "linkStatus": "asserted",
+          "passageId": "rom-8-11",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "Galatians 4:6 Spirit-of-his-Son element explicitly quoted and refuted as procession proof",
+          "evidenceLocator": "§48; §86",
+          "linkStatus": "asserted",
+          "passageId": "gal-4-6",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        }
       ],
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-pneumatology-fathers-photius-of-constantinople-001"
+      "ver-pneumatology-fathers-photius-of-constantinople-001",
+      "ver-pneumatology-father-links-photius-of-constantinople-001"
     ],
     "workId": "photius-mystagogy-of-the-holy-spirit"
   },
@@ -347,16 +1059,46 @@
     "relationshipToDoctrine": "(C) Anselm's relational-necessity argument is late eleventh-century Latin controversial formulation, not a statement of any single biblical text (A) and not adjudicated here; his eternal-procession versus temporal-mission distinction is stated as his own. (D) Aquinas's spiration doctrine, Florence 1439, and modern ecumenical statements are dated developments and must not be projected back onto Anselm. Quote-null sustained: no public-domain English translation of this treatise was verified, and modern translation wording is not lifted. Asserted passageIds: gal-4-6; candidate-only: john-15-26, john-16-13-15, rom-8-9.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "john-16-13-15",
+        "pneumatology-rom-8-9"
+      ],
       "dateLabel": "AD 1098-1102",
       "entryKind": "father",
       "order": 10,
       "passageIds": [
+        "john-14-16-17-26",
+        "pneumatology-john-15-26",
         "gal-4-6"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "partial: John 14:26 Father sending the Paraclete in the Son name element explicitly discussed",
+          "evidenceLocator": "ch. 4",
+          "linkStatus": "asserted",
+          "passageId": "john-14-16-17-26",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "John 15:26 Son sending the Paraclete from the Father element explicitly discussed",
+          "evidenceLocator": "On the Procession ch. 4",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-john-15-26",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "Spirit-of-the-Son premise explicitly used",
+          "evidenceLocator": "On the Procession ch.1-2 boundary material invoked in explanation",
+          "linkStatus": "asserted",
+          "passageId": "gal-4-6",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        }
       ],
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-pneumatology-fathers-anselm-of-canterbury-001"
+      "ver-pneumatology-fathers-anselm-of-canterbury-001",
+      "ver-pneumatology-father-links-anselm-of-canterbury-001"
     ],
     "workId": "anselm-of-canterbury-on-the-procession-of-the-holy-spirit"
   },
@@ -381,16 +1123,91 @@
     "relationshipToDoctrine": "(C) Aquinas's Word-and-Love processions and one-principle spiration doctrine are thirteenth-century scholastic formulation, expressly labelled later formulation (D) relative to the biblical texts and the fathers above, not a statement of any single biblical text (A) and not adjudicated against the Eastern entries here. His scheme must not be projected back onto Augustine, John of Damascus, or Photius, whose own terms are recorded separately. Asserted passageIds: john-15-26; candidate-only: rom-8-9, gal-4-6; candidate references with no frozen id: Romans 5:5.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [],
       "dateLabel": "AD 1265-1274",
       "entryKind": "later-formulation",
       "order": 11,
       "passageIds": [
-        "pneumatology-john-15-26"
+        "pneumatology-num-11-16-30",
+        "isa-61-1-3",
+        "joel-2-28-32",
+        "matt-1-18-20-luke-1-35",
+        "matt-12-28",
+        "pneumatology-john-15-26",
+        "john-16-13-15",
+        "pneumatology-rom-8-9",
+        "gal-4-6"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "partial: Numbers 11:17 taking-of-Moses-spirit/giving-to-elders element explicitly cited",
+          "evidenceLocator": "I q.36 a.1 obj. 3",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-num-11-16-30",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: Isaiah 61:1 element explicitly cited in objection/Hilary discussion",
+          "evidenceLocator": "I q.36 a.1 obj. 1",
+          "linkStatus": "asserted",
+          "passageId": "isa-61-1-3",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: Joel 2:28 pouring-out element explicitly cited",
+          "evidenceLocator": "I q.36 a.1 obj. 1",
+          "linkStatus": "asserted",
+          "passageId": "joel-2-28-32",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: conception-by-the-Holy-Ghost element explicitly treated",
+          "evidenceLocator": "III q.32 a.1-2",
+          "linkStatus": "asserted",
+          "passageId": "matt-1-18-20-luke-1-35",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "Matthew 12:28 element explicitly cited in objection/Hilary discussion",
+          "evidenceLocator": "I q.36 a.1 obj. 1",
+          "linkStatus": "asserted",
+          "passageId": "matt-12-28",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "explicit in objection 1 and answered in reply",
+          "evidenceLocator": "Summa I q.36 a.2",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-john-15-26",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: John 16:14 glorifying/receiving-from-Christ element explicitly cited",
+          "evidenceLocator": "Summa Theologiae I q.36 a.2 ad 1",
+          "linkStatus": "asserted",
+          "passageId": "john-16-13-15",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "Romans 8:9 Spirit-of-Christ element explicitly cited",
+          "evidenceLocator": "II-II q.124 a.5 ad 1",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-rom-8-9",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "Galatians 4:6 Spirit-of-his-Son element explicitly quoted",
+          "evidenceLocator": "III q.32 a.1",
+          "linkStatus": "asserted",
+          "passageId": "gal-4-6",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        }
       ],
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-pneumatology-fathers-thomas-aquinas-001"
+      "ver-pneumatology-fathers-thomas-aquinas-001",
+      "ver-pneumatology-father-links-thomas-aquinas-001"
     ],
     "workId": "thomas-aquinas-summa-theologiae"
   },
@@ -415,20 +1232,101 @@
     "relationshipToDoctrine": "(C) Calvin's bond-of-union and secret-operation account is sixteenth-century Reformed formulation, expressly labelled later formulation (D) relative to the biblical texts, not a statement of any single biblical text (A). Later labels such as cessationism, the ordo salutis as a system, and later pneumatological movements are dated developments and must not be projected back onto Calvin, nor may his inward-teacher language be renamed as a later experiential doctrine without dating. Asserted passageIds: rom-8-9-11, rom-8-15-17, eph-1-13-14, gal-4-6, john-14-16-17-26; candidate-only: 1-cor-12-13.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "luke-4-18-21"
+      ],
       "dateLabel": "AD 1559",
       "entryKind": "later-formulation",
       "order": 12,
       "passageIds": [
+        "john-14-16-17-26",
         "rom-8-9-11",
         "rom-8-15-17",
-        "eph-1-13-14",
+        "rom-8-16",
+        "pneumatology-1-cor-12-13",
+        "2-cor-1-21-22",
+        "2-cor-5-5",
         "gal-4-6",
-        "john-14-16-17-26"
+        "eph-1-13-14",
+        "1-john-2-20-27"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "partial: 14:17 quoted, remembrance element of 14:26 treated",
+          "evidenceLocator": "III.1.4",
+          "linkStatus": "asserted",
+          "passageId": "john-14-16-17-26",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "Romans 8:9 and 8:11 explicitly quoted; subset ids not also asserted",
+          "evidenceLocator": "Institutes III.1.2",
+          "linkStatus": "asserted",
+          "passageId": "rom-8-9-11",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: adoption/Abba element, 8:15",
+          "evidenceLocator": "III.1.3",
+          "linkStatus": "asserted",
+          "passageId": "rom-8-15-17",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "Spirit bearing witness with our spirit element explicitly invoked",
+          "evidenceLocator": "III.2.39",
+          "linkStatus": "asserted",
+          "passageId": "rom-8-16",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "one-Spirit/baptized-into-one-body element explicitly quoted",
+          "evidenceLocator": "Institutes IV.15.13",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-1-cor-12-13",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: 2 Corinthians 1:22 sealed/earnest element explicitly treated",
+          "evidenceLocator": "III.1.3; III.2.36",
+          "linkStatus": "asserted",
+          "passageId": "2-cor-1-21-22",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "earnest-of-the-Spirit element explicitly treated",
+          "evidenceLocator": "III.2.36",
+          "linkStatus": "asserted",
+          "passageId": "2-cor-5-5",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "Abba/Spirit-of-the-Son element treated",
+          "evidenceLocator": "III.1.3",
+          "linkStatus": "asserted",
+          "passageId": "gal-4-6",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: sealed element, v.13",
+          "evidenceLocator": "III.1.3-4",
+          "linkStatus": "asserted",
+          "passageId": "eph-1-13-14",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: oil/unction title element treated (1 John 2:20, 27 in edition references)",
+          "evidenceLocator": "III.1.3",
+          "linkStatus": "asserted",
+          "passageId": "1-john-2-20-27",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        }
       ],
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-pneumatology-fathers-john-calvin-001"
+      "ver-pneumatology-fathers-john-calvin-001",
+      "ver-pneumatology-father-links-john-calvin-001"
     ],
     "workId": "john-calvin-institutes"
   },
@@ -453,18 +1351,141 @@
     "relationshipToDoctrine": "(C) Owen's personality proofs and dispensation scheme are seventeenth-century Puritan systematic formulation, expressly labelled later formulation (D) relative to the biblical texts, not a statement of any single biblical text (A); his Socinian and Quaker opponents are recorded as he names them, not adjudicated here. Later cessationist and continuationist systems, and later holiness and Pentecostal formulations, are dated developments and must not be projected back onto Owen. Asserted passageIds: matt-28-19, john-3-3-8, 1-cor-12-4-6-11; candidate-only: john-14-16-17-26, rom-8-9-11, rom-8-12-14; candidate references with no frozen id: Acts 2:33.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "rom-8-12-14"
+      ],
       "dateLabel": "AD 1674",
       "entryKind": "later-formulation",
       "order": 13,
       "passageIds": [
+        "ezek-36-26-27",
+        "joel-2-28-32",
+        "pneumatology-zech-12-10",
+        "matt-1-18-20-luke-1-35",
         "pneumatology-matt-28-19",
         "pneumatology-john-3-3-8",
-        "1-cor-12-4-6-11"
+        "john-14-16-17-26",
+        "rom-8-9-11",
+        "rom-8-15-17",
+        "rom-8-26-27",
+        "1-cor-12-4-6-11",
+        "2-cor-1-21-22",
+        "2-cor-5-5",
+        "gal-4-6",
+        "eph-1-13-14"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "partial: Ezekiel 36:27 put-my-Spirit-within-you element listed among effusion promises",
+          "evidenceLocator": "II.2; VIII.4",
+          "linkStatus": "asserted",
+          "passageId": "ezek-36-26-27",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: Joel 2:28 element listed among effusion prophecies",
+          "evidenceLocator": "II.2",
+          "linkStatus": "asserted",
+          "passageId": "joel-2-28-32",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "Zechariah 12:10 opened and vindicated as prayer-book text",
+          "evidenceLocator": "VII.2",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-zech-12-10",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: miraculous-conception element explicitly treated",
+          "evidenceLocator": "II.3",
+          "linkStatus": "asserted",
+          "passageId": "matt-1-18-20-luke-1-35",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "baptismal-name element explicitly treated",
+          "evidenceLocator": "Pneumatologia I.3",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-matt-28-19",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: v.8 will/wind element",
+          "evidenceLocator": "I.3",
+          "linkStatus": "asserted",
+          "passageId": "pneumatology-john-3-3-8",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: John 14:16-17 Comforter abiding/dwelling element explicitly cited",
+          "evidenceLocator": "Pneumatologia VIII.4",
+          "linkStatus": "asserted",
+          "passageId": "john-14-16-17-26",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "Romans 8:9 and 8:11 indwelling elements explicitly cited; subset ids not also asserted",
+          "evidenceLocator": "VIII.4",
+          "linkStatus": "asserted",
+          "passageId": "rom-8-9-11",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: Romans 8:14-17 adoption/joint-heirs element explicitly cited",
+          "evidenceLocator": "VIII.7",
+          "linkStatus": "asserted",
+          "passageId": "rom-8-15-17",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: Romans 8:26 intercession element opened and vindicated",
+          "evidenceLocator": "VII.4",
+          "linkStatus": "asserted",
+          "passageId": "rom-8-26-27",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: v.11 distributing-according-to-will element; overlapping id not also asserted",
+          "evidenceLocator": "I.3",
+          "linkStatus": "asserted",
+          "passageId": "1-cor-12-4-6-11",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "sealing/earnest element explicitly treated from 2 Corinthians 1:21-22",
+          "evidenceLocator": "VIII.6-7",
+          "linkStatus": "asserted",
+          "passageId": "2-cor-1-21-22",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "earnest-of-the-Spirit element explicitly treated",
+          "evidenceLocator": "VIII.7",
+          "linkStatus": "asserted",
+          "passageId": "2-cor-5-5",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "Galatians 4:6 opened and vindicated as prayer-book text",
+          "evidenceLocator": "VII.3",
+          "linkStatus": "asserted",
+          "passageId": "gal-4-6",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: Ephesians 1:14 earnest-of-inheritance element explicitly treated",
+          "evidenceLocator": "VIII.7",
+          "linkStatus": "asserted",
+          "passageId": "eph-1-13-14",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        }
       ],
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-pneumatology-fathers-john-owen-001"
+      "ver-pneumatology-fathers-john-owen-001",
+      "ver-pneumatology-father-links-john-owen-001"
     ],
     "workId": "john-owen-pneumatologia"
   },

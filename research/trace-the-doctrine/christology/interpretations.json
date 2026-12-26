@@ -20,16 +20,45 @@
     "relationshipToDoctrine": "(C) This is Ignatius's early historical confession against docetism, not a statement of any single biblical text (A) and not yet two-natures vocabulary. (D) Chalcedon's 'truly God and truly man' formulation (451) is a later, dated formulation and must not be projected back onto Ignatius, though his 'truly' language is part of the reception history that led toward it. No passageId is asserted pending inventory freeze.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "matt-1-18-25",
+        "luke-1-26-38"
+      ],
       "dateLabel": "c. AD 107–110",
       "entryKind": "father",
       "order": 0,
       "passageIds": [
         "luke-24-36-43"
       ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Explicit narrative treatment, not merely theme: after the resurrection he came to those with Peter, invited handling to show he was not an incorporeal spirit, was touched, and ate and drank with them in flesh. Those distinctive elements are Luke 24:39-43, inside the frozen range. No citation formula, but the episode is unmistakably that passage.",
+          "evidenceLocator": "Smyrnaeans ch. 3 (immediately following chapter)",
+          "linkStatus": "asserted",
+          "passageId": "luke-24-36-43",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Thematic only: true Davidic seed and true birth of a virgin confessed against docetism; nothing distinctive to Matthew's narrative. Candidate, not asserted.",
+          "evidenceLocator": "Epistle to the Smyrnaeans ch. 1",
+          "linkStatus": "candidate-only",
+          "passageId": "matt-1-18-25",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Same thematic virgin-birth confession; nothing distinctive to Luke's annunciation. Candidate, not asserted.",
+          "evidenceLocator": "Epistle to the Smyrnaeans ch. 1",
+          "linkStatus": "candidate-only",
+          "passageId": "luke-1-26-38",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-christology-fathers-ignatius-of-antioch-001"
+      "ver-christology-fathers-ignatius-of-antioch-001",
+      "ver-christology-father-links-ignatius-of-antioch-001"
     ],
     "workId": "ignatius-of-antioch-epistle-to-the-smyrnaeans"
   },
@@ -54,16 +83,109 @@
     "relationshipToDoctrine": "(C) Justin's Logos Christology and his theophany readings are reception (historically-interpreted material for the Old Testament passages), not asserted as those texts' plain meaning (A). His 'begotten by an act of will' and 'another God' language carries subordinationist tension relative to later Nicene terms. (D) Homoousios (325) and the later eternal-generation formulation are dated developments and must not be read back into Justin as if he taught them in those terms. No passageId is asserted pending inventory freeze.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "gen-3-15"
+      ],
       "dateLabel": "c. AD 155–160",
       "entryKind": "father",
       "order": 1,
       "passageIds": [
-        "prov-8-22-31"
+        "prov-8-22-31",
+        "isa-52-13-53-12",
+        "dan-7-13-14",
+        "isa-7-14",
+        "gen-49-10",
+        "christology-mic-5-2",
+        "ps-22",
+        "luke-1-26-38",
+        "ps-110-1-4",
+        "col-1-15-17"
       ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Justin introduces Wisdom speaking by Solomon and quotes the Proverbs 8 speech in its LXX form through the frozen 8:22-31 span (and beyond). Explicit quotation/treatment in the quoted chapter itself.",
+          "evidenceLocator": "Dialogue ch. 61, closing quotation (ed. footnote: Prov. viii. 21 ff.)",
+          "linkStatus": "asserted",
+          "passageId": "prov-8-22-31",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Explicit quotation of the Isaiah servant passage, including the suffering material of Isaiah 53, applied to Christ. Element-level: the quoted portion inside the frozen range, not a verse-by-verse exposition of 52:13-53:12.",
+          "evidenceLocator": "Dialogue with Trypho ch. 13",
+          "linkStatus": "asserted",
+          "passageId": "isa-52-13-53-12",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit quotation of Daniel 7 including the Son of Man coming with the clouds and receiving dominion (vv. 13-14 element).",
+          "evidenceLocator": "Dialogue with Trypho ch. 31",
+          "linkStatus": "asserted",
+          "passageId": "dan-7-13-14",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit quotation and discussion of the virgin-conceive / Immanuel sign as fulfilled in Christ.",
+          "evidenceLocator": "Dialogue with Trypho ch. 43 (also chs. 66-71, 84)",
+          "linkStatus": "asserted",
+          "passageId": "isa-7-14",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit quotation of Jacob's Judah blessing including the ruler/sceptre element of v. 10.",
+          "evidenceLocator": "Dialogue with Trypho ch. 52",
+          "linkStatus": "asserted",
+          "passageId": "gen-49-10",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit quotation of the Bethlehem ruler prophecy (in a Matthew-like form) applied to Christ's birth.",
+          "evidenceLocator": "Dialogue with Trypho ch. 78",
+          "linkStatus": "asserted",
+          "passageId": "christology-mic-5-2",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Justin repeats and expounds the whole of Psalm 22 as spoken of Christ; ch. 95 already treats the pierced hands/feet and garments/lots element.",
+          "evidenceLocator": "Dialogue with Trypho chs. 98-104 (also ch. 95)",
+          "linkStatus": "asserted",
+          "passageId": "ps-22",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit recounting of Gabriel's announcement: Spirit/power overshadowing, the holy thing called Son of God, and Mary's reply (vv. 35, 38 elements).",
+          "evidenceLocator": "Dialogue with Trypho ch. 100",
+          "linkStatus": "asserted",
+          "passageId": "luke-1-26-38",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Ch. 63 explicitly quotes the sworn priest-forever oath (v. 4, inside frozen segments 110:1 and 110:4); ch. 83 quotes the sit-at-my-right-hand oracle (v. 1) against a Hezekiah reading. Psalm 110:3 and 110:6 material in the same chapters is outside the frozen segments and is not asserted.",
+          "evidenceLocator": "Dialogue with Trypho ch. 63; ch. 83",
+          "linkStatus": "asserted",
+          "passageId": "ps-110-1-4",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Distinctive first-begotten-of-all-creation language applied to the incarnate Son (ch. 84: first-begotten of all creation incarnate by the Virgin; ch. 85: first-born of every creature). Element-level (v. 15); no exposition of vv. 16-17 is claimed.",
+          "evidenceLocator": "Dialogue with Trypho chs. 84-85",
+          "linkStatus": "asserted",
+          "passageId": "col-1-15-17",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Strong Eve/Mary treatment: disobedience proceeding from the serpent destroyed through the virgin birth, but no explicit Genesis 3:15 seed/head/heel quotation verified. Candidate, not asserted.",
+          "evidenceLocator": "Dialogue with Trypho ch. 100",
+          "linkStatus": "candidate-only",
+          "passageId": "gen-3-15",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-christology-fathers-justin-martyr-001"
+      "ver-christology-fathers-justin-martyr-001",
+      "ver-christology-father-links-justin-martyr-001"
     ],
     "workId": "justin-martyr-dialogue-with-trypho"
   },
@@ -88,16 +210,173 @@
     "relationshipToDoctrine": "(C) Recapitulation is Irenaeus's historical reading and summary of the Adam–Christ pattern, not a statement of any single biblical text (A). (D) Later atonement-model taxonomies and Chalcedonian nature/person vocabulary are dated formulations and must not be projected back onto the second century. No passageId is asserted pending inventory freeze, though III.18 demonstrably treats Adam–Christ and virgin-birth material (see batch note).",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "rom-5-6-11",
+        "1-cor-15-20-23"
+      ],
       "dateLabel": "c. AD 175–185",
       "entryKind": "father",
       "order": 2,
       "passageIds": [
-        "1-cor-15-3-8"
+        "1-cor-15-3-8",
+        "phil-2-6-11",
+        "gen-3-15",
+        "matt-4-1-11",
+        "isa-7-14",
+        "matt-1-18-25",
+        "luke-1-26-38",
+        "john-1-1-3",
+        "john-1-14",
+        "christology-gal-4-4",
+        "isa-52-13-53-12",
+        "acts-2-25-32",
+        "acts-2-33-36",
+        "ps-110-1-4",
+        "luke-4-16-21",
+        "isa-9-6-7",
+        "dan-7-13-14"
       ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Explicit citation introduced as Paul writing to the Corinthians: Christ died for sins, was buried, and rose on the third day, according to the Scriptures (1 Cor. 15:3-4, inside frozen 15:3-8), used to prove Paul knew no other Christ. Assert on vv. 3-4 element; vv. 5-8 appearances are not treated here.",
+          "evidenceLocator": "Against Heresies III.18.3 (same chapter; batch note's III.18.2 is off by one section)",
+          "linkStatus": "asserted",
+          "passageId": "1-cor-15-3-8",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "PROMOTED from candidate under whole-work rule: explicit quotation of the obedience-unto-death, even death on a cross, element (v. 8). Prior near-location check of III.18 found no Philippians 2 citation there; the whole work does quote it.",
+          "evidenceLocator": "Against Heresies V.16.3 (also III.12, IV.24)",
+          "linkStatus": "asserted",
+          "passageId": "phil-2-6-11",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit quotation of the enmity / seed / head-and-heel oracle, read as the virgin-born seed keeping watch for the serpent's head.",
+          "evidenceLocator": "Against Heresies V.21.1 (also III.23.7, IV.40.3)",
+          "linkStatus": "asserted",
+          "passageId": "gen-3-15",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit treatment of the wilderness temptation: forty-day fast, stones-to-bread and pinnacle challenges answered from the Law, as recapitulation of Adam's defeat.",
+          "evidenceLocator": "Against Heresies V.21.2-3",
+          "linkStatus": "asserted",
+          "passageId": "matt-4-1-11",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit defence of the Septuagint virgin reading of Isaiah 7:14 against Theodotion, Aquila, Ebionites and Jewish interpreters.",
+          "evidenceLocator": "Against Heresies III.21.1-2",
+          "linkStatus": "asserted",
+          "passageId": "isa-7-14",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit citation: Mary found with child of the Holy Spirit before Joseph came together with her (v. 18), and the angel's word to Joseph citing Isaiah's virgin sign (v. 23 element).",
+          "evidenceLocator": "Against Heresies III.21.2",
+          "linkStatus": "asserted",
+          "passageId": "matt-1-18-25",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit citation of Gabriel's word: Holy Spirit coming upon Mary, power of the Highest overshadowing, the holy thing born of her called Son of God (v. 35 element).",
+          "evidenceLocator": "Against Heresies III.21.2",
+          "linkStatus": "asserted",
+          "passageId": "luke-1-26-38",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit quotation of the Johannine prologue opening: Word in the beginning, with God, was God; all things made by him.",
+          "evidenceLocator": "Against Heresies III.11.1",
+          "linkStatus": "asserted",
+          "passageId": "john-1-1-3",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit statement that the Word through whom all things were made was made flesh and dwelt among us (v. 14 element).",
+          "evidenceLocator": "Against Heresies III.11.2",
+          "linkStatus": "asserted",
+          "passageId": "john-1-14",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Distinctive sent-Son / made-of-a-woman treatment in the recapitulation argument: the enemy is justly vanquished only by a man born of a woman, as the apostle says in Galatians. Element-level (born-of-woman); fullness-of-time/under-law clauses are not separately expounded here.",
+          "evidenceLocator": "Against Heresies V.21.1",
+          "linkStatus": "asserted",
+          "passageId": "christology-gal-4-4",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit quotation via Philip and the Ethiopian eunuch: led as a sheep to slaughter, lamb dumb before the shearer, life taken from the earth (vv. 7-8 element), declared fulfilled in Jesus.",
+          "evidenceLocator": "Against Heresies III.12.8 (also IV.23.2)",
+          "linkStatus": "asserted",
+          "passageId": "isa-52-13-53-12",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit quotation of Peter's Pentecost sermon: David foresaw the Lord, flesh resting in hope, soul not left in hell, Holy One not seeing corruption; David dead and buried, foreseeing Christ's resurrection.",
+          "evidenceLocator": "Against Heresies III.12.2",
+          "linkStatus": "asserted",
+          "passageId": "acts-2-25-32",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Same quotation continues: exalted by God's right hand, receiving and shedding forth the promised Spirit; God made the crucified Jesus both Lord and Christ (vv. 33, 36 elements).",
+          "evidenceLocator": "Against Heresies III.12.2",
+          "linkStatus": "asserted",
+          "passageId": "acts-2-33-36",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit quotation inside Peter's sermon: the Lord said to my Lord, sit on my right hand until foes are made a footstool (v. 1, inside frozen segments).",
+          "evidenceLocator": "Against Heresies III.12.2 (in Acts 2 quotation)",
+          "linkStatus": "asserted",
+          "passageId": "ps-110-1-4",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit treatment: the Lord read Isaiah's anointed-to-preach-good-news prophecy and declared the Scripture fulfilled in their ears (vv. 18, 21 elements). Irenaeus mislocates the reading at Capernaum; the distinctive Luke 4 elements are nonetheless unmistakable.",
+          "evidenceLocator": "Against Heresies IV.23.1",
+          "linkStatus": "asserted",
+          "passageId": "luke-4-16-21",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Distinctive catalogue of scriptural titles for Christ including Wonderful, Counsellor, Mighty God (Isaiah 9:6 element). Element-level; vv. 6-7 government/throne material is not separately expounded.",
+          "evidenceLocator": "Against Heresies III.19.2",
+          "linkStatus": "asserted",
+          "passageId": "isa-9-6-7",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Same catalogue: coming on the clouds as Judge of all men (Daniel 7:13 element).",
+          "evidenceLocator": "Against Heresies III.19.2",
+          "linkStatus": "asserted",
+          "passageId": "dan-7-13-14",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit Romans 5 treatment exists but cites vv. 14/19 (disobedience/obedience, many made sinners/justified), outside frozen 5:6-11. Thematic for the frozen range only. Candidate, not asserted.",
+          "evidenceLocator": "Against Heresies III.18.7; III.21.10",
+          "linkStatus": "candidate-only",
+          "passageId": "rom-5-6-11",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Resurrection-as-beginning/recapitulation themes verified, but no explicit 1 Cor. 15:20-23 firstfruits citation with pinpoint locator verified in targeted search. Candidate, not asserted.",
+          "evidenceLocator": "Against Heresies Book III/V resurrection material (no pinpoint verified)",
+          "linkStatus": "candidate-only",
+          "passageId": "1-cor-15-20-23",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-christology-fathers-irenaeus-001"
+      "ver-christology-fathers-irenaeus-001",
+      "ver-christology-father-links-irenaeus-001"
     ],
     "workId": "irenaeus-against-heresies"
   },
@@ -122,6 +401,7 @@
     "relationshipToDoctrine": "(C) Tertullian's two-substances/one-person language is his historical formulation in Latin, forged against modalist dissent, not a biblical text's own wording (A). (D) It anticipates but is not identical to Chalcedon (451): his substantia/persona terms, and his wider subordinationist-sounding statements about the Son's derivation, belong to his own early-third-century frame and must not be renamed as the later formulation without dating. No passageId is asserted pending inventory freeze.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [],
       "dateLabel": "c. AD 213",
       "entryKind": "father",
       "order": 3,
@@ -130,12 +410,91 @@
         "luke-1-26-38",
         "john-1-1-3",
         "john-1-14",
-        "1tim-2-5"
+        "1tim-2-5",
+        "ps-110-1-4",
+        "phil-2-6-11",
+        "col-1-15-17",
+        "prov-8-22-31",
+        "matt-4-1-11"
       ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Explicit citation of the Emmanuel name/interpretation (Matt. 1:23, inside frozen 1:18-25), argued to belong to the Spirit/Word conceived by the virgin, not to flesh as such. Assert on v. 23 element only.",
+          "evidenceLocator": "Against Praxeas ch. 27, opening argument (ed. footnote: Matt. i. 23)",
+          "linkStatus": "asserted",
+          "passageId": "matt-1-18-25",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Explicit citation, twice, of the angel's announcement that the holy thing born of Mary would be called Son of God (Luke 1:35, inside frozen 1:26-38): first as the opponents' proof, then in Tertullian's own distribution of Son of God/Son of Man appellations. Assert on v. 35 element.",
+          "evidenceLocator": "Against Praxeas ch. 27, opening and closing argument (ed. footnotes: Luke i. 35, twice)",
+          "linkStatus": "asserted",
+          "passageId": "luke-1-26-38",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Explicit fragment citation of John 1:1's closing clause (the Word was God), set against 'God is a Spirit' / 'Spirit of God' to distinguish Word-of-God language. Partial only: v. 1 clause, no treatment of vv. 2-3. Assert as element-level link with that caveat.",
+          "evidenceLocator": "Against Praxeas ch. 27, final sentence",
+          "linkStatus": "asserted",
+          "passageId": "john-1-1-3",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "The chapter's governing question is how the Word became flesh - by transfiguration/change of substance or by really clothing himself in flesh. That is explicit, sustained treatment of the John 1:14 element (phrase-level; the dwelling/glory clauses of v. 14 are not expounded).",
+          "evidenceLocator": "Against Praxeas ch. 27, central inquiry (repeated)",
+          "linkStatus": "asserted",
+          "passageId": "john-1-14",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Explicit citation: the apostle calls him Mediator between God and men (1 Tim. 2:5), said to affirm his participation in both substances. In the quoted chapter itself.",
+          "evidenceLocator": "Against Praxeas ch. 27, closing argument (ed. footnote: 1 Tim. ii. 5)",
+          "linkStatus": "asserted",
+          "passageId": "1tim-2-5",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Explicit quotation: the Spirit speaking in third person of Father and Son, sit on my right hand until enemies are made a footstool (v. 1, inside frozen segments).",
+          "evidenceLocator": "Against Praxeas ch. 11 (also ch. 4)",
+          "linkStatus": "asserted",
+          "passageId": "ps-110-1-4",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit quotation: being in the form of God, he thought it not robbery to be equal with God (v. 6 element), argued as real form/substance, not mere attribute.",
+          "evidenceLocator": "Against Praxeas ch. 7",
+          "linkStatus": "asserted",
+          "passageId": "phil-2-6-11",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Distinctive first-begotten treatment: proceeding from the Father he became his first-begotten Son, begotten before all things (v. 15 element; editorial reference Col. 1:15).",
+          "evidenceLocator": "Against Praxeas ch. 7",
+          "linkStatus": "asserted",
+          "passageId": "col-1-15-17",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit quotation of Wisdom: Lord formed/created me as beginning of his ways; before the hills he begot me; when he prepared heaven I was present (vv. 22, 25, 27 elements inside frozen range).",
+          "evidenceLocator": "Against Praxeas ch. 7",
+          "linkStatus": "asserted",
+          "passageId": "prov-8-22-31",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit citation of the temptation: devil approaching Christ as Son of God, stones-to-bread and cast-yourself-down challenges (vv. 3, 6 elements).",
+          "evidenceLocator": "Against Praxeas ch. 1",
+          "linkStatus": "asserted",
+          "passageId": "matt-4-1-11",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-christology-fathers-tertullian-001"
+      "ver-christology-fathers-tertullian-001",
+      "ver-christology-father-links-tertullian-001"
     ],
     "workId": "tertullian-against-praxeas"
   },
@@ -160,16 +519,77 @@
     "relationshipToDoctrine": "(C) Origen's account is historical interpretation, transmitted largely through Rufinus's Latin, not the plain meaning of the passages he treats asserted in this record's own voice (A). (D) Nicene homoousios, Chalcedonian two-natures language, and the later labels 'subordinationism' and 'Origenism' are dated formulations/judgments; his eternal-generation teaching and his subordinationist tensions must both be stated in his own terms before any later label is applied. No passageId is asserted pending inventory freeze.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "matt-1-18-25"
+      ],
       "dateLabel": "c. AD 220–230",
       "entryKind": "father",
       "order": 4,
       "passageIds": [
-        "col-1-15-17"
+        "col-1-15-17",
+        "heb-1-2-3-8-12",
+        "john-1-1-3",
+        "prov-8-22-31",
+        "phil-2-6-11",
+        "christology-john-17-5"
       ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Explicit treatment: Paul styles him first-born of every creature; he is image of the invisible God, in him all things visible/invisible were created, he is before all things and all things consist in him - Col. 1:15-17 element by element, framing the incarnation question of II.6.2. (Rufinus Latin transmission caveat already in entry.)",
+          "evidenceLocator": "De Principiis II.6.1 (section immediately preceding the quoted II.6.2)",
+          "linkStatus": "asserted",
+          "passageId": "col-1-15-17",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Explicit citation: Son as brightness of the Father's glory and express image of his person (Heb. 1:3, inside frozen segments 1:2-3 and 1:8-12). Hebrews 1:6 is outside the frozen segments and is not used. Rufinus-transmission caveat applies.",
+          "evidenceLocator": "De Principiis I.2.5 (Rufinus Latin)",
+          "linkStatus": "asserted",
+          "passageId": "heb-1-2-3-8-12",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit treatment of John defining the Word: God was the Word, and this was in the beginning with God (v. 1 element). Rufinus caveat.",
+          "evidenceLocator": "De Principiis I.2.3 (Rufinus Latin)",
+          "linkStatus": "asserted",
+          "passageId": "john-1-1-3",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit quotation of Solomon's Wisdom: Lord created me, beginning of his ways, founded before the ages, brought forth before hills (vv. 22-25), identified with the only-begotten Son. Rufinus caveat.",
+          "evidenceLocator": "De Principiis I.2.1-2 (Rufinus Latin)",
+          "linkStatus": "asserted",
+          "passageId": "prov-8-22-31",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Distinctive treatment: in glory with the Father before the world was, he divested/emptied himself, taking a servant's form, made obedient unto death, to teach obedience (vv. 7-8 elements). Rufinus caveat.",
+          "evidenceLocator": "De Principiis III.5.6 (Rufinus Latin)",
+          "linkStatus": "asserted",
+          "passageId": "phil-2-6-11",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Same locus: glory with the Father which he had before the world was (John 17:5 element). Rufinus caveat.",
+          "evidenceLocator": "De Principiis III.5.6 (Rufinus Latin)",
+          "linkStatus": "asserted",
+          "passageId": "christology-john-17-5",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Thematic: body born of a virgin and of the Holy Spirit in the apostolic-preaching summary; not distinctive to Matthew. Candidate, not asserted. Rufinus caveat.",
+          "evidenceLocator": "De Principiis Preface 4 (Rufinus Latin)",
+          "linkStatus": "candidate-only",
+          "passageId": "matt-1-18-25",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-christology-fathers-origen-001"
+      "ver-christology-fathers-origen-001",
+      "ver-christology-father-links-origen-001"
     ],
     "workId": "origen-de-principiis"
   },
@@ -194,16 +614,69 @@
     "relationshipToDoctrine": "(C) This is Athanasius's historical formulation of why the Word became flesh; the objective incarnation-and-death argument is Christology's primary home (the Salvation timeline records the same treatise for its application element). (D) Reading the treatise as a product of the Arian controversy, or its exchange language (§54) as a developed later deification system, depends on the disputed date and on later formulations, and must be dated rather than assumed. No passageId is asserted pending inventory freeze.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "matt-1-18-25"
+      ],
       "dateLabel": "c. AD 318–335 (date disputed)",
       "entryKind": "father",
       "order": 5,
       "passageIds": [
-        "heb-2-14-17"
+        "heb-2-14-17",
+        "isa-7-14",
+        "num-24-17",
+        "isa-52-13-53-12",
+        "ps-22"
       ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Explicit quotation at the end of §20.6 of the Heb. 2:14-15 element: bringing to nought the one who had the power of death, the devil, and delivering those held in bondage through fear of death. Inside frozen 2:14-17; vv. 16-17 are not treated in §20. Assert on vv. 14-15 element.",
+          "evidenceLocator": "On the Incarnation §20.6 (quoted section itself)",
+          "linkStatus": "asserted",
+          "passageId": "heb-2-14-17",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Explicit quotation: prophets foretold the Virgin wonder, virgin conceiving and bearing a son called Emmanuel, God with us. Attribution in the sentence is to the prophets/Isaiah; the Emmanuel gloss alone does not assert Matthew 1 (candidate there).",
+          "evidenceLocator": "On the Incarnation of the Word §33",
+          "linkStatus": "asserted",
+          "passageId": "isa-7-14",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit quotation of Moses: a star shall rise out of Jacob and a man out of Israel, breaking the captains of Moab (v. 17 element).",
+          "evidenceLocator": "On the Incarnation of the Word §33",
+          "linkStatus": "asserted",
+          "passageId": "num-24-17",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit extended quotation: dishonoured, bearing sins, wounded for sins, healed by his stripes; sheep gone astray, lamb silent before shearer; grave/burial and no deceit (vv. 3-10 elements).",
+          "evidenceLocator": "On the Incarnation of the Word §34",
+          "linkStatus": "asserted",
+          "passageId": "isa-52-13-53-12",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit quotation: pierced hands and feet, numbered bones, garments divided, lots cast for clothing, argued as cross prophecy. Element-level within whole-psalm frozen passage.",
+          "evidenceLocator": "On the Incarnation of the Word §35 (cf. §37)",
+          "linkStatus": "asserted",
+          "passageId": "ps-22",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Emmanuel/God-with-us gloss is attributed to the prophets/Isaiah in §33; Matthew 1:23 element ambiguous. Candidate; Isaiah 7:14 asserted instead.",
+          "evidenceLocator": "On the Incarnation of the Word §33",
+          "linkStatus": "candidate-only",
+          "passageId": "matt-1-18-25",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-christology-fathers-athanasius-001"
+      "ver-christology-fathers-athanasius-001",
+      "ver-christology-father-links-athanasius-001"
     ],
     "workId": "athanasius-on-the-incarnation"
   },
@@ -228,6 +701,11 @@
     "relationshipToDoctrine": "(C) Gregory's rule is his historical argument against Apollinarian dissent, recorded with that dissent stated in its own terms; it is not a biblical text's wording (A). (D) The completeness-of-humanity point as confessed at Constantinople (381, just before this letter) and later at Chalcedon (451), and the rule's later career as a free-standing axiom, are dated formulations; Gregory's letter (382) must not be described as quoting them. No passageId is asserted pending inventory freeze.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "luke-24-36-43",
+        "matt-1-18-25",
+        "luke-1-26-38"
+      ],
       "dateLabel": "c. AD 382",
       "entryKind": "father",
       "order": 6,
@@ -238,10 +716,67 @@
         "gal-3-13",
         "isa-52-13-53-12"
       ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "All things were made by Christ, said by synecdoche/union of names - explicit John 1:3 element.",
+          "evidenceLocator": "Ep. 101, anathema series (ed. footnote: John i. 3)",
+          "linkStatus": "asserted",
+          "passageId": "john-1-1-3",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Explicit treatment: opponents rely on the Word-made-flesh-and-dwelt-among-us passage to erase the human mind; Gregory replies flesh stands for whole man by synecdoche, and repeats the passage equating it with made-sin/curse language.",
+          "evidenceLocator": "Ep. 101, synecdoche argument, twice (ed. footnote: John i. 14)",
+          "linkStatus": "asserted",
+          "passageId": "john-1-14",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Explicit made-sin-for-us element. Note overlap: frozen 2cor-5-14-21 also contains v.21; recommend asserting exact 2cor-5-21 only, not both, unless parent wants both ids.",
+          "evidenceLocator": "Ep. 101, same sentence as second John 1:14 (ed. footnote: 2 Cor. v. 21)",
+          "linkStatus": "asserted",
+          "passageId": "2cor-5-21",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Explicit curse-for-us element, paired with 2 Cor. 5:21.",
+          "evidenceLocator": "Ep. 101, same sentence (ed. footnote: Gal. iii. 13)",
+          "linkStatus": "asserted",
+          "passageId": "gal-3-13",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Explicit bore-our-iniquities / took away sins element from Isaiah 53, inside frozen 52:13-53:12.",
+          "evidenceLocator": "Ep. 101, same sentence close (ed. footnote: Isa. liii. 7 LXX)",
+          "linkStatus": "asserted",
+          "passageId": "isa-52-13-53-12",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Thematic/allusive only at quoted location; see father-passage-link-verification-20261226.md unlinked-fathers notes.",
+          "linkStatus": "candidate-only",
+          "passageId": "luke-24-36-43",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Thematic/allusive only at quoted location; see father-passage-link-verification-20261226.md unlinked-fathers notes.",
+          "linkStatus": "candidate-only",
+          "passageId": "matt-1-18-25",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Thematic/allusive only at quoted location; see father-passage-link-verification-20261226.md unlinked-fathers notes.",
+          "linkStatus": "candidate-only",
+          "passageId": "luke-1-26-38",
+          "verification": "father-passage-link-verification-20261226"
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-christology-fathers-gregory-of-nazianzus-001"
+      "ver-christology-fathers-gregory-of-nazianzus-001",
+      "ver-christology-father-links-gregory-of-nazianzus-001"
     ],
     "workId": "gregory-of-nazianzus-epistle-101-to-cledonius"
   },
@@ -266,6 +801,10 @@
     "relationshipToDoctrine": "(C) Cyril's one-subject account and his defence of theotokos are historical interpretation against Nestorian dissent; the title is recorded here only as a Christological person-claim, with later Marian development excluded per scope §2. (D) Ephesus (431) approving his Second Letter, and Chalcedon's later two-natures settlement read through Cyril at Constantinople II (553), are dated formulations and must not be collapsed into Cyril's own spring-430 wording, including his 'one incarnate nature' idiom. No passageId is asserted pending inventory freeze.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "isa-7-14",
+        "matt-1-18-25"
+      ],
       "dateLabel": "Spring AD 430",
       "entryKind": "father",
       "order": 7,
@@ -273,12 +812,64 @@
         "christology-gal-4-4",
         "phil-2-6-11",
         "john-1-14",
-        "john-1-1-3"
+        "john-1-1-3",
+        "heb-1-2-3-8-12"
       ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Explicit, repeated: Paul says God sent forth his Son made of a woman, made under the law (Gal. 4:4); Cyril argues the sent one is the Word himself, against Nestorius's division.",
+          "evidenceLocator": "Tome II §2 (and Nestorius quotation in §1)",
+          "linkStatus": "asserted",
+          "passageId": "christology-gal-4-4",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Explicit emptying/servant-form element: he emptied himself, came down in servant's form and was made as we (Phil. 2:7 element), hence called Christ by anointing in respect of humanity.",
+          "evidenceLocator": "Tome II §2",
+          "linkStatus": "asserted",
+          "passageId": "phil-2-6-11",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Explicit made-flesh treatment: when he was made flesh he was made under the law, paying the didrachm though free by nature (John 1:14 element, phrase-level).",
+          "evidenceLocator": "Tome II §3",
+          "linkStatus": "asserted",
+          "passageId": "john-1-14",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Explicit fragment: truly God, for the Word was God, in human form (John 1:1 clause). Partial v.1 only.",
+          "evidenceLocator": "Tome II §4",
+          "linkStatus": "asserted",
+          "passageId": "john-1-1-3",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Thematic/allusive only at quoted location; see father-passage-link-verification-20261226.md unlinked-fathers notes.",
+          "linkStatus": "candidate-only",
+          "passageId": "isa-7-14",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Thematic/allusive only at quoted location; see father-passage-link-verification-20261226.md unlinked-fathers notes.",
+          "linkStatus": "candidate-only",
+          "passageId": "matt-1-18-25",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Distinctive image/brightness-of-the-Person element (Heb. 1:3, inside frozen segments). Hebrews 1:6 first-begotten-worship material later in Tome II is outside the frozen segments and is not asserted. Scope: Tome II targeted as a whole; other Tomes not exhaustively concordanced.",
+          "evidenceLocator": "Five Tomes Against Nestorius, Tome II §1 (Pusey LFC 47)",
+          "linkStatus": "asserted",
+          "passageId": "heb-1-2-3-8-12",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-christology-fathers-cyril-alexandria-001"
+      "ver-christology-fathers-cyril-alexandria-001",
+      "ver-christology-father-links-cyril-alexandria-001"
     ],
     "workId": "cyril-alexandria-five-tomes-against-nestorius"
   },
@@ -303,6 +894,10 @@
     "relationshipToDoctrine": "(C) Leo's Tome is a historical formulation against Eutychian dissent, not a biblical text's wording (A); embedded scriptural phrases elsewhere in §4 are Leo's cited text in this public-domain translation and are not quoted here. (D) Chalcedon's Definition (451), which received the Tome, is a separate dated formulation; Leo in 449 must not be described as teaching Chalcedon's four adverbs in their conciliar form. No passageId is asserted pending inventory freeze.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "matt-1-18-25",
+        "john-20-24-29"
+      ],
       "dateLabel": "AD 449",
       "entryKind": "father",
       "order": 8,
@@ -310,12 +905,114 @@
         "john-1-1-3",
         "john-1-14",
         "christology-gal-4-4",
-        "1tim-2-5"
+        "1tim-2-5",
+        "isa-7-14",
+        "isa-9-6-7",
+        "luke-1-26-38",
+        "phil-2-6-11",
+        "heb-2-14-17",
+        "luke-24-36-43",
+        "1john-4-2-3"
       ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Explicit quotation of John 1:1 (beginning/Word/with God/Was God) and John 1:3 (all things made through him, nothing made without him) as the God-side of the antitheses, in the quoted section itself. V. 2 not separately treated.",
+          "evidenceLocator": "Tome §4, God/man antithesis series",
+          "linkStatus": "asserted",
+          "passageId": "john-1-1-3",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Explicit quotation of John 1:14 (Word became flesh and dwelt among us) as the man-side counterpart to John 1:1/3, in the quoted section; same element also in §2 and §6.",
+          "evidenceLocator": "Tome §4, God/man antithesis series (also §2 and §6)",
+          "linkStatus": "asserted",
+          "passageId": "john-1-14",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Explicit quotation of Gal. 4:4 element (made of a woman, made under the law) paired against John 1:3, in the quoted section itself.",
+          "evidenceLocator": "Tome §4, God/man antithesis series",
+          "linkStatus": "asserted",
+          "passageId": "christology-gal-4-4",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Explicit citation in §3: one and the same Mediator between God and men, the man Christ Jesus (1 Tim. 2:5), who could die with the one nature and not die with the other. Adjacent-section, same argument; assert with §3 locator, not §4.",
+          "evidenceLocator": "Tome §3 (section immediately preceding quoted §4; batch note's §4 locator should be corrected to §3)",
+          "linkStatus": "asserted",
+          "passageId": "1tim-2-5",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Explicit citation of Isaiah's virgin-conceive / Immanuel element in the two-natures argument.",
+          "evidenceLocator": "Letter 28 (Tome to Flavian) §2",
+          "linkStatus": "asserted",
+          "passageId": "isa-7-14",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit citation of the child-born / son-given element (Isaiah 9:6, LXX form). Element-level; v. 7 throne material not separately expounded.",
+          "evidenceLocator": "Letter 28 (Tome to Flavian) §2",
+          "linkStatus": "asserted",
+          "passageId": "isa-9-6-7",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit citation of the angel's announcement to Mary: Holy Spirit coming upon her, power of the Highest overshadowing (v. 35 element).",
+          "evidenceLocator": "Letter 28 (Tome to Flavian) §2",
+          "linkStatus": "asserted",
+          "passageId": "luke-1-26-38",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Distinctive form-of-God / form-of-a-slave and emptying treatment structuring the Tome's two-natures argument (vv. 6-7 elements).",
+          "evidenceLocator": "Letter 28 (Tome to Flavian) §§3-4",
+          "linkStatus": "asserted",
+          "passageId": "phil-2-6-11",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Distinctive paraphrastic treatment: devil possessing the power of death vanquished through the assumed mortal nature (v. 14 element). Flagged paraphrase, not citation formula.",
+          "evidenceLocator": "Letter 28 (Tome to Flavian) §2",
+          "linkStatus": "asserted",
+          "passageId": "heb-2-14-17",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Distinctive resurrection-appearance treatment: flesh-and-bones handling, eating and dwelling with disciples after the resurrection (vv. 39-43 elements).",
+          "evidenceLocator": "Letter 28 (Tome to Flavian) §5",
+          "linkStatus": "asserted",
+          "passageId": "luke-24-36-43",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit citation of the confession that Jesus Christ has come in the flesh (v. 2 element).",
+          "evidenceLocator": "Letter 28 (Tome to Flavian) §5",
+          "linkStatus": "asserted",
+          "passageId": "1john-4-2-3",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Immanuel gloss attributed to Isaiah; Matthew element ambiguous/thematic. Candidate, not asserted.",
+          "evidenceLocator": "Letter 28 (Tome to Flavian) §2",
+          "linkStatus": "candidate-only",
+          "passageId": "matt-1-18-25",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Doors-shut and wound/nail-marks material conflates John 20 appearance scenes and does not name Thomas. Candidate, not asserted.",
+          "evidenceLocator": "Letter 28 (Tome to Flavian) §5",
+          "linkStatus": "candidate-only",
+          "passageId": "john-20-24-29",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-christology-fathers-leo-i-001"
+      "ver-christology-fathers-leo-i-001",
+      "ver-christology-father-links-leo-i-001"
     ],
     "workId": "leo-i-letter-28-tome-to-flavian"
   },
@@ -332,14 +1029,37 @@
     "relationshipToDoctrine": "(C) Maximus's two-wills argument is historical interpretation against monothelite dissent, summarised here in own words because no public-domain English wording was verified; nothing in quotation marks is attributed to him. (D) Constantinople III (680–681) confessing two wills and two energies is a later, dated formulation after his death and must not be projected back as his own conciliar claim. No passageId is asserted pending inventory freeze, though the Gethsemane prayer is the demonstrable exegetical battleground (see batch note).",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "heb-4-15"
+      ],
       "dateLabel": "AD 645 (Disputation with Pyrrhus)",
       "entryKind": "father",
       "order": 9,
-      "passageIds": [],
+      "passageIds": [
+        "john-1-14"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Own-words summary from the Greek read (no verified public-domain English quotation reproduced; quote remains null): God the Word truly became flesh, rationally and intellectually animated, in the two-natures/two-wills argument (v. 14 element). Gethsemane material (Matt. 26:39 / Luke 22:42) is not a frozen passage and asserts nothing here.",
+          "evidenceLocator": "Disputation with Pyrrhus, PG 91:303-304 approx. (Greek)",
+          "linkStatus": "asserted",
+          "passageId": "john-1-14",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Thematic sinless/complete-humanity and Gethsemane material; no explicit Hebrews 4:15 tempted-yet-without-sin citation verified in the Disputation. Ambigua is other-work and no verified frozen-passage locator was found there. Candidate, not asserted.",
+          "evidenceLocator": "Disputation with Pyrrhus (whole-work targeted search)",
+          "linkStatus": "candidate-only",
+          "passageId": "heb-4-15",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-christology-fathers-maximus-the-confessor-001"
+      "ver-christology-fathers-maximus-the-confessor-001",
+      "ver-christology-father-links-maximus-the-confessor-001"
     ],
     "workId": "maximus-the-confessor-disputation-with-pyrrhus"
   },
@@ -364,17 +1084,93 @@
     "relationshipToDoctrine": "(C) John's exposition is a historical synthesis of earlier fathers and councils, not a biblical text's wording (A) and not an independent eighth-century innovation claim. (D) His subsistence/nature distinctions systematise Chalcedon (451) and Constantinople III (680–681) after the fact; that systematisation is itself dated and must not be read back into the earlier writers he summarises. No passageId is asserted pending inventory freeze.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "ps-110-1-4",
+        "heb-4-15"
+      ],
       "dateLabel": "c. AD 730s–740s",
       "entryKind": "father",
       "order": 10,
       "passageIds": [
         "christology-gal-4-4",
-        "john-1-14"
+        "john-1-14",
+        "luke-1-26-38",
+        "matt-1-18-25",
+        "luke-24-36-43",
+        "acts-1-9-11",
+        "isa-7-14"
       ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Explicit Gal. 4:4 elements in the quote's own paragraph: man born of woman at full time, like us / above us. (Gal. 4:4 is quoted expressly in III.12, outside near scope; III.7 itself carries the distinctive born-of-woman/full-time elements.)",
+          "evidenceLocator": "III.7, two-generations paragraph (quoted paragraph itself)",
+          "linkStatus": "asserted",
+          "passageId": "christology-gal-4-4",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Explicit: the Word was made flesh and did not abandon his immateriality; became wholly flesh, remained wholly uncircumscribed (John 1:14 element). Also became-flesh language earlier in chapter.",
+          "evidenceLocator": "III.7, following paragraph",
+          "linkStatus": "asserted",
+          "passageId": "john-1-14",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "PROMOTED from candidate under whole-work rule: explicit quotation of Gabriel's announcement, Mary's question, Spirit/power overshadowing and holy thing called Son of God, and her assent.",
+          "evidenceLocator": "An Exact Exposition of the Orthodox Faith III.2",
+          "linkStatus": "asserted",
+          "passageId": "luke-1-26-38",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit citation in the same chapter: he shall save his people from their sins, hence Jesus interpreted Saviour (v. 21 element).",
+          "evidenceLocator": "An Exact Exposition of the Orthodox Faith III.2",
+          "linkStatus": "asserted",
+          "passageId": "matt-1-18-25",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit treatment: he tasted food after the resurrection, not from natural hunger but to convince of the resurrection's reality and same flesh (v. 43 element).",
+          "evidenceLocator": "An Exact Exposition of the Orthodox Faith IV.1",
+          "linkStatus": "asserted",
+          "passageId": "luke-24-36-43",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit citation: he shall so come again in like manner as ye have seen him go into heaven (v. 11 element), on ascent/descent as energies of the circumscribed body.",
+          "evidenceLocator": "An Exact Exposition of the Orthodox Faith IV.1",
+          "linkStatus": "asserted",
+          "passageId": "acts-1-9-11",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit quotation of Isaiah's virgin-conceive / Emmanuel prophecy in the genealogy and Mother of God chapter.",
+          "evidenceLocator": "An Exact Exposition of the Orthodox Faith IV.14",
+          "linkStatus": "asserted",
+          "passageId": "isa-7-14",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Thematic session treatment (right hand as glory/honour of Godhead, flesh sharing glory) without verified Psalm 110:1/4 citation in targeted search. Candidate, not asserted.",
+          "evidenceLocator": "An Exact Exposition of the Orthodox Faith IV.2",
+          "linkStatus": "candidate-only",
+          "passageId": "ps-110-1-4",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Thematic: whole man assumed save sin, blameless passions, devil's assault from without repulsed; no explicit Hebrews 4:15 citation verified. Candidate, not asserted.",
+          "evidenceLocator": "An Exact Exposition of the Orthodox Faith III.20 (also III.14, III.18)",
+          "linkStatus": "candidate-only",
+          "passageId": "heb-4-15",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-christology-fathers-john-of-damascus-001"
+      "ver-christology-fathers-john-of-damascus-001",
+      "ver-christology-father-links-john-of-damascus-001"
     ],
     "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
   },
@@ -399,14 +1195,53 @@
     "relationshipToDoctrine": "(C) Anselm's satisfaction argument is his historical formulation of the objective work; it is not a biblical text's wording (A). (D) 'Satisfaction theory' and 'penal substitution' as named atonement models are later taxonomic labels, dated; Anselm's category is honour restored, with satisfaction and punishment as alternatives, and must not be renamed as a later system without that dating. No passageId is asserted pending inventory freeze.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "christology-gal-4-4",
+        "luke-1-26-38"
+      ],
       "dateLabel": "AD 1098",
       "entryKind": "father",
       "order": 11,
-      "passageIds": [],
+      "passageIds": [
+        "phil-2-6-11",
+        "heb-5-7-9"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Explicit treatment: humbling and obedience to death on the cross, followed by exaltation and the name above every name (vv. 8-9 elements), in the fittingness argument for the God-man's death. Anselm is no longer unlinked under the whole-work rule.",
+          "evidenceLocator": "Cur Deus Homo I.8-I.9",
+          "linkStatus": "asserted",
+          "passageId": "phil-2-6-11",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit treatment of learning obedience through suffering (v. 8 element).",
+          "evidenceLocator": "Cur Deus Homo I.8-I.9",
+          "linkStatus": "asserted",
+          "passageId": "heb-5-7-9",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Thematic born-of-woman fittingness without explicit sent/fullness-of-time/under-law citation. Candidate, not asserted.",
+          "evidenceLocator": "Cur Deus Homo I.3, II.8",
+          "linkStatus": "candidate-only",
+          "passageId": "christology-gal-4-4",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Thematic virgin-birth fittingness, not distinctive to Luke's annunciation. Candidate, not asserted.",
+          "evidenceLocator": "Cur Deus Homo II.8",
+          "linkStatus": "candidate-only",
+          "passageId": "luke-1-26-38",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-christology-fathers-anselm-of-canterbury-001"
+      "ver-christology-fathers-anselm-of-canterbury-001",
+      "ver-christology-father-links-anselm-of-canterbury-001"
     ],
     "workId": "anselm-of-canterbury-cur-deus-homo"
   },
@@ -431,16 +1266,93 @@
     "relationshipToDoctrine": "(C) Aquinas's account is a historical formulation, and (D) explicitly a later formulation relative to the biblical texts and the councils: 'hypostatic union' in his technical sense, 'suppositum', and 'grace of union' are dated thirteenth-century terms and must never be described as what the passages themselves teach (A) or as Chalcedon's own wording. No passageId is asserted pending inventory freeze.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "heb-7-23-28"
+      ],
       "dateLabel": "AD 1265–1274 (Part III, 1272–1273)",
       "entryKind": "father",
       "order": 12,
       "passageIds": [
-        "phil-2-6-11"
+        "phil-2-6-11",
+        "isa-7-14",
+        "christology-gal-4-4",
+        "isa-52-13-53-12",
+        "ps-110-1-4",
+        "matt-4-1-11",
+        "1-cor-15-20-23",
+        "heb-1-2-3-8-12"
       ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Explicit citation by reference (Philippians 2:7, habit/found as man) raising the accidental-union objection, then answered in Reply 1 via Damascene on the garment/habit likeness. Assert, noting locus is objection/reply, not the respondeo, and element is v. 7 only.",
+          "evidenceLocator": "ST III q.2 a.6, Objection 1 and Reply to Objection 1",
+          "linkStatus": "asserted",
+          "passageId": "phil-2-6-11",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Explicit citation: behold a virgin shall conceive, with fourfold fittingness argument for virginal conception. Later-formulation dating discipline preserved.",
+          "evidenceLocator": "Summa Theologiae III q.28 a.1, sed contra and respondeo",
+          "linkStatus": "asserted",
+          "passageId": "isa-7-14",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit citation of Galatians 4:4 (made/born of a woman element) for flesh taken from a woman.",
+          "evidenceLocator": "Summa Theologiae III q.31 a.4, sed contra and respondeo",
+          "linkStatus": "asserted",
+          "passageId": "christology-gal-4-4",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit citations: offered because it was his own will (v. 7 element, in objection, answered on necessity) and reputed with the wicked (v. 12, sed contra on crucifixion with thieves). Loci flagged objection/sed contra.",
+          "evidenceLocator": "Summa Theologiae III q.46 a.1 obj.2; q.46 a.11 sed contra",
+          "linkStatus": "asserted",
+          "passageId": "isa-52-13-53-12",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit citation of the sworn priest-forever oath after Melchizedek's order (v. 4, inside frozen segments).",
+          "evidenceLocator": "Summa Theologiae III q.22 a.6, sed contra",
+          "linkStatus": "asserted",
+          "passageId": "ps-110-1-4",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit citation: Jesus led by the Spirit into the desert to be tempted by the devil (v. 1), with forty-day fast and hunger (vv. 2-3) in replies.",
+          "evidenceLocator": "Summa Theologiae III q.41 a.1, sed contra and respondeo",
+          "linkStatus": "asserted",
+          "passageId": "matt-4-1-11",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit citation: Christ risen, first-fruits of them that sleep; by man came death, by man resurrection of the dead (vv. 20-21).",
+          "evidenceLocator": "Summa Theologiae III q.53 a.3 sed contra; q.56 a.1 respondeo",
+          "linkStatus": "asserted",
+          "passageId": "1-cor-15-20-23",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit reference to sitting on the right hand on high (Heb. 1:3 element, inside frozen segments), in objection answered by the respondeo on session proper to Christ. Hebrews 1:13 material in the same article is outside the frozen segments.",
+          "evidenceLocator": "Summa Theologiae III q.58 a.4 obj.1 (Heb. 1:3)",
+          "linkStatus": "asserted",
+          "passageId": "heb-1-2-3-8-12",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Priesthood-eternity and Melchizedek treatment cites Heb. 7:2-3, 7:14 and Ps. 110:4, outside frozen 7:23-28; no explicit vv. 23-28 / v. 25 intercession citation verified in targeted ST III search. Candidate, not asserted.",
+          "evidenceLocator": "Summa Theologiae III q.22 a.5-a.6",
+          "linkStatus": "candidate-only",
+          "passageId": "heb-7-23-28",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-christology-fathers-thomas-aquinas-001"
+      "ver-christology-fathers-thomas-aquinas-001",
+      "ver-christology-father-links-thomas-aquinas-001"
     ],
     "workId": "thomas-aquinas-summa-theologiae"
   },
@@ -465,16 +1377,149 @@
     "relationshipToDoctrine": "(C) Calvin's readings are reception, and (D) the prophet/priest/king scheme (munus triplex) as an organising system is a later formulation, dated to Calvin and his successors (Westminster Confession ch. VIII, 1646, is a further dated formulation); it must never be projected back onto the biblical passages (A) or onto earlier fathers as their scheme, and Socinian dissent from the Mediator's deity stands as the contemporary counter-reading. No passageId is asserted pending inventory freeze.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "luke-4-16-21",
+        "heb-7-23-28"
+      ],
       "dateLabel": "AD 1559",
       "entryKind": "father",
       "order": 13,
       "passageIds": [
-        "ps-110-1-4"
+        "ps-110-1-4",
+        "john-1-14",
+        "christology-john-8-58",
+        "col-1-15-17",
+        "christology-john-17-5",
+        "acts-20-28",
+        "1tim-2-5",
+        "heb-4-15",
+        "rom-5-6-11",
+        "gal-3-13",
+        "isa-52-13-53-12",
+        "phil-2-6-11",
+        "heb-1-2-3-8-12",
+        "john-1-1-3"
       ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "No explicit Luke 4 citation in II.15. Calvin quotes the Isaiah anointing-to-preach text (Isa. 61:1-2; CCEL reference misprints Is. 60:1,2) for the prophetic office, without citing Luke's Nazareth reading (Luke 4:16-21). The link is thematic via the Isaiah source text only. Retain candidate/thematic, do not assert.",
+          "evidenceLocator": "Institutes II.15.2 (whole ch. 15 checked)",
+          "linkStatus": "candidate-only",
+          "passageId": "luke-4-16-21",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Explicit citations of both frozen verses in the quoted chapter: Ps. 110:1 (sit at my right hand) for the kingly office in §3, and Ps. 110:4 (priest for ever after Melchizedek, by oath) for the priestly office in §6. Exactly the frozen vv. 1,4 pair. (Ps. 110:6 in §5 is outside the frozen pair.)",
+          "evidenceLocator": "Institutes II.15.3 (Ps. 110:1) and II.15.6 (Ps. 110:4)",
+          "linkStatus": "asserted",
+          "passageId": "ps-110-1-4",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Only a broad range reference: the apostle discourses at length in Hebrews from the seventh almost to the end of the tenth chapter on priesthood/sacrifice. No citation or treatment isolating Heb. 7:23-28 (permanence, intercession, sinless high priest). Explicit Hebrews 7-10 invocation, but not explicit treatment of the frozen passage. Retain candidate/thematic, do not assert.",
+          "evidenceLocator": "Institutes II.15.6 (whole ch. 15 checked)",
+          "linkStatus": "candidate-only",
+          "passageId": "heb-7-23-28",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Explicit treatment: Word made flesh not by transmutation or confusion but by choosing the Virgin's womb as temple; Son of God became Son of man by unity of person.",
+          "evidenceLocator": "Institutes II.14.1",
+          "linkStatus": "asserted",
+          "passageId": "john-1-14",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit citation: before Abraham was, I am, as inapplicable to humanity and ascribed to the Mediator's person.",
+          "evidenceLocator": "Institutes II.14.2",
+          "linkStatus": "asserted",
+          "passageId": "christology-john-8-58",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit citation: first-born of every creature, before all things, by him all things consist (vv. 15, 17).",
+          "evidenceLocator": "Institutes II.14.2",
+          "linkStatus": "asserted",
+          "passageId": "col-1-15-17",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit treatment of glory had with the Father, in the two-natures proof catalogue (v. 5 element).",
+          "evidenceLocator": "Institutes II.14.2",
+          "linkStatus": "asserted",
+          "passageId": "christology-john-17-5",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit citation in communication-of-properties argument: God purchased the Church with his own blood (v. 28 element).",
+          "evidenceLocator": "Institutes II.14.2",
+          "linkStatus": "asserted",
+          "passageId": "acts-20-28",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit citation: one Mediator between God and man, the man Christ Jesus, with argument why Paul expressly calls him man.",
+          "evidenceLocator": "Institutes II.12.1",
+          "linkStatus": "asserted",
+          "passageId": "1tim-2-5",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit citation in same section: high priest touched with feeling of infirmities, tempted in all points like as we are, yet without sin. Asserted on the exact frozen passage heb-4-15 only, not also on overlapping heb-4-14-15 / heb-4-14-16.",
+          "evidenceLocator": "Institutes II.12.1",
+          "linkStatus": "asserted",
+          "passageId": "heb-4-15",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit citation: God enemy until reconciled by Christ's death (Rom. 5:10, inside frozen 5:6-11), in accommodation argument.",
+          "evidenceLocator": "Institutes II.16.2",
+          "linkStatus": "asserted",
+          "passageId": "rom-5-6-11",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit citation: cursed until iniquity expiated by Christ's sacrifice (Gal. 3:10, 13; v. 13 element inside frozen passage).",
+          "evidenceLocator": "Institutes II.16.2",
+          "linkStatus": "asserted",
+          "passageId": "gal-3-13",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit citation: like a sheep dumb before shearers, he opened not his mouth (v. 7 element), on voluntary obedience.",
+          "evidenceLocator": "Institutes II.16.5",
+          "linkStatus": "asserted",
+          "passageId": "isa-52-13-53-12",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit citation: assumed form of a servant, humbled himself, obedient to death, even death of the cross (vv. 7-8 elements).",
+          "evidenceLocator": "Institutes II.16.5",
+          "linkStatus": "asserted",
+          "passageId": "phil-2-6-11",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit citations: Son as express image of the Father's person and brightness of his glory (1:3); worlds created by the Son who sustains all things by his mighty word (1:2). Both inside frozen segments.",
+          "evidenceLocator": "Institutes I.13.2, I.13.7",
+          "linkStatus": "asserted",
+          "passageId": "heb-1-2-3-8-12",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        },
+        {
+          "evidence": "Explicit treatment: clearest explanation given by John, the Word from the beginning, God and with God (v. 1 element).",
+          "evidenceLocator": "Institutes I.13.7",
+          "linkStatus": "asserted",
+          "passageId": "john-1-1-3",
+          "verification": "father-passage-link-verification-20261226-expansion"
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-christology-fathers-john-calvin-001"
+      "ver-christology-fathers-john-calvin-001",
+      "ver-christology-father-links-john-calvin-001"
     ],
     "workId": "john-calvin-institutes"
   }

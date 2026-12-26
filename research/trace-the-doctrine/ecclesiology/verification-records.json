@@ -16882,5 +16882,355 @@
         "source": "The Apostolic Faith (Los Angeles), vol. I, no. 1 (September 1906), mission teaching/creed section and opening reports; William J. Seymour, leader of the Azusa Street Apostolic Faith Mission. Historical framing: Azusa Street Revival 1906-1909; classical Pentecostal divisions; Charismatic Renewal distinction (c.1960 Protestant, 1967 Catholic)."
       }
     ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "ecclesiology-fathers-didache",
+    "claimText": "Asserted father-passage links for didache-anonymous in ecclesiology: 5 asserted, 5 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-ecclesiology-father-links-didache-anonymous-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Anonymous, Didache (The Teaching of the Twelve Apostles), ch. 7, trans. M. B. Riddle, in Ante-Nicene Fathers, vol. 7, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1886; public domain); https://www.newadvent.org/fathers/0714.htm",
+        "locator": "Didache, ch. 7, section 1",
+        "source": "Anonymous, Didache (The Teaching of the Twelve Apostles), ch. 7, trans. M. B. Riddle, in Ante-Nicene Fathers, vol. 7, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1886; public domain); https://www.newadvent.org/fathers/0714.htm"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "ecclesiology-fathers-ignatius-of-antioch",
+    "claimText": "Asserted father-passage links for ignatius-of-antioch in ecclesiology: 1 asserted, 7 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-ecclesiology-father-links-ignatius-of-antioch-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Ignatius of Antioch, Epistle to the Smyrnaeans, ch. 8 (shorter/middle recension), trans. Alexander Roberts and James Donaldson, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0109.htm",
+        "locator": "Epistle to the Smyrnaeans, ch. 8",
+        "source": "Ignatius of Antioch, Epistle to the Smyrnaeans, ch. 8 (shorter/middle recension), trans. Alexander Roberts and James Donaldson, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0109.htm"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "ecclesiology-fathers-irenaeus",
+    "claimText": "Asserted father-passage links for irenaeus in ecclesiology: 7 asserted, 6 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-ecclesiology-father-links-irenaeus-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Irenaeus, Against Heresies, Book III, ch. 3, section 1, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103303.htm",
+        "locator": "Against Heresies, Book III, ch. 3, section 1",
+        "source": "Irenaeus, Against Heresies, Book III, ch. 3, section 1, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103303.htm"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "ecclesiology-fathers-cyprian-of-carthage",
+    "claimText": "Asserted father-passage links for cyprian in ecclesiology: 7 asserted, 3 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-ecclesiology-father-links-cyprian-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Cyprian of Carthage, Treatise I, On the Unity of the Church, ch. 6, trans. Robert Ernest Wallis, in Ante-Nicene Fathers, vol. 5, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1886; public domain); https://ccel.org/ccel/schaff/anf05.iv.v.i.html",
+        "locator": "On the Unity of the Church, ch. 6",
+        "source": "Cyprian of Carthage, Treatise I, On the Unity of the Church, ch. 6, trans. Robert Ernest Wallis, in Ante-Nicene Fathers, vol. 5, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1886; public domain); https://ccel.org/ccel/schaff/anf05.iv.v.i.html"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "ecclesiology-fathers-augustine",
+    "claimText": "Asserted father-passage links for augustine in ecclesiology: 6 asserted, 6 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-ecclesiology-father-links-augustine-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Augustine of Hippo, On Baptism, Against the Donatists, Book I, ch. 1, section 1, trans. J. R. King, revised by Chester D. Hartranft, in Nicene and Post-Nicene Fathers, First Series, vol. 4, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain), read with City of God (AD 413-426) on the two cities and the mixed church; https://ccel.org/ccel/schaff/npnf104/npnf104.v.iv.iii.i.html",
+        "locator": "On Baptism, Against the Donatists, Book I, ch. 1, section 1",
+        "source": "Augustine of Hippo, On Baptism, Against the Donatists, Book I, ch. 1, section 1, trans. J. R. King, revised by Chester D. Hartranft, in Nicene and Post-Nicene Fathers, First Series, vol. 4, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain), read with City of God (AD 413-426) on the two cities and the mixed church; https://ccel.org/ccel/schaff/npnf104/npnf104.v.iv.iii.i.html"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "ecclesiology-fathers-leo-i",
+    "claimText": "Asserted father-passage links for leo-i in ecclesiology: 2 asserted, 3 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-ecclesiology-father-links-leo-i-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Leo I (Leo the Great), Sermon 3, On His Birthday III, section 3, trans. Charles Lett Feltoe, in Nicene and Post-Nicene Fathers, Second Series, vol. 12, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1895; public domain), read with Letter 28, the Tome to Flavian (AD 449); https://www.newadvent.org/fathers/360303.htm",
+        "locator": "Sermon 3, section 3",
+        "source": "Leo I (Leo the Great), Sermon 3, On His Birthday III, section 3, trans. Charles Lett Feltoe, in Nicene and Post-Nicene Fathers, Second Series, vol. 12, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1895; public domain), read with Letter 28, the Tome to Flavian (AD 449); https://www.newadvent.org/fathers/360303.htm"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "ecclesiology-fathers-gregory-the-great",
+    "claimText": "Asserted father-passage links for gregory-the-great in ecclesiology: 4 asserted, 3 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-ecclesiology-father-links-gregory-the-great-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Gregory I (Gregory the Great), The Book of Pastoral Rule, Part I, ch. 1, trans. James Barmby, in Nicene and Post-Nicene Fathers, Second Series, vol. 12, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1895; public domain); https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2223",
+        "locator": "The Book of Pastoral Rule, Part I, ch. 1",
+        "source": "Gregory I (Gregory the Great), The Book of Pastoral Rule, Part I, ch. 1, trans. James Barmby, in Nicene and Post-Nicene Fathers, Second Series, vol. 12, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1895; public domain); https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2223"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "ecclesiology-fathers-thomas-aquinas",
+    "claimText": "Asserted father-passage links for thomas-aquinas in ecclesiology: 8 asserted, 4 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-ecclesiology-father-links-thomas-aquinas-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Thomas Aquinas, Summa Theologiae, Part III, qq. 60-83 (subset of the treatise on the sacraments, qq. 60-90: sacraments in general, baptism, confirmation, Eucharist; penance, qq. 84-90, is outside this entry's range), q. 60, a. 2, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1911-1925; second and revised edition, 1920; public domain); https://www.ccel.org/ccel/aquinas/summa/TP/TP060.html",
+        "locator": "Summa Theologiae, Part III, q. 60, a. 2",
+        "source": "Thomas Aquinas, Summa Theologiae, Part III, qq. 60-83 (subset of the treatise on the sacraments, qq. 60-90: sacraments in general, baptism, confirmation, Eucharist; penance, qq. 84-90, is outside this entry's range), q. 60, a. 2, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1911-1925; second and revised edition, 1920; public domain); https://www.ccel.org/ccel/aquinas/summa/TP/TP060.html"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "ecclesiology-fathers-john-wycliffe",
+    "claimText": "Asserted father-passage links for john-wycliffe in ecclesiology: 3 asserted, 4 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-ecclesiology-father-links-john-wycliffe-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "John Wycliffe, De Ecclesia (On the Church), ch. 1 (written c. 1378-1379, within his 1370s-1384 reform writings), Latin text ed. Johann Loserth, Wyclif Society (London, 1886; public domain). No public-domain English translation verified this batch; circulating English is modern, so quote is null and the entry is own-words summary only.",
+        "locator": "De Ecclesia, ch. 1 (summary only; no verified public-domain English quotation)",
+        "source": "John Wycliffe, De Ecclesia (On the Church), ch. 1 (written c. 1378-1379, within his 1370s-1384 reform writings), Latin text ed. Johann Loserth, Wyclif Society (London, 1886; public domain). No public-domain English translation verified this batch; circulating English is modern, so quote is null and the entry is own-words summary only."
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "ecclesiology-fathers-martin-luther",
+    "claimText": "Asserted father-passage links for martin-luther in ecclesiology: 7 asserted, 3 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-ecclesiology-father-links-martin-luther-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Martin Luther, The Babylonian Captivity of the Church (1520), introduction, trans. Albert T. W. Steinhaeuser, in Works of Martin Luther, vol. 2 (Philadelphia: A. J. Holman Company, 1915; public domain); http://www.truthontheweb.org/luther.htm",
+        "locator": "The Babylonian Captivity of the Church, introduction",
+        "source": "Martin Luther, The Babylonian Captivity of the Church (1520), introduction, trans. Albert T. W. Steinhaeuser, in Works of Martin Luther, vol. 2 (Philadelphia: A. J. Holman Company, 1915; public domain); http://www.truthontheweb.org/luther.htm"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "ecclesiology-fathers-john-calvin",
+    "claimText": "Asserted father-passage links for john-calvin in ecclesiology: 18 asserted, 10 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-ecclesiology-father-links-john-calvin-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "John Calvin, Institutes of the Christian Religion, Book IV, ch. 1, section 9 (1559 edition), trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://commonwealpress.org/files/institutes-of-the-christian-religion/institutes-of-the-christian-religion-vol-5-reader.html",
+        "locator": "Institutes of the Christian Religion, Book IV, ch. 1, section 9",
+        "source": "John Calvin, Institutes of the Christian Religion, Book IV, ch. 1, section 9 (1559 edition), trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://commonwealpress.org/files/institutes-of-the-christian-religion/institutes-of-the-christian-religion-vol-5-reader.html"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "ecclesiology-fathers-robert-bellarmine",
+    "claimText": "Asserted father-passage links for robert-bellarmine in ecclesiology: 15 asserted, 2 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-ecclesiology-father-links-robert-bellarmine-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Robert Bellarmine, Disputationes de Controversiis Christianae Fidei (Controversies), De Ecclesia Militante, Book III, ch. 2, on the definition of the church (Ingolstadt, 1586-1593), Latin text in Opera Omnia (Paris: Vives, 1870-1874; public domain). No public-domain English translation verified this batch; circulating English renderings are modern, so quote is null and the entry is own-words summary only.",
+        "locator": "De Ecclesia Militante, Book III, ch. 2 (summary only; no verified public-domain English quotation)",
+        "source": "Robert Bellarmine, Disputationes de Controversiis Christianae Fidei (Controversies), De Ecclesia Militante, Book III, ch. 2, on the definition of the church (Ingolstadt, 1586-1593), Latin text in Opera Omnia (Paris: Vives, 1870-1874; public domain). No public-domain English translation verified this batch; circulating English renderings are modern, so quote is null and the entry is own-words summary only."
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "ecclesiology-fathers-john-owen",
+    "claimText": "Asserted father-passage links for john-owen in ecclesiology: 25 asserted, 2 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-ecclesiology-father-links-john-owen-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "John Owen, The True Nature of a Gospel Church and Its Government (London: printed for William Marshall, 1689; public domain), preface to the reader; https://texts.earlyprint.org/downloads/A53/A53732_standard.pdf",
+        "locator": "The True Nature of a Gospel Church and Its Government, preface to the reader (1689 edition, original spelling retained)",
+        "source": "John Owen, The True Nature of a Gospel Church and Its Government (London: printed for William Marshall, 1689; public domain), preface to the reader; https://texts.earlyprint.org/downloads/A53/A53732_standard.pdf"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "ecclesiology-fathers-john-henry-newman",
+    "claimText": "Asserted father-passage links for john-henry-newman in ecclesiology: 2 asserted, 3 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-ecclesiology-father-links-john-henry-newman-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "John Henry Newman, An Essay on the Development of Christian Doctrine, ch. 1, section 1 (London: James Toovey, 1845; public domain); https://www.newmanreader.org/works/development/chapter1.html",
+        "locator": "An Essay on the Development of Christian Doctrine, ch. 1, section 1",
+        "source": "John Henry Newman, An Essay on the Development of Christian Doctrine, ch. 1, section 1 (London: James Toovey, 1845; public domain); https://www.newmanreader.org/works/development/chapter1.html"
+      }
+    ]
   }
 ]

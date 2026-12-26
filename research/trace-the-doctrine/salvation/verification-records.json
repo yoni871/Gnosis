@@ -11950,5 +11950,355 @@
         "source": "Summary based on the published exchange: Hodges (1981), MacArthur (1988), Hodges and Ryrie (1989), all in copyright; no text displayed. Orientation: Christian Research Newsletter summary of the controversy, https://ftp.funet.fi/index/doc/religion/christian/NJB/text/cri/cri-nwsl/CRN0015A.TXT (verification must supply scholarly citations)."
       }
     ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "salvation-fathers-irenaeus",
+    "claimText": "Asserted father-passage links for irenaeus in salvation: 7 asserted, 1 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-salvation-father-links-irenaeus-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Irenaeus, Against Heresies, Book V, Preface, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885); https://www.newadvent.org/fathers/0103500.htm",
+        "locator": "Against Heresies, Book V, Preface",
+        "source": "Irenaeus, Against Heresies, Book V, Preface, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885); https://www.newadvent.org/fathers/0103500.htm"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "salvation-fathers-origen",
+    "claimText": "Asserted father-passage links for origen in salvation: 4 asserted, 1 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-salvation-father-links-origen-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Origen, De Principiis, Book III, ch. 1, §5, translated from the Greek by Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885) — ANF prints this chapter twice, from Rufinus's Latin and from the Greek; the quotation is from the Greek version; https://www.newadvent.org/fathers/04123.htm",
+        "locator": "On First Principles (De Principiis), Book III, ch. 1, §5 (Greek text, preserved as Philocalia ch. 21)",
+        "source": "Origen, De Principiis, Book III, ch. 1, §5, translated from the Greek by Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885) — ANF prints this chapter twice, from Rufinus's Latin and from the Greek; the quotation is from the Greek version; https://www.newadvent.org/fathers/04123.htm"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "salvation-fathers-athanasius",
+    "claimText": "Asserted father-passage links for athanasius in salvation: 4 asserted, 1 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-salvation-father-links-athanasius-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Athanasius, On the Incarnation of the Word, §54, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IV/Incarnation_of_the_Word/On_the_Incarnation_of_the_Word/Chapter_54",
+        "locator": "On the Incarnation of the Word, §54.3",
+        "source": "Athanasius, On the Incarnation of the Word, §54, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IV/Incarnation_of_the_Word/On_the_Incarnation_of_the_Word/Chapter_54"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "salvation-fathers-gregory-of-nyssa",
+    "claimText": "Asserted father-passage links for gregory-of-nyssa in salvation: 3 asserted, 2 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-salvation-father-links-gregory-of-nyssa-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Gregory of Nyssa, The Great Catechism, ch. XXII, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Second Series, vol. 5, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1893); https://www.newadvent.org/fathers/2908.htm",
+        "locator": "The Great Catechism, ch. XXII",
+        "source": "Gregory of Nyssa, The Great Catechism, ch. XXII, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Second Series, vol. 5, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1893); https://www.newadvent.org/fathers/2908.htm"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "salvation-fathers-augustine",
+    "claimText": "Asserted father-passage links for augustine in salvation: 13 asserted, 2 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-salvation-father-links-augustine-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Augustine, On Grace and Free Will, ch. 27, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887); https://www.newadvent.org/fathers/1510.htm",
+        "locator": "On Grace and Free Will, ch. 27",
+        "source": "Augustine, On Grace and Free Will, ch. 27, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887); https://www.newadvent.org/fathers/1510.htm"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "salvation-fathers-john-cassian",
+    "claimText": "Asserted father-passage links for john-cassian in salvation: 8 asserted, 2 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-salvation-father-links-john-cassian-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "John Cassian, Conferences, Conference XIII, ch. 11, trans. Edgar C. S. Gibson, in Nicene and Post-Nicene Fathers, Second Series, vol. 11, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XI/John_Cassian/Conferences_of_John_Cassian,_Part_II/Conference_XIII/Chapter_11",
+        "locator": "Conferences, Conference XIII, ch. 11",
+        "source": "John Cassian, Conferences, Conference XIII, ch. 11, trans. Edgar C. S. Gibson, in Nicene and Post-Nicene Fathers, Second Series, vol. 11, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XI/John_Cassian/Conferences_of_John_Cassian,_Part_II/Conference_XIII/Chapter_11"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "salvation-fathers-anselm-of-canterbury",
+    "claimText": "Asserted father-passage links for anselm-of-canterbury in salvation: 1 asserted, 2 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-salvation-father-links-anselm-of-canterbury-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Anselm of Canterbury, Cur Deus Homo, Book I, ch. 21, trans. James Gardiner Vose (first published in Bibliotheca Sacra, 1854–1855), in Saint Anselm: Proslogium; Monologium; An Appendix in Behalf of the Fool by Gaunilon; and Cur Deus Homo (Chicago: Open Court Publishing Co., 1903) — the volume's introduction credits Cur Deus Homo to Vose; Sidney Norton Deane translated the other works in the volume; https://www.logoslibrary.org/anselm/cur/121.html",
+        "locator": "Cur Deus Homo, Book I, ch. 21",
+        "source": "Anselm of Canterbury, Cur Deus Homo, Book I, ch. 21, trans. James Gardiner Vose (first published in Bibliotheca Sacra, 1854–1855), in Saint Anselm: Proslogium; Monologium; An Appendix in Behalf of the Fool by Gaunilon; and Cur Deus Homo (Chicago: Open Court Publishing Co., 1903) — the volume's introduction credits Cur Deus Homo to Vose; Sidney Norton Deane translated the other works in the volume; https://www.logoslibrary.org/anselm/cur/121.html"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "salvation-fathers-bernard-of-clairvaux",
+    "claimText": "Asserted father-passage links for bernard-of-clairvaux in salvation: 5 asserted, 2 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-salvation-father-links-bernard-of-clairvaux-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Bernard of Clairvaux, The Treatise of St. Bernard, Abbat of Clairvaux, Concerning Grace and Free Will, Addressed to William, Abbat of St. Thierry, ch. I, trans. Watkin W. Williams (London: Society for Promoting Christian Knowledge; New York: Macmillan, 1920; public domain in the United States); https://ia800505.us.archive.org/32/items/treatiseofstber00bern/treatiseofstber00bern.pdf",
+        "locator": "Concerning Grace and Free Will, ch. I, §2",
+        "source": "Bernard of Clairvaux, The Treatise of St. Bernard, Abbat of Clairvaux, Concerning Grace and Free Will, Addressed to William, Abbat of St. Thierry, ch. I, trans. Watkin W. Williams (London: Society for Promoting Christian Knowledge; New York: Macmillan, 1920; public domain in the United States); https://ia800505.us.archive.org/32/items/treatiseofstber00bern/treatiseofstber00bern.pdf"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "salvation-fathers-thomas-aquinas",
+    "claimText": "Asserted father-passage links for thomas-aquinas in salvation: 6 asserted, 2 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-salvation-father-links-thomas-aquinas-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Thomas Aquinas, Summa Theologiae, I-II, qq. 109–114 (q. 113, a. 6 quoted), trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1911–1925); https://www.newadvent.org/summa/2113.htm",
+        "locator": "Summa Theologiae, I-II, q. 113, a. 6",
+        "source": "Thomas Aquinas, Summa Theologiae, I-II, qq. 109–114 (q. 113, a. 6 quoted), trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1911–1925); https://www.newadvent.org/summa/2113.htm"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "salvation-fathers-martin-luther",
+    "claimText": "Asserted father-passage links for martin-luther in salvation: 4 asserted, 3 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-salvation-father-links-martin-luther-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Martin Luther, A Commentary on St. Paul's Epistle to the Galatians (lectures delivered 1531; Latin commentary published 1535), on Gal 2:16, in the abridged, modernising English translation of Theodore Graebner (Grand Rapids, MI: Zondervan; public domain in the United States by copyright non-renewal, per CCEL); the sentence renders the same statement found in the first English translation (1575) at this location; https://www.ccel.org/ccel/luther/galatians.v.html",
+        "locator": "Commentary on St. Paul's Epistle to the Galatians, on Gal 2:16",
+        "source": "Martin Luther, A Commentary on St. Paul's Epistle to the Galatians (lectures delivered 1531; Latin commentary published 1535), on Gal 2:16, in the abridged, modernising English translation of Theodore Graebner (Grand Rapids, MI: Zondervan; public domain in the United States by copyright non-renewal, per CCEL); the sentence renders the same statement found in the first English translation (1575) at this location; https://www.ccel.org/ccel/luther/galatians.v.html"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "salvation-fathers-john-calvin",
+    "claimText": "Asserted father-passage links for john-calvin in salvation: 6 asserted, 3 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-salvation-father-links-john-calvin-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "John Calvin, Institutes of the Christian Religion, Book III, ch. 11, §2, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845); https://ccel.org/ccel/calvin/institutes.v.xii.html",
+        "locator": "Institutes of the Christian Religion, Book III, ch. 11, §2",
+        "source": "John Calvin, Institutes of the Christian Religion, Book III, ch. 11, §2, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845); https://ccel.org/ccel/calvin/institutes.v.xii.html"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "salvation-fathers-jacobus-arminius",
+    "claimText": "Asserted father-passage links for jacobus-arminius in salvation: 2 asserted, 3 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-salvation-father-links-jacobus-arminius-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Jacobus Arminius, A Declaration of the Sentiments of Arminius (delivered before the States of Holland, The Hague, 30 October 1608), On Predestination, in The Works of James Arminius, vol. 1, trans. James Nichols (London: Longman, Hurst, Rees, Orme, Brown, and Green, 1825); https://www.ccel.org/ccel/arminius/works1.iii.vi.i.html",
+        "locator": "Declaration of Sentiments, On Predestination, the fourth decree",
+        "source": "Jacobus Arminius, A Declaration of the Sentiments of Arminius (delivered before the States of Holland, The Hague, 30 October 1608), On Predestination, in The Works of James Arminius, vol. 1, trans. James Nichols (London: Longman, Hurst, Rees, Orme, Brown, and Green, 1825); https://www.ccel.org/ccel/arminius/works1.iii.vi.i.html"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "salvation-fathers-john-wesley",
+    "claimText": "Asserted father-passage links for john-wesley in salvation: 7 asserted, 2 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-salvation-father-links-john-wesley-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "John Wesley, Sermon 5, Justification by Faith (Sermons on Several Occasions, first volume, 1746), §II.5, in The Works of John Wesley, ed. Thomas Jackson, 3rd ed. (London: Wesleyan Methodist Book Room, 1872), Sermons on Several Occasions; https://www.ccel.org/ccel/wesley/sermons.v.v.html",
+        "locator": "Sermon 5, Justification by Faith, §II.5",
+        "source": "John Wesley, Sermon 5, Justification by Faith (Sermons on Several Occasions, first volume, 1746), §II.5, in The Works of John Wesley, ed. Thomas Jackson, 3rd ed. (London: Wesleyan Methodist Book Room, 1872), Sermons on Several Occasions; https://www.ccel.org/ccel/wesley/sermons.v.v.html"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "salvation-fathers-jonathan-edwards",
+    "claimText": "Asserted father-passage links for jonathan-edwards in salvation: 3 asserted, 3 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-salvation-father-links-jonathan-edwards-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Jonathan Edwards, A Treatise Concerning Religious Affections (Boston: S. Kneeland and T. Green, 1746), Part III, sign VI; https://ccel.org/ccel/edwards/affections.vi.v.html",
+        "locator": "Religious Affections, Part III, sign VI",
+        "source": "Jonathan Edwards, A Treatise Concerning Religious Affections (Boston: S. Kneeland and T. Green, 1746), Part III, sign VI; https://ccel.org/ccel/edwards/affections.vi.v.html"
+      }
+    ]
   }
 ]

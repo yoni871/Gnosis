@@ -20,7 +20,8 @@
     "citation": "Justin Martyr, Dialogue with Trypho, ch. 62, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885); https://www.newadvent.org/fathers/01285.htm (accessed 2026-11-20).",
     "verificationRecordIds": [
       "ver-p3-e1-justin-martyr-gen-1-26-001-quotation-001",
-      "ver-p3-e1-justin-martyr-gen-1-26-001-passage-link-001"
+      "ver-p3-e1-justin-martyr-gen-1-26-001-passage-link-001",
+      "ver-trinity-father-links-justin-martyr-001"
     ],
     "notes": null,
     "status": "editorially-approved",
@@ -32,7 +33,60 @@
       "passageIds": [
         "gen-1-26",
         "gen-18-1",
-        "gen-19-24"
+        "gen-19-24",
+        "dan-7-13",
+        "mic-5-2",
+        "zech-12-10",
+        "matt-1-18"
+      ],
+      "candidatePassageIds": [
+        "ps-45-6",
+        "matt-28-19",
+        "2cor-13-14"
+      ],
+      "passageLinkEvidence": [
+        {
+          "passageId": "gen-1-26",
+          "basis": "existing+interpretation-row",
+          "locator": "Dialogue with Trypho, ch. 62",
+          "elementNote": "Existing same-work interpretation row justin-martyr-gen-1-26-001."
+        },
+        {
+          "passageId": "gen-18-1",
+          "basis": "existing+interpretation-row",
+          "locator": "Dialogue with Trypho, ch. 56",
+          "elementNote": "Existing same-work interpretation row justin-martyr-gen-18-1-001."
+        },
+        {
+          "passageId": "gen-19-24",
+          "basis": "existing+interpretation-row",
+          "locator": "Dialogue with Trypho, ch. 56",
+          "elementNote": "Existing same-work interpretation row justin-martyr-gen-19-24-001."
+        },
+        {
+          "passageId": "dan-7-13",
+          "basis": "primary-text",
+          "locator": "Dialogue with Trypho, ch. 31 (also ch. 76)",
+          "elementNote": "Long Daniel 7 quotation including the Son of man coming to the Ancient of Days element (Dan 7:13-14)."
+        },
+        {
+          "passageId": "mic-5-2",
+          "basis": "primary-text",
+          "locator": "Dialogue with Trypho, ch. 78",
+          "elementNote": "Bethlehem prophecy quoted (Mic 5:2)."
+        },
+        {
+          "passageId": "zech-12-10",
+          "basis": "primary-text",
+          "locator": "Dialogue with Trypho, ch. 72",
+          "elementNote": "Explicit Zechariah quotation of the pierced-one element (Zech 12:10)."
+        },
+        {
+          "passageId": "matt-1-18",
+          "basis": "primary-text",
+          "locator": "Dialogue with Trypho, ch. 78",
+          "elementNote": "Element-level: Joseph vision material within Matt 1:18-23 (conceived of the Holy Ghost, v. 20)."
+        }
       ]
     }
   },
@@ -109,7 +163,8 @@
     "citation": "Irenaeus, Against Heresies, IV.20.1, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885); https://www.newadvent.org/fathers/0103420.htm (accessed 2026-11-20).",
     "verificationRecordIds": [
       "ver-p3-e1-irenaeus-gen-1-26-001-quotation-001",
-      "ver-p3-e1-irenaeus-gen-1-26-001-passage-link-001"
+      "ver-p3-e1-irenaeus-gen-1-26-001-passage-link-001",
+      "ver-trinity-father-links-irenaeus-001"
     ],
     "notes": null,
     "status": "editorially-approved",
@@ -120,9 +175,85 @@
       "entryKind": "father",
       "passageIds": [
         "gen-1-26",
-        "john-1-1",
+        "gen-19-24",
+        "ps-45-6",
+        "ps-110-1",
+        "isa-61-1",
+        "matt-1-18",
         "matt-28-19",
+        "luke-1-35",
+        "john-1-1",
+        "acts-2-32",
         "1cor-8-6"
+      ],
+      "candidatePassageIds": [],
+      "passageLinkEvidence": [
+        {
+          "passageId": "gen-1-26",
+          "basis": "existing+interpretation-row",
+          "locator": "Against Heresies, IV.20.1",
+          "elementNote": "Existing same-work interpretation row irenaeus-gen-1-26-001."
+        },
+        {
+          "passageId": "gen-19-24",
+          "basis": "interpretation-row",
+          "locator": "Against Heresies, III.6.1",
+          "elementNote": "Existing same-work interpretation row irenaeus-gen-19-24-001."
+        },
+        {
+          "passageId": "ps-45-6",
+          "basis": "interpretation-row",
+          "locator": "Against Heresies, III.6.1",
+          "elementNote": "Existing same-work interpretation row irenaeus-ps-45-6-001."
+        },
+        {
+          "passageId": "ps-110-1",
+          "basis": "interpretation-row",
+          "locator": "Against Heresies, III.6.1",
+          "elementNote": "Existing same-work interpretation row irenaeus-ps-110-1-001."
+        },
+        {
+          "passageId": "isa-61-1",
+          "basis": "primary-text",
+          "locator": "Against Heresies, III.18.3",
+          "elementNote": "Spirit-of-the-Lord/anointing element: Father anoints, Son is anointed, Spirit is the unction (Isa 61:1)."
+        },
+        {
+          "passageId": "matt-1-18",
+          "basis": "primary-text",
+          "locator": "Against Heresies, III.16.2",
+          "elementNote": "Matt 1:18-23 quoted including the Emmanuel element."
+        },
+        {
+          "passageId": "matt-28-19",
+          "basis": "existing+interpretation-row",
+          "locator": "Against Heresies, III.17.1",
+          "elementNote": "Existing same-work interpretation row irenaeus-matt-28-19-001."
+        },
+        {
+          "passageId": "luke-1-35",
+          "basis": "primary-text",
+          "locator": "Against Heresies, III.16",
+          "elementNote": "Gabriel annunciation quotation including the Holy Spirit/power of the Highest element (Luke 1:35); section within III.16 not pinned."
+        },
+        {
+          "passageId": "john-1-1",
+          "basis": "existing+interpretation-row",
+          "locator": "Against Heresies, III.11.1",
+          "elementNote": "Existing same-work interpretation row irenaeus-john-1-1-001."
+        },
+        {
+          "passageId": "acts-2-32",
+          "basis": "primary-text",
+          "locator": "Against Heresies, III.12.2",
+          "elementNote": "Peter's Pentecost speech quoted through the Acts 2:32-33 element (exalted, received from the Father, poured out)."
+        },
+        {
+          "passageId": "1cor-8-6",
+          "basis": "existing+interpretation-row",
+          "locator": "Against Heresies, III.6.5",
+          "elementNote": "Existing same-work interpretation row irenaeus-1cor-8-6-001."
+        }
       ]
     }
   },
@@ -173,7 +304,8 @@
     "citation": "Theophilus of Antioch, To Autolycus, II.15, in Ante-Nicene Fathers, vol. 2, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885); https://www.newadvent.org/fathers/02042.htm (accessed 2026-11-20).",
     "verificationRecordIds": [
       "ver-p3-e1-theophilus-of-antioch-gen-1-1-001-quotation-001",
-      "ver-p3-e1-theophilus-of-antioch-gen-1-1-001-passage-link-001"
+      "ver-p3-e1-theophilus-of-antioch-gen-1-1-001-passage-link-001",
+      "ver-trinity-father-links-theophilus-of-antioch-001"
     ],
     "notes": "Secondary literature commonly describes this as the earliest surviving Christian use of the word 'Trinity' (Greek Trias); that claim was not independently verified in this pass.",
     "status": "editorially-approved",
@@ -186,6 +318,27 @@
         "gen-1-1",
         "gen-1-26",
         "john-1-1"
+      ],
+      "candidatePassageIds": [],
+      "passageLinkEvidence": [
+        {
+          "passageId": "gen-1-1",
+          "basis": "existing+interpretation-row",
+          "locator": "To Autolycus, II.15",
+          "elementNote": "Existing same-work interpretation row theophilus-of-antioch-gen-1-1-001."
+        },
+        {
+          "passageId": "gen-1-26",
+          "basis": "existing+interpretation-row",
+          "locator": "To Autolycus, II.18",
+          "elementNote": "Existing same-work interpretation row theophilus-of-antioch-gen-1-26-001."
+        },
+        {
+          "passageId": "john-1-1",
+          "basis": "existing+interpretation-row",
+          "locator": "To Autolycus, II.22",
+          "elementNote": "Existing same-work interpretation row theophilus-of-antioch-john-1-1-001."
+        }
       ]
     }
   },
@@ -237,7 +390,8 @@
     "verificationRecordIds": [
       "ver-p3-e2-tertullian-gen-1-26-001-quotation-001",
       "ver-p3-e2-tertullian-gen-1-26-001-attribution-001",
-      "ver-p4-team-b-date-tertullian-against-praxeas-001"
+      "ver-p4-team-b-date-tertullian-against-praxeas-001",
+      "ver-trinity-father-links-tertullian-001"
     ],
     "notes": "No dissenting reading of this passage from a named writer in this era was verified in the sources checked for this task. Tertullian also records the reading he rejects, that God spoke to the angels; that rejected reading is described in the explanation above.",
     "status": "editorially-approved",
@@ -248,8 +402,46 @@
       "entryKind": "father",
       "passageIds": [
         "gen-1-26",
+        "matt-28-19",
         "john-1-1",
-        "matt-28-19"
+        "john-10-30",
+        "john-14-9"
+      ],
+      "candidatePassageIds": [
+        "luke-1-35",
+        "john-14-16"
+      ],
+      "passageLinkEvidence": [
+        {
+          "passageId": "gen-1-26",
+          "basis": "existing+interpretation-row",
+          "locator": "Against Praxeas, ch. 12",
+          "elementNote": "Existing same-work interpretation row tertullian-gen-1-26-001."
+        },
+        {
+          "passageId": "matt-28-19",
+          "basis": "existing+interpretation-row",
+          "locator": "Against Praxeas, ch. 2",
+          "elementNote": "Existing same-work interpretation row tertullian-matt-28-19-001."
+        },
+        {
+          "passageId": "john-1-1",
+          "basis": "existing+interpretation-row",
+          "locator": "Against Praxeas, ch. 12",
+          "elementNote": "Existing same-work interpretation row tertullian-john-1-1-001."
+        },
+        {
+          "passageId": "john-10-30",
+          "basis": "primary-text",
+          "locator": "Against Praxeas, ch. 22 (also ch. 24)",
+          "elementNote": "Explicit treatment of the Father-and-Son unity saying (John 10:30)."
+        },
+        {
+          "passageId": "john-14-9",
+          "basis": "primary-text",
+          "locator": "Against Praxeas, ch. 24",
+          "elementNote": "Whole chapter treats the Philip conversation, John 14:9-11."
+        }
       ]
     }
   },
@@ -1396,7 +1588,8 @@
     "verificationRecordIds": [
       "ver-p3-e2-basil-john-15-26-001-quotation-001",
       "ver-p3-e2-basil-john-15-26-001-attribution-001",
-      "ver-p4-team-b-date-basil-on-the-holy-spirit-001"
+      "ver-p4-team-b-date-basil-on-the-holy-spirit-001",
+      "ver-trinity-father-links-basil-of-caesarea-001"
     ],
     "notes": "No dissenting reading of this passage from a named writer in this era was verified in the sources checked for this task.",
     "status": "editorially-approved",
@@ -1409,8 +1602,59 @@
         "john-1-1",
         "john-15-26",
         "acts-5-3",
+        "1cor-2-10",
         "1cor-12-4",
-        "2cor-13-14"
+        "2cor-13-14",
+        "col-1-15"
+      ],
+      "candidatePassageIds": [
+        "rom-8-14",
+        "gal-4-4",
+        "titus-3-4"
+      ],
+      "passageLinkEvidence": [
+        {
+          "passageId": "john-1-1",
+          "basis": "existing+interpretation-row",
+          "locator": "On the Holy Spirit, ch. 16, §38",
+          "elementNote": "Existing same-work interpretation row basil-john-1-1-001."
+        },
+        {
+          "passageId": "john-15-26",
+          "basis": "existing+interpretation-row",
+          "locator": "On the Holy Spirit, ch. 16, §38",
+          "elementNote": "Existing same-work interpretation row basil-john-15-26-001."
+        },
+        {
+          "passageId": "acts-5-3",
+          "basis": "existing+interpretation-row",
+          "locator": "On the Holy Spirit, ch. 16, §37",
+          "elementNote": "Existing same-work interpretation row basil-acts-5-3-001."
+        },
+        {
+          "passageId": "1cor-2-10",
+          "basis": "primary-text",
+          "locator": "On the Holy Spirit, ch. 16",
+          "elementNote": "God revealed by his Spirit; Spirit searches the deep things (1 Cor 2:10-11). Section after §38 not pinned."
+        },
+        {
+          "passageId": "1cor-12-4",
+          "basis": "existing+interpretation-row",
+          "locator": "On the Holy Spirit, ch. 16, §37",
+          "elementNote": "Existing same-work interpretation row basil-1cor-12-4-001."
+        },
+        {
+          "passageId": "2cor-13-14",
+          "basis": "existing+interpretation-row",
+          "locator": "On the Holy Spirit, ch. 25, §59",
+          "elementNote": "Existing same-work interpretation row basil-2cor-13-14-001."
+        },
+        {
+          "passageId": "col-1-15",
+          "basis": "primary-text",
+          "locator": "On the Holy Spirit, ch. 16",
+          "elementNote": "Element-level (v. 16): thrones, dominions, principalities, powers created in him."
+        }
       ]
     }
   },
@@ -1463,7 +1707,8 @@
     "verificationRecordIds": [
       "ver-p3-e2-gregory-nazianzus-john-15-26-001-quotation-001",
       "ver-p3-e2-gregory-nazianzus-john-15-26-001-attribution-001",
-      "ver-p4-team-b-date-gregory-nazianzus-fifth-theological-oration-001"
+      "ver-p4-team-b-date-gregory-nazianzus-fifth-theological-oration-001",
+      "ver-trinity-father-links-gregory-of-nazianzus-001"
     ],
     "notes": "No dissenting reading of this passage from a named writer in this era was verified in the sources checked for this task.",
     "status": "editorially-approved",
@@ -1474,7 +1719,56 @@
       "entryKind": "father",
       "passageIds": [
         "john-14-16",
-        "john-15-26"
+        "john-14-26",
+        "john-15-26",
+        "acts-5-3",
+        "2cor-3-17",
+        "1john-5-7"
+      ],
+      "candidatePassageIds": [
+        "matt-3-16",
+        "luke-1-35",
+        "john-16-13",
+        "rom-8-14",
+        "1cor-2-10"
+      ],
+      "passageLinkEvidence": [
+        {
+          "passageId": "john-14-16",
+          "basis": "existing+interpretation-row",
+          "locator": "Fifth Theological Oration (Oration 31), §26",
+          "elementNote": "Existing same-work interpretation row gregory-nazianzus-john-14-16-001."
+        },
+        {
+          "passageId": "john-14-26",
+          "basis": "primary-text",
+          "locator": "Fifth Theological Oration (Or. 31), §27",
+          "elementNote": "Spirit shall teach all things (John 14:26)."
+        },
+        {
+          "passageId": "john-15-26",
+          "basis": "existing+interpretation-row",
+          "locator": "Fifth Theological Oration (Oration 31), §8",
+          "elementNote": "Existing same-work interpretation row gregory-nazianzus-john-15-26-001."
+        },
+        {
+          "passageId": "acts-5-3",
+          "basis": "primary-text",
+          "locator": "Fifth Theological Oration (Or. 31), §30",
+          "elementNote": "Ananias and Sapphira branded for lying to the Holy Ghost (Acts 5:3)."
+        },
+        {
+          "passageId": "2cor-3-17",
+          "basis": "primary-text",
+          "locator": "Fifth Theological Oration (Or. 31), §26",
+          "elementNote": "Element-level (v. 18): glory to glory transformation."
+        },
+        {
+          "passageId": "1john-5-7",
+          "basis": "primary-text",
+          "locator": "Fifth Theological Oration (Or. 31), §19",
+          "elementNote": "Element-level: three that bear witness, Spirit/water/blood (1 John 5:7-8)."
+        }
       ]
     }
   },
@@ -1525,7 +1819,8 @@
     "citation": "Augustine, On the Holy Trinity (De Trinitate), in Nicene and Post-Nicene Fathers, Series I, Vol. 3, ed. Philip Schaff, trans. Arthur West Haddan (Buffalo, NY: Christian Literature Publishing Co., 1887), Book 2, ch. 1, section 3. https://www.newadvent.org/fathers/130102.htm",
     "verificationRecordIds": [
       "ver-p3-e3-augustine-john-10-30-001-quotation-001",
-      "ver-p3-e3-augustine-john-10-30-001-passage-link-001"
+      "ver-p3-e3-augustine-john-10-30-001-passage-link-001",
+      "ver-trinity-father-links-augustine-001"
     ],
     "notes": null,
     "status": "editorially-approved",
@@ -1536,10 +1831,122 @@
       "entryKind": "father",
       "passageIds": [
         "gen-1-26",
+        "gen-18-1",
+        "ps-2-7",
+        "ps-110-1",
+        "matt-3-16",
         "matt-28-19",
         "john-1-1",
         "john-10-30",
-        "john-15-26"
+        "john-14-9",
+        "john-14-26",
+        "john-15-26",
+        "john-16-13",
+        "2cor-3-17",
+        "gal-4-4",
+        "eph-1-3",
+        "1john-5-20"
+      ],
+      "candidatePassageIds": [
+        "1john-5-7"
+      ],
+      "passageLinkEvidence": [
+        {
+          "passageId": "gen-1-26",
+          "basis": "existing+interpretation-row",
+          "locator": "Book XII, chapter 6, section 6",
+          "elementNote": "Existing same-work interpretation row augustine-gen-1-26-001."
+        },
+        {
+          "passageId": "gen-18-1",
+          "basis": "interpretation-row",
+          "locator": "Book II, chapter 11, section 20",
+          "elementNote": "Existing same-work interpretation row augustine-gen-18-1-001."
+        },
+        {
+          "passageId": "ps-2-7",
+          "basis": "interpretation-row",
+          "locator": "Book II, chapter 10, section 19",
+          "elementNote": "Existing same-work interpretation row augustine-ps-2-7-001."
+        },
+        {
+          "passageId": "ps-110-1",
+          "basis": "interpretation-row",
+          "locator": "Book II, chapter 10, section 19",
+          "elementNote": "Existing same-work interpretation row augustine-ps-110-1-001."
+        },
+        {
+          "passageId": "matt-3-16",
+          "basis": "interpretation-row",
+          "locator": "Book XV, chapter 26, section 46",
+          "elementNote": "Existing same-work interpretation row augustine-matt-3-16-001."
+        },
+        {
+          "passageId": "matt-28-19",
+          "basis": "existing+interpretation-row",
+          "locator": "Book XV, chapter 26, section 46",
+          "elementNote": "Existing same-work interpretation row augustine-matt-28-19-001."
+        },
+        {
+          "passageId": "john-1-1",
+          "basis": "existing+interpretation-row",
+          "locator": "Book I, chapter 6, section 9",
+          "elementNote": "Existing same-work interpretation row augustine-john-1-1-001."
+        },
+        {
+          "passageId": "john-10-30",
+          "basis": "existing+interpretation-row",
+          "locator": "Book II, chapter 1, section 3",
+          "elementNote": "Existing same-work interpretation row augustine-john-10-30-001."
+        },
+        {
+          "passageId": "john-14-9",
+          "basis": "primary-text",
+          "locator": "De Trinitate, Book IV, ch. 9",
+          "elementNote": "Philip / seen-me-seen-the-Father discussion (John 14:9-11)."
+        },
+        {
+          "passageId": "john-14-26",
+          "basis": "interpretation-row",
+          "locator": "Book XV, chapter 26, section 45",
+          "elementNote": "Existing same-work interpretation row augustine-john-14-26-001."
+        },
+        {
+          "passageId": "john-15-26",
+          "basis": "existing+interpretation-row",
+          "locator": "Book II, chapter 3, section 5",
+          "elementNote": "Existing same-work interpretation row augustine-john-15-26-001."
+        },
+        {
+          "passageId": "john-16-13",
+          "basis": "interpretation-row",
+          "locator": "Book II, chapter 3, section 5",
+          "elementNote": "Existing same-work interpretation row augustine-john-16-13-001."
+        },
+        {
+          "passageId": "2cor-3-17",
+          "basis": "interpretation-row",
+          "locator": "Book II, chapter 10, section 19",
+          "elementNote": "Existing same-work interpretation row augustine-2cor-3-17-001."
+        },
+        {
+          "passageId": "gal-4-4",
+          "basis": "interpretation-row",
+          "locator": "Book XV, chapter 26, section 45",
+          "elementNote": "Existing same-work interpretation row augustine-gal-4-4-001."
+        },
+        {
+          "passageId": "eph-1-3",
+          "basis": "primary-text",
+          "locator": "De Trinitate, Book XIII, ch. 11",
+          "elementNote": "Element-level (v. 4): chosen before the foundation of the world (Eph 1:3-14 range)."
+        },
+        {
+          "passageId": "1john-5-20",
+          "basis": "interpretation-row",
+          "locator": "Book I, chapter 6, section 9",
+          "elementNote": "Existing same-work interpretation row augustine-1john-5-20-001."
+        }
       ]
     }
   },
@@ -1660,7 +2067,8 @@
     "citation": "Cyril of Alexandria, Commentary on the Gospel according to John, trans. P. E. Pusey, 3 vols. (Oxford: Clarendon Press, 1872), on John 10:29-30. https://www.elpenor.org/cyril-alexandria/john-commentary-4.asp?pg=62",
     "verificationRecordIds": [
       "ver-p3-e3-cyril-alexandria-john-10-30-001-quotation-001",
-      "ver-p3-e3-cyril-alexandria-john-10-30-001-passage-link-001"
+      "ver-p3-e3-cyril-alexandria-john-10-30-001-passage-link-001",
+      "ver-trinity-father-links-cyril-alexandria-001"
     ],
     "notes": "No book number is asserted for this passage: the commentary survives in parts on elpenor.org, and Books VII and VIII are lost. The quotation is located by the Gospel passage (John 10:29-30) and the elpenor part/page.",
     "status": "editorially-approved",
@@ -1671,7 +2079,61 @@
       "entryKind": "father",
       "passageIds": [
         "gen-1-26",
-        "john-10-30"
+        "john-1-1",
+        "john-8-58",
+        "john-10-30",
+        "john-14-9",
+        "john-14-16",
+        "john-20-28"
+      ],
+      "candidatePassageIds": [
+        "john-15-26",
+        "john-16-13",
+        "john-17-5"
+      ],
+      "passageLinkEvidence": [
+        {
+          "passageId": "gen-1-26",
+          "basis": "existing+interpretation-row",
+          "locator": "Book I, on John 1:1 (elpenor Part 1, p. 10)",
+          "elementNote": "Existing same-work interpretation row cyril-alexandria-gen-1-26-001."
+        },
+        {
+          "passageId": "john-1-1",
+          "basis": "primary-text",
+          "locator": "Commentary on John, Book I, chs. 1-5 (on John 1:1-3)",
+          "elementNote": "Verse-by-verse commentary segment on John 1:1-3 (contents verified)."
+        },
+        {
+          "passageId": "john-8-58",
+          "basis": "primary-text",
+          "locator": "Commentary on John, on John 8:55-59",
+          "elementNote": "Commentary segment covering John 8:58 (contents verified)."
+        },
+        {
+          "passageId": "john-10-30",
+          "basis": "existing+interpretation-row",
+          "locator": "On John 10:29-30 (elpenor Part 4, p. 62)",
+          "elementNote": "Existing same-work interpretation row cyril-alexandria-john-10-30-001."
+        },
+        {
+          "passageId": "john-14-9",
+          "basis": "primary-text",
+          "locator": "Commentary on John, on John 14:9-10",
+          "elementNote": "Commentary segment covering John 14:9-11 element (contents verified)."
+        },
+        {
+          "passageId": "john-14-16",
+          "basis": "primary-text",
+          "locator": "Commentary on John, on John 14:16",
+          "elementNote": "Commentary segment on John 14:16 (contents verified)."
+        },
+        {
+          "passageId": "john-20-28",
+          "basis": "primary-text",
+          "locator": "Commentary on John, on John 20:26-30",
+          "elementNote": "Commentary segment covering the Thomas confession (John 20:28)."
+        }
       ]
     }
   },
@@ -1737,7 +2199,8 @@
     "citation": "John of Damascus, An Exact Exposition of the Orthodox Faith, Book I, ch. 8, in Nicene and Post-Nicene Fathers, Series II, Vol. 9, trans. S. D. F. Salmond (Buffalo, NY: Christian Literature Publishing Co., 1898). https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IX/John_of_Damascus/An_Exact_Exposition_of_the_Orthodox_Faith/Book_I/Chapter_8",
     "verificationRecordIds": [
       "ver-p3-e3-john-of-damascus-john-15-26-001-quotation-001",
-      "ver-p3-e3-john-of-damascus-john-15-26-001-passage-link-001"
+      "ver-p3-e3-john-of-damascus-john-15-26-001-passage-link-001",
+      "ver-trinity-father-links-john-of-damascus-001"
     ],
     "notes": null,
     "status": "editorially-approved",
@@ -1747,9 +2210,88 @@
       "dateLabel": "AD 730–743",
       "entryKind": "father",
       "passageIds": [
+        "deut-6-4",
+        "matt-1-18",
         "matt-28-19",
+        "luke-1-35",
         "john-15-26",
-        "rom-8-9"
+        "rom-8-9",
+        "1cor-2-10",
+        "gal-4-4",
+        "phil-2-5",
+        "col-2-9",
+        "heb-1-3"
+      ],
+      "candidatePassageIds": [
+        "col-1-15"
+      ],
+      "passageLinkEvidence": [
+        {
+          "passageId": "deut-6-4",
+          "basis": "primary-text",
+          "locator": "Exposition of the Orthodox Faith, Book I, ch. 5",
+          "elementNote": "Shema cited for divine unity."
+        },
+        {
+          "passageId": "matt-1-18",
+          "basis": "primary-text",
+          "locator": "Exposition of the Orthodox Faith, Book III, ch. 2",
+          "elementNote": "Element-level (v. 21): name Jesus / save his people, within Matt 1:18-23."
+        },
+        {
+          "passageId": "matt-28-19",
+          "basis": "existing+interpretation-row",
+          "locator": "Book I, chapter 8",
+          "elementNote": "Existing same-work interpretation row john-of-damascus-matt-28-19-001."
+        },
+        {
+          "passageId": "luke-1-35",
+          "basis": "primary-text",
+          "locator": "Exposition of the Orthodox Faith, Book III, ch. 2",
+          "elementNote": "Annunciation quotation: Holy Spirit coming upon Mary, power of the Highest overshadowing (Luke 1:35)."
+        },
+        {
+          "passageId": "john-15-26",
+          "basis": "existing+interpretation-row",
+          "locator": "Book I, chapter 8",
+          "elementNote": "Existing same-work interpretation row john-of-damascus-john-15-26-001."
+        },
+        {
+          "passageId": "rom-8-9",
+          "basis": "existing+interpretation-row",
+          "locator": "Book I, chapter 8",
+          "elementNote": "Existing same-work interpretation row john-of-damascus-rom-8-9-001."
+        },
+        {
+          "passageId": "1cor-2-10",
+          "basis": "primary-text",
+          "locator": "Exposition of the Orthodox Faith, Book I, ch. 1",
+          "elementNote": "Element-level (v. 11): Spirit knows the things of God."
+        },
+        {
+          "passageId": "gal-4-4",
+          "basis": "primary-text",
+          "locator": "Exposition of the Orthodox Faith, Book III, ch. 7",
+          "elementNote": "Element-level (v. 4): born of woman, within Gal 4:4-7."
+        },
+        {
+          "passageId": "phil-2-5",
+          "basis": "primary-text",
+          "locator": "Exposition of the Orthodox Faith, Book III, ch. 1",
+          "elementNote": "Element-level (v. 6): form of God, within Phil 2:5-11."
+        },
+        {
+          "passageId": "col-2-9",
+          "basis": "primary-text",
+          "locator": "Exposition of the Orthodox Faith, Book III, ch. 6",
+          "elementNote": "Fullness of the Godhead dwelling bodily (Col 2:9), whole-nature union discussion."
+        },
+        {
+          "passageId": "heb-1-3",
+          "basis": "primary-text",
+          "locator": "Exposition of the Orthodox Faith, Book I, ch. 8",
+          "elementNote": "Effulgence/impress/image element (Heb 1:3)."
+        }
       ]
     }
   },
@@ -1828,7 +2370,8 @@
     "status": "editorially-approved",
     "verificationRecordIds": [
       "ver-p3-e4-thomas-aquinas-john-10-30-quotation-001",
-      "ver-p3-e4-thomas-aquinas-john-10-30-attribution-001"
+      "ver-p3-e4-thomas-aquinas-john-10-30-attribution-001",
+      "ver-trinity-father-links-thomas-aquinas-001"
     ],
     "workId": "thomas-aquinas-summa-theologiae",
     "timeline": {
@@ -1838,9 +2381,99 @@
       "entryKind": "later-formulation",
       "passageIds": [
         "deut-6-4",
+        "deut-32-6",
+        "ps-2-7",
+        "isa-48-16",
+        "matt-3-16",
+        "matt-28-19",
         "john-1-1",
         "john-10-30",
-        "matt-28-19"
+        "john-14-16",
+        "john-15-26",
+        "gal-4-4",
+        "1john-5-7",
+        "1john-5-20"
+      ],
+      "candidatePassageIds": [],
+      "passageLinkEvidence": [
+        {
+          "passageId": "deut-6-4",
+          "basis": "existing+interpretation-row",
+          "locator": "Summa Theologiae I, q. 39, a. 3, sed contra",
+          "elementNote": "Existing same-work interpretation row thomas-aquinas-deut-6-4-001."
+        },
+        {
+          "passageId": "deut-32-6",
+          "basis": "interpretation-row",
+          "locator": "Summa Theologiae I, q. 33, a. 3, respondeo",
+          "elementNote": "Existing same-work interpretation row thomas-aquinas-deut-32-6-001."
+        },
+        {
+          "passageId": "ps-2-7",
+          "basis": "interpretation-row",
+          "locator": "Summa Theologiae I, q. 27, a. 2, sed contra",
+          "elementNote": "Existing same-work interpretation row thomas-aquinas-ps-2-7-001."
+        },
+        {
+          "passageId": "isa-48-16",
+          "basis": "interpretation-row",
+          "locator": "Summa Theologiae I, q. 43, a. 8, sed contra",
+          "elementNote": "Existing same-work interpretation row thomas-aquinas-isa-48-16-001."
+        },
+        {
+          "passageId": "matt-3-16",
+          "basis": "interpretation-row",
+          "locator": "Summa Theologiae I, q. 43, a. 7, sed contra",
+          "elementNote": "Existing same-work interpretation row thomas-aquinas-matt-3-16-001."
+        },
+        {
+          "passageId": "matt-28-19",
+          "basis": "existing+interpretation-row",
+          "locator": "Summa Theologiae III, q. 66, a. 5, reply to Objection 6",
+          "elementNote": "Existing same-work interpretation row thomas-aquinas-matt-28-19-001."
+        },
+        {
+          "passageId": "john-1-1",
+          "basis": "existing+interpretation-row",
+          "locator": "Summa Theologiae I, q. 34, a. 1, respondeo",
+          "elementNote": "Existing same-work interpretation row thomas-aquinas-john-1-1-001."
+        },
+        {
+          "passageId": "john-10-30",
+          "basis": "existing+interpretation-row",
+          "locator": "Summa Theologiae I, q. 39, a. 2, reply to Objection 2",
+          "elementNote": "Existing same-work interpretation row thomas-aquinas-john-10-30-001."
+        },
+        {
+          "passageId": "john-14-16",
+          "basis": "interpretation-row",
+          "locator": "Summa Theologiae I, q. 27, a. 3, sed contra",
+          "elementNote": "Existing same-work interpretation row thomas-aquinas-john-14-16-001."
+        },
+        {
+          "passageId": "john-15-26",
+          "basis": "interpretation-row",
+          "locator": "Summa Theologiae I, q. 36, a. 2, Objection 1",
+          "elementNote": "Existing same-work interpretation row thomas-aquinas-john-15-26-001."
+        },
+        {
+          "passageId": "gal-4-4",
+          "basis": "interpretation-row",
+          "locator": "Summa Theologiae I, q. 43, a. 2, sed contra",
+          "elementNote": "Existing same-work interpretation row thomas-aquinas-gal-4-4-001."
+        },
+        {
+          "passageId": "1john-5-7",
+          "basis": "interpretation-row",
+          "locator": "Summa Theologiae I, q. 36, a. 1, sed contra",
+          "elementNote": "Existing same-work interpretation row thomas-aquinas-1john-5-7-001."
+        },
+        {
+          "passageId": "1john-5-20",
+          "basis": "interpretation-row",
+          "locator": "Summa Theologiae I, q. 27, a. 1, respondeo",
+          "elementNote": "Existing same-work interpretation row thomas-aquinas-1john-5-20-001."
+        }
       ]
     }
   },
@@ -2202,7 +2835,8 @@
       "ver-p3-e2-athanasius-rom-9-5-001-attribution-001",
       "ver-p5-athanasius-against-the-arians-date-001",
       "ver-p5-athanasius-rom-9-5-attribution-001",
-      "ver-p5-athanasius-rom-9-5-attribution-002"
+      "ver-p5-athanasius-rom-9-5-attribution-002",
+      "ver-trinity-father-links-athanasius-001"
     ],
     "notes": "Quote replaced 2026-12-25 per QA resolution: genuine Discourse I §10; Discourse IV (spurious) no longer quoted as Athanasius in the timeline entry.",
     "status": "editorially-approved",
@@ -2212,10 +2846,102 @@
       "dateLabel": "AD 356–360",
       "entryKind": "father",
       "passageIds": [
+        "ps-45-6",
+        "isa-61-1",
+        "matt-3-16",
         "john-1-1",
+        "john-8-58",
         "john-10-30",
+        "john-14-9",
+        "john-15-26",
+        "rom-8-9",
         "rom-9-5",
-        "phil-2-5"
+        "phil-2-5",
+        "col-1-15",
+        "heb-1-3"
+      ],
+      "candidatePassageIds": [
+        "heb-1-8"
+      ],
+      "passageLinkEvidence": [
+        {
+          "passageId": "ps-45-6",
+          "basis": "primary-text",
+          "locator": "Against the Arians, Discourse I, §49",
+          "elementNote": "Psalmist throne/anointed material (Ps 45:6-7); Hebrews is not named here, so heb-1-8 is candidate only."
+        },
+        {
+          "passageId": "isa-61-1",
+          "basis": "primary-text",
+          "locator": "Against the Arians, Discourse I, §50",
+          "elementNote": "Spirit-of-the-Lord/anointing element (Isa 61:1)."
+        },
+        {
+          "passageId": "matt-3-16",
+          "basis": "primary-text",
+          "locator": "Against the Arians, Discourse I, §10",
+          "elementNote": "Element-level (v. 17): beloved Son voice at the baptism."
+        },
+        {
+          "passageId": "john-1-1",
+          "basis": "existing+primary-text",
+          "locator": "Against the Arians, Discourse I, §11",
+          "elementNote": "Genuine Discourse I treatment; the existing interpretation row citing Discourse IV §1 is spurious/excluded and is NOT used as evidence."
+        },
+        {
+          "passageId": "john-8-58",
+          "basis": "primary-text",
+          "locator": "Against the Arians, Discourse I, §13",
+          "elementNote": "Before-Abraham saying (John 8:58)."
+        },
+        {
+          "passageId": "john-10-30",
+          "basis": "existing+primary-text",
+          "locator": "Against the Arians, Discourse I, §4",
+          "elementNote": "Genuine Discourse I treatment; Discourse IV §2 row excluded as spurious."
+        },
+        {
+          "passageId": "john-14-9",
+          "basis": "primary-text",
+          "locator": "Against the Arians, Discourse I, §12",
+          "elementNote": "Seen-me/seen-the-Father material (John 14:8-9)."
+        },
+        {
+          "passageId": "john-15-26",
+          "basis": "primary-text",
+          "locator": "Against the Arians, Discourse I, §48",
+          "elementNote": "Sending of the Paraclete (John 15:26)."
+        },
+        {
+          "passageId": "rom-8-9",
+          "basis": "primary-text",
+          "locator": "Against the Arians, Discourse I, §51",
+          "elementNote": "Element-level (v. 9): Spirit of God/Spirit of Christ indwelling."
+        },
+        {
+          "passageId": "rom-9-5",
+          "basis": "existing+primary-text",
+          "locator": "Against the Arians, Discourse I, §§10-11",
+          "elementNote": "Genuine Discourse I treatment; Discourse IV §1 row excluded as spurious."
+        },
+        {
+          "passageId": "phil-2-5",
+          "basis": "existing+interpretation-row",
+          "locator": "Four Discourses Against the Arians, Discourse II, Chapter XIV, section 1 (NPNF2 vol. 4, p. 348; New Advent §1)",
+          "elementNote": "Existing same-work interpretation row athanasius-phil-2-5-001."
+        },
+        {
+          "passageId": "col-1-15",
+          "basis": "primary-text",
+          "locator": "Against the Arians, Discourse I, §12",
+          "elementNote": "Element-level (v. 17): in him all things consist."
+        },
+        {
+          "passageId": "heb-1-3",
+          "basis": "primary-text",
+          "locator": "Against the Arians, Discourse I, §12",
+          "elementNote": "Radiance/expression element (Heb 1:3)."
+        }
       ]
     }
   },
@@ -2756,7 +3482,8 @@
     "verificationRecordIds": [
       "ver-p3-e2-origen-col-1-15-001-quotation-001",
       "ver-p3-e2-origen-col-1-15-001-attribution-001",
-      "ver-p4-team-b-date-origen-de-principiis-001"
+      "ver-p4-team-b-date-origen-de-principiis-001",
+      "ver-trinity-father-links-origen-001"
     ],
     "notes": "No dissenting reading of this passage from a named writer in this era was verified in the sources checked for this task. The Arian use of 'first-born of every creature' to argue the Son is a creature is recorded generally in arius-john-1-1-001 and in the Arian controversy milestone; no Arian reading of Colossians 1:15 specifically was verified in the sources checked.",
     "status": "editorially-approved",
@@ -2766,9 +3493,65 @@
       "dateLabel": "c. AD 220–230",
       "entryKind": "father",
       "passageIds": [
+        "isa-6-1",
+        "luke-1-35",
         "john-1-1",
+        "john-16-13",
+        "1cor-2-10",
+        "2cor-3-17",
         "col-1-15",
         "heb-1-3"
+      ],
+      "candidatePassageIds": [],
+      "passageLinkEvidence": [
+        {
+          "passageId": "isa-6-1",
+          "basis": "primary-text",
+          "locator": "De Principiis, Book I, ch. 3",
+          "elementNote": "Element-level: two seraphim, six wings, thrice-holy acclamation, understood of Son and Spirit (Isa 6:1-8)."
+        },
+        {
+          "passageId": "luke-1-35",
+          "basis": "primary-text",
+          "locator": "De Principiis, Book I, ch. 3",
+          "elementNote": "Element-level: angel announcement to Mary (Luke 1:35)."
+        },
+        {
+          "passageId": "john-1-1",
+          "basis": "existing+interpretation-row",
+          "locator": "De Principiis, Book I, ch. 2, §3",
+          "elementNote": "Existing same-work interpretation row origen-john-1-1-001."
+        },
+        {
+          "passageId": "john-16-13",
+          "basis": "primary-text",
+          "locator": "De Principiis, Book I, ch. 3",
+          "elementNote": "Element-level: Comforter / many things the disciples cannot yet bear material (John 16:13-15)."
+        },
+        {
+          "passageId": "1cor-2-10",
+          "basis": "primary-text",
+          "locator": "De Principiis, Book I, ch. 3",
+          "elementNote": "Spirit searches the deep things of God (1 Cor 2:10-11)."
+        },
+        {
+          "passageId": "2cor-3-17",
+          "basis": "primary-text",
+          "locator": "De Principiis, Book I, ch. 1, §2",
+          "elementNote": "Element-level (v. 17): where the Spirit of the Lord is, liberty."
+        },
+        {
+          "passageId": "col-1-15",
+          "basis": "existing+interpretation-row",
+          "locator": "De Principiis, Book I, ch. 2, §1",
+          "elementNote": "Existing same-work interpretation row origen-col-1-15-001."
+        },
+        {
+          "passageId": "heb-1-3",
+          "basis": "existing+interpretation-row",
+          "locator": "De Principiis, Book I, ch. 2, §5",
+          "elementNote": "Existing same-work interpretation row origen-heb-1-3-001."
+        }
       ]
     }
   },
@@ -2849,7 +3632,8 @@
     "status": "editorially-approved",
     "verificationRecordIds": [
       "ver-p3-e5-john-calvin-heb-1-3-001-quotation-001",
-      "ver-p3-e5-john-calvin-institutes-date-001"
+      "ver-p3-e5-john-calvin-institutes-date-001",
+      "ver-trinity-father-links-john-calvin-001"
     ],
     "timeline": {
       "set": "fathers",
@@ -2857,10 +3641,119 @@
       "dateLabel": "AD 1559",
       "entryKind": "later-formulation",
       "passageIds": [
-        "heb-1-3",
+        "gen-1-1",
+        "ps-45-6",
+        "isa-9-6",
+        "isa-48-16",
         "matt-28-19",
         "john-1-1",
-        "rom-9-5"
+        "john-17-5",
+        "acts-5-3",
+        "rom-8-9",
+        "rom-8-14",
+        "rom-9-5",
+        "phil-2-5",
+        "heb-1-3",
+        "1pet-1-2",
+        "1john-5-7"
+      ],
+      "candidatePassageIds": [
+        "john-10-30",
+        "john-14-16",
+        "eph-2-18",
+        "eph-4-4"
+      ],
+      "passageLinkEvidence": [
+        {
+          "passageId": "gen-1-1",
+          "basis": "interpretation-row",
+          "locator": "Institutes of the Christian Religion, Book 1, Chapter 13, section 14",
+          "elementNote": "Existing same-work interpretation row john-calvin-gen-1-1-001."
+        },
+        {
+          "passageId": "ps-45-6",
+          "basis": "interpretation-row",
+          "locator": "Institutes of the Christian Religion, Book 1, Chapter 13, section 9",
+          "elementNote": "Existing same-work interpretation row john-calvin-ps-45-6-001."
+        },
+        {
+          "passageId": "isa-9-6",
+          "basis": "interpretation-row",
+          "locator": "Institutes of the Christian Religion, Book 1, Chapter 13, section 9",
+          "elementNote": "Existing same-work interpretation row john-calvin-isa-9-6-001."
+        },
+        {
+          "passageId": "isa-48-16",
+          "basis": "interpretation-row",
+          "locator": "Institutes of the Christian Religion, Book 1, Chapter 13, section 14",
+          "elementNote": "Existing same-work interpretation row john-calvin-isa-48-16-001."
+        },
+        {
+          "passageId": "matt-28-19",
+          "basis": "existing+interpretation-row",
+          "locator": "Institutes of the Christian Religion, Book 1, Chapter 13, section 16",
+          "elementNote": "Existing same-work interpretation row john-calvin-matt-28-19-001."
+        },
+        {
+          "passageId": "john-1-1",
+          "basis": "existing-preserved-unverified-locator",
+          "locator": "",
+          "elementNote": "Existing link preserved. Only interpretation row is Commentary on John (other work); Institutes locator (expected I.13) NOT verified in this pass — flagged for Dev2."
+        },
+        {
+          "passageId": "john-17-5",
+          "basis": "interpretation-row",
+          "locator": "Institutes of the Christian Religion, Book 1, Chapter 13, section 8",
+          "elementNote": "Existing same-work interpretation row john-calvin-john-17-5-001."
+        },
+        {
+          "passageId": "acts-5-3",
+          "basis": "interpretation-row",
+          "locator": "Institutes of the Christian Religion, Book 1, Chapter 13, section 15",
+          "elementNote": "Existing same-work interpretation row john-calvin-acts-5-3-001."
+        },
+        {
+          "passageId": "rom-8-9",
+          "basis": "primary-text",
+          "locator": "Institutes, III.1.2",
+          "elementNote": "Spirit of God / Spirit of Christ indwelling (Rom 8:9-11)."
+        },
+        {
+          "passageId": "rom-8-14",
+          "basis": "primary-text",
+          "locator": "Institutes, III.1.3",
+          "elementNote": "Element-level (v. 15): Spirit of adoption, crying Abba, within Rom 8:14-17."
+        },
+        {
+          "passageId": "rom-9-5",
+          "basis": "existing+interpretation-row",
+          "locator": "Institutes of the Christian Religion, Book 1, Chapter 13, section 11",
+          "elementNote": "Existing same-work interpretation row john-calvin-rom-9-5-001."
+        },
+        {
+          "passageId": "phil-2-5",
+          "basis": "interpretation-row",
+          "locator": "Institutes of the Christian Religion, Book 1, Chapter 13, section 11",
+          "elementNote": "Existing same-work interpretation row john-calvin-phil-2-5-001."
+        },
+        {
+          "passageId": "heb-1-3",
+          "basis": "existing+interpretation-row",
+          "locator": "Institutes of the Christian Religion, Book 1, Chapter 13, section 2",
+          "elementNote": "Existing same-work interpretation row john-calvin-heb-1-3-001."
+        },
+        {
+          "passageId": "1pet-1-2",
+          "basis": "primary-text",
+          "locator": "Institutes, III.1.1",
+          "elementNote": "Elect through sanctification of the Spirit (1 Pet 1:2); any-section rule."
+        },
+        {
+          "passageId": "1john-5-7",
+          "basis": "primary-text",
+          "locator": "Institutes, III.1.1",
+          "elementNote": "Element-level: three witnesses in heaven / three on earth paraphrase (1 John 5:7-8)."
+        }
       ]
     }
   },
@@ -3027,5 +3920,57 @@
       "ver-p3-e5-john-calvin-1john-5-7-001-quotation-001",
       "ver-p3-e5-john-calvin-commentary-catholic-epistles-date-001"
     ]
+  },
+  {
+    "id": "gregory-of-nyssa-deut-6-4-001",
+    "passageId": "deut-6-4",
+    "authorId": "gregory-of-nyssa",
+    "workId": "gregory-of-nyssa-on-not-three-gods",
+    "quotation": {
+      "text": "Therefore we must confess one God, according to the testimony of Scripture, “Hear, O Israel, the Lord thy God is one Lord,” even though the name of Godhead extends through the Holy Trinity.",
+      "language": "English",
+      "translation": "Henry Austin Wilson",
+      "edition": "Nicene and Post-Nicene Fathers, Second Series, vol. 5, ed. Philip Schaff and Henry Wace (1893)",
+      "location": "Letter to Ablabius: On 'Not Three Gods'",
+      "reproducibilityStatus": "public-domain",
+      "summary": null
+    },
+    "explanation": "(C) Gregory answers why confessing Father, Son, and Spirit as God is not three Gods: 'Godhead' names the one undivided nature/operation, so Deuteronomy 6:4 stands while the name extends through the Trinity. (D) Mature Cappadocian grammar; must not be read back into Justin or Theophilus.",
+    "relationshipToDoctrine": null,
+    "historicalContext": "Display date resolved: treatise usually assigned to 375, but a later date, probably 390, is preferred (Gregory presents himself as an old man; Quasten, via Catholic Culture Fathers provenance note, https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2311). Show 'c. AD 390' with this note available; do not show 375 as the headline date. Strip order (after Nazianzus c.380, before Augustine 399) holds on either dating.",
+    "alternativeReadings": [],
+    "citation": "Gregory of Nyssa, On 'Not Three Gods.' To Ablabius, trans. Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Second Series, vol. 5, ed. Schaff & Wace (New York: Christian Literature Publishing Co., 1893), p. CCCXXXII; https://sacred-texts.com/book/nicene-and-post-nicene-fathers-ser-ii-vol-v/on-not-three-gods",
+    "notes": "Timeline entry added from Dev 1 father-links packet 2026-12-26 at vacant order 8; work record was missing from shared/works.json (packet flag 3) — stub added, status verification-pending. Packet status was verification-pending; integrated editorially-approved under Yonatan Dec 26 go-ahead, flagged for QA.",
+    "status": "editorially-approved",
+    "verificationRecordIds": [
+      "ver-trinity-father-links-gregory-of-nyssa-001"
+    ],
+    "timeline": {
+      "set": "fathers",
+      "order": 8,
+      "dateLabel": "c. AD 390",
+      "entryKind": "father",
+      "passageIds": [
+        "deut-6-4",
+        "acts-5-3"
+      ],
+      "candidatePassageIds": [
+        "1cor-12-4"
+      ],
+      "passageLinkEvidence": [
+        {
+          "passageId": "deut-6-4",
+          "basis": "existing+primary-text",
+          "locator": "On Not Three Gods (New Advent text)",
+          "elementNote": "Shema quoted twice in the treatise. No interpretation row exists; work record missing from works.json."
+        },
+        {
+          "passageId": "acts-5-3",
+          "basis": "primary-text",
+          "locator": "On Not Three Gods (New Advent text)",
+          "elementNote": "Peter to Ananias: lying to the Holy Ghost (Acts 5:3), in the seeing-operation argument."
+        }
+      ]
+    }
   }
 ]

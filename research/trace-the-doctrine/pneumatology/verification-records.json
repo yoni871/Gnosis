@@ -16144,5 +16144,355 @@
         "source": "Movement sources are modern and copyrighted (e.g. Dennis J. Bennett, Nine O'Clock in the Morning, 1970; Catholic charismatic statements from 1967 onward). Display is SUMMARY-ONLY: no primary text displayed and no unattributed online English used, per scope proposal §6.2 item 13."
       }
     ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "pneumatology-fathers-irenaeus",
+    "claimText": "Asserted father-passage links for irenaeus in pneumatology: 8 asserted, 0 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-pneumatology-father-links-irenaeus-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Irenaeus, Against Heresies, Book III, ch. 17, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103317.htm",
+        "locator": "Against Heresies, Book III, ch. 17, section 2",
+        "source": "Irenaeus, Against Heresies, Book III, ch. 17, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103317.htm"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "pneumatology-fathers-tertullian",
+    "claimText": "Asserted father-passage links for tertullian in pneumatology: 8 asserted, 0 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-pneumatology-father-links-tertullian-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Tertullian, Against Praxeas, ch. 2, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0317.htm",
+        "locator": "Against Praxeas, ch. 2",
+        "source": "Tertullian, Against Praxeas, ch. 2, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0317.htm"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "pneumatology-fathers-origen",
+    "claimText": "Asserted father-passage links for origen in pneumatology: 8 asserted, 0 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-pneumatology-father-links-origen-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Origen, On First Principles (De Principiis), Book I, ch. 3, trans. Frederick Crombie from Rufinus's Latin version, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/I/Chapter_3",
+        "locator": "On First Principles, Book I, ch. 3, section 7",
+        "source": "Origen, On First Principles (De Principiis), Book I, ch. 3, trans. Frederick Crombie from Rufinus's Latin version, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/I/Chapter_3"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "pneumatology-fathers-athanasius",
+    "claimText": "Asserted father-passage links for athanasius in pneumatology: 13 asserted, 0 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-pneumatology-father-links-athanasius-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Athanasius, Letters to Serapion concerning the Holy Spirit, Letter I, Greek text in Patrologia Graeca, vol. 26, ed. J.-P. Migne (Paris, 1857; public domain). No complete public-domain English translation verified this batch: the work was omitted from Nicene and Post-Nicene Fathers, Second Series, vol. 4 (1892), and the first complete English translation, C. R. B. Shapland (1951), is in copyright, so quote is null and the entry is own-words summary only.",
+        "locator": "Letters to Serapion, Letter I (summary only; no verified public-domain English quotation)",
+        "source": "Athanasius, Letters to Serapion concerning the Holy Spirit, Letter I, Greek text in Patrologia Graeca, vol. 26, ed. J.-P. Migne (Paris, 1857; public domain). No complete public-domain English translation verified this batch: the work was omitted from Nicene and Post-Nicene Fathers, Second Series, vol. 4 (1892), and the first complete English translation, C. R. B. Shapland (1951), is in copyright, so quote is null and the entry is own-words summary only."
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "pneumatology-fathers-basil-of-caesarea",
+    "claimText": "Asserted father-passage links for basil-of-caesarea in pneumatology: 6 asserted, 1 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-pneumatology-father-links-basil-of-caesarea-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Basil of Caesarea, On the Holy Spirit, ch. 9, trans. Blomfield Jackson, in Nicene and Post-Nicene Fathers, Second Series, vol. 8, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1895; public domain); https://ccel.org/ccel/schaff/npnf208.vii.x.html",
+        "locator": "On the Holy Spirit, ch. 9, section 22",
+        "source": "Basil of Caesarea, On the Holy Spirit, ch. 9, trans. Blomfield Jackson, in Nicene and Post-Nicene Fathers, Second Series, vol. 8, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1895; public domain); https://ccel.org/ccel/schaff/npnf208.vii.x.html"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "pneumatology-fathers-gregory-of-nazianzus",
+    "claimText": "Asserted father-passage links for gregory-of-nazianzus in pneumatology: 5 asserted, 2 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-pneumatology-father-links-gregory-of-nazianzus-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Gregory of Nazianzus, Oration 31, The Fifth Theological Oration: On the Holy Spirit, section 28, trans. Charles Gordon Browne and James Edward Swallow, in Nicene and Post-Nicene Fathers, Second Series, vol. 7, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894; public domain); https://www.newadvent.org/fathers/310231.htm",
+        "locator": "Oration 31, section 28",
+        "source": "Gregory of Nazianzus, Oration 31, The Fifth Theological Oration: On the Holy Spirit, section 28, trans. Charles Gordon Browne and James Edward Swallow, in Nicene and Post-Nicene Fathers, Second Series, vol. 7, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894; public domain); https://www.newadvent.org/fathers/310231.htm"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "pneumatology-fathers-didymus-the-blind",
+    "claimText": "Asserted father-passage links for didymus-the-blind in pneumatology: 19 asserted, 0 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-pneumatology-father-links-didymus-the-blind-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Didymus the Blind, On the Holy Spirit, Greek original lost, surviving in Jerome's Latin translation, text in Patrologia Latina, vol. 23, ed. J.-P. Migne (Paris, 1845; public domain). No public-domain English translation verified this batch: the work was first translated into English in the twenty-first century (DelCogliano, Radde-Gallwitz, and Ayres, 2011, in copyright), so quote is null and the entry is own-words summary only.",
+        "locator": "On the Holy Spirit, sections 1-4 (summary only; no verified public-domain English quotation)",
+        "source": "Didymus the Blind, On the Holy Spirit, Greek original lost, surviving in Jerome's Latin translation, text in Patrologia Latina, vol. 23, ed. J.-P. Migne (Paris, 1845; public domain). No public-domain English translation verified this batch: the work was first translated into English in the twenty-first century (DelCogliano, Radde-Gallwitz, and Ayres, 2011, in copyright), so quote is null and the entry is own-words summary only."
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "pneumatology-fathers-augustine",
+    "claimText": "Asserted father-passage links for augustine in pneumatology: 7 asserted, 0 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-pneumatology-father-links-augustine-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Augustine, On the Trinity (De Trinitate), Book XV, ch. 17, section 29, trans. Arthur West Haddan, revised by William G. T. Shedd, in Nicene and Post-Nicene Fathers, First Series, vol. 3, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)",
+        "locator": "On the Trinity, Book XV, ch. 17, section 29",
+        "source": "Augustine, On the Trinity (De Trinitate), Book XV, ch. 17, section 29, trans. Arthur West Haddan, revised by William G. T. Shedd, in Nicene and Post-Nicene Fathers, First Series, vol. 3, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "pneumatology-fathers-john-of-damascus",
+    "claimText": "Asserted father-passage links for john-of-damascus in pneumatology: 5 asserted, 0 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-pneumatology-father-links-john-of-damascus-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "John of Damascus, An Exact Exposition of the Orthodox Faith, Book I, ch. 8, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1899; public domain); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IX/John_of_Damascus/An_Exact_Exposition_of_the_Orthodox_Faith/Book_I/Chapter_8",
+        "locator": "An Exact Exposition of the Orthodox Faith, Book I, ch. 8",
+        "source": "John of Damascus, An Exact Exposition of the Orthodox Faith, Book I, ch. 8, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1899; public domain); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IX/John_of_Damascus/An_Exact_Exposition_of_the_Orthodox_Faith/Book_I/Chapter_8"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "pneumatology-fathers-photius-of-constantinople",
+    "claimText": "Asserted father-passage links for photius-of-constantinople in pneumatology: 8 asserted, 0 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-pneumatology-father-links-photius-of-constantinople-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Photius of Constantinople, The Mystagogy of the Holy Spirit, Greek text ed. Joseph Hergenrother (Regensburg, 1857), reprinted in Patrologia Graeca, vol. 102, cols. 279-400, ed. J.-P. Migne (Paris, 1860; public domain). No public-domain English translation verified this batch: circulating English renderings are modern (Holy Transfiguration Monastery, 1983; Joseph P. Farrell, 1987, in copyright), so quote is null and the entry is own-words summary only.",
+        "locator": "The Mystagogy of the Holy Spirit, sections 1-4 (summary only; no verified public-domain English quotation)",
+        "source": "Photius of Constantinople, The Mystagogy of the Holy Spirit, Greek text ed. Joseph Hergenrother (Regensburg, 1857), reprinted in Patrologia Graeca, vol. 102, cols. 279-400, ed. J.-P. Migne (Paris, 1860; public domain). No public-domain English translation verified this batch: circulating English renderings are modern (Holy Transfiguration Monastery, 1983; Joseph P. Farrell, 1987, in copyright), so quote is null and the entry is own-words summary only."
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "pneumatology-fathers-anselm-of-canterbury",
+    "claimText": "Asserted father-passage links for anselm-of-canterbury in pneumatology: 3 asserted, 2 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-pneumatology-father-links-anselm-of-canterbury-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Anselm of Canterbury, On the Procession of the Holy Spirit (De Processione Spiritus Sancti), ch. 1, Latin text in Patrologia Latina, vol. 158, ed. J.-P. Migne (Paris, 1853; public domain). No public-domain English translation verified this batch: the Deane translation (1903) does not include this treatise, and circulating English renderings are modern (Hopkins and Richardson, in copyright), so quote is null and the entry is own-words summary only.",
+        "locator": "On the Procession of the Holy Spirit, ch. 1 (summary only; no verified public-domain English quotation)",
+        "source": "Anselm of Canterbury, On the Procession of the Holy Spirit (De Processione Spiritus Sancti), ch. 1, Latin text in Patrologia Latina, vol. 158, ed. J.-P. Migne (Paris, 1853; public domain). No public-domain English translation verified this batch: the Deane translation (1903) does not include this treatise, and circulating English renderings are modern (Hopkins and Richardson, in copyright), so quote is null and the entry is own-words summary only."
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "pneumatology-fathers-thomas-aquinas",
+    "claimText": "Asserted father-passage links for thomas-aquinas in pneumatology: 9 asserted, 0 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-pneumatology-father-links-thomas-aquinas-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Thomas Aquinas, Summa Theologiae, Part I, question 36, article 2, trans. Fathers of the English Dominican Province (London: R. and T. Washbourne, 1911-1925; public domain); https://www.newadvent.org/summa/1036.htm",
+        "locator": "Summa Theologiae, Part I, question 36, article 2",
+        "source": "Thomas Aquinas, Summa Theologiae, Part I, question 36, article 2, trans. Fathers of the English Dominican Province (London: R. and T. Washbourne, 1911-1925; public domain); https://www.newadvent.org/summa/1036.htm"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "pneumatology-fathers-john-calvin",
+    "claimText": "Asserted father-passage links for john-calvin in pneumatology: 10 asserted, 1 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-pneumatology-father-links-john-calvin-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "John Calvin, Institutes of the Christian Religion, Book III, ch. 1, section 1, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.v.ii.html",
+        "locator": "Institutes of the Christian Religion, Book III, ch. 1, section 1",
+        "source": "John Calvin, Institutes of the Christian Religion, Book III, ch. 1, section 1, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.v.ii.html"
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-father-links-packet-integrator",
+    "claimId": "pneumatology-fathers-john-owen",
+    "claimText": "Asserted father-passage links for john-owen in pneumatology: 15 asserted, 1 candidate (unasserted, not displayed). Asserted = explicit citation/quotation/distinctive treatment of an element inside the frozen passage range in the father's timeline work; element-level links flagged in passageLinkEvidence.",
+    "claimType": "passage-link",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Father-passage links (533 asserted) authorized through Preview 2026-12-26; asserted-only rendering, candidates stored unasserted. Editorial-approval inference flagged for QA scrutiny."
+    },
+    "evidenceFound": "Per-link basis/locator/element in timeline.passageLinkEvidence; full report in Dev 1 father-passage-link verification packet 2026-12-26.",
+    "id": "ver-pneumatology-father-links-john-owen-001",
+    "limitations": "Synthesized from Dev 1 packet citations/evidence; not a separate packet verification file. Searches were targeted whole-work, not exhaustive concordances. Candidates are research residue, explicitly not asserted or displayed.",
+    "notes": "Synthesized-from-packet record for father-passage link integration (2026-12-26).",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "John Owen, Pneumatologia, or, A Discourse Concerning the Holy Spirit, Book I, ch. 3 (London, 1674; public domain), text as in The Works of John Owen, vol. 3, ed. William H. Goold (Edinburgh: T. and T. Clark, 1851; public domain); https://ccel.org/ccel/owen/pneum.i.v.iii.html",
+        "locator": "Pneumatologia, Book I, ch. 3",
+        "source": "John Owen, Pneumatologia, or, A Discourse Concerning the Holy Spirit, Book I, ch. 3 (London, 1674; public domain), text as in The Works of John Owen, vol. 3, ed. William H. Goold (Edinburgh: T. and T. Clark, 1851; public domain); https://ccel.org/ccel/owen/pneum.i.v.iii.html"
+      }
+    ]
   }
 ]
