@@ -20,14 +20,117 @@
     "relationshipToDoctrine": "(C) This is Irenaeus's historical reading and summary, not a statement of any single biblical text (A). No passageId is asserted: the Preface sentence itself treats no one inventory passage demonstrably, and recapitulation language elsewhere in the work must not be linked without a checked location. (D) Later labels for his account, and later atonement-model taxonomies, are dated formulations and must not be projected back onto the second century.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "2-cor-5-17"
+      ],
       "dateLabel": "AD 175–185",
       "entryKind": "father",
       "order": 0,
-      "passageIds": [],
+      "passageIds": [
+        "gen-3-1-24",
+        "gal-4-4-7",
+        "rom-5-12-21",
+        "eph-1-3-14",
+        "rom-10-9-13",
+        "rom-8-9-17",
+        "1-cor-15-42-57"
+      ],
+      "passageLinkEvidence": [
+        {
+          "basis": "explicit",
+          "element": "Gen 3:15 serpent/enmity/seed",
+          "evidence": "Against Heresies V.21.1: Gen 3:15 serpent/enmity/seed. reads the seed promise inside recapitulation: Christ sums up and reverses Adam's defeat.",
+          "linkStatus": "asserted",
+          "locator": "Against Heresies V.21.1",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "gen-3-1-24",
+          "sourceEdition": "Irenaeus, Against Heresies, Book V, Preface, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885); https://www.newadvent.org/fathers/0103500.htm",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Gal 4:4-5 Son sent, redemption, adoption",
+          "evidence": "Against Heresies III.16.3: Gal 4:4-5 Son sent, redemption, adoption. ties the sending of the Son to redemption and adoption of those under law.",
+          "linkStatus": "asserted",
+          "locator": "Against Heresies III.16.3",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "gal-4-4-7",
+          "sourceEdition": "Irenaeus, Against Heresies, Book V, Preface, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885); https://www.newadvent.org/fathers/0103500.htm",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Rom 5:19 disobedience/obedience",
+          "evidence": "Against Heresies III.21.10: Rom 5:19 disobedience/obedience. sets Adam's disobedience against Christ's obedience in the recapitulation argument.",
+          "linkStatus": "asserted",
+          "locator": "Against Heresies III.21.10",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-5-12-21",
+          "sourceEdition": "Irenaeus, Against Heresies, Book V, Preface, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885); https://www.newadvent.org/fathers/0103500.htm",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Eph 1:10 summing up all things in Christ",
+          "evidence": "Against Heresies III.16.3: Eph 1:10 summing up all things in Christ. uses the summing-up of all things as a warrant for recapitulation.",
+          "linkStatus": "asserted",
+          "locator": "Against Heresies III.16.3",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "eph-1-3-14",
+          "sourceEdition": "Irenaeus, Against Heresies, Book V, Preface, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885); https://www.newadvent.org/fathers/0103500.htm",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Rom 10:9 confession and resurrection belief",
+          "evidence": "Against Heresies III.18.2: Rom 10:9 confession and resurrection belief. cites confession of Jesus and belief in the resurrection in the rule-of-faith argument.",
+          "linkStatus": "asserted",
+          "locator": "Against Heresies III.18.2",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-10-9-13",
+          "sourceEdition": "Irenaeus, Against Heresies, Book V, Preface, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885); https://www.newadvent.org/fathers/0103500.htm",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Rom 8:11 Spirit indwelling, quickening mortal bodies",
+          "evidence": "Against Heresies V.7.1: Rom 8:11 Spirit indwelling, quickening mortal bodies. argues the indwelling Spirit will quicken the mortal body.",
+          "linkStatus": "asserted",
+          "locator": "Against Heresies V.7.1",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-8-9-17",
+          "sourceEdition": "Irenaeus, Against Heresies, Book V, Preface, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885); https://www.newadvent.org/fathers/0103500.htm",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "1 Cor 15:42-44 sown/raised body",
+          "evidence": "Against Heresies V.7.1-2: 1 Cor 15:42-44 sown/raised body. defends bodily resurrection: sown in corruption, raised in incorruption.",
+          "linkStatus": "asserted",
+          "locator": "Against Heresies V.7.1-2",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "1-cor-15-42-57",
+          "sourceEdition": "Irenaeus, Against Heresies, Book V, Preface, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885); https://www.newadvent.org/fathers/0103500.htm",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "thematic recapitulation/new-creation affinity; no explicit 2 Cor 5:17 citation verified in Against Heresies in this pass",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "2-cor-5-17",
+          "sourceEdition": "Irenaeus, Against Heresies, Book V, Preface, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885); https://www.newadvent.org/fathers/0103500.htm",
+          "withheld": false
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-salvation-fathers-irenaeus-001"
+      "ver-salvation-fathers-irenaeus-001",
+      "ver-salvation-father-links-irenaeus-001"
     ],
     "workId": "irenaeus-against-heresies"
   },
@@ -52,16 +155,81 @@
     "relationshipToDoctrine": "(C) Origen's reading of Romans 9:6–24 (the passageId asserted, since III.1 demonstrably treats that text) is reception, not the text's plain meaning asserted in this record's own voice (A). (D) The later Augustinian and Reformation predestination formulations, and the later label 'universalism' for his restoration hope, are dated and must not be read back into him; nor may his free-will account be presented as the later Arminian formulation.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "john-3-19-20-36"
+      ],
       "dateLabel": "c. AD 220–230",
       "entryKind": "father",
       "order": 1,
       "passageIds": [
-        "rom-9-6-24"
+        "rom-9-6-24",
+        "ezek-36-25-27",
+        "phil-2-12-13",
+        "1-cor-15-42-57"
       ],
+      "passageLinkEvidence": [
+        {
+          "basis": "explicit",
+          "element": "Rom 9 mercy, hardening, vessels",
+          "evidence": "De Principiis III.1: Rom 9 mercy, hardening, vessels. argues divine action and human inclination both stand; none is formed for honour or dishonour apart from the will's variation.",
+          "linkStatus": "asserted",
+          "locator": "De Principiis III.1",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-9-6-24",
+          "sourceEdition": "Origen, De Principiis, Book III, ch. 1, §5, translated from the Greek by Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885) — ANF prints this chapter twice, from Rufinus's Latin and from the Greek; the quotation is from the Greek version; https://www.newadvent.org/fathers/04123.htm",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Ezek 36:26-27 heart of stone/flesh, new spirit",
+          "evidence": "De Principiis III.1 §15 (Greek): Ezek 36:26-27 heart of stone/flesh, new spirit. reads the new-heart promise within his free-will argument: God gives the new heart without abolishing human agency.",
+          "linkStatus": "asserted",
+          "locator": "De Principiis III.1 §15 (Greek)",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "ezek-36-25-27",
+          "sourceEdition": "Origen, De Principiis, Book III, ch. 1, §5, translated from the Greek by Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885) — ANF prints this chapter twice, from Rufinus's Latin and from the Greek; the quotation is from the Greek version; https://www.newadvent.org/fathers/04123.htm",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Phil 2:13 God working to will and to do",
+          "evidence": "De Principiis III.1 §19: Phil 2:13 God working to will and to do. holds God's working in the will together with human willing.",
+          "linkStatus": "asserted",
+          "locator": "De Principiis III.1 §19",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "phil-2-12-13",
+          "sourceEdition": "Origen, De Principiis, Book III, ch. 1, §5, translated from the Greek by Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885) — ANF prints this chapter twice, from Rufinus's Latin and from the Greek; the quotation is from the Greek version; https://www.newadvent.org/fathers/04123.htm",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "1 Cor 15:44 natural/spiritual body",
+          "evidence": "De Principiis II.10.1 (Rufinus): 1 Cor 15:44 natural/spiritual body. treats the natural/spiritual body distinction in the resurrection discussion; transmission via Rufinus flagged.",
+          "linkStatus": "asserted",
+          "locator": "De Principiis II.10.1 (Rufinus)",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "1-cor-15-42-57",
+          "sourceEdition": "Origen, De Principiis, Book III, ch. 1, §5, translated from the Greek by Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885) — ANF prints this chapter twice, from Rufinus's Latin and from the Greek; the quotation is from the Greek version; https://www.newadvent.org/fathers/04123.htm",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "thematic judgment/free-will affinity in De Principiis III.1; no explicit element of John 3:19-20,36 verified",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "john-3-19-20-36",
+          "sourceEdition": "Origen, De Principiis, Book III, ch. 1, §5, translated from the Greek by Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885) — ANF prints this chapter twice, from Rufinus's Latin and from the Greek; the quotation is from the Greek version; https://www.newadvent.org/fathers/04123.htm",
+          "withheld": false
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-salvation-fathers-origen-001"
+      "ver-salvation-fathers-origen-001",
+      "ver-salvation-father-links-origen-001"
     ],
     "workId": "origen-de-principiis"
   },
@@ -86,14 +254,81 @@
     "relationshipToDoctrine": "(C) This is Athanasius's historical formulation of the saving exchange. The objective incarnation-and-death argument belongs primarily to Christology; it is recorded here only for its application element — what believers receive (renewal, immortality). No passageId is asserted for §54. (D) 'Deification' as a developed later system, and any reading of 'made God' as becoming God by nature rather than by grace and adoption, are later formulations and must be dated, not projected back.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "heb-10-26-39"
+      ],
       "dateLabel": "c. AD 318–335 (date disputed)",
       "entryKind": "father",
       "order": 2,
-      "passageIds": [],
+      "passageIds": [
+        "gen-3-1-24",
+        "rom-5-12-21",
+        "eph-2-13-22",
+        "john-12-32"
+      ],
+      "passageLinkEvidence": [
+        {
+          "basis": "distinctive",
+          "element": "Gen 3 fall, expulsion, death/corruption",
+          "evidence": "On the Incarnation §§3-4: Gen 3 fall, expulsion, death/corruption. narrates transgression, expulsion and corruption as the plight the Word's incarnation answers.",
+          "linkStatus": "asserted",
+          "locator": "On the Incarnation §§3-4",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "gen-3-1-24",
+          "sourceEdition": "Athanasius, On the Incarnation of the Word, §54, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IV/Incarnation_of_the_Word/On_the_Incarnation_of_the_Word/Chapter_54",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Rom 5:14 death reigning",
+          "evidence": "On the Incarnation §4.4: Rom 5:14 death reigning. cites death's reign from Adam in setting up the need for the Word to die for all.",
+          "linkStatus": "asserted",
+          "locator": "On the Incarnation §4.4",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-5-12-21",
+          "sourceEdition": "Athanasius, On the Incarnation of the Word, §54, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IV/Incarnation_of_the_Word/On_the_Incarnation_of_the_Word/Chapter_54",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Eph 2:14 middle wall broken down",
+          "evidence": "On the Incarnation §25.3: Eph 2:14 middle wall broken down. reads the cross as breaking the partition and bringing the calling of the nations.",
+          "linkStatus": "asserted",
+          "locator": "On the Incarnation §25.3",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "eph-2-13-22",
+          "sourceEdition": "Athanasius, On the Incarnation of the Word, §54, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IV/Incarnation_of_the_Word/On_the_Incarnation_of_the_Word/Chapter_54",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "John 12:32 lifted up, draw all",
+          "evidence": "On the Incarnation §25.4: John 12:32 lifted up, draw all. cites the lifted-up saying to explain why death had to be by crucifixion, hands spread to draw both peoples.",
+          "linkStatus": "asserted",
+          "locator": "On the Incarnation §25.4",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "john-12-32",
+          "sourceEdition": "Athanasius, On the Incarnation of the Word, §54, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IV/Incarnation_of_the_Word/On_the_Incarnation_of_the_Word/Chapter_54",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "On the Incarnation cites Heb 10:20, outside the frozen 10:26-39 range; candidate only, must not assert on that basis",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "heb-10-26-39",
+          "sourceEdition": "Athanasius, On the Incarnation of the Word, §54, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IV/Incarnation_of_the_Word/On_the_Incarnation_of_the_Word/Chapter_54",
+          "withheld": false
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-salvation-fathers-athanasius-001"
+      "ver-salvation-fathers-athanasius-001",
+      "ver-salvation-father-links-athanasius-001"
     ],
     "workId": "athanasius-on-the-incarnation"
   },
@@ -118,14 +353,81 @@
     "relationshipToDoctrine": "(C) Gregory's ransom-to-the-enemy account is his historical reading, recorded with the same care as readings that give the ransom to the Father; this record does not adjudicate between them. No passageId is asserted for ch. XXII. (D) 'Ransom theory' as a named atonement model in a later taxonomy is a dated label; Gregory did not teach a later system, and his restoration hope must likewise not be renamed with later labels without dates.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "titus-3-4-7",
+        "1-tim-2-4-6"
+      ],
       "dateLabel": "c. AD 385–390",
       "entryKind": "father",
       "order": 3,
-      "passageIds": [],
+      "passageIds": [
+        "rom-6-4-11",
+        "john-3-3-8",
+        "john-1-12-13"
+      ],
+      "passageLinkEvidence": [
+        {
+          "basis": "distinctive",
+          "element": "Rom 6:4-6 burial/resurrection pattern, dying to sin",
+          "evidence": "The Great Catechism ch. 35: Rom 6:4-6 burial/resurrection pattern, dying to sin. sustained baptismal imitation of Christ's burial and resurrection, threefold immersion, dying to sin; no explicit reference label in the edition read, asserted on unmistakable distinctive treatment.",
+          "linkStatus": "asserted",
+          "locator": "The Great Catechism ch. 35",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-6-4-11",
+          "sourceEdition": "Gregory of Nyssa, The Great Catechism, ch. XXII, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Second Series, vol. 5, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1893); https://www.newadvent.org/fathers/2908.htm",
+          "withheld": false
+        },
+        {
+          "basis": "distinctive",
+          "element": "John 3:3 birth from above",
+          "evidence": "The Great Catechism chs. 33-35: John 3:3 birth from above. teaches the birth of the saved is from above, effected in baptismal regeneration through water, prayer and faith.",
+          "linkStatus": "asserted",
+          "locator": "The Great Catechism chs. 33-35",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "john-3-3-8",
+          "sourceEdition": "Gregory of Nyssa, The Great Catechism, ch. XXII, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Second Series, vol. 5, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1893); https://www.newadvent.org/fathers/2908.htm",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "John 1:12 received him, power to become sons of God",
+          "evidence": "The Great Catechism ch. 40: John 1:12 received him, power to become sons of God. cites the Gospel saying and argues the child of God must manifest the Father's marks in disposition.",
+          "linkStatus": "asserted",
+          "locator": "The Great Catechism ch. 40",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "john-1-12-13",
+          "sourceEdition": "Gregory of Nyssa, The Great Catechism, ch. XXII, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Second Series, vol. 5, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1893); https://www.newadvent.org/fathers/2908.htm",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "regeneration/washing theme chs.33-36; explicit Titus 3 citation not verified in Great Catechism",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "titus-3-4-7",
+          "sourceEdition": "Gregory of Nyssa, The Great Catechism, ch. XXII, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Second Series, vol. 5, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1893); https://www.newadvent.org/fathers/2908.htm",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "ransom/exchange theme chs.22-23; explicit 1 Tim 2:5-6 citation not verified",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "1-tim-2-4-6",
+          "sourceEdition": "Gregory of Nyssa, The Great Catechism, ch. XXII, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Second Series, vol. 5, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1893); https://www.newadvent.org/fathers/2908.htm",
+          "withheld": false
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-salvation-fathers-gregory-of-nyssa-001"
+      "ver-salvation-fathers-gregory-of-nyssa-001",
+      "ver-salvation-father-links-gregory-of-nyssa-001"
     ],
     "workId": "gregory-of-nyssa-great-catechism"
   },
@@ -150,16 +452,201 @@
     "relationshipToDoctrine": "(C) Augustine's readings of Rom 6:23 and Rom 11:5–7 are reception, asserted as passageIds only because chs. 19–20 demonstrably treat those texts. (D) Later systems built on him — medieval, Reformation, and Jansenist formulations alike, and terms such as 'total depravity' and 'irresistible grace' in their later senses — are dated formulations, not Augustine's own vocabulary, and must not be projected back. Cassian's dissent (next entry) is recorded with the same care.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "2-pet-3-9",
+        "john-12-32"
+      ],
       "dateLabel": "AD 426–427",
       "entryKind": "father",
       "order": 4,
       "passageIds": [
-        "rom-11-5-7-28-29"
+        "rom-11-5-7-28-29",
+        "rom-1-18-32",
+        "john-6-37-40-44-65",
+        "titus-3-4-7",
+        "rom-9-6-24",
+        "eph-2-4-9",
+        "hab-2-4",
+        "rom-3-21-28",
+        "jas-2-14-26",
+        "gal-5-16-25",
+        "phil-2-12-13",
+        "rom-8-9-17",
+        "rom-4-1-8-22-25"
       ],
+      "passageLinkEvidence": [
+        {
+          "basis": "explicit",
+          "element": "Rom 11:5-6 remnant according to election of grace",
+          "evidence": "On Grace and Free Will chs. 19-20, 27: Rom 11:5-6 remnant according to election of grace. insists grace is not given according to merits; eternal life is grace for grace.",
+          "linkStatus": "asserted",
+          "locator": "On Grace and Free Will chs. 19-20, 27",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-11-5-7-28-29",
+          "sourceEdition": "Augustine, On Grace and Free Will, ch. 27, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887); https://www.newadvent.org/fathers/1510.htm",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Rom 1:18-20 wrath and knowledge of God",
+          "evidence": "On Grace and Free Will ch. 2: Rom 1:18-20 wrath and knowledge of God. cites the passage on what may be known of God and inexcusability.",
+          "linkStatus": "asserted",
+          "locator": "On Grace and Free Will ch. 2",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-1-18-32",
+          "sourceEdition": "Augustine, On Grace and Free Will, ch. 27, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887); https://www.newadvent.org/fathers/1510.htm",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "John 6:65 coming to Christ as gift",
+          "evidence": "On Grace and Free Will ch. 10: John 6:65 coming to Christ as gift. reads coming to Christ itself as the Father's gift.",
+          "linkStatus": "asserted",
+          "locator": "On Grace and Free Will ch. 10",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "john-6-37-40-44-65",
+          "sourceEdition": "Augustine, On Grace and Free Will, ch. 27, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887); https://www.newadvent.org/fathers/1510.htm",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Titus 3:4-7 mercy, washing of regeneration",
+          "evidence": "On Grace and Free Will ch. 12: Titus 3:4-7 mercy, washing of regeneration. quotes and discusses the whole element: saved by mercy, not works of righteousness.",
+          "linkStatus": "asserted",
+          "locator": "On Grace and Free Will ch. 12",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "titus-3-4-7",
+          "sourceEdition": "Augustine, On Grace and Free Will, ch. 27, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887); https://www.newadvent.org/fathers/1510.htm",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Rom 9:16 mercy not of him that wills/runs",
+          "evidence": "On Grace and Free Will ch. 16: Rom 9:16 mercy not of him that wills/runs. argues mercy precedes human willing and running.",
+          "linkStatus": "asserted",
+          "locator": "On Grace and Free Will ch. 16",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-9-6-24",
+          "sourceEdition": "Augustine, On Grace and Free Will, ch. 27, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887); https://www.newadvent.org/fathers/1510.htm",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Eph 2:8-9 saved by grace through faith, not works",
+          "evidence": "On Grace and Free Will ch. 17: Eph 2:8-9 saved by grace through faith, not works. cites the element against merit-based grace.",
+          "linkStatus": "asserted",
+          "locator": "On Grace and Free Will ch. 17",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "eph-2-4-9",
+          "sourceEdition": "Augustine, On Grace and Free Will, ch. 27, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887); https://www.newadvent.org/fathers/1510.htm",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Hab 2:4 just shall live by faith",
+          "evidence": "On Grace and Free Will ch. 17: Hab 2:4 just shall live by faith. cites the just-living-by-faith element in the faith/grace argument.",
+          "linkStatus": "asserted",
+          "locator": "On Grace and Free Will ch. 17",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "hab-2-4",
+          "sourceEdition": "Augustine, On Grace and Free Will, ch. 27, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887); https://www.newadvent.org/fathers/1510.htm",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Rom 3:28 justified by faith",
+          "evidence": "On Grace and Free Will ch. 18: Rom 3:28 justified by faith. cites justification by faith apart from works of law.",
+          "linkStatus": "asserted",
+          "locator": "On Grace and Free Will ch. 18",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-3-21-28",
+          "sourceEdition": "Augustine, On Grace and Free Will, ch. 27, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887); https://www.newadvent.org/fathers/1510.htm",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Jas 2:19 demons believe and tremble",
+          "evidence": "On Grace and Free Will ch. 18: Jas 2:19 demons believe and tremble. contrasts bare belief with faith working by love.",
+          "linkStatus": "asserted",
+          "locator": "On Grace and Free Will ch. 18",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "jas-2-14-26",
+          "sourceEdition": "Augustine, On Grace and Free Will, ch. 27, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887); https://www.newadvent.org/fathers/1510.htm",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Gal 5:6 faith working by love",
+          "evidence": "On Grace and Free Will ch. 18: Gal 5:6 faith working by love. makes faith working by love the form of justifying faith.",
+          "linkStatus": "asserted",
+          "locator": "On Grace and Free Will ch. 18",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "gal-5-16-25",
+          "sourceEdition": "Augustine, On Grace and Free Will, ch. 27, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887); https://www.newadvent.org/fathers/1510.htm",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Phil 2:12-13 work out / God works in you",
+          "evidence": "On Grace and Free Will ch. 21: Phil 2:12-13 work out / God works in you. holds human working-out and God's working-in together.",
+          "linkStatus": "asserted",
+          "locator": "On Grace and Free Will ch. 21",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "phil-2-12-13",
+          "sourceEdition": "Augustine, On Grace and Free Will, ch. 27, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887); https://www.newadvent.org/fathers/1510.htm",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Rom 8:12-14 led by the Spirit, sons of God",
+          "evidence": "On Grace and Free Will ch. 23: Rom 8:12-14 led by the Spirit, sons of God. cites being led by the Spirit as the mark of God's sons.",
+          "linkStatus": "asserted",
+          "locator": "On Grace and Free Will ch. 23",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-8-9-17",
+          "sourceEdition": "Augustine, On Grace and Free Will, ch. 27, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887); https://www.newadvent.org/fathers/1510.htm",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Rom 4:4 reward reckoned as debt vs grace",
+          "evidence": "On Grace and Free Will ch. 11: Rom 4:4 reward reckoned as debt vs grace. uses the debt/grace contrast against merit. WITHHELD passage: link kept, flagged withheld.",
+          "linkStatus": "asserted",
+          "locator": "On Grace and Free Will ch. 11",
+          "note": "Link assertion is not editorial approval. Passage withheld; keep link flagged withheld.",
+          "passageId": "rom-4-1-8-22-25",
+          "sourceEdition": "Augustine, On Grace and Free Will, ch. 27, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887); https://www.newadvent.org/fathers/1510.htm",
+          "withheld": true
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "alternative-reading attestation is to other works (e.g. Enchiridion); not verified in On Grace and Free Will",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "2-pet-3-9",
+          "sourceEdition": "Augustine, On Grace and Free Will, ch. 27, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887); https://www.newadvent.org/fathers/1510.htm",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "alternative-reading attestation is to other works; not verified in On Grace and Free Will",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "john-12-32",
+          "sourceEdition": "Augustine, On Grace and Free Will, ch. 27, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887); https://www.newadvent.org/fathers/1510.htm",
+          "withheld": false
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-salvation-fathers-augustine-001"
+      "ver-salvation-fathers-augustine-001",
+      "ver-salvation-father-links-augustine-001"
     ],
     "workId": "augustine-on-grace-and-free-will"
   },
@@ -184,17 +671,141 @@
     "relationshipToDoctrine": "(C) Cassian's is the dissenting historical reading against Augustine's late anti-Pelagian position, recorded with the same care (standards §6); this record does not referee between them. PassageIds are asserted only for Phil 2:12–13 and 1 Tim 2:4–6, which Conference XIII demonstrably treats. (D) 'Semi-Pelagian' is a later label (sixteenth century in its polemical use) and must be dated whenever used; Cassian condemned Pelagius by name and did not teach salvation by unaided effort.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "ezek-36-25-27",
+        "rom-5-12-21"
+      ],
       "dateLabel": "c. AD 426",
       "entryKind": "father",
       "order": 5,
       "passageIds": [
         "1-tim-2-4-6",
-        "phil-2-12-13"
+        "phil-2-12-13",
+        "matt-11-25-30",
+        "rom-9-6-24",
+        "eph-2-4-9",
+        "john-6-37-40-44-65",
+        "ezek-18-30-32",
+        "gen-3-1-24"
       ],
+      "passageLinkEvidence": [
+        {
+          "basis": "distinctive",
+          "element": "1 Tim 2:4 God wills all to be saved",
+          "evidence": "Conferences XIII.7: 1 Tim 2:4 God wills all to be saved. grounds his account of grace and free will in God's universal saving will.",
+          "linkStatus": "asserted",
+          "locator": "Conferences XIII.7",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "1-tim-2-4-6",
+          "sourceEdition": "John Cassian, Conferences, Conference XIII, ch. 11, trans. Edgar C. S. Gibson, in Nicene and Post-Nicene Fathers, Second Series, vol. 11, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XI/John_Cassian/Conferences_of_John_Cassian,_Part_II/Conference_XIII/Chapter_11",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Phil 2:12-13 work out / God works",
+          "evidence": "Conferences XIII: Phil 2:12-13 work out / God works. holds divine operation and human effort together in Conference XIII.",
+          "linkStatus": "asserted",
+          "locator": "Conferences XIII",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "phil-2-12-13",
+          "sourceEdition": "John Cassian, Conferences, Conference XIII, ch. 11, trans. Edgar C. S. Gibson, in Nicene and Post-Nicene Fathers, Second Series, vol. 11, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XI/John_Cassian/Conferences_of_John_Cassian,_Part_II/Conference_XIII/Chapter_11",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Matt 11:28 come to me, labour/heavy laden",
+          "evidence": "Conferences XIII.7, XIII.10: Matt 11:28 come to me, labour/heavy laden. cites the invitation to the labouring as evidence grace calls and human will responds.",
+          "linkStatus": "asserted",
+          "locator": "Conferences XIII.7, XIII.10",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "matt-11-25-30",
+          "sourceEdition": "John Cassian, Conferences, Conference XIII, ch. 11, trans. Edgar C. S. Gibson, in Nicene and Post-Nicene Fathers, Second Series, vol. 11, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XI/John_Cassian/Conferences_of_John_Cassian,_Part_II/Conference_XIII/Chapter_11",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Rom 9:16 not of him that wills/runs",
+          "evidence": "Conferences XIII.9: Rom 9:16 not of him that wills/runs. cites the element while refusing to nullify human effort.",
+          "linkStatus": "asserted",
+          "locator": "Conferences XIII.9",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-9-6-24",
+          "sourceEdition": "John Cassian, Conferences, Conference XIII, ch. 11, trans. Edgar C. S. Gibson, in Nicene and Post-Nicene Fathers, Second Series, vol. 11, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XI/John_Cassian/Conferences_of_John_Cassian,_Part_II/Conference_XIII/Chapter_11",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Eph 2:8-9 grace through faith, not works",
+          "evidence": "Conferences XIII.9: Eph 2:8-9 grace through faith, not works. cites the element in the grace/free-will balance.",
+          "linkStatus": "asserted",
+          "locator": "Conferences XIII.9",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "eph-2-4-9",
+          "sourceEdition": "John Cassian, Conferences, Conference XIII, ch. 11, trans. Edgar C. S. Gibson, in Nicene and Post-Nicene Fathers, Second Series, vol. 11, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XI/John_Cassian/Conferences_of_John_Cassian,_Part_II/Conference_XIII/Chapter_11",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "John 6:44 Father draws",
+          "evidence": "Conferences XIII.9-10: John 6:44 Father draws. cites the Father's drawing alongside human seeking.",
+          "linkStatus": "asserted",
+          "locator": "Conferences XIII.9-10",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "john-6-37-40-44-65",
+          "sourceEdition": "John Cassian, Conferences, Conference XIII, ch. 11, trans. Edgar C. S. Gibson, in Nicene and Post-Nicene Fathers, Second Series, vol. 11, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XI/John_Cassian/Conferences_of_John_Cassian,_Part_II/Conference_XIII/Chapter_11",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Ezek 18:31 make a new heart/new spirit",
+          "evidence": "Conferences XIII.9: Ezek 18:31 make a new heart/new spirit. cites the command to make a new heart as evidence of human responsibility.",
+          "linkStatus": "asserted",
+          "locator": "Conferences XIII.9",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "ezek-18-30-32",
+          "sourceEdition": "John Cassian, Conferences, Conference XIII, ch. 11, trans. Edgar C. S. Gibson, in Nicene and Post-Nicene Fathers, Second Series, vol. 11, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XI/John_Cassian/Conferences_of_John_Cassian,_Part_II/Conference_XIII/Chapter_11",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Gen 3:22 Adam knowing good and evil",
+          "evidence": "Conferences XIII.12: Gen 3:22 Adam knowing good and evil. treats Adam's post-fall knowledge in arguing the will was wounded, not destroyed.",
+          "linkStatus": "asserted",
+          "locator": "Conferences XIII.12",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "gen-3-1-24",
+          "sourceEdition": "John Cassian, Conferences, Conference XIII, ch. 11, trans. Edgar C. S. Gibson, in Nicene and Post-Nicene Fathers, Second Series, vol. 11, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XI/John_Cassian/Conferences_of_John_Cassian,_Part_II/Conference_XIII/Chapter_11",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "Conference XIII.9 new-heart wording resembles Ezek 36:26-27 but edition reference label is ambiguous (Ezek 11:19-20); unresolved",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "ezek-36-25-27",
+          "sourceEdition": "John Cassian, Conferences, Conference XIII, ch. 11, trans. Edgar C. S. Gibson, in Nicene and Post-Nicene Fathers, Second Series, vol. 11, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XI/John_Cassian/Conferences_of_John_Cassian,_Part_II/Conference_XIII/Chapter_11",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "Conference XIII.7 death-passed-upon-all allusion; exact locator/wording not confirmed in this pass",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "rom-5-12-21",
+          "sourceEdition": "John Cassian, Conferences, Conference XIII, ch. 11, trans. Edgar C. S. Gibson, in Nicene and Post-Nicene Fathers, Second Series, vol. 11, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XI/John_Cassian/Conferences_of_John_Cassian,_Part_II/Conference_XIII/Chapter_11",
+          "withheld": false
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-salvation-fathers-john-cassian-001"
+      "ver-salvation-fathers-john-cassian-001",
+      "ver-salvation-father-links-john-cassian-001"
     ],
     "workId": "john-cassian-conferences"
   },
@@ -219,14 +830,57 @@
     "relationshipToDoctrine": "(C) Anselm's satisfaction account is his historical formulation. Christology fence: the objective work of Christ (why the God-man, the satisfaction offered) is Christology's primary home; this entry claims only the application element and asserts no passageId. (D) 'Satisfaction theory' and 'penal substitution' as named models are later taxonomic labels, dated; Anselm's category is honour restored, with satisfaction and punishment as alternatives, and must not be renamed as a later system without that dating.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "gen-3-1-24",
+        "1-cor-15-42-57"
+      ],
       "dateLabel": "AD 1098",
       "entryKind": "father",
       "order": 6,
-      "passageIds": [],
+      "passageIds": [
+        "rom-8-31-39"
+      ],
+      "passageLinkEvidence": [
+        {
+          "basis": "explicit",
+          "element": "Rom 8:32 God spared not his own Son, gave him up for us all",
+          "evidence": "Cur Deus Homo I.8-I.9: Rom 8:32 God spared not his own Son, gave him up for us all. Boso raises the element as an objection; Anselm answers that the Father neither compelled nor treated the innocent unjustly, the Son dying of his own accord.",
+          "linkStatus": "asserted",
+          "locator": "Cur Deus Homo I.8-I.9",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-8-31-39",
+          "sourceEdition": "Anselm of Canterbury, Cur Deus Homo, Book I, ch. 21, trans. James Gardiner Vose (first published in Bibliotheca Sacra, 1854–1855), in Saint Anselm: Proslogium; Monologium; An Appendix in Behalf of the Fool by Gaunilon; and Cur Deus Homo (Chicago: Open Court Publishing Co., 1903) — the volume's introduction credits Cur Deus Homo to Vose; Sidney Norton Deane translated the other works in the volume; https://www.logoslibrary.org/anselm/cur/121.html",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "fall/death theme II.2, II.8; explicit Genesis 3 citation not verified in Cur Deus Homo",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "gen-3-1-24",
+          "sourceEdition": "Anselm of Canterbury, Cur Deus Homo, Book I, ch. 21, trans. James Gardiner Vose (first published in Bibliotheca Sacra, 1854–1855), in Saint Anselm: Proslogium; Monologium; An Appendix in Behalf of the Fool by Gaunilon; and Cur Deus Homo (Chicago: Open Court Publishing Co., 1903) — the volume's introduction credits Cur Deus Homo to Vose; Sidney Norton Deane translated the other works in the volume; https://www.logoslibrary.org/anselm/cur/121.html",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "resurrection/same-body theme II.3; explicit 1 Cor 15 citation not verified",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "1-cor-15-42-57",
+          "sourceEdition": "Anselm of Canterbury, Cur Deus Homo, Book I, ch. 21, trans. James Gardiner Vose (first published in Bibliotheca Sacra, 1854–1855), in Saint Anselm: Proslogium; Monologium; An Appendix in Behalf of the Fool by Gaunilon; and Cur Deus Homo (Chicago: Open Court Publishing Co., 1903) — the volume's introduction credits Cur Deus Homo to Vose; Sidney Norton Deane translated the other works in the volume; https://www.logoslibrary.org/anselm/cur/121.html",
+          "withheld": false
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-salvation-fathers-anselm-of-canterbury-001"
+      "ver-salvation-fathers-anselm-of-canterbury-001",
+      "ver-salvation-father-links-anselm-of-canterbury-001"
     ],
     "workId": "anselm-of-canterbury-cur-deus-homo"
   },
@@ -251,16 +905,105 @@
     "relationshipToDoctrine": "(C) Bernard's consent account is his historical reading; the passageId rom-9-6-24 is asserted only because ch. I demonstrably invokes the Rom 9:16 element within that range. (D) Later 'synergism'/'monergism' labels and Reformation-era formulations of cooperation are dated and must not be projected back onto Bernard, whose merit language belongs to his own twelfth-century frame.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "2-cor-5-17",
+        "jas-2-14-26"
+      ],
       "dateLabel": "shortly before AD 1128",
       "entryKind": "father",
       "order": 7,
       "passageIds": [
-        "rom-9-6-24"
+        "rom-9-6-24",
+        "titus-3-4-7",
+        "phil-2-12-13",
+        "rom-6-12-22",
+        "rom-8-17-25"
       ],
+      "passageLinkEvidence": [
+        {
+          "basis": "explicit",
+          "element": "Rom 9:16 not of him that wills/runs",
+          "evidence": "Concerning Grace and Free Will I.1: Rom 9:16 not of him that wills/runs. opens from mercy not depending on human willing or running.",
+          "linkStatus": "asserted",
+          "locator": "Concerning Grace and Free Will I.1",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-9-6-24",
+          "sourceEdition": "Bernard of Clairvaux, The Treatise of St. Bernard, Abbat of Clairvaux, Concerning Grace and Free Will, Addressed to William, Abbat of St. Thierry, ch. I, trans. Watkin W. Williams (London: Society for Promoting Christian Knowledge; New York: Macmillan, 1920; public domain in the United States); https://ia800505.us.archive.org/32/items/treatiseofstber00bern/treatiseofstber00bern.pdf",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Titus 3:5 saved by mercy, not works of righteousness",
+          "evidence": "Concerning Grace and Free Will I.1: Titus 3:5 saved by mercy, not works of righteousness. cites the mercy-not-works element at the treatise's opening.",
+          "linkStatus": "asserted",
+          "locator": "Concerning Grace and Free Will I.1",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "titus-3-4-7",
+          "sourceEdition": "Bernard of Clairvaux, The Treatise of St. Bernard, Abbat of Clairvaux, Concerning Grace and Free Will, Addressed to William, Abbat of St. Thierry, ch. I, trans. Watkin W. Williams (London: Society for Promoting Christian Knowledge; New York: Macmillan, 1920; public domain in the United States); https://ia800505.us.archive.org/32/items/treatiseofstber00bern/treatiseofstber00bern.pdf",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Phil 2:13 God works to will and to do",
+          "evidence": "Concerning Grace and Free Will XIV: Phil 2:13 God works to will and to do. treats God working the willing itself in his account of grace and consent.",
+          "linkStatus": "asserted",
+          "locator": "Concerning Grace and Free Will XIV",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "phil-2-12-13",
+          "sourceEdition": "Bernard of Clairvaux, The Treatise of St. Bernard, Abbat of Clairvaux, Concerning Grace and Free Will, Addressed to William, Abbat of St. Thierry, ch. I, trans. Watkin W. Williams (London: Society for Promoting Christian Knowledge; New York: Macmillan, 1920; public domain in the United States); https://ia800505.us.archive.org/32/items/treatiseofstber00bern/treatiseofstber00bern.pdf",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Rom 6:20-22 servants of sin / fruit unto holiness",
+          "evidence": "Concerning Grace and Free Will III: Rom 6:20-22 servants of sin / fruit unto holiness. quotes the servitude/freedom element in describing the will's states.",
+          "linkStatus": "asserted",
+          "locator": "Concerning Grace and Free Will III",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-6-12-22",
+          "sourceEdition": "Bernard of Clairvaux, The Treatise of St. Bernard, Abbat of Clairvaux, Concerning Grace and Free Will, Addressed to William, Abbat of St. Thierry, ch. I, trans. Watkin W. Williams (London: Society for Promoting Christian Knowledge; New York: Macmillan, 1920; public domain in the United States); https://ia800505.us.archive.org/32/items/treatiseofstber00bern/treatiseofstber00bern.pdf",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Rom 8:21 creature delivered from bondage of corruption",
+          "evidence": "Concerning Grace and Free Will III: Rom 8:21 creature delivered from bondage of corruption. cites deliverance into the liberty of the children of God.",
+          "linkStatus": "asserted",
+          "locator": "Concerning Grace and Free Will III",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-8-17-25",
+          "sourceEdition": "Bernard of Clairvaux, The Treatise of St. Bernard, Abbat of Clairvaux, Concerning Grace and Free Will, Addressed to William, Abbat of St. Thierry, ch. I, trans. Watkin W. Williams (London: Society for Promoting Christian Knowledge; New York: Macmillan, 1920; public domain in the United States); https://ia800505.us.archive.org/32/items/treatiseofstber00bern/treatiseofstber00bern.pdf",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "new-creature/re-formation language reported in secondary summary; not verified in primary text in this pass",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "2-cor-5-17",
+          "sourceEdition": "Bernard of Clairvaux, The Treatise of St. Bernard, Abbat of Clairvaux, Concerning Grace and Free Will, Addressed to William, Abbat of St. Thierry, ch. I, trans. Watkin W. Williams (London: Society for Promoting Christian Knowledge; New York: Macmillan, 1920; public domain in the United States); https://ia800505.us.archive.org/32/items/treatiseofstber00bern/treatiseofstber00bern.pdf",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "merit/action discussion may treat James 2; not verified in primary text in this pass",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "jas-2-14-26",
+          "sourceEdition": "Bernard of Clairvaux, The Treatise of St. Bernard, Abbat of Clairvaux, Concerning Grace and Free Will, Addressed to William, Abbat of St. Thierry, ch. I, trans. Watkin W. Williams (London: Society for Promoting Christian Knowledge; New York: Macmillan, 1920; public domain in the United States); https://ia800505.us.archive.org/32/items/treatiseofstber00bern/treatiseofstber00bern.pdf",
+          "withheld": false
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-salvation-fathers-bernard-of-clairvaux-001"
+      "ver-salvation-fathers-bernard-of-clairvaux-001",
+      "ver-salvation-father-links-bernard-of-clairvaux-001"
     ],
     "workId": "bernard-of-clairvaux-on-grace-and-free-choice"
   },
@@ -285,17 +1028,117 @@
     "relationshipToDoctrine": "(C) Aquinas's account is a historical formulation, and (D) a later formulation relative to the biblical texts: 'infused grace', 'operating/cooperating grace', and his merit vocabulary are dated thirteenth-century terms and must never be described as what Rom 5 or Rom 8 themselves teach (A). PassageIds are asserted only where q. 113 demonstrably treats those texts. Trent's later use of Aquinas is a further dated formulation, not Aquinas's own claim.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "eph-2-4-9",
+        "titus-3-4-7"
+      ],
       "dateLabel": "AD 1265–1274",
       "entryKind": "later-formulation",
       "order": 8,
       "passageIds": [
         "rom-5-1-11",
-        "rom-8-28-30"
+        "rom-8-28-30",
+        "rom-4-1-8-22-25",
+        "john-6-37-40-44-65",
+        "rom-11-6",
+        "rom-8-17-25"
       ],
+      "passageLinkEvidence": [
+        {
+          "basis": "explicit",
+          "element": "Rom 5:1 justified by faith",
+          "evidence": "Summa Theologiae I-II q.113 a.4: Rom 5:1 justified by faith. cites the element on the motion of faith required for justification.",
+          "linkStatus": "asserted",
+          "locator": "Summa Theologiae I-II q.113 a.4",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-5-1-11",
+          "sourceEdition": "Thomas Aquinas, Summa Theologiae, I-II, qq. 109–114 (q. 113, a. 6 quoted), trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1911–1925); https://www.newadvent.org/summa/2113.htm",
+          "withheld": false
+        },
+        {
+          "basis": "existing",
+          "element": "Rom 8:28-30 predestination/calling/justification chain",
+          "evidence": "Summa Theologiae I-II qq.109-114 (existing link retained): Rom 8:28-30 predestination/calling/justification chain. existing asserted link retained; exact article locator not re-verified in this pass and flagged for Dev2/QA.",
+          "linkStatus": "asserted",
+          "locator": "Summa Theologiae I-II qq.109-114 (existing link retained)",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-8-28-30",
+          "sourceEdition": "Thomas Aquinas, Summa Theologiae, I-II, qq. 109–114 (q. 113, a. 6 quoted), trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1911–1925); https://www.newadvent.org/summa/2113.htm",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Rom 4:5 believes in him that justifies the ungodly",
+          "evidence": "Summa Theologiae I-II q.113 a.1: Rom 4:5 believes in him that justifies the ungodly. defines justification of the ungodly from this element. WITHHELD passage: link kept, flagged withheld.",
+          "linkStatus": "asserted",
+          "locator": "Summa Theologiae I-II q.113 a.1",
+          "note": "Link assertion is not editorial approval. Passage withheld; keep link flagged withheld.",
+          "passageId": "rom-4-1-8-22-25",
+          "sourceEdition": "Thomas Aquinas, Summa Theologiae, I-II, qq. 109–114 (q. 113, a. 6 quoted), trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1911–1925); https://www.newadvent.org/summa/2113.htm",
+          "withheld": true
+        },
+        {
+          "basis": "explicit",
+          "element": "John 6:44 Father draws",
+          "evidence": "Summa Theologiae I-II q.109 a.6 (sed contra): John 6:44 Father draws. argues man cannot prepare himself for grace without being drawn.",
+          "linkStatus": "asserted",
+          "locator": "Summa Theologiae I-II q.109 a.6 (sed contra)",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "john-6-37-40-44-65",
+          "sourceEdition": "Thomas Aquinas, Summa Theologiae, I-II, qq. 109–114 (q. 113, a. 6 quoted), trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1911–1925); https://www.newadvent.org/summa/2113.htm",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Rom 11:6 grace vs works",
+          "evidence": "Summa Theologiae I-II q.114 a.5: Rom 11:6 grace vs works. cites the element: first grace cannot be merited.",
+          "linkStatus": "asserted",
+          "locator": "Summa Theologiae I-II q.114 a.5",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-11-6",
+          "sourceEdition": "Thomas Aquinas, Summa Theologiae, I-II, qq. 109–114 (q. 113, a. 6 quoted), trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1911–1925); https://www.newadvent.org/summa/2113.htm",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Rom 8:18 sufferings vs glory (objection/reply)",
+          "evidence": "Summa Theologiae I-II q.114 a.3: Rom 8:18 sufferings vs glory (objection/reply). treats the sufferings/glory element in the merit discussion; flagged objection/reply treatment.",
+          "linkStatus": "asserted",
+          "locator": "Summa Theologiae I-II q.114 a.3",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-8-17-25",
+          "sourceEdition": "Thomas Aquinas, Summa Theologiae, I-II, qq. 109–114 (q. 113, a. 6 quoted), trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1911–1925); https://www.newadvent.org/summa/2113.htm",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "plausible in I-II qq.109-114; locator not verified in this pass",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "eph-2-4-9",
+          "sourceEdition": "Thomas Aquinas, Summa Theologiae, I-II, qq. 109–114 (q. 113, a. 6 quoted), trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1911–1925); https://www.newadvent.org/summa/2113.htm",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "plausible in I-II qq.109-114; locator not verified in this pass",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "titus-3-4-7",
+          "sourceEdition": "Thomas Aquinas, Summa Theologiae, I-II, qq. 109–114 (q. 113, a. 6 quoted), trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1911–1925); https://www.newadvent.org/summa/2113.htm",
+          "withheld": false
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-salvation-fathers-thomas-aquinas-001"
+      "ver-salvation-fathers-thomas-aquinas-001",
+      "ver-salvation-father-links-thomas-aquinas-001"
     ],
     "workId": "thomas-aquinas-summa-theologiae"
   },
@@ -320,16 +1163,105 @@
     "relationshipToDoctrine": "(C) Luther's reading of Gal 2:15–21 is reception, asserted as passageId because the commentary demonstrably treats that text verse by verse. (D) 'Justification by faith alone' as a confessional formula, and the later imputed/infused antithesis in its developed form, are dated Reformation formulations; they must not be described as the wording of Galatians itself (A), and Trent's contrary formulation is recorded in the councils set with the same care.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "gal-3-26-29",
+        "gal-5-16-25",
+        "jas-2-14-26"
+      ],
       "dateLabel": "AD 1531–1535",
       "entryKind": "later-formulation",
       "order": 9,
       "passageIds": [
-        "gal-2-15-21"
+        "gal-2-15-21",
+        "gen-15-6",
+        "hab-2-4",
+        "gal-4-4-7"
       ],
+      "passageLinkEvidence": [
+        {
+          "basis": "explicit",
+          "element": "Gal 2:16 justified by faith, not works of law",
+          "evidence": "Galatians commentary, on Gal 2:16: Gal 2:16 justified by faith, not works of law. the commentary's central justification argument on this text.",
+          "linkStatus": "asserted",
+          "locator": "Galatians commentary, on Gal 2:16",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "gal-2-15-21",
+          "sourceEdition": "Martin Luther, A Commentary on St. Paul's Epistle to the Galatians (lectures delivered 1531; Latin commentary published 1535), on Gal 2:16, in the abridged, modernising English translation of Theodore Graebner (Grand Rapids, MI: Zondervan; public domain in the United States by copyright non-renewal, per CCEL); the sentence renders the same statement found in the first English translation (1575) at this location; https://www.ccel.org/ccel/luther/galatians.v.html",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Gen 15:6 Abraham believed, counted righteousness",
+          "evidence": "Galatians commentary, on Gal 3:6: Gen 15:6 Abraham believed, counted righteousness. reads Abraham's believing/counted righteousness as the pattern of justification by faith.",
+          "linkStatus": "asserted",
+          "locator": "Galatians commentary, on Gal 3:6",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "gen-15-6",
+          "sourceEdition": "Martin Luther, A Commentary on St. Paul's Epistle to the Galatians (lectures delivered 1531; Latin commentary published 1535), on Gal 2:16, in the abridged, modernising English translation of Theodore Graebner (Grand Rapids, MI: Zondervan; public domain in the United States by copyright non-renewal, per CCEL); the sentence renders the same statement found in the first English translation (1575) at this location; https://www.ccel.org/ccel/luther/galatians.v.html",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Hab 2:4 just shall live by faith",
+          "evidence": "Galatians commentary, on Gal 3:11: Hab 2:4 just shall live by faith. treats the element against justification by law.",
+          "linkStatus": "asserted",
+          "locator": "Galatians commentary, on Gal 3:11",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "hab-2-4",
+          "sourceEdition": "Martin Luther, A Commentary on St. Paul's Epistle to the Galatians (lectures delivered 1531; Latin commentary published 1535), on Gal 2:16, in the abridged, modernising English translation of Theodore Graebner (Grand Rapids, MI: Zondervan; public domain in the United States by copyright non-renewal, per CCEL); the sentence renders the same statement found in the first English translation (1575) at this location; https://www.ccel.org/ccel/luther/galatians.v.html",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Gal 4:4-6 fullness of time, Son sent, adoption, Abba",
+          "evidence": "Galatians commentary, on Gal 4:4-6: Gal 4:4-6 fullness of time, Son sent, adoption, Abba. expounds redemption from law, adoption, and the Spirit crying Abba.",
+          "linkStatus": "asserted",
+          "locator": "Galatians commentary, on Gal 4:4-6",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "gal-4-4-7",
+          "sourceEdition": "Martin Luther, A Commentary on St. Paul's Epistle to the Galatians (lectures delivered 1531; Latin commentary published 1535), on Gal 2:16, in the abridged, modernising English translation of Theodore Graebner (Grand Rapids, MI: Zondervan; public domain in the United States by copyright non-renewal, per CCEL); the sentence renders the same statement found in the first English translation (1575) at this location; https://www.ccel.org/ccel/luther/galatians.v.html",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "commentary necessarily covers the text; exact locator/text not read in this pass",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "gal-3-26-29",
+          "sourceEdition": "Martin Luther, A Commentary on St. Paul's Epistle to the Galatians (lectures delivered 1531; Latin commentary published 1535), on Gal 2:16, in the abridged, modernising English translation of Theodore Graebner (Grand Rapids, MI: Zondervan; public domain in the United States by copyright non-renewal, per CCEL); the sentence renders the same statement found in the first English translation (1575) at this location; https://www.ccel.org/ccel/luther/galatians.v.html",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "commentary necessarily covers the text; exact locator/text not read in this pass",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "gal-5-16-25",
+          "sourceEdition": "Martin Luther, A Commentary on St. Paul's Epistle to the Galatians (lectures delivered 1531; Latin commentary published 1535), on Gal 2:16, in the abridged, modernising English translation of Theodore Graebner (Grand Rapids, MI: Zondervan; public domain in the United States by copyright non-renewal, per CCEL); the sentence renders the same statement found in the first English translation (1575) at this location; https://www.ccel.org/ccel/luther/galatians.v.html",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "alternative-reading attestation is to other Luther works; not verified in Galatians commentary",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "jas-2-14-26",
+          "sourceEdition": "Martin Luther, A Commentary on St. Paul's Epistle to the Galatians (lectures delivered 1531; Latin commentary published 1535), on Gal 2:16, in the abridged, modernising English translation of Theodore Graebner (Grand Rapids, MI: Zondervan; public domain in the United States by copyright non-renewal, per CCEL); the sentence renders the same statement found in the first English translation (1575) at this location; https://www.ccel.org/ccel/luther/galatians.v.html",
+          "withheld": false
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-salvation-fathers-martin-luther-001"
+      "ver-salvation-fathers-martin-luther-001",
+      "ver-salvation-father-links-martin-luther-001"
     ],
     "workId": "martin-luther-commentary-galatians"
   },
@@ -354,17 +1286,129 @@
     "relationshipToDoctrine": "(C) Calvin's readings are reception; passageIds eph-1-3-14 and rom-4-1-8 are asserted only because III.11 demonstrably treats the acceptance and reckoning elements of those texts. (D) 'Imputed righteousness', 'effectual calling', 'perseverance of the saints', and the ordo salutis scheme are later formulations, dated to Calvin and his successors, and must never be projected back onto the biblical passages (A) or onto earlier fathers. Arminius's dissent (next entry) is recorded with the same care.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "rom-9-6-24",
+        "john-6-37-40-44-65",
+        "exod-33-19"
+      ],
       "dateLabel": "AD 1559",
       "entryKind": "later-formulation",
       "order": 10,
       "passageIds": [
         "eph-1-3-14",
-        "rom-4-1-8-22-25"
+        "rom-4-1-8-22-25",
+        "rom-11-5-7-28-29",
+        "rom-3-21-28",
+        "acts-13-48",
+        "rom-8-28-30"
       ],
+      "passageLinkEvidence": [
+        {
+          "basis": "explicit",
+          "element": "Eph 1:4-9 chosen, holiness, good pleasure",
+          "evidence": "Institutes III.22.2-3 (existing link; further support): Eph 1:4-9 chosen, holiness, good pleasure. reads election in Christ before the foundation of the world from this element.",
+          "linkStatus": "asserted",
+          "locator": "Institutes III.22.2-3 (existing link; further support)",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "eph-1-3-14",
+          "sourceEdition": "John Calvin, Institutes of the Christian Religion, Book III, ch. 11, §2, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845); https://ccel.org/ccel/calvin/institutes.v.xii.html",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Rom 4 faith imputed for righteousness",
+          "evidence": "Institutes III.11 (existing link): Rom 4 faith imputed for righteousness. justification by imputed righteousness argued from Romans 4. WITHHELD passage: link kept, flagged withheld.",
+          "linkStatus": "asserted",
+          "locator": "Institutes III.11 (existing link)",
+          "note": "Link assertion is not editorial approval. Passage withheld; keep link flagged withheld.",
+          "passageId": "rom-4-1-8-22-25",
+          "sourceEdition": "John Calvin, Institutes of the Christian Religion, Book III, ch. 11, §2, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845); https://ccel.org/ccel/calvin/institutes.v.xii.html",
+          "withheld": true
+        },
+        {
+          "basis": "explicit",
+          "element": "Rom 11:5-6 remnant, election of grace",
+          "evidence": "Institutes III.21.1: Rom 11:5-6 remnant, election of grace. quotes the remnant/election-of-grace element opening the election chapters.",
+          "linkStatus": "asserted",
+          "locator": "Institutes III.21.1",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-11-5-7-28-29",
+          "sourceEdition": "John Calvin, Institutes of the Christian Religion, Book III, ch. 11, §2, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845); https://ccel.org/ccel/calvin/institutes.v.xii.html",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Rom 3:24 justified freely by grace",
+          "evidence": "Institutes III.11.4: Rom 3:24 justified freely by grace. cites free justification by grace through redemption.",
+          "linkStatus": "asserted",
+          "locator": "Institutes III.11.4",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-3-21-28",
+          "sourceEdition": "John Calvin, Institutes of the Christian Religion, Book III, ch. 11, §2, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845); https://ccel.org/ccel/calvin/institutes.v.xii.html",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Acts 13:48 as many as were ordained to eternal life believed",
+          "evidence": "Institutes III.24.2: Acts 13:48 as many as were ordained to eternal life believed. uses the element to prove calling is gratuitous, election reigning in it.",
+          "linkStatus": "asserted",
+          "locator": "Institutes III.24.2",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "acts-13-48",
+          "sourceEdition": "John Calvin, Institutes of the Christian Religion, Book III, ch. 11, §2, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845); https://ccel.org/ccel/calvin/institutes.v.xii.html",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Rom 8:29-30 foreknown/predestinated/called/justified/glorified",
+          "evidence": "Institutes III.24.1: Rom 8:29-30 foreknown/predestinated/called/justified/glorified. cites the chain for election manifested by effectual calling.",
+          "linkStatus": "asserted",
+          "locator": "Institutes III.24.1",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-8-28-30",
+          "sourceEdition": "John Calvin, Institutes of the Christian Religion, Book III, ch. 11, §2, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845); https://ccel.org/ccel/calvin/institutes.v.xii.html",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "election chapters treat Romans 9 elements; exact section locator not opened/verified in this pass",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "rom-9-6-24",
+          "sourceEdition": "John Calvin, Institutes of the Christian Religion, Book III, ch. 11, §2, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845); https://ccel.org/ccel/calvin/institutes.v.xii.html",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "plausible in Institutes III; locator not verified in this pass",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "john-6-37-40-44-65",
+          "sourceEdition": "John Calvin, Institutes of the Christian Religion, Book III, ch. 11, §2, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845); https://ccel.org/ccel/calvin/institutes.v.xii.html",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "alternative-reading attestation is to Calvin's commentary (other work), not Institutes",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "exod-33-19",
+          "sourceEdition": "John Calvin, Institutes of the Christian Religion, Book III, ch. 11, §2, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845); https://ccel.org/ccel/calvin/institutes.v.xii.html",
+          "withheld": false
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-salvation-fathers-john-calvin-001"
+      "ver-salvation-fathers-john-calvin-001",
+      "ver-salvation-father-links-john-calvin-001"
     ],
     "workId": "john-calvin-institutes"
   },
@@ -389,16 +1433,81 @@
     "relationshipToDoctrine": "(C) Arminius's is the dissenting historical reading against the unconditional-election formulation, recorded with the same care as Calvin's (standards §6); this record does not adjudicate. The passageId rom-9-6-24 is asserted because the Declaration's predestination argument demonstrably treats that text. (D) 'Conditional election' and 'prevenient grace' as system terms are dated formulations (Arminius and his successors, including Wesley); they must not be read back into Romans 9 (A) or into Cassian.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "john-3-16-18",
+        "1-tim-2-4-6",
+        "2-pet-3-9"
+      ],
       "dateLabel": "AD 1608",
       "entryKind": "later-formulation",
       "order": 11,
       "passageIds": [
-        "rom-9-6-24"
+        "rom-9-6-24",
+        "rom-4-1-8-22-25"
       ],
+      "passageLinkEvidence": [
+        {
+          "basis": "explicit",
+          "element": "Rom 9 Jacob/Esau, mercy, vessels",
+          "evidence": "Declaration of Sentiments, On Predestination: Rom 9 Jacob/Esau, mercy, vessels. argues predestination in Christ against unconditional reprobation readings of Romans 9.",
+          "linkStatus": "asserted",
+          "locator": "Declaration of Sentiments, On Predestination",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-9-6-24",
+          "sourceEdition": "Jacobus Arminius, A Declaration of the Sentiments of Arminius (delivered before the States of Holland, The Hague, 30 October 1608), On Predestination, in The Works of James Arminius, vol. 1, trans. James Nichols (London: Longman, Hurst, Rees, Orme, Brown, and Green, 1825); https://www.ccel.org/ccel/arminius/works1.iii.vi.i.html",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Rom 4 faith imputed for righteousness",
+          "evidence": "Declaration of Sentiments IX, On the Justification of Man Before God: Rom 4 faith imputed for righteousness. discusses faith imputed for righteousness in his justification section. WITHHELD passage: link kept, flagged withheld.",
+          "linkStatus": "asserted",
+          "locator": "Declaration of Sentiments IX, On the Justification of Man Before God",
+          "note": "Link assertion is not editorial approval. Passage withheld; keep link flagged withheld.",
+          "passageId": "rom-4-1-8-22-25",
+          "sourceEdition": "Jacobus Arminius, A Declaration of the Sentiments of Arminius (delivered before the States of Holland, The Hague, 30 October 1608), On Predestination, in The Works of James Arminius, vol. 1, trans. James Nichols (London: Longman, Hurst, Rees, Orme, Brown, and Green, 1825); https://www.ccel.org/ccel/arminius/works1.iii.vi.i.html",
+          "withheld": true
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "alternative-reading attestation; Declaration locator not verified",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "john-3-16-18",
+          "sourceEdition": "Jacobus Arminius, A Declaration of the Sentiments of Arminius (delivered before the States of Holland, The Hague, 30 October 1608), On Predestination, in The Works of James Arminius, vol. 1, trans. James Nichols (London: Longman, Hurst, Rees, Orme, Brown, and Green, 1825); https://www.ccel.org/ccel/arminius/works1.iii.vi.i.html",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "alternative-reading attestation; Declaration locator not verified",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "1-tim-2-4-6",
+          "sourceEdition": "Jacobus Arminius, A Declaration of the Sentiments of Arminius (delivered before the States of Holland, The Hague, 30 October 1608), On Predestination, in The Works of James Arminius, vol. 1, trans. James Nichols (London: Longman, Hurst, Rees, Orme, Brown, and Green, 1825); https://www.ccel.org/ccel/arminius/works1.iii.vi.i.html",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "alternative-reading attestation; Declaration locator not verified",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "2-pet-3-9",
+          "sourceEdition": "Jacobus Arminius, A Declaration of the Sentiments of Arminius (delivered before the States of Holland, The Hague, 30 October 1608), On Predestination, in The Works of James Arminius, vol. 1, trans. James Nichols (London: Longman, Hurst, Rees, Orme, Brown, and Green, 1825); https://www.ccel.org/ccel/arminius/works1.iii.vi.i.html",
+          "withheld": false
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-salvation-fathers-jacobus-arminius-001"
+      "ver-salvation-fathers-jacobus-arminius-001",
+      "ver-salvation-father-links-jacobus-arminius-001"
     ],
     "workId": "jacobus-arminius-declaration-of-sentiments"
   },
@@ -423,17 +1532,129 @@
     "relationshipToDoctrine": "(C) Wesley's readings of Rom 4:1–8 and Ps 32:1–2 are reception, asserted as passageIds because the sermon demonstrably treats both. (D) 'Entire sanctification' / Christian perfection and his assurance formulation are later formulations, dated to the 1740s–1770s, and must not be projected back onto Paul or the fathers; his conditional-election inheritance from Arminius is likewise a dated lineage, not a claim about the text itself (A).",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "2-cor-5-17",
+        "acts-16-30-31"
+      ],
       "dateLabel": "AD 1746",
       "entryKind": "later-formulation",
       "order": 12,
       "passageIds": [
         "ps-32-1-2",
-        "rom-4-1-8-22-25"
+        "rom-4-1-8-22-25",
+        "rom-5-12-21",
+        "john-3-16-18",
+        "rom-3-21-28",
+        "eph-2-1-3",
+        "gen-3-1-24"
       ],
+      "passageLinkEvidence": [
+        {
+          "basis": "explicit",
+          "element": "Ps 32:1-2 forgiveness, sin not imputed",
+          "evidence": "Sermon 5, Justification by Faith, §II.5: Ps 32:1-2 forgiveness, sin not imputed. defines justification as pardon/non-imputation from this element.",
+          "linkStatus": "asserted",
+          "locator": "Sermon 5, Justification by Faith, §II.5",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "ps-32-1-2",
+          "sourceEdition": "John Wesley, Sermon 5, Justification by Faith (Sermons on Several Occasions, first volume, 1746), §II.5, in The Works of John Wesley, ed. Thomas Jackson, 3rd ed. (London: Wesleyan Methodist Book Room, 1872), Sermons on Several Occasions; https://www.ccel.org/ccel/wesley/sermons.v.v.html",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Rom 4:5-8 believes, faith counted, sin not imputed",
+          "evidence": "Sermon 5, text Rom 4:5; §II.5: Rom 4:5-8 believes, faith counted, sin not imputed. the sermon's text and argument. WITHHELD passage: link kept, flagged withheld.",
+          "linkStatus": "asserted",
+          "locator": "Sermon 5, text Rom 4:5; §II.5",
+          "note": "Link assertion is not editorial approval. Passage withheld; keep link flagged withheld.",
+          "passageId": "rom-4-1-8-22-25",
+          "sourceEdition": "John Wesley, Sermon 5, Justification by Faith (Sermons on Several Occasions, first volume, 1746), §II.5, in The Works of John Wesley, ed. Thomas Jackson, 3rd ed. (London: Wesleyan Methodist Book Room, 1872), Sermons on Several Occasions; https://www.ccel.org/ccel/wesley/sermons.v.v.html",
+          "withheld": true
+        },
+        {
+          "basis": "explicit",
+          "element": "Rom 5:12, 18-19 sin/death through one, justification through one",
+          "evidence": "Sermon 5, §§I.6-I.8: Rom 5:12, 18-19 sin/death through one, justification through one. sets Adam's condemnation against justification through Christ's righteousness.",
+          "linkStatus": "asserted",
+          "locator": "Sermon 5, §§I.6-I.8",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-5-12-21",
+          "sourceEdition": "John Wesley, Sermon 5, Justification by Faith (Sermons on Several Occasions, first volume, 1746), §II.5, in The Works of John Wesley, ed. Thomas Jackson, 3rd ed. (London: Wesleyan Methodist Book Room, 1872), Sermons on Several Occasions; https://www.ccel.org/ccel/wesley/sermons.v.v.html",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "John 3:16 God loved the world, gave his Son",
+          "evidence": "Sermon 5, §I.7: John 3:16 God loved the world, gave his Son. cites the element in the sermon's account of God's love and gift.",
+          "linkStatus": "asserted",
+          "locator": "Sermon 5, §I.7",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "john-3-16-18",
+          "sourceEdition": "John Wesley, Sermon 5, Justification by Faith (Sermons on Several Occasions, first volume, 1746), §II.5, in The Works of John Wesley, ed. Thomas Jackson, 3rd ed. (London: Wesleyan Methodist Book Room, 1872), Sermons on Several Occasions; https://www.ccel.org/ccel/wesley/sermons.v.v.html",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Rom 3:24 justified freely by grace",
+          "evidence": "Sermon 5, §I.9: Rom 3:24 justified freely by grace. cites free justification through redemption.",
+          "linkStatus": "asserted",
+          "locator": "Sermon 5, §I.9",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-3-21-28",
+          "sourceEdition": "John Wesley, Sermon 5, Justification by Faith (Sermons on Several Occasions, first volume, 1746), §II.5, in The Works of John Wesley, ed. Thomas Jackson, 3rd ed. (London: Wesleyan Methodist Book Room, 1872), Sermons on Several Occasions; https://www.ccel.org/ccel/wesley/sermons.v.v.html",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Eph 2:3 children of wrath",
+          "evidence": "Sermon 5, §I.9: Eph 2:3 children of wrath. uses the children-of-wrath element for the natural state.",
+          "linkStatus": "asserted",
+          "locator": "Sermon 5, §I.9",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "eph-2-1-3",
+          "sourceEdition": "John Wesley, Sermon 5, Justification by Faith (Sermons on Several Occasions, first volume, 1746), §II.5, in The Works of John Wesley, ed. Thomas Jackson, 3rd ed. (London: Wesleyan Methodist Book Room, 1872), Sermons on Several Occasions; https://www.ccel.org/ccel/wesley/sermons.v.v.html",
+          "withheld": false
+        },
+        {
+          "basis": "distinctive",
+          "element": "Gen 3 disobedience, eating, condemnation/death",
+          "evidence": "Sermon 5, §§I.3-I.5: Gen 3 disobedience, eating, condemnation/death. narrates the fall and its sentence as the sermon's starting plight.",
+          "linkStatus": "asserted",
+          "locator": "Sermon 5, §§I.3-I.5",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "gen-3-1-24",
+          "sourceEdition": "John Wesley, Sermon 5, Justification by Faith (Sermons on Several Occasions, first volume, 1746), §II.5, in The Works of John Wesley, ed. Thomas Jackson, 3rd ed. (London: Wesleyan Methodist Book Room, 1872), Sermons on Several Occasions; https://www.ccel.org/ccel/wesley/sermons.v.v.html",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "Sermon 5 reconciliation language is closer to 2 Cor 5:19, outside frozen v.17",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "2-cor-5-17",
+          "sourceEdition": "John Wesley, Sermon 5, Justification by Faith (Sermons on Several Occasions, first volume, 1746), §II.5, in The Works of John Wesley, ed. Thomas Jackson, 3rd ed. (London: Wesleyan Methodist Book Room, 1872), Sermons on Several Occasions; https://www.ccel.org/ccel/wesley/sermons.v.v.html",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "attestation in other Wesley works/notes; not verified in Sermon 5",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "acts-16-30-31",
+          "sourceEdition": "John Wesley, Sermon 5, Justification by Faith (Sermons on Several Occasions, first volume, 1746), §II.5, in The Works of John Wesley, ed. Thomas Jackson, 3rd ed. (London: Wesleyan Methodist Book Room, 1872), Sermons on Several Occasions; https://www.ccel.org/ccel/wesley/sermons.v.v.html",
+          "withheld": false
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-salvation-fathers-john-wesley-001"
+      "ver-salvation-fathers-john-wesley-001",
+      "ver-salvation-father-links-john-wesley-001"
     ],
     "workId": "john-wesley-justification-by-faith-sermon"
   },
@@ -458,14 +1679,93 @@
     "relationshipToDoctrine": "(C) Edwards's evidences account is his historical formulation of assurance within a Calvinist frame; no passageId is asserted, since the quoted sign treats no single inventory passage demonstrably. (D) 'Evidences' testing and the later revivalist and anti-revivalist uses of Edwards are dated formulations; his signs must not be projected back as a biblical checklist (A), and Wesley's contemporaneous assurance formulation stands beside his as a differing reading, neither adjudicated here.",
     "status": "editorially-approved",
     "timeline": {
+      "candidatePassageIds": [
+        "matt-11-25-30",
+        "jas-2-14-26",
+        "1-pet-1-15-16"
+      ],
       "dateLabel": "AD 1746",
       "entryKind": "later-formulation",
       "order": 13,
-      "passageIds": [],
+      "passageIds": [
+        "2-cor-5-17",
+        "rom-8-9-17",
+        "john-3-3-8"
+      ],
+      "passageLinkEvidence": [
+        {
+          "basis": "distinctive",
+          "element": "2 Cor 5:17 new creature, old things passed away",
+          "evidence": "Religious Affections, Part III, sign VII: 2 Cor 5:17 new creature, old things passed away. makes change of nature/new creation a distinguishing sign of gracious affections.",
+          "linkStatus": "asserted",
+          "locator": "Religious Affections, Part III, sign VII",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "2-cor-5-17",
+          "sourceEdition": "Jonathan Edwards, A Treatise Concerning Religious Affections (Boston: S. Kneeland and T. Green, 1746), Part III, sign VI; https://ccel.org/ccel/edwards/affections.vi.v.html",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "Rom 8:9-11 Spirit dwelling in the saints",
+          "evidence": "Religious Affections, Part III, sign I: Rom 8:9-11 Spirit dwelling in the saints. argues only true saints have the Spirit dwelling in them as an abiding principle.",
+          "linkStatus": "asserted",
+          "locator": "Religious Affections, Part III, sign I",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "rom-8-9-17",
+          "sourceEdition": "Jonathan Edwards, A Treatise Concerning Religious Affections (Boston: S. Kneeland and T. Green, 1746), Part III, sign VI; https://ccel.org/ccel/edwards/affections.vi.v.html",
+          "withheld": false
+        },
+        {
+          "basis": "explicit",
+          "element": "John 3:6 born of flesh/Spirit, new birth",
+          "evidence": "Religious Affections, Part III, sign I: John 3:6 born of flesh/Spirit, new birth. cites the new-birth element for the necessity of being born of the Spirit.",
+          "linkStatus": "asserted",
+          "locator": "Religious Affections, Part III, sign I",
+          "note": "Link assertion is not editorial approval.",
+          "passageId": "john-3-3-8",
+          "sourceEdition": "Jonathan Edwards, A Treatise Concerning Religious Affections (Boston: S. Kneeland and T. Green, 1746), Part III, sign VI; https://ccel.org/ccel/edwards/affections.vi.v.html",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "sign VIII meekness/Matt 11:29 reported in secondary summary; primary locator not verified in this pass",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "matt-11-25-30",
+          "sourceEdition": "Jonathan Edwards, A Treatise Concerning Religious Affections (Boston: S. Kneeland and T. Green, 1746), Part III, sign VI; https://ccel.org/ccel/edwards/affections.vi.v.html",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "sign XII Christian-practice theme; explicit James 2 treatment not verified",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "jas-2-14-26",
+          "sourceEdition": "Jonathan Edwards, A Treatise Concerning Religious Affections (Boston: S. Kneeland and T. Green, 1746), Part III, sign VI; https://ccel.org/ccel/edwards/affections.vi.v.html",
+          "withheld": false
+        },
+        {
+          "basis": "candidate",
+          "element": null,
+          "evidence": "sign III holiness theme; explicit 1 Pet 1:15-16 citation not verified",
+          "linkStatus": "candidate",
+          "locator": null,
+          "note": "Candidate only: must not display as asserted interpretation until passage-link verification. Link assertion is not editorial approval.",
+          "passageId": "1-pet-1-15-16",
+          "sourceEdition": "Jonathan Edwards, A Treatise Concerning Religious Affections (Boston: S. Kneeland and T. Green, 1746), Part III, sign VI; https://ccel.org/ccel/edwards/affections.vi.v.html",
+          "withheld": false
+        }
+      ],
+      "passageLinkStatus": "asserted",
       "set": "fathers"
     },
     "verificationRecordIds": [
-      "ver-salvation-fathers-jonathan-edwards-001"
+      "ver-salvation-fathers-jonathan-edwards-001",
+      "ver-salvation-father-links-jonathan-edwards-001"
     ],
     "workId": "jonathan-edwards-religious-affections"
   }

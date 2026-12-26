@@ -74,6 +74,7 @@ beforeEach(() => {
             if (chapter === 15) return chapterVerses("John", 15, 26);
             if (chapter === 20) return chapterVerses("John", 20, 28);
         }
+        if (book === "Deuteronomy") return chapterVerses("Deuteronomy", 6, 4);
         if (book === "Matthew") return chapterVerses("Matthew", 28, 20);
         if (book === "2 Corinthians") return chapterVerses("2 Corinthians", 13, 14);
         if (book === "Psalms") {
@@ -163,7 +164,7 @@ describe("TraceTheDoctrineTrinityPage", () => {
         expect(screen.getByRole("heading", { name: "Justin Martyr" })).toBeInTheDocument();
     });
 
-    it("steps through the nineteen passages with prev/next, never wrapping, and resets the timeline selection", async () => {
+    it("steps through the twenty passages with prev/next, never wrapping, and resets the timeline selection", async () => {
         const user = userEvent.setup();
         renderPage();
         await screen.findByText("Genesis 1 verse 26.");
@@ -186,6 +187,7 @@ describe("TraceTheDoctrineTrinityPage", () => {
         const steps = [
             ["gen-18-1", "Genesis 18 verse 1.", "Genesis 18 verse 15.", null],
             ["gen-19-24", "Genesis 19 verse 24.", "Genesis 19 verse 24.", "Genesis 19 verse 23."],
+            ["deut-6-4", "Deuteronomy 6 verse 4.", "Deuteronomy 6 verse 4.", "Deuteronomy 6 verse 3."],
             ["ps-2-7", "Psalms 2 verse 7.", "Psalms 2 verse 7.", "Psalms 2 verse 6."],
             ["ps-45-6", "Psalms 45 verse 6.", "Psalms 45 verse 7.", "Psalms 45 verse 5."],
             ["ps-110-1", "Psalms 110 verse 1.", "Psalms 110 verse 1.", null],
@@ -220,7 +222,7 @@ describe("TraceTheDoctrineTrinityPage", () => {
         await user.click(screen.getByRole("button", { name: /Next passage/ }));
         expect(passageTrigger()).toHaveTextContent("Hebrews 1:8");
 
-        for (let step = 0; step < 17; step += 1) {
+        for (let step = 0; step < 18; step += 1) {
             await user.click(screen.getByRole("button", { name: /Previous passage/ }));
         }
         expect(passageTrigger()).toHaveTextContent("Genesis 1:26");
@@ -377,7 +379,7 @@ describe("TraceTheDoctrineTrinityPage", () => {
         expect(trigger).toHaveAttribute("aria-expanded", "false");
         await user.click(trigger);
         expect(screen.getByRole("listbox", { name: "Passage" })).toBeInTheDocument();
-        expect(within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option")).toHaveLength(19);
+        expect(within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option")).toHaveLength(20);
         await user.click(screen.getByRole("option", { name: /Matthew 28:19/ }));
         expect(await screen.findByText("Matthew 28 verse 19.")).toBeInTheDocument();
         expect(screen.queryByText("Matthew 28 verse 20.")).toBeNull();

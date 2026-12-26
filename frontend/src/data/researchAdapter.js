@@ -376,6 +376,23 @@ export function validateRecord(kind, record) {
                 if (!Array.isArray(timeline.passageIds) || timeline.passageIds.some((id) => !isNonEmptyString(id))) {
                     issues.push(issue("error", kind, record.id, "wrong-type", `Field "timeline.passageIds" must be an array of passage ids.`));
                 }
+                // Candidate links + per-link evidence are stored research
+                // residue: validated for shape, never rendered. Only
+                // asserted passageIds display (verse-filtered timeline).
+                if (timeline.candidatePassageIds !== undefined
+                    && (!Array.isArray(timeline.candidatePassageIds)
+                        || timeline.candidatePassageIds.some((id) => !isNonEmptyString(id)))) {
+                    issues.push(issue("error", kind, record.id, "wrong-type", `Field "timeline.candidatePassageIds" must be an array of passage ids.`));
+                }
+                if (timeline.passageLinkEvidence !== undefined
+                    && (!Array.isArray(timeline.passageLinkEvidence)
+                        || timeline.passageLinkEvidence.some((entry) => !isPlainObject(entry) || !isNonEmptyString(entry.passageId)))) {
+                    issues.push(issue("error", kind, record.id, "wrong-type", `Field "timeline.passageLinkEvidence" must be an array of evidence objects with a passageId.`));
+                }
+                if (timeline.passageLinkStatus !== undefined && timeline.passageLinkStatus !== null
+                    && typeof timeline.passageLinkStatus !== "string") {
+                    issues.push(issue("error", kind, record.id, "wrong-type", `Field "timeline.passageLinkStatus" must be a string or null.`));
+                }
             }
         }
         const alternatives = record.alternativeReadings;

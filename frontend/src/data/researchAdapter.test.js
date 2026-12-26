@@ -841,6 +841,25 @@ describe("researchAdapter salvation content shapes", () => {
         ]);
     });
 
+    it("stores candidate father links and evidence without rendering them", () => {
+        const bundle = publishableBundle();
+        bundle.interpretations = [interpretationRecord({
+            timeline: {
+                set: "fathers", order: 0, dateLabel: "AD 426-427", entryKind: "father",
+                passageIds: ["gen-1-26"],
+                candidatePassageIds: ["gen-1-26"],
+                passageLinkEvidence: [{ passageId: "gen-1-26", basis: "explicit", locator: "Synthetic locator" }],
+                passageLinkStatus: "asserted",
+            },
+        })];
+        const result = adaptResearchData(bundle);
+        expect(result.issues).toEqual([]);
+        const entry = result.published.fathersTimelineEntries[0];
+        expect(entry.passageIds).toEqual(["gen-1-26"]);
+        expect(entry).not.toHaveProperty("candidatePassageIds");
+        expect(entry).not.toHaveProperty("passageLinkEvidence");
+    });
+
     it("publishes a fathers timeline entry with no asserted passage link", () => {
         const bundle = publishableBundle();
         bundle.interpretations = [interpretationRecord({

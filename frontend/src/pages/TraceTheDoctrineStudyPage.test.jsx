@@ -92,9 +92,9 @@ describe("TraceTheDoctrineStudyPage", () => {
         expect(select).toHaveValue("s6");
         expect(screen.getByRole("heading", { name: "Genesis 15:6" })).toBeInTheDocument();
         expect(screen.queryByText(/Demonstration data/)).toBeNull();
-        // Genesis 15:6 has no verified commentator: honest empty
-        // panel + timeline, no unrelated fathers (owner 2026-12-26).
-        expect(screen.getByText(/No historical interpretations have been added for Genesis 15:6 yet/)).toBeInTheDocument();
+        // Genesis 15:6: only Luther comments on it (father-links
+        // packet 2026-12-26); no unrelated fathers.
+        expect(screen.getByRole("heading", { name: "Martin Luther" })).toBeInTheDocument();
         expect(screen.queryByRole("button", { name: /Thomas Aquinas/ })).toBeNull();
         // A verse with a commentator shows only that commentator.
         await user.click(screen.getByRole("button", { name: "Passage: Genesis 15:6" }));
@@ -119,11 +119,12 @@ describe("TraceTheDoctrineStudyPage", () => {
         expect(select).toHaveValue("c2");
         expect(screen.getByRole("heading", { name: "Genesis 3:15" })).toBeInTheDocument();
         expect(screen.queryByText(/Demonstration data/)).toBeNull();
-        // Genesis 3:15 has no asserted commentator: honest empty.
-        expect(screen.getByText(/No historical interpretations have been added for Genesis 3:15 yet/)).toBeInTheDocument();
+        // Genesis 3:15: Irenaeus is the asserted commentator
+        // (father-links packet 2026-12-26).
+        expect(screen.getByRole("heading", { name: "Irenaeus" })).toBeInTheDocument();
         await user.click(screen.getByRole("button", { name: "Passage: Genesis 3:15" }));
         await user.click(screen.getByRole("option", { name: /Isaiah 52:13-53:12/ }));
-        expect(screen.getByRole("heading", { name: "Gregory of Nazianzus" })).toBeInTheDocument();
+        expect(screen.getByRole("heading", { name: "Justin Martyr" })).toBeInTheDocument();
         const timeline = screen.getByLabelText("Timeline");
         await user.selectOptions(timeline, "councils");
         expect(screen.getAllByText(/Docetism Controversy/).length).toBeGreaterThan(0);
@@ -132,10 +133,9 @@ describe("TraceTheDoctrineStudyPage", () => {
     it("parity: timeline follows category + verse, councils hide verse controls", async () => {
         const user = userEvent.setup();
         renderAt("/trace-the-doctrine/salvation");
-        // Opening verse Genesis 3:1-24 has no verified commentator:
-        // honest empty state, no default father, no pending date.
-        expect(screen.getByText(/No historical interpretations have been added for Genesis 3:1-24 yet/)).toBeInTheDocument();
-        expect(screen.queryByRole("button", { name: /Irenaeus/ })).toBeNull();
+        // Opening verse Genesis 3:1-24: Irenaeus first of its
+        // asserted commentators (father-links packet 2026-12-26).
+        expect(screen.getByRole("heading", { name: "Irenaeus" })).toBeInTheDocument();
         expect(screen.queryByText("Date pending verification")).toBeNull();
         // Category S2 + Romans 11: only Augustine comments on it.
         await user.selectOptions(screen.getByLabelText("Category"), "s2");
@@ -227,11 +227,11 @@ describe("TraceTheDoctrineStudyPage", () => {
         expect(options.every((option) => !/Genesis 1:26/.test(option.textContent))).toBe(true);
     });
 
-    it("zero-published category (Trinity T1/T10) shows honest empty state, selector stays usable", async () => {
+    it("zero-published category (Trinity T10) shows honest empty state, selector stays usable", async () => {
         const user = userEvent.setup();
         renderAt("/trace-the-doctrine/trinity");
         const select = screen.getByLabelText("Category");
-        for (const category of ["t1", "t10"]) {
+        for (const category of ["t10"]) {
             await user.selectOptions(select, category);
             expect(select).toHaveValue(category);
             expect(screen.getByText(/No published passages in this category yet/)).toBeInTheDocument();
@@ -245,7 +245,7 @@ describe("TraceTheDoctrineStudyPage", () => {
         expect(screen.getByRole("button", { name: /^Passage:/ })).not.toBeDisabled();
         // Council mode still renders from an empty category, with
         // the verse-scoped controls hidden.
-        await user.selectOptions(select, "t1");
+        await user.selectOptions(select, "t10");
         await user.selectOptions(screen.getByLabelText("Timeline"), "councils");
         expect(screen.queryByLabelText("Category")).toBeNull();
         expect(screen.queryByRole("button", { name: /^Passage:/ })).toBeNull();
@@ -257,7 +257,7 @@ describe("TraceTheDoctrineStudyPage", () => {
         renderAt("/trace-the-doctrine/christology");
         await user.selectOptions(screen.getByLabelText("Category"), "c3");
         await user.click(screen.getByRole("button", { name: "Passage: Matthew 1:18-25" }));
-        expect(screen.getByRole("heading", { name: "Tertullian" })).toBeInTheDocument();
+        expect(screen.getByRole("heading", { name: "Irenaeus" })).toBeInTheDocument();
         expect(screen.getByText("Key passages")).toBeInTheDocument();
         expect(screen.queryByText(/undefined/)).toBeNull();
         // Verse selector hidden in council mode (not verse-scoped).
@@ -279,12 +279,11 @@ describe("TraceTheDoctrineStudyPage", () => {
         expect(screen.getByRole("heading", { name: "Matthew 3:13-17" })).toBeInTheDocument();
         expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
         expect(screen.queryByText(/Demonstration data/)).toBeNull();
-        // Ecclesiology fathers carry no asserted verse links yet, so
-        // every verse shows the honest empty state (data gap, flagged
-        // in the PR) instead of unrelated fathers.
-        expect(screen.getByText(/No historical interpretations have been added for Matthew 3:13-17 yet/)).toBeInTheDocument();
+        // Matthew 3:13-17: Ignatius is the asserted commentator
+        // (father-links packet 2026-12-26); unrelated fathers absent.
+        expect(screen.getByRole("heading", { name: "Ignatius of Antioch" })).toBeInTheDocument();
         expect(screen.queryByRole("button", { name: /Didache/ })).toBeNull();
-        expect(screen.queryByText("Key passages")).toBeNull();
+        expect(screen.getByText("Key passages")).toBeInTheDocument();
         expect(screen.queryByText(/undefined/)).toBeNull();
         const timeline = screen.getByLabelText("Timeline");
         await user.selectOptions(timeline, "councils");

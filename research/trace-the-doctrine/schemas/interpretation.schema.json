@@ -176,6 +176,13 @@
       "additionalProperties": false,
       "description": "Optional timeline-strip membership. Only editorially approved interpretations are displayed; order is display sequence, not elapsed time.",
       "properties": {
+        "candidatePassageIds": {
+          "description": "Candidate (unasserted) father-passage links, by id; stored research residue, never displayed until asserted with passageLinkEvidence.",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
         "dateLabel": {
           "type": "string"
         },
@@ -195,6 +202,20 @@
             "type": "string"
           },
           "type": "array"
+        },
+        "passageLinkEvidence": {
+          "description": "Per-link evidence for asserted/candidate father-passage links: passageId, basis, locator, element note. Heterogeneous packet shapes preserved; not rendered.",
+          "items": {
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "passageLinkStatus": {
+          "description": "Packet link status for the entry (e.g. asserted), when recorded.",
+          "type": [
+            "string",
+            "null"
+          ]
         },
         "set": {
           "enum": [
