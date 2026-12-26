@@ -2384,6 +2384,26 @@
       "source": "/biblical-history/colossians",
       "destination": "/biblical-history/colossians-all-things-were-created-by-him",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-thessalonians/1-thessalonians-abound-more-and-more",
+      "destination": "/biblical-history/1-thessalonians-abound-more-and-more",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-thessalonians/1-thessalonians-so-shall-we-ever-be-with-the-lord",
+      "destination": "/biblical-history/1-thessalonians-so-shall-we-ever-be-with-the-lord",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-thessalonians/1-thessalonians-ye-were-ensamples",
+      "destination": "/biblical-history/1-thessalonians-ye-were-ensamples",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-thessalonians",
+      "destination": "/biblical-history/1-thessalonians-ye-were-ensamples",
+      "permanent": true
     }
   ],
   "rewrites": [

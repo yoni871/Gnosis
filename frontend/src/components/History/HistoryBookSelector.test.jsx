@@ -58,9 +58,9 @@ test("shows one canonical testament at a time, book names only, with a scroll hi
     // Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians,
     // 2 Corinthians, Galatians, Ephesians, Philippians and
     // Colossians are the published New Testament books: twelve
-    // links, 15 Coming Soon chips.
-    expect(screen.getAllByRole("link")).toHaveLength(12);
-    expect(screen.getAllByText("Coming Soon")).toHaveLength(15);
+    // links, 14 Coming Soon chips.
+    expect(screen.getAllByRole("link")).toHaveLength(13);
+    expect(screen.getAllByText("Coming Soon")).toHaveLength(14);
     expect(screen.getByRole("link", { name: "Matthew" })).toHaveAttribute("href", "/biblical-history/matthew-the-book-of-the-generation");
     expect(screen.getByRole("link", { name: "Luke" })).toHaveAttribute("href", "/biblical-history/luke-my-soul-doth-magnify-the-lord");
     expect(screen.getByRole("link", { name: "John" })).toHaveAttribute("href", "/biblical-history/john-in-the-beginning-was-the-word");
