@@ -1,12 +1,19 @@
 {
   "$id": "https://gnosis.example/research/trace-the-doctrine/schemas/milestone.schema.json",
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$title": "Trace the Doctrine \u2014 Theological Milestone",
+  "$title": "Trace the Doctrine — Theological Milestone",
   "additionalProperties": false,
   "description": "A council, creed, controversy, formulation, or publication in the doctrine's history. See RESEARCH-STANDARDS.md sections 2, 5 and 7.3. A milestone is a candidate until verified; naming a council as a candidate in a README does not create a milestone entry.",
   "properties": {
     "authorIds": {
       "description": "Authors involved in the milestone, by id from shared/authors.json.",
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "candidatePassageIds": {
+      "description": "Candidate (unasserted) passage links, by id; not displayed as key passages until asserted with passageLinkEvidence.",
       "items": {
         "type": "string"
       },
@@ -61,6 +68,13 @@
         "null"
       ]
     },
+    "displayLabel": {
+      "description": "Timeline node label when present (e.g. split nodes, Reformation/Augsburg); rendered instead of title. Verified title is unchanged.",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
     "displayRole": {
       "description": "Primary milestones get a timeline node; supporting milestones (e.g. a creed duplicating its council) do not.",
       "enum": [
@@ -87,6 +101,49 @@
         "type": "string"
       },
       "type": "array"
+    },
+    "passageLinkEvidence": {
+      "description": "Per-link evidence for asserted/candidate passage links: basis (explicit, explicit-allusion, scope), locator, note, asserted flag.",
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "asserted": {
+            "type": "boolean"
+          },
+          "basis": {
+            "type": "string"
+          },
+          "locator": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "passageId": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "passageId",
+          "basis",
+          "asserted"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "passageLinkStatus": {
+      "description": "Passage-link assertion status, e.g. asserted or candidate-only-pending-assertion.",
+      "type": [
+        "string",
+        "null"
+      ]
     },
     "primaryText": {
       "additionalProperties": false,
@@ -172,6 +229,13 @@
         "null"
       ]
     },
+    "splitLabel": {
+      "description": "Tradition badge for church-split nodes, e.g. Reformation, Anglican.",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
     "status": {
       "description": "Lifecycle status, see RESEARCH-STANDARDS.md section 9.",
       "enum": [
@@ -207,6 +271,13 @@
     },
     "title": {
       "description": "Title of the milestone. Null until verified.",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "traditionLabel": {
+      "description": "Full tradition label for church-split nodes, e.g. Reformation (Lutheran).",
       "type": [
         "string",
         "null"

@@ -398,6 +398,8 @@ export function validateRecord(kind, record) {
             "id", "title", "type", "status", "date", "passageIds", "authorIds",
             "summary", "citation", "primaryText", "verificationRecordIds", "notes",
             "timelineSet", "displayRole", "suppressMilestoneIds",
+            "displayLabel", "splitLabel", "traditionLabel",
+            "candidatePassageIds", "passageLinkEvidence", "passageLinkStatus",
         ]), issues, kind);
         checkString(record, "title", issues, kind, { required: true, allowNull: true });
         checkEnum(record, "type", MILESTONE_TYPES, issues, kind, { required: true });
@@ -412,6 +414,10 @@ export function validateRecord(kind, record) {
         checkEnum(record, "timelineSet", ["councils"], issues, kind);
         checkEnum(record, "displayRole", ["primary", "supporting"], issues, kind);
         checkStringArray(record, "suppressMilestoneIds", issues, kind);
+        for (const field of ["displayLabel", "splitLabel", "traditionLabel", "passageLinkStatus"]) {
+            checkString(record, field, issues, kind, { allowNull: true });
+        }
+        checkStringArray(record, "candidatePassageIds", issues, kind);
         const primaryText = record.primaryText;
         if (primaryText !== null && primaryText !== undefined) {
             if (!isPlainObject(primaryText)) {
@@ -939,7 +945,10 @@ export function adaptResearchData(bundle = {}, options = {}) {
                 : null;
             return {
                 id: milestone.id,
-                title: milestone.title ?? null,
+                // Packet rendering rule (2026-12-26 splits): displayLabel
+                // is the timeline node label when present (split nodes;
+                // Augsburg as "Reformation (Lutheran)"); title unchanged.
+                title: milestone.displayLabel ?? milestone.title ?? null,
                 type: milestone.type,
                 date: formatWorkDate(milestone.date),
                 primaryText: trustedPrimaryText,

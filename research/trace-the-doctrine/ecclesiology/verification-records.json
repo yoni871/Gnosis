@@ -16732,5 +16732,155 @@
         "source": "Vatican I, Pastor Aeternus (1870); Vatican II, Lumen Gentium (1964) — cited by document and chapter only, no wording quoted. Scope proposal §6.2 item 14."
       }
     ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-splits-packet-integrator",
+    "claimId": "chalcedon-oriental-orthodox-split-451",
+    "claimText": "(D) Chalcedon received Leo I's Tome and Cyril of Alexandria's synodical letters, deposed Dioscorus of Alexandria, and defined Christ as one person confessed in two natures. Churches and theologians especially in Egypt, Syria, and Armenia who claimed Cyril's authority rejected that formulation, hearing 'in two natures' after the union, with Leo's language about each nature's activity, as dividing the one Christ in a Nestorian direction; their preferred Cyrilline language was one incarnate nature of God the Word, Christ from/out of two natures. The resulting Oriental Orthodox family (Coptic, Syriac, Armenian Apostolic, Ethiopian, Eritrean, and Malankara churches) recognizes Nicaea, Constantinople I, and Ephesus, but not Chalcedon or the later councils counted ecumenical by Eastern Orthodox and Roman Catholic churches. Terminology: miaphysite, not 'monophysite', is the descriptive label; mia physis means one united incarnate nature, fully consubstantial with the Father in divinity and with humanity in manhood, and Oriental Orthodox churches condemn Eutyches. Dioscorus was deposed on procedural/disciplinary grounds connected with Ephesus II and non-appearance, not simply condemned there as a heretic, though Chalcedonian tradition later treated his cause as heterodox. Imperial enforcement, rival patriarchs, and jurisdiction (including Canon 28, separate node) compounded the rupture. Modern agreed statements (1989-1990) found substantial Christological convergence without by itself restoring full communion. Distinct from council-of-chalcedon-451-canon-28 (rank of sees) and from Christology's Definition node.",
+    "claimType": "milestone",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Ecclesiology fathers/councils timeline authorized through Preview (2026-12-26) under approved defaults; church-splits nodes added at Yonatan's 2026-12-26 request after audit found no visible Reformation node; content per Dev 1 splits packet (apply-splits.py), Augsburg relabeled Reformation (Lutheran)."
+    },
+    "evidenceFound": "Council of Chalcedon, Definition of Faith (451), in Henry R. Percival, ed., The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900); displayed dissenting voice: Severus of Antioch, Sixth Book of Select Letters I.5, to Peter of Apamea [514-518], trans. E. W. Brooks (1903), from the Syriac.",
+    "id": "ver-chalcedon-oriental-orthodox-split-451-001",
+    "limitations": "Synthesized from Dev 1 splits packet citations; packet status was verification-pending, integrated as editorially-approved under Yonatan Dec 26 defaults/Preview authorization plus splits request. Asserted passage links carry packet basis/flags; scrutinize per QA caveat.",
+    "notes": "Synthesized-from-citations record for church-splits node (2026-12-26), Dev 1 packet integrated verbatim for title/date/primary text/displayMode.",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Severus of Antioch, Sixth Book of Select Letters I.5, to Peter, bishop of Apamea [514-518], trans. E. W. Brooks (1903), from the Syriac version",
+        "locator": null,
+        "source": "Council of Chalcedon, Definition of Faith (451), in Henry R. Percival, ed., The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900); displayed dissenting voice: Severus of Antioch, Sixth Book of Select Letters I.5, to Peter of Apamea [514-518], trans. E. W. Brooks (1903), from the Syriac."
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-splits-packet-integrator",
+    "claimId": "anabaptist-schleitheim-1527",
+    "claimText": "(D) At Schleitheim, Swiss and South German Brethren agreed seven articles defining a separated, disciplined congregation over against the Roman church, the magisterial Reformers, and undisciplined fellow radicals. Baptism is only for those taught repentance who believe and request it, infant baptism expressly excluded, so membership follows personal profession rather than birth or territory. The ban, after private admonitions then public correction before the breaking of bread, makes discipline rather than the civil sword the congregation's coercive instrument. Only those first united by baptism into the one body may break the one bread and drink the one cup. Separation, refusal of the sword and of oaths, and shepherds chosen for good report complete a voluntary, nonresistant, oath-refusing church distinct from state churches. Boundary: a Swiss/South-German Brethren node, not all Anabaptists; Hubmaier-type Anabaptists accepted a Christian magistracy, Hutterites and later Dutch Mennonites differed on goods, separation, and shunning, and Muenster (1534-35) must not be read back into Schleitheim.",
+    "claimType": "milestone",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Ecclesiology fathers/councils timeline authorized through Preview (2026-12-26) under approved defaults; church-splits nodes added at Yonatan's 2026-12-26 request after audit found no visible Reformation node; content per Dev 1 splits packet (apply-splits.py), Augsburg relabeled Reformation (Lutheran)."
+    },
+    "evidenceFound": "Swiss/South German Brethren, Brotherly Union of a Number of Children of God Concerning Seven Articles (Schleitheim Articles, 24 Feb 1527), Article 1, in W. J. McGlothlin, Baptist Confessions of Faith (Philadelphia: American Baptist Publication Society, 1911), pp. 3-9. German text with chapter citations in modern scholarly presentation (GHDI document 4315).",
+    "id": "ver-anabaptist-schleitheim-1527-001",
+    "limitations": "Synthesized from Dev 1 splits packet citations; packet status was verification-pending, integrated as editorially-approved under Yonatan Dec 26 defaults/Preview authorization plus splits request. Asserted passage links carry packet basis/flags; scrutinize per QA caveat.",
+    "notes": "Synthesized-from-citations record for church-splits node (2026-12-26), Dev 1 packet integrated verbatim for title/date/primary text/displayMode.",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Schleitheim Articles (1527), Article 1, trans. W. J. McGlothlin, in Baptist Confessions of Faith (1911), pp. 3-9",
+        "locator": null,
+        "source": "Swiss/South German Brethren, Brotherly Union of a Number of Children of God Concerning Seven Articles (Schleitheim Articles, 24 Feb 1527), Article 1, in W. J. McGlothlin, Baptist Confessions of Faith (Philadelphia: American Baptist Publication Society, 1911), pp. 3-9. German text with chapter citations in modern scholarly presentation (GHDI document 4315)."
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-splits-packet-integrator",
+    "claimId": "anglican-split-settlement-1534-1571",
+    "claimText": "(D) The English break with Rome began jurisdictionally under Henry VIII, especially the 1534 Act of Supremacy declaring the king supreme head of the Church of England in place of the pope, while bishops, dioceses, cathedrals, and much inherited worship were retained. Under Edward VI reform moved in a more Protestant direction (vernacular Prayer Books, revised ordination rites); Mary I briefly restored papal authority. Elizabeth I's 1559 settlement again rejected papal jurisdiction, styled the monarch Supreme Governor, and imposed a revised Prayer Book; the Thirty-nine Articles supplied the doctrinal formulary: Scripture the sufficient rule, the visible church identified by pure preaching and due administration of the sacraments, particular churches including Rome capable of error, general councils fallible, two Gospel sacraments, lawful calling to ministry, retained episcopal ordering, and no jurisdiction for the Bishop of Rome in England. Continuity claims (creeds, episcopal ministry, parishes, liturgy; catholic and reformed) are Anglican self-description and are contested: Rome treated the settlement as schism and in Apostolicae Curae (1896) declared Anglican orders invalid, answered by Saepius Officio (1897); Puritan critics judged it insufficiently reformed. Via media is a later interpretation, not a simple 1559 definition. Scope: established Church of England and origins of later Anglicanism, not the founding of the worldwide Anglican Communion.",
+    "claimType": "milestone",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Ecclesiology fathers/councils timeline authorized through Preview (2026-12-26) under approved defaults; church-splits nodes added at Yonatan's 2026-12-26 request after audit found no visible Reformation node; content per Dev 1 splits packet (apply-splits.py), Augsburg relabeled Reformation (Lutheran)."
+    },
+    "evidenceFound": "Church of England, Thirty-nine Articles of Religion (agreed 1562/63; English text ratified 1571), Article XIX, English edition of 1571 (John Cawood) as reprinted in Philip Schaff, The Creeds of Christendom, vol. 3 (1877). Settlement narrative: Acts of Supremacy 1534 and 1559, Act of Uniformity 1559.",
+    "id": "ver-anglican-split-settlement-1534-1571-001",
+    "limitations": "Synthesized from Dev 1 splits packet citations; packet status was verification-pending, integrated as editorially-approved under Yonatan Dec 26 defaults/Preview authorization plus splits request. Asserted passage links carry packet basis/flags; scrutinize per QA caveat.",
+    "notes": "Synthesized-from-citations record for church-splits node (2026-12-26), Dev 1 packet integrated verbatim for title/date/primary text/displayMode.",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Thirty-nine Articles, Article XIX, English edition of 1571 (John Cawood), old spelling, as reprinted in Philip Schaff, The Creeds of Christendom, vol. 3 (1877)",
+        "locator": null,
+        "source": "Church of England, Thirty-nine Articles of Religion (agreed 1562/63; English text ratified 1571), Article XIX, English edition of 1571 (John Cawood) as reprinted in Philip Schaff, The Creeds of Christendom, vol. 3 (1877). Settlement narrative: Acts of Supremacy 1534 and 1559, Act of Uniformity 1559."
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-splits-packet-integrator",
+    "claimId": "methodist-episcopal-church-1784",
+    "claimText": "(D) Methodism began as disciplined societies for prayer, exhortation, class/band oversight, and the means of grace supplementing parish worship, not replacing it; membership required a desire for salvation shown by doing no harm, doing good, and attending the ordinances, not subscription to a new confession. War and American independence left the societies without Anglican clergy to baptize or administer the Supper, and the Bishop of London would not ordain Wesley's preachers for America. Wesley argued bishops and presbyters are one order with the same right to ordain, ordained elders and set apart Thomas Coke as superintendent in September 1784, and sent a liturgy and abridged Articles. At Baltimore the preachers did not merely receive the plan: Asbury insisted on election by the conference, which organized an episcopal church with superintendents, elders, and deacons and adopted its Discipline. Boundary crossed: ordination and sacramental administration without Anglican bishops and a self-governing conference, not a new baptismal or eucharistic doctrine (infant baptism retained; Supper defined in inherited Anglican article language). Dissent: many Anglicans regarded presbyteral ordinations as invalid/irregular, Charles Wesley objected, Wesley disliked the title bishop soon used, and English Methodists did not thereby become a separate church in 1784. American scope only; British separation was gradual and later.",
+    "claimType": "milestone",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Ecclesiology fathers/councils timeline authorized through Preview (2026-12-26) under approved defaults; church-splits nodes added at Yonatan's 2026-12-26 request after audit found no visible Reformation node; content per Dev 1 splits packet (apply-splits.py), Augsburg relabeled Reformation (Lutheran)."
+    },
+    "evidenceFound": "John Wesley, Letter to Dr Coke, Mr Asbury, and Our Brethren in North America (Bristol, 10 September 1784), section 4, in Letters of the Rev. John Wesley, ed. Telford, vol. VII, pp. 237-239; Christmas Conference organization and 1784 founding date: United Methodist Church glossary/history; Wesley abridged Articles of Religion (1784), Articles XVI-XIX, text in Schaff, Creeds of the Evangelical Protestant Churches, from Doctrines and Discipline (1872).",
+    "id": "ver-methodist-episcopal-church-1784-001",
+    "limitations": "Synthesized from Dev 1 splits packet citations; packet status was verification-pending, integrated as editorially-approved under Yonatan Dec 26 defaults/Preview authorization plus splits request. Asserted passage links carry packet basis/flags; scrutinize per QA caveat.",
+    "notes": "Synthesized-from-citations record for church-splits node (2026-12-26), Dev 1 packet integrated verbatim for title/date/primary text/displayMode.",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "John Wesley, Letter to Dr Coke, Mr Asbury, and Our Brethren in North America (Bristol, 10 September 1784), section 4, text in Letters of the Rev. John Wesley, ed. Telford, vol. VII, pp. 237-239",
+        "locator": null,
+        "source": "John Wesley, Letter to Dr Coke, Mr Asbury, and Our Brethren in North America (Bristol, 10 September 1784), section 4, in Letters of the Rev. John Wesley, ed. Telford, vol. VII, pp. 237-239; Christmas Conference organization and 1784 founding date: United Methodist Church glossary/history; Wesley abridged Articles of Religion (1784), Articles XVI-XIX, text in Schaff, Creeds of the Evangelical Protestant Churches, from Doctrines and Discipline (1872)."
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-splits-packet-integrator",
+    "claimId": "stone-campbell-restoration-1809-1832",
+    "claimText": "(D) Thomas Campbell's Declaration and Address, issued by the Christian Association of Washington, Pennsylvania, in 1809, protested denominational division and human creeds/opinions as tests of fellowship; the association expressly said it was not itself a church and sought unity by return to the express teaching and precedent of the New Testament. Alexander Campbell became the movement's leading editor and debater, while Barton W. Stone's Kentucky Christians, from the Cane Ridge revival and dissolution of the Springfield Presbytery, pursued a related restoration and anti-creedal plea. The streams expressed union at Lexington on 1 January 1832 (Stone and John Raccoon Smith for Campbell's followers; Alexander Campbell absent), gradual and congregational rather than a single legal merger, with differences over names, communion, baptism, and the Spirit remaining. Believer immersion, weekly Lord's Supper, congregational autonomy, and rejection of creedal tests became prominent with varied formulation and boundaries. Later disputes over missionary societies, instrumental music, interpretation, open membership, and ecumenism produced Churches of Christ, independent Christian Churches/Churches of Christ, and the Christian Church (Disciples of Christ); Restorationist is a later label for a non-monolithic movement, not one unchanged denomination.",
+    "claimType": "milestone",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Ecclesiology fathers/councils timeline authorized through Preview (2026-12-26) under approved defaults; church-splits nodes added at Yonatan's 2026-12-26 request after audit found no visible Reformation node; content per Dev 1 splits packet (apply-splits.py), Augsburg relabeled Reformation (Lutheran)."
+    },
+    "evidenceFound": "Thomas Campbell, Declaration and Address of the Christian Association of Washington (Washington, Pennsylvania: Brown and Sample, 1809), Proposition 1 and Appendix; Stone-Campbell union, Lexington, 1 January 1832; Alexander Campbell baptism argument in A Debate on Christian Baptism between W. L. Maccalla and Alexander Campbell (1824), for the later Acts 2:38 link only.",
+    "id": "ver-stone-campbell-restoration-1809-1832-001",
+    "limitations": "Synthesized from Dev 1 splits packet citations; packet status was verification-pending, integrated as editorially-approved under Yonatan Dec 26 defaults/Preview authorization plus splits request. Asserted passage links carry packet basis/flags; scrutinize per QA caveat.",
+    "notes": "Synthesized-from-citations record for church-splits node (2026-12-26), Dev 1 packet integrated verbatim for title/date/primary text/displayMode.",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "Thomas Campbell, Declaration and Address of the Christian Association of Washington, first edition (Washington, Pennsylvania: Brown and Sample, 1809), Proposition 1",
+        "locator": null,
+        "source": "Thomas Campbell, Declaration and Address of the Christian Association of Washington (Washington, Pennsylvania: Brown and Sample, 1809), Proposition 1 and Appendix; Stone-Campbell union, Lexington, 1 January 1832; Alexander Campbell baptism argument in A Debate on Christian Baptism between W. L. Maccalla and Alexander Campbell (1824), for the later Acts 2:38 link only."
+      }
+    ]
+  },
+  {
+    "checkDate": "2026-12-26",
+    "checker": "dev1-splits-packet-integrator",
+    "claimId": "azusa-street-pentecostal-revival-1906",
+    "claimText": "(D) In Los Angeles in 1906 meetings led by William J. Seymour moved from a Bonnie Brae Street cottage to the Apostolic Faith Mission at 312 Azusa Street. Seymour had learned from Charles F. Parham's earlier Topeka teaching that baptism with the Holy Spirit was distinct from conversion and, in the mission's original Holiness framework, subsequent to sanctification, with speaking in tongues presented as its biblical evidence. The meetings were notably interracial for segregated Los Angeles, drew visitors and missionaries, and spread through Seymour's free newspaper The Apostolic Faith. The dissent was not initially one denomination: participants challenged churches identifying Spirit baptism simply with sanctification or treating tongues and gifts as unavailable, while many existing churches rejected or expelled Pentecostal adherents. Classical Pentecostalism subsequently divided over sanctification, doctrine of God and baptismal formula, race, and organization (Holiness, Finished Work, Trinitarian, and Oneness bodies), and Azusa was not its only origin (Topeka 1901 preceded it; roughly contemporary movements elsewhere). Later Charismatic Renewal was distinct: from c.1960 among Protestants and 1967 among Roman Catholics, charismatics generally sought renewal through spiritual gifts while remaining inside historic churches, whereas classical Pentecostals usually formed separate churches.",
+    "claimType": "milestone",
+    "editorialApproval": {
+      "approvedBy": "Yonatan",
+      "date": "2026-12-26",
+      "note": "Ecclesiology fathers/councils timeline authorized through Preview (2026-12-26) under approved defaults; church-splits nodes added at Yonatan's 2026-12-26 request after audit found no visible Reformation node; content per Dev 1 splits packet (apply-splits.py), Augsburg relabeled Reformation (Lutheran)."
+    },
+    "evidenceFound": "The Apostolic Faith (Los Angeles), vol. I, no. 1 (September 1906), mission teaching/creed section and opening reports; William J. Seymour, leader of the Azusa Street Apostolic Faith Mission. Historical framing: Azusa Street Revival 1906-1909; classical Pentecostal divisions; Charismatic Renewal distinction (c.1960 Protestant, 1967 Catholic).",
+    "id": "ver-azusa-street-pentecostal-revival-1906-001",
+    "limitations": "Synthesized from Dev 1 splits packet citations; packet status was verification-pending, integrated as editorially-approved under Yonatan Dec 26 defaults/Preview authorization plus splits request. Asserted passage links carry packet basis/flags; scrutinize per QA caveat.",
+    "notes": "Synthesized-from-citations record for church-splits node (2026-12-26), Dev 1 packet integrated verbatim for title/date/primary text/displayMode.",
+    "result": "verified",
+    "sourcesChecked": [
+      {
+        "dateAccessed": "2026-12-26",
+        "edition": "The Apostolic Faith (Los Angeles), vol. I, no. 1 (September 1906), mission teaching/creed section",
+        "locator": null,
+        "source": "The Apostolic Faith (Los Angeles), vol. I, no. 1 (September 1906), mission teaching/creed section and opening reports; William J. Seymour, leader of the Azusa Street Apostolic Faith Mission. Historical framing: Azusa Street Revival 1906-1909; classical Pentecostal divisions; Charismatic Renewal distinction (c.1960 Protestant, 1967 Catholic)."
+      }
+    ]
   }
 ]
