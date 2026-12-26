@@ -2149,6 +2149,56 @@
       "source": "/biblical-history/acts",
       "destination": "/biblical-history/acts-ye-shall-receive-power",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/romans/romans-abraham-believed-god",
+      "destination": "/biblical-history/romans-abraham-believed-god",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/romans/romans-be-not-conformed-to-this-world",
+      "destination": "/biblical-history/romans-be-not-conformed-to-this-world",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/romans/romans-hath-god-cast-away-his-people",
+      "destination": "/biblical-history/romans-hath-god-cast-away-his-people",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/romans/romans-i-commend-unto-you-phebe",
+      "destination": "/biblical-history/romans-i-commend-unto-you-phebe",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/romans/romans-more-than-conquerors",
+      "destination": "/biblical-history/romans-more-than-conquerors",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/romans/romans-not-ashamed-of-the-gospel",
+      "destination": "/biblical-history/romans-not-ashamed-of-the-gospel",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/romans/romans-sin-shall-not-have-dominion",
+      "destination": "/biblical-history/romans-sin-shall-not-have-dominion",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/romans/romans-vessels-of-mercy",
+      "destination": "/biblical-history/romans-vessels-of-mercy",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/romans/romans-what-advantage-then-hath-the-jew",
+      "destination": "/biblical-history/romans-what-advantage-then-hath-the-jew",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/romans",
+      "destination": "/biblical-history/romans-not-ashamed-of-the-gospel",
+      "permanent": true
     }
   ],
   "rewrites": [
