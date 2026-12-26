@@ -2404,6 +2404,21 @@
       "source": "/biblical-history/1-thessalonians",
       "destination": "/biblical-history/1-thessalonians-ye-were-ensamples",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-thessalonians/2-thessalonians-be-not-weary-in-well-doing",
+      "destination": "/biblical-history/2-thessalonians-be-not-weary-in-well-doing",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-thessalonians/2-thessalonians-we-are-bound-to-thank-god",
+      "destination": "/biblical-history/2-thessalonians-we-are-bound-to-thank-god",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-thessalonians",
+      "destination": "/biblical-history/2-thessalonians-we-are-bound-to-thank-god",
+      "permanent": true
     }
   ],
   "rewrites": [
