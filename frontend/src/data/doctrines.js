@@ -149,6 +149,27 @@ export const DOCTRINES = [
             { id: "p10", label: "P10 · Guidance, witness, and the age to come" },
         ],
     },
+    {
+        id: "eschatology",
+        numeral: "X",
+        title: "The Last Things (Eschatology)",
+        description: "The last things — Christ's return, resurrection, judgment, and the new creation.",
+        keywords: ["eschatology", "last things", "return of christ", "final judgment", "new heavens and new earth", "millennium"],
+        featured: false,
+        status: "preview",
+        categories: [
+            { id: "l1", label: "L1 · Promise: the day of the LORD and the age to come" },
+            { id: "l2", label: "L2 · The kingdom already and not yet" },
+            { id: "l3", label: "L3 · Death and the intermediate state" },
+            { id: "l4", label: "L4 · Signs, tribulation, and watchfulness" },
+            { id: "l5", label: "L5 · The return of Christ" },
+            { id: "l6", label: "L6 · The resurrection of the dead" },
+            { id: "l7", label: "L7 · The final judgment" },
+            { id: "l8", label: "L8 · Eternal punishment" },
+            { id: "l9", label: "L9 · New heavens and new earth" },
+            { id: "l10", label: "L10 · Eternal life and the consummation" },
+        ],
+    },
 ];
 
 export function searchDoctrines(query) {

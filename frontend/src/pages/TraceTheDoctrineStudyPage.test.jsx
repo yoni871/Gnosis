@@ -27,8 +27,8 @@ function renderAt(path) {
 }
 
 describe("doctrine registry", () => {
-    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology, in registry order", () => {
-        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology"]);
+    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology, in registry order", () => {
+        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology"]);
         expect(DOCTRINES.find((d) => d.id === "salvation").categories).toHaveLength(10);
         const christology = DOCTRINES.find((d) => d.id === "christology");
         expect(christology.numeral).toBe("VII");
@@ -64,6 +64,17 @@ describe("doctrine registry", () => {
         expect(holySpirit.numeral).toBe("IV");
         expect(holySpirit.status).toBe("planned");
         expect(searchDoctrines("pneumatology").map((d) => d.id)).toEqual(["pneumatology"]);
+        const eschatology = DOCTRINES.find((d) => d.id === "eschatology");
+        expect(eschatology.numeral).toBe("X");
+        expect(eschatology.status).toBe("preview");
+        expect(eschatology.categories).toHaveLength(10);
+        expect(eschatology.categories[0]).toEqual({ id: "l1", label: "L1 · Promise: the day of the LORD and the age to come" });
+        expect(eschatology.categories[9].id).toBe("l10");
+        // The Resurrection VI remains planned, separate from Eschatology.
+        const resurrection = DOCTRINES.find((d) => d.id === "resurrection");
+        expect(resurrection.numeral).toBe("VI");
+        expect(resurrection.status).toBe("planned");
+        expect(searchDoctrines("eschatology").map((d) => d.id)).toEqual(["eschatology"]);
     });
 });
 
@@ -339,6 +350,20 @@ describe("TraceTheDoctrineStudyPage", () => {
             expect(options).toHaveLength(count);
             await user.click(options[0]);
         }
+    });
+
+    it("renders Eschatology honest empty state with L1-L10 category dropdown and timeline dropdown", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/eschatology");
+        expect(screen.getByRole("heading", { level: 1, name: "The Last Things (Eschatology)" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: /L1 · Promise: the day of the LORD and the age to come/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /L10 · Eternal life and the consummation/ })).toBeInTheDocument();
+        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(screen.queryByText(/demonstration/i)).toBeNull();
+        await user.selectOptions(select, "l5");
+        expect(select).toHaveValue("l5");
+        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {
