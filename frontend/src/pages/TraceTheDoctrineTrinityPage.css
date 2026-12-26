@@ -706,7 +706,8 @@
     }
     .doctrine-timeline-node-item { flex-basis: 108px; min-width: 108px; }
     .doctrine-timeline-node-name { font-size: .84rem; min-height: 1.25em; }
-    .doctrine-workspace-scripture { grid-area: scripture; min-width: 0; min-height: 0; display: flex; }
+    .doctrine-workspace-scripture { grid-area: scripture; min-width: 0; min-height: 0; display: flex; flex-direction: column; }
+    .doctrine-workspace-scripture > .doctrine-scripture-nav { flex: none; margin-top: 0; padding: 12px clamp(36px, 4.5vw, 64px) 16px; border-right: 1px solid var(--doctrine-rule); }
     .doctrine-workspace-interpretation { grid-area: interpretation; min-width: 0; min-height: 0; display: flex; }
     /* Independently scrollable columns: each panel is bounded to the
        viewport height between the header/title and the bottom dock, and

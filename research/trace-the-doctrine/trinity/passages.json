@@ -2,7 +2,11 @@
   {
     "book": "Genesis",
     "canonicalOrder": 1,
+    "categoryId": "t7",
     "chapter": 1,
+    "crossReferenceCategories": [
+      "t10"
+    ],
     "crossReferences": [
       {
         "note": "The Spirit's activity at creation sits alongside the plural 'let us make' in the same creation account.",
@@ -18,6 +22,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Holy Spirit: divine person",
     "evidenceClassification": "indirect",
     "id": "gen-1-1",
     "interpretiveQuestions": [
@@ -42,7 +47,12 @@
   {
     "book": "Genesis",
     "canonicalOrder": 1,
+    "categoryId": "t2",
     "chapter": 1,
+    "crossReferenceCategories": [
+      "t4",
+      "t7"
+    ],
     "crossReferences": [
       {
         "note": "The plural of Genesis 1:26 occurs in the same creation account in which the Spirit of God is active.",
@@ -58,6 +68,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Old Testament plurality",
     "evidenceClassification": "historically-interpreted",
     "id": "gen-1-26",
     "interpretiveQuestions": [
@@ -82,7 +93,11 @@
   {
     "book": "Genesis",
     "canonicalOrder": 1,
+    "categoryId": "t2",
     "chapter": 18,
+    "crossReferenceCategories": [
+      "t9"
+    ],
     "crossReferences": [
       {
         "note": "Both passages present plurality language or a threefold appearance later read in a trinitarian light.",
@@ -98,6 +113,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Old Testament plurality",
     "evidenceClassification": "historically-interpreted",
     "id": "gen-18-1",
     "interpretiveQuestions": [
@@ -122,7 +138,11 @@
   {
     "book": "Genesis",
     "canonicalOrder": 1,
+    "categoryId": "t2",
     "chapter": 19,
+    "crossReferenceCategories": [
+      "t6"
+    ],
     "crossReferences": [
       {
         "note": "The Sodom judgment follows the Genesis 18 visitation, where the LORD and the three men are likewise intertwined.",
@@ -138,6 +158,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Old Testament plurality",
     "evidenceClassification": "historically-interpreted",
     "id": "gen-19-24",
     "interpretiveQuestions": [
@@ -162,7 +183,11 @@
   {
     "book": "Deuteronomy",
     "canonicalOrder": 5,
+    "categoryId": "t1",
     "chapter": 6,
+    "crossReferenceCategories": [
+      "t9"
+    ],
     "crossReferences": [
       {
         "note": "Both Deuteronomy passages ground the doctrine: the Shema states God's oneness and Deuteronomy 32:6 calls God father.",
@@ -178,6 +203,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "One God, the Father",
     "evidenceClassification": "indirect",
     "id": "deut-6-4",
     "interpretiveQuestions": [
@@ -202,7 +228,11 @@
   {
     "book": "Deuteronomy",
     "canonicalOrder": 5,
+    "categoryId": "t1",
     "chapter": 32,
+    "crossReferenceCategories": [
+      "t6"
+    ],
     "crossReferences": [
       {
         "note": "Both Deuteronomy passages ground the doctrine: the Shema states God's oneness and this verse calls God father.",
@@ -218,6 +248,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "One God, the Father",
     "evidenceClassification": "indirect",
     "id": "deut-32-6",
     "interpretiveQuestions": [
@@ -242,7 +273,11 @@
   {
     "book": "Psalms",
     "canonicalOrder": 19,
+    "categoryId": "t3",
     "chapter": 2,
+    "crossReferenceCategories": [
+      "t6"
+    ],
     "crossReferences": [
       {
         "note": "Both are royal psalms in which the LORD addresses a king in terms later applied to Christ.",
@@ -262,6 +297,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Promised Son and divine ruler",
     "evidenceClassification": "historically-interpreted",
     "id": "ps-2-7",
     "interpretiveQuestions": [
@@ -286,7 +322,12 @@
   {
     "book": "Psalms",
     "canonicalOrder": 19,
+    "categoryId": "t3",
     "chapter": 45,
+    "crossReferenceCategories": [
+      "t5",
+      "t6"
+    ],
     "crossReferences": [
       {
         "note": "Both are royal psalms whose language for the king was later applied to Christ.",
@@ -302,6 +343,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Promised Son and divine ruler",
     "evidenceClassification": "historically-interpreted",
     "id": "ps-45-6",
     "interpretiveQuestions": [
@@ -326,7 +368,12 @@
   {
     "book": "Psalms",
     "canonicalOrder": 19,
+    "categoryId": "t3",
     "chapter": 110,
+    "crossReferenceCategories": [
+      "t5",
+      "t6"
+    ],
     "crossReferences": [
       {
         "note": "Both are royal psalms in which the LORD addresses a king in terms later applied to Christ.",
@@ -342,6 +389,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Promised Son and divine ruler",
     "evidenceClassification": "historically-interpreted",
     "id": "ps-110-1",
     "interpretiveQuestions": [
@@ -364,6 +412,12 @@
     "verseStart": 1
   },
   {
+    "categoryId": "t2",
+    "crossReferenceCategories": [
+      "t9",
+      "t10"
+    ],
+    "dropdownCategory": "Old Testament plurality",
     "id": "isa-6-1",
     "doctrine": "trinity",
     "book": "Isaiah",
@@ -404,6 +458,11 @@
     "status": "verification-pending"
   },
   {
+    "categoryId": "t3",
+    "crossReferenceCategories": [
+      "t5"
+    ],
+    "dropdownCategory": "Promised Son and divine ruler",
     "id": "isa-9-6",
     "doctrine": "trinity",
     "book": "Isaiah",
@@ -444,6 +503,12 @@
     "status": "editorially-approved"
   },
   {
+    "categoryId": "t10",
+    "crossReferenceCategories": [
+      "t8",
+      "t9"
+    ],
+    "dropdownCategory": "Three at work together",
     "id": "isa-48-16",
     "doctrine": "trinity",
     "book": "Isaiah",
@@ -484,6 +549,12 @@
     "status": "verification-pending"
   },
   {
+    "categoryId": "t10",
+    "crossReferenceCategories": [
+      "t8",
+      "t9"
+    ],
+    "dropdownCategory": "Three at work together",
     "id": "isa-61-1",
     "doctrine": "trinity",
     "book": "Isaiah",
@@ -524,6 +595,12 @@
     "status": "verification-pending"
   },
   {
+    "categoryId": "t3",
+    "crossReferenceCategories": [
+      "t5",
+      "t6"
+    ],
+    "dropdownCategory": "Promised Son and divine ruler",
     "id": "dan-7-13",
     "doctrine": "trinity",
     "book": "Daniel",
@@ -564,6 +641,11 @@
     "status": "verification-pending"
   },
   {
+    "categoryId": "t3",
+    "crossReferenceCategories": [
+      "t4"
+    ],
+    "dropdownCategory": "Promised Son and divine ruler",
     "id": "mic-5-2",
     "doctrine": "trinity",
     "book": "Micah",
@@ -604,6 +686,12 @@
     "status": "verification-pending"
   },
   {
+    "categoryId": "t3",
+    "crossReferenceCategories": [
+      "t5",
+      "t10"
+    ],
+    "dropdownCategory": "Promised Son and divine ruler",
     "id": "zech-12-10",
     "doctrine": "trinity",
     "book": "Zechariah",
@@ -646,7 +734,12 @@
   {
     "book": "Matthew",
     "canonicalOrder": 40,
+    "categoryId": "t10",
     "chapter": 1,
+    "crossReferenceCategories": [
+      "t3",
+      "t5"
+    ],
     "crossReferences": [
       {
         "note": "Parallel conception account: the Spirit's coming upon Mary and the child called Son of God.",
@@ -662,6 +755,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Three at work together",
     "evidenceClassification": "indirect",
     "id": "matt-1-18",
     "interpretiveQuestions": [
@@ -685,7 +779,12 @@
   {
     "book": "Matthew",
     "canonicalOrder": 40,
+    "categoryId": "t9",
     "chapter": 3,
+    "crossReferenceCategories": [
+      "t6",
+      "t10"
+    ],
     "crossReferences": [
       {
         "note": "Triadic baptismal formula; the baptism scene's threefold pattern in commission form.",
@@ -701,6 +800,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Three named together",
     "evidenceClassification": "direct",
     "id": "matt-3-16",
     "interpretiveQuestions": [
@@ -724,7 +824,11 @@
   {
     "book": "Matthew",
     "canonicalOrder": 40,
+    "categoryId": "t9",
     "chapter": 28,
+    "crossReferenceCategories": [
+      "t1"
+    ],
     "crossReferences": [
       {
         "note": "Baptism scene: Son, Spirit, and Father's voice together in one act.",
@@ -740,6 +844,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Three named together",
     "evidenceClassification": "direct",
     "id": "matt-28-19",
     "interpretiveQuestions": [
@@ -763,7 +868,12 @@
   {
     "book": "Luke",
     "canonicalOrder": 42,
+    "categoryId": "t10",
     "chapter": 1,
+    "crossReferenceCategories": [
+      "t5",
+      "t9"
+    ],
     "crossReferences": [
       {
         "note": "Parallel conception account: conception from the Holy Spirit and the Immanuel name.",
@@ -779,6 +889,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Three at work together",
     "evidenceClassification": "indirect",
     "id": "luke-1-35",
     "interpretiveQuestions": [
@@ -802,7 +913,12 @@
   {
     "book": "John",
     "canonicalOrder": 43,
+    "categoryId": "t4",
     "chapter": 1,
+    "crossReferenceCategories": [
+      "t5",
+      "t6"
+    ],
     "crossReferences": [
       {
         "note": "The Son's pre-existence: 'before Abraham was, I am'.",
@@ -818,6 +934,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Son before creation",
     "evidenceClassification": "direct",
     "id": "john-1-1",
     "interpretiveQuestions": [
@@ -841,7 +958,11 @@
   {
     "book": "John",
     "canonicalOrder": 43,
+    "categoryId": "t4",
     "chapter": 8,
+    "crossReferenceCategories": [
+      "t5"
+    ],
     "crossReferences": [
       {
         "note": "The Word's deity and pre-existence: 'In the beginning was the Word'.",
@@ -857,6 +978,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Son before creation",
     "evidenceClassification": "indirect",
     "id": "john-8-58",
     "interpretiveQuestions": [
@@ -880,7 +1002,12 @@
   {
     "book": "John",
     "canonicalOrder": 43,
+    "categoryId": "t6",
     "chapter": 10,
+    "crossReferenceCategories": [
+      "t1",
+      "t5"
+    ],
     "crossReferences": [
       {
         "note": "Mutual indwelling: 'I am in the Father and the Father is in me'.",
@@ -896,6 +1023,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Father and Son: distinct yet one",
     "evidenceClassification": "direct",
     "id": "john-10-30",
     "interpretiveQuestions": [
@@ -919,7 +1047,11 @@
   {
     "book": "John",
     "canonicalOrder": 43,
+    "categoryId": "t6",
     "chapter": 14,
+    "crossReferenceCategories": [
+      "t5"
+    ],
     "crossReferences": [
       {
         "note": "'I and the Father are one'; the unity stated here as mutual indwelling.",
@@ -935,6 +1067,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Father and Son: distinct yet one",
     "evidenceClassification": "indirect",
     "id": "john-14-9",
     "interpretiveQuestions": [
@@ -958,7 +1091,12 @@
   {
     "book": "John",
     "canonicalOrder": 43,
+    "categoryId": "t7",
     "chapter": 14,
+    "crossReferenceCategories": [
+      "t8",
+      "t9"
+    ],
     "crossReferences": [
       {
         "note": "The same Helper identified as the Holy Spirit, sent by the Father in Jesus' name.",
@@ -974,6 +1112,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Holy Spirit: divine person",
     "evidenceClassification": "indirect",
     "id": "john-14-16",
     "interpretiveQuestions": [
@@ -997,7 +1136,12 @@
   {
     "book": "John",
     "canonicalOrder": 43,
+    "categoryId": "t8",
     "chapter": 14,
+    "crossReferenceCategories": [
+      "t7",
+      "t9"
+    ],
     "crossReferences": [
       {
         "note": "The Father gives 'another Helper', the Spirit of truth, at Jesus' request.",
@@ -1013,6 +1157,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Spirit proceeds and is sent",
     "evidenceClassification": "indirect",
     "id": "john-14-26",
     "interpretiveQuestions": [
@@ -1036,7 +1181,12 @@
   {
     "book": "John",
     "canonicalOrder": 43,
+    "categoryId": "t8",
     "chapter": 15,
+    "crossReferenceCategories": [
+      "t7",
+      "t9"
+    ],
     "crossReferences": [
       {
         "note": "The Father sends the Holy Spirit in Jesus' name to teach.",
@@ -1052,6 +1202,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Spirit proceeds and is sent",
     "evidenceClassification": "indirect",
     "id": "john-15-26",
     "interpretiveQuestions": [
@@ -1075,7 +1226,11 @@
   {
     "book": "John",
     "canonicalOrder": 43,
+    "categoryId": "t7",
     "chapter": 16,
+    "crossReferenceCategories": [
+      "t8"
+    ],
     "crossReferences": [
       {
         "note": "The Spirit of truth proceeds from the Father and bears witness about the Son.",
@@ -1091,6 +1246,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Holy Spirit: divine person",
     "evidenceClassification": "indirect",
     "id": "john-16-13",
     "interpretiveQuestions": [
@@ -1114,7 +1270,11 @@
   {
     "book": "John",
     "canonicalOrder": 43,
+    "categoryId": "t4",
     "chapter": 17,
+    "crossReferenceCategories": [
+      "t6"
+    ],
     "crossReferences": [
       {
         "note": "The Word in the beginning with God; pre-existence stated in the prologue.",
@@ -1130,6 +1290,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Son before creation",
     "evidenceClassification": "indirect",
     "id": "john-17-5",
     "interpretiveQuestions": [
@@ -1153,7 +1314,11 @@
   {
     "book": "John",
     "canonicalOrder": 43,
+    "categoryId": "t5",
     "chapter": 20,
+    "crossReferenceCategories": [
+      "t6"
+    ],
     "crossReferences": [
       {
         "note": "'The Word was God'; the deity ascribed here to the risen Jesus.",
@@ -1169,6 +1334,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Son fully God",
     "evidenceClassification": "direct",
     "id": "john-20-28",
     "interpretiveQuestions": [
@@ -1192,7 +1358,12 @@
   {
     "book": "Acts",
     "canonicalOrder": 44,
+    "categoryId": "t8",
     "chapter": 2,
+    "crossReferenceCategories": [
+      "t9",
+      "t10"
+    ],
     "crossReferences": [
       {
         "note": "Baptism scene: Son, Spirit, and Father's voice together in one act.",
@@ -1208,6 +1379,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Spirit proceeds and is sent",
     "evidenceClassification": "indirect",
     "id": "acts-2-32",
     "interpretiveQuestions": [
@@ -1231,7 +1403,11 @@
   {
     "book": "Acts",
     "canonicalOrder": 44,
+    "categoryId": "t7",
     "chapter": 5,
+    "crossReferenceCategories": [
+      "t1"
+    ],
     "crossReferences": [
       {
         "note": "'The Lord is the Spirit'; a further identification bearing on the Spirit's deity.",
@@ -1247,6 +1423,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Holy Spirit: divine person",
     "evidenceClassification": "indirect",
     "id": "acts-5-3",
     "interpretiveQuestions": [
@@ -1268,6 +1445,13 @@
     "verseStart": 3
   },
   {
+    "categoryId": "t6",
+    "crossReferenceCategories": [
+      "t3",
+      "t8",
+      "t10"
+    ],
+    "dropdownCategory": "Father and Son: distinct yet one",
     "id": "rom-1-3",
     "doctrine": "trinity",
     "book": "Romans",
@@ -1307,6 +1491,12 @@
     "status": "verification-pending"
   },
   {
+    "categoryId": "t8",
+    "crossReferenceCategories": [
+      "t7",
+      "t10"
+    ],
+    "dropdownCategory": "Spirit proceeds and is sent",
     "id": "rom-8-9",
     "doctrine": "trinity",
     "book": "Romans",
@@ -1346,6 +1536,12 @@
     "status": "verification-pending"
   },
   {
+    "categoryId": "t10",
+    "crossReferenceCategories": [
+      "t8",
+      "t9"
+    ],
+    "dropdownCategory": "Three at work together",
     "id": "rom-8-14",
     "doctrine": "trinity",
     "book": "Romans",
@@ -1385,6 +1581,9 @@
     "status": "verification-pending"
   },
   {
+    "categoryId": "t5",
+    "crossReferenceCategories": [],
+    "dropdownCategory": "Son fully God",
     "id": "rom-9-5",
     "doctrine": "trinity",
     "book": "Romans",
@@ -1426,6 +1625,11 @@
     "status": "verification-pending"
   },
   {
+    "categoryId": "t7",
+    "crossReferenceCategories": [
+      "t8"
+    ],
+    "dropdownCategory": "Holy Spirit: divine person",
     "id": "1cor-2-10",
     "doctrine": "trinity",
     "book": "1 Corinthians",
@@ -1465,6 +1669,13 @@
     "status": "verification-pending"
   },
   {
+    "categoryId": "t1",
+    "crossReferenceCategories": [
+      "t4",
+      "t6",
+      "t9"
+    ],
+    "dropdownCategory": "One God, the Father",
     "id": "1cor-8-6",
     "doctrine": "trinity",
     "book": "1 Corinthians",
@@ -1504,6 +1715,11 @@
     "status": "verification-pending"
   },
   {
+    "categoryId": "t9",
+    "crossReferenceCategories": [
+      "t10"
+    ],
+    "dropdownCategory": "Three named together",
     "id": "1cor-12-4",
     "doctrine": "trinity",
     "book": "1 Corinthians",
@@ -1543,6 +1759,12 @@
     "status": "verification-pending"
   },
   {
+    "categoryId": "t7",
+    "crossReferenceCategories": [
+      "t6",
+      "t10"
+    ],
+    "dropdownCategory": "Holy Spirit: divine person",
     "id": "2cor-3-17",
     "doctrine": "trinity",
     "book": "2 Corinthians",
@@ -1582,6 +1804,9 @@
     "status": "verification-pending"
   },
   {
+    "categoryId": "t9",
+    "crossReferenceCategories": [],
+    "dropdownCategory": "Three named together",
     "id": "2cor-13-14",
     "doctrine": "trinity",
     "book": "2 Corinthians",
@@ -1621,6 +1846,12 @@
     "status": "editorially-approved"
   },
   {
+    "categoryId": "t10",
+    "crossReferenceCategories": [
+      "t8",
+      "t9"
+    ],
+    "dropdownCategory": "Three at work together",
     "id": "gal-4-4",
     "doctrine": "trinity",
     "book": "Galatians",
@@ -1660,6 +1891,11 @@
     "status": "verification-pending"
   },
   {
+    "categoryId": "t10",
+    "crossReferenceCategories": [
+      "t9"
+    ],
+    "dropdownCategory": "Three at work together",
     "id": "eph-1-3",
     "doctrine": "trinity",
     "book": "Ephesians",
@@ -1699,6 +1935,11 @@
     "status": "verification-pending"
   },
   {
+    "categoryId": "t9",
+    "crossReferenceCategories": [
+      "t10"
+    ],
+    "dropdownCategory": "Three named together",
     "id": "eph-2-18",
     "doctrine": "trinity",
     "book": "Ephesians",
@@ -1738,6 +1979,11 @@
     "status": "verification-pending"
   },
   {
+    "categoryId": "t1",
+    "crossReferenceCategories": [
+      "t9"
+    ],
+    "dropdownCategory": "One God, the Father",
     "id": "eph-4-4",
     "doctrine": "trinity",
     "book": "Ephesians",
@@ -1777,6 +2023,12 @@
     "status": "verification-pending"
   },
   {
+    "categoryId": "t5",
+    "crossReferenceCategories": [
+      "t4",
+      "t6"
+    ],
+    "dropdownCategory": "Son fully God",
     "id": "phil-2-5",
     "doctrine": "trinity",
     "book": "Philippians",
@@ -1816,6 +2068,11 @@
     "status": "verification-pending"
   },
   {
+    "categoryId": "t4",
+    "crossReferenceCategories": [
+      "t5"
+    ],
+    "dropdownCategory": "Son before creation",
     "id": "col-1-15",
     "doctrine": "trinity",
     "book": "Colossians",
@@ -1855,6 +2112,9 @@
     "status": "verification-pending"
   },
   {
+    "categoryId": "t5",
+    "crossReferenceCategories": [],
+    "dropdownCategory": "Son fully God",
     "id": "col-2-9",
     "doctrine": "trinity",
     "book": "Colossians",
@@ -1894,6 +2154,11 @@
     "status": "editorially-approved"
   },
   {
+    "categoryId": "t5",
+    "crossReferenceCategories": [
+      "t10"
+    ],
+    "dropdownCategory": "Son fully God",
     "id": "titus-2-13",
     "doctrine": "trinity",
     "book": "Titus",
@@ -1934,6 +2199,11 @@
     "status": "verification-pending"
   },
   {
+    "categoryId": "t10",
+    "crossReferenceCategories": [
+      "t9"
+    ],
+    "dropdownCategory": "Three at work together",
     "id": "titus-3-4",
     "doctrine": "trinity",
     "book": "Titus",
@@ -1975,7 +2245,12 @@
   {
     "book": "Hebrews",
     "canonicalOrder": 58,
+    "categoryId": "t4",
     "chapter": 1,
+    "crossReferenceCategories": [
+      "t5",
+      "t6"
+    ],
     "crossReferences": [
       {
         "note": "John 1:1 also identifies the Word with God; compare the nature-language of Hebrews 1:3 with the Word's relation to God.",
@@ -1991,6 +2266,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Son before creation",
     "evidenceClassification": "indirect",
     "id": "heb-1-3",
     "interpretiveQuestions": [
@@ -2014,7 +2290,11 @@
   {
     "book": "Hebrews",
     "canonicalOrder": 58,
+    "categoryId": "t5",
     "chapter": 1,
+    "crossReferenceCategories": [
+      "t3"
+    ],
     "crossReferences": [
       {
         "note": "Hebrews 1:8 quotes Psalm 45:6-7; the psalm is the source of the 'Your throne, O God' wording.",
@@ -2030,6 +2310,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Son fully God",
     "evidenceClassification": "direct",
     "id": "heb-1-8",
     "interpretiveQuestions": [
@@ -2053,7 +2334,11 @@
   {
     "book": "Hebrews",
     "canonicalOrder": 58,
+    "categoryId": "t10",
     "chapter": 9,
+    "crossReferenceCategories": [
+      "t9"
+    ],
     "crossReferences": [
       {
         "note": "2 Corinthians 13:14 is a triadic grace formula naming the Lord Jesus Christ, the love of God, and the fellowship of the Holy Spirit; compare the triadic pattern.",
@@ -2069,6 +2354,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Three at work together",
     "evidenceClassification": "indirect",
     "id": "heb-9-14",
     "interpretiveQuestions": [
@@ -2092,7 +2378,11 @@
   {
     "book": "1 Peter",
     "canonicalOrder": 60,
+    "categoryId": "t9",
     "chapter": 1,
+    "crossReferenceCategories": [
+      "t10"
+    ],
     "crossReferences": [
       {
         "note": "2 Corinthians 13:14 is a triadic grace formula; compare the joint naming of the three persons.",
@@ -2108,6 +2398,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Three named together",
     "evidenceClassification": "indirect",
     "id": "1pet-1-2",
     "interpretiveQuestions": [
@@ -2131,7 +2422,12 @@
   {
     "book": "1 Peter",
     "canonicalOrder": 60,
+    "categoryId": "t8",
     "chapter": 1,
+    "crossReferenceCategories": [
+      "t7",
+      "t10"
+    ],
     "crossReferences": [
       {
         "note": "Romans 8:9 speaks of both 'the Spirit of God' and 'the Spirit of Christ' dwelling in believers; compare the Spirit-Christ identification.",
@@ -2147,6 +2443,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Spirit proceeds and is sent",
     "evidenceClassification": "indirect",
     "id": "1pet-1-10",
     "interpretiveQuestions": [
@@ -2170,7 +2467,9 @@
   {
     "book": "2 Peter",
     "canonicalOrder": 61,
+    "categoryId": "t5",
     "chapter": 1,
+    "crossReferenceCategories": [],
     "crossReferences": [
       {
         "note": "Titus 2:13 speaks of 'our great God and Savior Jesus Christ', the closest parallel construction.",
@@ -2186,6 +2485,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Son fully God",
     "evidenceClassification": "direct",
     "id": "2pet-1-1",
     "interpretiveQuestions": [
@@ -2209,7 +2509,11 @@
   {
     "book": "1 John",
     "canonicalOrder": 62,
+    "categoryId": "t9",
     "chapter": 5,
+    "crossReferenceCategories": [
+      "t1"
+    ],
     "crossReferences": [
       {
         "note": "Matthew 28:19 names Father, Son, and Holy Spirit together; contrast with 1 John 5:7-8, whose authentic text does not name the three persons.",
@@ -2225,6 +2529,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Three named together",
     "evidenceClassification": "indirect",
     "id": "1john-5-7",
     "interpretiveQuestions": [
@@ -2249,7 +2554,11 @@
   {
     "book": "1 John",
     "canonicalOrder": 62,
+    "categoryId": "t5",
     "chapter": 5,
+    "crossReferenceCategories": [
+      "t6"
+    ],
     "crossReferences": [
       {
         "note": "Thomas addresses Jesus as 'My Lord and my God'; compare the ascription of 'God' to Jesus if 'This' in 1 John 5:20 refers to Christ.",
@@ -2265,6 +2574,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Son fully God",
     "evidenceClassification": "indirect",
     "id": "1john-5-20",
     "interpretiveQuestions": [
@@ -2288,7 +2598,11 @@
   {
     "book": "Jude",
     "canonicalOrder": 65,
+    "categoryId": "t9",
     "chapter": 1,
+    "crossReferenceCategories": [
+      "t10"
+    ],
     "crossReferences": [
       {
         "note": "2 Corinthians 13:14 is a triadic grace formula; compare the joint naming of the three persons.",
@@ -2304,6 +2618,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Three named together",
     "evidenceClassification": "indirect",
     "id": "jude-20",
     "interpretiveQuestions": [
@@ -2327,7 +2642,11 @@
   {
     "book": "Revelation",
     "canonicalOrder": 66,
+    "categoryId": "t9",
     "chapter": 1,
+    "crossReferenceCategories": [
+      "t5"
+    ],
     "crossReferences": [
       {
         "note": "Matthew 28:19 names Father, Son, and Holy Spirit together; compare the triadic greeting pattern in Revelation 1:4-5.",
@@ -2343,6 +2662,7 @@
       }
     ],
     "doctrine": "trinity",
+    "dropdownCategory": "Three named together",
     "evidenceClassification": "indirect",
     "id": "rev-1-4",
     "interpretiveQuestions": [

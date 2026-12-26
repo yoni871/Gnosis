@@ -485,10 +485,11 @@ describe("TraceTheDoctrineTrinityPage", () => {
         const scripture = document.querySelector(".doctrine-workspace-scripture");
         const timelineMode = document.querySelector(".doctrine-timeline-mode");
         expect(timeline.parentElement).toBe(workspace);
-        expect(workspace.children[0]).toBe(interpretation);
-        expect(workspace.children[1]).toBe(scripture);
-        expect(workspace.children[2]).toBe(timelineMode);
-        expect(workspace.children[3]).toBe(timeline);
+        expect(workspace.children[0]).toBe(document.querySelector(".doctrine-category-mode"));
+        expect(workspace.children[1]).toBe(interpretation);
+        expect(workspace.children[2]).toBe(scripture);
+        expect(workspace.children[3]).toBe(timelineMode);
+        expect(workspace.children[4]).toBe(timeline);
 
         const nav = document.querySelector(".doctrine-scripture-nav");
         expect(nav.closest(".doctrine-workspace-scripture")).not.toBeNull();

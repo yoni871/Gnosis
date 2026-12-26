@@ -16,6 +16,18 @@ export const DOCTRINES = [
         keywords: ["god", "three persons", "father", "son", "holy spirit", "nicene", "council"],
         featured: true,
         status: "preview",
+        categories: [
+            { id: "t1", label: "T1 · One God, the Father" },
+            { id: "t2", label: "T2 · Old Testament plurality" },
+            { id: "t3", label: "T3 · Promised Son and divine ruler" },
+            { id: "t4", label: "T4 · Son before creation" },
+            { id: "t5", label: "T5 · Son fully God" },
+            { id: "t6", label: "T6 · Father and Son: distinct yet one" },
+            { id: "t7", label: "T7 · Holy Spirit: divine person" },
+            { id: "t8", label: "T8 · Spirit proceeds and is sent" },
+            { id: "t9", label: "T9 · Three named together" },
+            { id: "t10", label: "T10 · Three at work together" },
+        ],
     },
     {
         id: "incarnation",

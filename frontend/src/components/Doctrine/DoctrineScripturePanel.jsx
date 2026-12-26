@@ -205,8 +205,13 @@ export default function DoctrineScripturePanel({
                 )}
                 <span>{translationName}</span>
             </footer>
-            {children}
             </div>
+            {/* Passage navigation (children) lives OUTSIDE the verse
+                disclosure: on mobile the verse text is closed by
+                default, but the verse/passage selector must always
+                render so readers can enumerate and jump between the
+                category's passages without first opening the verse. */}
+            {children}
         </section>
     );
 }
