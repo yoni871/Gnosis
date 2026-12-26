@@ -498,26 +498,35 @@ describe("doctrine non-published records", () => {
 });
 
 describe("doctrine content multi-doctrine pipeline", () => {
-    it("generateAll clears once and keeps both doctrines (wipe regression)", () => {
+    it("generateAll clears once and keeps all doctrines (wipe regression)", () => {
         const { researchDir, outputDir } = writeTree(mixedTree());
         // Second doctrine tree: empty records (salvation scaffold shape).
         mkdirSync(path.join(researchDir, "salvation"), { recursive: true });
         for (const name of ["passages", "interpretations", "milestones", "verification-records"]) {
             writeFileSync(path.join(researchDir, "salvation", `${name}.json`), "[]");
         }
+        // Third doctrine tree: empty records (christology scaffold shape).
+        mkdirSync(path.join(researchDir, "christology"), { recursive: true });
+        for (const name of ["passages", "interpretations", "milestones", "verification-records"]) {
+            writeFileSync(path.join(researchDir, "christology", `${name}.json`), "[]");
+        }
         const results = generateAllDoctrineContent({
-            researchDir, outputDir, doctrines: ["trinity", "salvation"],
+            researchDir, outputDir, doctrines: ["trinity", "salvation", "christology"],
         });
-        expect(results.map((r) => r.doctrine)).toEqual(["trinity", "salvation"]);
+        expect(results.map((r) => r.doctrine)).toEqual(["trinity", "salvation", "christology"]);
         expect(existsSync(path.join(outputDir, "trinity.json"))).toBe(true);
         expect(existsSync(path.join(outputDir, "salvation.json"))).toBe(true);
+        expect(existsSync(path.join(outputDir, "christology.json"))).toBe(true);
+        const christology = JSON.parse(readFileSync(path.join(outputDir, "christology.json"), "utf8"));
+        expect(christology.doctrine).toBe("christology");
+        expect(christology.published.passages).toEqual([]);
         const salvation = JSON.parse(readFileSync(path.join(outputDir, "salvation.json"), "utf8"));
         expect(salvation.doctrine).toBe("salvation");
         expect(salvation.published.passages).toEqual([]);
         // Trinity output unchanged by the second doctrine's generation.
         expect(generatedStudy(outputDir).published.passages.map((p) => p.id)).toEqual(["synth-gen-1-26"]);
         const gate = checkAllDoctrineGates({
-            researchDir, generatedDir: outputDir, doctrines: ["trinity", "salvation"],
+            researchDir, generatedDir: outputDir, doctrines: ["trinity", "salvation", "christology"],
         });
         expect(gate.failures).toEqual([]);
     });

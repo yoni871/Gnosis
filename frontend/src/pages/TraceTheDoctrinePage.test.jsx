@@ -30,7 +30,7 @@ describe("TraceTheDoctrinePage", () => {
         expect(screen.getByText("Explore how Christian doctrines have been understood, explained, and debated throughout church history — beginning with the biblical text.")).toBeInTheDocument();
         expect(screen.getByRole("searchbox", { name: "Search planned doctrines" })).toHaveAttribute(
             "placeholder",
-            "Search the six planned doctrines…",
+            "Search the seven planned doctrines…",
         );
         expect(screen.getByText("Search covers the planned doctrines below — no studies are published yet.")).toBeInTheDocument();
         for (const era of ["Scripture", "Early Church", "Councils", "Reformation", "Today"]) {
@@ -50,15 +50,17 @@ describe("TraceTheDoctrinePage", () => {
         expect(screen.getByText("The Trinity study workspace is available as a preview — its historical entries are demonstration data pending research.")).toBeInTheDocument();
     });
 
-    it("lists all six planned doctrines, Trinity + Salvation as Preview and the other four Coming Soon", () => {
+    it("lists all seven doctrines, Trinity + Salvation + Christology as Preview and the other four Coming Soon", () => {
         renderPage();
         const directory = document.getElementById("doctrines");
-        for (const title of ["The Trinity", "The Incarnation", "Salvation", "The Holy Spirit", "The Church", "The Resurrection"]) {
+        for (const title of ["The Trinity", "The Incarnation", "Salvation", "The Holy Spirit", "The Church", "The Resurrection", "Christology"]) {
             expect(within(directory).getByRole("heading", { level: 3, name: title })).toBeInTheDocument();
         }
-        // Featured panel + Trinity card + Salvation card Preview;
-        // Coming Soon for the four planned doctrines.
-        expect(screen.getAllByText("Preview")).toHaveLength(3);
+        // Featured panel + Trinity/Salvation/Christology cards Preview;
+        // Coming Soon for the four planned doctrines (Incarnation II
+        // stays planned, separate from Christology VII).
+        expect(screen.getByRole("heading", { level: 2, name: "Seven Doctrines, One Thread" })).toBeInTheDocument();
+        expect(screen.getAllByText("Preview")).toHaveLength(4);
         expect(screen.getAllByText("Coming Soon")).toHaveLength(4);
         expect(screen.getByText("Planned categories for future studies. Each will trace its doctrine from the biblical text through centuries of Christian thought — none is published yet.")).toBeInTheDocument();
     });
@@ -69,7 +71,7 @@ describe("TraceTheDoctrinePage", () => {
         const directory = () => document.getElementById("doctrines");
         const search = screen.getByRole("searchbox", { name: "Search planned doctrines" });
         await user.type(search, "pentecost");
-        expect(screen.getByText("Showing 1 of 6 planned doctrines.")).toBeInTheDocument();
+        expect(screen.getByText("Showing 1 of 7 planned doctrines.")).toBeInTheDocument();
         expect(within(directory()).getByRole("heading", { name: "The Holy Spirit" })).toBeInTheDocument();
         expect(within(directory()).queryByRole("heading", { name: "The Trinity" })).toBeNull();
         expect(within(directory()).queryByRole("heading", { name: "Salvation" })).toBeNull();
@@ -108,11 +110,12 @@ describe("TraceTheDoctrinePage", () => {
         expect(within(menu).getByRole("link", { name: /Biblical History/ })).toBeInTheDocument();
     });
 
-    it("directory links only to preview workspaces (Salvation), never planned studies", () => {
+    it("directory links only to preview workspaces (Salvation, Christology), never planned studies", () => {
         renderPage();
         const directory = document.getElementById("doctrines");
         const cardLinks = within(directory).queryAllByRole("link");
-        expect(cardLinks).toHaveLength(1);
+        expect(cardLinks).toHaveLength(2);
         expect(cardLinks[0]).toHaveAttribute("href", "/trace-the-doctrine/salvation");
+        expect(cardLinks[1]).toHaveAttribute("href", "/trace-the-doctrine/christology");
     });
 });

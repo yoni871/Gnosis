@@ -1,10 +1,9 @@
-// Planned doctrine categories for the Trace the Doctrine homepage.
+// Doctrine registry for the Trace the Doctrine homepage.
 //
-// These are PLANNED categories, not published studies: the Trinity
-// study workspace exists only as a preview (route
-// /trace-the-doctrine/trinity), and no theological research content
-// has been written — its historical entries are demonstration data
-// pending research. Descriptions are brief, neutral category summaries —
+// Preview doctrines have a study workspace (route
+// /trace-the-doctrine/<id>) fed only by research records that pass
+// the publication gate; planned doctrines are categories only, with
+// no workspace. Descriptions are brief, neutral category summaries —
 // they make no research claims and name no sources. Keep them that
 // way until a study is actually published.
 
@@ -74,6 +73,22 @@ export const DOCTRINES = [
         keywords: ["easter", "empty tomb", "eternal life", "hope"],
         featured: false,
         status: "planned",
+    },
+    {
+        id: "christology",
+        numeral: "VII",
+        title: "Christology",
+        description: "Who Jesus Christ is and what he did — his person and work.",
+        keywords: ["christology", "jesus christ", "person of christ", "two natures"],
+        featured: false,
+        status: "preview",
+        // No approved category packet yet: the scope proposal's
+        // C1-C10 shape is still awaiting approval, so categories
+        // stay empty (honest in-preparation state) rather than
+        // surfacing unapproved theological categories. The generic
+        // category dropdown renders automatically once approved
+        // categories land here.
+        categories: [],
     },
 ];
 

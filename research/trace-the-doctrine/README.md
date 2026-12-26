@@ -46,9 +46,10 @@ research/trace-the-doctrine/
     └── verification-records.json
 ```
 
-Future doctrines (Incarnation, Salvation, Holy Spirit, Church,
-Resurrection) each get their own directory beside `trinity/`, following the
-same layout and the same schemas. Nothing doctrine-specific lives in
+Each doctrine gets its own directory beside `trinity/` (salvation/
+and christology/ exist; Incarnation, Holy Spirit, Church, and
+Resurrection are still planned), following the same layout and the
+same schemas. Nothing doctrine-specific lives in
 `shared/` except the registries.
 
 ## Validation

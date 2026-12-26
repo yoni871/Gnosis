@@ -27,10 +27,20 @@ function renderAt(path) {
 }
 
 describe("doctrine registry", () => {
-    it("study ids are trinity + salvation, in registry order", () => {
-        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation"]);
+    it("study ids are trinity + salvation + christology, in registry order", () => {
+        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology"]);
         expect(DOCTRINES.find((d) => d.id === "salvation").categories).toHaveLength(10);
+        const christology = DOCTRINES.find((d) => d.id === "christology");
+        expect(christology.numeral).toBe("VII");
+        expect(christology.status).toBe("preview");
+        // No approved category packet yet: categories stay empty.
+        expect(christology.categories).toEqual([]);
+        // Incarnation II remains planned, separate from Christology.
+        const incarnation = DOCTRINES.find((d) => d.id === "incarnation");
+        expect(incarnation.numeral).toBe("II");
+        expect(incarnation.status).toBe("planned");
         expect(searchDoctrines("soteriology").map((d) => d.id)).toEqual(["salvation"]);
+        expect(searchDoctrines("christology").map((d) => d.id)).toEqual(["christology"]);
     });
 });
 
@@ -53,10 +63,24 @@ describe("TraceTheDoctrineStudyPage", () => {
         expect(screen.getAllByText(/Pelagian Controversy/).length).toBeGreaterThan(0);
     });
 
-    it("unknown / planned doctrine ids render 404, not a workspace", () => {
+    it("renders Christology honest empty state, no category dropdown yet, no demo leak", () => {
         renderAt("/trace-the-doctrine/christology");
+        expect(screen.getByRole("heading", { level: 1, name: "Christology" })).toBeInTheDocument();
+        expect(screen.getByText(/in preparation/)).toBeInTheDocument();
+        // Categories unapproved: generic dropdown stays hidden until
+        // an approved packet populates the registry.
         expect(screen.queryByLabelText("Category")).toBeNull();
-        expect(screen.queryByRole("heading", { level: 1, name: "Salvation" })).toBeNull();
+        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
+        expect(screen.queryByText(/Demonstration data/)).toBeNull();
+        expect(screen.queryByText(/Justin Martyr/)).toBeNull();
+        expect(screen.queryByText(/Irenaeus/)).toBeNull();
+        expect(screen.queryByText(/Pelagian/)).toBeNull();
+    });
+
+    it("unknown doctrine ids render 404, not a workspace", () => {
+        renderAt("/trace-the-doctrine/no-such-doctrine");
+        expect(screen.queryByLabelText("Category")).toBeNull();
+        expect(screen.queryByRole("heading", { level: 1, name: "Christology" })).toBeNull();
     });
 
     it("planned doctrine id renders 404", () => {
