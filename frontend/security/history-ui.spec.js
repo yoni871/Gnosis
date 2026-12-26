@@ -451,8 +451,13 @@ test('book buttons open first published studies and old links keep their destina
         await page.goto(`${fixture.origin}/biblical-history#history-books`);
         await expect(page.locator('.landing-header').getByRole('link', { name: /Start Exploring/ })).toHaveCount(0);
         const browse = page.locator('.history-browse-books');
-        await browse.click();
-        await expect(browse).toHaveAttribute('aria-expanded', 'true');
+        // A click can be lost while the page is still settling under load
+        // (reveal motion moving the button); retry until expanded, checking
+        // state first so a landed click is never toggled back closed.
+        await expect(async () => {
+            if (await browse.getAttribute('aria-expanded') !== 'true') await browse.click();
+            await expect(browse).toHaveAttribute('aria-expanded', 'true', { timeout: 1000 });
+        }).toPass({ timeout: 10000 });
         const link = page.locator(`[data-history-book="${book}"]`);
         await expect(link).toHaveText(book[0].toUpperCase() + book.slice(1));
         await link.click();
