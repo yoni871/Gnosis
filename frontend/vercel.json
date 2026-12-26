@@ -2294,6 +2294,31 @@
       "source": "/biblical-history/2-corinthians",
       "destination": "/biblical-history/2-corinthians-the-god-of-all-comfort",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/galatians/galatians-i-am-crucified-with-christ",
+      "destination": "/biblical-history/galatians-i-am-crucified-with-christ",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/galatians/galatians-i-travail-in-birth-again",
+      "destination": "/biblical-history/galatians-i-travail-in-birth-again",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/galatians/galatians-o-foolish-galatians",
+      "destination": "/biblical-history/galatians-o-foolish-galatians",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/galatians/galatians-walk-in-the-spirit",
+      "destination": "/biblical-history/galatians-walk-in-the-spirit",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/galatians",
+      "destination": "/biblical-history/galatians-i-am-crucified-with-christ",
+      "permanent": true
     }
   ],
   "rewrites": [
