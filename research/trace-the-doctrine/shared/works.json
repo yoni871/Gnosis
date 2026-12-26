@@ -1776,5 +1776,105 @@
     "title": "Letter to Dr Coke, Mr Asbury, and Our Brethren in North America",
     "translator": null,
     "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "athanasius"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "athanasius-letters-to-serapion",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Pneumatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Athanasius Letters to Serapion",
+    "status": "verification-pending",
+    "title": "Athanasius Letters to Serapion",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "didymus-the-blind"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "didymus-the-blind-on-the-holy-spirit",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Pneumatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Didymus the Blind On the Holy Spirit",
+    "status": "verification-pending",
+    "title": "Didymus the Blind On the Holy Spirit",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "photius-of-constantinople"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "photius-mystagogy-of-the-holy-spirit",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Pneumatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Photius Mystagogy of the Holy Spirit",
+    "status": "verification-pending",
+    "title": "Photius Mystagogy of the Holy Spirit",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "anselm-of-canterbury"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "anselm-of-canterbury-on-the-procession-of-the-holy-spirit",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Pneumatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Anselm On the Procession of the Holy Spirit",
+    "status": "verification-pending",
+    "title": "Anselm On the Procession of the Holy Spirit",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-owen"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "john-owen-pneumatologia",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Pneumatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "John Owen Pneumatologia",
+    "status": "verification-pending",
+    "title": "John Owen Pneumatologia",
+    "translator": null,
+    "verificationRecordIds": []
   }
 ]

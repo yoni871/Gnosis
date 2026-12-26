@@ -264,18 +264,47 @@ describe("TraceTheDoctrineStudyPage", () => {
         }
     });
 
-    it("renders Pneumatology honest empty state with P1-P10 category dropdown and timeline dropdown", async () => {
+    it("renders Pneumatology content with P1-P10 category dropdown and both timeline sets", async () => {
         const user = userEvent.setup();
         renderAt("/trace-the-doctrine/pneumatology");
         expect(screen.getByRole("heading", { level: 1, name: "The Holy Spirit (Pneumatology)" })).toBeInTheDocument();
         const select = screen.getByLabelText("Category");
         expect(screen.getByRole("option", { name: /P1 · The Spirit in creation and Israel/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /P6 · Pentecost and outpouring/ })).toBeInTheDocument();
         expect(screen.getByRole("option", { name: /P10 · Guidance, witness, and the age to come/ })).toBeInTheDocument();
-        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
-        expect(screen.queryByText(/demonstration/i)).toBeNull();
         await user.selectOptions(select, "p6");
         expect(select).toHaveValue("p6");
-        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
+        expect(screen.getByRole("heading", { name: "Acts 1:4-8" })).toBeInTheDocument();
+        expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
+        expect(screen.queryByText(/demonstration/i)).toBeNull();
+        // Fathers timeline follows the selected passage: Origen is the
+        // asserted father for Acts 1:4-8, with his packet date label;
+        // asserted passage links render as key-passage chips, and the
+        // passage-linked interpretation row renders in the panel.
+        expect(screen.getByRole("heading", { name: "Origen" })).toBeInTheDocument();
+        expect(screen.getAllByText("c. AD 220-230").length).toBeGreaterThanOrEqual(1);
+        expect(screen.getByLabelText("Historical interpretation: Origen on Acts 1:4-8")).toBeInTheDocument();
+        await user.click(screen.getByRole("button", { name: /Irenaeus/ }));
+        expect(screen.getByRole("heading", { name: "Irenaeus" })).toBeInTheDocument();
+        expect(screen.getByText("Key passages")).toBeInTheDocument();
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.getAllByText(/Montanism/).length).toBeGreaterThan(0);
+    });
+
+    it("Pneumatology category counts match the frozen 80 (P1 9, P5 6, P6 8, P10 9)", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/pneumatology");
+        const select = screen.getByLabelText("Category");
+        for (const [category, count] of [["p1", 9], ["p5", 6], ["p6", 8], ["p10", 9]]) {
+            await user.selectOptions(select, category);
+            const trigger = screen.getByRole("button", { name: /^Passage:/ });
+            await user.click(trigger);
+            const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+            expect(options).toHaveLength(count);
+            await user.click(options[0]);
+        }
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {

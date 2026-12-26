@@ -1,1 +1,1485 @@
-[]
+[
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies, Book III, ch. 17, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103317.htm",
+    "explanation": "Against teachers who separated a heavenly Christ or Saviour from the man Jesus, Irenaeus insists the apostles record the Holy Spirit descending as a dove upon Jesus, resting on him, anointing him, and becoming accustomed in fellowship with the Son of God made Son of man to dwell in the human race and renew it. The same Spirit descended at Pentecost, brings distant tribes to unity, joins believers to God, and is conferred by the Lord, who received him as gift from the Father, on those who partake of himself. Book V carries the recapitulation frame further: the Spirit prepares humanity for incorruption. Candidate passage references for later asserted linking only: Isaiah 11:2, Isaiah 61:1, Matthew 3:16-17, Acts 2:1-21, John 16:7, Romans 8:11.",
+    "historicalContext": "c. AD 175-185",
+    "id": "pneumatology-fathers-irenaeus",
+    "notes": "Packet entryKind: new. Candidate passage links (not asserted): rom-8-11.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies, Book III, ch. 17, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103317.htm",
+      "language": "English",
+      "location": "Against Heresies, Book III, ch. 17, section 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The Lord, receiving this as a gift from His Father, does Himself also confer it upon those who are partakers of Himself, sending the Holy Spirit upon all the earth.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Irenaeus's descent, anointing, Pentecost, and renewal reading is second-century historical reception within his recapitulation argument, not a statement of any single biblical text (A). (D) Later personhood and procession formulae, and later Spirit-baptism terminology, are dated formulations and must not be projected back: Irenaeus names the Spirit with Father and Son and describes his indwelling work without the later technical grammar. Asserted passageIds: isa-11-1-5, isa-61-1-3, matt-3-16-17-mark-1-10-11-luke-3-21-22-john-1-32-34, acts-2-1-21, john-16-7; candidate-only: rom-8-11.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 175-185",
+      "entryKind": "father",
+      "order": 0,
+      "passageIds": [
+        "isa-11-1-5",
+        "isa-61-1-3",
+        "matt-3-16-17-mark-1-10-11-luke-3-21-22-john-1-32-34",
+        "pneumatology-acts-2-1-21",
+        "john-16-7"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-pneumatology-fathers-irenaeus-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": "Tertullian, Against Praxeas, ch. 2, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0317.htm",
+    "explanation": "Montanist-period flag: Tertullian writes after his acknowledgement of the Paraclete in the New Prophecy movement, and says his party withdrew from the carnally-minded on that acknowledgement; Praxeas, in his polemic, drove away prophecy and put the Paraclete to flight. His rule of faith confesses one God under the dispensation or economy: the Son sent by the Father, crucified, raised, and seated, who sent from the Father the Holy Ghost the Paraclete, sanctifier of believers' faith. Against Praxeas's modalist identification of Father, Son, and Spirit as the selfsame person, he distributes the Unity into a Trinity of three Persons, not in substance but in form, degree, and aspect, and reads another Comforter as showing a third degree in the Paraclete. Candidate passage references for later asserted linking only: John 14:16-17, John 15:26, John 16:7, Matthew 28:19, Acts 2:33.",
+    "historicalContext": "c. AD 207-213",
+    "id": "pneumatology-fathers-tertullian",
+    "notes": "Packet entryKind: new. Candidate passage links (not asserted): pneumatology-john-15-26, john-16-7, pneumatology-matt-28-19.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Tertullian, Against Praxeas, ch. 2, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0317.htm",
+      "language": "English",
+      "location": "Against Praxeas, ch. 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "who sent also from heaven from the Father, according to His own promise, the Holy Ghost, the Paraclete, the sanctifier of the faith of those who believe in the Father, and in the Son, and in the Holy Ghost.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Tertullian's economy, degree, and person language is his early third-century anti-modalist formulation, coloured by his Montanist-period Paraclete allegiance, which is flagged and neither endorsed nor used to dismiss the entry. It is not a statement of any single biblical text (A), and his degree language carries subordinationist tension relative to later Nicene terms. (D) Homoousios, the developed doctrine of procession, and later cessationist or continuationist labels for Montanism are dated formulations, never projected back. Asserted passageIds: john-14-16-17-26; candidate-only: john-15-26, john-16-7, matt-28-19; candidate references with no frozen id: Acts 2:33.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 207-213",
+      "entryKind": "father",
+      "order": 1,
+      "passageIds": [
+        "john-14-16-17-26"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-pneumatology-fathers-tertullian-001"
+    ],
+    "workId": "tertullian-against-praxeas"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": "Origen, On First Principles (De Principiis), Book I, ch. 3, trans. Frederick Crombie from Rufinus's Latin version, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/I/Chapter_3",
+    "explanation": "Transmission flag: the Greek original is largely lost and the work survives mainly in Rufinus's Latin version (c. AD 398), which admittedly softened some passages, so wording is Rufinus-mediated. Book I, ch. 3 is the first systematic treatment of the Holy Spirit: Origen gathers the scriptural testimonies, argues saving baptism is complete only by naming Father, Son, and Holy Spirit, finds no scriptural statement that the Spirit was made or created, identifies the Spirit borne on the waters with the Holy Spirit, and distinguishes the Father's and Son's operations extending to all creatures from participation in the Spirit possessed by the saints, while denying that anything in the Trinity is greater or less. Subordination flag: elsewhere his graded account of Father, Son, and Spirit, and the Spirit's derivation through the Son, sits in tension with later Nicene equality and was part of his later contested reception. Candidate passage references for later asserted linking only: Genesis 1:2, Psalm 51:11, Matthew 28:19, John 20:22, Acts 1:8, 1 Corinthians 2:10-13, Galatians 5:22-25.",
+    "historicalContext": "c. AD 220-230",
+    "id": "pneumatology-fathers-origen",
+    "notes": "Packet entryKind: new.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Origen, On First Principles (De Principiis), Book I, ch. 3, trans. Frederick Crombie from Rufinus's Latin version, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/I/Chapter_3",
+      "language": "English",
+      "location": "On First Principles, Book I, ch. 3, section 7",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Moreover, nothing in the Trinity can be called greater or less",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Origen's systematic ordering, his saints-only participation distinction, and his graded derivation are third-century historical formulation, not a statement of any single biblical text (A); the subordination flag and the Rufinus transmission flag travel with the entry. (D) Nicene homoousios applied to the Spirit, Constantinople's 381 clause, and later procession formulae are dated developments and must not be read back into Origen as if he taught them in those terms, nor may his later condemnations be treated as his own position. Asserted passageIds: gen-1-2, ps-51-11, matt-28-19, john-20-21-23, acts-1-4-8, 1-cor-2-10-13, gal-5-16-25; candidate-only: none.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 220-230",
+      "entryKind": "father",
+      "order": 2,
+      "passageIds": [
+        "gen-1-2",
+        "ps-51-11",
+        "pneumatology-matt-28-19",
+        "john-20-21-23",
+        "acts-1-4-8",
+        "1-cor-2-10-13",
+        "pneumatology-gal-5-16-25"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-pneumatology-fathers-origen-001"
+    ],
+    "workId": "origen-de-principiis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": null,
+    "explanation": "Writing in exile to Serapion of Thmuis against the Tropici, who confessed the Son's deity but called the Holy Spirit a creature and a ministering spirit differing only in degree from angels, Athanasius argues the Spirit is proper to the Godhead and not a creature: creatures are anointed and sealed in him, he who has the Spirit has the Son and is a temple of God, the Spirit has the same proper relationship to the Son as the Son has to the Father, he is unchangeable, fills all things, and is one as the Father and Son are one rather than belonging to the many. If the Triad is eternal, he argues, there is no creature in it. Candidate passage references for later asserted linking only: Matthew 28:19, John 15:26, Galatians 4:6, 1 Corinthians 3:16, 1 Corinthians 12:11, Ephesians 1:13-14, Psalm 139:7, Psalm 104:30.",
+    "historicalContext": "c. AD 359-361",
+    "id": "pneumatology-fathers-athanasius",
+    "notes": "Packet entryKind: new. Citation (no URL in packet; recorded null): Athanasius, Letters to Serapion concerning the Holy Spirit, Letter I, Greek text in Patrologia Graeca, vol. 26, ed. J.-P. Migne (Paris, 1857; public domain). No complete public-domain English translation verified this batch: the work was omitted from Nicene and Post-Nicene Fathers, Second Series, vol. 4 (1892), and the first complete English translation, C. R. B. Shapland (1951), is in copyright, so quote is null and the entry is own-words summary only. Quote-null: no PD English located (packet); own-words summary only. Candidate passage links (not asserted): pneumatology-john-15-26, eph-1-13-14.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Athanasius's not-a-creature argument is fourth-century historical formulation against the Tropici, whose position is stated in its own terms and not adjudicated here; it is not a statement of any single biblical text (A). (D) Constantinople's 381 Spirit clause and later filioque formulae are dated developments: Athanasius's proper-relationship argument must not be renamed as either side's later procession doctrine without dating. Quote-null sustained: no complete public-domain English translation was verified, and modern translation wording is not lifted. Asserted passageIds: matt-28-19, gal-4-6, 1-cor-12-4-6-11, ps-104-30; candidate-only: john-15-26, eph-1-13-14; candidate references with no frozen id: 1 Corinthians 3:16; Psalm 139:7.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 359-361",
+      "entryKind": "father",
+      "order": 3,
+      "passageIds": [
+        "pneumatology-matt-28-19",
+        "gal-4-6",
+        "1-cor-12-4-6-11",
+        "ps-104-30"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-pneumatology-fathers-athanasius-001"
+    ],
+    "workId": "athanasius-letters-to-serapion"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "basil-of-caesarea",
+    "citation": "Basil of Caesarea, On the Holy Spirit, ch. 9, trans. Blomfield Jackson, in Nicene and Post-Nicene Fathers, Second Series, vol. 8, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1895; public domain); https://ccel.org/ccel/schaff/npnf208.vii.x.html",
+    "explanation": "Addressed to Amphilochius amid dispute over the doxology form glory to the Father with the Son together with the Holy Spirit, Basil argues from Scripture and unwritten tradition that the Spirit is not to be ranked with creatures or counted as a ministering spirit. His scriptural titles for the Spirit lift the mind to an intelligent, infinite, life-giving essence; the Spirit draws near to the purified soul, makes it spiritual by fellowship with himself, and distributes gifts, foreknowledge, and deification by grace. The Lord joined the Spirit with Father and Son in the baptismal command, so the church may not separate him in confession or doxology. Basil famously stops short of the explicit formula that the Spirit is God or consubstantial in the terms Gregory would use, a reserve recorded here rather than smoothed. Candidate passage references for later asserted linking only: Matthew 28:19, John 15:26, Psalm 51:11-12, 1 Corinthians 12:4-11, Romans 8:9-11.",
+    "historicalContext": "c. AD 375",
+    "id": "pneumatology-fathers-basil-of-caesarea",
+    "notes": "Packet entryKind: new. Candidate passage links (not asserted): ps-51-11, 1-cor-12-1-11, rom-8-9-11.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Basil of Caesarea, On the Holy Spirit, ch. 9, trans. Blomfield Jackson, in Nicene and Post-Nicene Fathers, Second Series, vol. 8, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1895; public domain); https://ccel.org/ccel/schaff/npnf208.vii.x.html",
+      "language": "English",
+      "location": "On the Holy Spirit, ch. 9, section 22",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We are compelled to advance in our conceptions to the highest, and to think of an intelligent essence, in power infinite, in magnitude unlimited, unmeasured by times or ages, generous of Its good gifts",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Basil's doxology and baptismal-name argument is fourth-century historical formulation against the Pneumatomachi, not a statement of any single biblical text (A); his terminological reserve is part of the record. (D) Constantinople's 381 clause, later consubstantiality formulae for the Spirit, and later East-West procession doctrines are dated developments and must not be projected back onto Basil's reserve or his with-the-Spirit doxology. Asserted passageIds: matt-28-19, john-15-26; candidate-only: ps-51-11, 1-cor-12-1-11, rom-8-9-11.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 375",
+      "entryKind": "father",
+      "order": 4,
+      "passageIds": [
+        "pneumatology-matt-28-19",
+        "pneumatology-john-15-26"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-pneumatology-fathers-basil-of-caesarea-001"
+    ],
+    "workId": "basil-on-the-holy-spirit"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-of-nazianzus",
+    "citation": "Gregory of Nazianzus, Oration 31, The Fifth Theological Oration: On the Holy Spirit, section 28, trans. Charles Gordon Browne and James Edward Swallow, in Nicene and Post-Nicene Fathers, Second Series, vol. 7, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894; public domain); https://www.newadvent.org/fathers/310231.htm",
+    "explanation": "In the last of the Theological Orations at Constantinople, Gregory answers opponents who call the Spirit a strange God of whom Scripture is silent and who object that Scripture does not plainly call him God. He confesses Father, Son, and Other Comforter as one Light and one God, argues the Spirit acts, speaks, and is grieved and so is neither a mere activity nor a creature, traces a staged disclosure of Father, Son, and Spirit in Scripture, and presses the baptismal chain: the Spirit deifies the baptized, so he is to be worshipped, and what is worshipped must be God. He states the conclusion Basil had left unformulated, worshipping God the Father, God the Son, and God the Holy Ghost, three Persons, one Godhead. Candidate passage references for later asserted linking only: Matthew 28:19, John 14:16-17, John 15:26, John 16:13-15, Ephesians 4:30, Acts 5:3-4.",
+    "historicalContext": "c. AD 380",
+    "id": "pneumatology-fathers-gregory-of-nazianzus",
+    "notes": "Packet entryKind: new. Candidate passage links (not asserted): pneumatology-matt-28-19, john-16-13-15.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Gregory of Nazianzus, Oration 31, The Fifth Theological Oration: On the Holy Spirit, section 28, trans. Charles Gordon Browne and James Edward Swallow, in Nicene and Post-Nicene Fathers, Second Series, vol. 7, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894; public domain); https://www.newadvent.org/fathers/310231.htm",
+      "language": "English",
+      "location": "Oration 31, section 28",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For if He is not to be worshipped, how can He deify me by Baptism? But if He is to be worshipped, surely He is an Object of adoration, and if an Object of adoration He must be God",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Gregory's explicit deity and personhood confession is his c. 380 historical formulation, going beyond Basil's reserve, not a statement of any single biblical text (A); the objectors' argument from scriptural silence is recorded in its own terms. (D) Constantinople's 381 clause is the near-contemporary dated settlement and later procession formulae are later still; Gregory's ekporeusis language must not be renamed as either side's filioque doctrine without dating. Asserted passageIds: john-14-16-17-26, john-15-26, eph-4-30, acts-5-3-4; candidate-only: matt-28-19, john-16-13-15.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 380",
+      "entryKind": "father",
+      "order": 5,
+      "passageIds": [
+        "john-14-16-17-26",
+        "pneumatology-john-15-26",
+        "eph-4-30",
+        "acts-5-3-4"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-pneumatology-fathers-gregory-of-nazianzus-001"
+    ],
+    "workId": "gregory-nazianzus-fifth-theological-oration"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "didymus-the-blind",
+    "citation": null,
+    "explanation": "Transmission flag: Didymus's Greek treatise is lost and the work survives only in Jerome's Latin translation, begun at Rome and finished at Bethlehem, so every claim is Jerome-mediated and the dating of the Greek within the Spirit controversies is approximate. Didymus argues the name Holy Spirit manifests an essence associated with Father and Son and entirely separate from creatures, corporeal and invisible alike; the Spirit gives sanctification, wisdom, knowledge, and every good gift rather than receiving them, is the seal and finger of God, and is of the same nature and substance as Father and Son, so that the Trinity is united by unity of substance. Reserve note from the proposal: this entry is retained under the approved defaults, and is the first candidate for review if Cappadocian coverage is judged sufficient. Candidate passage references for later asserted linking only: Matthew 12:28, Luke 11:20, John 16:13-15, 1 Corinthians 12:4-11, Ephesians 4:30.",
+    "historicalContext": "c. AD 360-380 (Greek; Jerome's Latin c. AD 387-391)",
+    "id": "pneumatology-fathers-didymus-the-blind",
+    "notes": "Packet entryKind: new. Citation (no URL in packet; recorded null): Didymus the Blind, On the Holy Spirit, Greek original lost, surviving in Jerome's Latin translation, text in Patrologia Latina, vol. 23, ed. J.-P. Migne (Paris, 1845; public domain). No public-domain English translation verified this batch: the work was first translated into English in the twenty-first century (DelCogliano, Radde-Gallwitz, and Ayres, 2011, in copyright), so quote is null and the entry is own-words summary only. Quote-null: no PD English located (packet); own-words summary only. Candidate passage links (not asserted): john-16-13-15, 1-cor-12-1-11, eph-4-30.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Didymus's unity-of-substance argument is fourth-century Alexandrian formulation against those who made the Spirit a creature or a mere activity, received through Jerome's Latin, not a statement of any single biblical text (A). (D) Later procession and filioque doctrines, East and West, are dated developments and must not be projected back onto Didymus or onto Jerome's translation choices. Quote-null sustained: no public-domain English translation was verified, and modern translation wording is not lifted. Asserted passageIds: matt-12-28; candidate-only: john-16-13-15, 1-cor-12-1-11, eph-4-30; candidate references with no frozen id: Luke 11:20.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 360-380 (Greek; Jerome's Latin c. AD 387-391)",
+      "entryKind": "father",
+      "order": 6,
+      "passageIds": [
+        "matt-12-28"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-pneumatology-fathers-didymus-the-blind-001"
+    ],
+    "workId": "didymus-the-blind-on-the-holy-spirit"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "Filioque-seed flag, labelled: Augustine teaches the Holy Spirit is neither of the Father alone nor of the Son alone but of both, intimating the mutual love with which Father and Son love one another; the Spirit is specially called Gift and, fittingly, Love, though Augustine notes Scripture has not said in so many words that the Holy Spirit is Love. The Father alone is he from whom the Word is born and from whom the Holy Spirit principally proceeds, principally being added because the Spirit proceeds from the Son also, the Father having given this to the Son in begetting him. Book XV also treats the Spirit twice given, breathed on the disciples and sent at Pentecost, and ends in confession that the knowledge of the Trinity is too great for him. Candidate passage references for later asserted linking only: John 15:26, John 16:7, John 20:21-23, Acts 2:33, Romans 5:5, Romans 8:9, Galatians 4:6.",
+    "historicalContext": "c. AD 399-422 (Book XV late in the range)",
+    "id": "pneumatology-fathers-augustine",
+    "notes": "Packet entryKind: new. Citation (no URL in packet; recorded null): Augustine, On the Trinity (De Trinitate), Book XV, ch. 17, section 29, trans. Arthur West Haddan, revised by William G. T. Shedd, in Nicene and Post-Nicene Fathers, First Series, vol. 3, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain) Candidate passage links (not asserted): john-16-7, pneumatology-rom-8-9, gal-4-6.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Augustine, On the Trinity (De Trinitate), Book XV, ch. 17, section 29, trans. Arthur West Haddan, revised by William G. T. Shedd, in Nicene and Post-Nicene Fathers, First Series, vol. 3, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "On the Trinity, Book XV, ch. 17, section 29",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "God the Father alone is He from whom the Word is born, and from whom the Holy Spirit principally proceeds.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Augustine's Gift, Love, and principally-proceeds account is his early fifth-century Western formulation, not a statement of any single biblical text (A); sending in time and proceeding eternally are distinguished in his argument and must stay distinguished in the record. (D) The filioque as a creedal addition (Toledo 589 and after), Photius's response, and later scholastic spiration doctrine are dated formulations: Augustine is their labelled seed, not their author, and neither side may quote him as if he had settled the later controversy in its later terms. Asserted passageIds: john-15-26, john-20-21-23; candidate-only: john-16-7, rom-8-9, gal-4-6; candidate references with no frozen id: Acts 2:33; Romans 5:5.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 399-422 (Book XV late in the range)",
+      "entryKind": "father",
+      "order": 7,
+      "passageIds": [
+        "pneumatology-john-15-26",
+        "john-20-21-23"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-pneumatology-fathers-augustine-001"
+    ],
+    "workId": "augustine-de-trinitate"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": "John of Damascus, An Exact Exposition of the Orthodox Faith, Book I, ch. 8, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1899; public domain); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IX/John_of_Damascus/An_Exact_Exposition_of_the_Orthodox_Faith/Book_I/Chapter_8",
+    "explanation": "John's synthesis confesses one God made known in three perfect subsistences, Father, Son, and Holy Spirit, into whose name believers are baptized. The Father is beginning and cause of all, Father of the Only-begotten Son and Producer of the most Holy Spirit; the Son is derived from the Father by generation and the Spirit likewise from the Father not by generation but by procession, the two derivations simultaneous. The Spirit proceeds from the Father and rests in the Son, is named Spirit of the Son without being said to be from the Son, and possesses all the Father and Son possess save unbegottenness and generation. This is the classic Eastern formulation later cited against the filioque. Candidate passage references for later asserted linking only: Matthew 28:19, John 15:26, Romans 8:9, Galatians 4:6, Philippians 1:19.",
+    "historicalContext": "AD 730-743",
+    "id": "pneumatology-fathers-john-of-damascus",
+    "notes": "Packet entryKind: new. Candidate passage links (not asserted): pneumatology-john-15-26, gal-4-6.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John of Damascus, An Exact Exposition of the Orthodox Faith, Book I, ch. 8, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1899; public domain); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IX/John_of_Damascus/An_Exact_Exposition_of_the_Orthodox_Faith/Book_I/Chapter_8",
+      "language": "English",
+      "location": "An Exact Exposition of the Orthodox Faith, Book I, ch. 8",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "But the Son is derived from the Father after the manner of generation, and the Holy Spirit likewise is derived from the Father, yet not after the manner of generation, but after that of procession.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) John's procession-from-the-Father, resting-in-the-Son synthesis is eighth-century Eastern formulation systematising the Cappadocians, not a statement of any single biblical text (A). (D) The later Byzantine anti-filioque controversial literature, Photius included, and the Latin scholastic response are dated developments; John's Spirit-of-the-Son language must not be renamed as either side's later doctrine without dating. Asserted passageIds: matt-28-19, rom-8-9; candidate-only: john-15-26, gal-4-6; candidate references with no frozen id: Philippians 1:19.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "AD 730-743",
+      "entryKind": "father",
+      "order": 8,
+      "passageIds": [
+        "pneumatology-matt-28-19",
+        "pneumatology-rom-8-9"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-pneumatology-fathers-john-of-damascus-001"
+    ],
+    "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "photius-of-constantinople",
+    "citation": null,
+    "explanation": "Dating flag: Photius's 867 encyclical first charged the Latin filioque addition; the Mystagogy treatise itself is later, c. AD 884-886, after his restoration, and must not be dated to 867. Photius argues from the Lord's own saying that the Spirit proceeds from the Father: as the Son is begotten of the Father alone, so the Spirit proceeds from one and the same cause, and procession from the Son as well would divide the Spirit between two causes, imply a further hypostasis proceeding from the Spirit, and confuse the hypostatic properties of begetting and procession. Spirit of the Son texts, in his reading, name the Spirit's consubstantial relation and gifts, not a second causal origin, and he appeals to earlier fathers and Roman popes as witnesses. The Latin counter-position is recorded in its own terms in the Anselm and Aquinas entries, not adjudicated here. Candidate passage references for later asserted linking only: John 15:26, John 16:14-15, Romans 8:9, Galatians 4:6.",
+    "historicalContext": "c. AD 884-886 (867 encyclical separate)",
+    "id": "pneumatology-fathers-photius-of-constantinople",
+    "notes": "Packet entryKind: new. Citation (no URL in packet; recorded null): Photius of Constantinople, The Mystagogy of the Holy Spirit, Greek text ed. Joseph Hergenrother (Regensburg, 1857), reprinted in Patrologia Graeca, vol. 102, cols. 279-400, ed. J.-P. Migne (Paris, 1860; public domain). No public-domain English translation verified this batch: circulating English renderings are modern (Holy Transfiguration Monastery, 1983; Joseph P. Farrell, 1987, in copyright), so quote is null and the entry is own-words summary only. Quote-null: no PD English located (packet); own-words summary only. Candidate passage links (not asserted): john-16-13-15, pneumatology-rom-8-9, gal-4-6.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Photius's one-cause argument is ninth-century Byzantine controversial formulation, stated in his own terms, not a statement of any single biblical text (A) and not adjudicated here. (D) The 1054 schism, Florence 1439, and modern ecumenical procession statements are dated developments; Photius must not be described as teaching a modern denominational position, nor his opponents in his polemical shorthand. Quote-null sustained: no public-domain English translation was verified, and modern translation wording is not lifted. Asserted passageIds: john-15-26; candidate-only: john-16-13-15, rom-8-9, gal-4-6.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 884-886 (867 encyclical separate)",
+      "entryKind": "father",
+      "order": 9,
+      "passageIds": [
+        "pneumatology-john-15-26"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-pneumatology-fathers-photius-of-constantinople-001"
+    ],
+    "workId": "photius-mystagogy-of-the-holy-spirit"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "anselm-of-canterbury",
+    "citation": null,
+    "explanation": "Reserve note from the proposal: Anselm is retained in the fathers set under the approved defaults rather than moved to the councils lane. Having argued the Western case at Bari in 1098, he opens by stating the dispute plainly: that the Holy Spirit proceeds from the Son, as the Latins confess, is denied by the Greeks. From premises he says both sides share, that God is Father, Son, and Holy Spirit, that the Son exists from the Father by being begotten and the Spirit from the Father by proceeding, and that the Spirit is the spirit of the Father and of the Son, he argues by relational necessity that the Spirit proceeds from the Son also, while distinguishing procession as eternal existence from the Spirit's temporal being given or sent. The Greek counter-position is recorded in its own terms in the Photius entry. Candidate passage references for later asserted linking only: John 15:26, John 16:14-15, Romans 8:9, Galatians 4:6.",
+    "historicalContext": "AD 1098-1102",
+    "id": "pneumatology-fathers-anselm-of-canterbury",
+    "notes": "Packet entryKind: new. Citation (no URL in packet; recorded null): Anselm of Canterbury, On the Procession of the Holy Spirit (De Processione Spiritus Sancti), ch. 1, Latin text in Patrologia Latina, vol. 158, ed. J.-P. Migne (Paris, 1853; public domain). No public-domain English translation verified this batch: the Deane translation (1903) does not include this treatise, and circulating English renderings are modern (Hopkins and Richardson, in copyright), so quote is null and the entry is own-words summary only. Quote-null: no PD English located (packet); own-words summary only. Candidate passage links (not asserted): pneumatology-john-15-26, john-16-13-15, pneumatology-rom-8-9.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Anselm's relational-necessity argument is late eleventh-century Latin controversial formulation, not a statement of any single biblical text (A) and not adjudicated here; his eternal-procession versus temporal-mission distinction is stated as his own. (D) Aquinas's spiration doctrine, Florence 1439, and modern ecumenical statements are dated developments and must not be projected back onto Anselm. Quote-null sustained: no public-domain English translation of this treatise was verified, and modern translation wording is not lifted. Asserted passageIds: gal-4-6; candidate-only: john-15-26, john-16-13-15, rom-8-9.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "AD 1098-1102",
+      "entryKind": "father",
+      "order": 10,
+      "passageIds": [
+        "gal-4-6"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-pneumatology-fathers-anselm-of-canterbury-001"
+    ],
+    "workId": "anselm-of-canterbury-on-the-procession-of-the-holy-spirit"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae, Part I, question 36, article 2, trans. Fathers of the English Dominican Province (London: R. and T. Washbourne, 1911-1925; public domain); https://www.newadvent.org/summa/1036.htm",
+    "explanation": "Later-formulation label: Aquinas systematises the Latin doctrine in questions 36-38 on the person, name, procession, love, and gift of the Holy Ghost. The Spirit proceeds by way of the will as Love, as the Son proceeds by way of intellect as Word, and love must proceed from a word, so the Holy Ghost proceeds from the Son; otherwise, since divine persons are distinguished only by relations of origin, the Son and the Spirit could not be personally distinguished. Father and Son are one principle of the Spirit, who proceeds from the Father through the Son. He states the Greek objections fairly, including the Constantinopolitan creed's from the Father and John of Damascus's refusal to say the Spirit is from the Son, and answers them within his relational scheme. Candidate passage references for later asserted linking only: John 15:26, Romans 5:5, Romans 8:9, Galatians 4:6.",
+    "historicalContext": "AD 1265-1274",
+    "id": "pneumatology-fathers-thomas-aquinas",
+    "notes": "Packet entryKind: new. Candidate passage links (not asserted): pneumatology-rom-8-9, gal-4-6.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae, Part I, question 36, article 2, trans. Fathers of the English Dominican Province (London: R. and T. Washbourne, 1911-1925; public domain); https://www.newadvent.org/summa/1036.htm",
+      "language": "English",
+      "location": "Summa Theologiae, Part I, question 36, article 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Therefore we must conclude that it is necessary to say that either the Son is from the Holy Ghost; which no one says; or that the Holy Ghost is from the Son, as we confess.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Aquinas's Word-and-Love processions and one-principle spiration doctrine are thirteenth-century scholastic formulation, expressly labelled later formulation (D) relative to the biblical texts and the fathers above, not a statement of any single biblical text (A) and not adjudicated against the Eastern entries here. His scheme must not be projected back onto Augustine, John of Damascus, or Photius, whose own terms are recorded separately. Asserted passageIds: john-15-26; candidate-only: rom-8-9, gal-4-6; candidate references with no frozen id: Romans 5:5.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "AD 1265-1274",
+      "entryKind": "later-formulation",
+      "order": 11,
+      "passageIds": [
+        "pneumatology-john-15-26"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-pneumatology-fathers-thomas-aquinas-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": "John Calvin, Institutes of the Christian Religion, Book III, ch. 1, section 1, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.v.ii.html",
+    "explanation": "Later-formulation label: Calvin treats the Spirit's eternal deity and essence in Book I, ch. 13, confessing him true God with Father and Son against anti-Trinitarian opponents, and then opens Book III with the secret operation of the Spirit: the blessings bestowed on the only-begotten Son benefit believers only as Christ becomes theirs and dwells in them, and the Holy Spirit is the bond by which Christ effectually binds them to himself. Christ came provided with the Spirit after a peculiar manner, the Spirit is the seed and root of heavenly life, is called Spirit of the Father and Spirit of the Son, and under his titles, Spirit of adoption, earnest and seal, water, oil, fire, and fountain, renews, sanctifies, and teaches inwardly, faith being his principal work. Candidate passage references for later asserted linking only: Romans 8:9-17, 1 Corinthians 12:13, Ephesians 1:13-14, Galatians 4:6, John 14:26.",
+    "historicalContext": "AD 1559",
+    "id": "pneumatology-fathers-john-calvin",
+    "notes": "Packet entryKind: new. Candidate passage links (not asserted): pneumatology-1-cor-12-13.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion, Book III, ch. 1, section 1, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.v.ii.html",
+      "language": "English",
+      "location": "Institutes of the Christian Religion, Book III, ch. 1, section 1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The whole comes to this that the Holy Spirit is the bond by which Christ effectually binds us to himself.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Calvin's bond-of-union and secret-operation account is sixteenth-century Reformed formulation, expressly labelled later formulation (D) relative to the biblical texts, not a statement of any single biblical text (A). Later labels such as cessationism, the ordo salutis as a system, and later pneumatological movements are dated developments and must not be projected back onto Calvin, nor may his inward-teacher language be renamed as a later experiential doctrine without dating. Asserted passageIds: rom-8-9-11, rom-8-15-17, eph-1-13-14, gal-4-6, john-14-16-17-26; candidate-only: 1-cor-12-13.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "AD 1559",
+      "entryKind": "later-formulation",
+      "order": 12,
+      "passageIds": [
+        "rom-8-9-11",
+        "rom-8-15-17",
+        "eph-1-13-14",
+        "gal-4-6",
+        "john-14-16-17-26"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-pneumatology-fathers-john-calvin-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-owen",
+    "citation": "John Owen, Pneumatologia, or, A Discourse Concerning the Holy Spirit, Book I, ch. 3 (London, 1674; public domain), text as in The Works of John Owen, vol. 3, ed. William H. Goold (Edinburgh: T. and T. Clark, 1851; public domain); https://ccel.org/ccel/owen/pneum.i.v.iii.html",
+    "explanation": "Later-formulation label: Owen's Puritan systematic treatise gives an account of the Spirit's name, nature, personality, operations, and effects in the old and new creation. Book I distinguishes the varied uses of ruach and pneuma, proves the Spirit a divine distinct person from the distinct actings ascribed to him, understanding, will, and power, against both those who granted his personality and denied his deity and the Socinians who denied his personality, and then treats his dispensation: given, sent, ministered, poured out, and put upon believers by the Father, proceeding, coming, falling, resting, and departing in his own application to his work, as author of prophecy, Scripture, regeneration, holiness, and the church's gifts and graces. Candidate passage references for later asserted linking only: Matthew 28:19, John 3:8, John 14:26, Acts 2:33, Romans 8:9-14, 1 Corinthians 12:11.",
+    "historicalContext": "AD 1674",
+    "id": "pneumatology-fathers-john-owen",
+    "notes": "Packet entryKind: new. Candidate passage links (not asserted): john-14-16-17-26, rom-8-9-11, rom-8-12-14.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Owen, Pneumatologia, or, A Discourse Concerning the Holy Spirit, Book I, ch. 3 (London, 1674; public domain), text as in The Works of John Owen, vol. 3, ed. William H. Goold (Edinburgh: T. and T. Clark, 1851; public domain); https://ccel.org/ccel/owen/pneum.i.v.iii.html",
+      "language": "English",
+      "location": "Pneumatologia, Book I, ch. 3",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Can any man possibly, that gives credit to the testimony thus proposed in the Scripture, conceive any otherwise of this Spirit but as of a holy, wise, intelligent person?",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Owen's personality proofs and dispensation scheme are seventeenth-century Puritan systematic formulation, expressly labelled later formulation (D) relative to the biblical texts, not a statement of any single biblical text (A); his Socinian and Quaker opponents are recorded as he names them, not adjudicated here. Later cessationist and continuationist systems, and later holiness and Pentecostal formulations, are dated developments and must not be projected back onto Owen. Asserted passageIds: matt-28-19, john-3-3-8, 1-cor-12-4-6-11; candidate-only: john-14-16-17-26, rom-8-9-11, rom-8-12-14; candidate references with no frozen id: Acts 2:33.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "AD 1674",
+      "entryKind": "later-formulation",
+      "order": 13,
+      "passageIds": [
+        "pneumatology-matt-28-19",
+        "pneumatology-john-3-3-8",
+        "1-cor-12-4-6-11"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-pneumatology-fathers-john-owen-001"
+    ],
+    "workId": "john-owen-pneumatologia"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies, Book III, ch. 17, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103317.htm",
+    "explanation": "Against teachers who separated a heavenly Christ or Saviour from the man Jesus, Irenaeus insists the apostles record the Holy Spirit descending as a dove upon Jesus, resting on him, anointing him, and becoming accustomed in fellowship with the Son of God made Son of man to dwell in the human race and renew it. The same Spirit descended at Pentecost, brings distant tribes to unity, joins believers to God, and is conferred by the Lord, who received him as gift from the Father, on those who partake of himself. Book V carries the recapitulation frame further: the Spirit prepares humanity for incorruption. Candidate passage references for later asserted linking only: Isaiah 11:2, Isaiah 61:1, Matthew 3:16-17, Acts 2:1-21, John 16:7, Romans 8:11.",
+    "historicalContext": "c. AD 175-185",
+    "id": "irenaeus-isa-11-1-5-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-irenaeus); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "isa-11-1-5",
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies, Book III, ch. 17, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103317.htm",
+      "language": "English",
+      "location": "Against Heresies, Book III, ch. 17, section 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The Lord, receiving this as a gift from His Father, does Himself also confer it upon those who are partakers of Himself, sending the Holy Spirit upon all the earth.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Irenaeus's descent, anointing, Pentecost, and renewal reading is second-century historical reception within his recapitulation argument, not a statement of any single biblical text (A). (D) Later personhood and procession formulae, and later Spirit-baptism terminology, are dated formulations and must not be projected back: Irenaeus names the Spirit with Father and Son and describes his indwelling work without the later technical grammar. Asserted passageIds: isa-11-1-5, isa-61-1-3, matt-3-16-17-mark-1-10-11-luke-3-21-22-john-1-32-34, acts-2-1-21, john-16-7; candidate-only: rom-8-11.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-irenaeus-isa-11-1-5-001-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies, Book III, ch. 17, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103317.htm",
+    "explanation": "Against teachers who separated a heavenly Christ or Saviour from the man Jesus, Irenaeus insists the apostles record the Holy Spirit descending as a dove upon Jesus, resting on him, anointing him, and becoming accustomed in fellowship with the Son of God made Son of man to dwell in the human race and renew it. The same Spirit descended at Pentecost, brings distant tribes to unity, joins believers to God, and is conferred by the Lord, who received him as gift from the Father, on those who partake of himself. Book V carries the recapitulation frame further: the Spirit prepares humanity for incorruption. Candidate passage references for later asserted linking only: Isaiah 11:2, Isaiah 61:1, Matthew 3:16-17, Acts 2:1-21, John 16:7, Romans 8:11.",
+    "historicalContext": "c. AD 175-185",
+    "id": "irenaeus-isa-61-1-3-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-irenaeus); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "isa-61-1-3",
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies, Book III, ch. 17, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103317.htm",
+      "language": "English",
+      "location": "Against Heresies, Book III, ch. 17, section 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The Lord, receiving this as a gift from His Father, does Himself also confer it upon those who are partakers of Himself, sending the Holy Spirit upon all the earth.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Irenaeus's descent, anointing, Pentecost, and renewal reading is second-century historical reception within his recapitulation argument, not a statement of any single biblical text (A). (D) Later personhood and procession formulae, and later Spirit-baptism terminology, are dated formulations and must not be projected back: Irenaeus names the Spirit with Father and Son and describes his indwelling work without the later technical grammar. Asserted passageIds: isa-11-1-5, isa-61-1-3, matt-3-16-17-mark-1-10-11-luke-3-21-22-john-1-32-34, acts-2-1-21, john-16-7; candidate-only: rom-8-11.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-irenaeus-isa-61-1-3-001-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies, Book III, ch. 17, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103317.htm",
+    "explanation": "Against teachers who separated a heavenly Christ or Saviour from the man Jesus, Irenaeus insists the apostles record the Holy Spirit descending as a dove upon Jesus, resting on him, anointing him, and becoming accustomed in fellowship with the Son of God made Son of man to dwell in the human race and renew it. The same Spirit descended at Pentecost, brings distant tribes to unity, joins believers to God, and is conferred by the Lord, who received him as gift from the Father, on those who partake of himself. Book V carries the recapitulation frame further: the Spirit prepares humanity for incorruption. Candidate passage references for later asserted linking only: Isaiah 11:2, Isaiah 61:1, Matthew 3:16-17, Acts 2:1-21, John 16:7, Romans 8:11.",
+    "historicalContext": "c. AD 175-185",
+    "id": "irenaeus-matt-3-16-17-mark-1-10-11-luke-3-21-22-john-1-32-34-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-irenaeus); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "matt-3-16-17-mark-1-10-11-luke-3-21-22-john-1-32-34",
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies, Book III, ch. 17, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103317.htm",
+      "language": "English",
+      "location": "Against Heresies, Book III, ch. 17, section 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The Lord, receiving this as a gift from His Father, does Himself also confer it upon those who are partakers of Himself, sending the Holy Spirit upon all the earth.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Irenaeus's descent, anointing, Pentecost, and renewal reading is second-century historical reception within his recapitulation argument, not a statement of any single biblical text (A). (D) Later personhood and procession formulae, and later Spirit-baptism terminology, are dated formulations and must not be projected back: Irenaeus names the Spirit with Father and Son and describes his indwelling work without the later technical grammar. Asserted passageIds: isa-11-1-5, isa-61-1-3, matt-3-16-17-mark-1-10-11-luke-3-21-22-john-1-32-34, acts-2-1-21, john-16-7; candidate-only: rom-8-11.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-irenaeus-matt-3-16-17-mark-1-10-11-luke-3-21-22-john-1-32-34-001-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies, Book III, ch. 17, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103317.htm",
+    "explanation": "Against teachers who separated a heavenly Christ or Saviour from the man Jesus, Irenaeus insists the apostles record the Holy Spirit descending as a dove upon Jesus, resting on him, anointing him, and becoming accustomed in fellowship with the Son of God made Son of man to dwell in the human race and renew it. The same Spirit descended at Pentecost, brings distant tribes to unity, joins believers to God, and is conferred by the Lord, who received him as gift from the Father, on those who partake of himself. Book V carries the recapitulation frame further: the Spirit prepares humanity for incorruption. Candidate passage references for later asserted linking only: Isaiah 11:2, Isaiah 61:1, Matthew 3:16-17, Acts 2:1-21, John 16:7, Romans 8:11.",
+    "historicalContext": "c. AD 175-185",
+    "id": "irenaeus-acts-2-1-21-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-irenaeus); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "pneumatology-acts-2-1-21",
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies, Book III, ch. 17, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103317.htm",
+      "language": "English",
+      "location": "Against Heresies, Book III, ch. 17, section 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The Lord, receiving this as a gift from His Father, does Himself also confer it upon those who are partakers of Himself, sending the Holy Spirit upon all the earth.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Irenaeus's descent, anointing, Pentecost, and renewal reading is second-century historical reception within his recapitulation argument, not a statement of any single biblical text (A). (D) Later personhood and procession formulae, and later Spirit-baptism terminology, are dated formulations and must not be projected back: Irenaeus names the Spirit with Father and Son and describes his indwelling work without the later technical grammar. Asserted passageIds: isa-11-1-5, isa-61-1-3, matt-3-16-17-mark-1-10-11-luke-3-21-22-john-1-32-34, acts-2-1-21, john-16-7; candidate-only: rom-8-11.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-irenaeus-acts-2-1-21-001-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies, Book III, ch. 17, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103317.htm",
+    "explanation": "Against teachers who separated a heavenly Christ or Saviour from the man Jesus, Irenaeus insists the apostles record the Holy Spirit descending as a dove upon Jesus, resting on him, anointing him, and becoming accustomed in fellowship with the Son of God made Son of man to dwell in the human race and renew it. The same Spirit descended at Pentecost, brings distant tribes to unity, joins believers to God, and is conferred by the Lord, who received him as gift from the Father, on those who partake of himself. Book V carries the recapitulation frame further: the Spirit prepares humanity for incorruption. Candidate passage references for later asserted linking only: Isaiah 11:2, Isaiah 61:1, Matthew 3:16-17, Acts 2:1-21, John 16:7, Romans 8:11.",
+    "historicalContext": "c. AD 175-185",
+    "id": "irenaeus-john-16-7-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-irenaeus); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "john-16-7",
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies, Book III, ch. 17, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103317.htm",
+      "language": "English",
+      "location": "Against Heresies, Book III, ch. 17, section 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The Lord, receiving this as a gift from His Father, does Himself also confer it upon those who are partakers of Himself, sending the Holy Spirit upon all the earth.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Irenaeus's descent, anointing, Pentecost, and renewal reading is second-century historical reception within his recapitulation argument, not a statement of any single biblical text (A). (D) Later personhood and procession formulae, and later Spirit-baptism terminology, are dated formulations and must not be projected back: Irenaeus names the Spirit with Father and Son and describes his indwelling work without the later technical grammar. Asserted passageIds: isa-11-1-5, isa-61-1-3, matt-3-16-17-mark-1-10-11-luke-3-21-22-john-1-32-34, acts-2-1-21, john-16-7; candidate-only: rom-8-11.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-irenaeus-john-16-7-001-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": "Tertullian, Against Praxeas, ch. 2, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0317.htm",
+    "explanation": "Montanist-period flag: Tertullian writes after his acknowledgement of the Paraclete in the New Prophecy movement, and says his party withdrew from the carnally-minded on that acknowledgement; Praxeas, in his polemic, drove away prophecy and put the Paraclete to flight. His rule of faith confesses one God under the dispensation or economy: the Son sent by the Father, crucified, raised, and seated, who sent from the Father the Holy Ghost the Paraclete, sanctifier of believers' faith. Against Praxeas's modalist identification of Father, Son, and Spirit as the selfsame person, he distributes the Unity into a Trinity of three Persons, not in substance but in form, degree, and aspect, and reads another Comforter as showing a third degree in the Paraclete. Candidate passage references for later asserted linking only: John 14:16-17, John 15:26, John 16:7, Matthew 28:19, Acts 2:33.",
+    "historicalContext": "c. AD 207-213",
+    "id": "tertullian-john-14-16-17-26-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-tertullian); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "john-14-16-17-26",
+    "quotation": {
+      "edition": "Tertullian, Against Praxeas, ch. 2, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0317.htm",
+      "language": "English",
+      "location": "Against Praxeas, ch. 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "who sent also from heaven from the Father, according to His own promise, the Holy Ghost, the Paraclete, the sanctifier of the faith of those who believe in the Father, and in the Son, and in the Holy Ghost.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Tertullian's economy, degree, and person language is his early third-century anti-modalist formulation, coloured by his Montanist-period Paraclete allegiance, which is flagged and neither endorsed nor used to dismiss the entry. It is not a statement of any single biblical text (A), and his degree language carries subordinationist tension relative to later Nicene terms. (D) Homoousios, the developed doctrine of procession, and later cessationist or continuationist labels for Montanism are dated formulations, never projected back. Asserted passageIds: john-14-16-17-26; candidate-only: john-15-26, john-16-7, matt-28-19; candidate references with no frozen id: Acts 2:33.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-tertullian-john-14-16-17-26-001-001"
+    ],
+    "workId": "tertullian-against-praxeas"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": "Origen, On First Principles (De Principiis), Book I, ch. 3, trans. Frederick Crombie from Rufinus's Latin version, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/I/Chapter_3",
+    "explanation": "Transmission flag: the Greek original is largely lost and the work survives mainly in Rufinus's Latin version (c. AD 398), which admittedly softened some passages, so wording is Rufinus-mediated. Book I, ch. 3 is the first systematic treatment of the Holy Spirit: Origen gathers the scriptural testimonies, argues saving baptism is complete only by naming Father, Son, and Holy Spirit, finds no scriptural statement that the Spirit was made or created, identifies the Spirit borne on the waters with the Holy Spirit, and distinguishes the Father's and Son's operations extending to all creatures from participation in the Spirit possessed by the saints, while denying that anything in the Trinity is greater or less. Subordination flag: elsewhere his graded account of Father, Son, and Spirit, and the Spirit's derivation through the Son, sits in tension with later Nicene equality and was part of his later contested reception. Candidate passage references for later asserted linking only: Genesis 1:2, Psalm 51:11, Matthew 28:19, John 20:22, Acts 1:8, 1 Corinthians 2:10-13, Galatians 5:22-25.",
+    "historicalContext": "c. AD 220-230",
+    "id": "origen-gen-1-2-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-origen); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "gen-1-2",
+    "quotation": {
+      "edition": "Origen, On First Principles (De Principiis), Book I, ch. 3, trans. Frederick Crombie from Rufinus's Latin version, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/I/Chapter_3",
+      "language": "English",
+      "location": "On First Principles, Book I, ch. 3, section 7",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Moreover, nothing in the Trinity can be called greater or less",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Origen's systematic ordering, his saints-only participation distinction, and his graded derivation are third-century historical formulation, not a statement of any single biblical text (A); the subordination flag and the Rufinus transmission flag travel with the entry. (D) Nicene homoousios applied to the Spirit, Constantinople's 381 clause, and later procession formulae are dated developments and must not be read back into Origen as if he taught them in those terms, nor may his later condemnations be treated as his own position. Asserted passageIds: gen-1-2, ps-51-11, matt-28-19, john-20-21-23, acts-1-4-8, 1-cor-2-10-13, gal-5-16-25; candidate-only: none.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-origen-gen-1-2-001-001"
+    ],
+    "workId": "origen-de-principiis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": "Origen, On First Principles (De Principiis), Book I, ch. 3, trans. Frederick Crombie from Rufinus's Latin version, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/I/Chapter_3",
+    "explanation": "Transmission flag: the Greek original is largely lost and the work survives mainly in Rufinus's Latin version (c. AD 398), which admittedly softened some passages, so wording is Rufinus-mediated. Book I, ch. 3 is the first systematic treatment of the Holy Spirit: Origen gathers the scriptural testimonies, argues saving baptism is complete only by naming Father, Son, and Holy Spirit, finds no scriptural statement that the Spirit was made or created, identifies the Spirit borne on the waters with the Holy Spirit, and distinguishes the Father's and Son's operations extending to all creatures from participation in the Spirit possessed by the saints, while denying that anything in the Trinity is greater or less. Subordination flag: elsewhere his graded account of Father, Son, and Spirit, and the Spirit's derivation through the Son, sits in tension with later Nicene equality and was part of his later contested reception. Candidate passage references for later asserted linking only: Genesis 1:2, Psalm 51:11, Matthew 28:19, John 20:22, Acts 1:8, 1 Corinthians 2:10-13, Galatians 5:22-25.",
+    "historicalContext": "c. AD 220-230",
+    "id": "origen-ps-51-11-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-origen); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "ps-51-11",
+    "quotation": {
+      "edition": "Origen, On First Principles (De Principiis), Book I, ch. 3, trans. Frederick Crombie from Rufinus's Latin version, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/I/Chapter_3",
+      "language": "English",
+      "location": "On First Principles, Book I, ch. 3, section 7",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Moreover, nothing in the Trinity can be called greater or less",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Origen's systematic ordering, his saints-only participation distinction, and his graded derivation are third-century historical formulation, not a statement of any single biblical text (A); the subordination flag and the Rufinus transmission flag travel with the entry. (D) Nicene homoousios applied to the Spirit, Constantinople's 381 clause, and later procession formulae are dated developments and must not be read back into Origen as if he taught them in those terms, nor may his later condemnations be treated as his own position. Asserted passageIds: gen-1-2, ps-51-11, matt-28-19, john-20-21-23, acts-1-4-8, 1-cor-2-10-13, gal-5-16-25; candidate-only: none.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-origen-ps-51-11-001-001"
+    ],
+    "workId": "origen-de-principiis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": "Origen, On First Principles (De Principiis), Book I, ch. 3, trans. Frederick Crombie from Rufinus's Latin version, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/I/Chapter_3",
+    "explanation": "Transmission flag: the Greek original is largely lost and the work survives mainly in Rufinus's Latin version (c. AD 398), which admittedly softened some passages, so wording is Rufinus-mediated. Book I, ch. 3 is the first systematic treatment of the Holy Spirit: Origen gathers the scriptural testimonies, argues saving baptism is complete only by naming Father, Son, and Holy Spirit, finds no scriptural statement that the Spirit was made or created, identifies the Spirit borne on the waters with the Holy Spirit, and distinguishes the Father's and Son's operations extending to all creatures from participation in the Spirit possessed by the saints, while denying that anything in the Trinity is greater or less. Subordination flag: elsewhere his graded account of Father, Son, and Spirit, and the Spirit's derivation through the Son, sits in tension with later Nicene equality and was part of his later contested reception. Candidate passage references for later asserted linking only: Genesis 1:2, Psalm 51:11, Matthew 28:19, John 20:22, Acts 1:8, 1 Corinthians 2:10-13, Galatians 5:22-25.",
+    "historicalContext": "c. AD 220-230",
+    "id": "origen-matt-28-19-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-origen); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "pneumatology-matt-28-19",
+    "quotation": {
+      "edition": "Origen, On First Principles (De Principiis), Book I, ch. 3, trans. Frederick Crombie from Rufinus's Latin version, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/I/Chapter_3",
+      "language": "English",
+      "location": "On First Principles, Book I, ch. 3, section 7",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Moreover, nothing in the Trinity can be called greater or less",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Origen's systematic ordering, his saints-only participation distinction, and his graded derivation are third-century historical formulation, not a statement of any single biblical text (A); the subordination flag and the Rufinus transmission flag travel with the entry. (D) Nicene homoousios applied to the Spirit, Constantinople's 381 clause, and later procession formulae are dated developments and must not be read back into Origen as if he taught them in those terms, nor may his later condemnations be treated as his own position. Asserted passageIds: gen-1-2, ps-51-11, matt-28-19, john-20-21-23, acts-1-4-8, 1-cor-2-10-13, gal-5-16-25; candidate-only: none.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-origen-matt-28-19-001-001"
+    ],
+    "workId": "origen-de-principiis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": "Origen, On First Principles (De Principiis), Book I, ch. 3, trans. Frederick Crombie from Rufinus's Latin version, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/I/Chapter_3",
+    "explanation": "Transmission flag: the Greek original is largely lost and the work survives mainly in Rufinus's Latin version (c. AD 398), which admittedly softened some passages, so wording is Rufinus-mediated. Book I, ch. 3 is the first systematic treatment of the Holy Spirit: Origen gathers the scriptural testimonies, argues saving baptism is complete only by naming Father, Son, and Holy Spirit, finds no scriptural statement that the Spirit was made or created, identifies the Spirit borne on the waters with the Holy Spirit, and distinguishes the Father's and Son's operations extending to all creatures from participation in the Spirit possessed by the saints, while denying that anything in the Trinity is greater or less. Subordination flag: elsewhere his graded account of Father, Son, and Spirit, and the Spirit's derivation through the Son, sits in tension with later Nicene equality and was part of his later contested reception. Candidate passage references for later asserted linking only: Genesis 1:2, Psalm 51:11, Matthew 28:19, John 20:22, Acts 1:8, 1 Corinthians 2:10-13, Galatians 5:22-25.",
+    "historicalContext": "c. AD 220-230",
+    "id": "origen-john-20-21-23-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-origen); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "john-20-21-23",
+    "quotation": {
+      "edition": "Origen, On First Principles (De Principiis), Book I, ch. 3, trans. Frederick Crombie from Rufinus's Latin version, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/I/Chapter_3",
+      "language": "English",
+      "location": "On First Principles, Book I, ch. 3, section 7",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Moreover, nothing in the Trinity can be called greater or less",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Origen's systematic ordering, his saints-only participation distinction, and his graded derivation are third-century historical formulation, not a statement of any single biblical text (A); the subordination flag and the Rufinus transmission flag travel with the entry. (D) Nicene homoousios applied to the Spirit, Constantinople's 381 clause, and later procession formulae are dated developments and must not be read back into Origen as if he taught them in those terms, nor may his later condemnations be treated as his own position. Asserted passageIds: gen-1-2, ps-51-11, matt-28-19, john-20-21-23, acts-1-4-8, 1-cor-2-10-13, gal-5-16-25; candidate-only: none.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-origen-john-20-21-23-001-001"
+    ],
+    "workId": "origen-de-principiis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": "Origen, On First Principles (De Principiis), Book I, ch. 3, trans. Frederick Crombie from Rufinus's Latin version, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/I/Chapter_3",
+    "explanation": "Transmission flag: the Greek original is largely lost and the work survives mainly in Rufinus's Latin version (c. AD 398), which admittedly softened some passages, so wording is Rufinus-mediated. Book I, ch. 3 is the first systematic treatment of the Holy Spirit: Origen gathers the scriptural testimonies, argues saving baptism is complete only by naming Father, Son, and Holy Spirit, finds no scriptural statement that the Spirit was made or created, identifies the Spirit borne on the waters with the Holy Spirit, and distinguishes the Father's and Son's operations extending to all creatures from participation in the Spirit possessed by the saints, while denying that anything in the Trinity is greater or less. Subordination flag: elsewhere his graded account of Father, Son, and Spirit, and the Spirit's derivation through the Son, sits in tension with later Nicene equality and was part of his later contested reception. Candidate passage references for later asserted linking only: Genesis 1:2, Psalm 51:11, Matthew 28:19, John 20:22, Acts 1:8, 1 Corinthians 2:10-13, Galatians 5:22-25.",
+    "historicalContext": "c. AD 220-230",
+    "id": "origen-acts-1-4-8-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-origen); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "acts-1-4-8",
+    "quotation": {
+      "edition": "Origen, On First Principles (De Principiis), Book I, ch. 3, trans. Frederick Crombie from Rufinus's Latin version, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/I/Chapter_3",
+      "language": "English",
+      "location": "On First Principles, Book I, ch. 3, section 7",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Moreover, nothing in the Trinity can be called greater or less",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Origen's systematic ordering, his saints-only participation distinction, and his graded derivation are third-century historical formulation, not a statement of any single biblical text (A); the subordination flag and the Rufinus transmission flag travel with the entry. (D) Nicene homoousios applied to the Spirit, Constantinople's 381 clause, and later procession formulae are dated developments and must not be read back into Origen as if he taught them in those terms, nor may his later condemnations be treated as his own position. Asserted passageIds: gen-1-2, ps-51-11, matt-28-19, john-20-21-23, acts-1-4-8, 1-cor-2-10-13, gal-5-16-25; candidate-only: none.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-origen-acts-1-4-8-001-001"
+    ],
+    "workId": "origen-de-principiis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": "Origen, On First Principles (De Principiis), Book I, ch. 3, trans. Frederick Crombie from Rufinus's Latin version, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/I/Chapter_3",
+    "explanation": "Transmission flag: the Greek original is largely lost and the work survives mainly in Rufinus's Latin version (c. AD 398), which admittedly softened some passages, so wording is Rufinus-mediated. Book I, ch. 3 is the first systematic treatment of the Holy Spirit: Origen gathers the scriptural testimonies, argues saving baptism is complete only by naming Father, Son, and Holy Spirit, finds no scriptural statement that the Spirit was made or created, identifies the Spirit borne on the waters with the Holy Spirit, and distinguishes the Father's and Son's operations extending to all creatures from participation in the Spirit possessed by the saints, while denying that anything in the Trinity is greater or less. Subordination flag: elsewhere his graded account of Father, Son, and Spirit, and the Spirit's derivation through the Son, sits in tension with later Nicene equality and was part of his later contested reception. Candidate passage references for later asserted linking only: Genesis 1:2, Psalm 51:11, Matthew 28:19, John 20:22, Acts 1:8, 1 Corinthians 2:10-13, Galatians 5:22-25.",
+    "historicalContext": "c. AD 220-230",
+    "id": "origen-1-cor-2-10-13-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-origen); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "1-cor-2-10-13",
+    "quotation": {
+      "edition": "Origen, On First Principles (De Principiis), Book I, ch. 3, trans. Frederick Crombie from Rufinus's Latin version, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/I/Chapter_3",
+      "language": "English",
+      "location": "On First Principles, Book I, ch. 3, section 7",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Moreover, nothing in the Trinity can be called greater or less",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Origen's systematic ordering, his saints-only participation distinction, and his graded derivation are third-century historical formulation, not a statement of any single biblical text (A); the subordination flag and the Rufinus transmission flag travel with the entry. (D) Nicene homoousios applied to the Spirit, Constantinople's 381 clause, and later procession formulae are dated developments and must not be read back into Origen as if he taught them in those terms, nor may his later condemnations be treated as his own position. Asserted passageIds: gen-1-2, ps-51-11, matt-28-19, john-20-21-23, acts-1-4-8, 1-cor-2-10-13, gal-5-16-25; candidate-only: none.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-origen-1-cor-2-10-13-001-001"
+    ],
+    "workId": "origen-de-principiis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": "Origen, On First Principles (De Principiis), Book I, ch. 3, trans. Frederick Crombie from Rufinus's Latin version, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/I/Chapter_3",
+    "explanation": "Transmission flag: the Greek original is largely lost and the work survives mainly in Rufinus's Latin version (c. AD 398), which admittedly softened some passages, so wording is Rufinus-mediated. Book I, ch. 3 is the first systematic treatment of the Holy Spirit: Origen gathers the scriptural testimonies, argues saving baptism is complete only by naming Father, Son, and Holy Spirit, finds no scriptural statement that the Spirit was made or created, identifies the Spirit borne on the waters with the Holy Spirit, and distinguishes the Father's and Son's operations extending to all creatures from participation in the Spirit possessed by the saints, while denying that anything in the Trinity is greater or less. Subordination flag: elsewhere his graded account of Father, Son, and Spirit, and the Spirit's derivation through the Son, sits in tension with later Nicene equality and was part of his later contested reception. Candidate passage references for later asserted linking only: Genesis 1:2, Psalm 51:11, Matthew 28:19, John 20:22, Acts 1:8, 1 Corinthians 2:10-13, Galatians 5:22-25.",
+    "historicalContext": "c. AD 220-230",
+    "id": "origen-gal-5-16-25-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-origen); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "pneumatology-gal-5-16-25",
+    "quotation": {
+      "edition": "Origen, On First Principles (De Principiis), Book I, ch. 3, trans. Frederick Crombie from Rufinus's Latin version, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/I/Chapter_3",
+      "language": "English",
+      "location": "On First Principles, Book I, ch. 3, section 7",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Moreover, nothing in the Trinity can be called greater or less",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Origen's systematic ordering, his saints-only participation distinction, and his graded derivation are third-century historical formulation, not a statement of any single biblical text (A); the subordination flag and the Rufinus transmission flag travel with the entry. (D) Nicene homoousios applied to the Spirit, Constantinople's 381 clause, and later procession formulae are dated developments and must not be read back into Origen as if he taught them in those terms, nor may his later condemnations be treated as his own position. Asserted passageIds: gen-1-2, ps-51-11, matt-28-19, john-20-21-23, acts-1-4-8, 1-cor-2-10-13, gal-5-16-25; candidate-only: none.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-origen-gal-5-16-25-001-001"
+    ],
+    "workId": "origen-de-principiis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": null,
+    "explanation": "Writing in exile to Serapion of Thmuis against the Tropici, who confessed the Son's deity but called the Holy Spirit a creature and a ministering spirit differing only in degree from angels, Athanasius argues the Spirit is proper to the Godhead and not a creature: creatures are anointed and sealed in him, he who has the Spirit has the Son and is a temple of God, the Spirit has the same proper relationship to the Son as the Son has to the Father, he is unchangeable, fills all things, and is one as the Father and Son are one rather than belonging to the many. If the Triad is eternal, he argues, there is no creature in it. Candidate passage references for later asserted linking only: Matthew 28:19, John 15:26, Galatians 4:6, 1 Corinthians 3:16, 1 Corinthians 12:11, Ephesians 1:13-14, Psalm 139:7, Psalm 104:30.",
+    "historicalContext": "c. AD 359-361",
+    "id": "athanasius-matt-28-19-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-athanasius); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "pneumatology-matt-28-19",
+    "quotation": {
+      "edition": "Athanasius, Letters to Serapion concerning the Holy Spirit, Letter I, Greek text in Patrologia Graeca, vol. 26, ed. J.-P. Migne (Paris, 1857; public domain). No complete public-domain English translation verified this batch: the work was omitted from Nicene and Post-Nicene Fathers, Second Series, vol. 4 (1892), and the first complete English translation, C. R. B. Shapland (1951), is in copyright, so quote is null and the entry is own-words summary only.",
+      "language": null,
+      "location": "Letters to Serapion, Letter I (summary only; no verified public-domain English quotation)",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Writing in exile to Serapion of Thmuis against the Tropici, who confessed the Son's deity but called the Holy Spirit a creature and a ministering spirit differing only in degree from angels, Athanasius argues the Spirit is proper to the Godhead and not a creature: creatures are anointed and sealed in him, he who has the Spirit has the Son and is a temple of God, the Spirit has the same proper relationship to the Son as the Son has to the Father, he is unchangeable, fills all things, and is one as the Father and Son are one rather than belonging to the many. If the Triad is eternal, he argues, there is no creature in it. Candidate passage references for later asserted linking only: Matthew 28:19, John 15:26, Galatians 4:6, 1 Corinthians 3:16, 1 Corinthians 12:11, Ephesians 1:13-14, Psalm 139:7, Psalm 104:30.",
+      "text": null,
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Athanasius's not-a-creature argument is fourth-century historical formulation against the Tropici, whose position is stated in its own terms and not adjudicated here; it is not a statement of any single biblical text (A). (D) Constantinople's 381 Spirit clause and later filioque formulae are dated developments: Athanasius's proper-relationship argument must not be renamed as either side's later procession doctrine without dating. Quote-null sustained: no complete public-domain English translation was verified, and modern translation wording is not lifted. Asserted passageIds: matt-28-19, gal-4-6, 1-cor-12-4-6-11, ps-104-30; candidate-only: john-15-26, eph-1-13-14; candidate references with no frozen id: 1 Corinthians 3:16; Psalm 139:7.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-athanasius-matt-28-19-001-001"
+    ],
+    "workId": "athanasius-letters-to-serapion"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": null,
+    "explanation": "Writing in exile to Serapion of Thmuis against the Tropici, who confessed the Son's deity but called the Holy Spirit a creature and a ministering spirit differing only in degree from angels, Athanasius argues the Spirit is proper to the Godhead and not a creature: creatures are anointed and sealed in him, he who has the Spirit has the Son and is a temple of God, the Spirit has the same proper relationship to the Son as the Son has to the Father, he is unchangeable, fills all things, and is one as the Father and Son are one rather than belonging to the many. If the Triad is eternal, he argues, there is no creature in it. Candidate passage references for later asserted linking only: Matthew 28:19, John 15:26, Galatians 4:6, 1 Corinthians 3:16, 1 Corinthians 12:11, Ephesians 1:13-14, Psalm 139:7, Psalm 104:30.",
+    "historicalContext": "c. AD 359-361",
+    "id": "athanasius-gal-4-6-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-athanasius); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "gal-4-6",
+    "quotation": {
+      "edition": "Athanasius, Letters to Serapion concerning the Holy Spirit, Letter I, Greek text in Patrologia Graeca, vol. 26, ed. J.-P. Migne (Paris, 1857; public domain). No complete public-domain English translation verified this batch: the work was omitted from Nicene and Post-Nicene Fathers, Second Series, vol. 4 (1892), and the first complete English translation, C. R. B. Shapland (1951), is in copyright, so quote is null and the entry is own-words summary only.",
+      "language": null,
+      "location": "Letters to Serapion, Letter I (summary only; no verified public-domain English quotation)",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Writing in exile to Serapion of Thmuis against the Tropici, who confessed the Son's deity but called the Holy Spirit a creature and a ministering spirit differing only in degree from angels, Athanasius argues the Spirit is proper to the Godhead and not a creature: creatures are anointed and sealed in him, he who has the Spirit has the Son and is a temple of God, the Spirit has the same proper relationship to the Son as the Son has to the Father, he is unchangeable, fills all things, and is one as the Father and Son are one rather than belonging to the many. If the Triad is eternal, he argues, there is no creature in it. Candidate passage references for later asserted linking only: Matthew 28:19, John 15:26, Galatians 4:6, 1 Corinthians 3:16, 1 Corinthians 12:11, Ephesians 1:13-14, Psalm 139:7, Psalm 104:30.",
+      "text": null,
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Athanasius's not-a-creature argument is fourth-century historical formulation against the Tropici, whose position is stated in its own terms and not adjudicated here; it is not a statement of any single biblical text (A). (D) Constantinople's 381 Spirit clause and later filioque formulae are dated developments: Athanasius's proper-relationship argument must not be renamed as either side's later procession doctrine without dating. Quote-null sustained: no complete public-domain English translation was verified, and modern translation wording is not lifted. Asserted passageIds: matt-28-19, gal-4-6, 1-cor-12-4-6-11, ps-104-30; candidate-only: john-15-26, eph-1-13-14; candidate references with no frozen id: 1 Corinthians 3:16; Psalm 139:7.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-athanasius-gal-4-6-001-001"
+    ],
+    "workId": "athanasius-letters-to-serapion"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": null,
+    "explanation": "Writing in exile to Serapion of Thmuis against the Tropici, who confessed the Son's deity but called the Holy Spirit a creature and a ministering spirit differing only in degree from angels, Athanasius argues the Spirit is proper to the Godhead and not a creature: creatures are anointed and sealed in him, he who has the Spirit has the Son and is a temple of God, the Spirit has the same proper relationship to the Son as the Son has to the Father, he is unchangeable, fills all things, and is one as the Father and Son are one rather than belonging to the many. If the Triad is eternal, he argues, there is no creature in it. Candidate passage references for later asserted linking only: Matthew 28:19, John 15:26, Galatians 4:6, 1 Corinthians 3:16, 1 Corinthians 12:11, Ephesians 1:13-14, Psalm 139:7, Psalm 104:30.",
+    "historicalContext": "c. AD 359-361",
+    "id": "athanasius-1-cor-12-4-6-11-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-athanasius); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "1-cor-12-4-6-11",
+    "quotation": {
+      "edition": "Athanasius, Letters to Serapion concerning the Holy Spirit, Letter I, Greek text in Patrologia Graeca, vol. 26, ed. J.-P. Migne (Paris, 1857; public domain). No complete public-domain English translation verified this batch: the work was omitted from Nicene and Post-Nicene Fathers, Second Series, vol. 4 (1892), and the first complete English translation, C. R. B. Shapland (1951), is in copyright, so quote is null and the entry is own-words summary only.",
+      "language": null,
+      "location": "Letters to Serapion, Letter I (summary only; no verified public-domain English quotation)",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Writing in exile to Serapion of Thmuis against the Tropici, who confessed the Son's deity but called the Holy Spirit a creature and a ministering spirit differing only in degree from angels, Athanasius argues the Spirit is proper to the Godhead and not a creature: creatures are anointed and sealed in him, he who has the Spirit has the Son and is a temple of God, the Spirit has the same proper relationship to the Son as the Son has to the Father, he is unchangeable, fills all things, and is one as the Father and Son are one rather than belonging to the many. If the Triad is eternal, he argues, there is no creature in it. Candidate passage references for later asserted linking only: Matthew 28:19, John 15:26, Galatians 4:6, 1 Corinthians 3:16, 1 Corinthians 12:11, Ephesians 1:13-14, Psalm 139:7, Psalm 104:30.",
+      "text": null,
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Athanasius's not-a-creature argument is fourth-century historical formulation against the Tropici, whose position is stated in its own terms and not adjudicated here; it is not a statement of any single biblical text (A). (D) Constantinople's 381 Spirit clause and later filioque formulae are dated developments: Athanasius's proper-relationship argument must not be renamed as either side's later procession doctrine without dating. Quote-null sustained: no complete public-domain English translation was verified, and modern translation wording is not lifted. Asserted passageIds: matt-28-19, gal-4-6, 1-cor-12-4-6-11, ps-104-30; candidate-only: john-15-26, eph-1-13-14; candidate references with no frozen id: 1 Corinthians 3:16; Psalm 139:7.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-athanasius-1-cor-12-4-6-11-001-001"
+    ],
+    "workId": "athanasius-letters-to-serapion"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": null,
+    "explanation": "Writing in exile to Serapion of Thmuis against the Tropici, who confessed the Son's deity but called the Holy Spirit a creature and a ministering spirit differing only in degree from angels, Athanasius argues the Spirit is proper to the Godhead and not a creature: creatures are anointed and sealed in him, he who has the Spirit has the Son and is a temple of God, the Spirit has the same proper relationship to the Son as the Son has to the Father, he is unchangeable, fills all things, and is one as the Father and Son are one rather than belonging to the many. If the Triad is eternal, he argues, there is no creature in it. Candidate passage references for later asserted linking only: Matthew 28:19, John 15:26, Galatians 4:6, 1 Corinthians 3:16, 1 Corinthians 12:11, Ephesians 1:13-14, Psalm 139:7, Psalm 104:30.",
+    "historicalContext": "c. AD 359-361",
+    "id": "athanasius-ps-104-30-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-athanasius); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "ps-104-30",
+    "quotation": {
+      "edition": "Athanasius, Letters to Serapion concerning the Holy Spirit, Letter I, Greek text in Patrologia Graeca, vol. 26, ed. J.-P. Migne (Paris, 1857; public domain). No complete public-domain English translation verified this batch: the work was omitted from Nicene and Post-Nicene Fathers, Second Series, vol. 4 (1892), and the first complete English translation, C. R. B. Shapland (1951), is in copyright, so quote is null and the entry is own-words summary only.",
+      "language": null,
+      "location": "Letters to Serapion, Letter I (summary only; no verified public-domain English quotation)",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Writing in exile to Serapion of Thmuis against the Tropici, who confessed the Son's deity but called the Holy Spirit a creature and a ministering spirit differing only in degree from angels, Athanasius argues the Spirit is proper to the Godhead and not a creature: creatures are anointed and sealed in him, he who has the Spirit has the Son and is a temple of God, the Spirit has the same proper relationship to the Son as the Son has to the Father, he is unchangeable, fills all things, and is one as the Father and Son are one rather than belonging to the many. If the Triad is eternal, he argues, there is no creature in it. Candidate passage references for later asserted linking only: Matthew 28:19, John 15:26, Galatians 4:6, 1 Corinthians 3:16, 1 Corinthians 12:11, Ephesians 1:13-14, Psalm 139:7, Psalm 104:30.",
+      "text": null,
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Athanasius's not-a-creature argument is fourth-century historical formulation against the Tropici, whose position is stated in its own terms and not adjudicated here; it is not a statement of any single biblical text (A). (D) Constantinople's 381 Spirit clause and later filioque formulae are dated developments: Athanasius's proper-relationship argument must not be renamed as either side's later procession doctrine without dating. Quote-null sustained: no complete public-domain English translation was verified, and modern translation wording is not lifted. Asserted passageIds: matt-28-19, gal-4-6, 1-cor-12-4-6-11, ps-104-30; candidate-only: john-15-26, eph-1-13-14; candidate references with no frozen id: 1 Corinthians 3:16; Psalm 139:7.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-athanasius-ps-104-30-001-001"
+    ],
+    "workId": "athanasius-letters-to-serapion"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "basil-of-caesarea",
+    "citation": "Basil of Caesarea, On the Holy Spirit, ch. 9, trans. Blomfield Jackson, in Nicene and Post-Nicene Fathers, Second Series, vol. 8, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1895; public domain); https://ccel.org/ccel/schaff/npnf208.vii.x.html",
+    "explanation": "Addressed to Amphilochius amid dispute over the doxology form glory to the Father with the Son together with the Holy Spirit, Basil argues from Scripture and unwritten tradition that the Spirit is not to be ranked with creatures or counted as a ministering spirit. His scriptural titles for the Spirit lift the mind to an intelligent, infinite, life-giving essence; the Spirit draws near to the purified soul, makes it spiritual by fellowship with himself, and distributes gifts, foreknowledge, and deification by grace. The Lord joined the Spirit with Father and Son in the baptismal command, so the church may not separate him in confession or doxology. Basil famously stops short of the explicit formula that the Spirit is God or consubstantial in the terms Gregory would use, a reserve recorded here rather than smoothed. Candidate passage references for later asserted linking only: Matthew 28:19, John 15:26, Psalm 51:11-12, 1 Corinthians 12:4-11, Romans 8:9-11.",
+    "historicalContext": "c. AD 375",
+    "id": "basil-of-caesarea-matt-28-19-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-basil-of-caesarea); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "pneumatology-matt-28-19",
+    "quotation": {
+      "edition": "Basil of Caesarea, On the Holy Spirit, ch. 9, trans. Blomfield Jackson, in Nicene and Post-Nicene Fathers, Second Series, vol. 8, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1895; public domain); https://ccel.org/ccel/schaff/npnf208.vii.x.html",
+      "language": "English",
+      "location": "On the Holy Spirit, ch. 9, section 22",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We are compelled to advance in our conceptions to the highest, and to think of an intelligent essence, in power infinite, in magnitude unlimited, unmeasured by times or ages, generous of Its good gifts",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Basil's doxology and baptismal-name argument is fourth-century historical formulation against the Pneumatomachi, not a statement of any single biblical text (A); his terminological reserve is part of the record. (D) Constantinople's 381 clause, later consubstantiality formulae for the Spirit, and later East-West procession doctrines are dated developments and must not be projected back onto Basil's reserve or his with-the-Spirit doxology. Asserted passageIds: matt-28-19, john-15-26; candidate-only: ps-51-11, 1-cor-12-1-11, rom-8-9-11.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-basil-of-caesarea-matt-28-19-001-001"
+    ],
+    "workId": "basil-on-the-holy-spirit"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "basil-of-caesarea",
+    "citation": "Basil of Caesarea, On the Holy Spirit, ch. 9, trans. Blomfield Jackson, in Nicene and Post-Nicene Fathers, Second Series, vol. 8, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1895; public domain); https://ccel.org/ccel/schaff/npnf208.vii.x.html",
+    "explanation": "Addressed to Amphilochius amid dispute over the doxology form glory to the Father with the Son together with the Holy Spirit, Basil argues from Scripture and unwritten tradition that the Spirit is not to be ranked with creatures or counted as a ministering spirit. His scriptural titles for the Spirit lift the mind to an intelligent, infinite, life-giving essence; the Spirit draws near to the purified soul, makes it spiritual by fellowship with himself, and distributes gifts, foreknowledge, and deification by grace. The Lord joined the Spirit with Father and Son in the baptismal command, so the church may not separate him in confession or doxology. Basil famously stops short of the explicit formula that the Spirit is God or consubstantial in the terms Gregory would use, a reserve recorded here rather than smoothed. Candidate passage references for later asserted linking only: Matthew 28:19, John 15:26, Psalm 51:11-12, 1 Corinthians 12:4-11, Romans 8:9-11.",
+    "historicalContext": "c. AD 375",
+    "id": "basil-of-caesarea-john-15-26-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-basil-of-caesarea); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "pneumatology-john-15-26",
+    "quotation": {
+      "edition": "Basil of Caesarea, On the Holy Spirit, ch. 9, trans. Blomfield Jackson, in Nicene and Post-Nicene Fathers, Second Series, vol. 8, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1895; public domain); https://ccel.org/ccel/schaff/npnf208.vii.x.html",
+      "language": "English",
+      "location": "On the Holy Spirit, ch. 9, section 22",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We are compelled to advance in our conceptions to the highest, and to think of an intelligent essence, in power infinite, in magnitude unlimited, unmeasured by times or ages, generous of Its good gifts",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Basil's doxology and baptismal-name argument is fourth-century historical formulation against the Pneumatomachi, not a statement of any single biblical text (A); his terminological reserve is part of the record. (D) Constantinople's 381 clause, later consubstantiality formulae for the Spirit, and later East-West procession doctrines are dated developments and must not be projected back onto Basil's reserve or his with-the-Spirit doxology. Asserted passageIds: matt-28-19, john-15-26; candidate-only: ps-51-11, 1-cor-12-1-11, rom-8-9-11.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-basil-of-caesarea-john-15-26-001-001"
+    ],
+    "workId": "basil-on-the-holy-spirit"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-of-nazianzus",
+    "citation": "Gregory of Nazianzus, Oration 31, The Fifth Theological Oration: On the Holy Spirit, section 28, trans. Charles Gordon Browne and James Edward Swallow, in Nicene and Post-Nicene Fathers, Second Series, vol. 7, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894; public domain); https://www.newadvent.org/fathers/310231.htm",
+    "explanation": "In the last of the Theological Orations at Constantinople, Gregory answers opponents who call the Spirit a strange God of whom Scripture is silent and who object that Scripture does not plainly call him God. He confesses Father, Son, and Other Comforter as one Light and one God, argues the Spirit acts, speaks, and is grieved and so is neither a mere activity nor a creature, traces a staged disclosure of Father, Son, and Spirit in Scripture, and presses the baptismal chain: the Spirit deifies the baptized, so he is to be worshipped, and what is worshipped must be God. He states the conclusion Basil had left unformulated, worshipping God the Father, God the Son, and God the Holy Ghost, three Persons, one Godhead. Candidate passage references for later asserted linking only: Matthew 28:19, John 14:16-17, John 15:26, John 16:13-15, Ephesians 4:30, Acts 5:3-4.",
+    "historicalContext": "c. AD 380",
+    "id": "gregory-of-nazianzus-john-14-16-17-26-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-gregory-of-nazianzus); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "john-14-16-17-26",
+    "quotation": {
+      "edition": "Gregory of Nazianzus, Oration 31, The Fifth Theological Oration: On the Holy Spirit, section 28, trans. Charles Gordon Browne and James Edward Swallow, in Nicene and Post-Nicene Fathers, Second Series, vol. 7, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894; public domain); https://www.newadvent.org/fathers/310231.htm",
+      "language": "English",
+      "location": "Oration 31, section 28",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For if He is not to be worshipped, how can He deify me by Baptism? But if He is to be worshipped, surely He is an Object of adoration, and if an Object of adoration He must be God",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Gregory's explicit deity and personhood confession is his c. 380 historical formulation, going beyond Basil's reserve, not a statement of any single biblical text (A); the objectors' argument from scriptural silence is recorded in its own terms. (D) Constantinople's 381 clause is the near-contemporary dated settlement and later procession formulae are later still; Gregory's ekporeusis language must not be renamed as either side's filioque doctrine without dating. Asserted passageIds: john-14-16-17-26, john-15-26, eph-4-30, acts-5-3-4; candidate-only: matt-28-19, john-16-13-15.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-gregory-of-nazianzus-john-14-16-17-26-001-001"
+    ],
+    "workId": "gregory-nazianzus-fifth-theological-oration"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-of-nazianzus",
+    "citation": "Gregory of Nazianzus, Oration 31, The Fifth Theological Oration: On the Holy Spirit, section 28, trans. Charles Gordon Browne and James Edward Swallow, in Nicene and Post-Nicene Fathers, Second Series, vol. 7, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894; public domain); https://www.newadvent.org/fathers/310231.htm",
+    "explanation": "In the last of the Theological Orations at Constantinople, Gregory answers opponents who call the Spirit a strange God of whom Scripture is silent and who object that Scripture does not plainly call him God. He confesses Father, Son, and Other Comforter as one Light and one God, argues the Spirit acts, speaks, and is grieved and so is neither a mere activity nor a creature, traces a staged disclosure of Father, Son, and Spirit in Scripture, and presses the baptismal chain: the Spirit deifies the baptized, so he is to be worshipped, and what is worshipped must be God. He states the conclusion Basil had left unformulated, worshipping God the Father, God the Son, and God the Holy Ghost, three Persons, one Godhead. Candidate passage references for later asserted linking only: Matthew 28:19, John 14:16-17, John 15:26, John 16:13-15, Ephesians 4:30, Acts 5:3-4.",
+    "historicalContext": "c. AD 380",
+    "id": "gregory-of-nazianzus-john-15-26-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-gregory-of-nazianzus); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "pneumatology-john-15-26",
+    "quotation": {
+      "edition": "Gregory of Nazianzus, Oration 31, The Fifth Theological Oration: On the Holy Spirit, section 28, trans. Charles Gordon Browne and James Edward Swallow, in Nicene and Post-Nicene Fathers, Second Series, vol. 7, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894; public domain); https://www.newadvent.org/fathers/310231.htm",
+      "language": "English",
+      "location": "Oration 31, section 28",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For if He is not to be worshipped, how can He deify me by Baptism? But if He is to be worshipped, surely He is an Object of adoration, and if an Object of adoration He must be God",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Gregory's explicit deity and personhood confession is his c. 380 historical formulation, going beyond Basil's reserve, not a statement of any single biblical text (A); the objectors' argument from scriptural silence is recorded in its own terms. (D) Constantinople's 381 clause is the near-contemporary dated settlement and later procession formulae are later still; Gregory's ekporeusis language must not be renamed as either side's filioque doctrine without dating. Asserted passageIds: john-14-16-17-26, john-15-26, eph-4-30, acts-5-3-4; candidate-only: matt-28-19, john-16-13-15.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-gregory-of-nazianzus-john-15-26-001-001"
+    ],
+    "workId": "gregory-nazianzus-fifth-theological-oration"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-of-nazianzus",
+    "citation": "Gregory of Nazianzus, Oration 31, The Fifth Theological Oration: On the Holy Spirit, section 28, trans. Charles Gordon Browne and James Edward Swallow, in Nicene and Post-Nicene Fathers, Second Series, vol. 7, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894; public domain); https://www.newadvent.org/fathers/310231.htm",
+    "explanation": "In the last of the Theological Orations at Constantinople, Gregory answers opponents who call the Spirit a strange God of whom Scripture is silent and who object that Scripture does not plainly call him God. He confesses Father, Son, and Other Comforter as one Light and one God, argues the Spirit acts, speaks, and is grieved and so is neither a mere activity nor a creature, traces a staged disclosure of Father, Son, and Spirit in Scripture, and presses the baptismal chain: the Spirit deifies the baptized, so he is to be worshipped, and what is worshipped must be God. He states the conclusion Basil had left unformulated, worshipping God the Father, God the Son, and God the Holy Ghost, three Persons, one Godhead. Candidate passage references for later asserted linking only: Matthew 28:19, John 14:16-17, John 15:26, John 16:13-15, Ephesians 4:30, Acts 5:3-4.",
+    "historicalContext": "c. AD 380",
+    "id": "gregory-of-nazianzus-eph-4-30-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-gregory-of-nazianzus); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "eph-4-30",
+    "quotation": {
+      "edition": "Gregory of Nazianzus, Oration 31, The Fifth Theological Oration: On the Holy Spirit, section 28, trans. Charles Gordon Browne and James Edward Swallow, in Nicene and Post-Nicene Fathers, Second Series, vol. 7, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894; public domain); https://www.newadvent.org/fathers/310231.htm",
+      "language": "English",
+      "location": "Oration 31, section 28",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For if He is not to be worshipped, how can He deify me by Baptism? But if He is to be worshipped, surely He is an Object of adoration, and if an Object of adoration He must be God",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Gregory's explicit deity and personhood confession is his c. 380 historical formulation, going beyond Basil's reserve, not a statement of any single biblical text (A); the objectors' argument from scriptural silence is recorded in its own terms. (D) Constantinople's 381 clause is the near-contemporary dated settlement and later procession formulae are later still; Gregory's ekporeusis language must not be renamed as either side's filioque doctrine without dating. Asserted passageIds: john-14-16-17-26, john-15-26, eph-4-30, acts-5-3-4; candidate-only: matt-28-19, john-16-13-15.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-gregory-of-nazianzus-eph-4-30-001-001"
+    ],
+    "workId": "gregory-nazianzus-fifth-theological-oration"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-of-nazianzus",
+    "citation": "Gregory of Nazianzus, Oration 31, The Fifth Theological Oration: On the Holy Spirit, section 28, trans. Charles Gordon Browne and James Edward Swallow, in Nicene and Post-Nicene Fathers, Second Series, vol. 7, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894; public domain); https://www.newadvent.org/fathers/310231.htm",
+    "explanation": "In the last of the Theological Orations at Constantinople, Gregory answers opponents who call the Spirit a strange God of whom Scripture is silent and who object that Scripture does not plainly call him God. He confesses Father, Son, and Other Comforter as one Light and one God, argues the Spirit acts, speaks, and is grieved and so is neither a mere activity nor a creature, traces a staged disclosure of Father, Son, and Spirit in Scripture, and presses the baptismal chain: the Spirit deifies the baptized, so he is to be worshipped, and what is worshipped must be God. He states the conclusion Basil had left unformulated, worshipping God the Father, God the Son, and God the Holy Ghost, three Persons, one Godhead. Candidate passage references for later asserted linking only: Matthew 28:19, John 14:16-17, John 15:26, John 16:13-15, Ephesians 4:30, Acts 5:3-4.",
+    "historicalContext": "c. AD 380",
+    "id": "gregory-of-nazianzus-acts-5-3-4-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-gregory-of-nazianzus); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "acts-5-3-4",
+    "quotation": {
+      "edition": "Gregory of Nazianzus, Oration 31, The Fifth Theological Oration: On the Holy Spirit, section 28, trans. Charles Gordon Browne and James Edward Swallow, in Nicene and Post-Nicene Fathers, Second Series, vol. 7, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894; public domain); https://www.newadvent.org/fathers/310231.htm",
+      "language": "English",
+      "location": "Oration 31, section 28",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For if He is not to be worshipped, how can He deify me by Baptism? But if He is to be worshipped, surely He is an Object of adoration, and if an Object of adoration He must be God",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Gregory's explicit deity and personhood confession is his c. 380 historical formulation, going beyond Basil's reserve, not a statement of any single biblical text (A); the objectors' argument from scriptural silence is recorded in its own terms. (D) Constantinople's 381 clause is the near-contemporary dated settlement and later procession formulae are later still; Gregory's ekporeusis language must not be renamed as either side's filioque doctrine without dating. Asserted passageIds: john-14-16-17-26, john-15-26, eph-4-30, acts-5-3-4; candidate-only: matt-28-19, john-16-13-15.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-gregory-of-nazianzus-acts-5-3-4-001-001"
+    ],
+    "workId": "gregory-nazianzus-fifth-theological-oration"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "didymus-the-blind",
+    "citation": null,
+    "explanation": "Transmission flag: Didymus's Greek treatise is lost and the work survives only in Jerome's Latin translation, begun at Rome and finished at Bethlehem, so every claim is Jerome-mediated and the dating of the Greek within the Spirit controversies is approximate. Didymus argues the name Holy Spirit manifests an essence associated with Father and Son and entirely separate from creatures, corporeal and invisible alike; the Spirit gives sanctification, wisdom, knowledge, and every good gift rather than receiving them, is the seal and finger of God, and is of the same nature and substance as Father and Son, so that the Trinity is united by unity of substance. Reserve note from the proposal: this entry is retained under the approved defaults, and is the first candidate for review if Cappadocian coverage is judged sufficient. Candidate passage references for later asserted linking only: Matthew 12:28, Luke 11:20, John 16:13-15, 1 Corinthians 12:4-11, Ephesians 4:30.",
+    "historicalContext": "c. AD 360-380 (Greek; Jerome's Latin c. AD 387-391)",
+    "id": "didymus-the-blind-matt-12-28-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-didymus-the-blind); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "matt-12-28",
+    "quotation": {
+      "edition": "Didymus the Blind, On the Holy Spirit, Greek original lost, surviving in Jerome's Latin translation, text in Patrologia Latina, vol. 23, ed. J.-P. Migne (Paris, 1845; public domain). No public-domain English translation verified this batch: the work was first translated into English in the twenty-first century (DelCogliano, Radde-Gallwitz, and Ayres, 2011, in copyright), so quote is null and the entry is own-words summary only.",
+      "language": null,
+      "location": "On the Holy Spirit, sections 1-4 (summary only; no verified public-domain English quotation)",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Transmission flag: Didymus's Greek treatise is lost and the work survives only in Jerome's Latin translation, begun at Rome and finished at Bethlehem, so every claim is Jerome-mediated and the dating of the Greek within the Spirit controversies is approximate. Didymus argues the name Holy Spirit manifests an essence associated with Father and Son and entirely separate from creatures, corporeal and invisible alike; the Spirit gives sanctification, wisdom, knowledge, and every good gift rather than receiving them, is the seal and finger of God, and is of the same nature and substance as Father and Son, so that the Trinity is united by unity of substance. Reserve note from the proposal: this entry is retained under the approved defaults, and is the first candidate for review if Cappadocian coverage is judged sufficient. Candidate passage references for later asserted linking only: Matthew 12:28, Luke 11:20, John 16:13-15, 1 Corinthians 12:4-11, Ephesians 4:30.",
+      "text": null,
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Didymus's unity-of-substance argument is fourth-century Alexandrian formulation against those who made the Spirit a creature or a mere activity, received through Jerome's Latin, not a statement of any single biblical text (A). (D) Later procession and filioque doctrines, East and West, are dated developments and must not be projected back onto Didymus or onto Jerome's translation choices. Quote-null sustained: no public-domain English translation was verified, and modern translation wording is not lifted. Asserted passageIds: matt-12-28; candidate-only: john-16-13-15, 1-cor-12-1-11, eph-4-30; candidate references with no frozen id: Luke 11:20.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-didymus-the-blind-matt-12-28-001-001"
+    ],
+    "workId": "didymus-the-blind-on-the-holy-spirit"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "Filioque-seed flag, labelled: Augustine teaches the Holy Spirit is neither of the Father alone nor of the Son alone but of both, intimating the mutual love with which Father and Son love one another; the Spirit is specially called Gift and, fittingly, Love, though Augustine notes Scripture has not said in so many words that the Holy Spirit is Love. The Father alone is he from whom the Word is born and from whom the Holy Spirit principally proceeds, principally being added because the Spirit proceeds from the Son also, the Father having given this to the Son in begetting him. Book XV also treats the Spirit twice given, breathed on the disciples and sent at Pentecost, and ends in confession that the knowledge of the Trinity is too great for him. Candidate passage references for later asserted linking only: John 15:26, John 16:7, John 20:21-23, Acts 2:33, Romans 5:5, Romans 8:9, Galatians 4:6.",
+    "historicalContext": "c. AD 399-422 (Book XV late in the range)",
+    "id": "pneumatology-augustine-john-15-26-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-augustine); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "pneumatology-john-15-26",
+    "quotation": {
+      "edition": "Augustine, On the Trinity (De Trinitate), Book XV, ch. 17, section 29, trans. Arthur West Haddan, revised by William G. T. Shedd, in Nicene and Post-Nicene Fathers, First Series, vol. 3, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "On the Trinity, Book XV, ch. 17, section 29",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "God the Father alone is He from whom the Word is born, and from whom the Holy Spirit principally proceeds.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Augustine's Gift, Love, and principally-proceeds account is his early fifth-century Western formulation, not a statement of any single biblical text (A); sending in time and proceeding eternally are distinguished in his argument and must stay distinguished in the record. (D) The filioque as a creedal addition (Toledo 589 and after), Photius's response, and later scholastic spiration doctrine are dated formulations: Augustine is their labelled seed, not their author, and neither side may quote him as if he had settled the later controversy in its later terms. Asserted passageIds: john-15-26, john-20-21-23; candidate-only: john-16-7, rom-8-9, gal-4-6; candidate references with no frozen id: Acts 2:33; Romans 5:5.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-pneumatology-augustine-john-15-26-001-001"
+    ],
+    "workId": "augustine-de-trinitate"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "Filioque-seed flag, labelled: Augustine teaches the Holy Spirit is neither of the Father alone nor of the Son alone but of both, intimating the mutual love with which Father and Son love one another; the Spirit is specially called Gift and, fittingly, Love, though Augustine notes Scripture has not said in so many words that the Holy Spirit is Love. The Father alone is he from whom the Word is born and from whom the Holy Spirit principally proceeds, principally being added because the Spirit proceeds from the Son also, the Father having given this to the Son in begetting him. Book XV also treats the Spirit twice given, breathed on the disciples and sent at Pentecost, and ends in confession that the knowledge of the Trinity is too great for him. Candidate passage references for later asserted linking only: John 15:26, John 16:7, John 20:21-23, Acts 2:33, Romans 5:5, Romans 8:9, Galatians 4:6.",
+    "historicalContext": "c. AD 399-422 (Book XV late in the range)",
+    "id": "augustine-john-20-21-23-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-augustine); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "john-20-21-23",
+    "quotation": {
+      "edition": "Augustine, On the Trinity (De Trinitate), Book XV, ch. 17, section 29, trans. Arthur West Haddan, revised by William G. T. Shedd, in Nicene and Post-Nicene Fathers, First Series, vol. 3, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "On the Trinity, Book XV, ch. 17, section 29",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "God the Father alone is He from whom the Word is born, and from whom the Holy Spirit principally proceeds.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Augustine's Gift, Love, and principally-proceeds account is his early fifth-century Western formulation, not a statement of any single biblical text (A); sending in time and proceeding eternally are distinguished in his argument and must stay distinguished in the record. (D) The filioque as a creedal addition (Toledo 589 and after), Photius's response, and later scholastic spiration doctrine are dated formulations: Augustine is their labelled seed, not their author, and neither side may quote him as if he had settled the later controversy in its later terms. Asserted passageIds: john-15-26, john-20-21-23; candidate-only: john-16-7, rom-8-9, gal-4-6; candidate references with no frozen id: Acts 2:33; Romans 5:5.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-john-20-21-23-001-001"
+    ],
+    "workId": "augustine-de-trinitate"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": "John of Damascus, An Exact Exposition of the Orthodox Faith, Book I, ch. 8, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1899; public domain); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IX/John_of_Damascus/An_Exact_Exposition_of_the_Orthodox_Faith/Book_I/Chapter_8",
+    "explanation": "John's synthesis confesses one God made known in three perfect subsistences, Father, Son, and Holy Spirit, into whose name believers are baptized. The Father is beginning and cause of all, Father of the Only-begotten Son and Producer of the most Holy Spirit; the Son is derived from the Father by generation and the Spirit likewise from the Father not by generation but by procession, the two derivations simultaneous. The Spirit proceeds from the Father and rests in the Son, is named Spirit of the Son without being said to be from the Son, and possesses all the Father and Son possess save unbegottenness and generation. This is the classic Eastern formulation later cited against the filioque. Candidate passage references for later asserted linking only: Matthew 28:19, John 15:26, Romans 8:9, Galatians 4:6, Philippians 1:19.",
+    "historicalContext": "AD 730-743",
+    "id": "pneumatology-john-of-damascus-matt-28-19-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-john-of-damascus); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "pneumatology-matt-28-19",
+    "quotation": {
+      "edition": "John of Damascus, An Exact Exposition of the Orthodox Faith, Book I, ch. 8, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1899; public domain); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IX/John_of_Damascus/An_Exact_Exposition_of_the_Orthodox_Faith/Book_I/Chapter_8",
+      "language": "English",
+      "location": "An Exact Exposition of the Orthodox Faith, Book I, ch. 8",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "But the Son is derived from the Father after the manner of generation, and the Holy Spirit likewise is derived from the Father, yet not after the manner of generation, but after that of procession.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) John's procession-from-the-Father, resting-in-the-Son synthesis is eighth-century Eastern formulation systematising the Cappadocians, not a statement of any single biblical text (A). (D) The later Byzantine anti-filioque controversial literature, Photius included, and the Latin scholastic response are dated developments; John's Spirit-of-the-Son language must not be renamed as either side's later doctrine without dating. Asserted passageIds: matt-28-19, rom-8-9; candidate-only: john-15-26, gal-4-6; candidate references with no frozen id: Philippians 1:19.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-pneumatology-john-of-damascus-matt-28-19-001-001"
+    ],
+    "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": "John of Damascus, An Exact Exposition of the Orthodox Faith, Book I, ch. 8, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1899; public domain); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IX/John_of_Damascus/An_Exact_Exposition_of_the_Orthodox_Faith/Book_I/Chapter_8",
+    "explanation": "John's synthesis confesses one God made known in three perfect subsistences, Father, Son, and Holy Spirit, into whose name believers are baptized. The Father is beginning and cause of all, Father of the Only-begotten Son and Producer of the most Holy Spirit; the Son is derived from the Father by generation and the Spirit likewise from the Father not by generation but by procession, the two derivations simultaneous. The Spirit proceeds from the Father and rests in the Son, is named Spirit of the Son without being said to be from the Son, and possesses all the Father and Son possess save unbegottenness and generation. This is the classic Eastern formulation later cited against the filioque. Candidate passage references for later asserted linking only: Matthew 28:19, John 15:26, Romans 8:9, Galatians 4:6, Philippians 1:19.",
+    "historicalContext": "AD 730-743",
+    "id": "pneumatology-john-of-damascus-rom-8-9-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-john-of-damascus); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "pneumatology-rom-8-9",
+    "quotation": {
+      "edition": "John of Damascus, An Exact Exposition of the Orthodox Faith, Book I, ch. 8, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1899; public domain); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IX/John_of_Damascus/An_Exact_Exposition_of_the_Orthodox_Faith/Book_I/Chapter_8",
+      "language": "English",
+      "location": "An Exact Exposition of the Orthodox Faith, Book I, ch. 8",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "But the Son is derived from the Father after the manner of generation, and the Holy Spirit likewise is derived from the Father, yet not after the manner of generation, but after that of procession.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) John's procession-from-the-Father, resting-in-the-Son synthesis is eighth-century Eastern formulation systematising the Cappadocians, not a statement of any single biblical text (A). (D) The later Byzantine anti-filioque controversial literature, Photius included, and the Latin scholastic response are dated developments; John's Spirit-of-the-Son language must not be renamed as either side's later doctrine without dating. Asserted passageIds: matt-28-19, rom-8-9; candidate-only: john-15-26, gal-4-6; candidate references with no frozen id: Philippians 1:19.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-pneumatology-john-of-damascus-rom-8-9-001-001"
+    ],
+    "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "photius-of-constantinople",
+    "citation": null,
+    "explanation": "Dating flag: Photius's 867 encyclical first charged the Latin filioque addition; the Mystagogy treatise itself is later, c. AD 884-886, after his restoration, and must not be dated to 867. Photius argues from the Lord's own saying that the Spirit proceeds from the Father: as the Son is begotten of the Father alone, so the Spirit proceeds from one and the same cause, and procession from the Son as well would divide the Spirit between two causes, imply a further hypostasis proceeding from the Spirit, and confuse the hypostatic properties of begetting and procession. Spirit of the Son texts, in his reading, name the Spirit's consubstantial relation and gifts, not a second causal origin, and he appeals to earlier fathers and Roman popes as witnesses. The Latin counter-position is recorded in its own terms in the Anselm and Aquinas entries, not adjudicated here. Candidate passage references for later asserted linking only: John 15:26, John 16:14-15, Romans 8:9, Galatians 4:6.",
+    "historicalContext": "c. AD 884-886 (867 encyclical separate)",
+    "id": "photius-of-constantinople-john-15-26-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-photius-of-constantinople); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "pneumatology-john-15-26",
+    "quotation": {
+      "edition": "Photius of Constantinople, The Mystagogy of the Holy Spirit, Greek text ed. Joseph Hergenrother (Regensburg, 1857), reprinted in Patrologia Graeca, vol. 102, cols. 279-400, ed. J.-P. Migne (Paris, 1860; public domain). No public-domain English translation verified this batch: circulating English renderings are modern (Holy Transfiguration Monastery, 1983; Joseph P. Farrell, 1987, in copyright), so quote is null and the entry is own-words summary only.",
+      "language": null,
+      "location": "The Mystagogy of the Holy Spirit, sections 1-4 (summary only; no verified public-domain English quotation)",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Dating flag: Photius's 867 encyclical first charged the Latin filioque addition; the Mystagogy treatise itself is later, c. AD 884-886, after his restoration, and must not be dated to 867. Photius argues from the Lord's own saying that the Spirit proceeds from the Father: as the Son is begotten of the Father alone, so the Spirit proceeds from one and the same cause, and procession from the Son as well would divide the Spirit between two causes, imply a further hypostasis proceeding from the Spirit, and confuse the hypostatic properties of begetting and procession. Spirit of the Son texts, in his reading, name the Spirit's consubstantial relation and gifts, not a second causal origin, and he appeals to earlier fathers and Roman popes as witnesses. The Latin counter-position is recorded in its own terms in the Anselm and Aquinas entries, not adjudicated here. Candidate passage references for later asserted linking only: John 15:26, John 16:14-15, Romans 8:9, Galatians 4:6.",
+      "text": null,
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Photius's one-cause argument is ninth-century Byzantine controversial formulation, stated in his own terms, not a statement of any single biblical text (A) and not adjudicated here. (D) The 1054 schism, Florence 1439, and modern ecumenical procession statements are dated developments; Photius must not be described as teaching a modern denominational position, nor his opponents in his polemical shorthand. Quote-null sustained: no public-domain English translation was verified, and modern translation wording is not lifted. Asserted passageIds: john-15-26; candidate-only: john-16-13-15, rom-8-9, gal-4-6.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-photius-of-constantinople-john-15-26-001-001"
+    ],
+    "workId": "photius-mystagogy-of-the-holy-spirit"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "anselm-of-canterbury",
+    "citation": null,
+    "explanation": "Reserve note from the proposal: Anselm is retained in the fathers set under the approved defaults rather than moved to the councils lane. Having argued the Western case at Bari in 1098, he opens by stating the dispute plainly: that the Holy Spirit proceeds from the Son, as the Latins confess, is denied by the Greeks. From premises he says both sides share, that God is Father, Son, and Holy Spirit, that the Son exists from the Father by being begotten and the Spirit from the Father by proceeding, and that the Spirit is the spirit of the Father and of the Son, he argues by relational necessity that the Spirit proceeds from the Son also, while distinguishing procession as eternal existence from the Spirit's temporal being given or sent. The Greek counter-position is recorded in its own terms in the Photius entry. Candidate passage references for later asserted linking only: John 15:26, John 16:14-15, Romans 8:9, Galatians 4:6.",
+    "historicalContext": "AD 1098-1102",
+    "id": "anselm-of-canterbury-gal-4-6-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-anselm-of-canterbury); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "gal-4-6",
+    "quotation": {
+      "edition": "Anselm of Canterbury, On the Procession of the Holy Spirit (De Processione Spiritus Sancti), ch. 1, Latin text in Patrologia Latina, vol. 158, ed. J.-P. Migne (Paris, 1853; public domain). No public-domain English translation verified this batch: the Deane translation (1903) does not include this treatise, and circulating English renderings are modern (Hopkins and Richardson, in copyright), so quote is null and the entry is own-words summary only.",
+      "language": null,
+      "location": "On the Procession of the Holy Spirit, ch. 1 (summary only; no verified public-domain English quotation)",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Reserve note from the proposal: Anselm is retained in the fathers set under the approved defaults rather than moved to the councils lane. Having argued the Western case at Bari in 1098, he opens by stating the dispute plainly: that the Holy Spirit proceeds from the Son, as the Latins confess, is denied by the Greeks. From premises he says both sides share, that God is Father, Son, and Holy Spirit, that the Son exists from the Father by being begotten and the Spirit from the Father by proceeding, and that the Spirit is the spirit of the Father and of the Son, he argues by relational necessity that the Spirit proceeds from the Son also, while distinguishing procession as eternal existence from the Spirit's temporal being given or sent. The Greek counter-position is recorded in its own terms in the Photius entry. Candidate passage references for later asserted linking only: John 15:26, John 16:14-15, Romans 8:9, Galatians 4:6.",
+      "text": null,
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Anselm's relational-necessity argument is late eleventh-century Latin controversial formulation, not a statement of any single biblical text (A) and not adjudicated here; his eternal-procession versus temporal-mission distinction is stated as his own. (D) Aquinas's spiration doctrine, Florence 1439, and modern ecumenical statements are dated developments and must not be projected back onto Anselm. Quote-null sustained: no public-domain English translation of this treatise was verified, and modern translation wording is not lifted. Asserted passageIds: gal-4-6; candidate-only: john-15-26, john-16-13-15, rom-8-9.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-anselm-of-canterbury-gal-4-6-001-001"
+    ],
+    "workId": "anselm-of-canterbury-on-the-procession-of-the-holy-spirit"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae, Part I, question 36, article 2, trans. Fathers of the English Dominican Province (London: R. and T. Washbourne, 1911-1925; public domain); https://www.newadvent.org/summa/1036.htm",
+    "explanation": "Later-formulation label: Aquinas systematises the Latin doctrine in questions 36-38 on the person, name, procession, love, and gift of the Holy Ghost. The Spirit proceeds by way of the will as Love, as the Son proceeds by way of intellect as Word, and love must proceed from a word, so the Holy Ghost proceeds from the Son; otherwise, since divine persons are distinguished only by relations of origin, the Son and the Spirit could not be personally distinguished. Father and Son are one principle of the Spirit, who proceeds from the Father through the Son. He states the Greek objections fairly, including the Constantinopolitan creed's from the Father and John of Damascus's refusal to say the Spirit is from the Son, and answers them within his relational scheme. Candidate passage references for later asserted linking only: John 15:26, Romans 5:5, Romans 8:9, Galatians 4:6.",
+    "historicalContext": "AD 1265-1274",
+    "id": "pneumatology-thomas-aquinas-john-15-26-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-thomas-aquinas); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "pneumatology-john-15-26",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae, Part I, question 36, article 2, trans. Fathers of the English Dominican Province (London: R. and T. Washbourne, 1911-1925; public domain); https://www.newadvent.org/summa/1036.htm",
+      "language": "English",
+      "location": "Summa Theologiae, Part I, question 36, article 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Therefore we must conclude that it is necessary to say that either the Son is from the Holy Ghost; which no one says; or that the Holy Ghost is from the Son, as we confess.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Aquinas's Word-and-Love processions and one-principle spiration doctrine are thirteenth-century scholastic formulation, expressly labelled later formulation (D) relative to the biblical texts and the fathers above, not a statement of any single biblical text (A) and not adjudicated against the Eastern entries here. His scheme must not be projected back onto Augustine, John of Damascus, or Photius, whose own terms are recorded separately. Asserted passageIds: john-15-26; candidate-only: rom-8-9, gal-4-6; candidate references with no frozen id: Romans 5:5.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-pneumatology-thomas-aquinas-john-15-26-001-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": "John Calvin, Institutes of the Christian Religion, Book III, ch. 1, section 1, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.v.ii.html",
+    "explanation": "Later-formulation label: Calvin treats the Spirit's eternal deity and essence in Book I, ch. 13, confessing him true God with Father and Son against anti-Trinitarian opponents, and then opens Book III with the secret operation of the Spirit: the blessings bestowed on the only-begotten Son benefit believers only as Christ becomes theirs and dwells in them, and the Holy Spirit is the bond by which Christ effectually binds them to himself. Christ came provided with the Spirit after a peculiar manner, the Spirit is the seed and root of heavenly life, is called Spirit of the Father and Spirit of the Son, and under his titles, Spirit of adoption, earnest and seal, water, oil, fire, and fountain, renews, sanctifies, and teaches inwardly, faith being his principal work. Candidate passage references for later asserted linking only: Romans 8:9-17, 1 Corinthians 12:13, Ephesians 1:13-14, Galatians 4:6, John 14:26.",
+    "historicalContext": "AD 1559",
+    "id": "john-calvin-rom-8-9-11-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-john-calvin); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "rom-8-9-11",
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion, Book III, ch. 1, section 1, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.v.ii.html",
+      "language": "English",
+      "location": "Institutes of the Christian Religion, Book III, ch. 1, section 1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The whole comes to this that the Holy Spirit is the bond by which Christ effectually binds us to himself.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Calvin's bond-of-union and secret-operation account is sixteenth-century Reformed formulation, expressly labelled later formulation (D) relative to the biblical texts, not a statement of any single biblical text (A). Later labels such as cessationism, the ordo salutis as a system, and later pneumatological movements are dated developments and must not be projected back onto Calvin, nor may his inward-teacher language be renamed as a later experiential doctrine without dating. Asserted passageIds: rom-8-9-11, rom-8-15-17, eph-1-13-14, gal-4-6, john-14-16-17-26; candidate-only: 1-cor-12-13.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-rom-8-9-11-001-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": "John Calvin, Institutes of the Christian Religion, Book III, ch. 1, section 1, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.v.ii.html",
+    "explanation": "Later-formulation label: Calvin treats the Spirit's eternal deity and essence in Book I, ch. 13, confessing him true God with Father and Son against anti-Trinitarian opponents, and then opens Book III with the secret operation of the Spirit: the blessings bestowed on the only-begotten Son benefit believers only as Christ becomes theirs and dwells in them, and the Holy Spirit is the bond by which Christ effectually binds them to himself. Christ came provided with the Spirit after a peculiar manner, the Spirit is the seed and root of heavenly life, is called Spirit of the Father and Spirit of the Son, and under his titles, Spirit of adoption, earnest and seal, water, oil, fire, and fountain, renews, sanctifies, and teaches inwardly, faith being his principal work. Candidate passage references for later asserted linking only: Romans 8:9-17, 1 Corinthians 12:13, Ephesians 1:13-14, Galatians 4:6, John 14:26.",
+    "historicalContext": "AD 1559",
+    "id": "john-calvin-rom-8-15-17-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-john-calvin); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "rom-8-15-17",
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion, Book III, ch. 1, section 1, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.v.ii.html",
+      "language": "English",
+      "location": "Institutes of the Christian Religion, Book III, ch. 1, section 1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The whole comes to this that the Holy Spirit is the bond by which Christ effectually binds us to himself.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Calvin's bond-of-union and secret-operation account is sixteenth-century Reformed formulation, expressly labelled later formulation (D) relative to the biblical texts, not a statement of any single biblical text (A). Later labels such as cessationism, the ordo salutis as a system, and later pneumatological movements are dated developments and must not be projected back onto Calvin, nor may his inward-teacher language be renamed as a later experiential doctrine without dating. Asserted passageIds: rom-8-9-11, rom-8-15-17, eph-1-13-14, gal-4-6, john-14-16-17-26; candidate-only: 1-cor-12-13.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-rom-8-15-17-001-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": "John Calvin, Institutes of the Christian Religion, Book III, ch. 1, section 1, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.v.ii.html",
+    "explanation": "Later-formulation label: Calvin treats the Spirit's eternal deity and essence in Book I, ch. 13, confessing him true God with Father and Son against anti-Trinitarian opponents, and then opens Book III with the secret operation of the Spirit: the blessings bestowed on the only-begotten Son benefit believers only as Christ becomes theirs and dwells in them, and the Holy Spirit is the bond by which Christ effectually binds them to himself. Christ came provided with the Spirit after a peculiar manner, the Spirit is the seed and root of heavenly life, is called Spirit of the Father and Spirit of the Son, and under his titles, Spirit of adoption, earnest and seal, water, oil, fire, and fountain, renews, sanctifies, and teaches inwardly, faith being his principal work. Candidate passage references for later asserted linking only: Romans 8:9-17, 1 Corinthians 12:13, Ephesians 1:13-14, Galatians 4:6, John 14:26.",
+    "historicalContext": "AD 1559",
+    "id": "john-calvin-eph-1-13-14-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-john-calvin); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "eph-1-13-14",
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion, Book III, ch. 1, section 1, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.v.ii.html",
+      "language": "English",
+      "location": "Institutes of the Christian Religion, Book III, ch. 1, section 1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The whole comes to this that the Holy Spirit is the bond by which Christ effectually binds us to himself.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Calvin's bond-of-union and secret-operation account is sixteenth-century Reformed formulation, expressly labelled later formulation (D) relative to the biblical texts, not a statement of any single biblical text (A). Later labels such as cessationism, the ordo salutis as a system, and later pneumatological movements are dated developments and must not be projected back onto Calvin, nor may his inward-teacher language be renamed as a later experiential doctrine without dating. Asserted passageIds: rom-8-9-11, rom-8-15-17, eph-1-13-14, gal-4-6, john-14-16-17-26; candidate-only: 1-cor-12-13.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-eph-1-13-14-001-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": "John Calvin, Institutes of the Christian Religion, Book III, ch. 1, section 1, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.v.ii.html",
+    "explanation": "Later-formulation label: Calvin treats the Spirit's eternal deity and essence in Book I, ch. 13, confessing him true God with Father and Son against anti-Trinitarian opponents, and then opens Book III with the secret operation of the Spirit: the blessings bestowed on the only-begotten Son benefit believers only as Christ becomes theirs and dwells in them, and the Holy Spirit is the bond by which Christ effectually binds them to himself. Christ came provided with the Spirit after a peculiar manner, the Spirit is the seed and root of heavenly life, is called Spirit of the Father and Spirit of the Son, and under his titles, Spirit of adoption, earnest and seal, water, oil, fire, and fountain, renews, sanctifies, and teaches inwardly, faith being his principal work. Candidate passage references for later asserted linking only: Romans 8:9-17, 1 Corinthians 12:13, Ephesians 1:13-14, Galatians 4:6, John 14:26.",
+    "historicalContext": "AD 1559",
+    "id": "john-calvin-gal-4-6-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-john-calvin); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "gal-4-6",
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion, Book III, ch. 1, section 1, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.v.ii.html",
+      "language": "English",
+      "location": "Institutes of the Christian Religion, Book III, ch. 1, section 1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The whole comes to this that the Holy Spirit is the bond by which Christ effectually binds us to himself.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Calvin's bond-of-union and secret-operation account is sixteenth-century Reformed formulation, expressly labelled later formulation (D) relative to the biblical texts, not a statement of any single biblical text (A). Later labels such as cessationism, the ordo salutis as a system, and later pneumatological movements are dated developments and must not be projected back onto Calvin, nor may his inward-teacher language be renamed as a later experiential doctrine without dating. Asserted passageIds: rom-8-9-11, rom-8-15-17, eph-1-13-14, gal-4-6, john-14-16-17-26; candidate-only: 1-cor-12-13.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-gal-4-6-001-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": "John Calvin, Institutes of the Christian Religion, Book III, ch. 1, section 1, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.v.ii.html",
+    "explanation": "Later-formulation label: Calvin treats the Spirit's eternal deity and essence in Book I, ch. 13, confessing him true God with Father and Son against anti-Trinitarian opponents, and then opens Book III with the secret operation of the Spirit: the blessings bestowed on the only-begotten Son benefit believers only as Christ becomes theirs and dwells in them, and the Holy Spirit is the bond by which Christ effectually binds them to himself. Christ came provided with the Spirit after a peculiar manner, the Spirit is the seed and root of heavenly life, is called Spirit of the Father and Spirit of the Son, and under his titles, Spirit of adoption, earnest and seal, water, oil, fire, and fountain, renews, sanctifies, and teaches inwardly, faith being his principal work. Candidate passage references for later asserted linking only: Romans 8:9-17, 1 Corinthians 12:13, Ephesians 1:13-14, Galatians 4:6, John 14:26.",
+    "historicalContext": "AD 1559",
+    "id": "john-calvin-john-14-16-17-26-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-john-calvin); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "john-14-16-17-26",
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion, Book III, ch. 1, section 1, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.v.ii.html",
+      "language": "English",
+      "location": "Institutes of the Christian Religion, Book III, ch. 1, section 1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The whole comes to this that the Holy Spirit is the bond by which Christ effectually binds us to himself.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Calvin's bond-of-union and secret-operation account is sixteenth-century Reformed formulation, expressly labelled later formulation (D) relative to the biblical texts, not a statement of any single biblical text (A). Later labels such as cessationism, the ordo salutis as a system, and later pneumatological movements are dated developments and must not be projected back onto Calvin, nor may his inward-teacher language be renamed as a later experiential doctrine without dating. Asserted passageIds: rom-8-9-11, rom-8-15-17, eph-1-13-14, gal-4-6, john-14-16-17-26; candidate-only: 1-cor-12-13.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-john-14-16-17-26-001-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-owen",
+    "citation": "John Owen, Pneumatologia, or, A Discourse Concerning the Holy Spirit, Book I, ch. 3 (London, 1674; public domain), text as in The Works of John Owen, vol. 3, ed. William H. Goold (Edinburgh: T. and T. Clark, 1851; public domain); https://ccel.org/ccel/owen/pneum.i.v.iii.html",
+    "explanation": "Later-formulation label: Owen's Puritan systematic treatise gives an account of the Spirit's name, nature, personality, operations, and effects in the old and new creation. Book I distinguishes the varied uses of ruach and pneuma, proves the Spirit a divine distinct person from the distinct actings ascribed to him, understanding, will, and power, against both those who granted his personality and denied his deity and the Socinians who denied his personality, and then treats his dispensation: given, sent, ministered, poured out, and put upon believers by the Father, proceeding, coming, falling, resting, and departing in his own application to his work, as author of prophecy, Scripture, regeneration, holiness, and the church's gifts and graces. Candidate passage references for later asserted linking only: Matthew 28:19, John 3:8, John 14:26, Acts 2:33, Romans 8:9-14, 1 Corinthians 12:11.",
+    "historicalContext": "AD 1674",
+    "id": "john-owen-matt-28-19-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-john-owen); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "pneumatology-matt-28-19",
+    "quotation": {
+      "edition": "John Owen, Pneumatologia, or, A Discourse Concerning the Holy Spirit, Book I, ch. 3 (London, 1674; public domain), text as in The Works of John Owen, vol. 3, ed. William H. Goold (Edinburgh: T. and T. Clark, 1851; public domain); https://ccel.org/ccel/owen/pneum.i.v.iii.html",
+      "language": "English",
+      "location": "Pneumatologia, Book I, ch. 3",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Can any man possibly, that gives credit to the testimony thus proposed in the Scripture, conceive any otherwise of this Spirit but as of a holy, wise, intelligent person?",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Owen's personality proofs and dispensation scheme are seventeenth-century Puritan systematic formulation, expressly labelled later formulation (D) relative to the biblical texts, not a statement of any single biblical text (A); his Socinian and Quaker opponents are recorded as he names them, not adjudicated here. Later cessationist and continuationist systems, and later holiness and Pentecostal formulations, are dated developments and must not be projected back onto Owen. Asserted passageIds: matt-28-19, john-3-3-8, 1-cor-12-4-6-11; candidate-only: john-14-16-17-26, rom-8-9-11, rom-8-12-14; candidate references with no frozen id: Acts 2:33.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-owen-matt-28-19-001-001"
+    ],
+    "workId": "john-owen-pneumatologia"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-owen",
+    "citation": "John Owen, Pneumatologia, or, A Discourse Concerning the Holy Spirit, Book I, ch. 3 (London, 1674; public domain), text as in The Works of John Owen, vol. 3, ed. William H. Goold (Edinburgh: T. and T. Clark, 1851; public domain); https://ccel.org/ccel/owen/pneum.i.v.iii.html",
+    "explanation": "Later-formulation label: Owen's Puritan systematic treatise gives an account of the Spirit's name, nature, personality, operations, and effects in the old and new creation. Book I distinguishes the varied uses of ruach and pneuma, proves the Spirit a divine distinct person from the distinct actings ascribed to him, understanding, will, and power, against both those who granted his personality and denied his deity and the Socinians who denied his personality, and then treats his dispensation: given, sent, ministered, poured out, and put upon believers by the Father, proceeding, coming, falling, resting, and departing in his own application to his work, as author of prophecy, Scripture, regeneration, holiness, and the church's gifts and graces. Candidate passage references for later asserted linking only: Matthew 28:19, John 3:8, John 14:26, Acts 2:33, Romans 8:9-14, 1 Corinthians 12:11.",
+    "historicalContext": "AD 1674",
+    "id": "john-owen-john-3-3-8-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-john-owen); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "pneumatology-john-3-3-8",
+    "quotation": {
+      "edition": "John Owen, Pneumatologia, or, A Discourse Concerning the Holy Spirit, Book I, ch. 3 (London, 1674; public domain), text as in The Works of John Owen, vol. 3, ed. William H. Goold (Edinburgh: T. and T. Clark, 1851; public domain); https://ccel.org/ccel/owen/pneum.i.v.iii.html",
+      "language": "English",
+      "location": "Pneumatologia, Book I, ch. 3",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Can any man possibly, that gives credit to the testimony thus proposed in the Scripture, conceive any otherwise of this Spirit but as of a holy, wise, intelligent person?",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Owen's personality proofs and dispensation scheme are seventeenth-century Puritan systematic formulation, expressly labelled later formulation (D) relative to the biblical texts, not a statement of any single biblical text (A); his Socinian and Quaker opponents are recorded as he names them, not adjudicated here. Later cessationist and continuationist systems, and later holiness and Pentecostal formulations, are dated developments and must not be projected back onto Owen. Asserted passageIds: matt-28-19, john-3-3-8, 1-cor-12-4-6-11; candidate-only: john-14-16-17-26, rom-8-9-11, rom-8-12-14; candidate references with no frozen id: Acts 2:33.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-owen-john-3-3-8-001-001"
+    ],
+    "workId": "john-owen-pneumatologia"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-owen",
+    "citation": "John Owen, Pneumatologia, or, A Discourse Concerning the Holy Spirit, Book I, ch. 3 (London, 1674; public domain), text as in The Works of John Owen, vol. 3, ed. William H. Goold (Edinburgh: T. and T. Clark, 1851; public domain); https://ccel.org/ccel/owen/pneum.i.v.iii.html",
+    "explanation": "Later-formulation label: Owen's Puritan systematic treatise gives an account of the Spirit's name, nature, personality, operations, and effects in the old and new creation. Book I distinguishes the varied uses of ruach and pneuma, proves the Spirit a divine distinct person from the distinct actings ascribed to him, understanding, will, and power, against both those who granted his personality and denied his deity and the Socinians who denied his personality, and then treats his dispensation: given, sent, ministered, poured out, and put upon believers by the Father, proceeding, coming, falling, resting, and departing in his own application to his work, as author of prophecy, Scripture, regeneration, holiness, and the church's gifts and graces. Candidate passage references for later asserted linking only: Matthew 28:19, John 3:8, John 14:26, Acts 2:33, Romans 8:9-14, 1 Corinthians 12:11.",
+    "historicalContext": "AD 1674",
+    "id": "john-owen-1-cor-12-4-6-11-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry pneumatology-fathers-john-owen); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "1-cor-12-4-6-11",
+    "quotation": {
+      "edition": "John Owen, Pneumatologia, or, A Discourse Concerning the Holy Spirit, Book I, ch. 3 (London, 1674; public domain), text as in The Works of John Owen, vol. 3, ed. William H. Goold (Edinburgh: T. and T. Clark, 1851; public domain); https://ccel.org/ccel/owen/pneum.i.v.iii.html",
+      "language": "English",
+      "location": "Pneumatologia, Book I, ch. 3",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Can any man possibly, that gives credit to the testimony thus proposed in the Scripture, conceive any otherwise of this Spirit but as of a holy, wise, intelligent person?",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Owen's personality proofs and dispensation scheme are seventeenth-century Puritan systematic formulation, expressly labelled later formulation (D) relative to the biblical texts, not a statement of any single biblical text (A); his Socinian and Quaker opponents are recorded as he names them, not adjudicated here. Later cessationist and continuationist systems, and later holiness and Pentecostal formulations, are dated developments and must not be projected back onto Owen. Asserted passageIds: matt-28-19, john-3-3-8, 1-cor-12-4-6-11; candidate-only: john-14-16-17-26, rom-8-9-11, rom-8-12-14; candidate references with no frozen id: Acts 2:33.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-owen-1-cor-12-4-6-11-001-001"
+    ],
+    "workId": "john-owen-pneumatologia"
+  }
+]

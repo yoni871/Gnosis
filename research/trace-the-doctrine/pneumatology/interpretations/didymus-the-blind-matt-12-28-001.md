@@ -1,0 +1,7 @@
+# didymus-the-blind-matt-12-28-001
+
+Status: editorially-approved. Passage-linked interpretation for matt-12-28.
+
+Transmission flag: Didymus's Greek treatise is lost and the work survives only in Jerome's Latin translation, begun at Rome and finished at Bethlehem, so every claim is Jerome-mediated and the dating of the Greek within the Spirit controversies is approximate. Didymus argues the name Holy Spirit manifests an essence associated with Father and Son and entirely separate from creatures, corporeal and invisible alike; the Spirit gives sanctification, wisdom, knowledge, and every good gift rather than receiving them, is the seal and finger of God, and is of the same nature and substance as Father and Son, so that the Trinity is united by unity of substance. Reserve note from the proposal: this entry is retained under the approved defaults, and is the first candidate for review if Cappadocian coverage is judged sufficient. Candidate passage references for later asserted linking only: Matthew 12:28, Luke 11:20, John 16:13-15, 1 Corinthians 12:4-11, Ephesians 4:30.
+
+Citation: Didymus the Blind, On the Holy Spirit, Greek original lost, surviving in Jerome's Latin translation, text in Patrologia Latina, vol. 23, ed. J.-P. Migne (Paris, 1845; public domain). No public-domain English translation verified this batch: the work was first translated into English in the twenty-first century (DelCogliano, Radde-Gallwitz, and Ayres, 2011, in copyright), so quote is null and the entry is own-words summary only.
