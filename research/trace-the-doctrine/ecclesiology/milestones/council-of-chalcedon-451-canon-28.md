@@ -1,0 +1,7 @@
+# Council of Chalcedon (451), Canon 28 — Constantinople Ranked Next after Rome
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(D) Canon 28 formulated a rank-order of sees on a political rationale: following Constantinople I (381) Canon 3, it granted the throne of Constantinople, New Rome, privileges equal to Old Rome because both were imperial cities, ranking Constantinople next after Rome and assigning it ordination of metropolitans in the Pontic, Asian, and Thracian dioceses. It did not decide the Definition of Faith's Christology (Christology council-of-chalcedon-451), a doctrine of universal jurisdiction for either see in later form, or the filioque. Dissenting party: Leo I and his legates, who protested that the canon violated Nicaea's ordering (Canon VI) and exalted a see by civic status rather than apostolic foundation; Leo accepted Chalcedon's Definition while rejecting Canon 28, and Rome did not recognize the canon for centuries, while the East received it — both receptions are recorded, neither adjudicated. Boundary: recorded for order and primacy (E7/E8); Leo's Tome as Christology is cross-referenced, not duplicated.
+
+Citation: Canon 28 of Chalcedon (451), trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900); and Leo I, Letters 104-106 (rejection of Canon 28). Scope proposal §6.2 item 5.

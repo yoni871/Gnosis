@@ -1,0 +1,7 @@
+# Council of Nicaea (325), Canons — Episcopal Order and Ancient Customs
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(D) Nicaea's canons formulated an ordered, provincial episcopate: bishops ordained with the participation of the province's bishops and ratified by the metropolitan (Canon IV), provincial synods twice yearly (Canon V), and — in the displayed Canon VI — the ancient customs of Alexandria, Rome, and Antioch recognized as jurisdictional precedents rather than created by the council. The canons also regulated clergy discipline and the readmission of lapsed and schismatic clergy. They did not decide a universal papal jurisdiction in later form, the threefold order's theological necessity in later terms, or the creed's Christology (Trinity/Christology nodes). Dissenting party: none named in Canon VI; the canons' opponents in practice were clergy ordained or acting outside provincial order (cf. Canon VIII on Cathar/Novatian clergy, Canon XVI on wandering clergy), whose rigorist or irregular claims the canons regularize rather than merely condemn. Boundary: recorded for ministry, office, and order (E7/E8); the 325 creed element is Trinity council-of-nicaea-325 / Christology council-of-nicaea-325-christology — distinct record, display dedupe is coordinator's decision, never show the creed text for this canons node.
+
+Citation: Canons of Nicaea (325), Canon VI, trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900).

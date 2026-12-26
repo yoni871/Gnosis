@@ -215,21 +215,42 @@ describe("TraceTheDoctrineStudyPage", () => {
         expect(screen.getByRole("button", { name: /^Passage:/ })).toBeInTheDocument();
     });
 
-    it("renders Ecclesiology honest empty state with E1-E10 category dropdown, no demo leak", async () => {
+    it("renders Ecclesiology content with E1-E10 category dropdown and both timeline sets", async () => {
         const user = userEvent.setup();
         renderAt("/trace-the-doctrine/ecclesiology");
         expect(screen.getByRole("heading", { level: 1, name: "The Church (Ecclesiology)" })).toBeInTheDocument();
-        expect(screen.getByText(/No published passages in this category yet/)).toBeInTheDocument();
         const select = screen.getByLabelText("Category");
-        expect(screen.getByRole("option", { name: /E1 · God's people/ })).toBeInTheDocument();
-        expect(screen.getByRole("option", { name: /E10 · Church, kingdom/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /E1 · God's people: Israel and the church/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /E6 · Baptism and the Lord's Supper/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /E10 · Church, kingdom, and the age to come/ })).toBeInTheDocument();
         await user.selectOptions(select, "e6");
         expect(select).toHaveValue("e6");
-        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
+        expect(screen.getByRole("heading", { name: "Matthew 3:13-17" })).toBeInTheDocument();
+        expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
         expect(screen.queryByText(/Demonstration data/)).toBeNull();
-        expect(screen.queryByText(/Justin Martyr/)).toBeNull();
-        expect(screen.queryByText(/Irenaeus/)).toBeNull();
-        expect(screen.queryByText(/Pelagian/)).toBeNull();
+        // Fathers timeline opens on the Didache with its packet date
+        // label; passage links are not asserted, so no key-passage chips.
+        expect(screen.getByRole("heading", { name: "Didache Anonymous" })).toBeInTheDocument();
+        expect(screen.getAllByText("c. AD 100 (date disputed)").length).toBeGreaterThanOrEqual(1);
+        expect(screen.queryByText("Key passages")).toBeNull();
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.getAllByText(/Jerusalem Council/).length).toBeGreaterThan(0);
+    });
+
+    it("Ecclesiology category counts match the frozen 80 (E1 9, E6 9, E7 10, E10 7)", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/ecclesiology");
+        const select = screen.getByLabelText("Category");
+        for (const [category, count] of [["e1", 9], ["e6", 9], ["e7", 10], ["e10", 7]]) {
+            await user.selectOptions(select, category);
+            const trigger = screen.getByRole("button", { name: /^Passage:/ });
+            await user.click(trigger);
+            const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+            expect(options).toHaveLength(count);
+            await user.click(options[0]);
+        }
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {

@@ -1,0 +1,7 @@
+# ecclesiology-fathers-leo-i
+
+Status: editorially-approved. Fathers & Interpretations timeline entry, AD 443 (Sermon 3; Tome AD 449 read with it).
+
+Leo's Tome of 449, received at Chalcedon in 451, is carried in the Christology timeline for its two-natures confession; this record carries the ecclesiological element of his pontificate: in his anniversary sermons Leo presents Peter's work as still carried out by his successors, Peter persevering in the strength of the rock and not abandoning the helm of the church, the care of all the shepherds abiding in the Roman bishop as Peter's heir, so that what is rightly decreed is of Peter's work and merits. Eastern reception is recorded fairly: Chalcedon received the Tome while also passing canon 28 on Constantinople's rank, which Leo rejected, and later Orthodox readings of Petrine primacy differ from Leo's. The quoted anniversary sermon (Sermon 3) is dated AD 443; the Tome read with it is AD 449, and Leo died in 461. Candidate passage references for later asserted linking only: Matthew 16:13-20, Luke 22:31-32, John 21:15-19.
+
+Citation: Leo I (Leo the Great), Sermon 3, On His Birthday III, section 3, trans. Charles Lett Feltoe, in Nicene and Post-Nicene Fathers, Second Series, vol. 12, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1895; public domain), read with Letter 28, the Tome to Flavian (AD 449); https://www.newadvent.org/fathers/360303.htm
