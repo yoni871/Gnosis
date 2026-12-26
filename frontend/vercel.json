@@ -2259,6 +2259,41 @@
       "source": "/biblical-history/1-corinthians",
       "destination": "/biblical-history/1-corinthians-perfectly-joined-together",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-corinthians/2-corinthians-are-they-ministers-of-christ-i-am-more",
+      "destination": "/biblical-history/2-corinthians-are-they-ministers-of-christ-i-am-more",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-corinthians/2-corinthians-god-loveth-a-cheerful-giver",
+      "destination": "/biblical-history/2-corinthians-god-loveth-a-cheerful-giver",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-corinthians/2-corinthians-godly-sorrow-worketh-repentance",
+      "destination": "/biblical-history/2-corinthians-godly-sorrow-worketh-repentance",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-corinthians/2-corinthians-my-grace-is-sufficient-for-thee",
+      "destination": "/biblical-history/2-corinthians-my-grace-is-sufficient-for-thee",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-corinthians/2-corinthians-the-god-of-all-comfort",
+      "destination": "/biblical-history/2-corinthians-the-god-of-all-comfort",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-corinthians/2-corinthians-we-are-ambassadors-for-christ",
+      "destination": "/biblical-history/2-corinthians-we-are-ambassadors-for-christ",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-corinthians",
+      "destination": "/biblical-history/2-corinthians-the-god-of-all-comfort",
+      "permanent": true
     }
   ],
   "rewrites": [
