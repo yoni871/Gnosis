@@ -167,7 +167,15 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
         // Node label only: the full title (with its date parenthetical
         // and subtitle) renders in the body panels; the strip shows the
         // short name so the last node is not clipped by the axis arrow.
-        figure: { name: milestone.title.split(/\s+—\s+/)[0].replace(/\s*\([^)]*\)\s*$/, "") },
+        // Drop the em-dash subtitle, any ", Chapter …" suffix, and a
+        // trailing date parenthetical, so every doctrine's Westminster
+        // node reads the same short form ("Westminster Confession" /
+        // "Westminster Confession of Faith") instead of carrying its
+        // chapter locator into the strip.
+        figure: { name: milestone.title
+            .split(/\s+—\s+/)[0]
+            .replace(/,\s*Chapter\b.*$/, "")
+            .replace(/\s*\([^)]*\)\s*$/, "") },
         work: { date: milestone.date },
     }));
     const isCouncilMode = timelineMode === "councils";
