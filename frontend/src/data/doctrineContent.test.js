@@ -510,10 +510,15 @@ describe("doctrine content multi-doctrine pipeline", () => {
         for (const name of ["passages", "interpretations", "milestones", "verification-records"]) {
             writeFileSync(path.join(researchDir, "christology", `${name}.json`), "[]");
         }
+        // Fourth doctrine tree: empty records (ecclesiology scaffold shape).
+        mkdirSync(path.join(researchDir, "ecclesiology"), { recursive: true });
+        for (const name of ["passages", "interpretations", "milestones", "verification-records"]) {
+            writeFileSync(path.join(researchDir, "ecclesiology", `${name}.json`), "[]");
+        }
         const results = generateAllDoctrineContent({
-            researchDir, outputDir, doctrines: ["trinity", "salvation", "christology"],
+            researchDir, outputDir, doctrines: ["trinity", "salvation", "christology", "ecclesiology"],
         });
-        expect(results.map((r) => r.doctrine)).toEqual(["trinity", "salvation", "christology"]);
+        expect(results.map((r) => r.doctrine)).toEqual(["trinity", "salvation", "christology", "ecclesiology"]);
         expect(existsSync(path.join(outputDir, "trinity.json"))).toBe(true);
         expect(existsSync(path.join(outputDir, "salvation.json"))).toBe(true);
         expect(existsSync(path.join(outputDir, "christology.json"))).toBe(true);
@@ -525,8 +530,12 @@ describe("doctrine content multi-doctrine pipeline", () => {
         expect(salvation.published.passages).toEqual([]);
         // Trinity output unchanged by the second doctrine's generation.
         expect(generatedStudy(outputDir).published.passages.map((p) => p.id)).toEqual(["synth-gen-1-26"]);
+        expect(existsSync(path.join(outputDir, "ecclesiology.json"))).toBe(true);
+        const ecclesiology = JSON.parse(readFileSync(path.join(outputDir, "ecclesiology.json"), "utf8"));
+        expect(ecclesiology.doctrine).toBe("ecclesiology");
+        expect(ecclesiology.published.passages).toEqual([]);
         const gate = checkAllDoctrineGates({
-            researchDir, generatedDir: outputDir, doctrines: ["trinity", "salvation", "christology"],
+            researchDir, generatedDir: outputDir, doctrines: ["trinity", "salvation", "christology", "ecclesiology"],
         });
         expect(gate.failures).toEqual([]);
     });

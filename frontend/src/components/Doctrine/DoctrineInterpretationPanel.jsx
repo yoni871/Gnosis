@@ -41,7 +41,9 @@ export default function DoctrineInterpretationPanel({ interpretation, figure, wo
     // as such everywhere; research data passed the §10 publication gate
     // and is labeled verified research. The default keeps every
     // existing rendering — and every existing test — unchanged.
-    const isResearch = dataSource === "research";
+    // "empty" (preview scaffold, nothing publishable yet) is honest
+    // research state, never demonstration data.
+    const isResearch = dataSource === "research" || dataSource === "empty";
     const sourceNotice = isResearch ? RESEARCH_NOTICE : DEMONSTRATION_NOTICE;
 
     // A new theologian starts with the quotation collapsed, even if

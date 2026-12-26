@@ -27,8 +27,8 @@ function renderAt(path) {
 }
 
 describe("doctrine registry", () => {
-    it("study ids are trinity + salvation + christology, in registry order", () => {
-        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology"]);
+    it("study ids are trinity + salvation + christology + ecclesiology, in registry order", () => {
+        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology"]);
         expect(DOCTRINES.find((d) => d.id === "salvation").categories).toHaveLength(10);
         const christology = DOCTRINES.find((d) => d.id === "christology");
         expect(christology.numeral).toBe("VII");
@@ -42,6 +42,17 @@ describe("doctrine registry", () => {
         expect(incarnation.status).toBe("planned");
         expect(searchDoctrines("soteriology").map((d) => d.id)).toEqual(["salvation"]);
         expect(searchDoctrines("christology").map((d) => d.id)).toEqual(["christology"]);
+            const ecclesiology = DOCTRINES.find((d) => d.id === "ecclesiology");
+        expect(ecclesiology.numeral).toBe("VIII");
+        expect(ecclesiology.status).toBe("preview");
+        expect(ecclesiology.categories).toHaveLength(10);
+        expect(ecclesiology.categories[0]).toEqual({ id: "e1", label: "E1 · God's people: Israel and the church" });
+        expect(ecclesiology.categories[9].id).toBe("e10");
+        // The Church V remains planned, separate from Ecclesiology.
+        const church = DOCTRINES.find((d) => d.id === "church");
+        expect(church.numeral).toBe("V");
+        expect(church.status).toBe("planned");
+        expect(searchDoctrines("ecclesiology").map((d) => d.id)).toEqual(["ecclesiology"]);
     });
 });
 
@@ -202,6 +213,23 @@ describe("TraceTheDoctrineStudyPage", () => {
         // Verse selector also present in council mode.
         await user.selectOptions(screen.getByLabelText("Timeline"), "councils");
         expect(screen.getByRole("button", { name: /^Passage:/ })).toBeInTheDocument();
+    });
+
+    it("renders Ecclesiology honest empty state with E1-E10 category dropdown, no demo leak", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/ecclesiology");
+        expect(screen.getByRole("heading", { level: 1, name: "The Church (Ecclesiology)" })).toBeInTheDocument();
+        expect(screen.getByText(/No published passages in this category yet/)).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: /E1 · God's people/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /E10 · Church, kingdom/ })).toBeInTheDocument();
+        await user.selectOptions(select, "e6");
+        expect(select).toHaveValue("e6");
+        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
+        expect(screen.queryByText(/Demonstration data/)).toBeNull();
+        expect(screen.queryByText(/Justin Martyr/)).toBeNull();
+        expect(screen.queryByText(/Irenaeus/)).toBeNull();
+        expect(screen.queryByText(/Pelagian/)).toBeNull();
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {
