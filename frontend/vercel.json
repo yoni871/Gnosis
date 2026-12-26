@@ -2199,6 +2199,66 @@
       "source": "/biblical-history/romans",
       "destination": "/biblical-history/romans-not-ashamed-of-the-gospel",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-corinthians/1-corinthians-by-the-grace-of-god-i-am-what-i-am",
+      "destination": "/biblical-history/1-corinthians-by-the-grace-of-god-i-am-what-i-am",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-corinthians/1-corinthians-flee-from-idolatry",
+      "destination": "/biblical-history/1-corinthians-flee-from-idolatry",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-corinthians/1-corinthians-knowledge-puffeth-up",
+      "destination": "/biblical-history/1-corinthians-knowledge-puffeth-up",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-corinthians/1-corinthians-let-all-things-be-done-decently-and-in-order",
+      "destination": "/biblical-history/1-corinthians-let-all-things-be-done-decently-and-in-order",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-corinthians/1-corinthians-now-concerning-spiritual-gifts",
+      "destination": "/biblical-history/1-corinthians-now-concerning-spiritual-gifts",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-corinthians/1-corinthians-now-concerning-the-things-whereof-ye-wrote",
+      "destination": "/biblical-history/1-corinthians-now-concerning-the-things-whereof-ye-wrote",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-corinthians/1-corinthians-perfectly-joined-together",
+      "destination": "/biblical-history/1-corinthians-perfectly-joined-together",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-corinthians/1-corinthians-the-collection-for-the-saints",
+      "destination": "/biblical-history/1-corinthians-the-collection-for-the-saints",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-corinthians/1-corinthians-the-wisdom-of-god-in-a-mystery",
+      "destination": "/biblical-history/1-corinthians-the-wisdom-of-god-in-a-mystery",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-corinthians/1-corinthians-this-cup-is-the-new-testament",
+      "destination": "/biblical-history/1-corinthians-this-cup-is-the-new-testament",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-corinthians/1-corinthians-your-body-is-the-temple",
+      "destination": "/biblical-history/1-corinthians-your-body-is-the-temple",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-corinthians",
+      "destination": "/biblical-history/1-corinthians-perfectly-joined-together",
+      "permanent": true
     }
   ],
   "rewrites": [
