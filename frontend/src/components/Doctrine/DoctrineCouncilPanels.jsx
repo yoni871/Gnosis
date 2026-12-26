@@ -36,21 +36,12 @@ export function DoctrineCouncilPrimaryPanel({ milestone }) {
             <div className="doctrine-council-body">
                 {primaryText ? (
                     <figure className="doctrine-council-primary-text">
-                        {primaryText.displayMode === "summary-only" ? (
-                            <p className="doctrine-council-summary">
-                                <span>Summary — no primary text displayed: </span>
-                                {primaryText.summary}
-                            </p>
-                        ) : (
+                        {primaryText.displayMode === "quote" && primaryText.text ? (
                             <blockquote>
                                 <p>{primaryText.text}</p>
                             </blockquote>
-                        )}
-                        {primaryText.displayMode === "paraphrase" && primaryText.summary && (
-                            <p className="doctrine-council-gloss">
-                                <span>Editorial paraphrase: </span>
-                                {primaryText.summary}
-                            </p>
+                        ) : (
+                            <p className="doctrine-council-summary">{primaryText.summary}</p>
                         )}
                         {primaryText.gloss && (
                             <p className="doctrine-council-gloss">
@@ -59,9 +50,9 @@ export function DoctrineCouncilPrimaryPanel({ milestone }) {
                             </p>
                         )}
                         <figcaption>
-                            <span>{primaryText.edition}</span>
+                            <span>{[primaryText.edition, primaryText.citation].filter((v,i,a)=>v && a.indexOf(v)===i).join(" · ")}</span>
                             {primaryText.language && <span> · {primaryText.language}</span>}
-                            {primaryText.publicDomainBasis && (
+                            {primaryText.displayMode === "quote" && primaryText.publicDomainBasis && (
                                 <span> · Public domain: {primaryText.publicDomainBasis}</span>
                             )}
                         </figcaption>
@@ -77,7 +68,7 @@ export function DoctrineCouncilPrimaryPanel({ milestone }) {
     );
 }
 
-export function DoctrineCouncilExplanationPanel({ milestone }) {
+export function DoctrineCouncilExplanationPanel({ milestone, onSelectPassage = null }) {
     if (!milestone) {
         return (
             <section className="doctrine-interpretation-panel doctrine-council-panel" aria-label="Council explanation">
@@ -115,7 +106,11 @@ export function DoctrineCouncilExplanationPanel({ milestone }) {
                     <h3>Key passages</h3>
                     <ul>
                         {milestone.keyPassages.map((passage) => (
-                            <li key={passage.id}>{passage.label}</li>
+                            <li key={passage.id}>
+                                {onSelectPassage ? (
+                                    <button type="button" className="doctrine-key-passage-chip" onClick={() => onSelectPassage(passage.id)}>{passage.label}</button>
+                                ) : passage.label}
+                            </li>
                         ))}
                     </ul>
                 </div>

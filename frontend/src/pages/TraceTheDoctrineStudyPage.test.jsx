@@ -58,7 +58,7 @@ describe("TraceTheDoctrineStudyPage", () => {
         expect(select).toHaveValue("s6");
         expect(screen.getByRole("heading", { name: "Genesis 15:6" })).toBeInTheDocument();
         expect(screen.queryByText(/Demonstration data/)).toBeNull();
-        expect(screen.getByText(/Irenaeus/)).toBeInTheDocument();
+        expect(screen.getByRole("heading", { name: "Thomas Aquinas" })).toBeInTheDocument();
         const timeline = screen.getByLabelText("Timeline");
         await user.selectOptions(timeline, "councils");
         expect(screen.getAllByText(/Pelagian Controversy/).length).toBeGreaterThan(0);
@@ -75,10 +75,31 @@ describe("TraceTheDoctrineStudyPage", () => {
         expect(select).toHaveValue("c2");
         expect(screen.getByRole("heading", { name: "Genesis 3:15" })).toBeInTheDocument();
         expect(screen.queryByText(/Demonstration data/)).toBeNull();
-        expect(screen.getByText(/Ignatius/)).toBeInTheDocument();
+        expect(screen.getByRole("heading", { name: "Ignatius of Antioch" })).toBeInTheDocument();
         const timeline = screen.getByLabelText("Timeline");
         await user.selectOptions(timeline, "councils");
         expect(screen.getAllByText(/Docetism Controversy/).length).toBeGreaterThan(0);
+    });
+
+    it("parity: default father + verified date, category/timeline sync, short council node", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/salvation");
+        // Opening state shows the first father with his verified date,
+        // like Trinity — not an empty panel / pending date.
+        expect(screen.getByRole("heading", { name: "Irenaeus" })).toBeInTheDocument();
+        expect(screen.getAllByText("AD 175–185").length).toBeGreaterThanOrEqual(2);
+        expect(screen.queryByText("Date pending verification")).toBeNull();
+        // Category S10, then click Augustine (passage in S2): category
+        // must follow the passage, never hide the displayed passage.
+        await user.selectOptions(screen.getByLabelText("Category"), "s10");
+        await user.click(screen.getByRole("button", { name: /Augustine/ }));
+        expect(screen.getByLabelText("Category")).toHaveValue("s2");
+        expect(screen.getByRole("heading", { name: "Augustine" })).toBeInTheDocument();
+        expect(screen.getAllByText("AD 426–427").length).toBeGreaterThanOrEqual(2);
+        // Council node labels are short; full title in the body.
+        await user.selectOptions(screen.getByLabelText("Timeline"), "councils");
+        await user.click(screen.getByRole("button", { name: /Westminster Confession\s*AD 1646/ }));
+        expect(screen.getAllByText(/Westminster Confession \(1646\)/).length).toBeGreaterThanOrEqual(1);
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {

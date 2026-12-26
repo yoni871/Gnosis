@@ -25,7 +25,7 @@ import { scrollExpandedIntoView } from "./scrollExpandedIntoView";
 // toggle at all.
 const QUOTATION_COLLAPSE_CHARS = 280;
 
-export default function DoctrineInterpretationPanel({ interpretation, figure, work, passage, dataSource = "demonstration", eyebrow = "What the Fathers Said" }) {
+export default function DoctrineInterpretationPanel({ interpretation, figure, work, passage, dateLabel = null, keyPassages = [], onSelectPassage = null, dataSource = "demonstration", eyebrow = "What the Fathers Said" }) {
     const [explanationOpen, setExplanationOpen] = useState(false);
     const [sourceDetailsOpen, setSourceDetailsOpen] = useState(false);
     const [quotationOpen, setQuotationOpen] = useState(false);
@@ -91,7 +91,7 @@ export default function DoctrineInterpretationPanel({ interpretation, figure, wo
             <p className="doctrine-interpretation-source">
                 <span className="doctrine-interpretation-source-title">{getWorkTitleLabel(work)}</span>
                 <span aria-hidden="true"> · </span>
-                <span className="doctrine-interpretation-source-date">{getWorkDateLabel(work)}</span>
+                <span className="doctrine-interpretation-source-date">{dateLabel ?? getWorkDateLabel(work)}</span>
             </p>
             <div
                 className={`doctrine-interpretation-quotation${quotationTooLong && !quotationOpen ? " doctrine-interpretation-quotation--collapsed" : ""}`}
@@ -116,12 +116,31 @@ export default function DoctrineInterpretationPanel({ interpretation, figure, wo
                             </button>
                         )}
                     </>
+                ) : interpretation.quotationSummary ? (
+                    <p className="doctrine-interpretation-summary">{interpretation.quotationSummary}</p>
                 ) : (
+                    <>
                     <p className="doctrine-placeholder" role="status">
                         {QUOTATION_PENDING_LABEL} — no quotation has been verified for this entry yet.
                     </p>
+                    {interpretation.citation && <cite className="doctrine-interpretation-citation">{interpretation.citation}</cite>}
+                    </>
                 )}
             </div>
+            {keyPassages.length > 0 && (
+                <div className="doctrine-council-key-passages">
+                    <h3>Key passages</h3>
+                    <ul>
+                        {keyPassages.map((item) => (
+                            <li key={item.id}>
+                                {onSelectPassage ? (
+                                    <button type="button" className="doctrine-key-passage-chip" onClick={() => onSelectPassage(item.id)}>{item.label}</button>
+                                ) : item.label}
+                            </li>
+                        ))}
+                    </ul>
+                </div>
+            )}
             <div className="doctrine-interpretation-explanation">
                 <button
                     type="button"
@@ -169,8 +188,14 @@ export default function DoctrineInterpretationPanel({ interpretation, figure, wo
                             </div>
                             <div>
                                 <dt>Written</dt>
-                                <dd>{getWorkDateLabel(work)}{isResearch ? "" : " — pending verification"}</dd>
+                                <dd>{dateLabel ?? getWorkDateLabel(work)}{isResearch ? "" : " — pending verification"}</dd>
                             </div>
+                            {work?.edition && (
+                                <div>
+                                    <dt>Edition</dt>
+                                    <dd>{work.edition}{work.translator ? ` · trans. ${work.translator}` : ""}</dd>
+                                </div>
+                            )}
                             <div>
                                 <dt>Status</dt>
                                 <dd>
