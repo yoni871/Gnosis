@@ -654,6 +654,27 @@ describe("researchAdapter council milestones", () => {
         });
     });
 
+    it("renders displayLabel as the node title when present (Reformation/Augsburg)", () => {
+        const bundle = publishableBundle();
+        bundle.milestones = [
+            milestoneRecord({
+                displayLabel: "Reformation (Lutheran) — Synthetic Confession (1530)",
+                splitLabel: "Reformation",
+                traditionLabel: "Reformation (Lutheran)",
+                candidatePassageIds: [],
+                passageLinkEvidence: [],
+                passageLinkStatus: "candidate-only-pending-assertion",
+            }),
+        ];
+        bundle.verificationRecords.push(
+            verificationRecord({ id: "ver-milestone-001", claimId: "milestone-claim", claimType: "milestone" }),
+        );
+        const result = adaptResearchData(bundle);
+        expect(result.issues).toEqual([]);
+        expect(result.published.councilMilestones.map((m) => m.title))
+            .toEqual(["Reformation (Lutheran) — Synthetic Confession (1530)"]);
+    });
+
     it("withholds primary text without an exact version or reproducible status", () => {
         const bundle = publishableBundle();
         bundle.milestones = [
