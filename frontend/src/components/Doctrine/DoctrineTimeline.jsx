@@ -152,8 +152,8 @@ export default function DoctrineTimeline({
             </header>
             {entries.length === 0 ? (
                 <p className="doctrine-timeline-empty" role="status">
-                    No historical interpretations have been added for {passage?.label ?? "this passage"} yet.
-                    The timeline will list interpreters here once research verifies them.
+                    No fathers or interpreters on record for {passage?.label ?? "this passage"} yet.
+                    The timeline lists only verified commentators on the selected verse.
                 </p>
             ) : (
                 <>

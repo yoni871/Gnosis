@@ -81,10 +81,20 @@ describe("TraceTheDoctrineStudyPage", () => {
         expect(select).toHaveValue("s6");
         expect(screen.getByRole("heading", { name: "Genesis 15:6" })).toBeInTheDocument();
         expect(screen.queryByText(/Demonstration data/)).toBeNull();
+        // Genesis 15:6 has no verified commentator: honest empty
+        // panel + timeline, no unrelated fathers (owner 2026-12-26).
+        expect(screen.getByText(/No historical interpretations have been added for Genesis 15:6 yet/)).toBeInTheDocument();
+        expect(screen.queryByRole("button", { name: /Thomas Aquinas/ })).toBeNull();
+        // A verse with a commentator shows only that commentator.
+        await user.click(screen.getByRole("button", { name: "Passage: Genesis 15:6" }));
+        await user.click(screen.getByRole("option", { name: /Romans 5:1-11/ }));
         expect(screen.getByRole("heading", { name: "Thomas Aquinas" })).toBeInTheDocument();
         const timeline = screen.getByLabelText("Timeline");
         await user.selectOptions(timeline, "councils");
         expect(screen.getAllByText(/Pelagian Controversy/).length).toBeGreaterThan(0);
+        // Councils mode hides verse-scoped controls.
+        expect(screen.queryByLabelText("Category")).toBeNull();
+        expect(screen.queryByRole("button", { name: /^Passage:/ })).toBeNull();
     });
 
     it("renders Christology content with C1-C10 category dropdown and both timeline sets", async () => {
@@ -98,37 +108,50 @@ describe("TraceTheDoctrineStudyPage", () => {
         expect(select).toHaveValue("c2");
         expect(screen.getByRole("heading", { name: "Genesis 3:15" })).toBeInTheDocument();
         expect(screen.queryByText(/Demonstration data/)).toBeNull();
+        // Genesis 3:15 has no asserted commentator: honest empty.
+        expect(screen.getByText(/No historical interpretations have been added for Genesis 3:15 yet/)).toBeInTheDocument();
+        await user.click(screen.getByRole("button", { name: "Passage: Genesis 3:15" }));
+        await user.click(screen.getByRole("option", { name: /Isaiah 52:13-53:12/ }));
         expect(screen.getByRole("heading", { name: "Gregory of Nazianzus" })).toBeInTheDocument();
         const timeline = screen.getByLabelText("Timeline");
         await user.selectOptions(timeline, "councils");
         expect(screen.getAllByText(/Docetism Controversy/).length).toBeGreaterThan(0);
     });
 
-    it("parity: default father + verified date, category/timeline sync, short council node", async () => {
+    it("parity: timeline follows category + verse, councils hide verse controls", async () => {
         const user = userEvent.setup();
         renderAt("/trace-the-doctrine/salvation");
-        // Opening state shows the first father with his verified date,
-        // like Trinity — not an empty panel / pending date.
-        expect(screen.getByRole("heading", { name: "Irenaeus" })).toBeInTheDocument();
-        expect(screen.getAllByText("AD 175–185").length).toBeGreaterThanOrEqual(2);
+        // Opening verse Genesis 3:1-24 has no verified commentator:
+        // honest empty state, no default father, no pending date.
+        expect(screen.getByText(/No historical interpretations have been added for Genesis 3:1-24 yet/)).toBeInTheDocument();
+        expect(screen.queryByRole("button", { name: /Irenaeus/ })).toBeNull();
         expect(screen.queryByText("Date pending verification")).toBeNull();
-        // Category S10, then click Augustine (passage in S2): category
-        // must follow the passage, never hide the displayed passage.
-        await user.selectOptions(screen.getByLabelText("Category"), "s10");
-        await user.click(screen.getByRole("button", { name: /Augustine/ }));
-        expect(screen.getByLabelText("Category")).toHaveValue("s2");
+        // Category S2 + Romans 11: only Augustine comments on it.
+        await user.selectOptions(screen.getByLabelText("Category"), "s2");
+        await user.click(screen.getByRole("button", { name: /^Passage:/ }));
+        await user.click(screen.getByRole("option", { name: /Romans 11:5-7, 28-29/ }));
         expect(screen.getByRole("heading", { name: "Augustine" })).toBeInTheDocument();
         expect(screen.getAllByText("AD 426–427").length).toBeGreaterThanOrEqual(2);
-        // Council node labels are short; full title in the body.
+        expect(screen.queryByRole("button", { name: /Irenaeus/ })).toBeNull();
+        // Councils mode: category + verse controls hidden, short node.
         await user.selectOptions(screen.getByLabelText("Timeline"), "councils");
+        expect(screen.queryByLabelText("Category")).toBeNull();
+        expect(screen.queryByRole("button", { name: /^Passage:/ })).toBeNull();
         await user.click(screen.getByRole("button", { name: /Westminster Confession\s*AD 1646/ }));
         expect(screen.getAllByText(/Westminster Confession \(1646\)/).length).toBeGreaterThanOrEqual(1);
+        // Back to Fathers: controls return with the verse intact.
+        await user.selectOptions(screen.getByLabelText("Timeline"), "fathers");
+        expect(screen.getByLabelText("Category")).toHaveValue("s2");
+        expect(screen.getByRole("button", { name: "Passage: Romans 11:5-7, 28-29" })).toBeInTheDocument();
+        expect(screen.getByRole("heading", { name: "Augustine" })).toBeInTheDocument();
     });
 
     it("parity chips: fathers key passages render real labels in Trinity and Salvation", async () => {
         const user = userEvent.setup();
         renderAt("/trace-the-doctrine/salvation");
-        await user.click(screen.getByRole("button", { name: /Augustine/ }));
+        await user.selectOptions(screen.getByLabelText("Category"), "s2");
+        await user.click(screen.getByRole("button", { name: /^Passage:/ }));
+        await user.click(screen.getByRole("option", { name: /Romans 11:5-7, 28-29/ }));
         expect(screen.getByText("Key passages")).toBeInTheDocument();
         expect(screen.getByRole("button", { name: "Romans 11:5-7, 28-29" })).toBeInTheDocument();
         expect(screen.queryByText(/undefined/)).toBeNull();
@@ -209,21 +232,27 @@ describe("TraceTheDoctrineStudyPage", () => {
         await user.selectOptions(select, "t2");
         expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
         expect(screen.getByRole("button", { name: /^Passage:/ })).not.toBeDisabled();
-        // Council mode still renders from an empty category.
+        // Council mode still renders from an empty category, with
+        // the verse-scoped controls hidden.
         await user.selectOptions(select, "t1");
         await user.selectOptions(screen.getByLabelText("Timeline"), "councils");
-        expect(screen.getByRole("button", { name: "Passage: No published passages yet" })).toBeDisabled();
+        expect(screen.queryByLabelText("Category")).toBeNull();
+        expect(screen.queryByRole("button", { name: /^Passage:/ })).toBeNull();
+        expect(screen.getAllByText(/Council of Nicaea/).length).toBeGreaterThan(0);
     });
 
     it("Christology fathers show asserted key-passage chips", async () => {
         const user = userEvent.setup();
         renderAt("/trace-the-doctrine/christology");
-        await user.click(screen.getByRole("button", { name: /Tertullian/ }));
+        await user.selectOptions(screen.getByLabelText("Category"), "c3");
+        await user.click(screen.getByRole("button", { name: "Passage: Matthew 1:18-25" }));
+        expect(screen.getByRole("heading", { name: "Tertullian" })).toBeInTheDocument();
         expect(screen.getByText("Key passages")).toBeInTheDocument();
         expect(screen.queryByText(/undefined/)).toBeNull();
-        // Verse selector also present in council mode.
+        // Verse selector hidden in council mode (not verse-scoped).
         await user.selectOptions(screen.getByLabelText("Timeline"), "councils");
-        expect(screen.getByRole("button", { name: /^Passage:/ })).toBeInTheDocument();
+        expect(screen.queryByRole("button", { name: /^Passage:/ })).toBeNull();
+        expect(screen.queryByLabelText("Category")).toBeNull();
     });
 
     it("renders Ecclesiology content with E1-E10 category dropdown and both timeline sets", async () => {
@@ -239,10 +268,11 @@ describe("TraceTheDoctrineStudyPage", () => {
         expect(screen.getByRole("heading", { name: "Matthew 3:13-17" })).toBeInTheDocument();
         expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
         expect(screen.queryByText(/Demonstration data/)).toBeNull();
-        // Fathers timeline opens on the Didache with its packet date
-        // label; passage links are not asserted, so no key-passage chips.
-        expect(screen.getByRole("heading", { name: "Didache Anonymous" })).toBeInTheDocument();
-        expect(screen.getAllByText("c. AD 100 (date disputed)").length).toBeGreaterThanOrEqual(1);
+        // Ecclesiology fathers carry no asserted verse links yet, so
+        // every verse shows the honest empty state (data gap, flagged
+        // in the PR) instead of unrelated fathers.
+        expect(screen.getByText(/No historical interpretations have been added for Matthew 3:13-17 yet/)).toBeInTheDocument();
+        expect(screen.queryByRole("button", { name: /Didache/ })).toBeNull();
         expect(screen.queryByText("Key passages")).toBeNull();
         expect(screen.queryByText(/undefined/)).toBeNull();
         const timeline = screen.getByLabelText("Timeline");
@@ -284,7 +314,11 @@ describe("TraceTheDoctrineStudyPage", () => {
         expect(screen.getByRole("heading", { name: "Origen" })).toBeInTheDocument();
         expect(screen.getAllByText("c. AD 220-230").length).toBeGreaterThanOrEqual(1);
         expect(screen.getByLabelText("Historical interpretation: Origen on Acts 1:4-8")).toBeInTheDocument();
-        await user.click(screen.getByRole("button", { name: /Irenaeus/ }));
+        // Only Origen comments on Acts 1:4-8; Irenaeus appears on
+        // Acts 2:1-21, where his asserted links render as chips.
+        expect(screen.queryByRole("button", { name: /Irenaeus/ })).toBeNull();
+        await user.click(screen.getByRole("button", { name: "Passage: Acts 1:4-8" }));
+        await user.click(screen.getByRole("option", { name: /Acts 2:1-21/ }));
         expect(screen.getByRole("heading", { name: "Irenaeus" })).toBeInTheDocument();
         expect(screen.getByText("Key passages")).toBeInTheDocument();
         expect(screen.queryByText(/undefined/)).toBeNull();

@@ -111,49 +111,73 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
         ));
     const passage = visiblePassages[visiblePassageIndex];
     const interpretations = passage ? getInterpretationsForPassage(passage.id) : [];
-    // Auto-select the first available interpretation for the passage;
-    // a passage with no entries yields the empty state. A selection
-    // from another passage never leaks across: if the stored id is not
-    // among this passage's interpretations, the first one wins.
-    const requestedFatherEntry = fathersTimelineEntries.find(
+    // Timeline filtering (owner, 2026-12-26): the Fathers timeline
+    // depends on the selected category + verse — for a specific verse
+    // it lists ONLY fathers/interpreters actually commenting on that
+    // verse. A father counts as commenting on the verse when the
+    // verse is among his asserted passage links (timeline.passageIds)
+    // or his timeline interpretation is anchored to it; passage-linked
+    // interpretation rows for the verse count too. No category-level
+    // or first-father fallback: a verse with no verified commentators
+    // shows the honest empty state, never unrelated fathers.
+    const verseFatherEntries = passage
+        ? fathersTimelineEntries.filter((entry) =>
+            (entry.passageIds ?? []).includes(passage.id)
+            || entry.interpretation?.passageId === passage.id)
+        : [];
+    // A verse-specific interpretation row supersedes the same figure's
+    // generic timeline entry, so a figure never appears twice.
+    const verseInterpretationFigureIds = new Set(interpretations.map((entry) => entry.figureId));
+    const figureTimelineOrder = new Map(
+        fathersTimelineEntries.map((entry) => [entry.figure?.id, entry.order ?? 0]),
+    );
+    const verseTimelineEntries = [
+        ...verseFatherEntries
+            .filter((entry) => !verseInterpretationFigureIds.has(entry.figure?.id)
+                || interpretations.some((item) => item.id === entry.id))
+            .map((entry) => ({
+                id: entry.id,
+                sortOrder: entry.order ?? 0,
+                fatherEntry: entry,
+                interpretation: entry.interpretation,
+                figure: entry.figure,
+                work: entry.work
+                    ? { ...entry.work, date: { ...entry.work.date, label: entry.dateLabel } }
+                    : { date: { label: entry.dateLabel } },
+                dateLabel: entry.dateLabel,
+            })),
+        ...interpretations
+            .filter((item) => !verseFatherEntries.some((entry) => entry.id === item.id))
+            .map((item) => ({
+                id: item.id,
+                sortOrder: figureTimelineOrder.get(item.figureId) ?? 100 + (item.order ?? 0),
+                // Keep the figure's timeline entry attached for its
+                // key passages / date label / entry kind.
+                fatherEntry: verseFatherEntries.find((entry) => entry.figure?.id === item.figureId) ?? null,
+                interpretation: item,
+                figure: getFigure(item.figureId),
+                work: getWork(item.workId),
+                dateLabel: null,
+            })),
+    ]
+        .filter((entry) => entry.figure)
+        .sort((a, b) => a.sortOrder - b.sortOrder);
+    // Auto-select the first commentator on the verse; a selection
+    // naming anyone else (stale URL, another verse's father) never
+    // leaks across — it resolves to the first verse entry or empty.
+    const selectedVerseEntry = verseTimelineEntries.find(
         (entry) => entry.id === selectedInterpretationId,
-    ) ?? null;
-    // Parity with Trinity's opening state (a father is always shown):
-    // when the passage has no passage-linked interpretation and the
-    // reader has not picked a timeline entry, fall back to the first
-    // fathers entry linked to the active category, else the first
-    // entry overall — never an empty panel beside a full timeline.
-    const categoryFatherEntry = categoryId === "all"
-        ? null
-        : fathersTimelineEntries.find((entry) => (entry.passageIds ?? []).some(
-            (id) => passages.find((item) => item.id === id)?.categoryId === categoryId,
-        )) ?? null;
-    const selectedFatherEntry = requestedFatherEntry
-        ?? (categories.length > 0 && doctrine?.id !== "trinity" && interpretations.length === 0
-            ? categoryFatherEntry ?? fathersTimelineEntries[0] ?? null
-            : null);
-    const selectedInterpretation = selectedFatherEntry?.interpretation
-        ?? interpretations.find((entry) => entry.id === selectedInterpretationId)
-        ?? interpretations[0]
-        ?? null;
-    const selectedFigure = selectedFatherEntry?.figure
-        ?? (selectedInterpretation ? getFigure(selectedInterpretation.figureId) : null);
-    const selectedWork = selectedFatherEntry?.work
-        ?? (selectedInterpretation ? getWork(selectedInterpretation.workId) : null);
-    const timelineEntries = fathersTimelineEntries.length > 0
-        ? fathersTimelineEntries.map((entry) => ({
-            dateLabel: entry.dateLabel,
-            interpretation: entry.interpretation,
-            figure: entry.figure,
-            work: entry.work
-                ? { ...entry.work, date: { ...entry.work.date, label: entry.dateLabel } }
-                : { date: { label: entry.dateLabel } },
-        }))
-        : interpretations.map((interpretation) => ({
-            interpretation,
-            figure: getFigure(interpretation.figureId),
-            work: getWork(interpretation.workId),
-        }));
+    ) ?? verseTimelineEntries[0] ?? null;
+    const selectedFatherEntry = selectedVerseEntry?.fatherEntry ?? null;
+    const selectedInterpretation = selectedVerseEntry?.interpretation ?? null;
+    const selectedFigure = selectedVerseEntry?.figure ?? null;
+    const selectedWork = selectedVerseEntry?.work ?? null;
+    const timelineEntries = verseTimelineEntries.map((entry) => ({
+        dateLabel: entry.dateLabel,
+        interpretation: entry.interpretation,
+        figure: entry.figure,
+        work: entry.work,
+    }));
     const councilMilestones = activeStudy.councilMilestones ?? [];
     const selectedCouncilMilestone =
         councilMilestones.find((milestone) => milestone.id === selectedCouncilMilestoneId) ??
@@ -197,29 +221,31 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
 
     const selectPassage = (id) => {
         const index = passages.findIndex((item) => item.id === id);
-        if (index >= 0) goToPassage(index);
+        if (index < 0) return;
+        // A jump (key-passage chip) to a passage outside the active
+        // category filter follows the passage's category, so the
+        // displayed verse is never hidden by the filter.
+        if (categoryId !== "all" && passages[index].categoryId !== categoryId) {
+            setCategoryId(passages[index].categoryId ?? "all");
+        }
+        goToPassage(index);
     };
 
     const selectInterpretation = (id) => {
-        const fatherEntry = fathersTimelineEntries.find((entry) => entry.id === id);
-        // Keep the category filter and the displayed passage in sync:
-        // a timeline click must never leave the URL naming a passage
-        // the category filter hides (the Augustine mismatch).
-        // Only follow when a category filter is active: from
-        // "All categories" a timeline click must not silently narrow
-        // the verse list to the clicked passage's category.
-        if (categoryId !== "all" && fatherEntry?.passage?.categoryId) setCategoryId(fatherEntry.passage.categoryId);
-        else if (categoryId !== "all" && fatherEntry?.passage) setCategoryId("all");
+        // Timeline nodes are already filtered to commentators on the
+        // selected verse, so selecting one never changes the verse
+        // (or the category) — it only updates the panel.
         const next = new URLSearchParams(searchParams);
-        next.set("passage", fatherEntry?.passage?.id ?? passage?.id ?? "");
+        if (passage) next.set("passage", passage.id);
         next.set("interpretation", id);
         setSearchParams(next, { replace: true });
     };
 
     // Verse/passage selector: enumerates the active category's
-    // passages (visiblePassages) on desktop and mobile, in both
-    // timeline modes. In council mode choosing a passage returns to
-    // the fathers view for that passage, like a key-passage chip.
+    // passages (visiblePassages) on desktop and mobile. It is a
+    // Fathers-mode control: Councils & Controversies is not
+    // verse-scoped, so council mode hides it (and the category
+    // dropdown) instead of showing irrelevant controls.
     const activeCategory = categories.find((category) => category.id === categoryId) ?? null;
     // Always render the selector, even when the active category has
     // zero published passages (Trinity T1/T10): it shows a disabled
@@ -248,7 +274,7 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
                     <span>{activeStudy.notice}</span>
                 </p>
             )}
-            {categories.length > 0 && (
+            {categories.length > 0 && !isCouncilMode && (
                 <div className="doctrine-category-mode">
                     <label htmlFor="doctrine-category-select">Category</label>
                     <select
@@ -294,10 +320,7 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
             </div>
             <div className="doctrine-workspace-scripture">
                 {isCouncilMode ? (
-                    <>
                     <DoctrineCouncilPrimaryPanel milestone={selectedCouncilMilestone} />
-                    {passageNav}
-                    </>
                 ) : !passage ? (
                 <>
                 <section className="doctrine-scripture-panel doctrine-scripture-empty" aria-label="Scripture">
@@ -345,7 +368,7 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
             <DoctrineTimeline
                 entries={isCouncilMode ? councilTimelineEntries : timelineEntries}
                 selectedId={isCouncilMode ? selectedCouncilMilestone?.id ?? null : selectedInterpretation?.id ?? null}
-                passage={isCouncilMode ? { label: "Councils & Controversies" } : passage}
+                passage={isCouncilMode ? { label: "Councils & Controversies" } : passage ?? { label: activeCategory?.label ?? "this category" }}
                 onSelect={isCouncilMode ? setSelectedCouncilMilestoneId : selectInterpretation}
                 dataSource={activeStudy.source}
             />
