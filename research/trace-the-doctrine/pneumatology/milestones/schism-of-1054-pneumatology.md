@@ -1,0 +1,7 @@
+# Schism of 1054 — The Filioque Among the Charges
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(D) Humbert's legates excommunicated Cerularius on charges including, in paraphrase, that the Greeks had removed the Spirit's procession from the Son from the creed — the Latin creed form now treated as original, the mirror image of the Eastern addition charge at the Photian node. No new pneumatological formulation was defined; this is rupture, not formulation, with the filioque listed among primacy, azymes (unleavened bread), and clerical marriage. Why it matters here: after 1054 the two procession formulations hardened inside separated communions, each stated in its own confessional terms, and later union attempts (Florence node) had to address both the doctrine and the creed addition itself. Dissent: each side's anathema is recorded as its own act; the record does not adjudicate which creed form is original. Boundary: P5 element only; Trinity schism-of-1054 (filioque element) and Ecclesiology great-schism-1054-ecclesiology (primacy/unity element) are shared-node candidates — flagged, not duplicated silently.
+
+Citation: Humbert et al., bull of 16 July 1054, Latin in Commemoratio, in Cornelius Will, Acta et Scripta quae de controversiis Ecclesiae Graecae et Latinae saeculo undecimo composita extant (1861), documents VIII–X. Display is SUMMARY-ONLY per Trinity QA precedent: checked English is modern/copyrighted; no Latin text or editorial gloss displayed.

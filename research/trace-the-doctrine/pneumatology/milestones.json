@@ -1,1 +1,504 @@
-[]
+[
+  {
+    "authorIds": [
+      "montanus",
+      "priscilla-montanist",
+      "maximilla",
+      "tertullian"
+    ],
+    "citation": "Eusebius, Ecclesiastical History V.16–19 (oracles and opponents as transmitted); Tertullian, On the Veiling of Virgins and Against Praxeas (Montanist-period reception). Edition/translation to be pinned at verification; no English quoted in this batch.",
+    "date": {
+      "certainty": "range",
+      "earliest": 165,
+      "latest": 220,
+      "note": "Conventional span for the Phrygian movement and its reception; beginnings are dated variously c. 156/172 and no single founding decree survives. Tertullian's later adherence (c. 207–213) is reception, flagged as such."
+    },
+    "displayRole": "primary",
+    "id": "montanism-new-prophecy-c165-220",
+    "notes": "SHARED-NODE CANDIDATE: Ecclesiology montanist-quartodeciman-controversies-2nd-century (unity/order element) — distinct Pneumatology record for the prophecy/Paraclete element, not duplicated silently; coordinator dedupe/labelling required. Hostile-witness caution: oracles survive mainly through opponents. Evidenced passage references: none in a displayed text (none displayed); thematic links (1 Cor 12–14 on prophecy/order; John 14–16 on the Paraclete) are candidate-only ['1-cor-14-1-25', 'john-14-16-17-26'] (representative ids for broad ranges); asserted passageIds []; candidate-only ['1-cor-14-1-25', 'john-14-16-17-26']. Authors montanus, priscilla-montanist, maximilla, tertullian already in registry (verify). Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Hostile-transmitted dissent; stated in milestone summary Candidate passage links (not asserted): 1-cor-14-1-25, john-14-16-17-26.",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Eusebius, Ecclesiastical History V.16–19, transmitting Montanist oracles in excerpt; Tertullian, Montanist-period works. No checked public-domain English pinned in this batch.",
+      "displayMode": "paraphrase",
+      "edition": "Eusebius, Ecclesiastical History V.16–19, transmitting Montanist oracles in excerpt; Tertullian, Montanist-period works. No checked public-domain English pinned in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; fragments survive through opponents and no verbatim English is quoted without a checked edition. Upgrade to quote only from a checked public-domain translation of Eusebius, naming book/chapter.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): Eusebius transmits short Montanist oracles in which the Spirit is presented as speaking in the first person through the prophets, and reports opponents testing and rejecting the movement's claims, discipline, and imminent expectation. Tertullian's later writings receive the New Prophecy as the Spirit's continuing discipline. The Montanist side survives mainly through hostile transmission and is stated fairly in the milestone summary.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Montanus with Priscilla and Maximilla announced a New Prophecy: the Paraclete was speaking now through prophets, with stricter fasting, discipline, and imminent expectation. Opponents in Asia Minor and beyond tested the oracles, rejected ecstatic utterance that displaced received order, and increasingly treated prophecy as subordinate to the apostolic rule — a boundary drawn by reaction, not a conciliar definition of the Spirit's person or a settled cessationist doctrine, neither of which this node decided. Dissent in its own terms: the prophets presented their speech as the Paraclete's present voice and their rigor as holiness, and the movement endured for centuries; Tertullian later received it as the Spirit's continuing discipline. Boundary: recorded for prophecy, the Paraclete, and testing of spirits (P9/P10 element); church order and unity as such are Ecclesiology's Montanist/Quartodeciman node, and continuation/cessation is recorded as dated dissent (C/D), never asserted.",
+    "timelineSet": "councils",
+    "title": "Montanism / New Prophecy (c. 165–220) — Continuing Prophecy and the Paraclete",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-montanism-new-prophecy-c165-220-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "athanasius",
+      "basil-of-caesarea",
+      "gregory-of-nazianzus"
+    ],
+    "citation": "Constantinople (381) Canon I, trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), displayed text; Athanasius, Letters to Serapion I (position report; English provenance unstated, not displayed); Basil of Caesarea, On the Holy Spirit 10.24 (Matt 28:19 by reference); Gregory of Nazianzus, Oration 31 (Fifth Theological Oration).",
+    "date": {
+      "certainty": "range",
+      "earliest": 360,
+      "latest": 381,
+      "note": "Position reported by Athanasius c. 359; Macedonius deposed 360 (personal link to the party later/disputed — name the party, not Macedonius); Basil c. 375; Gregory of Nazianzus c. 380; Constantinople I Canon I anathematizes the Pneumatomachi in 381."
+    },
+    "displayRole": "primary",
+    "id": "pneumatomachi-controversy-c360-381",
+    "notes": "SHARED-NODE CANDIDATE: Trinity pneumatomachi-controversy displays the same Canon I text — identical left column, coordinator dedupe/labelling required; this record carries the P4 Spirit-element. Evidenced passage references: Matt 28:19 via Basil, On the Holy Spirit 10.24 (by reference only, not in displayed text); asserted passageIds ['matt-28-19']; candidate-only []. One-sided left column: the anathematizing canon speaks; dissent stated in summary. Authors already in registry (verify). Primary-text flags: Reused verbatim from Trinity pneumatomachi-controversy primary text; identical left column — dedupe/labelling required; One-sided text: the anathematizing canon speaks; dissent in milestone summary; Gregory of Nazianzus, Oration 31, is a second-text candidate, not displayed; Athanasius, Letters to Serapion, English provenance unstated — not displayed",
+    "passageIds": [
+      "pneumatology-matt-28-19"
+    ],
+    "primaryText": {
+      "citation": "Constantinople (381) Canon I, trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900)",
+      "displayMode": "quote",
+      "edition": "Constantinople (381) Canon I, trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900)",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1900 translation (public domain)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The Faith of the Three Hundred and Eighteen Fathers assembled at Nice in Bithynia shall not be set aside, but shall remain firm. And every heresy shall be anathematized, particularly that of the Eunomians or [Anomæans, the Arians or] Eudoxians, and that of the Semi-Arians or Pneumatomachi, and that of the Sabellians, and that of the Marcellians, and that of the Photinians, and that of the Apollinarians."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The Pneumatomachi, 'Spirit-fighters' in opponents' naming, accepted the Son's divinity while denying the Spirit's, ranking the Spirit a creature and ministering spirit differing from angels in degree. Athanasius answered that a creature cannot sanctify or deify; Basil argued from baptism in the triune name (Matt 28:19, by reference) that the Spirit is ranked with Father and Son, not beneath them; Gregory confessed the Spirit God and consubstantial. The 381 settlement (next node) confessed the Spirit as Lord and Giver of Life worshipped with Father and Son, without using the words God or homoousios of the Spirit — that restraint is part of the record. Dissent fairly: the party's own writings barely survive, and its caution about unscriptural language for the Spirit was a stated motive, not mere denial. Boundary: primary home here for the Spirit's personhood/deity element (P4); intra-Trinitarian relations as such are Trinity's pneumatomachi-controversy node — shared-node candidate, flagged in notes.",
+    "timelineSet": "councils",
+    "title": "Pneumatomachi Controversy (c. 360–381) — Is the Spirit a Creature?",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-pneumatomachi-controversy-c360-381-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "citation": "Creed in the expanded (Constantinopolitan) form, trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900).",
+    "date": {
+      "certainty": "exact",
+      "earliest": 381,
+      "latest": null,
+      "note": "Council at Constantinople, 381. The creed form displayed is the expanded form witnessed in the acts of Chalcedon (451); its relation to the 381 proceedings is debated and flagged, not smoothed."
+    },
+    "displayRole": "primary",
+    "id": "council-of-constantinople-381-pneumatology",
+    "notes": "SHARED-NODE CANDIDATE: Trinity council-of-constantinople-381 displays the identical Percival creed text — one node, multiple doctrine displays is the proposed default (§6.3); coordinator/Dev 2 dedupe ruling required, not assumed. Evidenced passage references: none cited in the displayed text (John 15:26 procession language is the clause's background, candidate-only, not an evidenced link); asserted passageIds []; candidate-only ['john-15-26']. Corporate council node: authorIds []. Primary-text flags: Reused verbatim from Trinity council-of-constantinople-381 primary text; identical left column — dedupe/labelling required; No filioque — version-exact point; never label this form with the Western addition; Relation of this form to the 381 proceedings debated; witnessed in Chalcedon (451) acts Candidate passage links (not asserted): pneumatology-john-15-26.",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Expanded (Constantinopolitan) creed form, trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900)",
+      "displayMode": "quote",
+      "edition": "Expanded (Constantinopolitan) creed form, trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900)",
+      "gloss": "The Spirit clause confesses the Holy Ghost as Lord and Giver of Life, proceeding from the Father, worshipped and glorified with Father and Son, who spoke by the prophets — with no filioque in this form.",
+      "language": "English",
+      "publicDomainBasis": "1900 translation (public domain)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We believe in one God, the Father Almighty, maker of heaven and earth and of all things visible and invisible. And in one Lord Jesus Christ, the only begotten Son of God, begotten of his Father before all worlds, Light of Light, very God of very God, begotten not made, being of one substance with the Father, by whom all things were made. Who for us men and for our salvation came down from heaven and was incarnate by the Holy Ghost and the Virgin Mary, and was made man, and was crucified also for us under Pontius Pilate. He suffered and was buried, and the third day he rose again according to the Scriptures, and ascended into heaven, and sitteth at the Right Hand of the Father. And he shall come again with glory to judge both the quick and the dead. Whose kingdom shall have no end. And [we believe] in the Holy Ghost, the Lord and Giver-of-Life, who proceedeth from the Father, who with the Father and the Son together is worshipped and glorified, who spake by the prophets. And [we believe] in one, holy, Catholic and Apostolic Church. We acknowledge one Baptism for the remission of sins, [and] we look for the resurrection of the dead and the life of the world to come. Amen."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Constantinople I expanded the creed's Spirit clause: the Holy Spirit confessed as Lord and Giver of Life, proceeding from the Father, worshipped and glorified with the Father and the Son, who spoke by the prophets. Against the Pneumatomachi this placed the Spirit on the divine side of the Creator/creature line in worship and life-giving, while deliberately not calling the Spirit God or homoousios in so many words. It did not add any procession from the Son: the displayed form has no filioque, and both the Western addition and the later Eastern 'from the Father alone' are subsequent formulations (D), recorded at their own nodes. Dissent: Pneumatomachi and other parties anathematized in Canon I did not receive the settlement. Boundary: primary home here for the Spirit clause (P4/P5 element); the creed as a whole and intra-Trinitarian relations are Trinity's council-of-constantinople-381 node — shared-node candidate, flagged in notes.",
+    "timelineSet": "councils",
+    "title": "Constantinople I (381) — The Expanded Spirit Clause",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-council-of-constantinople-381-pneumatology-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "citation": "Toledo III, canon 2 and profession of faith, as transmitted; see Philip Schaff, Creeds of Christendom, vol. 1, and Percival's excursus in Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900). Display is SUMMARY-ONLY per Trinity QA precedent: no public-domain English acts verified; no Latin clause or editorial gloss displayed.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 589,
+      "latest": null,
+      "note": "Third Council of Toledo, 589, receiving the Visigothic converts from Arianism. Whether the filioque stood in the 589 acts or entered the transmitted acts later (by 653) is disputed and stated in the summary."
+    },
+    "displayRole": "primary",
+    "id": "council-of-toledo-589-pneumatology",
+    "notes": "SHARED-NODE CANDIDATE: Trinity council-of-toledo-589 (summary-only precedent followed exactly). Evidenced passage references: none in a displayed text (none displayed); John 15:26 is the controversy's textual base, candidate-only here; asserted passageIds []; candidate-only ['john-15-26']. Corporate council node: authorIds []. Primary-text flags: SUMMARY-ONLY per Trinity QA precedent: no PD English acts verified; Latin clause and editorial gloss removed from display; Profession of procession from Father and Son vs recited filioque wording (recorded in summary); 589 vs 653 interpolation dispute stated in summary Candidate passage links (not asserted): pneumatology-john-15-26.",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Received Latin creed as professed at Toledo III, canon 2; Schaff, Creeds of Christendom, vol. 1; Percival excursus, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900)",
+      "displayMode": "summary-only",
+      "edition": "Received Latin creed as professed at Toledo III, canon 2; Schaff, Creeds of Christendom, vol. 1; Percival excursus, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900)",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "Ancient text; no public-domain English acts verified, so no text displayed (Trinity QA precedent)",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary (no primary text displayed): at Toledo III the Visigothic converts professed the creed with the Spirit confessed as proceeding from the Father and the Son — the earliest conciliar appearance of the filioque in the creed, though whether the addition stood in the 589 acts or entered the transmitted acts later (by 653) is disputed, and the council appears to have believed it was reciting the unaltered Constantinopolitan creed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) At Toledo III the converts professed the creed with the Spirit confessed as proceeding from the Father and the Son — the earliest conciliar appearance of the filioque in the creed, though the council appears to have believed it was reciting the unaltered Constantinopolitan creed, and whether the addition stood in the 589 acts or entered the transmitted acts by 653 is disputed. Why it matters: a regional Western profession became, over centuries, the Latin creed form whose insertion the East later charged as corruption (Photian node) and whose removal the West later charged as deletion (1054 node). It did not decide the doctrine for the whole church, and no Eastern church received it. Dissent in its own terms: the Eastern position, stated at the Photian node, is procession from the Father alone guarding the Father's monarchy; the Western position is that the Son's role in the Spirit's procession safeguards his full divinity. Boundary: filioque as Spirit doctrine is Pneumatology's primary home (P5); Trinity council-of-toledo-589 is the shared-node candidate — flagged, not duplicated silently.",
+    "timelineSet": "councils",
+    "title": "Toledo III (589) — The Filioque Enters the Western Creed",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-council-of-toledo-589-pneumatology-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "photius-of-constantinople"
+    ],
+    "citation": "Photius, Encyclical to the Eastern Patriarchs (867), Greek in Migne, Patrologia Graeca 102 (public domain). Display is SUMMARY-ONLY per Trinity QA precedent: no public-domain English verified; the standard English Mystagogy translation (Farrell, 1987) is copyrighted and unattributed online English is not public domain; no Greek text or editorial gloss displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 867,
+      "latest": 880,
+      "note": "Photius's Encyclical and counter-synod, 867; Constantinople council Nov. 879–Mar. 880 readopting the creed with an anathema against addition or omission. Photius's Mystagogy of the Holy Spirit (c. 884–886) is later and is not the milestone text."
+    },
+    "displayRole": "primary",
+    "id": "photian-controversy-867-880-pneumatology",
+    "notes": "SHARED-NODE CANDIDATE: Trinity photian-controversy-867-880 (summary-only precedent followed exactly). Evidenced passage references: the 867 text names no verse; John 15:26 belongs to the later Mystagogy, outside the node range — candidate-only; asserted passageIds []; candidate-only ['john-15-26']. Author photius already in registry (verify). Primary-text flags: SUMMARY-ONLY per Trinity QA precedent: no PD English verified; Greek text and editorial gloss removed from display; Farrell Mystagogy translation (1987) copyrighted; unattributed online English not public domain; Mystagogy (c. 884–886) is later than the node range and is not the milestone text Candidate passage links (not asserted): pneumatology-john-15-26.",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Photius, Encyclical to the Eastern Patriarchs (867), Greek in Migne, Patrologia Graeca 102",
+      "displayMode": "summary-only",
+      "edition": "Photius, Encyclical to the Eastern Patriarchs (867), Greek in Migne, Patrologia Graeca 102",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "Ancient text; no public-domain English verified, so no text displayed (Trinity QA precedent)",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary (no primary text displayed): Photius charged the West with corrupting the creed by inserting the filioque, thereby introducing two principles into the Trinity; in his formulation the Spirit proceeds from the Father alone, and a second source would destroy the Father's monarchy and the unity of the Godhead. The 879–880 council readopted the creed with an anathema against addition or omission, without naming the filioque in the decree.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Photius charged the West with corrupting the Nicene-Constantinopolitan Creed by inserting the filioque, thereby introducing two principles into the Trinity: in his formulation the Spirit proceeds from the Father alone, and a second source would destroy the Father's monarchy and the unity of the Godhead. The 879–880 council readopted the creed with an anathema against addition or omission, without naming the filioque in the decree. It did not heal the underlying disagreement, which both sides carried forward in their own confessional terms. Dissent fairly: the Western reply, developed by Latin writers, held that procession from Father and Son as one principle safeguards the Son's consubstantiality and does not posit two sources — stated here as their position, not adjudicated. Boundary: P5 procession element is the primary home here; Trinity photian-controversy-867-880 is the shared-node candidate — flagged, not duplicated silently. Sending in time (John 14–16, by reference) is never recorded as itself stating eternal procession; that connection is B/C/D, labelled.",
+    "timelineSet": "councils",
+    "title": "Photian Controversy (867–880) — The Filioque Challenged",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-photian-controversy-867-880-pneumatology-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "humbert-of-silva-candida",
+      "michael-cerularius"
+    ],
+    "citation": "Humbert et al., bull of 16 July 1054, Latin in Commemoratio, in Cornelius Will, Acta et Scripta quae de controversiis Ecclesiae Graecae et Latinae saeculo undecimo composita extant (1861), documents VIII–X. Display is SUMMARY-ONLY per Trinity QA precedent: checked English is modern/copyrighted; no Latin text or editorial gloss displayed.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1054,
+      "latest": null,
+      "note": "Bull laid on the altar of Hagia Sophia, 16 July 1054; Patriarch Michael Cerularius's counter-anathema followed. Pope Leo IX was already dead. 1054 is a conventional rupture node, not a one-day total separation."
+    },
+    "displayRole": "primary",
+    "id": "schism-of-1054-pneumatology",
+    "notes": "SHARED-NODE CANDIDATE: Trinity schism-of-1054 and Ecclesiology great-schism-1054-ecclesiology (summary-only precedent followed). Evidenced passage references: none cited; asserted passageIds []; candidate-only []. Rupture-not-formulation flag travels with the node. Authors humbert-of-silva-candida, michael-cerularius already in registry (verify). Primary-text flags: SUMMARY-ONLY per Trinity QA precedent: English checked modern/copyrighted; Latin clause and editorial gloss removed from display; Rupture, not formulation; filioque one charge among primacy, azymes, clerical marriage",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Humbert et al., bull of 16 July 1054, Latin in Commemoratio, in Will, Acta et Scripta (1861), documents VIII–X",
+      "displayMode": "summary-only",
+      "edition": "Humbert et al., bull of 16 July 1054, Latin in Commemoratio, in Will, Acta et Scripta (1861), documents VIII–X",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "Ancient text, 1861 edition; checked English modern/copyrighted, so no text displayed (Trinity QA precedent)",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary (no primary text displayed): Humbert's legates laid a bull excommunicating Patriarch Michael Cerularius on Hagia Sophia's altar on 16 July 1054 (Leo IX already dead; a counter-anathema followed). Among the charges, in paraphrase, was that the Greeks had cut the Spirit's procession from the Son out of the creed — treating the Latin form as original. No new pneumatological formulation was defined; the milestone marks rupture.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Humbert's legates excommunicated Cerularius on charges including, in paraphrase, that the Greeks had removed the Spirit's procession from the Son from the creed — the Latin creed form now treated as original, the mirror image of the Eastern addition charge at the Photian node. No new pneumatological formulation was defined; this is rupture, not formulation, with the filioque listed among primacy, azymes (unleavened bread), and clerical marriage. Why it matters here: after 1054 the two procession formulations hardened inside separated communions, each stated in its own confessional terms, and later union attempts (Florence node) had to address both the doctrine and the creed addition itself. Dissent: each side's anathema is recorded as its own act; the record does not adjudicate which creed form is original. Boundary: P5 element only; Trinity schism-of-1054 (filioque element) and Ecclesiology great-schism-1054-ecclesiology (primacy/unity element) are shared-node candidates — flagged, not duplicated silently.",
+    "timelineSet": "councils",
+    "title": "Schism of 1054 — The Filioque Among the Charges",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-schism-of-1054-pneumatology-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "citation": "Laetentur Caeli (6 July 1439), Denzinger-Schönmetzer 1300–1302, Latin ancient text. Display is PARAPHRASE per Trinity precedent: the standard English translation (Tanner, Decrees of the Ecumenical Councils, 1990) is copyrighted and is not quoted; no unattributed online English used.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1439,
+      "latest": null,
+      "note": "Union decree Laetentur Caeli, 6 July 1439, at Florence. The union was rejected in the East on the delegates' return and did not hold."
+    },
+    "displayRole": "primary",
+    "id": "council-of-florence-1439-pneumatology",
+    "notes": "SHARED-NODE CANDIDATE: Trinity council-of-florence-1439 (paraphrase precedent followed; Trinity record displays the Latin with a labelled gloss — this record displays no text, paraphrase in summary only, so the two left columns differ and dedupe/labelling is a coordinator decision). Evidenced passage references: none in a displayed text; John 15:26 candidate-only; asserted passageIds []; candidate-only ['john-15-26']. Corporate council node: authorIds []. Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Tanner (1990) wording quoted nowhere in this entry; Trinity Florence record displays the Latin with labelled gloss; this record displays no text — left columns differ, dedupe/labelling is a coordinator decision Candidate passage links (not asserted): pneumatology-john-15-26.",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Laetentur Caeli (6 July 1439), Denzinger-Schönmetzer 1300–1302, Latin ancient text",
+      "displayMode": "paraphrase",
+      "edition": "Laetentur Caeli (6 July 1439), Denzinger-Schönmetzer 1300–1302, Latin ancient text",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "Ancient Latin text public domain; standard English translation (Tanner, 1990) copyrighted and not quoted — paraphrase display per Trinity precedent",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Editorial paraphrase of the Latin decree (Laetentur Caeli, 6 July 1439), not a quotation: the council defined that the Holy Spirit is eternally from the Father and the Son, receiving his essence and subsistent being from the Father together with the Son and proceeding from both as from a single principle by a single spiration; it further defined that adding the filioque wording to the creed had been done licitly and reasonably to declare the truth. The union was rejected in the East and did not hold.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Florence defined, in editorial paraphrase, that the Holy Spirit is eternally from the Father and the Son, receiving essence and subsistent being from the Father together with the Son and proceeding from both as from a single principle by a single spiration; it further defined that adding the filioque wording to the creed had been done licitly and reasonably to declare the truth, and explained the Greek 'through the Son' as making the Son, like the Father, a principle of the Spirit's subsistence. Why it matters: it is the fullest conciliar Latin formulation of the filioque, answering the two-principles charge with the one-principle/single-spiration formula. It did not reunite the churches: Eastern churches rejected the union, and the disagreement — doctrine and creed addition alike — is recorded, not harmonised. Dissent in its own terms: the Eastern position remained procession from the Father alone, with the Son's role stated as manifestation or sending in time, not eternal origin. Boundary: P5 element primary home here; Trinity council-of-florence-1439 is the shared-node candidate — flagged, not duplicated silently.",
+    "timelineSet": "councils",
+    "title": "Florence (1439) — Procession Defined, Union Rejected",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-council-of-florence-1439-pneumatology-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "philip-melanchthon",
+      "martin-luther"
+    ],
+    "citation": "Augsburg Confession, Article V, trans. F. Bente and W. H. T. Dau, Triglot Concordia (St. Louis: Concordia Publishing House, 1921), Latin-based text of 1530. The 1540 Variata is a different form and is not displayed.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1530,
+      "latest": null,
+      "note": "Confession presented at Augsburg, 25 June 1530, drafted chiefly by Philip Melanchthon. Node scope is Article V (the ministry / means by which faith is obtained); displayed text is Article V in the Triglot Concordia translation."
+    },
+    "displayRole": "primary",
+    "id": "augsburg-confession-1530-article-v",
+    "notes": "SHARED-CONFESSION CANDIDATE: Trinity augsburg-confession-1530 (Art. I), Salvation augsburg-confession-1530-article-iv, Ecclesiology augsburg-confession-1530-articles-vii-viii-xiii-xiv — distinct article, distinct record; coordinator labelling so the confession is not shown four times without article labels. Evidenced passage references: none cited by reference in the displayed Article V text; thematic links (Rom 10:17; John 3:5–8, by reference) candidate-only; asserted passageIds []; candidate-only ['john-3-3-8']. Transcription to proofread against the Triglot scan before publication. Authors already in registry (verify). Primary-text flags: Latin-based Triglot text of the 1530 confession; the 1540 Variata is a different form — never label this wording Variata; Transcription to proofread against the Triglot scan before publication; The Anabaptist position is stated here as the confession states it; their own terms are in the milestone summary Candidate passage links (not asserted): pneumatology-john-3-3-8.",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Augsburg Confession, Article V, trans. F. Bente and W. H. T. Dau, Triglot Concordia (St. Louis: Concordia Publishing House, 1921)",
+      "displayMode": "quote",
+      "edition": "Augsburg Confession, Article V, trans. F. Bente and W. H. T. Dau, Triglot Concordia (St. Louis: Concordia Publishing House, 1921)",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1921 translation (public domain); underlying confession 1530",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "That we may obtain this faith, the Ministry of Teaching the Gospel and administering the Sacraments was instituted. For through the Word and Sacraments, as through instruments, the Holy Ghost is given, who works faith; where and when it pleases God, in them that hear the Gospel, to wit, that God, not for our own merits, but for Christ's sake, justifies those who believe that they are received into grace for Christ's sake. They condemn the Anabaptists and others who think that the Holy Ghost comes to men without the external Word, through their own preparations and works."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Article V formulated the Lutheran account of how the Spirit is given: to obtain justifying faith, God instituted the ministry of teaching the Gospel and administering the sacraments, and through Word and sacraments as instruments the Holy Spirit is given, working faith where and when it pleases God in those who hear the Gospel. It expressly condemns the Anabaptist position, as the confession states it, that the Spirit comes without the external Word through human preparations and works. It did not decide the later Lutheran settlements on conversion and resistance, nor the Reformed account of the Spirit's immediate operation, nor the Anabaptists' own account stated in their confessions — the rejection here is the confession's statement, not a substitute for their terms. Dissent fairly: Anabaptist and later Quaker (inner light node) positions held that the Spirit teaches and guides believers immediately, not only through instituted means. Boundary: recorded for the Spirit-through-means element (P7/P10); Article I is Trinity's node, Article IV Salvation's, Articles VII–VIII/XIII–XIV Ecclesiology's — distinct articles, distinct records, shared-confession labelling required.",
+    "timelineSet": "councils",
+    "title": "Augsburg Confession, Article V (1530) — The Spirit Given Through Word and Sacraments",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-augsburg-confession-1530-article-v-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "citation": "Westminster Confession of Faith (1646), chapter X.1 displayed, CCEL edition of the 1646 text; chapters XI–XVIII summarized in milestone, not displayed. Proof-texts in the confession's apparatus ground no passage links.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1646,
+      "latest": null,
+      "note": "Westminster Confession adopted by the Westminster Assembly, 1646 (presented 1647). Node scope is the Spirit element of chapters X–XVIII (effectual calling, regeneration, sanctification, faith, repentance, good works, perseverance, assurance); displayed text is X.1 only, the rest summarized in the milestone."
+    },
+    "displayRole": "primary",
+    "id": "westminster-confession-1646-chapters-x-xviii-pneumatology",
+    "notes": "SHARED-NODE CANDIDATE: Salvation westminster-confession-1646-chapter-xi (justification / ordo element) — same chapters, different element; coordinator dedupe/labelling required. Also Trinity westminster-confession-1646 (II.3), Christology VIII, Ecclesiology westminster-confession-1646-chapters-xxv-xxxi. Evidenced passage references: proof-text apparatus only (e.g. Ezek 36:26–27; John 6:44–45, by reference in the apparatus, not in displayed text) — apparatus alone grounds no link, but the displayed X.1 heart-of-stone/heart-of-flesh element asserts ['ezek-36-26-27'] partial; candidate-only []. Corporate confession node: authorIds []. Primary-text flags: Chapter X.1 displayed; chapters XI–XVIII summarized in milestone, not displayed; CCEL edition only; Schaff comma/capitalization variants exist — cite the displayed edition; Proof-text apparatus grounds no passage links FLAGGED DEVIATION: asserted Ezekiel 36:26-27 link departs from the batch-note apparatus rule; confirm or revert at QA.",
+    "passageIds": [
+      "ezek-36-26-27"
+    ],
+    "primaryText": {
+      "citation": "Westminster Confession of Faith (1646), chapter X.1, CCEL edition of the 1646 text",
+      "displayMode": "quote",
+      "edition": "Westminster Confession of Faith (1646), chapter X.1, CCEL edition of the 1646 text",
+      "gloss": "Effectual calling is by God's Word and Spirit together: minds enlightened, heart of stone replaced, wills renewed and drawn to Christ, yet coming most freely.",
+      "language": "English",
+      "publicDomainBasis": "1646 text (public domain)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "1. All those whom God hath predestinated unto life, and those only, he is pleased, in his appointed and accepted time, effectually to call, by his Word and Spirit, out of that state of sin and death, in which they are by nature, to grace and salvation by Jesus Christ; enlightening their minds spiritually and savingly, to understand the things of God; taking away their heart of stone, and giving unto them an heart of flesh; renewing their wills, and by his almighty power determining them to that which is good, and effectually drawing them to Jesus Christ, yet so as they come most freely, being made willing by his grace."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Westminster formulated the Reformed account of the Spirit's application of redemption: those predestinated to life are effectually called by God's Word and Spirit out of sin and death to grace and salvation, their minds enlightened, heart of stone taken away, wills renewed and effectually drawn to Christ yet coming most freely (X); the effectually called and regenerated are further sanctified really and personally by Christ's Word and Spirit dwelling in them (XIII); saving faith is the work of the Spirit in the heart (XIV); and perseverance and assurance are sustained by the Spirit's indwelling and witness (XVII–XVIII) — chapters XI–XII, XV–XVI summarized here, not displayed. It did not decide the Arminian or later Wesleyan accounts of grace and sanctification (Holiness node), which dissent in their own terms: grace resistible, and entire sanctification as a distinct work of the Spirit. Boundary: recorded for the Spirit as the one who effects calling, regeneration, and sanctification (P7/P8 element); ordo-salutis sequencing is Salvation's westminster-confession-1646-chapter-xi / X–XVIII element — shared-node candidate, flagged, not duplicated silently; Trinity II.3 and Ecclesiology XXV–XXXI are distinct chapters.",
+    "timelineSet": "councils",
+    "title": "Westminster Confession, Chapters X–XVIII Element (1646) — Effectual Calling and Sanctification by the Spirit",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-westminster-confession-1646-chapters-x-xviii-pneumatology-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "george-fox",
+      "robert-barclay"
+    ],
+    "citation": "Robert Barclay, An Apology for the True Christian Divinity (1676; English ed. 1678), Propositions I–III (immediate revelation / inward light), paraphrased; George Fox, Journal (1694) for the 1650s movement. No verbatim English displayed in this batch; Barclay and Fox texts are public domain and are the quote-upgrade path once an excerpt is pinned and proofread.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1650,
+      "latest": 1659,
+      "note": "Node dates the 1650s controversy (Fox's preaching from c. 1652; James Nayler affair 1656). Robert Barclay's Apology (1676, English 1678) is the later systematic formulation and is paraphrased, not displayed as a 1650s text."
+    },
+    "displayRole": "primary",
+    "id": "quaker-inner-light-controversy-1650s",
+    "notes": "SHARED-NODE CANDIDATE: Ecclesiology (worship/ministry/ordinances element) if a Quaker node is added there — none in the current Ecclesiology 14/20; flagged so it is not duplicated silently later. Evidenced passage references: none in a displayed text (none displayed); thematic links (John 1:9; 1 John 2:20, 27; John 16:13, by reference) candidate-only; asserted passageIds []; candidate-only ['1-john-2-20-27', 'john-16-13-15']. STUBS NEEDED: george-fox, robert-barclay (not in registry; create once, serially, before this record resolves). Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Barclay (1676/1678) postdates the 1650s node — formulation, not a 1650s text; flagged in milestone date note; Quote-upgrade path: pinned, proofread excerpt from a public-domain Barclay edition, naming proposition Candidate passage links (not asserted): 1-john-2-20-27, john-16-13-15. Packet sortYear 1652 (display sorts by earliest).",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Robert Barclay, An Apology for the True Christian Divinity (1676; English ed. 1678), Propositions I–III; George Fox, Journal (1694)",
+      "displayMode": "paraphrase",
+      "edition": "Robert Barclay, An Apology for the True Christian Divinity (1676; English ed. 1678), Propositions I–III; George Fox, Journal (1694)",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "Underlying works public domain; no verbatim excerpt pinned/proofread in this batch, so no text displayed",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): Barclay's later formulation holds that God reveals himself immediately by his Spirit to believers, that this inward Light of Christ in every person is the primary rule, and that Scripture is the outward testimony of the same Spirit, to be read in the Spirit who gave it; outward ordinances and a paid, instituted ministry are not necessities of the new covenant. Fox's 1650s preaching announced the same immediate guidance in less systematic form.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) George Fox and the early Friends taught that Christ, the Light, enlightens every person and that the Spirit guides believers immediately — worship, ministry, and obedience ordered by inward leading rather than by instituted ministry, creeds, or outward ordinances as necessities. Established churches and many Puritans charged this with enthusiasm and with subordinating Scripture to private impression; the Nayler affair (1656) sharpened the charge and Parliament's response. Barclay later formulated the position systematically: immediate revelation by the Spirit, with Scripture as the outward testimony subordinate to the Spirit who gave it. It did not decide later Quaker diversity (evangelical, liberal, and programmed branches state the Light differently). Dissent in its own terms: Friends held they exalted, not displaced, Christ and Scripture rightly read in the Spirit; opponents held the external Word and ministry are God's instituted means (Augsburg Article V node states that side). Boundary: recorded for immediate guidance/teaching element (P10); church order and ordinances as such are Ecclesiology's element — shared-node candidate flagged in notes.",
+    "timelineSet": "councils",
+    "title": "Quaker Inner Light Controversy (1650s) — Immediate Guidance by the Spirit",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-quaker-inner-light-controversy-1650s-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "john-wesley",
+      "phoebe-palmer"
+    ],
+    "citation": "John Wesley, A Plain Account of Christian Perfection (1777) and sermons on Christian perfection; Phoebe Palmer, The Promise of the Father (1859) and The Way of Holiness (1843), paraphrased. Both authors' works are public domain; no verbatim excerpt pinned/proofread in this batch, so display is paraphrase with Palmer 1859 / Wesley 1777 as the quote-upgrade path.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1760,
+      "latest": 1899,
+      "note": "Span runs from John Wesley's perfection teaching (1760s–1770s) through Phoebe Palmer's Tuesday Meetings (from 1837) and The Promise of the Father (1859) to the National Camp Meeting Association (Vineland, 1867, the sort anchor) and late-century Holiness bodies. No single founding decree."
+    },
+    "displayRole": "primary",
+    "id": "holiness-second-blessing-1760s-1890s",
+    "notes": "SHARED-TRADITION CANDIDATE: Ecclesiology methodist-episcopal-church-1784 (church-formation element) and Salvation Wesley material (justification element) — distinct element here (P8), labelling required so Wesley is not shown without element labels. Evidenced passage references: none in a displayed text (none displayed); thematic links (1 Thess 5:23; Acts 15:8–9; Luke 24:49, by reference, as Holiness teachers cited them) candidate-only; asserted passageIds []; candidate-only []. Author john-wesley in registry (verify); STUB NEEDED: phoebe-palmer. Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Quote-upgrade path: pinned, proofread excerpt from Palmer (1859) or Wesley (1777), naming edition; Second-blessing / Spirit-baptism identification is a dated formulation (D), not a biblical passage's own term Packet sortYear 1867 (display sorts by earliest).",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "John Wesley, A Plain Account of Christian Perfection (1777); Phoebe Palmer, The Way of Holiness (1843) and The Promise of the Father (1859)",
+      "displayMode": "paraphrase",
+      "edition": "John Wesley, A Plain Account of Christian Perfection (1777); Phoebe Palmer, The Way of Holiness (1843) and The Promise of the Father (1859)",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "Underlying works public domain; no verbatim excerpt pinned/proofread in this batch, so no text displayed",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): Wesley taught entire sanctification, perfect love cleansing the heart from inbred sin, received by faith as a distinct work of grace subsequent to justification. Palmer and later Holiness teachers formulated this as a second blessing to be sought and received now by consecration and faith, and increasingly named it baptism with the Holy Spirit, an enduement of power promised to every believer.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Wesley taught entire sanctification — perfect love, cleansing from inbred sin — as a work of grace received by faith, ordinarily subsequent to justification; nineteenth-century Holiness teachers, Phoebe Palmer prominently, formulated this as a distinct second blessing and increasingly identified it with baptism with the Holy Spirit and enduement of power for service (Palmer's The Promise of the Father, 1859). Camp-meeting Holiness (1867 onward) made seeking the second blessing a defined altar experience. It did not decide the Pentecostal reformulation (Azusa node), which took Spirit-baptism language and attached tongues as evidence, nor the Reformed objection that sanctification is progressive and entire sanctification in this life misstates the texts — dissent stated in its own terms on both sides. Holiness dissent fairly: its teachers held they taught only what Wesley taught and what the promises offer every believer now, not a second class of Christian by merit. Boundary: recorded for sanctification-by-the-Spirit element (P8); justification/ordo element is Salvation's, Methodist church formation is Ecclesiology's methodist-episcopal-church-1784 — shared-tradition labelling required.",
+    "timelineSet": "councils",
+    "title": "Wesleyan / Holiness Second Blessing (1760s–1890s) — Entire Sanctification by the Spirit",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-holiness-second-blessing-1760s-1890s-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "william-j-seymour",
+      "charles-f-parham",
+      "clara-e-lum"
+    ],
+    "citation": "The Apostolic Faith (Los Angeles), vol. I, no. 1 (September 1906), mission teaching/creed section (unsigned/collective mission teaching; Seymour led the mission).",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1906,
+      "latest": null,
+      "note": "9 April 1906 marks the Bonnie Brae cottage-meeting outbreak in Los Angeles; meetings soon moved to 312 Azusa Street. Displayed text: The Apostolic Faith, vol. I no. 1, September 1906. Not the founding date of a single Pentecostal denomination; Topeka (1901) preceded it."
+    },
+    "displayRole": "primary",
+    "id": "azusa-street-pentecostal-1906-pneumatology",
+    "notes": "SHARED-NODE CANDIDATE: Ecclesiology azusa-street-pentecostal-revival-1906 displays the identical Apostolic Faith I.1 sentence — identical left column, coordinator dedupe/labelling required; this record carries the P6/P9 element. Evidenced passage references in displayed text: Acts 2:3–4 (cited by reference in the sentence itself); the same teaching section's following sentence explicitly references Acts 10:45-46 and Acts 19:6 (Acts 1:4-8 remains candidate-only) — asserted passageIds ['acts-2-1-21', 'acts-10-44-48', 'acts-19-1-7']; candidate-only ['acts-1-4-8']. Authors william-j-seymour, charles-f-parham, clara-e-lum in registry (verify). Primary-text flags: Reused verbatim from Ecclesiology azusa-street-pentecostal-revival-1906 primary text; identical left column — dedupe/labelling required; Unsigned/collective mission teaching; Seymour led the mission, but do not attribute this sentence solely to him; Preserve Holy Ghost and original punctuation; Participant claim about religious experience, not independent verification; Scripture cited by reference only; no Bible wording quoted Candidate passage links (not asserted): acts-1-4-8.",
+    "passageIds": [
+      "pneumatology-acts-2-1-21",
+      "pneumatology-acts-10-44-48",
+      "acts-19-1-7"
+    ],
+    "primaryText": {
+      "citation": "The Apostolic Faith (Los Angeles), vol. I, no. 1 (September 1906), mission teaching/creed section",
+      "displayMode": "quote",
+      "edition": "The Apostolic Faith (Los Angeles), vol. I, no. 1 (September 1906), mission teaching/creed section",
+      "gloss": "The mission taught Spirit baptism as power upon the sanctified life, evidenced as at Pentecost by speaking in tongues, citing Acts 2:3–4 by reference only.",
+      "language": "English",
+      "publicDomainBasis": "United States periodical published 1906; underlying newspaper text public domain in the US. Modern editorial introductions, notes, selection, and transcription apparatus not covered.",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The Baptism with the Holy Ghost is a gift of power upon the sanctified life; so when we get it we have the same evidence as the Disciples received on the Day of Pentecost (Acts 2:3,4), in speaking in new tongues."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) At the Apostolic Faith Mission under William J. Seymour, Spirit baptism was formulated as a gift of power upon the sanctified life, distinct from conversion and, in the mission's original Holiness framework, subsequent to sanctification, with speaking in tongues presented as its biblical evidence as at Pentecost — the initial-evidence formulation, dated here and never projected back as a biblical passage's own term. Meetings were notably interracial for segregated Los Angeles and spread through the free newspaper The Apostolic Faith. It did not decide classical Pentecostalism's later divisions (sanctification, Finished Work, Oneness, race, organization) or the Charismatic Renewal's distinct path (next node). Dissent fairly: churches identifying Spirit baptism with conversion or sanctification, or holding tongues unavailable today (cessationist node), rejected the formulation in their own confessional terms; participants' experiential claims are recorded as claims, never verified or refuted by the record. Boundary: primary home here for Spirit-baptism/tongues element (P6/P9); Ecclesiology azusa-street-pentecostal-revival-1906 carries the church-formation element — shared-node candidate, flagged, not duplicated silently.",
+    "timelineSet": "councils",
+    "title": "Azusa Street / Pentecostal Formulation (1906) — Tongues as Initial Evidence",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-azusa-street-pentecostal-1906-pneumatology-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "b-b-warfield"
+    ],
+    "citation": "B. B. Warfield, Counterfeit Miracles (New York: Charles Scribner's Sons, 1918), paraphrased. The 1918 work is public domain in the US; no verbatim excerpt is pinned/proofread in this batch, so display is paraphrase with the 1918 edition as the quote-upgrade path. Modern cessationist statements are copyrighted and are summarized only, never quoted.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1918,
+      "latest": null,
+      "note": "Sort anchor is B. B. Warfield, Counterfeit Miracles (1918), the classic formulation; the node covers the cessationist formulation and its modern restatements, which are summarized, not displayed. Earlier cessationist arguments exist and are not dated to 1918."
+    },
+    "displayRole": "primary",
+    "id": "cessationist-formulation-warfield-1918",
+    "notes": "PAIRED COUNTER-DISSENT node with azusa-street-pentecostal-1906-pneumatology and charismatic-renewal-1960-1967 — display pairing/labelling is a coordinator decision so neither side appears as the record's verdict. Evidenced passage references: none in a displayed text (none displayed); thematic links (1 Cor 13:8–13; Heb 2:3–4, by reference, as both sides cite them) candidate-only; asserted passageIds []; candidate-only ['1-cor-13-8-13', 'heb-2-3-4']. STUB NEEDED: b-b-warfield (not in registry). Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Quote-upgrade path: pinned, proofread excerpt from the 1918 edition, naming chapter/page; Paired counter-dissent with Azusa/Charismatic nodes; neither side is the record's verdict Candidate passage links (not asserted): 1-cor-13-8-13, heb-2-3-4.",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "B. B. Warfield, Counterfeit Miracles (New York: Charles Scribner's Sons, 1918)",
+      "displayMode": "paraphrase",
+      "edition": "B. B. Warfield, Counterfeit Miracles (New York: Charles Scribner's Sons, 1918)",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "1918 US publication, public domain in the US; no verbatim excerpt pinned/proofread in this batch, so no text displayed. Modern statements copyrighted, summarized only.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): Warfield argued that the miraculous charismata belonged to the apostolic age as attestation of the apostles and their revelation, and ceased with the close of that age; post-apostolic miracle claims, examined historically, do not in his argument sustain the gifts' continuation. Modern cessationist restatements are summarized in the milestone, not displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Warfield formulated the cessationist position in its classic modern form: the miraculous gifts — tongues, prophecy, healing as charismata — belonged to the apostolic age as attestation of the apostles and the revelation they delivered, and ceased with that age; later claims, in his argument, are counterfeit or misdescribed. The formulation pairs as counter-dissent with the Azusa and Charismatic Renewal nodes: continuationists state in their own confessions that the gifts continue until Christ returns and that no text dates their withdrawal before then (1 Cor 13:8–13, by reference, read both ways — the 'perfect' as canon/age close vs Christ's return). It did not decide every modern cessationist variant (some allow providential healing and answered prayer while denying the charismata as offices/gifts), and Warfield's historical argument is recorded as argument, not as the record's verdict. Boundary: recorded for continuation/cessation element (P9) as dated formulation/dissent (C/D), never asserted; gifts as church order are Ecclesiology E7's element — cross-referenced, not duplicated.",
+    "timelineSet": "councils",
+    "title": "Cessationist Formulation (Warfield, 1918) — Counterfeit Miracles and the Close of the Apostolic Age",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-cessationist-formulation-warfield-1918-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "dennis-j-bennett",
+      "david-du-plessis"
+    ],
+    "citation": "Movement sources are modern and copyrighted (e.g. Dennis J. Bennett, Nine O'Clock in the Morning, 1970; Catholic charismatic statements from 1967 onward). Display is SUMMARY-ONLY: no primary text displayed and no unattributed online English used, per scope proposal §6.2 item 13.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1960,
+      "latest": 1967,
+      "note": "Conventional span: Dennis Bennett's public account at St Mark's, Van Nuys (1960) for the Protestant renewal; the Duquesne Weekend (February 1967) for the Roman Catholic renewal. A movement across existing churches, not a single founding act."
+    },
+    "displayRole": "primary",
+    "id": "charismatic-renewal-1960-1967",
+    "notes": "SHARED-NODE CANDIDATE: Ecclesiology (renewal/order element; Vatican II Spirit material there is summary-only) — no Charismatic node in the current Ecclesiology set; flagged against silent duplication. Evidenced passage references: none in a displayed text (none displayed); thematic links (1 Cor 12–14; Acts 2, by reference) candidate-only; asserted passageIds []; candidate-only ['1-cor-12-1-11', 'acts-2-1-21']. STUBS NEEDED if authorIds are retained: dennis-j-bennett, david-du-plessis (living-tradition figures; dates/attribution to verify, or drop to corporate movement node with authorIds []). Primary-text flags: SUMMARY-ONLY: modern sources copyrighted; never substitute unattributed online English; Experiential claims recorded as claims, not verified or refuted Candidate passage links (not asserted): 1-cor-12-1-11, pneumatology-acts-2-1-21.",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Modern movement sources (Bennett, Nine O'Clock in the Morning, 1970; Catholic charismatic statements from 1967) — copyrighted, not displayed",
+      "displayMode": "summary-only",
+      "edition": "Modern movement sources (Bennett, Nine O'Clock in the Morning, 1970; Catholic charismatic statements from 1967) — copyrighted, not displayed",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No public-domain primary text; summary-only per scope proposal §6.2 item 13",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary (no primary text displayed): from 1960 among Protestants and 1967 among Roman Catholics, charismatic renewal carried baptism in the Spirit as a distinct empowering experience, with tongues, prophecy, and healing gifts, into historic churches whose members generally remained within them. Host traditions responded variously, recognizing and ordering the practice or rejecting the formulation, each in its own confessional terms.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) From 1960 among Protestants and 1967 among Roman Catholics, the Charismatic Renewal carried Pentecostal emphases — baptism in the Spirit as a distinct empowering experience, tongues, prophecy, and healing gifts — into historic churches whose members generally remained inside them, seeking renewal rather than forming separate Pentecostal denominations. David du Plessis acted as an ecumenical bridge figure. It did not decide the theological status of the gifts for the host traditions, which responded variously: some recognized and ordered charismatic practice, others rejected the second-experience formulation or the gifts' present availability (cessationist node), each in its own confessional terms. Dissent fairly: charismatics held they recovered a New Testament pattern the churches had neglected; critics held the experience was misnamed, disorderly, or theologically misdescribed — recorded, not adjudicated, and experiential claims recorded as claims. Boundary: recorded for gifts/continuation element (P9) as dated dissent/formulation (C/D); church-renewal/order element is Ecclesiology's if a node is added there — flagged so it is not duplicated silently.",
+    "timelineSet": "councils",
+    "title": "Charismatic Renewal (1960–1967) — Gifts Across Traditions",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-charismatic-renewal-1960-1967-001"
+    ]
+  }
+]
