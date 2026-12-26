@@ -1,0 +1,7 @@
+# ecclesiology-fathers-didache
+
+Status: editorially-approved. Fathers & Interpretations timeline entry, c. AD 100 (date disputed).
+
+Authorship claim: the Didache is anonymous. Its title presents it as the teaching of the twelve apostles, but no author is named in the work and apostolic authorship is not asserted here; it is a composite church manual, commonly dated around AD 100 with proposals ranging across the late first and second centuries, surviving complete in a single medieval manuscript rediscovered in the nineteenth century. It orders baptism in the triune name in living water, with pouring permitted where immersion water is lacking, fasting before baptism, thanksgiving prayers over cup and broken bread restricted to the baptized, gathering on the Lord's day to break bread and give thanks after confession, testing of travelling prophets and apostles, and appointing bishops and deacons who are to be honoured alongside prophets and teachers. Candidate passage references for later asserted linking only: Matthew 28:19 (baptizing in the name), Acts 2:42, 1 Corinthians 11:23-29, Acts 20:7, Philippians 1:1.
+
+Citation: Anonymous, Didache (The Teaching of the Twelve Apostles), ch. 7, trans. M. B. Riddle, in Ante-Nicene Fathers, vol. 7, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1886; public domain); https://www.newadvent.org/fathers/0714.htm

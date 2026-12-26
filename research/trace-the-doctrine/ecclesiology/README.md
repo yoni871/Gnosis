@@ -1,13 +1,17 @@
 # The Church (Ecclesiology) — research tree
 
-Preview study scaffold (doctrine VIII; The Church, V, remains a
-separate planned doctrine). Categories E1–E10 approved 2026-12-26
-(cap 80 passages), authorized through Preview; the category labels
-live in the frontend registry and the generic category dropdown
-renders from them. No research records exist yet — records land
-here batch by batch under RESEARCH-STANDARDS.md and publish only
-through the §10 gate. Empty arrays are the honest starting state —
-nothing is publishable yet, and the workspace renders its empty
-state, never another doctrine's demonstration data. Note
-directories (`passages/`, `interpretations/`, `milestones/`) hold
-one Markdown note per record as records arrive.
+Preview study (doctrine VIII; The Church, V, remains a separate
+planned doctrine). Categories E1–E10 and defaults approved by
+Yonatan 2026-12-26, inventory cap 80, authorized through Preview.
+Integrated from the verified content packet (512 per-claim records:
+365 verified, 147 corrected, 0 partially-verified after the
+2026-12-26 resolution of all 11 former partials): all 80 passages
+publish through the §10 gate (E1 9, E2 8, E3 8, E4 7, E5 7, E6 9,
+E7 10, E8 8, E9 7, E10 7). Fathers & Interpretations 14 (12
+public-domain quotations; Wycliffe and Bellarmine quote-null) and
+Councils & Controversies 14 publish (primary-text displayMode
+quote 9, paraphrase 2, summary-only 3; iconoclasm included).
+Father/milestone passage links are not asserted (passageIds empty
+by design pending asserted-link verification), so key-passage
+chips are honestly absent. One Markdown note per record in
+`passages/`, `interpretations/`, `milestones/`.

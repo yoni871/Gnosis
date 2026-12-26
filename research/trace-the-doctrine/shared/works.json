@@ -1371,5 +1371,185 @@
     "title": "Disputation with Pyrrhus",
     "translator": null,
     "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "augustine"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "augustine-on-baptism-against-the-donatists",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Augustine On Baptism Against The Donatists",
+    "status": "verification-pending",
+    "title": "Augustine On Baptism Against The Donatists",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "didache-anonymous"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "didache",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Didache",
+    "status": "verification-pending",
+    "title": "Didache",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "gregory-the-great"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "gregory-the-great-pastoral-rule",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Gregory The Great Pastoral Rule",
+    "status": "verification-pending",
+    "title": "Gregory The Great Pastoral Rule",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-henry-newman"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "john-henry-newman-essay-on-development",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "John Henry Newman Essay On Development",
+    "status": "verification-pending",
+    "title": "John Henry Newman Essay On Development",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-owen"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "john-owen-true-nature-of-a-gospel-church",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "John Owen True Nature Of A Gospel Church",
+    "status": "verification-pending",
+    "title": "John Owen True Nature Of A Gospel Church",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-wycliffe"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "john-wycliffe-de-ecclesia",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "John Wycliffe De Ecclesia",
+    "status": "verification-pending",
+    "title": "John Wycliffe De Ecclesia",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "leo-i"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "leo-i-sermons",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Leo I Sermons",
+    "status": "verification-pending",
+    "title": "Leo I Sermons",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "martin-luther"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "martin-luther-babylonian-captivity-of-the-church",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Martin Luther Babylonian Captivity Of The Church",
+    "status": "verification-pending",
+    "title": "Martin Luther Babylonian Captivity Of The Church",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "robert-bellarmine"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "robert-bellarmine-controversies",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Robert Bellarmine Controversies",
+    "status": "verification-pending",
+    "title": "Robert Bellarmine Controversies",
+    "translator": null,
+    "verificationRecordIds": []
   }
 ]

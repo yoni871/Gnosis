@@ -1,0 +1,7 @@
+# ecclesiology-fathers-john-owen
+
+Status: editorially-approved. Fathers & Interpretations timeline entry, AD 1689.
+
+Published after Owen's death from a work he had promised in his answer on separation, the treatise distinguishes the catholic and mystical church - the whole mystical body of Christ, consisting of all the elect, militant or triumphant - from the visible church organised in particular congregations, and argues there is no other sort of visible organised church in Scripture but a particular church or congregation whose members ordinarily meet in one place for communion in the ordinances. A particular church is formally constituted, in his account, by the mutual confederation or solemn agreement of believers for the duties Christ prescribed, with its own officers, discipline, and power, against both episcopal and presbyterian claims to a wider visible government. Richard Hooker is carried as the reserve note: his Laws of Ecclesiastical Polity (1594) defends the established episcopal order and is the first reserve if an episcopal voice is wanted in place of, or beside, Owen's congregational one. Candidate passage references for later asserted linking only: Acts 2:42-47, 1 Corinthians 1:2, Matthew 18:15-20, Hebrews 12:22-24.
+
+Citation: John Owen, The True Nature of a Gospel Church and Its Government (London: printed for William Marshall, 1689; public domain), preface to the reader; https://texts.earlyprint.org/downloads/A53/A53732_standard.pdf
