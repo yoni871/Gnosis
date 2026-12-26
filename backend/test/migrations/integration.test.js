@@ -25,9 +25,8 @@ async function runAll(command, extra = {}) {
 }
 // Expected applied history per project, in file order.
 const PROJECTS = {
-    app: { applied: [baselineName, '20261103010729_add-auth-rate-limiting', '20261104021959_add-email-verification', '20261105231211_add-password-reset', '20261106144711_add-licensed-translations-cache', '20261106190359_add-user-reading-state', '20261106210000_add-sessions', '20261107005916_add-licensed-cache-verse-count-index', '20261107010016_add-licensed-ip-limits-window-index', '20261109194138_add-security-events', '20261109200233_add-known-login-devices'] },
-    bible: { applied: [baselineName, '20261106144711_add-licensed-translations', '20261106234443_add-original-language-analysis', '20261107051000_allow-verse-zero-in-original-language'] },
-    commentary: { applied: [baselineName] },
+    app: { applied: [baselineName, '20261103010729_add-auth-rate-limiting', '20261104021959_add-email-verification', '20261105231211_add-password-reset', '20261106144711_add-licensed-translations-cache', '20261106190359_add-user-reading-state', '20261106210000_add-sessions', '20261107005916_add-licensed-cache-verse-count-index', '20261107010016_add-licensed-ip-limits-window-index', '20261109150000_add-totp-mfa', '20261109194138_add-security-events', '20261109200233_add-known-login-devices', '20261109215600_add-passkeys', '20261109220000_add-row-level-security', '20261112130000_make-note-passage-optional', '20261112180000_add-mfa-key-version', '20261112210000_add-note-titles', '20261113000000_mfa-session-assurance', '20261217000000_add-user-terms-acceptances', '20261218000000_security-event-retention', '20261219000000_legal-evidence-retention', '20261220000000_registration-eligibility-evidence', '20261221000000_sensitive-data-consent', '20261222000000_data-integrity-runs', '20261223000000_permission-findings', '20261224000000_data-integrity-search-path', '20261225000000_refresh-reuse-runs', '20261226000000_login-step-up-challenges', '20261227000000_operator-attribution'] },    bible: { applied: [baselineName, '20261106144711_add-licensed-translations', '20261106234443_add-original-language-analysis', '20261107051000_allow-verse-zero-in-original-language', '20261223000000_bible-search-vector-execute-revoke'] },
+    commentary: { applied: [baselineName, '20261223000000_commentary-search-vector-execute-revoke'] },
 };
 let db;
 let scratch;
@@ -65,6 +64,99 @@ test.after(async () => {
     if (scratch) await fs.rm(scratch, { recursive: true, force: true });
 });
 test.beforeEach(reset);
+
+test('main migration history upgrades with the reviewed late MFA migrations', async () => {
+    const dir = await fs.mkdtemp(path.join(scratch, 'main-history-'));
+    // The TOTP migration is NOT late: the RLS migration
+    // (20261109220000) references user_mfa / mfa_recovery_codes,
+    // which only it creates, so no reachable history has RLS without
+    // TOTP. The genuinely late MFA migrations — the ones a database
+    // with the rest of history can still gain — are the key-version
+    // and session-assurance migrations.
+    const missing = new Set(['20261112180000_add-mfa-key-version.sql', '20261113000000_mfa-session-assurance.sql', '20261217000000_add-user-terms-acceptances.sql', '20261218000000_security-event-retention.sql', '20261219000000_legal-evidence-retention.sql', '20261220000000_registration-eligibility-evidence.sql', '20261221000000_sensitive-data-consent.sql', '20261222000000_data-integrity-runs.sql', '20261223000000_permission-findings.sql', '20261224000000_data-integrity-search-path.sql', '20261225000000_refresh-reuse-runs.sql', '20261226000000_login-step-up-challenges.sql', '20261227000000_operator-attribution.sql']);    for (const name of await fs.readdir(projectDir('app'))) {
+        if (name.endsWith('.sql') && !missing.has(name)) await fs.copyFile(path.join(projectDir('app'), name), path.join(dir, name));
+    }
+    await run('app', 'up', { dir });
+    const oldHistory = (await db.query('SELECT name FROM pgmigrations_app ORDER BY id')).rows.map(row => row.name);
+    assert.deepEqual((await run('app', 'up')).migrations, [...missing].sort().map(name => name.slice(0, -4)));
+    const physicalHistory = (await db.query('SELECT name FROM pgmigrations_app ORDER BY id')).rows.map(row => row.name);
+    assert.deepEqual(physicalHistory.slice(0, oldHistory.length), oldHistory);
+    const checked = await run('app', 'check');
+    assert.equal(checked.baselineMatches, true);
+    assert.deepEqual(checked.pending, []);
+    assert.deepEqual((await run('app', 'up')).migrations, []);
+    await assert.rejects(run('app', 'down'), /Rollback of late MFA history/);
+});
+
+test('approved Preview history gains the reviewed late passkeys, RLS and Terms migrations', async () => {
+    // Phase 3 Step 4 Route A: hosted Preview applied every app
+    // migration except these three, in canonical order. Reproduce
+    // that exact history, then apply the three late, in dependency
+    // order, and prove check/idempotency/rollback refusal.
+    const late = ['20261109215600_add-passkeys', '20261109220000_add-row-level-security',
+        '20261217000000_add-user-terms-acceptances'];
+    const dir = await fs.mkdtemp(path.join(scratch, 'preview-history-'));
+    const pending = [...late, '20261218000000_security-event-retention', '20261219000000_legal-evidence-retention', '20261220000000_registration-eligibility-evidence', '20261221000000_sensitive-data-consent', '20261222000000_data-integrity-runs', '20261223000000_permission-findings', '20261224000000_data-integrity-search-path', '20261225000000_refresh-reuse-runs', '20261226000000_login-step-up-challenges', '20261227000000_operator-attribution'];    for (const name of await fs.readdir(projectDir('app'))) {
+        if (name.endsWith('.sql') && !pending.includes(name.slice(0, -4))) {
+            await fs.copyFile(path.join(projectDir('app'), name), path.join(dir, name));
+        }
+    }
+    await run('app', 'up', { dir });
+    const oldHistory = (await db.query('SELECT name FROM pgmigrations_app ORDER BY id')).rows.map(row => row.name);
+    assert.equal(oldHistory.length, 16);
+    const checkedBefore = await run('app', 'check');
+    assert.deepEqual(checkedBefore.pending, pending);
+    assert.equal(checkedBefore.baselineMatches, true);
+    assert.deepEqual((await run('app', 'up')).migrations, pending);
+    const physicalHistory = (await db.query('SELECT name FROM pgmigrations_app ORDER BY id')).rows.map(row => row.name);
+    assert.deepEqual(physicalHistory.slice(0, oldHistory.length), oldHistory);
+    assert.deepEqual(physicalHistory.slice(oldHistory.length), pending);
+    const checked = await run('app', 'check');
+    assert.equal(checked.baselineMatches, true);
+    assert.deepEqual(checked.pending, []);
+    assert.deepEqual((await run('app', 'up')).migrations, []);
+    await assert.rejects(run('app', 'down'), /Rollback of late migration history/);
+});
+
+test('exact hosted Preview history (combined late shapes) gains the three late migrations', async () => {
+    // Hosted Preview verified live 2026-12-18 combines both late
+    // shapes: the MFA pair applied after note titles, before session
+    // assurance, and passkeys/RLS/Terms still missing (16 rows).
+    // Reproduce that exact physical history in two stages, then
+    // prove check passes, the three apply appended in dependency
+    // order (29 rows with the Step 5/6/7, Phase 5, Phase 7 and Phase 9 migrations), re-up is a no-op, and rollback is refused.
+    const late = ['20261109215600_add-passkeys', '20261109220000_add-row-level-security',
+        '20261217000000_add-user-terms-acceptances'];
+    const mfaStage = ['20261109150000_add-totp-mfa', '20261112180000_add-mfa-key-version',
+        '20261113000000_mfa-session-assurance'];
+    const stageDir = async (label, exclude) => {
+        const dir = await fs.mkdtemp(path.join(scratch, label));
+        for (const name of await fs.readdir(projectDir('app'))) {
+            if (name.endsWith('.sql') && !exclude.includes(name.slice(0, -4))) {
+                await fs.copyFile(path.join(projectDir('app'), name), path.join(dir, name));
+            }
+        }
+        return dir;
+    };
+    const pending = [...late, '20261218000000_security-event-retention', '20261219000000_legal-evidence-retention', '20261220000000_registration-eligibility-evidence', '20261221000000_sensitive-data-consent', '20261222000000_data-integrity-runs', '20261223000000_permission-findings', '20261224000000_data-integrity-search-path', '20261225000000_refresh-reuse-runs', '20261226000000_login-step-up-challenges', '20261227000000_operator-attribution'];    await run('app', 'up', { dir: await stageDir('preview-combined-base-', [...pending, ...mfaStage]) });
+    await run('app', 'up', { dir: await stageDir('preview-combined-mfa-', pending) });
+    const oldHistory = (await db.query('SELECT name FROM pgmigrations_app ORDER BY id')).rows.map(row => row.name);
+    assert.equal(oldHistory.length, 16);
+    assert.deepEqual(oldHistory.slice(-4), ['20261112210000_add-note-titles', ...mfaStage]);
+    const checkedBefore = await run('app', 'check');
+    assert.deepEqual(checkedBefore.pending, pending);
+    assert.equal(checkedBefore.baselineMatches, true);
+    assert.deepEqual((await run('app', 'up')).migrations, pending);
+    const physicalHistory = (await db.query('SELECT name FROM pgmigrations_app ORDER BY id')).rows.map(row => row.name);
+    assert.equal(physicalHistory.length, 29);
+    assert.deepEqual(physicalHistory.slice(0, oldHistory.length), oldHistory);
+    assert.deepEqual(physicalHistory.slice(oldHistory.length), pending);
+    const checked = await run('app', 'check');
+    assert.equal(checked.baselineMatches, true);
+    assert.deepEqual(checked.pending, []);
+    assert.deepEqual((await run('app', 'up')).migrations, []);
+    await assert.rejects(run('app', 'down'), /Rollback of late/);
+});
 
 test('empty database initializes, catalog matches fixture, and rerun is a no-op', async () => {
     // Baseline-only directory: this test pins baseline initialization
@@ -192,12 +284,30 @@ test('failed migration rolls back schema and history and can safely retry', asyn
     const dir = await fixtureDir('app', '-- Up Migration\nCREATE TABLE fixture(id integer); SELECT 1/0;\n-- Down Migration\nDROP TABLE fixture;');
     await assert.rejects(run('app', 'up', { dir }), /stage \[migration runner\]/);
     assert.equal((await db.query("SELECT to_regclass('public.fixture') AS value")).rows[0].value, null);
-    assert.equal((await db.query('SELECT count(*)::int AS n FROM pgmigrations_app')).rows[0].n, 11);
+    assert.equal((await db.query('SELECT count(*)::int AS n FROM pgmigrations_app')).rows[0].n, PROJECTS.app.applied.length);
     await fs.writeFile(path.join(dir, '29990101000000_fixture.sql'), '-- Up Migration\nCREATE TABLE fixture(id integer);\n-- Down Migration\nDROP TABLE fixture;');
     await run('app', 'up', { dir });
     assert.deepEqual((await run('app', 'down', { dir })).migrations, ['29990101000000_fixture']);
+    assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261227000000_operator-attribution']);
+    assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261226000000_login-step-up-challenges']);
+    assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261225000000_refresh-reuse-runs']);
+    assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261224000000_data-integrity-search-path']);
+    assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261223000000_permission-findings']);
+    assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261222000000_data-integrity-runs']);
+    assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261221000000_sensitive-data-consent']);
+    assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261220000000_registration-eligibility-evidence']);
+    assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261219000000_legal-evidence-retention']);
+    assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261218000000_security-event-retention']);
+    assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261217000000_add-user-terms-acceptances']);
+    assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261113000000_mfa-session-assurance']);
+    assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261112210000_add-note-titles']);
+    assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261112180000_add-mfa-key-version']);
+    assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261112130000_make-note-passage-optional']);
+    assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261109220000_add-row-level-security']);
+    assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261109215600_add-passkeys']);
     assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261109200233_add-known-login-devices']);
     assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261109194138_add-security-events']);
+    assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261109150000_add-totp-mfa']);
     assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261107010016_add-licensed-ip-limits-window-index']);
     assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261107005916_add-licensed-cache-verse-count-index']);
     assert.deepEqual((await run('app', 'down', { dir })).migrations, ['20261106210000_add-sessions']);

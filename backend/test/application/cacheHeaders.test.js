@@ -3,8 +3,8 @@ const assert = require("node:assert/strict");
 
 // Explicit isolation also protects direct node --test invocations.
 process.env.GNOSIS_TEST_ISOLATION = "1";
-process.env.JWT_SECRET = "test-jwt-secret-synthetic-test-secret";
-process.env.RATE_LIMIT_KEY_SECRET = "test-rate-limit-secret-synthetic-test-secret";
+process.env.JWT_SECRET = require('../helpers/syntheticSecrets').JWT_SECRET;
+process.env.RATE_LIMIT_KEY_SECRET = require('../helpers/syntheticSecrets').RATE_LIMIT_KEY_SECRET;
 // Issue #9: app.js validates email configuration at import time.
 process.env.RESEND_API_KEY = "test-resend-key";
 process.env.EMAIL_FROM = 'Gnosis Test <test@example.invalid>';
@@ -52,6 +52,29 @@ const queryMock = test.mock.method(pool, "query", (sql, params, callback) => {
     return Promise.resolve(finish());
 });
 
+// Public search now runs the DB-backed rate limiter first; its
+// reservation transaction checks out a client. Answer limiter queries
+// with an empty bucket so these tests exercise search behavior, not
+// limiting (searchRateLimit.test.js covers the limiter itself).
+const connectMock = test.mock.method(pool, "connect", async () => ({
+    query: async (sql) => {
+        if (typeof sql === "string" && sql.includes("pg_try_advisory_xact_lock")) {
+            return { rows: [{ locked: true }] };
+        }
+        if (typeof sql === "string" && sql.includes("INSERT INTO rate_limit_attempts")) {
+            return { rows: [{ id: "limiter-1" }] };
+        }
+        if (typeof sql === "string" && sql.includes("FROM rate_limit_attempts")) {
+            return { rows: [{ count: 0, oldest: null }] };
+        }
+        if (typeof sql === "string" && sql.includes("rate_limit_sweep_state")) {
+            return { rows: [{ last_swept_at: new Date() }] };
+        }
+        return { rows: [] };
+    },
+    release: () => {},
+}));
+
 let server;
 let baseUrl;
 
@@ -67,6 +90,7 @@ test.after(async () => {
     }
     await new Promise((resolve) => server.close(resolve));
     queryMock.mock.restore();
+    connectMock.mock.restore();
     await pool.end();
 });
 

@@ -1,0 +1,56 @@
+{
+  "entries": [
+    {
+      "bookNote": "Ezra 1 examines Cyrus's Decree and the Return of the Temple Vessels as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ezra-cyruss-decree-and-the-return-of-the-temple-vessels",
+      "kind": "category",
+      "narrativeOrder": 141
+    },
+    {
+      "bookNote": "Ezra 2 examines The Returnees and the Rebuilding Community as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ezra-the-returnees-and-the-rebuilding-community",
+      "kind": "category",
+      "narrativeOrder": 142
+    },
+    {
+      "bookNote": "Ezra 3 examines The Altar, the Feast, and the Temple Foundation as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ezra-the-altar-the-feast-and-the-temple-foundation",
+      "kind": "category",
+      "narrativeOrder": 143
+    },
+    {
+      "bookNote": "Ezra 4 examines Opposition and Persian Royal Correspondence as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ezra-opposition-and-persian-royal-correspondence",
+      "kind": "category",
+      "narrativeOrder": 144
+    },
+    {
+      "bookNote": "Ezra 5–6 examines The Temple Restored under Darius as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ezra-the-temple-restored-under-darius",
+      "kind": "category",
+      "narrativeOrder": 145
+    },
+    {
+      "bookNote": "Ezra 7 examines Ezra's Commission under Artaxerxes as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ezra-ezras-commission-under-artaxerxes",
+      "kind": "category",
+      "narrativeOrder": 146
+    },
+    {
+      "bookNote": "Ezra 8 examines Ezra's Caravan from Babylon as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ezra-ezras-caravan-from-babylon",
+      "kind": "category",
+      "narrativeOrder": 147
+    },
+    {
+      "bookNote": "Ezra 9–10 examines The Marriage Crisis and Covenant Response as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ezra-the-marriage-crisis-and-covenant-response",
+      "kind": "category",
+      "narrativeOrder": 148
+    }
+  ],
+  "id": "ezra",
+  "introduction": "Ezra records Cyrus's decree and the return of the temple vessels, and the returnees and the rebuilding community; the altar, the feast, and the temple foundation, and opposition and Persian royal correspondence; the temple restored under Darius, and Ezra's commission under Artaxerxes; Ezra's caravan from Babylon, and the marriage crisis and covenant response. These eight studies follow the book's major historical incidents; they do not claim eight independently dated historical events. Archaeology, historical reconstruction, and later interpretation are distinguished from biblical testimony.",
+  "testament": "OT",
+  "title": "Ezra"
+}

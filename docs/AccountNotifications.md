@@ -12,17 +12,20 @@ block or challenge any login and does not change any auth response.
 | Audit kind | Email | When it is sent |
 | --- | --- | --- |
 | `login.new_device` | "New sign-in to your Gnosis account" | **Live in this PR.** First login from a device key not previously seen for that user. |
-| `password.changed` | "Your Gnosis password was changed" | **Wired later** — template + helper ready; call site lands with Muse 3's PR8 (see below). |
-| `mfa.enrolled` | "Two-factor authentication was turned on for your Gnosis account" | **Wired later** — template + helper ready; call site lands with Muse 3's PR7 (see below). |
-| `mfa.removed` | "Two-factor authentication was turned off for your Gnosis account" | **Wired later** — template + helper ready; call site lands with Muse 3's PR7 (see below). |
+| `password.changed` | "Your Gnosis password was changed" | **Live.** Authenticated password change completes (`routes/authRoutes.js`, after the `password.changed` audit). |
+| `password_reset.completed` | "Your Gnosis password was reset" | **Live.** A password reset succeeds (`routes/authRoutes.js` reset-password, after the reset transaction commits and the `password_reset.completed` audit; dispatched after the response). Invalid/expired/used tokens send nothing. |
+| `mfa.enrolled` | "Two-factor authentication was turned on for your Gnosis account" | **Live.** TOTP enrolment confirms (`services/mfaService.js`, after commit + audit). |
+| `mfa.removed` | "Two-factor authentication was turned off for your Gnosis account" | **Live.** MFA disable completes (`services/mfaService.js`, after commit + audit). |
+| `recovery_code.used` | "A recovery code was used on your Gnosis account" | **Live.** A recovery code completes an MFA login (`services/mfaService.js`, after commit + audit). |
+| `recovery_codes.regenerated` | "New recovery codes were created for your Gnosis account" | **Live.** Recovery codes are regenerated (`services/mfaService.js`, after commit + audit). |
+| `passkey.registered` | "A passkey was added to your Gnosis account" | **Live.** A passkey registration verifies (`routes/passkeyRoutes.js`, after audit). |
+| `passkey.removed` | "A passkey was removed from your Gnosis account" | **Live.** A passkey is removed (`routes/passkeyRoutes.js`, after the removal transaction commits + audit). Removal also revokes every other session, current kept — see `docs/Passkeys.md`. |
 
 Kind strings are the audit contract (`backend/src/utils/auditLog.js`)
 — this PR uses them as-is and renames nothing.
 
 Deliberately **not** notified by email here:
 
-- `password_reset.completed` — a password reset already notifies the
-  user through its own reset email; this module never re-emits it.
 - `mfa.verified` / `mfa.verification_failed` — verifying a code is
   routine, not a change to what can sign in; only enrolment and
   removal notify.
@@ -40,6 +43,11 @@ right away via the forgot-password link.
 - New device: "A new device signed in to your Gnosis account at
   \<time\>."
 - Password change: "Your Gnosis password was changed at \<time\>."
+- Password reset: "Your Gnosis password was reset at \<time\>. All
+  signed-in sessions were signed out." The reset-link email is not a
+  completion notice — it is sent when a reset is requested, whether
+  or not one ever succeeds — so a completed reset notifies
+  separately, with no token, code, or password in the message.
 - MFA enrolled: "Two-factor authentication was turned on for your
   Gnosis account at \<time\>."
 - MFA removed: "Two-factor authentication was turned off for your
@@ -99,35 +107,25 @@ kind=login.new_device code=<code>` line and the login keeps its
 original 200 response. No log line ever carries an address, a
 message, or a stack (authErrors.js discipline).
 
-## Wiring points for Muse 3's PR7 / PR8
+## Wiring points
 
-The password-change and MFA-change emails have templates and a
-helper in this PR, but no live call site — their features do not
-exist yet. When they land, the owner PR wires one call each; no
-change to this module is needed:
-
-- **PR8 (authenticated password change):** in the service function
-  that completes the password change, immediately after the
-  `audit(db, "password.changed", userId)` call, add
-  `await notifyAccountSecurityEvent(db, userId, "password.changed")`.
-  Same best-effort discipline: the call never throws, so it cannot
-  change the password-change response.
-- **PR7 (TOTP enrol / remove):** in the service functions that
-  complete TOTP enrolment and removal, immediately after the
-  `audit(db, "mfa.enrolled", userId)` / `audit(db, "mfa.removed",
-  userId)` calls, add
-  `await notifyAccountSecurityEvent(db, userId, "mfa.enrolled")` /
-  `await notifyAccountSecurityEvent(db, userId, "mfa.removed")`.
-
-The helper resolves the recipient from the database by user id, so
-the call sites need only `db` and `userId` — no email plumbing. Do
-not add a notification call to the password-reset flow: that flow
-already emails the user, and `password_reset.completed` is not a
-notifiable kind.
+Every notifiable kind is wired at the call site that audits it,
+immediately after the audit call and after the transaction commits:
+`await notifyAccountSecurityEvent(db, userId, kind)`. The helper
+resolves the recipient from the database by user id, so call sites
+need only `db` and `userId`. The call never throws, so it cannot
+change any auth response. The one exception to the awaited shape is
+password-reset completion: it is dispatched after the response
+(`dispatchEmailAfterResponse`, the forgot-password pattern) so
+provider latency or failure can neither materially delay nor fail
+the reset. That point is reached only after a committed successful
+reset; every invalid/expired/used-token path returns before it,
+sends nothing, and keeps its exact generic response, so the notice
+adds no enumeration or timing signal to the failure paths.
 
 ## Tests
 
-- Unit: `backend/test/auth/accountNotifications.test.js` — the four
+- Unit: `backend/test/auth/accountNotifications.test.js` — the nine
   kinds and their subjects/wording, the content policy (no IP,
   user-agent, token, or password in any template; the forgot-password
   link is the only URL), unknown-kind / bad-time / bad-URL rejection,
@@ -138,19 +136,29 @@ notifiable kind.
 - Unit: `backend/test/auth/loginDevices.test.js` — the notifier is
   called exactly once per new device and never for a known device,
   and a throwing notifier never flips `isNew`.
+- Unit: `backend/test/auth/passwordResetRoutes.test.js` — a
+  successful reset sends exactly one completion email to the account
+  owner (no token or password in it) with the unchanged
+  `{ reset: true }` response; unknown/superseded/expired/used,
+  replayed, and breached-password resets send none with their exact
+  generic bodies; a provider failure and a slow provider (response
+  held open 4 s) neither fail nor materially delay the reset.
 - Application: `backend/test/application/accountNotifications.test.js`
   — against a disposable PostgreSQL 18.6 database and a loopback
   Resend stub (the issue #9 pattern): a synthetic new-device login
   delivers exactly one new-device email to the user, a known-device
   login delivers nothing further, a second new device delivers a
   second email, and a stub provider failure keeps the login at 200
-  with nothing delivered.
+  with nothing delivered. A successful password reset delivers
+  exactly one completion email to the owner; replayed and unknown
+  tokens deliver none; and a provider failure keeps the reset at
+  200 with the new password working.
 
 ## What was NOT tested
 
 - No live Resend send: delivery is verified only against the
   loopback stub. No live verification against preview or production
   (soak in progress; no live database was touched).
-- The password-change and MFA-change emails are template + helper
-  only until Muse 3's PR7/PR8 land; their live wiring is untested
-  until those call sites exist.
+- Live delivery on Preview/Production is verified only against the
+  loopback stub in application tests until a synthetic Preview send
+  is separately approved.

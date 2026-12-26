@@ -1,0 +1,316 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] The Gospel text is anonymous, and traditional reception identifies its author as Luke, evangelist, doctor, and travelling companion of Paul, first recorded, in Wikipedia's account, by Irenaeus. Scholars in that account largely agree that the Gospel and Acts share an author, most critical scholars maintain that the author was a travelling companion of Paul while others cite differences with the Pauline epistles, and Barnes argues companion authorship from the we passages and Acts 1:1 with a date before Paul's death. Dating is most commonly placed at AD 80–90 in Wikipedia's account with some second-century proposals, and synoptic relations are argued between use of Mark with a second source, use of Matthew, and Farrer or Matthean Posteriority alternatives. None of authorship, Luke–Acts unity, dating, or synoptic dependence is settled here.",
+      "evidence": "Wikipedia's account and Barnes's preface supply the positions attributed in the claim, and no author named range.",
+      "id": "clm-luke-07-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The twelve are called together, given power and authority over all devils and to cure diseases, and sent to preach the kingdom of God and to heal the sick. Mark's sending of the twelve two and two with power over unclean spirits is recorded as agreement and difference in the related wording.",
+      "evidence": "The evidence is the presented sending, and the related King James wording is quoted alongside this passage.",
+      "id": "clm-luke-07-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The twelve are told to take nothing for their journey, neither staves nor scrip nor bread nor money, and neither to have two coats apiece, to abide in the house they enter, and to shake the dust from their feet where they are not received, and they go through the towns preaching and healing. Matthew's prohibition of gold, silver, and brass in purses differs from this list, and Ellicott reports that better manuscripts read a singular staff and that the plural was probably adopted to harmonize with Matthew and Mark. The equipment lists therefore differ across the tellings, and the staff or staves relation remains debated without harmonizing.",
+      "evidence": "The evidence is the presented list, and parallel difference open.",
+      "id": "clm-luke-07-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Herod the tetrarch hears of all that was done and is perplexed because it was said by some that John was risen from the dead, by some that Elias had appeared, and by others that one of the old prophets was risen again. He says that he beheaded John, asks who this is of whom he hears such things, and desires to see him. Ellicott suggests that the belief did not originate with Herod and that his mind was for a time in suspense, while Henry reads a guilty conscience troubled by John's memory. Which speculation Herod himself held, feared, or merely entertained remains debated.",
+      "evidence": "The evidence is the presented reports and question.",
+      "id": "clm-luke-07-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The apostles return and tell Jesus all that they had done, and he takes them aside privately into a desert place belonging to the city called Bethsaida. The people follow, are received, hear speech about the kingdom of God, and those who had need of healing are healed. Barnes places Bethsaida on the east bank of the Jordan near where the river enters the Sea of Tiberias, with extensive wastes in its neighbourhood.",
+      "evidence": "The evidence is the presented return withdrawal reception.",
+      "id": "clm-luke-07-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "When the day begins to wear away, the twelve urge Jesus to send the multitude into the towns and country for lodging and victuals, but he answers, Give ye them to eat, with five loaves and two fishes in hand. About five thousand men sit down by fifties, Jesus looks up to heaven, blesses and brakes the loaves, and gives them to the disciples to set before the multitude, and all eat and are filled with twelve baskets of fragments remaining. Mark's blessing, breaking, and giving through the disciples is recorded as agreement in the related wording.",
+      "evidence": "The evidence is the presented feeding numbers.",
+      "id": "clm-luke-07-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus is alone praying with his disciples when he asks whom the people say that he is and whom they say that he is, and Peter answers, The Christ of God, after the people's answers of John, Elias, and an old prophet. Matthew's form, the Christ, the Son of the living God, and Mark's shorter thou art the Christ differ from Luke's form, and Ellicott calls the Christ of God a precise expression peculiar to Luke. The exact confession wording and its source relation remain debated and are not harmonized.",
+      "evidence": "The evidence is the presented question answer, and the related King James forms are quoted alongside this passage.",
+      "id": "clm-luke-07-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus straitly charges the disciples and commands them to tell no man that thing, saying that the Son of man must suffer many things, be rejected of the elders and chief priests and scribes, be slain, and be raised the third day. Henry reads the secrecy as a matter of timing, because the evidence of resurrection had not yet completed the proof. The presented sequence therefore joins confession directly to suffering.",
+      "evidence": "The evidence is the presented charge prediction.",
+      "id": "clm-luke-07-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus says to them all that whoever will come after him must deny himself, take up his cross daily, and follow him, and he sets saving and losing life, gaining the world and losing oneself, and shame before the Son of man in his glory side by side. Ellicott notes that daily is peculiar to Luke's report of the cross saying and that losing oneself softens the parallel wording of losing the soul. The scope of the daily cross and the referent and timing of some standing here who shall not taste death till they see the kingdom of God remain debated.",
+      "evidence": "The evidence is the presented discipleship sayings, and timing open.",
+      "id": "clm-luke-07-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] About eight days after these sayings Jesus takes Peter, John, and James up a mountain to pray, his countenance is altered and his raiment white and glistering, and Moses and Elias appear in glory and speak of his decease which he should accomplish at Jerusalem. Ellicott contrasts about eight days with after six days in the other tellings and treats decease, or exodus, as a remarkable word covering death, resurrection, and ascension, while Barnes explains it literally as exit or departure with a possible allusion to Israel's departure from Egypt. The eight-days relation, the sense of decease, and the presence of Moses and Elias remain debated beyond the presented scene.",
+      "evidence": "The evidence is the presented mountain glory decease.",
+      "id": "clm-luke-07-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Peter and those with him are heavy with sleep, awake to see Jesus' glory and the two men standing with him, and Peter proposes three tabernacles not knowing what he says before a cloud overshadows them and they fear as they enter it. A voice out of the cloud says, This is my beloved Son: hear him, and when the voice is past Jesus is found alone and the disciples keep it close and tell no man in those days. Ellicott reports that better manuscripts read chosen rather than beloved and suggests that beloved arose to agree with the other Gospels, while Matthew adds in whom I am well pleased and Deuteronomy speaks of a prophet to be hearkened to. Henry reads the privacy as reserving discovery for another opportunity, but the voice wording, Peter's motive, and the secrecy remain debated.",
+      "evidence": "The evidence is the presented voice secrecy, and related forms.",
+      "id": "clm-luke-07-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] On the next day, coming down from the hill, much people meet Jesus and a man pleads for his only child, whom a spirit suddenly takes with crying, tearing, foaming, and bruising and hardly departs from. The disciples had been besought to cast it out and could not, Jesus answers, O faithless and perverse generation, and he rebukes the unclean spirit, heals the child, and delivers him again to his father. Mark's father crying that he believes and asking help for his unbelief is not part of Luke's speech, and why the disciples could not cast the spirit out and how its description relates to illness remain debated.",
+      "evidence": "The evidence is the presented failure healing, and difference recorded.",
+      "id": "clm-luke-07-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "All are amazed at the mighty power of God and wonder at all things that Jesus did, and he tells his disciples to let the sayings sink down into their ears because the Son of man shall be delivered into the hands of men. They understand not the saying, it is hid from them so that they perceive it not, and they fear to ask him of that saying. Barnes offers two readings of the sayings, the people's praise or Jesus' own prediction of death, and judges the first to agree better with the Greek.",
+      "evidence": "The evidence is the presented amazement prediction fear.",
+      "id": "clm-luke-07-013"
+    },
+    {
+      "assessment": "probable",
+      "claim": "A reasoning arises among the disciples about which of them should be greatest, and Jesus, perceiving the thought of their heart, takes a child and sets him by him. He says that whoever receives such a child in his name receives him and whoever receives him receives the one who sent him, and that whoever is least among them all shall be great. Ellicott notes that the least saying in this form is peculiar to Luke and that better manuscripts read is great rather than shall be great, and Matthew's humble child as greatest in the kingdom is recorded as agreement and difference.",
+      "evidence": "The evidence is the presented child least great.",
+      "id": "clm-luke-07-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "John answers that they saw one casting out devils in Jesus' name and forbade him because he followeth not with them. Jesus replies, Forbid him not, for he that is not against us is for us.",
+      "evidence": "The evidence is the presented outsider verdict.",
+      "id": "clm-luke-07-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] When the time is come that Jesus should be received up, he stedfastly sets his face to go to Jerusalem and sends messengers into a village of the Samaritans to make ready for him, but they do not receive him because his face was as though he would go to Jerusalem. Wikipedia's account reads the central journey as beginning at 9:51 in the view of almost all scholars, with an alternative noted at 9:43b, while Barnes explains received up as removal to heaven and the set face as resolute determination, and Ellicott treats the assumption language as peculiar to Luke and the refusal against a long history of Samaritan and Jewish hostility. The referent of received up and the motive of the rejection beyond the presented face toward Jerusalem remain debated.",
+      "evidence": "The evidence is the presented turn rejection, and structure article.",
+      "id": "clm-luke-07-016"
+    },
+    {
+      "assessment": "probable",
+      "claim": "James and John ask whether they should command fire to come down from heaven and consume the village as Elias did, and Jesus turns and rebukes them, saying they know not what manner of spirit they are of and that the Son of man is not come to destroy men's lives but to save them. Ellicott notes that the rebuke clause and the saving clause are wanting in some of the best manuscripts and may have been inserted from oral tradition. They then go to another village.",
+      "evidence": "The evidence is the presented proposal rebuke departure.",
+      "id": "clm-luke-07-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "As they go in the way, a certain man says that he will follow Jesus whithersoever he goes, and Jesus answers that foxes have holes and birds of the air have nests but the Son of man has not where to lay his head. Matthew's same foxes saying is recorded as agreement with a difference of placement.",
+      "evidence": "The evidence is the presented volunteer answer.",
+      "id": "clm-luke-07-018"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus says to another, Follow me, and the man asks first to go and bury his father, but Jesus answers, Let the dead bury their dead, and tells him to go and preach the kingdom of God. Henry reads the plea as an aged father still living who would need care until death, while the presented words alone do not state the father's condition. Whether the father is dead, dying, aged, or an obligation being delayed therefore remains debated.",
+      "evidence": "The evidence is the presented call refusal saying.",
+      "id": "clm-luke-07-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Another says he will follow Jesus but asks first to bid farewell to those at home, and Jesus answers that no one who puts his hand to the plough and looks back is fit for the kingdom of God. Ellicott calls this third example peculiar to Luke and reads the farewell plea as half-hearted postponement, while Barnes explains the plough image as requiring a forward look. Elisha's request to kiss his father and mother and the answer to go back again differ as a precedent, and the scope of the plough saying remains debated.",
+      "evidence": "The evidence is the presented farewell plough, and related difference.",
+      "id": "clm-luke-07-020"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Traditional reception identifies the author as Luke the companion and reads the turn toward Jerusalem as opening the long journey, a structure Wikipedia's account also describes for the central section, while Barnes's preface argues companion authorship and Luke–Acts unity. These are carried as dated reception and structure only, because authorship, dating, and synoptic relations remain debated in the opening claim.",
+      "evidence": "Wikipedia's account and Barnes's preface supply the reception attributed in the claim.",
+      "id": "clm-luke-07-021"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "Unknown: the dates and the names of the towns, mountain, and Samaritan village, Herod's inward belief, the boy's condition beyond the presented spirit, the outsider's name, the three followers' names and outcomes, and complete variant, reception, and site registers are not given in Luke's account or in Wikipedia's account of the Gospel.",
+      "evidence": "Neither Luke's account nor Wikipedia's account of the Gospel gives these particulars.",
+      "id": "clm-luke-07-022"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "debated",
+      "endChapter": 6,
+      "endVerse": 7,
+      "id": "conn-luke-07-001",
+      "note": "Mark 6:7 reads, \"he called unto him the twelve, and began to send them forth by two and two; and gave them power over unclean spirits\". Luke 9:1–2 presents the twelve with power and authority over devils and diseases, sent to preach and heal, and the pairing difference is recorded.",
+      "startChapter": 6,
+      "startVerse": 7,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 10,
+      "endVerse": 9,
+      "id": "conn-luke-07-002",
+      "note": "Matthew 10:9 reads, \"Provide neither gold, nor silver, nor brass in your purses\". Luke 9:3 presents neither staves nor scrip nor bread nor money nor two coats, and the equipment lists remain debated.",
+      "startChapter": 10,
+      "startVerse": 9,
+      "type": "background"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 41,
+      "id": "conn-luke-07-003",
+      "note": "Mark 6:41 reads, \"he looked up to heaven, and blessed, and brake the loaves, and gave them to his disciples to set before them\". Luke 9:16 presents looking up to heaven, blessing, breaking, and giving to set before the multitude, and the agreement is recorded.",
+      "startChapter": 6,
+      "startVerse": 41,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 16,
+      "endVerse": 16,
+      "id": "conn-luke-07-004",
+      "note": "Matthew 16:16 reads, \"Thou art the Christ, the Son of the living God\". Luke 9:20 presents Peter's Christ of God after Jesus alone praying, and the form difference remains debated.",
+      "startChapter": 16,
+      "startVerse": 16,
+      "type": "background"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "debated",
+      "endChapter": 8,
+      "endVerse": 29,
+      "id": "conn-luke-07-005",
+      "note": "Mark 8:29 reads, \"But whom say ye that I am? And Peter answereth and saith unto him, Thou art the Christ\". Luke 9:20 presents the Christ of God, and the wording difference is recorded.",
+      "startChapter": 8,
+      "startVerse": 29,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 17,
+      "endVerse": 5,
+      "id": "conn-luke-07-006",
+      "note": "Matthew 17:5 reads, \"This is my beloved Son, in whom I am well pleased; hear ye him\". Luke 9:35 presents the beloved Son and hear him without in whom I am well pleased, and the difference is recorded.",
+      "startChapter": 17,
+      "startVerse": 5,
+      "type": "background"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "debated",
+      "endChapter": 18,
+      "endVerse": 15,
+      "id": "conn-luke-07-007",
+      "note": "Deuteronomy 18:15 reads, \"The LORD thy God will raise up unto thee a Prophet from the midst of thee, of thy brethren, like unto me; unto him ye shall hearken\". Luke 9:35 presents hear him beside Moses and Elias, and the referent is not settled by reception.",
+      "startChapter": 18,
+      "startVerse": 15,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "debated",
+      "endChapter": 9,
+      "endVerse": 24,
+      "id": "conn-luke-07-008",
+      "note": "Mark 9:24 reads, \"Lord, I believe; help thou mine unbelief\". Luke 9:38–42 presents an only child, disciples who could not cast out the spirit, and a faithless generation without the father's belief cry, and the difference is recorded.",
+      "startChapter": 9,
+      "startVerse": 24,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 18,
+      "endVerse": 4,
+      "id": "conn-luke-07-009",
+      "note": "Matthew 18:4 reads, \"Whosoever therefore shall humble himself as this little child, the same is greatest in the kingdom of heaven\". Luke 9:48 presents receiving a child and the least made great, and the agreement and difference are recorded.",
+      "startChapter": 18,
+      "startVerse": 4,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 8,
+      "endVerse": 20,
+      "id": "conn-luke-07-010",
+      "note": "Matthew 8:20 reads, \"The foxes have holes, and the birds of the air have nests; but the Son of man hath not where to lay his head\". Luke 9:58 presents the same foxes answer on the way toward Jerusalem, and its placement remains debated.",
+      "startChapter": 8,
+      "startVerse": 20,
+      "type": "background"
+    },
+    {
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "confidence": "debated",
+      "endChapter": 19,
+      "endVerse": 20,
+      "id": "conn-luke-07-011",
+      "note": "1 Kings 19:20 reads, \"Let me, I pray thee, kiss my father and my mother, and then I will follow thee. And he said unto him, Go back again\". Luke 9:61–62 presents farewell at home answered by a hand on the plough and looking back, and the precedent difference is recorded.",
+      "startChapter": 19,
+      "startVerse": 20,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Luke 9:1–62",
+    "note": "The text is anonymous, with traditional attribution to Luke, a doctor who travelled with Paul in the Irenaeus tradition, carried as reception; dating, Luke–Acts unity, and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "luke",
+  "fullRange": {
+    "book": "Luke",
+    "bookId": "luke",
+    "endChapter": 9,
+    "endVerse": 62,
+    "startChapter": 9,
+    "startVerse": 1
+  },
+  "id": "category-luke-this-is-my-beloved-son",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Luke",
+    "bookId": "luke",
+    "endChapter": 9,
+    "endVerse": 62,
+    "startChapter": 9,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "Category LK07 (narrativeOrder 334) built from dossier 07_this-is-my-beloved-son.md. 22 claims (1 established / 8 probable / 11 debated / 1 unknown / 1 traditional), 11 connection objects from 11 rows under exact-target splitting (2 probable, 9 debated preserved), coverage Luke 9:1-62 (62 verses). primaryScripture Luke 9:1-62 is the full range; fullRange 9:1-9:62. Sources 5, appendix-cited only, in first-citation order; Barnes preface and chapter keys fold to the one Barnes registry entry. The other-book King James key (20 appendix sites) stripped with no registry citation; prose already naming Mark and Matthew, Mark, Matthew and Mark, Matthew, Deuteronomy, Mark, Matthew, and Matthew, or Luke-only, at 19 sites, descriptive attribution inserted at 1 site (1 Kings for Elisha's precedent). Authorship, dating, Luke–Acts unity, and synoptic relations, equipment lists, Herod's perplexity, confession form, cross daily and some standing here, eight days and decease, voice wording beloved against chosen, the disciples' failure, the Jerusalem turn and Samaritan refusal, burying a father, and farewell and plough preserved debated, never settled; towns, mountain, Samaritan village, outsider, and followers held unknown, journey-turn reception traditional. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-luke",
+    "source-ellicott-commentary-luke",
+    "source-wikipedia-gospel-of-luke",
+    "source-barnes-notes-luke",
+    "source-henry-commentary-luke"
+  ],
+  "status": "published",
+  "title": "This Is My Beloved Son",
+  "topics": []
+}

@@ -1,0 +1,322 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Who wrote these chapters, when, and how they relate to Mark and Luke are debated. The text itself names no author. The Wikipedia *Gospel of Matthew* article reports an anonymous Jewish author in the last quarter of the first century in the majority view it describes, Papias of Hierapolis first attributing the book to Matthew, Matthew using Mark and a sayings source in that view, and Farrer and Matthean Posteriority minorities rejecting that sayings source. Barnes instead holds Matthew the publican wrote, in a Hebrew dialect for Palestinian Christians on the fathers' report or in Greek as many critics of his day held, before Jerusalem's destruction and about 63 AD on Epiphanius's report. Henry likewise calls Matthew the penman. Traditional attribution is therefore dated reception, not a name given in the text, and no calendar date is asserted.",
+      "evidence": "King James text; positions from the Wikipedia article, Barnes, and Henry.",
+      "id": "clm-matthew-05-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Coming down from the mountain, a leper is cleansed at a touch: \"Lord, if thou wilt, thou canst make me clean.\" \"I will; be thou clean. And immediately his leprosy was cleansed.\" He is then told, \"See thou tell no man; but go thy way, shew thyself to the priest, and offer the gift that Moses commanded, for a testimony unto them.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-05-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes, the Ellicott commentary, and Henry converge that the priest, the gift, and the silence belong together: the law in Leviticus 13–14 put inspection and pronouncing clean with priests, the gift testified to the cleansing and restored the man to the congregation, and silence until the priest had seen him kept the testimony from being spoiled beforehand. The touch itself crossed ceremonial uncleanness, which all three note.",
+      "evidence": "King James text; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-05-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Whether the centurion came himself or sent messengers is debated. Matthew presents him coming and beseeching, saying his servant \"lieth at home sick of the palsy, grievously tormented,\" refusing a visit under his roof and arguing from soldiers under his authority. Barnes holds the Luke account of elders and friends describes the same event, explaining the difference by both coming, by agency, or by brevity against detail. The Ellicott commentary holds he never came in person in Luke and Matthew records the message as from his own lips. Henry simply presents a Roman officer of the Capernaum garrison beseeching in person. The manner of approach is not settled; the refusal of a visit and the authority argument stand in both presentations.",
+      "evidence": "King James text; King James text of the related passages; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-05-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "Great faith is found outside Israel and the servant healed in the same hour: \"Verily I say unto you, I have not found so great faith, no, not in Israel.\" \"That many shall come from the east and west, and shall sit down with Abraham, and Isaac, and Jacob, in the kingdom of heaven.\" \"But the children of the kingdom shall be cast out into outer darkness: there shall be weeping and gnashing of teeth.\" \"And his servant was healed in the selfsame hour.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-05-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes, the Ellicott commentary, and Henry converge on the setting: Peter was a married man whose wife's mother lay sick of a fever in his house, the fever left her at a touch of her hand and she ministered, and the evening crowd came when the Sabbath had closed, spirits cast out with a word and all that were sick healed.",
+      "evidence": "King James text; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-05-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] How the Isaiah words bear on the evening healings is debated, and the older passage's own referent is not settled here. Matthew presents the healings \"That it might be fulfilled which was spoken by Esaias the prophet, saying, Himself took our infirmities, and bare our sicknesses.\" Barnes holds the Greek exactly renders the Hebrew, griefs and sorrows meaning bodily disease and pain, bearing meaning removing and sympathising, Isaiah and Matthew meaning the same. The Ellicott commentary holds Isaiah 53 concerns spiritual redemption and atonement as its cardinal matter, the evangelist seeing it fulfilled in removal of bodily infirmities through sympathy that exhausted the healer. Henry joins sickness borne in miracles with sins borne in death, sickness being sin's fruit and sting. Which relation between the passages is intended remains open.",
+      "evidence": "King James text; King James text of the related passages; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-05-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes, the Ellicott commentary, and Henry converge that the scribe's offer to follow wherever Jesus went is answered with homelessness, not a throne: \"The foxes have holes, and the birds of the air have nests; but the Son of man hath not where to lay his head.\" The Ellicott commentary traces Son of man from human weakness through Ezekiel's address and Daniel's glory; Barnes and Henry read poverty and no settled house as the warning against expecting worldly advantage.",
+      "evidence": "King James text; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-05-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] What burying his father required of the second disciple is debated. He asks, \"Lord, suffer me first to go and bury my father,\" and is told, \"Follow me; and let the dead bury their dead.\" The Ellicott commentary holds remaining at home until the father's death, an indefinite postponement, most probable, against a father already dead awaiting burial. Barnes reads family duty made subordinate and delay tested as a danger. Henry allows a father sick, dying, dead, or aged, and reads the saying as a proverb putting duty to God before even piety to parents. The father's state is not settled.",
+      "evidence": "King James text; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-05-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes, the Ellicott commentary, and Henry converge on the storm's shape: a small boat, a sudden tempest covering it with waves, Jesus asleep, disciples crying \"Lord, save us: we perish,\" a rebuke of little faith, winds and sea rebuked, a great calm, and men marvelling, \"What manner of man is this, that even the winds and the sea obey him!\" The Ellicott commentary adds that Mark and Luke place the storm after the parables, so order among the accounts varies.",
+      "evidence": "King James text; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-05-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Place, number, and swine are debated. Matthew presents \"the country of the Gergesenes\" and \"two possessed with devils, coming out of the tombs, exceeding fierce,\" crying \"What have we to do with thee, Jesus, thou Son of God? art thou come hither to torment us before the time?\" before the herd perishes and the city begs Jesus to depart. Barnes harmonises Gadara and Gergesa as one region and takes Mark and Luke to single out one prominent man. The Ellicott commentary reports readings Gadarenes, Gerasenes, and Gergesenes in different witnesses, Gadara fitting the shore better than distant Gerasa, and no known city of Gergesa. Henry reads Gergesenes as possible remains of the Girgashites and the swine as belonging to Gentiles among them or kept for Roman sale, where Barnes allows Jewish owners breaking the law or Gentile owners. Neither place-name, number, nor ownership is settled.",
+      "evidence": "King James text; King James text of the related passages; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-05-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes, the Ellicott commentary, and Henry converge that forgiveness comes before walking and provokes the charge: \"Son, be of good cheer; thy sins be forgiven thee,\" scribes saying within themselves, \"This man blasphemeth,\" and the answer, \"that ye may know that the Son of man hath power on earth to forgive sins,\" followed by \"Arise, take up thy bed, and go unto thine house.\" The crowd glorified God \"which had given such power unto men.\"",
+      "evidence": "King James text; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-05-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Whether Matthew at the receipt of custom is Levi son of Alphaeus, and whether he wrote the book, is debated. Matthew presents only \"a man, named Matthew, sitting at the receipt of custom\" who arose and followed. Barnes holds Matthew and Levi the same man and the writer of the book. The Ellicott commentary discusses the name change from Levi, son of Alphaeus, and a possible brother James, without the text naming an author. Henry calls him the penman who names himself publican from humility. The Wikipedia article reports the book anonymous with attribution to Matthew first in Papias. Identity of names and authorship are not settled by the verse itself.",
+      "evidence": "King James text; King James text of the related passages; positions from the Wikipedia article, Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-05-013"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes, the Ellicott commentary, and Henry converge on the table defence: many publicans and sinners sat down, Pharisees asked \"Why eateth your Master with publicans and sinners?\" and the answer joins physician to mercy, \"They that be whole need not a physician, but they that are sick,\" and \"I will have mercy, and not sacrifice: for I am not come to call the righteous, but sinners to repentance.\" Eating together meant intimacy, and mercy to sinners is set above sacrifice and external worship in all three readings.",
+      "evidence": "King James text; King James text of the related passages; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-05-014"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes, the Ellicott commentary, and Henry converge that fasting is answered by fitness of season: \"Can the children of the bridechamber mourn, as long as the bridegroom is with them? but the days will come, when the bridegroom shall be taken from them, and then shall they fast.\" New cloth on an old garment makes the rent worse and new wine bursts old bottles, so new life is not patched onto old rites unchanged in their readings.",
+      "evidence": "King James text; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-05-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Whether the ruler's daughter was already dead when he came is debated. He says, \"My daughter is even now dead: but come and lay thy hand upon her, and she shall live,\" minstrels are already in the house, and Jesus says, \"the maid is not dead, but sleepeth,\" before taking her hand so that she arose and fame went abroad. Barnes reads the accounts compressed, dying and dead drawn together. The Ellicott commentary holds the girl dying or at the last gasp in the parallels, with messengers arriving on the way. Henry holds her really dead in the mourners' apprehension, sleep naming death's shortness to Jesus, not absence of death. Her state at the ruler's arrival is not settled.",
+      "evidence": "King James text; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-05-016"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes, the Ellicott commentary, and Henry converge on the woman's approach: diseased with an issue of blood twelve years, ceremonially unclean under the law they cite, she came behind and touched the hem, saying within herself, \"If I may but touch his garment, I shall be whole.\" The hem is the garment fringe commanded in the law, and her faith, however mixed with expectation of power in the touch, is the approach all three describe.",
+      "evidence": "King James text; King James text of the related passages; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-05-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "The turning and the comfort are presented in one sentence: \"Daughter, be of good comfort; thy faith hath made thee whole. And the woman was made whole from that hour.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-05-018"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Later reception attached names and images to the woman, as dated tradition only. The Ellicott commentary reports Eusebius, in the early fourth century, describing bronze statues at Caesarea Philippi said to show the woman and Jesus, and a later apocryphal gospel giving her the name Veronica. Neither the statues' identification nor the name is presented in Matthew, and neither is settled here.",
+      "evidence": "Position from the Ellicott commentary.",
+      "id": "clm-matthew-05-019"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes, the Ellicott commentary, and Henry converge on the blind men's cry and charge: \"Thou son of David, have mercy on us,\" the question \"Believe ye that I am able to do this?\" answered \"Yea, Lord,\" eyes touched with \"According to your faith be it unto you,\" a strait charge to tell no man, and fame spread abroad regardless. Son of David is read by all three as the expected Messiah's title, and the Ellicott commentary notes this pair of blind men is peculiar to Matthew.",
+      "evidence": "King James text; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-05-020"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Whether the dumb demoniac is the same case as a later dumb exorcism, and what the charge means, is debated. Matthew presents a dumb man possessed with a devil who spoke when the devil was cast out, multitudes saying \"It was never so seen in Israel,\" and Pharisees answering, \"He casteth out devils through the prince of the devils.\" The Ellicott commentary notes the case is peculiar to Matthew, close to Luke 11:14, and might seem identical, yet Matthew connects the answer to this second miracle. Barnes stresses the Pharisees ascribe the work to Beelzebub without denying the miracle. Identity of cases is not settled.",
+      "evidence": "King James text; positions from Barnes and the Ellicott commentary.",
+      "id": "clm-matthew-05-021"
+    },
+    {
+      "assessment": "established",
+      "claim": "The circuit is summarised in full: \"And Jesus went about all the cities and villages, teaching in their synagogues, and preaching the gospel of the kingdom, and healing every sickness and every disease among the people.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-05-022"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] How the multitudes' condition is worded is debated. The King James Version reads that he \"was moved with compassion on them, because they fainted, and were scattered abroad, as sheep having no shepherd.\" The Ellicott commentary reports another reading of great weight meaning harassed, flayed, or tormented, as by wolf or thieves. Henry reads fainted as destitute, vexed, and wearied under teachers who burdened them with traditions. Barnes likewise reads them burdened by rites and traditions. Which wording stood earliest is not settled here.",
+      "evidence": "King James text; King James text of the related passages; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-05-023"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barnes, the Ellicott commentary, and Henry converge that compassion turns to prayer for workers: \"The harvest truly is plenteous, but the labourers are few;\" \"Pray ye therefore the Lord of the harvest, that he will send forth labourers into his harvest.\" The harvest is the multitude prepared and shepherdless, the Lord of the harvest the sender, in their readings.",
+      "evidence": "King James text; positions from Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-05-024"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "Whether every textual variant and every later reception of these chapters has been catalogued is not established by the accounts and commentaries cited here, which name variants and reception only at scattered sites such as the place-name, the ruler's daughter, and the multitudes' condition.",
+      "evidence": "Wikipedia article, Barnes, the Ellicott commentary, and Henry.",
+      "id": "clm-matthew-05-025"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 14,
+      "endVerse": 2,
+      "id": "conn-matthew-05-001",
+      "note": "Leviticus 14:2 reads, \"This shall be the law of the leper in the day of his cleansing: He shall be brought unto the priest:\". Its priestly inspection stands behind shew thyself to the priest in Matthew 8:4. The verse gives the law's procedure, not this leper's history.",
+      "startChapter": 14,
+      "startVerse": 2,
+      "type": "background"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 53,
+      "endVerse": 4,
+      "id": "conn-matthew-05-002",
+      "note": "Isaiah 53:4 reads, \"Surely he hath borne our griefs, and carried our sorrows: yet we did esteem him stricken, smitten of God, and afflicted.\". Matthew 8:17 cites its bearing language for evening healings, read as bodily disease by Barnes and as spiritual redemption applied to bodily infirmity in the Ellicott commentary. The older passage's own referent is not settled by the citation.",
+      "startChapter": 53,
+      "startVerse": 4,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Hosea",
+      "bookId": "hosea",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 6,
+      "id": "conn-matthew-05-003",
+      "note": "Hosea 6:6 reads, \"For I desired mercy, and not sacrifice; and the knowledge of God more than burnt offerings.\". Its mercy-not-sacrifice stands behind I will have mercy, and not sacrifice in Matthew 9:13. Shared wording does not by itself settle how the saying was first meant in Hosea.",
+      "startChapter": 6,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 7,
+      "endVerse": 9,
+      "id": "conn-matthew-05-004",
+      "note": "Luke 7:9 reads, \"I have not found so great faith, no, not in Israel.\". The same marvel at the centurion's faith stands in Matthew 8:10, while the approach differs, messengers in Luke against coming himself in Matthew. The parallel is recorded without settling which presentation came first.",
+      "startChapter": 7,
+      "startVerse": 9,
+      "type": "background"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 40,
+      "id": "conn-matthew-05-005",
+      "note": "Mark 1:40 reads, \"there came a leper to him, beseeching him, and kneeling down to him, and saying unto him, If thou wilt, thou canst make me clean.\". The same plea stands in Matthew 8:2, placed after the sermon there and earlier in the other accounts. The parallel is recorded without settling dependence or order.",
+      "startChapter": 1,
+      "startVerse": 40,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 8,
+      "endVerse": 26,
+      "id": "conn-matthew-05-006",
+      "note": "Luke 8:26 reads, \"And they arrived at the country of the Gadarenes, which is over against Galilee.\". Its Gadarenes stands beside Gergesenes in Matthew 8:28, with Gerasenes reported in other witnesses. Which place-name stood earliest is debated.",
+      "startChapter": 8,
+      "startVerse": 26,
+      "type": "background"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "debated",
+      "endChapter": 2,
+      "endVerse": 14,
+      "id": "conn-matthew-05-007",
+      "note": "Mark 2:14 reads, \"he saw Levi the son of Alphaeus sitting at the receipt of custom, and said unto him, Follow me.\". Its Levi at the same receipt of custom stands beside Matthew in Matthew 9:9. Whether Levi and Matthew are one man is debated, not stated in either verse.",
+      "startChapter": 2,
+      "startVerse": 14,
+      "type": "background"
+    },
+    {
+      "book": "Numbers",
+      "bookId": "numbers",
+      "confidence": "probable",
+      "endChapter": 15,
+      "endVerse": 38,
+      "id": "conn-matthew-05-008",
+      "note": "Numbers 15:38 reads, \"bid them that they make them fringes in the borders of their garments throughout their generations\". Its commanded fringe stands behind the hem of his garment touched in Matthew 9:20. The command explains the garment's border, not the woman's expectation.",
+      "startChapter": 15,
+      "startVerse": 38,
+      "type": "background"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "probable",
+      "endChapter": 34,
+      "endVerse": 5,
+      "id": "conn-matthew-05-009",
+      "note": "Ezekiel 34:5 reads, \"And they were scattered, because there is no shepherd\". Its scattered flock stands beside sheep having no shepherd in Matthew 9:36. Shared shepherd language is a theme, not a full quotation.",
+      "startChapter": 34,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 23,
+      "id": "conn-matthew-05-010",
+      "note": "Matthew 4:23 reads, \"And Jesus went about all Galilee, teaching in their synagogues, and preaching the gospel of the kingdom, and healing all manner of sickness\". Its circuit summary is repeated at Matthew 9:35 for cities and villages. Repetition inside the book does not settle how the summaries were composed.",
+      "startChapter": 4,
+      "startVerse": 23,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Matthew 8:1–9:38",
+    "note": "The text is anonymous, with traditional attribution to Matthew the apostle carried as reception; dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "matthew",
+  "fullRange": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 9,
+    "endVerse": 38,
+    "startChapter": 8,
+    "startVerse": 1
+  },
+  "id": "category-matthew-thy-faith-hath-made-thee-whole",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 9,
+    "endVerse": 38,
+    "startChapter": 8,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "Category MT05 (narrativeOrder 306) built from dossier 05_thy-faith-hath-made-thee-whole.md. 25 claims (4 established / 10 probable / 9 debated / 1 unknown / 1 traditional), 10 connection objects from 10 rows under exact-target splitting (6 probable, 4 debated preserved), coverage Matthew 8:1-9:38 (72 verses). primaryScripture Matthew 8:1-9:38 is the full range; fullRange 8:1-9:38. Sources 5, appendix-cited only, in first-citation order. The other-book King James key (9 appendix sites) stripped with no registry citation; prose already naming Isaiah, Luke, Mark, and Hosea at 4 sites, the earlier Galilee summary keeping its adjacent King James Matthew citation, and descriptive attribution inserted at 4 sites (Leviticus, Numbers, Luke, Ezekiel). Authorship, dating, and synoptic relations, the centurion in person or by messengers, Isaiah 53:4 at 8:17 and its own referent, burying the father, Gergesenes/Gadarenes/Gerasenes and two demoniacs or one, Matthew and Levi, the ruler's daughter dead or dying, the dumb demoniac's identity, and fainted or harassed at 9:36 preserved debated, never settled; variant and reception completeness held unknown, the woman's later names and images traditional. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-matthew",
+    "source-barnes-notes-matthew",
+    "source-ellicott-commentary-matthew",
+    "source-henry-commentary-matthew",
+    "source-wikipedia-gospel-of-matthew"
+  ],
+  "status": "published",
+  "title": "Thy Faith Hath Made Thee Whole",
+  "topics": []
+}

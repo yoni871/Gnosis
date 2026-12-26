@@ -1,0 +1,273 @@
+/* Gnosis color system: the single place where website colors are defined.
+
+   To change the palette, edit this file only. Page and component
+   stylesheets reference these tokens; src/styles/colors.test.js fails if
+   a hardcoded UI color appears anywhere else.
+
+   1. Palette   fixed anchor colors, identical in both themes
+   2. Light     semantic tokens
+   3. Dark      the same tokens, overridden where the dark value differs
+
+   Prefer a semantic token (--text-muted, --border) in components. Use a
+   --palette-* anchor directly only where a color must not change with the
+   theme, such as text over a photograph. For a translucent color, derive
+   it: color-mix(in srgb, var(--token) 24%, transparent). */
+
+:root {
+    /* ---------- 1. Palette ---------- */
+    --palette-brand: #7A2E3A;
+    --palette-brand-dark: #63242F;
+    --palette-burgundy: #783540;
+    --palette-gold: #B08D57;
+    --palette-gold-light: #E4C990;
+    --palette-forest: #233E34;
+    --palette-forest-deep: #192F27;
+    --palette-ink: #2B2523;
+    --palette-warm-white: #FFFDF8;
+    --palette-ivory: #FFF9ED;
+    --palette-tan: #855D42;
+    --palette-white: #FFFFFF;
+    --palette-black: #000000;
+
+    /* ---------- 2. Light theme ---------- */
+    /* Backgrounds and surfaces */
+    --bg-page: #F5EFE0;
+    --bg-header: rgba(244, 233, 205, 0.96);
+    --bg-nav: #F9F4E7;
+    --bg-panel: #FAF7EF;
+    --bg-surface: #EFE7D6;
+    --bg-input: #F8F2E6;
+    --bg-selected: var(--palette-warm-white);
+    --bg-section: var(--bg-panel);
+    --bg-section-alt: var(--bg-panel);
+    --bg-section-warm: #F8F4EA;
+    --bg-card: #FFFDF7;
+    --bg-callout: #F2EDDE;
+
+    /* Text */
+    --text-primary: var(--palette-ink);
+    --text-muted: #766A62;
+    --text-editorial: #383A35;
+    --text-editorial-muted: #615E52;
+    --text-editorial-note: #645E50;
+    --text-editorial-quote: #343C33;
+    --text-caption: #70665B;
+    --text-on-brand: var(--palette-white);
+    --text-on-brand-warm: #FFF7EC;
+
+    /* Borders */
+    --border: #D8CDBB;
+    --border-control: #D8CBB5;
+    --border-editorial: #C7B58E;
+    --border-card: #D4C5A8;
+    --border-diagram: #DED3BE;
+
+    /* Brand and accents */
+    --color-brand: var(--palette-brand);
+    --color-brand-dark: var(--palette-brand-dark);
+    --color-brand-hover: #4F1D26;
+    --color-burgundy: var(--palette-burgundy);
+    --color-accent: var(--palette-gold);
+    --color-accent-text: #8A7048;
+    --color-accent-deep: #856A3B;
+    --color-accent-underline: #B39860;
+    --color-forest: var(--palette-forest);
+    --color-landscape: #BFA87C;
+
+    /* Controls and interaction */
+    --bg-control: var(--bg-input);
+    --bg-control-hover: #EEE4D3;
+    --hover-bg: color-mix(in srgb, var(--palette-black) 4%, transparent);
+    --button-forest: var(--palette-forest);
+    --button-forest-hover: var(--palette-forest-deep);
+    --button-forest-text: var(--palette-ivory);
+    --theme-icon: var(--color-accent-text);
+    --theme-icon-hover: color-mix(in srgb, var(--color-accent) 10%, transparent);
+
+    /* Functional */
+    --color-danger: #B3261E;
+    --verse-highlight: rgba(186, 12, 30, 0.12);
+    --commentary-active: color-mix(in srgb, var(--palette-gold) 18%, transparent);
+    --overlay-modal: color-mix(in srgb, var(--palette-ink) 55%, transparent);
+    --overlay-sheet: color-mix(in srgb, var(--palette-black) 35%, transparent);
+
+    /* Shadow tints: combine with color-mix for the strength needed. */
+    --shadow-neutral: var(--palette-black);
+    --shadow-ink: var(--palette-ink);
+    --shadow-umber: #211713;
+    --shadow-olive: #48391F;
+    --shadow-walnut: #49301F;
+    --shadow-espresso: #281912;
+    --shadow-wine: #2B1A1C;
+    --shadow-menu: rgba(50, 35, 25, 0.18);
+    --shadow-search: rgba(80, 55, 35, 0.08);
+
+    /* Public navigation (over the hero photograph, or on a dark bar) */
+    --nav-ivory: var(--palette-ivory);
+    --nav-gold: var(--palette-gold-light);
+    --nav-ink: #382B28;
+    --nav-muted: #71625B;
+    --nav-warm: #342725;
+    --nav-burgundy: var(--palette-burgundy);
+    --nav-button-hover: #F0E3C9;
+    --nav-initials: #EEE1CC;
+    --nav-popover-border: #D8C9B9;
+
+    /* Homepage hero (over the photograph) */
+    --hero-ink: var(--palette-warm-white);
+    --hero-ivory: var(--palette-ivory);
+    --hero-gold: var(--palette-gold-light);
+    --hero-green: var(--palette-forest);
+    --hero-green-hover: var(--palette-forest-deep);
+    --hero-eyebrow: #796039;
+    --hero-eyebrow-light: #EFE7D9;
+    --hero-subtitle: #E0E8DA;
+    --hero-button-border: #8D9A8A;
+    --hero-shade: #201710;
+    --hero-shade-cool: #171A15;
+    --hero-shade-warm: #211C15;
+
+    /* Homepage device mockups */
+    --device-screen: #F8F3E7;
+    --device-camera: #111511;
+
+    /* Public footer (dark in both themes) */
+    --footer-bg: #142D24;
+    --footer-text: #EBE3D3;
+    --footer-rule: #A18A58;
+
+    /* Scripture page */
+    --scripture-paper: #F7F0DF;
+    --scripture-grain: rgb(122 94 49 / 3%);
+
+    /* Biblical History: study accent */
+    --history-forest: #2E5339;
+    --history-forest-soft: #E4EBDF;
+    --history-on-forest: #FBF7EF;
+    /* Biblical History: homepage (dark in both themes) */
+    --history-night: #241A18;
+    --history-night-soft: #342522;
+    --history-shade: #120C0A;
+    --history-shade-base: #140E0C;
+    --history-ivory: var(--palette-ivory);
+    --history-gold: #D6B574;
+    --history-bronze: #9D7542;
+    --history-text: #E8DED1;
+    /* Biblical History: book drawers */
+    --history-drawer-bg: #EEE5D5;
+    --history-drawer-border: #DCCDBB;
+    --history-book-bg: #FBF7EF;
+    --history-book-bg-hover: #F3EAD9;
+    --history-book-border: #D6C4AC;
+    --history-book-border-hover: #C9B08E;
+    --history-book-text: #463329;
+
+    /* Trace the Doctrine */
+    --doctrine-page: #F5EEDB;
+    --doctrine-bg: #EFE6D0;
+    --doctrine-surface: var(--palette-warm-white);
+    --doctrine-band: #EADBB9;
+    --doctrine-study-accent: var(--color-brand);
+    --doctrine-rule: color-mix(in srgb, var(--palette-tan) 24%, transparent);
+    --doctrine-wash-tint: #9D6F48;
+    --doctrine-translation-menu: #E6D6B5;
+    --doctrine-translation-hover: #DBC39B;
+    --doctrine-translation-selected: #D2B688;
+    /* Trace the Doctrine: featured panel (dark in both themes) */
+    --doctrine-featured-from: #702E3A;
+    --doctrine-featured-via: #57212C;
+    --doctrine-featured-to: #4A1A23;
+    --doctrine-featured-border: #6B3631;
+    --doctrine-featured-glow: #CC9763;
+    --doctrine-featured-inset: #EBCFA8;
+    --doctrine-featured-eyebrow: #E0C294;
+}
+
+[data-theme="dark"] {
+    /* ---------- 3. Dark theme ---------- */
+    /* Backgrounds and surfaces */
+    --bg-page: #171310;
+    --bg-header: rgba(33, 27, 23, 0.97);
+    --bg-nav: #26201B;
+    --bg-panel: #29221D;
+    --bg-surface: #332A23;
+    --bg-input: #2A231E;
+    --bg-selected: #4A252C;
+    --bg-section: var(--bg-page);
+    --bg-section-alt: #1E1813;
+    --bg-section-warm: var(--bg-section-alt);
+    --bg-card: var(--bg-panel);
+    --bg-callout: var(--bg-panel);
+
+    /* Text */
+    --text-primary: #F0E7D9;
+    --text-muted: #B8AA99;
+    --text-editorial: var(--text-primary);
+    --text-editorial-muted: var(--text-muted);
+    --text-editorial-note: var(--text-muted);
+    --text-editorial-quote: var(--text-primary);
+    --text-caption: var(--text-muted);
+
+    /* Borders */
+    --border: #473B31;
+    --border-control: #4A3E33;
+    --border-editorial: var(--border);
+    --border-card: var(--border-control);
+    --border-diagram: var(--border-control);
+
+    /* Brand and accents */
+    --color-brand: #C45A64;
+    --color-brand-dark: #A94751;
+    --color-brand-hover: #B95A64;
+    --color-burgundy: #C96A72;
+    --color-accent: #D8B24F;
+    --color-accent-text: var(--color-accent);
+    --color-accent-deep: var(--color-accent);
+    --color-accent-underline: var(--color-accent);
+    --color-forest: #8FB5A0;
+    --color-landscape: var(--color-accent);
+
+    /* Controls and interaction */
+    --bg-control-hover: #392F27;
+    --hover-bg: color-mix(in srgb, var(--palette-white) 5.5%, transparent);
+    --button-forest: #2E4A3C;
+    --button-forest-hover: #3A5F4C;
+    --button-forest-text: var(--text-primary);
+    --theme-icon-hover: color-mix(in srgb, var(--color-accent) 12%, transparent);
+
+    /* Functional */
+    --verse-highlight: rgba(194, 76, 88, 0.28);
+
+    /* Homepage device mockups */
+    --device-screen: var(--bg-input);
+
+    /* Scripture page */
+    --scripture-paper: var(--bg-panel);
+    --scripture-grain: color-mix(in srgb, var(--text-primary) 2%, transparent);
+
+    /* Biblical History */
+    --history-forest: #8FB996;
+    --history-forest-soft: #2C3A2D;
+    --history-on-forest: #1D2B20;
+    --history-drawer-bg: #241D18;
+    --history-drawer-border: var(--border);
+    --history-book-bg: var(--bg-input);
+    --history-book-bg-hover: var(--bg-surface);
+    --history-book-border: #57493A;
+    --history-book-border-hover: var(--color-accent);
+    --history-book-text: var(--text-primary);
+
+    /* Trace the Doctrine */
+    --doctrine-page: #1B1512;
+    --doctrine-bg: #14100E;
+    --doctrine-surface: #221A17;
+    --doctrine-band: #261C16;
+    --doctrine-study-accent: #D97782;
+    --doctrine-rule: color-mix(in srgb, #E1C395 23%, transparent);
+    --doctrine-wash-tint: #DCB884;
+    --doctrine-translation-menu: #30241E;
+    --doctrine-translation-hover: #46302A;
+    --doctrine-translation-selected: #54323A;
+    --doctrine-featured-to: #301219;
+    --doctrine-rose: #E0AEB0;
+}

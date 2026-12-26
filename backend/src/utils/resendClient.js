@@ -139,6 +139,49 @@ function createResendClient({ fetchImpl = globalThis.fetch, baseUrl: injectedBas
             }
             return response.json().catch(() => ({}));
         },
+        // Phase 9 new-device step-up: sends the 6-digit sign-in code.
+        // Same contract as the reset sender: throws on bad
+        // configuration, non-2xx, and timeout. Unlike the
+        // best-effort notifications, the caller treats a throw as
+        // fatal to the login attempt (no session, challenge
+        // cancelled) — a code that never arrived must not leave a
+        // guessable challenge behind. The code is the only secret in
+        // the message and is never logged.
+        async sendStepUpCodeEmail({ to, code }) {
+            const result = validateEmailConfig(env);
+            if (result.errors) {
+                throw new Error("Email configuration is invalid.");
+            }
+            const { config } = result;
+            const { html, text } = renderGnosisEmail({
+                preheader: "Your Gnosis sign-in code.",
+                heading: "Confirm this sign-in",
+                intro: `We noticed a sign-in to your Gnosis account from a device we haven't seen before. Enter this code to finish signing in: ${code}`,
+                expiration: "This code expires in 10 minutes and works only once.",
+                securityNote: "If you didn't try to sign in, someone may know your password. Change your password right away and consider turning on two-factor authentication. Never share this code with anyone; Gnosis will never ask for it by email or phone.",
+            });
+            const response = await fetchImpl(`${baseUrl}/emails`, {
+                method: "POST",
+                headers: {
+                    Authorization: `Bearer ${config.resendApiKey}`,
+                    "Content-Type": "application/json",
+                },
+                body: JSON.stringify({
+                    from: config.emailFrom,
+                    to,
+                    subject: "Your Gnosis sign-in code",
+                    html,
+                    text,
+                }),
+                signal: AbortSignal.timeout(RESEND_TIMEOUT_MS),
+            });
+            if (!response.ok) {
+                const error = new Error("Resend request failed.");
+                error.status = response.status;
+                throw error;
+            }
+            return response.json().catch(() => ({}));
+        },
         // Account-security notifications (roadmap PR3): posts one
         // already-built message — subject, html, text — with the same
         // contract as the two senders above: throws on bad
@@ -147,7 +190,7 @@ function createResendClient({ fetchImpl = globalThis.fetch, baseUrl: injectedBas
         // sendPasswordResetEmail (no mailpit/disabled special-casing):
         // the notification callers are best-effort, so a failed send
         // is one safe log line and never changes an auth response.
-        async sendEmail({ to, subject, html, text }) {
+        async sendEmail({ to, subject, html, text, idempotencyKey }) {
             const result = validateEmailConfig(env);
             if (result.errors) {
                 throw new Error("Email configuration is invalid.");
@@ -158,6 +201,7 @@ function createResendClient({ fetchImpl = globalThis.fetch, baseUrl: injectedBas
                 headers: {
                     Authorization: `Bearer ${config.resendApiKey}`,
                     "Content-Type": "application/json",
+                    ...(idempotencyKey ? { "Idempotency-Key": idempotencyKey } : {}),
                 },
                 body: JSON.stringify({
                     from: config.emailFrom,

@@ -1,0 +1,166 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Dating and editing are debated. Wikipedia's *Book of Amos* article places Amos in the first half of the eighth century under Jeroboam II and Uzziah, and Smith treats the bulk as genuine with Amos 3–6 as Israel's crimes and doom; against simple unity, the hymn fragments including 4:13 are listed among suspected later material, and recent scholarship, as Wikipedia's *Book of Amos* article reports it, is more sceptical of the biography's presentation. No exact year or settled editorial history is assigned here.",
+      "evidence": "Stored text; positions paraphrased from Wikipedia, Smith, Ellicott Amos 3 headnote as read.",
+      "id": "clm-amos-02-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The word is against the whole family brought up from Egypt: you only have I known of all families of the earth, therefore I will punish you for all your iniquities: \"You only have I known of all the families of the earth: therefore I will punish you for all your iniquities.\" Ellicott reads the knowledge as special intimacy whose privileges ground the punishment.",
+      "evidence": "Stored KJV text, read in full; reading paraphrased from Ellicott on 3:2; gloss limb capped at probable, single-commentary source.",
+      "id": "clm-amos-02-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A chain of cause-and-effect questions — two walking together, lion roaring over prey, bird and snare, trumpet and fear, evil in a city — leads toward the prophet's compulsion: \"Can two walk together, except they be agreed?\" \"Shall a trumpet be blown in the city, and the people not be afraid? shall there be evil in a city, and the LORD hath not done it?\" Who the two are is debated: God and Israel, God and the prophet, and two prophets are all recorded by Ellicott, who prefers God and Israel. Neither identification is settled here.",
+      "evidence": "Stored KJV text, read in full; options paraphrased from Ellicott on 3:3.",
+      "id": "clm-amos-02-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "The Lord GOD does nothing without revealing his secret to his servants the prophets; the lion has roared and the Lord has spoken, so who can but prophesy: \"Surely the Lord GOD will do nothing, but he revealeth his secret unto his servants the prophets.\" \"The lion hath roared, who will not fear? the Lord GOD hath spoken, who can but prophesy?\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-amos-02-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "Ashdod and Egypt are summoned to assemble on Samaria's mountains and behold tumults and oppressed; they know not to do right who store violence and robbery in palaces: \"Assemble yourselves upon the mountains of Samaria, and behold the great tumults in the midst thereof, and the oppressed in the midst thereof.\" \"For they know not to do right, saith the LORD, who store up violence and robbery in their palaces.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-amos-02-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "An adversary round about the land brings down Samaria's strength and spoils palaces; as a shepherd takes two legs or a piece of an ear from the lion's mouth, so Israel in Samaria is taken out: \"An adversary there shall be even round about the land; and he shall bring down thy strength from thee, and thy palaces shall be spoiled.\" \"As the shepherd taketh out of the mouth of the lion two legs, or a piece of an ear; so shall the children of Israel be taken out that dwell in Samaria in the corner of a bed, and in Damascus in a couch.\" Ellicott reads the salvage as worthless remnants; the couch wording is textually difficult and not resolved here.",
+      "evidence": "Stored KJV text, read in full; reading paraphrased from Ellicott on 3:12; gloss and textual-difficulty limbs capped at probable, single-commentary source.",
+      "id": "clm-amos-02-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "Testimony is called in the house of Jacob; Bethel's altars are visited and horns cut off, winter and summer houses smitten, ivory houses and great houses end: \"I will also visit the altars of Bethel: and the horns of the altar shall be cut off, and fall to the ground.\" \"And I will smite the winter house with the summer house; and the houses of ivory shall perish, and the great houses shall have an end, saith the LORD.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-amos-02-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The kine of Bashan in Samaria's mountain oppress the poor, crush the needy, and say to their masters bring and let us drink; they are taken with hooks and fishhooks and go out at the breaches: \"Hear this word, ye kine of Bashan, that are in the mountain of Samaria, which oppress the poor, which crush the needy, which say to their masters, Bring, and let us drink.\" Whether the kine are Samaria's wealthy women — a reading resting only on the structure outline label in Wikipedia's *Book of Amos* article, with no arguing source cited here — or rich oppressors generally, as Henry reads them, is debated. Neither identification is settled here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia Structure and Henry Amos 4.",
+      "id": "clm-amos-02-008"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Worship at Bethel and Gilgal is summoned ironically: come and transgress, multiply transgression, bring morning sacrifices and tithes, offer leavened thanksgiving and publish free offerings, for this liketh you: \"Come to Bethel, and transgress; at Gilgal multiply transgression; and bring your sacrifices every morning, and your tithes after three years\" \"for this liketh you, O ye children of Israel, saith the Lord GOD.\" Henry reads the summons as irony against idolaters hardened in self-chosen worship.",
+      "evidence": "Stored KJV text, read in full; reading paraphrased from Henry Amos 4; gloss limb capped at probable, single-commentary source.",
+      "id": "clm-amos-02-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "Five chastisements — cleanness of teeth and want of bread, rain withheld and uneven, blasting, mildew, and palmerworm, pestilence and sword, overthrow like Sodom and Gomorrah with a firebrand plucked from burning — each end yet have ye not returned unto me: \"And I also have given you cleanness of teeth in all your cities, and want of bread in all your places: yet have ye not returned unto me, saith the LORD.\" \"I have overthrown some of you, as God overthrew Sodom and Gomorrah, and ye were as a firebrand plucked out of the burning: yet have ye not returned unto me, saith the LORD.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-amos-02-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Because God will do this, Israel must prepare to meet its God, who forms mountains, creates wind, declares his thought, makes morning darkness, and treads the high places — the LORD, the God of hosts, is his name: \"prepare to meet thy God, O Israel\" \"For, lo, he that formeth the mountains, and createth the wind, and declareth unto man what is his thought, that maketh the morning darkness, and treadeth upon the high places of the earth, The LORD, The God of hosts, is his name.\" Whether 4:13 is an ancient hymn fragment reused here, as Wikipedia's *Book of Amos* article and Smith's suspected list propose, or integral to the address — the null reading, requiring no insertion hypothesis and asserted here without an arguing source — is debated. Neither side is settled here.",
+      "evidence": "Stored KJV text, read in full; hymn proposal paraphrased from Wikipedia Composition and Smith.",
+      "id": "clm-amos-02-011"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 19,
+      "endVerse": 5,
+      "id": "conn-amos-02-001",
+      "note": "Targets Exodus 19:5 (\"then ye shall be a peculiar treasure unto me above all people: for all the earth is mine\"). Peculiar-treasure election beside Amos 3:2 you only have I known. Limits: Exodus makes treasure conditional on obedience; Amos states liability.",
+      "startChapter": 19,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 6,
+      "id": "conn-amos-02-002",
+      "note": "Targets Deuteronomy 7:6 (\"the LORD thy God hath chosen thee to be a special people unto himself, above all people that are upon the face of the earth\"). Chosen special people beside Amos 3:2. Limits: shared election language; no quotation claimed.",
+      "startChapter": 7,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 26,
+      "endVerse": 18,
+      "id": "conn-amos-02-003",
+      "note": "Targets Leviticus 26:18 (\"And if ye will not yet for all this hearken unto me, then I will punish you seven times more for your sins.\"). Escalating chastisement for not hearkening beside Amos 4:6–11 refrain. Limits: covenant-curse pattern; specific events not identified.",
+      "startChapter": 26,
+      "startVerse": 18,
+      "type": "thematic"
+    },
+    {
+      "book": "Hosea",
+      "bookId": "hosea",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 1,
+      "id": "conn-amos-02-004",
+      "note": "Targets Hosea 4:1 (\"Hear the word of the LORD, ye children of Israel: for the LORD hath a controversy with the inhabitants of the land\"). Hear-this-word controversy opening beside Amos 3:1 and 4:1. Limits: contemporary prophets as Wikipedia's *Book of Amos* article presents them; direction not settled.",
+      "startChapter": 4,
+      "startVerse": 1,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Date debated (Amos 3:1–4:13)",
+    "note": "The superscription frames an eighth-century setting in the days of Uzziah and Jeroboam, but dating and editing are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "amos",
+  "fullRange": {
+    "book": "Amos",
+    "bookId": "amos",
+    "endChapter": 4,
+    "endVerse": 13,
+    "startChapter": 3,
+    "startVerse": 1
+  },
+  "id": "category-amos-you-only-have-i-known",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Amos",
+    "bookId": "amos",
+    "endChapter": 4,
+    "endVerse": 13,
+    "startChapter": 3,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-22",
+    "notes": "Amos category 02 (narrativeOrder 270) built from the approved research after source registration. 11 claims ({'debated': 4, 'probable': 3, 'established': 4}), 4 connection objects from 4 connection rows (exact-target), coverage Amos 3:1–4:13. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James wording carries descriptive attribution only. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-ellicott-commentary-amos",
+    "source-henry-commentary-amos",
+    "source-mechon-mamre-amos-masoretic-text",
+    "source-smith-twelve-prophets-amos",
+    "source-wikipedia-book-of-amos"
+  ],
+  "status": "published",
+  "title": "You Only Have I Known",
+  "topics": []
+}

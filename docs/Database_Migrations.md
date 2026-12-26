@@ -56,7 +56,7 @@ remain private outside Git; collection guidance is in
 
 ## Installation and explicit targets
 
-Use Node 22 and `npm ci` from `backend/`. Stable `node-pg-migrate` is pinned at
+Use Node 24 and `npm ci` from `backend/`. Stable `node-pg-migrate` is pinned at
 8.0.4. All commands below run from `backend/` and require `--target` and
 `--project` (one of `app`, `bible`, `commentary`). No command silently falls
 back to the application's DATABASE_URL.
@@ -302,6 +302,70 @@ operator restore to a separate recovery database/branch, validate it, then plan 
 controlled cutover. Restore tooling, production recovery, and destructive schema
 reconciliation are outside this issue. Never manually delete history to force a
 rerun or baseline acceptance.
+
+## Reviewed late migrations: Preview passkeys, RLS, Terms (Phase 3 Step 4)
+
+Hosted Preview applied every app migration except
+`20261109215600_add-passkeys`, `20261109220000_add-row-level-security`, and
+`20261217000000_add-user-terms-acceptances`, in canonical order. The runner
+accepts exactly that reviewed shape — ordinary history an exact prefix through
+session assurance, the three missing or appended late as one contiguous block
+in file order — only while all three files match their pinned SHA-256 hashes
+in `backend/scripts/migrations/runner.js`. Editing any of the three disables
+the compatibility and history validation fails closed until re-review. Unknown
+names, duplicates, other gaps, and out-of-order late rows are refused; no other
+migration may be late. Automatic rollback of a late history is refused.
+
+Execution is operator-only and requires separate explicit approval, a verified
+Preview target (project/branch/database/role), read-only pre-checks, and a
+snapshot branch first. From a clean checkout of merged main, `backend/`, with
+`MIGRATION_APP_DATABASE_URL` set in the operator shell only to the Preview
+direct connection (`sslmode=verify-full`; the runner's hosted target name is
+`production` regardless of environment — verify it points at Preview):
+
+```sh
+npm run db:migrate:check -- --target production --project app
+# expect: applied=16, pending=the three names above, baselineMatches=true
+MIGRATION_CONFIRM_PRODUCTION=yes npm run db:migrate -- --target production --project app
+# expect: applies exactly the three, in file order, one transaction
+npm run db:migrate:check -- --target production --project app
+# expect: applied=19, pending=none, baselineMatches=true
+unset MIGRATION_APP_DATABASE_URL
+```
+
+Abort on any other pending set, difference, or target mismatch. The runner
+does not grant runtime privileges; after a successful run the operator applies
+exactly the documented grants (to the runtime group role, matching the existing
+grant pattern confirmed in pre-checks):
+
+```sql
+GRANT SELECT, INSERT, DELETE ON user_passkeys, webauthn_challenges TO gnosis_app;
+GRANT UPDATE (counter, last_used_at, flagged_at, label) ON user_passkeys TO gnosis_app;
+GRANT UPDATE (used_at) ON webauthn_challenges TO gnosis_app;
+GRANT SELECT, INSERT ON user_terms_acceptances TO gnosis_app;
+GRANT SELECT, INSERT, UPDATE ON sensitive_data_consent_state TO gnosis_app;
+-- never DELETE on sensitive_data_consent_state; no grant on legal_consent_evidence
+-- never UPDATE/DELETE on user_terms_acceptances; nothing to PUBLIC
+```
+
+Verification (read-only catalog queries plus Preview smoke tests): 19 history
+rows with the three appended in order; RLS and FORCE RLS on notes, bookmarks,
+highlights, user_reading_state, user_mfa, mfa_recovery_codes,
+known_login_devices, and user_terms_acceptances (17 policies keyed to
+`app.user_id`); grants exactly as above with PUBLIC grants zero; runtime roles
+still non-superuser, NOBYPASSRLS, non-owner; row counts unchanged; two-account
+isolation, login, MFA, and passkey ceremony pass on test accounts; registration
+stays closed.
+
+Rollback is operator-approved only, reverse order, using each migration's Down
+section plus deleting its history row (Terms, then RLS, then passkeys), with
+the §6 grants revoked if tables survive a partial rollback. Dropping the
+passkey/Terms tables destroys credentials/acceptance rows created after
+migration; RLS rollback loses no data but re-opens the device-row deletion gap
+when its FK drops. Restoring the pre-execution snapshot branch is the coarse
+last resort and loses all interim Preview changes. After any rollback, re-run
+check and smoke tests and report before retrying. Production is never touched
+by this procedure; its migrations remain promotion-gated.
 
 ## Focused tests
 

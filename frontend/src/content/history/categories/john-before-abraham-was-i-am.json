@@ -1,0 +1,334 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D]  Authorship, date, and synoptic relations are unsettled. The text names no author. Wikipedia's article reports the traditional attribution to John the Apostle, first found in Irenaeus, beside most modern scholars rejecting that attribution while viewing the beloved disciple as the source of much of the content, many others affirming the traditional attribution, and no consensus on who the beloved disciple was; it dates the gospel between 90 and 100, reports a likely Ephesian composition in most critical commentaries, and reports that most scholars now accept the Synoptics as sources for John where an earlier consensus held John independent of them, with the historical context and the discourses' relation to Jesus' speech still debated. Barnes, Ellicott, and Henry, by contrast, read the chapters as the evangelist's own record of the feast controversies, Henry expounding them as Christ's discourse with the Pharisees and Ellicott ordering them as Jesus is Truth and Light. Neither side is settled and no date is assigned.",
+      "evidence": "Positions paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-05-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Some of them of Jerusalem ask whether this is he whom they seek to kill, and whether the rulers know indeed that this is the very Christ, yet object that they know this man whence he is, whereas when Christ cometh no man knoweth whence he is: \"Then said some of them of Jerusalem, Is not this he, whom they seek to kill?\" \"But, lo, he speaketh boldly, and they say nothing unto him. Do the rulers know indeed that this is the very Christ?\" \"Howbeit we know this man whence he is: but when Christ cometh, no man knoweth whence he is.\" The objection probably rests on a known birthplace and residence set against an expected hidden origin: Barnes takes whence he is as the place of his birth and residence, and the rulers' silence as suggesting to the crowd that they had been convinced but would not yet make it known; Ellicott distinguishes these Jerusalemites, who know the intention to kill him, from the pilgrim multitude, and reads the corrective as knowing the carpenter's son and his family.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes and Ellicott as read.",
+      "id": "clm-john-05-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jesus cries in the temple that they both know him and know whence he is, that he is not come of himself but the one who sent him is true, whom they know not, that he knows him and is from him; they seek to take him, but no man lays hands on him because his hour is not yet come: \"Then cried Jesus in the temple as he taught, saying, Ye both know me, and ye know whence I am: and I am not come of myself, but he that sent me is true, whom ye know not.\" \"But I know him: for I am from him, and he hath sent me.\" \"Then they sought to take him: but no man laid hands on him, because his hour was not yet come.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-05-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "Many of the people believe on him, asking whether Christ, when he cometh, will do more miracles than these; the Pharisees hear the murmuring and, with the chief priests, send officers to take him: \"And many of the people believed on him, and said, When Christ cometh, will he do more miracles than these which this man hath done?\" \"The Pharisees heard that the people murmured such things concerning him; and the Pharisees and the chief priests sent officers to take him.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-05-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Yet a little while am I with you, and then I go unto him that sent me; ye shall seek me and shall not find me, and where I am thither ye cannot come; the hearers ask whether he will go unto the dispersed among the Gentiles and teach the Gentiles, and what manner of saying this is: \"Then said Jesus unto them, Yet a little while am I with you, and then I go unto him that sent me.\" \"Ye shall seek me, and shall not find me: and where I am, thither ye cannot come.\" \"Then said the Jews among themselves, Whither will he go, that we shall not find him? will he go unto the dispersed among the Gentiles, and teach the Gentiles?\" \"What manner of saying is this that he said, Ye shall seek me, and shall not find me: and where I am, thither ye cannot come?\" The seeking probably means seeking a deliverer rather than finding Jesus himself, and the dispersed probably the Jews scattered among the Gentiles in distant lands: Barnes glosses both so, taking the troubles to come as making them desire the Messiah's coming; Ellicott reads the words with their repetition at 8:21 and excludes a special reference to Jerusalem's destruction.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes and Ellicott as read.",
+      "id": "clm-john-05-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] In the last day, that great day of the feast, Jesus stands and cries, if any man thirst, let him come unto me and drink; he that believeth on me, as the scripture hath said, out of his belly shall flow rivers of living water, spoken of the Spirit which believers should receive, for the Holy Ghost was not yet given because Jesus was not yet glorified: \"In the last day, that great day of the feast, Jesus stood and cried, saying, If any man thirst, let him come unto me, and drink.\" \"He that believeth on me, as the scripture hath said, out of his belly shall flow rivers of living water.\" \"(But this spake he of the Spirit, which they that believe on him should receive: for the Holy Ghost was not yet given; because that Jesus was not yet glorified.)\" What scripture is cited, whose belly the rivers flow from, and which feast day is meant are unsettled in the readings: Barnes finds no such expression literally in the Old Testament and takes the saying as the substance of what the Scriptures taught, the belly as the midst or heart from which blessing flows to others, and the eighth day as the last and great day; Ellicott leaves the seventh-or-eighth-day question as antiquarian, notes that representatives of both the earliest and latest schools have tried to re-read the verse to avoid its difficulties, and takes the English rendering as probably right; Henry reads the cry as the gospel invitation on the feast's last day, speaking of the Spirit believers would receive. The citation's source and the saying's exact reference are not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-05-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "Many say, of a truth this is the Prophet; others, this is the Christ, but some ask shall Christ come out of Galilee, since scripture said Christ cometh of the seed of David and out of Bethlehem where David was; so there is a division among the people, and some would have taken him, but no man lays hands on him: \"Many of the people therefore, when they heard this saying, said, Of a truth this is the Prophet.\" \"Others said, This is the Christ. But some said, Shall Christ come out of Galilee?\" \"Hath not the scripture said, That Christ cometh of the seed of David, and out of the town of Bethlehem, where David was?\" \"So there was a division among the people because of him.\" \"And some of them would have taken him; but no man laid hands on him.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-05-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The officers return to the chief priests and Pharisees without him, answering never man spake like this man; the Pharisees ask are ye also deceived, have any of the rulers or Pharisees believed on him, and call this people who knoweth not the law cursed: \"Then came the officers to the chief priests and Pharisees; and they said unto them, Why have ye not brought him?\" \"The officers answered, Never man spake like this man.\" \"Then answered them the Pharisees, Are ye also deceived?\" \"Have any of the rulers or of the Pharisees believed on him?\" \"But this people who knoweth not the law are cursed.\" The officers probably were awed by hearing him address the people, and this people probably carries contempt for the multitude presuming to judge: Barnes glosses both so, taking the rulers as members of the Sanhedrin controlling the nation's religious rites; Henry likewise carries the officers' answer as their testimony at the feast's close.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes and Henry as read.",
+      "id": "clm-john-05-008"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Nicodemus, he that came to Jesus by night, being one of them, asks doth our law judge any man before it hear him and know what he doeth; they answer art thou also of Galilee, search and look, for out of Galilee ariseth no prophet: \"Nicodemus saith unto them, (he that came to Jesus by night, being one of them,)\" \"Doth our law judge any man, before it hear him, and know what he doeth?\" \"They answered and said unto him, Art thou also of Galilee? Search, and look: for out of Galilee ariseth no prophet.\" The question probably invokes the law's requirement of a fair hearing, and the answer probably ridicule rather than argument: Barnes takes the law as requiring justice and an impartial trial, their condemnation violating every rule of right, and the Galilee taunt as contempt for a follower of the despised Galilean; Henry presents Nicodemus asking whether their law judges any man before it hears him.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes and Henry as read.",
+      "id": "clm-john-05-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Every man goes unto his own house, Jesus unto the mount of Olives, and early in the morning again into the temple, where the scribes and Pharisees bring a woman taken in adultery, set her in the midst, and say Moses in the law commanded such should be stoned, tempting him that they might have to accuse him; he stoops and writes on the ground, says he that is without sin among you let him first cast a stone at her, writes again, and they go out one by one beginning at the eldest; left alone with the woman, he asks hath no man condemned thee, and says neither do I condemn thee, go and sin no more. The whole passage 7:53–8:11 is carried inside this category and its status is capped at debated: \"And every man went unto his own house.\" \"Jesus went unto the mount of Olives.\" \"And early in the morning he came again into the temple, and all the people came unto him; and he sat down, and taught them.\" \"And the scribes and Pharisees brought unto him a woman taken in adultery; and when they had set her in the midst,\" \"They say unto him, Master, this woman was taken in adultery, in the very act.\" \"Now Moses in the law commanded us, that such should be stoned: but what sayest thou?\" \"This they said, tempting him, that they might have to accuse him. But Jesus stooped down, and with his finger wrote on the ground, as though he heard them not.\" \"So when they continued asking him, he lifted up himself, and said unto them, He that is without sin among you, let him first cast a stone at her.\" \"And again he stooped down, and wrote on the ground.\" \"And they which heard it, being convicted by their own conscience, went out one by one, beginning at the eldest, even unto the last: and Jesus was left alone, and the woman standing in the midst.\" \"When Jesus had lifted up himself, and saw none but the woman, he said unto her, Woman, where are those thine accusers? hath no man condemned thee?\" \"She said, No man, Lord. And Jesus said unto her, Neither do I condemn thee: go, and sin no more.\" Its textual status is unsettled in the readings and neither side is adopted. On one side Barnes reports that the passage, with the last verse of the preceding chapter, has been thought spurious by many critics, wanting in many ancient manuscripts and versions and rejected by Erasmus, Calvin, Beza, Grotius, and others, while adding that it is not easy to decide whether it is a genuine part of the New Testament and recording the supposition that it was related by the evangelists and later recorded and introduced; Ellicott calls the section an undoubted addition to the original text, notes that the Mount of Olives is nowhere else named by John, that the scribes are never named by John, and that readings differ considerably, and reads 8:12 as following 7:52 once the inserted section is omitted. On the other side the passage stands in the stored text without marker, Henry expounds 8:1–11 as Christ evading the snare laid for him and neither finding fault with the law nor excusing the prisoner's guilt, and Ellicott himself reads the scene's minute detail as an eyewitness picture and a real incident of mercy. No claim in this category rests on the passage alone, and its presence here settles neither its origin nor the events it narrates.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-05-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Then spake Jesus again unto them, saying, I am the light of the world; he that followeth me shall not walk in darkness, but shall have the light of life: \"Then spake Jesus again unto them, saying, I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life.\" What the light saying denotes against its feast setting is unsettled in the readings: Ellicott sets it in the Tabernacles illumination, four great candelabra in the temple court through the nights of the water-drawing rejoicing, recalling the pillar of fire, and takes the words as spoken when that light was absent, the true Light standing in his own temple; Henry reads Christ as the Light of the world, God being light and Christ the image of the invisible God; Wikipedia reports the I am declarations as echoing the divine name of Exodus and as concerned, on one reading, with the church–synagogue debate at the time of composition. The saying's background and force are not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia, Ellicott, and Henry as read.",
+      "id": "clm-john-05-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The Pharisees say thou bearest record of thyself, thy record is not true; Jesus answers though I bear record of myself my record is true, for I know whence I came and whither I go; ye judge after the flesh, I judge no man, and yet if I judge my judgment is true, for I am not alone but I and the Father that sent me: \"The Pharisees therefore said unto him, Thou bearest record of thyself; thy record is not true.\" \"Jesus answered and said unto them, Though I bear record of myself, yet my record is true: for I know whence I came, and whither I go; but ye cannot tell whence I come, and whither I go.\" \"Ye judge after the flesh; I judge no man.\" \"And yet if I judge, my judgment is true: for I am not alone, but I and the Father that sent me.\" Record probably means witness or evidence, and after the flesh judging by appearance and preconceived opinion: Barnes glosses both so, taking the two-witness rule for criminal cases as the objection's ground and the Father's concurrence as making the judgment worthy of regard.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes as read.",
+      "id": "clm-john-05-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "It is written in your law that the testimony of two men is true; I am one that bear witness of myself, and the Father that sent me beareth witness of me; where is thy Father, they ask, and he answers ye neither know me nor my Father; these words he speaks in the treasury as he teaches in the temple, and no man lays hands on him, for his hour is not yet come: \"It is also written in your law, that the testimony of two men is true.\" \"I am one that bear witness of myself, and the Father that sent me beareth witness of me.\" \"Then said they unto him, Where is thy Father? Jesus answered, Ye neither know me, nor my Father: if ye had known me, ye should have known my Father also.\" \"These words spake Jesus in the treasury, as he taught in the temple: and no man laid hands on him; for his hour was not yet come.\" The two-men rule probably comes from the law of capital cases, applied here to religious doctrine, and the hour probably the appointed time for his death: Barnes glosses both so, taking the Father's witness as given by voice, miracles, and prophecy, and the treasury as the temple place of the discourse.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes as read.",
+      "id": "clm-john-05-013"
+    },
+    {
+      "assessment": "probable",
+      "claim": "I go my way, and ye shall seek me, and shall die in your sins; whither I go ye cannot come; they ask will he kill himself; ye are from beneath, I am from above, ye are of this world, I am not of this world; if ye believe not that I am he, ye shall die in your sins: \"Then said Jesus again unto them, I go my way, and ye shall seek me, and shall die in your sins: whither I go, ye cannot come.\" \"Then said the Jews, Will he kill himself? because he saith, Whither I go, ye cannot come.\" \"And he said unto them, Ye are from beneath; I am from above: ye are of this world; I am not of this world.\" \"I said therefore unto you, that ye shall die in your sins: for if ye believe not that I am he, ye shall die in your sins.\" Dying in sins probably means dying unpardoned after rejecting the expected Messiah: Barnes glosses it so on 8:21, taking the seeking as seeking the Messiah they expected, who would not come in the form they looked for.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes as read.",
+      "id": "clm-john-05-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "Who art thou, they ask; even the same that I said unto you from the beginning; I have many things to say and to judge of you, but he that sent me is true, and I speak to the world those things which I have heard of him; they understand not that he speaks to them of the Father: \"Then said they unto him, Who art thou? And Jesus saith unto them, Even the same that I said unto you from the beginning.\" \"I have many things to say and to judge of you: but he that sent me is true; and I speak to the world those things which I have heard of him.\" \"They understood not that he spake to them of the Father.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-05-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "When ye have lifted up the Son of man, then shall ye know that I am he, and that I do nothing of myself, but as my Father hath taught me I speak these things; he that sent me is with me, the Father hath not left me alone; as he speaks these words, many believe on him: \"Then said Jesus unto them, When ye have lifted up the Son of man, then shall ye know that I am he, and that I do nothing of myself; but as my Father hath taught me, I speak these things.\" \"And he that sent me is with me: the Father hath not left me alone; for I do always those things that please him.\" \"As he spake these words, many believed on him.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-05-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "To those Jews which believed on him he says, if ye continue in my word, then are ye my disciples indeed, and ye shall know the truth, and the truth shall make you free; they answer we be Abraham's seed and were never in bondage to any man, how sayest thou ye shall be made free: \"Then said Jesus to those Jews which believed on him, If ye continue in my word, then are ye my disciples indeed;\" \"And ye shall know the truth, and the truth shall make you free.\" \"They answered him, We be Abraham's seed, and were never in bondage to any man: how sayest thou, Ye shall be made free?\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-05-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "Whosoever committeth sin is the servant of sin; the servant abideth not in the house for ever, but the Son abideth ever; if the Son therefore shall make you free, ye shall be free indeed; I know ye are Abraham's seed, but ye seek to kill me because my word hath no place in you; I speak that which I have seen with my Father, and ye do that which ye have seen with your father: \"Jesus answered them, Verily, verily, I say unto you, Whosoever committeth sin is the servant of sin.\" \"And the servant abideth not in the house for ever: but the Son abideth ever.\" \"If the Son therefore shall make you free, ye shall be free indeed.\" \"I know that ye are Abraham's seed; but ye seek to kill me, because my word hath no place in you.\" \"I speak that which I have seen with my Father: and ye do that which ye have seen with your father.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-05-018"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Abraham is our father, they say; if ye were Abraham's children ye would do the works of Abraham, but ye seek to kill me, a man that hath told you the truth heard of God, which Abraham did not; ye do the deeds of your father; we be not born of fornication, we have one Father, even God; if God were your Father ye would love me, for I proceeded forth and came from God; why do ye not understand my speech, even because ye cannot hear my word; ye are of your father the devil, a murderer from the beginning and the father of lies: \"They answered and said unto him, Abraham is our father. Jesus saith unto them, If ye were Abraham's children, ye would do the works of Abraham.\" \"But now ye seek to kill me, a man that hath told you the truth, which I have heard of God: this did not Abraham.\" \"Ye do the deeds of your father. Then said they to him, We be not born of fornication; we have one Father, even God.\" \"Jesus said unto them, If God were your Father, ye would love me: for I proceeded forth and came from God; neither came I of myself, but he sent me.\" \"Why do ye not understand my speech? even because ye cannot hear my word.\" \"Ye are of your father the devil, and the lusts of your father ye will do. He was a murderer from the beginning, and abode not in the truth, because there is no truth in him. When he speaketh a lie, he speaketh of his own: for he is a liar, and the father of it.\" How the opponents are named and what the fatherhood language denotes are unsettled in the readings: Wikipedia reports the gospel's opponents under a term rendered the Jews, its discourses as concerned on one reading with the church–synagogue debate at the time of composition, and a suggested Gnostic reading of 8:44 as disputed; Henry expounds the discourse as Christ's controversy with the Pharisees over whose children they are. The referent range of the naming and the language's original force are not settled, and neither is softened nor extended here.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia and Henry as read.",
+      "id": "clm-john-05-019"
+    },
+    {
+      "assessment": "established",
+      "claim": "Because I tell you the truth ye believe me not; which of you convinceth me of sin, and if I say the truth why do ye not believe me; he that is of God heareth God's words, ye therefore hear them not because ye are not of God: \"And because I tell you the truth, ye believe me not.\" \"Which of you convinceth me of sin? And if I say the truth, why do ye not believe me?\" \"He that is of God heareth God's words: ye therefore hear them not, because ye are not of God.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-05-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "Say we not well that thou art a Samaritan and hast a devil; I have not a devil, but I honour my Father and ye do dishonour me; I seek not mine own glory, there is one that seeketh and judgeth; if a man keep my saying he shall never see death: \"Then answered the Jews, and said unto him, Say we not well that thou art a Samaritan, and hast a devil?\" \"Jesus answered, I have not a devil; but I honour my Father, and ye do dishonour me.\" \"And I seek not mine own glory: there is one that seeketh and judgeth.\" \"Verily, verily, I say unto you, If a man keep my saying, he shall never see death.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-05-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Now we know thou hast a devil; Abraham is dead and the prophets, and thou sayest if a man keep my saying he shall never taste of death; art thou greater than our father Abraham, whom makest thou thyself; if I honour myself my honour is nothing, it is my Father that honoureth me, of whom ye say he is your God, yet ye have not known him; your father Abraham rejoiced to see my day, and he saw it and was glad: \"Then said the Jews unto him, Now we know that thou hast a devil. Abraham is dead, and the prophets; and thou sayest, If a man keep my saying, he shall never taste of death.\" \"Art thou greater than our father Abraham, which is dead? and the prophets are dead: whom makest thou thyself?\" \"Jesus answered, If I honour myself, my honour is nothing: it is my Father that honoureth me; of whom ye say, that he is your God:\" \"Yet ye have not known him; but I know him: and if I should say, I know him not, I shall be a liar like unto you: but I know him, and keep his saying.\" \"Your father Abraham rejoiced to see my day: and he saw it, and was glad.\" What Abraham seeing his day denotes is unsettled in the readings: the text presents rejoicing, seeing, and gladness without specifying the manner, Henry expounds the passage within Christ's discourse with the Pharisees on honour from the Father, and Wikipedia reports John's high Christology, Jesus subordinated to God at times and at other times somehow one with God, with the discourses' relation to Jesus' historical speech debated. The manner of Abraham's seeing and the saying's historical reference are not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia and Henry as read.",
+      "id": "clm-john-05-022"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Thou art not yet fifty years old, and hast thou seen Abraham; verily, verily, I say unto you, before Abraham was, I am; then took they up stones to cast at him, but Jesus hid himself and went out of the temple through the midst of them: \"Then said the Jews unto him, Thou art not yet fifty years old, and hast thou seen Abraham?\" \"Jesus said unto them, Verily, verily, I say unto you, Before Abraham was, I am.\" \"Then took they up stones to cast at him: but Jesus hid himself, and went out of the temple, going through the midst of them, and so passed by.\" What I am denotes here is unsettled in the readings: Wikipedia reports Jesus openly calling himself I AM, the title God gives himself in Exodus at his self-revelation to Moses, the I am sayings echoing that name, and, on another reading, the sayings as concerned with the church–synagogue debate at the time of composition, while the discourses' relation to Jesus' speech remains debated; Henry expounds the close as the discourse's end in attempted stoning and withdrawal. Whether the saying claims pre-existence in the Exodus sense, and how it was first heard beyond the stones taken up, are not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia and Henry as read.",
+      "id": "clm-john-05-023"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Micah",
+      "bookId": "micah",
+      "confidence": "debated",
+      "endChapter": 5,
+      "endVerse": 2,
+      "id": "conn-john-05-001",
+      "note": "Targets Micah 5:2 (\"But thou, Bethlehem Ephratah, though thou be little among the thousands of Judah, yet out of thee shall he come forth unto me that is to be ruler in Israel; whose goings forth have been from of old, from everlasting.\"). Bethlehem, out of which the ruler shall come forth, beside the crowd's scripture objection in John 7:42. Limits: the target's ruler and everlasting goings forth are not imported whole, and identifying the ruler with Jesus is the crowd's debated expectation, not settled here.",
+      "startChapter": 5,
+      "startVerse": 2,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 55,
+      "endVerse": 1,
+      "id": "conn-john-05-002",
+      "note": "Targets Isaiah 55:1 (\"Ho, every one that thirsteth, come ye to the waters, and he that hath no money; come ye, buy, and eat; yea, come, buy wine and milk without money and without price.\"). Every one that thirsteth, come ye to the waters, beside if any man thirst, let him come unto me and drink in John 7:37. Limits: thematic thirst-and-water parallel only; the target invites to waters without money, John to Jesus himself, and no quotation is claimed.",
+      "startChapter": 55,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 44,
+      "endVerse": 3,
+      "id": "conn-john-05-003",
+      "note": "Targets Isaiah 44:3 (\"For I will pour water upon him that is thirsty, and floods upon the dry ground: I will pour my spirit upon thy seed, and my blessing upon thine offspring:\"). Water poured on the thirsty and my spirit poured on thy seed, beside rivers of living water spoken of the Spirit in John 7:38–39. Limits: the target's seed and offspring are not imported, and which scripture John 7:38 cites remains debated.",
+      "startChapter": 44,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 20,
+      "endVerse": 10,
+      "id": "conn-john-05-004",
+      "note": "Targets Leviticus 20:10 (\"And the man that committeth adultery with another man's wife, even he that committeth adultery with his neighbour's wife, the adulterer and the adulteress shall surely be put to death.\"). The adulterer and the adulteress shall surely be put to death, beside Moses commanded such should be stoned in John 8:5. Limits: background for the death penalty only, the manner of death is not specified in the target, the man is absent from John's scene, and the passage 7:53–8:11 is capped at debated.",
+      "startChapter": 20,
+      "startVerse": 10,
+      "type": "background"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 22,
+      "endVerse": 22,
+      "id": "conn-john-05-005",
+      "note": "Targets Deuteronomy 22:22 (\"If a man be found lying with a woman married to an husband, then they shall both of them die, both the man that lay with the woman, and the woman: so shalt thou put away evil from Israel.\"). Both the man and the woman shall die, beside the woman taken in adultery in John 8:4–5. Limits: background only; the target requires both parties, John's scene names the woman alone, and the passage is capped at debated.",
+      "startChapter": 22,
+      "startVerse": 22,
+      "type": "background"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 17,
+      "endVerse": 6,
+      "id": "conn-john-05-006",
+      "note": "Targets Deuteronomy 17:6 (\"At the mouth of two witnesses, or three witnesses, shall he that is worthy of death be put to death; but at the mouth of one witness he shall not be put to death.\"). At the mouth of two witnesses shall he be put to death, beside the testimony of two men is true in John 8:17. Limits: background for the two-witness rule in capital cases only; John applies it to witness about himself and the Father.",
+      "startChapter": 17,
+      "startVerse": 6,
+      "type": "background"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 27,
+      "endVerse": 1,
+      "id": "conn-john-05-007",
+      "note": "Targets Psalms 27:1 (\"The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom shall I be afraid?\"). The LORD is my light and my salvation, beside I am the light of the world in John 8:12. Limits: thematic light parallel only; the target is a confession of trust against fear, John a saying about following and the light of life.",
+      "startChapter": 27,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 49,
+      "endVerse": 6,
+      "id": "conn-john-05-008",
+      "note": "Targets Isaiah 49:6 (\"And he said, It is a light thing that thou shouldest be my servant to raise up the tribes of Jacob, and to restore the preserved of Israel: I will also give thee for a light to the Gentiles, that thou mayest be my salvation unto the end of the earth.\"). Given for a light to the Gentiles, beside the light of the world in John 8:12 and the dispersed among the Gentiles in John 7:35. Limits: the target's servant raising up Jacob is not imported whole, and the servant's identity is not settled here.",
+      "startChapter": 49,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 17,
+      "endVerse": 5,
+      "id": "conn-john-05-009",
+      "note": "Targets Genesis 17:5 (\"Neither shall thy name any more be called Abram, but thy name shall be Abraham; for a father of many nations have I made thee.\"). Abram renamed Abraham, father of many nations, beside Abraham's seed and Abraham is our father in John 8:33–39. Limits: background for Abraham's name and fatherhood only; descent and children are contested in John and not settled by the target.",
+      "startChapter": 17,
+      "startVerse": 5,
+      "type": "background"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "debated",
+      "endChapter": 3,
+      "endVerse": 14,
+      "id": "conn-john-05-010",
+      "note": "Targets Exodus 3:14 (\"And God said unto Moses, I AM THAT I AM: and he said, Thus shalt thou say unto the children of Israel, I AM hath sent me unto you.\"). I AM THAT I AM, I AM hath sent me, beside before Abraham was, I am in John 8:58. Limits: thematic name parallel only; the target is God's self-revelation to Moses, and what I am denotes in John remains debated.",
+      "startChapter": 3,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 14,
+      "id": "conn-john-05-011",
+      "note": "Targets John 4:14 (\"But whosoever drinketh of the water that I shall give him shall never thirst; but the water that I shall give him shall be in him a well of water springing up into everlasting life.\"). Water given shall be a well springing up into everlasting life, beside rivers of living water in John 7:38. Limits: same-gospel thematic parallel only; the target is spoken to the Samaritan woman of water in the drinker, John 7 of rivers flowing out.",
+      "startChapter": 4,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 9,
+      "id": "conn-john-05-012",
+      "note": "Targets John 1:9 (\"That was the true Light, which lighteth every man that cometh into the world.\"). The true Light which lighteth every man, beside I am the light of the world in John 8:12. Limits: same-gospel thematic parallel only; the target is the prologue's narration, John 8 a spoken saying in controversy.",
+      "startChapter": 1,
+      "startVerse": 9,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated John 7:25–8:59",
+    "note": "The text names no author; traditional attribution to John the Apostle and identifications of the beloved disciple are carried as reception, and dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "john",
+  "fullRange": {
+    "book": "John",
+    "bookId": "john",
+    "endChapter": 8,
+    "endVerse": 59,
+    "startChapter": 7,
+    "startVerse": 25
+  },
+  "id": "category-john-before-abraham-was-i-am",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "John",
+    "bookId": "john",
+    "endChapter": 8,
+    "endVerse": 59,
+    "startChapter": 7,
+    "startVerse": 25
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "John category 05 (narrativeOrder 350) built from the approved research after source registration. 23 claims ({'debated': 7, 'probable': 7, 'established': 9}), 12 connection objects from 12 connection rows (exact-target), coverage John 7:25–8:59. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (8) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-john",
+    "source-ellicott-commentary-john",
+    "source-henry-commentary-john",
+    "source-king-james-version-john",
+    "source-wikipedia-gospel-of-john"
+  ],
+  "status": "published",
+  "title": "Before Abraham Was, I Am",
+  "topics": []
+}

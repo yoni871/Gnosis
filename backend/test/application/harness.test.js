@@ -2,6 +2,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const { contextFromEnvironment, createTestPool, withClient,
     withTransaction, installApplicationPool } = require('../helpers/application-database');
+const { withUser } = require('../../src/db/userContext');
 const { startBackend } = require('../helpers/backend-instance');
 
 const context = contextFromEnvironment(); // Fail before any connection if run directly.
@@ -14,8 +15,13 @@ test('migrated application schema permits only the approved runtime grants', asy
     const grants = await pool.query(`SELECT table_name,privilege_type,is_grantable FROM information_schema.role_table_grants
         WHERE grantee=current_user AND table_schema='public' ORDER BY table_name,privilege_type`);
     const expected = [];
+    // Control 8 (Dec 16): session tables are read/inserted by the app;
+    // updates are column-level only (auth_sessions revoked_at /
+    // mfa_verified / mfa_generation, auth_refresh_tokens used_at — see
+    // the column-grant test below), so no table-level UPDATE row
+    // appears here.
     for (const table of ['auth_sessions', 'auth_refresh_tokens']) {
-        for (const privilege of ['SELECT', 'INSERT', 'UPDATE']) expected.push(`${table}:${privilege}`);
+        for (const privilege of ['SELECT', 'INSERT']) expected.push(`${table}:${privilege}`);
     }
     for (const table of ['bible_translations', 'bible_books', 'bible_chapters', 'bible_verses',
         'sources', 'commentaries', 'commentary_entries']) expected.push(`${table}:SELECT`);
@@ -25,6 +31,10 @@ test('migrated application schema permits only the approved runtime grants', asy
         expected.push(`${table}:SELECT`);
     }
     for (const privilege of ['SELECT', 'INSERT']) expected.push(`users:${privilege}`);
+    for (const privilege of ['SELECT', 'INSERT']) expected.push(`user_terms_acceptances:${privilege}`);
+    // Step 7 PR D: consent state read/insert/update, never delete;
+    // evidence ledger carries no runtime grant.
+    for (const privilege of ['SELECT', 'INSERT', 'UPDATE']) expected.push(`sensitive_data_consent_state:${privilege}`);
     // Account deletion (F08): the runtime role may delete a user row;
     // the user-owned rows go with it through the schema's ON DELETE
     // CASCADE rules, so no child table gains a DELETE grant.
@@ -32,6 +42,9 @@ test('migrated application schema permits only the approved runtime grants', asy
     // Reading state (docs/ReadingState.md): the runtime role reads and
     // writes the position row, never deletes it directly.
     for (const privilege of ['SELECT', 'INSERT', 'UPDATE']) expected.push(`user_reading_state:${privilege}`);
+    // Licensed usage reservation reads the current count and conditionally
+    // inserts or updates it; no delete permission is needed.
+    for (const privilege of ['SELECT', 'INSERT', 'UPDATE']) expected.push(`licensed_api_usage:${privilege}`);
     for (const table of ['notes', 'bookmarks', 'highlights']) {
         for (const privilege of ['SELECT', 'INSERT', 'UPDATE', 'DELETE']) expected.push(`${table}:${privilege}`);
     }
@@ -53,11 +66,32 @@ test('migrated application schema permits only the approved runtime grants', asy
     // monitoring reads them; nothing updates or deletes them (the
     // forbidden statements below pin the append-only shape).
     for (const privilege of ['SELECT', 'INSERT']) expected.push(`security_events:${privilege}`);
+    // Step 5 dead-man's switch: runtime reads the retention run ledger
+    // for the health endpoint; writes happen only inside the
+    // SECURITY DEFINER purge function.
+    expected.push('security_event_retention_runs:SELECT');
+    // Step 6: runtime reads only the legal-evidence run ledger;
+    // evidence/hold tables carry no runtime table grant at all
+    // (append/purge happen through EXECUTE-only definer functions).
+    expected.push('legal_evidence_retention_runs:SELECT');
     // T2.6 new-device detection: the runtime role records devices and
     // refreshes last_seen_at only; the column grant below is
     // column-level, so no table-level UPDATE row appears here (see the
     // column-grant test below).
     for (const privilege of ['SELECT', 'INSERT']) expected.push(`known_login_devices:${privilege}`);
+    // TOTP MFA: enrollment, challenge, and recovery-code tables are
+    // read and inserted by the app; updates are column-level only
+    // (see the column-grant test below), so no table-level UPDATE row
+    // appears here.
+    for (const table of ['mfa_challenges', 'mfa_recovery_codes', 'user_mfa']) {
+        for (const privilege of ['SELECT', 'INSERT']) expected.push(`${table}:${privilege}`);
+    }
+    expected.push('mfa_challenges:DELETE');
+    // Phase 9 step-up challenges: same shape as mfa_challenges.
+    for (const privilege of ['SELECT', 'INSERT', 'DELETE']) expected.push(`login_step_up_challenges:${privilege}`);
+    for (const table of ['user_passkeys', 'webauthn_challenges']) {
+        for (const privilege of ['SELECT', 'INSERT', 'DELETE']) expected.push(`${table}:${privilege}`);
+    }
     assert.deepEqual(grants.rows.map(row => `${row.table_name}:${row.privilege_type}`).sort(), expected.sort());
     assert.ok(grants.rows.every(row => row.is_grantable === 'NO'));
     const sequences = await pool.query(`SELECT c.relname,has_sequence_privilege(current_user,c.oid,'USAGE') AS usage,
@@ -65,7 +99,7 @@ test('migrated application schema permits only the approved runtime grants', asy
         has_sequence_privilege(current_user,c.oid,'UPDATE') AS update_allowed
         FROM pg_class c JOIN pg_namespace n ON n.oid=c.relnamespace
         WHERE n.nspname='public' AND c.relkind='S' ORDER BY c.relname`);
-    const allowed = ['users_id_seq', 'notes_id_seq', 'bookmarks_id_seq', 'highlights_id_seq', 'security_events_id_seq', 'known_login_devices_id_seq'];
+    const allowed = ['users_id_seq', 'notes_id_seq', 'bookmarks_id_seq', 'highlights_id_seq', 'security_events_id_seq', 'known_login_devices_id_seq', 'mfa_recovery_codes_id_seq'];
     for (const row of sequences.rows) {
         assert.equal(row.usage, allowed.includes(row.relname));
         assert.equal(row.select_allowed, false);
@@ -94,7 +128,20 @@ test('migrated application schema permits only the approved runtime grants', asy
         'DELETE FROM security_events',
         "UPDATE known_login_devices SET user_id=999999",
         "UPDATE known_login_devices SET device_key='\\x00'",
-        'DELETE FROM known_login_devices']) {
+        'DELETE FROM known_login_devices',
+        'DELETE FROM user_mfa', 'DELETE FROM mfa_recovery_codes',
+        'UPDATE user_mfa SET user_id=999999', "UPDATE user_mfa SET created_at=now()",
+        "UPDATE mfa_challenges SET token_hash='\\x00'", 'UPDATE mfa_challenges SET user_id=999999',
+        "UPDATE mfa_challenges SET expires_at=now()", "UPDATE mfa_challenges SET created_at=now()",
+        "UPDATE login_step_up_challenges SET token_hash='\\x00'", 'UPDATE login_step_up_challenges SET user_id=999999',
+        "UPDATE login_step_up_challenges SET code_hash='\\x00'",
+        "UPDATE login_step_up_challenges SET expires_at=now()", "UPDATE login_step_up_challenges SET created_at=now()",
+        "UPDATE mfa_recovery_codes SET code_hash='synthetic'", "UPDATE mfa_recovery_codes SET code_salt='synthetic'",
+        'UPDATE mfa_recovery_codes SET user_id=999999', "UPDATE mfa_recovery_codes SET created_at=now()",
+        "UPDATE auth_sessions SET expires_at=now()", 'UPDATE auth_sessions SET user_id=999999',
+        "UPDATE auth_sessions SET created_at=now()",
+        "UPDATE auth_refresh_tokens SET token_hash='synthetic'",
+        'UPDATE auth_refresh_tokens SET session_id=gen_random_uuid()']) {
         await assert.rejects(pool.query(sql), { code: '42501' });
     }
 });
@@ -103,18 +150,45 @@ test('issue #9 and #10 column grants allow exactly the approved column updates',
     const { pool } = database;
     const columns = await pool.query(`SELECT table_name,column_name,privilege_type FROM information_schema.role_column_grants
         WHERE grantee=current_user AND table_schema='public' AND privilege_type='UPDATE'
-        AND table_name IN ('users','email_verification_tokens','password_reset_tokens') ORDER BY table_name,column_name`);
+        AND table_name IN ('users','email_verification_tokens','password_reset_tokens','user_mfa','mfa_challenges','login_step_up_challenges','mfa_recovery_codes','user_passkeys','webauthn_challenges','auth_sessions','auth_refresh_tokens') ORDER BY table_name,column_name`);
     assert.deepEqual(
         columns.rows.map(row => `${row.table_name}.${row.column_name}:${row.privilege_type}`),
-        ['email_verification_tokens.consumed_reason:UPDATE', 'email_verification_tokens.used_at:UPDATE',
+        ['auth_refresh_tokens.used_at:UPDATE',
+            'auth_sessions.mfa_generation:UPDATE', 'auth_sessions.mfa_verified:UPDATE',
+            'auth_sessions.revoked_at:UPDATE',
+            'email_verification_tokens.consumed_reason:UPDATE', 'email_verification_tokens.used_at:UPDATE',
+            'login_step_up_challenges.attempts:UPDATE',
+            'login_step_up_challenges.consumed_reason:UPDATE', 'login_step_up_challenges.used_at:UPDATE',
+            'mfa_challenges.consumed_reason:UPDATE', 'mfa_challenges.used_at:UPDATE',
+            'mfa_recovery_codes.used_at:UPDATE',
             'password_reset_tokens.consumed_reason:UPDATE', 'password_reset_tokens.used_at:UPDATE',
-            'users.email_verified_at:UPDATE', 'users.password_hash:UPDATE']);
+            'user_mfa.enrolled:UPDATE', 'user_mfa.enrolled_at:UPDATE',
+            'user_mfa.key_version:UPDATE', 'user_mfa.last_totp_step:UPDATE', 'user_mfa.mfa_generation:UPDATE',
+            'user_mfa.secret_encrypted:UPDATE', 'user_mfa.updated_at:UPDATE',
+            'user_passkeys.counter:UPDATE', 'user_passkeys.flagged_at:UPDATE',
+            'user_passkeys.label:UPDATE', 'user_passkeys.last_used_at:UPDATE',
+            'users.email_verified_at:UPDATE', 'users.password_hash:UPDATE',
+            'webauthn_challenges.used_at:UPDATE']);
     for (const [table, column] of [['users', 'id'], ['users', 'email'],
         ['users', 'first_name'], ['users', 'last_name'],
         ['email_verification_tokens', 'token_hash'], ['email_verification_tokens', 'user_id'],
         ['email_verification_tokens', 'expires_at'], ['email_verification_tokens', 'created_at'],
         ['password_reset_tokens', 'token_hash'], ['password_reset_tokens', 'user_id'],
-        ['password_reset_tokens', 'expires_at'], ['password_reset_tokens', 'created_at']]) {
+        ['password_reset_tokens', 'expires_at'], ['password_reset_tokens', 'created_at'],
+        ['user_mfa', 'user_id'], ['user_mfa', 'created_at'],
+        ['mfa_challenges', 'token_hash'], ['mfa_challenges', 'user_id'],
+        ['mfa_challenges', 'expires_at'], ['mfa_challenges', 'created_at'],
+        ['login_step_up_challenges', 'token_hash'], ['login_step_up_challenges', 'user_id'],
+        ['login_step_up_challenges', 'code_hash'], ['login_step_up_challenges', 'password_hash'],
+        ['login_step_up_challenges', 'expires_at'], ['login_step_up_challenges', 'created_at'],
+        ['mfa_recovery_codes', 'code_hash'], ['mfa_recovery_codes', 'code_salt'],
+        ['mfa_recovery_codes', 'user_id'], ['mfa_recovery_codes', 'created_at'],
+        ['user_passkeys', 'user_id'], ['user_passkeys', 'credential_id'], ['user_passkeys', 'public_key'],
+        ['webauthn_challenges', 'user_id'], ['webauthn_challenges', 'challenge'],
+        ['webauthn_challenges', 'expires_at'],
+        ['auth_sessions', 'id'], ['auth_sessions', 'user_id'],
+        ['auth_sessions', 'expires_at'], ['auth_sessions', 'created_at'],
+        ['auth_refresh_tokens', 'token_hash'], ['auth_refresh_tokens', 'session_id']]) {
         const check = await pool.query('SELECT has_column_privilege(current_user,$1,$2,$3) AS allowed',
             [`public.${table}`, column, 'UPDATE']);
         assert.equal(check.rows[0].allowed, false, `${table}.${column} must not be updatable`);
@@ -144,6 +218,34 @@ test('issue #9 and #10 column grants allow exactly the approved column updates',
         [user.rows[0].id]);
     assert.equal(resetRow.rows[0].password_hash, 'synthetic-hash-2');
     assert.equal(resetRow.rows[0].consumed_reason, 'used');
+    // TOTP MFA positive control: enrollment columns and challenge /
+    // recovery-code consumption use the same approved columns.
+    // RLS: the MFA/device tables are FORCE'd, so the insert/update/
+    // read run under the owning user's context — a context-free
+    // insert as the app role is rejected 42501. The pinned grant
+    // expectations above are unchanged.
+    const mfaRow = await withUser(database.pool, user.rows[0].id, async client => {
+        await client.query("INSERT INTO user_mfa(user_id,secret_encrypted) VALUES ($1,'synthetic-encrypted')",
+            [user.rows[0].id]);
+        await client.query("UPDATE user_mfa SET enrolled=TRUE,enrolled_at=now(),secret_encrypted='synthetic-encrypted-2',updated_at=now() WHERE user_id=$1",
+            [user.rows[0].id]);
+        const challenge = await client.query(
+            "INSERT INTO mfa_challenges(user_id,token_hash,password_hash,expires_at) VALUES ($1,'\\x03','synthetic-hash-3',now() + interval '10 minutes') RETURNING id",
+            [user.rows[0].id]);
+        await client.query("UPDATE mfa_challenges SET used_at=now(),consumed_reason='used' WHERE id=$1",
+            [challenge.rows[0].id]);
+        const code = await client.query(
+            "INSERT INTO mfa_recovery_codes(user_id,code_hash,code_salt) VALUES ($1,'synthetic-hash','synthetic-salt') RETURNING id",
+            [user.rows[0].id]);
+        await client.query("UPDATE mfa_recovery_codes SET used_at=now() WHERE id=$1", [code.rows[0].id]);
+        return client.query(
+            'SELECT enrolled, c.used_at AS challenge_used_at, c.consumed_reason, r.used_at AS code_used_at FROM user_mfa m JOIN mfa_challenges c ON c.user_id=m.user_id JOIN mfa_recovery_codes r ON r.user_id=m.user_id WHERE m.user_id=$1',
+            [user.rows[0].id]);
+    });
+    assert.equal(mfaRow.rows[0].enrolled, true);
+    assert.equal(mfaRow.rows[0].consumed_reason, 'used');
+    assert.ok(mfaRow.rows[0].challenge_used_at);
+    assert.ok(mfaRow.rows[0].code_used_at);
 });
 
 test('restricted writes persist across pools and rollback uses one independent client', async () => {

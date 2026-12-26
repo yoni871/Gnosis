@@ -1,0 +1,358 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, dating, and synoptic relations are not settled. The text itself is anonymous; church tradition originating with Papias of Hierapolis (c. 60–130) attributes the gospel to Matthew, an apostle and companion of Jesus, while most scholars in the Wikipedia *Gospel of Matthew* article view it as an anonymous composition, possibly incorporating a prior source from Matthew, with traditional authorship still defended. That article reports a last-quarter-first-century setting as the predominant view, other scholars arguing for the 40s–50s, most scholars holding Matthew used Mark and the Q source, and a growing number advocating the Farrer hypothesis or Matthean Posteriority instead, with Luke's use of Matthew also increasingly argued. Barnes reports an older consensus that Matthew wrote first, in a Hebrew dialect for Christians in Palestine, with many critics of his day holding instead that he wrote in Greek. No author, calendar date, or direction of dependence is asserted; the date remains unknown.",
+      "evidence": "King James text of the range; positions from the Wikipedia article and Barnes introduction.",
+      "id": "clm-matthew-04-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Take heed that ye do not your alms before men, to be seen of them; when thou doest thine alms, do not sound a trumpet before thee as the hypocrites do in synagogues and streets, for they have their reward. Barnes and Ellicott read the better-attested opening word as righteousness, covering almsgiving, prayer, and fasting together, Henry noting ancient copies so reading; on the trumpet Barnes judges a literal sounding to gather the poor probable, Ellicott finds no trace of the practice and reads a figure for parade, Henry a pretence of calling the poor to proclaim the charity. Wording and trumpet are debated and not settled.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on chapter 6.",
+      "id": "clm-matthew-04-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Let not thy left hand know what thy right hand doeth, that thine alms may be in secret; thy Father which seeth in secret himself shall reward thee openly. All three readers take the left hand as proverbial secrecy; Ellicott reports openly not in the best manuscripts and omitted by most editors as a false antithesis, while Barnes and Henry retain an open reward. The word openly is debated and not settled.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on chapter 6.",
+      "id": "clm-matthew-04-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Prayer is not to be as the hypocrites, standing in synagogues and street corners to be seen; enter into thy closet, shut the door, pray to thy Father in secret. Barnes reads a private place in the house, roof chamber or upper room; Ellicott reads the store-closet as a startling rule of principle, not literal confinement, and openly again probably interpolated; Henry reads retirement against ostentation and distraction.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on chapter 6.",
+      "id": "clm-matthew-04-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Use not vain repetitions as the heathen, who think they shall be heard for much speaking; your Father knoweth what things ye have need of before ye ask him. Barnes, Ellicott, and Henry converge that mechanical repetition and length as leverage are condemned, not earnest iteration or long prayer itself.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on chapter 6.",
+      "id": "clm-matthew-04-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "After this manner pray ye: Our Father which art in heaven, hallowed be thy name; thy kingdom come; thy will be done in earth as it is in heaven. Barnes reads a model and manner rather than invariable words, Luke's form varying; Ellicott reads the words themselves sanctioned and other prayer patterned on them; Henry reads words that may be used as a form without being tied to it only.",
+      "evidence": "King James text of the range; King James text of the related passages; Barnes, Ellicott, and Henry on chapter 6.",
+      "id": "clm-matthew-04-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Give us this day our daily bread. Barnes reads everything necessary to sustain life, asked daily in dependence; Henry reads bread for the day approaching, food convenient to condition; Ellicott, after a long excursus on a word found nowhere else but Luke's parallel, hesitantly prefers a spiritual nourishment above material substance. What daily bread denotes is debated and not settled.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on chapter 6.",
+      "id": "clm-matthew-04-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Forgive us our debts, as we forgive our debtors. Barnes, Ellicott, and Henry converge that debts figure sins and offences, Luke reading sins, and that the forgiving measure is bound to the prayer itself.",
+      "evidence": "King James text of the range; King James text of the related passages; Barnes, Ellicott, and Henry on chapter 6.",
+      "id": "clm-matthew-04-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Lead us not into temptation, but deliver us from evil, with the doxology, for thine is the kingdom, and the power, and the glory, for ever. Amen. Barnes reports the doxology missing in many manuscripts and its authenticity doubtful; Ellicott reports the whole clause wanting in the best manuscripts and earlier versions, unnoticed by early fathers commenting on the rest, and probably added from liturgical use; Henry expounds it as plea and praise, referring it to David's doxology. Evil or the evil one, and temptation as trial or allurement, likewise divide the readers. The doxology's standing is debated and not settled.",
+      "evidence": "King James text of the range; King James text of the related passages; Barnes, Ellicott, and Henry on chapter 6.",
+      "id": "clm-matthew-04-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "If ye forgive men their trespasses, your heavenly Father will also forgive you; if ye forgive not, neither will your Father forgive your trespasses.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-04-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Fasting is not as the hypocrites, sad countenance and disfigured faces to appear unto men to fast; anoint the head and wash the face, appearing not unto men but unto the Father in secret. Barnes and Ellicott read the disfiguring as unwashed, unanointed display against ordinary appearance, Ellicott reporting openly again an artificial antithesis; Henry reads private fasts kept private without abating their reality.",
+      "evidence": "King James text of the range; King James text of the related passages; Barnes, Ellicott, and Henry on chapter 6.",
+      "id": "clm-matthew-04-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Lay not up treasures upon earth, where moth and rust corrupt and thieves break through and steal; lay up treasures in heaven; where your treasure is, there will your heart be also. Barnes, Ellicott, and Henry converge on stored clothes, decaying wealth, and dig-through walls behind the images, and the heart following its treasure.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on chapter 6.",
+      "id": "clm-matthew-04-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The light of the body is the eye; if thine eye be single, thy whole body shall be full of light; if evil, full of darkness, and how great is that darkness. Barnes reads a steady eye directed to one object against avarice darkening the mind; Ellicott reads singleness of intention against double treasure; Henry leaves three readings standing, heart, understanding, and aims. The image's exact referent is debated and not settled.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on chapter 6.",
+      "id": "clm-matthew-04-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] No man can serve two masters; ye cannot serve God and mammon. Barnes reads mammon as a Syriac idol of riches, like Plutus, though not formally worshipped by Jews; Ellicott finds no ground for a deity and reads personified wealth; Henry reads a Syriac word for gain, whatever is accounted gain. What mammon names is debated and not settled.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on chapter 6.",
+      "id": "clm-matthew-04-014"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Take no thought for life, food, drink, or raiment; life is more than meat and body than raiment; fowls neither sow nor reap nor gather, yet the Father feedeth them; taking thought cannot add one cubit to stature. Barnes, Ellicott, and Henry converge that anxious care, not foresight, is forbidden, Ellicott and Henry leaving cubit between stature and length of life.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on chapter 6.",
+      "id": "clm-matthew-04-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "Consider the lilies, how they grow, neither toil nor spin, yet Solomon in all his glory was not arrayed like one of these; if God so clothe the grass, today in the field and tomorrow cast into the oven, shall he not much more clothe you, O ye of little faith.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-04-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "Take no thought saying what shall we eat, drink, or be clothed with, as the Gentiles seek; the Father knoweth ye have need; seek ye first the kingdom of God and his righteousness, and all these things shall be added; sufficient unto the day is the evil thereof.",
+      "evidence": "King James text of the range; King James text of the related passages.",
+      "id": "clm-matthew-04-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Judge not, that ye be not judged; with what judgment ye judge ye shall be judged, and with what measure ye mete it shall be measured to you again. Barnes, Ellicott, and Henry converge that censorious, rash judging is forbidden, not magistrates' judging or forming any opinion.",
+      "evidence": "King James text of the range; King James text of the related passages; Barnes, Ellicott, and Henry on chapter 7.",
+      "id": "clm-matthew-04-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "The mote in a brother's eye is beheld while the beam in one's own is not considered; hypocrite, first cast out the beam, then shalt thou see clearly to cast out the mote.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-04-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Give not that which is holy unto the dogs, neither cast ye your pearls before swine, lest they trample them and turn again and rend you. Barnes reads holy things and pearls as gospel doctrine spurned by the malign and profane; Ellicott reads dogs and swine as passions rather than persons as such, truth presented to the undiscerning making them worse; Henry reads reproof and gospel withheld from hardened scorners after trial. The referents are debated and not settled.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on chapter 7.",
+      "id": "clm-matthew-04-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you; every one that asketh receiveth.",
+      "evidence": "King James text of the range; King James text of the related passages.",
+      "id": "clm-matthew-04-021"
+    },
+    {
+      "assessment": "probable",
+      "claim": "A son asking bread is not given a stone, nor asking a fish a serpent; if ye then, being evil, know how to give good gifts, how much more shall your Father give good things to them that ask him. Ellicott and Henry converge on Galilean bread-and-fish homeliness and the much-more argument, Luke naming the Holy Spirit where Matthew says good things.",
+      "evidence": "King James text of the range; King James text of the related passages; Ellicott and Henry on chapter 7.",
+      "id": "clm-matthew-04-022"
+    },
+    {
+      "assessment": "probable",
+      "claim": "All things whatsoever ye would that men should do to you, do ye even so to them, for this is the law and the prophets. Barnes and Ellicott note negative forms in Hillel and Greek moralists, the positive rule here carrying a new ground; Henry reads it as the second great commandment summed.",
+      "evidence": "King James text of the range; King James text of the related passages; Barnes, Ellicott, and Henry on chapter 7.",
+      "id": "clm-matthew-04-023"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Enter ye in at the strait gate; wide is the gate and broad the way that leadeth to destruction, and many go in thereat; strait is the gate and narrow the way which leadeth unto life, and few there be that find it. Barnes reads narrow difficulty and fewness against a thronged broad way; Ellicott debates destruction as waste and loss not absolutely excluding deliverance, beside wider hope; Henry reads eternal death at the broad way's end and a remnant on the narrow. What destruction denotes is debated and not settled.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on chapter 7.",
+      "id": "clm-matthew-04-024"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Beware of false prophets in sheep's clothing, inwardly ravening wolves; by their fruits ye shall know them, grapes not of thorns nor figs of thistles, good and corrupt trees by their fruit, the fruitless hewn down and cast into the fire. Barnes, Ellicott, and Henry converge that conduct and outcome, not profession or dress, are the test.",
+      "evidence": "King James text of the range; King James text of the related passages; Barnes, Ellicott, and Henry on chapter 7.",
+      "id": "clm-matthew-04-025"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Not every one that saith Lord, Lord shall enter the kingdom, but he that doeth the Father's will; many will plead prophesying, casting out devils, and wonderful works in that day, and hear, I never knew you, depart from me, ye that work iniquity. Barnes reads the rejected as never true followers; Ellicott reads ethical nullity of confession without doing; Henry reads hypocrites whose gifts never owned them. The rejected plea's exact standing is debated and not settled.",
+      "evidence": "King James text of the range; Barnes, Ellicott, and Henry on chapter 7.",
+      "id": "clm-matthew-04-026"
+    },
+    {
+      "assessment": "established",
+      "claim": "Whosoever heareth these sayings and doeth them is likened to a wise man building on rock, rain, floods, and winds beating and the house not falling; hearing and not doing, to a foolish man on sand, and great was the fall; the people are astonished, for he taught as one having authority, and not as the scribes.",
+      "evidence": "King James text of the range; King James text of the related passages.",
+      "id": "clm-matthew-04-027"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Later reception took the manner of prayer as a set form used by the church in all ages, from the third century at least in the authority Henry cites, its petitions mostly in Jewish devotional use and the forgiving clause new; Luke's shorter form, ending deliver us from evil without doxology, stands beside it. The form's reception is carried as reception only and does not settle the doxology.",
+      "evidence": "King James text of the range; King James text of the related passages; Henry on chapter 6.",
+      "id": "clm-matthew-04-028"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "A complete account of the earliest wording at the variant sites, and the precise practices behind trumpet, closet, and fasting display, are not established; variants are carried only as Barnes and Ellicott state them, and the presented teaching without a settled text or custom.",
+      "evidence": "King James text of the range; Barnes and Ellicott on chapters 6–7.",
+      "id": "clm-matthew-04-029"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 11,
+      "endVerse": 2,
+      "id": "conn-matthew-04-001",
+      "note": "Luke 11:2 reads, \"When ye pray, say, Our Father which art in heaven, Hallowed be thy name. Thy kingdom come\". It parallels Matthew 6:9–10 in shorter form; dependence and occasion are not settled.",
+      "startChapter": 11,
+      "startVerse": 2,
+      "type": "background"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 11,
+      "endVerse": 4,
+      "id": "conn-matthew-04-002",
+      "note": "Luke 11:4 reads, \"forgive us our sins; for we also forgive every one that is indebted to us. And lead us not into temptation; but deliver us from evil\". It ends without doxology beside Matthew 6:12–13; the doxology's standing is debated.",
+      "startChapter": 11,
+      "startVerse": 4,
+      "type": "background"
+    },
+    {
+      "book": "1 Chronicles",
+      "bookId": "1-chronicles",
+      "confidence": "probable",
+      "endChapter": 29,
+      "endVerse": 11,
+      "id": "conn-matthew-04-003",
+      "note": "1 Chronicles 29:11 reads, \"thine is the kingdom, O LORD, and thou art exalted as head above all\". Kingdom, power, and glory language stands behind the doxology of Matthew 6:13; it does not settle whether the doxology stood there first.",
+      "startChapter": 29,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 31,
+      "id": "conn-matthew-04-004",
+      "note": "Luke 12:31 reads, \"seek ye the kingdom of God; and all these things shall be added unto you\". It parallels seek ye first in Matthew 6:33; dependence is not settled.",
+      "startChapter": 12,
+      "startVerse": 31,
+      "type": "background"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 37,
+      "id": "conn-matthew-04-005",
+      "note": "Luke 6:37 reads, \"Judge not, and ye shall not be judged: condemn not, and ye shall not be condemned: forgive, and ye shall be forgiven\". It parallels Matthew 7:1–2 with forgiving added; dependence is not settled.",
+      "startChapter": 6,
+      "startVerse": 37,
+      "type": "background"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 11,
+      "endVerse": 9,
+      "id": "conn-matthew-04-006",
+      "note": "Luke 11:9 reads, \"Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you\". It repeats Matthew 7:7 in another setting; occasion and dependence are not settled.",
+      "startChapter": 11,
+      "startVerse": 9,
+      "type": "background"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 11,
+      "endVerse": 13,
+      "id": "conn-matthew-04-007",
+      "note": "Luke 11:13 reads, \"how much more shall your heavenly Father give the Holy Spirit to them that ask him\". Luke names the Spirit where Matthew 7:11 says good things; the difference is recorded, not harmonised.",
+      "startChapter": 11,
+      "startVerse": 13,
+      "type": "background"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 23,
+      "endVerse": 16,
+      "id": "conn-matthew-04-008",
+      "note": "Jeremiah 23:16 reads, \"Hearken not unto the words of the prophets that prophesy unto you: they make you vain\". False prophecy from the prophet's own heart stands behind beware of false prophets in Matthew 7:15; Jeremiah is not quoted there.",
+      "startChapter": 23,
+      "startVerse": 16,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 47,
+      "id": "conn-matthew-04-009",
+      "note": "Luke 6:47 reads, \"Whosoever cometh to me, and heareth my sayings, and doeth them, I will shew you to whom he is like\". It parallels the house builders of Matthew 7:24; dependence is not settled.",
+      "startChapter": 6,
+      "startVerse": 47,
+      "type": "background"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 31,
+      "id": "conn-matthew-04-010",
+      "note": "Luke 6:31 reads, \"as ye would that men should do to you, do ye also to them likewise\". It parallels the golden rule of Matthew 7:12 without the law-and-prophets summing; dependence is not settled.",
+      "startChapter": 6,
+      "startVerse": 31,
+      "type": "background"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 58,
+      "endVerse": 6,
+      "id": "conn-matthew-04-011",
+      "note": "Isaiah 58:6 reads, \"Is not this the fast that I have chosen? to loose the bands of wickedness\". A chosen fast of loosening burdens stands behind fasting not for display in Matthew 6:16–18; Isaiah is not quoted there.",
+      "startChapter": 58,
+      "startVerse": 6,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Matthew 6:1–7:29",
+    "note": "The text is anonymous, with traditional attribution to Matthew the apostle carried as reception; dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "matthew",
+  "fullRange": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 7,
+    "endVerse": 29,
+    "startChapter": 6,
+    "startVerse": 1
+  },
+  "id": "category-matthew-seek-ye-first",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 7,
+    "endVerse": 29,
+    "startChapter": 6,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "Category MT04 (narrativeOrder 305) built from dossier 04_seek-ye-first.md. 29 claims (6 established / 11 probable / 10 debated / 1 unknown / 1 traditional), 11 connection objects from 11 rows under exact-target splitting (10 probable, 1 debated preserved), coverage Matthew 6:1-7:29 (63 verses). primaryScripture Matthew 6:1-7:29 is the full range; fullRange 6:1-7:29. Sources 5, appendix-cited only, in first-citation order. The other-book King James key (13 appendix sites) stripped with no registry citation, strip-only with prose already naming Luke, 1 Chronicles, Jeremiah, and Isaiah at every site; Ancient World at the 1,500 cap in the dossier, so no attribution insertion. Authorship, dating, and synoptic relations, trumpet and secret alms, daily bread, the 6:13 doxology, the single eye, mammon, holy things and pearls, the strait gate, and Lord, Lord preserved debated, never settled; variant wording and display practices held unknown, set-form prayer traditional. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-matthew",
+    "source-henry-commentary-matthew",
+    "source-barnes-notes-matthew",
+    "source-ellicott-commentary-matthew",
+    "source-wikipedia-gospel-of-matthew"
+  ],
+  "status": "published",
+  "title": "Seek Ye First",
+  "topics": []
+}

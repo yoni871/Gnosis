@@ -1,0 +1,7 @@
+# christology-fathers-anselm-of-canterbury
+
+Status: editorially-approved. Fathers & Interpretations timeline entry, AD 1098.
+
+In dialogue with Boso, Anselm argues why the redeemer must be God-man: the satisfaction for sin must be something greater than all the universe besides God, which none but God can give, yet none but a man ought to make it, otherwise man does not make the satisfaction — so it is necessary for the God-man to make it, the same being perfect God and perfect man (II.7), who freely gives his life, which he does not owe, and whose reward passes to humanity. This is recorded here for its Christological claim — who Christ must be — with the application element held in the Salvation timeline's Anselm entry; Abelard's contemporary moral-influence alternative, and the older ransom-to-the-devil account Anselm rejects, stand as the dissenting/alternative readings of the same death.
+
+Citation: Anselm of Canterbury, Cur Deus Homo, Book II, ch. 6, trans. James Gardiner Vose (first published in Bibliotheca Sacra, 1854–1855), in Saint Anselm: Proslogium; Monologium; An Appendix in Behalf of the Fool by Gaunilon; and Cur Deus Homo (Chicago: Open Court Publishing Co., 1903; public domain) — the volume's introduction credits Cur Deus Homo to Vose, though some reproductions credit Sidney Norton Deane, translator of the volume's other works; https://www.logoslibrary.org/anselm/cur/206.html

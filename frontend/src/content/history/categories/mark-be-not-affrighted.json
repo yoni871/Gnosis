@@ -1,0 +1,334 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, setting, and synoptic relations are unsettled. The text names no author. Wikipedia's article reports traditional attribution to Mark the Evangelist, Peter's companion, a Papias tradition of John Mark recording Peter's preaching, beside denial that anyone named Mark wrote it and a Mark unconnected to Peter; dating around 70 CE through Mark 13 against the war and temple destruction, most in the buildup and a plurality shortly after; probable Rome for Gentiles with other settings suggested; most scholars holding Mark earliest and used by Matthew, Luke, and John. Ellicott reads Latin-tinged words — content, scourged, Praetorium, centurion — as links in evidence connecting Mark with Rome and its church, and preparation explained for Gentile readers. Henry speaks of this evangelist and, at the tomb message, of Mark supposed to have written by Peter's direction. Neither side is settled and no date is assigned.",
+      "evidence": "Stored text for the range; positions paraphrased from Wikipedia, Ellicott, and Henry as read.",
+      "id": "clm-mark-10-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Straightway in the morning the chief priests hold a consultation with elders, scribes, and the whole council, bind Jesus, carry him away, and deliver him to Pilate: \"straightway in the morning the chief priests held a consultation with the elders and scribes and the whole council, and bound Jesus, and carried him away, and delivered him to Pilate.\" The whole council is probably apposition gathering the three named parts: Ellicott takes the Greek in apposition with chief priests, even the whole council, no other elements known; Henry reads an early grand committee losing no time for fear of uproar, bound as sacrifice bound with cords.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Ellicott and Henry as read.",
+      "id": "clm-mark-10-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Pilate asks art thou the King of the Jews, and he answers thou sayest it; accused of many things he answers nothing; Pilate asks again, answerest thou nothing, behold how many things they witness against thee; Jesus yet answers nothing, so that Pilate marvels: \"Art thou the King of the Jews? And he answering said unto him, Thou sayest it.\" \"Jesus yet answered nothing; so that Pilate marvelled.\" The silence is probably refusal to answer prosecutors rather than Pilate, and one silence clause probably implied where manuscripts omit it: Ellicott reports but he answered nothing omitted in many manuscripts, the fact implied in Pilate's question and in 15:5; Henry reads a direct answer to Pilate, no answer to notoriously false allegations Pilate himself saw through, silence to admiration, and king answered as Messiah not as temporal prince expected.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Ellicott and Henry as read.",
+      "id": "clm-mark-10-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "At the feast Pilate releases one prisoner whom they desire; Barabbas lies bound with insurrectionists who committed murder; the multitude asks him to do as he had ever done; will ye that I release unto you the King of the Jews, for he knew the chief priests had delivered him for envy; the chief priests move the people to ask Barabbas rather: \"Now at that feast he released unto them one prisoner, whomsoever they desired.\" \"he knew that the chief priests had delivered him for envy.\" The release is probably presented as custom and the question probably hoping for yes: Ellicott notes both verbs in the tense implying custom, as he ever used to do, the question form implying half hope of an affirmative, and fellow-insurgents imprisoned with Barabbas in Mark alone; Henry reads Pilate appealing from priests to people, expecting Jesus to out-poll Barabbas, envy seen in eagerness against slender proofs. Custom beyond the text is not asserted.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Ellicott and Henry as read.",
+      "id": "clm-mark-10-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "What shall I do to him whom ye call the King of the Jews; crucify him; why, what evil hath he done; they cry the more exceedingly, crucify him; Pilate, willing to content the people, releases Barabbas and delivers Jesus, scourged, to be crucified: \"What will ye then that I shall do unto him whom ye call the King of the Jews?\" \"Pilate, willing to content the people, released Barabbas unto them, and delivered Jesus, when he had scourged him, to be crucified.\" Content is probably a Latin equivalent and the scourging probably a step Pilate hoped would suffice: Ellicott takes content as Greek equivalent of Latin satisfacere and scourged from Latin flagellum, links to Rome; Henry reads priests dispersing among the mob, Pilate not believing guilt yet swayed for fear of displeasing, scourging hoping to content them before crucifying.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Ellicott and Henry as read.",
+      "id": "clm-mark-10-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Soldiers lead him into the hall called Praetorium, call the whole band, clothe him with purple, plat a crown of thorns, salute hail King of the Jews, smite him with a reed, spit, bow knees and worship, then remove the purple, restore his clothes, and lead him out to crucify him: \"And they clothed him with purple, and platted a crown of thorns, and put it about his head,\" \"Hail, King of the Jews!\" The worship is probably mock homage to a king and purple probably the same colour Matthew calls scarlet: Barnes takes Praetorium as the governor's hall, purple against scarlet, crown as garland round the temples, worship as honour to princes, a foolish king claim not divinity; Ellicott notes Praetorium a Latin word, purple and crimson probably one colour, smiting, spitting, and worshipping in repeated-action tense; Henry reads each royal sign mimicked, robe, crown, acclamation, reed sceptre, spitting for kiss, knee in scorn.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-10-006"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Simon a Cyrenian, passing by coming out of the country, father of Alexander and Rufus, is compelled to bear his cross: \"they compel one Simon a Cyrenian, who passed by, coming out of the country, the father of Alexander and Rufus, to bear his cross.\" The sons are probably named for readers who knew them: Ellicott calls the fact, recorded nowhere else, a striking instance of Mark's independent character, names too common for more than probable identification, a Roman Rufus chosen in the Lord tending to identify one brother; Wikipedia reports the detail used against pure literary invention, Simon's sons as children of an eyewitness, the author likely knowing Alexander and Rufus; Henry reads an obscure passer-by honoured by a name on record.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Ellicott, and Henry as read.",
+      "id": "clm-mark-10-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "They bring him to Golgotha, interpreted the place of a skull; wine mingled with myrrh is given and not received; crucified, they part his garments, casting lots what every man should take: \"they bring him unto the place Golgotha, which is, being interpreted, The place of a skull.\" \"they gave him to drink wine mingled with myrrh: but he received it not.\" \"And when they had crucified him, they parted his garments, casting lots upon them, what every man should take.\" The drink is probably soured wine with myrrh and the garments probably executioners' fee: Barnes takes Matthew's vinegar as wine soured, soldiers' common drink; Ellicott notes myrrh wine in part explaining Matthew's gall; Henry reports traditions of Adam buried there and Moriah and Isaac, himself giving the first no credit, wine customarily given to the condemned made bitter, garments cast for as fee. No site is pinned.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-10-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] It is the third hour and they crucify him; the superscription of his accusation reads THE KING OF THE JEWS; two thieves are crucified, one on his right hand and one on his left; the scripture is fulfilled, he was numbered with the transgressors: \"And it was the third hour, and they crucified him.\" \"THE KING OF THE JEWS.\" \"And he was numbered with the transgressors.\" The hour and the fulfilment verse are unsettled in the readings: Barnes sets Mark's third hour against John's about the sixth at length — Jewish divisions, John inexact, a possible gamma and sigma letter-numeral mistake he admits no great reliance on, third in some John witnesses, process beginning at third and suspension about sixth, darkness from sixth showing actual crucifixion then, circumstantial variation proving no collusion; Henry reconciles by Roman reckoning in John, six in the morning, against Jewish third hour about nine; Ellicott calls the precise hour peculiar to Mark, agreeing with sixth-hour darkness, the inscription shortest in Mark, thieves better robbers, and 15:28 omitted by nearly all better manuscripts, probably a marginal note on fulfilment. Neither hour nor verse is settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-10-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Passers-by rail, wagging heads, ah thou that destroyest the temple and buildest it in three days, save thyself and come down; chief priests mock, he saved others, himself he cannot save; let Christ the King of Israel descend, that we may see and believe; those crucified with him revile him: \"He saved others; himself he cannot save.\" \"Let Christ the King of Israel descend now from the cross, that we may see and believe.\" The taunts probably repeat the hearing's temple charge and demand a sign: Ellicott notes ah as inarticulate scorn peculiar to Mark, clause order inverted, the Christ with emphatic article not yet only a name; Henry reads priests putting sarcasms in passers-by mouths, temple spoken of being destroyed and built in three days in another sense, and belief demanded at descent though resurrection would not convince.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Ellicott and Henry as read.",
+      "id": "clm-mark-10-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] From the sixth hour darkness is over the whole land until the ninth; at the ninth Jesus cries Eloi, Eloi, lama sabachthani, my God, my God, why hast thou forsaken me; some say behold he calleth Elias; one fills a sponge with vinegar on a reed and gives him drink, let alone, let us see whether Elias will come to take him down: \"there was darkness over the whole land until the ninth hour.\" \"Eloi, Eloi, lama sabachthani? which is, being interpreted, My God, my God, why hast thou forsaken me?\" What the darkness and cry signify is unsettled in the readings: Henry reads thick darkness noon to three, some over whole earth, sign of blindness and judgment, the cry as Father forsaking under wrath as offering for sin, Elias as banter by men who knew the meaning, vinegar as affront; Ellicott notes Eloi a closer reproduction of Aramaic sounds than Matthew's Hebrew form from the psalm; Wikipedia reports later Gospels adding positive allusions to Mark's despairing death. No account is settled here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Ellicott, and Henry as read.",
+      "id": "clm-mark-10-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus cries with a loud voice and gives up the ghost; the veil of the temple is rent in twain from top to bottom; the centurion standing over against him, seeing he so cried out and gave up the ghost, says truly this man was the Son of God: \"Jesus cried with a loud voice, and gave up the ghost.\" \"the veil of the temple was rent in twain from the top to the bottom.\" \"Truly this man was the Son of God.\" What the centurion meant and what the veil signifies are unsettled in the readings: Wikipedia reports Son of God as Mark's most important title, on God's lips at baptism and transfiguration, yet unclear what it meant to Mark and his audience, with Jewish senses including angel, Israel, righteous man, and adopted king, and important occurrences in death and suffering; Henry reads loud cry and immediate death convincing the centurion, suffering unjustly for saying he was Son of God, favourite of heaven, words denoting more than he meant, veil as terror to unbelieving Jews and comfort of a new way; Ellicott notes centurion in the actual Latin word against Matthew's Greek equivalent. Neither meaning is settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Ellicott, and Henry as read.",
+      "id": "clm-mark-10-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "Women look on afar off, Mary Magdalene, Mary mother of James the less and of Joses, and Salome, who in Galilee followed and ministered, with many other women come up with him to Jerusalem: \"There were also women looking on afar off: among whom was Mary Magdalene, and Mary the mother of James the less and of Joses, and Salome;\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-mark-10-013"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Evening, the preparation, the day before the sabbath, Joseph of Arimathaea, an honourable counsellor who waited for the kingdom of God, comes, goes in boldly to Pilate, and craves the body: \"Joseph of Arimathaea, an honourable counsellor, which also waited for the kingdom of God, came, and went in boldly unto Pilate, and craved the body of Jesus.\" Joseph is probably a council member whose waiting implies belief now made public: Barnes takes honourable as character and office, waiting as believing Jesus Messiah, agreeing with John's secret disciple, boldness raised for the occasion when disciples had fled; Ellicott notes preparation explained for Gentile readers, Joseph fuller than Matthew, waxed bold against previous timidity; Henry takes a Sanhedrim counsellor taking heart though affronting the priests.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-10-014"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Pilate marvels if he is already dead, calls the centurion, asks whether he had been any while dead, learns it, and gives the body to Joseph, who buys fine linen, takes him down, wraps him, lays him in a rock-hewn sepulchre, rolls a stone to the door; Mary Magdalene and Mary mother of Joses behold where he is laid: \"And Pilate marvelled if he were already dead:\" \"laid him in a sepulchre which was hewn out of a rock, and rolled a stone unto the door of the sepulchre.\" The inquiry is probably verification against burial alive and the linen probably bought that evening: Barnes takes marvel as wonder at so soon a death, crucified commonly living two or three days, centurion in charge able to inform; Ellicott notes Pilate and centurion peculiar to Mark, same centurion by the article, fine linen sheet bought just before sabbath peculiar to Mark; Henry reads strict examination leaving no pretence of burial alive, women beholding to anoint after sabbath.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-10-015"
+    },
+    {
+      "assessment": "probable",
+      "claim": "When the sabbath is past, Mary Magdalene, Mary mother of James, and Salome buy sweet spices to anoint him; very early on the first day, at the rising of the sun, they come to the sepulchre asking who shall roll away the stone; they see the stone rolled away, for it was very great: \"had bought sweet spices, that they might come and anoint him.\" \"Who shall roll us away the stone from the door of the sepulchre?\" \"they saw that the stone was rolled away: for it was very great.\" The spices are probably aromatics for a corpse and the hour probably sunrise reached after setting out early: Barnes takes sweet as not implied, aromatics some bitter, anointing as embalming against putrefaction, proof they did not suppose rising, very great belonging to the question; Ellicott notes Mary mother of James against James and Joses, Salome in Mark only, rising as sun had risen against Matthew's yet dark, harmonized by haze or gloom, very great explaining rolled away; Henry reads perfumed oils beyond Nicodemus's dry spices, love carrying them past stone and unknown guard. Barnes's proof inference is his, attributed, not settled here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-10-016"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Entering, they see a young man sitting on the right side in a long white garment, and are affrighted; be not affrighted, ye seek Jesus of Nazareth which was crucified, he is risen, he is not here, behold the place where they laid him; go tell his disciples and Peter he goeth before you into Galilee, there shall ye see him, as he said unto you: \"they saw a young man sitting on the right side, clothed in a long white garment; and they were affrighted.\" \"Be not affrighted: Ye seek Jesus of Nazareth, which was crucified: he is risen; he is not here:\" \"But go your way, tell his disciples and Peter that he goeth before you into Galilee:\" The young man is probably read as an angel and Peter probably singled out in mercy: Ellicott notes Mark's young man against Matthew's angel of the Lord, be not affrighted agreeing substantially with Matthew without the remember appeal; Barnes takes the sepulchre large enough to enter, Peter singled out as proof of forgiveness, especially Peter not Peter no longer a disciple; Henry reads an angel in likeness of a young man, women made apostles of the apostles, Peter named lest he think joy not for him, Galilee journey to recollect. Title of this category is from this verse.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-10-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] They go out quickly and flee from the sepulchre, trembling and amazed, and say nothing to any man, for they are afraid: \"they went out quickly, and fled from the sepulchre; for they trembled and were amazed: neither said they any thing to any man; for they were afraid.\" Whether this abrupt close is the original ending, a mutilated ending, or a silence soon broken is unsettled in the readings: Wikipedia reports Vaticanus and Sinaiticus ending here, most recent scholars taking 16:8 as original, supported by Eusebius and Jerome, women failing to report as discipleship failure, and content ending with fear and silence; Ellicott renders trembling and amazement seized them and, on the ending as a whole, allows an unfinished copy ending here or a completed Gospel mutilated; Henry reads haste to the disciples, trembling and amazed, telling no one met by the way for fear it was too good to be true, disquieting fears hindering service. The close is not settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Ellicott, and Henry as read.",
+      "id": "clm-mark-10-018"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Capped at debated because it rests on the longer ending: Jesus risen early the first day appears first to Mary Magdalene, out of whom he had cast seven devils; she tells those who had been with him, mourning and weeping; they hear he is alive and seen of her, and believe not: \"he appeared first to Mary Magdalene, out of whom he had cast seven devils.\" \"they, when they had heard that he was alive, and had been seen of her, believed not.\" The readings divide on the passage itself: Ellicott notes seven devils not from John but Luke, and the verses absent from Sinaitic and Vatican, doubtful in many, a condensed epitome of John's Mary appearance; Barnes and Henry read it straight through, Barnes taking unbelief as proof they did not expect rising and were not easily deceived, Henry taking Mary first honoured and disciples fearing fancy. No appearance claim is settled from these verses.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-10-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Capped at debated because it rests on the longer ending: he appears in another form to two as they walk into the country; they tell the residue, neither believe they them; afterward he appears to the eleven at meat and upbraids unbelief and hardness of heart for not believing those who had seen him risen: \"he appeared in another form unto two of them, as they walked, and went into the country.\" \"Afterward he appeared unto the eleven as they sat at meat, and upbraided them with their unbelief and hardness of heart,\" Ellicott refers the two to Luke's Emmaus and the eleven to Luke, the whole a condensed epitome of Emmaus, John, and Luke appearances; Barnes takes another form as unlike ordinary appearance, residue as those at Jerusalem, eleven though Thomas absent, unbelief as proof against conspiracy and deception; Henry takes Emmaus traveller form and eyes holden, gradual proofs admitted cautiously, upbraiding for not believing witnesses. No appearance claim is settled from these verses.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-10-020"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Capped at debated because it rests on the longer ending: go ye into all the world, preach the gospel to every creature; he that believeth and is baptized shall be saved, he that believeth not shall be damned; signs follow believers, devils cast out, new tongues, serpents taken up, deadly drink not hurting, hands on the sick and they recover: \"Go ye into all the world, and preach the gospel to every creature.\" \"He that believeth and is baptized shall be saved; but he that believeth not shall be damned.\" \"They shall take up serpents; and if they drink any deadly thing, it shall not hurt them;\" Scope and continuance are unsettled in the readings: Barnes reads all the world as Gentiles as well as Jews against Jewish opinion, faith as crediting and acting, baptism impliedly endangered if knowingly neglected, signs as apostles and primitive age, fulfilled if ever shown, not necessary now and not to be expected, serpents literally in Paul; Ellicott notes distinctness suggesting perhaps another occasion, every creature better whole creation limited by the case, damned better condemned without necessarily endless irreversibility, tongues the Gospels' only distinct Pentecost reference, serpents only Paul at Melita, deadly drink no New Testament instance, a John poison-cup tradition illustrating; Henry reads commission enlarged to Gentiles, baptism for the thing signified, signs as credentials for some propagators, serpents in Paul, deadly drink instances in ecclesiastical history. Reception of the serpent verses is separate from textual status; no commission or sign claim is settled from these verses.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-10-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Capped at debated because it rests on the longer ending: the Lord, after speaking, is received up into heaven and sits on the right hand of God; they go forth and preach everywhere, the Lord working with them and confirming the word with signs following, amen: \"he was received up into heaven, and sat on the right hand of God.\" \"they went forth, and preached every where, the Lord working with them, and confirming the word with signs following. Amen.\" Ellicott notes Matthew gives no ascension, Mark and Luke briefly, Acts fuller, and the form of the last verses with Lord instead of Jesus suggesting a later addition; Barnes takes received up in a cloud from Olives, right hand as honour not direction, everywhere in Acts and Epistles, signs confirming, amen of no authority and no reason to think added by Mark; Henry reads welcomed above in rest and rule, apostles preaching far and near, signs following the word still. No ascension or preaching claim is settled from these verses.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-10-022"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The ending as a whole is unsettled, with abrupt close, shorter ending, and longer ending all carried. For ending at 16:8: Wikipedia reports the earliest extant Greek manuscripts, Vaticanus with a large blank space after 16:8 and Sinaiticus, ending with women fleeing in fear, most recent scholars taking that as original, supported by Eusebius and Jerome; Ellicott reports absence from Sinaitic and Vatican, doubtful marking in many, wanting in some versions, blank space as if waiting for materials, Jerome that nearly all Greek texts omit them, Eusebius on correct manuscripts, no reference in Eusebius and Ammonius tables, and internal evidence of condensed epitome of John, Luke, and Matthew. For the shorter ending: Wikipedia reports a small number of manuscripts telling how women told those around Peter all the angel commanded and the message of eternal life was sent out by Jesus himself, differing in style and understanding and almost universally considered spurious. For the longer ending: Wikipedia reports the overwhelming majority of manuscripts carrying appearances, commission, and ascension, critical editors bracketing it in deference to its importance; Ellicott reports Irenaeus about 170 referring to the verses, Alexandrian and Cambridge and twelve other uncials nearly or quite as old as the two omitting, and two explanations, two copies one unfinished with the fuller text by Mark himself, or a completed Gospel mutilated and completed by condensing other Gospels, the latter more probable to him; Barnes and Henry read 16:9–20 straight through without textual discussion, Barnes excepting only amen. Textual status, claim caps, and reception are graded separately; none settles the others, and claims resting on 16:9–20 remain capped at debated.",
+      "evidence": "Stored text for the range; positions paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-10-023"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 53,
+      "endVerse": 12,
+      "id": "conn-mark-10-001",
+      "note": "Targets Isaiah 53:12 (\"he was numbered with the transgressors; and he bare the sin of many, and made intercession for the transgressors.\"). Numbered with transgressors, quoted in Mark 15:28 between two thieves. Limits: Mark 15:28 is omitted by nearly all better manuscripts on Ellicott's report and probably a marginal note, so the citation itself is debated; Isaiah's servant is not settled here.",
+      "startChapter": 53,
+      "startVerse": 12,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 22,
+      "endVerse": 1,
+      "id": "conn-mark-10-002",
+      "note": "Targets Psalms 22:1 (\"My God, my God, why hast thou forsaken me? why art thou so far from helping me, and from the words of my roaring?\"). The forsaken cry, in Aramaic form in Mark 15:34. Limits: wording parallel claimed as presented; what the cry signifies, and the psalm's original referent, remain debated and are not settled here.",
+      "startChapter": 22,
+      "startVerse": 1,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 22,
+      "endVerse": 18,
+      "id": "conn-mark-10-003",
+      "note": "Targets Psalms 22:18 (\"They part my garments among them, and cast lots upon my vesture.\"). Garments parted and lots cast, beside parted garments and lots in Mark 15:24. Limits: thematic parallel only; Mark does not quote the psalm at the lots, and no fulfilment claim is graded here.",
+      "startChapter": 22,
+      "startVerse": 18,
+      "type": "thematic"
+    },
+    {
+      "book": "Amos",
+      "bookId": "amos",
+      "confidence": "debated",
+      "endChapter": 8,
+      "endVerse": 9,
+      "id": "conn-mark-10-004",
+      "note": "Targets Amos 8:9 (\"And it shall come to pass in that day, saith the Lord GOD, that I will cause the sun to go down at noon, and I will darken the earth in the clear day:\"). Sun down at noon and earth darkened, beside darkness sixth to ninth hour in Mark 15:33, as Henry reads it. Limits: thematic parallel in one reading only; Mark does not quote Amos, and the darkness's nature and scope remain debated.",
+      "startChapter": 8,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 23,
+      "endVerse": 47,
+      "id": "conn-mark-10-005",
+      "note": "Targets Luke 23:47 (\"Now when the centurion saw what was done, he glorified God, saying, Certainly this was a righteous man.\"). Righteous man, beside Son of God in Mark 15:39. Limits: parallel centurion only; the two wordings differ, what either meant remains debated, and neither is harmonized into the other.",
+      "startChapter": 23,
+      "startVerse": 47,
+      "type": "background"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "probable",
+      "endChapter": 19,
+      "endVerse": 38,
+      "id": "conn-mark-10-006",
+      "note": "Targets John 19:38 (\"Joseph of Arimathaea, being a disciple of Jesus, but secretly for fear of the Jews, besought Pilate that he might take away the body of Jesus\"). Secret disciple begging the body, beside honourable counsellor waiting for the kingdom going in boldly in Mark 15:43. Limits: parallel Joseph only; Mark does not call him disciple or secret, and the identification of motive is probable, not Markan statement.",
+      "startChapter": 19,
+      "startVerse": 38,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 28,
+      "endVerse": 6,
+      "id": "conn-mark-10-007",
+      "note": "Targets Matthew 28:6 (\"He is not here: for he is risen, as he said. Come, see the place where the Lord lay.\"). Not here, risen, place where he lay, beside he is risen, he is not here, behold the place in Mark 16:6. Limits: parallel announcement only; Matthew's angel and remember appeal differ from Mark's young man, and direction of dependence is debated.",
+      "startChapter": 28,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 24,
+      "endVerse": 6,
+      "id": "conn-mark-10-008",
+      "note": "Targets Luke 24:6 (\"He is not here, but is risen: remember how he spake unto you when he was yet in Galilee,\"). Not here, risen, Galilee remembered, beside risen, not here, Galilee meeting in Mark 16:6–7. Limits: parallel announcement only; Luke's remember against Mark's tell Peter, and no appearance is supplied to Mark from Luke.",
+      "startChapter": 24,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "debated",
+      "endChapter": 20,
+      "endVerse": 16,
+      "id": "conn-mark-10-009",
+      "note": "Targets John 20:16 (\"Jesus saith unto her, Mary. She turned herself, and saith unto him, Rabboni; which is to say, Master.\"). Mary addressed and answering Rabboni, beside appearance first to Mary Magdalene in Mark 16:9. Limits: capped at debated with the longer ending; John's garden narrative is fuller, Mark 16:9–11 is a condensed report on Ellicott's reading, and no appearance claim is settled here.",
+      "startChapter": 20,
+      "startVerse": 16,
+      "type": "background"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 24,
+      "endVerse": 13,
+      "id": "conn-mark-10-010",
+      "note": "Targets Luke 24:13 (\"And, behold, two of them went that same day to a village called Emmaus, which was from Jerusalem about threescore furlongs.\"). Two going to Emmaus, beside two walking into the country in Mark 16:12. Limits: capped at debated with the longer ending; Mark names no Emmaus, no distance, and no conversation, and Luke does not fill those gaps.",
+      "startChapter": 24,
+      "startVerse": 13,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 28,
+      "endVerse": 19,
+      "id": "conn-mark-10-011",
+      "note": "Targets Matthew 28:19 (\"Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost:\"). Teach all nations baptizing, beside preach to every creature and believeth and is baptized in Mark 16:15–16. Limits: capped at debated with the longer ending; wording, place, and occasion differ, and no commission claim is settled from Mark 16:15–16.",
+      "startChapter": 28,
+      "startVerse": 19,
+      "type": "thematic"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "debated",
+      "endChapter": 28,
+      "endVerse": 5,
+      "id": "conn-mark-10-012",
+      "note": "Targets Acts 28:5 (\"And he shook off the beast into the fire, and felt no harm.\"). Beast shaken off, no harm, beside take up serpents in Mark 16:18, as Barnes, Ellicott, and Henry all instance Paul. Limits: capped at debated with the longer ending; one recorded instance on Ellicott's report, deadly drink has none in the New Testament, and continuance of signs remains debated.",
+      "startChapter": 28,
+      "startVerse": 5,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Undated Mark 15:1–16:20",
+    "note": "The text is anonymous, with traditional attribution to Mark the Evangelist, companion and interpreter of Peter in the Papias tradition, carried as reception; dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "mark",
+  "fullRange": {
+    "book": "Mark",
+    "bookId": "mark",
+    "endChapter": 16,
+    "endVerse": 20,
+    "startChapter": 15,
+    "startVerse": 1
+  },
+  "id": "category-mark-be-not-affrighted",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Mark",
+    "bookId": "mark",
+    "endChapter": 16,
+    "endVerse": 20,
+    "startChapter": 15,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "Mark category 10 (narrativeOrder 327) built from the approved research after source registration. 23 claims ({'debated': 10, 'probable': 12, 'established': 1}), 12 connection objects from 12 connection rows (exact-target), coverage Mark 15:1–16:20. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (8) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-mark",
+    "source-ellicott-commentary-mark",
+    "source-henry-commentary-mark",
+    "source-king-james-version-mark",
+    "source-wikipedia-gospel-of-mark"
+  ],
+  "status": "published",
+  "title": "Be Not Affrighted",
+  "topics": []
+}

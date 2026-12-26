@@ -5,6 +5,7 @@ const crypto = require('node:crypto');
 const bcrypt = require('bcrypt');
 const { contextFromEnvironment, createTestPool } = require('../helpers/application-database');
 const { startBackend } = require('../helpers/backend-instance');
+const { withUser, setUserContext } = require('../../src/db/userContext');
 const { hashVerificationToken } = require('../../src/utils/verification');
 const { RATE_LIMITED_BODY } = require('../../src/utils/rateLimit');
 
@@ -22,6 +23,7 @@ const delivered = [];
 let database;
 let worker;
 let workerB;
+let closedWorker;
 let stub;
 let stubUrl;
 let emailCounter = 0;
@@ -66,17 +68,36 @@ test.before(async () => {
     process.env.HIBP_API_BASE_URL = stubUrl;
     worker = await startBackend(context);
     workerB = await startBackend(context);
+    closedWorker = await startBackend(context, { registrationEnabled: false });
 });
 test.after(async () => {
     if (worker) await worker.stop();
     if (workerB) await workerB.stop();
+    if (closedWorker) await closedWorker.stop();
     if (database) await database.close();
     if (stub) await new Promise(resolve => stub.close(resolve));
     delete process.env.RESEND_API_BASE_URL;
     delete process.env.HIBP_API_BASE_URL;
 });
 
+const { signGeoAssertion } = require('../../src/utils/geoAssertion');
+const { GEO_ASSERTION_SECRET } = require('../helpers/syntheticSecrets');
+// Step 7 PR B: default register attempts to declared US + signed US
+// geo assertion (the worker env carries the same synthetic secret).
+function registerDefaults(path, body, headers = {}) {
+    if (path !== '/api/auth/register' || body === null || typeof body !== 'object') {
+        return { body, headers };
+    }
+    return {
+        body: { declaredCountry: 'US', ...body },
+        headers: {
+            ...signGeoAssertion('US', GEO_ASSERTION_SECRET, Math.floor(Date.now() / 1000)),
+            ...headers,
+        },
+    };
+}
 async function post(url, path, body, headers = {}) {
+    ({ body, headers } = registerDefaults(path, body, headers));
     const response = await fetch(`${url}${path}`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', ...headers },
@@ -98,7 +119,7 @@ function freshEmail(tag) {
     return `${tag}-${emailCounter}@example.invalid`;
 }
 async function register(url, email) {
-    return post(url, '/api/auth/register', { firstName: 'Test', lastName: 'User', email, password: PASSWORD });
+    return post(url, '/api/auth/register', { firstName: 'Test', lastName: 'User', email, password: PASSWORD, ageRange: "16to17", acceptTerms: true, termsVersion: 'launch-v1' });
 }
 async function login(url, email, password = PASSWORD) {
     return post(url, '/api/auth/login', { email, password });
@@ -112,8 +133,24 @@ async function resend(url, email) {
 function deliveredTo(email) {
     return delivered.filter(item => item.to === email);
 }
-function tokenFrom(email) {
-    const items = deliveredTo(email);
+// Phase 2 item 8: sends dispatch after the response, so delivery
+// assertions wait for the loopback stub instead of assuming the
+// handler awaited the provider.
+async function waitDelivered(email, atLeast) {
+    const deadline = Date.now() + 5000;
+    while (deliveredTo(email).length < atLeast && Date.now() < deadline) {
+        await new Promise(resolve => setTimeout(resolve, 25));
+    }
+    return deliveredTo(email);
+}
+async function assertNoneDelivered(email) {
+    // Give a wrongly-dispatched send time to arrive before asserting
+    // none did; loopback delivery lands in milliseconds.
+    await new Promise(resolve => setTimeout(resolve, 300));
+    assert.equal(deliveredTo(email).length, 0);
+}
+async function tokenFrom(email, atLeast = 1) {
+    const items = await waitDelivered(email, atLeast);
     assert.ok(items.length > 0, `expected a delivered email for ${email}`);
     const match = items[items.length - 1].html.match(/#token=([A-Za-z0-9_-]{43})/);
     assert.ok(match, 'delivered email must carry a fragment verification link');
@@ -170,14 +207,37 @@ async function resetRateLimits() {
 // the register path itself use it; every other account is seeded
 // directly and every other token is forged with the same hash function.
 
+test('closed registration rejects direct requests without user, acceptance, or token rows', async () => {
+    const email = freshEmail('closed-gate');
+    const result = await post(closedWorker.url, '/api/auth/register', {
+        firstName: 'Test', lastName: 'User', email, password: PASSWORD,
+        ageRange: "16to17", acceptTerms: true, termsVersion: 'launch-v1',
+        PUBLIC_REGISTRATION_ENABLED: 'true',
+    });
+    assert.equal(result.status, 403);
+    assert.deepEqual(result.json, { error: 'Account registration is currently closed.', code: 'REGISTRATION_CLOSED' });
+    const rows = await database.pool.query(`SELECT u.id FROM users u WHERE u.email=$1`, [email]);
+    assert.equal(rows.rows.length, 0);
+    const linked = await database.pool.query(`SELECT count(*)::int AS n FROM user_terms_acceptances a
+        JOIN users u ON u.id=a.user_id WHERE u.email=$1`, [email]);
+    assert.equal(linked.rows[0].n, 0);
+    assert.equal(deliveredTo(email).length, 0);
+});
+
 test('full flow: register, login gate, verify, login, profile', async () => {
     const email = freshEmail('full-flow');
     const created = await register(worker.url, email);
     assert.equal(created.status, 200);
     assert.equal(created.json.email, email);
-    assert.equal(deliveredTo(email).length, 1);
-    const token = tokenFrom(email);
+    assert.equal((await waitDelivered(email, 1)).length, 1);
+    const token = await tokenFrom(email);
     const user = await userByEmail(email);
+    const acceptance = await withUser(database.pool, user.id, async client =>
+        (await client.query('SELECT user_id, terms_version, accepted_at FROM user_terms_acceptances WHERE user_id=$1', [user.id])).rows[0]);
+    assert.equal(acceptance.user_id, user.id);
+    assert.equal(acceptance.terms_version, 'launch-v1');
+    assert.ok(new Date(acceptance.accepted_at).getTime() <= Date.now());
+    assert.ok(new Date(acceptance.accepted_at).getTime() > Date.now() - 60000);
     assert.equal(user.email_verified_at, null);
     const rows = await tokensFor(user.id);
     assert.equal(rows.length, 1);
@@ -197,6 +257,54 @@ test('full flow: register, login gate, verify, login, profile', async () => {
     const profile = await get(worker.url, '/api/auth/profile', loggedIn.json.token);
     assert.equal(profile.status, 200);
     assert.ok(profile.json.email_verified_at);
+});
+
+test('direct registration requests reject missing or false declarations and stale versions', async () => {
+    const valid = { firstName: 'Test', lastName: 'User', email: freshEmail('invalid-consent'),
+        password: PASSWORD, ageRange: "16to17", acceptTerms: true, termsVersion: 'launch-v1' };
+    for (const [change, error] of [
+        [{ acceptTerms: false }, 'Accept the Terms of Service to register.'],
+        [{ acceptTerms: null }, 'Accept the Terms of Service to register.'],
+        [{ termsVersion: 'old-v1' }, 'Terms version is outdated. Review the current Terms and try again.'],
+    ]) {
+        const result = await post(worker.url, '/api/auth/register', { ...valid, ...change });
+        assert.equal(result.status, 400);
+        assert.deepEqual(result.json, { error, code: 'VALIDATION_FAILED' });
+    }
+    // Step 7 PR B: ineligible age bands are stopped by eligibility
+    // with the one neutral 403 before validation, whatever the band.
+    for (const change of [
+        { ageRange: 'under13' },
+        { ageRange: undefined, age13OrOlder: true },
+        { ageRange: 'true' },
+    ]) {
+        const result = await post(worker.url, '/api/auth/register', { ...valid, ...change });
+        assert.equal(result.status, 403);
+        assert.deepEqual(result.json, {
+            error: 'Account registration is not available.',
+            code: 'REGISTRATION_NOT_AVAILABLE',
+        });
+    }
+    assert.equal(await userByEmail(valid.email), undefined);
+});
+
+test('database rolls back a new user when acceptance persistence fails', async () => {
+    const email = freshEmail('acceptance-rollback');
+    const client = await database.pool.connect();
+    try {
+        await client.query('BEGIN');
+        const user = (await client.query(
+            'INSERT INTO users(email, password_hash) VALUES ($1, $2) RETURNING id',
+            [email, 'synthetic-hash'])).rows[0];
+        await setUserContext(client, user.id);
+        await assert.rejects(client.query(
+            'INSERT INTO user_terms_acceptances(user_id, terms_version) VALUES ($1, $2)',
+            [user.id, '']), { code: '23514' });
+        await client.query('ROLLBACK');
+    } finally {
+        client.release();
+    }
+    assert.equal(await userByEmail(email), undefined);
 });
 
 test('login gate leaves unknown and wrong-password responses identical', async () => {
@@ -228,7 +336,7 @@ test('superseded token is generically invalid and the newest link works', async 
     const resent = await resend(worker.url, email);
     assert.equal(resent.status, 200);
     assert.deepEqual(resent.json, GENERIC_RESEND);
-    const newToken = tokenFrom(email);
+    const newToken = await tokenFrom(email);
     assert.notEqual(newToken, oldToken);
     const stale = await verify(worker.url, oldToken);
     assert.equal(stale.status, 400);
@@ -298,15 +406,15 @@ test('provider failure preserves the account and a later resend succeeds', async
         const email = freshEmail('provider-down');
         const created = await register(worker.url, email);
         assert.equal(created.status, 200);
-        assert.equal(deliveredTo(email).length, 0);
+        await assertNoneDelivered(email);
         assert.equal((await userByEmail(email)).email_verified_at, null);
         assert.equal((await login(worker.url, email)).status, 403);
         stubMode = 'ok';
         const resent = await resend(worker.url, email);
         assert.equal(resent.status, 200);
         assert.deepEqual(resent.json, GENERIC_RESEND);
-        assert.equal(deliveredTo(email).length, 1);
-        assert.equal((await verify(worker.url, tokenFrom(email))).status, 200);
+        assert.equal((await waitDelivered(email, 1)).length, 1);
+        assert.equal((await verify(worker.url, await tokenFrom(email))).status, 200);
     } finally {
         stubMode = 'ok';
     }
@@ -320,7 +428,7 @@ test('provider timeout preserves the account', async () => {
         const created = await register(worker.url, email);
         const elapsed = Date.now() - started;
         assert.equal(created.status, 200);
-        assert.ok(elapsed >= 5000 && elapsed < 15000, `register must wait out the 5s send timeout, took ${elapsed}ms`);
+        assert.ok(elapsed < 5000, `register must not wait for the dispatched send (Phase 2 item 8), took ${elapsed}ms`);
         assert.equal((await userByEmail(email)).email_verified_at, null);
     } finally {
         stubMode = 'ok';
@@ -331,7 +439,7 @@ test('provider timeout preserves the account', async () => {
     await seedToken(userId, token);
     // The slow stub never delivered, so a plain resend now works.
     assert.equal((await resend(worker.url, email)).status, 200);
-    assert.equal(deliveredTo(email).length, 1);
+    assert.equal((await waitDelivered(email, 1)).length, 1);
 });
 
 async function raceRound(round) {
@@ -382,9 +490,9 @@ async function raceRound(round) {
         assert.deepEqual(a.json, GENERIC_RESEND);
         assert.deepEqual(b.json, GENERIC_RESEND);
         assert.equal(await unusedTokenCount(userId), 1);
-        // Both sends completed (each handler awaits its send), so both
-        // emails arrive even though only the newest link works.
-        assert.equal(deliveredTo(email).length, 2);
+        // Both sends dispatch after their responses; both emails
+        // still arrive even though only the newest link works.
+        assert.equal((await waitDelivered(email, 2)).length, 2);
     }
 }
 

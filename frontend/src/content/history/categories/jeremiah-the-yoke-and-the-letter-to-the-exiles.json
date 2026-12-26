@@ -1,0 +1,334 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "At the beginning of Jehoiakim's reign as presented, Jeremiah is sent to the temple court to speak all commanded words without diminishing: if Judah will not hearken, \"Then will I make this house like Shiloh, and will make this city a curse to all the nations of the earth.\"",
+      "evidence": "Stored text read in full; presented setting and oracle content are text-stated.",
+      "id": "clm-jeremiah-07-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Priests, prophets, and people seize Jeremiah saying \"Thou shalt surely die\"; princes come from the king's house and sit at the new gate, and the accusers say he is worthy to die for prophesying against the city.",
+      "evidence": "Stored text.",
+      "id": "clm-jeremiah-07-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jeremiah answers that the LORD sent him, calls for amended ways, places himself in their hand, and warns that killing him brings innocent blood; princes and people then say he is not worthy to die.",
+      "evidence": "Stored text.",
+      "id": "clm-jeremiah-07-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "Elders cite Micah the Morasthite under Hezekiah: \"Zion shall be plowed like a field, and Jerusalem shall become heaps, and the mountain of the house as the high places of a forest\"; Hezekiah did not kill him but feared the LORD, who repented of the pronounced evil.",
+      "evidence": "Stored text; near-identical Micah wording checked in workbook (see connections).",
+      "id": "clm-jeremiah-07-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "Urijah son of Shemaiah prophesied according to Jeremiah's words, fled to Egypt, was fetched by Elnathan and men sent by Jehoiakim, slain, and cast into common graves; nevertheless Ahikam son of Shaphan's hand was with Jeremiah so he was not given to the people to die.",
+      "evidence": "Stored text; the contrast is narrated, its explanation is not supplied.",
+      "id": "clm-jeremiah-07-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The heading names the beginning of Jehoiakim's reign, yet the yokes are sent by messengers come to Zedekiah, Jeremiah addresses Zedekiah at 27:12, and 28:1 calls it the same year, Zedekiah's fourth year. Whether the heading is a copyist's assimilation to 26:1 or an older discourse later applied under Zedekiah is debated.",
+      "evidence": "Stored tension is text-stated. Keil and Delitzsch introduction to ch. 27 in paraphrase argues copyist error and reports and rejects a defence splitting the chapter into discourses of different dates; this is single-source, and the second limb is recast from a defence that source itself rejects, disclosed as such.",
+      "id": "clm-jeremiah-07-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "Bonds and yokes are made for Edom, Moab, Ammon, Tyrus, and Zidon: the earth is given to whom it seems meet, and \"now have I given all these lands into the hand of Nebuchadnezzar the king of Babylon, my servant\"; nations serve him, his son, and his son's son until his land's time comes.",
+      "evidence": "Stored text.",
+      "id": "clm-jeremiah-07-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "A nation refusing the yoke is punished by sword, famine, and pestilence until consumed; prophets promising non-service prophesy a lie, while nations bringing their neck under the yoke remain, till, and dwell in their land.",
+      "evidence": "Stored text.",
+      "id": "clm-jeremiah-07-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jeremiah tells Zedekiah, \"Bring your necks under the yoke of the king of Babylon, and serve him and his people, and live,\" and warns against prophets saying they shall not serve Babylon, whom the LORD has not sent.",
+      "evidence": "Stored text.",
+      "id": "clm-jeremiah-07-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "Priests and people are told not to believe vessels will shortly return; true prophets would intercede that remaining pillars, sea, bases, and vessels not go to Babylon, but they shall be carried there until the day of visitation and restoration.",
+      "evidence": "Stored text; Jeconiah's earlier carrying away is presupposed at 27:20.",
+      "id": "clm-jeremiah-07-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Whether 27:7, on serving Nebuchadnezzar, his son, and his son's son, is a later addition wanting in the Greek form or an original verse omitted there is debated; no witness settles authorship or date by itself.",
+      "evidence": "Keil and Delitzsch note on 27:7 in paraphrase reports the verse wanting in the LXX, a spurious verdict by some, and a counter-argument that it fits 27:16 and 28:3, 11 and was omitted; paraphrase only, exact scope.",
+      "id": "clm-jeremiah-07-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "In Zedekiah's fourth year, fifth month, Hananiah son of Azur of Gibeon says in the temple that within two full years the vessels, Jeconiah, and all captives will return and Babylon's yoke be broken.",
+      "evidence": "Stored text.",
+      "id": "clm-jeremiah-07-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jeremiah says Amen, then warns that earlier prophets prophesied war, evil, and pestilence against many countries, and a prophet of peace is known as truly sent only when his word comes to pass.",
+      "evidence": "Stored text.",
+      "id": "clm-jeremiah-07-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "Hananiah takes and breaks the yoke, promising the same within two years; the answering word is yokes of iron for yokes of wood, an iron yoke on all these nations to serve Nebuchadnezzar, beasts of the field also given him.",
+      "evidence": "Stored text.",
+      "id": "clm-jeremiah-07-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jeremiah tells Hananiah the LORD has not sent him and he makes the people trust a lie; he will die this year for teaching rebellion, and Hananiah dies the same year in the seventh month.",
+      "evidence": "Stored text.",
+      "id": "clm-jeremiah-07-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "The letter is sent from Jerusalem to elders, priests, prophets, and people carried to Babylon after Jeconiah, the queen, eunuchs, princes, carpenters, and smiths departed, by Elasah son of Shaphan and Gemariah son of Hilkiah, whom Zedekiah sent to Nebuchadnezzar.",
+      "evidence": "Stored text.",
+      "id": "clm-jeremiah-07-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "Captives are told, \"Build ye houses, and dwell in them; and plant gardens, and eat the fruit of them,\" marry and increase, and \"seek the peace of the city\" and pray for it, for in its peace they have peace.",
+      "evidence": "Stored text; Barnes on ch. 29 in paraphrase reads settling and seeking the city's peace against restless conspiracy.",
+      "id": "clm-jeremiah-07-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "Prophets and diviners among the captives must not deceive them; after seventy years accomplished at Babylon the LORD will visit, perform his good word, and cause them to return to this place. How the seventy years are reckoned is debated in paraphrase: Barnes takes them primarily as the Babylonian empire's length and only secondarily the exile's.",
+      "evidence": "Stored sequence is text-stated and established; the reckoning limb is interpretive, disclosed and qualified here, and is not settled by the stored wording.",
+      "id": "clm-jeremiah-07-018"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end\" is addressed in context to the Babylonian captives after seventy years, with calling, seeking, gathering, and return. Whether the closing phrase is best rendered as an expected end or, in Barnes paraphrase, a future and a hope, is debated. Later application beyond those addressees is not part of this claim: no arguing source for it was read, so it is neither asserted nor presented as a sourced limb.",
+      "evidence": "Stored addressees and sequence are text-stated; Barnes note on 29:11 in paraphrase gives the alternative rendering and national restoration.",
+      "id": "clm-jeremiah-07-019"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "Judgment is pronounced on the king on David's throne and people remaining in the city, made like vile figs and pursued by sword, famine, and pestilence. Barnes reports 29:16–20 absent from the Greek form and defends the Hebrew text; whether the verses are original letter material omitted there or later expansion is unknown from the sources read at exact scope.",
+      "evidence": "Barnes on 29:16–20 in paraphrase reports the absence and defends the Hebrew text and letter's trustworthiness. No source read argues the expansion limb for these verses specifically; a general book-level view is not applied to them by inference, so origin is graded unknown, not debated.",
+      "id": "clm-jeremiah-07-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "Ahab son of Kolaiah and Zedekiah son of Maaseiah, prophesying a lie, will be delivered to Nebuchadrezzar and slain before the captives' eyes, becoming a curse formula, for villainy, adultery, and lying words not commanded.",
+      "evidence": "Stored text.",
+      "id": "clm-jeremiah-07-021"
+    },
+    {
+      "assessment": "established",
+      "claim": "Shemaiah the Nehelamite sent letters urging Zephaniah priest to imprison and stock every mad self-made prophet and asking why Jeremiah of Anathoth is not reproved for saying the captivity is long; Zephaniah reads the letter to Jeremiah.",
+      "evidence": "Stored text.",
+      "id": "clm-jeremiah-07-022"
+    },
+    {
+      "assessment": "established",
+      "claim": "The answering word punishes Shemaiah and his seed: no man to dwell among this people, nor behold the good done for them, because he prophesied unsent, caused trust in a lie, and taught rebellion.",
+      "evidence": "Stored text.",
+      "id": "clm-jeremiah-07-023"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, Baruch's role, redaction, and dating are debated. Traditional reading in paraphrase (Henry general Jeremiah introduction, not an episode-specific argument for chapters 26–29): one prophet Jeremiah, beginning in Josiah's thirteenth year and continuing through later reigns, his sermons later particular and mixed with history, not placed in due order of time, with promises and Messiah references intermixed. Reported critical reading in paraphrase: poetic oracles probably earliest, biographical/prose material from followers, perhaps Baruch, and later Deuteronomistic editing, in two ancient versions, the Greek shorter by about one eighth and differently arranged, both forms attested among the Dead Sea Scrolls. Baruch is not named in chs. 26–29 as stored; his wider scribal and possible editorial role is therefore not inferred from this range alone. No date is assigned to the category; date is unknown.",
+      "evidence": "Both sides paraphrased only from sources read in full at stated scope: Henry introduction (traditional) and Wikipedia Book of Jeremiah composition/texts sections (reported critical). Stored headings and narrated settings are text-stated in claims above; who wrote, edited, or expanded what is debated [D].",
+      "id": "clm-jeremiah-07-024"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, the sequence moves from Jehoiakim's beginning (ch. 26) to Zedekiah settings (chs. 27–29) without re-sequencing; narrative order is canonical sequence, not a composition chronology claim.",
+      "evidence": "Stored headings and settings read in full.",
+      "id": "clm-jeremiah-07-025"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Reception: the seventy-years prophecy was probably taken up and reapplied by the author of Daniel in the second century BCE, in paraphrase; that reception does not settle the letter's original reckoning.",
+      "evidence": "Wikipedia later-interpretation section in paraphrase is summary-only dating, so the dated reception is graded probable at most; Daniel wording checked in workbook.",
+      "id": "clm-jeremiah-07-026"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The embassy carrying the letter was probably sent two or three years before Zedekiah's fourth-year journey to Babylon, after the figs vision, and the letter is appended for similarity of subject rather than strict time order.",
+      "evidence": "Barnes note on 29:3 in paraphrase; graded probable only.",
+      "id": "clm-jeremiah-07-027"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "The precise dates of the temple trial, the yoke embassy, and the letter within their presented reigns are unknown from the stored text alone beyond the headings and regnal markers given.",
+      "evidence": "Full read; no further dated occasion is stated for several episodes.",
+      "id": "clm-jeremiah-07-028"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The two ancient forms are debated for this range: the Greek form is shorter by about one eighth and differently arranged, with 27:7 and 29:16–20 reported absent from it at exact scope; whether that reflects an earlier form later expanded, or Hebrew material omitted in the Greek form at those sites, is debated and no general settlement is claimed.",
+      "evidence": "Wikipedia composition/texts sections in paraphrase for the shorter, differently arranged Greek form and the reported view that its underlying Hebrew is older; Keil and Delitzsch on 27:7 and Barnes on 29:16–20 in paraphrase for the exact-site absences and defences. Site-specific defences are not generalised, and the general view is not applied to a site by inference.",
+      "id": "clm-jeremiah-07-029"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Micah",
+      "bookId": "micah",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 12,
+      "id": "conn-jeremiah-07-001",
+      "note": "Targets Micah 3:12 (\"Therefore shall Zion for your sake be plowed as a field, and Jerusalem shall become heaps, and the mountain of the house as the high places of the forest.\"). Near-identical Zion-plowed wording quoted by the elders at Jeremiah 26:18 beside Micah. Limits: wording differs (plowed like/as a field; high places of a/the forest), so this is a near-identical quotation, thematic not direct-account; occasion and dependence beyond the elders' citation are not settled.",
+      "startChapter": 3,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 3,
+      "id": "conn-jeremiah-07-002",
+      "note": "Targets Jeremiah 7:3 (\"Thus saith the LORD of hosts, the God of Israel, Amend your ways and your doings, and I will cause you to dwell in this place.\"). Amend ways and dwell in this place beside Jeremiah 26:13. Limits: shared temple-sermon call within the book; identity of occasion is not claimed.",
+      "startChapter": 7,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "probable",
+      "endChapter": 24,
+      "endVerse": 13,
+      "id": "conn-jeremiah-07-003",
+      "note": "Targets 2 Kings 24:13 (\"And he carried out thence all the treasures of the house of the LORD, and the treasures of the king's house, and cut in pieces all the vessels of gold which Solomon king of Israel had made in the temple of the LORD, as the LORD had said.\"). Vessels carried out beside Jeremiah 27:16–22 on vessels taken and remaining. Limits: Kings names gold vessels cut in pieces, Jeremiah pillars, sea, and bases remaining; silence in either account is not contradiction or confirmation.",
+      "startChapter": 24,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "probable",
+      "endChapter": 24,
+      "endVerse": 12,
+      "id": "conn-jeremiah-07-004",
+      "note": "Targets 2 Kings 24:12, 2 Kings 24:15 (\"And Jehoiachin the king of Judah went out to the king of Babylon, he, and his mother, and his servants, and his princes, and his officers: and the king of Babylon took him in the eighth year of his reign.\"; \"And he carried away Jehoiachin to Babylon, and the king's mother, and the king's wives, and his officers, and the mighty of the land, those carried he into captivity from Jerusalem to Babylon.\"). Jehoiachin going out and being carried to Babylon beside Jeconiah's captivity presupposed at Jeremiah 27:20 and 29:1–2. Limits: parallel captivity notices, not identical wording; names Jeconiah/Jehoiachin are as stored in each text.",
+      "startChapter": 24,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "probable",
+      "endChapter": 24,
+      "endVerse": 15,
+      "id": "conn-jeremiah-07-005",
+      "note": "Targets 2 Kings 24:12, 2 Kings 24:15 (\"And Jehoiachin the king of Judah went out to the king of Babylon, he, and his mother, and his servants, and his princes, and his officers: and the king of Babylon took him in the eighth year of his reign.\"; \"And he carried away Jehoiachin to Babylon, and the king's mother, and the king's wives, and his officers, and the mighty of the land, those carried he into captivity from Jerusalem to Babylon.\"). Jehoiachin going out and being carried to Babylon beside Jeconiah's captivity presupposed at Jeremiah 27:20 and 29:1–2. Limits: parallel captivity notices, not identical wording; names Jeconiah/Jehoiachin are as stored in each text.",
+      "startChapter": 24,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "probable",
+      "endChapter": 24,
+      "endVerse": 17,
+      "id": "conn-jeremiah-07-006",
+      "note": "Targets 2 Kings 24:17 (\"And the king of Babylon made Mattaniah his father's brother king in his stead, and changed his name to Zedekiah.\"). Mattaniah made king and renamed Zedekiah beside Zedekiah settings of Jeremiah 27–29. Limits: Kings supplies accession notice Jeremiah does not repeat here; no date for the yoke episode is imported.",
+      "startChapter": 24,
+      "startVerse": 17,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 11,
+      "id": "conn-jeremiah-07-007",
+      "note": "Targets Jeremiah 25:11 (\"And this whole land shall be a desolation, and an astonishment; and these nations shall serve the king of Babylon seventy years.\"). Seventy years serving Babylon beside Jeremiah 29:10. Limits: shared seventy-years word within the book; reckoning and starting point are not settled by the parallel.",
+      "startChapter": 25,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 2,
+      "id": "conn-jeremiah-07-008",
+      "note": "Targets Daniel 9:2 (\"In the first year of his reign I Daniel understood by books the number of the years, whereof the word of the LORD came to Jeremiah the prophet, that he would accomplish seventy years in the desolations of Jerusalem.\"). Daniel understanding Jeremiah's seventy years beside Jeremiah 29:10. Limits: later reception and reapplication, not the letter's settled original meaning.",
+      "startChapter": 9,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 137,
+      "endVerse": 1,
+      "id": "conn-jeremiah-07-009",
+      "note": "Targets Psalms 137:1 (\"By the rivers of Babylon, there we sat down, yea, we wept, when we remembered Zion.\"). Weeping by Babylon's rivers beside captives told to build, plant, and seek the city's peace. Limits: shared exile setting only; psalm occasion and authorship are not claimed.",
+      "startChapter": 137,
+      "startVerse": 1,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Jeremiah 26:1–29:32",
+    "note": "Presented settings run from the beginning of Jehoiakim's reign to Zedekiah's fourth year and the letter to captives in Babylon, but the 27:1 heading, authorship, Baruch's role, redaction, and dating are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "jeremiah",
+  "fullRange": {
+    "book": "Jeremiah",
+    "bookId": "jeremiah",
+    "endChapter": 29,
+    "endVerse": 32,
+    "startChapter": 26,
+    "startVerse": 1
+  },
+  "id": "category-jeremiah-the-yoke-and-the-letter-to-the-exiles",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Jeremiah",
+    "bookId": "jeremiah",
+    "endChapter": 27,
+    "endVerse": 22,
+    "startChapter": 26,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-20",
+    "notes": "Category JR07 (narrativeOrder 228) built from dossier 07_the-yoke-and-the-letter-to-the-exiles.md. 29 claims (20 established / 2 probable / 5 debated / 2 unknown), 9 connection objects from 8 §11 rows under exact-target splitting, coverage Jeremiah 26:1–29:32 (95 verses). primaryScripture Jeremiah 26:1–27:22 is a representative span; fullRange 26:1–29:32 is the category scope. Sources[] 5, appendix-cited only, in §12 order. Stored range text cited as the registered Mechon Mamre Jeremiah entry; other-book KJV keys stripped in the MD where the prose already names the passage descriptively (Micah, Daniel), with no registry citation. Needs-checking rows excluded from sources[]; authorship, Baruch's role, redaction, dating, the 27:1 heading, the seventy years, and textual form preserved debated, never settled. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-jeremiah-masoretic-text",
+    "source-wikipedia-book-of-jeremiah",
+    "source-henry-commentary-jeremiah",
+    "source-barnes-notes-jeremiah",
+    "source-keil-delitzsch-jeremiah"
+  ],
+  "status": "published",
+  "title": "The Yoke and the Letter to the Exiles",
+  "topics": []
+}

@@ -1,0 +1,292 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "The burden of Egypt opens with the LORD coming into Egypt, idols moved, Egyptians set against Egyptians, counsel failing, and Egypt given to a cruel lord: \"The burden of Egypt. Behold, the LORD rideth upon a swift cloud, and shall come into Egypt: and the idols of Egypt shall be moved at his presence, and the heart of Egypt shall melt in the midst of it.\"",
+      "evidence": "Stored KJV read in full. Barnes introduction and Ellicott on 19:1–4, read at stated scope, paraphrase the same movement; the cruel lord's identity is not settled here (carried as a debated claim in this category).",
+      "id": "clm-isaiah-04-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Egypt's river economy fails: waters fail, reeds and paper reeds wither, fishers mourn, flax workers are confounded, and sluice and pond makers are broken: \"And the waters shall fail from the sea, and the river shall be wasted and dried up.\"",
+      "evidence": "Stored KJV 19:5–10. Ellicott paraphrase identifies the river with the Nile and traces fishing and linen trades; Henry paraphrase likewise treats river and linen as Egypt's wealth. No modern rendering quoted.",
+      "id": "clm-isaiah-04-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "Zoan's princes are fools and Noph's princes deceived; Egypt staggers as a drunken man, and no work remains for head or tail, branch or rush: \"Surely the princes of Zoan are fools, the counsel of the wise counsellors of Pharaoh is become brutish\"; \"The princes of Zoan are become fools, the princes of Noph are deceived; they have also seduced Egypt, even they that are the stay of the tribes thereof.\"",
+      "evidence": "Stored KJV. Ellicott paraphrase locates Zoan and Noph as royal cities and reports the cornerstone/caste sense of stay in paraphrase only.",
+      "id": "clm-isaiah-04-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "Egypt fears at the shaking of the LORD's hand, and Judah becomes a terror to Egypt: \"In that day shall Egypt be like unto women: and it shall be afraid and fear because of the shaking of the hand of the LORD of hosts, which he shaketh over it.\"",
+      "evidence": "Stored KJV; gendered panic image reported as written, not endorsed as a claim about women. Ellicott paraphrase notes the image's poetic use.",
+      "id": "clm-isaiah-04-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Five Egyptian cities speak the language of Canaan, an altar and pillar stand in Egypt, a saviour is sent, Egypt knows the LORD, and smiting turns to healing: \"In that day shall there be an altar to the LORD in the midst of the land of Egypt, and a pillar at the border thereof to the LORD\"; \"And the LORD shall smite Egypt: he shall smite and heal it…\" Whether altar and sacrifice are literal Egyptian worship, a witness sign, or symbol pointing beyond themselves is debated.",
+      "evidence": "Stored KJV. Ellicott paraphrase reports literal Leontopolis reception against a witness/symbol reading and a higher gospel fulfilment; Henry paraphrase, from the chapter outline only for 19:18–25, reads the altar spiritually in gospel terms; Barnes introduction paraphrase assigns fulfilment to Alexander and the Ptolemies. Divided, hence debated.",
+      "id": "clm-isaiah-04-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] One of the five cities is called, in stored wording, \"The city of destruction.\" Whether the name plays on a sun-city name, reflects a different ancient reading, or should be understood as righteousness/rescue in paraphrased modern choices is debated; no modern rendering is quoted.",
+      "evidence": "Stored KJV wording certain. Ellicott on 19:18, read in full, paraphrases the sun-city wordplay, ancient versions, and the Leontopolis claim. Modern choices paraphrase-only.",
+      "id": "clm-isaiah-04-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "A highway joins Egypt and Assyria, Israel is third with them, and blessing names Egypt \"my people\", Assyria \"the work of my hands\", and Israel \"mine inheritance\": \"Blessed be Egypt my people, and Assyria the work of my hands, and Israel mine inheritance.\"",
+      "evidence": "Stored KJV. Ellicott paraphrase calls it a tripartite alliance with Israel retaining pre-eminence and notes Persian-period approximation without settling fulfilment.",
+      "id": "clm-isaiah-04-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Dated by Tartan's coming to Ashdod when Sargon sent him, Isaiah walks naked and barefoot three years as a sign on Egypt and Ethiopia, whose captives Assyria will lead away to Egypt's shame: \"Like as my servant Isaiah hath walked naked and barefoot three years for a sign and wonder upon Egypt and upon Ethiopia…\"",
+      "evidence": "Stored KJV only; no commentary on ch. 20 was read in full at stated scope, so historical reconstruction beyond the text's own dating clause is not claimed. Naked is reported as stored wording; degree of undress in modern paraphrase is not settled.",
+      "id": "clm-isaiah-04-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "The burden of the desert of the sea brings Elam and Media up, sets a watchman, and announces Babylon fallen with her gods' images broken: \"Babylon is fallen, is fallen; and all the graven images of her gods he hath broken unto the ground.\"",
+      "evidence": "Stored KJV only; ch. 21 commentary not read in full. Which fall of Babylon and what date are not settled from this text alone.",
+      "id": "clm-isaiah-04-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "The burden of Dumah is a night-watch exchange: \"Watchman, what of the night? Watchman, what of the night?\" answered, \"The morning cometh, and also the night: if ye will enquire, enquire ye: return, come.\"",
+      "evidence": "Stored KJV only. Dumah/Seir identification and the answer's exact force are left open; no commentary scope covers ch. 21.",
+      "id": "clm-isaiah-04-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "The burden upon Arabia lodges Dedanim in the forest, Tema brings water and bread to fugitives, and within a hireling's year Kedar's glory and archers fail: \"Within a year, according to the years of an hireling, and all the glory of Kedar shall fail…\"",
+      "evidence": "Stored KJV only; the one-year horizon is text-stated, its historical anchor is not claimed.",
+      "id": "clm-isaiah-04-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The burden of the valley of vision shows a tumultuous joyous city, rulers bound, Elam and Kir advancing, and chariots in the valleys: \"The burden of the valley of vision. What aileth thee now, that thou art wholly gone up to the housetops?\" Ellicott identifies the valley with Jerusalem under Assyrian approach and reports a Samaria identification by some commentators; the identification is debated, with Jerusalem probable on the chapter's own Jerusalem references at 22:9–10.",
+      "evidence": "Stored KJV names Jerusalem at 22:10. Ellicott on 22:1–7 read in full, paraphrase only, reports both identifications and the Assyrian setting.",
+      "id": "clm-isaiah-04-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "Defences are prepared — armour of the house of the forest, breaches seen, waters gathered, houses numbered and broken down, a ditch made — without looking to the maker (the connection of these works with Hezekiah's siege preparations is probable only, not established): \"…but ye have not looked unto the maker thereof, neither had respect unto him that fashioned it long ago.\"",
+      "evidence": "Stored KJV. Ellicott paraphrase connects preparations with Hezekiah's siege works reported in Chronicles; grade scope: the established grade covers the preparations and indictment as written, while that Hezekiah connection is probable only, not exact identity of every work.",
+      "id": "clm-isaiah-04-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "Called to weeping and sackcloth, the city instead feasts: \"…let us eat and drink; for to morrow we shall die\"; the iniquity, the text says, shall not be purged till ye die.",
+      "evidence": "Stored KJV. Ellicott paraphrase reads reckless despair under danger; motive beyond the quoted speech is interpretation.",
+      "id": "clm-isaiah-04-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Shebna, treasurer over the house, is rebuked for hewing a rock sepulchre and threatened with being tossed like a ball into a large country to die there: \"He will surely violently turn and toss thee like a ball into a large country: there shalt thou die, and there the chariots of thy glory shall be the shame of thy lord's house.\" Whether the exile-and-death threat was fulfilled, averted, or is unrecorded is debated; later stored text shows Shebna as scribe, not over the household.",
+      "evidence": "Stored KJV 22:15–19 and workbook Isaiah 36:22 / 2 Kings 18:18. Ellicott paraphrase reports no record of fulfilment, possible aversion by repentance, and Shebna's later inferior post. Modern renderings of treasurer/over the house paraphrase-only.",
+      "id": "clm-isaiah-04-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "Eliakim son of Hilkiah is called God's servant, clothed with Shebna's robe and girdle, made a father to Jerusalem and Judah, given the key of David's house, and fastened as a nail in a sure place: \"And the key of the house of David will I lay upon his shoulder; so he shall open, and none shall shut; and he shall shut, and none shall open.\"",
+      "evidence": "Stored KJV. Ellicott paraphrase explains robe, girdle, father title, key, and nail as office insignia and support imagery.",
+      "id": "clm-isaiah-04-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The nail fastened in the sure place will be removed, cut down, and fall with its burden: \"…shall the nail that is fastened in the sure place be removed, and be cut down, and fall; and the burden that was upon it shall be cut off…\" Whether this predicts Eliakim's own fall or a warning averted by reformation is debated.",
+      "evidence": "Stored KJV. Ellicott paraphrase argues Eliakim ceasing to hold office with dependents falling, reports no fulfilment record, and allows warning averted. Unsourced options withheld from the claim and appendix: a later holder's fall and nepotism as mechanism — no arguing scope read was found for either.",
+      "id": "clm-isaiah-04-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "The burden of Tyre howls through Tarshish ships: Tyre laid waste, Zidon ashamed, the joyous ancient city carried afar to sojourn: \"The burden of Tyre. Howl, ye ships of Tarshish; for it is laid waste, so that there is no house, no entering in: from the land of Chittim it is revealed to them.\"",
+      "evidence": "Stored KJV only; ch. 23 commentary not read in full. Tarshish and Chittim identifications are not claimed.",
+      "id": "clm-isaiah-04-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD of hosts purposed Tyre's fall to stain pride and contempt the honourable of the earth; the merchant city's strong holds are destroyed and Tarshish howls again: \"The LORD of hosts hath purposed it, to stain the pride of all glory, and to bring into contempt all the honourable of the earth.\"",
+      "evidence": "Stored KJV only. The Chaldeans/Assyrian verse (23:13) is reported as written; its historical referent is not settled here.",
+      "id": "clm-isaiah-04-019"
+    },
+    {
+      "assessment": "established",
+      "claim": "Tyre is forgotten seventy years, sings as a harlot to be remembered, returns to her hire with all kingdoms, yet her merchandise becomes holiness to the LORD for those dwelling before him: \"And her merchandise and her hire shall be holiness to the LORD…\"",
+      "evidence": "Stored KJV only. Seventy years is text-stated; which seventy years and what fulfilment are unknown from sources read.",
+      "id": "clm-isaiah-04-020"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, unity, and dating of these burdens are debated. Traditional reading, in Barnes and Henry paraphrase, treats them as the prophet Isaiah's predictive oracles with later historical fulfilments. Reported critical reading in Wikipedia paraphrase places chs. 13–23 among oracles against foreign nations within a larger book composed and collected over centuries, with only part rooted in the eighth-century prophet and blocks added by later hands. Burden settings — Egypt, Babylon, Jerusalem, Tyre — are therefore not dated here; date is unknown.",
+      "evidence": "Stored text names Isaiah at 20:2–3 and Sargon at 20:1, but gives no composition date for the collection. Both sides paraphrased from sources read at stated scope; neither settled.",
+      "id": "clm-isaiah-04-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The cruel lord and fierce king of 19:4 are identified variously in sources read: Barnes introduction paraphrase reports Psammetichus, Nebuchadnezzar, Cambyses, and Ochus proposals; Ellicott paraphrase lists Sargon, Esarhaddon, Psammetichus, Nebuchadnezzar, and Cambyses; Henry paraphrase favours a native ruler, the twelve tyrants or Psammetichus. Identity is debated.",
+      "evidence": "All identifications paraphrased from stated scopes; stored text names no king at 19:4.",
+      "id": "clm-isaiah-04-022"
+    },
+    {
+      "assessment": "established",
+      "claim": "Reception: the key of David's house given to Eliakim is later echoed in stored New Testament wording about the key of David who opens and none shuts (Revelation 3:7, workbook), and keys language appears at Matthew 16:19. Ellicott paraphrase already links the emblem to those passages. This is dated reception by attribution to those later texts, not the oracle's settled meaning.",
+      "evidence": "Workbook wordings checked directly; Ellicott on 22:22 read in full, paraphrase only. Reception fact established; meaning debated elsewhere and not settled by reception.",
+      "id": "clm-isaiah-04-023"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "The exact historical occasions, fulfilments, and dates of the Egypt, desert-of-the-sea, Dumah, Arabia, valley-of-vision, and Tyre burdens, beyond the text's own Sargon/Ashdod clause at 20:1 and seventy years at 23:15, are unknown from the stored text and sources read at stated scope.",
+      "evidence": "Full read of stored range; commentary scopes cover chs. 19 and 22 only. Unknown is reported, not filled.",
+      "id": "clm-isaiah-04-024"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 87,
+      "endVerse": 4,
+      "id": "conn-isaiah-04-001",
+      "note": "Targets Psalms 87:4 (\"I will make mention of Rahab and Babylon to them that know me: behold Philistia, and Tyre, with Ethiopia; this man was born there.\"). Rahab — often identified with Egypt, though the psalm itself does not say so — and Tyre named among those born in Zion, beside Egypt blessed at Isaiah 19:25 and Tyre's hire made holiness at Isaiah 23:18. Limits: shared inclusion motif only; it does not date or fulfil either burden.",
+      "startChapter": 87,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 43,
+      "endVerse": 13,
+      "id": "conn-isaiah-04-002",
+      "note": "Targets Jeremiah 43:13 (\"He shall break also the images of Bethshemesh, that is in the land of Egypt; and the houses of the gods of the Egyptians shall he burn with fire.\"). Egyptian gods' houses broken, beside the idols moved at the LORD's coming in Isaiah 19:1. Limits: parallel judgment on Egyptian idolatry; no shared occasion is claimed.",
+      "startChapter": 43,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "probable",
+      "endChapter": 29,
+      "endVerse": 3,
+      "id": "conn-isaiah-04-003",
+      "note": "Targets Ezekiel 29:3 (\"Behold, I am against thee, Pharaoh king of Egypt, the great dragon that lieth in the midst of his rivers, which hath said, My river is mine own, and I have made it for myself.\"). Pharaoh in his rivers judged, beside Egypt's failing river and foolish counsellors in Isaiah 19:5–13. Limits: shared Egypt-and-river judgment; the cruel lord of Isaiah 19:4 is not identified from it.",
+      "startChapter": 29,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "established",
+      "endChapter": 36,
+      "endVerse": 22,
+      "id": "conn-isaiah-04-004",
+      "note": "Targets Isaiah 36:22, 2 Kings 18:18 (\"Then came Eliakim, the son of Hilkiah, that was over the household, and Shebna the scribe, and Joah, the son of Asaph, the recorder, to Hezekiah\"; \"there came out to them Eliakim the son of Hilkiah, which was over the household, and Shebna the scribe, and Joah the son of Asaph the recorder\"). The same two named officials later appear with Eliakim over the household and Shebna as scribe, beside the transfer announced in Isaiah 22:15–22. Limits: identity and later roles are established; whether Shebna's exile threat was fulfilled or averted remains debated.",
+      "startChapter": 36,
+      "startVerse": 22,
+      "type": "direct-account"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "established",
+      "endChapter": 18,
+      "endVerse": 18,
+      "id": "conn-isaiah-04-005",
+      "note": "Targets Isaiah 36:22, 2 Kings 18:18 (\"Then came Eliakim, the son of Hilkiah, that was over the household, and Shebna the scribe, and Joah, the son of Asaph, the recorder, to Hezekiah\"; \"there came out to them Eliakim the son of Hilkiah, which was over the household, and Shebna the scribe, and Joah the son of Asaph the recorder\"). The same two named officials later appear with Eliakim over the household and Shebna as scribe, beside the transfer announced in Isaiah 22:15–22. Limits: identity and later roles are established; whether Shebna's exile threat was fulfilled or averted remains debated.",
+      "startChapter": 18,
+      "startVerse": 18,
+      "type": "direct-account"
+    },
+    {
+      "book": "Revelation",
+      "bookId": "revelation",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 7,
+      "id": "conn-isaiah-04-006",
+      "note": "Targets Revelation 3:7 (\"he that hath the key of David, he that openeth, and no man shutteth; and shutteth, and no man openeth\"). Key-of-David opening and shutting language echoing Eliakim's key in Isaiah 22:22. Limits: later reception echo; it does not settle Eliakim's oracle or its fulfilment.",
+      "startChapter": 3,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 16,
+      "endVerse": 19,
+      "id": "conn-isaiah-04-007",
+      "note": "Targets Matthew 16:19 (\"And I will give unto thee the keys of the kingdom of heaven: and whatsoever thou shalt bind on earth shall be bound in heaven: and whatsoever thou shalt loose on earth shall be loosed in heaven.\"). Keys as authority emblem, beside the key laid on Eliakim's shoulder. Limits: shared emblem only; offices and referents differ and are not merged.",
+      "startChapter": 16,
+      "startVerse": 19,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "probable",
+      "endChapter": 27,
+      "endVerse": 3,
+      "id": "conn-isaiah-04-008",
+      "note": "Targets Ezekiel 27:3 (\"And say unto Tyrus, O thou that art situate at the entry of the sea, which art a merchant of the people for many isles, Thus saith the Lord GOD; O Tyrus, thou hast said, I am of perfect beauty.\"). Tyre the merchant of the peoples judged for pride, beside Tyre's merchants and pride in Isaiah 23:8–9. Limits: parallel Tyre oracles; neither dates the other.",
+      "startChapter": 27,
+      "startVerse": 3,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Isaiah 19:1–23:18",
+    "note": "The text names Sargon and Ashdod (20:1) and seventy years for Tyre (23:15), but authorship, unity, composition, and fulfilment dates for the burdens are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "isaiah",
+  "fullRange": {
+    "book": "Isaiah",
+    "bookId": "isaiah",
+    "endChapter": 23,
+    "endVerse": 18,
+    "startChapter": 19,
+    "startVerse": 1
+  },
+  "id": "category-isaiah-burdens-against-the-nations-egypt-to-tyre",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Isaiah",
+    "bookId": "isaiah",
+    "endChapter": 20,
+    "endVerse": 6,
+    "startChapter": 19,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-19",
+    "notes": "Category IS04 (narrativeOrder 213) built from dossier 04_burdens-against-the-nations-egypt-to-tyre.md. 24 claims (16 established / 7 debated / 1 unknown), 8 connection objects from 7 §11 rows under exact-target splitting, coverage Isaiah 19:1–23:18 (91 verses). primaryScripture Isaiah 19:1–20:6 is a representative span; fullRange 19:1–23:18 is the category scope. Sources[] 5, appendix-cited only, in §12 order. Stored range text cited as the registered Mechon Mamre Isaiah entry; other-book KJV keys stripped in the MD with descriptive passage attribution and no registry citation. One internal claim cross-reference in JSON evidence rendered descriptively. Needs-checking rows excluded from sources[]; authorship, dating, burden settings, cruel-lord identity, and fulfilments preserved debated, never settled. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-isaiah-masoretic-text",
+    "source-wikipedia-book-of-isaiah",
+    "source-barnes-notes-isaiah",
+    "source-ellicott-commentary-isaiah",
+    "source-henry-commentary-isaiah"
+  ],
+  "status": "published",
+  "title": "Burdens Against the Nations: Egypt to Tyre",
+  "topics": []
+}

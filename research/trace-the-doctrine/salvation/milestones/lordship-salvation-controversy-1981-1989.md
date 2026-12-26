@@ -1,0 +1,5 @@
+# Lordship Salvation Controversy (1981–1989)
+
+Status: editorially-approved. Integrated from the verified Salvation content packet (2026-12-25/26).
+
+(D) A modern evangelical, largely dispensational, dispute over the nature of saving faith: the lordship position (MacArthur) holds that saving faith necessarily includes repentance and submission to Christ as Lord, so a profession without a changed life gives no true assurance; the Free Grace position (Hodges, Ryrie) holds that eternal life is received by faith in Christ alone, that adding commitment or surrender as a condition compromises grace, and that obedience belongs to discipleship and rewards rather than to justification. It produced no confession or settlement and the camps persist. It did not decide the older Reformation questions it re-argues, and the label 'lordship salvation' comes largely from its critics. Dissenting party: each side dissents from the other; recorded without adjudication. Modern node: summary-only, sources in copyright.

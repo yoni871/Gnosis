@@ -1,0 +1,2088 @@
+[
+  {
+    "authorIds": [],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": "ESV Text Edition: 2025",
+    "editor": null,
+    "id": "bible-esv-2025",
+    "locator": {
+      "printCitation": "The Holy Bible, English Standard Version. ESV Text Edition: 2025. Copyright © 2001 by Crossway Bibles, a publishing ministry of Good News Publishers. Wheaton, Illinois.",
+      "url": null
+    },
+    "notes": "Checked via BibleGateway ESV text, accessed 2026-11-20, for all 60 passages in the Trinity inventory (Phase 2). Short excerpts only (one verse or less per verification record); ESV text is in copyright — no long reproduction. Note: the edition shown on the BibleGateway pages actually checked was ESV Text Edition: 2025, not the 2016 text edition named in the Phase 2 brief; the 2025 edition is recorded here as actually checked. Work-id convention note: the id 'bible-esv-2025' does not follow the author-slug + work-slug convention in schemas/README.md because the Bible has no single author; flagged to EM as a minor standards question, no schema change made.",
+    "originalLanguage": "Hebrew, Aramaic, Greek",
+    "publicDomainStatus": "in-copyright",
+    "publicationInfo": "Crossway, Wheaton, Illinois; copyright © 2001 by Crossway, a publishing ministry of Good News Publishers; ESV Text Edition: 2025",
+    "shortTitle": "ESV",
+    "status": "verification-pending",
+    "title": "Holy Bible, English Standard Version",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": "King James Version (Authorized Version); BibleGateway text matches the 1987 printing",
+    "editor": null,
+    "id": "bible-kjv",
+    "locator": {
+      "printCitation": "The Holy Bible, King James Version (Authorized Version), first published 1611.",
+      "url": "https://www.biblegateway.com/versions/King-James-Version-KJV-Bible/"
+    },
+    "notes": "Checked via BibleGateway KJV text, accessed 2026-11-20, for the 1 John 5:7-8 Johannine Comma comparison only (KJV includes the Comma; ESV omits it). Public domain in the United States (BibleGateway version information). Note: the KJV is perpetually copyrighted in the United Kingdom; this entry records the United States status. Work-id convention note: see bible-esv-2025.",
+    "originalLanguage": "Hebrew, Aramaic, Greek",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "First published 1611",
+    "shortTitle": "KJV",
+    "status": "verification-pending",
+    "title": "Holy Bible, King James Version",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "anselm-of-canterbury"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 1075,
+      "latest": 1076,
+      "note": "Written at the abbey of Bec, Normandy; completed 1076 (Stanford Encyclopedia of Philosophy, 'Saint Anselm')."
+    },
+    "disputedAuthorship": false,
+    "edition": "English translation by Sidney Norton Deane (Chicago: Open Court, 1903), as reproduced at Logos Virtual Library",
+    "editor": null,
+    "id": "anselm-of-canterbury-monologion",
+    "locator": {
+      "printCitation": "Saint Anselm, Proslogium; Monologium; An Appendix in Behalf of the Fool by Gaunilon; and Cur Deus Homo, trans. Sidney Norton Deane (Chicago: Open Court Publishing Co., 1903).",
+      "url": "https://logoslibrary.org/anselm/monologion/33.html"
+    },
+    "notes": "Deane's 1903 translation is public domain. The quotation in this era was checked against the Logos Virtual Library page for Monologion ch. 33, accessed 2026-11-20. The Hopkins/Richardson translation (Banning Press, 1986-2000) is in copyright and was not used.",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "Trans. Sidney Norton Deane (Chicago: Open Court Publishing Co., 1903).",
+    "shortTitle": "Monologion",
+    "status": "editorially-approved",
+    "title": "Monologion",
+    "translator": "Sidney Norton Deane",
+    "verificationRecordIds": [
+      "ver-p3-e4-anselm-of-canterbury-monologion-date-001"
+    ]
+  },
+  {
+    "id": "arius-thalia",
+    "title": "Thalia",
+    "shortTitle": "Thalia",
+    "authorIds": [
+      "arius"
+    ],
+    "edition": "Fragments as quoted in Athanasius, Four Discourses Against the Arians, Discourse I, ch. 2, §§5-6 (NPNF2, vol. 4, trans. Newman and Robertson)",
+    "editor": "Philip Schaff and Henry Wace",
+    "translator": "John Henry Newman and Archibald Robertson (translators of the Athanasius text that preserves the fragments)",
+    "originalLanguage": "Greek",
+    "publicationInfo": "Buffalo: Christian Literature Publishing Co., 1892 (the Athanasius volume preserving the fragments)",
+    "locator": {
+      "url": "https://www.newadvent.org/fathers/28161.htm",
+      "printCitation": "Athanasius, Four Discourses Against the Arians, Discourse I, ch. 2, §§5-6, in Nicene and Post-Nicene Fathers, Second Series, vol. 4 (Buffalo: Christian Literature Publishing Co., 1892), quoting Arius, Thalia."
+    },
+    "dateWritten": {
+      "earliest": 318,
+      "latest": 321,
+      "certainty": "range",
+      "note": "Composed before the Council of Nicaea (325); commonly placed c. 318-321. Survives only in fragments quoted by opponents, principally Athanasius. See verification record ver-p5-arius-thalia-date-001."
+    },
+    "disputedAuthorship": false,
+    "publicDomainStatus": "public-domain",
+    "status": "editorially-approved",
+    "verificationRecordIds": [
+      "ver-p5-arius-thalia-date-001"
+    ],
+    "notes": "The Thalia does not survive as an independent work. Every quotation attributed to it here is mediated through Athanasius, a hostile witness who quotes it to refute it; the attribution record for arius-john-1-1-001 is therefore partially-verified, not verified."
+  },
+  {
+    "id": "athanasius-against-the-arians",
+    "title": "Four Discourses Against the Arians",
+    "shortTitle": "Against the Arians",
+    "authorIds": [
+      "athanasius"
+    ],
+    "edition": "Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace",
+    "editor": "Philip Schaff and Henry Wace",
+    "translator": "John Henry Newman and Archibald Robertson",
+    "originalLanguage": "Greek",
+    "publicationInfo": "Buffalo: Christian Literature Publishing Co., 1892",
+    "locator": {
+      "url": "https://www.newadvent.org/fathers/28161.htm",
+      "printCitation": "Nicene and Post-Nicene Fathers, Second Series, vol. 4 (Buffalo: Christian Literature Publishing Co., 1892), Athanasius, Discourses Against the Arians I–III."
+    },
+    "dateWritten": {
+      "earliest": 356,
+      "latest": 360,
+      "certainty": "range",
+      "note": "Discourses I-III commonly dated to Athanasius's third exile, c. 356-360; the dating of Discourse IV is less certain and it is sometimes placed later. See verification record ver-p5-athanasius-against-the-arians-date-001."
+    },
+    "disputedAuthorship": null,
+    "publicDomainStatus": "public-domain",
+    "status": "editorially-approved",
+    "verificationRecordIds": [
+      "ver-p5-athanasius-against-the-arians-date-001"
+    ],
+    "notes": "Discourses I–III genuine, dated c. 356–360. Discourse IV is spurious (added later by an unknown author) and must not be quoted as Athanasius; timeline entry quotes Discourse I §10. Discourse I: https://www.newadvent.org/fathers/28161.htm; Discourse II: https://www.newadvent.org/fathers/28162.htm."
+  },
+  {
+    "id": "athenagoras-plea-for-the-christians",
+    "status": "editorially-approved",
+    "title": "A Plea for the Christians",
+    "shortTitle": "Plea for the Christians",
+    "authorIds": [
+      "athenagoras"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 176,
+      "latest": 177,
+      "note": "Addressed to Marcus Aurelius and Commodus; commonly dated 176 or 177."
+    },
+    "disputedAuthorship": false,
+    "edition": "Ante-Nicene Fathers, vol. 2, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885)",
+    "editor": "Alexander Roberts, James Donaldson, and A. Cleveland Coxe",
+    "translator": "B. P. Pratten",
+    "locator": {
+      "url": "https://www.logoslibrary.org/athenagoras/plea/10.html",
+      "printCitation": "Ante-Nicene Fathers, vol. 2, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885)"
+    },
+    "originalLanguage": "Greek",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "Buffalo, NY: Christian Literature Publishing Co., 1885",
+    "notes": "Chapter 10 checked on the Logos Virtual Library (Pratten translation, ANF vol. 2) in this pass; other chapters not checked.",
+    "verificationRecordIds": [
+      "ver-p4-team-b-date-athenagoras-plea-for-the-christians-001",
+      "ver-p3-e1-athenagoras-john-10-30-001-quotation-001"
+    ]
+  },
+  {
+    "id": "augustine-contra-maximinum",
+    "status": "editorially-approved",
+    "title": "Answer to Maximinus the Arian (Contra Maximinum)",
+    "shortTitle": "Contra Maximinum",
+    "authorIds": [
+      "augustine"
+    ],
+    "edition": "English translation as reproduced in 'Augustin on 1John' (clerus.org); Latin text in Migne, Patrologia Latina 42",
+    "editor": null,
+    "translator": "W. Smith (as cited in a secondary listing: vol. 11, 1883, pp. 1231-1233; not named on the source page itself)",
+    "dateWritten": {
+      "earliest": 427,
+      "latest": 428,
+      "certainty": "range",
+      "note": "Georgetown chronological table of Augustine's works (O'Donnell, based on the Confessions commentary, Oxford 1992): 'c. Max. contra Maximinum arrianum (427/8)'. Written shortly after the public debate with Maximinus at Hippo in 427/428."
+    },
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "unknown",
+    "publicationInfo": "Latin text: Migne, Patrologia Latina 42.794 (for II.22.3). Modern English translation: Roland J. Teske, The Works of Saint Augustine, Part I, Vol. 18 (New City Press, 1995) - in copyright, not used here.",
+    "locator": {
+      "url": "https://www.clerus.org/bibliaclerusonline/en%20/cma.htm",
+      "printCitation": "Augustine, Contra Maximinum, Book II, ch. 22, section 3; Latin text in Migne, Patrologia Latina 42.794."
+    },
+    "disputedAuthorship": false,
+    "notes": "Translator/edition of the English text quoted here is not named on the source page; a secondary listing attributes the translation to W. Smith, vol. 11 (1883). The verifier must confirm the edition before any publication. Quotation therefore recorded with reproducibilityStatus fair-use, not public-domain.",
+    "verificationRecordIds": [
+      "ver-p3-e3-augustine-contra-maximinum-date-001"
+    ]
+  },
+  {
+    "id": "augustine-de-trinitate",
+    "status": "editorially-approved",
+    "title": "On the Holy Trinity (De Trinitate)",
+    "shortTitle": "De Trinitate",
+    "authorIds": [
+      "augustine"
+    ],
+    "edition": "Nicene and Post-Nicene Fathers, Series I, Vol. 3, ed. Philip Schaff (1887)",
+    "editor": "Philip Schaff",
+    "translator": "Arthur West Haddan",
+    "dateWritten": {
+      "earliest": 399,
+      "latest": 422,
+      "certainty": "range",
+      "note": "Books 1-12 composed 399-412 and the whole revised and published c. 420 (CatholicCulture provenance note for NPNF Series I, Vol. 3); O'Donnell's chronological table of Augustine's works gives De Trinitate as 399-422/6. Range 399-422 covers both checked sources."
+    },
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "Christian Literature Publishing Co., Buffalo, NY, 1887; NPNF Series I, Vol. 3",
+    "locator": {
+      "url": "https://www.ccel.org/ccel/schaff/npnf103.html",
+      "printCitation": "Augustine, On the Holy Trinity (De Trinitate), in Nicene and Post-Nicene Fathers, Series I, Vol. 3, ed. Philip Schaff, trans. Arthur West Haddan (Buffalo, NY: Christian Literature Publishing Co., 1887). Individual books at New Advent: Book I https://www.newadvent.org/fathers/130101.htm through Book XV https://www.newadvent.org/fathers/130115.htm."
+    },
+    "disputedAuthorship": false,
+    "notes": null,
+    "verificationRecordIds": [
+      "ver-p3-e3-augustine-de-trinitate-date-001"
+    ]
+  },
+  {
+    "id": "basil-on-the-holy-spirit",
+    "title": "On the Holy Spirit (De Spiritu Sancto)",
+    "shortTitle": "On the Holy Spirit",
+    "authorIds": [
+      "basil-of-caesarea"
+    ],
+    "edition": "Nicene and Post-Nicene Fathers, Second Series, vol. 8, ed. Philip Schaff and Henry Wace",
+    "editor": "Philip Schaff and Henry Wace",
+    "translator": "Blomfield Jackson",
+    "originalLanguage": "Greek",
+    "publicationInfo": "Christian Literature Publishing Co.",
+    "locator": {
+      "url": "https://www.newadvent.org/fathers/3203.htm",
+      "printCitation": "Nicene and Post-Nicene Fathers, Second Series, vol. 8, ed. Philip Schaff and Henry Wace, Basil, On the Holy Spirit, ch. 16, §§37-38; ch. 25, §59."
+    },
+    "dateWritten": {
+      "earliest": 375,
+      "latest": null,
+      "certainty": "approximate",
+      "note": "Written 375, addressed to Amphilochius of Iconium. See verification record ver-p4-team-b-date-basil-on-the-holy-spirit-001."
+    },
+    "disputedAuthorship": false,
+    "publicDomainStatus": "public-domain",
+    "status": "editorially-approved",
+    "verificationRecordIds": [
+      "ver-p4-team-b-date-basil-on-the-holy-spirit-001"
+    ],
+    "notes": "Basil argues the Spirit is inseparable from Father and Son in every operation, but he does not call the Spirit homoousios in this treatise; that restraint is reported, not smoothed over."
+  },
+  {
+    "id": "church-of-smyrna-martyrdom-of-polycarp",
+    "status": "editorially-approved",
+    "title": "The Martyrdom of Polycarp",
+    "shortTitle": "Martyrdom of Polycarp",
+    "authorIds": [
+      "church-of-smyrna"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 155,
+      "latest": 160,
+      "note": "Written shortly after Polycarp's martyrdom, usually dated 155 or 156; the letter itself dates the martyrdom to the proconsulship of Statius Quadratus (ch. 21)."
+    },
+    "disputedAuthorship": false,
+    "edition": "Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885)",
+    "editor": "Alexander Roberts, James Donaldson, and A. Cleveland Coxe",
+    "translator": "Alexander Roberts and James Donaldson",
+    "locator": {
+      "url": "https://www.newadvent.org/fathers/0102.htm",
+      "printCitation": "Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885)"
+    },
+    "originalLanguage": "Greek",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "Buffalo, NY: Christian Literature Publishing Co., 1885",
+    "notes": "Corporate authorship: the letter is written by the church of Smyrna, not by Polycarp; Polycarp's prayer in ch. 14 is reported speech. Chapter 14 checked on New Advent in this pass.",
+    "verificationRecordIds": [
+      "ver-p4-team-b-date-church-of-smyrna-martyrdom-of-polycarp-001",
+      "ver-p3-e1-church-of-smyrna-2cor-13-14-001-quotation-001"
+    ]
+  },
+  {
+    "id": "clement-of-rome-first-epistle-to-the-corinthians",
+    "status": "editorially-approved",
+    "title": "The First Epistle of Clement to the Corinthians",
+    "shortTitle": "1 Clement",
+    "authorIds": [
+      "clement-of-rome"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 90,
+      "latest": 100,
+      "note": "Loeb introduction (Kirsopp Lake): safest between 75 and 110, with general agreement on the last decade of the first century; range 90-100 used here."
+    },
+    "disputedAuthorship": true,
+    "edition": "The Apostolic Fathers, trans. J. B. Lightfoot (repr. Grand Rapids, MI: Baker Book House, 1956)",
+    "editor": null,
+    "translator": "J. B. Lightfoot",
+    "locator": {
+      "url": "https://www.ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt",
+      "printCitation": "The Apostolic Fathers, trans. J. B. Lightfoot (repr. Grand Rapids, MI: Baker Book House, 1956)"
+    },
+    "originalLanguage": "Greek",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "Grand Rapids, MI: Baker Book House, 1956 (reprint of Lightfoot's edition)",
+    "notes": "The letter itself names no author; it is written in the name of the church of Rome and is traditionally ascribed to Clement of Rome. Authorship is therefore flagged as disputed/uncertain rather than asserted as fact. Chapter 46 checked in the Lightfoot text on CCEL in this pass.",
+    "verificationRecordIds": [
+      "ver-p4-team-b-date-clement-of-rome-first-epistle-to-the-corinthians-001",
+      "ver-p3-e1-clement-of-rome-eph-4-4-001-quotation-001"
+    ]
+  },
+  {
+    "id": "cyprian-on-the-unity-of-the-church",
+    "title": "On the Unity of the Church",
+    "shortTitle": "On the Unity of the Church",
+    "authorIds": [
+      "cyprian"
+    ],
+    "edition": "Ante-Nicene Fathers, vol. 5, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe",
+    "editor": "Alexander Roberts, James Donaldson, and A. Cleveland Coxe",
+    "translator": "Ernest Wallis",
+    "originalLanguage": "Latin",
+    "publicationInfo": "Buffalo: Christian Literature Publishing Co., 1886",
+    "locator": {
+      "url": "https://www.newadvent.org/fathers/050701.htm",
+      "printCitation": "Ante-Nicene Fathers, vol. 5 (Buffalo: Christian Literature Publishing Co., 1886), Cyprian, On the Unity of the Church, §§4, 6."
+    },
+    "dateWritten": {
+      "earliest": 251,
+      "latest": null,
+      "certainty": "approximate",
+      "note": "Written on the occasion of the schism of Novatian, 251. See verification record ver-p4-team-b-date-cyprian-on-the-unity-of-the-church-001."
+    },
+    "disputedAuthorship": false,
+    "publicDomainStatus": "public-domain",
+    "status": "editorially-approved",
+    "verificationRecordIds": [
+      "ver-p4-team-b-date-cyprian-on-the-unity-of-the-church-001"
+    ],
+    "notes": "§6 quotes 'And these three are one' with the citation '1 John 5:7'. The Comma wording is NOT asserted here as original to 1 John; see cyprian-1john-5-7-001 and its verification records."
+  },
+  {
+    "id": "cyril-alexandria-commentary-on-john",
+    "status": "editorially-approved",
+    "title": "Commentary on the Gospel according to John",
+    "shortTitle": "Commentary on John",
+    "authorIds": [
+      "cyril-alexandria"
+    ],
+    "edition": "P. E. Pusey edition/translation (Oxford, 19th century), as reproduced at elpenor.org",
+    "editor": "P. E. Pusey",
+    "translator": "P. E. Pusey",
+    "dateWritten": {
+      "earliest": 425,
+      "latest": 428,
+      "certainty": "range",
+      "note": "Scholarly consensus 425-428, before the outbreak of the Nestorian controversy (Micallef, 'Anti-Judaism and Typological Exegesis in Cyril of Alexandria's Commentary on the Gospel of John', Religions 17 (2026), 666, citing Jouassard 1945, 1962)."
+    },
+    "originalLanguage": "Greek",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "P. E. Pusey (ed. and trans.), Sancti patris nostri Cyrilli archiepiscopi Alexandrini in D. Joannis evangelium, 3 vols. (Oxford: Clarendon Press, 1872)",
+    "locator": {
+      "url": "https://www.elpenor.org/cyril-alexandria/john-commentary.asp?pg=10",
+      "printCitation": "Cyril of Alexandria, Commentary on the Gospel according to John, trans. P. E. Pusey, 3 vols. (Oxford: Clarendon Press, 1872)."
+    },
+    "disputedAuthorship": false,
+    "notes": "Books VII and VIII (John 10:18-21:48) survive only in fragments.",
+    "verificationRecordIds": [
+      "ver-p3-e3-cyril-alexandria-commentary-on-john-date-001"
+    ]
+  },
+  {
+    "id": "gregory-nazianzus-fifth-theological-oration",
+    "title": "The Fifth Theological Oration. On the Holy Spirit. (Oration 31)",
+    "shortTitle": "Fifth Theological Oration",
+    "authorIds": [
+      "gregory-of-nazianzus"
+    ],
+    "edition": "Nicene and Post-Nicene Fathers, Second Series, vol. 7, ed. Philip Schaff and Henry Wace",
+    "editor": "Philip Schaff and Henry Wace",
+    "translator": "Charles Gordon Browne and James Edward Swallow",
+    "originalLanguage": "Greek",
+    "publicationInfo": "New York: The Christian Literature Company, 1894",
+    "locator": {
+      "url": "https://ccel.org/ccel/schaff/npnf207.iii.xvii.html",
+      "printCitation": "Nicene and Post-Nicene Fathers, Second Series, vol. 7, ed. Philip Schaff and Henry Wace (New York: The Christian Literature Company, 1894), Gregory of Nazianzus, Select Orations, Oration 31 (Fifth Theological Oration), §§3, 8, 26, pp. 318-328."
+    },
+    "dateWritten": {
+      "earliest": 380,
+      "latest": null,
+      "certainty": "approximate",
+      "note": "Delivered at Constantinople, commonly dated 380. See verification record ver-p4-team-b-date-gregory-nazianzus-fifth-theological-oration-001."
+    },
+    "disputedAuthorship": false,
+    "publicDomainStatus": "public-domain",
+    "status": "editorially-approved",
+    "verificationRecordIds": [
+      "ver-p4-team-b-date-gregory-nazianzus-fifth-theological-oration-001"
+    ],
+    "notes": "Text at CCEL reproduction of NPNF2 vol. 7 Browne-Swallow translation; defective BibleHub/Cyril-of-Jerusalem URL replaced 2026-12-25 per QA resolution."
+  },
+  {
+    "id": "hilary-on-the-trinity",
+    "title": "On the Trinity (De Trinitate)",
+    "shortTitle": "On the Trinity",
+    "authorIds": [
+      "hilary-of-poitiers"
+    ],
+    "edition": "Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace",
+    "editor": "Philip Schaff and Henry Wace",
+    "translator": "E. W. Watson",
+    "originalLanguage": "Latin",
+    "publicationInfo": "New York: The Christian Literature Company, 1899",
+    "locator": {
+      "url": "https://www.newadvent.org/fathers/330201.htm",
+      "printCitation": "Nicene and Post-Nicene Fathers, Second Series, vol. 9 (New York: The Christian Literature Company, 1899), Hilary of Poitiers, On the Trinity, Book I, §§11, 13."
+    },
+    "dateWritten": {
+      "earliest": 356,
+      "latest": 359,
+      "certainty": "range",
+      "note": "Written during Hilary's exile following the Council of Milan (355); commonly dated c. 356-359. See verification record ver-p4-team-b-date-hilary-on-the-trinity-001."
+    },
+    "disputedAuthorship": false,
+    "publicDomainStatus": "public-domain",
+    "status": "editorially-approved",
+    "verificationRecordIds": [
+      "ver-p4-team-b-date-hilary-on-the-trinity-001"
+    ],
+    "notes": null
+  },
+  {
+    "id": "ignatius-of-antioch-epistle-to-the-ephesians",
+    "status": "editorially-approved",
+    "title": "The Epistle of Ignatius to the Ephesians",
+    "shortTitle": "Epistle to the Ephesians",
+    "authorIds": [
+      "ignatius-of-antioch"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 105,
+      "latest": 115,
+      "note": "Written while Ignatius travelled under guard to Rome; commonly dated c. 107-110."
+    },
+    "disputedAuthorship": false,
+    "edition": "Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885)",
+    "editor": "Alexander Roberts, James Donaldson, and A. Cleveland Coxe",
+    "translator": "Alexander Roberts and James Donaldson",
+    "locator": {
+      "url": "https://www.newadvent.org/fathers/0104.htm",
+      "printCitation": "Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885)"
+    },
+    "originalLanguage": "Greek",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "Buffalo, NY: Christian Literature Publishing Co., 1885",
+    "notes": "Shorter Greek recension as printed in ANF vol. 1, which is the text generally accepted as genuine; the longer recension is interpolated and was not used. Chapters 7 and 9 checked on New Advent in this pass.",
+    "verificationRecordIds": [
+      "ver-p4-team-b-date-ignatius-of-antioch-epistle-to-the-ephesians-001",
+      "ver-p3-e1-ignatius-of-antioch-phil-2-5-001-quotation-001",
+      "ver-p3-e1-ignatius-of-antioch-eph-2-18-001-quotation-001"
+    ]
+  },
+  {
+    "id": "irenaeus-against-heresies",
+    "status": "editorially-approved",
+    "title": "Against Heresies (The Detection and Refutation of False Knowledge)",
+    "shortTitle": "Against Heresies",
+    "authorIds": [
+      "irenaeus"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 175,
+      "latest": 185,
+      "note": "Commonly dated c. 180."
+    },
+    "disputedAuthorship": false,
+    "edition": "Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885)",
+    "editor": "Alexander Roberts, James Donaldson, and A. Cleveland Coxe",
+    "translator": "Alexander Roberts and William Rambaut",
+    "locator": {
+      "url": "https://www.newadvent.org/fathers/0103306.htm",
+      "printCitation": "Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885)"
+    },
+    "originalLanguage": "Greek (surviving chiefly in Latin translation)",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "Buffalo, NY: Christian Literature Publishing Co., 1885",
+    "notes": "Book III chs. 6, 11, 17 and Book IV ch. 20 checked in this pass: New Advent https://www.newadvent.org/fathers/0103306.htm, https://www.newadvent.org/fathers/0103311.htm, https://www.newadvent.org/fathers/0103420.htm, and CCEL https://ccel.org/ccel/irenaeus/against_heresies_iii/anf01.ix.iv.xviii.html. Other chapters not checked.",
+    "verificationRecordIds": [
+      "ver-p4-team-b-date-irenaeus-against-heresies-001",
+      "ver-p3-e1-irenaeus-ps-110-1-001-quotation-001",
+      "ver-p3-e1-irenaeus-gen-19-24-001-quotation-001",
+      "ver-p3-e1-irenaeus-ps-45-6-001-quotation-001",
+      "ver-p3-e1-irenaeus-1cor-8-6-001-quotation-001",
+      "ver-p3-e1-irenaeus-john-1-1-001-quotation-001",
+      "ver-p3-e1-irenaeus-matt-28-19-001-quotation-001",
+      "ver-p3-e1-irenaeus-gen-1-26-001-quotation-001"
+    ]
+  },
+  {
+    "id": "john-calvin-commentary-catholic-epistles",
+    "title": "Commentaries on the Catholic Epistles",
+    "shortTitle": "Commentary on the Catholic Epistles",
+    "authorIds": [
+      "john-calvin"
+    ],
+    "edition": "Calvin's Commentaries, Vol. 45: Catholic Epistles; tr. John King, 1847-50 (Calvin Translation Society)",
+    "translator": "John King",
+    "editor": null,
+    "dateWritten": {
+      "earliest": 1551,
+      "latest": null,
+      "certainty": "exact",
+      "note": "Latin commentary on James, 1 and 2 Peter, 1 John, and Jude published 1551, Geneva."
+    },
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "Edinburgh: Calvin Translation Society, 1847-50",
+    "locator": {
+      "url": "https://truthaccordingtoscripture.com/commentaries/cal/1-john-5.php",
+      "printCitation": "John Calvin, Commentaries on the Catholic Epistles, in Calvin's Commentaries, vol. 45, tr. John King (Edinburgh: Calvin Translation Society, 1847-50), 1 John 5."
+    },
+    "disputedAuthorship": false,
+    "notes": "The checked copy was the truthaccordingtoscripture.com reproduction of the Calvin Translation Society edition (John King translation); its page does not restate the edition imprint, so the edition attribution rests on the text's match with the CTS edition. Editor's footnotes marked 'Ed.' in that edition are editorial, not Calvin's words.",
+    "status": "editorially-approved",
+    "verificationRecordIds": [
+      "ver-p3-e5-john-calvin-commentary-catholic-epistles-date-001"
+    ]
+  },
+  {
+    "id": "john-calvin-commentary-john",
+    "title": "Commentary on the Gospel According to John",
+    "shortTitle": "Commentary on John",
+    "authorIds": [
+      "john-calvin"
+    ],
+    "edition": "Calvin's Commentaries, Vols. 34-35: John, Parts I and II; tr. John King, 1847-50 (Calvin Translation Society)",
+    "translator": "John King",
+    "editor": null,
+    "dateWritten": {
+      "earliest": 1553,
+      "latest": null,
+      "certainty": "exact",
+      "note": "Latin commentary published 1 January 1553, Geneva; based on lectures in the Congregation from 1550."
+    },
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "Edinburgh: Calvin Translation Society, 1847-50",
+    "locator": {
+      "url": "https://archive.sacred-texts.com/chr/calvin/cc34/cc34006.htm",
+      "printCitation": "John Calvin, Commentary on the Gospel According to John, in Calvin's Commentaries, vols. 34-35, tr. John King (Edinburgh: Calvin Translation Society, 1847-50)."
+    },
+    "disputedAuthorship": false,
+    "notes": "The locator URL is Vol. 34, chapter 1; chapter 10 and Vol. 35 chapter 14 were checked at https://sacred-texts.com/book/calvin-s-commentaries-part-34-john-part-i/chapter-10 and https://archive.sacred-texts.com/chr/calvin/cc35/cc35003.htm.",
+    "status": "editorially-approved",
+    "verificationRecordIds": [
+      "ver-p3-e5-john-calvin-commentary-john-date-001"
+    ]
+  },
+  {
+    "id": "john-calvin-institutes",
+    "title": "Institutes of the Christian Religion",
+    "shortTitle": "Institutes",
+    "authorIds": [
+      "john-calvin"
+    ],
+    "edition": "1559 edition; Henry Beveridge translation, 1845 (Calvin Translation Society)",
+    "translator": "Henry Beveridge",
+    "editor": null,
+    "dateWritten": {
+      "earliest": 1559,
+      "latest": null,
+      "certainty": "exact",
+      "note": "Final (fifth) Latin edition published 1 August 1559, Geneva; first edition 1536, Basel."
+    },
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "Edinburgh: Calvin Translation Society, 1845",
+    "locator": {
+      "url": "https://www.calvinstitutes.org/book-1/1-13",
+      "printCitation": "John Calvin, Institutes of the Christian Religion, trans. Henry Beveridge, 2 vols. (Edinburgh: Calvin Translation Society, 1845), Book 1, Chapter 13."
+    },
+    "disputedAuthorship": false,
+    "notes": "",
+    "status": "editorially-approved",
+    "verificationRecordIds": [
+      "ver-p3-e5-john-calvin-institutes-date-001"
+    ]
+  },
+  {
+    "id": "john-of-damascus-exposition-of-the-orthodox-faith",
+    "status": "editorially-approved",
+    "title": "An Exact Exposition of the Orthodox Faith",
+    "shortTitle": "Exposition of the Orthodox Faith",
+    "authorIds": [
+      "john-of-damascus"
+    ],
+    "edition": "Nicene and Post-Nicene Fathers, Series II, Vol. 9, ed. Philip Schaff and Henry Wace (1898)",
+    "editor": "Philip Schaff and Henry Wace",
+    "translator": "S. D. F. Salmond",
+    "dateWritten": {
+      "earliest": 730,
+      "latest": 743,
+      "certainty": "range",
+      "note": "No exact composition date verified. The Fountain of Knowledge, of which the Exposition is the third part, was revised c. 743 (Encyclopaedia Britannica); John's iconoclastic treatises date c. 730 (Encyclopaedia Britannica, 1911). Range 730-743 is bounded by those two checked dates and is an approximation, not an established composition date. The Fount's parts were written independently and at different times; two dates for its composition are recorded, 728 and 743 (encyclopedia.com)."
+    },
+    "originalLanguage": "Greek",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "NPNF Series II, Vol. 9 (Christian Literature Publishing Co., 1898)",
+    "locator": {
+      "url": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IX/John_of_Damascus/An_Exact_Exposition_of_the_Orthodox_Faith/Book_I/Chapter_8",
+      "printCitation": "John of Damascus, An Exact Exposition of the Orthodox Faith, Book I, ch. 8, in Nicene and Post-Nicene Fathers, Series II, Vol. 9, trans. S. D. F. Salmond (Buffalo, NY: Christian Literature Publishing Co., 1898)."
+    },
+    "disputedAuthorship": false,
+    "notes": "Exact composition date not established; see dateWritten note.",
+    "verificationRecordIds": [
+      "ver-p5-damascus-exposition-date-001"
+    ]
+  },
+  {
+    "id": "jonathan-edwards-discourse-trinity",
+    "title": "An Unpublished Essay on the Trinity [Discourse on the Trinity]",
+    "shortTitle": "Discourse on the Trinity",
+    "authorIds": [
+      "jonathan-edwards"
+    ],
+    "edition": "Text as in George P. Fisher (ed.), 'An Unpublished Essay on the Trinity' (1903), reproduced by CCEL; Yale edition title: 'Discourse on the Trinity', in The Works of Jonathan Edwards",
+    "translator": null,
+    "editor": null,
+    "dateWritten": {
+      "earliest": 1730,
+      "latest": 1739,
+      "certainty": "range",
+      "note": "Begun early 1730 (first eight folio pages); additions in the mid- or late 1730s; further discrete entries early to mid 1740s; unpublished in Edwards's lifetime; first published 1903 by George P. Fisher. The passages cited here belong to the main body of the Discourse; the 1740s entries are not cited."
+    },
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "First published 1903 (Fisher); CCEL electronic edition",
+    "locator": {
+      "url": "https://www.CCEL.ORG/ccel/e/edwards/trinity/cache/trinity.pdf",
+      "printCitation": "Jonathan Edwards, 'An Unpublished Essay on the Trinity', ed. George P. Fisher (1903); CCEL electronic edition."
+    },
+    "disputedAuthorship": false,
+    "notes": "Edwards's text is public domain; the CCEL PDF file carries a CCEL copyright notice covering its electronic edition, permitting noncommercial copying. The essay was unpublished in Edwards's lifetime; it is a private theological exercise, not a published doctrinal statement, and is recorded as such.",
+    "status": "editorially-approved",
+    "verificationRecordIds": [
+      "ver-p3-e5-jonathan-edwards-discourse-trinity-date-001"
+    ]
+  },
+  {
+    "id": "justin-martyr-dialogue-with-trypho",
+    "status": "editorially-approved",
+    "title": "Dialogue of Justin, Philosopher and Martyr, with Trypho, a Jew",
+    "shortTitle": "Dialogue with Trypho",
+    "authorIds": [
+      "justin-martyr"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 155,
+      "latest": 160,
+      "note": "Commonly dated c. 155-160."
+    },
+    "disputedAuthorship": false,
+    "edition": "Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885)",
+    "editor": "Alexander Roberts, James Donaldson, and A. Cleveland Coxe",
+    "translator": "Alexander Roberts and James Donaldson",
+    "locator": {
+      "url": "https://www.newadvent.org/fathers/01285.htm",
+      "printCitation": "Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885)"
+    },
+    "originalLanguage": "Greek",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "Buffalo, NY: Christian Literature Publishing Co., 1885",
+    "notes": "Chapters 55-68 checked on New Advent in this pass; other chapters not checked.",
+    "verificationRecordIds": [
+      "ver-p4-team-b-date-justin-martyr-dialogue-with-trypho-001",
+      "ver-p3-e1-justin-martyr-gen-1-26-001-quotation-001",
+      "ver-p3-e1-justin-martyr-gen-18-1-001-quotation-001",
+      "ver-p3-e1-justin-martyr-gen-19-24-001-quotation-001"
+    ]
+  },
+  {
+    "id": "justin-martyr-first-apology",
+    "status": "editorially-approved",
+    "title": "The First Apology of Justin, the Martyr",
+    "shortTitle": "First Apology",
+    "authorIds": [
+      "justin-martyr"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 150,
+      "latest": 155,
+      "note": "Addressed to Emperor Antoninus Pius (reigned 138-161); commonly dated c. 150-155."
+    },
+    "disputedAuthorship": false,
+    "edition": "Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885)",
+    "editor": "Alexander Roberts, James Donaldson, and A. Cleveland Coxe",
+    "translator": "Alexander Roberts and James Donaldson",
+    "locator": {
+      "url": "https://www.newadvent.org/fathers/0126.htm",
+      "printCitation": "Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885)"
+    },
+    "originalLanguage": "Greek",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "Buffalo, NY: Christian Literature Publishing Co., 1885",
+    "notes": "Chapters 6 and 61 checked on New Advent in this pass; other chapters not checked.",
+    "verificationRecordIds": [
+      "ver-p4-team-b-date-justin-martyr-first-apology-001",
+      "ver-p3-e1-justin-martyr-matt-28-19-001-quotation-001",
+      "ver-p3-e1-justin-martyr-2cor-13-14-001-quotation-001"
+    ]
+  },
+  {
+    "id": "leo-i-letter-15",
+    "status": "editorially-approved",
+    "title": "Letter 15: To Turribius, Bishop of Asturia, Upon the Errors of the Priscillianists",
+    "shortTitle": "Letter 15",
+    "authorIds": [
+      "leo-i"
+    ],
+    "edition": "Nicene and Post-Nicene Fathers, Series II, Vol. 12, ed. Philip Schaff and Henry Wace, trans. Charles Lett Feltoe (1895)",
+    "editor": "Philip Schaff and Henry Wace",
+    "translator": "Charles Lett Feltoe",
+    "dateWritten": {
+      "earliest": 447,
+      "latest": null,
+      "certainty": "exact",
+      "note": "Dated in the letter itself: 'Dated July 21, in the consulship of the illustrious Calipius and Ardaburis (447).' (New Advent, Letter 15.)"
+    },
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "NPNF Series II, Vol. 12 (Christian Literature Publishing Co., 1895)",
+    "locator": {
+      "url": "https://www.newadvent.org/fathers/3604015.htm",
+      "printCitation": "Leo the Great, Letter 15, in Nicene and Post-Nicene Fathers, Series II, Vol. 12, trans. Charles Lett Feltoe (Buffalo, NY: Christian Literature Publishing Co., 1895). Latin text: Patrologia Latina 54.678ff."
+    },
+    "disputedAuthorship": false,
+    "notes": null,
+    "verificationRecordIds": [
+      "ver-p3-e3-leo-i-letter-15-date-001"
+    ]
+  },
+  {
+    "id": "martin-luther-commentary-galatians",
+    "title": "A Commentary on St. Paul's Epistle to the Galatians",
+    "shortTitle": "Commentary on Galatians",
+    "authorIds": [
+      "martin-luther"
+    ],
+    "edition": "Translated by Theodore Graebner (Grand Rapids, Michigan: Zondervan Publishing House, 1949); a condensation of the 1535 Latin commentary",
+    "translator": "Theodore Graebner",
+    "editor": null,
+    "dateWritten": {
+      "earliest": 1535,
+      "latest": null,
+      "certainty": "exact",
+      "note": "Latin commentary published 1535; the lectures on which it is based were delivered in 1531 (CCEL catalogue entry)."
+    },
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "Grand Rapids, MI: Zondervan Publishing House, 1949",
+    "locator": {
+      "url": "https://www.projectwittenberg.org/pub/resources/text/wittenberg/luther/gal/gal4-01.txt",
+      "printCitation": "Martin Luther, A Commentary on St. Paul's Epistle to the Galatians, trans. Theodore Graebner (Grand Rapids: Zondervan, 1949), ch. 4, pp. 150-172."
+    },
+    "disputedAuthorship": false,
+    "notes": "CCEL records that Zondervan stated the copyright was not renewed and the book is in the public domain; the Graebner translation is a condensation of Luther's 1535 commentary.",
+    "status": "editorially-approved",
+    "verificationRecordIds": [
+      "ver-p3-e5-martin-luther-commentary-galatians-date-001"
+    ]
+  },
+  {
+    "id": "novatian-on-the-trinity",
+    "title": "Treatise Concerning the Trinity",
+    "shortTitle": "On the Trinity",
+    "authorIds": [
+      "novatian"
+    ],
+    "edition": "Ante-Nicene Fathers, vol. 5, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe",
+    "editor": "Alexander Roberts, James Donaldson, and A. Cleveland Coxe",
+    "translator": "Robert Ernest Wallis",
+    "originalLanguage": "Latin",
+    "publicationInfo": "Buffalo: Christian Literature Publishing Co., 1886",
+    "locator": {
+      "url": "https://ccel.org/ccel/novatian/treatise/anf05.vi.iii.xiv.html",
+      "printCitation": "Ante-Nicene Fathers, vol. 5 (Buffalo: Christian Literature Publishing Co., 1886), Novatian, Treatise Concerning the Trinity, ch. 13."
+    },
+    "dateWritten": {
+      "earliest": 250,
+      "latest": null,
+      "certainty": "approximate",
+      "note": "Commonly dated c. 250; some sources give 257. See verification record ver-p4-team-b-date-novatian-on-the-trinity-001."
+    },
+    "disputedAuthorship": false,
+    "publicDomainStatus": "public-domain",
+    "status": "editorially-approved",
+    "verificationRecordIds": [
+      "ver-p4-team-b-date-novatian-on-the-trinity-001"
+    ],
+    "notes": "The oldest extant Christian treatise devoted specifically to the Trinity. Novatian's Son is divine yet derived from the Father; his subordinationist language (the Son owes his origin to the Father) is reported, not smoothed over."
+  },
+  {
+    "id": "origen-de-principiis",
+    "title": "De Principiis (On First Principles)",
+    "shortTitle": "De Principiis",
+    "authorIds": [
+      "origen"
+    ],
+    "edition": "Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts and James Donaldson",
+    "editor": "Alexander Roberts and James Donaldson",
+    "translator": "Frederick Crombie",
+    "originalLanguage": "Greek",
+    "publicationInfo": "Buffalo: Christian Literature Publishing Co., 1885",
+    "locator": {
+      "url": "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/I/Chapter_2",
+      "printCitation": "Ante-Nicene Fathers, vol. 4 (Buffalo: Christian Literature Publishing Co., 1885), Origen, De Principiis, Book I, ch. 2."
+    },
+    "dateWritten": {
+      "earliest": 220,
+      "latest": 230,
+      "certainty": "range",
+      "note": "Commonly dated c. 220-230. The work survives principally in Rufinus's Latin translation; the Crombie English translation used here is from that tradition. See verification record ver-p4-team-b-date-origen-de-principiis-001."
+    },
+    "disputedAuthorship": false,
+    "publicDomainStatus": "public-domain",
+    "status": "editorially-approved",
+    "verificationRecordIds": [
+      "ver-p4-team-b-date-origen-de-principiis-001"
+    ],
+    "notes": "Origen's language about the Son's derivation from the Father is subordinationist in places and is reported as such; he also insists the Son's generation is without beginning. Checked via the Wikisource reproduction of ANF vol. 4 (same Crombie translation as CCEL's Origen volume)."
+  },
+  {
+    "id": "philip-melanchthon-augsburg-confession",
+    "title": "The Augsburg Confession",
+    "shortTitle": "Augsburg Confession",
+    "authorIds": [
+      "philip-melanchthon"
+    ],
+    "edition": "Triglot Concordia: The Symbolical Books of the Ev. Lutheran Church, trans. F. Bente and W. H. T. Dau (St. Louis: Concordia, 1921), pp. 37-95",
+    "translator": "F. Bente and W. H. T. Dau",
+    "editor": null,
+    "dateWritten": {
+      "earliest": 1530,
+      "latest": null,
+      "certainty": "exact",
+      "note": "Presented to Emperor Charles V at the Diet of Augsburg in 1530."
+    },
+    "originalLanguage": "Latin and German",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "St. Louis: Concordia Publishing House, 1921",
+    "locator": {
+      "url": "https://christian.net/pub/resources/text/wittenberg/concord/web/augs-001.html",
+      "printCitation": "Philip Melanchthon, The Augsburg Confession, in Triglot Concordia, trans. F. Bente and W. H. T. Dau (St. Louis: Concordia Publishing House, 1921), Article I."
+    },
+    "disputedAuthorship": false,
+    "notes": "",
+    "status": "editorially-approved",
+    "verificationRecordIds": [
+      "ver-p3-e5-philip-melanchthon-augsburg-confession-date-001"
+    ]
+  },
+  {
+    "id": "racovian-catechism",
+    "title": "The Racovian Catechism",
+    "shortTitle": "Racovian Catechism",
+    "authorIds": [
+      "polish-brethren"
+    ],
+    "edition": "The Racovian Catechism: With Notes and Illustrations, Translated from the Latin, trans. Thomas Rees (London: Longman, Hurst, Rees, Orme, and Brown, 1818); translated from the revised Latin edition of 1680",
+    "translator": "Thomas Rees",
+    "editor": null,
+    "dateWritten": {
+      "earliest": 1605,
+      "latest": null,
+      "certainty": "exact",
+      "note": "First published in Polish at Rakow, 1605; Latin version 1609. Rees's English translation (1818) is from the revised Latin edition of 1680."
+    },
+    "originalLanguage": "Polish (first edition); Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "London: Longman, Hurst, Rees, Orme, and Brown, 1818",
+    "locator": {
+      "url": "https://archive.org/stream/racoviancatechi00reesgoog/racoviancatechi00reesgoog_djvu.txt",
+      "printCitation": "The Racovian Catechism, trans. Thomas Rees (London: Longman, Hurst, Rees, Orme, and Brown, 1818)."
+    },
+    "disputedAuthorship": true,
+    "notes": "Collective work of the Polish Brethren. Rees's Historical Introduction states that the undertaking was transferred to Valentinus Smalcius and Hieronim Moskorzowski (with Johannes Volkel also associated) after Faustus Socinus's death in 1604, and that some text may have been prepared by Socinus. The work is therefore recorded under the collective author Polish Brethren (polish-brethren), not under Socinus; see the attribution verification record ver-p5-racovian-catechism-attribution-001.",
+    "status": "editorially-approved",
+    "verificationRecordIds": [
+      "ver-p3-e5-racovian-catechism-date-001",
+      "ver-p5-racovian-catechism-attribution-001"
+    ]
+  },
+  {
+    "id": "tertullian-against-praxeas",
+    "title": "Against Praxeas",
+    "shortTitle": "Against Praxeas",
+    "authorIds": [
+      "tertullian"
+    ],
+    "edition": "Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts and James Donaldson",
+    "editor": "Alexander Roberts and James Donaldson",
+    "translator": "Peter Holmes",
+    "originalLanguage": "Latin",
+    "publicationInfo": "Buffalo: Christian Literature Publishing Co., 1885",
+    "locator": {
+      "url": "https://ccel.org/ccel/tertullian/against_praxeas/anf03.v.ix.ii.html",
+      "printCitation": "Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts and James Donaldson (Buffalo: Christian Literature Publishing Co., 1885), Against Praxeas, chs. 2, 12."
+    },
+    "dateWritten": {
+      "earliest": 207,
+      "latest": 213,
+      "certainty": "range",
+      "note": "Commonly dated to Tertullian's Montanist period, after c. 207; some scholars date it as late as c. 213. See verification record ver-p4-team-b-date-tertullian-against-praxeas-001."
+    },
+    "disputedAuthorship": false,
+    "publicDomainStatus": "public-domain",
+    "status": "editorially-approved",
+    "verificationRecordIds": [
+      "ver-p4-team-b-date-tertullian-against-praxeas-001"
+    ],
+    "notes": "Tertullian coined the Latin terms trinitas and persona in this treatise, but did not teach the later Nicene formulation (homoousios); see the interpretations' relationshipToDoctrine fields. CCEL ch. 2 URL is the locator; ch. 12 checked at https://ccel.org/ccel/tertullian/against_praxeas/anf03.v.ix.xii.html."
+  },
+  {
+    "id": "theophilus-of-antioch-to-autolycus",
+    "status": "editorially-approved",
+    "title": "To Autolycus",
+    "shortTitle": "To Autolycus",
+    "authorIds": [
+      "theophilus-of-antioch"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": 180,
+      "latest": null,
+      "note": "Written during Theophilus's episcopate at Antioch (c. 171-183); commonly dated c. 180."
+    },
+    "disputedAuthorship": false,
+    "edition": "Ante-Nicene Fathers, vol. 2, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885)",
+    "editor": "Alexander Roberts, James Donaldson, and A. Cleveland Coxe",
+    "translator": "Marcus Dods",
+    "locator": {
+      "url": "https://www.newadvent.org/fathers/02042.htm",
+      "printCitation": "Ante-Nicene Fathers, vol. 2, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885)"
+    },
+    "originalLanguage": "Greek",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "Buffalo, NY: Christian Literature Publishing Co., 1885",
+    "notes": "Book II checked on New Advent in this pass (chs. 15, 18, 22); Books I and III not checked.",
+    "verificationRecordIds": [
+      "ver-p4-team-b-date-theophilus-of-antioch-to-autolycus-001",
+      "ver-p3-e1-theophilus-of-antioch-gen-1-1-001-quotation-001",
+      "ver-p3-e1-theophilus-of-antioch-gen-1-26-001-quotation-001",
+      "ver-p3-e1-theophilus-of-antioch-john-1-1-001-quotation-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "thomas-aquinas"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 1265,
+      "latest": 1274,
+      "note": "Composed 1265-1274; Prima Pars (including the Trinity treatise, qq. 27-43) written 1265-1268; Tertia Pars (q. 66) written 1272-1273. Left unfinished at Aquinas's death in 1274."
+    },
+    "disputedAuthorship": false,
+    "edition": "English translation by the Fathers of the English Dominican Province (1920), as reproduced at New Advent",
+    "editor": null,
+    "id": "thomas-aquinas-summa-theologiae",
+    "locator": {
+      "printCitation": "Thomas Aquinas, Summa Theologiae, trans. Fathers of the English Dominican Province (London: Burns Oates & Washbourne, 1920; repr. New York: Benziger Bros., 1947-48).",
+      "url": "https://www.newadvent.org/summa/"
+    },
+    "notes": "The New Advent text is the public-domain Dominican translation. Quotations in this era were checked against the New Advent pages for the individual questions cited (I, qq. 27, 30, 32-34, 36, 39, 43; III, q. 66), accessed 2026-11-20.",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "Trans. Fathers of the English Dominican Province (London: Burns Oates & Washbourne, 1920; repr. New York: Benziger Bros., 1947-48).",
+    "shortTitle": "Summa Theologiae",
+    "status": "editorially-approved",
+    "title": "Summa Theologiae",
+    "translator": "Fathers of the English Dominican Province",
+    "verificationRecordIds": [
+      "ver-p3-e4-thomas-aquinas-summa-date-001"
+    ]
+  },
+  {
+    "id": "westminster-assembly-westminster-confession",
+    "title": "The Westminster Confession of Faith",
+    "shortTitle": "Westminster Confession",
+    "authorIds": [],
+    "edition": "Text as in The Westminster Confession of Faith (CCEL, Creeds of Christendom); first printed December 1646",
+    "translator": null,
+    "editor": null,
+    "dateWritten": {
+      "earliest": 1646,
+      "latest": null,
+      "certainty": "exact",
+      "note": "Completed and presented to both Houses of Parliament 4 December 1646 (Schaff, Creeds of Christendom, vol. 1, section 94)."
+    },
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "London: printed December 1646 (editio princeps, without Scripture proofs)",
+    "locator": {
+      "url": "http://www.ccel.org/creeds/westminster.htm",
+      "printCitation": "The Westminster Confession of Faith (1646), ch. 2."
+    },
+    "disputedAuthorship": false,
+    "notes": "Corporate authorship: the Westminster Assembly. No single author is recorded, so authorIds is empty.",
+    "status": "editorially-approved",
+    "verificationRecordIds": [
+      "ver-p3-e5-westminster-assembly-westminster-confession-date-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "athanasius"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 318,
+      "latest": 335,
+      "note": "Date disputed: traditional c. 318 (pre-Arian-controversy, NPNF introduction) vs later datings c. 325-335/336. Range records the dispute; not a settled composition date. See fathers-flags-resolution.md."
+    },
+    "disputedAuthorship": null,
+    "edition": "Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace",
+    "editor": "Philip Schaff and Henry Wace",
+    "id": "athanasius-on-the-incarnation",
+    "locator": {
+      "printCitation": "Athanasius, On the Incarnation of the Word, §54, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4 (New York: Christian Literature Publishing Co., 1892).",
+      "url": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IV/Incarnation_of_the_Word/On_the_Incarnation_of_the_Word/Chapter_54"
+    },
+    "notes": "Stub for Salvation fathers timeline entry salvation-fathers-athanasius (§54.3 quoted). Date disputed; see dateWritten note.",
+    "originalLanguage": "Greek",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "New York: Christian Literature Publishing Co., 1892",
+    "shortTitle": "On the Incarnation",
+    "status": "verification-pending",
+    "title": "On the Incarnation of the Word",
+    "translator": "Archibald Robertson",
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "gregory-of-nyssa"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": 385,
+      "latest": 390,
+      "note": "Usually dated c. 385-390 (late 380s); no firm evidence. Srawley (1903) places it after 383, probably immediately following; NPNF table gives 385. See fathers-flags-resolution.md."
+    },
+    "disputedAuthorship": null,
+    "edition": "Nicene and Post-Nicene Fathers, Second Series, vol. 5, ed. Philip Schaff and Henry Wace",
+    "editor": "Philip Schaff and Henry Wace",
+    "id": "gregory-of-nyssa-great-catechism",
+    "locator": {
+      "printCitation": "Gregory of Nyssa, The Great Catechism, ch. XXII, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Second Series, vol. 5 (Buffalo, NY: Christian Literature Publishing Co., 1893).",
+      "url": "https://www.newadvent.org/fathers/2908.htm"
+    },
+    "notes": "Stub for Salvation fathers timeline entry salvation-fathers-gregory-of-nyssa (ch. XXII quoted). Author stub is in trinity-timeline-authors-new.json, not duplicated here.",
+    "originalLanguage": "Greek",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "Buffalo, NY: Christian Literature Publishing Co., 1893",
+    "shortTitle": "Great Catechism",
+    "status": "verification-pending",
+    "title": "The Great Catechism (Oratio Catechetica)",
+    "translator": "William Moore and Henry Austin Wilson",
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "augustine"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 426,
+      "latest": 427,
+      "note": "Candidate date per Salvation fathers timeline packet (work-specific, within the 412-430 anti-Pelagian corpus); not independently verified in this pass."
+    },
+    "disputedAuthorship": null,
+    "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff",
+    "editor": "Philip Schaff",
+    "id": "augustine-on-grace-and-free-will",
+    "locator": {
+      "printCitation": "Augustine, On Grace and Free Will, ch. 27, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5 (Buffalo, NY: Christian Literature Publishing Co., 1887).",
+      "url": "https://www.newadvent.org/fathers/1510.htm"
+    },
+    "notes": "Stub for Salvation fathers timeline entry salvation-fathers-augustine (ch. 27 quoted).",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "Buffalo, NY: Christian Literature Publishing Co., 1887",
+    "shortTitle": "On Grace and Free Will",
+    "status": "verification-pending",
+    "title": "On Grace and Free Will (De gratia et libero arbitrio)",
+    "translator": "Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield",
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-cassian"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": 426,
+      "latest": 426,
+      "note": "Candidate date c. 426 per Salvation fathers timeline packet; not independently verified in this pass."
+    },
+    "disputedAuthorship": null,
+    "edition": "Nicene and Post-Nicene Fathers, Second Series, vol. 11, ed. Philip Schaff and Henry Wace",
+    "editor": "Philip Schaff and Henry Wace",
+    "id": "john-cassian-conferences",
+    "locator": {
+      "printCitation": "John Cassian, Conferences, Conference XIII, ch. 11, trans. Edgar C. S. Gibson, in Nicene and Post-Nicene Fathers, Second Series, vol. 11 (New York: Christian Literature Publishing Co., 1894).",
+      "url": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XI/John_Cassian/Conferences_of_John_Cassian,_Part_II/Conference_XIII/Chapter_11"
+    },
+    "notes": "Stub for Salvation fathers timeline entry salvation-fathers-john-cassian (Conference XIII, ch. 11 quoted).",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "New York: Christian Literature Publishing Co., 1894",
+    "shortTitle": "Conferences",
+    "status": "verification-pending",
+    "title": "Conferences (Collationes)",
+    "translator": "Edgar C. S. Gibson",
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "anselm-of-canterbury"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": 1098,
+      "latest": 1098,
+      "note": "Candidate date AD 1098 per Salvation fathers timeline packet; not independently verified in this pass."
+    },
+    "disputedAuthorship": null,
+    "edition": "Saint Anselm: Proslogium; Monologium; An Appendix in Behalf of the Fool by Gaunilon; and Cur Deus Homo (Chicago: Open Court Publishing Co., 1903)",
+    "editor": null,
+    "id": "anselm-of-canterbury-cur-deus-homo",
+    "locator": {
+      "printCitation": "Anselm of Canterbury, Cur Deus Homo, Book I, ch. 21, trans. James Gardiner Vose, in Saint Anselm: Proslogium; Monologium; An Appendix in Behalf of the Fool by Gaunilon; and Cur Deus Homo (Chicago: Open Court Publishing Co., 1903).",
+      "url": "https://www.logoslibrary.org/anselm/cur/121.html"
+    },
+    "notes": "Stub for Salvation fathers timeline entry salvation-fathers-anselm-of-canterbury (Book I, ch. 21 quoted). Translator correction: the 1903 volume's introduction credits Cur Deus Homo to James Gardiner Vose (1854-55); Sidney Norton Deane translated the Proslogium, Monologium, and Appendix only, despite the title-page credit. The Logos Library reproduction misattributes this work to Deane. See fathers-flags-resolution.md.",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "Chicago: Open Court Publishing Co., 1903 (Vose translation first published in Bibliotheca Sacra, 1854-1855)",
+    "shortTitle": "Cur Deus Homo",
+    "status": "verification-pending",
+    "title": "Cur Deus Homo",
+    "translator": "James Gardiner Vose",
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "bernard-of-clairvaux"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": null,
+      "latest": 1128,
+      "note": "Written shortly before 1128 (Williams introduction, citing Bernard's letter of c. 1128 referring to the work as recently published). Earliest bound not established here."
+    },
+    "disputedAuthorship": null,
+    "edition": "The Treatise of St. Bernard, Abbat of Clairvaux, Concerning Grace and Free Will, Addressed to William, Abbat of St. Thierry, trans. Watkin W. Williams (Translations of Christian Literature, Series II)",
+    "editor": "W. J. Sparrow-Simpson and W. K. Lowther Clarke (general editors)",
+    "id": "bernard-of-clairvaux-on-grace-and-free-choice",
+    "locator": {
+      "printCitation": "Bernard of Clairvaux, Concerning Grace and Free Will, ch. I, §2, trans. Watkin W. Williams (London: Society for Promoting Christian Knowledge; New York: Macmillan, 1920).",
+      "url": "https://ia800505.us.archive.org/32/items/treatiseofstber00bern/treatiseofstber00bern.pdf"
+    },
+    "notes": "Stub for Salvation fathers timeline entry salvation-fathers-bernard-of-clairvaux (ch. I, §2 quoted; paragraph numbering confirmed). Public-domain basis: 1920 publication; Internet Archive copy states no known copyright restrictions in the United States. Non-US status not verified. Chapter divisions follow Mabillon (Williams introduction). See fathers-flags-resolution.md.",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "London: Society for Promoting Christian Knowledge; New York: Macmillan, 1920",
+    "shortTitle": "Concerning Grace and Free Will",
+    "status": "verification-pending",
+    "title": "Concerning Grace and Free Will (De gratia et libero arbitrio)",
+    "translator": "Watkin W. Williams",
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "jacobus-arminius"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1608,
+      "latest": 1608,
+      "note": "Delivered 30 October 1608 per Salvation fathers timeline packet citation; not independently verified in this pass."
+    },
+    "disputedAuthorship": null,
+    "edition": "The Works of James Arminius, vol. 1, trans. James Nichols",
+    "editor": null,
+    "id": "jacobus-arminius-declaration-of-sentiments",
+    "locator": {
+      "printCitation": "Jacobus Arminius, A Declaration of the Sentiments of Arminius (delivered before the States of Holland, The Hague, 30 October 1608), On Predestination, in The Works of James Arminius, vol. 1, trans. James Nichols (London, 1825).",
+      "url": "https://www.ccel.org/ccel/arminius/works1.iii.vi.i.html"
+    },
+    "notes": "Stub for Salvation fathers timeline entry salvation-fathers-jacobus-arminius (fourth decree quoted). Original language not asserted (null) pending verification.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "London: Longman, Hurst, Rees, Orme, Brown, and Green, 1825",
+    "shortTitle": "Declaration of Sentiments",
+    "status": "verification-pending",
+    "title": "A Declaration of the Sentiments of Arminius",
+    "translator": "James Nichols",
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-wesley"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1746,
+      "latest": 1746,
+      "note": "Sermons on Several Occasions, first volume, 1746, per Salvation fathers timeline packet citation; not independently verified in this pass."
+    },
+    "disputedAuthorship": null,
+    "edition": "The Works of John Wesley, ed. Thomas Jackson, 3rd ed., Sermons on Several Occasions (first volume, 1746)",
+    "editor": "Thomas Jackson",
+    "id": "john-wesley-justification-by-faith-sermon",
+    "locator": {
+      "printCitation": "John Wesley, Sermon 5, Justification by Faith, §II.5, in The Works of John Wesley, ed. Thomas Jackson, 3rd ed. (London: Wesleyan Methodist Book Room, 1872).",
+      "url": "https://www.ccel.org/ccel/wesley/sermons.v.v.html"
+    },
+    "notes": "Stub for Salvation fathers timeline entry salvation-fathers-john-wesley (§II.5 quoted).",
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "London: Wesleyan Methodist Book Room, 1872 (sermon first published 1746)",
+    "shortTitle": "Justification by Faith (Sermon 5)",
+    "status": "verification-pending",
+    "title": "Sermon 5: Justification by Faith",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "jonathan-edwards"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1746,
+      "latest": 1746,
+      "note": "First published 1746 per Salvation fathers timeline packet citation; not independently verified in this pass."
+    },
+    "disputedAuthorship": null,
+    "edition": "First edition (Boston: S. Kneeland and T. Green, 1746), as reproduced by CCEL",
+    "editor": null,
+    "id": "jonathan-edwards-religious-affections",
+    "locator": {
+      "printCitation": "Jonathan Edwards, A Treatise Concerning Religious Affections (Boston: S. Kneeland and T. Green, 1746), Part III, sign VI.",
+      "url": "https://ccel.org/ccel/edwards/affections.vi.v.html"
+    },
+    "notes": "Stub for Salvation fathers timeline entry salvation-fathers-jonathan-edwards (Part III, sign VI quoted). Distinct from the existing jonathan-edwards-discourse-trinity work record.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "Boston: S. Kneeland and T. Green, 1746",
+    "shortTitle": "Religious Affections",
+    "status": "verification-pending",
+    "title": "A Treatise Concerning Religious Affections",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "ignatius-of-antioch"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "ignatius-of-antioch-epistle-to-the-smyrnaeans",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Christology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Epistle to the Smyrnaeans",
+    "status": "verification-pending",
+    "title": "Epistle to the Smyrnaeans",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "gregory-of-nazianzus"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "gregory-of-nazianzus-epistle-101-to-cledonius",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Christology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Epistle 101 to Cledonius",
+    "status": "verification-pending",
+    "title": "Epistle 101 to Cledonius",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "cyril-alexandria"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "cyril-alexandria-five-tomes-against-nestorius",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Christology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Five Tomes Against Nestorius",
+    "status": "verification-pending",
+    "title": "Five Tomes Against Nestorius",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "leo-i"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "leo-i-letter-28-tome-to-flavian",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Christology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Letter 28 (Tome to Flavian)",
+    "status": "verification-pending",
+    "title": "Letter 28 (Tome to Flavian)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "maximus-the-confessor"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "maximus-the-confessor-disputation-with-pyrrhus",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Christology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Disputation with Pyrrhus",
+    "status": "verification-pending",
+    "title": "Disputation with Pyrrhus",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "augustine"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "augustine-on-baptism-against-the-donatists",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Augustine On Baptism Against The Donatists",
+    "status": "verification-pending",
+    "title": "Augustine On Baptism Against The Donatists",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "didache-anonymous"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "didache",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Didache",
+    "status": "verification-pending",
+    "title": "Didache",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "gregory-the-great"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "gregory-the-great-pastoral-rule",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Gregory The Great Pastoral Rule",
+    "status": "verification-pending",
+    "title": "Gregory The Great Pastoral Rule",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-henry-newman"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "john-henry-newman-essay-on-development",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "John Henry Newman Essay On Development",
+    "status": "verification-pending",
+    "title": "John Henry Newman Essay On Development",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-owen"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "john-owen-true-nature-of-a-gospel-church",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "John Owen True Nature Of A Gospel Church",
+    "status": "verification-pending",
+    "title": "John Owen True Nature Of A Gospel Church",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-wycliffe"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "john-wycliffe-de-ecclesia",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "John Wycliffe De Ecclesia",
+    "status": "verification-pending",
+    "title": "John Wycliffe De Ecclesia",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "leo-i"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "leo-i-sermons",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Leo I Sermons",
+    "status": "verification-pending",
+    "title": "Leo I Sermons",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "martin-luther"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "martin-luther-babylonian-captivity-of-the-church",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Martin Luther Babylonian Captivity Of The Church",
+    "status": "verification-pending",
+    "title": "Martin Luther Babylonian Captivity Of The Church",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "robert-bellarmine"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "robert-bellarmine-controversies",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Robert Bellarmine Controversies",
+    "status": "verification-pending",
+    "title": "Robert Bellarmine Controversies",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "alexander-campbell"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1824,
+      "latest": 1824,
+      "note": "Debate held 1823."
+    },
+    "disputedAuthorship": false,
+    "edition": "Published debate record (1824)",
+    "editor": null,
+    "id": "campbell-maccalla-debate-1824",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology split timeline; edition/PD basis in timeline citation and primary-text record, pending registry verification.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "1824",
+    "shortTitle": "A Debate on Christian Baptism between W. L. Maccalla and Alexander Campbell",
+    "status": "verification-pending",
+    "title": "A Debate on Christian Baptism between W. L. Maccalla and Alexander Campbell",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "thomas-campbell"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1809,
+      "latest": 1809,
+      "note": null
+    },
+    "disputedAuthorship": false,
+    "edition": "First edition, Brown and Sample (1809)",
+    "editor": null,
+    "id": "declaration-and-address-1809",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology split timeline; edition/PD basis in timeline citation and primary-text record, pending registry verification.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "1809",
+    "shortTitle": "Declaration and Address of the Christian Association of Washington",
+    "status": "verification-pending",
+    "title": "Declaration and Address of the Christian Association of Washington",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 451,
+      "latest": 451,
+      "note": null
+    },
+    "disputedAuthorship": false,
+    "edition": "Percival, NPNF2 vol. 14 (1900)",
+    "editor": null,
+    "id": "definition-of-chalcedon-451",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology split timeline; edition/PD basis in timeline citation and primary-text record, pending registry verification.",
+    "originalLanguage": "Greek",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "1900 edition",
+    "shortTitle": "Definition of Faith of the Council of Chalcedon",
+    "status": "verification-pending",
+    "title": "Definition of Faith of the Council of Chalcedon",
+    "translator": "Henry R. Percival (ed.)",
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "michael-sattler"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1527,
+      "latest": 1527,
+      "note": "Sattler attributed chief drafter; corporate Brethren authorship."
+    },
+    "disputedAuthorship": false,
+    "edition": "McGlothlin, Baptist Confessions of Faith (1911), pp. 3-9, via Zwingli Latin",
+    "editor": null,
+    "id": "schleitheim-articles-1527",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology split timeline; edition/PD basis in timeline citation and primary-text record, pending registry verification.",
+    "originalLanguage": "German; Zwingli Latin version 1527",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "1911 translation",
+    "shortTitle": "Brotherly Union Concerning Seven Articles (Schleitheim Articles)",
+    "status": "verification-pending",
+    "title": "Brotherly Union Concerning Seven Articles (Schleitheim Articles)",
+    "translator": "W. J. McGlothlin",
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "severus-of-antioch"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 512,
+      "latest": 518,
+      "note": "Letters during/after patriarchate; I.5 dated 514-518."
+    },
+    "disputedAuthorship": false,
+    "edition": "Sixth Book, trans. E. W. Brooks (1903)",
+    "editor": null,
+    "id": "severus-of-antioch-select-letters",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology split timeline; edition/PD basis in timeline citation and primary-text record, pending registry verification.",
+    "originalLanguage": "Syriac version of Greek original",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "1903 translation",
+    "shortTitle": "Select Letters of Severus of Antioch",
+    "status": "verification-pending",
+    "title": "Select Letters of Severus of Antioch",
+    "translator": "E. W. Brooks",
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "william-j-seymour",
+      "clara-e-lum"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 1906,
+      "latest": 1908,
+      "note": "Free newspaper of Azusa Street Apostolic Faith Mission; unsigned mission teaching not solely Seymour."
+    },
+    "disputedAuthorship": false,
+    "edition": "Vol. I no. 1, September 1906",
+    "editor": null,
+    "id": "the-apostolic-faith-los-angeles-1906",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology split timeline; edition/PD basis in timeline citation and primary-text record, pending registry verification.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "1906-1908 newspaper",
+    "shortTitle": "The Apostolic Faith (Los Angeles)",
+    "status": "verification-pending",
+    "title": "The Apostolic Faith (Los Angeles)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "thomas-cranmer",
+      "matthew-parker"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 1562,
+      "latest": 1571,
+      "note": "Agreed 1562/63; English ratified 1571. Corporate formulary; authorIds are actors, not sole authors."
+    },
+    "disputedAuthorship": false,
+    "edition": "English edition 1571 in Schaff, Creeds of Christendom vol. 3 (1877)",
+    "editor": null,
+    "id": "thirty-nine-articles-1571",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology split timeline; edition/PD basis in timeline citation and primary-text record, pending registry verification.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "1571 formulary; 1877 edition",
+    "shortTitle": "Thirty-nine Articles of Religion",
+    "status": "verification-pending",
+    "title": "Thirty-nine Articles of Religion",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-wesley"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1784,
+      "latest": 1784,
+      "note": "Abridged from Thirty-nine Articles; 25th article added in America."
+    },
+    "disputedAuthorship": false,
+    "edition": "Schaff, from Doctrines and Discipline (1872)",
+    "editor": null,
+    "id": "wesley-articles-of-religion-1784",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology split timeline; edition/PD basis in timeline citation and primary-text record, pending registry verification.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "1784 abridgment",
+    "shortTitle": "Articles of Religion (Methodist, abridged 1784)",
+    "status": "verification-pending",
+    "title": "Articles of Religion (Methodist, abridged 1784)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-wesley"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1784,
+      "latest": 1784,
+      "note": "Bristol, 10 September 1784."
+    },
+    "disputedAuthorship": false,
+    "edition": "Telford, Letters vol. VII, pp. 237-239",
+    "editor": null,
+    "id": "wesley-letter-coke-asbury-1784",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology split timeline; edition/PD basis in timeline citation and primary-text record, pending registry verification.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "1784 letter",
+    "shortTitle": "Letter to Dr Coke, Mr Asbury, and Our Brethren in North America",
+    "status": "verification-pending",
+    "title": "Letter to Dr Coke, Mr Asbury, and Our Brethren in North America",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "athanasius"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "athanasius-letters-to-serapion",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Pneumatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Athanasius Letters to Serapion",
+    "status": "verification-pending",
+    "title": "Athanasius Letters to Serapion",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "didymus-the-blind"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "didymus-the-blind-on-the-holy-spirit",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Pneumatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Didymus the Blind On the Holy Spirit",
+    "status": "verification-pending",
+    "title": "Didymus the Blind On the Holy Spirit",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "photius-of-constantinople"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "photius-mystagogy-of-the-holy-spirit",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Pneumatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Photius Mystagogy of the Holy Spirit",
+    "status": "verification-pending",
+    "title": "Photius Mystagogy of the Holy Spirit",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "anselm-of-canterbury"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "anselm-of-canterbury-on-the-procession-of-the-holy-spirit",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Pneumatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Anselm On the Procession of the Holy Spirit",
+    "status": "verification-pending",
+    "title": "Anselm On the Procession of the Holy Spirit",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-owen"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "john-owen-pneumatologia",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Pneumatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "John Owen Pneumatologia",
+    "status": "verification-pending",
+    "title": "John Owen Pneumatologia",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "id": "gregory-of-nyssa-on-not-three-gods",
+    "authorIds": [
+      "gregory-of-nyssa"
+    ],
+    "title": "On 'Not Three Gods.' To Ablabius",
+    "shortTitle": "On Not Three Gods",
+    "edition": "Nicene and Post-Nicene Fathers, Second Series, vol. 5, ed. Philip Schaff and Henry Wace",
+    "editor": "Philip Schaff and Henry Wace",
+    "translator": "Henry Austin Wilson",
+    "originalLanguage": "Greek",
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": 390,
+      "latest": null,
+      "note": "Treatise usually assigned to 375; later date probably 390 preferred (Gregory presents himself as an old man; Quasten). Display 'c. AD 390'. See Dev 1 father-links packet dateNote."
+    },
+    "disputedAuthorship": null,
+    "publicationInfo": "New York: Christian Literature Publishing Co., 1893",
+    "locator": {
+      "printCitation": "Gregory of Nyssa, On 'Not Three Gods.' To Ablabius, trans. Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Second Series, vol. 5 (New York: Christian Literature Publishing Co., 1893), p. CCCXXXII.",
+      "url": "https://sacred-texts.com/book/nicene-and-post-nicene-fathers-ser-ii-vol-v/on-not-three-gods"
+    },
+    "publicDomainStatus": "public-domain",
+    "status": "verification-pending",
+    "verificationRecordIds": [],
+    "notes": "Stub added 2026-12-26 with Trinity fathers timeline entry gregory-of-nyssa-deut-6-4-001; work record was missing from shared/works.json (Dev 1 packet flag 3)."
+  },
+  {
+    "authorIds": [
+      "tertullian"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "tertullian-against-marcion",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Eschatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Tertullian Against Marcion",
+    "status": "verification-pending",
+    "title": "Tertullian Against Marcion",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "augustine"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "augustine-city-of-god",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Eschatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Augustine City of God",
+    "status": "verification-pending",
+    "title": "Augustine City of God",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "gregory-the-great"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "gregory-the-great-dialogues",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Eschatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Gregory the Great Dialogues",
+    "status": "verification-pending",
+    "title": "Gregory the Great Dialogues",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "joachim-of-fiore"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "joachim-of-fiore-expositio-in-apocalypsim",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Eschatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Joachim of Fiore Expositio in Apocalypsim",
+    "status": "verification-pending",
+    "title": "Joachim of Fiore Expositio in Apocalypsim",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "martin-luther"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "martin-luther-preface-to-revelation",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Eschatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Martin Luther Preface to Revelation",
+    "status": "verification-pending",
+    "title": "Martin Luther Preface to Revelation",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "jonathan-edwards"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "jonathan-edwards-history-of-the-work-of-redemption",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Eschatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Jonathan Edwards History of the Work of Redemption",
+    "status": "verification-pending",
+    "title": "Jonathan Edwards History of the Work of Redemption",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-nelson-darby"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "john-nelson-darby-rapture-of-the-saints-and-jewish-remnant",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Eschatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "John Nelson Darby The Rapture of the Saints and the Jewish Remnant",
+    "status": "verification-pending",
+    "title": "John Nelson Darby The Rapture of the Saints and the Jewish Remnant",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "geerhardus-vos"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "geerhardus-vos-pauline-eschatology",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Eschatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Geerhardus Vos The Pauline Eschatology",
+    "status": "verification-pending",
+    "title": "Geerhardus Vos The Pauline Eschatology",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "oscar-cullmann"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "oscar-cullmann-christ-and-time",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Eschatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Oscar Cullmann Christ and Time",
+    "status": "verification-pending",
+    "title": "Oscar Cullmann Christ and Time",
+    "translator": null,
+    "verificationRecordIds": []
+  }
+]

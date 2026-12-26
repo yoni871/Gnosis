@@ -1,0 +1,322 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, dating, and synoptic relations are not settled. The text itself is anonymous; church tradition originating with Papias of Hierapolis (c. 60–130) attributes the gospel to Matthew, an apostle and companion of Jesus, while most scholars in the Wikipedia *Gospel of Matthew* article view it as an anonymous composition, possibly incorporating a prior source from Matthew, with traditional authorship still defended. That article reports a last-quarter-first-century, c. 80–90 setting as the predominant view, other scholars arguing for the 40s–50s, most scholars holding Matthew used Mark and the Q source, and a growing number advocating the Farrer hypothesis or Matthean Posteriority instead, with Luke's use of Matthew also increasingly argued. No author, calendar date, or direction of dependence is asserted; the date remains unknown. Barnes instead defends Matthew the publican as author, writing before Jerusalem's destruction, about 63 on Epiphanius's report, while Plumptre, in Ellicott's Commentary, likewise treats Matthean authorship as probable, reports Papias on oracles or sayings without proving identity with the extant Greek gospel, and notes the tradition of a Hebrew or Aramaic original of which none survives.",
+      "evidence": "King James text; positions from the Wikipedia article, Barnes, and Plumptre in Ellicott's Commentary.",
+      "id": "clm-matthew-09-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Herod the tetrarch hears Jesus' fame and says, \"This is John the Baptist; he is risen from the dead; and therefore mighty works do shew forth themselves in him.\" The identification is Herod's presented inference, not the narrator's assertion.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-09-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "John had been bound and imprisoned for Herodias' sake, having said, \"It is not lawful for thee to have her\"; Herod would have put him to death but feared the multitude, who counted John as a prophet. Barnes, Plumptre, and Henry agree the tetrarch is Antipas, son of Herod the Great, ruling Galilee and Perea, and that Herodias had first been married to his half-brother Philip, making the union unlawful in their reading; Plumptre notes this Philip is not Philip the tetrarch, and Josephus is cited by the commentators for imprisonment at Machaerus and political fear alongside the rebuke.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-09-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "At Herod's birthday the daughter of Herodias dances and pleases Herod; bound by his oath before his guests, and prompted by her mother, she asks for John Baptist's head in a charger, and the sorry king commands it given. The commentators name the daughter Salome from Josephus, call the oath foolish, and treat fear of the guests and loss of honour as decisive in the king's compliance.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-09-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "John is beheaded in prison, his head brought in a charger to the damsel and then to her mother; John's disciples bury the body and tell Jesus.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-09-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jesus withdraws by ship to a desert place apart, crowds follow on foot from the cities, and moved with compassion he heals their sick.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-09-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "At evening the disciples urge sending the multitude to buy victuals; Jesus answers, \"They need not depart; give ye them to eat,\" against their \"five loaves, and two fishes,\" and says, \"Bring them hither to me.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-09-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus blesses, breaks, and gives the loaves through the disciples; all eat and are filled, twelve baskets of fragments remain, and those eating are about five thousand men, beside women and children. Barnes, Plumptre, and Henry all affirm a creative miracle rather than shared hidden stores, a rationalisation Plumptre expressly rejects; they note barley loaves as poor food in John's lad detail, the companies seated, and twelve hand-baskets of fragments gathered in thrift.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-09-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jesus constrains the disciples to cross before him, dismisses the multitudes, prays alone on a mountain into evening, while the ship is tossed in the midst of the sea by a contrary wind. The commentators link the dismissal of the crowds to the king-making impulse John records, and place the prayer on the mountain apart before the night crossing.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-09-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] In the fourth watch Jesus comes walking on the sea; the disciples cry, \"It is a spirit,\" and he answers, \"Be of good cheer; it is I; be not afraid.\" How the presented walking is to be understood historically is not settled by the accounts and commentaries cited here, which present the scene without adjudicating explanations of it. Barnes, Plumptre, and Henry affirm the walking as supernatural, Plumptre framing the choice as accepting the supernatural or treating the scene as legend and citing John's twenty-five to thirty furlongs against minimising explanations; the fourth watch is placed between three and six in the morning. Their affirmation is attributed evidence, not settlement here.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-09-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Peter asks to come on the water, walks toward Jesus, fears at the boisterous wind, begins to sink, cries, \"Lord, save me,\" and is caught with the rebuke, \"O thou of little faith, wherefore didst thou doubt?\" Plumptre notes Peter's walking is Matthew's alone among the accounts, eagerness and weak faith together; Barnes and Henry likewise read the sinking as doubt rebuked and the hand as rescue.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-09-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "When Jesus and Peter enter the ship the wind ceases, and those in the ship worship, saying, \"Of a truth thou art the Son of God.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-09-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "At Gennesaret the diseased are brought from the country round about and besought to touch the hem of his garment; as many as touch are made perfectly whole. The commentators place Gennesaret on the western shore and read the hem touched as the garment's fringe.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-09-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "Scribes and Pharisees from Jerusalem ask why the disciples transgress the tradition of the elders by eating bread with unwashed hands.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-09-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus answers that tradition transgresses God's commandment: \"Honour thy father and mother\" is set aside when a gift formula frees a person from honouring father or mother, making the commandment of none effect. The precise scope and practice behind the gift saying are debated; the presented charge against the tradition is clear. Barnes, Plumptre, and Henry identify the gift practice as Corban: a dedication formula by which support owed to parents was evaded, Plumptre calling it casuistry in which use of the property could be retained, Barnes stressing dedication prized above parental support, and Henry noting gain to priests and temple; the exact scope remains as debated above.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-09-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The Isaiah citation is presented as prophecy of the questioners: \"This people draweth nigh unto me with their mouth, and honoureth me with their lips; but their heart is far from me,\" and worship is vain when commandments of men are taught as doctrines. The citation's wording relation to Isaiah 29:13 and its original referent are not settled here; Matthew's application to his opponents is presented as it stands. Barnes and Henry read Isaiah as speaking of his own generation, his words applied to these opponents, while Plumptre notes the citation follows the Greek version substantially; none of this settles Isaiah's own referent here.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-09-016"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The multitude is told, \"Hear, and understand: Not that which goeth into the mouth defileth a man; but that which cometh out of the mouth, this defileth a man.\" Plumptre reads the saying as cutting at the root of the purity system and ultimately sweeping ceremonial purity away, while Henry holds the meat distinction was not yet repealed at this point, pointing to Acts 10; Barnes likewise locates defilement in the heart rather than in food or hands.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-09-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The Pharisees are offended; every plant not planted by the heavenly Father shall be rooted up, and blind leaders of the blind fall together into the ditch.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-09-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "Peter asks for the parable declared; food passes to belly and draught, while things from the heart — evil thoughts, murders, adulteries, fornications, thefts, false witness, blasphemies — defile, but eating with unwashen hands does not.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-09-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] In the coasts of Tyre and Sidon a woman of Canaan cries, \"Have mercy on me, O Lord, thou son of David\"; after silence and the disciples' urging, Jesus says, \"I am not sent but unto the lost sheep of the house of Israel.\" How this restriction stands beside the wider mission presented elsewhere in Matthew is debated and not settled here. Barnes and Henry read the silence and restriction as testing and manifesting the woman's faith, ministry to Israel first and Gentiles after; Plumptre instead prefers real prevailing prayer and a change of purpose over simulated harshness, holding the silence in tension between tenderness and limitation. The woman is read by all three as a Greek, Syro-Phoenician Gentile.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-09-020"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The woman worships, answers the children's bread and dogs saying with crumbs from the masters' table, and hears, \"O woman, great is thy faith: be it unto thee even as thou wilt\"; her daughter is made whole from that hour. Plumptre reads the dogs as diminutive house pets, priority rather than scorn, and Barnes and Henry likewise make crumbs and great faith the turning point.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-09-021"
+    },
+    {
+      "assessment": "established",
+      "claim": "By the sea of Galilee on a mountain, lame, blind, dumb, maimed, and many others are healed, the multitude wonders, and glorifies the God of Israel.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-09-022"
+    },
+    {
+      "assessment": "established",
+      "claim": "After three days with nothing to eat, Jesus has compassion lest the multitude faint; the disciples ask whence bread in the wilderness, and report seven loaves and a few little fishes.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-09-023"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The seven loaves and fishes are given thanks for, broken, and distributed; all eat and are filled, seven baskets remain, four thousand men beside women and children eat, and Jesus comes to Magdala. Plumptre, Barnes, and Henry treat this as a second, distinct feeding: numbers and baskets differ, the larger hamper here against the hand-basket before, and the later recall of both feedings recognises two; Magdala is placed by the commentators on the western shore.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-09-024"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Pharisees and Sadducees together seek a sign from heaven; red-sky weather reading is contrasted with discerning the signs of the times, and no sign is given but the sign of the prophet Jonas. What that sign denotes beyond the Jonah association is debated and not settled. The commentators note a sign from heaven demanded despite signs on earth, and Plumptre records the weather words as omitted in some of the best manuscripts while doubting interpolation; the sign of Jonas is left as presented.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-09-025"
+    },
+    {
+      "assessment": "established",
+      "claim": "The disciples forget bread and reason that the leaven warning concerns having taken none; Jesus rebukes their little faith and reasoning.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-09-026"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The five loaves of the five thousand and seven loaves of the four thousand, with their baskets, are recalled until the disciples understand the leaven is the doctrine of the Pharisees and Sadducees, not bread. Barnes, Plumptre, and Henry read leaven as doctrine: Pharisaic hypocrisy with Sadducean and Herodian worldliness, Plumptre judging Mark's leaven of Herod probably the spoken form and Herodians Galilean Sadducees; the differing second term remains debated, not harmonised.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-09-027"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Reception is traditional and dated: attribution to Matthew was very early, the gospel was highly popular in the early church, early patristic scholars regarded Matthew as the earliest gospel and placed it first in the canon, and the early church mostly quoted from Matthew. This reception does not settle authorship, dating, or synoptic dependence. Barnes likewise reports the book placed first in all copies, probably because published first; Plumptre stresses its Jewish-facing features beside a universal, Gentile horizon. Reception still settles nothing above.",
+      "evidence": "Positions from the Wikipedia article, Barnes, and Plumptre in Ellicott's Commentary.",
+      "id": "clm-matthew-09-028"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "The exact identification of the desert place of the first feeding and of Magdala is not established; the presented place names are carried as they stand. Commentators propose the desert place toward Bethsaida-Julias on the north-eastern shore and Magdala or Magadan at Mejdel or Migdol on the western shore, but these identifications are attributed proposals, not established here.",
+      "evidence": "King James text; positions from Barnes, Plumptre in Ellicott's Commentary, and Henry.",
+      "id": "clm-matthew-09-029"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 14,
+      "id": "conn-matthew-09-001",
+      "note": "Mark 6:14 reads, \"king Herod heard of him\" and says John was risen from the dead. It stands beside Herod's inference in Matthew 14:1–2 without settling dependence between the accounts.",
+      "startChapter": 6,
+      "startVerse": 14,
+      "type": "background"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 9,
+      "id": "conn-matthew-09-002",
+      "note": "John 6:9 reads, \"There is a lad here, which hath five barley loaves, and two small fishes\". It parallels the five loaves and two fishes of Matthew 14:17; Matthew does not name a lad or barley, and dependence is not settled.",
+      "startChapter": 6,
+      "startVerse": 9,
+      "type": "background"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 43,
+      "id": "conn-matthew-09-003",
+      "note": "2 Kings 4:43 reads, \"What, should I set this before an hundred men?\" before eating and leaving thereof. The scarcity-and-surplus pattern stands beside both feedings; it is not quoted in Matthew 14–15.",
+      "startChapter": 4,
+      "startVerse": 43,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 20,
+      "endVerse": 12,
+      "id": "conn-matthew-09-004",
+      "note": "Exodus 20:12 reads, \"Honour thy father and thy mother\". It is the commandment Jesus cites against the tradition in Matthew 15:4; the gift practice's exact scope remains debated.",
+      "startChapter": 20,
+      "startVerse": 12,
+      "type": "background"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 29,
+      "endVerse": 13,
+      "id": "conn-matthew-09-005",
+      "note": "Isaiah 29:13 reads, \"this people draw near me with their mouth, and with their lips do honour me\". Matthew 15:8–9 applies closely related wording to his opponents; wording relation and original referent are debated, not settled.",
+      "startChapter": 29,
+      "startVerse": 13,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 28,
+      "id": "conn-matthew-09-006",
+      "note": "Mark 7:28 reads, \"the dogs under the table eat of the children's crumbs\". It parallels the Canaanite woman's answer in Matthew 15:27 without settling dependence or the woman's presented identity.",
+      "startChapter": 7,
+      "startVerse": 28,
+      "type": "background"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "debated",
+      "endChapter": 8,
+      "endVerse": 15,
+      "id": "conn-matthew-09-007",
+      "note": "Mark 8:15 reads, \"beware of the leaven of the Pharisees, and of the leaven of Herod\". Matthew 16:6, 12 names Pharisees and Sadducees and explains leaven as doctrine; the differing second term is debated, not harmonised.",
+      "startChapter": 8,
+      "startVerse": 15,
+      "type": "background"
+    },
+    {
+      "book": "Jonah",
+      "bookId": "jonah",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 17,
+      "id": "conn-matthew-09-008",
+      "note": "Jonah 1:17 reads, \"Jonah was in the belly of the fish three days and three nights\". It stands behind the sign of Jonas in Matthew 16:4; what the sign denotes in Matthew is debated.",
+      "startChapter": 1,
+      "startVerse": 17,
+      "type": "prophetic-reference"
+    }
+  ],
+  "date": {
+    "label": "Undated Matthew 14:1–16:12",
+    "note": "The text is anonymous, with traditional attribution to Matthew the apostle carried as reception; dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "matthew",
+  "fullRange": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 16,
+    "endVerse": 12,
+    "startChapter": 14,
+    "startVerse": 1
+  },
+  "id": "category-matthew-five-loaves-and-two-fishes",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 15,
+    "endVerse": 39,
+    "startChapter": 14,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "Category MT09 (narrativeOrder 310) built from dossier 09_five-loaves-and-two-fishes.md. 29 claims (12 established / 9 probable / 6 debated / 1 unknown / 1 traditional), 8 connection objects from 8 rows under exact-target splitting (5 probable, 3 debated preserved), coverage Matthew 14:1-16:12 (87 verses). primaryScripture Matthew 14:1-15:39 is the representative span, not the category scope; fullRange 14:1-16:12. Sources 5, appendix-cited only, in first-citation order. The other-book King James key (13 appendix sites) stripped with no registry citation, strip-only, prose already naming Mark, 2 Kings, John, Exodus, Isaiah, and Jonah at every site. Authorship, dating, and synoptic relations, the walking on the sea, the gift formula and honouring father or mother, the Isaiah citation's wording and referent, the Canaanite woman and restriction to Israel, and the sign of Jonas preserved debated, never settled; desert place and Magdala identification held unknown, first placement and Matthew's name traditional. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-matthew",
+    "source-barnes-notes-matthew",
+    "source-ellicott-commentary-matthew",
+    "source-henry-commentary-matthew",
+    "source-wikipedia-gospel-of-matthew"
+  ],
+  "status": "published",
+  "title": "Five Loaves and Two Fishes",
+  "topics": []
+}

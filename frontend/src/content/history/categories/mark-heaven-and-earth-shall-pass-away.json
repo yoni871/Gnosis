@@ -1,0 +1,322 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, and synoptic relations are unsettled, and this range carries the dating argument. The text names no author here. Wikipedia's *Gospel of Mark* article reports traditional attribution to Mark the Evangelist, Papias tradition that John Mark recorded Peter's preaching as interpreter, the author unnamed as in ancient biography, scholars divided between John Mark, another Mark, and no Mark, dating around 70 CE usually through the eschatological discourse in chapter 13 pointing to the First Jewish–Roman War and the Second Temple's destruction, most in the buildup, a plurality shortly afterwards, a growing early-to-mid-70s consensus, Rome most often posited for Gentiles and Syria increasingly favoured, and Markan priority held by most since the nineteenth century; the same article reports eschatology read as conditional on repentance, as largely temple-destruction and transfiguration language with return undisclosed, or as gospel-writer invention, and some scholars arguing the historical Jesus predicted the temple's destruction. Henry by contrast reads prediction fulfilled within forty years and a second coming after; Barnes defers the discourse to Matthew 24. Neither side is settled and no date is assigned.",
+      "evidence": "Stored text for the range; positions paraphrased from Wikipedia, Barnes, and Henry as read.",
+      "id": "clm-mark-08-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "A vineyard planted, hedged, winefat dug, tower built, let to husbandmen, owner to a far country; servants at the season beaten empty, stoned and head-wounded shamefully handled, killed, many others beaten and killed: \"A certain man planted a vineyard, and set an hedge about it, and digged a place for the winefat, and built a tower, and let it out to husbandmen, and went into a far country.\" Ellicott probably reads one servant, another, another, many others as Mark's vivid presentation against Matthew's two groups, winefat simply vine vat, and cast-stones participle wanting in best manuscripts as a marginal explanation; Henry reads tenants enjoying visible-church privileges, rent expected at the season, prophets beaten, wounded, killed in rising pitch.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Ellicott and Henry as read.",
+      "id": "clm-mark-08-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Last the wellbeloved son is sent, they will reverence my son; husbandmen kill the heir for the inheritance, cast him out; the lord will destroy the husbandmen and give the vineyard to others: \"Having yet therefore one son, his wellbeloved, he sent him also last unto them, saying, They will reverence my son.\" \"What shall therefore the lord of the vineyard do? he will come and destroy the husbandmen, and will give the vineyard unto others.\" Allegorical identification is unsettled in the readings: Henry reads prophets abused then Christ, inheritance engrossed as church power, destruction fulfilled when Jerusalem was laid waste and vineyard given to Gentiles; Ellicott notes wellbeloved added to Matthew's briefer son, and destroy-words spoken by bystanders in Matthew but part of the parable here, perhaps taken up and repeated; Barnes defers the parable to his Matthew notes. Who husbandmen, son, and others denote beyond the parable is not settled here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-08-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Stone rejected become head of the corner, the Lord's doing, marvellous; hearers seek to lay hold, fear the people, know the parable against them, leave: \"The stone which the builders rejected is become the head of the corner:\" \"And they sought to lay hold on him, but feared the people: for they knew that he had spoken the parable against them: and they left him, and went their way.\" Ellicott probably reads this was from the Lord, feminine pronoun agreeing with head of corner, and they as chief priests, scribes, and elders from 11:27; Henry reads exaltation unobstructed by opposition, conviction hardening into attempted seizure restrained only by awe of the people.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Ellicott and Henry as read.",
+      "id": "clm-mark-08-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Pharisees and Herodians are sent to catch him in words, flatter truth and disregard of persons, ask tribute to Caesar; hypocrisy known, a penny's image and superscription Caesar's, render Caesar's to Caesar and God's to God, they marvel: \"Is it lawful to give tribute to Caesar, or not?\" \"Render to Caesar the things that are Caesar's, and to God the things that are God's. And they marvelled at him.\" Scope is unsettled: Henry reads contrary parties concurring, Pharisees for liberty and Herodians for Roman power, coin circulation conceding Caesar's claim for public charges as constitution judges, conscience not Caesar's, hearts due to God as rent to landlord; Ellicott reads coalition more definite than Matthew's council, catch as entrap, hypocrisy the specific word, superscription better inscription; Barnes defers to his Matthew notes. No general theory of state and church is asserted from the saying here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-08-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Sadducees, who say there is no resurrection, pose Moses' rule and seven brethren successively married to one childless wife, woman last dead, whose wife in the resurrection: \"Then come unto him the Sadducees, which say there is no resurrection; and they asked him, saying,\" \"In the resurrection therefore, when they shall rise, whose wife shall she be of them? for the seven had her to wife.\" Henry probably reads a designed ridicule of levirate law and resurrection alike, assuming a future state must replicate this one; Ellicott defers the narrative to Matthew notes, marking no Markan peculiarity here. The case is claimed as posed, not as an event.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Ellicott and Henry as read.",
+      "id": "clm-mark-08-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Ye err, not knowing scriptures nor God's power; risen neither marry nor are given in marriage, as angels; at the bush, God of Abraham, Isaac, and Jacob, not of the dead but of the living, ye greatly err: \"For when they shall rise from the dead, they neither marry, nor are given in marriage; but are as the angels which are in heaven.\" \"He is not the God of the dead, but the God of the living: ye therefore do greatly err.\" What the argument proves is unsettled in the readings: Barnes takes as-angels for relations only, marriage not existing, without affirming no recollection or recognition, and bush as quoting Exodus by subject before chapters existed; Ellicott takes at-the-bush as section heading common to Mark and Luke; Henry builds soul existing separate and body therefore to rise, relation continued absurd if Abraham annihilated. Resurrection as presented is not converted into a settled anthropology here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-08-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "A scribe perceiving he answered well asks the first commandment; Hear, O Israel, one Lord, love God with all heart, soul, mind, strength, second love neighbour as thyself, none greater: \"The first of all the commandments is, Hear, O Israel; The Lord our God is one Lord:\" \"Thou shalt love thy neighbour as thyself. There is none other commandment greater than these.\" Ellicott probably reads first of all against Matthew's great, Shema opening fuller in Mark as popular faith-expression, and better manuscripts omitting like in the second; Barnes takes Hear as attention-call, one Yahweh against many gods, love excluding supreme love of another; Henry reads first in weight not order, one Lord requiring whole heart without rival.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-08-008"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The scribe assents, one God, love with all understanding more than whole burnt offerings and sacrifices; answered discreetly, not far from the kingdom; no man after dares ask: \"And to love him with all the heart, and with all the understanding, and with all the soul, and with all the strength, and to love his neighbour as himself, is more than all whole burnt offerings and sacrifices.\" \"Thou art not far from the kingdom of God.\" Ellicott probably reads assent peculiar to Mark, words echoing 12:14 in sincerity not sneer, Master as Rabbi recognizing his order, some scribes distinguishing law's essence from accidents; Barnes notes the answer absent in Matthew, discreetly as wisely, understanding preparing for Christianity; Henry reads hope for one using light well, what became of him untold.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-08-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Teaching in the temple, how say scribes Christ is David's son, David by the Holy Ghost calling him Lord, sit on my right hand till enemies footstool, whence is he his son; common people hear gladly: \"For David himself said by the Holy Ghost, The LORD said to my Lord, Sit thou on my right hand, till I make thine enemies thy footstool.\" \"David therefore himself calleth him Lord; and whence is he then his son?\" Authorship and inference are unsettled: Henry reads scribes right on descent and throne, defective on Son of God and David's Lord, truth held partially; Ellicott notes temple locality Mark's alone, by-the-Holy-Ghost more emphatic than Matthew's quotation or Luke's in-spirit, common people better great body, multitude stressed; Barnes takes glad hearing as success chiefly among poorer people. Psalm authorship and Christological conclusion are not settled from the question here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-08-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Beware scribes loving long clothing, salutations, chief seats, uppermost rooms, devouring widows' houses, long prayers for pretence, greater damnation: \"Which devour widows' houses, and for a pretence make long prayers: these shall receive greater damnation.\" Barnes probably reads long robes as consequence-signs, devouring as families or support consumed under pretence of counselling on law and estates; Ellicott reads in-his-teaching, brief report as Luke's, devouring feasting on widows after seeking feast places, charge absent here in Matthew and omitted there in better manuscripts; Henry reads affecting greatness, goodness, advancement, and enrichment under piety's mask.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-08-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Over against the treasury rich cast in much, a poor widow two mites making a farthing; she cast in more than all, of want all her living against abundance: \"That this poor widow hath cast more in, than all they which have cast into the treasury:\" \"For all they did cast in of their abundance; but she of her want did cast in all that she had, even all her living.\" Praise or lament is unsettled in the readings: Barnes takes mite as smallest brass coin, farthing about a third of a cent, abundance as superfluous store without self-denial, widow trusting God, love measured by means not amount; Ellicott places her against widows'-house devourers, treasury vessels trumpet-shaped, farthing a Latin quadrans word, superfluity against deficiency, disciples taught non-quantitative judgment; Henry commends her against ready censure, charity beyond power, public funds encouraged despite mismanagement. Whether the scene endorses the treasury that took her living is not settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-08-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Going out, one disciple admires stones and buildings; not one stone upon another; on Olivet over against the temple Peter, James, John, and Andrew ask privately when and what sign: \"Master, see what manner of stones and what buildings are here!\" \"there shall not be left one stone upon another, that shall not be thrown down.\" \"Tell us, when shall these things be? and what shall be the sign when all these things shall be fulfilled?\" Ellicott probably reads very words given, Herod's sculptured marble stones and votive buildings, Galilean admiration measuring quantity after the widow lesson, four named by Mark alone with Andrew last, vaguer question for Gentile readers; Barnes reports Josephus' prodigious white-marble blocks and Olivet east with temple view; Henry reads disciples idolizing great sacred things, pomp valued little without purity.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-08-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Take heed lest any deceive, many in my name saying I am Christ; wars and rumours, be not troubled, end not yet; nation against nation, earthquakes, famines, beginnings of sorrows: \"For many shall come in my name, saying, I am Christ; and shall deceive many.\" \"these are the beginnings of sorrows.\" Referent and timing are unsettled: Ellicott reads I-am-Christ literally I am He, discourse variation with substantial accuracy, probably unwritten till foretold events neared horizon; Henry reads false Christs after rejection, wars appointed to punish, end not yet with intermediate counsels, beginnings not worst; Wikipedia's article reports the discourse usually dating the Gospel through the war, prediction and retrospect both argued. No event is pinned to a verse here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Ellicott, and Henry as read.",
+      "id": "clm-mark-08-014"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Take heed to yourselves, delivered to councils, beaten in synagogues, before rulers and kings for testimony, gospel first among all nations, no premeditated speech, Holy Ghost speaks, brother betrays brother, children rise against parents, hated for my name's sake, enduring saved: \"And the gospel must first be published among all nations.\" \"but he that shall endure unto the end, the same shall be saved.\" Barnes probably reads councils as higher Jewish courts including Sanhedrin, no premeditation as God furnishing reply, defences in Acts as Spirit's words, betrayal from hatred of gospel; Ellicott marks take-heed repetition peculiar, sufferings found in Luke and Matthew 10 not Matthew's discourse, Holy Ghost definite as at 12:36; Henry reads testimony to or against judges, gospel prospering through opposition, salvation as everlasting blessedness.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-08-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Abomination of desolation, spoken of by Daniel, standing where it ought not, reader understand, flee Judaea to mountains, housetop not down, field not back, woe to pregnant and nursing, pray not winter: \"But when ye shall see the abomination of desolation, spoken of by Daniel the prophet, standing where it ought not, (let him that readeth understand,) then let them that be in Judaea flee to the mountains:\" Identity is unsettled: Henry reads Roman armies investing Jerusalem, abominated and desolating, Daniel 9:27 sacrifice ceasing, flight the only safety, winter roads impassable; Ellicott reads standing-where-it-ought-not as enigmatic substitute for Matthew's holy place, likelier the phrase actually used, spoken-of-by-Daniel omitted in many best manuscripts, Sabbath clause omitted for Gentile readers; Wikipedia's article reports the discourse pointing to war and temple destruction, before or after both argued. Armies, statue, desecration, and future referent are not settled, and Luke's armies wording is not imported as Mark's meaning.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Ellicott, and Henry as read.",
+      "id": "clm-mark-08-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Affliction unmatched from creation, days shortened for the elect lest no flesh be saved, lo here or there Christ not believed, false Christs and prophets with signs and wonders to seduce if possible the elect, take heed, foretold all: \"For in those days shall be affliction, such as was not from the beginning of the creation which God created unto this time, neither shall be.\" \"For false Christs and false prophets shall rise, and shall shew signs and wonders, to seduce, if it were possible, even the elect.\" Scale and seduction are unsettled: Henry reads destruction exceeding the Chaldean, universal slaughter threatened, days shortened for a remnant, elect finally unseducible yet cautioned; Ellicott notes fuller creation phrase against Matthew's beginning of world and take-heed repetition peculiar to Mark. Hyperbole, history, and future tribulation are not separated here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Ellicott and Henry as read.",
+      "id": "clm-mark-08-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] After tribulation sun darkened, moon no light, stars fall, powers shaken, Son of man coming in clouds with great power and glory, angels gathering elect from four winds: \"And then shall they see the Son of man coming in the clouds with great power and glory.\" \"And then shall he send his angels, and shall gather together his elect from the four winds, from the uttermost part of the earth to the uttermost part of heaven.\" Horizon is unsettled: Henry reads second coming to judge after, not coincident with, Jerusalem's destruction, final dissolution, every eye seeing, elect fetched world-wide; Ellicott notes simpler seeing against Matthew's sign of the Son of man and absent trumpet; Wikipedia's article reports Son of Man rooted in Daniel's clouds, dominion, and glory, eschatology read as temple language, delayed parousia, or invention. Literal cosmic, symbolic-political, and double-horizon readings remain open.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Ellicott, and Henry as read.",
+      "id": "clm-mark-08-018"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Fig tree tender leaves, summer near, these things nigh at doors, this generation shall not pass till all done, heaven and earth pass, words not pass: \"Verily I say unto you, that this generation shall not pass, till all these things be done.\" \"Heaven and earth shall pass away: but my words shall not pass away.\" Generation and all-these-things are unsettled: Henry restricts them to Jerusalem's ruin shortly coming, generation now rising not worn off, decree determined, words punctually accomplished; Ellicott notes summer-near wording variants in best manuscripts, probably scribal error from a common document; Wikipedia's article reports conditional eschatology, failed return revised, delay consistent with contingent prophecy, and return for undisclosed future all argued. Contemporary generation, race, future generation, and temple-only scope are not settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Ellicott, and Henry as read.",
+      "id": "clm-mark-08-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Of that day and hour none knows, angels no, neither the Son, but the Father: \"But of that day and that hour knoweth no man, no, not the angels which are in heaven, neither the Son, but the Father.\" Explanation is unsettled: Barnes reports serious difficulty, Ambrose missing in some Greek manuscripts but now in all and genuine, make-known rendering proposed, and human nature finite and growing in knowledge; Ellicott calls neither-the-Son a remarkable addition to Matthew, self-imposed limitation and derived finite knowledge, rejecting make-known evasion since knoweth must mean the same in every clause; Henry reports Agnoetae and orthodox fathers on human ignorance, prudential-economy evasion, Tillotson on wisdom communicated as pleased, Lightfoot on Messiah as Father's servant knowing nothing of himself. Text, limitation, and economy remain debated.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-08-020"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Take heed, watch and pray, time unknown; far-journey master leaving house, authority, work, porter to watch; even, midnight, cockcrowing, morning; lest sleeping; to all, Watch: \"Take ye heed, watch and pray: for ye know not when the time is.\" \"And what I say unto you I say unto all, Watch.\" Ellicott probably reads divergent conclusions from a common document ending, Noah omission for Gentiles, porter uniquely as Peter with kingdom keys remembering, four watches from nine to six, watch echoed in Gregory and Vigilius names; Barnes reads house as family-church, porter doorkeeper, four night divisions, watch for death and judgment; Henry reads servants in offices, coming as master to account, sleeping as secure ease.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-08-021"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 118,
+      "endVerse": 22,
+      "id": "conn-mark-08-001",
+      "note": "Targets Psalms 118:22 (\"The stone which the builders refused is become the head stone of the corner.\"). Stone refused, head stone, beside Mark 12:10. Limits: wording claimed as presented in Mark; the psalm's original referent is not settled by the parable's close.",
+      "startChapter": 118,
+      "startVerse": 22,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 5,
+      "id": "conn-mark-08-002",
+      "note": "Targets Deuteronomy 25:5 (\"If brethren dwell together, and one of them die, and have no child, the wife of the dead shall not marry without unto a stranger: her husband's brother shall go in unto her, and take her to him to wife, and perform the duty of an husband's brother unto her.\"). Brother takes childless widow, beside Mark 12:19. Limits: background for the rule posed only; the seven-brother case is hypothetical and no practice history is imported.",
+      "startChapter": 25,
+      "startVerse": 5,
+      "type": "background"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "debated",
+      "endChapter": 3,
+      "endVerse": 6,
+      "id": "conn-mark-08-003",
+      "note": "Targets Exodus 3:6 (\"Moreover he said, I am the God of thy father, the God of Abraham, the God of Isaac, and the God of Jacob. And Moses hid his face; for he was afraid to look upon God.\"). God of the patriarchs at the bush, beside Mark 12:26. Limits: the quoted identification only; what it proves about resurrection remains debated and is not settled here.",
+      "startChapter": 3,
+      "startVerse": 6,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 4,
+      "id": "conn-mark-08-004",
+      "note": "Targets Deuteronomy 6:4 (\"Hear, O Israel: The LORD our God is one LORD:\"). Shema opening, beside Mark 12:29. Limits: wording claimed as presented; Mark's fuller quotation against parallels is recorded without settling dependence.",
+      "startChapter": 6,
+      "startVerse": 4,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 5,
+      "id": "conn-mark-08-005",
+      "note": "Targets Deuteronomy 6:5 (\"And thou shalt love the LORD thy God with all thine heart, and with all thy soul, and with all thy might.\"). Love with all, beside Mark 12:30 adding mind. Limits: the commandment's wording only; mind's addition is recorded, not explained away.",
+      "startChapter": 6,
+      "startVerse": 5,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 19,
+      "endVerse": 18,
+      "id": "conn-mark-08-006",
+      "note": "Targets Leviticus 19:18 (\"Thou shalt not avenge, nor bear any grudge against the children of thy people, but thou shalt love thy neighbour as thyself: I am the LORD.\"). Love neighbour as thyself, beside Mark 12:31. Limits: the clause only; vengeance, grudge, and children-of-thy-people scope are not imported into the second commandment.",
+      "startChapter": 19,
+      "startVerse": 18,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 110,
+      "endVerse": 1,
+      "id": "conn-mark-08-007",
+      "note": "Targets Psalms 110:1 (\"The LORD said unto my Lord, Sit thou at my right hand, until I make thine enemies thy footstool.\"). My Lord at right hand, beside Mark 12:36. Limits: quotation claimed as presented; Davidic authorship and the son-and-Lord inference remain debated.",
+      "startChapter": 110,
+      "startVerse": 1,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "debated",
+      "endChapter": 9,
+      "endVerse": 27,
+      "id": "conn-mark-08-008",
+      "note": "Targets Daniel 9:27 (\"And he shall confirm the covenant with many for one week: and in the midst of the week he shall cause the sacrifice and the oblation to cease, and for the overspreading of abominations he shall make it desolate, even until the consummation, and that determined shall be poured upon the desolate.\"). Abominations make desolate, beside Mark 13:14. Limits: thematic wording only; covenant, week, and Daniel's original referent are not settled by Mark's reader-understand aside.",
+      "startChapter": 9,
+      "startVerse": 27,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 24,
+      "endVerse": 15,
+      "id": "conn-mark-08-009",
+      "note": "Targets Matthew 24:15 (\"When ye therefore shall see the abomination of desolation, spoken of by Daniel the prophet, stand in the holy place, (whoso readeth, let him understand:)\"). Holy place, beside Mark 13:14 standing where it ought not. Limits: parallel recorded without harmonizing; which phrasing is earlier and what either denotes remain debated.",
+      "startChapter": 24,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 21,
+      "endVerse": 20,
+      "id": "conn-mark-08-010",
+      "note": "Targets Luke 21:20 (\"And when ye shall see Jerusalem compassed with armies, then know that the desolation thereof is nigh.\"). Jerusalem compassed with armies, beside Mark 13:14. Limits: parallel desolation sign only; armies are Luke's wording and are not imported as Mark's meaning.",
+      "startChapter": 21,
+      "startVerse": 20,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "debated",
+      "endChapter": 7,
+      "endVerse": 13,
+      "id": "conn-mark-08-011",
+      "note": "Targets Daniel 7:13 (\"I saw in the night visions, and, behold, one like the Son of man came with the clouds of heaven, and came to the Ancient of days, and they brought him near before him.\"). Son of man with clouds, beside Mark 13:26. Limits: cloud-coming wording only; direction, referent, and literal or symbolic horizon remain debated.",
+      "startChapter": 7,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 24,
+      "endVerse": 36,
+      "id": "conn-mark-08-012",
+      "note": "Targets Matthew 24:36 (\"But of that day and hour knoweth no man, no, not the angels of heaven, but my Father only.\"). Day and hour unknown, beside Mark 13:32 neither the Son. Limits: parallel recorded without harmonizing; Mark's addition and its explanation remain debated.",
+      "startChapter": 24,
+      "startVerse": 36,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Mark 12:1–13:37",
+    "note": "The text is anonymous, with traditional attribution to Mark the Evangelist, companion and interpreter of Peter in the Papias tradition, carried as reception; dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "mark",
+  "fullRange": {
+    "book": "Mark",
+    "bookId": "mark",
+    "endChapter": 13,
+    "endVerse": 37,
+    "startChapter": 12,
+    "startVerse": 1
+  },
+  "id": "category-mark-heaven-and-earth-shall-pass-away",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Mark",
+    "bookId": "mark",
+    "endChapter": 13,
+    "endVerse": 37,
+    "startChapter": 12,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "Mark category 08 (narrativeOrder 325) built from the approved research after source registration. 21 claims ({'debated': 12, 'probable': 9}), 12 connection objects from 12 connection rows (exact-target), coverage Mark 12:1–13:37. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (12) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-mark",
+    "source-ellicott-commentary-mark",
+    "source-henry-commentary-mark",
+    "source-king-james-version-mark",
+    "source-wikipedia-gospel-of-mark"
+  ],
+  "status": "published",
+  "title": "Heaven and Earth Shall Pass Away",
+  "topics": []
+}

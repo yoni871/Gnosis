@@ -1,0 +1,178 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, and unity are unsettled. The text gives only a superscription, the burden of the word of the LORD to Israel by Malachi, with no parentage, birthplace, king, or date. Wikipedia's *Book of Malachi* article reports the author may or may not have been an eponymous figure named Malachi: the word means my messenger, was not then used as a personal name, and is rendered his messenger in the Septuagint, while Talmud and Targum tradition identify Ezra the Scribe as author, a Levitical author has been suggested, many take Malachi as an anonymous pseudonym drawn from the messenger of 3:1, and others argue on grammatical grounds that it is a shortened personal name; the same article reports multiple stages of redaction, the majority of the text Persian-period with oldest portions around 500 BCE and later Hellenistic modifications, six distinct oracles or disputes, and some scholars treating 1:1 itself as a late addition beside Zechariah 9:1 and 12:1. On date, that article argues from the governor word in 1:8 and the rebuilt temple to a post-exilic date after 515 BCE, after Haggai and Zechariah and close to Ezra and Nehemiah coming to Jerusalem in 445 BCE, with the book apparently known to Sirach early in the second century BCE. Barnes, by contrast, makes Malachi the last prophet of the Old Testament, hidden by design, possibly framing the name for himself as the messenger of the Lord yet with no ground to think it was not his name; he rejects the Ezra identification because the date must have been later, the temple service being in regular order with no mention of building, and judges it most probable that Malachi cooperated with Nehemiah in the reformation, the three chief abuses of neglected service, a defiled priesthood, and cruelty to Jewish wives matching what Nehemiah found. Henry likewise heads the chapter 400 B.C. and reads one prophet sent first to convince and then to comfort. Neither side is settled and no date is assigned.",
+      "evidence": "Stored text for the range; positions paraphrased from Wikipedia, Barnes, and Henry as read.",
+      "id": "clm-malachi-01-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "The burden of the word of the LORD to Israel by Malachi: \"The burden of the word of the LORD to Israel by Malachi.\"",
+      "evidence": "Stored KJV text, read in full; Hebrew numbering checked in Mechon Mamre's Malachi 1.",
+      "id": "clm-malachi-01-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] I have loved you, saith the LORD, yet ye say, wherein hast thou loved us? Was not Esau Jacob's brother? yet I loved Jacob, and I hated Esau, and laid his mountains and heritage waste; Edom's resolve to return and build the desolate places is answered, they shall build but I will throw down, and they shall be called the border of wickedness; your eyes shall see and ye shall say, the LORD will be magnified from the border of Israel: \"I have loved you, saith the LORD. Yet ye say, Wherein hast thou loved us? Was not Esau Jacob's brother? saith the LORD: yet I loved Jacob,\" \"And I hated Esau, and laid his mountains and his heritage waste for the dragons of the wilderness.\" \"Whereas Edom saith, We are impoverished, but we will return and build the desolate places; thus saith the LORD of hosts, They shall build, but I will throw down; and they shall call them, The border of wickedness, and, The people against whom the LORD hath indignation for ever.\" \"And your eyes shall see, and ye shall say, The LORD will be magnified from the border of Israel.\" What the contrast denotes is unsettled in the readings: Ellicott takes the nations Israel and Edom to be referred to, not the individuals Jacob and Esau, the ethical reason for the love and hatred not touched on here and the hatred mentioned for strong contrast, and calls the historical fact behind the wasted mountains a somewhat disputed point, reasonably inferred as the Edomites' subjugation by Nebuchadnezzar; Barnes reads the hatred as a lesser love beside the great love for Jacob, a pre-election to temporal goods shown in law, temple, and prophets given to the Jews and in the Jews brought back while Edom was left unrestored, the first desolation through Nebuchadnezzar on his expedition against Egypt; Henry reads Jacob taken into covenant and Esau refused and rejected, Edom made a monument of justice with desolations never repaired while Jacob's cities are rebuilt; Wikipedia's article describes an appeal to the Genesis rivalry and preference for Jacob. The renderings also differ: Mechon Mamre's English gives wild animals of the waste where the King James Version has dragons, a people beaten down where it has impoverished, and the LORD's greatness beyond Israel's border where it has magnification from the border. Neither the referent nor the rendering is settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry, and Hebrew wording checked in Mechon Mamre, as read.",
+      "id": "clm-malachi-01-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "A son honoureth his father, and a servant his master: if then I be a father, where is mine honour? and if I be a master, where is my fear? saith the LORD of hosts unto you, O priests, that despise my name; and ye say, wherein have we despised thy name: \"A son honoureth his father, and a servant his master: if then I be a father, where is mine honour? and if I be a master, where is my fear? saith the LORD of hosts unto you, O priests, that despise my name. And ye say, Wherein have we despised thy name?\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-malachi-01-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Ye offer polluted bread upon mine altar, and ye say, wherein have we polluted thee? In that ye say, the table of the LORD is contemptible; and if ye offer the blind for sacrifice, is it not evil? and the lame and sick, is it not evil? Offer it now unto thy governor; will he be pleased with thee, or accept thy person: \"Ye offer polluted bread upon mine altar; and ye say, Wherein have we polluted thee? In that ye say, The table of the LORD is contemptible.\" \"And if ye offer the blind for sacrifice, is it not evil? and if ye offer the lame and sick, is it not evil? offer it now unto thy governor; will he be pleased with thee, or accept thy person? saith the LORD of hosts.\" Polluted bread is probably food generally, not the shewbread, and the table probably the altar: Ellicott takes bread as food generally, applied to the fat portions and to sacrifices generally, polluted as food unfit to be offered, and table as altar; Barnes likewise excludes the showbread, which stood on its own table and was not put on the altar, taking bread as the meal-offering representing the sacrifice or the fire-offerings altogether, polluted as contrary to the law forbidding lame, blind, or blemished animals; Henry allows either the showbread table reflected on or, rather, the altar of burnt-offerings where God, priests, and people feasted together.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-malachi-01-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] And now, I pray you, beseech God that he will be gracious unto us: this hath been by your means: will he regard your persons? Who is there even among you that would shut the doors for nought? neither do ye kindle fire on mine altar for nought; I have no pleasure in you, neither will I accept an offering at your hand: \"And now, I pray you, beseech God that he will be gracious unto us: this hath been by your means: will he regard your persons? saith the LORD of hosts.\" \"Who is there even among you that would shut the doors for nought? neither do ye kindle fire on mine altar for nought. I have no pleasure in you, saith the LORD of hosts, neither will I accept an offering at your hand.\" The tone of both verses is unsettled in the readings: Barnes takes 1:9 as irony rather than a call to repentance, since acceptance is assumed refused, and Ellicott calls it severely ironical, while Henry carries both an ironical reading, in which priests who profaned the sacrifices cannot prevail in intercession, and a call to repentance, humbling themselves for the sin that has been by their means. On 1:10, Barnes and Henry read mercenary service, no priest shutting doors or kindling fire without hire, Barnes expressly rejecting the wish that the doors be shut altogether; Ellicott reports that many commentators take it as just that wish, that the temple might as well be closed, yet himself retains the plainer rendering. Mechon Mamre's English turns the door-shutting into a wish that someone would do it, and speaks of fire kindled to no purpose where the King James Version has for nought. The tone is not settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry, and Hebrew wording checked in Mechon Mamre, as read.",
+      "id": "clm-malachi-01-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] For from the rising of the sun even unto the going down of the same my name shall be great among the Gentiles, and in every place incense shall be offered unto my name, and a pure offering, for my name shall be great among the heathen: \"For from the rising of the sun even unto the going down of the same my name shall be great among the Gentiles; and in every place incense shall be offered unto my name, and a pure offering: for my name shall be great among the heathen, saith the LORD of hosts.\" Whether the pure offering is present or future, and material or spiritual, is unsettled in the readings: Ellicott notes the verse contains no verb and its participles may grammatically be presents or futures, yet argues a present sense is impossible for Malachi's time and rejects heathen rites offered ignorantly to the true God, taking the words as a prophetic announcement of the future calling of the Gentiles, to be understood in a spiritual sense, pure as the converse of polluted; Barnes likewise says the form does not express present or future but the things spoken of show it future, a new sacrifice throughout the then pagan world replacing the locally fixed Jewish sacrifices, rejecting both present pagan worship and diaspora Jewish worship as the pure offering, and traces early Christian readings of it as the church's offering in every place; Henry reads a plain prediction of spiritual worship, incense as prayer and praise and a pure offering refined from bodily exercise, with the name great among the Gentiles in every place. Against the future renderings, Mechon Mamre's English gives a present sense — the name already great among the nations, offerings already presented in every place — where the King James Version has shall be great and shall be offered. The time and nature of the offering are not settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry, and Hebrew wording checked in Mechon Mamre, as read.",
+      "id": "clm-malachi-01-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "But ye have profaned it, in that ye say, the table of the LORD is polluted, and the fruit thereof, even his meat, is contemptible; ye said also, behold, what a weariness is it, and ye have snuffed at it, and ye brought that which was torn, and the lame, and the sick; should I accept this of your hand: \"But ye have profaned it, in that ye say, The table of the LORD is polluted; and the fruit thereof, even his meat, is contemptible.\" \"Ye said also, Behold, what a weariness is it! and ye have snuffed at it, saith the LORD of hosts; and ye brought that which was torn, and the lame, and the sick; thus ye brought an offering: should I accept this of your hand? saith the LORD.\" The contempt is probably shown in conduct as much as in words, and torn is probably wider than a mauled animal: Ellicott takes fruit and meat as the same food as the bread of 1:7, snuffed as puffing at the service in contempt, and the word rendered torn as elsewhere stolen or robbed, with rabbinic tradition excluding the stolen animal from offering; Barnes takes the saying as deeds proclaiming contempt and the torn as taken by violence; Henry takes priests and people grudging the charge and the pains, the service become drudgery. Mechon Mamre's English likewise speaks of an animal taken by violence where the King James Version has torn.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Barnes, Ellicott, and Henry, and Hebrew wording checked in Mechon Mamre, as read.",
+      "id": "clm-malachi-01-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "But cursed be the deceiver, which hath in his flock a male, and voweth, and sacrificeth unto the LORD a corrupt thing, for I am a great King, saith the LORD of hosts, and my name is dreadful among the heathen: \"But cursed be the deceiver, which hath in his flock a male, and voweth, and sacrificeth unto the LORD a corrupt thing: for I am a great King, saith the LORD of hosts, and my name is dreadful among the heathen.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-malachi-01-009"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 23,
+      "id": "conn-malachi-01-001",
+      "note": "Targets Genesis 25:23 (\"And the LORD said unto her, Two nations are in thy womb, and two manner of people shall be separated from thy bowels; and the one people shall be stronger than the other people; and the elder shall serve the younger.\"). Two nations and the elder serving the younger, beside the brother contrast of Malachi 1:2–3. Limits: background for the Jacob and Esau names only; the target speaks of nations in the womb before birth, and whether Malachi 1:2–5 denotes individuals, nations, or both is debated and is not settled here.",
+      "startChapter": 25,
+      "startVerse": 23,
+      "type": "background"
+    },
+    {
+      "book": "Romans",
+      "bookId": "romans",
+      "confidence": "debated",
+      "endChapter": 9,
+      "endVerse": 13,
+      "id": "conn-malachi-01-002",
+      "note": "Targets Romans 9:13 (\"As it is written, Jacob have I loved, but Esau have I hated.\"). The loved and hated wording quoted as written, beside Malachi 1:2–3. Limits: the target quotes the contrast without Edom, the wasted mountains, or the border sayings, and its own argument is not imported into Malachi 1.",
+      "startChapter": 9,
+      "startVerse": 13,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Obadiah",
+      "bookId": "obadiah",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 10,
+      "id": "conn-malachi-01-003",
+      "note": "Targets Obadiah 1:10 (\"For thy violence against thy brother Jacob shame shall cover thee, and thou shalt be cut off for ever.\"). Edom shamed and cut off for violence against brother Jacob, beside Edom thrown down in Malachi 1:4. Limits: parallel brother-and-Edom judgment only; the target names violence as the ground where Malachi 1 names no such act, and no quotation or dependence is claimed.",
+      "startChapter": 1,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 22,
+      "endVerse": 22,
+      "id": "conn-malachi-01-004",
+      "note": "Targets Leviticus 22:22 (\"Blind, or broken, or maimed, or having a wen, or scurvy, or scabbed, ye shall not offer these unto the LORD, nor make an offering by fire of them upon the altar unto the LORD.\"). Blind and diseased animals barred from the altar, beside the blind, lame, and sick of Malachi 1:8 and 1:13. Limits: background for the blemish rule only; the target's list and Malachi's list overlap without matching, and no date or enforcement history is imported.",
+      "startChapter": 22,
+      "startVerse": 22,
+      "type": "background"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "debated",
+      "endChapter": 4,
+      "endVerse": 23,
+      "id": "conn-malachi-01-005",
+      "note": "Targets John 4:23 (\"But the hour cometh, and now is, when the true worshippers shall worship the Father in spirit and in truth: for the Father seeketh such to worship him.\"). Worship in spirit and in truth, beside incense and a pure offering in every place in Malachi 1:11. Limits: thematic parallel for worship beyond one altar only; the target does not quote Malachi 1:11, and whether that verse is present or future, material or spiritual, remains debated and is not settled here.",
+      "startChapter": 4,
+      "startVerse": 23,
+      "type": "thematic"
+    },
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 4,
+      "id": "conn-malachi-01-006",
+      "note": "Targets Ecclesiastes 5:4 (\"When thou vowest a vow unto God, defer not to pay it; for he hath no pleasure in fools: pay that which thou hast vowed.\"). A vow to be paid as vowed, beside the deceiver who vows and sacrifices a corrupt thing in Malachi 1:14. Limits: parallel vow obligation only; the target warns against delay in paying, Malachi 1:14 against substituting a corrupt animal while a male is in the flock, and no quotation is claimed.",
+      "startChapter": 5,
+      "startVerse": 4,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Date debated (Malachi 1:1–1:14)",
+    "note": "Authorship, the Persian-period date and Ezra–Nehemiah placement, and the unity of the book are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "malachi",
+  "fullRange": {
+    "book": "Malachi",
+    "bookId": "malachi",
+    "endChapter": 1,
+    "endVerse": 14,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-malachi-i-have-loved-you-saith-the-lord",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Malachi",
+    "bookId": "malachi",
+    "endChapter": 1,
+    "endVerse": 14,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-23",
+    "notes": "Malachi category 01 (narrativeOrder 299) built from the approved research after source registration. 9 claims ({'debated': 4, 'established': 3, 'probable': 2}), 6 connection objects from 6 connection rows (exact-target), coverage Malachi 1:1–1:14. Sources list 5 appendix-cited verified registry entries at exact scope, including the Mechon Mamre Hebrew–English presentation. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-malachi",
+    "source-ellicott-commentary-malachi",
+    "source-henry-commentary-malachi",
+    "source-mechon-mamre-malachi-masoretic-text",
+    "source-wikipedia-book-of-malachi"
+  ],
+  "status": "published",
+  "title": "I Have Loved You, Saith the LORD",
+  "topics": []
+}

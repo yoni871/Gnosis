@@ -1,0 +1,321 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] The superscription reads \"The vision of Isaiah the son of Amoz, which he saw concerning Judah and Jerusalem in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah.\" Whether it titles the whole book or an opening collection, and how its named reigns relate to later chapters, is debated.",
+      "evidence": "Stored KJV 1:1 is numbered verse text read in full. Wikipedia reports superscription identification beside evidence of later composition; Henry treats the general title and one prophet across the book in paraphrase. Wording certain, scope debated [D].",
+      "id": "clm-isaiah-01-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "The indictment opens by calling heaven and earth to hear: \"…I have nourished and brought up children, and they have rebelled against me.\" and names the people a sinful nation who have forsaken the LORD, the Holy One of Israel.",
+      "evidence": "Stored text read in full; content summary without settling date or occasion.",
+      "id": "clm-isaiah-01-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "The land is pictured as a sick body and desolate country, Zion left like a cottage in a vineyard, yet \"Except the LORD of hosts had left unto us a very small remnant, we should have been as Sodom …\"",
+      "evidence": "Stored text; remnant and Sodom comparison are text-stated. Historical occasion is not named in the verses.",
+      "id": "clm-isaiah-01-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "Rulers addressed as rulers of Sodom are told their sacrifices, incense, new moons, feasts, and prayers are rejected: \"…your hands are full of blood.\"",
+      "evidence": "Stored text. The claim reports the oracle content; it does not claim sacrifice as such is abolished in every setting.",
+      "id": "clm-isaiah-01-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "The remedy commanded is ethical cleansing: \"Wash you, make you clean; put away the evil of your doings …\" seek judgment, relieve the oppressed, judge the fatherless, plead for the widow; scarlet sins may become white as snow, with obedience or the sword as alternatives.",
+      "evidence": "Stored text read in full.",
+      "id": "clm-isaiah-01-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "The faithful city is lamented as become a harlot, silver become dross, princes rebellious companions of thieves who love gifts and do not judge the fatherless or hear the widow.",
+      "evidence": "Stored text; city is Jerusalem/Zion by context of 1:1 and 1:27, stated as context not as a new name in these verses.",
+      "id": "clm-isaiah-01-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "Judgment is also purging: dross is removed, judges and counsellors restored as at the first, and \"Zion shall be redeemed with judgment, and her converts with righteousness.\"",
+      "evidence": "Stored text.",
+      "id": "clm-isaiah-01-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Transgressors who forsake the LORD face consumption, shame over oaks and gardens, and burning like tow and spark with none to quench.",
+      "evidence": "Stored text; exact cultic practice behind oaks/gardens is not specified in the verses and is not supplied.",
+      "id": "clm-isaiah-01-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "A second heading reads \"The word that Isaiah the son of Amoz saw concerning Judah and Jerusalem.\" Its relation to 1:1 as a collection seam is probably, not certainly, a seam.",
+      "evidence": "Stored text. The established grade covers the heading wording (text observation); the collection-seam referent/relation is probable only, on repeated heading form, not settled as composition history.",
+      "id": "clm-isaiah-01-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "In the last days the mountain of the LORD house is exalted, nations flow to learn his ways, and \"…they shall beat their swords into plowshares, and their spears into pruninghooks: …\"; the house of Jacob is called to walk in the LORD light.",
+      "evidence": "Stored text. Wikipedia reports swords-into-ploughshares reception in later culture in paraphrase; the oracle content is text-stated.",
+      "id": "clm-isaiah-01-010"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "The mountain oracle stands in near-identical stored wording in Micah 4:1–3. Which book borrowed from which, or whether both drew on earlier material, is unknown from the stored texts alone.",
+      "evidence": "Workbook Micah wording checked directly; no arguing source on direction was read in full at stated scope, so no direction is asserted.",
+      "id": "clm-isaiah-01-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "The house of Jacob is charged with replenishment from the east, soothsayers like the Philistines, silver, gold, horses, chariots, and idols made by their own fingers.",
+      "evidence": "Stored text.",
+      "id": "clm-isaiah-01-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "The day of the LORD brings low the proud, cedars of Lebanon, oaks of Bashan, towers, walls, and ships of Tarshish; idols are abolished and cast to moles and bats, and man whose breath is in his nostrils is not to be trusted.",
+      "evidence": "Stored text read in full.",
+      "id": "clm-isaiah-01-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jerusalem and Judah lose stay of bread and water, mighty man, judge, prophet, counsellor, and artificer; children and babes rule, neighbours oppress, and no one will be healer or ruler over ruin.",
+      "evidence": "Stored text.",
+      "id": "clm-isaiah-01-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jerusalem is ruined and Judah fallen for tongue and doings against the LORD; the righteous eat fruit of their doings, the wicked receive reward of their hands, and leaders who ate up the vineyard and ground the poor are judged.",
+      "evidence": "Stored text. Vineyard here is image for people/poor by immediate context.",
+      "id": "clm-isaiah-01-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "Haughty daughters of Zion lose ornaments and finery for stink, rent, baldness, sackcloth, and burning; men fall by sword, gates mourn, and seven women seek one man name to take away reproach.",
+      "evidence": "Stored text. The passage is reported as oracle content, not as a census or datable event.",
+      "id": "clm-isaiah-01-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"In that day shall the branch of the LORD be beautiful and glorious, …\" the left in Zion are called holy, filth is washed by spirit of judgment and burning, and cloud, smoke, flaming fire, and tabernacle shelter mount Zion. Whether branch names a coming Davidic figure is debated; the text places branch beside the escaped and remaining people of Zion without naming its referent.",
+      "evidence": "Stored text gives branch and remnant together. Wikipedia reports later messianic reading of shoot imagery and remnant governed by chosen king in paraphrase; Henry reads the book Christward in paraphrase. Neither settles branch identity here [D]. A remnant-community identification is an unsourced option withheld: no arguing source for it was read at stated scope, so it is not presented as a sourced side.",
+      "id": "clm-isaiah-01-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "The singer sings of his wellbeloved vineyard on a fruitful hill, fenced, cleared, planted with choicest vine, tower and winepress built, yet it brought forth wild grapes.",
+      "evidence": "Stored text; Barnes introduction and notes on 5:1–2 at stated scope paraphrase parable design and vineyard care.",
+      "id": "clm-isaiah-01-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jerusalem and Judah are asked to judge between owner and vineyard; hedge and wall will be removed, rain withheld, for \"…the vineyard of the LORD of hosts is the house of Israel, and the men of Judah his pleasant plant: …\" looked for judgment but behold oppression, righteousness but a cry.",
+      "evidence": "Stored text supplies the interpretation at 5:7; Barnes at stated scope paraphrases appeal and general meaning.",
+      "id": "clm-isaiah-01-019"
+    },
+    {
+      "assessment": "established",
+      "claim": "Woe falls on joining house to house and field to field till no place remains; great houses become desolate and vineyard yield collapses.",
+      "evidence": "Stored text.",
+      "id": "clm-isaiah-01-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "Woe falls on early strong drink, feasts with harp and wine that regard not the work of the LORD; captivity, famine, thirst, hell enlarged, humbling of lofty, and lambs feeding in waste places follow.",
+      "evidence": "Stored text read in full.",
+      "id": "clm-isaiah-01-021"
+    },
+    {
+      "assessment": "established",
+      "claim": "Woes name drawing iniquity with cords, mocking haste of God work, calling evil good and good evil, wisdom in own eyes, mighty drinking, justifying wicked for reward, and taking righteousness from the righteous.",
+      "evidence": "Stored text.",
+      "id": "clm-isaiah-01-022"
+    },
+    {
+      "assessment": "established",
+      "claim": "Because law and word are despised, root rots, anger kindles, hand stretched out still, and a distant nation is hissed for, swift, roaring like lions, with darkness over land.",
+      "evidence": "Stored text. The invader is not named in 5:26–30 and is not identified here.",
+      "id": "clm-isaiah-01-023"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, unity, and dating are debated. Traditional reading: one Isaiah son of Amoz across Uzziah to Hezekiah, later distress foreseen. Reported critical reading: Proto-Isaiah material rooted in eighth-century Jerusalem within a book grown through exilic and post-exilic collections, with essential unity also a recent research focus. No date is assigned to the category.",
+      "evidence": "Both sides paraphrased from Wikipedia full article and Henry introduction read in full; Barnes ch.5 introduction at stated scope says when ch.5 delivered is unknown, probably about ch.2 period. Date unknown, authorship debated [D].",
+      "id": "clm-isaiah-01-024"
+    },
+    {
+      "assessment": "established",
+      "claim": "Reception of this movement includes the mountain peace oracle entering later cultural speech as swords into ploughshares, and Christian reading of Isaiah as messianic prophecy. That reception is established as reception; it does not settle each oracle original setting or referent.",
+      "evidence": "Wikipedia full article reports later interpretation/influence in paraphrase; Henry introduction reports gospel quotation and Christward reading in paraphrase. Reception fact is established as reception; meaning remains debated where claims above mark it.",
+      "id": "clm-isaiah-01-025"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "The precise occasions, dates, and invaders behind several oracles in chs.1–5 are unknown from the stored text alone.",
+      "evidence": "Full read gives reign frame at 1:1 and headings, but no dated occasion per oracle; Barnes ch.5 scope likewise calls its delivery time unknown in paraphrase.",
+      "id": "clm-isaiah-01-026"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Chapter 5 probably belongs about same period as chapter 2 circumstances, though when delivered is unknown.",
+      "evidence": "Barnes ch.5 introduction at stated scope paraphrases unknown delivery and probable same period from resemblance/placement.",
+      "id": "clm-isaiah-01-027"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 32,
+      "endVerse": 1,
+      "id": "conn-isaiah-01-001",
+      "note": "Targets Deuteronomy 32:1 (\"Give ear, O ye heavens, and I will speak; and hear, O earth, the words of my mouth.\"). Heaven and earth summoned to hear, beside Isaiah 1:2. Limits: shared summons form only; dependence and occasion are not settled.",
+      "startChapter": 32,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Micah",
+      "bookId": "micah",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 1,
+      "id": "conn-isaiah-01-002",
+      "note": "Targets Micah 4:1, Micah 4:2, Micah 4:3 (\"But in the last days it shall come to pass, that the mountain of the house of the LORD shall be established in the top of the mountains, and it shall be exalted above the hills; and people shall flow unto it.\"; \"And many nations shall come, and say, Come, and let us go up to the mountain of the LORD, and to the house of the God of Jacob; and he will teach us of his ways, and we will walk in his paths: for the law shall go forth of Zion, and the word of the LORD from Jerusalem.\"; \"And he shall judge among many people, and rebuke strong nations afar off; and they shall beat their swords into plowshares, and their spears into pruninghooks: nation shall not lift up a sword against nation, neither shall they learn war any more.\"). Near-identical mountain and plowshares oracle beside Isaiah 2:2–4, an exact wording parallel. Limits: wording identity is clear; borrowing direction and dependence are debated and are not settled here.",
+      "startChapter": 4,
+      "startVerse": 1,
+      "type": "direct-account"
+    },
+    {
+      "book": "Micah",
+      "bookId": "micah",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 2,
+      "id": "conn-isaiah-01-003",
+      "note": "Targets Micah 4:1, Micah 4:2, Micah 4:3 (\"But in the last days it shall come to pass, that the mountain of the house of the LORD shall be established in the top of the mountains, and it shall be exalted above the hills; and people shall flow unto it.\"; \"And many nations shall come, and say, Come, and let us go up to the mountain of the LORD, and to the house of the God of Jacob; and he will teach us of his ways, and we will walk in his paths: for the law shall go forth of Zion, and the word of the LORD from Jerusalem.\"; \"And he shall judge among many people, and rebuke strong nations afar off; and they shall beat their swords into plowshares, and their spears into pruninghooks: nation shall not lift up a sword against nation, neither shall they learn war any more.\"). Near-identical mountain and plowshares oracle beside Isaiah 2:2–4, an exact wording parallel. Limits: wording identity is clear; borrowing direction and dependence are debated and are not settled here.",
+      "startChapter": 4,
+      "startVerse": 2,
+      "type": "direct-account"
+    },
+    {
+      "book": "Micah",
+      "bookId": "micah",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 3,
+      "id": "conn-isaiah-01-004",
+      "note": "Targets Micah 4:1, Micah 4:2, Micah 4:3 (\"But in the last days it shall come to pass, that the mountain of the house of the LORD shall be established in the top of the mountains, and it shall be exalted above the hills; and people shall flow unto it.\"; \"And many nations shall come, and say, Come, and let us go up to the mountain of the LORD, and to the house of the God of Jacob; and he will teach us of his ways, and we will walk in his paths: for the law shall go forth of Zion, and the word of the LORD from Jerusalem.\"; \"And he shall judge among many people, and rebuke strong nations afar off; and they shall beat their swords into plowshares, and their spears into pruninghooks: nation shall not lift up a sword against nation, neither shall they learn war any more.\"). Near-identical mountain and plowshares oracle beside Isaiah 2:2–4, an exact wording parallel. Limits: wording identity is clear; borrowing direction and dependence are debated and are not settled here.",
+      "startChapter": 4,
+      "startVerse": 3,
+      "type": "direct-account"
+    },
+    {
+      "book": "Amos",
+      "bookId": "amos",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 21,
+      "id": "conn-isaiah-01-005",
+      "note": "Targets Amos 5:21 (\"I hate, I despise your feast days, and I will not smell in your solemn assemblies.\"). Rejected feasts beside Isaiah 1:13–14. Limits: shared prophetic critique; no shared occasion is claimed.",
+      "startChapter": 5,
+      "startVerse": 21,
+      "type": "thematic"
+    },
+    {
+      "book": "Micah",
+      "bookId": "micah",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 8,
+      "id": "conn-isaiah-01-006",
+      "note": "Targets Micah 6:8 (\"He hath shewed thee, O man, what is good; and what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?\"). Doing justly beside Isaiah 1:17. Limits: ethical parallel only.",
+      "startChapter": 6,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 80,
+      "endVerse": 8,
+      "id": "conn-isaiah-01-007",
+      "note": "Targets Psalms 80:8 (\"Thou hast brought a vine out of Egypt: thou hast cast out the heathen, and planted it.\"). Planted vine beside Isaiah 5 vineyard. Limits: shared vineyard image; Isaiah 5:7 gives its own interpretation.",
+      "startChapter": 80,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 21,
+      "id": "conn-isaiah-01-008",
+      "note": "Targets Jeremiah 2:21 (\"Yet I had planted thee a noble vine, wholly a right seed: how then art thou turned into the degenerate plant of a strange vine unto me?\"). Noble vine turned degenerate beside wild grapes. Limits: image parallel; dependence unsettled.",
+      "startChapter": 2,
+      "startVerse": 21,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 21,
+      "endVerse": 33,
+      "id": "conn-isaiah-01-009",
+      "note": "Targets Matthew 21:33 (\"Hear another parable: There was a certain householder, which planted a vineyard, and hedged it round about, and digged a winepress in it, and built a tower, and let it out to husbandmen, and went into a far country:\"). Later vineyard parable with hedge, winepress, and tower beside Isaiah 5:1–2. Limits: reception/echo, not Isaiah oracle settled meaning.",
+      "startChapter": 21,
+      "startVerse": 33,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Isaiah 1:1–5:30",
+    "note": "The superscription names Isaiah son of Amoz and the reigns of Uzziah, Jotham, Ahaz, and Hezekiah, but authorship, unity, and dating are debated and no oracle in the range is dated by the text. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "isaiah",
+  "fullRange": {
+    "book": "Isaiah",
+    "bookId": "isaiah",
+    "endChapter": 5,
+    "endVerse": 30,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-isaiah-rebellious-children-and-the-vineyard",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Isaiah",
+    "bookId": "isaiah",
+    "endChapter": 2,
+    "endVerse": 5,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-19",
+    "notes": "Category IS01 (narrativeOrder 210) built from dossier 01_rebellious-children-and-the-vineyard.md. 27 claims (21 established / 1 probable / 3 debated / 2 unknown), 9 connection objects from 7 §11 rows under exact-target splitting, coverage Isaiah 1:1–5:30 (115 verses). primaryScripture Isaiah 1:1–2:5 is a representative span; fullRange 1:1–5:30 is the category scope. Sources[] 4, appendix-cited only, in §12 order. Stored range text cited as the registered Mechon Mamre Isaiah entry; other-book KJV keys stripped in the MD with descriptive passage attribution and no registry citation. Needs-checking rows excluded from sources[]; authorship, unity, and dating preserved debated, never settled. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-isaiah-masoretic-text",
+    "source-wikipedia-book-of-isaiah",
+    "source-barnes-notes-isaiah",
+    "source-henry-commentary-isaiah"
+  ],
+  "status": "published",
+  "title": "Rebellious Children and the Vineyard",
+  "topics": []
+}

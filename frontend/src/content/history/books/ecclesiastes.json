@@ -1,0 +1,44 @@
+{
+  "entries": [
+    {
+      "bookNote": "Ecclesiastes 1–2 examines The Preacher and the Royal Experiment as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ecclesiastes-the-preacher-and-the-royal-experiment",
+      "kind": "category",
+      "narrativeOrder": 198
+    },
+    {
+      "bookNote": "Ecclesiastes 3–4 examines A Time for Every Purpose as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ecclesiastes-a-time-for-every-purpose",
+      "kind": "category",
+      "narrativeOrder": 199
+    },
+    {
+      "bookNote": "Ecclesiastes 5–6 examines Worship, Vows, and Wealth as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ecclesiastes-worship-vows-and-wealth",
+      "kind": "category",
+      "narrativeOrder": 200
+    },
+    {
+      "bookNote": "Ecclesiastes 7–8 examines A Good Name and Wisdom's Limits as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ecclesiastes-a-good-name-and-wisdoms-limits",
+      "kind": "category",
+      "narrativeOrder": 201
+    },
+    {
+      "bookNote": "Ecclesiastes 9–10 examines One Event to All as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ecclesiastes-one-event-to-all",
+      "kind": "category",
+      "narrativeOrder": 202
+    },
+    {
+      "bookNote": "Ecclesiastes 11–12 examines Youth, Age, and the Epilogue as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ecclesiastes-youth-age-and-the-epilogue",
+      "kind": "category",
+      "narrativeOrder": 203
+    }
+  ],
+  "id": "ecclesiastes",
+  "introduction": "Ecclesiastes follows the Preacher's inquiry under the sun: the royal experiment, a time for every purpose, worship, vows, and wealth; a good name and wisdom's limits, one event to all, and youth, age, and the epilogue. These six studies follow the book's movements; they do not claim six independently dated historical events. Authorship, dating, and interpretation are distinguished from biblical testimony, and debated points are carried as debated.",
+  "testament": "OT",
+  "title": "Ecclesiastes"
+}

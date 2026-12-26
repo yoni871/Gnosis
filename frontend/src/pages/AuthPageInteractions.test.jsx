@@ -6,6 +6,16 @@ import AuthContext from '../context/AuthContext';
 import LoginPage from './LoginPage';
 import RegisterPage from './RegisterPage';
 
+// This interaction test needs the form. The production default remains closed.
+function enableRegistrationForThisTest() {
+    const originalFetch = globalThis.fetch;
+    vi.stubGlobal('fetch', (url, options) => String(url).endsWith('/auth/registration-status')
+        ? Promise.resolve(new Response(JSON.stringify({ enabled: true }), {
+            status: 200, headers: { 'Content-Type': 'application/json' },
+        }))
+        : originalFetch(url, options));
+}
+
 for (const Page of [LoginPage, RegisterPage]) {
     for (const authenticated of [false, true]) {
         test(`${Page.name} logo returns ${authenticated ? 'authenticated' : 'signed-out'} users home`, async () => {
@@ -25,10 +35,16 @@ for (const Page of [LoginPage, RegisterPage]) {
     test(`${Page.name} toggles password with the keyboard without losing input or submitting`, async () => {
         const user = userEvent.setup();
         const submit = vi.fn();
+        if (Page === RegisterPage) enableRegistrationForThisTest();
         render(<MemoryRouter><AuthContext.Provider value={{ login: submit, register: submit }}>
             <Page />
         </AuthContext.Provider></MemoryRouter>);
-        const password = screen.getByLabelText('Password');
+        if (Page === RegisterPage) {
+            await user.click(await screen.findByRole('radio', { name: '18 or older' }));
+            await user.selectOptions(screen.getByLabelText('Country of residence'), screen.getByRole('option', { name: 'United States' }));
+            await user.click(screen.getByRole('button', { name: 'Continue' }));
+        }
+        const password = await screen.findByLabelText('Password');
         expect(password).toHaveAttribute('type', 'password');
         await user.type(password, 'synthetic-password');
         await user.tab();

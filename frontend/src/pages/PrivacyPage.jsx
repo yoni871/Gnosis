@@ -6,11 +6,10 @@ import { pageUrl } from "../utils/seo";
 import "./LandingPage.css";
 import "./PrivacyPage.css";
 
-// Public, indexable policy page. Every claim here must stay true to
-// what the application actually does: no encryption-at-rest claims
-// beyond what the hosting providers supply, no compliance
-// certifications, no data practices that do not exist. If a practice
-// changes, update this page in the same change.
+// Approved launch-v1 text (owner approval 2026-12-19), published
+// under separate owner publication approval. Printed effective
+// date December 19, 2026; operative upon that authorized
+// publication and any required notice/acceptance.
 export default function PrivacyPage() {
     return (
         <div className="public-page privacy-page">
@@ -20,105 +19,55 @@ export default function PrivacyPage() {
             <LandingHeader hero solid />
             <main id="landing-main" tabIndex={-1} className="privacy-layout">
                 <h1>Privacy Policy</h1>
-                <p className="privacy-updated">Last updated: November 9, 2026.</p>
+                <p className="privacy-updated">Version launch-v1. Effective December 19, 2026.</p>
+                <p>Version launch-v1. Effective date December 19, 2026. Public registration is closed until launch.</p>
+                <p>Gnosis is a free, individually operated Bible study service (Texas, USA). Public contact: studygnosis.general@gmail.com. Phase 1 accounts are available only to United States residents aged 13 or older. No behavioural analytics, advertising tracking, profiling, AI analysis/training on private study data, sale/share of personal data, or public notes.</p>
+                <section aria-labelledby="privacy-what-we-collect-and-why">
+                    <h2 id="privacy-what-we-collect-and-why">What we collect and why</h2>
+                    <ul>
+                        <li>Account: first/last name, email, password hash (never the password) — to provide and secure your account.</li>
+                        <li>Study data: notes, bookmarks, highlights, reading position. Notes may reveal religious beliefs/interests. Used only to provide/secure private study features. Pre-existing accounts with no recorded eligibility group: notes require separate explicit consent before storage, withdrawable anytime in Settings with keep-or-delete choice for existing notes.</li>
+                        <li>Registration declarations: age range + declared country of residence, checked against connection country (stricter applies; Phase 1: United States 13+ only, all other countries unavailable). No birth date, precise location, or raw IP stored for this check; age range not stored on the user record. Eligibility outcome (policy version, connection/declared country groups, stricter group, age range, outcome) is recorded with the account-linked Terms acceptance and pseudonymous evidence below.</li>
+                        <li>Sessions: session record + secure HttpOnly refresh cookie (up to 7 days); access token in app memory.</li>
+                        <li>Security: optional MFA encrypted secret + hashed recovery codes; security event type/time/account; one-way device key for new-device alerts; rate-limit keyed hashes (no raw IP/email in that table).</li>
+                        <li>Browser-local: theme and study-panel width.</li>
+                        <li>Licensed-content cache: chapter text cached server-side up to 30 days per chapter, not per account.</li>
+                    </ul>
+                </section>
+                <section aria-labelledby="privacy-what-we-do-not-collect">
+                    <h2 id="privacy-what-we-do-not-collect">What we do not collect</h2>
+                    <p>No analytics/advertising SDK. Providers may process technical request data to deliver the service; their operational logs/retention are outside this codebase.</p>
+                </section>
+                <section aria-labelledby="privacy-processors-recipients">
+                    <h2 id="privacy-processors-recipients">Processors / recipients</h2>
+                    <p>Vercel (hosting/API), Neon (database), Resend (verification, reset, security email), Have I Been Pwned range API (first 5 chars of SHA-1 digest only), ESV API / API.Bible / NLT API (chapter requests, no account information). No sale/share for advertising.</p>
+                </section>
+                <section aria-labelledby="privacy-retention">
+                    <h2 id="privacy-retention">Retention</h2>
+                    <p>Sessions 7d; verification links 24h; reset 1h; MFA challenges 10min. Study data until you delete it/account. Rate-limit windows ≤60min with sweep. Licensed cache ≤30d. Security events max 12 months, purge at 11 months (Preview verified; Production activation separate). Terms-acceptance, legal-notice, and sensitive-consent evidence: pseudonymous (random reference, version/action, country group, keep/delete choice, time; no name/email/IP/content), kept while account exists (notice: from notice) + 4 years, then automatic deletion; restricted access; narrow time-limited legal holds may extend a specific record. Provider backup/log retention not verified from code.</p>
+                </section>
+                <section aria-labelledby="privacy-your-rights-and-choices">
+                    <h2 id="privacy-your-rights-and-choices">Your rights and choices</h2>
+                    <p>Access/correction/deletion: in-app Settings (delete account requires current password; deletes account, study data, devices, MFA, passkeys, sessions, account-linked acceptance; pseudonymous evidence remains 4y as above; security events anonymised, purged on schedule; provider backups/logs may persist temporarily). Privacy requests, including withdrawal of sensitive-data consent where it applies (also in Settings), via studygnosis.general@gmail.com with ownership verification. California registered users under 18 may remove posted content/information via Settings or contact; removal may not be complete/comprehensive (backups/logs).</p>
+                </section>
+                <section aria-labelledby="privacy-children">
+                    <h2 id="privacy-children">Children</h2>
+                    <p>Not directed to under-13s; neutral age screen; accounts identified as under 13 or outside the United States are closed/deleted in Phase 1. Public reading needs no account.</p>
+                </section>
+                <section aria-labelledby="privacy-security">
+                    <h2 id="privacy-security">Security</h2>
+                    <p>Access controls, row-level security, retention schedules, and restricted evidence access as activated per environment. No security certification is claimed.</p>
+                </section>
+                <section aria-labelledby="privacy-changes-contact-do-not-track">
+                    <h2 id="privacy-changes-contact-do-not-track">Changes; contact; Do Not Track</h2>
+                    <p>Material changes: generally ≥30 days' website + email notice (urgent security/legal sooner with notice when reasonably possible); notice evidence retained 4y. Contact studygnosis.general@gmail.com; do not post account details publicly. Gnosis does not track users across third-party sites; no third-party behavioural tracking is knowingly permitted on the service (Do Not Track disclosure). Categories collected, purposes, processors, review/change process, and effective date are stated above.</p>
+                </section>
                 <p>
-                    Gnosis is a Bible study application. This policy explains what data Gnosis
-                    collects, why, how long it is kept, and how you can delete it.
+                    Contact: <a href="mailto:studygnosis.general@gmail.com">studygnosis.general@gmail.com</a>.
+                    See also the 
+                    <Link to="/terms">Terms of Service</Link>
+                     and <Link to="/settings">Settings</Link>.
                 </p>
-
-                <section aria-labelledby="privacy-collect-heading">
-                    <h2 id="privacy-collect-heading">What we collect</h2>
-                    <ul>
-                        <li>
-                            <strong>Account information.</strong> Your first and last name, your
-                            email address, and a one-way hash of your password. Your password
-                            itself is never stored, and it cannot be recovered from the hash.
-                        </li>
-                        <li>
-                            <strong>Your study data.</strong> The notes, bookmarks, highlights,
-                            and reading position you create while signed in.
-                        </li>
-                        <li>
-                            <strong>Sessions.</strong> When you sign in, Gnosis keeps a session
-                            record so you stay signed in for up to 7 days.
-                        </li>
-                        <li>
-                            <strong>Security records.</strong> Sign-in rate limiting is recorded
-                            as one-way hashes, never your raw IP address or email address, and
-                            kept for at most 60 minutes.
-                        </li>
-                        <li>
-                            <strong>Licensed content cache.</strong> When you open a chapter in a
-                            licensed translation (ESV, NIV, NLT, NKJV, or NASB 2020), the chapter
-                            text is cached on the server for up to 30 days so repeat visits do
-                            not count against the publisher&apos;s quota. The cache is per
-                            chapter, not per account.
-                        </li>
-                    </ul>
-                </section>
-
-                <section aria-labelledby="privacy-not-collect-heading">
-                    <h2 id="privacy-not-collect-heading">What we do not collect</h2>
-                    <p>
-                        Gnosis runs no analytics, no advertising, and no third-party trackers.
-                        We do not sell or share your personal data.
-                    </p>
-                </section>
-
-                <section aria-labelledby="privacy-third-parties-heading">
-                    <h2 id="privacy-third-parties-heading">Who else handles your data</h2>
-                    <ul>
-                        <li><strong>Hosting:</strong> Vercel serves the site and the API.</li>
-                        <li><strong>Database:</strong> Neon stores the data listed above.</li>
-                        <li>
-                            <strong>Email:</strong> Resend sends verification and password-reset
-                            emails, and nothing else.
-                        </li>
-                        <li>
-                            <strong>Licensed Bible content:</strong> chapter requests go to the
-                            ESV API, API.Bible, or the NLT API when you open a licensed
-                            translation. Those requests carry no account information.
-                        </li>
-                    </ul>
-                </section>
-
-                <section aria-labelledby="privacy-retention-heading">
-                    <h2 id="privacy-retention-heading">How long we keep data</h2>
-                    <ul>
-                        <li>Sessions: 7 days. Email-verification tokens: 24 hours. Password-reset tokens: 1 hour. Expired tokens and sessions are purged regularly.</li>
-                        <li>Your notes, bookmarks, highlights, and reading position are kept until you delete them or delete your account.</li>
-                        <li>Rate-limit records: at most 60 minutes. Licensed chapter cache: at most 30 days.</li>
-                    </ul>
-                </section>
-
-                <section aria-labelledby="privacy-deletion-heading">
-                    <h2 id="privacy-deletion-heading">Deleting your account</h2>
-                    <p>
-                        In <Link to="/settings">Settings</Link>, under Delete account, you can
-                        delete your account yourself. It asks for your current password, then
-                        permanently and immediately deletes your account, your study data, and
-                        your sessions. This cannot be undone.
-                    </p>
-                    <p>
-                        Deleted data may remain in the hosting provider&apos;s point-in-time
-                        backups for up to 6 hours, after which it is gone.
-                    </p>
-                </section>
-
-                <section aria-labelledby="privacy-contact-heading">
-                    <h2 id="privacy-contact-heading">Contact</h2>
-                    <p>
-                        Questions about this policy or your data: open an issue at{" "}
-                        <a href="https://github.com/yoni871/Gnosis">github.com/yoni871/Gnosis</a>.
-                        If you cannot sign in, use that same channel to ask for help deleting
-                        your account.
-                    </p>
-                </section>
-
-                <section aria-labelledby="privacy-changes-heading">
-                    <h2 id="privacy-changes-heading">Changes to this policy</h2>
-                    <p>If this policy changes, the updated version will be posted here.</p>
-                </section>
             </main>
             <LandingFooter />
         </div>

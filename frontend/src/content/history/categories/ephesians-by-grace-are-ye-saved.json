@@ -1,0 +1,316 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship as presented, destination, dating, and the relation to Colossians are disputed in the sources read. The letter as presented names Paul, an apostle by the will of God, writing to the saints at Ephesus and the faithful in Christ Jesus (1:1). Wikipedia's article reports the traditional belief that Paul wrote around AD 62 during imprisonment in Rome, closely resembling Colossians and addressed to Ephesus, beside many modern scholars disputing the attribution and dating the work to AD 70-100 as a circular letter; it reports challenges from syntax, terminology, and eschatology, Harold Hoehner's survey of 279 commentaries at 54 percent for Pauline authorship, 39 percent against, and 7 percent uncertain, Raymond Brown's assertion that about 80 percent of critical scholarship judges Paul did not write it, and a 2011 survey of 109 scholars split 39 for authenticity, 42 against, and 28 uncertain, with four main theories from traditional Pauline authorship through dictation with interpolations and improbability to inconclusive evidence. On destination it reports that the words in Ephesus do not appear in the best and earliest manuscripts, that the author greets nobody by name and refers to no specific circumstance, conflicting with the Acts account of more than two years at Ephesus, that Bart Ehrman regards in Ephesus as a later interpolation, that most in its report take the letter as circular for many churches, and that a blank for the receiving church has been proposed; if Paul is author it was probably from Rome soon after arrival in 62, while disputants date it 70-80, possibly composed at Ephesus itself. Barnes's introduction, by contrast, says Pauline authorship had never been denied in his account, places writing during Roman imprisonment, first or second uncertain, with dates proposed as 60 or 61, April 61, 64, and 63-65 and the exact time not ascertainable, and defends Ephesus as destination from the common reading and the versions while confessing he cannot explain the absence of personal reference, elders, and named greetings, and rejecting a circular letter partly because a special letter to Colossae was sent at the same time despite the nearer resemblance between the two epistles than any other two portions of the Bible on his reading. Barry's introduction in Ellicott's series takes the captivity epistles as genuine and Roman, Ephesians late in a captivity beginning about AD 61 and not earlier than AD 63, addressed to Ephesus most certainly whether solely or among others and at least highly probably encyclical to Ephesus and the sister churches of Asia: at Ephesus is omitted in the Vatican and Sinaitic manuscripts and supplied by a later hand, with Origen and Basil attesting ancient copies without it, Marcion titling it to the Laodiceans from a blank on Barry's reconstruction, and the letter's generality and lack of greetings confirming the encyclical supposition; on Colossians he argues contemporaneousness rather than dependence of either on the other, similarity mingled with characteristic difference and distinct leading ideas, the church as body here and the sole headship and deity of Christ there. Henry's concise exposition simply presents Paul a prisoner at Rome strengthening the Ephesians, saved by grace with equal privileges with the Jews. No date is assigned.",
+      "evidence": "The authorship, destination, dating, and Colossians-relation positions reported in the Wikipedia article body as read and Barnes's introduction and notes and Barry's introduction and notes in Ellicott's series and Henry's Concise chapter exposition, at the scopes as read.",
+      "id": "clm-ephesians-01-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Paul, an apostle of Jesus Christ by the will of God, to the saints which are at Ephesus, and to the faithful in Christ Jesus, grace and peace from God our Father and the Lord Jesus Christ: \"Paul, an apostle of Jesus Christ by the will of God, to the saints which are at Ephesus, and to the faithful in Christ Jesus:\" \"Grace be to you, and peace, from God our Father, and from the Lord Jesus Christ.\" Saints and faithful probably describe the same persons under two epithets, called by grace and believing by their own act: Barry glosses both so, as in Colossians 1:2, and takes by the will of God as the ordinary designation of apostolic mission, midway between formal commission and familiar simplicity; Barnes takes faithful as believing rather than trustworthy; Henry takes saints as faithful in profession, grace as free undeserved love and its graces, peace as all other blessings, neither without the other and both only from the Father and the Lord Jesus Christ.",
+      "evidence": "King James wording of Ephesians 1:1-2. Barnes's introduction and notes, Barry's introduction and notes in Ellicott's series, Henry's Concise chapter exposition covering the range (block exposition, not verse-by-verse comment) on this range, at the scopes as read.",
+      "id": "clm-ephesians-01-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Blessed be the God and Father of our Lord Jesus Christ, who hath blessed us with all spiritual blessings in heavenly places in Christ, chosen in him before the foundation of the world to be holy and without blame before him in love, predestinated unto adoption by Jesus Christ according to the good pleasure of his will, to the praise of the glory of his grace, accepted in the beloved: \"Blessed be the God and Father of our Lord Jesus Christ, who hath blessed us with all spiritual blessings in heavenly places in Christ:\" \"According as he hath chosen us in him before the foundation of the world, that we should be holy and without blame before him in love:\" \"Having predestinated us unto the adoption of children by Jesus Christ to himself, according to the good pleasure of his will,\" \"To the praise of the glory of his grace, wherein he hath made us accepted in the beloved.\" Election in 1:3-6, within the blessing of 1:3-14, divides the sources read. Barnes takes us as individual Christians, saints and faithful including Paul himself, not nations or external privileges, chosen as selection with distinction before the world was made, predestinated as predetermined, the good pleasure as God's own reasons not based on works foreseen and not necessarily arbitrary though unrevealed, and the object holiness rather than licence. Barry takes the election of the whole church before the world began by predestinating love, chosen for himself in Christ by the foreknowledge of God of those who should become his members, holy and without blame as sanctification rather than justification, in love best connected with predestinated, good pleasure divided among interpreters between free will and good will toward us, and accepted as grace bestowed in the Beloved. Henry takes choice in Christ before the foundation issuing in holiness as means to happiness, adoption by faith in Christ Jesus, and praise to the Father whose love appointed redemption through his Son.",
+      "evidence": "King James wording of Ephesians 1:3-6. Barnes's introduction and notes, Barry's introduction and notes in Ellicott's series, Henry's Concise chapter exposition covering the range (block exposition, not verse-by-verse comment) on this range, at the scopes as read.",
+      "id": "clm-ephesians-01-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "In whom we have redemption through his blood, the forgiveness of sins, according to the riches of his grace wherein he hath abounded toward us in all wisdom and prudence: \"In whom we have redemption through his blood, the forgiveness of sins, according to the riches of his grace;\" \"Wherein he hath abounded toward us in all wisdom and prudence;\" Redemption probably joins deliverance from bondage and forgiveness through blood as complementary rather than identical: Barry glosses both so, noting the near identity with Colossians 1:14 except that sins here are separate acts of transgression against the more general word there, and abounded as grace made to overflow in wisdom, knowledge of life's true end, and prudence, wisdom in action; Barnes takes redemption as deliverance procured by atonement, forgiveness as its prominent benefit without exhausting it, and wisdom and prudence as wise design in the plan of salvation.",
+      "evidence": "King James wording of Ephesians 1:7-8. Barnes's introduction and notes, Barry's introduction and notes in Ellicott's series on this range, at the scopes as read.",
+      "id": "clm-ephesians-01-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Having made known unto us the mystery of his will, according to his good pleasure purposed in himself, that in the dispensation of the fulness of times he might gather together in one all things in Christ, in heaven and on earth, even in him: \"Having made known unto us the mystery of his will, according to his good pleasure which he hath purposed in himself:\" \"That in the dispensation of the fulness of times he might gather together in one all things in Christ, both which are in heaven, and which are on earth; even in him:\" Mystery and gathering at 1:10 are disputed in the sources read. Barnes takes mystery as a truth once concealed and now revealed, not the incomprehensible, including the calling of the Gentiles and election made known in conversion; dispensation as arrangement, fulness of times as the consummation, gather together as summing up under one head, and all things deliberately neuter, things rather than persons, heaven's holy inhabitants and earth's redeemed united in one kingdom, with nothing said of hell and no universal salvation taught. Barry takes mystery as hid from ages and now manifest, the connection at 1:10 as certainly erroneous in the version, the words belonging with purposed in himself for administration of the fulness of appointed seasons, a series rather than a point, and gather together as gathering again under one head things originally one and since separated, the keynote unity of all in Christ expounded in Colossians 1:16-20 and extending beyond humanity to things in heaven and earth. Henry takes the mystery made known by written word, preached gospel, and Spirit, Christ uniting God and man and his people among themselves.",
+      "evidence": "King James wording of Ephesians 1:9-10. Barnes's introduction and notes, Barry's introduction and notes in Ellicott's series, Henry's Concise chapter exposition covering the range (block exposition, not verse-by-verse comment) on this range, at the scopes as read.",
+      "id": "clm-ephesians-01-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "In whom also we have obtained an inheritance, being predestinated according to the purpose of him who worketh all things after the counsel of his own will, that we should be to the praise of his glory, who first trusted in Christ: \"In whom also we have obtained an inheritance, being predestinated according to the purpose of him who worketh all things after the counsel of his own will:\" \"That we should be to the praise of his glory, who first trusted in Christ.\" We and first trusted probably mark a first company before the ye also of 1:13: Barry takes the rare word for obtained an inheritance as made partakers of a lot, made his lot or inheritance, or chosen by lot; Barnes takes obtained as acquired, and worketh all things as universal agency according to the nature of each part of his kingdom without violating laws of mind.",
+      "evidence": "King James wording of Ephesians 1:11-12. Barnes's introduction and notes, Barry's introduction and notes in Ellicott's series on this range, at the scopes as read.",
+      "id": "clm-ephesians-01-006"
+    },
+    {
+      "assessment": "probable",
+      "claim": "In whom ye also trusted, after hearing the word of truth, the gospel of salvation, and after believing were sealed with that holy Spirit of promise, the earnest of inheritance until redemption of the purchased possession, to the praise of his glory: \"In whom ye also trusted, after that ye heard the word of truth, the gospel of your salvation: in whom also after that ye believed, ye were sealed with that holy Spirit of promise,\" \"Which is the earnest of our inheritance until the redemption of the purchased possession, unto the praise of his glory.\" Sealing probably follows hearing and believing as pledge of a fuller inheritance: Barry notes the order, takes trusted as probably erroneously inserted with the whole referred to ye were sealed, the Spirit of promise as the promised outpouring and a true means of grace rather than mere badge, and purchased possession as people acquired; Barnes takes hearing, believing, and sealing in sequence, possibly alluding particularly to the disciples at Ephesus in Acts 19 receiving the Spirit after believing, beside a sealing common to all Christians, and earnest as pledge until the inheritance is entered; Henry takes the Spirit's sanctifying and comforting influences sealing believers as children and heirs, first-fruits of holy happiness.",
+      "evidence": "King James wording of Ephesians 1:13-14. Barnes's introduction and notes, Barry's introduction and notes in Ellicott's series, Henry's Concise chapter exposition covering the range (block exposition, not verse-by-verse comment) on this range, at the scopes as read.",
+      "id": "clm-ephesians-01-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, after hearing of faith in the Lord Jesus and love unto all the saints, thanks are given without ceasing and mention made in prayers, that the God of our Lord Jesus Christ, the Father of glory, may give the spirit of wisdom and revelation in the knowledge of him: \"Wherefore I also, after I heard of your faith in the Lord Jesus, and love unto all the saints,\" \"Cease not to give thanks for you, making mention of you in my prayers;\" \"That the God of our Lord Jesus Christ, the Father of glory, may give unto you the spirit of wisdom and revelation in the knowledge of him:\" The presented thanksgiving and prayer are claimed as stated.",
+      "evidence": "King James wording of Ephesians 1:15-17.",
+      "id": "clm-ephesians-01-008"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The eyes of understanding enlightened to know the hope of his calling, the riches of the glory of his inheritance in the saints, and the exceeding greatness of his power to us-ward who believe, according to the working of his mighty power wrought in Christ when raised from the dead and set at God's right hand in heavenly places: \"The eyes of your understanding being enlightened; that ye may know what is the hope of his calling, and what the riches of the glory of his inheritance in the saints,\" \"And what is the exceeding greatness of his power to us-ward who believe, according to the working of his mighty power,\" \"Which he wrought in Christ, when he raised him from the dead, and set him at his own right hand in the heavenly places,\" The three objects probably move from calling through inheritance to power measured by resurrection: Barry takes the true reading as eyes of your heart, all faculties called into energy, hope as the thing hoped for, inheritance among the saints, and power not latent but working to the full measure of God's strength, the later epistles passing beyond resurrection to Christ in heaven as head and life of the church; Barnes takes enlightened understanding, hope's full import, glorious wealth of inheritance, and the same omnipotence required to convert as to raise the dead, exalting Christ as pledge of believers' exaltation; Henry takes blessings laid up in the Son drawn out by prayer and almighty power needed to believe fully in Christ.",
+      "evidence": "King James wording of Ephesians 1:18-20. Barnes's introduction and notes, Barry's introduction and notes in Ellicott's series, Henry's Concise chapter exposition covering the range (block exposition, not verse-by-verse comment) on this range, at the scopes as read.",
+      "id": "clm-ephesians-01-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Far above all principality, power, might, dominion, and every name named, not only in this world but also in that which is to come, all things put under his feet, given to be head over all things to the church, which is his body, the fulness of him that filleth all in all: \"Far above all principality, and power, and might, and dominion, and every name that is named, not only in this world, but also in that which is to come:\" \"And hath put all things under his feet, and gave him to be the head over all things to the church,\" \"Which is his body, the fulness of him that filleth all in all.\" The ranks, headship, and fulness at 1:21-23 are disputed in the sources read. Barry takes principality and power in the captivity epistles as mostly angelic powers of good or evil amid half-Gnostic speculation, the names pointing to aspects rather than orders of superhuman power with no encouragement to elaborate hierarchy, world as age, this life against the future, under his feet from Psalms 8:6, head here of the whole church as body against earlier individual-member usage, and fulness as complete image or complement of the Head, Colossians stressing the deity of the Head and Ephesians the glory of the Body. Barnes takes every rank of creatures, angels included, infinitely below one of different rank and dignity, all things tributary to the church's welfare, and fulness as completion or filling up of Christ's dominion, interpreters not united and multitude also proposed. Henry takes Christ supplying all necessities of those who trust him, partakers filled with fulness of grace and glory.",
+      "evidence": "King James wording of Ephesians 1:21-23. Barnes's introduction and notes, Barry's introduction and notes in Ellicott's series, Henry's Concise chapter exposition covering the range (block exposition, not verse-by-verse comment) on this range, at the scopes as read.",
+      "id": "clm-ephesians-01-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] And you hath he quickened, who were dead in trespasses and sins, wherein in time past ye walked according to the course of this world, according to the prince of the power of the air, the spirit that now worketh in the children of disobedience, among whom we all had our conversation in lusts of flesh and mind and were by nature children of wrath, even as others: \"And you hath he quickened, who were dead in trespasses and sins;\" \"Wherein in time past ye walked according to the course of this world, according to the prince of the power of the air, the spirit that now worketh in the children of disobedience:\" \"Among whom also we all had our conversation in times past in the lusts of our flesh, fulfilling the desires of the flesh and of the mind; and were by nature the children of wrath, even as others.\" Dead, prince of the power of the air at 2:2, and by nature are disputed in the sources read. Barnes takes quickened as supplied from the sense, dead in relation to holiness without settling ability in that state, course as conformity to the world's customs, prince as Satan with dominion over the air and its demons on prevailing Jewish and pagan opinion, held as true and not mere tradition, we all including the writer, and by nature as before conversion exposed to wrath without directly proving birth, Adamic connection, corrupted soul, or imputed guilt as mechanism. Barry takes quickened supplied rightly from 2:5 though perhaps not necessarily, trespasses as swerving acts and sins as missing the mark, course and world as age and material splendour together, prince of the power as ruler of superhuman power dwelling in the air, a sphere below heaven and above earth, spirit in apposition to power as collective evil working in the disobedient, and by nature as fallen nature opposed to grace, children of wrath comparatively and not absolutely hopeless. Henry takes sin as death of the soul, conformity to this world, slaves to Satan ruling hearts, and all naturally children of disobedience and wrath.",
+      "evidence": "King James wording of Ephesians 2:1-3. Barnes's introduction and notes, Barry's introduction and notes in Ellicott's series, Henry's Concise chapter exposition covering the range (block exposition, not verse-by-verse comment) on this range, at the scopes as read.",
+      "id": "clm-ephesians-01-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "But God, rich in mercy for his great love, even when dead in sins hath quickened us together with Christ, by grace ye are saved, raised up together and made to sit together in heavenly places in Christ Jesus, that in ages to come he might shew exceeding riches of grace in kindness through Christ Jesus: \"But God, who is rich in mercy, for his great love wherewith he loved us,\" \"Even when we were dead in sins, hath quickened us together with Christ, (by grace ye are saved;)\" \"And hath raised us up together, and made us sit together in heavenly places in Christ Jesus:\" \"That in the ages to come he might shew the exceeding riches of his grace in his kindness toward us through Christ Jesus.\" Quickening, raising, and sitting probably state present union with Christ in virtue of his resurrection and ascension, displayed in coming ages: Barry connects dead in sins with quickened, takes partaking of resurrection and ascension in Christ Jesus by personal union, present in measure and perfect hereafter, never the place at the Father's right hand which is Christ's alone, and kindness as readiness to receive and pardon; Barnes takes love to foes while dead, head and members raised together, sitting as shared honours now in anticipation, and ages to come as everlasting monument and encouragement; Henry takes converted sinners saved and delivered, grace as new life, sanctified souls sitting in heavenly places raised above this world.",
+      "evidence": "King James wording of Ephesians 2:4-7. Barnes's introduction and notes, Barry's introduction and notes in Ellicott's series, Henry's Concise chapter exposition covering the range (block exposition, not verse-by-verse comment) on this range, at the scopes as read.",
+      "id": "clm-ephesians-01-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] For by grace are ye saved through faith, and that not of yourselves, it is the gift of God, not of works lest any man should boast, for we are his workmanship created in Christ Jesus unto good works which God hath before ordained that we should walk in them: \"For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:\" \"Not of works, lest any man should boast.\" \"For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.\" That, gift, works, and before ordained at 2:8-9 are disputed in the sources read. Barnes takes grace as mere favour through faith, that in the neuter as referring not particularly to faith in the feminine but to salvation by grace, the generally conceded grammatical reading on his account, while maintaining theologically that faith is God's gift produced by the Spirit without God believing for the person, and workmanship as new creation unto a holy life prepared beforehand. Barry takes saved as a continuing state, grace the moving cause and faith only the instrument, that covering both gift of salvation and gift of faith to accept it, not of works echoing the Judaising controversy, workmanship spanning first creation and new creation, and before ordained as predestination extending to good works while walking remains the person's own act, reconcilement of preordination and freedom awaited. Henry takes faith, conversion, and eternal salvation not of works, all free gift and effect of quickening power, prepared to glorify God by good conversation and perseverance.",
+      "evidence": "King James wording of Ephesians 2:8-10. Barnes's introduction and notes, Barry's introduction and notes in Ellicott's series, Henry's Concise chapter exposition covering the range (block exposition, not verse-by-verse comment) on this range, at the scopes as read.",
+      "id": "clm-ephesians-01-013"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Wherefore remember that ye being in time past Gentiles in the flesh, called Uncircumcision by that called Circumcision in the flesh made by hands, were at that time without Christ, aliens from the commonwealth of Israel, strangers from covenants of promise, having no hope and without God in the world: \"Wherefore remember, that ye being in time past Gentiles in the flesh, who are called Uncircumcision by that which is called the Circumcision in the flesh made by hands;\" \"That at that time ye were without Christ, being aliens from the commonwealth of Israel, and strangers from the covenants of promise, having no hope, and without God in the world:\" The former condition probably contrasts bodily circumcision and covenant privilege with alienation now remembered for gratitude: Barry takes Gentiles in the flesh as without the bodily impress sealing the covenant, called with contempt in so-called, circumcision and uncircumcision mere names against true circumcision of heart, alienated rather than aliens from a commonwealth held in trust for all families, covenants of the promise of the Messiah; Barnes takes aliens as strangers to the polity maintaining true worship, covenants as arrangements promising the Messiah to Abraham, Isaac, and Jacob, no hope as no well-founded ground rather than no cherished hope, and without God as no knowledge of the true God; Henry takes separation from people, covenant, hope, Saviour, and God as misery remedied only by Christ's sufferings.",
+      "evidence": "King James wording of Ephesians 2:11-12. Barnes's introduction and notes, Barry's introduction and notes in Ellicott's series, Henry's Concise chapter exposition covering the range (block exposition, not verse-by-verse comment) on this range, at the scopes as read.",
+      "id": "clm-ephesians-01-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, but now in Christ Jesus ye who sometimes were far off are made nigh by the blood of Christ: \"But now in Christ Jesus ye who sometimes were far off are made nigh by the blood of Christ.\" The presented reversal is claimed as stated.",
+      "evidence": "King James wording of Ephesians 2:13.",
+      "id": "clm-ephesians-01-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] For he is our peace, who hath made both one and broken down the middle wall of partition between us, having abolished in his flesh the enmity, even the law of commandments contained in ordinances, to make in himself of twain one new man, so making peace: \"For he is our peace, who hath made both one, and hath broken down the middle wall of partition between us;\" \"Having abolished in his flesh the enmity, even the law of commandments contained in ordinances; for to make in himself of twain one new man, so making peace;\" Middle wall, enmity, and law abolished at 2:14-15 are disputed in the sources read. Barnes takes peace as union in worship and feeling between Jews and Gentiles with evident allusion to Isaiah 57:19, middle wall undoubtedly as the temple partition separating the court of the Gentiles, enmity as ceremonial law causing hostility, law of commandments as positive sacrifices, festivals, and fasts rather than moral law not abolished, and one new man as two reconciled in aim and pursuit. Barry takes Christ himself the peace and tie of unity, middle wall disputed between temple partition, whose breach by Trophimus the Ephesian caused Paul's apprehension, and hedge of the Law, between us not in the original with Chrysostom taking partition between both and God, connection of enmity in his flesh doubtful, abolished as superseded by something better, law in ordinances as positive decree abolished in letter and established in spirit, enmity in the double sense between Jew and Gentile and between man and God, and one new man as common humanity in the second man. Henry takes peace by Christ's sacrifice, author and substance of peace with God and union with Jewish believers in one church.",
+      "evidence": "King James wording of Ephesians 2:14-15. Barnes's introduction and notes, Barry's introduction and notes in Ellicott's series, Henry's Concise chapter exposition covering the range (block exposition, not verse-by-verse comment) on this range, at the scopes as read.",
+      "id": "clm-ephesians-01-016"
+    },
+    {
+      "assessment": "probable",
+      "claim": "And that he might reconcile both unto God in one body by the cross, having slain the enmity thereby, and came and preached peace to you afar off and to them nigh, for through him we both have access by one Spirit unto the Father: \"And that he might reconcile both unto God in one body by the cross, having slain the enmity thereby:\" \"And came and preached peace to you which were afar off, and to them that were nigh.\" \"For through him we both have access by one Spirit unto the Father.\" Reconciliation to God probably completes peace between the two, preached to far and nigh with common access: Barry takes reconcile as reuniting those originally united, primeval unity marred and restored, Colossians 1:20 wider in reconciling all things, came not limited to resurrection appearances but Christ standing through the Spirit's witness, the far-and-nigh words as quotation from Isaiah 57:19, and access as introduction to a royal presence, Father through Son in Spirit; Barnes takes reconciliation of both to God as the main effect beyond harmony between themselves, peace preached personally to Jews nigh and by apostles to Gentiles afar, and access as audience secured through death, doctrine, and intercession; Henry takes sinners allowed to draw near to God as Father under the Spirit's teaching, leave purchased by Christ.",
+      "evidence": "King James wording of Ephesians 2:16-18. Barnes's introduction and notes, Barry's introduction and notes in Ellicott's series, Henry's Concise chapter exposition covering the range (block exposition, not verse-by-verse comment) on this range, at the scopes as read.",
+      "id": "clm-ephesians-01-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Now therefore ye are no more strangers and foreigners, but fellowcitizens with the saints and of the household of God, built upon the foundation of the apostles and prophets, Jesus Christ himself being the chief corner stone: \"Now therefore ye are no more strangers and foreigners, but fellowcitizens with the saints, and of the household of God;\" \"And are built upon the foundation of the apostles and prophets, Jesus Christ himself being the chief corner stone;\" Citizenship, household, foundation, and corner stone probably gather the double union with Israel and with God into one building: Barry takes stranger as alien and foreigner as resident half-alien, fellowcitizens answering commonwealth and household answering nearness, apostles and prophets themselves the foundation in a secondary sense setting forth Christ the corner stone bonding walls and foundations, the metaphor from Psalms 118:22 or Isaiah 28:16; Barnes takes strangers as foreigners in state and foreigners as guests against family members, foundation as doctrine delivered, revelation rather than philosophy or tradition, and corner stone as most important stone on which the edifice rests, possibly with Ephesian architecture and Diana's temple in view. Henry takes church as city, house, and building founded on doctrine delivered.",
+      "evidence": "King James wording of Ephesians 2:19-20. Barnes's introduction and notes, Barry's introduction and notes in Ellicott's series, Henry's Concise chapter exposition covering the range (block exposition, not verse-by-verse comment) on this range, at the scopes as read.",
+      "id": "clm-ephesians-01-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, in whom all the building fitly framed together groweth unto an holy temple in the Lord, in whom ye also are builded together for an habitation of God through the Spirit: \"In whom all the building fitly framed together groweth unto an holy temple in the Lord:\" \"In whom ye also are builded together for an habitation of God through the Spirit.\" The presented building and habitation are claimed as stated.",
+      "evidence": "King James wording of Ephesians 2:21-22.",
+      "id": "clm-ephesians-01-019"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Hearing of faith, thanksgiving without ceasing, and prayer for wisdom and revelation in Ephesians 1:15-17 probably join report, gratitude, and petition for knowledge: Barry takes thanksgiving already offered in widest generality so that what follows is prayer, God of our Lord Jesus Christ and Father of glory as unique phrases, and knowledge as thorough knowledge by revelation; Barnes takes Father of glory as glorious Father, and spirit of wisdom probably as the Holy Spirit author of wisdom revealing the Redeemer's character; Henry takes even best Christians needing prayer, heavenly wisdom wanted by true believers, and prayer rather than dispute as the way to know hope and inheritance.",
+      "evidence": "Barnes's introduction and notes, Barry's introduction and notes in Ellicott's series, Henry's Concise chapter exposition covering the range (block exposition, not verse-by-verse comment) on this range, at the scopes as read.",
+      "id": "clm-ephesians-01-020"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The building fitly framed and growing to a holy temple in Ephesians 2:21-22 probably joins distinct stones in one habitation of God through the Spirit: Barry takes unity as prominent, stones retaining distinct individuality and growth by accretion, all the building possibly every act of building bonded to the rest on a rendering difficulty, the whole compacted in the corner stone and growing into a temple holy in the Lord, and ye also built into Christ for God's habitation, Father indwelling in the gift of the Spirit through the Son; Barnes takes fitly framed as jointed by mortises and tenons, different materials of Jews and Gentiles united in belief, worship, and holiness, and habitation as God formerly in the temple now dwelling in church and hearts; Henry takes believers themselves the temple through the Spirit, to be kept from grieving the Comforter.",
+      "evidence": "Barnes's introduction and notes, Barry's introduction and notes in Ellicott's series, Henry's Concise chapter exposition covering the range (block exposition, not verse-by-verse comment) on this range, at the scopes as read.",
+      "id": "clm-ephesians-01-021"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Made nigh by the blood of Christ in Ephesians 2:13 probably names restoration in Christ Jesus with atonement as its ground: Barry takes restoration first in Christ Jesus by union through all acts of mediation and next by the blood of Christ as emphatic atonement for the sin declared above; Barnes takes now by Christ's coming, atonement, and gospel, afar off from Hebrew speech of distance from temple and Jerusalem with reference to Isaiah 57:19, made nigh as admitted to God's favour and worship, and blood as the offering by which Gentiles as well as Jews approach, as the high priest approached the mercy seat with blood.",
+      "evidence": "Barnes's introduction and notes, Barry's introduction and notes in Ellicott's series on this range, at the scopes as read.",
+      "id": "clm-ephesians-01-022"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Who the first company who first trusted in Christ are divides the sources read: Barry limits we to the original Jewish believers become a people of inheritance, first trusted as either believing before the Gentiles or hoping in the Christ before he came under prophecy; Barnes prefers the writer and fellow-labourers who first believed and then preached. The inheritance and praise of glory in the verses are stated in the claim on 1:11-12.",
+      "evidence": "Barnes's introduction and notes, Barry's introduction and notes in Ellicott's series on this range, at the scopes as read.",
+      "id": "clm-ephesians-01-023"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] How far without Christ, aliens, strangers, no hope, and without God describe every Gentile, the Asia Minor heathen life of the day, or a rhetorical contrast for gratitude divides the sources read: Barry applies godlessness strictly to Asia Minor heathen life rather than nobler philosophy and takes the commonwealth as held in trust for all families; Barnes takes no hope as no well-founded ground rather than no cherished hope and without God as no knowledge of the true God; Henry takes separation from people, covenant, hope, Saviour, and God as the misery remedied by Christ's sufferings.",
+      "evidence": "Barnes's introduction and notes, Barry's introduction and notes in Ellicott's series, Henry's Concise chapter exposition covering the range (block exposition, not verse-by-verse comment) on this range, at the scopes as read.",
+      "id": "clm-ephesians-01-024"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Who the prophets of the foundation are, and how foundation and chief corner stone divide, divides the sources read: Barry takes New Testament prophets, not Old Testament, by word order and comparison with 3:5 and 4:11, apostles and prophets themselves the foundation in a secondary sense setting forth Christ the corner stone; Barnes takes the doctrines of apostles and Old Testament prophets, revelation rather than philosophy or tradition, and the corner stone as the most important stone on which the edifice rests; Henry takes doctrine delivered by Old Testament prophets and New Testament apostles.",
+      "evidence": "Barnes's introduction and notes, Barry's introduction and notes in Ellicott's series, Henry's Concise chapter exposition covering the range (block exposition, not verse-by-verse comment) on this range, at the scopes as read.",
+      "id": "clm-ephesians-01-025"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] What after I heard of your faith implies about the readers divides the sources read: Barry takes an almost exact parallel to Colossians 1:4, quoted against address solely to the well-known Ephesian church yet not decisive beside Philemon 1:5; Barnes takes hearing after years of absence and difficult communication as relief of anxiety. Strangers addressed, a report after absence, and convention are the three readings the sources read give the phrase.",
+      "evidence": "Barnes's introduction and notes, Barry's introduction and notes in Ellicott's series on this range, at the scopes as read.",
+      "id": "clm-ephesians-01-026"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Colossians",
+      "bookId": "colossians",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 14,
+      "id": "conn-ephesians-01-001",
+      "note": "Targets Colossians 1:14 (\"In whom we have redemption through his blood, even the forgiveness of sins:\"). Redemption through his blood, even forgiveness of sins, beside redemption through his blood, the forgiveness of sins in Ephesians 1:7. Limits: near-identical parallel only, sins as acts here against the general word there on Barry's reading; the parallel does not establish which letter depends on the other, if either.",
+      "startChapter": 1,
+      "startVerse": 14,
+      "type": "direct-account"
+    },
+    {
+      "book": "Colossians",
+      "bookId": "colossians",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 18,
+      "id": "conn-ephesians-01-002",
+      "note": "Targets Colossians 1:18 (\"And he is the head of the body, the church: who is the beginning, the firstborn from the dead; that in all things he might have the preeminence.\"). Head of the body, the church, firstborn from the dead, beside head over all things to the church, which is his body in Ephesians 1:22-23. Limits: parallel head-and-body language only, preeminence and firstborn there against fulness here; the parallel does not establish dependence and direction.",
+      "startChapter": 1,
+      "startVerse": 18,
+      "type": "direct-account"
+    },
+    {
+      "book": "Colossians",
+      "bookId": "colossians",
+      "confidence": "debated",
+      "endChapter": 2,
+      "endVerse": 13,
+      "id": "conn-ephesians-01-003",
+      "note": "Targets Colossians 2:13 (\"And you, being dead in your sins and the uncircumcision of your flesh, hath he quickened together with him, having forgiven you all trespasses;\"). Dead in sins and uncircumcision, quickened together with him, forgiven all trespasses, beside dead in sins quickened together with Christ in Ephesians 2:5. Limits: parallel quickening only, uncircumcision and forgiveness specified there; the parallel does not establish authorship and dependence.",
+      "startChapter": 2,
+      "startVerse": 13,
+      "type": "direct-account"
+    },
+    {
+      "book": "Colossians",
+      "bookId": "colossians",
+      "confidence": "debated",
+      "endChapter": 2,
+      "endVerse": 14,
+      "id": "conn-ephesians-01-004",
+      "note": "Targets Colossians 2:14 (\"Blotting out the handwriting of ordinances that was against us, which was contrary to us, and took it out of the way, nailing it to his cross;\"). Handwriting of ordinances blotted out and nailed to the cross, beside law of commandments contained in ordinances abolished in his flesh in Ephesians 2:15. Limits: parallel ordinances-and-cross language only, handwriting and bond there against enmity and one new man here; the parallel does not establish which law and which dependence.",
+      "startChapter": 2,
+      "startVerse": 14,
+      "type": "direct-account"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "debated",
+      "endChapter": 19,
+      "endVerse": 10,
+      "id": "conn-ephesians-01-005",
+      "note": "Targets Acts 19:10 (\"And this continued by the space of two years; so that all they which dwelt in Asia heard the word of the Lord Jesus, both Jews and Greeks.\"). This continued by the space of two years, so that all they which dwelt in Asia heard the word, Jews and Greeks, beside saints at Ephesus in Ephesians 1:1 and heard of your faith in 1:15; Ephesus is not named in the target verse itself, and any Ephesian setting comes from the surrounding Acts context, recorded as context rather than target content. Limits: parallel Ephesian ministry only; whether the letter was solely to Ephesus, encyclical, or later, and how its impersonality relates to the Acts stay, are not established by the parallel.",
+      "startChapter": 19,
+      "startVerse": 10,
+      "type": "direct-account"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 57,
+      "endVerse": 19,
+      "id": "conn-ephesians-01-006",
+      "note": "Targets Isaiah 57:19 (\"I create the fruit of the lips; Peace, peace to him that is far off, and to him that is near, saith the LORD; and I will heal him.\"). Peace to him far off and to him near, beside preached peace to you afar off and to them nigh in Ephesians 2:17. Limits: allusion on Barnes's reading and quotation on Barry's; this use does not establish the prophet's original referent.",
+      "startChapter": 57,
+      "startVerse": 19,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 8,
+      "endVerse": 6,
+      "id": "conn-ephesians-01-007",
+      "note": "Targets Psalms 8:6 (\"Thou madest him to have dominion over the works of thy hands; thou hast put all things under his feet:\"). Dominion over the works of thy hands, all things under his feet, beside hath put all things under his feet in Ephesians 1:22. Limits: wording parallel only; this use does not establish the psalm's original referent, man or king or both.",
+      "startChapter": 8,
+      "startVerse": 6,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 110,
+      "endVerse": 1,
+      "id": "conn-ephesians-01-008",
+      "note": "Targets Psalms 110:1 (\"The LORD said unto my Lord, Sit thou at my right hand, until I make thine enemies thy footstool.\"). Sit thou at my right hand until enemies are made a footstool, beside set at his own right hand in heavenly places in Ephesians 1:20. Limits: right-hand parallel only, until and footstool there against far above all principality here; the parallel does not establish original referent and application.",
+      "startChapter": 110,
+      "startVerse": 1,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 28,
+      "endVerse": 16,
+      "id": "conn-ephesians-01-009",
+      "note": "Targets Isaiah 28:16 (\"Therefore thus saith the Lord GOD, Behold, I lay in Zion for a foundation a stone, a tried stone, a precious corner stone, a sure foundation: he that believeth shall not make haste.\"). Foundation stone in Zion, tried and precious corner stone, sure foundation, beside chief corner stone in Ephesians 2:20. Limits: corner-stone image only, foundation and corner stone united there against foundation of apostles and prophets here; the parallel does not establish original referent.",
+      "startChapter": 28,
+      "startVerse": 16,
+      "type": "prophetic-reference"
+    }
+  ],
+  "date": {
+    "label": "Undated Ephesians 1:1–2:22",
+    "note": "The letter names Paul as sender as presented; authorship as presented, destination, dating, and relation to Colossians are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "ephesians",
+  "fullRange": {
+    "book": "Ephesians",
+    "bookId": "ephesians",
+    "endChapter": 2,
+    "endVerse": 22,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-ephesians-by-grace-are-ye-saved",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Ephesians",
+    "bookId": "ephesians",
+    "endChapter": 2,
+    "endVerse": 22,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-26",
+    "notes": "Ephesians category 01 (narrativeOrder 402) built from the approved research after source registration. 26 claims ({'debated': 11, 'probable': 12, 'established': 3}), 9 connection objects from 9 connection rows (exact-target), coverage Ephesians 1:1–2:22. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (9) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-ephesians",
+    "source-barry-ellicott-commentary-ephesians",
+    "source-henry-commentary-ephesians",
+    "source-king-james-version-ephesians",
+    "source-wikipedia-epistle-to-the-ephesians"
+  ],
+  "status": "published",
+  "title": "By Grace Are Ye Saved",
+  "topics": []
+}

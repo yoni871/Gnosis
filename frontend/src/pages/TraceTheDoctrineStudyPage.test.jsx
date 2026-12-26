@@ -1,0 +1,403 @@
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { render, screen, within } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
+import { MemoryRouter, Route, Routes } from "react-router-dom";
+import AuthContext from "../context/AuthContext";
+import { ThemeProvider } from "../context/ThemeContext";
+import { DOCTRINES, STUDY_DOCTRINE_IDS, searchDoctrines } from "../data/doctrines";
+import TraceTheDoctrineStudyPage from "./TraceTheDoctrineStudyPage";
+
+vi.mock("../services/bibleService", () => ({
+    getBibleChapter: vi.fn(async () => ({ verses: [] })),
+    getTranslations: vi.fn(async () => []),
+}));
+
+function renderAt(path) {
+    return render(
+        <MemoryRouter initialEntries={[path]}>
+            <ThemeProvider>
+                <AuthContext.Provider value={{ user: null, isAuthLoading: false, logout: vi.fn() }}>
+                    <Routes>
+                        <Route path="/trace-the-doctrine/:doctrineId" element={<TraceTheDoctrineStudyPage />} />
+                    </Routes>
+                </AuthContext.Provider>
+            </ThemeProvider>
+        </MemoryRouter>,
+    );
+}
+
+describe("doctrine registry", () => {
+    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology, in registry order", () => {
+        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology"]);
+        expect(DOCTRINES.find((d) => d.id === "salvation").categories).toHaveLength(10);
+        const christology = DOCTRINES.find((d) => d.id === "christology");
+        expect(christology.numeral).toBe("VII");
+        expect(christology.status).toBe("preview");
+        expect(christology.categories).toHaveLength(10);
+        expect(christology.categories[0].id).toBe("c1");
+        expect(christology.categories[9].id).toBe("c10");
+        // Incarnation II remains planned, separate from Christology.
+        const incarnation = DOCTRINES.find((d) => d.id === "incarnation");
+        expect(incarnation.numeral).toBe("II");
+        expect(incarnation.status).toBe("planned");
+        expect(searchDoctrines("soteriology").map((d) => d.id)).toEqual(["salvation"]);
+        expect(searchDoctrines("christology").map((d) => d.id)).toEqual(["christology"]);
+            const ecclesiology = DOCTRINES.find((d) => d.id === "ecclesiology");
+        expect(ecclesiology.numeral).toBe("VIII");
+        expect(ecclesiology.status).toBe("preview");
+        expect(ecclesiology.categories).toHaveLength(10);
+        expect(ecclesiology.categories[0]).toEqual({ id: "e1", label: "E1 · God's people: Israel and the church" });
+        expect(ecclesiology.categories[9].id).toBe("e10");
+        // The Church V remains planned, separate from Ecclesiology.
+        const church = DOCTRINES.find((d) => d.id === "church");
+        expect(church.numeral).toBe("V");
+        expect(church.status).toBe("planned");
+        expect(searchDoctrines("ecclesiology").map((d) => d.id)).toEqual(["ecclesiology"]);
+        const pneumatology = DOCTRINES.find((d) => d.id === "pneumatology");
+        expect(pneumatology.numeral).toBe("IX");
+        expect(pneumatology.status).toBe("preview");
+        expect(pneumatology.categories).toHaveLength(10);
+        expect(pneumatology.categories[0]).toEqual({ id: "p1", label: "P1 · The Spirit in creation and Israel" });
+        expect(pneumatology.categories[9].id).toBe("p10");
+        // The Holy Spirit IV remains planned, separate from Pneumatology.
+        const holySpirit = DOCTRINES.find((d) => d.id === "holy-spirit");
+        expect(holySpirit.numeral).toBe("IV");
+        expect(holySpirit.status).toBe("planned");
+        expect(searchDoctrines("pneumatology").map((d) => d.id)).toEqual(["pneumatology"]);
+        const eschatology = DOCTRINES.find((d) => d.id === "eschatology");
+        expect(eschatology.numeral).toBe("X");
+        expect(eschatology.status).toBe("preview");
+        expect(eschatology.categories).toHaveLength(10);
+        expect(eschatology.categories[0]).toEqual({ id: "l1", label: "L1 · Promise: the day of the LORD and the age to come" });
+        expect(eschatology.categories[9].id).toBe("l10");
+        // The Resurrection VI remains planned, separate from Eschatology.
+        const resurrection = DOCTRINES.find((d) => d.id === "resurrection");
+        expect(resurrection.numeral).toBe("VI");
+        expect(resurrection.status).toBe("planned");
+        expect(searchDoctrines("eschatology").map((d) => d.id)).toEqual(["eschatology"]);
+    });
+});
+
+describe("TraceTheDoctrineStudyPage", () => {
+    afterEach(() => vi.unstubAllGlobals());
+    it("renders Salvation content with S1-S10 category dropdown and both timeline sets", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/salvation");
+        expect(screen.getByRole("heading", { level: 1, name: "Salvation" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(select).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /S6 · Justification/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /S10 · Glorification/ })).toBeInTheDocument();
+        await user.selectOptions(select, "s6");
+        expect(select).toHaveValue("s6");
+        expect(screen.getByRole("heading", { name: "Genesis 15:6" })).toBeInTheDocument();
+        expect(screen.queryByText(/Demonstration data/)).toBeNull();
+        // Genesis 15:6: only Luther comments on it (father-links
+        // packet 2026-12-26); no unrelated fathers.
+        expect(screen.getByRole("heading", { name: "Martin Luther" })).toBeInTheDocument();
+        expect(screen.queryByRole("button", { name: /Thomas Aquinas/ })).toBeNull();
+        // A verse with a commentator shows only that commentator.
+        await user.click(screen.getByRole("button", { name: "Passage: Genesis 15:6" }));
+        await user.click(screen.getByRole("option", { name: /Romans 5:1-11/ }));
+        expect(screen.getByRole("heading", { name: "Thomas Aquinas" })).toBeInTheDocument();
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.getAllByText(/Pelagian Controversy/).length).toBeGreaterThan(0);
+        // Councils mode hides verse-scoped controls.
+        expect(screen.queryByLabelText("Category")).toBeNull();
+        expect(screen.queryByRole("button", { name: /^Passage:/ })).toBeNull();
+    });
+
+    it("renders Christology content with C1-C10 category dropdown and both timeline sets", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/christology");
+        expect(screen.getByRole("heading", { level: 1, name: "Christology" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: /C1 · Pre-existence/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /C10 · Return and judgment/ })).toBeInTheDocument();
+        await user.selectOptions(select, "c2");
+        expect(select).toHaveValue("c2");
+        expect(screen.getByRole("heading", { name: "Genesis 3:15" })).toBeInTheDocument();
+        expect(screen.queryByText(/Demonstration data/)).toBeNull();
+        // Genesis 3:15: Irenaeus is the asserted commentator
+        // (father-links packet 2026-12-26).
+        expect(screen.getByRole("heading", { name: "Irenaeus" })).toBeInTheDocument();
+        await user.click(screen.getByRole("button", { name: "Passage: Genesis 3:15" }));
+        await user.click(screen.getByRole("option", { name: /Isaiah 52:13-53:12/ }));
+        expect(screen.getByRole("heading", { name: "Justin Martyr" })).toBeInTheDocument();
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.getAllByText(/Docetism Controversy/).length).toBeGreaterThan(0);
+    });
+
+    it("parity: timeline follows category + verse, councils hide verse controls", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/salvation");
+        // Opening verse Genesis 3:1-24: Irenaeus first of its
+        // asserted commentators (father-links packet 2026-12-26).
+        expect(screen.getByRole("heading", { name: "Irenaeus" })).toBeInTheDocument();
+        expect(screen.queryByText("Date pending verification")).toBeNull();
+        // Category S2 + Romans 11: only Augustine comments on it.
+        await user.selectOptions(screen.getByLabelText("Category"), "s2");
+        await user.click(screen.getByRole("button", { name: /^Passage:/ }));
+        await user.click(screen.getByRole("option", { name: /Romans 11:5-7, 28-29/ }));
+        expect(screen.getByRole("heading", { name: "Augustine" })).toBeInTheDocument();
+        expect(screen.getAllByText("AD 426–427").length).toBeGreaterThanOrEqual(2);
+        expect(screen.queryByRole("button", { name: /Irenaeus/ })).toBeNull();
+        // Councils mode: category + verse controls hidden, short node.
+        await user.selectOptions(screen.getByLabelText("Timeline"), "councils");
+        expect(screen.queryByLabelText("Category")).toBeNull();
+        expect(screen.queryByRole("button", { name: /^Passage:/ })).toBeNull();
+        await user.click(screen.getByRole("button", { name: /Westminster Confession\s*AD 1646/ }));
+        expect(screen.getAllByText(/Westminster Confession \(1646\)/).length).toBeGreaterThanOrEqual(1);
+        // Back to Fathers: controls return with the verse intact.
+        await user.selectOptions(screen.getByLabelText("Timeline"), "fathers");
+        expect(screen.getByLabelText("Category")).toHaveValue("s2");
+        expect(screen.getByRole("button", { name: "Passage: Romans 11:5-7, 28-29" })).toBeInTheDocument();
+        expect(screen.getByRole("heading", { name: "Augustine" })).toBeInTheDocument();
+    });
+
+    it("parity chips: fathers key passages render real labels in Trinity and Salvation", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/salvation");
+        await user.selectOptions(screen.getByLabelText("Category"), "s2");
+        await user.click(screen.getByRole("button", { name: /^Passage:/ }));
+        await user.click(screen.getByRole("option", { name: /Romans 11:5-7, 28-29/ }));
+        expect(screen.getByText("Key passages")).toBeInTheDocument();
+        expect(screen.getByRole("button", { name: "Romans 11:5-7, 28-29" })).toBeInTheDocument();
+        expect(screen.queryByText(/undefined/)).toBeNull();
+    });
+
+    it("parity chips: Trinity fathers key passages and short Westminster node", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/trinity");
+        await user.click(screen.getByRole("button", { name: /Augustine/ }));
+        expect(screen.getByText("Key passages")).toBeInTheDocument();
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        await user.selectOptions(screen.getByLabelText("Timeline"), "councils");
+        expect(screen.getByRole("button", { name: /Westminster Confession of Faith\s*AD 1646/ })).toBeInTheDocument();
+        expect(screen.queryByRole("button", { name: /Chapter 2/ })).toBeNull();
+    });
+
+    it("parity chips: Christology short Westminster node, full title in body", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/christology");
+        await user.selectOptions(screen.getByLabelText("Timeline"), "councils");
+        await user.click(screen.getByRole("button", { name: /Westminster Confession\s*AD 1646/ }));
+        expect(screen.getAllByText(/Westminster Confession \(1646\), Chapter VIII/).length).toBeGreaterThanOrEqual(1);
+    });
+
+
+    it("verse selector renders on mobile with the verse disclosure closed, enumerating the category", async () => {
+        // Mobile viewport: matchMedia min-width 1024 does not match, so
+        // the verse body starts hidden — the passage selector must
+        // still render (it previously sat inside the hidden body).
+        vi.stubGlobal("matchMedia", vi.fn(() => ({
+            matches: false, addEventListener: vi.fn(), removeEventListener: vi.fn(),
+        })));
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/salvation");
+        expect(screen.getByRole("button", { name: "Show verse" })).toBeInTheDocument();
+        await user.selectOptions(screen.getByLabelText("Category"), "s6");
+        const trigger = screen.getByRole("button", { name: "Passage: Genesis 15:6" });
+        expect(trigger).toBeVisible();
+        await user.click(trigger);
+        const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+        // S6 published passages only, enumerated with positions.
+        expect(options.length).toBeGreaterThan(1);
+        expect(options[0]).toHaveTextContent("Genesis 15:6");
+        expect(options[0]).toHaveTextContent(`1 of ${options.length}`);
+        expect(screen.getByRole("option", { name: /Romans 3:21-28/ })).toBeInTheDocument();
+        await user.click(screen.getByRole("option", { name: /Romans 3:21-28/ }));
+        expect(screen.getByRole("heading", { name: "Romans 3:21-28" })).toBeInTheDocument();
+    });
+
+    it("Trinity T1-T10 category dropdown filters passages and verse list", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/trinity");
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: "T1 · One God, the Father" })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: "T10 · Three at work together" })).toBeInTheDocument();
+        await user.selectOptions(select, "t9");
+        expect(select).toHaveValue("t9");
+        const trigger = screen.getByRole("button", { name: /^Passage:/ });
+        await user.click(trigger);
+        const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+        expect(options.length).toBeGreaterThan(0);
+        expect(options.every((option) => !/Genesis 1:26/.test(option.textContent))).toBe(true);
+    });
+
+    it("zero-published category (Trinity T10) shows honest empty state, selector stays usable", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/trinity");
+        const select = screen.getByLabelText("Category");
+        for (const category of ["t10"]) {
+            await user.selectOptions(select, category);
+            expect(select).toHaveValue(category);
+            expect(screen.getByText(/No published passages in this category yet/)).toBeInTheDocument();
+            const trigger = screen.getByRole("button", { name: "Passage: No published passages yet" });
+            expect(trigger).toBeDisabled();
+            expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
+        }
+        // Leaving the empty category restores passages and the selector.
+        await user.selectOptions(select, "t2");
+        expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
+        expect(screen.getByRole("button", { name: /^Passage:/ })).not.toBeDisabled();
+        // Council mode still renders from an empty category, with
+        // the verse-scoped controls hidden.
+        await user.selectOptions(select, "t10");
+        await user.selectOptions(screen.getByLabelText("Timeline"), "councils");
+        expect(screen.queryByLabelText("Category")).toBeNull();
+        expect(screen.queryByRole("button", { name: /^Passage:/ })).toBeNull();
+        expect(screen.getAllByText(/Council of Nicaea/).length).toBeGreaterThan(0);
+    });
+
+    it("Christology fathers show asserted key-passage chips", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/christology");
+        await user.selectOptions(screen.getByLabelText("Category"), "c3");
+        await user.click(screen.getByRole("button", { name: "Passage: Matthew 1:18-25" }));
+        expect(screen.getByRole("heading", { name: "Irenaeus" })).toBeInTheDocument();
+        expect(screen.getByText("Key passages")).toBeInTheDocument();
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        // Verse selector hidden in council mode (not verse-scoped).
+        await user.selectOptions(screen.getByLabelText("Timeline"), "councils");
+        expect(screen.queryByRole("button", { name: /^Passage:/ })).toBeNull();
+        expect(screen.queryByLabelText("Category")).toBeNull();
+    });
+
+    it("renders Ecclesiology content with E1-E10 category dropdown and both timeline sets", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/ecclesiology");
+        expect(screen.getByRole("heading", { level: 1, name: "The Church (Ecclesiology)" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: /E1 · God's people: Israel and the church/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /E6 · Baptism and the Lord's Supper/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /E10 · Church, kingdom, and the age to come/ })).toBeInTheDocument();
+        await user.selectOptions(select, "e6");
+        expect(select).toHaveValue("e6");
+        expect(screen.getByRole("heading", { name: "Matthew 3:13-17" })).toBeInTheDocument();
+        expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
+        expect(screen.queryByText(/Demonstration data/)).toBeNull();
+        // Matthew 3:13-17: Ignatius is the asserted commentator
+        // (father-links packet 2026-12-26); unrelated fathers absent.
+        expect(screen.getByRole("heading", { name: "Ignatius of Antioch" })).toBeInTheDocument();
+        expect(screen.queryByRole("button", { name: /Didache/ })).toBeNull();
+        expect(screen.getByText("Key passages")).toBeInTheDocument();
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.getAllByText(/Jerusalem Council/).length).toBeGreaterThan(0);
+    });
+
+    it("Ecclesiology category counts match the frozen 80 (E1 9, E6 9, E7 10, E10 7)", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/ecclesiology");
+        const select = screen.getByLabelText("Category");
+        for (const [category, count] of [["e1", 9], ["e6", 9], ["e7", 10], ["e10", 7]]) {
+            await user.selectOptions(select, category);
+            const trigger = screen.getByRole("button", { name: /^Passage:/ });
+            await user.click(trigger);
+            const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+            expect(options).toHaveLength(count);
+            await user.click(options[0]);
+        }
+    });
+
+    it("renders Pneumatology content with P1-P10 category dropdown and both timeline sets", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/pneumatology");
+        expect(screen.getByRole("heading", { level: 1, name: "The Holy Spirit (Pneumatology)" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: /P1 · The Spirit in creation and Israel/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /P6 · Pentecost and outpouring/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /P10 · Guidance, witness, and the age to come/ })).toBeInTheDocument();
+        await user.selectOptions(select, "p6");
+        expect(select).toHaveValue("p6");
+        expect(screen.getByRole("heading", { name: "Acts 1:4-8" })).toBeInTheDocument();
+        expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
+        expect(screen.queryByText(/demonstration/i)).toBeNull();
+        // Fathers timeline follows the selected passage: Origen is the
+        // asserted father for Acts 1:4-8, with his packet date label;
+        // asserted passage links render as key-passage chips, and the
+        // passage-linked interpretation row renders in the panel.
+        expect(screen.getByRole("heading", { name: "Origen" })).toBeInTheDocument();
+        expect(screen.getAllByText("c. AD 220-230").length).toBeGreaterThanOrEqual(1);
+        expect(screen.getByLabelText("Historical interpretation: Origen on Acts 1:4-8")).toBeInTheDocument();
+        // Only Origen comments on Acts 1:4-8; Irenaeus appears on
+        // Acts 2:1-21, where his asserted links render as chips.
+        expect(screen.queryByRole("button", { name: /Irenaeus/ })).toBeNull();
+        await user.click(screen.getByRole("button", { name: "Passage: Acts 1:4-8" }));
+        await user.click(screen.getByRole("option", { name: /Acts 2:1-21/ }));
+        expect(screen.getByRole("heading", { name: "Irenaeus" })).toBeInTheDocument();
+        expect(screen.getByText("Key passages")).toBeInTheDocument();
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.getAllByText(/Montanism/).length).toBeGreaterThan(0);
+    });
+
+    it("Pneumatology category counts match the frozen 80 (P1 9, P5 6, P6 8, P10 9)", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/pneumatology");
+        const select = screen.getByLabelText("Category");
+        for (const [category, count] of [["p1", 9], ["p5", 6], ["p6", 8], ["p10", 9]]) {
+            await user.selectOptions(select, category);
+            const trigger = screen.getByRole("button", { name: /^Passage:/ });
+            await user.click(trigger);
+            const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+            expect(options).toHaveLength(count);
+            await user.click(options[0]);
+        }
+    });
+
+    it("renders Eschatology content with L1-L10 category dropdown and both timeline sets", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/eschatology");
+        expect(screen.getByRole("heading", { level: 1, name: "The Last Things (Eschatology)" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: /L1 · Promise: the day of the LORD and the age to come/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /L5 · The return of Christ/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /L10 · Eternal life and the consummation/ })).toBeInTheDocument();
+        await user.selectOptions(select, "l5");
+        expect(select).toHaveValue("l5");
+        expect(screen.getByRole("heading", { name: "John 14:1-3" })).toBeInTheDocument();
+        expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
+        expect(screen.queryByText(/demonstration/i)).toBeNull();
+        // Fathers timeline follows the selected passage: Darby is the
+        // asserted father for John 14:1-3, with his packet date label;
+        // the passage-linked interpretation row renders in the panel.
+        expect(screen.getByRole("heading", { name: "John Nelson Darby" })).toBeInTheDocument();
+        expect(screen.getAllByText(/1830s-1850s formulation/).length).toBeGreaterThanOrEqual(1);
+        expect(screen.getByLabelText("Historical interpretation: John Nelson Darby on John 14:1-3")).toBeInTheDocument();
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.getAllByText(/Montanism/).length).toBeGreaterThan(0);
+    });
+
+    it("Eschatology category counts match the frozen 80 (L1 11, L5 8, L9 7, L10 6)", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/eschatology");
+        const select = screen.getByLabelText("Category");
+        for (const [category, count] of [["l1", 11], ["l5", 8], ["l9", 7], ["l10", 6]]) {
+            await user.selectOptions(select, category);
+            const trigger = screen.getByRole("button", { name: /^Passage:/ });
+            await user.click(trigger);
+            const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+            expect(options).toHaveLength(count);
+            await user.click(options[0]);
+        }
+    });
+
+    it("unknown doctrine ids render 404, not a workspace", () => {
+        renderAt("/trace-the-doctrine/no-such-doctrine");
+        expect(screen.queryByLabelText("Category")).toBeNull();
+        expect(screen.queryByRole("heading", { level: 1, name: "Christology" })).toBeNull();
+    });
+
+    it("planned doctrine id renders 404", () => {
+        renderAt("/trace-the-doctrine/incarnation");
+        expect(screen.queryByRole("heading", { level: 1, name: "The Incarnation" })).toBeNull();
+    });
+});

@@ -1,0 +1,316 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship as presented, unity, dating, and destination remain debated, even where the sources read here report strong agreement. The letter as presented names Paul, called to be an apostle, with Sosthenes our brother (1:1), unto the church of God which is at Corinth (1:2). Wikipedia's article reports Pauline authorship as undisputed and a scholarly consensus that Paul is author, Sosthenes named co-sender in the greeting though the letter runs in the first-person singular and his precise role, co-sender or amanuensis, is uncertain; it reports composition at Ephesus usually in the range 53–57 CE, perhaps a first brief stay about early 54, more likely the extended stay, with Barrett connecting the journeys of 16:5 and 16:10 to Timothy and Erastus sent into Macedonia. Against simple unity it reports partition proposals, Weiss in 1910 and Schmithals dividing first into two and later as many as thirteen, a rigorist-versus-permissive tension in the idol-food material assigned by some to different letters, and interpolation proposals for certain passages, while most commentators defend unity, Fee holding alleged contradictions resolvable exegetically and Collins concluding the language must be viewed as a single composition, no manuscript attesting any division. It also reports that despite the traditional title most scholars do not believe this the first letter to Corinth, since 5:9 refers back to an earlier letter, with a severe letter between the canonical two besides. Barnes in his chapter introductions and scoped notes and excerpts, Ellicott in his scoped notes and excerpt, and Henry in his chapter 6 exposition and excerpted chapter 5 sections simply proceed with Paul addressing the Corinthian church and its disorders. No date is assigned, and neither unity nor destination beyond the presented Corinthian address is settled by assertion.",
+      "evidence": "The authorship, dating, unity, and destination positions reported in the Wikipedia article body on the warrant stated for each source, with Barnes, Ellicott, and Henry proceeding on the presented address.",
+      "id": "clm-1-corinthians-03-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] It is reported commonly that there is fornication among you, such as is not so much as named among the Gentiles, that one should have his father's wife; and ye are puffed up, and have not rather mourned, that he might be taken away: \"It is reported commonly that there is fornication among you, and such fornication as is not so much as named among the Gentiles, that one should have his father's wife.\" \"And ye are puffed up, and have not rather mourned, that he that hath done this deed might be taken away from among you.\" The case's identity and scope remain debated: Barnes takes the report as common fame brought probably by Chloe's household, named as tolerated or allowed rather than unknown, have probably as wife or criminal contact, marriage or concubinage disputed and perhaps indeterminable, the wronged party still alive on 2 Corinthians 7:12; Ellicott takes have as implying actual marriage, probably after divorce from the father, father's wife as the Hebrew expression for stepmother forbidden at Leviticus 18:8, the father yet alive, and puffed up as party rivalry rather than glorying in the act; Henry's concise exposition takes a flagrant abuse winked at, party spirit and a false notion of liberty saving the offender from censure. Whether stepmother or mother, married or kept, father living or dead, and why the church tolerated it, are not settled.",
+      "evidence": "The King James wording of 1 Corinthians 5:1-2. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-03-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Absent in body, present in spirit, judged already as though present; gathered together in the name and power of the Lord Jesus, to deliver such an one unto Satan for the destruction of the flesh, that the spirit may be saved in the day of the Lord Jesus: \"For I verily, as absent in body, but present in spirit, have judged already, as though I were present, concerning him that hath so done this deed,\" \"In the name of our Lord Jesus Christ, when ye are gathered together, and my spirit, with the power of our Lord Jesus Christ,\" \"To deliver such an one unto Satan for the destruction of the flesh, that the spirit may be saved in the day of the Lord Jesus.\" What delivering to Satan effects remains debated: Barnes takes judged as decided, present in spirit as mind and attention given rather than necessarily miraculous discernment, discipline belonging to the church assembled by Christ's authority, excommunication intended and with it, on his reading, subjection to corporal inflictions by Satan's agency, miraculous power since ceased and the form not now to be used; the long parenthetical in the reprint arguing that church government rests in rulers rather than members, and that the assembly only published Paul's sentence, is an editorial insertion arguing against Barnes's congregational reading and is not attributed to Barnes. Ellicott takes not merely formal excommunication but a more severe punishment inflictable only by apostolic authority, expulsion and, if that failed, bodily suffering destroying the flesh as source of evil, the lesser punishment probably having had its effect before readmission was pleaded. Henry's concise exposition frames the offender under the devil's kingdom and power when not in Christ. Exclusion, affliction, death, and restoration readings are not settled.",
+      "evidence": "The King James wording of 1 Corinthians 5:3-5. Commentary gloss from the sources cited on these verses, editorial parenthetical distinguished.",
+      "id": "clm-1-corinthians-03-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Your glorying is not good; a little leaven leaveneth the whole lump; purge out the old leaven, that ye may be a new lump, as ye are unleavened, Christ our passover sacrificed for us; keep the feast with sincerity and truth: \"Your glorying is not good. Know ye not that a little leaven leaveneth the whole lump?\" \"Purge out therefore the old leaven, that ye may be a new lump, as ye are unleavened. For even Christ our passover is sacrificed for us:\" \"Therefore let us keep the feast, not with old leaven, neither with the leaven of malice and wickedness; but with the unleavened bread of sincerity and truth.\" Leaven probably names both the tolerated offender's corrupting influence and the spirit that tolerated him, passover supplying the figure: Barnes, in the excerpted note on 5:7, takes old leaven as vice and sin and also the person, Jews at passover diligently removing leaven as Christians put away sin since their paschal lamb is slain; Ellicott takes not the man but the tolerating spirit purged out, becoming actually what they profess, the feast kept perpetually in sincerity and truth, and notes best manuscripts omitting for us at 5:7 on his reading; Henry's concise exposition takes bad example spreading far and wide, corrupt principles hurting the whole church, new hearts and holy conversation required. Whether a literal festival season prompted the figure remains debated.",
+      "evidence": "The King James wording of 1 Corinthians 5:6-8. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-03-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] I wrote unto you in an epistle not to company with fornicators; yet not altogether with the fornicators of this world, or covetous, extortioners, idolaters, for then must ye needs go out of the world; but not to keep company with a called brother who is such, no not to eat: \"I wrote unto you in an epistle not to company with fornicators:\" \"Yet not altogether with the fornicators of this world, or with the covetous, or extortioners, or with idolaters; for then must ye needs go out of the world.\" \"But now I have written unto you not to keep company, if any man that is called a brother be a fornicator, or covetous, or an idolater, or a railer, or a drunkard, or an extortioner; with such an one no not to eat.\" The earlier writing remains debated: Wikipedia reports most scholars taking 5:9 as referring back to an earlier, lost letter, a warning letter preceding this one; Ellicott records controversy whether a former unpreserved epistle or this epistle itself, even an interpolation suggestion, and judges a former epistle, probably from Ephesus after an unrecorded visit, more natural; Barnes's excerpted note on 5:9 holds the verb itself cannot determine former part of this epistle or a former lost one, diversity of opinion following; no Barnes verse note on 5:10–11 is claimed. Ellicott takes idolater among brethren as probably involving sensuality accompanying heathen worship. The lost letter's contents beyond this direction, and the boundary of table fellowship, are not settled.",
+      "evidence": "The King James wording of 1 Corinthians 5:9-11. Commentary and article gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-03-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, what have I to do to judge them also that are without? do not ye judge them that are within? Them that are without God judgeth; therefore put away from among yourselves that wicked person: \"For what have I to do to judge them also that are without? do not ye judge them that are within?\" \"But them that are without God judgeth. Therefore put away from among yourselves that wicked person.\" The presented boundary is claimed as stated.",
+      "evidence": "The King James wording of 1 Corinthians 5:12-13.",
+      "id": "clm-1-corinthians-03-006"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Dare any of you, having a matter against another, go to law before the unjust, and not before the saints? \"Dare any of you, having a matter against another, go to law before the unjust, and not before the saints?\" The reproof probably targets the plaintiff's choice of a heathen tribunal over brethren: Barnes takes unjust as opposed to saints, not always unjust in decisions, Jewish practice refusing Gentile courts; Ellicott takes unjust and saints as conveying no essentially moral ideas, merely heathen and church members, Gentile converts naturally continuing familiar tribunals in a litigious society, lawsuits exposing the communion to scorn; Henry's concise exposition takes Christians not contending as brethren, lawful means allowed in great damage yet a forgiving temper required. How far the ruling extends beyond heathen tribunals remains debated.",
+      "evidence": "The King James wording of 1 Corinthians 6:1. Commentary gloss from the sources cited on this verse.",
+      "id": "clm-1-corinthians-03-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Do ye not know that the saints shall judge the world, and are ye unworthy to judge the smallest matters? Know ye not that we shall judge angels, how much more things pertaining to this life? \"Do ye not know that the saints shall judge the world? and if the world shall be judged by you, are ye unworthy to judge the smallest matters?\" \"Know ye not that we shall judge angels? how much more things that pertain to this life?\" Judging world and angels remains debated: Barnes records assessors with Christ at the future judgment, judging by example, Christian magistrates, and judging religious errors, and argues for future judgment with saints assenting to and approving the sentence, angels probably fallen angels; Ellicott claims for all Christians the prerogative promised to immediate followers, referring primarily to Christianity's conquest of the world and indirectly to final triumph, angels perhaps a climax of redeemed humanity's superiority rather than a hard literal fact, bad angels an unusual unqualified use. Literal tribunal, assent, example, and conquest readings are not settled.",
+      "evidence": "The King James wording of 1 Corinthians 6:2-3. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-03-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] If then ye have judgments of things pertaining to this life, set them to judge who are least esteemed in the church; I speak to your shame, is there not a wise man able to judge between brethren? But brother goeth to law with brother before unbelievers: \"If then ye have judgments of things pertaining to this life, set them to judge who are least esteemed in the church.\" \"I speak to your shame. Is it so, that there is not a wise man among you? no, not one that shall be able to judge between his brethren?\" \"But brother goeth to law with brother, and that before the unbelievers.\" Least esteemed remains debated: Barnes argues the verb is probably indicative and interrogative, do ye set pagan magistrates of no repute to judge, a severe reproof, since a command would have directed choosing the wise; Ellicott reads sarcasm within an imperative sense, the very meanest of those exalted above angels sufficient for such matters, judge at 6:5 as arbitrate, no regular Christian tribunals yet probable and no legal force, such tribunals evidenced by the mid-second century. Whether command, question, or irony, and who the least esteemed are, is not settled.",
+      "evidence": "The King James wording of 1 Corinthians 6:4-6. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-03-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, there is utterly a fault among you because ye go to law one with another; why not rather take wrong, rather suffer yourselves to be defrauded? Nay, ye do wrong and defraud, and that your brethren: \"Now therefore there is utterly a fault among you, because ye go to law one with another. Why do ye not rather take wrong? why do ye not rather suffer yourselves to be defrauded?\" \"Nay, ye do wrong, and defraud, and that your brethren.\" The presented fault and questions are claimed as stated.",
+      "evidence": "The King James wording of 1 Corinthians 6:7-8.",
+      "id": "clm-1-corinthians-03-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Know ye not that the unrighteous shall not inherit the kingdom of God? Be not deceived: neither fornicators, nor idolaters, nor adulterers, nor effeminate, nor abusers of themselves with mankind, nor thieves, nor covetous, nor drunkards, nor revilers, nor extortioners, shall inherit the kingdom of God: \"Know ye not that the unrighteous shall not inherit the kingdom of God? Be not deceived: neither fornicators, nor idolaters, nor adulterers, nor effeminate, nor abusers of themselves with mankind,\" \"Nor thieves, nor covetous, nor drunkards, nor revilers, nor extortioners, shall inherit the kingdom of God.\" The list's scope and reception remain debated and are preserved unsettled: Wikipedia notes a notable condemnation of idolatry, thievery, drunkenness, slandering, swindling, adultery, and other acts considered immoral; Barnes glosses abusers of themselves with mankind with a Greek term and a vice common among the heathen, covetous ranked with the most abandoned, inherit as enter and be saved; Ellicott ties unrighteous to ye do wrong at 6:8, gross sensual sins practically associated with heathen ritual; Henry's concise exposition takes reigning, designed, unrepented sin shutting out of the kingdom, men flattering themselves they may live in sin yet die in Christ. What each term, especially effeminate and abusers of themselves with mankind, covered in its setting, whether the list describes settled practice or single acts, and how later ethics debates should use it, is not settled by the sources read.",
+      "evidence": "The King James wording of 1 Corinthians 6:9-10. Commentary and article gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-03-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "And such were some of you; but ye are washed, but ye are sanctified, but ye are justified in the name of the Lord Jesus and by the Spirit of our God: \"And such were some of you: but ye are washed, but ye are sanctified, but ye are justified in the name of the Lord Jesus, and by the Spirit of our God.\" The three verbs probably name a decisive cleansing rather than a timetable: Ellicott takes ye washed them off, baptism a voluntary act, sanctified before justified not as sequence or gradual progress but becoming holy and righteous by Christ's name and the Spirit; Barnes takes washing as emblem of purifying by the Spirit rather than baptism itself, sanctified as progressive purifying after regeneration, justified as pardoned and accepted through Christ's merits; Henry's concise exposition takes justification owing to Christ's suffering and merit, sanctification to the Spirit's working, both going together. The order and mechanism remain debated.",
+      "evidence": "The King James wording of 1 Corinthians 6:11. Commentary gloss from the sources cited on this verse.",
+      "id": "clm-1-corinthians-03-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] All things are lawful unto me, but all things are not expedient; all things are lawful for me, but I will not be brought under the power of any: \"All things are lawful unto me, but all things are not expedient: all things are lawful for me, but I will not be brought under the power of any.\" Whose maxim this is remains debated: Ellicott takes probably a statement Paul himself had made, misused as universal license, repeated to limit liberty in indifferent matters and exclude absolutely wrong ones, singular me carrying a general moral maxim; Barnes takes admitting all things lawful for argument, expedient as profitable, no habit to master a man, fornication positively wrong in what follows; Henry's concise exposition takes some Corinthians ready to say all things are lawful, a dangerous conceit opposed, liberty in Christ never surrender to bodily appetite; Wikipedia, in its women discussion, reports a quotation reading of 6:12-13 among places where Paul quotes the Corinthians, questioned in its bearing there. Quotation, concession, and Paul's own maxim readings are not settled.",
+      "evidence": "The King James wording of 1 Corinthians 6:12. Commentary and article gloss from the sources cited on this verse.",
+      "id": "clm-1-corinthians-03-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Meats for the belly and the belly for meats, God shall destroy both; now the body is not for fornication, but for the Lord, and the Lord for the body; God raised the Lord and will raise us by his power: \"Meats for the belly, and the belly for meats: but God shall destroy both it and them. Now the body is not for fornication, but for the Lord; and the Lord for the body.\" \"And God hath both raised up the Lord, and will also raise up us by his own power.\" Body for the Lord remains debated in scope: Ellicott, in his note on 6:13 as read into that verse (no Ellicott note on 6:14 is claimed), takes eating idol meats as indifferent and fornication as unlawful so expediency does not arise, stomach and food for this life destroyed by death, the person enduring; Barnes's chapter introduction takes plausible arguments from the body made for eating and drinking answered at 6:12-20, fornication's heinousness shown; Henry's concise exposition takes body as instrument of righteousness to holiness, never of sin, resurrection hope keeping Christians from dishonouring bodies by fleshly lusts. Whether meats is a second quoted slogan, how destruction of belly and meats relates to resurrection of the body, and what Lord for the body claims, are not settled.",
+      "evidence": "The King James wording of 1 Corinthians 6:13-14. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-03-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Know ye not that your bodies are members of Christ? Shall I take Christ's members and make them a harlot's? God forbid. He joined to a harlot is one body, for two, saith he, shall be one flesh; he joined to the Lord is one spirit: \"Know ye not that your bodies are the members of Christ? shall I then take the members of Christ, and make them the members of an harlot? God forbid.\" \"What? know ye not that he which is joined to an harlot is one body? for two, saith he, shall be one flesh.\" \"But he that is joined unto the Lord is one spirit.\" Joined and one flesh remain debated: the quotation at 6:16 answers to Genesis 2:24, cleaving to wife and one flesh, here applied to a harlot; Barnes, in the excerpted note on 6:17 (no Barnes verse note on 6:15–16 is claimed), takes joined to the Lord as the true Christian united by faith; Henry's concise exposition takes soul united to Christ by faith making the whole man a member of his spiritual body. Whether one body with a harlot is marriage-like union, bodily act with spiritual consequence, or rhetorical identification, and how one spirit parallels it without equating them, is not settled.",
+      "evidence": "The King James wording of 1 Corinthians 6:15-17. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-03-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, flee fornication; every sin a man doeth is without the body, but he that committeth fornication sinneth against his own body: \"Flee fornication. Every sin that a man doeth is without the body; but he that committeth fornication sinneth against his own body.\" The presented command and contrast are claimed as stated.",
+      "evidence": "The King James wording of 1 Corinthians 6:18.",
+      "id": "clm-1-corinthians-03-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Know ye not that your body is the temple of the Holy Ghost in you, which ye have of God, and ye are not your own? Ye are bought with a price; glorify God in your body and spirit, which are God's: \"What? know ye not that your body is the temple of the Holy Ghost which is in you, which ye have of God, and ye are not your own?\" \"For ye are bought with a price: therefore glorify God in your body, and in your spirit, which are God's.\" Temple and price remain debated in application, and the closing wording is textually debated: Wikipedia reports the majority of early manuscripts ending the chapter with glorify God in your body, the Textus Receptus adding and in your spirit, which are God's, Lias judging the addition absent from many best manuscripts and weakening the body's dignity; Henry's concise exposition takes bodies redeemed from condemnation and slavery by Christ's atoning sacrifice, vessels for the Master's use, wholly the Lord's by strongest ties; Barnes's introduction frames 6:12-20 as answering licence arguments and showing fornication's repugnance to the gospel. Individual body beside the corporate temple of 3:16, price as redemption, purchase, or both, and the longer ending as it stands beside the shorter, are not settled.",
+      "evidence": "The King James wording of 1 Corinthians 6:19-20. Commentary and article gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-03-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Judging within and without in 5:12-13 probably bounds discipline to professed members while leaving outsiders to God: Ellicott takes without as the heathen, the church judging only its own, best manuscripts future tense, God will judge, put away adopting the sentence form of Deuteronomy 13:5, 17:7, and 24:7; Barnes's introduction takes no province to judge the pagan world, consistently with discipline within; Henry's concise exposition takes avoiding familiar converse with disgraceful professors, leaving such to their brethren in sin when possible. How the boundary works where membership itself is contested remains debated.",
+      "evidence": "Commentary gloss from Barnes, Ellicott, and Henry on 1 Corinthians 5:12-13.",
+      "id": "clm-1-corinthians-03-018"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The fault and defrauding of 6:7-8 probably condemn litigation's spirit beyond its tribunal: Ellicott takes fault as falling short of Christian privilege, condemning the spirit of litigation against the Lord's teaching; Barnes, in excerpt, takes utter failure, suffering injury rather than dishonouring religion, themselves guilty of injustice and fraud against brethren; Henry's concise exposition takes trifles easily settled once spirits are conquered, peace of mind worth more than victory, lawsuits impossible without faults among brethren. Whether great-damage exceptions, which Henry allows, qualify the questions remains debated.",
+      "evidence": "Commentary gloss from Barnes, Ellicott, and Henry on 1 Corinthians 6:7-8.",
+      "id": "clm-1-corinthians-03-019"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Fleeing and sinning against one's own body in 6:18 probably mark fornication as uniquely bodily in effect: Ellicott, in excerpt, takes body as whole human nature, temple of the Holy Ghost at 6:19, a solemn exhortation to purity; Barnes, in excerpt, takes flee as a solemn explicit command; Henry's concise exposition takes this vice conquered only by flight, effects on body and often mind, multitudes cut off in its forms. Whether every other sin is literally outside the body, or the contrast is rhetorical, remains debated.",
+      "evidence": "Commentary gloss from Barnes, Ellicott, and Henry on 1 Corinthians 6:18.",
+      "id": "clm-1-corinthians-03-020"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 18,
+      "endVerse": 8,
+      "id": "conn-1-corinthians-03-001",
+      "note": "Targets Leviticus 18:8 (\"The nakedness of thy father's wife shalt thou not uncover: it is thy father's nakedness.\"). Father's wife nakedness forbidden, beside have his father's wife in 1 Corinthians 5:1. Limits: thematic prohibition background only; stepmother or mother, marriage or concubinage, and the father's state remain debated, the prohibition's original referent remains debated and is not settled by this use, and no quotation is claimed.",
+      "startChapter": 18,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 15,
+      "id": "conn-1-corinthians-03-002",
+      "note": "Targets Exodus 12:15 (\"Seven days shall ye eat unleavened bread; even the first day ye shall put away leaven out of your houses: for whosoever eateth leavened bread from the first day until the seventh day, that soul shall be cut off from Israel.\"). Leaven put away from houses at unleavened bread, beside purge out the old leaven in 1 Corinthians 5:7. Limits: festival figure background only; whether season prompted the figure remains debated, the festival command's original referent remains debated and is not settled by this use, and no quotation is claimed.",
+      "startChapter": 12,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "debated",
+      "endChapter": 17,
+      "endVerse": 7,
+      "id": "conn-1-corinthians-03-003",
+      "note": "Targets Deuteronomy 17:7 (\"The hands of the witnesses shall be first upon him to put him to death, and afterward the hands of all the people. So thou shalt put the evil away from among you.\"). Put the evil away from among you, beside put away that wicked person in 1 Corinthians 5:13. Limits: sentence-form background only; death there, exclusion here, and no quotation is claimed.",
+      "startChapter": 17,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Galatians",
+      "bookId": "galatians",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 9,
+      "id": "conn-1-corinthians-03-004",
+      "note": "Targets Galatians 5:9 (\"A little leaven leaveneth the whole lump.\"). A little leaven leaveneth the whole lump, beside the same saying in 1 Corinthians 5:6. Limits: shared proverb only; dating and direction of either letter remain debated.",
+      "startChapter": 5,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Timothy",
+      "bookId": "1-timothy",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 20,
+      "id": "conn-1-corinthians-03-005",
+      "note": "Targets 1 Timothy 1:20 (\"Of whom is Hymenaeus and Alexander; whom I have delivered unto Satan, that they may learn not to blaspheme.\"). Delivered unto Satan that they may learn not to blaspheme, beside deliver such an one unto Satan in 1 Corinthians 5:5. Limits: parallel delivering only; authorship, mechanism, and outcome in either case remain debated.",
+      "startChapter": 1,
+      "startVerse": 20,
+      "type": "direct-account"
+    },
+    {
+      "book": "2 Corinthians",
+      "bookId": "2-corinthians",
+      "confidence": "debated",
+      "endChapter": 2,
+      "endVerse": 6,
+      "id": "conn-1-corinthians-03-006",
+      "note": "Targets 2 Corinthians 2:6 (\"Sufficient to such a man is this punishment, which was inflicted of many.\"). Punishment inflicted of many sufficient, beside delivering to Satan in 1 Corinthians 5:5. Limits: whether the same offender is meant remains debated; agreement and difference recorded without harmonising.",
+      "startChapter": 2,
+      "startVerse": 6,
+      "type": "direct-account"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 19,
+      "endVerse": 28,
+      "id": "conn-1-corinthians-03-007",
+      "note": "Targets Matthew 19:28 (\"And Jesus said unto them, Verily I say unto you, That ye which have followed me, in the regeneration when the Son of man shall sit in the throne of his glory, ye also shall sit upon twelve thrones, judging the twelve tribes of Israel.\"). Twelve thrones judging twelve tribes, beside saints shall judge the world in 1 Corinthians 6:2. Limits: followers and tribes there, saints and world here; mechanism remains debated.",
+      "startChapter": 19,
+      "startVerse": 28,
+      "type": "direct-account"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "debated",
+      "endChapter": 7,
+      "endVerse": 22,
+      "id": "conn-1-corinthians-03-008",
+      "note": "Targets Daniel 7:22 (\"Until the Ancient of days came, and judgment was given to the saints of the most High; and the time came that the saints possessed the kingdom.\"). Judgment given to saints of the most High, beside saints shall judge the world in 1 Corinthians 6:2. Limits: judgment given to saints there, judging by saints here; original referent remains debated and is not settled by this use.",
+      "startChapter": 7,
+      "startVerse": 22,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 40,
+      "id": "conn-1-corinthians-03-009",
+      "note": "Targets Matthew 5:40 (\"And if any man will sue thee at the law, and take away thy coat, let him have thy cloak also.\"). Sue at law and take coat, let him have cloak also, beside rather take wrong in 1 Corinthians 6:7. Limits: thematic teaching background only; no quotation is claimed and exceptions remain debated.",
+      "startChapter": 5,
+      "startVerse": 40,
+      "type": "direct-account"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "debated",
+      "endChapter": 2,
+      "endVerse": 24,
+      "id": "conn-1-corinthians-03-010",
+      "note": "Targets Genesis 2:24 (\"Therefore shall a man leave his father and his mother, and shall cleave unto his wife: and they shall be one flesh.\"). Cleave unto his wife and they shall be one flesh, beside two shall be one flesh in 1 Corinthians 6:16. Limits: wife there, harlot here; quotation wording relation and original referent remain debated.",
+      "startChapter": 2,
+      "startVerse": 24,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Corinthians",
+      "bookId": "1-corinthians",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 16,
+      "id": "conn-1-corinthians-03-011",
+      "note": "Targets 1 Corinthians 3:16 (\"Know ye not that ye are the temple of God, and that the Spirit of God dwelleth in you?\"). Ye are the temple of God and Spirit dwelleth in you, beside your body is the temple of the Holy Ghost in 1 Corinthians 6:19. Limits: corporate ye there, body here; how the two temple sayings relate remains debated.",
+      "startChapter": 3,
+      "startVerse": 16,
+      "type": "direct-account"
+    },
+    {
+      "book": "1 Corinthians",
+      "bookId": "1-corinthians",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 23,
+      "id": "conn-1-corinthians-03-012",
+      "note": "Targets 1 Corinthians 7:23 (\"Ye are bought with a price; be not ye the servants of men.\"). Ye are bought with a price, be not servants of men, beside bought with a price in 1 Corinthians 6:20. Limits: repeated price saying only; what the price names remains debated.",
+      "startChapter": 7,
+      "startVerse": 23,
+      "type": "direct-account"
+    }
+  ],
+  "date": {
+    "label": "Undated 1 Corinthians 5:1–6:20",
+    "note": "The letter names Paul and Sosthenes as senders as presented; authorship as presented beside unity and partition proposals, dating and occasion, and destination are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "1-corinthians",
+  "fullRange": {
+    "book": "1 Corinthians",
+    "bookId": "1-corinthians",
+    "endChapter": 6,
+    "endVerse": 20,
+    "startChapter": 5,
+    "startVerse": 1
+  },
+  "id": "category-1-corinthians-your-body-is-the-temple",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "1 Corinthians",
+    "bookId": "1-corinthians",
+    "endChapter": 6,
+    "endVerse": 20,
+    "startChapter": 5,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "1 Corinthians category 03 (narrativeOrder 383) built from the approved research after source registration. 20 claims ({'debated': 11, 'probable': 6, 'established': 3}), 12 connection objects from 12 connection rows (exact-target), coverage 1 Corinthians 5:1–6:20. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (9) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-1-corinthians",
+    "source-ellicott-commentary-1-corinthians",
+    "source-henry-commentary-1-corinthians",
+    "source-king-james-version-1-corinthians",
+    "source-wikipedia-first-epistle-to-the-corinthians"
+  ],
+  "status": "published",
+  "title": "Your Body Is the Temple",
+  "topics": []
+}

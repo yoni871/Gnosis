@@ -1,0 +1,316 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] The Gospel text is anonymous; traditional reception identifies its author as Luke, evangelist, doctor, and travelling companion of Paul, first recorded, in Wikipedia's account, by Irenaeus, while scholars largely agree Gospel and Acts share an author, most critical scholars in that account maintain a travelling companion of Paul and others cite differences with the Pauline epistles, dating is most commonly placed AD 80–90 with some second-century proposals, and synoptic relations are argued between use of Mark with a second source, use of Matthew, and Farrer or Matthean Posteriority alternatives; none of authorship, Luke–Acts unity, dating, or synoptic dependence is settled here.",
+      "evidence": "The Wikipedia article; no author named in the range itself.",
+      "id": "clm-luke-05-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "When Jesus had ended all his sayings in the audience of the people, he entered into Capernaum, where a certain centurion's servant, who was dear unto him, was sick and ready to die. Barnes glosses the audience of the people as the hearing of the people and dear as valuable, trusty, and honoured, while Ellicott reads dear as precious in value and not necessarily in affection, and judges Luke's sick and ready to die less precise than Matthew's account of the palsy.",
+      "evidence": "The King James text of the range, with Barnes and Ellicott on 7:1–2.",
+      "id": "clm-luke-05-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] When the centurion heard of Jesus, he sent unto him the elders of the Jews, beseeching him that he would come and heal his servant, and they besought him instantly, saying that he was worthy for whom he should do this, for he loveth our nation and hath built us a synagogue. Ellicott notes that the elders of the Jews, without the article, are peculiar to Luke, reads beseeching instantly as earnestly and urgently, takes the synagogue to have probably been Capernaum's only one in his dated note, and judges the centurion at least a half-proselyte like Cornelius; Henry reads him as an uncircumcised Gentile who sent the elders as a mark of respect and built the synagogue at his own costs. The centurion's proselyte status, the synagogue's identification, and the relation of the elders' embassy to Matthew's direct approach are debated, and the accounts are not harmonized.",
+      "evidence": "The King James text of the range; Matthew's King James text of the related passage, and Barnes, Ellicott, and Henry on 7:3–5.",
+      "id": "clm-luke-05-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus went with the elders, and when he was now not far from the house, the centurion sent friends to him, saying, Lord, trouble not thyself, for I am not worthy that thou shouldest enter under my roof, and neither thought I myself worthy to come unto thee, but say in a word, and my servant shall be healed, for I also am a man set under authority, having under me soldiers, and I say unto one, Go, and he goeth, and to another, Come, and he cometh, and to my servant, Do this, and he doeth it. Ellicott takes the elders and friends as the more accurate record against Matthew's outline, judging the centurion unlikely to leave a dying slave, while Henry reconciles the accounts by proxy and attorney and a probable later personal coming. Both readings are attributed only, neither is adopted, and no harmonization is made.",
+      "evidence": "The King James text of the range, with Ellicott and Henry on 7:6–8.",
+      "id": "clm-luke-05-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "When Jesus heard these things, he marvelled at the centurion, turned to the people that followed him, and said, I say unto you, I have not found so great faith, no, not in Israel, and they that were sent, returning to the house, found the servant whole that had been sick. Ellicott notes that Luke omits Matthew's warning about many coming from the east and west, and glosses whole in its technical sense as healthy or convalescent, while Henry reads the cure as presently and perfectly wrought.",
+      "evidence": "The King James text of the range; Matthew's King James text of the related passage, and Ellicott and Henry on 7:9–10.",
+      "id": "clm-luke-05-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The day after, Jesus went into a city called Nain, and many of his disciples went with him and much people, and when he came nigh to the gate of the city, behold, there was a dead man carried out, the only son of his mother, and she was a widow, and much people of the city was with her. Ellicott notes that Nain is peculiar to Luke and identifies it in his dated note with modern Nein on the north-west edge of Little Hermon above Esdraelon; Barnes places it in Issachar about two miles south of Mount Tabor, with Thomson's location at Jebel ed Duhy; and Henry takes it as probably Jerome's Nais and not far from Capernaum. Barnes and Ellicott both note that burial lay outside the city walls, and the site positions are carried as dated commentary attribution, not as a current survey.",
+      "evidence": "The King James text of the range, with Barnes, Ellicott, and Henry on 7:11–12.",
+      "id": "clm-luke-05-006"
+    },
+    {
+      "assessment": "probable",
+      "claim": "When the Lord saw the widow, he had compassion on her and said unto her, Weep not, and he came and touched the bier, and they that bare him stood still, and he said, Young man, I say unto thee, Arise, and he that was dead sat up and began to speak, and he delivered him to his mother. Ellicott reads the Lord here as absolute and reverent, the bier as open with its winding-sheet, and delivered to his mother as the son given back as God-given again; Henry notes that the compassion was unasked and no application made, and that the restored son was not obliged to follow as a disciple or trophy. The delivering to his mother echoes Elijah's restoration of the widow's son, as the related passage reads.",
+      "evidence": "The King James text of the range; the King James text of the related passages, and Ellicott and Henry on 7:13–15.",
+      "id": "clm-luke-05-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] There came a fear on all, and they glorified God, saying that a great prophet was risen up among them and that God had visited his people, and this rumour of him went forth throughout all Judaea and throughout all the region round about. Ellicott reads visited as at Luke 1:68 and 1:78, takes the acclamation as an inference from a first raising like Elijah's and Elisha's, and notes the puzzle of Judaea when Nain is in Galilee; Barnes presses the decisiveness of the act, with no delusion possible; and Henry reads the two crowds as witnesses and the rumour as reaching Judea far off and Galilee round about. The scope of Judaea here is debated and not settled.",
+      "evidence": "The King James text of the range, with Barnes, Ellicott, and Henry on 7:16–17.",
+      "id": "clm-luke-05-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The disciples of John shewed him all these things, and John, calling unto him two of his disciples, sent them to Jesus, saying, Art thou he that should come, or look we for another, and when the men were come unto him, they repeated the question in the same words. Ellicott notes the disciples' free access to John in prison and that Luke only numbers the two who were sent. Whether the question is John's own wavering, a confirmation sought for his disciples, or instruction for them is debated; Henry holds that the faith of John, or at least of his disciples, wanted confirming, no throne, power, or grandeur having yet been seen, and the motive is not settled here.",
+      "evidence": "The King James text of the range, with Ellicott and Henry on 7:18–20.",
+      "id": "clm-luke-05-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "In that same hour Jesus cured many of their infirmities and plagues and of evil spirits, and unto many that were blind he gave sight, and he answered the messengers, Go your way and tell John what things ye have seen and heard, how that the blind see, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised, and to the poor the gospel is preached, and blessed is he whosoever shall not be offended in me. Ellicott notes the peculiar fullness of the same-hour cures and the significant agreement of the catalogue with Matthew, while Henry reads the multiplied cures as answering suspicion of fraud and names the stumbling-blocks of Nazareth, Galilee, family, poverty, and followers.",
+      "evidence": "The King James text of the range; the King James text of the related passages, and Ellicott and Henry on 7:21–23.",
+      "id": "clm-luke-05-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "When the messengers of John were departed, Jesus began to speak unto the people concerning John, asking what they went out into the wilderness to see, a reed shaken with the wind, or a man clothed in soft raiment, for they which are gorgeously apparelled and live delicately are in kings' courts. Henry reads the praise as withheld until the messengers had gone, lest it seem flattery, the reed as unshaken constancy that did not bow to Herod, and John's wilderness dress and food as self-denial, while Ellicott reads the soft raiment and gorgeous apparel vividly against the luxury of Herod's court.",
+      "evidence": "The King James text of the range, with Ellicott and Henry on 7:24–25.",
+      "id": "clm-luke-05-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus asked whether they went out to see a prophet, and answered, Yea, I say unto you, and much more than a prophet, for this is he of whom it is written, Behold, I send my messenger before thy face, which shall prepare thy way before thee, and among those that are born of women there is not a greater prophet than John the Baptist, but he that is least in the kingdom of God is greater than he. The Malachi wording, as the related passage reads, differs in its address and in the coming to the temple, and its referent is not settled by later reception. Ellicott reads greater prophet here as less emphatic than Matthew's form, and Henry reads the least as the least gospel minister or meanest apostle under a more excellent dispensation, and the relation of least and greater is debated.",
+      "evidence": "The King James text of the range; the King James text of the related passages, and Ellicott and Henry on 7:26–28.",
+      "id": "clm-luke-05-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "All the people that heard him, and the publicans, justified God, being baptized with the baptism of John, but the Pharisees and lawyers rejected the counsel of God against themselves, being not baptized of him. Ellicott notes that Luke interposes this divided response where Matthew has the kingdom suffering violence, and reads the rejection as frustrating God's counsel for themselves; Barnes reads justified God as acknowledging God right in the counsel of repentance, and takes the verses as a continuation of the discourse rather than a narrator's aside; and Henry reads the great men as dishonouring John by refusing his baptism.",
+      "evidence": "The King James text of the range, with Barnes, Ellicott, and Henry on 7:29–30.",
+      "id": "clm-luke-05-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus asked whereunto he should liken the men of that generation and what they were like, and answered that they were like unto children sitting in the marketplace and calling one to another, saying, We have piped unto you, and ye have not danced; we have mourned to you, and ye have not wept. Barnes notes that the clause and the Lord said is wanting in almost all manuscripts and omitted by the best critics, and Ellicott likewise notes that some manuscripts omit it, so the wording is carried by verse and brief King James quotation only, and the text and the likeness's referent remain debated.",
+      "evidence": "The King James text of the range, with Barnes and Ellicott on 7:31–32.",
+      "id": "clm-luke-05-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] John the Baptist came neither eating bread nor drinking wine, and they said, He hath a devil, while the Son of man came eating and drinking, and they said, Behold a gluttonous man and a winebibber, a friend of publicans and sinners, but wisdom is justified of all her children. Ellicott notes that the substantives bread and wine are not in Matthew and links wisdom justified here to the people justifying God above, while Henry reads wisdom's children as those who submit to her and justify her ways. Who wisdom's children are and what the justification proves here are debated.",
+      "evidence": "The King James text of the range, with Ellicott and Henry on 7:33–35.",
+      "id": "clm-luke-05-015"
+    },
+    {
+      "assessment": "probable",
+      "claim": "One of the Pharisees desired Jesus that he would eat with him, and he went into the Pharisee's house and sat down to meat. Barnes and Ellicott both read sat down to meat as reclined at table; Ellicott takes the Pharisee for a man of the better class, half-inclined toward the prophet, while Henry canvasses reputation or entertainment as the motive, with unbelief behind it, and notes that when and where the meal fell does not appear, Luke not observing time order so strictly.",
+      "evidence": "The King James text of the range, with Barnes, Ellicott, and Henry on 7:36.",
+      "id": "clm-luke-05-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Behold, a woman in the city, which was a sinner, when she knew that Jesus sat at meat in the Pharisee's house, brought an alabaster box of ointment and stood at his feet behind him weeping, and began to wash his feet with tears and did wipe them with the hairs of her head, and kissed his feet and anointed them with the ointment. Barnes leaves the city unknown, with Nain, Capernaum, Magdala, and Jerusalem all supposed, and reads sinner as depraved or abandoned, while Ellicott reads it as unchastity by which she was known in the city, the entry as uninvited through an open courtyard, and the weeping, kissing, and anointing as continuing acts; Henry doubts that she was a Gentile harlot, and Barnes pictures the reclining posture, on the left side with feet extended, that put the feet within her reach. Her identity, her city, and her relation to Mary Magdalene, Mary of Bethany, and the other anointings are debated and left unanswered, and no identification is made.",
+      "evidence": "The King James text of the range; the King James text of the related passages, and Barnes, Ellicott, and Henry on 7:37–38.",
+      "id": "clm-luke-05-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "When the Pharisee who had bidden Jesus saw it, he spake within himself, saying, This man, if he were a prophet, would have known who and what manner of woman this is that toucheth him, for she is a sinner. Barnes and Ellicott both read prophet here as one who knows hearts and not only foretells, Barnes adding that the touch of such a woman was held polluting and to be avoided; Ellicott hears satisfaction at a detected inconsistency, and Henry proud censoriousness.",
+      "evidence": "The King James text of the range, with Barnes, Ellicott, and Henry on 7:39.",
+      "id": "clm-luke-05-018"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus answered the Pharisee's unspoken thought, saying, Simon, I have somewhat to say unto thee, and Simon answered, Master, say on, and Jesus told of a certain creditor who had two debtors, the one owing five hundred pence and the other fifty, and when they had nothing to pay, he frankly forgave them both, and asked which of them would love him most. Ellicott notes that Simon is too common a name for identification and the two Simons of the anointing accounts a coincidence, reads Master, say on as recognition of a teacher, reckons the pence as denarii at about sevenpence-halfpenny, and glosses frankly as freely and gratuitously, as Barnes also does; Barnes reckons the sums at about sixty-nine dollars and seven dollars in his dated money, and offers, as conjecture only, that Simon may have been healed and grateful, nothing more being known of him.",
+      "evidence": "The King James text of the range, with Barnes and Ellicott on 7:40–42.",
+      "id": "clm-luke-05-019"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Simon answered and said, I suppose that he to whom he forgave most, and Jesus said unto him, Thou hast rightly judged. Ellicott hears indifference and uneasiness in Simon's answer, and Barnes reads him as not seeing the parable's point and so condemning himself.",
+      "evidence": "The King James text of the range, with Barnes and Ellicott on 7:43.",
+      "id": "clm-luke-05-020"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus turned to the woman and said unto Simon, Seest thou this woman? I entered into thine house, and thou gavest me no water for my feet, but she hath washed my feet with tears and wiped them with the hairs of her head; thou gavest me no kiss, but this woman, since the time I came in, hath not ceased to kiss my feet; my head with oil thou didst not anoint, but this woman hath anointed my feet with ointment. Ellicott reads the withheld water, kiss, and oil as courtesy due to a guest and rabbi, withheld in ostentatious patronage with no real respect; Barnes reads the oil as the universal custom of sweet olive oil and the ointment as costlier aromatics; and Henry reads basin, cheek kiss, and common oil as all outdone by what the woman gave.",
+      "evidence": "The King James text of the range, with Barnes, Ellicott, and Henry on 7:44–46.",
+      "id": "clm-luke-05-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus said, Wherefore I say unto thee, Her sins, which are many, are forgiven, for she loved much, but to whom little is forgiven, the same loveth little. Ellicott holds the two grammatical interpretations equally tenable, love as the ground prior to forgiveness or love as its consequence and evidence, with the parable's drift favouring the latter, and notes the perfect tense, have been forgiven, and the Pharisee thinking his own sins few; Barnes and Henry likewise read the love as evidence and effect, not cause. The construction is debated, the positions are attributed, and none is adopted as settled grammar.",
+      "evidence": "The King James text of the range, with Barnes, Ellicott, and Henry on 7:47.",
+      "id": "clm-luke-05-022"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus said unto the woman, Thy sins are forgiven, and they that sat at meat with him began to say within themselves, Who is this that forgiveth sins also? Ellicott reads the words to her as have been forgiven, an assurance sealing a prior unspoken absolution, and the guests' question, with its even forgiveth, as the same thought as in the Capernaum synagogue; Barnes reads a gracious assurance, and Henry fears silenced.",
+      "evidence": "The King James text of the range, with Barnes, Ellicott, and Henry on 7:48–49.",
+      "id": "clm-luke-05-023"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus said to the woman, Thy faith hath saved thee; go in peace. Ellicott reads the closing word as ascribing salvation to faith and not to love, love itself presupposing trust, and Henry reads her as justified by faith, with the love shown among faith's effects, while Barnes refers readers for the saying to his note on Mark.",
+      "evidence": "The King James text of the range, with Barnes, Ellicott, and Henry on 7:50.",
+      "id": "clm-luke-05-024"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Traditional reception identified the sinner woman with Mary Magdalene, and in some reception also Mary sister of Lazarus, general acceptance stamped under Gregory the Great with feast choice as Western sanction in Ellicott's account, Fathers silent, Origen rejecting, Ambrose, Jerome, and Augustine doubtful in that account, Prayer Book hesitation noted there, commonly said Mary Magdalene but no ground in Scripture in Henry, no evidence in Barnes; carried as dated reception only, never as identification.",
+      "evidence": "Reception positions attributed; text names neither.",
+      "id": "clm-luke-05-025"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "The centurion's name and exact status, the servant's illness, Nain's exact site and the date of the raising there, John's inward motive in sending his question, Simon's identity beyond his name, the woman's name, city, and past, and the dates of every scene in the range are not given in Luke's account or in Wikipedia's account of the Gospel and are not established.",
+      "evidence": "The King James text of the range and the Wikipedia article; these particulars are absent from both.",
+      "id": "clm-luke-05-026"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 8,
+      "endVerse": 10,
+      "id": "conn-luke-05-001",
+      "note": "Matthew 8:10 reads, \"I have not found so great faith, no, not in Israel\". Luke 7:9 presents the same verdict after elders and friends, Matthew after direct approach; agreement and difference are recorded, not harmonized.",
+      "startChapter": 8,
+      "startVerse": 10,
+      "type": "background"
+    },
+    {
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "confidence": "probable",
+      "endChapter": 17,
+      "endVerse": 23,
+      "id": "conn-luke-05-002",
+      "note": "1 Kings 17:23 reads, \"And Elijah took the child, and brought him down out of the chamber into the house, and delivered him unto his mother\". Luke 7:15 presents delivered him to his mother at Nain's gate; echo is thematic, identity of event is not claimed.",
+      "startChapter": 17,
+      "startVerse": 23,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 35,
+      "endVerse": 5,
+      "id": "conn-luke-05-003",
+      "note": "Isaiah 35:5 reads, \"Then the eyes of the blind shall be opened, and the ears of the deaf shall be unstopped\"; Isaiah 61:1 reads, \"he hath sent me to bind up the brokenhearted, to proclaim liberty to the captives\". Luke 7:22 answers John with blind see, deaf hear, dead raised, poor have gospel preached; cited referents are not settled by reception.",
+      "startChapter": 35,
+      "startVerse": 5,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 61,
+      "endVerse": 1,
+      "id": "conn-luke-05-004",
+      "note": "Isaiah 35:5 reads, \"Then the eyes of the blind shall be opened, and the ears of the deaf shall be unstopped\"; Isaiah 61:1 reads, \"he hath sent me to bind up the brokenhearted, to proclaim liberty to the captives\". Luke 7:22 answers John with blind see, deaf hear, dead raised, poor have gospel preached; cited referents are not settled by reception.",
+      "startChapter": 61,
+      "startVerse": 1,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 11,
+      "endVerse": 5,
+      "id": "conn-luke-05-005",
+      "note": "Matthew 11:5 reads, \"The blind receive their sight, and the lame walk, the lepers are cleansed, and the deaf hear, the dead are raised up, and the poor have the gospel preached to them\". Luke 7:22 presents near agreement with same hour cures and two messengers; source relation is debated.",
+      "startChapter": 11,
+      "startVerse": 5,
+      "type": "background"
+    },
+    {
+      "book": "Malachi",
+      "bookId": "malachi",
+      "confidence": "debated",
+      "endChapter": 3,
+      "endVerse": 1,
+      "id": "conn-luke-05-006",
+      "note": "Malachi 3:1 reads, \"Behold, I will send my messenger, and he shall prepare the way before me\". Luke 7:27 presents before thy face and prepare thy way before thee of John; wording difference and referent are recorded, not settled.",
+      "startChapter": 3,
+      "startVerse": 1,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 51,
+      "endVerse": 17,
+      "id": "conn-luke-05-007",
+      "note": "Psalms 51:17 reads, \"The sacrifices of God are a broken spirit: a broken and a contrite heart, O God, thou wilt not despise\". Luke 7:38 and 7:47 present tears, hair, kisses, and love much from a sinner woman; thematic link only.",
+      "startChapter": 51,
+      "startVerse": 17,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 26,
+      "endVerse": 7,
+      "id": "conn-luke-05-008",
+      "note": "Matthew 26:7 reads, \"There came unto him a woman having an alabaster box of very precious ointment, and poured it on his head, as he sat at meat\"; John 12:3 reads, \"Then took Mary a pound of ointment of spikenard, very costly, and anointed the feet of Jesus, and wiped his feet with her hair\". Luke 7:37–38 presents unnamed sinner, Simon Pharisee's house, feet, tears, and hair; same or distinct anointing and woman are debated, never identified.",
+      "startChapter": 26,
+      "startVerse": 7,
+      "type": "background"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "debated",
+      "endChapter": 12,
+      "endVerse": 3,
+      "id": "conn-luke-05-009",
+      "note": "Matthew 26:7 reads, \"There came unto him a woman having an alabaster box of very precious ointment, and poured it on his head, as he sat at meat\"; John 12:3 reads, \"Then took Mary a pound of ointment of spikenard, very costly, and anointed the feet of Jesus, and wiped his feet with her hair\". Luke 7:37–38 presents unnamed sinner, Simon Pharisee's house, feet, tears, and hair; same or distinct anointing and woman are debated, never identified.",
+      "startChapter": 12,
+      "startVerse": 3,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Undated Luke 7:1–50",
+    "note": "The text is anonymous, with traditional attribution to Luke, a doctor who travelled with Paul in the Irenaeus tradition, carried as reception; dating, Luke–Acts unity, and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "luke",
+  "fullRange": {
+    "book": "Luke",
+    "bookId": "luke",
+    "endChapter": 7,
+    "endVerse": 50,
+    "startChapter": 7,
+    "startVerse": 1
+  },
+  "id": "category-luke-thy-faith-hath-saved-thee",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Luke",
+    "bookId": "luke",
+    "endChapter": 7,
+    "endVerse": 50,
+    "startChapter": 7,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "Category LK05 (narrativeOrder 332) built from dossier 05_thy-faith-hath-saved-thee.md. 26 claims (0 established / 14 probable / 10 debated / 1 unknown / 1 traditional), 9 connection objects from 7 rows under exact-target splitting (comma targets Isaiah 35:5 / Isaiah 61:1 and Matthew 26:7 / John 12:3 as separate objects, note verbatim; 2 probable, 7 debated preserved), coverage Luke 7:1-50 (50 verses). primaryScripture Luke 7:1-50 is the full range; fullRange 7:1-7:50. Sources 5, appendix-cited only, in first-citation order. The other-book King James key (12 appendix sites) stripped with no registry citation; prose already naming Matthew, Matthew, Malachi, and Matthew and John, or Luke-only, at 9 sites, descriptive attribution inserted at 3 sites (1 Kings, Isaiah, the psalm). Authorship, dating, Luke–Acts unity, and synoptic relations, the centurion's intermediaries and unworthiness, great prophet and visited people, John's question and motive, messenger and least and greater, the children in the marketplace, wisdom justified, the anointing woman's identity and the anointings' relation, and for she loved much preserved debated, never settled; centurion's name and status, servant's illness, Nain's site, Simon's identity, and the woman's name and city held unknown, sinner-woman identification traditional. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-luke",
+    "source-ellicott-commentary-luke",
+    "source-henry-commentary-luke",
+    "source-barnes-notes-luke",
+    "source-wikipedia-gospel-of-luke"
+  ],
+  "status": "published",
+  "title": "Thy Faith Hath Saved Thee",
+  "topics": []
+}

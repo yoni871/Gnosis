@@ -1,38 +1,10 @@
+const { withUserBudget, ensureCapacity } = require("../utils/storageBudget");
+const { readPage, pageRows, sendPage, knownResourceError } = require("../utils/privatePages");
 const pool = require("../db/db");
 const { biblePool } = require("../db/db");
-const { bookExists } = require("../utils/bookValidation");
+const { withUser } = require("../db/userContext");
+const { isPositiveInteger, isValidPassageRange, validatePassageRange } = require("../utils/passageValidation");
 const { logControllerError } = require("../utils/authErrors");
-const { parsePagination } = require("../utils/pagination");
-const isValidPassageRange = (
-    startChapter,
-    startVerse,
-    endChapter,
-    endVerse
-) => {
-    const values = [
-        startChapter,
-        startVerse,
-        endChapter,
-        endVerse
-    ];
-
-    const allPositiveIntegers = values.every((value) => {
-        return Number.isInteger(value) && value > 0;
-    });
-
-    if (!allPositiveIntegers) {
-        return false;
-    }
-
-    return (
-        endChapter > startChapter ||
-        (
-            endChapter === startChapter &&
-            endVerse >= startVerse
-        )
-    );
-};
-
 // Book names come from the Bible project (no join crosses the project
 // boundary). Rows whose book is missing are dropped, as the old join did.
 async function withBookNames(rows) {
@@ -53,12 +25,14 @@ const createBookmark = async (req, res) => {
 
     const { bookId, startChapter, startVerse, endChapter, endVerse } = req.body;
 
+    // Missing means absent, not merely falsy: a coordinate of 0 is
+    // present but invalid, and must reach the validity check below.
     if (
-        !bookId ||
-        !startChapter ||
-        !startVerse ||
-        !endChapter ||
-        !endVerse
+        bookId === undefined || bookId === null ||
+        startChapter === undefined || startChapter === null ||
+        startVerse === undefined || startVerse === null ||
+        endChapter === undefined || endChapter === null ||
+        endVerse === undefined || endVerse === null
     ) {
         return res.status(400).json({
             error: "All bookmark fields are required."
@@ -66,8 +40,7 @@ const createBookmark = async (req, res) => {
     }
 
     if (
-        !Number.isInteger(bookId) ||
-        bookId <= 0 ||
+        !isPositiveInteger(bookId) ||
         !isValidPassageRange(
             startChapter,
             startVerse,
@@ -82,15 +55,21 @@ const createBookmark = async (req, res) => {
 
     try {
         // bookmarks keep book_id as a plain integer (no foreign key
-        // crosses the project boundary): validate it against the Bible
-        // project before writing.
-        if (!(await bookExists(bookId))) {
+        // crosses the project boundary): validate the book and both
+        // passage endpoints against the Bible project before writing.
+        const passage = await validatePassageRange(
+            bookId, startChapter, startVerse, endChapter, endVerse);
+        if (passage !== "ok") {
             return res.status(400).json({
-                error: "Unknown book."
+                error: passage === "unknown-book"
+                    ? "Unknown book."
+                    : "The bookmark passage is invalid."
             });
         }
 
-        const result = await pool.query(
+        const result = await withUserBudget(userId, async client => {
+            await ensureCapacity(client, userId, "bookmarks", { add: 1 });
+            return client.query(
             `
             INSERT INTO bookmarks (
                 user_id,
@@ -112,9 +91,11 @@ const createBookmark = async (req, res) => {
                 endVerse
             ]
         );
+        });
 
         return res.status(201).json(result.rows[0]);
     } catch (error) {
+        if (knownResourceError(error, res)) return;
         if (error.code === "23505") {
             return res.status(409).json({
                 error: "This passage is already bookmarked."
@@ -132,29 +113,27 @@ const createBookmark = async (req, res) => {
 const getBookmarks = async (req, res) => {
     const userId = req.user.userId;
 
-    // F04: the list was unbounded. Same limit/offset convention as notes
-    // and search; the applied values ride on headers.
-    const { limit, offset } = parsePagination(req.query);
-
+    // Cursor pagination (PR #91) replaces the OFFSET pagination main added
+    // in PR #85, and adds book/chapter filters. See utils/privatePages.js.
     try {
-        const result = await pool.query(
+        const page = readPage(req, "bookmarks");
+        const result = await withUser(pool, userId, (client) => client.query(
             `
             SELECT bookmarks.*
             FROM bookmarks
-            WHERE bookmarks.user_id = $1
-            ORDER BY bookmarks.created_at DESC
-            LIMIT $2 OFFSET $3
+            WHERE bookmarks.user_id = $1 AND ($2::integer IS NULL OR bookmarks.id < $2)
+            AND ($4::integer IS NULL OR bookmarks.book_id=$4)
+            AND ($5::integer IS NULL OR (bookmarks.start_chapter <= $5 AND bookmarks.end_chapter >= $5))
+            ORDER BY bookmarks.id DESC LIMIT $3
             `,
-            [userId, limit, offset]
-        );
+            [userId, page.cursor, page.limit + 1, page.bookId, page.chapter]
+        ));
 
-        return res.status(200)
-            .set("X-Limit", String(limit))
-            .set("X-Offset", String(offset))
-            .json(
-            await withBookNames(result.rows)
-        );
+        const resultPage = pageRows(result.rows, page.limit);
+        resultPage.items = await withBookNames(resultPage.items);
+        return sendPage(res, resultPage, page);
     } catch (error) {
+        if (knownResourceError(error, res)) return;
         logControllerError("bookmarks.list", "database", error);
 
         return res.status(500).json({
@@ -168,7 +147,7 @@ const getBookmarkById = async (req, res) => {
     const bookmarkId = req.params.id;
 
     try {
-        const result = await pool.query(
+        const result = await withUser(pool, userId, (client) => client.query(
             `
             SELECT bookmarks.*
             FROM bookmarks
@@ -176,7 +155,7 @@ const getBookmarkById = async (req, res) => {
             AND bookmarks.user_id = $2
             `,
             [bookmarkId, userId]
-        );
+        ));
 
         if (result.rows.length === 0) {
             return res.status(404).json({
@@ -196,6 +175,7 @@ const getBookmarkById = async (req, res) => {
 
         return res.status(200).json(bookmarks[0]);
     } catch (error) {
+        if (knownResourceError(error, res)) return;
         logControllerError("bookmarks.get", "database", error);
 
         return res.status(500).json({
@@ -216,12 +196,14 @@ const updateBookmark = async (req, res) => {
         endVerse
     } = req.body;
 
+    // Missing means absent, not merely falsy: a coordinate of 0 is
+    // present but invalid, and must reach the validity check below.
     if (
-        !bookId ||
-        !startChapter ||
-        !startVerse ||
-        !endChapter ||
-        !endVerse
+        bookId === undefined || bookId === null ||
+        startChapter === undefined || startChapter === null ||
+        startVerse === undefined || startVerse === null ||
+        endChapter === undefined || endChapter === null ||
+        endVerse === undefined || endVerse === null
     ) {
         return res.status(400).json({
             error: "All bookmark fields are required."
@@ -229,8 +211,7 @@ const updateBookmark = async (req, res) => {
     }
 
     if (
-        !Number.isInteger(bookId) ||
-        bookId <= 0 ||
+        !isPositiveInteger(bookId) ||
         !isValidPassageRange(
             startChapter,
             startVerse,
@@ -244,15 +225,19 @@ const updateBookmark = async (req, res) => {
     }
 
     try {
-        // A supplied book_id is validated against the Bible project
+        // The supplied passage is validated against the Bible project
         // before the update (bookmarks keep book_id as a plain integer).
-        if (!(await bookExists(bookId))) {
+        const passage = await validatePassageRange(
+            bookId, startChapter, startVerse, endChapter, endVerse);
+        if (passage !== "ok") {
             return res.status(400).json({
-                error: "Unknown book."
+                error: passage === "unknown-book"
+                    ? "Unknown book."
+                    : "The bookmark passage is invalid."
             });
         }
 
-        const result = await pool.query(
+        const result = await withUser(pool, userId, (client) => client.query(
             `
             UPDATE bookmarks
             SET
@@ -274,7 +259,7 @@ const updateBookmark = async (req, res) => {
                 bookmarkId,
                 userId
             ]
-        );
+        ));
 
         if (result.rows.length === 0) {
             return res.status(404).json({
@@ -285,6 +270,7 @@ const updateBookmark = async (req, res) => {
         return res.status(200).json(result.rows[0]);
 
     } catch (error) {
+        if (knownResourceError(error, res)) return;
         if (error.code === "23505") {
             return res.status(409).json({
                 error: "This passage is already bookmarked."
@@ -304,7 +290,7 @@ const deleteBookmark = async (req, res) => {
     const bookmarkId = req.params.id;
 
     try {
-        const result = await pool.query(
+        const result = await withUser(pool, userId, (client) => client.query(
             `
             DELETE FROM bookmarks
             WHERE id = $1
@@ -312,7 +298,7 @@ const deleteBookmark = async (req, res) => {
             RETURNING *
             `,
             [bookmarkId, userId]
-        );
+        ));
 
         if (result.rows.length === 0) {
             return res.status(404).json({
@@ -324,6 +310,7 @@ const deleteBookmark = async (req, res) => {
             message: "Bookmark deleted successfully."
         });
     } catch (error) {
+        if (knownResourceError(error, res)) return;
         logControllerError("bookmarks.delete", "database", error);
 
         return res.status(500).json({

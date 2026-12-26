@@ -1,0 +1,328 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship as presented, the letter's unity, dating, occasion, and destination remain debated, even where the sources read here report strong agreement. The letter as presented names Paul, with Sosthenes joined in the salutation (1:1), writing to the church of God which is at Corinth (1:2), and Paul's own hand closes it (16:21); within this range the sender presents himself as the Corinthians' father through the gospel (4:15) who planted while Apollos watered (3:6). Wikipedia's article reports Pauline authorship as undisputed and a scholarly consensus that Paul is author, Sosthenes as co-sender with his precise role uncertain and amanuensis not excluded, and the letter not the first to Corinth since 5:9 refers to an earlier letter; it also reports certain passages regarded as later interpolations, 14:34-35 most discussed, with defenders as well as interpolation proponents. On unity, Wikipedia reports partition proposals from Weiss (1910) and Schmithals (two, later as many as thirteen letters), an analysis assigning the rigorist idol-food passage 10:1-22 and the more permissive 8:1-13 and 10:23-11:1 to different letters, and no manuscript attesting any division, beside most commentators defending unity: Fee holding alleged contradictions resolvable exegetically with a recurring argument pattern, Collins concluding the language requires a single composition and noting partition theories disagree with one another, and Barrett recording that no partition theory seems more probable than Paul writing through from chapter 1 to 16. On dating and occasion, Wikipedia reports proposals placing writing at Ephesus usually in 53-57, possibly a first brief stay about early 54, more likely the extended stay, with Barrett connecting 16:5 and 16:10 and the sending of Timothy and Erastus (Acts 19:22); sources of information include Chloe's people (1:11), a Corinthian letter, and Stephanas and his companions (16:17), and a second visit and a lost letter preceded 2 Corinthians on its report. Ellicott likewise places the writing at Ephesus, Timothy sent in advance and this letter following after worse reports from Chloe's household, on his reconstruction; Barnes, in his chapter 4 notes, takes Paul at Ephesus when Timothy was sent, probably. Henry's concise exposition simply presents the apostle preaching and writing to the Corinthians. Destination as Corinth is presented; the congregation's composition, the sequence of visits, letters, and emissaries, and whether chapters 2-4 belong to one letter with the whole remain debated. No date is assigned, and neither unity nor occasion is settled by assertion.",
+      "evidence": "The authorship, unity, dating, occasion, and destination positions reported in the Wikipedia article body on the warrant stated for each source, Barnes's notes as scoped, Ellicott on 1 Corinthians 2-4, and Henry's concise exposition of 1 Corinthians 2-4.",
+      "id": "clm-1-corinthians-02-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Coming not with excellency of speech or of wisdom, declaring the testimony of God, determined to know nothing save Jesus Christ and him crucified: \"And I, brethren, when I came to you, came not with excellency of speech or of wisdom, declaring unto you the testimony of God.\" \"For I determined not to know any thing among you, save Jesus Christ, and him crucified.\" Excellency probably names studied Greek eloquence refused, and determined a fixed resolve rather than accident: Barnes glosses both so, testimony of God as God's witness to the gospel by miracles and presence, with some manuscripts reading mystery of God, the present reading probably correct on his judgment; Ellicott takes testimony as Paul's testimony concerning God in Christ and the resolve as preaching a personal crucified Christ rather than sign or theory; Henry takes Christ in person, offices, and sufferings as the sum of the gospel, not excluding other revealed truth. Whether testimony or mystery stood in the letter as sent remains debated.",
+      "evidence": "The King James wording of 1 Corinthians 2:1-2. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-02-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "With them in weakness, fear, and much trembling, speech and preaching not with enticing words of man's wisdom but in demonstration of the Spirit and of power, that faith should stand not in men's wisdom but in God's power: \"And I was with you in weakness, and in fear, and in much trembling.\" \"And my speech and my preaching was not with enticing words of man's wisdom, but in demonstration of the Spirit and of power:\" \"That your faith should not stand in the wisdom of men, but in the power of God.\" Weakness probably joins self-distrust with apprehension of danger, and demonstration evidence furnished by the Spirit rather than oratory: Ellicott glosses both so, speech as style and preaching as subject-matter; Barnes takes weakness as conscious feebleness, fear of enemies and of disadvantage as a speaker, demonstration as miracles, tongues, and conversions; Henry takes plain preaching of Christ crucified succeeding only by divine power accompanying the word. What counted as demonstration at Corinth remains a matter of interpretation.",
+      "evidence": "The King James wording of 1 Corinthians 2:3-5. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-02-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Wisdom spoken among them that are perfect, not the wisdom of this world nor of its princes that come to nought, but the wisdom of God in a mystery, hidden, ordained before the world unto our glory, which none of the princes knew, for had they known it they would not have crucified the Lord of glory: \"Howbeit we speak wisdom among them that are perfect: yet not the wisdom of this world, nor of the princes of this world, that come to nought:\" \"But we speak the wisdom of God in a mystery, even the hidden wisdom, which God ordained before the world unto our glory:\" \"Which none of the princes of this world knew: for had they known it, they would not have crucified the Lord of glory.\" Perfect, hidden, mystery, and princes remain debated: Barnes takes perfect as advanced Christians qualified to understand, perhaps alluding to fully initiated in pagan mysteries, mystery as what was concealed until revealed rather than unintelligible, princes perhaps chiefly Jewish rulers at 2:6 and at 2:8 both Jewish rulers and the Roman governor, ignorance culpable because evidence was refused; Ellicott takes perfect as grown up against babes, wisdom not taught to the Corinthians beyond the alphabet, mystery dealt with as ancient mysteries explained only to the initiated yet heretofore unrevealed and now manifest, princes alike Jewish and Gentile, Lord of glory in contrast to crucifixion's ignominy; Henry takes deep designs of divine wisdom in Christ crucified, mystery manifest to the saints though hid from the heathen world and shown to Jews in types and prophecies, Lord of glory a title too great for any creature. Whether princes are human rulers only or also powers behind them, and whether perfect marks a class within the church or maturity of reception, is not settled.",
+      "evidence": "The King James wording of 1 Corinthians 2:6-8. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-02-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] As it is written, eye hath not seen nor ear heard, neither entered into the heart of man, the things God hath prepared for them that love him: \"But as it is written, Eye hath not seen, nor ear heard, neither have entered into the heart of man, the things which God hath prepared for them that love him.\" The quotation's source and referent remain debated: Barnes takes it quoted from Isaiah 64:4, not literally but in sense, against Origen's and Jerome's supposition of an apocryphal book of Elijah, and argues it describes present communicated wisdom and blessedness rather than directly the future state, since 2:10 says God hath revealed them, with indirect application to a future state allowed; Ellicott notes the words occur nowhere in the Old Testament in this sequence, reports apocryphal or lost-book and historical-fact suggestions, and takes phrases scattered through Isaiah joined in memory as illustration rather than argument on a particular sentence; Henry takes things prepared for those that love and wait for God, undiscoverable by sense, to be taken as revealed. Isaiah's original referent, waiting for God there and loving him here, remains debated and is not settled by the quotation.",
+      "evidence": "The King James wording of 1 Corinthians 2:9 and of Isaiah 64:4 as cited beside the claim. Commentary gloss from the sources cited on this verse.",
+      "id": "clm-1-corinthians-02-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "God hath revealed them by his Spirit, who searcheth all things, yea the deep things of God; as only a man's spirit knoweth his things, so God's things knoweth no man but the Spirit of God; we have received not the spirit of the world but the spirit which is of God, to know things freely given: \"But God hath revealed them unto us by his Spirit: for the Spirit searcheth all things, yea, the deep things of God.\" \"For what man knoweth the things of a man, save the spirit of man which is in him? even so the things of God knoweth no man, but the Spirit of God.\" \"Now we have received, not the spirit of the world, but the spirit which is of God; that we might know the things that are freely given to us of God.\" Revealed probably answers the princes' not knowing, and searcheth names complete knowledge rather than inquiry to acquire it: Ellicott glosses both so, us primarily apostles and teachers yet at 2:12 including all members of the church, and denies that 2:11 asserts man can have no knowledge of God's things apart from the indwelling Spirit; Henry takes the verses as proof of the Holy Ghost's real Godhead and distinct personhood, searching and knowing all things. How far us extends beyond apostles remains debated.",
+      "evidence": "The King James wording of 1 Corinthians 2:10-12. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-02-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] These things spoken not in words man's wisdom teacheth but which the Holy Ghost teacheth, comparing spiritual things with spiritual; the natural man receiveth not the things of the Spirit of God, foolishness to him, neither can he know them, spiritually discerned: \"Which things also we speak, not in the words which man's wisdom teacheth, but which the Holy Ghost teacheth; comparing spiritual things with spiritual.\" \"But the natural man receiveth not the things of the Spirit of God: for they are foolishness unto him: neither can he know them, because they are spiritually discerned.\" Comparing and natural remain debated: Ellicott takes comparing better as explaining spiritual things in spiritual language, against the suggested explaining spiritual things to spiritual men, a sense he finds unused elsewhere in the New Testament, and natural as the psychical man in whom intellect and natural affections predominate within a body-soul-spirit account, unable to grasp spiritual truth as physical nature cannot grasp intellectual; Henry takes plain simple language taught by the Spirit against affected oratory, the natural man as the wise man of the world, pride of carnal reasoning opposed to spirituality, the sanctified mind discerning holiness without losing judgment in common things. Whether natural names unregenerate humanity, a faculty, or a party's stance, and how inability and responsibility relate, is not settled.",
+      "evidence": "The King James wording of 1 Corinthians 2:13-14. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-02-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] He that is spiritual judgeth all things, yet is judged of no man; who hath known the mind of the Lord, that he may instruct him? But we have the mind of Christ: \"But he that is spiritual judgeth all things, yet he himself is judged of no man.\" \"For who hath known the mind of the Lord, that he may instruct him? But we have the mind of Christ.\" Judged of no man and mind of Christ remain debated: Ellicott limits judging to spiritual truth and judged by none not spiritual, takes the question as who uninstructed can know the Lord's mind, we as spiritual men including apostles, not asserting apostles knew all Christ's mind knew; Henry takes the spiritual man only as given knowledge of God's will, mind of Christ fully made known in the Scriptures and experienced by believers. The quotation echoes Isaiah 40:13, directed Spirit and counsellor there, known mind and instructing here; its original referent remains debated and is not settled by the use. Whether immunity from judgment is absolute, domain-limited, or ironic against Corinthian judging is not settled.",
+      "evidence": "The King James wording of 1 Corinthians 2:15-16 and of Isaiah 40:13 as cited beside the claim. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-02-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Could not speak as unto spiritual but as unto carnal, even as babes in Christ, fed with milk not meat, hitherto not able to bear it, neither yet now able: \"And I, brethren, could not speak unto you as unto spiritual, but as unto carnal, even as unto babes in Christ.\" \"I have fed you with milk, and not with meat: for hitherto ye were not able to bear it, neither yet now are ye able.\" Carnal, babes, and milk remain debated: Barnes distinguishes carnal here, applied to Christians with remains of corruption, from natural at 2:14, applied to the unrenewed and nowhere to Christians on his reading, milk as elementary doctrines and meat as sublime mysteries; Ellicott takes as being carnal, opposite of spiritual without reference to common carnal sin, babes opposite the full grown of 2:6, no blame for infancy at the outset but blame for not growing; Henry takes simplest truths in plainest language suiting people better than deeper mysteries, much doctrinal knowledge coexisting with mere beginning in faith. Whether milk was a deliberate withholding, a capacity judgment, or a rebuke constructed after the fact is not settled.",
+      "evidence": "The King James wording of 1 Corinthians 3:1-2. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-02-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Yet carnal, envying, strife, and divisions among them, walking as men; one saith I am of Paul, another I of Apollos: \"For ye are yet carnal: for whereas there is among you envying, and strife, and divisions, are ye not carnal, and walk as men?\" \"For while one saith, I am of Paul; and another, I am of Apollos; are ye not carnal?\" The party slogans probably function as proof of carnality rather than as formal sect constitutions: Ellicott takes only Paul and Apollos named as types of the rest, the difference of higher wisdom and simpler truths best illustrated by these two, rebuke of Paul's own party showing no personal jealousy; Barnes takes divisions as factions embittered with recrimination, walking as men as conduct by worldly principles; Henry takes contentions as sad evidence of carnality, true religion making men peaceable. How organised the parties were remains debated.",
+      "evidence": "The King James wording of 1 Corinthians 3:3-4. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-02-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Who then is Paul, and who is Apollos, but ministers by whom ye believed, even as the Lord gave to every man; I planted, Apollos watered, God gave the increase; neither planter nor waterer is any thing, but God that giveth the increase: \"Who then is Paul, and who is Apollos, but ministers by whom ye believed, even as the Lord gave to every man?\" \"I have planted, Apollos watered; but God gave the increase.\" \"So then neither is he that planteth any thing, neither he that watereth; but God that giveth the increase.\" Ministers and planting remain debated in their levelling force: Barnes, in his notes on 3:5–6 (the 3:6 note read in part; no Barnes note on 3:7 is claimed), takes ministers as servants not masters, mere instruments on a level, Paul first preacher and Apollos coming after Paul left Corinth, yet no party honour due; Ellicott takes what then is Apollos, what Paul, merely those Christ used, founder and subsequent instructor in harmony with Acts on his reading, planting the greater work if honour differs; Henry takes ministers contended about as only instruments, not to be put in God's place. Whether the passage abolishes distinctions of office or only party use of them, and how Apollos's eloquence figured in the factions, is not settled.",
+      "evidence": "The King James wording of 1 Corinthians 3:5-7. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-02-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Planter and waterer are one, every man receiving his own reward according to his own labour; labourers together with God, ye God's husbandry, God's building: \"Now he that planteth and he that watereth are one: and every man shall receive his own reward according to his own labour.\" \"For we are labourers together with God: ye are God's husbandry, ye are God's building.\" One probably names shared cause with individual reward reserved to God: Ellicott glosses both so, God repeated thrice for emphasis, image shifting suddenly from agriculture to architecture; Henry takes one Master, same revelation, same design, hardest and most faithful faring best, God looking over his husbandry and building. Whether reward differentiates teachers in a way hearers may rank remains debated, and 4:5 reserves the verdict.",
+      "evidence": "The King James wording of 1 Corinthians 3:8-9. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-02-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] According to God's grace, as a wise masterbuilder, foundation laid and another buildeth thereon, every man to take heed how he buildeth; other foundation can no man lay than Jesus Christ; building on it gold, silver, precious stones, wood, hay, stubble: \"According to the grace of God which is given unto me, as a wise masterbuilder, I have laid the foundation, and another buildeth thereon. But let every man take heed how he buildeth thereupon.\" \"For other foundation can no man lay than that is laid, which is Jesus Christ.\" \"Now if any man build upon this foundation gold, silver, precious stones, wood, hay, stubble;\" Masterbuilder and materials remain debated: Ellicott takes grace prefacing self-reference against self-laudation, another avoiding invidious repetition of Apollos and indicating others also, precious stones as marble not gems, hay filling chinks and stubble thatching, imagery broadly permanent against ephemeral work rather than detailed doctrine-by-doctrine application, primarily for teachers; Henry takes grace making the master-builder, bad building possible on a good foundation, nothing joined that the foundation will not bear, Christ the immovable Rock with no salvation in another. Whether materials are doctrines, converts, works, or all in figure is not settled.",
+      "evidence": "The King James wording of 1 Corinthians 3:10-12. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-02-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Every man's work made manifest, the day declaring it, revealed by fire, fire trying every man's work of what sort it is; work abiding, reward; work burned, loss, himself saved yet so as by fire: \"Every man's work shall be made manifest: for the day shall declare it, because it shall be revealed by fire; and the fire shall try every man's work of what sort it is.\" \"If any man's work abide which he hath built thereupon, he shall receive a reward.\" \"If any man's work shall be burned, he shall suffer loss: but he himself shall be saved; yet so as by fire.\" Day, fire, loss, and saved remain debated: Ellicott takes revealed in fire, day of the Lord bursting with light and blaze, teachers building well rewarded in surviving work, others escaping as through conflagration leaving work in ashes, so as marking the passage metaphorical and not literal, against later purgatorial evolution on his reading; Henry takes figurative not real fire, since real fire cannot consume rites or doctrines, trying Paul's and Apollos's works as others', corrupt opinions disowned in that day. Whether fire tests, purifies, or destroys, whose works are in view beyond teachers, and what loss beside salvation means is not settled.",
+      "evidence": "The King James wording of 1 Corinthians 3:13-15. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-02-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Know ye not ye are the temple of God, the Spirit of God dwelling in you; if any man defile the temple of God, him shall God destroy, for God's temple is holy, which temple ye are: \"Know ye not that ye are the temple of God, and that the Spirit of God dwelleth in you?\" \"If any man defile the temple of God, him shall God destroy; for the temple of God is holy, which temple ye are.\" Temple and defile remain debated: Ellicott takes defile better as destroy, opposite of building up, which referring to holy, they being temple because holy by the Spirit's indwelling, death for defiling the actual Temple as analogy; Henry takes false teachers' unholy doctrines corrupting and destroying the building, Christ by his Spirit dwelling in all true believers, Christians holy by profession and to be pure in heart and conversation, personal holiness and church purity together. Whether temple here is corporate church, individual believer, or both by extension, and what destroying act and sanction mean, is not settled.",
+      "evidence": "The King James wording of 1 Corinthians 3:16-17. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-02-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Let no man deceive himself; seeming wise in this world, let him become a fool that he may be wise; wisdom of this world foolishness with God, as written, He taketh the wise in their own craftiness, and again, The Lord knoweth the thoughts of the wise, that they are vain: \"Let no man deceive himself. If any man among you seemeth to be wise in this world, let him become a fool, that he may be wise.\" \"For the wisdom of this world is foolishness with God. For it is written, He taketh the wise in their own craftiness.\" \"And again, The Lord knoweth the thoughts of the wise, that they are vain.\" Become a fool and the two quotations remain debated: Ellicott takes fool in the world's sight to be wise in God's, with God better in the sight of God, Job and Psalms proving God's estimate of worldly wisdom, the Job allusion nearly unique in the New Testament on his note; Henry takes high opinion of own wisdom as self-flattery next to self-deceit, worldly wisdom foolishness with God, humility and teachableness required. Job 5:13 speaks of counsel of the froward carried headlong and Psalms 94:11 of thoughts of man as vanity; original referents, Eliphaz's speech and the psalm's, remain debated and are not settled by the quotations.",
+      "evidence": "The King James wording of 1 Corinthians 3:18-20 and of Job 5:13 and Psalms 94:11 as cited beside the claim. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-02-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Let no man glory in men, for all things are yours, Paul, Apollos, Cephas, world, life, death, things present, things to come; ye are Christ's, and Christ is God's: \"Therefore let no man glory in men. For all things are yours;\" \"Whether Paul, or Apollos, or Cephas, or the world, or life, or death, or things present, or things to come; all are yours;\" \"And ye are Christ's; and Christ is God's.\" All things yours and Christ is God's remain debated, including whether party possession is reversed and what subordination the closing words state: Ellicott glosses teachers existing for the church, enthusiasm enlarging to limitless possessions because they are Christ's, Christ is God's as Mediator and climax guarding a Christ-party from arrogating the previous words; Henry takes spiritual riches of the believer, world, life, death, present and future all theirs through Christ, God in Christ reconciling the world as sum of the gospel. The scope of all things and the subordination wording remain debated.",
+      "evidence": "The King James wording of 1 Corinthians 3:21-23. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-02-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Let a man so account of us, as ministers of Christ and stewards of the mysteries of God; moreover it is required in stewards that a man be found faithful: \"Let a man so account of us, as of the ministers of Christ, and stewards of the mysteries of God.\" \"Moreover it is required in stewards, that a man be found faithful.\" Ministers, stewards, mysteries, and required remain debated: Ellicott takes ministers here as stronger subordination than at 3:5, officer obeying orders, stewards entrusted with sacred things heretofore hidden, Greek household steward generally a slave, and 4:2 better as inquiry made here on earth that one be found faithful, the Lord alone inquirer, against a rendering implying the church might prefer one steward to another; Barnes takes stewards presiding over a family's affairs, office elevating those seemingly depreciated at 3:5, mysteries as gospel truths not made known before Christ, fidelity cardinal because the master's goods are at the steward's disposal; Henry takes apostles no more than servants yet not undervalued, great trust and honourable office. Whether stewardship authorises rank, accountability to hearers, or only to the master is not settled.",
+      "evidence": "The King James wording of 1 Corinthians 4:1-2. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-02-018"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A very small thing to be judged of you or of man's judgment, judging not mine own self; knowing nothing by myself, yet not hereby justified, he that judgeth me is the Lord; judge nothing before the time, until the Lord come, bringing to light hidden things of darkness and manifesting counsels of hearts, then every man having praise of God: \"But with me it is a very small thing that I should be judged of you, or of man's judgment: yea, I judge not mine own self.\" \"For I know nothing by myself; yet am I not hereby justified: but he that judgeth me is the Lord.\" \"Therefore judge nothing before the time, until the Lord come, who both will bring to light the hidden things of darkness, and will make manifest the counsels of the hearts: and then shall every man have praise of God.\" Judging nothing and praise remain debated: Ellicott takes man's judgment literally man's day, day of the Lord, know nothing by myself as not conscious of unfaithfulness, praise as due share for every worker not one party leader; Barnes takes judged as blame or condemn, self-judgment biased by self-love, clear conscience not justification since God may see imperfections, judge nothing as no harsh decided opinion on hidden motives, praise as just sentence or reward due, whether good or evil on the authorities he cites; Henry takes men not final judges, own judgment undependable for faithfulness or justification, secret sins and hearts discovered in that day. Whether the ban covers all judgment, premature verdicts on teachers, or final destiny only is not settled.",
+      "evidence": "The King James wording of 1 Corinthians 4:3-5. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-02-019"
+    },
+    {
+      "assessment": "probable",
+      "claim": "These things in a figure transferred to myself and Apollos, that ye learn not to think of men above that which is written, none puffed up for one against another; who maketh thee to differ, what hast thou not received, why glory as if not received: \"And these things, brethren, I have in a figure transferred to myself and to Apollos for your sakes; that ye might learn in us not to think of men above that which is written, that no one of you be puffed up for one against another.\" \"For who maketh thee to differ from another? and what hast thou that thou didst not receive? now if thou didst receive it, why dost thou glory, as if thou hadst not received it?\" Transferred probably names deliberate self-and-Apollos exemplification sparing others: Ellicott takes only themselves mentioned lest motive be misunderstood or Cephas's admirers directly hit, written as general Old Testament scope ascribing glory to God alone, puffed up gratifying hearers' own pride; Barnes weighs a reading that no party heads existed against the probable reading that real parties are rebuked by transfer to apostles, written probably his own preceding argument or Scripture's general strain, differing traced to God repressing boasting without discouraging exertion; Henry takes pride at the bottom of quarrels, instruments endowed by God. Which written is meant remains debated.",
+      "evidence": "The King James wording of 1 Corinthians 4:6-7. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-02-020"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Now ye are full, now ye are rich, ye have reigned as kings without us; I would to God ye did reign, that we also might reign with you: \"Now ye are full, now ye are rich, ye have reigned as kings without us: and I would to God ye did reign, that we also might reign with you.\" Full, rich, and reigned probably carry irony dropping into earnest wish: Ellicott glosses so, already against apostles, converts assuming kingdom without their father in the faith; Barnes takes cutting sarcasm against self-confident teachers, full as satiated, wish as truly blessed as they thought themselves, against literal-prince protection readings he lists; Henry's concise section takes no reason for pride, all good owing to free grace. Whether the target is whole church, teachers, or a wealthy subset remains debated.",
+      "evidence": "The King James wording of 1 Corinthians 4:8. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-02-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] God hath set forth us the apostles last, as appointed to death, made a spectacle unto the world, angels, and men; fools for Christ's sake, ye wise in Christ, we weak, ye strong, ye honourable, we despised: \"For I think that God hath set forth us the apostles last, as it were appointed to death: for we are made a spectacle unto the world, and to angels, and to men.\" \"We are fools for Christ's sake, but ye are wise in Christ; we are weak, but ye are strong; ye are honourable, but we are despised.\" Last, appointed to death, and spectacle remain debated: Ellicott takes arena imagery, last and most worthless band brought to struggle and die before world and angels as spectators, verse 10 charged with irony; Barnes weighs ironic lowest condition and last-of-apostles readings against last gladiators with no escape, spectacle as theatre, angels good or bad a vain inquiry, fools and honourable as pungent irony; Henry takes allusion to cruel Roman games, victor not escaping with life, apostles despised and suffering. Whether a specific spectacle practice is alluded to and how literal appointed to death is remain debated.",
+      "evidence": "The King James wording of 1 Corinthians 4:9-10. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-02-022"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Even unto this present hour hunger, thirst, naked, buffeted, no certain dwellingplace; labouring with own hands, reviled blessing, persecuted suffering; defamed entreating, made filth of the world and offscouring of all things unto this day: \"Even unto this present hour we both hunger, and thirst, and are naked, and are buffeted, and have no certain dwellingplace;\" \"And labour, working with our own hands: being reviled, we bless; being persecuted, we suffer it:\" \"Being defamed, we intreat: we are made as the filth of the world, and are the offscouring of all things unto this day.\" The catalogue's literal extent and filth remain debated: Ellicott takes naked better as need of sufficient clothing, buffeted as treated like slaves, labour at Ephesus tent-making with Aquila and Priscilla on his placing, filth perhaps including expiatory-sacrifice idea, suffering for others' sake at the climax; Barnes takes irony dropped for serious recapitulation incessant through ministry, naked as worn clothes in travel, buffeted as harsh treatment generally, filth and offscouring as vile refuse, Greek expiatory-victim sense not certainly referred to; Henry takes particulars of sufferings, poverty and contempt prepared for, worst dirt and dross of the world. Whether every item describes every apostle, Paul chiefly, or rhetorical accumulation is not settled.",
+      "evidence": "The King James wording of 1 Corinthians 4:11-13. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-02-023"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, these things are written not to shame but to warn as beloved sons; though ten thousand instructors in Christ, not many fathers, begotten through the gospel; beseeching, be ye followers of me: \"I write not these things to shame you, but as my beloved sons I warn you.\" \"For though ye have ten thousand instructors in Christ, yet have ye not many fathers: for in Christ Jesus I have begotten you through the gospel.\" \"Wherefore I beseech you, be ye followers of me.\" The presented warning, fatherhood, and appeal are claimed as stated.",
+      "evidence": "The King James wording of 1 Corinthians 4:14-16.",
+      "id": "clm-1-corinthians-02-024"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, Timotheus is sent, beloved son and faithful in the Lord, to bring them into remembrance of ways in Christ taught every where in every church: \"For this cause have I sent unto you Timotheus, who is my beloved son, and faithful in the Lord, who shall bring you into remembrance of my ways which be in Christ, as I teach every where in every church.\" The presented sending and purpose are claimed as stated.",
+      "evidence": "The King James wording of 1 Corinthians 4:17.",
+      "id": "clm-1-corinthians-02-025"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Some puffed up as though I would not come; I will come shortly if the Lord will, knowing not speech of the puffed up but power; kingdom of God not in word but in power; what will ye, come with a rod or in love and spirit of meekness: \"Now some are puffed up, as though I would not come to you.\" \"But I will come to you shortly, if the Lord will, and will know, not the speech of them which are puffed up, but the power.\" \"For the kingdom of God is not in word, but in power.\" \"What will ye? shall I come unto you with a rod, or in love, and in the spirit of meekness?\" Power and rod remain debated: Ellicott takes puffed up saying Paul afraid and sending Timothy instead, intention to remain at Ephesus until Pentecost, kingdom in spiritual might not empty words, rod as father inflicting punishment against unrestricted gentleness, choice resting with them and pathos showing preference; Barnes takes detained by services and hindrances supposed fear, power tested in discipline, kingdom as reign in church government or establishment by miraculous and Spirit power, rod to correct and punish depending on their conduct; Henry takes love and meekness ruling yet just authority maintained, gospel effectual in power by the Spirit. What rod would have entailed in practice, and whether the visit occurred as threatened, is not settled.",
+      "evidence": "The King James wording of 1 Corinthians 4:18-21. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-1-corinthians-02-026"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The warning, fatherhood, and follow-me appeal of 1 Corinthians 4:14-16 probably carry the glosses the commentators give them: Ellicott takes irony ceasing for tender appeal, instructors originally the slave leading a child to school against a loving father, family likeness preserved; Barnes takes shame as possible effect not design, ten thousand instructors against one spiritual father by early labours, followers as imitating non-party disposition; Henry takes distinguishing sinners from sins, authority as parent preferring beseeching in love, example followed as far as Christ is followed. How far imitation extends remains a matter of interpretation.",
+      "evidence": "Commentary gloss from Barnes, Ellicott, and Henry on 1 Corinthians 4:14-16.",
+      "id": "clm-1-corinthians-02-027"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The sending of Timotheus in 1 Corinthians 4:17 probably carries the reconstructions the commentators give it: Ellicott takes Timothy and Erastus sent in advance toward Macedonia and Achaia, arrival at Corinth not calculated before this letter, worse reports from Chloe's household after Timothy's departure prompting the letter at once, Timothy's nervous gentle temperament unfitted for anarchy; Barnes takes Paul probably at Ephesus, Timothy sent into Macedonia probably to go to Corinth if convenient, doubt at 16:10 whether he would come. Sequence of letter, emissary, and reports remains debated.",
+      "evidence": "Commentary gloss from Barnes and Ellicott on 1 Corinthians 4:17.",
+      "id": "clm-1-corinthians-02-028"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 64,
+      "endVerse": 4,
+      "id": "conn-1-corinthians-02-001",
+      "note": "Targets Isaiah 64:4 (\"For since the beginning of the world men have not heard, nor perceived by the ear, neither hath the eye seen, O God, beside thee, what he hath prepared for him that waiteth for him.\"). Not heard, eye not seen, prepared for him that waiteth, beside eye hath not seen and prepared for them that love him in 1 Corinthians 2:9. Limits: waiting there, loving here, wording not identical; quotation source and original referent remain debated.",
+      "startChapter": 64,
+      "startVerse": 4,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 40,
+      "endVerse": 13,
+      "id": "conn-1-corinthians-02-002",
+      "note": "Targets Isaiah 40:13 (\"Who hath directed the Spirit of the LORD, or being his counsellor hath taught him?\"). Directed the Spirit and counsellor teaching him, beside who hath known the mind of the Lord in 1 Corinthians 2:16. Limits: echo in altered form only; original referent remains debated and is not settled by the use.",
+      "startChapter": 40,
+      "startVerse": 13,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "debated",
+      "endChapter": 5,
+      "endVerse": 13,
+      "id": "conn-1-corinthians-02-003",
+      "note": "Targets Job 5:13 (\"He taketh the wise in their own craftiness: and the counsel of the froward is carried headlong.\"). Taketh the wise in craftiness, as quoted in 1 Corinthians 3:19. Limits: Eliphaz's speech as presented only; original referent and authority of the speaker remain debated.",
+      "startChapter": 5,
+      "startVerse": 13,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 94,
+      "endVerse": 11,
+      "id": "conn-1-corinthians-02-004",
+      "note": "Targets Psalms 94:11 (\"The LORD knoweth the thoughts of man, that they are vanity.\"). Thoughts of man vanity, beside thoughts of the wise vain in 1 Corinthians 3:20. Limits: man there, wise here; original referent remains debated.",
+      "startChapter": 94,
+      "startVerse": 11,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Colossians",
+      "bookId": "colossians",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 26,
+      "id": "conn-1-corinthians-02-005",
+      "note": "Targets Colossians 1:26 (\"Even the mystery which hath been hid from ages and from generations, but now is made manifest to his saints:\"). Mystery hid and now manifest, beside hidden wisdom in a mystery in 1 Corinthians 2:7. Limits: thematic mystery background only; no quotation claimed, authorship and date of either letter remain debated.",
+      "startChapter": 1,
+      "startVerse": 26,
+      "type": "thematic"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "debated",
+      "endChapter": 18,
+      "endVerse": 27,
+      "id": "conn-1-corinthians-02-006",
+      "note": "Targets Acts 18:27 (\"And when he was disposed to pass into Achaia, the brethren wrote, exhorting the disciples to receive him: who, when he was come, helped them much which had believed through grace:\"). Apollos coming into Achaia helping believers, beside Apollos watered in 1 Corinthians 3:6. Limits: parallel account only, agreement and difference recorded without harmonising; sequence and dating remain debated.",
+      "startChapter": 18,
+      "startVerse": 27,
+      "type": "direct-account"
+    },
+    {
+      "book": "Hebrews",
+      "bookId": "hebrews",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 13,
+      "id": "conn-1-corinthians-02-007",
+      "note": "Targets Hebrews 5:13 (\"For every one that useth milk is unskilful in the word of righteousness: for he is a babe.\"). Milk and babe, beside milk and babes in Christ in 1 Corinthians 3:1-2. Limits: thematic infancy background only; no quotation claimed.",
+      "startChapter": 5,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "debated",
+      "endChapter": 18,
+      "endVerse": 11,
+      "id": "conn-1-corinthians-02-008",
+      "note": "Targets Acts 18:11 (\"And he continued there a year and six months, teaching the word of God among them.\"). Year and six months teaching at Corinth, beside when I came to you in 1 Corinthians 2:1 and planting in 3:6. Limits: parallel duration only; dating of either writing remains debated.",
+      "startChapter": 18,
+      "startVerse": 11,
+      "type": "direct-account"
+    },
+    {
+      "book": "1 Corinthians",
+      "bookId": "1-corinthians",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 12,
+      "id": "conn-1-corinthians-02-009",
+      "note": "Targets 1 Corinthians 1:12 (\"Now this I say, that every one of you saith, I am of Paul; and I of Apollos; and I of Cephas; and I of Christ.\"). Four party slogans, beside Paul and Apollos slogans in 1 Corinthians 3:4. Limits: same letter as presented only; organisation of parties remains debated.",
+      "startChapter": 1,
+      "startVerse": 12,
+      "type": "direct-account"
+    }
+  ],
+  "date": {
+    "label": "Undated 1 Corinthians 2:1–4:21",
+    "note": "The letter names Paul and Sosthenes as senders as presented; authorship as presented beside unity and partition proposals, dating and occasion, and destination are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "1-corinthians",
+  "fullRange": {
+    "book": "1 Corinthians",
+    "bookId": "1-corinthians",
+    "endChapter": 4,
+    "endVerse": 21,
+    "startChapter": 2,
+    "startVerse": 1
+  },
+  "id": "category-1-corinthians-the-wisdom-of-god-in-a-mystery",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "1 Corinthians",
+    "bookId": "1-corinthians",
+    "endChapter": 4,
+    "endVerse": 21,
+    "startChapter": 2,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "1 Corinthians category 02 (narrativeOrder 382) built from the approved research after source registration. 28 claims ({'debated': 17, 'probable': 9, 'established': 2}), 9 connection objects from 9 connection rows (exact-target), coverage 1 Corinthians 2:1–4:21. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (6) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-1-corinthians",
+    "source-ellicott-commentary-1-corinthians",
+    "source-henry-commentary-1-corinthians",
+    "source-king-james-version-1-corinthians",
+    "source-wikipedia-first-epistle-to-the-corinthians"
+  ],
+  "status": "published",
+  "title": "The Wisdom of God in a Mystery",
+  "topics": []
+}

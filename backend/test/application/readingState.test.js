@@ -4,8 +4,8 @@ const jwt = require("jsonwebtoken");
 
 // Explicit isolation also protects direct node --test invocations.
 process.env.GNOSIS_TEST_ISOLATION = "1";
-process.env.JWT_SECRET = "test-jwt-secret-synthetic-test-secret";
-process.env.RATE_LIMIT_KEY_SECRET = "test-rate-limit-secret-synthetic-test-secret";
+process.env.JWT_SECRET = require('../helpers/syntheticSecrets').JWT_SECRET;
+process.env.RATE_LIMIT_KEY_SECRET = require('../helpers/syntheticSecrets').RATE_LIMIT_KEY_SECRET;
 // Issue #9: app.js validates email configuration at import time.
 process.env.RESEND_API_KEY = "test-resend-key";
 process.env.EMAIL_FROM = 'Gnosis Test <test@example.invalid>';
@@ -20,9 +20,27 @@ let savedRow = null;
 let bookExists = true;
 let translationExists = true;
 let commentaryExists = true;
+let positionExists = true;
 let lastInsertParams = null;
 
 const queryMock = test.mock.method(pool, "query", async (sql, params) => {
+    // The authenticated aggregate limiter (private_read_user /
+    // reading_state_write_user) reserves through pool.connect, which
+    // delegates here: answer its queries with an empty bucket so
+    // these tests exercise reading-state behavior, not limiting
+    // (authenticatedRateLimit.test.js covers the limiter itself).
+    if (typeof sql === "string" && sql.includes("pg_try_advisory_xact_lock")) {
+        return { rows: [{ locked: true }] };
+    }
+    if (typeof sql === "string" && sql.includes("INSERT INTO rate_limit_attempts")) {
+        return { rows: [{ id: "limiter-1" }] };
+    }
+    if (typeof sql === "string" && sql.includes("FROM rate_limit_attempts")) {
+        return { rows: [{ count: 1, oldest: new Date() }] };
+    }
+    if (typeof sql === "string" && sql.includes("rate_limit_sweep_state")) {
+        return { rows: [{ last_swept_at: new Date() }] };
+    }
     if (typeof sql === "string" && sql.includes("FROM auth_sessions")) {
         return { rows: [{ id: '00000000-0000-4000-8000-000000000001' }] };
     }
@@ -52,6 +70,9 @@ const queryMock = test.mock.method(pool, "query", async (sql, params) => {
     // the same way. In single-database mode the Bible and Commentary
     // pools are the same instance as the application pool, so this one
     // mock answers all three.
+    if (typeof sql === "string" && sql.includes("passage_validation")) {
+        return { rows: [{ book_exists: bookExists, matched: positionExists ? 1 : 0 }] };
+    }
     if (typeof sql === "string" && sql.includes("FROM bible_books")) {
         return { rows: bookExists ? [{ name: "Genesis" }] : [] };
     }
@@ -68,6 +89,18 @@ const queryMock = test.mock.method(pool, "query", async (sql, params) => {
 let server;
 let baseUrl;
 
+// withUser borrows one pooled client per request; the stand-in client
+// answers transaction control and the set_config call itself and
+// delegates every other query to the query mock above.
+const connectMock = test.mock.method(pool, "connect", async () => ({
+    query: async (sql, params) => {
+        if (typeof sql === "string" && /^\s*(BEGIN|COMMIT|ROLLBACK)\s*;?\s*$/i.test(sql)) return { rows: [] };
+        if (typeof sql === "string" && sql.includes("set_config")) return { rows: [{ set_config: "1" }] };
+        return queryMock(sql, params);
+    },
+    release: () => {},
+}));
+
 test.before(async () => {
     server = app.listen(0, "127.0.0.1");
     await new Promise((resolve) => server.once("listening", resolve));
@@ -80,6 +113,7 @@ test.after(async () => {
     }
     await new Promise((resolve) => server.close(resolve));
     queryMock.mock.restore();
+    connectMock.mock.restore();
     await pool.end();
 });
 
@@ -88,6 +122,7 @@ test.beforeEach(() => {
     bookExists = true;
     translationExists = true;
     commentaryExists = true;
+    positionExists = true;
     lastInsertParams = null;
 });
 
@@ -279,4 +314,40 @@ test("PUT /api/reading-state stores nulls when commentary and verse are omitted"
     assert.equal(json.commentary_id, null);
     assert.equal(json.verse_number, null);
     assert.deepEqual(lastInsertParams, [1, 2, 1, "KJV", null, null]);
+});
+
+// Phase 4 PR 2: the chapter/verse must exist, not merely be positive.
+test("PUT /api/reading-state rejects a nonexistent chapter or verse", async () => {
+    positionExists = false;
+    for (const body of [
+        { ...FULL_POSITION, chapter: 999 },
+        { ...FULL_POSITION, verse: 999 },
+        { bookId: 2, chapter: 999, translation: "KJV" },
+    ]) {
+        const { response, json } = await request("/api/reading-state", {
+            method: "PUT",
+            headers: { "Content-Type": "application/json", Authorization: `Bearer ${token()}` },
+            body: JSON.stringify(body),
+        });
+        assert.equal(response.status, 400, JSON.stringify(body));
+        assert.equal(json.error, "The reading position is invalid.");
+        assert.equal(lastInsertParams, null);
+    }
+});
+
+test("PUT /api/reading-state rejects coordinates beyond the integer columns", async () => {
+    for (const body of [
+        { ...FULL_POSITION, chapter: 2147483648 },
+        { ...FULL_POSITION, verse: 2147483648 },
+        { ...FULL_POSITION, bookId: 2147483648 },
+    ]) {
+        const { response, json } = await request("/api/reading-state", {
+            method: "PUT",
+            headers: { "Content-Type": "application/json", Authorization: `Bearer ${token()}` },
+            body: JSON.stringify(body),
+        });
+        assert.equal(response.status, 400, JSON.stringify(body));
+        assert.equal(json.error, "The reading position is invalid.");
+        assert.equal(lastInsertParams, null);
+    }
 });

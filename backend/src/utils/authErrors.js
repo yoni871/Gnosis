@@ -7,7 +7,7 @@
 //
 // Two rules shape everything here:
 // 1. Clients only ever see controlled messages. Nothing from a database,
-//    bcrypt, or JWT failure is copied into a response.
+//    password-hashing, or JWT failure is copied into a response.
 // 2. Server logs carry route, failure kind, and database code only. They
 //    never carry request data, tokens, hashes, passwords, connection
 //    strings, secrets, error messages, or stack traces.
@@ -32,6 +32,13 @@ const ENDPOINT_MESSAGES = {
     reset: "Something went wrong.",
     // Account deletion shares the same generic wording.
     delete: "Something went wrong.",
+    // TOTP MFA: the MFA endpoints share the same generic wording.
+    mfa: "Something went wrong.",
+    passkey: "Something went wrong.",
+    // Session management (T2.5): list/revoke and authenticated password
+    // change share the same generic wording.
+    sessions: "Something went wrong.",
+    "change-password": "Something went wrong.",
 };
 
 function errorBody(message, code) {

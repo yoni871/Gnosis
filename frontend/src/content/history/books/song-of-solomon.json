@@ -1,0 +1,44 @@
+{
+  "entries": [
+    {
+      "bookNote": "Song of Solomon 1:1–2:7 examines Longing and the Vineyard as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-song-of-solomon-longing-and-the-vineyard",
+      "kind": "category",
+      "narrativeOrder": 204
+    },
+    {
+      "bookNote": "Song of Solomon 2:8–3:5 examines The Beloved Comes: Spring and the Night Search as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-song-of-solomon-the-beloved-comes-spring-and-the-night-search",
+      "kind": "category",
+      "narrativeOrder": 205
+    },
+    {
+      "bookNote": "Song of Solomon 3:6–5:1 examines The Procession and the Enclosed Garden as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-song-of-solomon-the-procession-and-the-enclosed-garden",
+      "kind": "category",
+      "narrativeOrder": 206
+    },
+    {
+      "bookNote": "Song of Solomon 5:2–6:3 examines The Second Night Search as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-song-of-solomon-the-second-night-search",
+      "kind": "category",
+      "narrativeOrder": 207
+    },
+    {
+      "bookNote": "Song of Solomon 6:4–8:4 examines Beautiful as Tirzah: Praise, Dance, and the Vineyards as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-song-of-solomon-beautiful-as-tirzah-praise-dance-and-the-vineyards",
+      "kind": "category",
+      "narrativeOrder": 208
+    },
+    {
+      "bookNote": "Song of Solomon 8:5–8:14 examines Love Strong as Death as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-song-of-solomon-love-strong-as-death",
+      "kind": "category",
+      "narrativeOrder": 209
+    }
+  ],
+  "id": "song-of-solomon",
+  "introduction": "Song of Solomon follows the lovers' dialogue across its movements: longing and the vineyard, the beloved comes in spring and the night search, the procession and the enclosed garden; the second night search, beautiful as Tirzah with praise, dance, and the vineyards, and love strong as death. These six studies follow the book's movements; they do not claim six independently dated historical events. Authorship, dating, speaker attribution, and interpretation — including allegorical and literal readings — are distinguished from biblical testimony, and debated points are carried as debated.",
+  "testament": "OT",
+  "title": "Song of Solomon"
+}

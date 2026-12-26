@@ -1,0 +1,98 @@
+{
+  "entries": [
+    {
+      "bookNote": "Ezekiel 1:1–3:27 examines The Glory by the River Chebar as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ezekiel-the-glory-by-the-river-chebar",
+      "kind": "category",
+      "narrativeOrder": 239
+    },
+    {
+      "bookNote": "Ezekiel 4:1–7:27 examines Signs Against a Besieged City as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ezekiel-signs-against-a-besieged-city",
+      "kind": "category",
+      "narrativeOrder": 240
+    },
+    {
+      "bookNote": "Ezekiel 8:1–11:25 examines The Glory Departs the Temple as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ezekiel-the-glory-departs-the-temple",
+      "kind": "category",
+      "narrativeOrder": 241
+    },
+    {
+      "bookNote": "Ezekiel 12:1–15:8 examines False Prophets and the Useless Vine as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ezekiel-false-prophets-and-the-useless-vine",
+      "kind": "category",
+      "narrativeOrder": 242
+    },
+    {
+      "bookNote": "Ezekiel 16:1–17:24 examines The Foundling Wife and the Two Eagles as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ezekiel-the-foundling-wife-and-the-two-eagles",
+      "kind": "category",
+      "narrativeOrder": 243
+    },
+    {
+      "bookNote": "Ezekiel 18:1–20:49 examines The Soul That Sins and the History Reviewed as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ezekiel-the-soul-that-sins-and-the-history-reviewed",
+      "kind": "category",
+      "narrativeOrder": 244
+    },
+    {
+      "bookNote": "Ezekiel 21:1–22:31 examines The Sword and the Bloody City as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ezekiel-the-sword-and-the-bloody-city",
+      "kind": "category",
+      "narrativeOrder": 245
+    },
+    {
+      "bookNote": "Ezekiel 23:1–24:27 examines Two Sisters and the Boiling Pot as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ezekiel-two-sisters-and-the-boiling-pot",
+      "kind": "category",
+      "narrativeOrder": 246
+    },
+    {
+      "bookNote": "Ezekiel 25:1–28:26 examines The Nations East and West: Ammon to Tyre as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ezekiel-the-nations-east-and-west-ammon-to-tyre",
+      "kind": "category",
+      "narrativeOrder": 247
+    },
+    {
+      "bookNote": "Ezekiel 29:1–32:32 examines Against Egypt and Pharaoh as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ezekiel-against-egypt-and-pharaoh",
+      "kind": "category",
+      "narrativeOrder": 248
+    },
+    {
+      "bookNote": "Ezekiel 33:1–35:15 examines The Watchman and the Shepherds as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ezekiel-the-watchman-and-the-shepherds",
+      "kind": "category",
+      "narrativeOrder": 249
+    },
+    {
+      "bookNote": "Ezekiel 36:1–37:28 examines A New Heart and the Dry Bones as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ezekiel-a-new-heart-and-the-dry-bones",
+      "kind": "category",
+      "narrativeOrder": 250
+    },
+    {
+      "bookNote": "Ezekiel 38:1–39:29 examines Gog of the Land of Magog as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ezekiel-gog-of-the-land-of-magog",
+      "kind": "category",
+      "narrativeOrder": 251
+    },
+    {
+      "bookNote": "Ezekiel 40:1–43:27 examines The Temple Measured and the Glory Returns as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ezekiel-the-temple-measured-and-the-glory-returns",
+      "kind": "category",
+      "narrativeOrder": 252
+    },
+    {
+      "bookNote": "Ezekiel 44:1–48:35 examines The Ordinances and the Healing River as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ezekiel-the-ordinances-and-the-healing-river",
+      "kind": "category",
+      "narrativeOrder": 253
+    }
+  ],
+  "id": "ezekiel",
+  "introduction": "Ezekiel follows the book's movements across fifteen studies: the glory by the river Chebar, signs against a besieged city, and the glory departs the temple; false prophets and the useless vine, the foundling wife and the two eagles, and the soul that sins and the history reviewed; the sword and the bloody city, two sisters and the boiling pot, and the nations east and west from Ammon to Tyre; against Egypt and Pharaoh, the watchman and the shepherds, and a new heart and the dry bones; and Gog of the land of Magog, the temple measured and the glory returns, and the ordinances and the healing river. These studies follow the book's presented sequence from Ezekiel 1:1 to 48:35; narrative order is canonical sequence, not a composition chronology, and the material is not re-sequenced. The stored text is densely self-dating as presented: the opening places the visions among the captives by the river Chebar in the thirtieth year, glossed as the fifth year of king Jehoiachin's captivity, and names Ezekiel the priest, the son of Buzi, with further date formulas opening later units as far as the twenty-fifth year of the captivity at Ezekiel 40:1; what the thirtieth year counts from, and what the formulas date, remain debated, so no author or date is asserted here beyond what the text presents. How the book reached its present form is likewise debated and unsettled: authorship, priestly or scribal shaping, and later editing and expansion — with the Gog oracles and the temple vision among the usual test cases — are carried on both sides, with neither side presented as settled.",
+  "testament": "OT",
+  "title": "Ezekiel"
+}

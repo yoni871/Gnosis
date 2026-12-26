@@ -1,0 +1,104 @@
+{
+  "entries": [
+    {
+      "bookNote": "Matthew 1:1–2:23 examines The Book of the Generation as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-matthew-the-book-of-the-generation",
+      "kind": "category",
+      "narrativeOrder": 302
+    },
+    {
+      "bookNote": "Matthew 3:1–4:25 examines Fishers of Men as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-matthew-fishers-of-men",
+      "kind": "category",
+      "narrativeOrder": 303
+    },
+    {
+      "bookNote": "Matthew 5:1–48 examines Blessed Are the Poor in Spirit as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-matthew-blessed-are-the-poor-in-spirit",
+      "kind": "category",
+      "narrativeOrder": 304
+    },
+    {
+      "bookNote": "Matthew 6:1–7:29 examines Seek Ye First as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-matthew-seek-ye-first",
+      "kind": "category",
+      "narrativeOrder": 305
+    },
+    {
+      "bookNote": "Matthew 8:1–9:38 examines Thy Faith Hath Made Thee Whole as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-matthew-thy-faith-hath-made-thee-whole",
+      "kind": "category",
+      "narrativeOrder": 306
+    },
+    {
+      "bookNote": "Matthew 10:1–11:30 examines Come Unto Me as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-matthew-come-unto-me",
+      "kind": "category",
+      "narrativeOrder": 307
+    },
+    {
+      "bookNote": "Matthew 12:1–50 examines The Son of Man Is Lord as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-matthew-the-son-of-man-is-lord",
+      "kind": "category",
+      "narrativeOrder": 308
+    },
+    {
+      "bookNote": "Matthew 13:1–58 examines The Kingdom of Heaven Is Like as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-matthew-the-kingdom-of-heaven-is-like",
+      "kind": "category",
+      "narrativeOrder": 309
+    },
+    {
+      "bookNote": "Matthew 14:1–16:12 examines Five Loaves and Two Fishes as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-matthew-five-loaves-and-two-fishes",
+      "kind": "category",
+      "narrativeOrder": 310
+    },
+    {
+      "bookNote": "Matthew 16:13–18:35 examines Upon This Rock as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-matthew-upon-this-rock",
+      "kind": "category",
+      "narrativeOrder": 311
+    },
+    {
+      "bookNote": "Matthew 19:1–20:34 examines The First Shall Be Last as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-matthew-the-first-shall-be-last",
+      "kind": "category",
+      "narrativeOrder": 312
+    },
+    {
+      "bookNote": "Matthew 21:1–22:46 examines Hosanna to the Son of David as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-matthew-hosanna-to-the-son-of-david",
+      "kind": "category",
+      "narrativeOrder": 313
+    },
+    {
+      "bookNote": "Matthew 23:1–39 examines Woe Unto You as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-matthew-woe-unto-you",
+      "kind": "category",
+      "narrativeOrder": 314
+    },
+    {
+      "bookNote": "Matthew 24:1–25:46 examines The Least of These as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-matthew-the-least-of-these",
+      "kind": "category",
+      "narrativeOrder": 315
+    },
+    {
+      "bookNote": "Matthew 26:1–75 examines Not As I Will as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-matthew-not-as-i-will",
+      "kind": "category",
+      "narrativeOrder": 316
+    },
+    {
+      "bookNote": "Matthew 27:1–28:20 examines He Is Risen as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-matthew-he-is-risen",
+      "kind": "category",
+      "narrativeOrder": 317
+    }
+  ],
+  "id": "matthew",
+  "introduction": "Matthew opens with a genealogy and the birth and infancy of Jesus, then follows his baptism and temptation, the Sermon on the Mount, healings and the sending of the twelve, disputes over the Sabbath and signs, parables of the kingdom, feedings and confessions, teaching on greatness and forgiveness, the entry into Jerusalem and controversies in the temple, woes against scribes and Pharisees, discourse on the last things, the Last Supper and arrest, and the crucifixion, burial, and resurrection appearances. These sixteen studies follow the book's movements; they do not claim sixteen independently dated historical events. The text itself is anonymous, and the traditional attribution to Matthew the apostle is presented as later reception rather than as a statement made by the book. Proposals for the book's date and for its relations to the other Synoptic Gospels are carried as debated and unsettled where the evidence is contested, with no date assigned. Biblical testimony is distinguished from later interpretation.",
+  "testament": "NT",
+  "title": "Matthew"
+}

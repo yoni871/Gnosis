@@ -1,0 +1,198 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] The heading reads \"The words of king Lemuel, the prophecy that his mother taught him.\" and its interpretation is debated. Readings reported in excerpts: Lemuel as an otherwise unknown king, possibly foreign or Massaite if the prophecy word is read as Massa, with Aramaisms in the oracle reported as a sign of non-Israelite origin and his mother in a queen-mother role; a traditional cipher for Solomon taught by Bathsheba; and an oracle-or-instruction reading retaining the stored prophecy sense. Identity, origin, and date are not settled, his mother is unnamed, and no date is given.",
+      "evidence": "Stored KJV text, Proverbs 31:1, read in full. The heading is stored verse text and may be cited like any verse; attribution does not settle identity or date. Lemuel occurs nowhere else in the stored workbook as a king in narrative. The Massa, cipher, queen-mother, and Aramaism readings are excerpt-reported, with the Aramaism claim not verified against Hebrew; the wording is certain and the interpretation is debated [D].",
+      "id": "clm-proverbs-07-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The mother addresses her son threefold and warns against spending strength and ways on that which destroys kings: \"What, my son? and what, the son of my womb? and what, the son of my vows?\" \"Give not thy strength unto women, nor thy ways to that which destroyeth kings.\" The strength and ways wording is debated.",
+      "evidence": "Stored KJV text, Proverbs 31:2–3, read in full. The wording is certain; strength and ways are a known sense-crux in excerpts — ways in the ordinary sense, strength or authority by context, in paraphrase — so the interpretation is debated [D] and the stored KJV, which carries both words, is quoted as written. In the oracle's frame the warning targets royal self-spending.",
+      "id": "clm-proverbs-07-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Kings and princes must not drink, lest they forget the law and pervert judgment, yet strong drink and wine are directed to the perishing and heavy-hearted to forget poverty and misery: \"It is not for kings, O Lemuel, it is not for kings to drink wine; nor for princes strong drink:\" \"Lest they drink, and forget the law, and pervert the judgment of any of the afflicted.\" \"Give strong drink unto him that is ready to perish, and wine unto those that be of heavy hearts.\" \"Let him drink, and forget his poverty, and remember his misery no more.\" How the two halves belong together is debated.",
+      "evidence": "Stored KJV text, Proverbs 31:4–7, read in full. Readings reported in excerpts include a deliberate contrast between the sober judge and palliative relief, compassionate provision for the dying and anguished, and satire or irony debunking intoxicants [D]. The tension is carried whole under the stated contrast reading, with the other readings recorded; the second half is neither absolutised as general encouragement to drunkenness nor erased to protect the first.",
+      "id": "clm-proverbs-07-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "The king's mouth is for the voiceless and for righteous judgment of the poor and needy: \"Open thy mouth for the dumb in the cause of all such as are appointed to destruction.\" \"Open thy mouth, judge righteously, and plead the cause of the poor and needy.\"",
+      "evidence": "Stored KJV text, Proverbs 31:8–9, read in full. The dumb and those appointed to destruction are not further defined in the text. The doubled open-thy-mouth charge is the oracle's positive centre after the warnings, stated in the oracle's own terms.",
+      "id": "clm-proverbs-07-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The virtuous-woman poem is 22 verses, reported in excerpts as a Hebrew alphabetic acrostic with successive initial letters, and its scope is debated. Readings reported: an ideal wife and household portrait and encomium; a real elite household type whose trade, servants, field purchase, and gate-renowned husband presuppose wealth; a symbolic portrait of Wisdom's household or disciple, closing the book against Wisdom personified in the prologue; and a separate epilogue composition, possibly late in some excerpted dating, rather than part of Lemuel's oracle.",
+      "evidence": "Stored KJV text, Proverbs 31:10–31, read in full. The 22-verse count is parsed from the stored text; the acrostic letter sequence is excerpt-reported only, is not in the stored extract, and was not verified against a Hebrew text, because no Hebrew was consulted. Ideal, real, symbolic scope and date are debated [D]; she is not presented as a checklist every woman must meet or as a named historical person.",
+      "id": "clm-proverbs-07-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "Worth, trust, lifelong good, textile work, far-brought food, and night-rising provision: \"Who can find a virtuous woman? for her price is far above rubies.\" \"The heart of her husband doth safely trust in her, so that he shall have no need of spoil.\" \"She will do him good and not evil all the days of her life.\" \"She seeketh wool, and flax, and worketh willingly with her hands.\" \"She is like the merchants' ships; she bringeth her food from afar.\" \"She riseth also while it is yet night, and giveth meat to her household, and a portion to her maidens.\"",
+      "evidence": "Stored KJV text, Proverbs 31:10–15, read in full. The household includes maidens, and the scale is not a subsistence household. The spoil and no-need language is the poem's own economic claim, reported as the poem states it.",
+      "id": "clm-proverbs-07-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "Field purchase, vineyard planting, strength, merchandise, spindle and distaff, poor relief, snow provision, and fine clothing: \"She considereth a field, and buyeth it: with the fruit of her hands she planteth a vineyard.\" \"She girdeth her loins with strength, and strengtheneth her arms.\" \"She perceiveth that her merchandise is good: her candle goeth not out by night.\" \"She layeth her hands to the spindle, and her hands hold the distaff.\" \"She stretcheth out her hand to the poor; yea, she reacheth forth her hands to the needy.\" \"She is not afraid of the snow for her household: for all her household are clothed with scarlet.\" \"She maketh herself coverings of tapestry; her clothing is silk and purple.\"",
+      "evidence": "Stored KJV text, Proverbs 31:16–22, read in full. Buying, planting, selling, and poor relief are all hers in the poem, and agency is not reassigned to her husband. Scarlet, silk, and purple signal costly clothing in context.",
+      "id": "clm-proverbs-07-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Husband in the gates, linen trade, strength and honour clothing, wise and kind speech, and household oversight: \"Her husband is known in the gates, when he sitteth among the elders of the land.\" \"She maketh fine linen, and selleth it; and delivereth girdles unto the merchant.\" \"Strength and honour are her clothing; and she shall rejoice in time to come.\" \"She openeth her mouth with wisdom; and in her tongue is the law of kindness.\" \"She looketh well to the ways of her household, and eateth not the bread of idleness.\"",
+      "evidence": "Stored KJV text, Proverbs 31:23–27, read in full. The gates and elders are the public-judicial setting also used for the poor's cause in the oracle, and the poem joins household economy to public honour in its own terms.",
+      "id": "clm-proverbs-07-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "Children and husband praise her, she surpasses many daughters, fear of the LORD stands over favour and beauty, and her works praise her in the gates: \"Her children arise up, and call her blessed; her husband also, and he praiseth her.\" \"Many daughters have done virtuously, but thou excellest them all.\" \"Favour is deceitful, and beauty is vain: but a woman that feareth the LORD, she shall be praised.\" \"Give her of the fruit of her hands; and let her own works praise her in the gates.\"",
+      "evidence": "Stored KJV text, Proverbs 31:28–31, read in full. The book's last word in the stored text is gate-praise of her works, grounded in the fear of the LORD and in the work itself; the praise is not detached from either ground.",
+      "id": "clm-proverbs-07-009"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "The virtuous woman, her husband, her children, and Lemuel's mother are all unnamed, no place is named, and God vocabulary is absent from the chapter, with the LORD named once, at the praise of the woman who fears him.",
+      "evidence": "Stored KJV text, Proverbs 31:1–31, read in full and parsed: God 0, LORD 1. The absence is established by the full read; the names and place that might fill it are not attested in the text, and naming her, including as Bathsheba or as Wisdom herself, is a reading, not stored-text fact.",
+      "id": "clm-proverbs-07-010"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 9,
+      "id": "conn-proverbs-07-001",
+      "note": "Targets Leviticus 10:9 (\"Do not drink wine nor strong drink, thou, nor thy sons with thee, when ye go into the tabernacle of the congregation, lest ye die: it shall be a statute for ever throughout your generations:\"). Office-related alcohol restriction for priests in sanctuary service, beside the restriction for kings and princes at Proverbs 31:4–5. Limits: the rationales differ — death in sanctuary service against forgotten law and perverted judgment of the afflicted — and neither rationale is transferred to the other office without argument.",
+      "startChapter": 10,
+      "startVerse": 9,
+      "type": "background"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 17,
+      "id": "conn-proverbs-07-002",
+      "note": "Targets Isaiah 1:17 (\"Learn to do well; seek judgment, relieve the oppressed, judge the fatherless, plead for the widow.\"). A plead-for-the-vulnerable charge, beside the open-thy-mouth charge to the king at Proverbs 31:8–9. Limits: the addressees differ, king against people and prophet audience, while the shared duty is advocacy in judgment.",
+      "startChapter": 1,
+      "startVerse": 17,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 15,
+      "id": "conn-proverbs-07-003",
+      "note": "Targets Proverbs 3:15 (\"She is more precious than rubies: and all the things thou canst desire are not to be compared unto her.\"). The rubies comparison for Wisdom in the prologue, beside the virtuous woman's price far above rubies at Proverbs 31:10, within the same book. Limits: the parallel supports, but does not prove, a Wisdom-personification reading of the poem, and shared imagery alone does not establish identity.",
+      "startChapter": 3,
+      "startVerse": 15,
+      "type": "direct-account"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 15,
+      "endVerse": 11,
+      "id": "conn-proverbs-07-004",
+      "note": "Targets Deuteronomy 15:11 (\"For the poor shall never cease out of the land: therefore I command thee, saying, Thou shalt open thine hand wide unto thy brother, to thy poor, and to thy needy, in thy land.\"). Open-hand poor relief commanded in law, beside the hand stretched to the poor and needy at Proverbs 31:20. Limits: the poem shows practice inside a wealthy household; the law commands the land community, and practice and command are related, not identical.",
+      "startChapter": 15,
+      "startVerse": 11,
+      "type": "background"
+    },
+    {
+      "book": "Ruth",
+      "bookId": "ruth",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 2,
+      "id": "conn-proverbs-07-005",
+      "note": "Targets Ruth 4:2 (\"And he took ten men of the elders of the city, and said, Sit ye down here. And they sat down.\"). Gates and elders as the public legal setting in narrative, beside the husband known in the gates among the elders at Proverbs 31:23. Limits: the gate scene in Ruth is a specific transaction; the poem states standing, not a transaction, and names no place.",
+      "startChapter": 4,
+      "startVerse": 2,
+      "type": "background"
+    },
+    {
+      "book": "Micah",
+      "bookId": "micah",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 8,
+      "id": "conn-proverbs-07-006",
+      "note": "Targets Micah 6:8 (\"He hath shewed thee, O man, what is good; and what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?\"). Justice, mercy, and humility required, beside the mouth opened with wisdom and the law of kindness at Proverbs 31:26. Limits: thematic kinship only; no quotation or dependence is claimed.",
+      "startChapter": 6,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 7,
+      "id": "conn-proverbs-07-007",
+      "note": "Targets Proverbs 1:7 (\"The fear of the LORD is the beginning of knowledge: but fools despise wisdom and instruction.\"). The fear of the LORD at the book's opening instruction, beside the woman who fears the LORD at its closing praise in Proverbs 31:30, within the same book. Limits: the frame reading is structural interpretation; both verses are stored text, and the frame alone does not settle the poem's date or authorship.",
+      "startChapter": 1,
+      "startVerse": 7,
+      "type": "direct-account"
+    }
+  ],
+  "date": {
+    "label": "Undated wisdom collection (Proverbs 31:1–31:31)",
+    "note": "No verse in this range names a person, king, place, or date; authorship and dating are debated [D]. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "proverbs",
+  "fullRange": {
+    "book": "Proverbs",
+    "bookId": "proverbs",
+    "endChapter": 31,
+    "endVerse": 31,
+    "startChapter": 31,
+    "startVerse": 1
+  },
+  "id": "category-proverbs-lemuel-and-the-virtuous-woman",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Proverbs",
+    "bookId": "proverbs",
+    "endChapter": 31,
+    "endVerse": 31,
+    "startChapter": 31,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-17",
+    "notes": "Category PV07 (narrativeOrder 197) built from dossier 07_lemuel_and_the_virtuous_woman.md post-Step-5/SR-PKG-2 registry gate. 10 claims ({'debated': 4, 'established': 5, 'unknown': 1}), 7 connection objects from 7 §11 rows (exact-target), coverage Proverbs 31:1–31:31. Sources[] 7 appendix-cited verified registry entries at exact scope (split keys cited per site); B2 other-book KJV key stripped, descriptive attribution only (no registry entry). Licensed sources paraphrase-only. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-clarke-commentary",
+    "source-ellicott-pulpit-proverbs-30-1",
+    "source-mainline-christian-proverbs-guide",
+    "source-mechon-mamre-proverbs-masoretic-text",
+    "source-schwab-cornerstone-proverbs-31",
+    "source-usccb-proverbs-31",
+    "source-wikipedia-book-of-proverbs"
+  ],
+  "status": "published",
+  "title": "Lemuel and the Virtuous Woman",
+  "topics": []
+}

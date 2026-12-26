@@ -20,7 +20,7 @@
     font-family: inherit;
     font-size: 12px;
     line-height: 1.2;
-    box-shadow: 0 3px 12px rgb(43 37 35 / 12%);
+    box-shadow: 0 3px 12px color-mix(in srgb, var(--shadow-ink) 12%, transparent);
 }
 
 .gnosis-verse-tool {
@@ -220,7 +220,7 @@
     border: 1px solid var(--border);
     border-radius: 28px;
     background: var(--bg-panel);
-    box-shadow: 0 4px 12px rgb(0 0 0 / 14%);
+    box-shadow: 0 4px 12px color-mix(in srgb, var(--shadow-neutral) 14%, transparent);
     transform: translateX(-50%);
 }
 
@@ -250,7 +250,7 @@
 
 .gnosis-apply-color {
     background: var(--color-brand);
-    color: #fff7ec;
+    color: var(--text-on-brand-warm);
 }
 
 .gnosis-apply-color:hover:not(:disabled) {

@@ -1,8 +1,8 @@
-.about-page { --about-ivory:#faf7ef; --about-paper:#fffdf7; --about-green:#233e34; --about-gold:#856a3b; --about-rule:#d4c5a8; --about-burgundy:#783540; background:var(--about-ivory); color:#383a35; font-family:"Gnosis Hero Inter",var(--public-font-ui); }
+.about-page { --about-ivory:var(--bg-section); --about-paper:var(--bg-card); --about-green:var(--color-forest); --about-gold:var(--color-accent-deep); --about-rule:var(--border-card); --about-burgundy:var(--color-burgundy); background:var(--about-ivory); color:var(--text-editorial); font-family:"Gnosis Hero Inter",var(--public-font-ui); }
 .about-editorial-layout { display:grid; grid-template-columns:210px minmax(0,1fr); gap:clamp(48px,7vw,112px); max-width:1240px; margin-inline:auto; padding:clamp(32px,4vw,56px) var(--public-gutter) clamp(72px,8vw,120px); }
 .about-section-navigation { position:sticky; top:32px; align-self:start; }
 .about-sidebar { display:flex; flex-direction:column; gap:6px; }
-.about-section-navigation a { position:relative; display:flex; align-items:center; min-height:46px; padding:10px 0 10px 18px; color:#615e52; font-size:.79rem; line-height:1.6; text-decoration:none; }
+.about-section-navigation a { position:relative; display:flex; align-items:center; min-height:46px; padding:10px 0 10px 18px; color:var(--text-editorial-muted); font-size:.79rem; line-height:1.6; text-decoration:none; }
 .about-section-navigation a::before { content:""; position:absolute; top:13px; bottom:13px; left:0; width:2px; background:transparent; }
 .about-section-navigation a[aria-current="location"] { color:var(--about-green); font-weight:600; }
 .about-section-navigation a[aria-current="location"]::before { background:var(--about-gold); }
@@ -22,19 +22,19 @@
 .about-greek-word { border-block:1px solid var(--about-rule); padding:36px 4px; text-align:center; }
 .about-greek-word p { margin:0; }
 .about-greek-word p[lang] { color:var(--about-green); font-family:Georgia,serif; font-size:clamp(2.6rem,4vw,3.4rem); line-height:1.4; }
-.about-greek-word p+p { margin-top:12px; color:#645e50; font-size:.83rem; }
-.about-gnosticism { padding:26px 28px; background:#f2edde; border-left:2px solid var(--about-rule); border-radius:0 8px 8px 0; }
+.about-greek-word p+p { margin-top:12px; color:var(--text-editorial-note); font-size:.83rem; }
+.about-gnosticism { padding:26px 28px; background:var(--bg-callout); border-left:2px solid var(--about-rule); border-radius:0 8px 8px 0; }
 .about-page .about-gnosticism h3 { margin:0 0 8px; color:var(--about-green); font-family:"Gnosis Hero Cormorant",Georgia,serif; font-size:1.5rem; }
 .about-gnosticism p { margin:0; font-size:.88rem; }
-.about-section-introduction { margin:-10px 0 36px; color:#615e52; font-size:.95rem; }
+.about-section-introduction { margin:-10px 0 36px; color:var(--text-editorial-muted); font-size:.95rem; }
 .about-scripture-passages { display:grid; gap:36px; }
 .about-scripture-passage { min-width:0; padding-bottom:36px; border-bottom:1px solid var(--about-rule); }
 .about-scripture-passage:last-child { padding-bottom:0; border-bottom:0; }
 .about-page .about-passage-reference { margin:0 0 18px; color:var(--about-burgundy); font-family:"Gnosis Hero Inter",var(--public-font-ui); font-size:.9rem; font-weight:600; line-height:1.6; letter-spacing:.01em; text-wrap:pretty; }
-.about-scripture-passage blockquote { margin:0; padding:0; border:0; font-family:"Gnosis Hero Inter",var(--public-font-ui); font-size:clamp(.98rem,1.2vw,1.075rem); line-height:1.85; color:#343c33; }
-.about-knowledge { text-decoration-line:underline; text-decoration-color:#b39860; text-decoration-thickness:1.5px; text-underline-offset:.2em; }
+.about-scripture-passage blockquote { margin:0; padding:0; border:0; font-family:"Gnosis Hero Inter",var(--public-font-ui); font-size:clamp(.98rem,1.2vw,1.075rem); line-height:1.85; color:var(--text-editorial-quote); }
+.about-knowledge { text-decoration-line:underline; text-decoration-color:var(--color-accent-underline); text-decoration-thickness:1.5px; text-underline-offset:.2em; }
 .about-passage-context { display:grid; grid-template-columns:130px minmax(0,1fr); gap:28px; margin-top:22px; }
-.about-passage-context p { margin:0; font-size:.85rem; line-height:1.8; color:#615e52; }
+.about-passage-context p { margin:0; font-size:.85rem; line-height:1.8; color:var(--text-editorial-muted); }
 .about-passage-context .about-greek-form { display:flex; flex-direction:column; gap:4px; }
 .about-greek-form span { font-family:Georgia,serif; font-size:1.2rem; color:var(--about-green); }
 .about-greek-form em { font-size:.8rem; }
@@ -42,10 +42,10 @@
 .about-read-link > span { color:var(--about-gold); transition:transform 280ms ease; }
 .about-page .about-editorial-reading .about-statement { color:var(--about-green); font-family:"Gnosis Hero Inter",var(--public-font-ui); font-size:clamp(.95rem,1.1vw,1rem); font-weight:400; line-height:1.8; letter-spacing:normal; margin:0 0 28px; }
 .about-mission > p:not([class]),.about-vision > p:not([class]) { font-size:.95rem; }
-.about-study-note { color:#615e52; font-size:.85rem; border-left:2px solid var(--about-rule); padding-left:20px; margin-top:28px; }
-.about-page .about-study-button { margin-top:20px; background:var(--about-green); border-color:var(--about-green); color:#fff9ed; border-radius:999px; min-height:50px; padding-inline:26px; }
+.about-study-note { color:var(--text-editorial-muted); font-size:.85rem; border-left:2px solid var(--about-rule); padding-left:20px; margin-top:28px; }
+.about-page .about-study-button { margin-top:20px; background:var(--button-forest); border-color:var(--button-forest); color:var(--button-forest-text); border-radius:999px; min-height:50px; padding-inline:26px; }
 .about-page a:focus-visible,.about-page button:focus-visible { outline:2px solid var(--about-gold); outline-offset:5px; }
-.about-page .landing-closing-footer h2 { margin:0 0 14px; font-family:inherit; font-size:.8rem; font-weight:600; line-height:1.6; letter-spacing:.08em; color:#fff9ed; }
+.about-page .landing-closing-footer h2 { margin:0 0 14px; font-family:inherit; font-size:.8rem; font-weight:600; line-height:1.6; letter-spacing:.08em; color:var(--palette-ivory); }
 @media (hover:hover) and (pointer:fine) {
  .about-read-link:hover { text-decoration:underline; }
  .about-read-link:hover > span { transform:translateX(4px); }
@@ -56,8 +56,8 @@
  .about-sidebar { display:none; }
  .about-mobile-contents { display:block; }
  .about-mobile-contents > button { width:100%; min-height:66px; padding:14px 0; display:flex; align-items:center; justify-content:space-between; gap:16px; border:0; background:transparent; color:var(--about-green); text-align:left; font:inherit; font-size:.76rem; cursor:pointer; }
- .about-mobile-contents > button > span:first-child { color:#615e52; }
- .about-mobile-contents nav { position:absolute; left:0; right:0; padding:12px 16px; border:1px solid var(--about-rule); border-top:0; border-radius:0 0 10px 10px; background:var(--about-paper); box-shadow:0 12px 22px #48391f12; }
+ .about-mobile-contents > button > span:first-child { color:var(--text-editorial-muted); }
+ .about-mobile-contents nav { position:absolute; left:0; right:0; padding:12px 16px; border:1px solid var(--about-rule); border-top:0; border-radius:0 0 10px 10px; background:var(--about-paper); box-shadow:0 12px 22px color-mix(in srgb, var(--shadow-olive) 7%, transparent); }
  .about-editorial-reading > section { scroll-margin-top:96px; }
 }
 @media (width < 600px) {
@@ -76,26 +76,9 @@
 
 .about-page .about-passage-translation { font-size:.85em; font-weight:400; white-space:nowrap; }
 
-/* Dark mode: same editorial layout, in the deep charcoal / muted forest
-   green / warm neutral palette. The scoped variables carry most of the
-   page; only the hardcoded body and muted colours need overrides. */
-[data-theme="dark"] .about-page {
-    --about-ivory: #171310;
-    --about-paper: #29221d;
-    --about-green: #8fb5a0;
-    --about-gold: #d8b24f;
-    --about-rule: #473b31;
-    --about-burgundy: #c96a72;
-    color: #f0e7d9;
-}
-[data-theme="dark"] .about-section-navigation a { color: #b8aa99; }
-[data-theme="dark"] .about-greek-word p + p { color: #b8aa99; }
-[data-theme="dark"] .about-gnosticism { background: #29221d; }
-[data-theme="dark"] .about-section-introduction { color: #b8aa99; }
-[data-theme="dark"] .about-scripture-passage blockquote { color: #f0e7d9; }
-[data-theme="dark"] .about-knowledge { text-decoration-color: #d8b24f; }
-[data-theme="dark"] .about-passage-context p { color: #b8aa99; }
-[data-theme="dark"] .about-study-note { color: #b8aa99; }
-[data-theme="dark"] .about-page .about-study-button { background: #2e4a3c; border-color: #2e4a3c; color: #f0e7d9; }
-[data-theme="dark"] .about-mobile-contents > button > span:first-child { color: #b8aa99; }
-[data-theme="dark"] .about-mobile-contents nav { box-shadow: 0 12px 22px #00000059; }
+/* Dark mode colors come from the tokens. The rule is a plain border there,
+   section links keep one color in every state, and the mobile contents
+   menu casts a deeper shadow. */
+[data-theme="dark"] .about-page { --about-rule: var(--border); }
+[data-theme="dark"] .about-section-navigation a { color: var(--text-editorial-muted); }
+[data-theme="dark"] .about-mobile-contents nav { box-shadow: 0 12px 22px color-mix(in srgb, var(--shadow-neutral) 35%, transparent); }

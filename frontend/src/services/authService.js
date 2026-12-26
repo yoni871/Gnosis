@@ -13,6 +13,17 @@ function throwServiceError(data, fallback) {
     if (data.code) {
         error.code = data.code;
     }
+    // TOTP MFA: the login challenge token travels on the MFA_REQUIRED
+    // error so the login page can complete the second step with it.
+    // Admin-mandatory MFA: the enrollment token travels on the
+    // MFA_ENROLLMENT_REQUIRED error the same way, so the login page
+    // can route the admin to enrollment with it.
+    if (data.challenge) {
+        error.challenge = data.challenge;
+    }
+    if (data.enrollToken) {
+        error.enrollToken = data.enrollToken;
+    }
     throw error;
 }
 
@@ -41,8 +52,33 @@ export async function registerUser(userData) {
     return postJson("/auth/register", userData, "Unable to create your account.");
 }
 
+export async function getRegistrationStatus() {
+    const response = await fetch(`${AUTH_API_URL}/auth/registration-status`, {
+        signal: AbortSignal.timeout(15000),
+        credentials: "include",
+        cache: "no-store",
+    });
+    if (!response.ok) throw new Error("Registration status is unavailable.");
+    const data = await response.json();
+    // Invite-only mode keeps enabled false; the form is shown so an
+    // invited address can register, and the server decides membership.
+    return { enabled: data?.enabled === true, inviteOnly: data?.inviteOnly === true };
+}
+
 export async function loginUser(credentials) {
     return sessionRequest(() => postJson("/auth/login", credentials, "Unable to login."));
+}
+
+// Phase 9 new-device step-up: completes a login the backend answered
+// with STEP_UP_REQUIRED (challenge token on the thrown error, like
+// MFA_REQUIRED). Verify sets the refresh cookie, so it goes through
+// the session queue; resend returns a fresh challenge token.
+export async function verifyStepUpChallenge(challenge, code) {
+    return sessionRequest(() => postJson("/auth/step-up/verify", { challenge, code }, "Unable to verify your code."));
+}
+
+export async function resendStepUpCode(challenge) {
+    return postJson("/auth/step-up/resend", { challenge }, "Unable to send a new code.");
 }
 
 export async function getProfile(token) {
@@ -103,6 +139,72 @@ export async function deleteAccount(token, password) {
     if (!response.ok) {
         throwServiceError(data, "Unable to delete your account.");
     }
+    return data;
+}
+
+// Session management (T2.5): list sessions, revoke one session, and
+// change the password while signed in. All three use the Bearer access
+// token. Revoke and change-password also send X-Gnosis-Session: the
+// revoke of the current session clears the refresh cookie, and the
+// password change revokes other sessions, so both mutate cookie state.
+export async function getSessions(token) {
+    const response = await fetch(`${AUTH_API_URL}/auth/sessions`, {
+        method: "GET",
+        headers: {
+            Authorization: `Bearer ${token}`
+        }
+    });
+
+    const data = await response.json();
+
+    if (!response.ok) {
+        throwServiceError(data, "Unable to load your sessions.");
+    }
+
+    return data;
+}
+
+export async function revokeSession(token, sessionId) {
+    const response = await fetch(`${AUTH_API_URL}/auth/sessions/${encodeURIComponent(sessionId)}`, {
+        method: "DELETE",
+        signal: AbortSignal.timeout(15000),
+        headers: {
+            "X-Gnosis-Session": "1",
+            Authorization: `Bearer ${token}`
+        }
+    });
+
+    if (response.status === 204) {
+        return null;
+    }
+
+    const data = await response.json();
+
+    if (!response.ok) {
+        throwServiceError(data, "Unable to revoke the session.");
+    }
+
+    return data;
+}
+
+export async function changePassword(token, { currentPassword, newPassword }) {
+    const response = await fetch(`${AUTH_API_URL}/auth/change-password`, {
+        method: "POST",
+        signal: AbortSignal.timeout(15000),
+        headers: {
+            "Content-Type": "application/json",
+            "X-Gnosis-Session": "1",
+            Authorization: `Bearer ${token}`
+        },
+        body: JSON.stringify({ currentPassword, newPassword })
+    });
+
+    const data = await response.json();
+
+    if (!response.ok) {
+        throwServiceError(data, "Unable to change your password.");
+    }
+
     return data;
 }
 

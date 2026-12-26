@@ -1,0 +1,1105 @@
+[
+  {
+    "alternativeReadings": [],
+    "authorId": "justin-martyr",
+    "citation": "Justin Martyr, Dialogue with Trypho, chs. 80-81, trans. Marcus Dods and George Reith, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://biblehub.com/library/justin/dialogue_of_justin_philosopher_and_martyr_with_trypho/chapter_lxxx_the_opinion_of_justin.htm",
+    "explanation": "Justin states his own expectation of a resurrection of the dead and a thousand years in a rebuilt, adorned Jerusalem, while expressly noting that many whom he calls true Christians think otherwise — an orthodox-diversity flag carried in the entry itself. In ch. 81 he reads the new-heaven/new-earth promise of Isaiah 65 as spoken concerning that thousand-year space and appeals to John's revelation for believers dwelling a thousand years in Jerusalem before the general resurrection and judgment.",
+    "historicalContext": "c. AD 155-160",
+    "id": "eschatology-fathers-justin-martyr",
+    "notes": "Packet entryKind: new. Candidate passage links (not asserted): eschatology-ezek-37-1-14, matt-22-23-33.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Justin Martyr, Dialogue with Trypho, chs. 80-81, trans. Marcus Dods and George Reith, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://biblehub.com/library/justin/dialogue_of_justin_philosopher_and_martyr_with_trypho/chapter_lxxx_the_opinion_of_justin.htm",
+      "language": "English",
+      "location": "Dialogue with Trypho, ch. 80",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "But I and others, who are right-minded Christians on all points, are assured that there will be a resurrection of the dead, and a thousand years in Jerusalem, which will then be built, adorned, and enlarged, [as] the prophets Ezekiel and Isaiah and others declare.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Justin's thousand-year Jerusalem reading is second-century historical reception, not a statement of any single biblical text (A). (D) Later labels such as premillennialism/chiliasm as system names, and any tribulation-timing scheme, are dated formulations and must not be projected back onto Justin. Asserted passageIds: isa-65-17-25, rev-20-4-6; candidate-only: ezek-37-1-14, matt-22-23-33.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 155-160",
+      "entryKind": "father",
+      "order": 0,
+      "passageIds": [
+        "isa-65-17-25",
+        "rev-20-4-6"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-eschatology-fathers-justin-martyr-001"
+    ],
+    "workId": "justin-martyr-dialogue-with-trypho"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies, Book V, chs. 32-36, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://versesacross.com/read/ante-nicene-fathers/irenaeus-5/35",
+    "explanation": "Closing Against Heresies, Irenaeus argues the righteous must receive their reward in the same creation in which they suffered: after Antichrist's coming and the resurrection of the just, the righteous reign in the earth, creation restored and freed from corruption, before the final judgment and God being all in all. He refuses allegorical readings that dissolve the prophetic promises of earthly abundance and appeals to Papias and the elders for the tradition he transmits.",
+    "historicalContext": "c. AD 180-185",
+    "id": "eschatology-fathers-irenaeus",
+    "notes": "Packet entryKind: new. Candidate passage links (not asserted): isa-11-1-10, eschatology-ezek-37-1-14, eschatology-dan-12-1-3.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies, Book V, chs. 32-36, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://versesacross.com/read/ante-nicene-fathers/irenaeus-5/35",
+      "language": "English",
+      "location": "Against Heresies, Book V, ch. 35, section 1 (fragment; sentence continues)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For all these and other words were unquestionably spoken in reference to the resurrection of the just, which takes place after the coming of Antichrist, and the destruction of all nations under his rule; in [the times of] which [resurrection] the righteous shall reign in the earth, waxing stronger by the sight of the Lord",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Irenaeus's earthly-kingdom and recapitulation reading is second-century historical reception within his anti-Gnostic argument, not layer A of any one passage. (D) Premillennialism as a later system label and later sequence schemes are dated formulations, never projected back. Asserted passageIds: rom-8-18-25, isa-65-17-25, rev-20-4-6; candidate-only: isa-11-1-10, ezek-37-1-14, dan-12-1-3.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 180-185",
+      "entryKind": "father",
+      "order": 1,
+      "passageIds": [
+        "eschatology-rom-8-18-25",
+        "isa-65-17-25",
+        "rev-20-4-6"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-eschatology-fathers-irenaeus-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": "Tertullian, Against Marcion, Book III, ch. 24, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://readtheoria.com/read/the-five-books-against-marcion/book-3-chapter-24",
+    "explanation": "Against Marcion's separation of an earthly Jewish hope from a heavenly Christian one, Tertullian confesses a kingdom promised on earth before heaven: after the resurrection, a thousand years in the divinely built Jerusalem let down from heaven, receiving the saints and refreshing them; after that period, the world's destruction, the conflagration of judgment, and the saints' change into angelic substance. Montanist-period flag: the chapter appeals to the new prophecy of his own allegiance as attesting the city's sign; the flag is recorded, neither endorsed nor used to dismiss the reading.",
+    "historicalContext": "c. AD 207-213",
+    "id": "eschatology-fathers-tertullian",
+    "notes": "Packet entryKind: new. Candidate passage links (not asserted): 1-cor-15-35-58, luke-16-19-31.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Tertullian, Against Marcion, Book III, ch. 24, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://readtheoria.com/read/the-five-books-against-marcion/book-3-chapter-24",
+      "language": "English",
+      "location": "Against Marcion, Book III, ch. 24 (fragment; sentence continues)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "But we do confess that a kingdom is promised to us upon the earth, although before heaven, only in another state of existence; inasmuch as it will be after the resurrection for a thousand years in the divinely-built city of Jerusalem",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Tertullian's millennial-city reading is early-third-century historical reception in an anti-Marcionite argument, not layer A. (D) Premillennial system labels and later sequence schemes are dated formulations, never projected back; his new-prophecy appeal is his own dated allegiance, recorded as such. Asserted passageIds: rev-20-4-6, rev-21-9-27; candidate-only: 1-cor-15-35-58, luke-16-19-31.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 207-213",
+      "entryKind": "father",
+      "order": 2,
+      "passageIds": [
+        "rev-20-4-6",
+        "rev-21-9-27"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-eschatology-fathers-tertullian-001"
+    ],
+    "workId": "tertullian-against-marcion"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": "Origen, De Principiis (On First Principles), Book II, ch. 11, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain; Rufinus-mediated Latin transmission); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/II/Chapter_11",
+    "explanation": "Origen rejects a literalist fulfilment of the future promises in bodily pleasure, marriage, and a rebuilt earthly Jerusalem of precious stones, reading the promises figuratively: the saints' food is the bread of life, instruction in the city of the saints, and progressive knowledge after departure from this life. His wider restorative horizon (the apokatastasis seed) is labelled as seed, not as the later system, and the Rufinus-mediated transmission of De Principiis is flagged on every claim drawn from it.",
+    "historicalContext": "c. AD 220-230",
+    "id": "eschatology-fathers-origen",
+    "notes": "Packet entryKind: new. Candidate passage links (not asserted): matt-22-23-33, isa-65-17-25.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Origen, De Principiis (On First Principles), Book II, ch. 11, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain; Rufinus-mediated Latin transmission); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/II/Chapter_11",
+      "language": "English",
+      "location": "De Principiis, Book II, ch. 11, section 3 (fragment; sentence continues)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Those, however, who receive the representations of Scripture according to the understanding of the apostles, entertain the hope that the saints will eat indeed, but that it will be the bread of life",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Origen's spiritualised reading of the promises is third-century historical reception, transmitted through Rufinus, not layer A. (D) Apokatastasis/universalism as later systems, and the later condemnations of Origenist propositions, are dated formulations and must not be projected back as Origen's own settled system. Asserted passageIds: phil-1-21-24, rev-21-9-27, 1-cor-15-35-58; candidate-only: matt-22-23-33, isa-65-17-25.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 220-230",
+      "entryKind": "father",
+      "order": 3,
+      "passageIds": [
+        "phil-1-21-24",
+        "rev-21-9-27",
+        "1-cor-15-35-58"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-eschatology-fathers-origen-001"
+    ],
+    "workId": "origen-de-principiis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": "Augustine, The City of God, Books XX-XXII, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain); https://ccel.org/ccel/schaff/npnf102.iv.XX.9.html",
+    "explanation": "In Book XX Augustine reads the thousand years of Revelation 20 as the present age between Christ's first and second comings: the devil bound, the saints — living and dead, including the souls of the martyrs not yet restored to their bodies — already reigning with Christ in the Church, which even now is Christ's kingdom, before the final resurrection, judgment, and the eternal kingdom of Books XXI-XXII, where he defends eternal punishment against merciful-release readings. He records that he himself once held a spiritual-joys version of the Sabbath expectation.",
+    "historicalContext": "AD 413-426",
+    "id": "eschatology-fathers-augustine",
+    "notes": "Packet entryKind: new. Candidate passage links (not asserted): eschatology-matt-25-31-46, matt-25-46, isa-66-22-24, rev-6-9-11.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Augustine, The City of God, Books XX-XXII, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain); https://ccel.org/ccel/schaff/npnf102.iv.XX.9.html",
+      "language": "English",
+      "location": "The City of God, Book XX, ch. 9 (fragment; sentence continues)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Therefore the Church even now is the kingdom of Christ, and the kingdom of heaven. Accordingly, even now His saints reign with Him, though otherwise than as they shall reign hereafter",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Augustine's present-age reading of the thousand years and two-cities frame are fifth-century historical reception, not layer A of Revelation 20. (D) Amillennialism as a named system label is a later formulation, dated and never projected back as Augustine's own term. Asserted passageIds: rev-20-4-6; candidate-only: matt-25-31-46, matt-25-46, isa-66-22-24, rev-6-9-11.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "AD 413-426",
+      "entryKind": "father",
+      "order": 4,
+      "passageIds": [
+        "rev-20-4-6"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-eschatology-fathers-augustine-001"
+    ],
+    "workId": "augustine-city-of-god"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-the-great",
+    "citation": "Gregory the Great, Dialogues, Book IV, ch. 39, trans. P. W. (Paris, 1608), re-ed. Edmund G. Gardner (London: Philip Lee Warner, 1911; public domain); https://bibliothecacatholica.com/work/dialogues-of-saint-gregory/ch/39-b4-whether-there-be-any-fire-of-purgatory-in-the-next-wor/",
+    "explanation": "In Book IV of the Dialogues, on the soul after death, Gregory teaches that a person is presented at judgment in the state in which he leaves this life, yet that before the day of judgment there is a purgatorial fire for certain small sins — idle talk, immoderate laughter, negligence, ignorant errors in small matters — helping only those who deserved such favour by virtuous works in life. He allows the wood-hay-stubble fire text to be read of this purgatorial fire, with heavier sins expressly excluded.",
+    "historicalContext": "c. AD 593-594",
+    "id": "eschatology-fathers-gregory-the-great",
+    "notes": "Packet entryKind: new. Candidate passage links (not asserted): luke-16-19-31, heb-9-27.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Gregory the Great, Dialogues, Book IV, ch. 39, trans. P. W. (Paris, 1608), re-ed. Edmund G. Gardner (London: Philip Lee Warner, 1911; public domain); https://bibliothecacatholica.com/work/dialogues-of-saint-gregory/ch/39-b4-whether-there-be-any-fire-of-purgatory-in-the-next-wor/",
+      "language": "English",
+      "location": "Dialogues, Book IV, ch. 39 (fragment; sentence continues with its scriptural ground)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "But yet we must believe that before the day of judgment there is a Purgatory fire for certain small sins",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Gregory's purgatorial-fire teaching is late-sixth-century historical reception, stated through dialogue and exempla, not layer A of any passage. (D) Purgatory as a developed later formulation — place, satisfactions, indulgences, conciliar definition — is dated and must not be projected back whole onto Gregory's element. Asserted passageIds: 1-cor-3-12-15; candidate-only: luke-16-19-31, heb-9-27.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 593-594",
+      "entryKind": "father",
+      "order": 5,
+      "passageIds": [
+        "1-cor-3-12-15"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-eschatology-fathers-gregory-the-great-001"
+    ],
+    "workId": "gregory-the-great-dialogues"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "joachim-of-fiore",
+    "citation": "Joachim of Fiore, Expositio in Apocalypsim (first printed Venice, 1527) and Liber Concordiae Novi ac Veteris Testamenti (first printed Venice, 1519), Latin texts public domain; no checked public-domain English translation verified in this batch, so quote is null and the entry is own-words summary only. Bibliographic check: https://en.wikisource.org/wiki/Page:EB1911_-_Volume_15.djvu/445",
+    "explanation": "Joachim divides history into three overlapping ages or states — of the Father under the Law, of the Son under the Gospel, and a coming age of the Spirit of contemplative liberty — reading Revelation's seals and periods as a concordance-mapped course of church history toward a Sabbath-like third age expected around 1260. Authentic works are distinguished from the later pseudonymous Joachimite corpus; the 1260 expectation is recorded factually, neither mocked nor smoothed.",
+    "historicalContext": "c. AD 1180-1200",
+    "id": "eschatology-fathers-joachim-of-fiore",
+    "notes": "Packet entryKind: new. Quote-null: no checked PD English / copyright (packet); own-words summary only. Candidate passage links (not asserted): rev-13-1-18, rev-20-4-6, eschatology-dan-12-1-3.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Joachim's three-age reading is twelfth-century historical reception and scheme formulation, not layer A of Revelation or Daniel. (D) Historicism as a named system label, and later Joachimite/Spiritual-Franciscan developments, are dated formulations never projected back; quote-null sustained: no checked public-domain English edition verified, and unattributed online English is never lifted. Asserted passageIds: none; candidate-only: rev-13-1-18, rev-20-4-6, dan-12-1-3.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "c. AD 1180-1200",
+      "entryKind": "father",
+      "order": 6,
+      "passageIds": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-eschatology-fathers-joachim-of-fiore-001"
+    ],
+    "workId": "joachim-of-fiore-expositio-in-apocalypsim"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae, Supplement to the Third Part, qq. 69-99 (compiled after Aquinas's death from his Commentary on the Sentences), trans. Fathers of the English Dominican Province (London: Burns Oates & Washbourne, 1921-1922; public domain); http://bibliothecacatholica.com/summa/supp/q75/a2/",
+    "explanation": "Later formulation (D), dated 1265-1274 with the Supplement's posthumous compilation flagged: the treatise on the last things orders the places of separated souls, purgatory and suffrages, signs and conflagration, the resurrection of all without exception — no soul remaining for ever separated from the body — the general judgment, and the eternal states, in scholastic question form. The entry records the formulation; it does not present its distinctions (limbo, purgatorial satisfaction, separated-soul cognition) as what any single passage states.",
+    "historicalContext": "Summa begun AD 1265; Supplement compiled after Aquinas’s death (1274) from his Commentary on the Sentences",
+    "id": "eschatology-fathers-aquinas",
+    "notes": "Packet entryKind: new. Candidate passage links (not asserted): luke-16-19-31, phil-1-21-24, matt-25-46.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae, Supplement to the Third Part, qq. 69-99 (compiled after Aquinas's death from his Commentary on the Sentences), trans. Fathers of the English Dominican Province (London: Burns Oates & Washbourne, 1921-1922; public domain); http://bibliothecacatholica.com/summa/supp/q75/a2/",
+      "language": "English",
+      "location": "Summa Theologiae, Supplement, q. 75, a. 2, I answer that",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Hence no soul will remain for ever separated from the body. Therefore it is necessary for all, as well as for one, to rise again.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Aquinas's ordering of resurrection, judgment, and the intermediate state is thirteenth-century historical reception. (D) Later formulation label applies expressly: purgatory/limbo as technical distinctions and the scholastic sequence are dated formulations, never projected back onto the passages; Supplement authorship is compilation from the Sentences commentary, flagged. Asserted passageIds: dan-12-1-3, john-5-24-29, 1-cor-15-35-58; candidate-only: luke-16-19-31, phil-1-21-24, matt-25-46.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "Summa begun AD 1265; Supplement compiled after Aquinas’s death (1274) from his Commentary on the Sentences",
+      "entryKind": "later-formulation",
+      "order": 7,
+      "passageIds": [
+        "eschatology-dan-12-1-3",
+        "john-5-24-29",
+        "1-cor-15-35-58"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-eschatology-fathers-aquinas-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": "Martin Luther, Preface to the Revelation of Saint John (1522; revised preface 1530, as printed in the 1545 German Bible), German text public domain; no checked pre-1930 public-domain English translation verified in this batch (the Jacobs translation in Works of Martin Luther, vol. 6, 1932, has a non-renewal claim repeated by several sites but not independently verified against renewal records in this verification), so quote is null and the entry is own-words summary only. Bibliographic check: https://reformeddogmatika.com/martin-luther-prefaces-to-revelation/",
+    "explanation": "Later formulation (D), dated 1522-1545: Luther's first preface doubted Revelation's apostolic and prophetic character; his revised 1545 preface reads it as a symbolic history of the church's conflict and preservation, identifying the beast/antichrist element with the papal imperium, reckoning the thousand years from the book's own time with Satan bound, and placing Gog and Magog, the last judgment, and the holy city at the close. Soul-sleep remarks attributed to Luther in table-talk material are flagged as reported speech, not asserted from the preface.",
+    "historicalContext": "AD 1522; revised preface 1530 (as printed in the 1545 Bible)",
+    "id": "eschatology-fathers-luther",
+    "notes": "Packet entryKind: new. Quote-null: no checked PD English / copyright (packet); own-words summary only. Candidate passage links (not asserted): dan-7-9-14, 2-thess-2-1-12.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Luther's historicist antichrist identification is sixteenth-century historical reception, stated in his own confessional terms, not layer A of Revelation 13 or 20. (D) Later formulation label applies expressly: historicism as a system label and later Lutheran/Reformed periodisations are dated, never projected back; quote-null sustained for want of a checked public-domain English edition. Asserted passageIds: rev-13-1-18, rev-20-4-6; candidate-only: dan-7-9-14, 2-thess-2-1-12.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "AD 1522; revised preface 1530 (as printed in the 1545 Bible)",
+      "entryKind": "later-formulation",
+      "order": 8,
+      "passageIds": [
+        "rev-13-1-18",
+        "rev-20-4-6"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-eschatology-fathers-luther-001"
+    ],
+    "workId": "martin-luther-preface-to-revelation"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": "John Calvin, Institutes of the Christian Religion, Book III, ch. 25, trans. Henry Beveridge (Edinburgh, 1845; public domain); https://www.2520.wiki/chr/calvin/inst/inst078.htm",
+    "explanation": "Later formulation (D), dated 1559: Calvin closes Book III with the last resurrection — hope fixed on Christ's appearing, the gospel standing or falling with resurrection, refutation of atheists, Sadducees, chiliasts, and universalists, the nature of the risen body, and the eternal felicity of the elect and misery of the reprobate without end. The chiliasts' thousand years are read as the troubles of the church militant in this world, not a bounded earthly reign; his separate refutation of soul-sleep (psychopannychism) belongs to the same anti-chiliast, anti-annihilationist front and is flagged as such.",
+    "historicalContext": "AD 1559 (final edition)",
+    "id": "eschatology-fathers-calvin",
+    "notes": "Packet entryKind: new. Candidate passage links (not asserted): matt-25-46, eschatology-dan-12-1-3, eccl-9-5-10.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion, Book III, ch. 25, trans. Henry Beveridge (Edinburgh, 1845; public domain); https://www.2520.wiki/chr/calvin/inst/inst078.htm",
+      "language": "English",
+      "location": "Institutes, Book III, ch. 25, section 5",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "This fiction is too puerile to need or to deserve refutation. Nor do they receive any countenance from the Apocalypse, from which it is known that they extracted a gloss for their error (Rev. 20:4), since the thousand years there mentioned refer not to the eternal blessedness of the Church, but only to the various troubles which await the Church militant in this world.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Calvin's anti-chiliast resurrection teaching is sixteenth-century historical reception, in his own confessional terms, not layer A. (D) Later formulation label applies expressly: amillennialism/postmillennialism as system labels and psychopannychism as a technical term are dated formulations, never projected back onto Calvin or the passages. Asserted passageIds: rev-20-4-6, 1-cor-15-12-28; candidate-only: matt-25-46, dan-12-1-3, eccl-9-5-10.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "AD 1559 (final edition)",
+      "entryKind": "later-formulation",
+      "order": 9,
+      "passageIds": [
+        "rev-20-4-6",
+        "1-cor-15-12-28"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-eschatology-fathers-calvin-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "jonathan-edwards",
+    "citation": "Jonathan Edwards, A History of the Work of Redemption (sermons preached 1739-1740; first published Edinburgh, 1774), in Works of Jonathan Edwards, vol. 1, ed. Edward Hickman (London, 1834; public domain); https://ccel.org/ccel/edwards/works1.xii.vi.xii.html",
+    "explanation": "Later formulation (D), dated 1739-1740: Edwards traces redemption from the fall to the end of the world and expects, after Antichrist's fall, a prosperous latter-day state of the church — great light, holiness, and the kingdom of heaven upon earth as the principal fulfilment of the Old Testament latter-days prophecies — followed by a brief great apostasy, Christ's coming to judgment, and the everlasting kingdom. The expectation is recorded in his own terms, including its anti-Catholic identification of Antichrist, neither endorsed nor smoothed.",
+    "historicalContext": "Preached AD 1739-1740; first published 1774",
+    "id": "eschatology-fathers-jonathan-edwards",
+    "notes": "Packet entryKind: new. Candidate passage links (not asserted): isa-2-2-4, isa-11-1-10, dan-7-9-14, rev-20-4-6.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Jonathan Edwards, A History of the Work of Redemption (sermons preached 1739-1740; first published Edinburgh, 1774), in Works of Jonathan Edwards, vol. 1, ed. Edward Hickman (London, 1834; public domain); https://ccel.org/ccel/edwards/works1.xii.vi.xii.html",
+      "language": "English",
+      "location": "A History of the Work of Redemption, Part VIII, section I.1 (fragment of the numbered observation)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "That this is most properly the time of the kingdom of heaven upon earth",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Edwards's latter-day-glory expectation is eighteenth-century historical reception within a redemptive-history scheme, not layer A of Isaiah or Daniel. (D) Later formulation label applies expressly: postmillennialism as a system label is dated after Edwards and never projected back as his own term. Asserted passageIds: isa-25-6-9; candidate-only: isa-2-2-4, isa-11-1-10, dan-7-9-14, rev-20-4-6.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "Preached AD 1739-1740; first published 1774",
+      "entryKind": "later-formulation",
+      "order": 10,
+      "passageIds": [
+        "isa-25-6-9"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-eschatology-fathers-jonathan-edwards-001"
+    ],
+    "workId": "jonathan-edwards-history-of-the-work-of-redemption"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-nelson-darby",
+    "citation": "John Nelson Darby, The Rapture of the Saints and the Character of the Jewish Remnant, in The Bible Treasury, vol. 12 (1878-1879), and Collected Writings of J. N. Darby, vol. 11, pp.118ff. (original English, author died 1882; public domain); https://www.stempublishing.com/authors/darby/PROPHET/11007E.html",
+    "explanation": "Later formulation (D), formulated in the 1830s-1850s; the tract quoted here is as collected in The Bible Treasury, vol. 12 (1878-1879), its first-publication date unverified: Darby separates the church's heavenly calling from Israel's earthly promises, teaching a rapture of the saints to meet the Lord in the air before his manifestation to the earth and before the tribulation of the last days, with a distinct Jewish remnant preserved through that tribulation for deliverance at his appearing. The secrecy of the rapture is expressly set aside by Darby himself as not the point at issue; the scheme is recorded in his own terms.",
+    "historicalContext": "1830s-1850s formulation; tract as collected in The Bible Treasury, vol. 12 (1878-1879) / Collected Writings, vol. 11",
+    "id": "eschatology-fathers-john-nelson-darby",
+    "notes": "Packet entryKind: new. Candidate passage links (not asserted): eschatology-dan-12-1-3, matt-24-15-28.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Nelson Darby, The Rapture of the Saints and the Character of the Jewish Remnant, in The Bible Treasury, vol. 12 (1878-1879), and Collected Writings of J. N. Darby, vol. 11, pp.118ff. (original English, author died 1882; public domain); https://www.stempublishing.com/authors/darby/PROPHET/11007E.html",
+      "language": "English",
+      "location": "The Rapture of the Saints and the Character of the Jewish Remnant, opening paragraph, Collected Writings vol. 11, pp. 118ff.",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The rapture of the saints to meet the Lord in the air, before His manifestation to the earth, and the existence of a Jewish remnant, in whom the Spirit of God is graciously working, before the Lord manifests Himself to them for their deliverance, is happily attracting the attention of Christians.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Darby's rapture/remnant scheme is nineteenth-century historical reception and formulation, not layer A of 1 Thessalonians 4 or 2 Thessalonians 2. (D) Later formulation label applies expressly: dispensational periodisation, pre-tribulation rapture as a named separate event, and secret-rapture language are dated formulations, never projected back onto the passages or earlier fathers. Asserted passageIds: 1-thess-4-15-17, 2-thess-2-1-12, john-14-1-3; candidate-only: dan-12-1-3, matt-24-15-28.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "1830s-1850s formulation; tract as collected in The Bible Treasury, vol. 12 (1878-1879) / Collected Writings, vol. 11",
+      "entryKind": "later-formulation",
+      "order": 11,
+      "passageIds": [
+        "1-thess-4-15-17",
+        "2-thess-2-1-12",
+        "john-14-1-3"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-eschatology-fathers-john-nelson-darby-001"
+    ],
+    "workId": "john-nelson-darby-rapture-of-the-saints-and-jewish-remnant"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "geerhardus-vos",
+    "citation": "Geerhardus Vos, The Pauline Eschatology (Princeton, NJ, 1930), in copyright; quote is null and the entry is own-words summary only. Bibliographic/contents check: https://reformedwiki.org/wiki/Eschatology",
+    "explanation": "Later formulation (D), dated 1930: Vos argues Paul's eschatology is the frame of his whole theology — the age to come already broken into this age in Christ's resurrection, believers living in the overlap of the ages, semi-eschatological by the Spirit's firstfruits while awaiting the parousia, the resurrection-change, judgment, and the eternal state; he finds no millennial kingdom between Christ's return and the end in Paul's letters. Summary only: the 1930 text is in copyright and no quotation is taken.",
+    "historicalContext": "AD 1930",
+    "id": "eschatology-fathers-geerhardus-vos",
+    "notes": "Packet entryKind: new. Quote-null: no checked PD English / copyright (packet); own-words summary only. Candidate passage links (not asserted): eschatology-rom-8-18-25, 2-cor-5-1-10, 1-thess-4-15-17.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Vos's two-ages reading is twentieth-century scholarly reception of Paul, not layer A of Romans 8 or 1 Corinthians 15. (D) Later formulation label applies expressly: already/not-yet and inaugurated-eschatology terminology are dated formulations, never projected back as Paul's own terms; quote-null sustained on copyright. Asserted passageIds: 2-thess-2-1-12, 1-cor-15-35-58; candidate-only: rom-8-18-25, 2-cor-5-1-10, 1-thess-4-15-17.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "AD 1930",
+      "entryKind": "later-formulation",
+      "order": 12,
+      "passageIds": [
+        "2-thess-2-1-12",
+        "1-cor-15-35-58"
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-eschatology-fathers-geerhardus-vos-001"
+    ],
+    "workId": "geerhardus-vos-pauline-eschatology"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "oscar-cullmann",
+    "citation": "Oscar Cullmann, Christus und die Zeit (Zollikon: Evangelischer Verlag, 1946); English translation Christ and Time (1951), both in copyright; quote is null and the entry is own-words summary only. Bibliographic check: https://theologia-reformata.ch/en/modules/salut-compare.html",
+    "explanation": "Later formulation (D), dated 1946: Cullmann reads New Testament time as a redemptive-history line with Christ's death and resurrection as its midpoint — the decisive battle already won, the final victory not yet manifest (his D-Day/V-Day analogy, described here in own words) — against both realised-eschatology dissolution of the future and timeless existential readings. The church lives between the already-fulfilled and the not-yet-completed. Summary only: the 1946 text and its translation are in copyright and no quotation is taken.",
+    "historicalContext": "AD 1946",
+    "id": "eschatology-fathers-oscar-cullmann",
+    "notes": "Packet entryKind: new. Quote-null: no checked PD English / copyright (packet); own-words summary only. Candidate passage links (not asserted): eschatology-matt-12-28, eschatology-mark-1-14-15, john-5-24-29, 1-cor-15-12-28.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Cullmann's midpoint-of-history reading is twentieth-century scholarly reception, not layer A of the kingdom or eternal-life passages. (D) Later formulation label applies expressly: inaugurated eschatology as a label and the D-Day/V-Day analogy are dated formulations, never projected back; quote-null sustained on copyright. Asserted passageIds: none; candidate-only: matt-12-28, mark-1-14-15, john-5-24-29, 1-cor-15-12-28.",
+    "status": "editorially-approved",
+    "timeline": {
+      "dateLabel": "AD 1946",
+      "entryKind": "later-formulation",
+      "order": 13,
+      "passageIds": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-eschatology-fathers-oscar-cullmann-001"
+    ],
+    "workId": "oscar-cullmann-christ-and-time"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "justin-martyr",
+    "citation": "Justin Martyr, Dialogue with Trypho, chs. 80-81, trans. Marcus Dods and George Reith, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://biblehub.com/library/justin/dialogue_of_justin_philosopher_and_martyr_with_trypho/chapter_lxxx_the_opinion_of_justin.htm",
+    "explanation": "Justin states his own expectation of a resurrection of the dead and a thousand years in a rebuilt, adorned Jerusalem, while expressly noting that many whom he calls true Christians think otherwise — an orthodox-diversity flag carried in the entry itself. In ch. 81 he reads the new-heaven/new-earth promise of Isaiah 65 as spoken concerning that thousand-year space and appeals to John's revelation for believers dwelling a thousand years in Jerusalem before the general resurrection and judgment.",
+    "historicalContext": "c. AD 155-160",
+    "id": "justin-martyr-isa-65-17-25-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry eschatology-fathers-justin-martyr); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "isa-65-17-25",
+    "quotation": {
+      "edition": "Justin Martyr, Dialogue with Trypho, chs. 80-81, trans. Marcus Dods and George Reith, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://biblehub.com/library/justin/dialogue_of_justin_philosopher_and_martyr_with_trypho/chapter_lxxx_the_opinion_of_justin.htm",
+      "language": "English",
+      "location": "Dialogue with Trypho, ch. 80",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "But I and others, who are right-minded Christians on all points, are assured that there will be a resurrection of the dead, and a thousand years in Jerusalem, which will then be built, adorned, and enlarged, [as] the prophets Ezekiel and Isaiah and others declare.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Justin's thousand-year Jerusalem reading is second-century historical reception, not a statement of any single biblical text (A). (D) Later labels such as premillennialism/chiliasm as system names, and any tribulation-timing scheme, are dated formulations and must not be projected back onto Justin. Asserted passageIds: isa-65-17-25, rev-20-4-6; candidate-only: ezek-37-1-14, matt-22-23-33.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-justin-martyr-isa-65-17-25-001-001"
+    ],
+    "workId": "justin-martyr-dialogue-with-trypho"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "justin-martyr",
+    "citation": "Justin Martyr, Dialogue with Trypho, chs. 80-81, trans. Marcus Dods and George Reith, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://biblehub.com/library/justin/dialogue_of_justin_philosopher_and_martyr_with_trypho/chapter_lxxx_the_opinion_of_justin.htm",
+    "explanation": "Justin states his own expectation of a resurrection of the dead and a thousand years in a rebuilt, adorned Jerusalem, while expressly noting that many whom he calls true Christians think otherwise — an orthodox-diversity flag carried in the entry itself. In ch. 81 he reads the new-heaven/new-earth promise of Isaiah 65 as spoken concerning that thousand-year space and appeals to John's revelation for believers dwelling a thousand years in Jerusalem before the general resurrection and judgment.",
+    "historicalContext": "c. AD 155-160",
+    "id": "justin-martyr-rev-20-4-6-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry eschatology-fathers-justin-martyr); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "rev-20-4-6",
+    "quotation": {
+      "edition": "Justin Martyr, Dialogue with Trypho, chs. 80-81, trans. Marcus Dods and George Reith, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://biblehub.com/library/justin/dialogue_of_justin_philosopher_and_martyr_with_trypho/chapter_lxxx_the_opinion_of_justin.htm",
+      "language": "English",
+      "location": "Dialogue with Trypho, ch. 80",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "But I and others, who are right-minded Christians on all points, are assured that there will be a resurrection of the dead, and a thousand years in Jerusalem, which will then be built, adorned, and enlarged, [as] the prophets Ezekiel and Isaiah and others declare.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Justin's thousand-year Jerusalem reading is second-century historical reception, not a statement of any single biblical text (A). (D) Later labels such as premillennialism/chiliasm as system names, and any tribulation-timing scheme, are dated formulations and must not be projected back onto Justin. Asserted passageIds: isa-65-17-25, rev-20-4-6; candidate-only: ezek-37-1-14, matt-22-23-33.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-justin-martyr-rev-20-4-6-001-001"
+    ],
+    "workId": "justin-martyr-dialogue-with-trypho"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies, Book V, chs. 32-36, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://versesacross.com/read/ante-nicene-fathers/irenaeus-5/35",
+    "explanation": "Closing Against Heresies, Irenaeus argues the righteous must receive their reward in the same creation in which they suffered: after Antichrist's coming and the resurrection of the just, the righteous reign in the earth, creation restored and freed from corruption, before the final judgment and God being all in all. He refuses allegorical readings that dissolve the prophetic promises of earthly abundance and appeals to Papias and the elders for the tradition he transmits.",
+    "historicalContext": "c. AD 180-185",
+    "id": "irenaeus-rom-8-18-25-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry eschatology-fathers-irenaeus); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "eschatology-rom-8-18-25",
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies, Book V, chs. 32-36, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://versesacross.com/read/ante-nicene-fathers/irenaeus-5/35",
+      "language": "English",
+      "location": "Against Heresies, Book V, ch. 35, section 1 (fragment; sentence continues)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For all these and other words were unquestionably spoken in reference to the resurrection of the just, which takes place after the coming of Antichrist, and the destruction of all nations under his rule; in [the times of] which [resurrection] the righteous shall reign in the earth, waxing stronger by the sight of the Lord",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Irenaeus's earthly-kingdom and recapitulation reading is second-century historical reception within his anti-Gnostic argument, not layer A of any one passage. (D) Premillennialism as a later system label and later sequence schemes are dated formulations, never projected back. Asserted passageIds: rom-8-18-25, isa-65-17-25, rev-20-4-6; candidate-only: isa-11-1-10, ezek-37-1-14, dan-12-1-3.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-irenaeus-rom-8-18-25-001-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies, Book V, chs. 32-36, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://versesacross.com/read/ante-nicene-fathers/irenaeus-5/35",
+    "explanation": "Closing Against Heresies, Irenaeus argues the righteous must receive their reward in the same creation in which they suffered: after Antichrist's coming and the resurrection of the just, the righteous reign in the earth, creation restored and freed from corruption, before the final judgment and God being all in all. He refuses allegorical readings that dissolve the prophetic promises of earthly abundance and appeals to Papias and the elders for the tradition he transmits.",
+    "historicalContext": "c. AD 180-185",
+    "id": "irenaeus-isa-65-17-25-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry eschatology-fathers-irenaeus); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "isa-65-17-25",
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies, Book V, chs. 32-36, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://versesacross.com/read/ante-nicene-fathers/irenaeus-5/35",
+      "language": "English",
+      "location": "Against Heresies, Book V, ch. 35, section 1 (fragment; sentence continues)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For all these and other words were unquestionably spoken in reference to the resurrection of the just, which takes place after the coming of Antichrist, and the destruction of all nations under his rule; in [the times of] which [resurrection] the righteous shall reign in the earth, waxing stronger by the sight of the Lord",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Irenaeus's earthly-kingdom and recapitulation reading is second-century historical reception within his anti-Gnostic argument, not layer A of any one passage. (D) Premillennialism as a later system label and later sequence schemes are dated formulations, never projected back. Asserted passageIds: rom-8-18-25, isa-65-17-25, rev-20-4-6; candidate-only: isa-11-1-10, ezek-37-1-14, dan-12-1-3.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-irenaeus-isa-65-17-25-001-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies, Book V, chs. 32-36, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://versesacross.com/read/ante-nicene-fathers/irenaeus-5/35",
+    "explanation": "Closing Against Heresies, Irenaeus argues the righteous must receive their reward in the same creation in which they suffered: after Antichrist's coming and the resurrection of the just, the righteous reign in the earth, creation restored and freed from corruption, before the final judgment and God being all in all. He refuses allegorical readings that dissolve the prophetic promises of earthly abundance and appeals to Papias and the elders for the tradition he transmits.",
+    "historicalContext": "c. AD 180-185",
+    "id": "irenaeus-rev-20-4-6-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry eschatology-fathers-irenaeus); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "rev-20-4-6",
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies, Book V, chs. 32-36, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://versesacross.com/read/ante-nicene-fathers/irenaeus-5/35",
+      "language": "English",
+      "location": "Against Heresies, Book V, ch. 35, section 1 (fragment; sentence continues)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For all these and other words were unquestionably spoken in reference to the resurrection of the just, which takes place after the coming of Antichrist, and the destruction of all nations under his rule; in [the times of] which [resurrection] the righteous shall reign in the earth, waxing stronger by the sight of the Lord",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Irenaeus's earthly-kingdom and recapitulation reading is second-century historical reception within his anti-Gnostic argument, not layer A of any one passage. (D) Premillennialism as a later system label and later sequence schemes are dated formulations, never projected back. Asserted passageIds: rom-8-18-25, isa-65-17-25, rev-20-4-6; candidate-only: isa-11-1-10, ezek-37-1-14, dan-12-1-3.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-irenaeus-rev-20-4-6-001-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": "Tertullian, Against Marcion, Book III, ch. 24, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://readtheoria.com/read/the-five-books-against-marcion/book-3-chapter-24",
+    "explanation": "Against Marcion's separation of an earthly Jewish hope from a heavenly Christian one, Tertullian confesses a kingdom promised on earth before heaven: after the resurrection, a thousand years in the divinely built Jerusalem let down from heaven, receiving the saints and refreshing them; after that period, the world's destruction, the conflagration of judgment, and the saints' change into angelic substance. Montanist-period flag: the chapter appeals to the new prophecy of his own allegiance as attesting the city's sign; the flag is recorded, neither endorsed nor used to dismiss the reading.",
+    "historicalContext": "c. AD 207-213",
+    "id": "tertullian-rev-20-4-6-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry eschatology-fathers-tertullian); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "rev-20-4-6",
+    "quotation": {
+      "edition": "Tertullian, Against Marcion, Book III, ch. 24, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://readtheoria.com/read/the-five-books-against-marcion/book-3-chapter-24",
+      "language": "English",
+      "location": "Against Marcion, Book III, ch. 24 (fragment; sentence continues)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "But we do confess that a kingdom is promised to us upon the earth, although before heaven, only in another state of existence; inasmuch as it will be after the resurrection for a thousand years in the divinely-built city of Jerusalem",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Tertullian's millennial-city reading is early-third-century historical reception in an anti-Marcionite argument, not layer A. (D) Premillennial system labels and later sequence schemes are dated formulations, never projected back; his new-prophecy appeal is his own dated allegiance, recorded as such. Asserted passageIds: rev-20-4-6, rev-21-9-27; candidate-only: 1-cor-15-35-58, luke-16-19-31.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-tertullian-rev-20-4-6-001-001"
+    ],
+    "workId": "tertullian-against-marcion"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": "Tertullian, Against Marcion, Book III, ch. 24, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://readtheoria.com/read/the-five-books-against-marcion/book-3-chapter-24",
+    "explanation": "Against Marcion's separation of an earthly Jewish hope from a heavenly Christian one, Tertullian confesses a kingdom promised on earth before heaven: after the resurrection, a thousand years in the divinely built Jerusalem let down from heaven, receiving the saints and refreshing them; after that period, the world's destruction, the conflagration of judgment, and the saints' change into angelic substance. Montanist-period flag: the chapter appeals to the new prophecy of his own allegiance as attesting the city's sign; the flag is recorded, neither endorsed nor used to dismiss the reading.",
+    "historicalContext": "c. AD 207-213",
+    "id": "tertullian-rev-21-9-27-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry eschatology-fathers-tertullian); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "rev-21-9-27",
+    "quotation": {
+      "edition": "Tertullian, Against Marcion, Book III, ch. 24, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://readtheoria.com/read/the-five-books-against-marcion/book-3-chapter-24",
+      "language": "English",
+      "location": "Against Marcion, Book III, ch. 24 (fragment; sentence continues)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "But we do confess that a kingdom is promised to us upon the earth, although before heaven, only in another state of existence; inasmuch as it will be after the resurrection for a thousand years in the divinely-built city of Jerusalem",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Tertullian's millennial-city reading is early-third-century historical reception in an anti-Marcionite argument, not layer A. (D) Premillennial system labels and later sequence schemes are dated formulations, never projected back; his new-prophecy appeal is his own dated allegiance, recorded as such. Asserted passageIds: rev-20-4-6, rev-21-9-27; candidate-only: 1-cor-15-35-58, luke-16-19-31.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-tertullian-rev-21-9-27-001-001"
+    ],
+    "workId": "tertullian-against-marcion"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": "Origen, De Principiis (On First Principles), Book II, ch. 11, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain; Rufinus-mediated Latin transmission); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/II/Chapter_11",
+    "explanation": "Origen rejects a literalist fulfilment of the future promises in bodily pleasure, marriage, and a rebuilt earthly Jerusalem of precious stones, reading the promises figuratively: the saints' food is the bread of life, instruction in the city of the saints, and progressive knowledge after departure from this life. His wider restorative horizon (the apokatastasis seed) is labelled as seed, not as the later system, and the Rufinus-mediated transmission of De Principiis is flagged on every claim drawn from it.",
+    "historicalContext": "c. AD 220-230",
+    "id": "origen-phil-1-21-24-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry eschatology-fathers-origen); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "phil-1-21-24",
+    "quotation": {
+      "edition": "Origen, De Principiis (On First Principles), Book II, ch. 11, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain; Rufinus-mediated Latin transmission); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/II/Chapter_11",
+      "language": "English",
+      "location": "De Principiis, Book II, ch. 11, section 3 (fragment; sentence continues)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Those, however, who receive the representations of Scripture according to the understanding of the apostles, entertain the hope that the saints will eat indeed, but that it will be the bread of life",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Origen's spiritualised reading of the promises is third-century historical reception, transmitted through Rufinus, not layer A. (D) Apokatastasis/universalism as later systems, and the later condemnations of Origenist propositions, are dated formulations and must not be projected back as Origen's own settled system. Asserted passageIds: phil-1-21-24, rev-21-9-27, 1-cor-15-35-58; candidate-only: matt-22-23-33, isa-65-17-25.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-origen-phil-1-21-24-001-001"
+    ],
+    "workId": "origen-de-principiis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": "Origen, De Principiis (On First Principles), Book II, ch. 11, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain; Rufinus-mediated Latin transmission); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/II/Chapter_11",
+    "explanation": "Origen rejects a literalist fulfilment of the future promises in bodily pleasure, marriage, and a rebuilt earthly Jerusalem of precious stones, reading the promises figuratively: the saints' food is the bread of life, instruction in the city of the saints, and progressive knowledge after departure from this life. His wider restorative horizon (the apokatastasis seed) is labelled as seed, not as the later system, and the Rufinus-mediated transmission of De Principiis is flagged on every claim drawn from it.",
+    "historicalContext": "c. AD 220-230",
+    "id": "origen-rev-21-9-27-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry eschatology-fathers-origen); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "rev-21-9-27",
+    "quotation": {
+      "edition": "Origen, De Principiis (On First Principles), Book II, ch. 11, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain; Rufinus-mediated Latin transmission); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/II/Chapter_11",
+      "language": "English",
+      "location": "De Principiis, Book II, ch. 11, section 3 (fragment; sentence continues)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Those, however, who receive the representations of Scripture according to the understanding of the apostles, entertain the hope that the saints will eat indeed, but that it will be the bread of life",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Origen's spiritualised reading of the promises is third-century historical reception, transmitted through Rufinus, not layer A. (D) Apokatastasis/universalism as later systems, and the later condemnations of Origenist propositions, are dated formulations and must not be projected back as Origen's own settled system. Asserted passageIds: phil-1-21-24, rev-21-9-27, 1-cor-15-35-58; candidate-only: matt-22-23-33, isa-65-17-25.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-origen-rev-21-9-27-001-001"
+    ],
+    "workId": "origen-de-principiis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": "Origen, De Principiis (On First Principles), Book II, ch. 11, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain; Rufinus-mediated Latin transmission); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/II/Chapter_11",
+    "explanation": "Origen rejects a literalist fulfilment of the future promises in bodily pleasure, marriage, and a rebuilt earthly Jerusalem of precious stones, reading the promises figuratively: the saints' food is the bread of life, instruction in the city of the saints, and progressive knowledge after departure from this life. His wider restorative horizon (the apokatastasis seed) is labelled as seed, not as the later system, and the Rufinus-mediated transmission of De Principiis is flagged on every claim drawn from it.",
+    "historicalContext": "c. AD 220-230",
+    "id": "origen-1-cor-15-35-58-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry eschatology-fathers-origen); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "1-cor-15-35-58",
+    "quotation": {
+      "edition": "Origen, De Principiis (On First Principles), Book II, ch. 11, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain; Rufinus-mediated Latin transmission); https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IV/Origen/Origen_De_Principiis/II/Chapter_11",
+      "language": "English",
+      "location": "De Principiis, Book II, ch. 11, section 3 (fragment; sentence continues)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Those, however, who receive the representations of Scripture according to the understanding of the apostles, entertain the hope that the saints will eat indeed, but that it will be the bread of life",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Origen's spiritualised reading of the promises is third-century historical reception, transmitted through Rufinus, not layer A. (D) Apokatastasis/universalism as later systems, and the later condemnations of Origenist propositions, are dated formulations and must not be projected back as Origen's own settled system. Asserted passageIds: phil-1-21-24, rev-21-9-27, 1-cor-15-35-58; candidate-only: matt-22-23-33, isa-65-17-25.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-origen-1-cor-15-35-58-001-001"
+    ],
+    "workId": "origen-de-principiis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": "Augustine, The City of God, Books XX-XXII, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain); https://ccel.org/ccel/schaff/npnf102.iv.XX.9.html",
+    "explanation": "In Book XX Augustine reads the thousand years of Revelation 20 as the present age between Christ's first and second comings: the devil bound, the saints — living and dead, including the souls of the martyrs not yet restored to their bodies — already reigning with Christ in the Church, which even now is Christ's kingdom, before the final resurrection, judgment, and the eternal kingdom of Books XXI-XXII, where he defends eternal punishment against merciful-release readings. He records that he himself once held a spiritual-joys version of the Sabbath expectation.",
+    "historicalContext": "AD 413-426",
+    "id": "augustine-rev-20-4-6-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry eschatology-fathers-augustine); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "rev-20-4-6",
+    "quotation": {
+      "edition": "Augustine, The City of God, Books XX-XXII, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain); https://ccel.org/ccel/schaff/npnf102.iv.XX.9.html",
+      "language": "English",
+      "location": "The City of God, Book XX, ch. 9 (fragment; sentence continues)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Therefore the Church even now is the kingdom of Christ, and the kingdom of heaven. Accordingly, even now His saints reign with Him, though otherwise than as they shall reign hereafter",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Augustine's present-age reading of the thousand years and two-cities frame are fifth-century historical reception, not layer A of Revelation 20. (D) Amillennialism as a named system label is a later formulation, dated and never projected back as Augustine's own term. Asserted passageIds: rev-20-4-6; candidate-only: matt-25-31-46, matt-25-46, isa-66-22-24, rev-6-9-11.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-rev-20-4-6-001-001"
+    ],
+    "workId": "augustine-city-of-god"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-the-great",
+    "citation": "Gregory the Great, Dialogues, Book IV, ch. 39, trans. P. W. (Paris, 1608), re-ed. Edmund G. Gardner (London: Philip Lee Warner, 1911; public domain); https://bibliothecacatholica.com/work/dialogues-of-saint-gregory/ch/39-b4-whether-there-be-any-fire-of-purgatory-in-the-next-wor/",
+    "explanation": "In Book IV of the Dialogues, on the soul after death, Gregory teaches that a person is presented at judgment in the state in which he leaves this life, yet that before the day of judgment there is a purgatorial fire for certain small sins — idle talk, immoderate laughter, negligence, ignorant errors in small matters — helping only those who deserved such favour by virtuous works in life. He allows the wood-hay-stubble fire text to be read of this purgatorial fire, with heavier sins expressly excluded.",
+    "historicalContext": "c. AD 593-594",
+    "id": "gregory-the-great-1-cor-3-12-15-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry eschatology-fathers-gregory-the-great); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "1-cor-3-12-15",
+    "quotation": {
+      "edition": "Gregory the Great, Dialogues, Book IV, ch. 39, trans. P. W. (Paris, 1608), re-ed. Edmund G. Gardner (London: Philip Lee Warner, 1911; public domain); https://bibliothecacatholica.com/work/dialogues-of-saint-gregory/ch/39-b4-whether-there-be-any-fire-of-purgatory-in-the-next-wor/",
+      "language": "English",
+      "location": "Dialogues, Book IV, ch. 39 (fragment; sentence continues with its scriptural ground)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "But yet we must believe that before the day of judgment there is a Purgatory fire for certain small sins",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Gregory's purgatorial-fire teaching is late-sixth-century historical reception, stated through dialogue and exempla, not layer A of any passage. (D) Purgatory as a developed later formulation — place, satisfactions, indulgences, conciliar definition — is dated and must not be projected back whole onto Gregory's element. Asserted passageIds: 1-cor-3-12-15; candidate-only: luke-16-19-31, heb-9-27.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-gregory-the-great-1-cor-3-12-15-001-001"
+    ],
+    "workId": "gregory-the-great-dialogues"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae, Supplement to the Third Part, qq. 69-99 (compiled after Aquinas's death from his Commentary on the Sentences), trans. Fathers of the English Dominican Province (London: Burns Oates & Washbourne, 1921-1922; public domain); http://bibliothecacatholica.com/summa/supp/q75/a2/",
+    "explanation": "Later formulation (D), dated 1265-1274 with the Supplement's posthumous compilation flagged: the treatise on the last things orders the places of separated souls, purgatory and suffrages, signs and conflagration, the resurrection of all without exception — no soul remaining for ever separated from the body — the general judgment, and the eternal states, in scholastic question form. The entry records the formulation; it does not present its distinctions (limbo, purgatorial satisfaction, separated-soul cognition) as what any single passage states.",
+    "historicalContext": "Summa begun AD 1265; Supplement compiled after Aquinas’s death (1274) from his Commentary on the Sentences",
+    "id": "thomas-aquinas-dan-12-1-3-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry eschatology-fathers-aquinas); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "eschatology-dan-12-1-3",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae, Supplement to the Third Part, qq. 69-99 (compiled after Aquinas's death from his Commentary on the Sentences), trans. Fathers of the English Dominican Province (London: Burns Oates & Washbourne, 1921-1922; public domain); http://bibliothecacatholica.com/summa/supp/q75/a2/",
+      "language": "English",
+      "location": "Summa Theologiae, Supplement, q. 75, a. 2, I answer that",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Hence no soul will remain for ever separated from the body. Therefore it is necessary for all, as well as for one, to rise again.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Aquinas's ordering of resurrection, judgment, and the intermediate state is thirteenth-century historical reception. (D) Later formulation label applies expressly: purgatory/limbo as technical distinctions and the scholastic sequence are dated formulations, never projected back onto the passages; Supplement authorship is compilation from the Sentences commentary, flagged. Asserted passageIds: dan-12-1-3, john-5-24-29, 1-cor-15-35-58; candidate-only: luke-16-19-31, phil-1-21-24, matt-25-46.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-dan-12-1-3-001-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae, Supplement to the Third Part, qq. 69-99 (compiled after Aquinas's death from his Commentary on the Sentences), trans. Fathers of the English Dominican Province (London: Burns Oates & Washbourne, 1921-1922; public domain); http://bibliothecacatholica.com/summa/supp/q75/a2/",
+    "explanation": "Later formulation (D), dated 1265-1274 with the Supplement's posthumous compilation flagged: the treatise on the last things orders the places of separated souls, purgatory and suffrages, signs and conflagration, the resurrection of all without exception — no soul remaining for ever separated from the body — the general judgment, and the eternal states, in scholastic question form. The entry records the formulation; it does not present its distinctions (limbo, purgatorial satisfaction, separated-soul cognition) as what any single passage states.",
+    "historicalContext": "Summa begun AD 1265; Supplement compiled after Aquinas’s death (1274) from his Commentary on the Sentences",
+    "id": "thomas-aquinas-john-5-24-29-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry eschatology-fathers-aquinas); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "john-5-24-29",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae, Supplement to the Third Part, qq. 69-99 (compiled after Aquinas's death from his Commentary on the Sentences), trans. Fathers of the English Dominican Province (London: Burns Oates & Washbourne, 1921-1922; public domain); http://bibliothecacatholica.com/summa/supp/q75/a2/",
+      "language": "English",
+      "location": "Summa Theologiae, Supplement, q. 75, a. 2, I answer that",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Hence no soul will remain for ever separated from the body. Therefore it is necessary for all, as well as for one, to rise again.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Aquinas's ordering of resurrection, judgment, and the intermediate state is thirteenth-century historical reception. (D) Later formulation label applies expressly: purgatory/limbo as technical distinctions and the scholastic sequence are dated formulations, never projected back onto the passages; Supplement authorship is compilation from the Sentences commentary, flagged. Asserted passageIds: dan-12-1-3, john-5-24-29, 1-cor-15-35-58; candidate-only: luke-16-19-31, phil-1-21-24, matt-25-46.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-john-5-24-29-001-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae, Supplement to the Third Part, qq. 69-99 (compiled after Aquinas's death from his Commentary on the Sentences), trans. Fathers of the English Dominican Province (London: Burns Oates & Washbourne, 1921-1922; public domain); http://bibliothecacatholica.com/summa/supp/q75/a2/",
+    "explanation": "Later formulation (D), dated 1265-1274 with the Supplement's posthumous compilation flagged: the treatise on the last things orders the places of separated souls, purgatory and suffrages, signs and conflagration, the resurrection of all without exception — no soul remaining for ever separated from the body — the general judgment, and the eternal states, in scholastic question form. The entry records the formulation; it does not present its distinctions (limbo, purgatorial satisfaction, separated-soul cognition) as what any single passage states.",
+    "historicalContext": "Summa begun AD 1265; Supplement compiled after Aquinas’s death (1274) from his Commentary on the Sentences",
+    "id": "thomas-aquinas-1-cor-15-35-58-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry eschatology-fathers-aquinas); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "1-cor-15-35-58",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae, Supplement to the Third Part, qq. 69-99 (compiled after Aquinas's death from his Commentary on the Sentences), trans. Fathers of the English Dominican Province (London: Burns Oates & Washbourne, 1921-1922; public domain); http://bibliothecacatholica.com/summa/supp/q75/a2/",
+      "language": "English",
+      "location": "Summa Theologiae, Supplement, q. 75, a. 2, I answer that",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Hence no soul will remain for ever separated from the body. Therefore it is necessary for all, as well as for one, to rise again.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Aquinas's ordering of resurrection, judgment, and the intermediate state is thirteenth-century historical reception. (D) Later formulation label applies expressly: purgatory/limbo as technical distinctions and the scholastic sequence are dated formulations, never projected back onto the passages; Supplement authorship is compilation from the Sentences commentary, flagged. Asserted passageIds: dan-12-1-3, john-5-24-29, 1-cor-15-35-58; candidate-only: luke-16-19-31, phil-1-21-24, matt-25-46.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-1-cor-15-35-58-001-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": "Martin Luther, Preface to the Revelation of Saint John (1522; revised preface 1530, as printed in the 1545 German Bible), German text public domain; no checked pre-1930 public-domain English translation verified in this batch (the Jacobs translation in Works of Martin Luther, vol. 6, 1932, has a non-renewal claim repeated by several sites but not independently verified against renewal records in this verification), so quote is null and the entry is own-words summary only. Bibliographic check: https://reformeddogmatika.com/martin-luther-prefaces-to-revelation/",
+    "explanation": "Later formulation (D), dated 1522-1545: Luther's first preface doubted Revelation's apostolic and prophetic character; his revised 1545 preface reads it as a symbolic history of the church's conflict and preservation, identifying the beast/antichrist element with the papal imperium, reckoning the thousand years from the book's own time with Satan bound, and placing Gog and Magog, the last judgment, and the holy city at the close. Soul-sleep remarks attributed to Luther in table-talk material are flagged as reported speech, not asserted from the preface.",
+    "historicalContext": "AD 1522; revised preface 1530 (as printed in the 1545 Bible)",
+    "id": "martin-luther-rev-13-1-18-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry eschatology-fathers-luther); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "rev-13-1-18",
+    "quotation": {
+      "edition": "Martin Luther, Preface to the Revelation of Saint John (1522; revised preface 1530, as printed in the 1545 German Bible), German text public domain; no checked pre-1930 public-domain English translation verified in this batch (the Jacobs translation in Works of Martin Luther, vol. 6, 1932, has a non-renewal claim repeated by several sites but not independently verified against renewal records in this verification), so quote is null and the entry is own-words summary only. Bibliographic check: https://reformeddogmatika.com/martin-luther-prefaces-to-revelation/",
+      "language": null,
+      "location": "Preface to the Revelation of Saint John (1522; revised preface 1530) (summary only; no checked public-domain English quotation)",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Later formulation (D), dated 1522-1545: Luther's first preface doubted Revelation's apostolic and prophetic character; his revised 1545 preface reads it as a symbolic history of the church's conflict and preservation, identifying the beast/antichrist element with the papal imperium, reckoning the thousand years from the book's own time with Satan bound, and placing Gog and Magog, the last judgment, and the holy city at the close. Soul-sleep remarks attributed to Luther in table-talk material are flagged as reported speech, not asserted from the preface.",
+      "text": null,
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Luther's historicist antichrist identification is sixteenth-century historical reception, stated in his own confessional terms, not layer A of Revelation 13 or 20. (D) Later formulation label applies expressly: historicism as a system label and later Lutheran/Reformed periodisations are dated, never projected back; quote-null sustained for want of a checked public-domain English edition. Asserted passageIds: rev-13-1-18, rev-20-4-6; candidate-only: dan-7-9-14, 2-thess-2-1-12.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-martin-luther-rev-13-1-18-001-001"
+    ],
+    "workId": "martin-luther-preface-to-revelation"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": "Martin Luther, Preface to the Revelation of Saint John (1522; revised preface 1530, as printed in the 1545 German Bible), German text public domain; no checked pre-1930 public-domain English translation verified in this batch (the Jacobs translation in Works of Martin Luther, vol. 6, 1932, has a non-renewal claim repeated by several sites but not independently verified against renewal records in this verification), so quote is null and the entry is own-words summary only. Bibliographic check: https://reformeddogmatika.com/martin-luther-prefaces-to-revelation/",
+    "explanation": "Later formulation (D), dated 1522-1545: Luther's first preface doubted Revelation's apostolic and prophetic character; his revised 1545 preface reads it as a symbolic history of the church's conflict and preservation, identifying the beast/antichrist element with the papal imperium, reckoning the thousand years from the book's own time with Satan bound, and placing Gog and Magog, the last judgment, and the holy city at the close. Soul-sleep remarks attributed to Luther in table-talk material are flagged as reported speech, not asserted from the preface.",
+    "historicalContext": "AD 1522; revised preface 1530 (as printed in the 1545 Bible)",
+    "id": "martin-luther-rev-20-4-6-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry eschatology-fathers-luther); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "rev-20-4-6",
+    "quotation": {
+      "edition": "Martin Luther, Preface to the Revelation of Saint John (1522; revised preface 1530, as printed in the 1545 German Bible), German text public domain; no checked pre-1930 public-domain English translation verified in this batch (the Jacobs translation in Works of Martin Luther, vol. 6, 1932, has a non-renewal claim repeated by several sites but not independently verified against renewal records in this verification), so quote is null and the entry is own-words summary only. Bibliographic check: https://reformeddogmatika.com/martin-luther-prefaces-to-revelation/",
+      "language": null,
+      "location": "Preface to the Revelation of Saint John (1522; revised preface 1530) (summary only; no checked public-domain English quotation)",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Later formulation (D), dated 1522-1545: Luther's first preface doubted Revelation's apostolic and prophetic character; his revised 1545 preface reads it as a symbolic history of the church's conflict and preservation, identifying the beast/antichrist element with the papal imperium, reckoning the thousand years from the book's own time with Satan bound, and placing Gog and Magog, the last judgment, and the holy city at the close. Soul-sleep remarks attributed to Luther in table-talk material are flagged as reported speech, not asserted from the preface.",
+      "text": null,
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Luther's historicist antichrist identification is sixteenth-century historical reception, stated in his own confessional terms, not layer A of Revelation 13 or 20. (D) Later formulation label applies expressly: historicism as a system label and later Lutheran/Reformed periodisations are dated, never projected back; quote-null sustained for want of a checked public-domain English edition. Asserted passageIds: rev-13-1-18, rev-20-4-6; candidate-only: dan-7-9-14, 2-thess-2-1-12.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-martin-luther-rev-20-4-6-001-001"
+    ],
+    "workId": "martin-luther-preface-to-revelation"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": "John Calvin, Institutes of the Christian Religion, Book III, ch. 25, trans. Henry Beveridge (Edinburgh, 1845; public domain); https://www.2520.wiki/chr/calvin/inst/inst078.htm",
+    "explanation": "Later formulation (D), dated 1559: Calvin closes Book III with the last resurrection — hope fixed on Christ's appearing, the gospel standing or falling with resurrection, refutation of atheists, Sadducees, chiliasts, and universalists, the nature of the risen body, and the eternal felicity of the elect and misery of the reprobate without end. The chiliasts' thousand years are read as the troubles of the church militant in this world, not a bounded earthly reign; his separate refutation of soul-sleep (psychopannychism) belongs to the same anti-chiliast, anti-annihilationist front and is flagged as such.",
+    "historicalContext": "AD 1559 (final edition)",
+    "id": "john-calvin-rev-20-4-6-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry eschatology-fathers-calvin); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "rev-20-4-6",
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion, Book III, ch. 25, trans. Henry Beveridge (Edinburgh, 1845; public domain); https://www.2520.wiki/chr/calvin/inst/inst078.htm",
+      "language": "English",
+      "location": "Institutes, Book III, ch. 25, section 5",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "This fiction is too puerile to need or to deserve refutation. Nor do they receive any countenance from the Apocalypse, from which it is known that they extracted a gloss for their error (Rev. 20:4), since the thousand years there mentioned refer not to the eternal blessedness of the Church, but only to the various troubles which await the Church militant in this world.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Calvin's anti-chiliast resurrection teaching is sixteenth-century historical reception, in his own confessional terms, not layer A. (D) Later formulation label applies expressly: amillennialism/postmillennialism as system labels and psychopannychism as a technical term are dated formulations, never projected back onto Calvin or the passages. Asserted passageIds: rev-20-4-6, 1-cor-15-12-28; candidate-only: matt-25-46, dan-12-1-3, eccl-9-5-10.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-rev-20-4-6-001-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": "John Calvin, Institutes of the Christian Religion, Book III, ch. 25, trans. Henry Beveridge (Edinburgh, 1845; public domain); https://www.2520.wiki/chr/calvin/inst/inst078.htm",
+    "explanation": "Later formulation (D), dated 1559: Calvin closes Book III with the last resurrection — hope fixed on Christ's appearing, the gospel standing or falling with resurrection, refutation of atheists, Sadducees, chiliasts, and universalists, the nature of the risen body, and the eternal felicity of the elect and misery of the reprobate without end. The chiliasts' thousand years are read as the troubles of the church militant in this world, not a bounded earthly reign; his separate refutation of soul-sleep (psychopannychism) belongs to the same anti-chiliast, anti-annihilationist front and is flagged as such.",
+    "historicalContext": "AD 1559 (final edition)",
+    "id": "john-calvin-1-cor-15-12-28-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry eschatology-fathers-calvin); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "1-cor-15-12-28",
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion, Book III, ch. 25, trans. Henry Beveridge (Edinburgh, 1845; public domain); https://www.2520.wiki/chr/calvin/inst/inst078.htm",
+      "language": "English",
+      "location": "Institutes, Book III, ch. 25, section 5",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "This fiction is too puerile to need or to deserve refutation. Nor do they receive any countenance from the Apocalypse, from which it is known that they extracted a gloss for their error (Rev. 20:4), since the thousand years there mentioned refer not to the eternal blessedness of the Church, but only to the various troubles which await the Church militant in this world.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Calvin's anti-chiliast resurrection teaching is sixteenth-century historical reception, in his own confessional terms, not layer A. (D) Later formulation label applies expressly: amillennialism/postmillennialism as system labels and psychopannychism as a technical term are dated formulations, never projected back onto Calvin or the passages. Asserted passageIds: rev-20-4-6, 1-cor-15-12-28; candidate-only: matt-25-46, dan-12-1-3, eccl-9-5-10.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-1-cor-15-12-28-001-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "jonathan-edwards",
+    "citation": "Jonathan Edwards, A History of the Work of Redemption (sermons preached 1739-1740; first published Edinburgh, 1774), in Works of Jonathan Edwards, vol. 1, ed. Edward Hickman (London, 1834; public domain); https://ccel.org/ccel/edwards/works1.xii.vi.xii.html",
+    "explanation": "Later formulation (D), dated 1739-1740: Edwards traces redemption from the fall to the end of the world and expects, after Antichrist's fall, a prosperous latter-day state of the church — great light, holiness, and the kingdom of heaven upon earth as the principal fulfilment of the Old Testament latter-days prophecies — followed by a brief great apostasy, Christ's coming to judgment, and the everlasting kingdom. The expectation is recorded in his own terms, including its anti-Catholic identification of Antichrist, neither endorsed nor smoothed.",
+    "historicalContext": "Preached AD 1739-1740; first published 1774",
+    "id": "jonathan-edwards-isa-25-6-9-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry eschatology-fathers-jonathan-edwards); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "isa-25-6-9",
+    "quotation": {
+      "edition": "Jonathan Edwards, A History of the Work of Redemption (sermons preached 1739-1740; first published Edinburgh, 1774), in Works of Jonathan Edwards, vol. 1, ed. Edward Hickman (London, 1834; public domain); https://ccel.org/ccel/edwards/works1.xii.vi.xii.html",
+      "language": "English",
+      "location": "A History of the Work of Redemption, Part VIII, section I.1 (fragment of the numbered observation)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "That this is most properly the time of the kingdom of heaven upon earth",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Edwards's latter-day-glory expectation is eighteenth-century historical reception within a redemptive-history scheme, not layer A of Isaiah or Daniel. (D) Later formulation label applies expressly: postmillennialism as a system label is dated after Edwards and never projected back as his own term. Asserted passageIds: isa-25-6-9; candidate-only: isa-2-2-4, isa-11-1-10, dan-7-9-14, rev-20-4-6.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-jonathan-edwards-isa-25-6-9-001-001"
+    ],
+    "workId": "jonathan-edwards-history-of-the-work-of-redemption"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-nelson-darby",
+    "citation": "John Nelson Darby, The Rapture of the Saints and the Character of the Jewish Remnant, in The Bible Treasury, vol. 12 (1878-1879), and Collected Writings of J. N. Darby, vol. 11, pp.118ff. (original English, author died 1882; public domain); https://www.stempublishing.com/authors/darby/PROPHET/11007E.html",
+    "explanation": "Later formulation (D), formulated in the 1830s-1850s; the tract quoted here is as collected in The Bible Treasury, vol. 12 (1878-1879), its first-publication date unverified: Darby separates the church's heavenly calling from Israel's earthly promises, teaching a rapture of the saints to meet the Lord in the air before his manifestation to the earth and before the tribulation of the last days, with a distinct Jewish remnant preserved through that tribulation for deliverance at his appearing. The secrecy of the rapture is expressly set aside by Darby himself as not the point at issue; the scheme is recorded in his own terms.",
+    "historicalContext": "1830s-1850s formulation; tract as collected in The Bible Treasury, vol. 12 (1878-1879) / Collected Writings, vol. 11",
+    "id": "john-nelson-darby-1-thess-4-15-17-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry eschatology-fathers-john-nelson-darby); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "1-thess-4-15-17",
+    "quotation": {
+      "edition": "John Nelson Darby, The Rapture of the Saints and the Character of the Jewish Remnant, in The Bible Treasury, vol. 12 (1878-1879), and Collected Writings of J. N. Darby, vol. 11, pp.118ff. (original English, author died 1882; public domain); https://www.stempublishing.com/authors/darby/PROPHET/11007E.html",
+      "language": "English",
+      "location": "The Rapture of the Saints and the Character of the Jewish Remnant, opening paragraph, Collected Writings vol. 11, pp. 118ff.",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The rapture of the saints to meet the Lord in the air, before His manifestation to the earth, and the existence of a Jewish remnant, in whom the Spirit of God is graciously working, before the Lord manifests Himself to them for their deliverance, is happily attracting the attention of Christians.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Darby's rapture/remnant scheme is nineteenth-century historical reception and formulation, not layer A of 1 Thessalonians 4 or 2 Thessalonians 2. (D) Later formulation label applies expressly: dispensational periodisation, pre-tribulation rapture as a named separate event, and secret-rapture language are dated formulations, never projected back onto the passages or earlier fathers. Asserted passageIds: 1-thess-4-15-17, 2-thess-2-1-12, john-14-1-3; candidate-only: dan-12-1-3, matt-24-15-28.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-nelson-darby-1-thess-4-15-17-001-001"
+    ],
+    "workId": "john-nelson-darby-rapture-of-the-saints-and-jewish-remnant"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-nelson-darby",
+    "citation": "John Nelson Darby, The Rapture of the Saints and the Character of the Jewish Remnant, in The Bible Treasury, vol. 12 (1878-1879), and Collected Writings of J. N. Darby, vol. 11, pp.118ff. (original English, author died 1882; public domain); https://www.stempublishing.com/authors/darby/PROPHET/11007E.html",
+    "explanation": "Later formulation (D), formulated in the 1830s-1850s; the tract quoted here is as collected in The Bible Treasury, vol. 12 (1878-1879), its first-publication date unverified: Darby separates the church's heavenly calling from Israel's earthly promises, teaching a rapture of the saints to meet the Lord in the air before his manifestation to the earth and before the tribulation of the last days, with a distinct Jewish remnant preserved through that tribulation for deliverance at his appearing. The secrecy of the rapture is expressly set aside by Darby himself as not the point at issue; the scheme is recorded in his own terms.",
+    "historicalContext": "1830s-1850s formulation; tract as collected in The Bible Treasury, vol. 12 (1878-1879) / Collected Writings, vol. 11",
+    "id": "john-nelson-darby-2-thess-2-1-12-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry eschatology-fathers-john-nelson-darby); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "2-thess-2-1-12",
+    "quotation": {
+      "edition": "John Nelson Darby, The Rapture of the Saints and the Character of the Jewish Remnant, in The Bible Treasury, vol. 12 (1878-1879), and Collected Writings of J. N. Darby, vol. 11, pp.118ff. (original English, author died 1882; public domain); https://www.stempublishing.com/authors/darby/PROPHET/11007E.html",
+      "language": "English",
+      "location": "The Rapture of the Saints and the Character of the Jewish Remnant, opening paragraph, Collected Writings vol. 11, pp. 118ff.",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The rapture of the saints to meet the Lord in the air, before His manifestation to the earth, and the existence of a Jewish remnant, in whom the Spirit of God is graciously working, before the Lord manifests Himself to them for their deliverance, is happily attracting the attention of Christians.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Darby's rapture/remnant scheme is nineteenth-century historical reception and formulation, not layer A of 1 Thessalonians 4 or 2 Thessalonians 2. (D) Later formulation label applies expressly: dispensational periodisation, pre-tribulation rapture as a named separate event, and secret-rapture language are dated formulations, never projected back onto the passages or earlier fathers. Asserted passageIds: 1-thess-4-15-17, 2-thess-2-1-12, john-14-1-3; candidate-only: dan-12-1-3, matt-24-15-28.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-nelson-darby-2-thess-2-1-12-001-001"
+    ],
+    "workId": "john-nelson-darby-rapture-of-the-saints-and-jewish-remnant"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-nelson-darby",
+    "citation": "John Nelson Darby, The Rapture of the Saints and the Character of the Jewish Remnant, in The Bible Treasury, vol. 12 (1878-1879), and Collected Writings of J. N. Darby, vol. 11, pp.118ff. (original English, author died 1882; public domain); https://www.stempublishing.com/authors/darby/PROPHET/11007E.html",
+    "explanation": "Later formulation (D), formulated in the 1830s-1850s; the tract quoted here is as collected in The Bible Treasury, vol. 12 (1878-1879), its first-publication date unverified: Darby separates the church's heavenly calling from Israel's earthly promises, teaching a rapture of the saints to meet the Lord in the air before his manifestation to the earth and before the tribulation of the last days, with a distinct Jewish remnant preserved through that tribulation for deliverance at his appearing. The secrecy of the rapture is expressly set aside by Darby himself as not the point at issue; the scheme is recorded in his own terms.",
+    "historicalContext": "1830s-1850s formulation; tract as collected in The Bible Treasury, vol. 12 (1878-1879) / Collected Writings, vol. 11",
+    "id": "john-nelson-darby-john-14-1-3-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry eschatology-fathers-john-nelson-darby); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "john-14-1-3",
+    "quotation": {
+      "edition": "John Nelson Darby, The Rapture of the Saints and the Character of the Jewish Remnant, in The Bible Treasury, vol. 12 (1878-1879), and Collected Writings of J. N. Darby, vol. 11, pp.118ff. (original English, author died 1882; public domain); https://www.stempublishing.com/authors/darby/PROPHET/11007E.html",
+      "language": "English",
+      "location": "The Rapture of the Saints and the Character of the Jewish Remnant, opening paragraph, Collected Writings vol. 11, pp. 118ff.",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The rapture of the saints to meet the Lord in the air, before His manifestation to the earth, and the existence of a Jewish remnant, in whom the Spirit of God is graciously working, before the Lord manifests Himself to them for their deliverance, is happily attracting the attention of Christians.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Darby's rapture/remnant scheme is nineteenth-century historical reception and formulation, not layer A of 1 Thessalonians 4 or 2 Thessalonians 2. (D) Later formulation label applies expressly: dispensational periodisation, pre-tribulation rapture as a named separate event, and secret-rapture language are dated formulations, never projected back onto the passages or earlier fathers. Asserted passageIds: 1-thess-4-15-17, 2-thess-2-1-12, john-14-1-3; candidate-only: dan-12-1-3, matt-24-15-28.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-nelson-darby-john-14-1-3-001-001"
+    ],
+    "workId": "john-nelson-darby-rapture-of-the-saints-and-jewish-remnant"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "geerhardus-vos",
+    "citation": "Geerhardus Vos, The Pauline Eschatology (Princeton, NJ, 1930), in copyright; quote is null and the entry is own-words summary only. Bibliographic/contents check: https://reformedwiki.org/wiki/Eschatology",
+    "explanation": "Later formulation (D), dated 1930: Vos argues Paul's eschatology is the frame of his whole theology — the age to come already broken into this age in Christ's resurrection, believers living in the overlap of the ages, semi-eschatological by the Spirit's firstfruits while awaiting the parousia, the resurrection-change, judgment, and the eternal state; he finds no millennial kingdom between Christ's return and the end in Paul's letters. Summary only: the 1930 text is in copyright and no quotation is taken.",
+    "historicalContext": "AD 1930",
+    "id": "geerhardus-vos-2-thess-2-1-12-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry eschatology-fathers-geerhardus-vos); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "2-thess-2-1-12",
+    "quotation": {
+      "edition": "Geerhardus Vos, The Pauline Eschatology (Princeton, NJ, 1930), in copyright; quote is null and the entry is own-words summary only. Bibliographic/contents check: https://reformedwiki.org/wiki/Eschatology",
+      "language": null,
+      "location": "The Pauline Eschatology (1930) (summary only; in copyright, no quotation)",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Later formulation (D), dated 1930: Vos argues Paul's eschatology is the frame of his whole theology — the age to come already broken into this age in Christ's resurrection, believers living in the overlap of the ages, semi-eschatological by the Spirit's firstfruits while awaiting the parousia, the resurrection-change, judgment, and the eternal state; he finds no millennial kingdom between Christ's return and the end in Paul's letters. Summary only: the 1930 text is in copyright and no quotation is taken.",
+      "text": null,
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Vos's two-ages reading is twentieth-century scholarly reception of Paul, not layer A of Romans 8 or 1 Corinthians 15. (D) Later formulation label applies expressly: already/not-yet and inaugurated-eschatology terminology are dated formulations, never projected back as Paul's own terms; quote-null sustained on copyright. Asserted passageIds: 2-thess-2-1-12, 1-cor-15-35-58; candidate-only: rom-8-18-25, 2-cor-5-1-10, 1-thess-4-15-17.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-geerhardus-vos-2-thess-2-1-12-001-001"
+    ],
+    "workId": "geerhardus-vos-pauline-eschatology"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "geerhardus-vos",
+    "citation": "Geerhardus Vos, The Pauline Eschatology (Princeton, NJ, 1930), in copyright; quote is null and the entry is own-words summary only. Bibliographic/contents check: https://reformedwiki.org/wiki/Eschatology",
+    "explanation": "Later formulation (D), dated 1930: Vos argues Paul's eschatology is the frame of his whole theology — the age to come already broken into this age in Christ's resurrection, believers living in the overlap of the ages, semi-eschatological by the Spirit's firstfruits while awaiting the parousia, the resurrection-change, judgment, and the eternal state; he finds no millennial kingdom between Christ's return and the end in Paul's letters. Summary only: the 1930 text is in copyright and no quotation is taken.",
+    "historicalContext": "AD 1930",
+    "id": "geerhardus-vos-1-cor-15-35-58-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry eschatology-fathers-geerhardus-vos); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "1-cor-15-35-58",
+    "quotation": {
+      "edition": "Geerhardus Vos, The Pauline Eschatology (Princeton, NJ, 1930), in copyright; quote is null and the entry is own-words summary only. Bibliographic/contents check: https://reformedwiki.org/wiki/Eschatology",
+      "language": null,
+      "location": "The Pauline Eschatology (1930) (summary only; in copyright, no quotation)",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Later formulation (D), dated 1930: Vos argues Paul's eschatology is the frame of his whole theology — the age to come already broken into this age in Christ's resurrection, believers living in the overlap of the ages, semi-eschatological by the Spirit's firstfruits while awaiting the parousia, the resurrection-change, judgment, and the eternal state; he finds no millennial kingdom between Christ's return and the end in Paul's letters. Summary only: the 1930 text is in copyright and no quotation is taken.",
+      "text": null,
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Vos's two-ages reading is twentieth-century scholarly reception of Paul, not layer A of Romans 8 or 1 Corinthians 15. (D) Later formulation label applies expressly: already/not-yet and inaugurated-eschatology terminology are dated formulations, never projected back as Paul's own terms; quote-null sustained on copyright. Asserted passageIds: 2-thess-2-1-12, 1-cor-15-35-58; candidate-only: rom-8-18-25, 2-cor-5-1-10, 1-thess-4-15-17.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-geerhardus-vos-1-cor-15-35-58-001-001"
+    ],
+    "workId": "geerhardus-vos-pauline-eschatology"
+  }
+]

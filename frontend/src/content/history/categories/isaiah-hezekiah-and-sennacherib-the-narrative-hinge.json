@@ -1,0 +1,302 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "The narrative dates itself to Hezekiah's fourteenth year and Sennacherib's taking of Judah's fenced cities: \"Now it came to pass in the fourteenth year of king Hezekiah, that Sennacherib king of Assyria came up against all the defenced cities of Judah, and took them.\"",
+      "evidence": "Text-says claim on stored 36:1. The fourteenth-year dating is the text's own; no absolute BCE year is asserted in this claim (commentary datings differ and are not adopted).",
+      "id": "clm-isaiah-08-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Sennacherib sends Rabshakeh with a great army from Lachish; Eliakim, Shebna and Joah come out to him: \"And the king of Assyria sent Rabshakeh from Lachish to Jerusalem unto king Hezekiah with a great army. And he stood by the conduit of the upper pool in the highway of the fuller's field.\" \"Then came forth unto him Eliakim, Hilkiah's son, which was over the house, and Shebna the scribe, and Joah, Asaph's son, the recorder.\"",
+      "evidence": "Text-says claim. Barnes on ch. 36 (introduction and notes on 36:1–2 begun, stated scope) paraphrases that Kings names Tartan and Rabsaris also, and suggests Rabshakeh is named here as principal speaker; Isaiah's silence about the other two is not claimed as contradiction.",
+      "id": "clm-isaiah-08-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "Rabshakeh taunts Hezekiah's trust in Egypt and in the LORD, and claims the LORD sent him up: \"And Rabshakeh said unto them, Say ye now to Hezekiah, Thus saith the great king, the king of Assyria, What confidence is this wherein thou trustest?\" \"Lo, thou trustest in the staff of this broken reed, on Egypt; whereon if a man lean, it will go into his hand, and pierce it: so is Pharaoh king of Egypt to all that trust in him.\" \"And am I now come up without the LORD against this land to destroy it? the LORD said unto me, Go up against this land, and destroy it.\"",
+      "evidence": "Text-says claim on stored 36:4–10. These are Rabshakeh's reported words in the account, not the narrator's endorsement of his theology.",
+      "id": "clm-isaiah-08-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "The officials ask for Syrian speech so the wall hearers will not understand; Rabshakeh refuses with a crude threat: \"Then said Eliakim and Shebna and Joah unto Rabshakeh, Speak, I pray thee, unto thy servants in the Syrian language; for we understand it: and speak not to us in the Jews' language, in the ears of the people that are on the wall.\" \"But Rabshakeh said, Hath my master sent me to thy master and to thee to speak these words? hath he not sent me to the men that sit upon the wall, that they may eat their own dung, and drink their own piss with you?\"",
+      "evidence": "Text-says claim on stored 36:11–12, quoted as stored without softening.",
+      "id": "clm-isaiah-08-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "Rabshakeh cries in the Jews' language: do not trust Hezekiah or the LORD; surrender and eat from your own vine until deportation; no god has delivered his land: \"Neither let Hezekiah make you trust in the LORD, saying, The LORD will surely deliver us: this city shall not be delivered into the hand of the king of Assyria.\" \"Until I come and take you away to a land like your own land, a land of corn and wine, a land of bread and vineyards.\" \"Who are they among all the gods of these lands, that have delivered their land out of my hand, that the LORD should deliver Jerusalem out of my hand?\"",
+      "evidence": "Text-says claim on stored 36:13–20.",
+      "id": "clm-isaiah-08-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "The people answer nothing by the king's commandment, and the officials report with rent clothes: \"But they held their peace, and answered him not a word: for the king's commandment was, saying, Answer him not.\" \"Then came Eliakim, the son of Hilkiah, that was over the household, and Shebna the scribe, and Joah, the son of Asaph, the recorder, to Hezekiah with their clothes rent, and told him the words of Rabshakeh.\"",
+      "evidence": "Text-says claim on stored 36:21–22.",
+      "id": "clm-isaiah-08-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "Hezekiah rents his clothes, goes to the LORD's house, and sends to Isaiah; Isaiah answers: be not afraid, he shall hear a rumour, return, and fall by the sword: \"And it came to pass, when king Hezekiah heard it, that he rent his clothes, and covered himself with sackcloth, and went into the house of the LORD.\" \"And Isaiah said unto them, Thus shall ye say unto your master, Thus saith the LORD, Be not afraid of the words that thou hast heard, wherewith the servants of the king of Assyria have blasphemed me.\" \"Behold, I will send a blast upon him, and he shall hear a rumour, and return to his own land; and I will cause him to fall by the sword in his own land.\"",
+      "evidence": "Text-says claim on stored 37:1–7. Isaiah is named in the narrative here.",
+      "id": "clm-isaiah-08-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Rabshakeh finds Sennacherib warring against Libnah; a letter follows naming Tirhakah and listing destroyed nations: \"And he heard say concerning Tirhakah king of Ethiopia, He is come forth to make war with thee. And when he heard it, he sent messengers to Hezekiah, saying,\" \"Where is the king of Hamath, and the king of Arphad, and the king of the city of Sepharvaim, Hena, and Ivah?\"",
+      "evidence": "Text-says claim on stored 37:8–13. Tirhakah's role and chronology beyond the text's report are not reconstructed here.",
+      "id": "clm-isaiah-08-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "Hezekiah spreads the letter before the LORD and prays that all kingdoms may know the LORD alone is God: \"And Hezekiah received the letter from the hand of the messengers, and read it: and Hezekiah went up unto the house of the LORD, and spread it before the LORD.\" \"Now therefore, O LORD our God, save us from his hand, that all the kingdoms of the earth may know that thou art the LORD, even thou only.\"",
+      "evidence": "Text-says claim on stored 37:14–20.",
+      "id": "clm-isaiah-08-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "Isaiah sends the LORD's answer: Zion despises Sennacherib, whose rage is known, and a hook and bridle will turn him back: \"This is the word which the LORD hath spoken concerning him; The virgin, the daughter of Zion, hath despised thee, and laughed thee to scorn; the daughter of Jerusalem hath shaken her head at thee.\" \"Because thy rage against me, and thy tumult, is come up into mine ears, therefore will I put my hook in thy nose, and my bridle in thy lips, and I will turn thee back by the way by which thou camest.\"",
+      "evidence": "Text-says claim on stored 37:21–29.",
+      "id": "clm-isaiah-08-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "A sign of three years' eating and sowing, a remnant rooting downward, and the promise Sennacherib shall not enter the city: \"And this shall be a sign unto thee, Ye shall eat this year such as groweth of itself; and the second year that which springeth of the same: and in the third year sow ye, and reap, and plant vineyards, and eat the fruit thereof.\" \"Therefore thus saith the LORD concerning the king of Assyria, He shall not come into this city, nor shoot an arrow there, nor come before it with shields, nor cast a bank against it.\" \"For I will defend this city to save it for mine own sake, and for my servant David's sake.\"",
+      "evidence": "Text-says claim on stored 37:30–35.",
+      "id": "clm-isaiah-08-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The account says the angel of the LORD smote 185,000 in the Assyrian camp, Sennacherib returned to Nineveh, and his sons slew him in Nisroch's house, Esarhaddon reigning instead: \"Then the angel of the LORD went forth, and smote in the camp of the Assyrians a hundred and fourscore and five thousand: and when they arose early in the morning, behold, they were all dead corpses.\" \"And it came to pass, as he was worshipping in the house of Nisroch his god, that Adrammelech and Sharezer his sons smote him with the sword; and they escaped into the land of Armenia: and Esarhaddon his son reigned in his stead.\" How this account relates to historical reconstruction of the campaign's end is debated; the number and mechanism are the account's, not independently verified here.",
+      "evidence": "Text wording established on stored 37:36–38 and its Kings parallel checked in the workbook. No source read at stated scope independently verifies the casualty figure or mechanism; Wikipedia (full) gives 701 BCE as the conventional dating for Judah's subjugation within Assyrian expansion, without settling this episode's details; that year is attributed here explicitly as that source's conventional dating, is not adopted as this dossier's dating, and the absolute year remains unknown on the stored text. Historical limb debated [D]; silence elsewhere is not claimed as disproof.",
+      "id": "clm-isaiah-08-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "In those days Hezekiah is sick unto death, told to set his house in order, prays and weeps, and is promised fifteen added years and defence of the city: \"In those days was Hezekiah sick unto death. And Isaiah the prophet the son of Amoz came unto him, and said unto him, Thus saith the LORD, Set thine house in order: for thou shalt die, and not live.\" \"Go, and say to Hezekiah, Thus saith the LORD, the God of David thy father, I have heard thy prayer, I have seen thy tears: behold, I will add unto thy days fifteen years.\" \"And I will deliver thee and this city out of the hand of the king of Assyria: and I will defend this city.\"",
+      "evidence": "Text-says claim on stored 38:1–6. In those days is the text's only timing here; exact sequence against the invasion is not asserted beyond it.",
+      "id": "clm-isaiah-08-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A sign is given: the shadow on Ahaz's dial returns ten degrees: \"And this shall be a sign unto thee from the LORD, that the LORD will do this thing that he hath spoken;\" \"Behold, I will bring again the shadow of the degrees, which is gone down in the sun dial of Ahaz, ten degrees backward. So the sun returned ten degrees, by which degrees it was gone down.\" What phenomenon, instrument and mechanism lie behind the sign is debated and not reconstructed here.",
+      "evidence": "Stored wording certain. Kings parallel (2 Kings 20:8–11, workbook-checked) frames a choice of forward or back; Isaiah's form differs in presentation. No source read at stated scope settles mechanism, so that limb is debated [D].",
+      "id": "clm-isaiah-08-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "The writing of Hezekiah after his recovery is preserved: cut off in mid-life, chattering like a crane, the LORD casting sins behind his back, the living praising: \"The writing of Hezekiah king of Judah, when he had been sick, and was recovered of his sickness:\" \"Behold, for peace I had great bitterness: but thou hast in love to my soul delivered it from the pit of corruption: for thou hast cast all my sins behind thy back.\" \"The living, the living, he shall praise thee, as I do this day: the father to the children shall make known thy truth.\"",
+      "evidence": "Text-says claim on stored 38:9–20. The heading at 38:9 is stored text; authorship of the poem beyond its heading is not separately claimed.",
+      "id": "clm-isaiah-08-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "Isaiah had said lay figs on the boil; Hezekiah had asked the sign of going up to the LORD's house: \"For Isaiah had said, Let them take a lump of figs, and lay it for a plaister upon the boil, and he shall recover.\" \"Hezekiah also had said, What is the sign that I shall go up to the house of the LORD?\"",
+      "evidence": "Text-says claim on stored 38:21–22, in the order the stored text places them, after the writing. Kings orders figs and sign-question differently (workbook-checked); neither order is harmonised away.",
+      "id": "clm-isaiah-08-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "Merodachbaladan of Babylon sends letters and a present; Hezekiah shows the envoys all his treasures and armour, nothing withheld: \"At that time Merodachbaladan, the son of Baladan, king of Babylon, sent letters and a present to Hezekiah: for he had heard that he had been sick, and was recovered.\" \"And Hezekiah was glad of them, and shewed them the house of his precious things, the silver, and the gold, and the spices, and the precious ointment, and all the house of his armour, and all that was found in his treasures: there was nothing in his house, nor in all his dominion, that Hezekiah shewed them not.\"",
+      "evidence": "Text-says claim on stored 39:1–2. Motive beyond the stated hearing of his recovery is not asserted.",
+      "id": "clm-isaiah-08-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "Isaiah announces all shall be carried to Babylon and sons made eunuchs there; Hezekiah calls the word good, for peace and truth in his days: \"Behold, the days come, that all that is in thine house, and that which thy fathers have laid up in store until this day, shall be carried to Babylon: nothing shall be left, saith the LORD.\" \"And of thy sons that shall issue from thee, which thou shalt beget, shall they take away; and they shall be eunuchs in the palace of the king of Babylon.\" \"Then said Hezekiah to Isaiah, Good is the word of the LORD which thou hast spoken. He said moreover, For there shall be peace and truth in my days.\"",
+      "evidence": "Text-says claim on stored 39:3–8. This Babylon horizon immediately precedes the comfort opening at 40:1 in canonical order; composition relation is carried in the authorship claim.",
+      "id": "clm-isaiah-08-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "A parallel account of the same transactions stands in 2 Kings 18:13–20:19 (invasion and Rabshakeh, letter and deliverance, sickness and sign, Babylonian envoys), checked verse by verse in the stored workbook, with close wording identity across long stretches and small differences of fullness and phrasing.",
+      "evidence": "Established by direct workbook comparison 2026-12-19: e.g. 2 Kings 18:13 beside Isaiah 36:1, 18:17 naming Tartan and Rabsaris beside Rabshakeh alone at 36:2, 20:5 adding third-day going up beside 38:5. Account identity exact; wording not identical everywhere.",
+      "id": "clm-isaiah-08-019"
+    },
+    {
+      "assessment": "established",
+      "claim": "2 Chronicles 32:1–33 retells the same reign crisis in different words and selection: defences and water-stopping, servants' speech and letters, joint prayer of Hezekiah and Isaiah, sickness, pride and humbling, and Babylonian ambassadors as a trial, closing by citing the vision of Isaiah son of Amoz (32:32).",
+      "evidence": "Established by workbook read of 2 Chronicles 32 in full. Barnes introduction to ch. 36 (stated scope) likewise paraphrases Chronicles as by another hand with no further resemblance than the same transactions. Silence in Chronicles (e.g. no Rabshakeh speech in full, no Hezekiah writing) is reported as selection, never as contradiction or confirmation by itself.",
+      "id": "clm-isaiah-08-020"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The direction of dependence between Isaiah 36–39 and 2 Kings 18–20 is debated: Isaiah as original author whose fragment Kings adopted, Isaiah copying Kings, both from a common lost document, or later collectors inserting the history into Isaiah. No direction is settled.",
+      "evidence": "Both/all sides paraphrased from Barnes introduction to ch. 36 (stated scope), which reports Rosenmuller and Gesenius for later elaboration/insertion, Vitringa for a common document, and Barnes's own probable-but-conjectured view that Isaiah wrote the fragment Kings adopted, admitting it cannot now be determined. Wikipedia (full) paraphrases 36–39 as stories of Isaiah's life, some from Kings. Debated [D].",
+      "id": "clm-isaiah-08-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Historical reconstruction is graded below the text: that Sennacherib campaigned against Judah, took fenced cities, demanded submission at Jerusalem and withdrew without taking the city is the accounts' shared core; tribute sequence, Egyptian/Ethiopian movements, casualty figure, sign mechanism and exact chronology remain debated in detail.",
+      "evidence": "Shared core stated from Isaiah, Kings and Chronicles as checked; detail limbs not verified by any source read at stated scope. Barnes ch. 36 notes at stated scope paraphrase a tribute-then-disregard reconstruction from 2 Kings 18:13–16, which Isaiah 36 itself does not narrate; importing it into Isaiah's silence is reconstruction, hence debated [D], and silence is never overclaimed.",
+      "id": "clm-isaiah-08-022"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship and date of the narrative hinge are debated: Isaiah's own record of events he lived to see, a fragment from Kings or a common source, or later editorial placement explaining the prophecies and bridging to the Babylonian comfort block. The narrative's canonical position between woe oracles and comfort is certain; its composition date is not assigned.",
+      "evidence": "Sides paraphrased from Barnes ch. 36 introduction (stated scope) and Wikipedia (full: 36–39 within Proto-Isaiah in the older outline; Hezekiah's faithfulness as model for the restored community in the two-part reading). Date unknown; debated [D].",
+      "id": "clm-isaiah-08-023"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "Absolute year of the invasion, Rabshakeh's personal name and exact office beyond the title as stored, the sickness's diagnosis, the dial's construction, and Merodachbaladan's full diplomatic purpose are unknown from the stored text.",
+      "evidence": "Full read of stored 36:1–39:8 plus Kings/Chronicles parallels supplies none of these in settled form; commentary datings at stated scope differ and are not adopted.",
+      "id": "clm-isaiah-08-024"
+    }
+  ],
+  "connections": [
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "established",
+      "endChapter": 18,
+      "endVerse": 13,
+      "id": "conn-isaiah-08-001",
+      "note": "Targets 2 Kings 18:13, 2 Kings 18:17 (\"Now in the fourteenth year of king Hezekiah did Sennacherib king of Assyria come up against all the fenced cities of Judah, and took them.\"; \"And the king of Assyria sent Tartan and Rabsaris and Rabshakeh from Lachish to king Hezekiah with a great host against Jerusalem. And they went up and came to Jerusalem. And when they were come up, they came and stood by the conduit of the upper pool, which is in the highway of the fuller's field.\"). The same invasion opening and embassy as Isaiah 36:1–2, in near-identical account wording checked in the workbook. Limits: at these exact target verses Kings names Tartan and Rabsaris beside Rabshakeh, where Isaiah 36:2 names Rabshakeh alone; account identity is exact, wording is not identical, and dependence direction is debated.",
+      "startChapter": 18,
+      "startVerse": 13,
+      "type": "direct-account"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "established",
+      "endChapter": 18,
+      "endVerse": 17,
+      "id": "conn-isaiah-08-002",
+      "note": "Targets 2 Kings 18:13, 2 Kings 18:17 (\"Now in the fourteenth year of king Hezekiah did Sennacherib king of Assyria come up against all the fenced cities of Judah, and took them.\"; \"And the king of Assyria sent Tartan and Rabsaris and Rabshakeh from Lachish to king Hezekiah with a great host against Jerusalem. And they went up and came to Jerusalem. And when they were come up, they came and stood by the conduit of the upper pool, which is in the highway of the fuller's field.\"). The same invasion opening and embassy as Isaiah 36:1–2, in near-identical account wording checked in the workbook. Limits: at these exact target verses Kings names Tartan and Rabsaris beside Rabshakeh, where Isaiah 36:2 names Rabshakeh alone; account identity is exact, wording is not identical, and dependence direction is debated.",
+      "startChapter": 18,
+      "startVerse": 17,
+      "type": "direct-account"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "established",
+      "endChapter": 19,
+      "endVerse": 35,
+      "id": "conn-isaiah-08-003",
+      "note": "Targets 2 Kings 19:35 (\"And it came to pass that night, that the angel of the LORD went out, and smote in the camp of the Assyrians an hundred fourscore and five thousand: and when they arose early in the morning, behold, they were all dead corpses.\"). The same night smiting of the Assyrian camp as Isaiah 37:36. Limits: direct parallel account; the figure and mechanism remain the accounts' report, not independently verified historical reconstruction.",
+      "startChapter": 19,
+      "startVerse": 35,
+      "type": "direct-account"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "established",
+      "endChapter": 20,
+      "endVerse": 1,
+      "id": "conn-isaiah-08-004",
+      "note": "Targets 2 Kings 20:1, 2 Kings 20:12 (\"In those days was Hezekiah sick unto death. And the prophet Isaiah the son of Amoz came to him, and said unto him, Thus saith the LORD, Set thine house in order; for thou shalt die, and not live.\"; \"At that time Berodachbaladan, the son of Baladan, king of Babylon, sent letters and a present unto Hezekiah: for he had heard that Hezekiah had been sick.\"). The same sickness opening and Babylonian embassy as Isaiah 38:1 and 39:1 (Berodachbaladan spelling as stored in Kings). Limits: at these exact target verses the sickness opening and the Babylonian embassy match Isaiah 38:1 and 39:1, with the Berodachbaladan spelling as stored in Kings; nothing beyond these target verses is claimed by this note.",
+      "startChapter": 20,
+      "startVerse": 1,
+      "type": "direct-account"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "established",
+      "endChapter": 20,
+      "endVerse": 12,
+      "id": "conn-isaiah-08-005",
+      "note": "Targets 2 Kings 20:1, 2 Kings 20:12 (\"In those days was Hezekiah sick unto death. And the prophet Isaiah the son of Amoz came to him, and said unto him, Thus saith the LORD, Set thine house in order; for thou shalt die, and not live.\"; \"At that time Berodachbaladan, the son of Baladan, king of Babylon, sent letters and a present unto Hezekiah: for he had heard that Hezekiah had been sick.\"). The same sickness opening and Babylonian embassy as Isaiah 38:1 and 39:1 (Berodachbaladan spelling as stored in Kings). Limits: at these exact target verses the sickness opening and the Babylonian embassy match Isaiah 38:1 and 39:1, with the Berodachbaladan spelling as stored in Kings; nothing beyond these target verses is claimed by this note.",
+      "startChapter": 20,
+      "startVerse": 12,
+      "type": "direct-account"
+    },
+    {
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "confidence": "probable",
+      "endChapter": 32,
+      "endVerse": 20,
+      "id": "conn-isaiah-08-006",
+      "note": "Targets 2 Chronicles 32:20 (\"And for this cause Hezekiah the king, and the prophet Isaiah the son of Amoz, prayed and cried to heaven.\"). Hezekiah and Isaiah praying together, beside their separate prayer and message exchange in Isaiah 37. Limits: same crisis retold in different words and selection; not a direct-account wording parallel.",
+      "startChapter": 32,
+      "startVerse": 20,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "confidence": "probable",
+      "endChapter": 32,
+      "endVerse": 31,
+      "id": "conn-isaiah-08-007",
+      "note": "Targets 2 Chronicles 32:31 (\"Howbeit in the business of the ambassadors of the princes of Babylon, who sent unto him to enquire of the wonder that was done in the land, God left him, to try him, that he might know all that was in his heart.\"). Babylonian ambassadors as a trial of Hezekiah's heart, beside the treasure-showing and Isaiah's rebuke in Isaiah 39. Limits: Chronicles' trial framing is its own interpretation; Isaiah 39 does not state it in those terms.",
+      "startChapter": 32,
+      "startVerse": 31,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "confidence": "probable",
+      "endChapter": 32,
+      "endVerse": 32,
+      "id": "conn-isaiah-08-008",
+      "note": "Targets 2 Chronicles 32:32 (\"Now the rest of the acts of Hezekiah, and his goodness, behold, they are written in the vision of Isaiah the prophet, the son of Amoz, and in the book of the kings of Judah and Israel.\"). Hezekiah's acts written in the vision of Isaiah son of Amoz, beside Isaiah's narrative presence throughout Isaiah 36–39. Limits: a citation claim inside Chronicles; it does not by itself settle who wrote Isaiah 36–39 or in which direction dependence ran.",
+      "startChapter": 32,
+      "startVerse": 32,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 40,
+      "endVerse": 1,
+      "id": "conn-isaiah-08-009",
+      "note": "Targets Isaiah 40:1 (\"Comfort ye, comfort ye my people, saith your God.\"). Comfort opening immediately after the Babylon-carrying announcement of Isaiah 39:6–7. Limits: canonical seam link only; authorship, date and composition relation across the seam are debated.",
+      "startChapter": 40,
+      "startVerse": 1,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Isaiah 36:1–39:8",
+    "note": "The narrative is set in Hezekiah's fourteenth year and Sennacherib's invasion, but authorship, dependence direction among Isaiah, Kings, and Chronicles, and historical reconstruction are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "isaiah",
+  "fullRange": {
+    "book": "Isaiah",
+    "bookId": "isaiah",
+    "endChapter": 39,
+    "endVerse": 8,
+    "startChapter": 36,
+    "startVerse": 1
+  },
+  "id": "category-isaiah-hezekiah-and-sennacherib-the-narrative-hinge",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Isaiah",
+    "bookId": "isaiah",
+    "endChapter": 37,
+    "endVerse": 38,
+    "startChapter": 36,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-19",
+    "notes": "Category IS08 (narrativeOrder 217) built from dossier 08_hezekiah-and-sennacherib-the-narrative-hinge.md. 24 claims (18 established / 5 debated / 1 unknown), 9 connection objects from 7 §11 rows under exact-target splitting, coverage Isaiah 36:1–39:8 (90 verses). primaryScripture Isaiah 36:1–37:38 is a representative span; fullRange 36:1–39:8 is the category scope. Sources[] 3, appendix-cited only, in §12 order. Stored range text cited as the registered Mechon Mamre Isaiah entry; other-book KJV keys stripped in the MD with descriptive passage attribution and no registry citation. Needs-checking rows excluded from sources[]; authorship, dependence direction, silence, and historical reconstruction preserved debated, never settled. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-isaiah-masoretic-text",
+    "source-wikipedia-book-of-isaiah",
+    "source-barnes-notes-isaiah"
+  ],
+  "status": "published",
+  "title": "Hezekiah and Sennacherib: The Narrative Hinge",
+  "topics": []
+}

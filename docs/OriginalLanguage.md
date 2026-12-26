@@ -210,7 +210,9 @@ in and logged out, and the data is public.
   400, missing word 404.
 - `GET /api/original-language/lemmas/:strong/occurrences?match=lemma|strong&limit=&offset=`
   → other occurrences of the lemma, paginated (`limit` 1–100, default
-  20; `offset` ≥ 0). `:strong` is normalized to uppercase and validated
+  20; `offset` 0–100,000, bounded in Phase 4 so no caller can force
+  an arbitrary OFFSET scan — every real lemma's occurrences stay
+  reachable). `:strong` is normalized to uppercase and validated
   (`^[HG][0-9]+[A-Z]?$`, e.g. `H7225`, `H7225G`, `G1108`); unknown
   Strong's 404. Each occurrence carries its reference, word, gloss, and
   up to 3 surrounding original-language words as context. `match=strong`

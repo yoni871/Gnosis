@@ -8,17 +8,28 @@ const cors = require("cors");
 // the server listens. Test processes that import the app run with
 // synthetic email configuration from the test launchers.
 require("./config/emailConfig").requireEmailConfig();
+if (!require("./utils/secretStrength").hasDistinctStrongSecrets(
+    process.env.JWT_SECRET, process.env.RATE_LIMIT_KEY_SECRET)) {
+    throw new Error("Server configuration error: required server configuration is missing.");
+}
 
 const bibleRoutes = require("./routes/bibleRoutes");
 const authRoutes = require("./routes/authRoutes");
+const mfaRoutes = require("./routes/mfaRoutes");
+const passkeyRoutes = require("./routes/passkeyRoutes");
 const searchRoutes = require("./routes/searchRoutes");
 const notesRoutes = require("./routes/notesRoutes");
 const bookmarksRoutes = require("./routes/bookmarksRoutes");
 const highlightsRoutes = require("./routes/highlightsRoutes");
 const readingStateRoutes = require("./routes/readingStateRoutes");
+const retentionRoutes = require("./routes/retentionRoutes");
+const dataIntegrityRoutes = require("./routes/dataIntegrityRoutes");
+const refreshReuseRoutes = require("./routes/refreshReuseRoutes");
+const operatorContainmentRoutes = require("./routes/operatorContainmentRoutes");
 const { CLIENT_AUTH_RESPONSES, isBodyParseError, isBodyTooLarge, logAuthFailure } = require("./utils/authErrors");
 const { resolveTrustProxy } = require("./utils/rateLimit");
 const { securityHeaders, privateNoStore } = require("./middleware/securityHeaders");
+const { standardizeApiErrors } = require("./middleware/apiErrors");
 
 const app = express();
 
@@ -29,6 +40,7 @@ app.disable("x-powered-by");
 // Audit F03: security headers on every response, including errors and
 // the JSON 404 below. HSTS is not set here; Vercel applies it.
 app.use(securityHeaders);
+app.use("/api", standardizeApiErrors);
 
 // Issue #4: trust proxy is disabled by default and set only from the
 // validated TRUST_PROXY environment setting. No production value is
@@ -36,9 +48,24 @@ app.use(securityHeaders);
 // chain when the backend host is chosen, and an invalid value fails fast.
 // Issue #115: "true" is rejected at boot — it trusts every hop and lets
 // a client spoof its IP; use a hop count (1 on Vercel) or CIDRs instead.
-app.set("trust proxy", resolveTrustProxy(process.env.TRUST_PROXY));
+const trustProxy = resolveTrustProxy(process.env.TRUST_PROXY);
+app.set("trust proxy", trustProxy);
 
-app.use(cors({ origin: new URL(process.env.FRONTEND_URL).origin, credentials: true }));
+// Package B boot hygiene: warn (never fail fast) when the signed
+// client-IP assertion cannot verify -- secret unset/weak/reused -- or
+// when a hosted deployment runs with trust proxy disabled. Per-IP
+// limits then degrade to req.ip identity instead of the browser's;
+// public registration must not open in that state.
+for (const warning of require("./utils/clientIpAssertion")
+    .clientIpAssertionBootWarnings(process.env, trustProxy)) {
+    console.warn(`[rate-limit] ${warning}`);
+}
+
+const frontendOrigin = new URL(process.env.FRONTEND_URL).origin;
+app.use(cors({
+    origin: (requestOrigin, callback) => callback(null, !requestOrigin || requestOrigin === frontendOrigin),
+    credentials: true,
+}));
 // The 100 KiB JSON limit is a deliberate, documented choice, not a silent
 // default: note content is capped far below it at the controller (100,000
 // characters), and an over-limit body gets a controlled 413 (N04) instead
@@ -67,11 +94,17 @@ app.use("/api", bibleRoutes);
 // error responses too. Public reference/search routes are untouched:
 // they keep their intentional public caching from cacheHeaders.js.
 app.use("/api/auth", privateNoStore, authRoutes);
+app.use("/api/auth/mfa", privateNoStore, mfaRoutes);
+app.use("/api/auth/passkeys", privateNoStore, passkeyRoutes);
 app.use("/api", searchRoutes);
 app.use("/api/notes", privateNoStore, notesRoutes);
 app.use("/api/bookmarks", privateNoStore, bookmarksRoutes);
 app.use("/api/highlights", privateNoStore, highlightsRoutes);
 app.use("/api/reading-state", privateNoStore, readingStateRoutes);
+app.use("/api/internal", privateNoStore, retentionRoutes);
+app.use("/api/internal", privateNoStore, dataIntegrityRoutes);
+app.use("/api/internal", privateNoStore, refreshReuseRoutes);
+app.use("/api/internal", privateNoStore, operatorContainmentRoutes);
 
 app.get("/", (req, res) => {
     res.json({

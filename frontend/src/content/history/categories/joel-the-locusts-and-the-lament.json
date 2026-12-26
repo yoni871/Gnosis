@@ -1,0 +1,159 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Date and authorship are unknown beyond the superscription. The text names only Joel son of Pethuel and no king or datable event. Proposals in Wikipedia's Book of Joel article run from the ninth century in Joash's reign (enemies named fit; Assyria and Babylon unmentioned) through early eighth and late seventh centuries to post-exilic decades around 400 or 350 BC, with some arguing still later additions; Ellicott assigns about 870 BC in Joash's reign, Barnes argues Joel was complete before Amos and known in Israel. Neither early nor late dating is settled here and no date is assigned.",
+      "evidence": "Stored text for the range; positions paraphrased from Wikipedia Date section and Barnes and Ellicott introductions as read.",
+      "id": "clm-joel-01-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "The word of the LORD came to Joel son of Pethuel; old men and all inhabitants are asked whether this has been in their days or their fathers', and commanded to tell children, grandchildren, and another generation: \"The word of the LORD that came to Joel the son of Pethuel.\" \"Tell ye your children of it, and let your children tell their children, and their children another generation.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-joel-01-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] What the palmerworm left the locust ate, what the locust left the cankerworm ate, and what the cankerworm left the caterpiller ate: \"That which the palmerworm hath left hath the locust eaten; and that which the locust hath left hath the cankerworm eaten; and that which the cankerworm hath left hath the caterpiller eaten.\" Whether the four terms name species, growth stages, successive swarms, or a figure of completeness is debated; Ellicott reads different swarms named for voracity, multitude, licking up, and destructive effect. Species and stages are not asserted here.",
+      "evidence": "Stored KJV text, read in full; Ellicott on 1:4 paraphrased.",
+      "id": "clm-joel-01-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Drunkards awake and howl for new wine cut off; a nation strong and without number, with lion's teeth, has come up on the land, laid the vine waste and barked the fig tree white: \"For a nation is come up upon my land, strong, and without number, whose teeth are the teeth of a lion, and he hath the cheek teeth of a great lion.\" \"He hath laid my vine waste, and barked my fig tree: he hath made it clean bare, and cast it away; the branches thereof are made white.\" Whether the nation is locusts described as an army, a human invader figured as locusts, or locusts read as sign of invasion to come is debated; ancient allegorical reading, Calvin's literal chapter 1 with allegorical chapter 2, and the modern literal-plague reading in Wikipedia's Book of Joel article are all recorded, none adopted.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia History of interpretation and Ellicott introduction.",
+      "id": "clm-joel-01-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "The land laments like a virgin in sackcloth; meat and drink offering are cut off from the house of the LORD and the priests mourn; field wasted, corn wasted, new wine dried up, oil languishes: \"The meat offering and the drink offering is cut off from the house of the LORD; the priests, the LORD's ministers, mourn.\" \"The field is wasted, the land mourneth; for the corn is wasted: the new wine is dried up, the oil languisheth.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-joel-01-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "Husbandmen and vinedressers howl for wheat and barley, harvest perished; vine, fig, pomegranate, palm, and apple trees withered, joy withered from the sons of men: \"The vine is dried up, and the fig tree languisheth; the pomegranate tree, the palm tree also, and the apple tree, even all the trees of the field, are withered: because joy is withered away from the sons of men.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-joel-01-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "Priests gird themselves, lament, and lie all night in sackcloth because offering is withheld; a fast and solemn assembly are sanctified, elders and inhabitants gathered into the house of the LORD to cry to him: \"Sanctify ye a fast, call a solemn assembly, gather the elders and all the inhabitants of the land into the house of the LORD your God, and cry unto the LORD.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-joel-01-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Alas for the day, for the day of the LORD is at hand and comes as destruction from the Almighty; meat, joy, and gladness are cut off before their eyes from God's house: \"Alas for the day! for the day of the LORD is at hand, and as a destruction from the Almighty shall it come.\" What the day denotes here — the plague itself, an invasion it foreshadows, or final judgment — is read differently and not settled by the verse.",
+      "evidence": "Stored KJV text, read in full; range of readings paraphrased from Ellicott introduction.",
+      "id": "clm-joel-01-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "Seed rotten under clods, garners desolate, barns broken, corn withered; beasts groan, cattle perplexed for pasture, sheep desolate: \"How do the beasts groan! the herds of cattle are perplexed, because they have no pasture; yea, the flocks of sheep are made desolate.\" Drought accompanies the eating in the text's own catalogue.",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-joel-01-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "The prophet cries to the LORD: fire has devoured pastures and burned trees; beasts cry to God, rivers dried up, fire has devoured the pastures: \"O LORD, to thee will I cry: for the fire hath devoured the pastures of the wilderness, and the flame hath burned all the trees of the field.\" \"The beasts of the field cry also unto thee: for the rivers of waters are dried up, and the fire hath devoured the pastures of the wilderness.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-joel-01-010"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 14,
+      "id": "conn-joel-01-001",
+      "note": "Targets Exodus 10:14 (\"And the locusts went up over all the land of Egypt, and rested in all the coasts of Egypt: very grievous were they; before them there were no such locusts as they, neither after them shall be such.\"). Unprecedented locusts, beside Joel's question whether this has been in your days (1:2). Limits: Exodus plague is against Egypt; no quotation claimed.",
+      "startChapter": 10,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 15,
+      "id": "conn-joel-01-002",
+      "note": "Targets Exodus 10:15 (\"For they covered the face of the whole earth, so that the land was darkened; and they did eat every herb of the land, and all the fruit of the trees which the hail had left: and there remained not any green thing in the trees, or in the herbs of the field, through all the land of Egypt.\"). Land darkened and stripped, beside Joel's wasted field and withered trees (1:10–12). Limits: parallel devastation, direction of allusion not settled.",
+      "startChapter": 10,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 13,
+      "endVerse": 6,
+      "id": "conn-joel-01-003",
+      "note": "Targets Isaiah 13:6 (\"Howl ye; for the day of the LORD is at hand; it shall come as a destruction from the Almighty.\"). The same day-of-the-LORD formula as Joel 1:15. Limits: shared prophetic formula; which text is earlier depends on Joel's debated date.",
+      "startChapter": 13,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Joel",
+      "bookId": "joel",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 25,
+      "id": "conn-joel-01-004",
+      "note": "Targets Joel 2:25 (\"And I will restore to you the years that the locust hath eaten, the cankerworm, and the caterpiller, and the palmerworm, my great army which I sent among you.\"). The four eaters of 1:4 named again, in different order, as God's great army. Limits: same book; the army naming is the text's, its referent debated.",
+      "startChapter": 2,
+      "startVerse": 25,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Date debated (Joel 1:1–1:20)",
+    "note": "The book names only Joel son of Pethuel and no king; authorship and dating are debated, with proposals from the ninth century to the post-exilic period. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "joel",
+  "fullRange": {
+    "book": "Joel",
+    "bookId": "joel",
+    "endChapter": 1,
+    "endVerse": 20,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-joel-the-locusts-and-the-lament",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Joel",
+    "bookId": "joel",
+    "endChapter": 1,
+    "endVerse": 20,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-22",
+    "notes": "Joel category 01 (narrativeOrder 266) built from the approved research after source registration. 10 claims ({'debated': 4, 'established': 6}), 4 connection objects from 4 connection rows (exact-target), coverage Joel 1:1–1:20. Sources list 4 appendix-cited verified registry entries at exact scope; other-book King James wording carries descriptive attribution only. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-joel",
+    "source-ellicott-commentary-joel",
+    "source-mechon-mamre-joel-masoretic-text",
+    "source-wikipedia-book-of-joel"
+  ],
+  "status": "published",
+  "title": "The Locusts and the Lament",
+  "topics": []
+}

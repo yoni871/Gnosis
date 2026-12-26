@@ -1,0 +1,219 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Cast thy bread upon the waters: for thou shalt find it after many days.\" \"Give a portion to seven, and also to eight; for thou knowest not what evil shall be upon the earth.\" Whether the counsel pictures hospitality and almsgiving, seed sown on flooded soil, or goods ventured in trade is debated, and no guaranteed return is stated.",
+      "evidence": "Stored KJV text, Ecclesiastes 11:1–2, read in full. Barnes gives hospitality/alms and seed readings in paraphrase; the trade reading is excerpt-reported only. Wording certain, picture debated [D].",
+      "id": "clm-ecclesiastes-06-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Clouds empty themselves and a fallen tree lies where it falls; \"He that observeth the wind shall not sow; and he that regardeth the clouds shall not reap.\"",
+      "evidence": "Stored KJV text, Ecclesiastes 11:3–4, read in full. Waiting on conditions is stated to prevent sowing and reaping; no allegory of departed souls is claimed.",
+      "id": "clm-ecclesiastes-06-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "The way of the spirit, bones growing in the womb, and the works of God are alike not known; therefore \"In the morning sow thy seed, and in the evening withhold not thine hand: for thou knowest not whether shall prosper, either this or that, or whether they both shall be alike good.\"",
+      "evidence": "Stored KJV text, Ecclesiastes 11:5–6, read in full. Ignorance is the stated ground for persistent sowing, not delay. Hebrew-word points about spirit/wind are source-reported only and carry no claim alone. Barnes is corroborating only here; the claim rests on the stored text.",
+      "id": "clm-ecclesiastes-06-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Truly the light is sweet, and a pleasant thing it is for the eyes to behold the sun:\" yet even many years of rejoicing must remember many days of darkness: \"All that cometh is vanity.\"",
+      "evidence": "Stored KJV text, Ecclesiastes 11:7–8, read in full. Rejoicing and dark-days remembrance are held together under the vanity verdict.",
+      "id": "clm-ecclesiastes-06-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Rejoice, O young man, in thy youth; and let thy heart cheer thee in the days of thy youth, and walk in the ways of thine heart, and in the sight of thine eyes: but know thou, that for all these things God will bring thee into judgment.\" Whether the rejoicing is sincere-but-bounded or ironic, and the timing and scope of the judgment, are debated.",
+      "evidence": "Stored KJV text, Ecclesiastes 11:9, read in full. Barnes reads heart/eyes innocently with judgment beyond the grave, in paraphrase. The pairing is certain; tone and timing are debated [D]. Neither clause may be quoted without the other.",
+      "id": "clm-ecclesiastes-06-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Therefore remove sorrow from thy heart, and put away evil from thy flesh: for childhood and youth are vanity.\"",
+      "evidence": "Stored KJV text, Ecclesiastes 11:10, read in full. The therefore ties removal to the preceding rejoicing-under-judgment, and youth itself is called vanity.",
+      "id": "clm-ecclesiastes-06-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Remember now thy Creator in the days of thy youth, while the evil days come not, nor the years draw nigh, when thou shalt say, I have no pleasure in them;\" Creator remembrance is urged in youth, before the evil days.",
+      "evidence": "Stored KJV text, Ecclesiastes 12:1, read in full. Barnes paraphrases gratitude to God as Creator beside fear of God as Judge in 11:9. Timing and Creator language are the verse's own; Barnes is corroborating only here.",
+      "id": "clm-ecclesiastes-06-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The old-age poem — darkened sun, light, moon, and stars and returning clouds; trembling keepers, bowing strong men, ceasing grinders, darkened windows; shut doors, low grinding, rising at the bird's voice, daughters of musick brought low; fear of heights, almond tree flourishing, grasshopper a burden, desire failing, long home and mourners; silver cord loosed, golden bowl, pitcher, and wheel broken — is read allegorically with body/house mappings, descriptively, and as atmosphere-evoking imagery, with no single mapping settled.",
+      "evidence": "Stored KJV text, Ecclesiastes 12:2–6, read in full. Allegorical mappings and atmosphere reading are paraphrased from the USCCB notes and Barnes; SOTS leaves allegory against death-images open. Imagery certain, decoding debated [D].",
+      "id": "clm-ecclesiastes-06-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Then shall the dust return to the earth as it was: and the spirit shall return unto God who gave it.\" Whether spirit is life-breath returning to its giver or a personal spirit continuing after death is debated; the verse states return, not a full account of destiny.",
+      "evidence": "Stored KJV text, Ecclesiastes 12:7, read in full. Barnes infers continued life, the USCCB notes paraphrase life-breath/gift returning, both in paraphrase. Return certain, destiny debated [D].",
+      "id": "clm-ecclesiastes-06-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "The motto returns: \"Vanity of vanities, saith the preacher; all is vanity.\" — beside 1:2, \"Vanity of vanities, saith the Preacher, vanity of vanities; all is vanity.\"",
+      "evidence": "Stored KJV text, Ecclesiastes 12:8 and 1:2, read in full. Shortened return closes the discourse before the epilogue; frame authorship is debated, not settled by repetition.",
+      "id": "clm-ecclesiastes-06-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "The epilogue speaks of the preacher in the third person: because he was wise he taught the people knowledge, gave good heed, sought out and set in order many proverbs, and sought acceptable words; what was written was upright, even words of truth.",
+      "evidence": "Stored KJV text, Ecclesiastes 12:9–10, read in full. Third-person commendation and proverb-setting are text facts; whose voice commends is debated. Licensed renderings of these verses are paraphrase-only and none is quoted.",
+      "id": "clm-ecclesiastes-06-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Epilogue authorship, voice, and function are debated: the same author framing his own character, an editor or disciple framing and commending the preacher, or a later addition reconciling the book — none settled, and the approved EC06 boundary does not decide it.",
+      "evidence": "Stored KJV text, Ecclesiastes 12:9–14, read in full. SOTS, USCCB notes, and Barnes give the competing readings in paraphrase. Voice shift certain, authorship/function debated [D].",
+      "id": "clm-ecclesiastes-06-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"The words of the wise are as goads, and as nails fastened by the masters of assemblies, which are given from one shepherd.\" \"And further, by these, my son, be admonished: of making many books there is no end; and much study is a weariness of the flesh.\" Who the one shepherd is, and the exact scope of the many-books warning, are debated.",
+      "evidence": "Stored KJV text, Ecclesiastes 12:11–12, read in full. Barnes identifies the shepherd as God; the USCCB notes leave author-gatherer and God open, both in paraphrase. Goads/nails imagery certain, shepherd and scope debated [D].",
+      "id": "clm-ecclesiastes-06-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Let us hear the conclusion of the whole matter: Fear God, and keep his commandments: for this is the whole duty of man.\" \"For God shall bring every work into judgment, with every secret thing, whether it be good, or whether it be evil.\" How this fear-God conclusion relates to the motto — summary of the whole, traditional reaffirmation, or corrective addition — is debated, as is the sense of \"the whole duty of man\" (Barnes reads it as the whole man, revering and obeying God constituting man's whole being, in paraphrase).",
+      "evidence": "Stored KJV text, Ecclesiastes 12:13–14 and 12:8, read in full. SOTS, USCCB notes, and Barnes give uneasy-fit, reaffirmation/summary, and whole-man/other-world-judgment readings in paraphrase. Wording certain, relation and whole-duty sense debated [D].",
+      "id": "clm-ecclesiastes-06-014"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 2,
+      "id": "conn-ecclesiastes-06-001",
+      "note": "Targets Ecclesiastes 1:2 (\"Vanity of vanities, saith the Preacher, vanity of vanities; all is vanity.\"). The motto stated at the book's opening and returned in shortened form at Ecclesiastes 12:8, framing the discourse between them. Limits: repetition proves framing as the text stands; it does not settle whether one author designed the frame or an editor supplied it.",
+      "startChapter": 1,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 21,
+      "id": "conn-ecclesiastes-06-002",
+      "note": "Targets Ecclesiastes 3:20–21 (\"All go unto one place; all are of the dust, and all turn to dust again.\"; \"Who knoweth the spirit of man that goeth upward, and the spirit of the beast that goeth downward to the earth?\"). Dust return and the spirit's direction left as a question, beside the dust and spirit return stated at Ecclesiastes 12:7. Limits: the earlier passage asks who knoweth; the later states return to God who gave it, and neither spells out a full destiny after death.",
+      "startChapter": 3,
+      "startVerse": 20,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 19,
+      "id": "conn-ecclesiastes-06-003",
+      "note": "Targets Genesis 3:19 (\"In the sweat of thy face shalt thou eat bread, till thou return unto the ground; for out of it wast thou taken: for dust thou art, and unto dust shalt thou return.\"). Dust origin and dust return, beside the dust returning to the earth as it was at Ecclesiastes 12:7. Limits: Genesis frames the return within its own judgment speech; Ecclesiastes adds the spirit's return to God who gave it, which Genesis does not state in those terms.",
+      "startChapter": 3,
+      "startVerse": 19,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 11,
+      "endVerse": 25,
+      "id": "conn-ecclesiastes-06-004",
+      "note": "Targets Proverbs 11:24–25 (\"There is that scattereth, and yet increaseth; and there is that withholdeth more than is meet, but it tendeth to poverty.\"; \"The liberal soul shall be made fat: and he that watereth shall be watered also himself.\"). Scattering that increases and watering that is watered, beside bread cast on waters and a portion given to seven and also to eight at Ecclesiastes 11:1–2. Limits: Proverbs states the pattern as observation; Ecclesiastes grounds release in unknown evil and delayed finding, and whether its picture is giving, seed, or trade is debated.",
+      "startChapter": 11,
+      "startVerse": 24,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 90,
+      "endVerse": 12,
+      "id": "conn-ecclesiastes-06-005",
+      "note": "Targets Psalms 90:12 (\"So teach us to number our days, that we may apply our hearts unto wisdom.\"). Finite days turned toward wisdom, beside rejoicing in youth while remembering days of darkness and remembering the Creator before evil days at Ecclesiastes 11:7–9 and 12:1. Limits: the psalm prays to be taught; Ecclesiastes commands the young man directly and pairs rejoicing with judgment, and the kinship is thematic, not quotation.",
+      "startChapter": 90,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 7,
+      "id": "conn-ecclesiastes-06-006",
+      "note": "Targets Proverbs 1:7 (\"The fear of the LORD is the beginning of knowledge: but fools despise wisdom and instruction.\"). Fear as wisdom's beginning, beside fear God and keep his commandments as the whole duty of man at Ecclesiastes 12:13. Limits: beginning of knowledge against conclusion of the whole matter, in different stored wordings; the scopes must not be merged without argument.",
+      "startChapter": 1,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Corinthians",
+      "bookId": "2-corinthians",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 10,
+      "id": "conn-ecclesiastes-06-007",
+      "note": "Targets 2 Corinthians 5:10 (\"For we must all appear before the judgment seat of Christ; that every one may receive the things done in his body, according to that he hath done, whether it be good or bad.\"). Judgment according to good or bad done, beside God bringing youth's things and every secret work into judgment, good or evil, at Ecclesiastes 11:9 and 12:14. Limits: the later passage names Christ and the judgment seat; Ecclesiastes names God as judge without timing, place, or mechanism, and the later specifics must not be imported into the earlier verses.",
+      "startChapter": 5,
+      "startVerse": 10,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated wisdom discourse (Ecclesiastes 11:1–12:14)",
+    "note": "No verse in this range names a person, king, place, or date; authorship and dating are debated [D]. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "ecclesiastes",
+  "fullRange": {
+    "book": "Ecclesiastes",
+    "bookId": "ecclesiastes",
+    "endChapter": 12,
+    "endVerse": 14,
+    "startChapter": 11,
+    "startVerse": 1
+  },
+  "id": "category-ecclesiastes-youth-age-and-the-epilogue",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Ecclesiastes",
+    "bookId": "ecclesiastes",
+    "endChapter": 12,
+    "endVerse": 14,
+    "startChapter": 11,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-18",
+    "notes": "Category EC06 (narrativeOrder 203) built from dossier 06_youth-age-and-the-epilogue.md post-Step-5/registry gate. 14 claims ({'debated': 7, 'established': 7}), 7 connection objects from 7 §11 rows (exact-target), coverage Ecclesiastes 11:1–12:14. Sources[] 4 appendix-cited verified registry entries at exact scope (split keys cited per site); B2 other-book KJV key stripped, descriptive attribution only (no registry entry). Licensed sources paraphrase-only. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-ecclesiastes",
+    "source-mechon-mamre-ecclesiastes-masoretic-text",
+    "source-sots-ecclesiastes",
+    "source-usccb-ecclesiastes-12"
+  ],
+  "status": "published",
+  "title": "Youth, Age, and the Epilogue",
+  "topics": []
+}

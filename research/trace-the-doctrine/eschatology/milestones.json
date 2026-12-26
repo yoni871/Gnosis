@@ -1,0 +1,507 @@
+[
+  {
+    "authorIds": [
+      "montanus",
+      "priscilla-montanist",
+      "maximilla",
+      "tertullian"
+    ],
+    "citation": "Eusebius, Ecclesiastical History V.16-19 (oracles/opponents as transmitted), trans. A. C. McGiffert, in Nicene and Post-Nicene Fathers, Second Series, vol. 1 (1890; public domain); Tertullian, Montanist-period works. No English quoted in this batch; paraphrase retained because the oracles survive mainly through opponents.",
+    "date": {
+      "certainty": "range",
+      "earliest": 165,
+      "latest": 220,
+      "note": "Conventional span; beginnings dated variously c.156 (Epiphanius) / c.172 (Eusebius), no founding decree survives; sortYear 165 is a conventional midpoint for ordering, not a claimed founding year; Tertullian c.207-213 is later reception."
+    },
+    "displayRole": "primary",
+    "id": "montanism-new-prophecy-eschatology-c165-220",
+    "notes": "SHARED-NODE CANDIDATE: Pneumatology montanism-new-prophecy-c165-220 - one node, multiple displays default, coordinator dedupe required, not duplicated silently. Hostile-witness caution: oracles survive mainly through opponents; Pepuza report is opponents' transmission, flagged. Asserted passageIds [] - no displayed text cites a frozen passage; thematic links candidate-only. Authors in registry (verify). Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Hostile-transmitted dissent; stated in milestone summary; Shared-node candidate: Pneumatology Montanism node Candidate passage links (not asserted): rev-21-9-27, matt-24-36-44.",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Eusebius, Ecclesiastical History V.16-19, trans. A. C. McGiffert, NPNF Second Series, vol. 1 (1890; public domain), transmitting oracles in excerpt; Tertullian, Montanist-period works.",
+      "displayMode": "paraphrase",
+      "edition": "Eusebius, Ecclesiastical History V.16-19, trans. A. C. McGiffert, NPNF Second Series, vol. 1 (1890; public domain), transmitting oracles in excerpt; Tertullian, Montanist-period works.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; fragments through opponents, so paraphrase is retained even though a PD Eusebius translation (McGiffert, 1890) is now pinned. Any future quote must name book/chapter and flag hostile transmission.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): Eusebius transmits short Montanist oracles presenting the Spirit speaking through the prophets, and reports opponents testing and rejecting the movement, its discipline and its imminent expectation, including a New Jerusalem expected in Phrygia. Tertullian later receives the New Prophecy as continuing discipline. The Montanist side survives mainly through hostile transmission and is stated fairly in the milestone summary.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Montanus, Priscilla and Maximilla announced a New Prophecy in Phrygia: the Paraclete speaking now, stricter fasting and discipline, and an imminent end, with the New Jerusalem expected to descend at Pepuza in opponents' reports. Churches in Asia Minor and beyond tested and rejected the oracles and the timetable. It decided no conciliar definition of the last things; it drew a practical boundary against date-bound expectation and ecstatic authority displacing received order. Dissent in its own terms: the prophets presented their speech as the Paraclete's present voice and their rigor as holiness, and the movement endured for centuries, later received by Tertullian as continuing discipline. Boundary: last-things element here (imminence, New Jerusalem); prophecy/Paraclete element is Pneumatology's node - shared-node candidate.",
+    "timelineSet": "councils",
+    "title": "Montanism / New Prophecy (c. 165-220) - Imminent End and the New Jerusalem",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-montanism-new-prophecy-eschatology-c165-220-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "augustine"
+    ],
+    "citation": "Augustine, City of God XX-XXII, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2 (1887; public domain), esp. XX.7-9. No English quoted in this batch; paraphrase retained.",
+    "date": {
+      "certainty": "range",
+      "earliest": 413,
+      "latest": 426,
+      "note": "City of God written 413-426; settlement is Western reception across the 5th century, not a single council or decree."
+    },
+    "displayRole": "primary",
+    "id": "augustinian-anti-chiliasm-settlement-5th-century",
+    "notes": "Formulation node, not a council (scope 6.2 item 3). Asserted link is explicit distinctive treatment of Rev 20 in City of God XX; scope never upgraded. Author augustine in registry (verify). Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Formulation node, not a council Candidate passage links (not asserted): matt-25-46, eschatology-rev-20-11-15.",
+    "passageIds": [
+      "rev-20-4-6"
+    ],
+    "primaryText": {
+      "citation": "Augustine, City of God XX-XXII, trans. Marcus Dods, NPNF First Series, vol. 2 (1887; public domain), esp. XX.7-9.",
+      "displayMode": "paraphrase",
+      "edition": "Augustine, City of God XX-XXII, trans. Marcus Dods, NPNF First Series, vol. 2 (1887; public domain), esp. XX.7-9.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed. A checked PD translation (Dods, 1887) is pinned by book/chapter; paraphrase retained in this batch, quote upgrade possible from that edition only.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): in City of God XX Augustine reads the thousand years as the present age of the church, the first resurrection as regeneration, and the final resurrection and judgment as still future; in XXI he defends eternal punishment against remedial-only readings. No wording is quoted in this batch.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Augustine read the thousand years of Revelation 20 as the present age of the church between Christ's first coming and the final judgment, rejecting an earthly millennial kingdom of feasting after the resurrection (chiliasm in his opponents' and later naming). With the two-cities framework this became the Western mainstream settlement: one general resurrection and judgment, eternal punishment defended at length in Book XXI. It did not bind the East by decree and did not end literal millennial reading, which persisted and revived repeatedly. Dissent fairly: earlier fathers such as Justin and Irenaeus, and later chiliasts in their own terms, read Revelation 20 as a future earthly reign of the risen saints - recorded, not adjudicated. Boundary: formulation node, not a council; millennium schemes are D, dated, never layer A in the Revelation record.",
+    "timelineSet": "councils",
+    "title": "Augustinian Anti-Chiliasm Settlement (5th c.) - The Millennium as the Present Age",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-augustinian-anti-chiliasm-settlement-5th-century-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "origen"
+    ],
+    "citation": "Anathemas against Origenist propositions (543, imperial edict tradition; 553, Constantinople II acta tradition). Attribution/scope flags mandatory; no English quoted, no edition pinned in this batch.",
+    "date": {
+      "certainty": "range",
+      "earliest": 543,
+      "latest": 553,
+      "note": "Imperial anathemas 543; Constantinople II 553. Attribution and conciliar status of the anti-Origenist anathemas are disputed - flagged, never smoothed."
+    },
+    "displayRole": "primary",
+    "id": "origenist-apokatastasis-condemnations-543-553",
+    "notes": "Attribution/scope flags mandatory (scope 6.2 item 2): do not assert the 553 anathemas as a straightforward conciliar decree without the dispute note. Asserted passageIds [] - anathema texts not pinned to a checked edition in this batch; thematic duration links candidate-only. Author origen in registry (verify); Justinian stub needed if added. Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Attribution/scope disputed - see milestone notes; One-sided text tradition: condemning side speaks; dissent in milestone summary Candidate passage links (not asserted): matt-25-46, rev-20-10-14-15, eschatology-dan-12-1-3.",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Anathemas against Origenist propositions, 543/553 tradition. No edition pinned in this batch.",
+      "displayMode": "paraphrase",
+      "edition": "Anathemas against Origenist propositions, 543/553 tradition. No edition pinned in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; attribution/scope disputed. Upgrade only from a checked edition stating the anathemas' provenance, never unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): the 543/553 anathema tradition condemns propositions of pre-existent souls, spiritualised resurrection and universal restoration with temporary, remedial punishment, in the form in which the condemning texts state them. Attribution of the anathemas and their relation to Origen's own teaching are disputed and flagged in the milestone record.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) In the 6th-century Origenist controversy, propositions associated with Origen and later Origenists - pre-existence of souls, a spiritualised resurrection body, and apokatastasis, the restoration of all rational creatures with punishment understood as remedial and temporary - were anathematized in the 543 imperial anathemas and in material attached to Constantinople II (553). What exactly the council itself decreed, and how far the condemned propositions represent Origen's own teaching, remain disputed and are recorded as disputed. In later Eastern reception the condemnations were treated as settling teaching against universal restoration as then formulated; they did not produce a Western conciliar definition of hell's duration. Dissent in its own terms: Origen and Gregory of Nyssa had argued from divine goodness and the medicinal purpose of punishment toward restoration - stated, not endorsed or refuted here. Boundary: apokatastasis as a system is D, dated; duration language in L8 records stays neutral layer A.",
+    "timelineSet": "councils",
+    "title": "Origenist Controversy / Apokatastasis Condemnations (543-553)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-origenist-apokatastasis-condemnations-543-553-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "joachim-of-fiore",
+      "gerardo-of-borgo-san-donnino"
+    ],
+    "citation": "Joachim of Fiore, Expositio in Apocalypsim and Liber de Concordia (c.1180-1200); Gerardo of Borgo San Donnino, Introductorius in Evangelium Aeternum (1254, condemned). No English quoted; no PD edition pinned in this batch.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1200,
+      "latest": 1260,
+      "note": "Joachim of Fiore d.1202; Gerardo of Borgo San Donnino's Eternal Gospel 1254; expectation centred on 1260; condemnations 1255-1260s."
+    },
+    "displayRole": "primary",
+    "id": "joachimite-spiritual-franciscan-controversy-1200-1260",
+    "notes": "Author stubs joachim-of-fiore, gerardo-of-borgo-san-donnino to be created/verified in registry, never duplicated. Asserted passageIds [] - no checked text pinned; Daniel/Revelation links candidate-only. Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Failed 1260 expectation recorded factually Candidate passage links (not asserted): rev-20-4-6, eschatology-dan-12-1-3, rev-13-1-18.",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Joachim, Expositio in Apocalypsim / Liber de Concordia; Gerardo, Introductorius in Evangelium Aeternum (1254). No PD excerpt pinned.",
+      "displayMode": "paraphrase",
+      "edition": "Joachim, Expositio in Apocalypsim / Liber de Concordia; Gerardo, Introductorius in Evangelium Aeternum (1254). No PD excerpt pinned.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed. Upgrade only from a checked PD translation pinned by work/locus at verification.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): Joachim periodises history into ages of Father, Son and coming Holy Spirit from concordances of Daniel and Revelation; Gerardo and Spiritual Franciscan Joachimites applied the scheme to Francis, his order and an expected transition around 1260, which did not occur as preached and was condemned.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Joachim of Fiore periodised history into three ages - of the Father, of the Son, and a coming age of the Holy Spirit - reading Daniel and Revelation as a concordance of past and future. After his death, Spiritual Franciscans and Joachimites, notably Gerardo in 1254, identified Francis and his order with the coming age and expected a transition around 1260. The year passed without the expected consummation; the Eternal Gospel was condemned and the movement disciplined, though Joachim's own works were not simply condemned wholesale (Lateran IV had condemned his Trinitarian teaching in 1215, a separate element). Failed expectation is recorded factually: the 1260 transition as preached did not occur. Dissent in its own terms: the Spirituals held they defended Francis's poverty and the gospel against a carnal church. Boundary: historicist periodisation is D formulation, never layer A in Daniel/Revelation records.",
+    "timelineSet": "councils",
+    "title": "Joachimite / Spiritual Franciscan Controversy (1200-1260) - Three Ages and the Year 1260",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-joachimite-spiritual-franciscan-controversy-1200-1260-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "innocent-iii"
+    ],
+    "citation": "Lateran IV, constitution 1, trans. H. J. Schroeder, Disciplinary Decrees of the General Councils (St. Louis: B. Herder, 1937), via Fordham Internet Medieval Sourcebook - displayed excerpt is the resurrection/judgment element only.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1215,
+      "latest": null,
+      "note": "Fourth Lateran Council, 1215, constitution 1 (confession of faith)."
+    },
+    "displayRole": "primary",
+    "id": "lateran-iv-1215-eschatology",
+    "notes": "SHARED-NODE CANDIDATE: Trinity fourth-lateran-council-1215 (same constitution 1, Trinity element) and Ecclesiology/Salvation canon-21 nodes - dedupe/labelling required. Schroeder 1937 PD basis: Fordham records TAN Books’ confirmation of US non-renewal; excerpt verified verbatim against Fordham transcription 2026-12-26. Scope-basis links only: constitution cites no frozen passage; scope never upgraded to citation. Author innocent-iii in registry (verify). Primary-text flags: Excerpt only: resurrection/judgment element of constitution 1; Trinity and church elements are shared-node candidates; Version-exact to Schroeder 1937 as transmitted by Fordham; spelling/punctuation as there Candidate passage links (not asserted): matt-25-46, john-5-24-29.",
+    "passageIds": [
+      "eschatology-matt-25-31-46",
+      "eschatology-rev-20-11-15"
+    ],
+    "primaryText": {
+      "citation": "Lateran IV, constitution 1 (excerpt), trans. H. J. Schroeder, Disciplinary Decrees of the General Councils (St. Louis: B. Herder, 1937), via Fordham Internet Medieval Sourcebook",
+      "displayMode": "quote",
+      "edition": "Lateran IV, constitution 1 (excerpt), trans. H. J. Schroeder, Disciplinary Decrees of the General Councils (St. Louis: B. Herder, 1937), via Fordham Internet Medieval Sourcebook",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "Schroeder 1937 translation: Fordham Internet Medieval Sourcebook records that TAN Books, which bought B. Herder’s list, confirmed US copyright was not renewed after the statutory 28 years and the text is public domain in the US. Excerpt verified verbatim against the Fordham transcription 2026-12-26.",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "He will come at the end of the world to judge the living and the dead and will render to the reprobate and to the elect according to their works. Who all shall rise with their own bodies which they now have that they may receive according to their merits, whether good or bad, the latter eternal punishment with the devil, the former eternal glory with Christ."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Lateran IV's confession of faith decreed that Christ will come at the end of the world to judge the living and the dead, rendering to elect and reprobate according to their works, and that all will rise with their own bodies to receive eternal punishment or eternal glory. This fixed bodily resurrection, universal judgment and twofold eternal outcome as defined Western teaching; it did not define purgatory, limbo, or a millennial scheme, and its according-to-works language sits inside its own sacramental and penitential system (canon 21 is the Salvation/Ecclesiology element). Dissent fairly: Cathar and other dualist teachings rejected by the council denied bodily resurrection and material creation's goodness, in their own terms a liberation of spirit from matter. Boundary: last-things element here; Trinity element is Trinity's Lateran node - shared-node candidate.",
+    "timelineSet": "councils",
+    "title": "Lateran IV (1215) - Resurrection, Judgment, Eternal Reward and Punishment",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-lateran-iv-1215-eschatology-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "eugene-iv"
+    ],
+    "citation": "Laetentur Caeli (6 July 1439), Denzinger-Schonmetzer 1304-1306 element. Tanner translation copyrighted - never quoted; paraphrase display per scope 6.2 item 6 precedent.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1439,
+      "latest": null,
+      "note": "Decree of union Laetentur Caeli, 6 July 1439, purgatory element; Greek and Latin negotiations on the state of the dead preceded it."
+    },
+    "displayRole": "primary",
+    "id": "florence-1439-purgatory",
+    "notes": "SHARED-NODE CANDIDATE: Trinity council-of-florence-1439 / Pneumatology council-of-florence-1439-pneumatology - same decree, different elements; dedupe/labelling required. Paraphrase only (Tanner copyright); never substitute unattributed online English. Asserted passageIds [] - decree as paraphrased cites no frozen passage; fire/intermediate links candidate-only. Author stub eugene-iv to verify. Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Shared-node candidate: Trinity/Pneumatology Florence nodes, different elements Candidate passage links (not asserted): 1-cor-3-12-15, luke-16-19-31, 2-cor-5-1-10.",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Laetentur Caeli (6 July 1439), DS 1304-1306 element. No English displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Laetentur Caeli (6 July 1439), DS 1304-1306 element. No English displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; Tanner translation copyrighted, never quoted (scope precedent). Never substitute unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): the 1439 decree defines that penitent souls dying in God's love before full satisfaction are purified after death by purgatorial punishments and helped by the suffrages of the living, that souls free of sin enter heaven, and that those dying in mortal sin descend to hell. Greek resistance to Latin fire language is stated in the milestone summary.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) At Florence, in union negotiations with the Greek church, the decree defined in Latin terms that souls of the truly penitent who die in God's love before satisfying for sins are purified after death by purgatorial punishments, and are helped by the suffrages of the living, while souls free of sin enter heaven and those dying in mortal sin descend to hell. Greek representatives had resisted Latin purgatorial fire language while affirming an intermediate state and benefit from prayers for the dead; the union itself was rejected in the East. It did not define the fire's nature, duration, or place. Dissent in its own terms: Orthodox teaching affirms prayers for the dead and an intermediate state without the Latin purgatory formulation; later Reformers rejected purgatory altogether. Boundary: purgatory is D formulation, dated, never layer A in L3 records; procession element is Trinity/Pneumatology's Florence node - shared-node candidate.",
+    "timelineSet": "councils",
+    "title": "Florence (1439) - Purgatory Decree Element",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-florence-1439-purgatory-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "philip-melanchthon"
+    ],
+    "citation": "Augsburg Confession, Article XVII, trans. F. Bente and W. H. T. Dau, Triglot Concordia (St. Louis: Concordia Publishing House, 1921) - Latin-based 1530 text.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1530,
+      "latest": null,
+      "note": "Presented at the Diet of Augsburg, 1530; displayed text is the 1530 Latin-based Triglot translation, never the 1540 Variata."
+    },
+    "displayRole": "primary",
+    "id": "augsburg-confession-1530-article-xvii",
+    "notes": "SHARED-NODE CANDIDATE: Ecclesiology augsburg-confession-1530-articles-vii-viii-xiii-xiv, Salvation article IV, Pneumatology article V, Trinity article I - same confession, different articles; dedupe/labelling required. Historical wording Jewish opinions is the article's own polemical label, retained in quote and flagged, not editorial description. Scope-basis links only; article prints no proof citations in Triglot text. Authors in registry (verify). Primary-text flags: Historical polemical label in final sentence is the article's own wording, retained and flagged, not editorial description; Shared-node candidate: Ecclesiology/Salvation/Pneumatology/Trinity Augsburg nodes, different articles Candidate passage links (not asserted): rev-20-4-6, 1-thess-4-15-17.",
+    "passageIds": [
+      "eschatology-matt-25-31-46",
+      "matt-25-46"
+    ],
+    "primaryText": {
+      "citation": "Augsburg Confession, Article XVII, trans. F. Bente and W. H. T. Dau, Triglot Concordia (St. Louis: Concordia Publishing House, 1921)",
+      "displayMode": "quote",
+      "edition": "Augsburg Confession, Article XVII, trans. F. Bente and W. H. T. Dau, Triglot Concordia (St. Louis: Concordia Publishing House, 1921)",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1921 Triglot translation, public domain; Latin-based 1530 text, never the 1540 Variata.",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Also they teach that at the Consummation of the World Christ will appear for judgment, and will raise up all the dead; He will give to the godly and elect eternal life and everlasting joys, but ungodly men and the devils He will condemn to be tormented without end. They condemn the Anabaptists, who think that there will be an end to the punishments of condemned men and devils. They condemn also others, who are now spreading certain Jewish opinions, that before the resurrection of the dead the godly shall take possession of the kingdom of the world, the ungodly being everywhere suppressed."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Article XVII taught that at the consummation of the world Christ will appear for judgment, raise all the dead, give the godly eternal life and condemn the ungodly and devils to torment without end. It condemned two contemporary positions by name: Anabaptists who held punishments of condemned men and devils would end, and those spreading what it calls Jewish opinions that the godly would possess the kingdom of the world before the resurrection with the ungodly suppressed - an anti-chiliast article. It did not formulate a tribulation timetable, a separate rapture, or an intermediate-state system beyond this. Dissent in its own terms: the condemned Anabaptist and chiliast groups held, variously, restitution of all things or an earthly kingdom of the saints, from their reading of prophecy. Boundary: Lutheran confessional formulation (D); church element is Ecclesiology's Augsburg node - shared-node candidate.",
+    "timelineSet": "councils",
+    "title": "Augsburg Confession Art. XVII (1530) - Christ's Return to Judgment",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-augsburg-confession-1530-article-xvii-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "citation": "Council of Trent, Session XXV, Decree Concerning Purgatory (1563), trans. J. Waterworth, The Canons and Decrees of the Sacred and Oecumenical Council of Trent (London: Dolman, 1848), pp.232-233.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1545,
+      "latest": 1563,
+      "note": "Council of Trent 1545-1563; displayed Decree Concerning Purgatory is Session XXV, 3-4 December 1563; Session VI canon 30 (1547) is the related justification element, not displayed."
+    },
+    "displayRole": "primary",
+    "id": "trent-purgatory-1545-1563",
+    "notes": "Quote is Waterworth 1848 (PD), first paragraph only, version-exact to that edition; verified verbatim against Hanover transcription 2026-12-26. Asserted passageIds [] - decree appeals to sacred writings and tradition generally, citing no frozen passage; fire-test link candidate-only, never upgraded. Corporate author: authorIds []. Primary-text flags: Excerpt: first paragraph of Session XXV decree; Session VI canon 30 summarized in milestone, not displayed; Verified verbatim against Hanover Historical Texts Project transcription of Waterworth 1848, pp.232-233, 2026-12-26 Candidate passage links (not asserted): 1-cor-3-12-15, heb-9-27.",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Council of Trent, Session XXV, Decree Concerning Purgatory (1563), trans. J. Waterworth (London: Dolman, 1848), pp.232-233",
+      "displayMode": "quote",
+      "edition": "Council of Trent, Session XXV, Decree Concerning Purgatory (1563), trans. J. Waterworth (London: Dolman, 1848), pp.232-233",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1848 translation, public domain; first paragraph only, version-exact to Waterworth as transmitted by Hanover Historical Texts Project.",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Whereas the Catholic Church, instructed by the Holy Ghost, has, from the sacred writings and the ancient tradition of the Fathers, taught, in sacred councils, and very recently in this oecumenical Synod, that there is a Purgatory, and that the souls there detained are helped by the suffrages of the faithful, but principally by the acceptable sacrifice of the altar; the holy Synod enjoins on bishops that they diligently endeavour that the sound doctrine concerning Purgatory, transmitted by the holy Fathers and sacred councils, be believed, maintained, taught, and every where proclaimed by the faithful of Christ."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Trent, answering Reformation denial, decreed in Session XXV that there is a purgatory and that souls detained there are helped by the suffrages of the faithful, principally the sacrifice of the altar, enjoining bishops to have the doctrine taught while excluding difficult and subtle questions from popular preaching. Session VI canon 30 had already anathematized denial of a remaining debt of temporal punishment to be discharged in this world or in purgatory. Trent did not define purgatorial fire's nature, place or duration, and its restraint about speculation is part of the record. Dissent in its own terms: Lutheran and Reformed confessions rejected purgatory and masses for the dead as without scriptural warrant and as obscuring Christ's finished work; Orthodox churches affirm prayers for the dead without the Latin formulation. Boundary: purgatory/indulgences element here; justification element is Salvation's Trent node.",
+    "timelineSet": "councils",
+    "title": "Trent (1545-1563) - Purgatory Decree",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-trent-purgatory-1545-1563-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "citation": "Westminster Confession of Faith, Chapter XXXII.1 (displayed) and XXXIII (summarized), CCEL text, https://www.ccel.org/creeds/westminster.htm - CCEL edition only, Schaff variants flagged in prior batches.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1646,
+      "latest": null,
+      "note": "Completed by the Westminster Assembly 1646; displayed text XXXII.1, CCEL edition only; XXXIII summarized in milestone summary, not displayed."
+    },
+    "displayRole": "primary",
+    "id": "westminster-confession-1646-chapters-xxxii-xxxiii",
+    "notes": "SHARED-NODE CANDIDATE: Salvation westminster-confession-1646-chapter-xi, Ecclesiology chapters XXV-XXI element, Pneumatology X-XVIII, Trinity II.3 - same confession, different chapters; dedupe/labelling required. CCEL text exactly, cited as that edition only; proof texts are not confession text, are not displayed, and ground no explicit links - scope-basis only, never upgraded. Corporate author: authorIds []. Primary-text flags: XXXII.1 displayed; XXXII.2-3 and XXXIII summarized in milestone summary, not displayed; Proof texts are not confession text, not displayed, and ground no explicit passage links; Shared-node candidate: Salvation/Ecclesiology/Pneumatology/Trinity Westminster nodes, different chapters Candidate passage links (not asserted): phil-1-21-24, luke-16-19-31, 1-cor-15-35-58.",
+    "passageIds": [
+      "luke-23-42-43",
+      "2-cor-5-1-10",
+      "eschatology-rev-20-11-15"
+    ],
+    "primaryText": {
+      "citation": "Westminster Confession of Faith, Chapter XXXII.1, CCEL text, https://www.ccel.org/creeds/westminster.htm",
+      "displayMode": "quote",
+      "edition": "Westminster Confession of Faith, Chapter XXXII.1, CCEL text, https://www.ccel.org/creeds/westminster.htm",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1646 confession text, public domain; displayed text follows CCEL edition exactly and is cited as that edition only (Schaff variants flagged in prior batches).",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "1. The bodies of men, after death, return to dust, and see corruption; but their souls (which neither die nor sleep), having an immortal subsistence, immediately return to God who gave them. The souls of the righteous, being then made perfect in holiness, are received into the highest heavens, where they behold the face of God in light and glory, waiting for the full redemption of their bodies; and the souls of the wicked are cast into hell, where they remain in torments and utter darkness, reserved to the judgment of the great day. Besides these two places for souls separated from their bodies, the Scripture acknowledgeth none."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Chapter XXXII taught that bodies return to dust while souls, neither dying nor sleeping, immediately return to God: righteous souls made perfect in holiness received into the highest heavens awaiting full redemption of their bodies, wicked souls cast into hell in torment reserved to the judgment of the great day, with no other place for separated souls acknowledged - a direct rejection of purgatory and soul sleep. At the last day the living are changed and all the dead raised with the selfsame bodies. Chapter XXXIII taught an appointed day of judgment by Christ, the righteous entering everlasting life and the wicked everlasting torment, its timing unknown so believers watch. It did not settle millennial order. Dissent in its own terms: Catholic teaching affirms purgatory; soul-sleep and mortalist writers affirmed the dead sleep or cease until resurrection. Boundary: Reformed formulation (D); shared Salvation/Ecclesiology node candidate.",
+    "timelineSet": "councils",
+    "title": "Westminster Confession XXXII-XXXIII (1646) - State After Death, Resurrection, Last Judgment",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-westminster-confession-1646-chapters-xxxii-xxxiii-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "william-miller"
+    ],
+    "citation": "William Miller, lectures and calculations from Daniel 8:14 (outside frozen inventory) as reported in Millerite papers 1843-1844. No English quoted; no checked PD excerpt pinned in this batch.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1843,
+      "latest": 1844,
+      "note": "William Miller's expectation centred first on 1843, then 22 October 1844; aftermath and Adventist reorganisation followed from 1844."
+    },
+    "displayRole": "primary",
+    "id": "millerite-great-disappointment-1843-1844",
+    "notes": "Failed prediction stated factually with dates (scope section 2). Asserted passageIds [] - Miller's calculation rests on Daniel 8:14, outside frozen inventory; unknown-day link candidate-only. Author stub william-miller to create/verify. Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Failed prediction recorded factually, without mockery or smoothing; Living Adventist traditions stated in own terms in milestone summary Candidate passage links (not asserted): matt-24-36-44, eschatology-dan-12-1-3.",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Millerite lectures/papers 1843-1844 as reported; no excerpt pinned in this batch.",
+      "displayMode": "paraphrase",
+      "edition": "Millerite lectures/papers 1843-1844 as reported; no excerpt pinned in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed. Upgrade only from a checked PD Millerite source pinned by title/date at verification.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): Millerite preaching and papers in 1843-1844 presented a calculation from Daniel's 2,300 evenings and mornings (Daniel 8:14, outside the frozen inventory) expecting Christ's return and cleansing of the earth, finally dated 22 October 1844. The return did not occur on that date; aftermath and Adventist reinterpretations are stated factually in the milestone summary.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) William Miller, a Baptist lay preacher, calculated from Daniel's 2,300 evenings and mornings that Christ would return and the earth be cleansed by fire around 1843; Samuel S. Snow’s seventh-month argument fixed 22 October 1844, which Miller endorsed only in early October. Christ did not return on that date - the Great Disappointment, recorded factually without mockery and without smoothing. Many left; some Millerites reinterpreted the event, and Seventh-day Adventists in their own terms came to teach that 1844 began a heavenly sanctuary ministry (investigative judgment), while other Adventist bodies took different paths. The episode became the modern cautionary case for date-setting against the unknown-day element of the Olivet discourse. It decided no doctrine for other churches. Boundary: modern-movement milestone/dissent treatment only (C/D, dated, own-confession terms for living Adventist traditions).",
+    "timelineSet": "councils",
+    "title": "Millerite Movement / Great Disappointment (1843-1844)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-millerite-great-disappointment-1843-1844-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "edward-white",
+      "frederic-farrar"
+    ],
+    "citation": "Edward White, Life in Christ (1846); Frederic W. Farrar, Eternal Hope (1878); later conditionalist/universalist works summarized only. No English quoted in this batch.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1846,
+      "latest": 1960,
+      "note": "Edward White, Life in Christ (1846); Frederic Farrar, Eternal Hope sermons (1877-78); 20th-century conditionalist and universalist restatements. 1960 is a scope bound for this node, not an event or end of the debate, which continues; sortYear is White 1846."
+    },
+    "displayRole": "primary",
+    "id": "hell-debates-conditional-immortality-universal-reconciliation-19th-20th-century",
+    "notes": "Summary-only: multiple holders across two centuries, modern works copyrighted; PD White/Farrar quote-upgrade path named, never unattributed online English. Asserted passageIds [] - no single pinned text; duration/destruction links candidate-only. Author stubs edward-white, frederic-farrar to create/verify; 20th-century holders to be named at verification, not invented here. Primary-text flags: SUMMARY-ONLY: no primary text displayed; Counter-dissent node paired with L8; no adjudication Candidate passage links (not asserted): matt-25-46, matt-10-28, 2-thess-1-8-9, john-3-16-18-36.",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Edward White, Life in Christ (1846); Frederic W. Farrar, Eternal Hope (1878); later works summarized only.",
+      "displayMode": "summary-only",
+      "edition": "Edward White, Life in Christ (1846); Frederic W. Farrar, Eternal Hope (1878); later works summarized only.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; modern works copyrighted. PD White/Farrar quote-upgrade path named; never unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary (no primary text displayed): from Edward White (1846) and Frederic Farrar (1877-78) through 20th-century restatements, conditional-immortality writers taught immortality as God's gift with final perishing/destruction of the impenitent, universal-reconciliation writers taught remedial punishment issuing in restoration of all, and traditionalist respondents defended eternal conscious punishment. No single text represents the debate; positions are stated in holders' own terms in the milestone summary.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) From the mid-19th century, conditional immortality (annihilationism in opponents' and some holders' naming) was restated in Britain and America: immortality is God's gift in Christ, and the finally impenitent perish or are destroyed rather than tormented without end. In parallel, universal reconciliation writers argued from divine love and restoration texts that punishment is remedial and all will finally be reconciled. Traditionalist respondents defended eternal conscious punishment from duration and torment texts. No council settled the debate across churches; positions persist today in named traditions, each described in its own confessional terms, and this record does not adjudicate duration language. Boundary: counter-dissent node paired with L8; destruction, torment and restoration texts are paired both ways in passage records, never one side only.",
+    "timelineSet": "councils",
+    "title": "Hell Debates (19th-20th c.) - Conditional Immortality and Universal Reconciliation",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-hell-debates-conditional-immortality-universal-reconciliation-19th-20th-century-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "c-i-scofield",
+      "john-nelson-darby"
+    ],
+    "citation": "C. I. Scofield (ed.), Scofield Reference Bible (Oxford University Press, 1909; revised 1917), notes and chain references. 1909/1917 editions are public domain in the US (pre-1931 publication); no note text quoted in this batch because no exact note locus was pinned and proofread.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1909,
+      "latest": null,
+      "note": "Scofield Reference Bible first published 1909; scheme formulated earlier by John Nelson Darby (1830s-1850s, fathers lane) and popularised through prophecy conferences."
+    },
+    "displayRole": "primary",
+    "id": "dispensationalism-scofield-reference-bible-1909",
+    "notes": "Paraphrase only: 1909/1917 Scofield editions are US public domain, but no note locus was pinned/proofread in this batch; never lift unattributed online note text. Asserted passageIds [] pending pinned notes; rapture/millennium links candidate-only. Author stubs c-i-scofield, john-nelson-darby to create/verify. Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Scheme labels are D formulation, dated, never layer A Candidate passage links (not asserted): 1-thess-4-15-17, rev-20-4-6, 2-thess-2-1-12.",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "C. I. Scofield (ed.), Scofield Reference Bible (1909), notes/headings. No excerpt pinned.",
+      "displayMode": "paraphrase",
+      "edition": "C. I. Scofield (ed.), Scofield Reference Bible (1909), notes/headings. No excerpt pinned.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed. The 1909 and 1917 Scofield editions are public domain in the US; paraphrase is retained because no exact note locus was pinned and proofread in this batch. Never lift unattributed online note text, and never use the copyrighted later revisions.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): the 1909 Scofield notes, headings and chain references present history in dispensations, distinguish Israel and the church, and place a secret rapture, future tribulation and literal millennial kingdom in sequence. No note wording is quoted in this batch.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The Scofield Reference Bible embedded a dispensational scheme in its notes, headings and chain references: history divided into dispensations, a sharp distinction between Israel and the church, a future tribulation, a secret rapture of the church before it in classic formulation, and a literal millennial kingdom. Placed on the Bible page itself, the notes popularised Darby's earlier scheme far beyond its Brethren origins, especially in American fundamentalist and later evangelical churches. Critics in covenant, historic premillennial, amillennial and postmillennial traditions rejected, in their own terms, the two-peoples distinction, the separate rapture event, or the literalist timetable. It was a publishing and popularisation milestone, not a council or confession. Boundary: rapture as named separate event and periodisation are D, dated, never layer A; Darby is the fathers-lane pairing.",
+    "timelineSet": "councils",
+    "title": "Dispensationalism / Scofield Reference Bible (1909)",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-dispensationalism-scofield-reference-bible-1909-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "c-h-dodd",
+      "oscar-cullmann"
+    ],
+    "citation": "C. H. Dodd, The Parables of the Kingdom (1935); Oscar Cullmann, Christus und die Zeit / Christ and Time (1946). Both in copyright - summary-only, never quoted.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1935,
+      "latest": 1946,
+      "note": "C. H. Dodd, The Parables of the Kingdom (1935); Oscar Cullmann, Christ and Time (1946, German 1946)."
+    },
+    "displayRole": "primary",
+    "id": "realised-inaugurated-eschatology-controversy-dodd-1935-cullmann-1946",
+    "notes": "Summary-only (copyright, scope 6.2 item 12). Asserted passageIds [] - no text displayed; kingdom-present links candidate-only. Author stubs c-h-dodd, oscar-cullmann to create/verify. Cullmann also fathers-lane candidate - dedupe/labelling required. Primary-text flags: SUMMARY-ONLY: no primary text displayed; Cullmann also fathers-lane candidate - dedupe/labelling required Candidate passage links (not asserted): eschatology-mark-1-14-15, eschatology-luke-17-20-21, eschatology-matt-12-28.",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "C. H. Dodd, The Parables of the Kingdom (1935); Oscar Cullmann, Christ and Time (1946), cited by work/year only.",
+      "displayMode": "summary-only",
+      "edition": "C. H. Dodd, The Parables of the Kingdom (1935); Oscar Cullmann, Christ and Time (1946), cited by work/year only.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; both works in copyright (summary-only per scope 6.2 item 12).",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary (no primary text displayed): Dodd (1935) argued the kingdom is realised in Jesus's ministry; Cullmann (1946) argued it is inaugurated - decisive victory already won, consummation still future. Both works are in copyright and are summarized, never quoted.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) C. H. Dodd argued for realised eschatology: in Jesus's ministry the kingdom had already arrived, and future-coming language was to be read through that realised presence. Oscar Cullmann answered with inaugurated eschatology: the decisive victory is already won at the cross and resurrection while the consummation remains future, an already/not-yet tension structuring New Testament time. The debate reshaped scholarly and then church teaching on kingdom, parousia and the present age, against both purely futurist schemes and Schweitzer's earlier thoroughgoing eschatology. It settled no confession; realised, inaugurated, futurist and amillennial readings persist, stated in their holders' terms. Boundary: already/not-yet pairing on L2 records is recorded, never resolved by assertion into a system (D).",
+    "timelineSet": "councils",
+    "title": "Realised / Inaugurated Eschatology Controversy (Dodd 1935; Cullmann 1946)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-realised-inaugurated-eschatology-controversy-dodd-1935-cullmann-1946-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "paul-vi"
+    ],
+    "citation": "Vatican II, Lumen Gentium, chapter VII (1964), cited by document/chapter only. Official translations in copyright - summary-only per Ecclesiology precedent, never quoted.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1964,
+      "latest": null,
+      "note": "Lumen Gentium promulgated 21 November 1964; chapter VII on the eschatological nature of the pilgrim church and its union with the heavenly church."
+    },
+    "displayRole": "primary",
+    "id": "vatican-ii-lumen-gentium-vii-1964",
+    "notes": "SHARED-NODE CANDIDATE: Ecclesiology vatican-i-1870-vatican-ii-lumen-gentium-1964 - same document, different chapter/element; dedupe/labelling required. Summary-only (copyright). Asserted passageIds [] - no text displayed; consummation links candidate-only. Author paul-vi in registry (verify). Primary-text flags: SUMMARY-ONLY: no primary text displayed; Shared-node candidate: Ecclesiology Vatican II node, different chapter/element Candidate passage links (not asserted): rev-21-1-8, heb-11-13-16, eschatology-rev-7-9-17.",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Vatican II, Lumen Gentium, chapter VII (1964), cited by document/chapter only.",
+      "displayMode": "summary-only",
+      "edition": "Vatican II, Lumen Gentium, chapter VII (1964), cited by document/chapter only.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; official translations in copyright, summary-only per Ecclesiology precedent.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary (no primary text displayed): Lumen Gentium VII (1964) presents the pilgrim church journeying toward consummation, already united with the heavenly church in the communion of saints, with prayers for the dead and awaited renewal of all things. The document is cited by chapter only and never quoted in this batch.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Lumen Gentium chapter VII taught the eschatological nature of the pilgrim church: the church on earth journeys toward the consummation, already joined to the heavenly church, with the communion of saints, veneration of saints and prayers for the dead set inside that hope, and final renewal of all things awaited. It reframed Catholic eschatology away from a purely individual last-things list toward church, history and consummation, without revoking Florence or Trent on purgatory. It did not define millennial order or settle ecumenical disagreement on purgatory, invocation of saints, or the intermediate state. Dissent in its own terms: Protestant confessions continue to reject purgatory and invocation; Orthodox churches affirm communion and prayers for the dead with different formulations. Boundary: consummation element here; church element is Ecclesiology's Vatican II node - shared-node candidate.",
+    "timelineSet": "councils",
+    "title": "Vatican II, Lumen Gentium VII (1964) - Eschatological Nature of the Church",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-vatican-ii-lumen-gentium-vii-1964-001"
+    ]
+  }
+]

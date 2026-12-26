@@ -1,0 +1,20 @@
+{
+  "entries": [
+    {
+      "bookNote": "Haggai 1 examines Consider Your Ways as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-haggai-consider-your-ways",
+      "kind": "category",
+      "narrativeOrder": 290
+    },
+    {
+      "bookNote": "Haggai 2 examines The Glory of This Latter House as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-haggai-the-glory-of-this-latter-house",
+      "kind": "category",
+      "narrativeOrder": 291
+    }
+  ],
+  "id": "haggai",
+  "introduction": "Haggai addresses a returned community that has left the house of the LORD waste while dwelling in its own cieled houses, calls them to consider their ways and rebuild, and answers discouragement over the latter house with promises of glory, peace, and a signet. These two studies follow the book's chapters; they do not claim two independently dated historical events. Proposals for the book's authorship, the Darius date formulas and their conversion, the editorial frame, the desire of all nations and the latter glory, and the signet promise are carried as debated where the evidence is contested, and biblical testimony is distinguished from later interpretation.",
+  "testament": "OT",
+  "title": "Haggai"
+}

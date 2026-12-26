@@ -1,13 +1,21 @@
 // Lightweight new-device/IP detection for roadmap T2.6.
 //
-// On a successful login, the login route calls recordLoginDevice() with
-// the request's IP and user-agent. If this user has never logged in
-// from that combination before, the device is recorded and the audit
+// On a successful login, every login route calls recordLoginDevice()
+// with the request's IP and user-agent: password login
+// (routes/authRoutes.js), MFA-completed login (routes/mfaRoutes.js),
+// and passkey login (routes/passkeyRoutes.js) — Phase 2 item 7
+// closed the gap where the latter two bypassed detection entirely.
+// If this user has never logged in from that combination before,
+// the device is recorded and the audit
 // event `login.new_device` is emitted (see docs/SecurityEvents.md);
 // if it has been seen, only its last_seen_at is refreshed and nothing
-// is emitted. The login is never blocked or challenged here: step-up
-// MFA is DEFERRED until Muse 3's TOTP work lands, and a new device
-// alone is not proof of compromise.
+// is emitted. Recording itself never blocks or challenges a login.
+// The Phase 9 email-code step-up (services/stepUpService.js) splits
+// detection from recording via isKnownDevice() below: with
+// NEW_DEVICE_STEP_UP_ENABLED exactly "true", a password login for a
+// non-MFA account from an unseen device must prove mailbox control
+// before a session is issued. With the flag off (the default), the
+// Phase 2 closure behaviour stands: detection + notification only.
 //
 // A new device also notifies the user by email (roadmap PR3,
 // services/accountNotifications.js): notifyNewDeviceLogin runs after
@@ -33,6 +41,7 @@
 // login.
 
 const { audit } = require("../utils/auditLog");
+const { withUser } = require("../db/userContext");
 const { computeKeyHash, getRateLimitSecret } = require("../utils/rateLimit");
 const { notifyNewDeviceLogin } = require("./accountNotifications");
 
@@ -64,12 +73,14 @@ async function recordLoginDevice(db, userId, ip, userAgent, { notifyNewDevice = 
         // Insert-first, so concurrent first logins from the same new
         // device cannot double-emit: exactly the inserter sees a row
         // and audits; the loser refreshes last_seen_at instead.
-        const inserted = await db.query(
+        // RLS: both known_login_devices queries run under the user's
+        // context, each in its own short transaction.
+        const inserted = await withUser(db, userId, (client) => client.query(
             `INSERT INTO known_login_devices(user_id, device_key)
              VALUES ($1, $2)
              ON CONFLICT (user_id, device_key) DO NOTHING RETURNING id`,
             [userId, deviceKey]
-        );
+        ));
         if (inserted.rows.length === 1) {
             // Best-effort, after the device row committed. audit()
             // never throws, so a failed insert cannot change the 200.
@@ -86,11 +97,11 @@ async function recordLoginDevice(db, userId, ip, userAgent, { notifyNewDevice = 
             }
             return { isNew: true };
         }
-        await db.query(
+        await withUser(db, userId, (client) => client.query(
             `UPDATE known_login_devices SET last_seen_at = now()
              WHERE user_id = $1 AND device_key = $2`,
             [userId, deviceKey]
-        );
+        ));
         return { isNew: false };
     } catch (error) {
         const code = error && typeof error.code === "string" ? error.code : "none";
@@ -99,4 +110,35 @@ async function recordLoginDevice(db, userId, ip, userAgent, { notifyNewDevice = 
     }
 }
 
-module.exports = { DEVICE_KEY_POLICY, computeDeviceKey, recordLoginDevice };
+// Read-only known-device check for the step-up gate, split from
+// recording so the login route can decide BEFORE issuing a session
+// (recordLoginDevice runs after issuance and must stay best-effort).
+// Returns true when this (user, device key) has been seen, false
+// when it has not, and null when the check cannot be made (no client
+// address, missing secret, database failure). The caller owns the
+// failure discipline: with step-up enabled, null must fail closed to
+// a challenge, never to a bare session — an attacker who can break
+// detection must not thereby skip the second factor. Never throws;
+// failures log one safe line (code only), like recording.
+async function isKnownDevice(db, userId, ip, userAgent) {
+    try {
+        if (!Number.isInteger(userId)) return null;
+        if (typeof ip !== "string" || ip === "") return null;
+        const secret = getRateLimitSecret();
+        const deviceKey = computeDeviceKey(ip, typeof userAgent === "string" ? userAgent : "", secret);
+        // RLS: known_login_devices is a FORCE RLS table; read under
+        // the user's context exactly like the recording queries.
+        const found = await withUser(db, userId, (client) => client.query(
+            `SELECT 1 FROM known_login_devices
+             WHERE user_id = $1 AND device_key = $2`,
+            [userId, deviceKey]
+        ));
+        return found.rows.length === 1;
+    } catch (error) {
+        const code = error && typeof error.code === "string" ? error.code : "none";
+        console.error(`[login-devices] known check failed code=${code}`);
+        return null;
+    }
+}
+
+module.exports = { DEVICE_KEY_POLICY, computeDeviceKey, recordLoginDevice, isKnownDevice };

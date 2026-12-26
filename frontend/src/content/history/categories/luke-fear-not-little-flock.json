@@ -1,0 +1,310 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] The Gospel text is anonymous, and traditional reception identifies its author as Luke, doctor, and travelling companion of Paul, first recorded, in Wikipedia's account, by Irenaeus. The Gospel and Acts largely share an author in that account, most critical scholars maintain a travelling companion while others cite Pauline differences, and Barnes argues from the we passages and Acts before Paul's death. Dating is commonly placed at AD 80–90 with some second-century proposals, and synoptic relations are argued between Mark with a second source, use of Matthew, and Farrer or Matthean Posteriority alternatives. None of these questions is settled here.",
+      "evidence": "Wikipedia's account of the Gospel's authorship, dating, and synoptic relations and Barnes's preface to Luke supply the positions attributed in the claim, and the King James text of Luke 12 itself names no author.",
+      "id": "clm-luke-10-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] In the mean time, when an innumerable multitude is gathered so that they tread one upon another, Jesus begins to say to his disciples first of all to beware the leaven of the Pharisees, which is hypocrisy, because nothing covered shall not be revealed and what is spoken in darkness or the ear in closets shall be heard in light and proclaimed on housetops. Ellicott reads the multitude as myriads, leaven as unreality rather than necessarily imposture, and the covered saying through a conjunction, a veiled motive, caution, and courage beside Matthew, while Henry canvasses the twelve, the seventy, and Judas and an alternative of concealing or publishing, and Barnes reads leaven as undetected, insinuating, and swelling and first of all as above all things. The context and sense of the covered saying remain debated beside Matthew's covered and revealed wording.",
+      "evidence": "The King James wording of Luke 12:1–3 presents the multitude, the leaven warning, and the covered and revealed saying, Matthew's parallel wording stands beside it, and Ellicott, Henry, and Barnes read these verses as the claim attributes to them.",
+      "id": "clm-luke-10-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus calls his disciples his friends and tells them not to be afraid of those who kill the body and after that have no more that they can do, but to fear the one who after killing has power to cast into hell. Five sparrows are sold for two farthings and not one is forgotten before God, the hairs of their head are all numbered, and they are of more value than many sparrows. Ellicott notes the tender address as peculiar, a bargain in the sparrow price, and a fall that is not without independence, Henry reads providence in the numbered hairs, and Matthew's kill the soul and body in hell stands in the related wording.",
+      "evidence": "The King James wording of Luke 12:4–7 presents the address to friends, the direction of fear, the sparrows, and the numbered hairs, Matthew's parallel wording stands beside it, and Ellicott and Henry read these verses as the claim attributes to them.",
+      "id": "clm-luke-10-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus says that whoever confesses him before people the Son of man shall confess before the angels of God, whoever denies him shall be denied, whoever speaks a word against the Son of man shall be forgiven, and whoever blasphemes against the Holy Ghost shall not be forgiven. Ellicott sets the angels form against a Father in heaven form and treats the blasphemy saying as repeated and general, while Henry reads it through the Spirit poured out and malice. The scope of the blasphemy saying remains debated.",
+      "evidence": "The King James wording of Luke 12:8–10 presents confessing and denying before the angels and the saying about blasphemy against the Holy Ghost, and Ellicott and Henry read these verses as the claim attributes to them.",
+      "id": "clm-luke-10-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus tells the disciples that when they are brought before synagogues, magistrates, and powers they are to take no thought how or what they shall answer or say, because the Holy Ghost shall teach them in the same hour what they ought to say. Ellicott notes synagogues, magistrates, and powers as a phrase with a Pauline colouring, and Henry reads church and Gentile courts and martyr testimony. The promise is presented for the hour of answering.",
+      "evidence": "The King James wording of Luke 12:11–12 presents hearings before synagogues, magistrates, and powers and the promise that the Holy Ghost will teach what to say, and Ellicott and Henry read these verses as the claim attributes to them.",
+      "id": "clm-luke-10-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] One of the company asks Jesus to speak to his brother to divide the inheritance, and Jesus answers, Man, who made me a judge or a divider over you, and warns against covetousness because a person's life does not consist in the abundance of things possessed. Ellicott canvasses a younger brother, a double portion, a full moiety, and scribes as arbitrators, a secular office repudiated, and covetousness variants of greed, superfluity, and wealth emphasis, while Henry canvasses a wronged brother against violence or an equal-division desire and suspects the latter, with Moses and kingdom readings, and Barnes infers no just claim and covetousness and an older brother's two shares. The claim and its motive remain debated.",
+      "evidence": "The King James wording of Luke 12:13–15 presents the inheritance request, the refusal to be judge or divider, and the warning against covetousness, and Ellicott, Henry, and Barnes read these verses as the claim attributes to them.",
+      "id": "clm-luke-10-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus tells a parable of a rich man whose ground brings forth plentifully, who reasons that he has no room to bestow his fruits, resolves to pull down his barns and build greater, and says to his soul that it has much goods laid up for many years and may take ease, eat, drink, and be merry. Ellicott reads an actual and vivid soliloquy, barns as storehouses and fruits as produce, and an Epicurean far outlook, while Henry reads hoarding against poor, family, Levite, and stranger and retells Pyrrhus, barns burning, and soul as swine. Barnes reads barns as granaries and eat, drink, and be merry as an Epicurean doctrine. Whether the rich man is fact, parable figure, or both in application remains debated.",
+      "evidence": "The King James wording of Luke 12:16–19 presents the rich man's plentiful ground, his greater barns, and his address to his soul, and Ellicott, Henry, and Barnes read these verses as the claim attributes to them.",
+      "id": "clm-luke-10-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] God says to the rich man, Thou fool, this night thy soul shall be required of thee, and asks whose the things he has provided shall be, and Jesus applies it to whoever lays up treasure for himself and is not rich toward God. Ellicott notes an impersonal they who require, a psalm heap, and rich toward God through good works, Henry canvasses Nabal, conscience, providence, angels, and the devil as attributed agents, and Barnes reads the soul required as being required to die and give account and treasure for oneself as the mark of the covetous. The psalm of carrying nothing away stands in the related wording, and the agent identifications remain debated.",
+      "evidence": "The King James wording of Luke 12:20–21 presents the sentence on the rich man and the application about treasure and being rich toward God, the related psalm wording stands beside it, and Ellicott, Henry, and Barnes read these verses as the claim attributes to them.",
+      "id": "clm-luke-10-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus tells his disciples to take no thought for their life, what they shall eat, or for the body, what they shall put on, because life is more than meat and the body than raiment, and he points to ravens that neither sow nor reap nor have storehouse or barn and yet God feeds them. Ellicott treats the teaching as a distinct reproduction beside Matthew's take no thought and associates ravens with a psalm of feeding, while Henry distinguishes the rich man's sensual ease from the poor disciple's anxiety. The related ravens bringing bread and flesh to Elijah are thematic rather than an identification. Whether the teaching is a distinct reproduction beside Matthew's, and how the ravens saying relates to the psalm and to Elijah's ravens, remain debated rather than settled.",
+      "evidence": "The King James wording of Luke 12:22–24 presents the teaching against anxious thought and the ravens that God feeds, Matthew's parallel teaching and the ravens that fed Elijah stand beside it, and Ellicott and Henry read these verses as the claim attributes to them.",
+      "id": "clm-luke-10-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus asks which of them by taking thought can add one cubit to his stature, turns to lilies that toil not and spin not yet are arrayed beyond Solomon, and argues from grass today in the field and tomorrow cast into the oven to people of little faith. Ellicott canvasses stature as least thing, stature against days, a doubtful variant in spinning and weaving, and grass in the oven, while Henry canvasses stature against age. The sense of cubit and the lilies variant remain debated.",
+      "evidence": "The King James wording of Luke 12:25–28 presents the cubit, the lilies arrayed beyond Solomon, and the grass cast into the oven, and Ellicott and Henry read these verses as the claim attributes to them.",
+      "id": "clm-luke-10-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus tells them not to seek what they shall eat or drink or be of doubtful mind as the nations do, because their Father knows they have need of these things, but rather to seek the kingdom of God so that these things shall be added, and he says, Fear not, little flock, for it is your Father's good pleasure to give you the kingdom. Ellicott reads doubtful as a unique word for being tossed or wavering, the little flock through an inner kingdom already present in essence and the Father well pleased with Lukan and Pauline colouring, while Henry reads meteors for doubtful and few and feeble people under grace and hope, and Barnes reads a small flock under a shepherd who will provide. The kingdom timing and the flock scope remain debated.",
+      "evidence": "The King James wording of Luke 12:29–32 presents seeking the kingdom rather than food and drink and the address to the little flock, and Ellicott, Henry, and Barnes read these verses as the claim attributes to them.",
+      "id": "clm-luke-10-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus says, Sell that ye have, and give alms, provide bags which wax not old and a treasure in heaven that faileth not where no thief approaches and no moth corrupts, because where treasure is there the heart will be also. Ellicott reads selling as a generalised and peculiar saying beside the ruler and Acts, weighing literal fulfilment against a modified sitting loose, and bags through classical usage and a Wisdom treasure, while Henry reads superfluous goods, a hindrance removed, no forced sale against interest, and grace against works. Barnes reads selling property for distribution in charity as a condition of discipleship with goods put into common stock. The literal scope of selling therefore remains debated between those attributed readings and is not settled here.",
+      "evidence": "The King James wording of Luke 12:33–34 presents selling, giving alms, bags that wax not old, and treasure and heart, and Ellicott, Henry, and Barnes read these verses as the claim attributes to them.",
+      "id": "clm-luke-10-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus tells them to let their loins be girded about and their lights burning, like people waiting for their lord returning from the wedding so that they may open to him immediately when he comes and knocks, and he blesses servants found watching whom the lord shall gird himself to serve at table, whether he comes in the second watch or the third. Ellicott reads a germ of the virgins parable, garments tucked in Henry, washing and far kingdom foretastes with Revelation balancing, and Jewish watches against Roman watches in Mark, while Barnes reads girded loins and burning lights as readiness and the serving lord as condescension. Those parable and Revelation identifications remain debated.",
+      "evidence": "The King James wording of Luke 12:35–38 presents girded loins, burning lights, watching servants, and the lord who serves them, and Ellicott, Henry, and Barnes read these verses as the claim attributes to them.",
+      "id": "clm-luke-10-013"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus says that if the goodman of the house had known what hour the thief would come he would have watched and not suffered his house to be broken through, and therefore they are to be ready because the Son of man comes at an hour they do not think. Matthew's ready at an hour not thought saying is almost identical in Ellicott's reading and stands in the related wording, while Henry reads uncertainty against security. Readiness is presented through the thief and the unknown hour.",
+      "evidence": "The King James wording of Luke 12:39–40 presents the goodman, the thief, and readiness at an hour not thought of, Matthew's parallel saying stands beside it, and Ellicott and Henry read these verses as the claim attributes to them.",
+      "id": "clm-luke-10-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Peter asks whether Jesus speaks the parable to them or even to all, and Jesus answers with the faithful and wise steward whom his lord makes ruler over his household to give their portion of meat in due season, blessed if found so doing and made ruler over all that the lord has. Ellicott canvasses Peter's motive, a promise to those who forsook all, an answer germ beside Matthew, unjust steward wisdom, faithfulness, Paul on stewards, and a Lukan companionship inference, while Henry reads Peter as spokesman for ministers and Joseph as a ruler type. The companionship and referent identifications remain debated rather than settled.",
+      "evidence": "The King James wording of Luke 12:41–44 presents Peter's question and the faithful and wise steward made ruler over the household, and Ellicott and Henry read these verses as the claim attributes to them.",
+      "id": "clm-luke-10-015"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus warns that if that servant says in his heart that his lord delays his coming and begins to beat the menservants and maidens and to eat and drink and be drunken, the lord will come in a day he does not look for and an hour he is not aware of, cut him in sunder, and appoint his portion with the unbelievers. Ellicott notes the specific menservants and maidens against Matthew's fellow servants and an unfaithful contrast, while Henry reads delay through persecution and security. The unfaithful steward is presented under a delayed return.",
+      "evidence": "The King James wording of Luke 12:45–46 presents the servant who delays, beats the menservants and maidens, and is cut in sunder, and Ellicott and Henry read these verses as the claim attributes to them.",
+      "id": "clm-luke-10-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus says the servant who knew his lord's will and prepared not himself nor did according to it shall be beaten with many stripes, while the one who knew not and did things worthy of stripes shall be beaten with few, because to whom much is given much shall be required and to whom people commit much they ask the more. Ellicott reads the stripes saying as peculiar, canvasses a warning with Judas latent, a penalty in the world to come, equity and Sodom, knowledge and responsibility, duration and acuteness with Augustine, and much given as gifts committed in trust, while Henry distinguishes ignorance from presumption beside a stripes law and Barnes reads many stripes as severe punishment for those with many privileges. Deuteronomy's forty stripes limit stands in the related wording, and the sense of stripes remains debated.",
+      "evidence": "The King James wording of Luke 12:47–48 presents many and few stripes and much required where much is given, the related Deuteronomy wording stands beside it, and Ellicott, Henry, and Barnes read these verses as the claim attributes to them.",
+      "id": "clm-luke-10-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus says he is come to send fire on the earth and asks what he wills if it is already kindled, and that he has a baptism to be baptized with and is straitened until it is accomplished. Ellicott canvasses an abrupt pause, judgment, chaff, purification, and division for fire and deep waters, the sons of Zebedee, constraint, and expectation for baptism, while Henry reads fire through gospel, Spirit, persecution, and refining and baptism through water and travail, and Barnes reads fire as discord and contention resulting from his coming. The referent of fire remains debated.",
+      "evidence": "The King James wording of Luke 12:49–50 presents fire sent on the earth and the baptism that straitens Jesus until it is accomplished, and Ellicott, Henry, and Barnes read these verses as the claim attributes to them.",
+      "id": "clm-luke-10-018"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus asks whether they suppose he came to give peace on earth and answers that he came to give division, because five in one house shall be divided, three against two and two against three, father against son and son against father, mother against daughter and daughter against mother, and mother in law against daughter in law and the reverse. Ellicott notes Matthew's sword wording with variations doubled and reciprocated, Henry reads a design to unite with division as occasion through families and persecution, and Micah's enemies of a man's house stands in the related wording. Division in the house is presented against a supposition of peace.",
+      "evidence": "The King James wording of Luke 12:51–53 presents division rather than peace and five in one house divided against one another, Matthew's and Micah's related wordings stand beside it, and Ellicott and Henry read these verses as the claim attributes to them.",
+      "id": "clm-luke-10-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus tells the people that when they see a cloud rise out of the west they say a shower is coming and so it is, and when they see the south wind blow they say there will be heat and it comes, and he calls them hypocrites who can discern the face of sky and earth but do not discern this time. Ellicott canvasses a simoom heat, Matthew's sign in morning and evening differences, and a repeated occasion with visitation and wider teachers in view, while Henry reads the west sea and heat from Africa. Matthew's sky signs stand in the related wording, and repetition and form remain debated.",
+      "evidence": "The King James wording of Luke 12:54–56 presents the cloud from the west, the south wind, and discerning sky and earth but not this time, Matthew's related wording stands beside it, and Ellicott and Henry read these verses as the claim attributes to them.",
+      "id": "clm-luke-10-020"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus asks why they do not judge of themselves what is right, and he urges agreeing with an adversary quickly while in the way with him lest the adversary deliver them to the judge, the judge to the officer, and they be cast into prison until they pay the very last mite. Ellicott canvasses judging through knowledge and action beside weather, an inheritance reference as possible but not probable, a for conjunction in manuscripts and an abrupt Sermon setting, literal and spiritual readings of adversary, judge, and law, and the last mite as half a quadrans or farthing, while Henry reads conscience, a temporal compounding, and God, adversary, and Christ as magistrate figures. The literal and spiritual senses remain debated.",
+      "evidence": "The King James wording of Luke 12:57–59 presents judging what is right and agreeing with an adversary on the way before prison and the last mite, and Ellicott and Henry read these verses as the claim attributes to them.",
+      "id": "clm-luke-10-021"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Traditional reception includes Luke the companion in Barnes and in Wikipedia's account and the little flock and selling and alms received as an emphasis on discipleship and wealth, with the rich and poor theme in Wikipedia's account in view. These are carried as dated reception only, because the literal scope of selling remains debated in the selling claim.",
+      "evidence": "Barnes's preface and Wikipedia's account supply the traditional reception of Luke as Paul's companion, and the King James wording of Luke 12:32–34 presents the little flock, selling, and alms to which that reception attaches.",
+      "id": "clm-luke-10-022"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "Unknown: the place and date and the multitude, the inheritance brothers' names, the rich man's identity beyond the presented parable, the steward referent beyond the saying, and complete variant, reception, and site registers are not given in Luke's account or in Wikipedia's account of the Gospel.",
+      "evidence": "Neither Luke 12 in the King James wording nor Wikipedia's account of the Gospel gives the place, date, names, identities, or complete registers that the claim lists as unknown.",
+      "id": "clm-luke-10-023"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 10,
+      "endVerse": 26,
+      "id": "conn-luke-10-001",
+      "note": "Matthew 10:26 reads, \"there is nothing covered, that shall not be revealed; and hid, that shall not be known\". Luke presents the leaven warning to a multitude, and its sense remains debated.",
+      "startChapter": 10,
+      "startVerse": 26,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 28,
+      "id": "conn-luke-10-002",
+      "note": "Matthew 10:28 reads, \"fear not them which kill the body, but are not able to kill the soul: but rather fear him which is able to destroy both soul and body in hell\". Luke presents friends told not to fear those who kill the body but to fear the one with power to cast into hell, and the agreement and difference are recorded.",
+      "startChapter": 10,
+      "startVerse": 28,
+      "type": "background"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 49,
+      "endVerse": 17,
+      "id": "conn-luke-10-003",
+      "note": "Psalms 49:17 reads, \"when he dieth he shall carry nothing away: his glory shall not descend after him\". Luke presents a soul required that night and the question whose the provided things shall be, and the connection is thematic.",
+      "startChapter": 49,
+      "startVerse": 17,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 6,
+      "endVerse": 25,
+      "id": "conn-luke-10-004",
+      "note": "Matthew 6:25 reads, \"Take no thought for your life, what ye shall eat, or what ye shall drink\". Luke presents disciples' anxiety after the rich fool, and repetition remains debated.",
+      "startChapter": 6,
+      "startVerse": 25,
+      "type": "background"
+    },
+    {
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "confidence": "probable",
+      "endChapter": 17,
+      "endVerse": 6,
+      "id": "conn-luke-10-005",
+      "note": "1 Kings 17:6 reads, \"the ravens brought him bread and flesh in the morning, and bread and flesh in the evening\". Luke presents ravens that God feeds, and the connection is thematic.",
+      "startChapter": 17,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 24,
+      "endVerse": 44,
+      "id": "conn-luke-10-006",
+      "note": "Matthew 24:44 reads, \"be ye also ready: for in such an hour as ye think not the Son of man cometh\". Luke presents readiness at an hour not thought of, and the agreement is recorded.",
+      "startChapter": 24,
+      "startVerse": 44,
+      "type": "background"
+    },
+    {
+      "book": "Micah",
+      "bookId": "micah",
+      "confidence": "debated",
+      "endChapter": 7,
+      "endVerse": 6,
+      "id": "conn-luke-10-007",
+      "note": "Micah 7:6 reads, \"a man's enemies are the men of his own house\". Luke presents five in one house divided among relations, and the referent remains debated.",
+      "startChapter": 7,
+      "startVerse": 6,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 10,
+      "endVerse": 34,
+      "id": "conn-luke-10-008",
+      "note": "Matthew 10:34 reads, \"Think not that I am come to send peace on earth: I came not to send peace, but a sword\". Luke presents peace refused for division, and the wording difference is recorded.",
+      "startChapter": 10,
+      "startVerse": 34,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 16,
+      "endVerse": 3,
+      "id": "conn-luke-10-009",
+      "note": "Matthew 16:3 reads, \"ye can discern the face of the sky; but can ye not discern the signs of the times\". Luke presents sky and earth discerned and this time not discerned in weather sayings whose forms differ, and the difference is recorded.",
+      "startChapter": 16,
+      "startVerse": 3,
+      "type": "background"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "debated",
+      "endChapter": 25,
+      "endVerse": 3,
+      "id": "conn-luke-10-010",
+      "note": "Deuteronomy 25:3 reads, \"Forty stripes he may give him, and not exceed\". Luke presents many and few stripes according to knowledge, and the allusion scope remains debated.",
+      "startChapter": 25,
+      "startVerse": 3,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Undated Luke 12:1–59",
+    "note": "The text is anonymous, with traditional attribution to Luke, a doctor who travelled with Paul in the Irenaeus tradition, carried as reception; dating, Luke–Acts unity, and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "luke",
+  "fullRange": {
+    "book": "Luke",
+    "bookId": "luke",
+    "endChapter": 12,
+    "endVerse": 59,
+    "startChapter": 12,
+    "startVerse": 1
+  },
+  "id": "category-luke-fear-not-little-flock",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Luke",
+    "bookId": "luke",
+    "endChapter": 12,
+    "endVerse": 59,
+    "startChapter": 12,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "Category LK10 (narrativeOrder 337) built from dossier 10_fear-not-little-flock.md. 23 claims (0 established / 5 probable / 16 debated / 1 unknown / 1 traditional), 10 connection objects from 10 rows under exact-target splitting (4 probable, 6 debated preserved), coverage Luke 12:1-59 (59 verses). primaryScripture Luke 12:1-59 is the full range; fullRange 12:1-12:59. Sources 5, appendix-cited only, in first-citation order; Barnes preface and chapter keys fold to the one Barnes registry entry. The other-book King James key (19 appendix sites) stripped with no registry citation; prose already naming Matthew, Micah, Deuteronomy, a psalm, or Luke-only at 15 sites, descriptive attribution inserted at 4 sites (Deuteronomy's poor, Levite, and stranger; Elijah's bread and flesh in 1 Kings; Deuteronomy's forty-stripe law; Elijah's ravens in 1 Kings). Authorship, dating, Luke–Acts unity, and synoptic relations, leaven and covered sayings, confess and blasphemy, inheritance and covetousness, the rich fool, ravens and lilies and cubit, little flock and selling, watches and steward, stripes, fire and baptism, weather, and the adversary preserved debated, never settled; place, date, multitude, brothers, rich man, and steward referent held unknown, little-flock reception traditional. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-luke",
+    "source-ellicott-commentary-luke",
+    "source-henry-commentary-luke",
+    "source-barnes-notes-luke",
+    "source-wikipedia-gospel-of-luke"
+  ],
+  "status": "published",
+  "title": "Fear Not, Little Flock",
+  "topics": []
+}

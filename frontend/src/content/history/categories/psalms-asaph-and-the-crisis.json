@@ -1,0 +1,1223 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "\"Truly God is good to Israel, even to such as are of a clean heart.\" The psalm's thesis, held against the evidence of vv. 2–14.",
+      "evidence": "T — The psalm's thesis. \"Truly\" frames the whole psalm as a conviction re-won, not a premise.",
+      "id": "clm-psalms-07-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "The psalmist's feet \"were almost gone\"; he \"was envious at the foolish, when I saw the prosperity of the wicked.\"",
+      "evidence": "T — The crisis is envy, stated in the first person. The psalm does not name any particular wicked man or nation.",
+      "id": "clm-psalms-07-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "The wicked are untroubled in life and death, clothed in pride and violence, speaking loftily against heaven and saying \"How doth God know? and is there knowledge in the most High?\" — \"these are the ungodly, who prosper in the world; they increase in riches.\"",
+      "evidence": "T — A sustained portrait of the prosperous godless as a type. The blasphemy (v. 11) is the heart of the charge, not only the wealth.",
+      "id": "clm-psalms-07-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Verily I have cleansed my heart in vain, and washed my hands in innocency. For all the day long have I been plagued, and chastened every morning.\"",
+      "evidence": "T — The psalmist's own ledger, in the moment: righteousness has felt useless. Recorded as his feeling, not as the book's doctrine. Contrast v. 5 (\"neither are they plagued like other men\").",
+      "id": "clm-psalms-07-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "He will not speak his conclusion, lest he \"offend against the generation of thy children\"; \"When I thought to know this, it was too painful for me; Until I went into the sanctuary of God; then understood I their end.\"",
+      "evidence": "T — The turning point. Understanding comes from entering the sanctuary; no oracle is quoted. The sanctuary is the hinge of the psalm and of the category.",
+      "id": "clm-psalms-07-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "God \"didst set them in slippery places: thou castedst them down into destruction. How are they brought into desolation, as in a moment!… As a dream when one awaketh; so, O Lord, when thou awakest, thou shalt despise their image.\"",
+      "evidence": "T — The prosperity was real but the footing was not. The end is sudden and total; the psalm does not date it or describe it as a historical event.",
+      "id": "clm-psalms-07-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Nevertheless I am continually with thee: thou hast holden me by my right hand… Whom have I in heaven but thee?… God is the strength of my heart, and my portion for ever… But it is good for me to draw near to God: I have put my trust in the Lord GOD, that I may declare all thy works.\"",
+      "evidence": "T — The resolution: God's nearness displaces the question of the wicked's prosperity. The psalmist's portion is God himself.",
+      "id": "clm-psalms-07-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Thou shalt guide me with thy counsel, and afterward receive me to glory.\" Whether \"receive me to glory\" speaks of life beyond death or of honour in this life is debated.",
+      "evidence": "D — KJV wording verified verbatim. Some read \"to glory\" as everlasting glory after death (the guidance-then-reception sequence, with \"My flesh and my heart faileth\" in v. 26); others read it as honour in this life (LXX/Vulgate \"with honour\"). Quote the KJV as stored and note the dispute, not presenting either reading as the text's own.",
+      "id": "clm-psalms-07-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"O God, why hast thou cast us off for ever? why doth thine anger smoke against the sheep of thy pasture?… Lift up thy feet unto the perpetual desolations; even all that the enemy hath done wickedly in the sanctuary.\"",
+      "evidence": "T — Communal lament; the sanctuary is in \"perpetual desolations.\" The question is not answered anywhere in the psalm.",
+      "id": "clm-psalms-07-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "The enemies roar in the congregations, break the carved work with axes and hammers, \"have cast fire into thy sanctuary, they have defiled by casting down the dwelling place of thy name to the ground.\"",
+      "evidence": "T — Concrete, sequential destruction: assembly, woodwork, fire, the dwelling place cast down. The cedar panelling (cf. 1 Kings 6:18) is the carved work.",
+      "id": "clm-psalms-07-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"they have burned up all the synagogues of God in the land.\" The rendering implies places of worship scattered across the land, which some read as a late (post-exilic or Maccabean) note.",
+      "evidence": "D — KJV wording verified verbatim. The rendering \"synagogues\" is disputed: Ellicott takes *moed* here as worship buildings scattered over the land and a note of time; Coffman calls \"synagogues\" a mistranslation and notes a sacred-place rendering instead. The term must not be silently resolved.",
+      "id": "clm-psalms-07-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"We see not our signs: there is no more any prophet: neither is there among us any that knoweth how long.\" The claim sits uneasily with a 586 dating (Jeremiah and Ezekiel were alive) and with a 167 dating (the temple was profaned, not burned).",
+      "evidence": "D — The verse is the psalm's second dating problem and its theological centre: no signs, no prophet, no known duration. Record both proposals (586 vs. 167) and do not settle the date.",
+      "id": "clm-psalms-07-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "\"God is my King of old, working salvation in the midst of the earth\": he divided the sea, broke \"the heads of leviathan in pieces,\" cleft fountain and flood, made day and night, set the borders of the earth and summer and winter.",
+      "evidence": "T — Creation and exodus invoked as one display of power. Leviathan here is the chaos sea-monster of the exodus, not the creature of Job 41 — same word, different figure. The leviathan identification is a careful inference from the psalm's exodus setting, not the text's own statement.",
+      "id": "clm-psalms-07-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Remember this, that the enemy hath reproached, O LORD… Have respect unto the covenant… Arise, O God, plead thine own cause: remember how the foolish man reproacheth thee daily.\"",
+      "evidence": "T — The plea is framed as God's own cause: the enemy reproaches his name. The psalm contains no confession of national sin; the appeal is to the covenant, not to Israel's merit. It ends with the tumult \"increaseth continually.\"",
+      "id": "clm-psalms-07-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"When I shall receive the congregation I will judge uprightly. The earth and all the inhabitants thereof are dissolved: I bear up the pillars of it.\"",
+      "evidence": "T — God's own voice (or the king's as his agent — the text does not say which): judgment at the appointed time, the dissolving cosmos held up by God alone.",
+      "id": "clm-psalms-07-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"For promotion cometh neither from the east, nor from the west, nor from the south. But God is the judge: he putteth down one, and setteth up another.\"",
+      "evidence": "T — Promotion — the wicked's prosperity of Ps 73 — comes from no earthly direction; it is God's to give and to reverse.",
+      "id": "clm-psalms-07-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"in the hand of the LORD there is a cup, and the wine is red… the dregs thereof, all the wicked of the earth shall wring them out, and drink them… All the horns of the wicked also will I cut off; but the horns of the righteous shall be exalted.\"",
+      "evidence": "T — The cup of wrath: the wicked drink the dregs to the end. The verse states the cutting off in the first person (\"will I cut off\") after the declaration and praise of v. 9; whether the speaker is God or the psalmist/king speaking for him is not resolved here (cf. vv. 2–3).",
+      "id": "clm-psalms-07-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"In Judah is God known: his name is great in Israel. In Salem also is his tabernacle, and his dwelling place in Zion. There brake he the arrows of the bow, the shield, and the sword, and the battle.\"",
+      "evidence": "T — Salem is read as Jerusalem (the standard reading; the psalm itself pairs Salem with Zion). The weapons are broken *there*, at the place — a deliverance in God's own city, told as accomplished.",
+      "id": "clm-psalms-07-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The stouthearted are spoiled, they have slept their sleep: and none of the men of might have found their hands. At thy rebuke, O God of Jacob, both the chariot and horse are cast into a dead sleep.\"",
+      "evidence": "T — The warriors are not defeated in combat; they are put to sleep. No enemy or battle is named; the Sennacherib association is a candidate link only.",
+      "id": "clm-psalms-07-019"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Thou, even thou, art to be feared… Surely the wrath of man shall praise thee: the remainder of wrath shalt thou restrain… He shall cut off the spirit of princes: he is terrible to the kings of the earth.\"",
+      "evidence": "T — Judgment heard from heaven silences the earth; even human wrath is turned to God's praise, and what is not so turned he restrains. The psalm ends with tribute from the kings of the earth.",
+      "id": "clm-psalms-07-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "He cried, sought the Lord, and his \"soul refused to be comforted\"; he asks six unanswered questions: \"Will the Lord cast off for ever? and will he be favourable no more? Is his mercy clean gone for ever? doth his promise fail for evermore? Hath God forgotten to be gracious? hath he in anger shut up his tender mercies?\"",
+      "evidence": "T — The crisis of Book III in personal form: not why do the wicked prosper but whether God's mercy has ended The questions are asked in God's face and left unanswered.",
+      "id": "clm-psalms-07-021"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"And I said, This is my infirmity: but I will remember the years of the right hand of the most High. I will remember the works of the LORD… I will meditate also of all thy work, and talk of thy doings.\"",
+      "evidence": "T — The turn is a decision, not a feeling: the questions are named \"my infirmity\" and the discipline is deliberate remembering, meditation, and speech.",
+      "id": "clm-psalms-07-022"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Thy way, O God, is in the sanctuary: who is so great a God as our God? Thou art the God that doest wonders… Thou hast with thine arm redeemed thy people, the sons of Jacob and Joseph.\"",
+      "evidence": "T — \"Thy way… is in the sanctuary\" answers Ps 73:17 — the sanctuary is where God's way is known. The remembered wonder is redemption, named for Jacob and Joseph.",
+      "id": "clm-psalms-07-023"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The waters saw thee, O God… Thy way is in the sea, and thy path in the great waters, and thy footsteps are not known. Thou leddest thy people like a flock by the hand of Moses and Aaron.\"",
+      "evidence": "T — The sea-crossing as theophany: waters afraid, thunder, lightning, a path whose footsteps are not known. The present trouble is not resolved; the memory stands against the questions.",
+      "id": "clm-psalms-07-024"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Give ear, O my people, to my law… I will open my mouth in a parable: I will utter dark sayings of old… That the generation to come might know them… That they might set their hope in God, and not forget the works of God, but keep his commandments: And might not be as their fathers, a stubborn and rebellious generation; a generation that set not their heart aright, and whose spirit was not stedfast with God.\"",
+      "evidence": "T — The stated purpose is four generations deep, and its goal is negative as well as positive: that the next generation \"might not be as their fathers, a stubborn and rebellious generation; a generation that set not their heart aright, and whose spirit was not stedfast with God.\" The history is told to prevent repetition.",
+      "id": "clm-psalms-07-025"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The children of Ephraim, being armed, and carrying bows, turned back in the day of battle. They kept not the covenant of God, and refused to walk in his law; And forgat his works, and his wonders that he had shewed them.\"",
+      "evidence": "T — Ephraim is the emblem of the faithless generation. The charge is threefold: covenant not kept, law refused, works forgotten.",
+      "id": "clm-psalms-07-026"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Marvellous things did he in the sight of their fathers, in the land of Egypt, in the field of Zoan. He divided the sea… In the daytime also he led them with a cloud, and all the night with a light of fire. He clave the rocks in the wilderness, and gave them drink as out of the great depths.\"",
+      "evidence": "T — The founding mercies in order — sea, cloud/fire, water from rock — told before any mention of sin. Zoan locates the wonders in Egypt.",
+      "id": "clm-psalms-07-027"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"they sinned yet more against him… Can God furnish a table in the wilderness?… Because they believed not in God, and trusted not in his salvation\"",
+      "evidence": "T — The sin is unbelief framed as a question, asked *after* the rock had given water. The psalm names the root: \"they believed not in God, and trusted not in his salvation\"",
+      "id": "clm-psalms-07-028"
+    },
+    {
+      "assessment": "established",
+      "claim": "He \"rained down manna\" and \"rained flesh also upon them as dust\"; \"for he gave them their own desire; They were not estranged from their lust. But while their meat was yet in their mouths, The wrath of God came upon them, and slew the fattest of them, and smote down the chosen men of Israel.\"",
+      "evidence": "T — God gives what they demand, and the gift itself becomes judgment. Desire granted is not the same as blessing given.",
+      "id": "clm-psalms-07-029"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"For all this they sinned still… When he slew them, then they sought him… Nevertheless they did flatter him with their mouth, and they lied unto him with their tongues… But he, being full of compassion, forgave their iniquity, and destroyed them not… For he remembered that they were but flesh; a wind that passeth away, and cometh not again.\"",
+      "evidence": "T — The full cycle: sin → judgment → seeking → flattery (not repentance) → compassion. God's relenting is grounded in his own remembrance that \"they were but flesh; a wind that passeth away, and cometh not again.\"",
+      "id": "clm-psalms-07-030"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"they turned back and tempted God, and limited the Holy One of Israel… He sent divers sorts of flies… He gave up their cattle also to the hail… He cast upon them the fierceness of his anger… by sending evil angels among them… And smote all the firstborn in Egypt; the chief of their strength in the tabernacles of Ham:\"",
+      "evidence": "T — Selective plagues recital (nine named, order rearranged). \"limited the Holy One of Israel\" and \"evil angels\" are recorded as written, not explained away.",
+      "id": "clm-psalms-07-031"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"But made his own people to go forth like sheep, and guided them in the wilderness like a flock… And he brought them to the border of his sanctuary, even to this mountain, which his right hand had purchased. He cast out the heathen also before them, and divided them an inheritance by line, and made the tribes of Israel to dwell in their tents.\"",
+      "evidence": "T — The shepherd image bridges Egypt and the land; the destination of the exodus was the sanctuary. The story was always heading to Zion.",
+      "id": "clm-psalms-07-032"
+    },
+    {
+      "assessment": "probable",
+      "claim": "In the land they \"turned back, and dealt unfaithfully like their fathers\" provoked him with high places and graven images, \"So that he forsook the tabernacle of Shiloh, the tent which he placed among men; And delivered his strength into captivity, and his glory into the enemy's hand… Their priests fell by the sword; and their widows made no lamentation.\"",
+      "evidence": "T — The precedent for Ps 74's disaster: God has abandoned a sanctuary before. The ark is never named — \"his strength\" and \"his glory\" are the paraphrase; the referent (the ark's capture, 1 Sam 4:11) is a careful inference from the cross-reference, not the psalm's own naming.",
+      "id": "clm-psalms-07-033"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Then the LORD awaked as one out of sleep… Moreover he refused the tabernacle of Joseph, and chose not the tribe of Ephraim: But chose the tribe of Judah, the mount Zion which he loved… He chose David also his servant, and took him from the sheepfolds… So he fed them according to the integrity of his heart; and guided them by the skilfulness of his hands.\"",
+      "evidence": "T — Ephraim refused, Judah chosen, Zion loved, David taken from the sheepfolds to shepherd Israel. The psalm ends on David the shepherd-king — the note Ps 89 will take up and question.",
+      "id": "clm-psalms-07-034"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"O God, the heathen are come into thine inheritance; thy holy temple have they defiled; they have laid Jerusalem on heaps. The dead bodies of thy servants have they given to be meat unto the fowls of the heaven… Their blood have they shed like water round about Jerusalem; and there was none to bury them.\"",
+      "evidence": "T — The aftermath of the destruction: defiled temple, ruined city, unburied dead — the bodies of \"thy servants\" and \"thy saints\" left to birds and beasts. Unburied corpses are a deep disgrace.",
+      "id": "clm-psalms-07-035"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"How long, LORD? wilt thou be angry for ever? shall thy jealousy burn like fire? Pour out thy wrath upon the heathen that have not known thee… For they have devoured Jacob, and laid waste his dwelling place.\"",
+      "evidence": "T — \"How long\" is Book III's refrain. The request is that God's anger turn from his people to the nations who \"have not known thee, and upon the kingdoms that have not called upon thy name.\"",
+      "id": "clm-psalms-07-036"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"O remember not against us former iniquities: let thy tender mercies speedily prevent us: for we are brought very low. Help us, O God of our salvation, for the glory of thy name: and deliver us, and purge away our sins, for thy name's sake.\"",
+      "evidence": "T — Unlike Ps 74, Ps 79 names \"former iniquities\" and asks for purging — but the ground is still \"for thy name's sake.\"",
+      "id": "clm-psalms-07-037"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Wherefore should the heathen say, Where is their God?… And render unto our neighbours sevenfold into their bosom their reproach, wherewith they have reproached thee, O Lord. So we thy people and sheep of thy pasture will give thee thanks for ever: we will shew forth thy praise to all generations.\"",
+      "evidence": "T — The sevenfold recompense is for reproach aimed at *God*. The psalm ends with the vow of perpetual praise and the claim \"we thy people and sheep of thy pasture will give thee thanks for ever: we will shew forth thy praise to all generations.\"",
+      "id": "clm-psalms-07-038"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Give ear, O Shepherd of Israel, thou that leadest Joseph like a flock; thou that dwellest between the cherubims, shine forth… Turn us again, O God, and cause thy face to shine; and we shall be saved. O LORD God of hosts, how long wilt thou be angry against the prayer of thy people?\"",
+      "evidence": "T — The Shepherd enthroned between the cherubim is asked to shine forth before Ephraim, Benjamin, and Manasseh. The refrain occurs three times (vv. 3, 7, 19), each with a fuller divine name. \"angry against the prayer of thy people\" is the psalm's sharpest line.",
+      "id": "clm-psalms-07-039"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Thou hast brought a vine out of Egypt: thou hast cast out the heathen, and planted it… it filled the land. The hills were covered with the shadow of it… She sent out her boughs unto the sea, and her branches unto the river.\"",
+      "evidence": "T — The vine is Israel, God's own planting, from the sea to the river — the full extent of the promised land. Its flourishing is entirely his work.",
+      "id": "clm-psalms-07-040"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Why hast thou then broken down her hedges, so that all they which pass by the way do pluck her? The boar out of the wood doth waste it… It is burned with fire, it is cut down: they perish at the rebuke of thy countenance.\"",
+      "evidence": "T — The destruction is laid at God's own hand — he broke the hedges. \"burned with fire\" echoes Ps 74:7; the vine and the sanctuary burn together.",
+      "id": "clm-psalms-07-041"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Let thy hand be upon the man of thy right hand, upon the son of man whom thou madest strong for thyself.\" The referent of \"the man of thy right hand\" / \"the son of man\" is debated.",
+      "evidence": "D — In context the likely referent is the king (cf. v. 15, \"the branch that thou madest strong for thyself\"), but \"son of man\" is also the title of Daniel 7:13. The later title must not be read back into the psalm without flagging it.",
+      "id": "clm-psalms-07-042"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Sing aloud unto God our strength… Blow up the trumpet in the new moon, in the time appointed, on our solemn feast day. For this was a statute for Israel, and a law of the God of Jacob. This he ordained in Joseph for a testimony, when he went out through the land of Egypt: where I heard a language that I understood not.\"",
+      "evidence": "T — Festival liturgy: singing, timbrel, harp, trumpet at the new moon on the appointed feast day — a statute from the exodus, ordained \"in Joseph for a testimony, when he went out through the land of Egypt: where I heard a language that I understood not.\"",
+      "id": "clm-psalms-07-043"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"I removed his shoulder from the burden: his hands were delivered from the pots. Thou calledst in trouble, and I delivered thee; I answered thee in the secret place of thunder: I proved thee at the waters of Meribah.\"",
+      "evidence": "T — God's first-person recollection: burden and pots (Egypt), deliverance, Sinai (\"the secret place of thunder\"), Meribah as a *proving* — God tested them there.",
+      "id": "clm-psalms-07-044"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Hear, O my people, and I will testify unto thee: O Israel, if thou wilt hearken unto me; There shall no strange god be in thee… I am the LORD thy God, which brought thee out of the land of Egypt: open thy mouth wide, and I will fill it.\"",
+      "evidence": "T — One condition (\"if thou wilt hearken\") and one command (no strange god), grounded in the exodus formula of Ex 20:2. The promise is extravagant: \"open thy mouth wide, and I will fill it.\"",
+      "id": "clm-psalms-07-045"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"But my people would not hearken to my voice; and Israel would none of me. So I gave them up unto their own hearts' lust… Oh that my people had hearkened unto me… He should have fed them also with the finest of the wheat: and with honey out of the rock should I have satisfied thee.\"",
+      "evidence": "T — The refusal is flat (\"Israel would none of me\"); God's response is judicial abandonment; the \"Oh that\" is God's own lament over what might have been. The psalm ends on the unfulfilled promise.",
+      "id": "clm-psalms-07-046"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"God standeth in the congregation of the mighty; he judgeth among the gods.\"",
+      "evidence": "T — The court scene: God stands in the assembly and judges \"among the gods.\" Who the \"gods\" are is debated (the identity is debated; see the claim on 82:6–8); the scene itself is plain text.",
+      "id": "clm-psalms-07-047"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"How long will ye judge unjustly, and accept the persons of the wicked?… Defend the poor and fatherless: do justice to the afflicted and needy. Deliver the poor and needy: rid them out of the hand of the wicked… all the foundations of the earth are out of course.\"",
+      "evidence": "T — The charge is partiality toward the wicked; the counter-command is fourfold (defend, do justice, deliver, rid), all for the poor and needy. Unjust judgment shakes the earth: \"all the foundations of the earth are out of course.\"",
+      "id": "clm-psalms-07-048"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"I have said, Ye are gods; and all of you are children of the most High. But ye shall die like men, and fall like one of the princes. Arise, O God, judge the earth: for thou shalt inherit all nations.\" The identity of the \"gods\" is debated.",
+      "evidence": "D — The two main readings are human judges/rulers addressed as gods (the majority Western reading; cf. Ex 22:28) and heavenly beings of the divine council (the recent scholarly reading; cf. Job 1:6; 1 Kings 22:19). The title is granted and then revoked by death. John 10:34 quotes v. 6 but does not settle the referent.",
+      "id": "clm-psalms-07-049"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Keep not thou silence, O God… For, lo, thine enemies make a tumult… They have said, Come, and let us cut them off from being a nation; that the name of Israel may be no more in remembrance.\"",
+      "evidence": "T — Triple plea against divine silence; the enemies' aim is erasure — \"that the name of Israel may be no more in remembrance.\" The conspiracy is \"against thee.\"",
+      "id": "clm-psalms-07-050"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The tabernacles of Edom, and the Ishmaelites; of Moab, and the Hagarenes; Gebal, and Ammon, and Amalek; the Philistines with the inhabitants of Tyre; Assur also is joined with them: they have holpen the children of Lot.\"",
+      "evidence": "T — Ten names ringed around Israel, with Assyria as the great power behind them. The psalm names no single campaign for this roster.",
+      "id": "clm-psalms-07-051"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Do unto them as unto the Midianites; as to Sisera, as to Jabin, at the brook of Kison… That men may know that thou, whose name alone is JEHOVAH, art the most high over all the earth.\"",
+      "evidence": "T — The prayer asks God to repeat the Judges' victories; the purpose is stated twice — \"that they may seek thy name\" (v. 16) and \"That men may know… JEHOVAH\" (v. 18). \"JEHOVAH\" occurs only here in the Psalter in the KJV (verified by full-text search of the extract).",
+      "id": "clm-psalms-07-052"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"How amiable are thy tabernacles, O LORD of hosts! My soul longeth, yea, even fainteth for the courts of the LORD… Yea, the sparrow hath found an house, and the swallow a nest for herself, where she may lay her young, even thine altars… Blessed are they that dwell in thy house: they will be still praising thee.\"",
+      "evidence": "T — Longing for the house: soul fainting, heart and flesh crying out. The sparrow and swallow have what the psalmist lacks — a home at the altars.",
+      "id": "clm-psalms-07-053"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Blessed is the man whose strength is in thee; in whose heart are the ways of them. Who passing through the valley of Baca make it a well; the rain also filleth the pools. They go from strength to strength, every one of them in Zion appeareth before God.\"",
+      "evidence": "T — The pilgrim beatitude: the hard valley is crossed and made a well; pilgrims go \"from strength to strength\" to appear before God in Zion. Baca's meaning is uncertain.",
+      "id": "clm-psalms-07-054"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Behold, O God our shield, and look upon the face of thine anointed. For a day in thy courts is better than a thousand. I had rather be a doorkeeper in the house of my God, than to dwell in the tents of wickedness. For the LORD God is a sun and shield… no good thing will he withhold from them that walk uprightly.\"",
+      "evidence": "T — One day in the courts over a thousand elsewhere; doorkeeper over dwelling in wickedness. \"the LORD God is a sun and shield\" — light and protection together.",
+      "id": "clm-psalms-07-055"
+    },
+    {
+      "assessment": "probable",
+      "claim": "\"Lord, thou hast been favourable unto thy land: thou hast brought back the captivity of Jacob. Thou hast forgiven the iniquity of thy people, thou hast covered all their sin… Thou hast taken away all thy wrath: thou hast turned thyself from the fierceness of thine anger.\"",
+      "evidence": "T — A restoration already accomplished, remembered as the ground of the present plea. The phrase most naturally reads as a return from exile, but the psalm does not date it; the return reading is a careful inference, not the text's own dating.",
+      "id": "clm-psalms-07-056"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Turn us, O God of our salvation, and cause thine anger toward us to cease. Wilt thou be angry with us for ever?… Wilt thou not revive us again: that thy people may rejoice in thee? Shew us thy mercy, O LORD, and grant us thy salvation.\"",
+      "evidence": "T — The tension is explicit: God *has* turned from his anger (v. 3) and yet anger remains. The ask is revival as the precondition of joy.",
+      "id": "clm-psalms-07-057"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"I will hear what God the LORD will speak: for he will speak peace unto his people… Mercy and truth are met together; righteousness and peace have kissed each other. Truth shall spring out of the earth; and righteousness shall look down from heaven… Righteousness shall go before him; and shall set us in the way of his steps.\"",
+      "evidence": "T — The psalmist stops pleading and listens; the answer is peace, with the warning \"let them not turn again to folly.\" The vision is a reconciled order: mercy and truth met, righteousness and peace kissed.",
+      "id": "clm-psalms-07-058"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Bow down thine ear, O LORD, hear me: for I am poor and needy. Preserve my soul; for I am holy… For thou, Lord, art good, and ready to forgive; and plenteous in mercy unto all them that call upon thee… In the day of my trouble I will call upon thee: for thou wilt answer me.\"",
+      "evidence": "T — The petitioner is \"poor and needy\" yet \"holy\" and \"thy servant that trusteth in thee.\" The ground is God's character; \"thou wilt answer me\" is asserted before any answer comes.",
+      "id": "clm-psalms-07-059"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Among the gods there is none like unto thee, O Lord; neither are there any works like unto thy works. All nations whom thou hast made shall come and worship before thee, O Lord; and shall glorify thy name. For thou art great, and doest wondrous things: thou art God alone.\"",
+      "evidence": "T — Incomparability among the \"gods,\" and a widening horizon: \"All nations whom thou hast made shall come and worship before thee, O Lord; and shall glorify thy name.\" \"thou art God alone\" is asserted beside the plural \"gods\" without embarrassment.",
+      "id": "clm-psalms-07-060"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Teach me thy way, O LORD; I will walk in thy truth: unite my heart to fear thy name… thou hast delivered my soul from the lowest hell… But thou, O Lord, art a God full of compassion, and gracious, long suffering, and plenteous in mercy and truth… Shew me a token for good; that they which hate me may see it, and be ashamed: because thou, LORD, hast holpen me, and comforted me.\"",
+      "evidence": "T — Central petition: \"unite my heart to fear thy name.\" Deliverance claimed as past, threat as present. Verse 15 repeats the exodus formula of Ex 34:6. The closing request is \"Shew me a token for good\".",
+      "id": "clm-psalms-07-061"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"His foundation is in the holy mountains. The LORD loveth the gates of Zion more than all the dwellings of Jacob. Glorious things are spoken of thee, O city of God.\"",
+      "evidence": "T — God loves Zion's gates \"more than all the dwellings of Jacob.\" The psalm does not say what the glorious things are; the rest of the psalm is the answer.",
+      "id": "clm-psalms-07-062"
+    },
+    {
+      "assessment": "probable",
+      "claim": "\"I will make mention of Rahab and Babylon to them that know me: behold Philistia, and Tyre, with Ethiopia; this man was born there. And of Zion it shall be said, This and that man was born in her: and the highest himself shall establish her. The LORD shall count, when he writeth up the people, that this man was born there… all my springs are in thee.\"",
+      "evidence": "T — God himself speaks: the nations are counted among those that know him, and \"this man was born there\" — in Zion. Citizenship is by divine registration, not birthplace. Rahab is Egypt as a poetic name; that identification is a careful inference from the commentary excerpts, not the psalm's own naming.",
+      "id": "clm-psalms-07-063"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"O LORD God of my salvation, I have cried day and night before thee… my soul is full of troubles: and my life draweth nigh unto the grave… Thou hast laid me in the lowest pit, in darkness, in the deeps. Thy wrath lieth hard upon me, and thou hast afflicted me with all thy waves… Thou hast put away mine acquaintance far from me; thou hast made me an abomination unto them: I am shut up, and I cannot come forth.\"",
+      "evidence": "T — The God of salvation is addressed by a man who feels anything but saved. Every affliction is attributed to God in the second person. He has called \"daily\"; no answer is recorded.",
+      "id": "clm-psalms-07-064"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Wilt thou shew wonders to the dead? shall the dead arise and praise thee?… Shall thy lovingkindness be declared in the grave? or thy faithfulness in destruction? Shall thy wonders be known in the dark? and thy righteousness in the land of forgetfulness?\"",
+      "evidence": "T — Six questions as an argument from utility: the dead cannot praise or declare lovingkindness — if God lets him die, God loses a witness. Left unanswered.",
+      "id": "clm-psalms-07-065"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"But unto thee have I cried, O LORD; and in the morning shall my prayer prevent thee. LORD, why castest thou off my soul? why hidest thou thy face from me? I am afflicted and ready to die from my youth up… Lover and friend hast thou put far from me, and mine acquaintance into darkness.\"",
+      "evidence": "T — The psalm's third wave repeats the first, and the last word is \"darkness.\" It is commonly described as the only lament in the Psalter with no turn toward praise; that classification rests on the excerpt-level sources cited, not on the stored text alone. Unresolved lament addressed to God is itself the act of faith; do not import a resolution.",
+      "id": "clm-psalms-07-066"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"I will sing of the mercies of the LORD for ever: with my mouth will I make known thy faithfulness to all generations… I have made a covenant with my chosen, I have sworn unto David my servant, Thy seed will I establish for ever, and build up thy throne to all generations.\"",
+      "evidence": "T — The covenant is stated in God's voice, sworn, unconditional in form: for ever, to all generations. The psalm opens with a vow to sing of it \"for ever.\"",
+      "id": "clm-psalms-07-067"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"who in the heaven can be compared unto the LORD? who among the sons of the mighty can be likened unto the LORD?… Thou rulest the raging of the sea… Thou hast broken Rahab in pieces… Justice and judgment are the habitation of thy throne: mercy and truth shall go before thy face… For the LORD is our defence; and the Holy One of Israel is our king.\"",
+      "evidence": "T — Divine-council language used to exalt God above every heavenly being; he rules the sea, broke Rahab, founded the world. The throne's foundation is justice; its heralds are mercy and truth.",
+      "id": "clm-psalms-07-068"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"I have found David my servant; with my holy oil have I anointed him… I will set his hand also in the sea, and his right hand in the rivers. He shall cry unto me, Thou art my father, my God, and the rock of my salvation. Also I will make him my firstborn, higher than the kings of the earth. My mercy will I keep for him for evermore, and my covenant shall stand fast with him. His seed also will I make to endure for ever, and his throne as the days of heaven.\"",
+      "evidence": "T — A sustained statement of the Davidic promise, all in God's voice: found, anointed, established, strengthened; dominion from sea to river; adoption as \"firstborn.\"",
+      "id": "clm-psalms-07-069"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"If his children forsake my law… Then will I visit their transgression with the rod, and their iniquity with stripes. Nevertheless my lovingkindness will I not utterly take from him, nor suffer my faithfulness to fail. My covenant will I not break, nor alter the thing that is gone out of my lips. Once have I sworn by my holiness that I will not lie unto David. His seed shall endure for ever, and his throne as the sun before me.\"",
+      "evidence": "T — The covenant anticipates disobedience and provides for discipline *without* breaking: rod and stripes, but \"nevertheless\" — lovingkindness not taken, covenant not broken. This is the psalm's own guardrail against reading vv. 38–45 as proof the covenant failed.",
+      "id": "clm-psalms-07-070"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"But thou hast cast off and abhorred, thou hast been wroth with thine anointed. Thou hast made void the covenant of thy servant: thou hast profaned his crown by casting it to the ground… Thou hast set up the right hand of his adversaries… Thou hast made his glory to cease, and cast his throne down to the ground.\" The charge is the psalmist's, not the book's verdict: vv. 30–37 said the covenant will not be broken.",
+      "evidence": "T — \"But\" overturns thirty-seven verses. Every reversal is attributed to God. \"Thou hast made void the covenant\" is the psalmist's charge, not the book's verdict — vv. 30–37 said the covenant will not be broken. The psalm holds both without reconciling them. The charge attribution is stated in the claim itself.",
+      "id": "clm-psalms-07-071"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"How long, LORD? wilt thou hide thyself for ever?… Remember how short my time is: wherefore hast thou made all men in vain? What man is he that liveth, and shall not see death?… Lord, where are thy former lovingkindnesses, which thou swarest unto David in thy truth? Remember, Lord, the reproach of thy servants… wherewith they have reproached the footsteps of thine anointed.\"",
+      "evidence": "T — \"How long\" for the last time in Book III. The argument turns to human brevity against a promise \"for ever.\" The closing question — \"where are thy former lovingkindnesses, which thou swarest unto David in thy truth\" — is left unanswered.",
+      "id": "clm-psalms-07-072"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Blessed be the LORD for evermore. Amen, and Amen.\"",
+      "evidence": "T — The doxology closes Book III (as 41:13 closes Book I and 106:48 closes Book IV). It is not an answer to the questions — it is a blessing spoken over the unanswered question.",
+      "id": "clm-psalms-07-073"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Book III as a whole moves from the personal question of Ps 73 through the destroyed sanctuary (Ps 74, 79) to the unanswered national question of Ps 89:49, closed only by doxology (89:52). The arc is the crisis itself, recorded as the text presents it, not harmonised.",
+      "evidence": "C — Category-level claim, drawn from the psalms' own movement. The arc must not be resolved with material from outside Book III. The arc reading is load-bearing as the category's framing, so it is graded probable, not established.",
+      "id": "clm-psalms-07-074"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 21,
+      "endVerse": 7,
+      "id": "conn-psalms-07-001",
+      "note": "Targets Job 21:7 (\"Wherefore do the wicked live, become old, yea, are mighty in power?\"). The same question from a sufferer: why do the wicked live long and grow mighty. Limits: Job 21 asks it as a challenge to the friends' doctrine; Ps 73 asks it as envy and resolves it in the sanctuary. Same question, different setting and different answer.",
+      "startChapter": 21,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 49,
+      "endVerse": 15,
+      "id": "conn-psalms-07-002",
+      "note": "Targets Psalms 49:15 (\"But God will redeem my soul from the power of the grave: for he shall receive me. Selah.\"). Same verb (\"receive\") and same hope: God receiving the psalmist from the grave. Limits: Ps 49:15 is the clearer afterlife text; Ps 73:24's reading is debated. The parallel supports, but does not settle, the beyond-death reading.",
+      "startChapter": 49,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 9,
+      "id": "conn-psalms-07-003",
+      "note": "Targets 2 Kings 25:9 (\"And he burnt the house of the LORD, and the king's house, and all the houses of Jerusalem, and every great man's house burnt he with fire.\") and 2 Chronicles 36:19 (\"And they burnt the house of God, and brake down the wall of Jerusalem\"). The closest narrative match for the sanctuary burned: Nebuzaradan burning the house of the LORD in 586. Limits: this is the ground for the 586 proposal, not proof of it — Ps 74 does not name Babylon or Nebuchadnezzar, and the 167 proposal must still be weighed.",
+      "startChapter": 25,
+      "startVerse": 9,
+      "type": "historical-setting"
+    },
+    {
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "confidence": "probable",
+      "endChapter": 36,
+      "endVerse": 19,
+      "id": "conn-psalms-07-004",
+      "note": "Targets 2 Kings 25:9 (\"And he burnt the house of the LORD, and the king's house, and all the houses of Jerusalem, and every great man's house burnt he with fire.\") and 2 Chronicles 36:19 (\"And they burnt the house of God, and brake down the wall of Jerusalem\"). The closest narrative match for the sanctuary burned: Nebuzaradan burning the house of the LORD in 586. Limits: this is the ground for the 586 proposal, not proof of it — Ps 74 does not name Babylon or Nebuchadnezzar, and the 167 proposal must still be weighed.",
+      "startChapter": 36,
+      "startVerse": 19,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 41,
+      "endVerse": 1,
+      "id": "conn-psalms-07-005",
+      "note": "Targets Job 41:1 (\"Canst thou draw out leviathan with an hook?\") and Isaiah 27:1 (\"the LORD with his sore and great and strong sword shall punish leviathan the piercing serpent, even leviathan that crooked serpent; and he shall slay the dragon that is in the sea.\"). Same creature-word (leviathan/dragon) as chaos sea-monster. Limits: in Job 41 leviathan is a creature God challenges Job about, not an enemy God has broken; in Isaiah 27:1 the punishment is future. Ps 74's leviathan is the exodus sea-monster, already broken. Same word, three different figures.",
+      "startChapter": 41,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 27,
+      "endVerse": 1,
+      "id": "conn-psalms-07-006",
+      "note": "Targets Job 41:1 (\"Canst thou draw out leviathan with an hook?\") and Isaiah 27:1 (\"the LORD with his sore and great and strong sword shall punish leviathan the piercing serpent, even leviathan that crooked serpent; and he shall slay the dragon that is in the sea.\"). Same creature-word (leviathan/dragon) as chaos sea-monster. Limits: in Job 41 leviathan is a creature God challenges Job about, not an enemy God has broken; in Isaiah 27:1 the punishment is future. Ps 74's leviathan is the exodus sea-monster, already broken. Same word, three different figures.",
+      "startChapter": 27,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 16,
+      "id": "conn-psalms-07-007",
+      "note": "Targets Genesis 1:16 (\"And God made two great lights; the greater light to rule the day, and the lesser light to rule the night: he made the stars also.\"). Creation of the lights as God's act. Limits: Genesis 1:16 is the creation account; Ps 74:16 invokes it as evidence of the same God's power in the present crisis. The psalm's argument is from creation to the sanctuary, not a citation of Genesis.",
+      "startChapter": 1,
+      "startVerse": 16,
+      "type": "background"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 17,
+      "endVerse": 7,
+      "id": "conn-psalms-07-008",
+      "note": "Targets Genesis 17:7 (\"And I will establish my covenant between me and thee and thy seed after thee in their generations for an everlasting covenant, to be a God unto thee, and to thy seed after thee.\"). The everlasting covenant appealed to. Limits: Genesis 17:7 is the Abrahamic covenant; Ps 74's \"covenant\" may also carry the Sinai and Davidic covenants. The psalm does not specify which covenant; do not narrow it to one.",
+      "startChapter": 17,
+      "startVerse": 7,
+      "type": "background"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 15,
+      "id": "conn-psalms-07-009",
+      "note": "Targets Jeremiah 25:15 (\"Take the wine cup of this fury at my hand, and cause all the nations, to whom I send thee, to drink it.\") and Isaiah 51:17 (\"thou hast drunken the dregs of the cup of trembling, and wrung them out.\"). The cup of wrath with its dregs, wrung out and drunk. Limits: in Isaiah 51:17 Jerusalem has drunk the cup; in Ps 75 the wicked of the earth will drink it. Same image, opposite drinkers.",
+      "startChapter": 25,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 51,
+      "endVerse": 17,
+      "id": "conn-psalms-07-010",
+      "note": "Targets Jeremiah 25:15 (\"Take the wine cup of this fury at my hand, and cause all the nations, to whom I send thee, to drink it.\") and Isaiah 51:17 (\"thou hast drunken the dregs of the cup of trembling, and wrung them out.\"). The cup of wrath with its dregs, wrung out and drunk. Limits: in Isaiah 51:17 Jerusalem has drunk the cup; in Ps 75 the wicked of the earth will drink it. Same image, opposite drinkers.",
+      "startChapter": 51,
+      "startVerse": 17,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 14,
+      "endVerse": 18,
+      "id": "conn-psalms-07-011",
+      "note": "Targets Genesis 14:18 (\"And Melchizedek king of Salem brought forth bread and wine: and he was the priest of the most high God.\"). Salem as the ancient name of Jerusalem, with its priest-king. Limits: Genesis 14:18 is the only other Old Testament occurrence of Salem; the identification Salem = Jerusalem is the standard reading, not a statement of the text itself.",
+      "startChapter": 14,
+      "startVerse": 18,
+      "type": "background"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "debated",
+      "endChapter": 19,
+      "endVerse": 35,
+      "id": "conn-psalms-07-012",
+      "note": "Targets 2 Kings 19:35 (\"the angel of the LORD went out, and smote in the camp of the Assyrians an hundred fourscore and five thousand: and when they arose early in the morning, behold, they were all dead corpses.\"). The closest narrative match: an enemy army dead in its sleep outside Jerusalem, without a battle fought. Limits: Ps 76 names no enemy and no campaign; the Sennacherib link is a candidate only, and the psalm's \"dead sleep\" is a rebuke, not an angelic smiting. Do not assert the identification.",
+      "startChapter": 19,
+      "startVerse": 35,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 14,
+      "endVerse": 22,
+      "id": "conn-psalms-07-013",
+      "note": "Targets Exodus 14:21–22 (\"And Moses stretched out his hand over the sea; and the LORD caused the sea to go back by a strong east wind all that night, and made the sea dry land, and the waters were divided. And the children of Israel went into the midst of the sea upon the dry ground: and the waters were a wall unto them on their right hand, and on their left.\") and Psalms 106:9 (\"He rebuked the Red sea also, and it was dried up: so he led them through the depths, as through the wilderness.\"). The sea-crossing as the remembered wonder. Limits: Ps 77 retells it as theophany (waters that *saw* God, thunder, lightning) rather than as narrative; the psalm's \"footsteps are not known\" is its own theological gloss, not in Exodus.",
+      "startChapter": 14,
+      "startVerse": 21,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 106,
+      "endVerse": 9,
+      "id": "conn-psalms-07-014",
+      "note": "Targets Exodus 14:21–22 (\"And Moses stretched out his hand over the sea; and the LORD caused the sea to go back by a strong east wind all that night, and made the sea dry land, and the waters were divided. And the children of Israel went into the midst of the sea upon the dry ground: and the waters were a wall unto them on their right hand, and on their left.\") and Psalms 106:9 (\"He rebuked the Red sea also, and it was dried up: so he led them through the depths, as through the wilderness.\"). The sea-crossing as the remembered wonder. Limits: Ps 77 retells it as theophany (waters that *saw* God, thunder, lightning) rather than as narrative; the psalm's \"footsteps are not known\" is its own theological gloss, not in Exodus.",
+      "startChapter": 106,
+      "startVerse": 9,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Micah",
+      "bookId": "micah",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 4,
+      "id": "conn-psalms-07-015",
+      "note": "Targets Micah 6:4 (\"For I brought thee up out of the land of Egypt, and redeemed thee out of the house of servants; and I sent before thee Moses, Aaron, and Miriam.\"). Moses and Aaron (and Miriam) as the leaders God sent before Israel out of Egypt. Limits: Micah names Miriam too; Ps 77 names only Moses and Aaron, and stresses the *hand* — the leadership is God's, mediated.",
+      "startChapter": 6,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 13,
+      "endVerse": 35,
+      "id": "conn-psalms-07-016",
+      "note": "Targets Matthew 13:35 (\"That it might be fulfilled which was spoken by the prophet, saying, I will open my mouth in parables; I will utter things which have been kept secret from the foundation of the world.\"). Matthew quotes Ps 78:2 as fulfilled in Jesus' parables. Limits: cross-testament; Matthew applies the line to parables generally (\"things… kept secret from the foundation of the world\"), while Ps 78's \"dark sayings\" are Israel's history. The psalm's own sense is historical teaching, not prophecy of parables.",
+      "startChapter": 13,
+      "startVerse": 35,
+      "type": "direct-account"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 7,
+      "id": "conn-psalms-07-017",
+      "note": "Targets Deuteronomy 6:7 (\"And thou shalt teach them diligently unto thy children, and shalt talk of them when thou sittest in thine house, and when thou walkest by the way, and when thou liest down, and when thou risest up.\"). The command to teach the children, diligently and in daily life. Limits: Deuteronomy 6:7 commands teaching the *words* of the law; Ps 78:5–7 extends the duty to the *works* — \"the praises of the LORD, and his strength, and his wonderful works that he hath done.\" Same duty, wider content.",
+      "startChapter": 6,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 17,
+      "endVerse": 6,
+      "id": "conn-psalms-07-018",
+      "note": "Targets Exodus 17:6 (\"Behold, I will stand before thee there upon the rock in Horeb; and thou shalt smite the rock, and there shall come water out of it, that the people may drink.\"). Water from the rock at Horeb. Limits: Exodus 17:6 is the Massah/Meribah rock; Ps 78 does not name the place, and the psalm's \"great depths\" and \"streams… like rivers\" are poetic amplification, not a second rock.",
+      "startChapter": 17,
+      "startVerse": 6,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 16,
+      "endVerse": 15,
+      "id": "conn-psalms-07-019",
+      "note": "Targets Exodus 16:15 (\"It is manna: for they wist not what it was. And Moses said unto them, This is the bread which the LORD hath given you to eat.\"). Manna as bread from heaven. Limits: \"angels' food\" is the psalm's own phrase, not in Exodus; the narrative calls it \"This is the bread which the LORD hath given you to eat.\"",
+      "startChapter": 16,
+      "startVerse": 15,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 20,
+      "id": "conn-psalms-07-020",
+      "note": "Targets Exodus 7:20 (\"he lifted up the rod, and smote the waters that were in the river, in the sight of Pharaoh, and in the sight of his servants; and all the waters that were in the river were turned to blood.\"). The first plague, rivers to blood. Limits: Ps 78's recital reorders and selects the plagues (nine named, darkness omitted); it is a liturgical recital, not a chronicle of Exodus 7–12.",
+      "startChapter": 7,
+      "startVerse": 20,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 29,
+      "id": "conn-psalms-07-021",
+      "note": "Targets Exodus 12:29 (\"at midnight the LORD smote all the firstborn in the land of Egypt, from the firstborn of Pharaoh that sat on his throne unto the firstborn of the captive that was in the dungeon; and all the firstborn of cattle.\"). The tenth plague, the firstborn smitten at midnight. Limits: \"the tabernacles of Ham\" (Egypt as Ham's land) is the psalm's own phrasing; the narrative stresses the range (Pharaoh's throne to the dungeon) where the psalm stresses the blow's finality.",
+      "startChapter": 12,
+      "startVerse": 29,
+      "type": "historical-setting"
+    },
+    {
+      "book": "1 Samuel",
+      "bookId": "1-samuel",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 11,
+      "id": "conn-psalms-07-022",
+      "note": "Targets 1 Samuel 4:11 (\"And the ark of God was taken; and the two sons of Eli, Hophni and Phinehas, were slain.\") and Jeremiah 7:12 (\"go ye now unto my place which was in Shiloh, where I set my name at the first, and see what I did to it for the wickedness of my people Israel.\"). The ark's capture and Shiloh's forsaking; Jeremiah later points to Shiloh as the warning. Limits: Ps 78 never names the ark — \"his strength\" and \"his glory\" are the paraphrase. The identification rests on 1 Samuel 4, not on the psalm's words.",
+      "startChapter": 4,
+      "startVerse": 11,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 12,
+      "id": "conn-psalms-07-023",
+      "note": "Targets 1 Samuel 4:11 (\"And the ark of God was taken; and the two sons of Eli, Hophni and Phinehas, were slain.\") and Jeremiah 7:12 (\"go ye now unto my place which was in Shiloh, where I set my name at the first, and see what I did to it for the wickedness of my people Israel.\"). The ark's capture and Shiloh's forsaking; Jeremiah later points to Shiloh as the warning. Limits: Ps 78 never names the ark — \"his strength\" and \"his glory\" are the paraphrase. The identification rests on 1 Samuel 4, not on the psalm's words.",
+      "startChapter": 7,
+      "startVerse": 12,
+      "type": "historical-setting"
+    },
+    {
+      "book": "1 Samuel",
+      "bookId": "1-samuel",
+      "confidence": "probable",
+      "endChapter": 16,
+      "endVerse": 13,
+      "id": "conn-psalms-07-024",
+      "note": "Targets 1 Samuel 16:13 (\"Then Samuel took the horn of oil, and anointed him in the midst of his brethren: and the Spirit of the LORD came upon David from that day forward.\") and 2 Samuel 7:8 (\"I took thee from the sheepcote, from following the sheep, to be ruler over my people, over Israel\"). David taken from the sheep to rule Israel; anointed by Samuel, called by God. Limits: Ps 78:70–72 gives the *pattern* (shepherd → king) that 2 Samuel 7:8 states as God's own words; the psalm does not narrate the anointing.",
+      "startChapter": 16,
+      "startVerse": 13,
+      "type": "historical-setting"
+    },
+    {
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 8,
+      "id": "conn-psalms-07-025",
+      "note": "Targets 1 Samuel 16:13 (\"Then Samuel took the horn of oil, and anointed him in the midst of his brethren: and the Spirit of the LORD came upon David from that day forward.\") and 2 Samuel 7:8 (\"I took thee from the sheepcote, from following the sheep, to be ruler over my people, over Israel\"). David taken from the sheep to rule Israel; anointed by Samuel, called by God. Limits: Ps 78:70–72 gives the *pattern* (shepherd → king) that 2 Samuel 7:8 states as God's own words; the psalm does not narrate the anointing.",
+      "startChapter": 7,
+      "startVerse": 8,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 33,
+      "id": "conn-psalms-07-026",
+      "note": "Targets Jeremiah 7:33 (\"And the carcases of this people shall be meat for the fowls of the heaven, and for the beasts of the earth; and none shall fray them away.\") and Lamentations 2:21 (\"The young and the old lie on the ground in the streets: my virgins and my young men are fallen by the sword; thou hast slain them in the day of thine anger; thou hast killed, and not pitied.\"). Unburied dead as meat for birds and beasts; the young and old fallen in the streets. Limits: Jeremiah 7:33 is a *threat* of what will happen; Ps 79:2–3 reports it as done. Lamentations 2:21 shares the scene but not the \"none to bury\" detail.",
+      "startChapter": 7,
+      "startVerse": 33,
+      "type": "thematic"
+    },
+    {
+      "book": "Lamentations",
+      "bookId": "lamentations",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 21,
+      "id": "conn-psalms-07-027",
+      "note": "Targets Jeremiah 7:33 (\"And the carcases of this people shall be meat for the fowls of the heaven, and for the beasts of the earth; and none shall fray them away.\") and Lamentations 2:21 (\"The young and the old lie on the ground in the streets: my virgins and my young men are fallen by the sword; thou hast slain them in the day of thine anger; thou hast killed, and not pitied.\"). Unburied dead as meat for birds and beasts; the young and old fallen in the streets. Limits: Jeremiah 7:33 is a *threat* of what will happen; Ps 79:2–3 reports it as done. Lamentations 2:21 shares the scene but not the \"none to bury\" detail.",
+      "startChapter": 2,
+      "startVerse": 21,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "debated",
+      "endChapter": 10,
+      "endVerse": 25,
+      "id": "conn-psalms-07-028",
+      "note": "Targets Jeremiah 10:25 (\"Pour out thy fury upon the heathen that know thee not, and upon the families that call not on thy name: for they have eaten up Jacob, and devoured him, and consumed him, and have made his habitation desolate.\"). Near-verbatim: the psalm's \"Pour out thy wrath upon the heathen that have not known thee\" against Jeremiah's \"Pour out thy fury upon the heathen that know thee not\", and the parallel close, in different wording — the psalm's \"For they have devoured Jacob, and laid waste his dwelling place\" (Ps 79:7) against Jeremiah's \"for they have eaten up Jacob, and devoured him, and consumed him, and have made his habitation desolate\". Limits: direction of dependence is debated — the psalm may quote Jeremiah, Jeremiah may quote the psalm, or both may draw on a common liturgical form. Do not assert borrowing either way.",
+      "startChapter": 10,
+      "startVerse": 25,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 21,
+      "id": "conn-psalms-07-029",
+      "note": "Targets Jeremiah 2:21 (\"Yet I had planted thee a noble vine, wholly a right seed: how then art thou turned into the degenerate plant of a strange vine unto me?\") and Hosea 10:1 (\"Israel is an empty vine, he bringeth forth fruit unto himself\"). Israel as God's vine, planted by him. Limits: Jeremiah and Hosea use the vine to *accuse* (degenerate plant, empty vine); Ps 80 uses it to *plead* (the vine thou plantedst is broken — why?). Same image, opposite rhetorical direction.",
+      "startChapter": 2,
+      "startVerse": 21,
+      "type": "thematic"
+    },
+    {
+      "book": "Hosea",
+      "bookId": "hosea",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 1,
+      "id": "conn-psalms-07-030",
+      "note": "Targets Jeremiah 2:21 (\"Yet I had planted thee a noble vine, wholly a right seed: how then art thou turned into the degenerate plant of a strange vine unto me?\") and Hosea 10:1 (\"Israel is an empty vine, he bringeth forth fruit unto himself\"). Israel as God's vine, planted by him. Limits: Jeremiah and Hosea use the vine to *accuse* (degenerate plant, empty vine); Ps 80 uses it to *plead* (the vine thou plantedst is broken — why?). Same image, opposite rhetorical direction.",
+      "startChapter": 10,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "debated",
+      "endChapter": 7,
+      "endVerse": 13,
+      "id": "conn-psalms-07-031",
+      "note": "Targets Daniel 7:13 (\"I saw in the night visions, and, behold, one like the Son of man came with the clouds of heaven, and came to the Ancient of days, and they brought him near before him.\"). The phrase \"son of man\" as a figure made strong by God and brought near to him. Limits: candidate only, and the weaker reading in context — Ps 80:17's \"son of man\" is most likely the king (cf. v. 15, \"the branch that thou madest strong for thyself\"), while Daniel 7:13's is a heavenly figure. Do not read Daniel back into the psalm.",
+      "startChapter": 7,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 17,
+      "endVerse": 7,
+      "id": "conn-psalms-07-032",
+      "note": "Targets Exodus 17:7 (\"he called the name of the place Massah, and Meribah, because of the chiding of the children of Israel, and because they tempted the LORD, saying, Is the LORD among us, or not?\") and Numbers 20:13 (\"This is the water of Meribah; because the children of Israel strove with the LORD, and he was sanctified in them.\"). Meribah as the place of striving/proving. Limits: in Exodus and Numbers the people *tempted* the LORD; in Ps 81:7 God *proved* them. The psalm reverses the agency — the proving is God's act on them, not theirs on him.",
+      "startChapter": 17,
+      "startVerse": 7,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Numbers",
+      "bookId": "numbers",
+      "confidence": "probable",
+      "endChapter": 20,
+      "endVerse": 13,
+      "id": "conn-psalms-07-033",
+      "note": "Targets Exodus 17:7 (\"he called the name of the place Massah, and Meribah, because of the chiding of the children of Israel, and because they tempted the LORD, saying, Is the LORD among us, or not?\") and Numbers 20:13 (\"This is the water of Meribah; because the children of Israel strove with the LORD, and he was sanctified in them.\"). Meribah as the place of striving/proving. Limits: in Exodus and Numbers the people *tempted* the LORD; in Ps 81:7 God *proved* them. The psalm reverses the agency — the proving is God's act on them, not theirs on him.",
+      "startChapter": 20,
+      "startVerse": 13,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "established",
+      "endChapter": 20,
+      "endVerse": 2,
+      "id": "conn-psalms-07-034",
+      "note": "Targets Exodus 20:2 (\"I am the LORD thy God, which have brought thee out of the land of Egypt, out of the house of bondage.\"). The exodus formula, verbatim in substance (Ps 81:10 omits \"out of the house of bondage\"). Limits: in Exodus 20:2 the formula opens the Ten Commandments; in Ps 81:10 it grounds the demand for exclusive worship and the promise \"open thy mouth wide, and I will fill it.\"",
+      "startChapter": 20,
+      "startVerse": 2,
+      "type": "direct-account"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 32,
+      "endVerse": 13,
+      "id": "conn-psalms-07-035",
+      "note": "Targets Deuteronomy 32:13 (\"he made him to suck honey out of the rock, and oil out of the flinty rock\"). Honey out of the rock as God's provision in the land. Limits: Deuteronomy 32:13 states it as done (\"he made him to suck\"); Ps 81:16 states it as unfulfilled (\"should I have satisfied thee\") — the promise they never tasted because they would not listen.",
+      "startChapter": 32,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "debated",
+      "endChapter": 10,
+      "endVerse": 34,
+      "id": "conn-psalms-07-036",
+      "note": "Targets John 10:34 (\"Jesus answered them, Is it not written in your law, I said, Ye are gods?\") and Exodus 22:28 (\"Thou shalt not revile the gods, nor curse the ruler of thy people.\"). Jesus quotes Ps 82:6; Exodus 22:28 uses \"gods\" of rulers. Limits: John 10:34 does not settle whether Ps 82's \"gods\" are human judges or heavenly beings — Jesus' argument works on either reading, and the psalm's own charges concern earthly justice. Exodus 22:28's \"gods\" is itself debated. Record the citation; do not use it to settle the debate.",
+      "startChapter": 10,
+      "startVerse": 34,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "debated",
+      "endChapter": 22,
+      "endVerse": 28,
+      "id": "conn-psalms-07-037",
+      "note": "Targets John 10:34 (\"Jesus answered them, Is it not written in your law, I said, Ye are gods?\") and Exodus 22:28 (\"Thou shalt not revile the gods, nor curse the ruler of thy people.\"). Jesus quotes Ps 82:6; Exodus 22:28 uses \"gods\" of rulers. Limits: John 10:34 does not settle whether Ps 82's \"gods\" are human judges or heavenly beings — Jesus' argument works on either reading, and the psalm's own charges concern earthly justice. Exodus 22:28's \"gods\" is itself debated. Record the citation; do not use it to settle the debate.",
+      "startChapter": 22,
+      "startVerse": 28,
+      "type": "thematic"
+    },
+    {
+      "book": "Judges",
+      "bookId": "judges",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 15,
+      "id": "conn-psalms-07-038",
+      "note": "Targets Judges 4:15 (\"And the LORD discomfited Sisera, and all his chariots, and all his host, with the edge of the sword before Barak\"), Judges 7:25 (\"And they took two princes of the Midianites, Oreb and Zeeb; and they slew Oreb upon the rock Oreb, and Zeeb they slew at the winepress of Zeeb\"), and Judges 8:21 (\"And Gideon arose, and slew Zebah and Zalmunna\"). The Judges' victories invoked as precedents — in the psalm's own pairing (Ps 83:9, \"as to Sisera, as to Jabin, at the brook of Kison\"), not in the Judges targets quoted here: Sisera, Oreb and Zeeb, Zebah and Zalmunna — the Midianite princes slain under Gideon, and Sisera defeated before Barak. Limits: the psalm asks God to *repeat* these victories; it does not claim the present confederacy is the same enemy.",
+      "startChapter": 4,
+      "startVerse": 15,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Judges",
+      "bookId": "judges",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 25,
+      "id": "conn-psalms-07-039",
+      "note": "Targets Judges 4:15 (\"And the LORD discomfited Sisera, and all his chariots, and all his host, with the edge of the sword before Barak\"), Judges 7:25 (\"And they took two princes of the Midianites, Oreb and Zeeb; and they slew Oreb upon the rock Oreb, and Zeeb they slew at the winepress of Zeeb\"), and Judges 8:21 (\"And Gideon arose, and slew Zebah and Zalmunna\"). The Judges' victories invoked as precedents — in the psalm's own pairing (Ps 83:9, \"as to Sisera, as to Jabin, at the brook of Kison\"), not in the Judges targets quoted here: Sisera, Oreb and Zeeb, Zebah and Zalmunna — the Midianite princes slain under Gideon, and Sisera defeated before Barak. Limits: the psalm asks God to *repeat* these victories; it does not claim the present confederacy is the same enemy.",
+      "startChapter": 7,
+      "startVerse": 25,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Judges",
+      "bookId": "judges",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 21,
+      "id": "conn-psalms-07-040",
+      "note": "Targets Judges 4:15 (\"And the LORD discomfited Sisera, and all his chariots, and all his host, with the edge of the sword before Barak\"), Judges 7:25 (\"And they took two princes of the Midianites, Oreb and Zeeb; and they slew Oreb upon the rock Oreb, and Zeeb they slew at the winepress of Zeeb\"), and Judges 8:21 (\"And Gideon arose, and slew Zebah and Zalmunna\"). The Judges' victories invoked as precedents — in the psalm's own pairing (Ps 83:9, \"as to Sisera, as to Jabin, at the brook of Kison\"), not in the Judges targets quoted here: Sisera, Oreb and Zeeb, Zebah and Zalmunna — the Midianite princes slain under Gideon, and Sisera defeated before Barak. Limits: the psalm asks God to *repeat* these victories; it does not claim the present confederacy is the same enemy.",
+      "startChapter": 8,
+      "startVerse": 21,
+      "type": "historical-setting"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 3,
+      "id": "conn-psalms-07-041",
+      "note": "Targets Exodus 6:3 (\"And I appeared unto Abraham, unto Isaac, and unto Jacob, by the name of God Almighty, but by my name JEHOVAH was I not known to them.\"). The divine name JEHOVAH, revealed to Moses and not (so Exodus says) known to the patriarchs by that name. Limits: Ps 83:18 is the only occurrence of JEHOVAH in the Psalter in the KJV (verified by full-text search); Exodus 6:3 is the name's revelation, not its proclamation to the nations, which is what Ps 83:18 asks for.",
+      "startChapter": 6,
+      "startVerse": 3,
+      "type": "background"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 15,
+      "endVerse": 1,
+      "id": "conn-psalms-07-042",
+      "note": "Targets Genesis 15:1 (\"Fear not, Abram: I am thy shield, and thy exceeding great reward.\") and Malachi 4:2 (\"But unto you that fear my name shall the Sun of righteousness arise with healing in his wings\"). God as shield (Genesis 15:1) and as sun (Malachi 4:2). Limits: Ps 84:11 joins the two images in one line — \"a sun and shield\" — which neither passage does; the psalm's pairing is its own. Malachi's \"Sun of righteousness\" is an eschatological rising, not a present shield.",
+      "startChapter": 15,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Malachi",
+      "bookId": "malachi",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 2,
+      "id": "conn-psalms-07-043",
+      "note": "Targets Genesis 15:1 (\"Fear not, Abram: I am thy shield, and thy exceeding great reward.\") and Malachi 4:2 (\"But unto you that fear my name shall the Sun of righteousness arise with healing in his wings\"). God as shield (Genesis 15:1) and as sun (Malachi 4:2). Limits: Ps 84:11 joins the two images in one line — \"a sun and shield\" — which neither passage does; the psalm's pairing is its own. Malachi's \"Sun of righteousness\" is an eschatological rising, not a present shield.",
+      "startChapter": 4,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 29,
+      "endVerse": 14,
+      "id": "conn-psalms-07-044",
+      "note": "Targets Jeremiah 29:14 (\"I will turn away your captivity, and I will gather you from all the nations\") and Psalms 126:1 (\"When the LORD turned again the captivity of Zion, we were like them that dream.\"). The turning of captivity as God's act of restoration. Limits: Jeremiah 29:14 is a *promise* of return; Psalms 126:1 and Ps 85:1 remember it as *done*. Ps 85 does not date its restoration; do not tie it to a specific return.",
+      "startChapter": 29,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 126,
+      "endVerse": 1,
+      "id": "conn-psalms-07-045",
+      "note": "Targets Jeremiah 29:14 (\"I will turn away your captivity, and I will gather you from all the nations\") and Psalms 126:1 (\"When the LORD turned again the captivity of Zion, we were like them that dream.\"). The turning of captivity as God's act of restoration. Limits: Jeremiah 29:14 is a *promise* of return; Psalms 126:1 and Ps 85:1 remember it as *done*. Ps 85 does not date its restoration; do not tie it to a specific return.",
+      "startChapter": 126,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 89,
+      "endVerse": 14,
+      "id": "conn-psalms-07-046",
+      "note": "Targets Psalms 89:14 (\"Justice and judgment are the habitation of thy throne: mercy and truth shall go before thy face.\"). Same-category internal link: mercy and truth before God's face (89:14) and mercy and truth meeting and kissing (85:10). Limits: within Book III, not cross-book; the pairing is the category's own theology of God's throne and God's peace.",
+      "startChapter": 89,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "established",
+      "endChapter": 34,
+      "endVerse": 6,
+      "id": "conn-psalms-07-047",
+      "note": "Targets Exodus 34:6 (\"And the LORD passed by before him, and proclaimed, The LORD, The LORD God, merciful and gracious, longsuffering, and abundant in goodness and truth\"). The exodus formula of God's character, repeated almost verbatim. Limits: Exodus 34:6 is God's self-proclamation to Moses on Sinai; Ps 86:15 is the psalmist's confession of it in prayer. The psalm quotes the formula; it does not claim a new revelation.",
+      "startChapter": 34,
+      "startVerse": 6,
+      "type": "direct-account"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 51,
+      "endVerse": 9,
+      "id": "conn-psalms-07-048",
+      "note": "Targets Isaiah 51:9 (\"Art thou not it that hath cut Rahab, and wounded the dragon?\"). Rahab as the chaos sea-monster, cut by God's arm. Limits: in Isaiah 51:9 Rahab is the monster God *cut*; in Ps 87:4 Rahab is read as Egypt, the nation God *counts* among those that know him. Same name, opposite treatment — the psalm's Rahab is the poetic name for Egypt, not the dragon.",
+      "startChapter": 51,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 38,
+      "endVerse": 18,
+      "id": "conn-psalms-07-049",
+      "note": "Targets Isaiah 38:18 (\"For the grave cannot praise thee, death can not celebrate thee: they that go down into the pit cannot hope for thy truth.\") and Ecclesiastes 9:10 (\"there is no work, nor device, nor knowledge, nor wisdom, in the grave, whither thou goest.\"). The grave as the place where praise and truth cease. Limits: Isaiah 38:18 is Hezekiah's prayer from sickness, answered by healing; Ps 88's questions are not answered. Ecclesiastes states the fact as wisdom; Ps 88 uses it as an argument to God.",
+      "startChapter": 38,
+      "startVerse": 18,
+      "type": "thematic"
+    },
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 10,
+      "id": "conn-psalms-07-050",
+      "note": "Targets Isaiah 38:18 (\"For the grave cannot praise thee, death can not celebrate thee: they that go down into the pit cannot hope for thy truth.\") and Ecclesiastes 9:10 (\"there is no work, nor device, nor knowledge, nor wisdom, in the grave, whither thou goest.\"). The grave as the place where praise and truth cease. Limits: Isaiah 38:18 is Hezekiah's prayer from sickness, answered by healing; Ps 88's questions are not answered. Ecclesiastes states the fact as wisdom; Ps 88 uses it as an argument to God.",
+      "startChapter": 9,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 13,
+      "id": "conn-psalms-07-051",
+      "note": "Targets 2 Samuel 7:12–13 (\"I will set up thy seed after thee… He shall build an house for my name, and I will stablish the throne of his kingdom for ever.\") and 2 Samuel 7:16 (\"thine house and thy kingdom shall be established for ever before thee: thy throne shall be established for ever.\"). The Davidic promise in Nathan's oracle: seed established, throne for ever. Limits: 2 Samuel 7 conditions the promise on the son's obedience for chastening (7:14, \"I will chasten him with the rod of men\") — the same \"rod\" Ps 89:32 invokes. The psalm's \"for ever\" is the oracle's word, not the psalmist's addition.",
+      "startChapter": 7,
+      "startVerse": 12,
+      "type": "direct-account"
+    },
+    {
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 16,
+      "id": "conn-psalms-07-052",
+      "note": "Targets 2 Samuel 7:12–13 (\"I will set up thy seed after thee… He shall build an house for my name, and I will stablish the throne of his kingdom for ever.\") and 2 Samuel 7:16 (\"thine house and thy kingdom shall be established for ever before thee: thy throne shall be established for ever.\"). The Davidic promise in Nathan's oracle: seed established, throne for ever. Limits: 2 Samuel 7 conditions the promise on the son's obedience for chastening (7:14, \"I will chasten him with the rod of men\") — the same \"rod\" Ps 89:32 invokes. The psalm's \"for ever\" is the oracle's word, not the psalmist's addition.",
+      "startChapter": 7,
+      "startVerse": 16,
+      "type": "direct-account"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 26,
+      "endVerse": 12,
+      "id": "conn-psalms-07-053",
+      "note": "Targets Job 26:12 (\"He divideth the sea with his power, and by his understanding he smiteth through the proud.\") and Isaiah 51:9 (\"Art thou not it that hath cut Rahab, and wounded the dragon?\"). God ruling the sea and breaking Rahab. Limits: Job 26:12's \"proud\" (Rahab in Hebrew) is the same figure as Ps 89:10's Rahab; the sea-ruling is creation language in all three, not exodus narrative. Ps 74:13–14 uses the same figure for the exodus.",
+      "startChapter": 26,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 51,
+      "endVerse": 9,
+      "id": "conn-psalms-07-054",
+      "note": "Targets Job 26:12 (\"He divideth the sea with his power, and by his understanding he smiteth through the proud.\") and Isaiah 51:9 (\"Art thou not it that hath cut Rahab, and wounded the dragon?\"). God ruling the sea and breaking Rahab. Limits: Job 26:12's \"proud\" (Rahab in Hebrew) is the same figure as Ps 89:10's Rahab; the sea-ruling is creation language in all three, not exodus narrative. Ps 74:13–14 uses the same figure for the exodus.",
+      "startChapter": 51,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 14,
+      "id": "conn-psalms-07-055",
+      "note": "Targets 2 Samuel 7:14 (\"I will be his father, and he shall be my son.\"), Psalms 2:7 (\"the LORD hath said unto me, Thou art my Son; this day have I begotten thee.\"), and Exodus 4:22 (\"Thus saith the LORD, Israel is my son, even my firstborn\"). The Davidic king as God's son and firstborn. Limits: Exodus 4:22 calls *Israel* God's firstborn; Ps 89:27 transfers the title to the Davidic king (\"I will make him my firstborn\"). The adoption language is covenantal (2 Samuel 7:14), not a claim about the king's nature.",
+      "startChapter": 7,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 7,
+      "id": "conn-psalms-07-056",
+      "note": "Targets 2 Samuel 7:14 (\"I will be his father, and he shall be my son.\"), Psalms 2:7 (\"the LORD hath said unto me, Thou art my Son; this day have I begotten thee.\"), and Exodus 4:22 (\"Thus saith the LORD, Israel is my son, even my firstborn\"). The Davidic king as God's son and firstborn. Limits: Exodus 4:22 calls *Israel* God's firstborn; Ps 89:27 transfers the title to the Davidic king (\"I will make him my firstborn\"). The adoption language is covenantal (2 Samuel 7:14), not a claim about the king's nature.",
+      "startChapter": 2,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 22,
+      "id": "conn-psalms-07-057",
+      "note": "Targets 2 Samuel 7:14 (\"I will be his father, and he shall be my son.\"), Psalms 2:7 (\"the LORD hath said unto me, Thou art my Son; this day have I begotten thee.\"), and Exodus 4:22 (\"Thus saith the LORD, Israel is my son, even my firstborn\"). The Davidic king as God's son and firstborn. Limits: Exodus 4:22 calls *Israel* God's firstborn; Ps 89:27 transfers the title to the Davidic king (\"I will make him my firstborn\"). The adoption language is covenantal (2 Samuel 7:14), not a claim about the king's nature.",
+      "startChapter": 4,
+      "startVerse": 22,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "established",
+      "endChapter": 41,
+      "endVerse": 13,
+      "id": "conn-psalms-07-058",
+      "note": "Targets Psalms 41:13 (\"Blessed be the LORD God of Israel from everlasting, and to everlasting. Amen, and Amen.\") and Psalms 106:48 (\"Blessed be the LORD God of Israel from everlasting to everlasting: and let all the people say, Amen. Praise ye the LORD.\"). The book-closing doxologies of the Psalter: Book I (41:13), Book III (89:52), Book IV (106:48) 41:13 and 89:52 close with \"Amen, and Amen\"; 106:48 closes with the people's \"Amen\" and \"Praise ye the LORD.\" Limits: cross-book within the Psalter; the form is shared, but each doxology closes its own book's argument — 89:52 closes the crisis, not a resolution.",
+      "startChapter": 41,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "established",
+      "endChapter": 106,
+      "endVerse": 48,
+      "id": "conn-psalms-07-059",
+      "note": "Targets Psalms 41:13 (\"Blessed be the LORD God of Israel from everlasting, and to everlasting. Amen, and Amen.\") and Psalms 106:48 (\"Blessed be the LORD God of Israel from everlasting to everlasting: and let all the people say, Amen. Praise ye the LORD.\"). The book-closing doxologies of the Psalter: Book I (41:13), Book III (89:52), Book IV (106:48) 41:13 and 89:52 close with \"Amen, and Amen\"; 106:48 closes with the people's \"Amen\" and \"Praise ye the LORD.\" Limits: cross-book within the Psalter; the form is shared, but each doxology closes its own book's argument — 89:52 closes the crisis, not a resolution.",
+      "startChapter": 106,
+      "startVerse": 48,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 4,
+      "id": "conn-psalms-07-060",
+      "note": "Targets Isaiah 1:4 (\"they have forsaken the LORD, they have provoked the Holy One of Israel unto anger, they are gone away backward.\"). \"the Holy One of Israel\" provoked by his people. Limits: the title is Isaiah's characteristic name for God, rare in the Psalms; Ps 78:41's \"limited\" (put bounds on God) is the psalm's own, startling verb — Isaiah's charge is forsaking and provoking, not limiting.",
+      "startChapter": 1,
+      "startVerse": 4,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Psalms 73–89",
+    "note": "The text dates nothing in this range, and no invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "psalms",
+  "fullRange": {
+    "book": "Psalms",
+    "bookId": "psalms",
+    "endChapter": 89,
+    "endVerse": 52,
+    "startChapter": 73,
+    "startVerse": 1
+  },
+  "id": "category-psalms-asaph-and-the-crisis",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Psalms",
+    "bookId": "psalms",
+    "endChapter": 74,
+    "endVerse": 23,
+    "startChapter": 73,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-15",
+    "notes": "P07 (narrativeOrder 185) built from dossier 07_asaph-and-the-crisis.md post-F5-16. 74 claims (64 established / 5 probable / 5 debated), 60 connection objects from 40 §11 rows, coverage Psalms 73:1–89:52 (358 verses). Sources[] 12, in §12 order (S07-03 split into NET notes + NIV Ps 87 note). Excluded: stored-text PNN-S07-01/PNN-S07-02 (keys stripped), non-gate NC rows S07-04/S07-05/S07-15 not cited in appendix and excluded; NCB not read for P07 and excluded (its registry scope is P09 Ps 118 only). S07-03 appendix scope split: NET Ps 84:6 Baca gloss only at the Baca site; NET + NIV Ps 87:4 Rahab gloss jointly at the Rahab site; licensed notes paraphrase-only. S07-06 Keil-Delitzsch ch. 73 only and S07-14 Deaver argue only the beyond-death side of Ps 73:24; the honour-in-this-life side has no cited arguing source beyond the §8 LXX/Vulgate note (open item); [D] stands. S07-07 Ellicott cleared after narrowing: two-period dating frame and 'synagogues' as worship buildings / clear note of time; not cited for any appointed-places/assemblies reading. S07-08 Coffman cited only jointly at the dating sentence. Ps 82 debate trio-carried: S07-09 both readings, S07-10 Farley against the divine-beings referent, S07-11 Goeman prefers it. Ps 88 'only lament' pair-carried chiefly by S07-13 (S07-12 says 'virtually'); no resolution imported. S07-16 five-books doxology list only. Ellicott/Coffman dispute and Ps 73:24 remain debated [D]. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-net-bible-notes-psalms",
+    "source-bible-gateway-niv-psalm-87-note",
+    "source-keil-delitzsch-psalms",
+    "source-ellicott-commentary-psalms",
+    "source-coffman-psalm-74",
+    "source-exploring-bible-divine-counsel-psalm-82",
+    "source-oca-farley-you-are-gods",
+    "source-goeman-divine-council-psalm-82",
+    "source-reformed-homiletics-psalms-88",
+    "source-smith-for-christ-psalm-88",
+    "source-biblical-notes-deaver-psalm-73-24",
+    "source-psalms-org-psalm-150"
+  ],
+  "status": "published",
+  "title": "Asaph and the Crisis",
+  "topics": []
+}

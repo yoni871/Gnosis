@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "main": "src/app.js",
   "engines": {
-    "node": "22.x"
+    "node": "24.x"
   },
   "scripts": {
     "dev": "nodemon scripts/local/dev.js",
@@ -16,6 +16,10 @@
     "db:migrate:create": "node scripts/migrate.js create",
     "test:migrations": "node scripts/test-migrations.js",
     "test:database": "node scripts/test-database.js",
+    "test:backup": "node scripts/db/test-encrypted-backup.js && node --test scripts/db/test-independent-backup.js scripts/db/test-recovery-rehearsal.js",
+    "db:verify-security": "node scripts/db/verify-database-security.js",
+    "db:verify-backup-integrity": "node scripts/db/verify-backup-integrity.js",
+    "db:recovery-rehearsal": "node scripts/db/recovery-rehearsal.js",
     "local:setup": "node scripts/local/setup.js",
     "local:prepare": "node scripts/local/prepare.js",
     "config:check": "node scripts/check-config.js",
@@ -26,6 +30,9 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
+    "@simplewebauthn/server": "14.1.0",
+    "@vercel/functions": "^4.0.3",
+    "argon2": "^0.45.2",
     "bcrypt": "^6.0.0",
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
@@ -36,5 +43,9 @@
   },
   "devDependencies": {
     "nodemon": "^3.1.14"
+  },
+  "overrides": {
+    "glob": "^14.0.2",
+    "minimatch": "^11.0.10"
   }
 }

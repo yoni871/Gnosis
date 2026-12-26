@@ -1,0 +1,340 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, and the speeches are unsettled. Acts names no author for these chapters. Wikipedia's article reports the traditional identification of the writer as Luke the Evangelist, a physician who travelled with Paul, beside critical opinion roughly evenly divided on that attribution, most scholars still regarding the author of Luke–Acts as a companion of Paul while noting tensions with the Pauline epistles, and the book usually dated to 80–90, with most scholars dating it to 70–90 on grounds including use of Mark and looking back on Jerusalem's destruction, beside arguments against a date beyond the first century from silence about Paul's trial and other events; it also reports the Cornelius visions as confirming Gentile inclusion, clean and unclean material from Mark used here, and Peter's Lord of all set against the emperor's title. Barnes takes Cornelius as a selected instance, Peter holding keys opening first to Jew then to Gentile; Ellicott takes the admission as a ruling case even if Cornelius was not the first Gentile, its timing beside the Antioch preaching indeterminable; Henry takes the point as Gentiles received without first becoming Jews. Neither side is settled and no date is assigned.",
+      "evidence": "Wikipedia's *Acts of the Apostles* article, Albert Barnes's commentary, Charles John Ellicott's commentary, and Matthew Henry's concise commentary are paraphrased for the positions attributed in the claim.",
+      "id": "clm-acts-06-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] At Caesarea Cornelius, a centurion of the Italian band, a devout man fearing God with all his house, giving much alms and praying alway, sees evidently about the ninth hour an angel coming in and saying, Cornelius; afraid, he asks, what is it, Lord, and is told, thy prayers and thine alms are come up for a memorial before God: \"There was a certain man in Caesarea called Cornelius, a centurion of the band called the Italian band,\" \"A devout man, and one that feared God with all his house, which gave much alms to the people, and prayed to God alway.\" \"He saw in a vision evidently about the ninth hour of the day an angel of God coming in to him, and saying unto him, Cornelius.\" \"And when he looked on him, he was afraid, and said, What is it, Lord? And he said unto him, Thy prayers and thine alms are come up for a memorial before God.\" Cornelius's standing is debated: Ellicott takes feared God as the proselyte-of-the-gate class, memorial in sacrificial language, prayers and alms accepted, grace already working; Barnes takes proselyte-of-the-gate status as insufficiently evidenced, Cornelius regarded as Gentile and foreigner, feared God not necessarily proselyte, the memorial accepted though uncircumcised, heart weighed above forms, not dependence on morality; Henry takes him as having true faith as far as he understood, not yet clear faith in Christ. Status is not settled.",
+      "evidence": "Acts 10:1–4 is quoted from the King James Version; Albert Barnes's commentary, Charles John Ellicott's commentary, and Matthew Henry's concise commentary are paraphrased for the positions attributed in the claim.",
+      "id": "clm-acts-06-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "As Acts presents it, Cornelius is told to send men to Joppa and call Simon surnamed Peter, lodging with Simon a tanner by the sea side, who shall tell thee what thou oughtest to do; the angel departed, he called two household servants and a devout soldier waiting on him continually, declared all these things, and sent them to Joppa: \"And now send men to Joppa, and call for one Simon, whose surname is Peter:\" \"He lodgeth with one Simon a tanner, whose house is by the sea side: he shall tell thee what thou oughtest to do.\" \"And when the angel which spake unto Cornelius was departed, he called two of his household servants, and a devout soldier of them that waited on him continually;\" \"And when he had declared all these things unto them, he sent them to Joppa.\"",
+      "evidence": "Acts 10:5–8 is quoted from the King James Version.",
+      "id": "clm-acts-06-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] On the morrow, as they journeyed and drew nigh to the city, Peter went on the housetop to pray about the sixth hour, became very hungry and would have eaten, and while they made ready fell into a trance, seeing heaven opened and a vessel descending, as it had been a great sheet knit at four corners let down to earth, wherein were all manner of fourfooted beasts, wild beasts, creeping things, and fowls: \"On the morrow, as they went on their journey, and drew nigh unto the city, Peter went up upon the housetop to pray about the sixth hour:\" \"And he became very hungry, and would have eaten: but while they made ready, he fell into a trance,\" \"And saw heaven opened, and a certain vessel descending unto him, as it had been a great sheet knit at the four corners, and let down to the earth:\" \"Wherein were all manner of fourfooted beasts of the earth, and wild beasts, and creeping things, and fowls of the air.\" What kind of experience the trance was, and how literally the sheet is to be taken, is debated. Barnes, Ellicott, and Henry together gloss the trance as ecstasy under supernatural influence, as it had been as marking likeness rather than a literal vessel, and hunger and the sixth hour as the vision's ordinary setting.",
+      "evidence": "Acts 10:9–12 is quoted from the King James Version; Albert Barnes's commentary, Charles John Ellicott's commentary, and Matthew Henry's concise commentary are paraphrased for the positions attributed in the claim.",
+      "id": "clm-acts-06-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A voice says, rise, Peter, kill and eat; Peter answers, not so, Lord, I have never eaten anything common or unclean; the voice speaks again, what God hath cleansed, that call not thou common; this was done thrice, and the vessel was received up into heaven: \"And there came a voice to him, Rise, Peter; kill, and eat.\" \"But Peter said, Not so, Lord; for I have never eaten any thing that is common or unclean.\" \"And the voice spake unto him again the second time, What God hath cleansed, that call not thou common.\" \"This was done thrice: and the vessel was received up again into heaven.\" What is cleansed is debated: Barnes takes common as profane or polluted, the cleansing as the Gentile barrier broken with ceremonial food laws passing as consequence, thrice as certainty; Ellicott takes common as defiled, thrice as ratification, and leaves doubt whether the vision reaches beyond meats; Henry takes the sheet as the law of Moses done away. Scope, meats or men or both, is not settled.",
+      "evidence": "Acts 10:13–16 is quoted from the King James Version; Albert Barnes's commentary, Charles John Ellicott's commentary, and Matthew Henry's concise commentary are paraphrased for the positions attributed in the claim.",
+      "id": "clm-acts-06-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "While Peter doubted what the vision should mean, Cornelius's men, having enquired for Simon's house, stood before the gate asking whether Simon surnamed Peter lodged there; as Peter thought on the vision the Spirit said, behold, three men seek thee, arise, get thee down, go with them doubting nothing, for I have sent them: \"Now while Peter doubted in himself what this vision which he had seen should mean, behold, the men which were sent from Cornelius had made enquiry for Simon's house, and stood before the gate,\" \"And called, and asked whether Simon, which was surnamed Peter, were lodged there.\" \"While Peter thought on the vision, the Spirit said unto him, Behold, three men seek thee.\" \"Arise therefore, and get thee down, and go with them, doubting nothing: for I have sent them.\" Barnes, Ellicott, and Henry together gloss the doubt as honest perplexity answered by the men's arrival, and doubting nothing as the command meeting the scruple before it hardens.",
+      "evidence": "Acts 10:17–20 is quoted from the King James Version; Albert Barnes's commentary, Charles John Ellicott's commentary, and Matthew Henry's concise commentary are paraphrased for the positions attributed in the claim.",
+      "id": "clm-acts-06-006"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Peter goes down to the men, saying, behold, I am he whom ye seek, what is the cause wherefore ye are come; they answer that Cornelius the centurion, a just man fearing God and of good report among all the nation of the Jews, was warned by an holy angel to send for thee and hear words of thee; Peter calls them in and lodges them, and on the morrow goes with them, certain brethren from Joppa accompanying: \"Then Peter went down to the men which were sent unto him from Cornelius; and said, Behold, I am he whom ye seek: what is the cause wherefore ye are come?\" \"And they said, Cornelius the centurion, a just man, and one that feareth God, and of good report among all the nation of the Jews, was warned from God by an holy angel to send for thee into his house, and to hear words of thee.\" \"Then called he them in, and lodged them. And on the morrow Peter went away with them, and certain brethren from Joppa accompanied him.\" Barnes, Ellicott, and Henry together gloss the lodging itself as a first crossing, and the accompanying brethren as witnesses for what Jerusalem would later ask.",
+      "evidence": "Acts 10:21–23 is quoted from the King James Version; Albert Barnes's commentary, Charles John Ellicott's commentary, and Matthew Henry's concise commentary are paraphrased for the positions attributed in the claim.",
+      "id": "clm-acts-06-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The morrow after they enter Caesarea, Cornelius waiting with kinsmen and near friends called together; as Peter comes in Cornelius meets him, falls at his feet, and worships him; Peter takes him up, saying, stand up, I myself also am a man; and talking with him goes in and finds many come together: \"And the morrow after they entered into Caesarea. And Cornelius waited for them, and had called together his kinsmen and near friends.\" \"And as Peter was coming in, Cornelius met him, and fell down at his feet, and worshipped him.\" \"But Peter took him up, saying, Stand up; I myself also am a man.\" \"And as he talked with him, he went in, and found many that were come together.\" The worship is debated: Barnes takes it as civil respect, not religious homage; Ellicott takes it as extreme homage which Peter refuses; Henry takes the refusal as directing honour away from the messenger. Kind of homage is not settled.",
+      "evidence": "Acts 10:24–27 is quoted from the King James Version; Albert Barnes's commentary, Charles John Ellicott's commentary, and Matthew Henry's concise commentary are paraphrased for the positions attributed in the claim.",
+      "id": "clm-acts-06-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Peter says, ye know how it is an unlawful thing for a man that is a Jew to keep company or come unto one of another nation, but God hath shewed me I should not call any man common or unclean; therefore came I without gainsaying as soon as sent for, and asks for what intent they sent: \"And he said unto them, Ye know how that it is an unlawful thing for a man that is a Jew to keep company, or come unto one of another nation; but God hath shewed me that I should not call any man common or unclean.\" \"Therefore came I unto you without gainsaying, as soon as I was sent for: I ask therefore for what intent ye have sent for me?\" The unlawfulness is debated: Ellicott takes it as traditional Pharisaism, not the Law itself; Barnes takes it as not explicit in Moses, a perverted separateness; Henry takes God as shewing acceptance beyond the old boundary. Law or tradition is not settled.",
+      "evidence": "Acts 10:28–29 is quoted from the King James Version; Albert Barnes's commentary, Charles John Ellicott's commentary, and Matthew Henry's concise commentary are paraphrased for the positions attributed in the claim.",
+      "id": "clm-acts-06-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "As Acts presents it, Cornelius recounts: four days ago fasting until this hour, at the ninth hour praying, a man in bright clothing stood before me saying, Cornelius, thy prayer is heard and thine alms had in remembrance, send to Joppa for Simon surnamed Peter, lodged with Simon a tanner by the sea side, who shall speak unto thee; immediately I sent, thou hast well done to come, and now we are all here present before God to hear all things commanded thee of God: \"And Cornelius said, Four days ago I was fasting until this hour; and at the ninth hour I prayed in my house, and, behold, a man stood before me in bright clothing,\" \"And said, Cornelius, thy prayer is heard, and thine alms are had in remembrance in the sight of God.\" \"Send therefore to Joppa, and call hither Simon, whose surname is Peter; he is lodged in the house of one Simon a tanner by the sea side: who, when he cometh, shall speak unto thee.\" \"Immediately therefore I sent to thee; and thou hast well done that thou art come. Now therefore are we all here present before God, to hear all things that are commanded thee of God.\"",
+      "evidence": "Acts 10:30–33 is quoted from the King James Version.",
+      "id": "clm-acts-06-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Peter opens his mouth: of a truth I perceive God is no respecter of persons, but in every nation he that feareth him and worketh righteousness is accepted with him: \"Then Peter opened his mouth, and said, Of a truth I perceive that God is no respecter of persons:\" \"But in every nation he that feareth him, and worketh righteousness, is accepted with him.\" The scope is debated: Barnes takes no respecter as limited to national and external privilege, not sovereignty or election, works as evidence not meritorious ground; Ellicott takes it wider than rank, Israel's privileges no barrier, the accepted already accepted, works as fruits not cause; Henry takes acceptance as only through the covenant of mercy and atonement, fear and righteousness effects not cause. Scope is not settled.",
+      "evidence": "Acts 10:34–35 is quoted from the King James Version; Albert Barnes's commentary, Charles John Ellicott's commentary, and Matthew Henry's concise commentary are paraphrased for the positions attributed in the claim.",
+      "id": "clm-acts-06-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The word God sent to the children of Israel, preaching peace by Jesus Christ, he is Lord of all, that word ye know, published throughout Judaea and beginning from Galilee after John's baptism; how God anointed Jesus of Nazareth with the Holy Ghost and power, who went about doing good and healing all oppressed of the devil, for God was with him: \"The word which God sent unto the children of Israel, preaching peace by Jesus Christ: (he is Lord of all:)\" \"That word, I say, ye know, which was published throughout all Judaea, and began from Galilee, after the baptism which John preached;\" \"How God anointed Jesus of Nazareth with the Holy Ghost and with power: who went about doing good, and healing all that were oppressed of the devil; for God was with him.\" Word and Lordship are debated: Barnes takes the word choice as perplexing, Lord of all as Mediator, divinity not necessarily implied by the word itself; Ellicott takes Lord of all as guarding against a mere prophet; Wikipedia's article sets the title against the emperor's claim. Implication is not settled.",
+      "evidence": "Acts 10:36–38 is quoted from the King James Version; Wikipedia's *Acts of the Apostles* article, Albert Barnes's commentary, Charles John Ellicott's commentary, and Matthew Henry's concise commentary are paraphrased for the positions attributed in the claim.",
+      "id": "clm-acts-06-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "We are witnesses of all he did in the land of the Jews and Jerusalem, whom they slew and hanged on a tree; him God raised the third day and shewed openly, not to all the people but to witnesses chosen before of God, even us who did eat and drink with him after he rose: \"And we are witnesses of all things which he did both in the land of the Jews, and in Jerusalem; whom they slew and hanged on a tree:\" \"Him God raised up the third day, and shewed him openly;\" \"Not to all the people, but unto witnesses chosen before of God, even to us, who did eat and drink with him after he rose from the dead.\" Barnes, Ellicott, and Henry together gloss slew as put to death by suspension on a tree, and eating and drinking as the plainest proof against a phantom.",
+      "evidence": "Acts 10:39–41 is quoted from the King James Version; Albert Barnes's commentary, Charles John Ellicott's commentary, and Matthew Henry's concise commentary are paraphrased for the positions attributed in the claim.",
+      "id": "clm-acts-06-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] He commanded us to preach and testify he is ordained of God Judge of quick and dead; to him all the prophets witness that through his name whosoever believeth shall receive remission of sins: \"And he commanded us to preach unto the people, and to testify that it is he which was ordained of God to be the Judge of quick and dead.\" \"To him give all the prophets witness, that through his name whosoever believeth in him shall receive remission of sins.\" How far the sermon's closing words reach is debated. Barnes, Ellicott, and Henry together gloss the sermon as ending where the household's need begins, with judgement and remission held together for every believer without national limit.",
+      "evidence": "Acts 10:42–43 is quoted from the King James Version; Albert Barnes's commentary, Charles John Ellicott's commentary, and Matthew Henry's concise commentary are paraphrased for the positions attributed in the claim.",
+      "id": "clm-acts-06-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] While Peter yet spake, the Holy Ghost fell on all hearing the word; the circumcision believers who came with Peter were astonished that on Gentiles also the gift was poured out, for they heard them speak with tongues and magnify God: \"While Peter yet spake these words, the Holy Ghost fell on all them which heard the word.\" \"And they of the circumcision which believed were astonished, as many as came with Peter, because that on the Gentiles also was poured out the gift of the Holy Ghost.\" \"For they heard them speak with tongues, and magnify God. Then answered Peter,\" The tongues are debated: Barnes takes them as other languages; Ellicott takes them as magnifying utterance with no ground for other languages; Henry takes the Spirit before baptism on Gentiles, against after on others, as God not confined to outward signs. Kind of utterance is not settled.",
+      "evidence": "Acts 10:44–46 is quoted from the King James Version; Albert Barnes's commentary, Charles John Ellicott's commentary, and Matthew Henry's concise commentary are paraphrased for the positions attributed in the claim.",
+      "id": "clm-acts-06-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Peter answers, can any man forbid water, that these should not be baptized, which have received the Holy Ghost as well as we; and he commanded them baptized in the name of the Lord, and they prayed him to tarry certain days: \"Can any man forbid water, that these should not be baptized, which have received the Holy Ghost as well as we?\" \"And he commanded them to be baptized in the name of the Lord. Then prayed they him to tarry certain days.\" Water and hands are debated: Barnes takes forbid water as implying a small quantity, pouring or sprinkling, and Peter perhaps leaving baptism to the brethren to prevent cavil; Ellicott takes the exceptional gift as never repeated under like conditions and baptism left to other hands; Henry asks whether the sign can be denied those who have the thing signified. Mode and minister are not settled.",
+      "evidence": "Acts 10:47–48 is quoted from the King James Version; Albert Barnes's commentary, Charles John Ellicott's commentary, and Matthew Henry's concise commentary are paraphrased for the positions attributed in the claim.",
+      "id": "clm-acts-06-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The apostles and brethren in Judaea heard Gentiles had also received the word; when Peter came up to Jerusalem, they of the circumcision contended with him, saying, thou wentest in to men uncircumcised and didst eat with them: \"And the apostles and brethren that were in Judaea heard that the Gentiles had also received the word of God.\" \"And when Peter was come up to Jerusalem, they that were of the circumcision contended with him,\" \"Saying, Thou wentest in to men uncircumcised, and didst eat with them.\" What the contention shows about Peter's standing and about table fellowship is debated. Barnes, Ellicott, and Henry together gloss the charge as fastening on eating rather than preaching, with table fellowship as the visible boundary crossed, and the contention itself as showing no Petrine supremacy that placed Peter beyond question.",
+      "evidence": "Acts 11:1–3 is quoted from the King James Version; Albert Barnes's commentary, Charles John Ellicott's commentary, and Matthew Henry's concise commentary are paraphrased for the positions attributed in the claim.",
+      "id": "clm-acts-06-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Peter rehearsed the matter from the beginning and expounded it by order: at Joppa praying, in a trance a vessel as a great sheet let down by four corners even to me, beasts and creeping things and fowls considered, a voice, arise, Peter, slay and eat, his not so, Lord, nothing common or unclean ever in my mouth, the voice again, what God hath cleansed call not thou common, done three times, all drawn up into heaven: \"But Peter rehearsed the matter from the beginning, and expounded it by order unto them, saying,\" \"I was in the city of Joppa praying: and in a trance I saw a vision, A certain vessel descend, as it had been a great sheet, let down from heaven by four corners; and it came even to me:\" \"Upon the which when I had fastened mine eyes, I considered, and saw fourfooted beasts of the earth, and wild beasts, and creeping things, and fowls of the air.\" \"And I heard a voice saying unto me, Arise, Peter; slay and eat.\" \"But I said, Not so, Lord: for nothing common or unclean hath at any time entered into my mouth.\" \"But the voice answered me again from heaven, What God hath cleansed, that call not thou common.\" \"And this was done three times: and all were drawn up again into heaven.\" The repetition is debated: Ellicott takes the two chapters as sources from Caesarea and Jerusalem confirming each other, vividness varying between tellings; Barnes takes rehearsing in order as disarming prejudice, Peter's own bias first removed. Source relation is not settled.",
+      "evidence": "Acts 11:4–10 is quoted from the King James Version; Albert Barnes's commentary, Charles John Ellicott's commentary, and Matthew Henry's concise commentary are paraphrased for the positions attributed in the claim.",
+      "id": "clm-acts-06-018"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Immediately three men already come to the house, sent from Caesarea; the Spirit bade me go nothing doubting, these six brethren accompanied me, and we entered the man's house; he shewed how he had seen an angel standing and saying, send men to Joppa for Simon surnamed Peter, who shall tell thee words whereby thou and all thy house shall be saved: \"And, behold, immediately there were three men already come unto the house where I was, sent from Caesarea unto me.\" \"And the Spirit bade me go with them, nothing doubting. Moreover these six brethren accompanied me, and we entered into the man's house:\" \"And he shewed us how he had seen an angel in his house, which stood and said unto him, Send men to Joppa, and call for Simon, whose surname is Peter;\" \"Who shall tell thee words, whereby thou and all thy house shall be saved.\" The saved words are debated: Ellicott takes them as implied rather than spoken in the first telling, the six brethren as witnesses; Barnes notes the house saved as omitted earlier. What was said and what inferred is not settled.",
+      "evidence": "Acts 11:11–14 is quoted from the King James Version; Albert Barnes's commentary, Charles John Ellicott's commentary, and Matthew Henry's concise commentary are paraphrased for the positions attributed in the claim.",
+      "id": "clm-acts-06-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] As I began to speak, the Holy Ghost fell on them as on us at the beginning; then remembered I the word, John baptized with water, ye shall be baptized with the Holy Ghost; forasmuch as God gave them the like gift as us who believed, what was I that I could withstand God; hearing, they held their peace and glorified God, saying, then hath God also to Gentiles granted repentance unto life: \"And as I began to speak, the Holy Ghost fell on them, as on us at the beginning.\" \"Then remembered I the word of the Lord, how that he said, John indeed baptized with water; but ye shall be baptized with the Holy Ghost.\" \"Forasmuch then as God gave them the like gift as he did unto us, who believed on the Lord Jesus Christ; what was I, that I could withstand God?\" \"When they heard these things, they held their peace, and glorified God, saying, Then hath God also to the Gentiles granted repentance unto life.\" Beginning and peace are debated: Ellicott takes as I began as a mere beginning, the remembered word in wider range, and held peace then praise as formal Jerusalem approval against later Judaisers; Barnes takes them as convinced; Henry takes repentance as God's gift. Formality and finality are not settled.",
+      "evidence": "Acts 11:15–18 is quoted from the King James Version; Albert Barnes's commentary, Charles John Ellicott's commentary, and Matthew Henry's concise commentary are paraphrased for the positions attributed in the claim.",
+      "id": "clm-acts-06-020"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] They scattered upon the persecution about Stephen travelled as far as Phenice, Cyprus, and Antioch, preaching to none but Jews only; some, men of Cyprus and Cyrene, coming to Antioch spake unto the Grecians, preaching the Lord Jesus; and the hand of the Lord was with them, and a great number believed and turned to the Lord: \"Now they which were scattered abroad upon the persecution that arose about Stephen travelled as far as Phenice, and Cyprus, and Antioch, preaching the word to none but unto the Jews only.\" \"And some of them were men of Cyprus and Cyrene, which, when they were come to Antioch, spake unto the Grecians, preaching the LORD Jesus.\" \"And the hand of the Lord was with them: and a great number believed, and turned unto the Lord.\" Grecians and timing are debated: Ellicott takes the manuscripts as nearly even between Hellenists and Hellenes, internal evidence favouring Hellenes, Gentiles, timing beside Cornelius undecidable and probably after, founders unknown; Barnes takes Hellenists as usual but Gentiles required here, many manuscripts reading Hellenes with versions and fathers, no doubt of the true reading, the preachers perhaps hearing of Peter and imitating. Reading and order are not settled.",
+      "evidence": "Acts 11:19–21 is quoted from the King James Version; Albert Barnes's commentary, Charles John Ellicott's commentary, and Matthew Henry's concise commentary are paraphrased for the positions attributed in the claim.",
+      "id": "clm-acts-06-021"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Tidings came to the church at Jerusalem, who sent Barnabas as far as Antioch; seeing the grace of God he was glad and exhorted all with purpose of heart to cleave to the Lord, for he was a good man full of the Holy Ghost and faith, and much people was added: \"Then tidings of these things came unto the ears of the church which was in Jerusalem: and they sent forth Barnabas, that he should go as far as Antioch.\" \"Who, when he came, and had seen the grace of God, was glad, and exhorted them all, that with purpose of heart they would cleave unto the Lord.\" \"For he was a good man, and full of the Holy Ghost and of faith: and much people was added unto the Lord.\" Barnes, Ellicott, and Henry together gloss Barnabas the Cyprus native as qualified for this church, purpose of heart as a fixed plan, and good man as amiable piety valued above talent.",
+      "evidence": "Acts 11:22–24 is quoted from the King James Version; Albert Barnes's commentary, Charles John Ellicott's commentary, and Matthew Henry's concise commentary are paraphrased for the positions attributed in the claim.",
+      "id": "clm-acts-06-022"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Barnabas departed to Tarsus to seek Saul, found him, and brought him to Antioch, where a whole year they assembled with the church and taught much people; and the disciples were called Christians first in Antioch: \"Then departed Barnabas to Tarsus, for to seek Saul:\" \"And when he had found him, he brought him unto Antioch. And it came to pass, that a whole year they assembled themselves with the church, and taught much people. And the disciples were called Christians first in Antioch.\" The name's origin is debated: Ellicott takes Christians as a Latin party-name from Romans or outsiders, disciples never using it of themselves, Nazarenes scornful, a later tradition naming its coiner, and confusion with a similar-sounding word for the gracious; Barnes takes by whom and with what views as debated, derision improbable, a Gentile appellation likely and readily assumed, divine monition possible on the verb; Henry takes the name as follower of Christ. Origin and tone are not settled.",
+      "evidence": "Acts 11:25–26 is quoted from the King James Version; Albert Barnes's commentary, Charles John Ellicott's commentary, and Matthew Henry's concise commentary are paraphrased for the positions attributed in the claim.",
+      "id": "clm-acts-06-023"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] In these days prophets came from Jerusalem to Antioch, and Agabus signified by the Spirit great dearth throughout all the world, which came to pass in the days of Claudius Caesar; the disciples, every man according to ability, determined to send relief to the brethren in Judaea, and sent it to the elders by Barnabas and Saul: \"And in these days came prophets from Jerusalem unto Antioch.\" \"And there stood up one of them named Agabus, and signified by the Spirit that there should be great dearth throughout all the world: which came to pass in the days of Claudius Caesar.\" \"Then the disciples, every man according to his ability, determined to send relief unto the brethren which dwelt in Judaea:\" \"Which also they did, and sent it to the elders by the hands of Barnabas and Saul.\" Dearth and elders are debated: Ellicott takes world as the Roman empire, Claudius's reign as years of frequent famines with a Judaean famine under Fadus about year 45 and relief from a foreign queen, collection before the famine as a Jew–Gentile bond, elders first named here, and the later letter visit probably a different journey; Barnes takes signified as foretold, the famine extensive, prophecy dated about 38 or 40, four famines under Claudius, the Judaean one under Fadus and Alexander, elders probably church not synagogue elders; Henry takes relief as charity answering prophecy. Dating and identification are not settled.",
+      "evidence": "Acts 11:27–30 is quoted from the King James Version; Albert Barnes's commentary, Charles John Ellicott's commentary, and Matthew Henry's concise commentary are paraphrased for the positions attributed in the claim.",
+      "id": "clm-acts-06-024"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 17,
+      "id": "conn-acts-06-001",
+      "note": "Deuteronomy 10:17 reads (\"For the LORD your God is God of gods, and Lord of lords, a great God, a mighty, and a terrible, which regardeth not persons, nor taketh reward:\"). God of gods and Lord of lords, mighty and terrible, regarding not persons nor taking reward, beside God is no respecter of persons in Acts 10:34. Limits: background wording only; the target joins impartiality to judgement, Peter to acceptance in every nation.",
+      "startChapter": 10,
+      "startVerse": 17,
+      "type": "background"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 11,
+      "endVerse": 47,
+      "id": "conn-acts-06-002",
+      "note": "Leviticus 11:47 reads (\"To make a difference between the unclean and the clean, and between the beast that may be eaten and the beast that may not be eaten.\"). Difference between unclean and clean, beast eaten and beast not eaten, beside common or unclean in Acts 10:14. Limits: background food distinction only; Peter's vision is applied to men, which the target does not state.",
+      "startChapter": 11,
+      "startVerse": 47,
+      "type": "background"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "debated",
+      "endChapter": 7,
+      "endVerse": 19,
+      "id": "conn-acts-06-003",
+      "note": "Mark 7:19 reads (\"Because it entereth not into his heart, but into the belly, and goeth out into the draught, purging all meats?\"). Food entering belly not heart, purging all meats, beside kill and eat in Acts 10:13. Limits: thematic cleansing only; whether the aside is the evangelist's gloss and how it was used here is debated.",
+      "startChapter": 7,
+      "startVerse": 19,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 28,
+      "endVerse": 19,
+      "id": "conn-acts-06-004",
+      "note": "Matthew 28:19 reads (\"Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost:\"). Teach all nations, baptizing in the name of Father, Son, and Holy Ghost, beside baptized in the name of the Lord in Acts 10:48. Limits: thematic commission only; the target's formula and timing beside this household differ and are debated.",
+      "startChapter": 28,
+      "startVerse": 19,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 24,
+      "endVerse": 43,
+      "id": "conn-acts-06-005",
+      "note": "Luke 24:43 reads (\"And he took it, and did eat before them.\"). He took it and did eat before them, beside who did eat and drink with him in Acts 10:41. Limits: thematic proof of embodiment only; the target is one meal, Peter a summary of many.",
+      "startChapter": 24,
+      "startVerse": 43,
+      "type": "thematic"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 5,
+      "id": "conn-acts-06-006",
+      "note": "Acts 1:5 reads (\"For John truly baptized with water; but ye shall be baptized with the Holy Ghost not many days hence.\"). John baptized with water, ye shall be baptized with the Holy Ghost not many days hence, beside remembered in Acts 11:16. Limits: promise to the first disciples only; its extension to this household is Peter's argument, not the target's statement.",
+      "startChapter": 1,
+      "startVerse": 5,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Joel",
+      "bookId": "joel",
+      "confidence": "debated",
+      "endChapter": 2,
+      "endVerse": 28,
+      "id": "conn-acts-06-007",
+      "note": "Joel 2:28 reads (\"And it shall come to pass afterward, that I will pour out my spirit upon all flesh; and your sons and your daughters shall prophesy, your old men shall dream dreams, your young men shall see visions:\"). Spirit poured upon all flesh, sons and daughters prophesying, beside the gift poured on Gentiles in Acts 10:45. Limits: the target names all flesh without this household, and fulfilment timing is debated.",
+      "startChapter": 2,
+      "startVerse": 28,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 49,
+      "endVerse": 6,
+      "id": "conn-acts-06-008",
+      "note": "Isaiah 49:6 reads (\"And he said, It is a light thing that thou shouldest be my servant to raise up the tribes of Jacob, and to restore the preserved of Israel: I will also give thee for a light to the Gentiles, that thou mayest be my salvation unto the end of the earth.\"). A light to the Gentiles, salvation to the end of the earth, beside repentance unto life granted Gentiles in Acts 11:18. Limits: the target addresses a servant figure, not Peter or Cornelius, and identification is debated.",
+      "startChapter": 49,
+      "startVerse": 6,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Romans",
+      "bookId": "romans",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 11,
+      "id": "conn-acts-06-009",
+      "note": "Romans 2:11 reads (\"For there is no respect of persons with God.\"). No respect of persons with God, beside God is no respecter of persons in Acts 10:34. Limits: thematic parallel only; the target sits in an argument about judgement, Peter's in a household sermon.",
+      "startChapter": 2,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Galatians",
+      "bookId": "galatians",
+      "confidence": "debated",
+      "endChapter": 2,
+      "endVerse": 12,
+      "id": "conn-acts-06-010",
+      "note": "Galatians 2:12 reads (\"For before that certain came from James, he did eat with the Gentiles: but when they were come, he withdrew and separated himself, fearing them which were of the circumcision.\"). Peter ate with Gentiles, then withdrew fearing the circumcision, beside didst eat with them in Acts 11:3. Limits: parallel eating only; the target is later at Antioch and reverses the conduct defended here.",
+      "startChapter": 2,
+      "startVerse": 12,
+      "type": "direct-account"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "debated",
+      "endChapter": 15,
+      "endVerse": 9,
+      "id": "conn-acts-06-011",
+      "note": "Acts 15:9 reads (\"And put no difference between us and them, purifying their hearts by faith.\"). No difference between us and them, purifying hearts by faith, beside like gift in Acts 11:17. Limits: later council retelling only; the target summarises years on, and its relation to this rehearsal is debated.",
+      "startChapter": 15,
+      "startVerse": 9,
+      "type": "direct-account"
+    },
+    {
+      "book": "1 Peter",
+      "bookId": "1-peter",
+      "confidence": "debated",
+      "endChapter": 4,
+      "endVerse": 16,
+      "id": "conn-acts-06-012",
+      "note": "1 Peter 4:16 reads (\"Yet if any man suffer as a Christian, let him not be ashamed; but let him glorify God on this behalf.\"). Suffering as a Christian without shame, glorifying God, beside called Christians first in Antioch in Acts 11:26. Limits: thematic name only; the target assumes the name in suffering, Acts reports its first use, origin debated.",
+      "startChapter": 4,
+      "startVerse": 16,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Acts 10:1–11:30",
+    "note": "The text names no author; traditional attribution to Luke the physician and Paul's companion is carried as reception, and dating, the speeches, the we-passages, and the ending are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "acts",
+  "fullRange": {
+    "book": "Acts",
+    "bookId": "acts",
+    "endChapter": 11,
+    "endVerse": 30,
+    "startChapter": 10,
+    "startVerse": 1
+  },
+  "id": "category-acts-god-is-no-respecter-of-persons",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Acts",
+    "bookId": "acts",
+    "endChapter": 11,
+    "endVerse": 30,
+    "startChapter": 10,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "Acts category 06 (narrativeOrder 363) built from the approved research after source registration. 24 claims ({'debated': 18, 'established': 2, 'probable': 4}), 12 connection objects from 12 connection rows (exact-target), coverage Acts 10:1–11:30. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (11) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-acts",
+    "source-ellicott-commentary-acts",
+    "source-henry-commentary-acts",
+    "source-king-james-version-acts",
+    "source-wikipedia-acts-of-the-apostles"
+  ],
+  "status": "published",
+  "title": "God Is No Respecter of Persons",
+  "topics": []
+}

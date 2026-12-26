@@ -16,19 +16,28 @@ const ENV = {
 const WHEN = new Date("2026-11-09T19:05:00.000Z");
 const RESET_LINK = "https://frontend.example.invalid/forgot-password";
 
-// The four notifiable kinds, keyed on the audit kind strings — never
-// renamed here. MFA verification events are deliberately absent:
-// verifying a code is routine, not a change to what can sign in.
+// The nine notifiable kinds, keyed on the audit kind strings —
+// never renamed here. MFA verification events are deliberately
+// absent: verifying a code is routine, not a change to what can
+// sign in. Passkey register/remove notify (Phase 8 passkey review):
+// adding or removing a sign-in method must never be silent. A
+// completed password reset notifies too (Phase 8 residual): the
+// reset-link email only proves a reset was requested, not that one
+// succeeded.
 test("the notifiable kinds are the audit kinds, and nothing else", () => {
     assert.deepEqual(NOTIFICATION_KINDS, {
         "login.new_device": "newDevice",
         "password.changed": "passwordChanged",
+        "password_reset.completed": "passwordResetCompleted",
         "mfa.enrolled": "mfaEnrolled",
         "mfa.removed": "mfaRemoved",
+        "recovery_code.used": "recoveryCodeUsed",
+        "recovery_codes.regenerated": "recoveryCodesRegenerated",
+        "passkey.registered": "passkeyRegistered",
+        "passkey.removed": "passkeyRemoved",
     });
     assert.ok(!("mfa.verified" in NOTIFICATION_KINDS));
     assert.ok(!("mfa.verification_failed" in NOTIFICATION_KINDS));
-    assert.ok(!("password_reset.completed" in NOTIFICATION_KINDS));
 });
 
 test("the new-device template states what happened and when, with the wasn't-you link", () => {
@@ -51,6 +60,18 @@ test("the password-change template states what happened and when", () => {
     assert.ok(email.html.includes(`href="${RESET_LINK}"`));
 });
 
+test("the password-reset-completion template states what happened and when, with no secret", () => {
+    const email = renderAccountSecurityEmail("password_reset.completed", { when: WHEN, frontendUrl: ENV.FRONTEND_URL });
+    assert.equal(email.subject, "Your Gnosis password was reset");
+    assert.match(email.text, /Your Gnosis password was reset at Mon, 09 Nov 2026 19:05:00 GMT\./);
+    assert.match(email.text, /All signed-in sessions were signed out\./);
+    assert.match(email.text, /If you made this change, you don't need to do anything\./);
+    assert.ok(email.text.includes("If this wasn't you, use the button above to reset your password right away."));
+    assert.ok(email.text.split("\n").some((line) => line === `Reset your password: ${RESET_LINK}`));
+    assert.ok(email.html.includes(`href="${RESET_LINK}"`));
+    assert.ok(!/token|code/i.test(`${email.subject}\n${email.html}\n${email.text}`));
+});
+
 test("the MFA templates cover enrolment and removal", () => {
     const enrolled = renderAccountSecurityEmail("mfa.enrolled", { when: WHEN, frontendUrl: ENV.FRONTEND_URL });
     assert.equal(enrolled.subject, "Two-factor authentication was turned on for your Gnosis account");
@@ -61,6 +82,32 @@ test("the MFA templates cover enrolment and removal", () => {
     assert.match(removed.text, /Two-factor authentication was turned off for your Gnosis account at Mon, 09 Nov 2026 19:05:00 GMT\./);
     assert.match(removed.text, /no longer asks for a second step/);
     assert.ok(removed.text.includes(RESET_LINK));
+});
+
+test("the recovery-code templates cover use and regeneration", () => {
+    const used = renderAccountSecurityEmail("recovery_code.used", { when: WHEN, frontendUrl: ENV.FRONTEND_URL });
+    assert.equal(used.subject, "A recovery code was used on your Gnosis account");
+    assert.match(used.text, /A two-factor recovery code was used to sign in to your Gnosis account at Mon, 09 Nov 2026 19:05:00 GMT\./);
+    assert.match(used.text, /That code cannot be used again\./);
+    assert.ok(used.text.split("\n").some((line) => line === `Reset your password: ${RESET_LINK}`));
+    const regenerated = renderAccountSecurityEmail("recovery_codes.regenerated", { when: WHEN, frontendUrl: ENV.FRONTEND_URL });
+    assert.equal(regenerated.subject, "New recovery codes were created for your Gnosis account");
+    assert.match(regenerated.text, /A new set of two-factor recovery codes was created for your Gnosis account at Mon, 09 Nov 2026 19:05:00 GMT\./);
+    assert.match(regenerated.text, /Your previous recovery codes no longer work\./);
+    assert.ok(regenerated.text.split("\n").some((line) => line === `Reset your password: ${RESET_LINK}`));
+});
+
+test("the passkey templates cover registration and removal", () => {
+    const registered = renderAccountSecurityEmail("passkey.registered", { when: WHEN, frontendUrl: ENV.FRONTEND_URL });
+    assert.equal(registered.subject, "A passkey was added to your Gnosis account");
+    assert.match(registered.text, /A passkey was added to your Gnosis account at Mon, 09 Nov 2026 19:05:00 GMT\./);
+    assert.match(registered.text, /It can now be used to sign in\./);
+    assert.ok(registered.text.split("\n").some((line) => line === `Reset your password: ${RESET_LINK}`));
+    const removed = renderAccountSecurityEmail("passkey.removed", { when: WHEN, frontendUrl: ENV.FRONTEND_URL });
+    assert.equal(removed.subject, "A passkey was removed from your Gnosis account");
+    assert.match(removed.text, /A passkey was removed from your Gnosis account at Mon, 09 Nov 2026 19:05:00 GMT\./);
+    assert.match(removed.text, /your other signed-in sessions were signed out/);
+    assert.ok(removed.text.split("\n").some((line) => line === `Reset your password: ${RESET_LINK}`));
 });
 
 test("templates never render a token, password, IP, or device fingerprint", () => {

@@ -1,0 +1,370 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, dating, and synoptic relations are not settled. Wikipedia reports anonymous composition, traditional Matthew defended, predominant last-quarter-first-century setting with earlier argued, Mark-plus-Q majority with alternatives, passion and resurrection summary with veil, earthquake, saints, women, Galilee commission. Barnes defends Matthean authorship before destruction and until this day intervals about thirty years. Ellicott harmonises appearances across gospels as his reading. No author, date, dependence, or harmonisation asserted; date remains unknown.",
+      "evidence": "Positions from Wikipedia, Barnes, Ellicott.",
+      "id": "clm-matthew-16-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "When the morning is come, the chief priests and elders take counsel against Jesus to put him to death; they bind him, lead him away, and deliver him to Pontius Pilate the governor.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-16-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Judas, seeing that Jesus is condemned, repents himself and brings again the thirty pieces of silver to the chief priests and elders, saying he has sinned in betraying the innocent blood; they answer, What is that to us? see thou to that. He casts down the pieces of silver in the temple, departs, and goes and hangs himself. Barnes reads remorse not saving repentance and harmonises hanging with Acts falling headlong by rope and precipice conjecture; Ellicott reads regret not repentance, priests' mocking repulse, hanging word beside Ahithophel, Acts difficulties deferred; Henry reads despair after confession to priests not God. Death manner across accounts is debated.",
+      "evidence": "King James text of the range; positions from Barnes, Ellicott, Henry; King James text of the related passages.",
+      "id": "clm-matthew-16-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The chief priests take the silver pieces and say it is not lawful to put them into the treasury, because it is the price of blood; they take counsel and buy with them the potter's field, to bury strangers in, and that field is called the field of blood unto this day. Barnes dates saying about thirty years after purchase; Ellicott reads worked-out quarry near Hinnom probably, strangers burial, two field traditions possible; Henry reads hypocrisy straining gnat and infamy perpetuated.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry.",
+      "id": "clm-matthew-16-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Then was fulfilled that which was spoken by Jeremy the prophet, saying, And they took the thirty pieces of silver, the price of him that was valued, whom they of the children of Israel did value; And gave them for the potter's field, as the Lord appointed me.\" The attribution is a crux: the words stand in Zechariah, not Jeremiah. Barnes offers Jeremiah first in prophets volume, scribal Jeremiah for Zechariah by letter or abbreviation as probable, or spoken by Jeremiah recorded by Zechariah, quotation not literal. Ellicott offers transcription error against manuscript evidence, Jeremiah representing volume, or memory quotation drawn by Jeremiah potter chapters, most natural in his reading, Zechariah words having adequate historical meaning independent of Matthew. Henry offers Syriac prophet unnamed, volume headed Jeremiah, spirit of Jeremiah in Zechariah, spoken or written divisions. Attribution, wording relation, and original referent are debated, consistent with Jeremiah and Zechariah unsettled points.",
+      "evidence": "King James text of the range; positions from Barnes, Ellicott, Henry; King James text of the related passages.",
+      "id": "clm-matthew-16-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus stands before the governor, who asks, Art thou the King of the Jews? and he answers, Thou sayest; accused by the chief priests and elders, he answers nothing, and when Pilate asks whether he hears how many things they witness against him, he answers never a word, so that the governor marvels greatly. Barnes reads charge shifted toward nation and tribute in Luke; Ellicott reads John fuller dialogue and release desire; Henry reads king not as suspected and silence under accusation.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry.",
+      "id": "clm-matthew-16-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] At the feast the governor was wont to release a prisoner whom the people would; they have a notable prisoner called Barabbas, and Pilate asks whom they will that he release, Barabbas or Jesus who is called Christ, knowing that for envy they have delivered him. Barnes states custom origin unknown; Ellicott states Jesus Barabbas reading considerable not decisive, son of father or rabbi, robber and insurrection, custom possibly Roman; Henry reads custom grown, Barabbas notable in crimes, Pilate trimming. Name, custom origin, and motive are debated.",
+      "evidence": "King James text of the range; variant and positions from Barnes, Ellicott, Henry.",
+      "id": "clm-matthew-16-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "While Pilate sits on the judgment seat, his wife sends to him saying, Have thou nothing to do with that just man, for she has suffered many things this day in a dream because of him; the chief priests and elders persuade the multitude to ask for Barabbas and destroy Jesus, and when Pilate asks whether of the twain they will that he release, they say Barabbas. Barnes and Ellicott read dream warning and persuaded crowd; Ellicott leaves dream source without data; Henry reads providential check disregarded.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry.",
+      "id": "clm-matthew-16-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Pilate asks what he shall do with Jesus who is called Christ, and they all say, Let him be crucified; he asks why, what evil has he done, and they cry out the more, Let him be crucified. When Pilate sees he can prevail nothing and that a tumult is made, he takes water and washes his hands before the multitude, saying he is innocent of the blood of this just person and bidding them see to it; all the people answer, His blood be on us, and on our children. Ellicott limits blood cry: fractional people present, Joseph, Nicodemus, Gamaliel not consenting, son not bearing father except consenting and reproducing; Henry reads imprecation entailing curse on posterity with retribution, mercy cutting entail on repentance. Collective scope across generations is debated and must not be settled as blanket guilt.",
+      "evidence": "King James text of the range; positions from Barnes, Ellicott, Henry; King James text of the related passages.",
+      "id": "clm-matthew-16-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Barabbas is released, and Jesus, when he has been scourged, is delivered to be crucified; the soldiers take him into the common hall and gather the whole band, strip him and put on him a scarlet robe, plait a crown of thorns and put it on his head with a reed in his right hand, bow the knee before him mocking him as King of the Jews, spit on him, and smite him on the head with the reed; then they take the robe off, put his own raiment on him, and lead him away to crucify him. Ellicott explains the scourge, the praetorium, the cohort, the scarlet or purple cloak, and the uncertain thorn plant; Henry reads mock kingship and sentence executed.",
+      "evidence": "King James text of the range; readings from Ellicott and Henry.",
+      "id": "clm-matthew-16-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Coming out, they find Simon, a man of Cyrene, and compel him to bear the cross; they come to Golgotha, a place of a skull, and give Jesus vinegar to drink mingled with gall, but when he has tasted it, he will not drink. Ellicott reads Simon seized, forced service, Golgotha position conjecture near city outside walls, gall as wormwood narcotic undecidable; Henry reads cross transferred and bitter drink refused as opiate.",
+      "evidence": "King James text of the range; readings from Ellicott and Henry.",
+      "id": "clm-matthew-16-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Crucified, garments parted casting lots, \"that it might be fulfilled which was spoken by the prophet, They parted my garments among them, and upon my vesture did they cast lots\"; sitting watched, accusation THIS IS JESUS THE KING OF THE JEWS, two thieves right and left. Fulfilment graded at this site: Ellicott links psalm opening cry turning thoughts to garments, title forms differing across gospels; Henry reads psalm primarily of Christ, title proclaiming king. Prophet identification, title wording, and psalm original referent are debated.",
+      "evidence": "King James text of the range; positions from Ellicott and Henry; King James text of the related passages.",
+      "id": "clm-matthew-16-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Those who pass by revile him, wagging their heads and saying that he who would destroy the temple should save himself and come down from the cross if he is the Son of God; the chief priests, scribes, and elders mock that he saved others and cannot save himself, that if he is the King of Israel he should come down and they will believe, and that he trusted in God, who should deliver him if he will have him, for he said he is the Son of God; the thieves crucified with him cast the same in his teeth. Ellicott reads taunts echoing wilderness and psalm trusted deliver; Henry reads saved others as unwilling witness.",
+      "evidence": "King James text of the range; readings from Ellicott and Henry; King James text of the related passages.",
+      "id": "clm-matthew-16-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] From the sixth hour until the ninth hour there is darkness over all the land; about the ninth hour Jesus cries with a loud voice, \"Eli, Eli, lama sabachthani? that is to say, My God, my God, why hast thou forsaken me?\" The cry is a crux: Ellicott leaves mystery, fear, vicarious wrath, interrupted union, direct psalm quotation none satisfactory, darkness nature undefined and contemporary omission noted; Henry reads forsaken as delivered to enemies, comfortable sense withdrawn, wrath sense admitted, yet my God held. Meaning and darkness scope are debated.",
+      "evidence": "King James text of the range; positions from Ellicott and Henry; King James text of the related passages.",
+      "id": "clm-matthew-16-014"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Some who stand there say he calls for Elias; one runs and fills a sponge with vinegar, puts it on a reed, and gives it to him to drink, while the rest say, Let be, let us see whether Elias will come to save him. Ellicott reads misunderstanding not wilful derision, Elijah expectation, sponge pity or derision; Henry reads ignorant or wilful banter and cold comfort.",
+      "evidence": "King James text of the range; readings from Ellicott and Henry.",
+      "id": "clm-matthew-16-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus, when he has cried again with a loud voice, yields up the ghost; the veil of the temple is rent in twain from the top to the bottom, the earth quakes and the rocks rent, the graves are opened and many bodies of the saints who slept arise, coming out of the graves after his resurrection into the holy city and appearing unto many. The passage is a crux: Ellicott reads veil sanctuary, Hebrews import beyond Matthew notice, earthquake local, saints exceptional without collateral account, difficulties insuperable to many, mythical or exposed-bodies readings against brevity, who unknown; Henry reads veil opening way, earthquake testimony, saints identity and timing enquiries unresolvable, trophies of victory. Event description, timing, identity, and symbolism are debated.",
+      "evidence": "King James text of the range; positions from Ellicott and Henry.",
+      "id": "clm-matthew-16-016"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The centurion and those watching with him, seeing the earthquake and the things that are done, fear greatly and say, Truly this was the Son of God; many women behold afar off who followed Jesus from Galilee ministering to him, among them Mary Magdalene, Mary the mother of James and Joses, and the mother of Zebedee's children. Ellicott reads centurion confession standpoint and women identities argued; Henry reads soldiers convinced and women attending when apostles fled.",
+      "evidence": "King James text of the range; readings from Ellicott and Henry.",
+      "id": "clm-matthew-16-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "When the even is come, Joseph of Arimathaea, a rich man and himself a disciple, goes to Pilate and begs the body of Jesus; Pilate commands it to be delivered, and Joseph wraps it in clean linen cloth and lays it in his own new tomb, which he has hewn out in the rock, rolling a great stone to the door and departing; Mary Magdalene and the other Mary sit over against the sepulchre. Ellicott reads Joseph counsellor secret disciple, tomb cut rock, sunset haste; Henry reads borrowed new tomb and women mourners.",
+      "evidence": "King James text of the range; readings from Ellicott and Henry.",
+      "id": "clm-matthew-16-018"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The next day, which follows the day of preparation, the chief priests and Pharisees come to Pilate remembering that the deceiver said, while he was alive, After three days I will rise again; they ask that the sepulchre be made sure until the third day, lest the disciples steal him away and say he is risen, so that the last error would be worse than the first. Pilate tells them they have a watch and should make it as sure as they can, and they seal the stone and set the watch. Ellicott reads preparation as Sabbath eve, guard permission or own guard debated in wording; Henry reads enemies securing against resurrection and Pilate banter.",
+      "evidence": "King James text of the range; readings from Ellicott and Henry.",
+      "id": "clm-matthew-16-019"
+    },
+    {
+      "assessment": "probable",
+      "claim": "At the end of the sabbath, as it begins to dawn toward the first day of the week, Mary Magdalene and the other Mary come to see the sepulchre; there is a great earthquake, for the angel of the Lord descends from heaven, rolls back the stone from the door, and sits on it, his countenance like lightning and his raiment white as snow, and for fear of him the keepers shake and become as dead men. Barnes harmonises dawn and women movements; Ellicott reads earthquake inferred, angel young man in parallels; Henry reads third day dawn and keepers terror.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry.",
+      "id": "clm-matthew-16-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "The angel tells the women to fear not, for he knows they seek Jesus who was crucified: \"He is not here: for he is risen, as he said. Come, see the place where the Lord lay\"; they are to go quickly and tell his disciples that he is risen from the dead and goeth before them into Galilee, and they depart quickly from the sepulchre with fear and great joy and run to bring his disciples word.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-16-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] As they go to tell his disciples, Jesus meets them saying, All hail; they come and hold him by the feet and worship him, and he tells them to be not afraid but go tell his brethren to go into Galilee, where they shall see him. Barnes notes some critics say to tell his disciples wanting in many manuscripts and doubtful here, and harmonises Magdalene movements; Ellicott harmonises Magdalene running to Peter and John, rejoined women, touch me not already spoken; Henry reads first sight to women and brethren title after resurrection. Wording, sequence, and touch relation are debated.",
+      "evidence": "King James text of the range; variant and positions from Barnes, Ellicott, Henry; King James text of the related passages.",
+      "id": "clm-matthew-16-022"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Some of the watch come into the city and shew the chief priests all the things that are done; assembled with the elders, they take counsel and give large money to the soldiers, telling them to say his disciples came by night and stole him away while they slept, and promising that if it comes to the governor's ears they will persuade him and secure them. The soldiers take the money and do as they are taught, and this saying is commonly reported among the Jews until this day. Barnes dates interval about thirty years and argues evidence; Ellicott reads interval at least fifteen to twenty years and Justin report; Henry reads bribed lie self-contradictory.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry.",
+      "id": "clm-matthew-16-023"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The eleven disciples go into Galilee, to a mountain where Jesus has appointed them; when they see him they worship him, but some doubt. Ellicott reads a definite mountain beyond the announcement, an intermediate meeting as probable, and the doubt as arising at the glorified body's indistinctness; Henry reads a public meeting, possibly of five hundred, with doubt removed by Jesus coming near. Mountain identity, company size, and doubt referent are debated.",
+      "evidence": "King James text of the range; positions from Ellicott and Henry.",
+      "id": "clm-matthew-16-024"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"All power is given unto me in heaven and in earth.\" \"Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost:\" \"Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen.\" The commission is a crux: Ellicott reads make disciples of Gentile nations, baptizing into name against Acts Jesus-name difficulty, three names one formula as distinctness and equality in his theology, end of age widening and contracting; Henry reads charter, all nations cancelling peculiarity, baptism admission and teaching observance, presence to successors. Nations scope, baptism formula relation, authority tense, and end horizon are debated.",
+      "evidence": "King James text of the range; positions from Ellicott and Henry; King James text of the related passages.",
+      "id": "clm-matthew-16-025"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Reception is traditional and dated: early patristic scholars regarded Matthew earliest, placed first, early church mostly quoted Matthew, passion, resurrection, commission closing gospel in Wikipedia summary. Reception does not settle authorship, dating, or dependence.",
+      "evidence": "Positions from Wikipedia.",
+      "id": "clm-matthew-16-026"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "Exact Golgotha position and Arimathaea site are not established; Ellicott calls both conjectural, near city and outside walls as presented limits.",
+      "evidence": "King James text of the range; positions from Ellicott.",
+      "id": "clm-matthew-16-027"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Zechariah",
+      "bookId": "zechariah",
+      "confidence": "debated",
+      "endChapter": 11,
+      "endVerse": 12,
+      "id": "conn-matthew-16-001",
+      "note": "Zechariah 11:12 reads, \"they weighed for my price thirty pieces of silver\", and 11:13, \"cast them to the potter in the house of the LORD\". Matthew 27:9–10 cites Jeremy for these words. Attribution and referent debated.",
+      "startChapter": 11,
+      "startVerse": 12,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Zechariah",
+      "bookId": "zechariah",
+      "confidence": "debated",
+      "endChapter": 11,
+      "endVerse": 13,
+      "id": "conn-matthew-16-002",
+      "note": "Zechariah 11:12 reads, \"they weighed for my price thirty pieces of silver\", and 11:13, \"cast them to the potter in the house of the LORD\". Matthew 27:9–10 cites Jeremy for these words. Attribution and referent debated.",
+      "startChapter": 11,
+      "startVerse": 13,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "debated",
+      "endChapter": 19,
+      "endVerse": 2,
+      "id": "conn-matthew-16-003",
+      "note": "Jeremiah 19:2 reads, \"go forth unto the valley of the son of Hinnom, which is by the entry of the east gate\". Ellicott links Jeremiah potter and Hinnom association to Matthew 27:9–10 memory reading. Link debated.",
+      "startChapter": 19,
+      "startVerse": 2,
+      "type": "background"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 18,
+      "id": "conn-matthew-16-004",
+      "note": "Acts 1:18 reads, \"this man purchased a field with the reward of iniquity; and falling headlong, he burst asunder in the midst\". It stands beside Judas hanging and potter field in Matthew 27:5–8. Harmonisation debated.",
+      "startChapter": 1,
+      "startVerse": 18,
+      "type": "background"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 21,
+      "endVerse": 32,
+      "id": "conn-matthew-16-005",
+      "note": "Exodus 21:32 reads, \"he shall give unto their master thirty shekels of silver\". Thirty pieces price in Matthew 27:9 stands at slave valuation in commentaries. Exact coin value debated.",
+      "startChapter": 21,
+      "startVerse": 32,
+      "type": "background"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 22,
+      "endVerse": 1,
+      "id": "conn-matthew-16-006",
+      "note": "Psalms 22:1 reads, \"My God, my God, why hast thou forsaken me?\" Matthew 27:46 cries its opening. Whole-psalm application and cry meaning debated.",
+      "startChapter": 22,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 22,
+      "endVerse": 18,
+      "id": "conn-matthew-16-007",
+      "note": "Psalms 22:18 reads, \"They part my garments among them, and cast lots upon my vesture\". Matthew 27:35 cites prophet for garments lots. Identification and referent debated.",
+      "startChapter": 22,
+      "startVerse": 18,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 22,
+      "endVerse": 8,
+      "id": "conn-matthew-16-008",
+      "note": "Psalms 22:8 reads, \"He trusted on the LORD that he would deliver him\". Taunt trusted in God let him deliver in Matthew 27:43 echoes it in Ellicott and Henry. Echo not full quotation.",
+      "startChapter": 22,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 21,
+      "endVerse": 6,
+      "id": "conn-matthew-16-009",
+      "note": "Deuteronomy 21:6 reads, \"all the elders of that city, that are next unto the slain man, shall wash their hands over the heifer\". Pilate washing hands in Matthew 27:24 borrows clearing symbolism in commentaries. Whether guilt is transferred is debated.",
+      "startChapter": 21,
+      "startVerse": 6,
+      "type": "background"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "debated",
+      "endChapter": 15,
+      "endVerse": 34,
+      "id": "conn-matthew-16-010",
+      "note": "Mark 15:34 reads, \"Eloi, Eloi, lama sabachthani? which is, being interpreted, My God, my God, why hast thou forsaken me?\" It parallels Eli cry in Matthew 27:46. Dependence and wording debated.",
+      "startChapter": 15,
+      "startVerse": 34,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 24,
+      "endVerse": 6,
+      "id": "conn-matthew-16-011",
+      "note": "Luke 24:6 reads, \"He is not here, but is risen: remember how he spake unto you when he was yet in Galilee\". It parallels angel risen Galilee in Matthew 28:6–7. Sequence and dependence debated.",
+      "startChapter": 24,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "debated",
+      "endChapter": 20,
+      "endVerse": 17,
+      "id": "conn-matthew-16-012",
+      "note": "John 20:17 reads, \"Touch me not; for I am not yet ascended to my Father: but go to my brethren\". It stands beside held feet and tell brethren in Matthew 28:9–10. Sequence debated.",
+      "startChapter": 20,
+      "startVerse": 17,
+      "type": "background"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "debated",
+      "endChapter": 7,
+      "endVerse": 14,
+      "id": "conn-matthew-16-013",
+      "note": "Daniel 7:14 reads, \"there was given him dominion, and glory, and a kingdom, that all people, nations, and languages, should serve him\". All power and all nations in Matthew 28:18–19 stand beside it. Referent and scope debated.",
+      "startChapter": 7,
+      "startVerse": 14,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Matthew 27:1–28:20",
+    "note": "The text is anonymous, with traditional attribution to Matthew the apostle carried as reception; dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "matthew",
+  "fullRange": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 28,
+    "endVerse": 20,
+    "startChapter": 27,
+    "startVerse": 1
+  },
+  "id": "category-matthew-he-is-risen",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 28,
+    "endVerse": 20,
+    "startChapter": 27,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "Category MT16 (narrativeOrder 317) built from dossier 16_he-is-risen.md. 27 claims (2 established / 12 probable / 11 debated / 1 unknown / 1 traditional), 13 connection objects from 12 rows under exact-target splitting (comma targets Zechariah 11:12 / Zechariah 11:13 as separate objects, note verbatim; 3 probable, 10 debated preserved), coverage Matthew 27:1-28:20 (86 verses). primaryScripture Matthew 27:1-28:20 is the full range; fullRange 27:1-28:20. Sources 5, appendix-cited only, in first-citation order. The other-book King James key (14 appendix sites) stripped with no registry citation; prose already naming Zechariah, Acts, Jeremiah, the psalm descriptively, Mark, Luke, or Daniel, at 5 sites, descriptive attribution inserted or expanded at 9 sites (Exodus slave price, Deuteronomy elders washing, John touch me not, and expansions at already-named Acts, Zechariah, Jeremiah, Jeremy attribution, and psalm sites, keeping Ancient World in band from its 800 floor). Authorship, dating, and synoptic relations, Judas remorse and hanging, Jeremy citation, Barabbas, blood cry scope, garments and lots, darkness and forsaken cry, veil and saints, women at the tomb and meeting, worship and doubt, and all nations and baptizing formula preserved debated, never settled; exact Golgotha position and Arimathaea site held unknown, first placement and Matthew's name traditional. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-matthew",
+    "source-barnes-notes-matthew",
+    "source-ellicott-commentary-matthew",
+    "source-henry-commentary-matthew",
+    "source-wikipedia-gospel-of-matthew"
+  ],
+  "status": "published",
+  "title": "He Is Risen",
+  "topics": []
+}

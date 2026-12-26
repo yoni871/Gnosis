@@ -74,6 +74,2338 @@
       ]
     }
   ],
+  "redirects": [
+    {
+      "source": "/biblical-history/books",
+      "destination": "/biblical-history#history-books",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/exodus/oppression-and-moses-early-life",
+      "destination": "/biblical-history/oppression-and-moses-early-life",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/exodus/pharaoh-and-the-ten-plagues",
+      "destination": "/biblical-history/pharaoh-and-the-ten-plagues",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/exodus/passover-and-the-exodus",
+      "destination": "/biblical-history/passover-and-the-exodus",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/exodus/israel-in-the-wilderness",
+      "destination": "/biblical-history/israel-in-the-wilderness",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/exodus/covenant-and-gods-law",
+      "destination": "/biblical-history/covenant-and-gods-law",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/exodus/tabernacle-and-israels-rebellion",
+      "destination": "/biblical-history/tabernacle-and-israels-rebellion",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/exodus/building-the-tabernacle",
+      "destination": "/biblical-history/building-the-tabernacle",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/exodus",
+      "destination": "/biblical-history/oppression-and-moses-early-life",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/genesis/creation",
+      "destination": "/biblical-history/creation",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/genesis/adam-and-eve",
+      "destination": "/biblical-history/adam-and-eve",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/genesis/cain-and-abel",
+      "destination": "/biblical-history/cain-and-abel",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/genesis/cains-descendants",
+      "destination": "/biblical-history/cains-descendants",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/genesis/seth-early-generations",
+      "destination": "/biblical-history/seth-early-generations",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/genesis/humanitys-corruption",
+      "destination": "/biblical-history/humanitys-corruption",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/genesis/noah-ark",
+      "destination": "/biblical-history/noah-ark",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/genesis/great-flood",
+      "destination": "/biblical-history/great-flood",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/genesis/noahs-sacrifice-and-covenant",
+      "destination": "/biblical-history/noahs-sacrifice-and-covenant",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/genesis/noah-and-his-sons",
+      "destination": "/biblical-history/noah-and-his-sons",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/genesis/nations-and-babel",
+      "destination": "/biblical-history/nations-and-babel",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/genesis/abraham-and-sarah",
+      "destination": "/biblical-history/abraham-and-sarah",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/genesis/isaac-jacob-and-esau",
+      "destination": "/biblical-history/isaac-jacob-and-esau",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/genesis/joseph-and-israel-in-egypt",
+      "destination": "/biblical-history/joseph-and-israel-in-egypt",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/genesis",
+      "destination": "/biblical-history/creation",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/leviticus/leviticus-sacrificial-system",
+      "destination": "/biblical-history/leviticus-sacrificial-system",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/leviticus/leviticus-priesthood-consecration",
+      "destination": "/biblical-history/leviticus-priesthood-consecration",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/leviticus/leviticus-purity-restoration",
+      "destination": "/biblical-history/leviticus-purity-restoration",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/leviticus/leviticus-day-of-atonement",
+      "destination": "/biblical-history/leviticus-day-of-atonement",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/leviticus/leviticus-holiness-code",
+      "destination": "/biblical-history/leviticus-holiness-code",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/leviticus/leviticus-festivals-worship",
+      "destination": "/biblical-history/leviticus-festivals-worship",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/leviticus/leviticus-jubilee-covenant",
+      "destination": "/biblical-history/leviticus-jubilee-covenant",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/leviticus",
+      "destination": "/biblical-history/leviticus-sacrificial-system",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/numbers/numbers-israel-organized-at-sinai",
+      "destination": "/biblical-history/numbers-israel-organized-at-sinai",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/numbers/numbers-holiness-and-preparation",
+      "destination": "/biblical-history/numbers-holiness-and-preparation",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/numbers/numbers-departure-and-wilderness-complaints",
+      "destination": "/biblical-history/numbers-departure-and-wilderness-complaints",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/numbers/numbers-twelve-spies-and-rebellion",
+      "destination": "/biblical-history/numbers-twelve-spies-and-rebellion",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/numbers/numbers-korah-and-priesthood",
+      "destination": "/biblical-history/numbers-korah-and-priesthood",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/numbers/numbers-final-wilderness-journey",
+      "destination": "/biblical-history/numbers-final-wilderness-journey",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/numbers/numbers-balaam-and-moab",
+      "destination": "/biblical-history/numbers-balaam-and-moab",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/numbers/numbers-new-generation-and-joshua",
+      "destination": "/biblical-history/numbers-new-generation-and-joshua",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/numbers/numbers-preparing-to-inherit",
+      "destination": "/biblical-history/numbers-preparing-to-inherit",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/numbers",
+      "destination": "/biblical-history/numbers-israel-organized-at-sinai",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/deuteronomy/deuteronomy-wilderness-journey",
+      "destination": "/biblical-history/deuteronomy-wilderness-journey",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/deuteronomy/deuteronomy-covenant-greatest-commandment",
+      "destination": "/biblical-history/deuteronomy-covenant-greatest-commandment",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/deuteronomy/deuteronomy-remembering-god-promised-land",
+      "destination": "/biblical-history/deuteronomy-remembering-god-promised-land",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/deuteronomy/deuteronomy-worship-life-land",
+      "destination": "/biblical-history/deuteronomy-worship-life-land",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/deuteronomy/deuteronomy-justice-kingship-leadership",
+      "destination": "/biblical-history/deuteronomy-justice-kingship-leadership",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/deuteronomy/deuteronomy-laws-israelite-society",
+      "destination": "/biblical-history/deuteronomy-laws-israelite-society",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/deuteronomy/deuteronomy-blessings-curses-covenant",
+      "destination": "/biblical-history/deuteronomy-blessings-curses-covenant",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/deuteronomy/deuteronomy-renewal-covenant",
+      "destination": "/biblical-history/deuteronomy-renewal-covenant",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/deuteronomy/deuteronomy-joshua-song-moses",
+      "destination": "/biblical-history/deuteronomy-joshua-song-moses",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/deuteronomy/deuteronomy-blessing-death-moses",
+      "destination": "/biblical-history/deuteronomy-blessing-death-moses",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/deuteronomy",
+      "destination": "/biblical-history/deuteronomy-wilderness-journey",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/joshua/joshua-commission-and-rahab",
+      "destination": "/biblical-history/joshua-commission-and-rahab",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/joshua/joshua-crossing-the-jordan",
+      "destination": "/biblical-history/joshua-crossing-the-jordan",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/joshua/joshua-fall-of-jericho",
+      "destination": "/biblical-history/joshua-fall-of-jericho",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/joshua/joshua-achan-ai-and-covenant-renewal",
+      "destination": "/biblical-history/joshua-achan-ai-and-covenant-renewal",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/joshua/joshua-gibeonite-deception",
+      "destination": "/biblical-history/joshua-gibeonite-deception",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/joshua/joshua-southern-campaign",
+      "destination": "/biblical-history/joshua-southern-campaign",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/joshua/joshua-northern-campaign-and-defeated-kings",
+      "destination": "/biblical-history/joshua-northern-campaign-and-defeated-kings",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/joshua/joshua-dividing-the-promised-land",
+      "destination": "/biblical-history/joshua-dividing-the-promised-land",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/joshua/joshua-remaining-tribal-allotments",
+      "destination": "/biblical-history/joshua-remaining-tribal-allotments",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/joshua/joshua-cities-of-refuge-and-levitical-cities",
+      "destination": "/biblical-history/joshua-cities-of-refuge-and-levitical-cities",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/joshua/joshua-eastern-tribes-and-the-altar",
+      "destination": "/biblical-history/joshua-eastern-tribes-and-the-altar",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/joshua/joshua-farewell-and-covenant-at-shechem",
+      "destination": "/biblical-history/joshua-farewell-and-covenant-at-shechem",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/joshua",
+      "destination": "/biblical-history/joshua-commission-and-rahab",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/judges/judges-israels-incomplete-conquest",
+      "destination": "/biblical-history/judges-israels-incomplete-conquest",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/judges/judges-israels-disobedience-and-the-cycle-of-judges",
+      "destination": "/biblical-history/judges-israels-disobedience-and-the-cycle-of-judges",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/judges/judges-othniel-ehud-and-shamgar",
+      "destination": "/biblical-history/judges-othniel-ehud-and-shamgar",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/judges/judges-deborah-barak-and-jael",
+      "destination": "/biblical-history/judges-deborah-barak-and-jael",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/judges/judges-gideon-and-the-midianites",
+      "destination": "/biblical-history/judges-gideon-and-the-midianites",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/judges/judges-abimelech-s-violent-rule",
+      "destination": "/biblical-history/judges-abimelech-s-violent-rule",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/judges/judges-tola-jair-and-israel-s-renewed-oppression",
+      "destination": "/biblical-history/judges-tola-jair-and-israel-s-renewed-oppression",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/judges/judges-jephthah-and-the-ammonites",
+      "destination": "/biblical-history/judges-jephthah-and-the-ammonites",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/judges/judges-samson-and-the-philistines",
+      "destination": "/biblical-history/judges-samson-and-the-philistines",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/judges/judges-micah-s-idolatry-and-the-migration-of-dan",
+      "destination": "/biblical-history/judges-micah-s-idolatry-and-the-migration-of-dan",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/judges/judges-the-levite-and-the-crime-at-gibeah",
+      "destination": "/biblical-history/judges-the-levite-and-the-crime-at-gibeah",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/judges/judges-civil-war-and-the-near-destruction-of-benjamin",
+      "destination": "/biblical-history/judges-civil-war-and-the-near-destruction-of-benjamin",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/judges",
+      "destination": "/biblical-history/judges-israels-incomplete-conquest",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ruth/ruth-naomi-and-ruth-return-to-bethlehem",
+      "destination": "/biblical-history/ruth-naomi-and-ruth-return-to-bethlehem",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ruth/ruth-gleans-in-the-field-of-boaz",
+      "destination": "/biblical-history/ruth-gleans-in-the-field-of-boaz",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ruth/ruth-the-threshing-floor-and-the-gate",
+      "destination": "/biblical-history/ruth-the-threshing-floor-and-the-gate",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ruth/ruth-the-generations-of-perez",
+      "destination": "/biblical-history/ruth-the-generations-of-perez",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ruth",
+      "destination": "/biblical-history/ruth-naomi-and-ruth-return-to-bethlehem",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-samuel/1-samuel-birth-and-rise-of-samuel",
+      "destination": "/biblical-history/1-samuel-birth-and-rise-of-samuel",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-samuel/1-samuel-capture-and-return-of-the-ark",
+      "destination": "/biblical-history/1-samuel-capture-and-return-of-the-ark",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-samuel/1-samuel-israel-demands-a-king",
+      "destination": "/biblical-history/1-samuel-israel-demands-a-king",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-samuel/1-samuel-saul-becomes-israels-first-king",
+      "destination": "/biblical-history/1-samuel-saul-becomes-israels-first-king",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-samuel/1-samuel-sauls-rejection-as-king",
+      "destination": "/biblical-history/1-samuel-sauls-rejection-as-king",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-samuel/1-samuel-davids-anointing-and-rise",
+      "destination": "/biblical-history/1-samuel-davids-anointing-and-rise",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-samuel/1-samuel-sauls-persecution-of-david",
+      "destination": "/biblical-history/1-samuel-sauls-persecution-of-david",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-samuel/1-samuel-david-among-the-philistines-ziklag-and-the-muster",
+      "destination": "/biblical-history/1-samuel-david-among-the-philistines-ziklag-and-the-muster",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-samuel/1-samuel-saul-consults-the-medium-at-en-dor",
+      "destination": "/biblical-history/1-samuel-saul-consults-the-medium-at-en-dor",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-samuel/1-samuel-david-dismissed-and-ziklag-recovered",
+      "destination": "/biblical-history/1-samuel-david-dismissed-and-ziklag-recovered",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-samuel/1-samuel-the-battle-of-mount-gilboa-and-sauls-death",
+      "destination": "/biblical-history/1-samuel-the-battle-of-mount-gilboa-and-sauls-death",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-samuel",
+      "destination": "/biblical-history/1-samuel-birth-and-rise-of-samuel",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-samuel/2-samuel-death-of-saul-and-civil-war-for-the-throne",
+      "destination": "/biblical-history/2-samuel-death-of-saul-and-civil-war-for-the-throne",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-samuel/2-samuel-jerusalem-taken-and-the-ark-brought-up",
+      "destination": "/biblical-history/2-samuel-jerusalem-taken-and-the-ark-brought-up",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-samuel/2-samuel-the-davidic-covenant-and-the-consolidation-of-the-kingdom",
+      "destination": "/biblical-history/2-samuel-the-davidic-covenant-and-the-consolidation-of-the-kingdom",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-samuel/2-samuel-ammonite-war-and-the-fall-of-david",
+      "destination": "/biblical-history/2-samuel-ammonite-war-and-the-fall-of-david",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-samuel/2-samuel-amnon-tamar-and-absaloms-revenge-and-return",
+      "destination": "/biblical-history/2-samuel-amnon-tamar-and-absaloms-revenge-and-return",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-samuel/2-samuel-absaloms-revolt-and-davids-flight",
+      "destination": "/biblical-history/2-samuel-absaloms-revolt-and-davids-flight",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-samuel/2-samuel-the-battle-in-the-wood-of-ephraim-absaloms-death-and-davids-return",
+      "destination": "/biblical-history/2-samuel-the-battle-in-the-wood-of-ephraim-absaloms-death-and-davids-return",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-samuel/2-samuel-the-famine-the-gibeonites-and-the-giants",
+      "destination": "/biblical-history/2-samuel-the-famine-the-gibeonites-and-the-giants",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-samuel/2-samuel-the-song-the-last-words-and-the-census-and-the-plague",
+      "destination": "/biblical-history/2-samuel-the-song-the-last-words-and-the-census-and-the-plague",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-samuel",
+      "destination": "/biblical-history/2-samuel-death-of-saul-and-civil-war-for-the-throne",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-kings/1-kings-solomons-succession-and-the-securing-of-the-throne",
+      "destination": "/biblical-history/1-kings-solomons-succession-and-the-securing-of-the-throne",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-kings/1-kings-solomons-wisdom-and-the-ordering-of-the-kingdom",
+      "destination": "/biblical-history/1-kings-solomons-wisdom-and-the-ordering-of-the-kingdom",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-kings/1-kings-the-temple-built-and-dedicated",
+      "destination": "/biblical-history/1-kings-the-temple-built-and-dedicated",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-kings/1-kings-solomons-glory-and-fall",
+      "destination": "/biblical-history/1-kings-solomons-glory-and-fall",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-kings/1-kings-the-kingdom-divided",
+      "destination": "/biblical-history/1-kings-the-kingdom-divided",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-kings/1-kings-the-succession-of-kings-in-judah-and-israel",
+      "destination": "/biblical-history/1-kings-the-succession-of-kings-in-judah-and-israel",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-kings/1-kings-elijah-the-drought-and-carmel",
+      "destination": "/biblical-history/1-kings-elijah-the-drought-and-carmel",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-kings/1-kings-elijah-at-horeb-and-the-call-of-elisha",
+      "destination": "/biblical-history/1-kings-elijah-at-horeb-and-the-call-of-elisha",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-kings/1-kings-the-syrian-wars",
+      "destination": "/biblical-history/1-kings-the-syrian-wars",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-kings/1-kings-naboths-vineyard",
+      "destination": "/biblical-history/1-kings-naboths-vineyard",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-kings/1-kings-ramoth-gilead-and-the-death-of-ahab",
+      "destination": "/biblical-history/1-kings-ramoth-gilead-and-the-death-of-ahab",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-kings",
+      "destination": "/biblical-history/1-kings-solomons-succession-and-the-securing-of-the-throne",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-kings/2-kings-elijahs-departure-and-elishas-succession",
+      "destination": "/biblical-history/2-kings-elijahs-departure-and-elishas-succession",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-kings/2-kings-moab-war-miracles-and-naaman",
+      "destination": "/biblical-history/2-kings-moab-war-miracles-and-naaman",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-kings/2-kings-syrian-wars-and-siege-of-samaria",
+      "destination": "/biblical-history/2-kings-syrian-wars-and-siege-of-samaria",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-kings/2-kings-jehus-revolution",
+      "destination": "/biblical-history/2-kings-jehus-revolution",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-kings/2-kings-athaliah-and-joash",
+      "destination": "/biblical-history/2-kings-athaliah-and-joash",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-kings/2-kings-the-two-kingdoms-parallel-declines",
+      "destination": "/biblical-history/2-kings-the-two-kingdoms-parallel-declines",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-kings/2-kings-the-fall-of-israel",
+      "destination": "/biblical-history/2-kings-the-fall-of-israel",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-kings/2-kings-hezekiah-and-the-sennacherib-invasion",
+      "destination": "/biblical-history/2-kings-hezekiah-and-the-sennacherib-invasion",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-kings/2-kings-manasseh-and-the-sentence-on-judah",
+      "destination": "/biblical-history/2-kings-manasseh-and-the-sentence-on-judah",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-kings/2-kings-josiahs-reform-and-the-found-book",
+      "destination": "/biblical-history/2-kings-josiahs-reform-and-the-found-book",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-kings/2-kings-the-fall-of-jerusalem",
+      "destination": "/biblical-history/2-kings-the-fall-of-jerusalem",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-kings",
+      "destination": "/biblical-history/2-kings-elijahs-departure-and-elishas-succession",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-chronicles/1-chronicles-genealogies-from-adam-to-judah",
+      "destination": "/biblical-history/1-chronicles-genealogies-from-adam-to-judah",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-chronicles/1-chronicles-transjordan-tribes-and-levi",
+      "destination": "/biblical-history/1-chronicles-transjordan-tribes-and-levi",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-chronicles/1-chronicles-northern-tribes-benjamin-and-the-return",
+      "destination": "/biblical-history/1-chronicles-northern-tribes-benjamin-and-the-return",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-chronicles/1-chronicles-sauls-death-and-davids-anointing",
+      "destination": "/biblical-history/1-chronicles-sauls-death-and-davids-anointing",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-chronicles/1-chronicles-ark-brought-to-jerusalem",
+      "destination": "/biblical-history/1-chronicles-ark-brought-to-jerusalem",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-chronicles/1-chronicles-covenant-with-david",
+      "destination": "/biblical-history/1-chronicles-covenant-with-david",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-chronicles/1-chronicles-davids-wars-and-the-kingdom-established",
+      "destination": "/biblical-history/1-chronicles-davids-wars-and-the-kingdom-established",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-chronicles/1-chronicles-census-plague-and-the-temple-site",
+      "destination": "/biblical-history/1-chronicles-census-plague-and-the-temple-site",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-chronicles/1-chronicles-ordering-of-the-temple-service",
+      "destination": "/biblical-history/1-chronicles-ordering-of-the-temple-service",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-chronicles/1-chronicles-davids-final-charge-and-solomons-succession",
+      "destination": "/biblical-history/1-chronicles-davids-final-charge-and-solomons-succession",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-chronicles",
+      "destination": "/biblical-history/1-chronicles-genealogies-from-adam-to-judah",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-chronicles/2-chronicles-solomons-wisdom-and-the-building-of-the-temple",
+      "destination": "/biblical-history/2-chronicles-solomons-wisdom-and-the-building-of-the-temple",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-chronicles/2-chronicles-solomons-glory-and-the-queen-of-sheba",
+      "destination": "/biblical-history/2-chronicles-solomons-glory-and-the-queen-of-sheba",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-chronicles/2-chronicles-the-kingdom-divided-rehoboam-and-shishak",
+      "destination": "/biblical-history/2-chronicles-the-kingdom-divided-rehoboam-and-shishak",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-chronicles/2-chronicles-abijahs-war-and-asas-reign",
+      "destination": "/biblical-history/2-chronicles-abijahs-war-and-asas-reign",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-chronicles/2-chronicles-jehoshaphat-and-the-battle-that-was-gods",
+      "destination": "/biblical-history/2-chronicles-jehoshaphat-and-the-battle-that-was-gods",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-chronicles/2-chronicles-jehoram-ahaziah-and-athaliah",
+      "destination": "/biblical-history/2-chronicles-jehoram-ahaziah-and-athaliah",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-chronicles/2-chronicles-joash-and-the-repair-of-the-temple",
+      "destination": "/biblical-history/2-chronicles-joash-and-the-repair-of-the-temple",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-chronicles/2-chronicles-amaziah-uzziah-and-jotham",
+      "destination": "/biblical-history/2-chronicles-amaziah-uzziah-and-jotham",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-chronicles/2-chronicles-ahaz-and-the-near-destruction-of-judah",
+      "destination": "/biblical-history/2-chronicles-ahaz-and-the-near-destruction-of-judah",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-chronicles/2-chronicles-hezekiahs-reform-and-the-assyrian-crisis",
+      "destination": "/biblical-history/2-chronicles-hezekiahs-reform-and-the-assyrian-crisis",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-chronicles/2-chronicles-manassehs-repentance-and-amon",
+      "destination": "/biblical-history/2-chronicles-manassehs-repentance-and-amon",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-chronicles/2-chronicles-josiahs-reform-and-the-fall-of-jerusalem",
+      "destination": "/biblical-history/2-chronicles-josiahs-reform-and-the-fall-of-jerusalem",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-chronicles",
+      "destination": "/biblical-history/2-chronicles-solomons-wisdom-and-the-building-of-the-temple",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezra/ezra-cyruss-decree-and-the-return-of-the-temple-vessels",
+      "destination": "/biblical-history/ezra-cyruss-decree-and-the-return-of-the-temple-vessels",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezra/ezra-the-returnees-and-the-rebuilding-community",
+      "destination": "/biblical-history/ezra-the-returnees-and-the-rebuilding-community",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezra/ezra-the-altar-the-feast-and-the-temple-foundation",
+      "destination": "/biblical-history/ezra-the-altar-the-feast-and-the-temple-foundation",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezra/ezra-opposition-and-persian-royal-correspondence",
+      "destination": "/biblical-history/ezra-opposition-and-persian-royal-correspondence",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezra/ezra-the-temple-restored-under-darius",
+      "destination": "/biblical-history/ezra-the-temple-restored-under-darius",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezra/ezra-ezras-commission-under-artaxerxes",
+      "destination": "/biblical-history/ezra-ezras-commission-under-artaxerxes",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezra/ezra-ezras-caravan-from-babylon",
+      "destination": "/biblical-history/ezra-ezras-caravan-from-babylon",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezra/ezra-the-marriage-crisis-and-covenant-response",
+      "destination": "/biblical-history/ezra-the-marriage-crisis-and-covenant-response",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezra",
+      "destination": "/biblical-history/ezra-cyruss-decree-and-the-return-of-the-temple-vessels",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nehemiah/nehemiah-nehemiahs-prayer-and-the-kings-commission",
+      "destination": "/biblical-history/nehemiah-nehemiahs-prayer-and-the-kings-commission",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nehemiah/nehemiah-the-night-survey-and-the-builders-of-the-wall",
+      "destination": "/biblical-history/nehemiah-the-night-survey-and-the-builders-of-the-wall",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nehemiah/nehemiah-opposition-to-the-rebuilding",
+      "destination": "/biblical-history/nehemiah-opposition-to-the-rebuilding",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nehemiah/nehemiah-the-outcry-of-the-poor",
+      "destination": "/biblical-history/nehemiah-the-outcry-of-the-poor",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nehemiah/nehemiah-plots-against-nehemiah-and-the-wall-completed",
+      "destination": "/biblical-history/nehemiah-plots-against-nehemiah-and-the-wall-completed",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nehemiah/nehemiah-the-census-of-the-returnees",
+      "destination": "/biblical-history/nehemiah-the-census-of-the-returnees",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nehemiah/nehemiah-ezra-reads-the-law",
+      "destination": "/biblical-history/nehemiah-ezra-reads-the-law",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nehemiah/nehemiah-confession-and-the-covenant",
+      "destination": "/biblical-history/nehemiah-confession-and-the-covenant",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nehemiah/nehemiah-repopulating-jerusalem-and-dedicating-the-wall",
+      "destination": "/biblical-history/nehemiah-repopulating-jerusalem-and-dedicating-the-wall",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nehemiah/nehemiah-nehemiahs-second-term-and-final-reforms",
+      "destination": "/biblical-history/nehemiah-nehemiahs-second-term-and-final-reforms",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nehemiah",
+      "destination": "/biblical-history/nehemiah-nehemiahs-prayer-and-the-kings-commission",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/esther/esther-vashti-deposed",
+      "destination": "/biblical-history/esther-vashti-deposed",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/esther/esther-esther-chosen-queen",
+      "destination": "/biblical-history/esther-esther-chosen-queen",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/esther/esther-hamans-decree-against-the-jews",
+      "destination": "/biblical-history/esther-hamans-decree-against-the-jews",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/esther/esther-esther-resolves-to-go-to-the-king",
+      "destination": "/biblical-history/esther-esther-resolves-to-go-to-the-king",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/esther/esther-the-first-banquet-and-the-gallows",
+      "destination": "/biblical-history/esther-the-first-banquet-and-the-gallows",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/esther/esther-mordecai-honoured",
+      "destination": "/biblical-history/esther-mordecai-honoured",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/esther/esther-haman-exposed-and-hanged",
+      "destination": "/biblical-history/esther-haman-exposed-and-hanged",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/esther/esther-the-counter-decree",
+      "destination": "/biblical-history/esther-the-counter-decree",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/esther/esther-the-jews-defend-themselves-and-purim-is-instituted",
+      "destination": "/biblical-history/esther-the-jews-defend-themselves-and-purim-is-instituted",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/esther/esther-mordecais-greatness",
+      "destination": "/biblical-history/esther-mordecais-greatness",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/esther",
+      "destination": "/biblical-history/esther-vashti-deposed",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/job/job-tested",
+      "destination": "/biblical-history/job-tested",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/job/job-curses-his-day",
+      "destination": "/biblical-history/job-curses-his-day",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/job/the-first-debate",
+      "destination": "/biblical-history/the-first-debate",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/job/the-second-debate",
+      "destination": "/biblical-history/the-second-debate",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/job/the-third-debate",
+      "destination": "/biblical-history/the-third-debate",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/job/jobs-parable-and-the-wisdom-poem",
+      "destination": "/biblical-history/jobs-parable-and-the-wisdom-poem",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/job/jobs-final-oath",
+      "destination": "/biblical-history/jobs-final-oath",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/job/elihu-speaks",
+      "destination": "/biblical-history/elihu-speaks",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/job/god-speaks-from-the-whirlwind",
+      "destination": "/biblical-history/god-speaks-from-the-whirlwind",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/job/job-restored",
+      "destination": "/biblical-history/job-restored",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/job",
+      "destination": "/biblical-history/job-tested",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/psalms/psalms-the-two-ways-and-the-anointed-king",
+      "destination": "/biblical-history/psalms-the-two-ways-and-the-anointed-king",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/psalms/psalms-davidic-prayers-and-deliverance",
+      "destination": "/biblical-history/psalms-davidic-prayers-and-deliverance",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/psalms/psalms-torah-creation-and-the-king",
+      "destination": "/biblical-history/psalms-torah-creation-and-the-king",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/psalms/psalms-penitence-and-trust",
+      "destination": "/biblical-history/psalms-penitence-and-trust",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/psalms/psalms-worship-judgment-and-repentance",
+      "destination": "/biblical-history/psalms-worship-judgment-and-repentance",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/psalms/psalms-davids-laments-and-the-kingdom-psalm",
+      "destination": "/biblical-history/psalms-davids-laments-and-the-kingdom-psalm",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/psalms/psalms-asaph-and-the-crisis",
+      "destination": "/biblical-history/psalms-asaph-and-the-crisis",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/psalms/psalms-moses-yahweh-reigns-and-the-history-psalms",
+      "destination": "/biblical-history/psalms-moses-yahweh-reigns-and-the-history-psalms",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/psalms/psalms-the-return-and-the-egyptian-hallel",
+      "destination": "/biblical-history/psalms-the-return-and-the-egyptian-hallel",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/psalms/psalms-the-torah-acrostic",
+      "destination": "/biblical-history/psalms-the-torah-acrostic",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/psalms/psalms-songs-of-ascents",
+      "destination": "/biblical-history/psalms-songs-of-ascents",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/psalms/psalms-exile-remembered-and-final-praise",
+      "destination": "/biblical-history/psalms-exile-remembered-and-final-praise",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/psalms",
+      "destination": "/biblical-history/psalms-the-two-ways-and-the-anointed-king",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/proverbs/proverbs-lemuel-and-the-virtuous-woman",
+      "destination": "/biblical-history/proverbs-lemuel-and-the-virtuous-woman",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/proverbs/proverbs-the-hezekiah-collection",
+      "destination": "/biblical-history/proverbs-the-hezekiah-collection",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/proverbs/proverbs-the-king-and-the-heart",
+      "destination": "/biblical-history/proverbs-the-king-and-the-heart",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/proverbs/proverbs-the-prologue-wisdom-calls",
+      "destination": "/biblical-history/proverbs-the-prologue-wisdom-calls",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/proverbs/proverbs-the-righteous-and-the-wicked",
+      "destination": "/biblical-history/proverbs-the-righteous-and-the-wicked",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/proverbs/proverbs-the-words-of-agur",
+      "destination": "/biblical-history/proverbs-the-words-of-agur",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/proverbs/proverbs-words-of-the-wise",
+      "destination": "/biblical-history/proverbs-words-of-the-wise",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/proverbs",
+      "destination": "/biblical-history/proverbs-the-prologue-wisdom-calls",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ecclesiastes/ecclesiastes-a-good-name-and-wisdoms-limits",
+      "destination": "/biblical-history/ecclesiastes-a-good-name-and-wisdoms-limits",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ecclesiastes/ecclesiastes-a-time-for-every-purpose",
+      "destination": "/biblical-history/ecclesiastes-a-time-for-every-purpose",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ecclesiastes/ecclesiastes-one-event-to-all",
+      "destination": "/biblical-history/ecclesiastes-one-event-to-all",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ecclesiastes/ecclesiastes-the-preacher-and-the-royal-experiment",
+      "destination": "/biblical-history/ecclesiastes-the-preacher-and-the-royal-experiment",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ecclesiastes/ecclesiastes-worship-vows-and-wealth",
+      "destination": "/biblical-history/ecclesiastes-worship-vows-and-wealth",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ecclesiastes/ecclesiastes-youth-age-and-the-epilogue",
+      "destination": "/biblical-history/ecclesiastes-youth-age-and-the-epilogue",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ecclesiastes",
+      "destination": "/biblical-history/ecclesiastes-the-preacher-and-the-royal-experiment",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/song-of-solomon/song-of-solomon-beautiful-as-tirzah-praise-dance-and-the-vineyards",
+      "destination": "/biblical-history/song-of-solomon-beautiful-as-tirzah-praise-dance-and-the-vineyards",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/song-of-solomon/song-of-solomon-longing-and-the-vineyard",
+      "destination": "/biblical-history/song-of-solomon-longing-and-the-vineyard",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/song-of-solomon/song-of-solomon-love-strong-as-death",
+      "destination": "/biblical-history/song-of-solomon-love-strong-as-death",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/song-of-solomon/song-of-solomon-the-beloved-comes-spring-and-the-night-search",
+      "destination": "/biblical-history/song-of-solomon-the-beloved-comes-spring-and-the-night-search",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/song-of-solomon/song-of-solomon-the-procession-and-the-enclosed-garden",
+      "destination": "/biblical-history/song-of-solomon-the-procession-and-the-enclosed-garden",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/song-of-solomon/song-of-solomon-the-second-night-search",
+      "destination": "/biblical-history/song-of-solomon-the-second-night-search",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/song-of-solomon",
+      "destination": "/biblical-history/song-of-solomon-longing-and-the-vineyard",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/isaiah/isaiah-burdens-against-the-nations-babylon-to-cush",
+      "destination": "/biblical-history/isaiah-burdens-against-the-nations-babylon-to-cush",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/isaiah/isaiah-burdens-against-the-nations-egypt-to-tyre",
+      "destination": "/biblical-history/isaiah-burdens-against-the-nations-egypt-to-tyre",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/isaiah/isaiah-comfort-ye-the-way-in-the-wilderness",
+      "destination": "/biblical-history/isaiah-comfort-ye-the-way-in-the-wilderness",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/isaiah/isaiah-cyrus-and-the-fall-of-babylons-gods",
+      "destination": "/biblical-history/isaiah-cyrus-and-the-fall-of-babylons-gods",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/isaiah/isaiah-hezekiah-and-sennacherib-the-narrative-hinge",
+      "destination": "/biblical-history/isaiah-hezekiah-and-sennacherib-the-narrative-hinge",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/isaiah/isaiah-holy-holy-holy-the-call-immanuel-and-the-remnant",
+      "destination": "/biblical-history/isaiah-holy-holy-holy-the-call-immanuel-and-the-remnant",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/isaiah/isaiah-judgment-on-the-earth-and-the-feast-on-the-mountain",
+      "destination": "/biblical-history/isaiah-judgment-on-the-earth-and-the-feast-on-the-mountain",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/isaiah/isaiah-rebellious-children-and-the-vineyard",
+      "destination": "/biblical-history/isaiah-rebellious-children-and-the-vineyard",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/isaiah/isaiah-the-destroyer-edom-and-the-blossoming-desert",
+      "destination": "/biblical-history/isaiah-the-destroyer-edom-and-the-blossoming-desert",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/isaiah/isaiah-the-house-of-prayer-and-the-new-heavens",
+      "destination": "/biblical-history/isaiah-the-house-of-prayer-and-the-new-heavens",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/isaiah/isaiah-the-servant-and-the-free-invitation",
+      "destination": "/biblical-history/isaiah-the-servant-and-the-free-invitation",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/isaiah/isaiah-woes-and-the-cornerstone",
+      "destination": "/biblical-history/isaiah-woes-and-the-cornerstone",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/isaiah",
+      "destination": "/biblical-history/isaiah-rebellious-children-and-the-vineyard",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jeremiah/jeremiah-a-lion-from-the-north",
+      "destination": "/biblical-history/jeremiah-a-lion-from-the-north",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jeremiah/jeremiah-babylon-fallen-and-the-appendix",
+      "destination": "/biblical-history/jeremiah-babylon-fallen-and-the-appendix",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jeremiah/jeremiah-oracles-against-the-nations-egypt-to-elam",
+      "destination": "/biblical-history/jeremiah-oracles-against-the-nations-egypt-to-elam",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jeremiah/jeremiah-shepherds-figs-and-the-cup",
+      "destination": "/biblical-history/jeremiah-shepherds-figs-and-the-cup",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jeremiah/jeremiah-the-book-of-consolation-and-the-new-covenant",
+      "destination": "/biblical-history/jeremiah-the-book-of-consolation-and-the-new-covenant",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jeremiah/jeremiah-the-broken-covenant-and-the-confessions",
+      "destination": "/biblical-history/jeremiah-the-broken-covenant-and-the-confessions",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jeremiah/jeremiah-the-call-and-the-forsaken-fountain",
+      "destination": "/biblical-history/jeremiah-the-call-and-the-forsaken-fountain",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jeremiah/jeremiah-the-fall-gedaliah-and-the-flight-to-egypt",
+      "destination": "/biblical-history/jeremiah-the-fall-gedaliah-and-the-flight-to-egypt",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jeremiah/jeremiah-the-potters-house-and-the-broken-bottle",
+      "destination": "/biblical-history/jeremiah-the-potters-house-and-the-broken-bottle",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jeremiah/jeremiah-the-scroll-the-cistern-and-the-burning-city",
+      "destination": "/biblical-history/jeremiah-the-scroll-the-cistern-and-the-burning-city",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jeremiah/jeremiah-the-temple-sermon-and-the-lying-pen",
+      "destination": "/biblical-history/jeremiah-the-temple-sermon-and-the-lying-pen",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jeremiah/jeremiah-the-yoke-and-the-letter-to-the-exiles",
+      "destination": "/biblical-history/jeremiah-the-yoke-and-the-letter-to-the-exiles",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jeremiah",
+      "destination": "/biblical-history/jeremiah-the-call-and-the-forsaken-fountain",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/lamentations/lamentations-affliction-and-great-faithfulness",
+      "destination": "/biblical-history/lamentations-affliction-and-great-faithfulness",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/lamentations/lamentations-remember-o-lord",
+      "destination": "/biblical-history/lamentations-remember-o-lord",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/lamentations/lamentations-the-day-of-his-anger",
+      "destination": "/biblical-history/lamentations-the-day-of-his-anger",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/lamentations/lamentations-the-gold-grown-dim",
+      "destination": "/biblical-history/lamentations-the-gold-grown-dim",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/lamentations/lamentations-the-widowed-city",
+      "destination": "/biblical-history/lamentations-the-widowed-city",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/lamentations",
+      "destination": "/biblical-history/lamentations-the-widowed-city",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-a-new-heart-and-the-dry-bones",
+      "destination": "/biblical-history/ezekiel-a-new-heart-and-the-dry-bones",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-against-egypt-and-pharaoh",
+      "destination": "/biblical-history/ezekiel-against-egypt-and-pharaoh",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-false-prophets-and-the-useless-vine",
+      "destination": "/biblical-history/ezekiel-false-prophets-and-the-useless-vine",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-gog-of-the-land-of-magog",
+      "destination": "/biblical-history/ezekiel-gog-of-the-land-of-magog",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-signs-against-a-besieged-city",
+      "destination": "/biblical-history/ezekiel-signs-against-a-besieged-city",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-the-foundling-wife-and-the-two-eagles",
+      "destination": "/biblical-history/ezekiel-the-foundling-wife-and-the-two-eagles",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-the-glory-by-the-river-chebar",
+      "destination": "/biblical-history/ezekiel-the-glory-by-the-river-chebar",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-the-glory-departs-the-temple",
+      "destination": "/biblical-history/ezekiel-the-glory-departs-the-temple",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-the-nations-east-and-west-ammon-to-tyre",
+      "destination": "/biblical-history/ezekiel-the-nations-east-and-west-ammon-to-tyre",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-the-ordinances-and-the-healing-river",
+      "destination": "/biblical-history/ezekiel-the-ordinances-and-the-healing-river",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-the-soul-that-sins-and-the-history-reviewed",
+      "destination": "/biblical-history/ezekiel-the-soul-that-sins-and-the-history-reviewed",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-the-sword-and-the-bloody-city",
+      "destination": "/biblical-history/ezekiel-the-sword-and-the-bloody-city",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-the-temple-measured-and-the-glory-returns",
+      "destination": "/biblical-history/ezekiel-the-temple-measured-and-the-glory-returns",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-the-watchman-and-the-shepherds",
+      "destination": "/biblical-history/ezekiel-the-watchman-and-the-shepherds",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel/ezekiel-two-sisters-and-the-boiling-pot",
+      "destination": "/biblical-history/ezekiel-two-sisters-and-the-boiling-pot",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ezekiel",
+      "destination": "/biblical-history/ezekiel-the-glory-by-the-river-chebar",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/daniel/daniel-the-captives-and-the-kings-dream",
+      "destination": "/biblical-history/daniel-the-captives-and-the-kings-dream",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/daniel/daniel-the-four-beasts-and-the-ram-and-goat",
+      "destination": "/biblical-history/daniel-the-four-beasts-and-the-ram-and-goat",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/daniel/daniel-the-furnace-and-the-tree",
+      "destination": "/biblical-history/daniel-the-furnace-and-the-tree",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/daniel/daniel-the-kings-of-the-north-and-south-and-the-resurrection",
+      "destination": "/biblical-history/daniel-the-kings-of-the-north-and-south-and-the-resurrection",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/daniel/daniel-the-seventy-weeks-and-the-man-clothed-in-linen",
+      "destination": "/biblical-history/daniel-the-seventy-weeks-and-the-man-clothed-in-linen",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/daniel/daniel-the-writing-on-the-wall-and-the-lions-den",
+      "destination": "/biblical-history/daniel-the-writing-on-the-wall-and-the-lions-den",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/daniel",
+      "destination": "/biblical-history/daniel-the-captives-and-the-kings-dream",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/hosea/hosea-a-marriage-and-three-named-children",
+      "destination": "/biblical-history/hosea-a-marriage-and-three-named-children",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/hosea/hosea-feasts-ceased-and-the-calf-broken",
+      "destination": "/biblical-history/hosea-feasts-ceased-and-the-calf-broken",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/hosea/hosea-no-knowledge-of-god-in-the-land",
+      "destination": "/biblical-history/hosea-no-knowledge-of-god-in-the-land",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/hosea/hosea-ransom-from-death-and-healing-for-backsliding",
+      "destination": "/biblical-history/hosea-ransom-from-death-and-healing-for-backsliding",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/hosea/hosea-return-at-dawn-and-the-sown-wind",
+      "destination": "/biblical-history/hosea-return-at-dawn-and-the-sown-wind",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/hosea/hosea-the-loved-son-and-jacobs-striving",
+      "destination": "/biblical-history/hosea-the-loved-son-and-jacobs-striving",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/hosea",
+      "destination": "/biblical-history/hosea-a-marriage-and-three-named-children",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/joel/joel-rend-your-heart-and-the-spirit-poured-out",
+      "destination": "/biblical-history/joel-rend-your-heart-and-the-spirit-poured-out",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/joel/joel-the-locusts-and-the-lament",
+      "destination": "/biblical-history/joel-the-locusts-and-the-lament",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/joel/joel-the-valley-of-decision",
+      "destination": "/biblical-history/joel-the-valley-of-decision",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/joel",
+      "destination": "/biblical-history/joel-the-locusts-and-the-lament",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/amos/amos-for-three-transgressions-and-for-four",
+      "destination": "/biblical-history/amos-for-three-transgressions-and-for-four",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/amos/amos-let-judgment-run-down-as-waters",
+      "destination": "/biblical-history/amos-let-judgment-run-down-as-waters",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/amos/amos-the-plumbline-and-the-tabernacle-of-david",
+      "destination": "/biblical-history/amos-the-plumbline-and-the-tabernacle-of-david",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/amos/amos-you-only-have-i-known",
+      "destination": "/biblical-history/amos-you-only-have-i-known",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/amos",
+      "destination": "/biblical-history/amos-for-three-transgressions-and-for-four",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/obadiah/obadiah-edom-brought-down-and-zion-delivered",
+      "destination": "/biblical-history/obadiah-edom-brought-down-and-zion-delivered",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/obadiah",
+      "destination": "/biblical-history/obadiah-edom-brought-down-and-zion-delivered",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jonah/jonah-arise-go-to-nineveh",
+      "destination": "/biblical-history/jonah-arise-go-to-nineveh",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jonah/jonah-doest-thou-well-to-be-angry",
+      "destination": "/biblical-history/jonah-doest-thou-well-to-be-angry",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jonah/jonah-salvation-is-of-the-lord",
+      "destination": "/biblical-history/jonah-salvation-is-of-the-lord",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jonah",
+      "destination": "/biblical-history/jonah-arise-go-to-nineveh",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/micah/micah-but-thou-bethlehem-ephratah",
+      "destination": "/biblical-history/micah-but-thou-bethlehem-ephratah",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/micah/micah-hear-i-pray-you-o-heads-of-jacob",
+      "destination": "/biblical-history/micah-hear-i-pray-you-o-heads-of-jacob",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/micah/micah-the-lord-is-come-forth-out-of-his-place",
+      "destination": "/biblical-history/micah-the-lord-is-come-forth-out-of-his-place",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/micah/micah-who-is-a-god-like-unto-thee",
+      "destination": "/biblical-history/micah-who-is-a-god-like-unto-thee",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/micah",
+      "destination": "/biblical-history/micah-the-lord-is-come-forth-out-of-his-place",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nahum/nahum-art-thou-better-than-populous-no",
+      "destination": "/biblical-history/nahum-art-thou-better-than-populous-no",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nahum/nahum-the-burden-of-nineveh",
+      "destination": "/biblical-history/nahum-the-burden-of-nineveh",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nahum/nahum-where-is-the-dwelling-of-the-lions",
+      "destination": "/biblical-history/nahum-where-is-the-dwelling-of-the-lions",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/nahum",
+      "destination": "/biblical-history/nahum-the-burden-of-nineveh",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/habakkuk/habakkuk-although-the-fig-tree-shall-not-blossom",
+      "destination": "/biblical-history/habakkuk-although-the-fig-tree-shall-not-blossom",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/habakkuk/habakkuk-o-lord-how-long-shall-i-cry",
+      "destination": "/biblical-history/habakkuk-o-lord-how-long-shall-i-cry",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/habakkuk/habakkuk-the-just-shall-live-by-his-faith",
+      "destination": "/biblical-history/habakkuk-the-just-shall-live-by-his-faith",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/habakkuk",
+      "destination": "/biblical-history/habakkuk-o-lord-how-long-shall-i-cry",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/zephaniah/zephaniah-seek-righteousness-seek-meekness",
+      "destination": "/biblical-history/zephaniah-seek-righteousness-seek-meekness",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/zephaniah/zephaniah-sing-o-daughter-of-zion",
+      "destination": "/biblical-history/zephaniah-sing-o-daughter-of-zion",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/zephaniah/zephaniah-the-great-day-of-the-lord-is-near",
+      "destination": "/biblical-history/zephaniah-the-great-day-of-the-lord-is-near",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/zephaniah",
+      "destination": "/biblical-history/zephaniah-the-great-day-of-the-lord-is-near",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/haggai/haggai-consider-your-ways",
+      "destination": "/biblical-history/haggai-consider-your-ways",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/haggai/haggai-the-glory-of-this-latter-house",
+      "destination": "/biblical-history/haggai-the-glory-of-this-latter-house",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/haggai",
+      "destination": "/biblical-history/haggai-consider-your-ways",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/zechariah/zechariah-a-brand-plucked-out-of-the-fire",
+      "destination": "/biblical-history/zechariah-a-brand-plucked-out-of-the-fire",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/zechariah/zechariah-a-fountain-opened",
+      "destination": "/biblical-history/zechariah-a-fountain-opened",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/zechariah/zechariah-execute-true-judgment",
+      "destination": "/biblical-history/zechariah-execute-true-judgment",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/zechariah/zechariah-holiness-unto-the-lord",
+      "destination": "/biblical-history/zechariah-holiness-unto-the-lord",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/zechariah/zechariah-prisoners-of-hope",
+      "destination": "/biblical-history/zechariah-prisoners-of-hope",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/zechariah/zechariah-the-flying-roll",
+      "destination": "/biblical-history/zechariah-the-flying-roll",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/zechariah/zechariah-turn-ye-unto-me",
+      "destination": "/biblical-history/zechariah-turn-ye-unto-me",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/zechariah",
+      "destination": "/biblical-history/zechariah-turn-ye-unto-me",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/malachi/malachi-have-we-not-all-one-father",
+      "destination": "/biblical-history/malachi-have-we-not-all-one-father",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/malachi/malachi-i-have-loved-you-saith-the-lord",
+      "destination": "/biblical-history/malachi-i-have-loved-you-saith-the-lord",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/malachi/malachi-will-a-man-rob-god",
+      "destination": "/biblical-history/malachi-will-a-man-rob-god",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/malachi",
+      "destination": "/biblical-history/malachi-i-have-loved-you-saith-the-lord",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-blessed-are-the-poor-in-spirit",
+      "destination": "/biblical-history/matthew-blessed-are-the-poor-in-spirit",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-come-unto-me",
+      "destination": "/biblical-history/matthew-come-unto-me",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-fishers-of-men",
+      "destination": "/biblical-history/matthew-fishers-of-men",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-five-loaves-and-two-fishes",
+      "destination": "/biblical-history/matthew-five-loaves-and-two-fishes",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-he-is-risen",
+      "destination": "/biblical-history/matthew-he-is-risen",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-hosanna-to-the-son-of-david",
+      "destination": "/biblical-history/matthew-hosanna-to-the-son-of-david",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-not-as-i-will",
+      "destination": "/biblical-history/matthew-not-as-i-will",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-seek-ye-first",
+      "destination": "/biblical-history/matthew-seek-ye-first",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-the-book-of-the-generation",
+      "destination": "/biblical-history/matthew-the-book-of-the-generation",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-the-first-shall-be-last",
+      "destination": "/biblical-history/matthew-the-first-shall-be-last",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-the-kingdom-of-heaven-is-like",
+      "destination": "/biblical-history/matthew-the-kingdom-of-heaven-is-like",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-the-least-of-these",
+      "destination": "/biblical-history/matthew-the-least-of-these",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-the-son-of-man-is-lord",
+      "destination": "/biblical-history/matthew-the-son-of-man-is-lord",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-thy-faith-hath-made-thee-whole",
+      "destination": "/biblical-history/matthew-thy-faith-hath-made-thee-whole",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-upon-this-rock",
+      "destination": "/biblical-history/matthew-upon-this-rock",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew/matthew-woe-unto-you",
+      "destination": "/biblical-history/matthew-woe-unto-you",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/matthew",
+      "destination": "/biblical-history/matthew-the-book-of-the-generation",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/mark/mark-be-not-affrighted",
+      "destination": "/biblical-history/mark-be-not-affrighted",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/mark/mark-come-ye-yourselves-apart",
+      "destination": "/biblical-history/mark-come-ye-yourselves-apart",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/mark/mark-ephphatha",
+      "destination": "/biblical-history/mark-ephphatha",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/mark/mark-he-that-hath-ears-to-hear",
+      "destination": "/biblical-history/mark-he-that-hath-ears-to-hear",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/mark/mark-heaven-and-earth-shall-pass-away",
+      "destination": "/biblical-history/mark-heaven-and-earth-shall-pass-away",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/mark/mark-the-beginning-of-the-gospel",
+      "destination": "/biblical-history/mark-the-beginning-of-the-gospel",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/mark/mark-the-son-of-man-came-to-minister",
+      "destination": "/biblical-history/mark-the-son-of-man-came-to-minister",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/mark/mark-thou-art-the-christ",
+      "destination": "/biblical-history/mark-thou-art-the-christ",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/mark/mark-watch-and-pray",
+      "destination": "/biblical-history/mark-watch-and-pray",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/mark/mark-who-can-forgive-sins",
+      "destination": "/biblical-history/mark-who-can-forgive-sins",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/mark",
+      "destination": "/biblical-history/mark-the-beginning-of-the-gospel",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-ask-and-it-shall-be-given-you",
+      "destination": "/biblical-history/luke-ask-and-it-shall-be-given-you",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-blessed-be-ye-poor",
+      "destination": "/biblical-history/luke-blessed-be-ye-poor",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-did-not-our-heart-burn-within-us",
+      "destination": "/biblical-history/luke-did-not-our-heart-burn-within-us",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-father-into-thy-hands",
+      "destination": "/biblical-history/luke-father-into-thy-hands",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-fear-not-little-flock",
+      "destination": "/biblical-history/luke-fear-not-little-flock",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-glory-to-god-in-the-highest",
+      "destination": "/biblical-history/luke-glory-to-god-in-the-highest",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-go-and-do-thou-likewise",
+      "destination": "/biblical-history/luke-go-and-do-thou-likewise",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-god-be-merciful-to-me-a-sinner",
+      "destination": "/biblical-history/luke-god-be-merciful-to-me-a-sinner",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-look-up-and-lift-up-your-heads",
+      "destination": "/biblical-history/luke-look-up-and-lift-up-your-heads",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-my-soul-doth-magnify-the-lord",
+      "destination": "/biblical-history/luke-my-soul-doth-magnify-the-lord",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-strive-to-enter-in",
+      "destination": "/biblical-history/luke-strive-to-enter-in",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-the-spirit-of-the-lord-is-upon-me",
+      "destination": "/biblical-history/luke-the-spirit-of-the-lord-is-upon-me",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-this-day-is-salvation-come",
+      "destination": "/biblical-history/luke-this-day-is-salvation-come",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-this-do-in-remembrance-of-me",
+      "destination": "/biblical-history/luke-this-do-in-remembrance-of-me",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-this-is-my-beloved-son",
+      "destination": "/biblical-history/luke-this-is-my-beloved-son",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-this-thy-brother-was-dead",
+      "destination": "/biblical-history/luke-this-thy-brother-was-dead",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-thy-faith-hath-saved-thee",
+      "destination": "/biblical-history/luke-thy-faith-hath-saved-thee",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke/luke-where-is-your-faith",
+      "destination": "/biblical-history/luke-where-is-your-faith",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/luke",
+      "destination": "/biblical-history/luke-my-soul-doth-magnify-the-lord",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/john/john-before-abraham-was-i-am",
+      "destination": "/biblical-history/john-before-abraham-was-i-am",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/john/john-except-a-corn-of-wheat-fall",
+      "destination": "/biblical-history/john-except-a-corn-of-wheat-fall",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/john/john-i-am-the-bread-of-life",
+      "destination": "/biblical-history/john-i-am-the-bread-of-life",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/john/john-i-am-the-good-shepherd",
+      "destination": "/biblical-history/john-i-am-the-good-shepherd",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/john/john-i-am-the-resurrection-and-the-life",
+      "destination": "/biblical-history/john-i-am-the-resurrection-and-the-life",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/john/john-i-am-the-way-the-truth-and-the-life",
+      "destination": "/biblical-history/john-i-am-the-way-the-truth-and-the-life",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/john/john-in-the-beginning-was-the-word",
+      "destination": "/biblical-history/john-in-the-beginning-was-the-word",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/john/john-it-is-expedient-for-you-that-i-go-away",
+      "destination": "/biblical-history/john-it-is-expedient-for-you-that-i-go-away",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/john/john-it-is-finished",
+      "destination": "/biblical-history/john-it-is-finished",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/john/john-peace-be-unto-you",
+      "destination": "/biblical-history/john-peace-be-unto-you",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/john/john-wilt-thou-be-made-whole",
+      "destination": "/biblical-history/john-wilt-thou-be-made-whole",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/john/john-ye-must-be-born-again",
+      "destination": "/biblical-history/john-ye-must-be-born-again",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/john",
+      "destination": "/biblical-history/john-in-the-beginning-was-the-word",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-almost-thou-persuadest-me-to-be-a-christian",
+      "destination": "/biblical-history/acts-almost-thou-persuadest-me-to-be-a-christian",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-be-of-good-cheer-paul",
+      "destination": "/biblical-history/acts-be-of-good-cheer-paul",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-come-over-into-macedonia-and-help-us",
+      "destination": "/biblical-history/acts-come-over-into-macedonia-and-help-us",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-god-is-no-respecter-of-persons",
+      "destination": "/biblical-history/acts-god-is-no-respecter-of-persons",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-i-have-much-people-in-this-city",
+      "destination": "/biblical-history/acts-i-have-much-people-in-this-city",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-lord-lay-not-this-sin-to-their-charge",
+      "destination": "/biblical-history/acts-lord-lay-not-this-sin-to-their-charge",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-no-greater-burden-than-these-necessary-things",
+      "destination": "/biblical-history/acts-no-greater-burden-than-these-necessary-things",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-no-man-forbidding-him",
+      "destination": "/biblical-history/acts-no-man-forbidding-him",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-saul-saul-why-persecutest-thou-me",
+      "destination": "/biblical-history/acts-saul-saul-why-persecutest-thou-me",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-separate-me-barnabas-and-saul",
+      "destination": "/biblical-history/acts-separate-me-barnabas-and-saul",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-silver-and-gold-have-i-none",
+      "destination": "/biblical-history/acts-silver-and-gold-have-i-none",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-take-heed-therefore-unto-yourselves",
+      "destination": "/biblical-history/acts-take-heed-therefore-unto-yourselves",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-we-ought-to-obey-god-rather-than-men",
+      "destination": "/biblical-history/acts-we-ought-to-obey-god-rather-than-men",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts/acts-ye-shall-receive-power",
+      "destination": "/biblical-history/acts-ye-shall-receive-power",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/acts",
+      "destination": "/biblical-history/acts-ye-shall-receive-power",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/romans/romans-abraham-believed-god",
+      "destination": "/biblical-history/romans-abraham-believed-god",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/romans/romans-be-not-conformed-to-this-world",
+      "destination": "/biblical-history/romans-be-not-conformed-to-this-world",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/romans/romans-hath-god-cast-away-his-people",
+      "destination": "/biblical-history/romans-hath-god-cast-away-his-people",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/romans/romans-i-commend-unto-you-phebe",
+      "destination": "/biblical-history/romans-i-commend-unto-you-phebe",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/romans/romans-more-than-conquerors",
+      "destination": "/biblical-history/romans-more-than-conquerors",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/romans/romans-not-ashamed-of-the-gospel",
+      "destination": "/biblical-history/romans-not-ashamed-of-the-gospel",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/romans/romans-sin-shall-not-have-dominion",
+      "destination": "/biblical-history/romans-sin-shall-not-have-dominion",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/romans/romans-vessels-of-mercy",
+      "destination": "/biblical-history/romans-vessels-of-mercy",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/romans/romans-what-advantage-then-hath-the-jew",
+      "destination": "/biblical-history/romans-what-advantage-then-hath-the-jew",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/romans",
+      "destination": "/biblical-history/romans-not-ashamed-of-the-gospel",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-corinthians/1-corinthians-by-the-grace-of-god-i-am-what-i-am",
+      "destination": "/biblical-history/1-corinthians-by-the-grace-of-god-i-am-what-i-am",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-corinthians/1-corinthians-flee-from-idolatry",
+      "destination": "/biblical-history/1-corinthians-flee-from-idolatry",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-corinthians/1-corinthians-knowledge-puffeth-up",
+      "destination": "/biblical-history/1-corinthians-knowledge-puffeth-up",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-corinthians/1-corinthians-let-all-things-be-done-decently-and-in-order",
+      "destination": "/biblical-history/1-corinthians-let-all-things-be-done-decently-and-in-order",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-corinthians/1-corinthians-now-concerning-spiritual-gifts",
+      "destination": "/biblical-history/1-corinthians-now-concerning-spiritual-gifts",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-corinthians/1-corinthians-now-concerning-the-things-whereof-ye-wrote",
+      "destination": "/biblical-history/1-corinthians-now-concerning-the-things-whereof-ye-wrote",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-corinthians/1-corinthians-perfectly-joined-together",
+      "destination": "/biblical-history/1-corinthians-perfectly-joined-together",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-corinthians/1-corinthians-the-collection-for-the-saints",
+      "destination": "/biblical-history/1-corinthians-the-collection-for-the-saints",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-corinthians/1-corinthians-the-wisdom-of-god-in-a-mystery",
+      "destination": "/biblical-history/1-corinthians-the-wisdom-of-god-in-a-mystery",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-corinthians/1-corinthians-this-cup-is-the-new-testament",
+      "destination": "/biblical-history/1-corinthians-this-cup-is-the-new-testament",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-corinthians/1-corinthians-your-body-is-the-temple",
+      "destination": "/biblical-history/1-corinthians-your-body-is-the-temple",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-corinthians",
+      "destination": "/biblical-history/1-corinthians-perfectly-joined-together",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-corinthians/2-corinthians-are-they-ministers-of-christ-i-am-more",
+      "destination": "/biblical-history/2-corinthians-are-they-ministers-of-christ-i-am-more",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-corinthians/2-corinthians-god-loveth-a-cheerful-giver",
+      "destination": "/biblical-history/2-corinthians-god-loveth-a-cheerful-giver",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-corinthians/2-corinthians-godly-sorrow-worketh-repentance",
+      "destination": "/biblical-history/2-corinthians-godly-sorrow-worketh-repentance",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-corinthians/2-corinthians-my-grace-is-sufficient-for-thee",
+      "destination": "/biblical-history/2-corinthians-my-grace-is-sufficient-for-thee",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-corinthians/2-corinthians-the-god-of-all-comfort",
+      "destination": "/biblical-history/2-corinthians-the-god-of-all-comfort",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-corinthians/2-corinthians-we-are-ambassadors-for-christ",
+      "destination": "/biblical-history/2-corinthians-we-are-ambassadors-for-christ",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-corinthians",
+      "destination": "/biblical-history/2-corinthians-the-god-of-all-comfort",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/galatians/galatians-i-am-crucified-with-christ",
+      "destination": "/biblical-history/galatians-i-am-crucified-with-christ",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/galatians/galatians-i-travail-in-birth-again",
+      "destination": "/biblical-history/galatians-i-travail-in-birth-again",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/galatians/galatians-o-foolish-galatians",
+      "destination": "/biblical-history/galatians-o-foolish-galatians",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/galatians/galatians-walk-in-the-spirit",
+      "destination": "/biblical-history/galatians-walk-in-the-spirit",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/galatians",
+      "destination": "/biblical-history/galatians-i-am-crucified-with-christ",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ephesians/ephesians-be-ye-followers-of-god",
+      "destination": "/biblical-history/ephesians-be-ye-followers-of-god",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ephesians/ephesians-by-grace-are-ye-saved",
+      "destination": "/biblical-history/ephesians-by-grace-are-ye-saved",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ephesians/ephesians-one-lord-one-faith-one-baptism",
+      "destination": "/biblical-history/ephesians-one-lord-one-faith-one-baptism",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ephesians/ephesians-put-on-the-whole-armour-of-god",
+      "destination": "/biblical-history/ephesians-put-on-the-whole-armour-of-god",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ephesians",
+      "destination": "/biblical-history/ephesians-by-grace-are-ye-saved",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/philippians/philippians-rejoice-in-the-lord-alway",
+      "destination": "/biblical-history/philippians-rejoice-in-the-lord-alway",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/philippians/philippians-that-i-may-win-christ",
+      "destination": "/biblical-history/philippians-that-i-may-win-christ",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/philippians/philippians-to-live-is-christ",
+      "destination": "/biblical-history/philippians-to-live-is-christ",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/philippians",
+      "destination": "/biblical-history/philippians-to-live-is-christ",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/colossians/colossians-all-things-were-created-by-him",
+      "destination": "/biblical-history/colossians-all-things-were-created-by-him",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/colossians/colossians-rooted-and-built-up-in-him",
+      "destination": "/biblical-history/colossians-rooted-and-built-up-in-him",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/colossians/colossians-whatsoever-ye-do-do-it-heartily",
+      "destination": "/biblical-history/colossians-whatsoever-ye-do-do-it-heartily",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/colossians",
+      "destination": "/biblical-history/colossians-all-things-were-created-by-him",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-thessalonians/1-thessalonians-abound-more-and-more",
+      "destination": "/biblical-history/1-thessalonians-abound-more-and-more",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-thessalonians/1-thessalonians-so-shall-we-ever-be-with-the-lord",
+      "destination": "/biblical-history/1-thessalonians-so-shall-we-ever-be-with-the-lord",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-thessalonians/1-thessalonians-ye-were-ensamples",
+      "destination": "/biblical-history/1-thessalonians-ye-were-ensamples",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-thessalonians",
+      "destination": "/biblical-history/1-thessalonians-ye-were-ensamples",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/((?!api/).*)",

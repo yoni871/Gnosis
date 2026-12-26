@@ -55,6 +55,8 @@ describe("LandingPage", () => {
         expect(within(section).getByRole("img", { name: /actual Gnosis reader/ })).toHaveAttribute("loading", "lazy");
         expect(within(section).getAllByRole("listitem")).toHaveLength(3);
         expect(within(section).getByRole("img", { name: "Gnosis mobile Scripture view showing John 1 in the KJV" })).toHaveAttribute("src", "/images/landing/bible-commentary/mobile-scripture-856.jpg");
+        expect(within(section).getByText("Compare trusted perspectives on a passage's meaning, context, and enduring significance.")).toBeInTheDocument();
+        expect(within(section).queryByText(/Matthew Henry|Jamieson|Fausset|Brown/i)).toBeNull();
         const devices = within(section).getByRole("figure", { name: "Gnosis on one laptop and one smartphone" });
         expect(within(devices).getAllByRole("img")).toHaveLength(2);
         for (const badge of ["KJV Bible", "Trusted Commentaries", "Smooth Study Experience"]) expect(within(section).queryByText(badge)).toBeNull();
@@ -390,11 +392,8 @@ describe("LandingPage", () => {
             url: "https://studygnosis.com/",
             description: LANDING_DESCRIPTION,
         });
-        // Raster favicon for Google Search (SVG is not a supported
-        // search favicon format); the SVG stays for browsers.
-        expect(html).toContain(
-            '<link rel="icon" type="image/svg+xml" sizes="any" href="/gnosis.svg" />',
-        );
+        // A single raster icon avoids conflicting browser and search artwork.
+        expect(html.match(/<link\s+rel="icon"(?:\s|\/|>)/g)).toHaveLength(1);
         expect(html).toContain(
             '<link rel="icon" type="image/png" sizes="192x192" href="/favicon.png" />',
         );
@@ -495,14 +494,14 @@ describe("LandingPage", () => {
         expect(document.getElementById("how-it-works")).toHaveClass("landing-bible");
     });
 
-    test("footer links only to routes that exist: Privacy yes, Terms no", () => {
+    test("footer links to the Privacy Policy and draft Terms page", () => {
         renderLanding(LOGGED_OUT);
 
         const footer = screen.getByRole("contentinfo");
         expect(
             within(footer).getByRole("link", { name: "Privacy" }),
         ).toHaveAttribute("href", "/privacy");
-        expect(within(footer).queryByText("Terms")).toBeNull();
+        expect(within(footer).getByRole("link", { name: "Terms" })).toHaveAttribute("href", "/terms");
         const logo = within(footer).getByRole("link", { name: "Gnosis home" });
         expect(logo).toHaveAttribute("href", "/");
         expect(logo.querySelector("img")).toHaveAttribute("src", "/gnosis.svg");

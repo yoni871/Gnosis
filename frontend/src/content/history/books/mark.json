@@ -1,0 +1,68 @@
+{
+  "entries": [
+    {
+      "bookNote": "Mark 1:1-45 examines The Beginning of the Gospel as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-mark-the-beginning-of-the-gospel",
+      "kind": "category",
+      "narrativeOrder": 318
+    },
+    {
+      "bookNote": "Mark 2:1-3:35 examines Who Can Forgive Sins as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-mark-who-can-forgive-sins",
+      "kind": "category",
+      "narrativeOrder": 319
+    },
+    {
+      "bookNote": "Mark 4:1-5:43 examines He That Hath Ears to Hear as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-mark-he-that-hath-ears-to-hear",
+      "kind": "category",
+      "narrativeOrder": 320
+    },
+    {
+      "bookNote": "Mark 6:1-56 examines Come Ye Yourselves Apart as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-mark-come-ye-yourselves-apart",
+      "kind": "category",
+      "narrativeOrder": 321
+    },
+    {
+      "bookNote": "Mark 7:1-8:26 examines Ephphatha as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-mark-ephphatha",
+      "kind": "category",
+      "narrativeOrder": 322
+    },
+    {
+      "bookNote": "Mark 8:27-9:50 examines Thou Art the Christ as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-mark-thou-art-the-christ",
+      "kind": "category",
+      "narrativeOrder": 323
+    },
+    {
+      "bookNote": "Mark 10:1-11:33 examines The Son of Man Came to Minister as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-mark-the-son-of-man-came-to-minister",
+      "kind": "category",
+      "narrativeOrder": 324
+    },
+    {
+      "bookNote": "Mark 12:1-13:37 examines Heaven and Earth Shall Pass Away as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-mark-heaven-and-earth-shall-pass-away",
+      "kind": "category",
+      "narrativeOrder": 325
+    },
+    {
+      "bookNote": "Mark 14:1-72 examines Watch and Pray as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-mark-watch-and-pray",
+      "kind": "category",
+      "narrativeOrder": 326
+    },
+    {
+      "bookNote": "Mark 15:1-16:20 examines Be Not Affrighted as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-mark-be-not-affrighted",
+      "kind": "category",
+      "narrativeOrder": 327
+    }
+  ],
+  "id": "mark",
+  "introduction": "Mark presents the beginning of the gospel of Jesus Christ through baptism and temptation, healings and controversy, parables and mighty works, the confession at Caesarea Philippi, the journey to Jerusalem, the temple disputes and the discourse on the mount of Olives, the supper, arrest, trial, crucifixion, burial, and the empty tomb. These ten studies follow the book's narrative movement; they do not claim ten independently dated historical events. Proposals for the book's authorship, its date around the destruction of Jerusalem, its relations to the other Gospels, its variant readings, and the longer ending at 16:9-20 are carried as debated where the evidence is contested, and biblical testimony is distinguished from later interpretation.",
+  "testament": "NT",
+  "title": "Mark"
+}

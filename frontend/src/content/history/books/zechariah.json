@@ -1,0 +1,50 @@
+{
+  "entries": [
+    {
+      "bookNote": "Zechariah 1:1–2:13 examines Turn Ye Unto Me as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-zechariah-turn-ye-unto-me",
+      "kind": "category",
+      "narrativeOrder": 292
+    },
+    {
+      "bookNote": "Zechariah 3:1–4:14 examines A Brand Plucked Out of the Fire as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-zechariah-a-brand-plucked-out-of-the-fire",
+      "kind": "category",
+      "narrativeOrder": 293
+    },
+    {
+      "bookNote": "Zechariah 5:1–6:15 examines The Flying Roll as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-zechariah-the-flying-roll",
+      "kind": "category",
+      "narrativeOrder": 294
+    },
+    {
+      "bookNote": "Zechariah 7:1–8:23 examines Execute True Judgment as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-zechariah-execute-true-judgment",
+      "kind": "category",
+      "narrativeOrder": 295
+    },
+    {
+      "bookNote": "Zechariah 9:1–10:12 examines Prisoners of Hope as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-zechariah-prisoners-of-hope",
+      "kind": "category",
+      "narrativeOrder": 296
+    },
+    {
+      "bookNote": "Zechariah 11:1–13:9 examines A Fountain Opened as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-zechariah-a-fountain-opened",
+      "kind": "category",
+      "narrativeOrder": 297
+    },
+    {
+      "bookNote": "Zechariah 14:1–21 examines Holiness Unto the LORD as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-zechariah-holiness-unto-the-lord",
+      "kind": "category",
+      "narrativeOrder": 298
+    }
+  ],
+  "id": "zechariah",
+  "introduction": "Zechariah opens with superscriptions dated to the second and fourth years of Darius for chapters 1–8: a call to turn, night visions of horsemen, horns and craftsmen, a measuring line, Joshua cleansed, a lampstand and olive trees, a flying roll, an ephah, and chariots, the crowning of Joshua, and an inquiry about fasting answered with promises to Zion. Chapters 9–14 carry no such superscription and are presented as two burdens: a lowly king and prisoners of hope, a shepherd allegory and thirty pieces of silver, Jerusalem besieged and a fountain opened, and a closing day of the LORD with living waters and holiness on the bells of the horses. These seven studies follow the book's movements; they do not claim seven independently dated historical events. The Darius superscriptions are presented as the book presents them for chapters 1–8, and proposals for the burdens' authorship and date, and for the unity of the whole book, are carried as debated and unsettled where the evidence is contested, with no date assigned. Biblical testimony is distinguished from later interpretation.",
+  "testament": "OT",
+  "title": "Zechariah"
+}

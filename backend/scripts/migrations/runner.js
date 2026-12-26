@@ -14,10 +14,137 @@ async function migrationFiles(dir) {
     return files.map(name => name.slice(0,-4));
 }
 
+// Reviewed late-migration compatibility (Phase 3 Step 4, Route A).
+// Hosted Preview applied every app migration except these three, in
+// canonical order, before they were reviewed for late application.
+// Only this exact shape is accepted, and only while the three files
+// match their pinned hashes (checked by the caller): ordinary history
+// (files minus the three) is an exact prefix that already includes
+// session assurance, and the three appear, if at all, as one
+// contiguous block in file order (a prefix of the list, so an
+// interrupted run can resume). Unknown names, duplicates, missing
+// ordinary migrations, out-of-order or interleaved late rows, and
+// any other gap fail closed. This is not general out-of-order
+// migration support: no other migration may be late.
+const PREVIEW_LATE_MIGRATIONS = [
+    '20261109215600_add-passkeys',
+    '20261109220000_add-row-level-security',
+    '20261217000000_add-user-terms-acceptances',
+];
+const PREVIEW_LATE_ANCHOR = '20261113000000_mfa-session-assurance';
+// Reviewed late-MFA pair (hash-pinned by the caller, like the three
+// above): hosted databases applied these after note titles, before
+// session assurance, instead of in file order.
+const MFA_LATE_MIGRATIONS = [
+    '20261109150000_add-totp-mfa',
+    '20261112180000_add-mfa-key-version',
+];
+const MFA_LATE_AFTER = '20261112210000_add-note-titles';
+
+function previewLateHistory(rows, names) {
+    const ordinaryNames = names.filter(name => !PREVIEW_LATE_MIGRATIONS.includes(name));
+    const ordinaryRows = rows.filter(name => !PREVIEW_LATE_MIGRATIONS.includes(name));
+    const lateRows = rows.filter(name => PREVIEW_LATE_MIGRATIONS.includes(name));
+    const anchorIndex = ordinaryNames.indexOf(PREVIEW_LATE_ANCHOR);
+    if (anchorIndex < 0 || ordinaryRows.length <= anchorIndex
+        || ordinaryRows.some((name, i) => name !== ordinaryNames[i])
+        || lateRows.some((name, i) => name !== PREVIEW_LATE_MIGRATIONS[i])) {
+        return null;
+    }
+    // The late rows must form one contiguous block after the anchor:
+    // everything before the block is ordinary history through at
+    // least the anchor, everything after it is later ordinary history.
+    const firstLate = rows.findIndex(name => PREVIEW_LATE_MIGRATIONS.includes(name));
+    if (firstLate >= 0 && (firstLate <= anchorIndex
+        || rows.slice(firstLate, firstLate + lateRows.length).some((name, i) => name !== lateRows[i]))) {
+        return null;
+    }
+    const ordered = [...rows].sort((a, b) => names.indexOf(a) - names.indexOf(b));
+    Object.defineProperty(ordered, 'lateHistory', { value: true });
+    return ordered;
+}
+
+// Combined reviewed shape (Phase 3 Step 4, found live 2026-12-18):
+// hosted Preview carries BOTH late shapes at once — the MFA pair
+// applied after note titles and before session assurance, and the
+// three Preview-late migrations still missing (or appended as one
+// contiguous block after the anchor by an interrupted/resumed run).
+// Neither single-shape path accepts the combination, so it is
+// reviewed explicitly here, and only while every pinned file (the
+// MFA pair and the three) still matches its hash: the caller enables
+// this path only when both compatibilities are on. Base history
+// (files minus the five) must be an exact prefix that already
+// includes the anchor; both MFA rows must be present, in approved
+// order, after note titles and before the anchor; late rows must be
+// a prefix of the three, in dependency order, forming one contiguous
+// block after the anchor. Anything else fails closed.
+function combinedLateHistory(rows, names) {
+    const special = [...MFA_LATE_MIGRATIONS, ...PREVIEW_LATE_MIGRATIONS];
+    const baseNames = names.filter(name => !special.includes(name));
+    const baseRows = rows.filter(name => !special.includes(name));
+    const mfaRows = rows.filter(name => MFA_LATE_MIGRATIONS.includes(name));
+    const lateRows = rows.filter(name => PREVIEW_LATE_MIGRATIONS.includes(name));
+    const anchorIndex = baseNames.indexOf(PREVIEW_LATE_ANCHOR);
+    if (new Set(rows).size !== rows.length
+        || rows.some(name => !names.includes(name))
+        || anchorIndex < 0 || baseRows.length <= anchorIndex
+        || baseRows.some((name, i) => name !== baseNames[i])
+        || mfaRows.length !== MFA_LATE_MIGRATIONS.length
+        || mfaRows.some((name, i) => name !== MFA_LATE_MIGRATIONS[i])
+        || lateRows.some((name, i) => name !== PREVIEW_LATE_MIGRATIONS[i])) {
+        return null;
+    }
+    const noteTitlesAt = rows.indexOf(MFA_LATE_AFTER);
+    const anchorAt = rows.indexOf(PREVIEW_LATE_ANCHOR);
+    if (noteTitlesAt < 0 || anchorAt < 0
+        || mfaRows.some(name => rows.indexOf(name) <= noteTitlesAt
+            || rows.indexOf(name) >= anchorAt)) {
+        return null;
+    }
+    const firstLate = rows.findIndex(name => PREVIEW_LATE_MIGRATIONS.includes(name));
+    if (firstLate >= 0 && (firstLate <= anchorAt
+        || rows.slice(firstLate, firstLate + lateRows.length).some((name, i) => name !== lateRows[i]))) {
+        return null;
+    }
+    const ordered = [...rows].sort((a, b) => names.indexOf(a) - names.indexOf(b));
+    Object.defineProperty(ordered, 'lateHistory', { value: true });
+    Object.defineProperty(ordered, 'mfaLate', { value: true });
+    return ordered;
+}
+
+// Pure history validation, exported for unit tests. Returns applied
+// names in file order (with mfaLate/lateHistory flags when a reviewed
+// late shape was accepted) or throws; never repairs history.
+function validateHistoryRows(rows, names, { mfaCompatibility = false, previewCompatibility = false } = {}) {
+    if (!rows.some((name, i) => name !== names[i])) return rows;
+    if (previewCompatibility) {
+        const ordered = previewLateHistory(rows, names);
+        if (ordered) return ordered;
+    }
+    if (mfaCompatibility && previewCompatibility) {
+        const ordered = combinedLateHistory(rows, names);
+        if (ordered) return ordered;
+    }
+    if (mfaCompatibility) {
+        const approved = MFA_LATE_MIGRATIONS;
+        const ordinaryNames = names.filter(name => !approved.includes(name));
+        const ordinaryRows = rows.filter(name => !approved.includes(name));
+        const mfaRows = rows.filter(name => approved.includes(name));
+        if (rows[0] === names[0] && new Set(rows).size === rows.length && rows.every(name => names.includes(name))
+            && !ordinaryRows.some((name, i) => name !== ordinaryNames[i])
+            && !mfaRows.some((name, i) => name !== approved[i])) {
+            const ordered = [...rows].sort((a, b) => names.indexOf(a) - names.indexOf(b));
+            Object.defineProperty(ordered, 'mfaLate', { value: true });
+            return ordered;
+        }
+    }
+    throw safeError('Migration history does not match the ordered migration files.');
+}
+
 // `table` is always one of the allowlisted per-project tracking tables
 // (pgmigrations_<project>), never arbitrary input, so interpolating it
 // into these fixed-shape queries is safe.
-async function history(client, names, table, allowLateIndexes = false) {
+async function history(client, names, table, allowLateIndexes = false, compatibility = {}) {
     const exists = (await client.query(`SELECT to_regclass('public.${table}') IS NOT NULL AS exists`)).rows[0].exists;
     if (!exists) return [];
     const columns = (await client.query(`SELECT column_name,data_type,is_nullable FROM information_schema.columns WHERE table_schema='public' AND table_name='${table}' ORDER BY ordinal_position`)).rows;
@@ -30,10 +157,7 @@ async function history(client, names, table, allowLateIndexes = false) {
     }
     const rows = (await client.query(`SELECT name FROM public.${table} ORDER BY id`)).rows.map(row => row.name);
     if (allowLateIndexes) return require('./localLateIndexes').orderedLocalHistory(rows,names);
-    if (rows.some((name, i) => name !== names[i])) {
-        throw safeError('Migration history does not match the ordered migration files.');
-    }
-    return rows;
+    return validateHistoryRows(rows, names, compatibility);
 }
 
 // Only fixed labels are public. Never interpolate driver messages, SQL, stack
@@ -161,7 +285,28 @@ async function execute({command, target, project, env = process.env, dir,
         if (!lock.rows[0].locked) throw safeError('Another migration operation is running. Retry later.');
         locked = true;
         stage = 'history validation';
-        const applied = await history(client, names, table, allowLateIndexes);
+        // Reviewed late migrations are hash-pinned: editing any of
+        // these files disables its compatibility path and history
+        // validation fails closed until the change is re-reviewed.
+        const compatibility = { mfaCompatibility: false, previewCompatibility: false };
+        if (project === 'app' && !allowLateIndexes) {
+            const { createHash } = require('node:crypto');
+            const pinned = async entries => (await Promise.all(entries.map(async ([name, hash]) =>
+                names.includes(name)
+                && createHash('sha256').update(await fs.readFile(path.join(dir, `${name}.sql`))).digest('hex') === hash))).every(Boolean);
+            compatibility.mfaCompatibility = await pinned([
+                ['20261109150000_add-totp-mfa', 'ce3d0c3e37f9ebab784f7a13b12764a4e8436e62648de23ba74f67309138acc6'],
+                ['20261112180000_add-mfa-key-version', '58c33db89afc2a98a506b00b3c86a412d08bdd7ac1dc7004dd7ab29ef6ccfab8'],
+            ]);
+            compatibility.previewCompatibility = names.includes(PREVIEW_LATE_ANCHOR) && await pinned([
+                ['20261109215600_add-passkeys', '9953f9f66926c3525e47314f92aef900b212b0c4bcc672abf414ef1f1184112d'],
+                ['20261109220000_add-row-level-security', '81ed6dce21807940ec17c492b85f1967f0c4ebabe6a722418b47c7cc42e7494c'],
+                ['20261217000000_add-user-terms-acceptances', '27e328928d795c0c1c55a680f98d83a85372dada863f3c0019ada77329845db8'],
+            ]);
+        }
+        const applied = await history(client, names, table, allowLateIndexes, compatibility);
+        if (applied.mfaLate && command === 'down') throw safeError('Rollback of late MFA history requires an explicit operator plan.');
+        if (applied.lateHistory && command === 'down') throw safeError('Rollback of late migration history requires an explicit operator plan.');
         stage = 'schema validation';
         expected = await appliedCatalog(expected, applied, dir);
         const actual = await liveCatalog(client);
@@ -212,7 +357,7 @@ async function execute({command, target, project, env = process.env, dir,
         }};
         const result = await runner({dbClient:runnerClient, dir, migrationsTable:table, schema:'public',
             direction: command === 'down' ? 'down' : 'up', count: command === 'baseline' || command === 'down' ? 1 : Infinity,
-            fake:command === 'baseline', checkOrder:!allowLateIndexes,
+            fake:command === 'baseline', checkOrder:!allowLateIndexes && !applied.mfaLate && !applied.lateHistory,
             // The wrapper owns the advisory lock for the complete operation.
             // Ordinary up/down transaction ownership remains with the runner.
             noLock:true, singleTransaction:command !== 'baseline',
@@ -250,4 +395,4 @@ async function execute({command, target, project, env = process.env, dir,
     }
 }
 
-module.exports = { execute, migrationFiles };
+module.exports = { execute, migrationFiles, validateHistoryRows, PREVIEW_LATE_MIGRATIONS };

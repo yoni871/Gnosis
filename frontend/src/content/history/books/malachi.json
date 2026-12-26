@@ -1,0 +1,26 @@
+{
+  "entries": [
+    {
+      "bookNote": "Malachi 1 examines I Have Loved You, Saith the LORD as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-malachi-i-have-loved-you-saith-the-lord",
+      "kind": "category",
+      "narrativeOrder": 299
+    },
+    {
+      "bookNote": "Malachi 2 examines Have We Not All One Father as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-malachi-have-we-not-all-one-father",
+      "kind": "category",
+      "narrativeOrder": 300
+    },
+    {
+      "bookNote": "Malachi 3:1-4:6 examines Will a Man Rob God as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-malachi-will-a-man-rob-god",
+      "kind": "category",
+      "narrativeOrder": 301
+    }
+  ],
+  "id": "malachi",
+  "introduction": "Malachi closes the Old Testament with a series of disputations: the LORD's love for Jacob over Esau, polluted offerings and a pure offering among the nations, the covenant of Levi, faithlessness in marriage, the coming messenger, robbing God in tithes and offerings, the book of remembrance, the Sun of righteousness, and the promised Elijah. These three studies follow the book's chapters, with the short fourth chapter joined to the third; they do not claim three independently dated historical events. Proposals for the book's authorship, its Persian-period date and placement beside Ezra and Nehemiah, the unity of the Elijah close, and the wording of its contested passages are carried as debated where the evidence is contested, and biblical testimony is distinguished from later interpretation.",
+  "testament": "OT",
+  "title": "Malachi"
+}

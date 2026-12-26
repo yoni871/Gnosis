@@ -1,5 +1,8 @@
+const { lockBudget, ensureCapacity } = require("../utils/storageBudget");
+const { pageRows } = require("../utils/privatePages");
 const pool = require("../db/db");
 const { biblePool } = require("../db/db");
+const { withUser, setUserContext } = require("../db/userContext");
 const { logControllerError } = require("../utils/authErrors");
 
 // Remove duplicate coordinates before validating and saving the selection.
@@ -59,9 +62,19 @@ async function saveHighlights(userId, bookId, verses, color) {
 
     //borrow one connection for all operations in this transaction
     const client = await pool.connect();
+    let broken = false;
     try {
         //start group of database operations that succeed or fail
         await client.query("BEGIN");
+        await setUserContext(client, userId);
+        await lockBudget(client, userId);
+        const existing = await client.query(`SELECT COUNT(*)::int AS count FROM highlights h
+            JOIN jsonb_to_recordset($2::jsonb) AS p(chapter integer, verse integer)
+            ON p.chapter=h.chapter AND p.verse=h.verse WHERE h.user_id=$1 AND h.book_id=$3`,
+            [userId, JSON.stringify(selected), bookId]);
+        const matched = Number(existing.rows[0]?.count);
+        if (!Number.isSafeInteger(matched) || matched < 0 || matched > selected.length) throw new Error('Invalid highlight budget state.');
+        await ensureCapacity(client, userId, 'highlights', { add: selected.length - matched });
 
         // Insert or recolor only the exact coordinates the user selected.
         const result = await client.query(
@@ -98,57 +111,54 @@ async function saveHighlights(userId, bookId, verses, color) {
         } catch (rollbackError) {
             // Record cleanup failure without replacing the original error.
             // Only route, kind, and safe code are logged (audit F02).
+            broken = true;
             logControllerError("highlights.save", "rollback-failed", rollbackError);
         }
 
         throw error;
     } finally {
-        client.release();
+        client.release(broken);
     }
 }
 
 // Load only the highlights belonging to the supplied authenticated user.
 // Book names come from the Bible project (no join crosses the project
-// boundary); the rows are ordered by book order, then chapter, then
-// verse, exactly as the old join did. F04: the query was unbounded —
-// callers pass a parsed { limit, offset } (limit capped at 100 by the
-// shared parser); the page is applied before the book-name join so the
-// bound holds on the database side. The page order is book_id, then
-// chapter, then verse: book ids are assigned in canonical order at seed
-// time, so this matches the book_order display sort the service applies
-// within each page, and the order is deterministic across pages.
-async function getHighlights(userId, { limit, offset } = { limit: 100, offset: 0 }) {
-    const result = await pool.query(
+// boundary). Cursor pagination (PR #91) replaces the OFFSET pagination
+// main added in PR #85: the page orders by id DESC (the cursor column),
+// so it no longer matches the book_order display sort within a page —
+// the frontend sorts for display. Callers pass the parsed page (or null
+// for the legacy bare-array return).
+async function getHighlights(userId, page = null) {
+    const config = page || { limit: 100, cursor: null, bookId: null, chapter: null };
+    const result = await withUser(pool, userId, (client) => client.query(
         `
         SELECT h.*
         FROM highlights h
-        WHERE h.user_id = $1
-        ORDER BY h.book_id, h.chapter, h.verse
-        LIMIT $2 OFFSET $3
+        WHERE h.user_id = $1 AND ($2::integer IS NULL OR h.id < $2)
+        AND ($4::integer IS NULL OR h.book_id=$4) AND ($5::integer IS NULL OR h.chapter=$5)
+        ORDER BY h.id DESC LIMIT $3
         `,
-        [userId, limit, offset]
-    );
+        [userId, config.cursor, config.limit + 1, config.bookId, config.chapter]
+    ));
 
     // Return an empty array when the user has no highlights.
-    if (result.rows.length === 0) return [];
-    const bookIds = [...new Set(result.rows.map(row => row.book_id))];
+    const resultPage = pageRows(result.rows, config.limit);
+    if (result.rows.length === 0) return page ? resultPage : [];
+    const bookIds = [...new Set(resultPage.items.map(row => row.book_id))];
     const books = await biblePool.query(
         "SELECT id, name, book_order FROM bible_books WHERE id = ANY($1)",
         [bookIds]
     );
     const byId = new Map(books.rows.map(book => [book.id, book]));
-    return result.rows
+    resultPage.items = resultPage.items
         .filter(row => byId.has(row.book_id))
-        .map(row => ({ ...row, book: byId.get(row.book_id).name }))
-        .sort((a, b) =>
-            byId.get(a.book_id).book_order - byId.get(b.book_id).book_order
-            || a.chapter - b.chapter
-            || a.verse - b.verse);
+        .map(row => ({ ...row, book: byId.get(row.book_id).name }));
+    return page ? resultPage : resultPage.items;
 }
 
 // Delete a highlight only when it belongs to the authenticated user.
 async function deleteHighlight(userId, highlightId) {
-    const result = await pool.query(
+    const result = await withUser(pool, userId, (client) => client.query(
         `
         DELETE FROM highlights
         WHERE id = $1
@@ -156,7 +166,7 @@ async function deleteHighlight(userId, highlightId) {
         RETURNING *
         `,
         [highlightId, userId]
-    );
+    ));
 
     // Return the removed record, or null if no owned record matched.
     return result.rows[0] || null;
@@ -166,7 +176,7 @@ async function deleteHighlight(userId, highlightId) {
 async function deleteHighlightsInPassage(userId, bookId, verses) {
     const selected = uniqueVerses(verses);
 
-    const result = await pool.query(
+    const result = await withUser(pool, userId, (client) => client.query(
         `
         DELETE FROM highlights h
         USING jsonb_to_recordset($3::jsonb)
@@ -178,7 +188,7 @@ async function deleteHighlightsInPassage(userId, bookId, verses) {
         RETURNING h.*
         `,
         [userId, bookId, JSON.stringify(selected)]
-    );
+    ));
 
     return result.rows;
 }

@@ -1,0 +1,230 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "In Belshazzar's first year Daniel dreams of four beasts from the sea — lion with eagle's wings, bear with three ribs, four-winged four-headed leopard, and a dreadful iron-toothed fourth beast with ten horns and a little horn with eyes and a mouth speaking great things.",
+      "evidence": "Stored KJV text, Daniel 7:1–8, read in full.",
+      "id": "clm-daniel-04-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Thrones are set, the Ancient of days sits in white with fiery throne and stream, judgment is set and books opened; the beast is slain and burned, the rest prolonged for a season.",
+      "evidence": "Stored KJV text, Daniel 7:9–12, read in full.",
+      "id": "clm-daniel-04-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "One like the Son of man comes with the clouds of heaven to the Ancient of days and receives everlasting dominion, glory, and a kingdom all peoples should serve: \"his dominion is an everlasting dominion, which shall not pass away.\"",
+      "evidence": "Stored KJV text, Daniel 7:13–14, read in full, as the vision's own wording. The referent is debated separately below.",
+      "id": "clm-daniel-04-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "The interpretation given in the text: four beasts are four kings arising from the earth, but the saints of the most High shall take and possess the kingdom for ever.",
+      "evidence": "Stored KJV text, Daniel 7:15–18, read in full.",
+      "id": "clm-daniel-04-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "The fourth kingdom devours the whole earth; ten horns are ten kings; another subdues three, speaks against the most High, wears out the saints for a time, times, and dividing of time; judgment takes his dominion and the kingdom is given to the people of the saints. Daniel keeps the matter in his heart.",
+      "evidence": "Stored KJV text, Daniel 7:19–28, read in full.",
+      "id": "clm-daniel-04-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "In Belshazzar's third year, at Shushan by the Ulai in vision, a two-horned ram pushes west, north, and south irresistibly; a he goat from the west breaks its horns and stamps it down; its great horn breaks and four come up toward the four winds.",
+      "evidence": "Stored KJV text, Daniel 8:1–8, read in full.",
+      "id": "clm-daniel-04-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "A little horn from one of the four waxes great to the host of heaven, takes away the daily sacrifice, casts down sanctuary and truth; unto 2,300 days, then shall the sanctuary be cleansed.",
+      "evidence": "Stored KJV text, Daniel 8:9–14, read in full, as the vision's own wording.",
+      "id": "clm-daniel-04-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Gabriel interprets in the text: ram is Media and Persia, goat is Grecia and its great horn the first king, four kingdoms follow, a fierce king destroys the holy people and stands against the Prince of princes, broken without hand. Daniel faints, is sick, and none understands.",
+      "evidence": "Stored KJV text, Daniel 8:15–27, read in full. These identifications are the text's own.",
+      "id": "clm-daniel-04-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The four kingdoms' identity is debated: Babylon–Media–Persia–Greece on the mainstream reading, Babylon–Medo-Persia–Greece–Rome on the traditional reading.",
+      "evidence": "Paraphrased from source read in full; ch. 7 names no kingdom. Neither adopted.",
+      "id": "clm-daniel-04-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The little horn(s) are debated: Antiochus IV in both chapters on the mainstream reading; other and later identifications in commentary. Sameness of the two horns is itself interpretation.",
+      "evidence": "Paraphrased from the Wikipedia article on the Book of Daniel, read in full, and from Barnes on Daniel 7 and 8 as reported in excerpts (not independently verified). None adopted.",
+      "id": "clm-daniel-04-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] One like the Son of man is debated: representative of the saints/the wise, a heavenly figure, and later messianic identification all stand; dominion given to the figure and to the people of the saints must be read together.",
+      "evidence": "Paraphrased from the Wikipedia article on the Book of Daniel and the traditional reading in Henry on Daniel 7. None adopted as settled referent.",
+      "id": "clm-daniel-04-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The time numbers are debated: time, times, and dividing of time, and 2,300 days read as 1,150 days of missed sacrifices, as schematic, or as future periods. The text gives no conversion.",
+      "evidence": "Paraphrased from source read in full. No scheme adopted.",
+      "id": "clm-daniel-04-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship and date are debated: Belshazzar-era presentation against 167–163 BC composition addressing the Antiochus crisis. Date is `unknown`.",
+      "evidence": "Paraphrased from source read in full. No date adopted.",
+      "id": "clm-daniel-04-013"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Ch. 7 is Aramaic and ch. 8 Hebrew; the language seam falls at 8:1, inside this category, while the genre seam (tale to vision) falls at 7:1.",
+      "evidence": "Paraphrased from source read in full; stored KJV shows no marker, so probable.",
+      "id": "clm-daniel-04-014"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 44,
+      "id": "conn-daniel-04-001",
+      "note": "Targets Daniel 2:44 (\"And in the days of these kings shall the God of heaven set up a kingdom, which shall never be destroyed: and the kingdom shall not be left to other people, but it shall break in pieces and consume all these kingdoms, and it shall stand for ever.\"). Four kingdoms and an everlasting fifth, beside the four beasts and the saints' everlasting kingdom in Daniel 7. Limits: chapter 2 names only the first kingdom, and mapping image to beasts is debated.",
+      "startChapter": 2,
+      "startVerse": 44,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 38,
+      "id": "conn-daniel-04-002",
+      "note": "Targets Daniel 2:38 (\"And wheresoever the children of men dwell, the beasts of the field and the fowls of the heaven hath he given into thine hand, and hath made thee ruler over them all. Thou art this head of gold.\"). Nebuchadnezzar named as the first kingdom, beside the unnamed beasts of Daniel 7. Limits: the verse anchors Babylon at the sequence's head and identifies no later kingdom.",
+      "startChapter": 2,
+      "startVerse": 38,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 26,
+      "endVerse": 64,
+      "id": "conn-daniel-04-003",
+      "note": "Targets Matthew 26:64 (\"Jesus saith unto him, Thou hast said: nevertheless I say unto you, Hereafter shall ye see the Son of man sitting on the right hand of power, and coming in the clouds of heaven.\"). Daniel 7:13's clouds and coming taken up in Jesus' answer. Limits: Gospel identification does not by itself settle the figure's referent in Daniel's own horizon, which is debated.",
+      "startChapter": 26,
+      "startVerse": 64,
+      "type": "thematic"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "probable",
+      "endChapter": 14,
+      "endVerse": 62,
+      "id": "conn-daniel-04-004",
+      "note": "Targets Mark 14:62 (\"And Jesus said, I am: and ye shall see the Son of man sitting on the right hand of power, and coming in the clouds of heaven.\"). The same Daniel 7:13 language in Mark's account. Limits: as with Matthew, reception and original referent are distinct questions.",
+      "startChapter": 14,
+      "startVerse": 62,
+      "type": "thematic"
+    },
+    {
+      "book": "Revelation",
+      "bookId": "revelation",
+      "confidence": "probable",
+      "endChapter": 13,
+      "endVerse": 2,
+      "id": "conn-daniel-04-005",
+      "note": "Targets Revelation 13:1–2 (\"And I stood upon the sand of the sea, and saw a beast rise up out of the sea, having seven heads and ten horns, and upon his horns ten crowns, and upon his heads the name of blasphemy.\"; \"And the beast which I saw was like unto a leopard, and his feet were as the feet of a bear, and his mouth as the mouth of a lion: and the dragon gave him his power, and his seat, and great authority.\"). Daniel's sea-beasts combined into one. Limits: Revelation's composite vision identifies none of Daniel's kingdoms.",
+      "startChapter": 13,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 11,
+      "endVerse": 31,
+      "id": "conn-daniel-04-006",
+      "note": "Targets Daniel 11:31 (\"And arms shall stand on his part, and they shall pollute the sanctuary of strength, and shall take away the daily sacrifice, and they shall place the abomination that maketh desolate.\"). The daily sacrifice taken away, as in Daniel 8:11. Limits: whether the chapters mean one event or a recurring pattern is debated, and their numbers differ.",
+      "startChapter": 11,
+      "startVerse": 31,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "probable",
+      "endChapter": 14,
+      "endVerse": 14,
+      "id": "conn-daniel-04-007",
+      "note": "Targets Ezekiel 14:14 (\"Though these three men, Noah, Daniel, and Job, were in it, they should deliver but their own souls by their righteousness, saith the Lord GOD.\"). A Daniel proverbial for righteousness already in Ezekiel, beside the seer of Daniel 7–8. Limits: whether Ezekiel's Daniel is this book's Daniel or an older legendary figure is debated.",
+      "startChapter": 14,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "probable",
+      "endChapter": 28,
+      "endVerse": 3,
+      "id": "conn-daniel-04-008",
+      "note": "Targets Ezekiel 28:3 (\"Behold, thou art wiser than Daniel; there is no secret that they can hide from thee:\"). A Daniel proverbial for wisdom already in Ezekiel, beside the seer who receives interpretations in Daniel 7–8. Limits: whether Ezekiel's Daniel is this book's Daniel or an older legendary figure is debated.",
+      "startChapter": 28,
+      "startVerse": 3,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Date debated (Daniel 7:1–8:27)",
+    "note": "The book presents Daniel as a sixth-century exile; authorship and dating are debated, with second-century final-form arguments also made. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "daniel",
+  "fullRange": {
+    "book": "Daniel",
+    "bookId": "daniel",
+    "endChapter": 8,
+    "endVerse": 27,
+    "startChapter": 7,
+    "startVerse": 1
+  },
+  "id": "category-daniel-the-four-beasts-and-the-ram-and-goat",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Daniel",
+    "bookId": "daniel",
+    "endChapter": 8,
+    "endVerse": 27,
+    "startChapter": 7,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-22",
+    "notes": "Daniel category 04 (narrativeOrder 257) built from the approved research after source registration. 14 claims ({'established': 8, 'debated': 5, 'probable': 1}), 8 connection objects from 8 connection rows (exact-target), coverage Daniel 7:1–8:27. Sources list 3 appendix-cited verified registry entries at exact scope; other-book King James wording carries descriptive attribution only. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-henry-commentary-daniel",
+    "source-mechon-mamre-daniel-masoretic-text",
+    "source-wikipedia-book-of-daniel"
+  ],
+  "status": "published",
+  "title": "The Four Beasts and the Ram and Goat",
+  "topics": []
+}

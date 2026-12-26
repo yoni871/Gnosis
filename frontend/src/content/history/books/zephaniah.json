@@ -1,0 +1,26 @@
+{
+  "entries": [
+    {
+      "bookNote": "Zephaniah 1 examines The Great Day of the LORD Is Near as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-zephaniah-the-great-day-of-the-lord-is-near",
+      "kind": "category",
+      "narrativeOrder": 287
+    },
+    {
+      "bookNote": "Zephaniah 2 examines Seek Righteousness, Seek Meekness as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-zephaniah-seek-righteousness-seek-meekness",
+      "kind": "category",
+      "narrativeOrder": 288
+    },
+    {
+      "bookNote": "Zephaniah 3 examines Sing, O Daughter of Zion as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-zephaniah-sing-o-daughter-of-zion",
+      "kind": "category",
+      "narrativeOrder": 289
+    }
+  ],
+  "id": "zephaniah",
+  "introduction": "Zephaniah is presented as the word of the LORD that came to Zephaniah in the days of Josiah son of Amon, king of Judah: the great day of the LORD announced as near, a call to seek righteousness and seek meekness amid oracles against the nations, and a closing song for the daughter of Zion. These three studies follow the book's chapters; they do not claim three independently dated historical events. The superscription's Josiah setting is presented as the book presents it, and proposals for the book's authorship, date, and unity, including dating within Josiah's reign, the relation to Josiah's reform, and whether an original core was expanded in exilic or later times, are carried as debated and unsettled where the evidence is contested, with no date assigned. Biblical testimony is distinguished from later interpretation.",
+  "testament": "OT",
+  "title": "Zephaniah"
+}

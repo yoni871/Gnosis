@@ -1,0 +1,322 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, dating, and synoptic relations are not settled. The text itself is anonymous; church tradition originating with Papias of Hierapolis (c. 60–130) attributes the gospel to Matthew, an apostle and companion of Jesus, while most scholars in the Wikipedia *Gospel of Matthew* article view it as an anonymous composition, possibly incorporating a prior source from Matthew, with traditional authorship still defended. That article reports a last-quarter-first-century setting as the predominant view, other scholars arguing for the 40s–50s, most scholars holding Matthew used Mark and the Q source, and a growing number advocating the Farrer hypothesis or Matthean Posteriority instead, with Luke's use of Matthew also increasingly argued. Barnes reports an older consensus that Matthew wrote first, in a Hebrew dialect for Christians in Palestine, with many critics of his day holding instead that he wrote in Greek. No author, calendar date, or direction of dependence is asserted; the date remains unknown.",
+      "evidence": "King James text of the range; positions from the Wikipedia article and Barnes introduction.",
+      "id": "clm-matthew-03-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Seeing the multitudes, Jesus goes up into a mountain, is set, his disciples come unto him, and he opens his mouth and teaches them. Barnes reads sitting as the common Jewish teaching posture and disciples as learners gathered near; Henry reads a set sermon to disciples in the hearing of the multitude; Ellicott reads a pattern discourse placed at the forefront.",
+      "evidence": "King James text of the range; Barnes on 5:1–22, Ellicott and Henry on chapter 5.",
+      "id": "clm-matthew-03-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Whether this Sermon is one discourse as it stands, and how it stands to Luke's Sermon on the Plain, is debated. Ellicott concludes most probably two distinct discourses, each with its own purpose, this one substantially single at thirty or forty minutes spoken; Barnes holds the substance also recorded in Luke 6, not improbably repeated on different occasions with parts omitted; Henry reads a summary or rehearsal of Galilean synagogue preaching. Unity, occasion, and dependence are not settled.",
+      "evidence": "King James text of the range; King James text of the related passages; Barnes on 5:1–22, Ellicott and Henry on chapter 5.",
+      "id": "clm-matthew-03-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Blessed are the poor in spirit, for theirs is the kingdom of heaven. Barnes, Ellicott, and Henry converge on humility and inward dependence — sensible of sin, no righteousness of one's own — while Barnes notes dispute against Luke's simply poor and Henry keeps contented poverty inside the blessing; the material and inward senses are carried together, neither erased.",
+      "evidence": "King James text of the range; King James text of the related passages; Barnes on 5:1–22, Ellicott and Henry on chapter 5.",
+      "id": "clm-matthew-03-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Blessed are they that mourn, for they shall be comforted; blessed are the meek, for they shall inherit the earth. Ellicott reports many of the best manuscripts invert the order of these two blessings; Barnes and Henry read mourning chiefly over sin and meekness as patience under injury, the earth saying echoing the psalm's meek inheriting the earth. The order in the earliest copies is debated and not settled.",
+      "evidence": "King James text of the range; King James text of the related passages; Barnes on 5:1–22, Ellicott and Henry on chapter 5.",
+      "id": "clm-matthew-03-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "Blessed are they which do hunger and thirst after righteousness, for they shall be filled; blessed are the merciful, for they shall obtain mercy.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-03-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "Blessed are the pure in heart, for they shall see God; blessed are the peacemakers, for they shall be called the children of God.",
+      "evidence": "King James text of the range; King James text of the related passages.",
+      "id": "clm-matthew-03-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Blessed are the persecuted for righteousness' sake, theirs the kingdom of heaven; blessed are ye when men revile and persecute and say all manner of evil falsely for my sake; rejoice, for great is your reward in heaven, as the prophets were persecuted. Ellicott reports falsely absent from the best manuscripts and probably added as a safeguard; Barnes retains and emphasises the word; Henry retains it and makes the cause, not the suffering, the martyr. The word's standing is debated and not settled.",
+      "evidence": "King James text of the range; Barnes on 5:1–22, Ellicott and Henry on chapter 5.",
+      "id": "clm-matthew-03-008"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Ye are the salt of the earth; if the salt have lost his savour it is good for nothing but to be cast out and trodden under foot. Barnes reads eastern impure salt losing saltness and the residue cast on paths; Ellicott reads preserving from decay, with sacrificial salt behind it; Henry reads disciples seasoning a world ready to putrefy.",
+      "evidence": "King James text of the range; Barnes on 5:1–22, Ellicott and Henry on chapter 5.",
+      "id": "clm-matthew-03-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Ye are the light of the world; a city set on an hill cannot be hid; a candle is set on a candlestick, not under a bushel; light is to shine before men that they may see good works and glorify the Father. Barnes, Ellicott, and Henry converge on motive: seen for the Father's glory, not the doer's, against ostentation.",
+      "evidence": "King James text of the range; Barnes on 5:1–22, Ellicott and Henry on chapter 5.",
+      "id": "clm-matthew-03-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Think not that I am come to destroy the law or the prophets; I am not come to destroy, but to fulfil; till heaven and earth pass, one jot or tittle shall not pass till all be fulfilled; least and great turn on breaking, doing, and teaching commandments; righteousness must exceed the scribes and Pharisees. Barnes reads fulfilling as completing the design, sacrifices as shadow and prophets as prediction coming to their end; Ellicott reads chiefly a teacher filling up hints into principles, Messianic prediction hardly within the words, and a limit of obligation in till all be fulfilled; Henry reads obeying, making good promises and types, and filling up defects. What fulfil carries here is debated and not settled.",
+      "evidence": "King James text of the range; Barnes on 5:1–22, Ellicott and Henry on chapter 5.",
+      "id": "clm-matthew-03-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Ye have heard, Thou shalt not kill, and whosoever shall kill shall be in danger of the judgment; but I say, whosoever is angry with his brother without a cause shall be in danger of the judgment, Raca to the council, Thou fool to hell fire. Ellicott reports without a cause wanting in many of the best manuscripts, perhaps inserted to soften; Barnes and Henry retain it and distinguish lawful anger from unjust, rash anger; all read the heard saying as received exposition narrowing the commandment to the outward act. The phrase's standing is debated and not settled.",
+      "evidence": "King James text of the range; King James text of the related passages; Barnes on 5:1–22, Ellicott and Henry on chapter 5.",
+      "id": "clm-matthew-03-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "Bringing a gift to the altar and remembering a brother has ought against thee, leave the gift, first be reconciled, then come and offer.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-03-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Agree with thine adversary quickly while in the way, lest adversary, judge, and officer deliver thee to prison, whence thou shalt not come out till the uttermost farthing is paid. Ellicott leaves the adversary between wronged persons and a darker figure and raises whether the prison saying implies terminable punishment; Henry reads temporal compounding and, spiritually, a prison without escape. The image's reach is debated and not settled.",
+      "evidence": "King James text of the range; Ellicott and Henry on chapter 5.",
+      "id": "clm-matthew-03-014"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Ye have heard, Thou shalt not commit adultery; but I say, whosoever looketh on a woman to lust after her hath committed adultery already in his heart. Ellicott notes by them of old time omitted in the best manuscripts at this saying; Ellicott and Henry converge that the commandment is carried inward to desire and the look that feeds it.",
+      "evidence": "King James text of the range; King James text of the related passages; Ellicott and Henry on chapter 5.",
+      "id": "clm-matthew-03-015"
+    },
+    {
+      "assessment": "probable",
+      "claim": "If the right eye or right hand offend, pluck it out or cut it off; it is profitable that one member perish and not the whole body be cast into hell. Ellicott and Henry converge that the surgery is not literal — the will is the seat, and costly renunciation of occasions is the demand.",
+      "evidence": "King James text of the range; Ellicott and Henry on chapter 5.",
+      "id": "clm-matthew-03-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] It hath been said, whosoever shall put away his wife, let him give her a writing of divorcement; but I say, whosoever shall put away his wife, saving for the cause of fornication, causeth her to commit adultery, and marrying her that is divorced is adultery. Ellicott sets Shammai's unchastity-only reading against Hillel's anything-distasteful, and later readings from absolute indissolubility to the excepted case freeing both; Henry allows divorce only for adultery breaking the covenant. The exception's scope and remarriage are debated and not settled.",
+      "evidence": "King James text of the range; King James text of the related passages; Ellicott and Henry on chapter 5.",
+      "id": "clm-matthew-03-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Ye have heard, thou shalt not forswear thyself, but shalt perform unto the Lord thine oaths; but I say, swear not at all, neither by heaven, earth, Jerusalem, nor head; let communication be Yea, yea, Nay, nay. Ellicott reports a reading forbidding all oaths and judges it mistaken, the target being light oaths and evasive forms; Henry likewise allows oaths when duly called and forbids rash, unnecessary, and creature-swearing. Whether any oath survives the saying is debated and not settled.",
+      "evidence": "King James text of the range; Ellicott and Henry on chapter 5.",
+      "id": "clm-matthew-03-018"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Ye have heard, an eye for an eye and a tooth for a tooth; but I say, resist not evil, and whosoever shall smite thee on thy right cheek, turn to him the other also. Ellicott reads the old rule as a judicial limit turned by exposition into private retaliation, and the cheek saying as principle rather than literal code, protest and protection still possible; Henry reads the rule as direction to magistrates and the precept as forbidding revenge, not self-preservation. How far non-resistance binds is debated and not settled.",
+      "evidence": "King James text of the range; King James text of the related passages; Ellicott and Henry on chapter 5.",
+      "id": "clm-matthew-03-019"
+    },
+    {
+      "assessment": "established",
+      "claim": "Sued for the coat, let the cloak go also; compelled a mile, go twain; give to him that asketh and turn not away from him that would borrow.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-03-020"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Ye have heard, thou shalt love thy neighbour and hate thine enemy; but I say, love your enemies, bless them that curse you, do good to them that hate you, and pray for them which despitefully use and persecute you. Ellicott and Henry converge that hate thine enemy is a gloss inferred beyond the law, neighbour narrowed to one's own; Ellicott further reports the latter words of the enemy saying omitted in many ancient manuscripts and held by recent editors inserted to agree with Luke. The gloss and the wording are debated and not settled.",
+      "evidence": "King James text of the range; King James text of the related passages; Ellicott and Henry on chapter 5.",
+      "id": "clm-matthew-03-021"
+    },
+    {
+      "assessment": "probable",
+      "claim": "That ye may be children of your Father, who maketh sun rise on evil and good and sendeth rain on just and unjust; loving those who love you, saluting brethren only, is no more than publicans do. Ellicott reports heathen rather than publicans as the true reading in the saluting saying; Henry keeps publicans and presses the question, what do ye more than others.",
+      "evidence": "King James text of the range; Ellicott and Henry on chapter 5.",
+      "id": "clm-matthew-03-022"
+    },
+    {
+      "assessment": "established",
+      "claim": "Be ye therefore perfect, even as your Father which is in heaven is perfect.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-03-023"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Later reception named a Mount of Beatitudes northwest of Capernaum, the Horns of Huttin on the Nazareth–Tiberias road; Barnes reports the tradition with little confidence, the ground precipitous for the pictured plain. The text names only a mountain, and the site is carried as reception only.",
+      "evidence": "King James text of the range; Barnes on 5:1–22.",
+      "id": "clm-matthew-03-024"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "The exact mountain, the occasion or occasions of the teaching, and a complete account of its earliest wording at the variant sites are not established; the presented mountain and the variants as Barnes and Ellicott state them are carried without a site or a settled text.",
+      "evidence": "King James text of the range; Barnes on 5:1–22 and Ellicott on chapter 5.",
+      "id": "clm-matthew-03-025"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 6,
+      "endVerse": 20,
+      "id": "conn-matthew-03-001",
+      "note": "Luke 6:20 reads, \"Blessed be ye poor: for yours is the kingdom of God\". Luke's poor stands beside Matthew's poor in spirit in 5:3; one discourse or two, and dependence, are debated.",
+      "startChapter": 6,
+      "startVerse": 20,
+      "type": "background"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 61,
+      "endVerse": 1,
+      "id": "conn-matthew-03-002",
+      "note": "Isaiah 61:1 reads, \"…the LORD hath anointed me to preach good tidings unto the meek; he hath sent me to bind up the brokenhearted\". Good tidings to the meek and comfort for mourners stand behind the opening blessings; Isaiah is not quoted in Matthew 5.",
+      "startChapter": 61,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 37,
+      "endVerse": 11,
+      "id": "conn-matthew-03-003",
+      "note": "Psalms 37:11 reads, \"the meek shall inherit the earth; and shall delight themselves in the abundance of peace\". It is the saying Matthew 5:5 takes up; the psalm's land-and-peace setting is background, not quoted in full.",
+      "startChapter": 37,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 24,
+      "endVerse": 4,
+      "id": "conn-matthew-03-004",
+      "note": "Psalms 24:4 reads, \"He that hath clean hands, and a pure heart; who hath not lifted up his soul unto vanity\". Clean hands and pure heart stand behind the pure-in-heart blessing of Matthew 5:8; the psalm is not quoted there.",
+      "startChapter": 24,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 20,
+      "endVerse": 13,
+      "id": "conn-matthew-03-005",
+      "note": "Exodus 20:13 reads, \"Thou shalt not kill\". It is the commandment heard and expounded inward to anger in Matthew 5:21–22; the court penalties attached in exposition are not in the commandment itself.",
+      "startChapter": 20,
+      "startVerse": 13,
+      "type": "background"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 20,
+      "endVerse": 14,
+      "id": "conn-matthew-03-006",
+      "note": "Exodus 20:14 reads, \"Thou shalt not commit adultery\". It is the commandment heard and expounded inward to the lustful look in Matthew 5:27–28.",
+      "startChapter": 20,
+      "startVerse": 14,
+      "type": "background"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "debated",
+      "endChapter": 24,
+      "endVerse": 1,
+      "id": "conn-matthew-03-007",
+      "note": "Deuteronomy 24:1 reads, \"let him write her a bill of divorcement, and give it in her hand, and send her out of his house\". The writing of divorcement stands behind Matthew 5:31–32; what uncleanness allowed it, and the exception's scope, are debated.",
+      "startChapter": 24,
+      "startVerse": 1,
+      "type": "background"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "debated",
+      "endChapter": 21,
+      "endVerse": 24,
+      "id": "conn-matthew-03-008",
+      "note": "Exodus 21:24 reads, \"Eye for eye, tooth for tooth, hand for hand, foot for foot\". The judicial measure stands behind Matthew 5:38–39; whether it ever licensed private retaliation is debated.",
+      "startChapter": 21,
+      "startVerse": 24,
+      "type": "background"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 19,
+      "endVerse": 18,
+      "id": "conn-matthew-03-009",
+      "note": "Leviticus 19:18 reads, \"thou shalt love thy neighbour as thyself: I am the LORD\". It is the love command heard in Matthew 5:43, without the hate-thine-enemy gloss the exposition added.",
+      "startChapter": 19,
+      "startVerse": 18,
+      "type": "background"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 6,
+      "endVerse": 27,
+      "id": "conn-matthew-03-010",
+      "note": "Luke 6:27 reads, \"Love your enemies, do good to them which hate you\". It parallels Matthew 5:44 in shorter form; wording, occasion, and dependence are debated.",
+      "startChapter": 6,
+      "startVerse": 27,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Undated Matthew 5:1–48",
+    "note": "The text is anonymous, with traditional attribution to Matthew the apostle carried as reception; dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "matthew",
+  "fullRange": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 5,
+    "endVerse": 48,
+    "startChapter": 5,
+    "startVerse": 1
+  },
+  "id": "category-matthew-blessed-are-the-poor-in-spirit",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 5,
+    "endVerse": 48,
+    "startChapter": 5,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "Category MT03 (narrativeOrder 304) built from dossier 03_blessed-are-the-poor-in-spirit.md. 25 claims (5 established / 7 probable / 11 debated / 1 unknown / 1 traditional), 10 connection objects from 10 rows under exact-target splitting (6 probable, 4 debated preserved), coverage Matthew 5:1-48 (48 verses). primaryScripture Matthew 5:1-48 is the full range; fullRange 5:1-48. Sources 5, appendix-cited only, in first-citation order. The other-book King James key (12 appendix sites) stripped with no registry citation, prose already naming Luke, Isaiah, the Psalms, Exodus, Deuteronomy, and Leviticus at every site, no attribution insertion needed. Authorship, dating, and synoptic relations, one sermon or two beside Luke's plain, blessing order, fulfilling the law, anger and Raca, the adversary, divorce, oaths, retaliation, and love of enemies preserved debated, never settled; exact mountain and occasion held unknown, Mount of Beatitudes traditional. Barnes cited only within his read scope (Matthew 5:1-22). No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-matthew",
+    "source-barnes-notes-matthew",
+    "source-henry-commentary-matthew",
+    "source-ellicott-commentary-matthew",
+    "source-wikipedia-gospel-of-matthew"
+  ],
+  "status": "published",
+  "title": "Blessed Are the Poor in Spirit",
+  "topics": []
+}
