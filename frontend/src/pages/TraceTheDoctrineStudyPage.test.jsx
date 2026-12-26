@@ -27,8 +27,8 @@ function renderAt(path) {
 }
 
 describe("doctrine registry", () => {
-    it("study ids are trinity + salvation + christology + ecclesiology, in registry order", () => {
-        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology"]);
+    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology, in registry order", () => {
+        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology"]);
         expect(DOCTRINES.find((d) => d.id === "salvation").categories).toHaveLength(10);
         const christology = DOCTRINES.find((d) => d.id === "christology");
         expect(christology.numeral).toBe("VII");
@@ -53,6 +53,17 @@ describe("doctrine registry", () => {
         expect(church.numeral).toBe("V");
         expect(church.status).toBe("planned");
         expect(searchDoctrines("ecclesiology").map((d) => d.id)).toEqual(["ecclesiology"]);
+        const pneumatology = DOCTRINES.find((d) => d.id === "pneumatology");
+        expect(pneumatology.numeral).toBe("IX");
+        expect(pneumatology.status).toBe("preview");
+        expect(pneumatology.categories).toHaveLength(10);
+        expect(pneumatology.categories[0]).toEqual({ id: "p1", label: "P1 · The Spirit in creation and Israel" });
+        expect(pneumatology.categories[9].id).toBe("p10");
+        // The Holy Spirit IV remains planned, separate from Pneumatology.
+        const holySpirit = DOCTRINES.find((d) => d.id === "holy-spirit");
+        expect(holySpirit.numeral).toBe("IV");
+        expect(holySpirit.status).toBe("planned");
+        expect(searchDoctrines("pneumatology").map((d) => d.id)).toEqual(["pneumatology"]);
     });
 });
 
@@ -251,6 +262,20 @@ describe("TraceTheDoctrineStudyPage", () => {
             expect(options).toHaveLength(count);
             await user.click(options[0]);
         }
+    });
+
+    it("renders Pneumatology honest empty state with P1-P10 category dropdown and timeline dropdown", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/pneumatology");
+        expect(screen.getByRole("heading", { level: 1, name: "The Holy Spirit (Pneumatology)" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: /P1 · The Spirit in creation and Israel/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /P10 · Guidance, witness, and the age to come/ })).toBeInTheDocument();
+        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(screen.queryByText(/demonstration/i)).toBeNull();
+        await user.selectOptions(select, "p6");
+        expect(select).toHaveValue("p6");
+        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {

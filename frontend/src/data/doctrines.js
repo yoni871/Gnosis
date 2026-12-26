@@ -128,6 +128,27 @@ export const DOCTRINES = [
             { id: "e10", label: "E10 · Church, kingdom, and the age to come" },
         ],
     },
+    {
+        id: "pneumatology",
+        numeral: "IX",
+        title: "The Holy Spirit (Pneumatology)",
+        description: "The Holy Spirit — his person, sending, and work in believers and the Church.",
+        keywords: ["pneumatology", "holy spirit", "pentecost", "gifts", "filioque", "indwelling"],
+        featured: false,
+        status: "preview",
+        categories: [
+            { id: "p1", label: "P1 · The Spirit in creation and Israel" },
+            { id: "p2", label: "P2 · Promise of the Spirit" },
+            { id: "p3", label: "P3 · The Spirit and Jesus" },
+            { id: "p4", label: "P4 · The Spirit is a divine person" },
+            { id: "p5", label: "P5 · Sent by the Father and the Son" },
+            { id: "p6", label: "P6 · Pentecost and outpouring" },
+            { id: "p7", label: "P7 · New birth, indwelling, sealing" },
+            { id: "p8", label: "P8 · Sanctification and fruit" },
+            { id: "p9", label: "P9 · Gifts of the Spirit" },
+            { id: "p10", label: "P10 · Guidance, witness, and the age to come" },
+        ],
+    },
 ];
 
 export function searchDoctrines(query) {

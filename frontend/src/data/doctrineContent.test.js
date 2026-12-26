@@ -515,10 +515,15 @@ describe("doctrine content multi-doctrine pipeline", () => {
         for (const name of ["passages", "interpretations", "milestones", "verification-records"]) {
             writeFileSync(path.join(researchDir, "ecclesiology", `${name}.json`), "[]");
         }
+        // Fifth doctrine tree: empty records (pneumatology scaffold shape).
+        mkdirSync(path.join(researchDir, "pneumatology"), { recursive: true });
+        for (const name of ["passages", "interpretations", "milestones", "verification-records"]) {
+            writeFileSync(path.join(researchDir, "pneumatology", `${name}.json`), "[]");
+        }
         const results = generateAllDoctrineContent({
-            researchDir, outputDir, doctrines: ["trinity", "salvation", "christology", "ecclesiology"],
+            researchDir, outputDir, doctrines: ["trinity", "salvation", "christology", "ecclesiology", "pneumatology"],
         });
-        expect(results.map((r) => r.doctrine)).toEqual(["trinity", "salvation", "christology", "ecclesiology"]);
+        expect(results.map((r) => r.doctrine)).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology"]);
         expect(existsSync(path.join(outputDir, "trinity.json"))).toBe(true);
         expect(existsSync(path.join(outputDir, "salvation.json"))).toBe(true);
         expect(existsSync(path.join(outputDir, "christology.json"))).toBe(true);
@@ -534,8 +539,12 @@ describe("doctrine content multi-doctrine pipeline", () => {
         const ecclesiology = JSON.parse(readFileSync(path.join(outputDir, "ecclesiology.json"), "utf8"));
         expect(ecclesiology.doctrine).toBe("ecclesiology");
         expect(ecclesiology.published.passages).toEqual([]);
+        expect(existsSync(path.join(outputDir, "pneumatology.json"))).toBe(true);
+        const pneumatology = JSON.parse(readFileSync(path.join(outputDir, "pneumatology.json"), "utf8"));
+        expect(pneumatology.doctrine).toBe("pneumatology");
+        expect(pneumatology.published.passages).toEqual([]);
         const gate = checkAllDoctrineGates({
-            researchDir, generatedDir: outputDir, doctrines: ["trinity", "salvation", "christology", "ecclesiology"],
+            researchDir, generatedDir: outputDir, doctrines: ["trinity", "salvation", "christology", "ecclesiology", "pneumatology"],
         });
         expect(gate.failures).toEqual([]);
     });
