@@ -27,8 +27,10 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
 import {
+    checkAllDoctrineGates,
     checkDoctrineGate,
     findNonPublishedDoctrineRecords,
+    generateAllDoctrineContent,
     generateDoctrineContent,
 } from "../../scripts/doctrine-content-lib.js";
 
@@ -276,7 +278,7 @@ function generatedStudy(outputDir) {
 describe("doctrine content generator", () => {
     it("writes only the publishable records, with untrusted titles and dates withheld", () => {
         const { researchDir, outputDir } = writeTree(mixedTree());
-        const result = generateDoctrineContent({ researchDir, outputDir });
+        const result = generateDoctrineContent({ researchDir, outputDir, doctrine: "trinity" });
         expect(result.publishedPassages).toBe(1);
         expect(result.publishedInterpretations).toBe(1);
         expect(result.publishedWorks).toBe(2);
@@ -316,7 +318,7 @@ describe("doctrine content generator", () => {
         tree.interpretations = tree.interpretations.map((entry) => ({ ...entry, status: "in-research" }));
         tree.works = tree.works.map((work) => ({ ...work, status: "in-research" }));
         const { researchDir, outputDir } = writeTree(tree);
-        const result = generateDoctrineContent({ researchDir, outputDir });
+        const result = generateDoctrineContent({ researchDir, outputDir, doctrine: "trinity" });
         expect(result.publishedPassages).toBe(0);
         expect(result.publishedInterpretations).toBe(0);
         const study = generatedStudy(outputDir);
@@ -334,7 +336,7 @@ describe("doctrine content generator", () => {
             milestones: [],
             verificationRecords: [],
         });
-        const result = generateDoctrineContent({ researchDir, outputDir });
+        const result = generateDoctrineContent({ researchDir, outputDir, doctrine: "trinity" });
         expect(result.publishedPassages).toBe(0);
         expect(existsSync(path.join(outputDir, "trinity.json"))).toBe(true);
     });
@@ -343,7 +345,7 @@ describe("doctrine content generator", () => {
         const tree = mixedTree();
         delete tree.passages[0].canonicalOrder;
         const { researchDir, outputDir } = writeTree(tree);
-        expect(() => generateDoctrineContent({ researchDir, outputDir })).toThrow(/validation failed/);
+        expect(() => generateDoctrineContent({ researchDir, outputDir, doctrine: "trinity" })).toThrow(/validation failed/);
         expect(existsSync(path.join(outputDir, "trinity.json"))).toBe(false);
     });
 
@@ -353,7 +355,7 @@ describe("doctrine content generator", () => {
         const researchDir = path.join(root, "research", "trace-the-doctrine");
         mkdirSync(path.join(researchDir, "trinity"), { recursive: true });
         mkdirSync(path.join(researchDir, "shared"), { recursive: true });
-        expect(() => generateDoctrineContent({ researchDir, outputDir: path.join(root, "generated") })).toThrow(
+        expect(() => generateDoctrineContent({ researchDir, outputDir: path.join(root, "generated"), doctrine: "trinity" })).toThrow(
             /missing research file/,
         );
     });
@@ -362,56 +364,56 @@ describe("doctrine content generator", () => {
 describe("doctrine content gate", () => {
     it("passes on the clean generated study, with or without dist/", () => {
         const { researchDir, outputDir, distDir } = writeTree(mixedTree());
-        generateDoctrineContent({ researchDir, outputDir });
-        expect(checkDoctrineGate({ researchDir, generatedDir: outputDir }).failures).toEqual([]);
+        generateDoctrineContent({ researchDir, outputDir, doctrine: "trinity" });
+        expect(checkDoctrineGate({ researchDir, generatedDir: outputDir, doctrine: "trinity" }).failures).toEqual([]);
         mkdirSync(distDir, { recursive: true });
         writeFileSync(
             path.join(distDir, "app.js"),
             "Synthetic published quotation about the Trinity, uniquely worded for the gate test.",
         );
-        const { failures } = checkDoctrineGate({ researchDir, generatedDir: outputDir, distDir });
+        const { failures } = checkDoctrineGate({ researchDir, generatedDir: outputDir, distDir, doctrine: "trinity" });
         expect(failures).toEqual([]);
     });
 
     it("fails when the generated file is missing or stale", () => {
         const { researchDir, outputDir } = writeTree(mixedTree());
-        expect(checkDoctrineGate({ researchDir, generatedDir: outputDir }).failures.length).toBeGreaterThan(0);
-        generateDoctrineContent({ researchDir, outputDir });
-        expect(checkDoctrineGate({ researchDir, generatedDir: outputDir }).failures).toEqual([]);
+        expect(checkDoctrineGate({ researchDir, generatedDir: outputDir, doctrine: "trinity" }).failures.length).toBeGreaterThan(0);
+        generateDoctrineContent({ researchDir, outputDir, doctrine: "trinity" });
+        expect(checkDoctrineGate({ researchDir, generatedDir: outputDir, doctrine: "trinity" }).failures).toEqual([]);
         // Hand-edit the file to list an unpublished passage: the
         // freshness check and the leak scan must both catch it.
         const study = generatedStudy(outputDir);
         study.published.passages.push({ id: "synth-john-1-1" });
         writeFileSync(path.join(outputDir, "trinity.json"), JSON.stringify(study, null, 2));
-        const { failures } = checkDoctrineGate({ researchDir, generatedDir: outputDir });
+        const { failures } = checkDoctrineGate({ researchDir, generatedDir: outputDir, doctrine: "trinity" });
         expect(failures.length).toBeGreaterThan(0);
         expect(failures.join("\n")).toContain("synth-john-1-1");
     });
 
     it("fails when dist/ contains an unpublished quotation or title", () => {
         const { researchDir, outputDir, distDir } = writeTree(mixedTree());
-        generateDoctrineContent({ researchDir, outputDir });
+        generateDoctrineContent({ researchDir, outputDir, doctrine: "trinity" });
         mkdirSync(distDir, { recursive: true });
         writeFileSync(
             path.join(distDir, "app.js"),
             "bundle… Synthetic unpublished quotation that must never appear in the bundle. …end",
         );
-        let result = checkDoctrineGate({ researchDir, generatedDir: outputDir, distDir });
+        let result = checkDoctrineGate({ researchDir, generatedDir: outputDir, distDir, doctrine: "trinity" });
         expect(result.failures.length).toBeGreaterThan(0);
         expect(result.failures.join("\n")).toContain("synth-interp-002");
 
         writeFileSync(path.join(distDir, "app.js"), "bundle… Synthetic Unpublished Treatise on the Trinity …end");
-        result = checkDoctrineGate({ researchDir, generatedDir: outputDir, distDir });
+        result = checkDoctrineGate({ researchDir, generatedDir: outputDir, distDir, doctrine: "trinity" });
         expect(result.failures.length).toBeGreaterThan(0);
         expect(result.failures.join("\n")).toContain("synth-unpublished-treatise");
     });
 
     it("fails when dist/ contains an unpublished work date label", () => {
         const { researchDir, outputDir, distDir } = writeTree(mixedTree());
-        generateDoctrineContent({ researchDir, outputDir });
+        generateDoctrineContent({ researchDir, outputDir, doctrine: "trinity" });
         mkdirSync(distDir, { recursive: true });
         writeFileSync(path.join(distDir, "app.js"), "date: c. AD 300");
-        const { failures } = checkDoctrineGate({ researchDir, generatedDir: outputDir, distDir });
+        const { failures } = checkDoctrineGate({ researchDir, generatedDir: outputDir, distDir, doctrine: "trinity" });
         expect(failures.length).toBeGreaterThan(0);
         expect(failures.join("\n")).toContain("synth-unpublished-treatise");
     });
@@ -424,10 +426,10 @@ describe("doctrine content gate", () => {
         const tree = mixedTree();
         tree.works[1].title = "Synthetic First Apology";
         const { researchDir, outputDir, distDir } = writeTree(tree);
-        generateDoctrineContent({ researchDir, outputDir });
+        generateDoctrineContent({ researchDir, outputDir, doctrine: "trinity" });
         mkdirSync(distDir, { recursive: true });
         writeFileSync(path.join(distDir, "app.js"), "Synthetic First Apology");
-        const { failures, warnings } = checkDoctrineGate({ researchDir, generatedDir: outputDir, distDir });
+        const { failures, warnings } = checkDoctrineGate({ researchDir, generatedDir: outputDir, distDir, doctrine: "trinity" });
         expect(failures).toEqual([]);
         expect(warnings.length).toBeGreaterThan(0);
         expect(warnings.join("\n")).toContain("also appears in published content");
@@ -441,15 +443,15 @@ describe("doctrine content gate", () => {
         // file the same dist/ content fails, proving the skip is
         // what saves it.
         const { root, researchDir, outputDir, distDir } = writeTree(mixedTree());
-        generateDoctrineContent({ researchDir, outputDir });
+        generateDoctrineContent({ researchDir, outputDir, doctrine: "trinity" });
         const demoFile = path.join(root, "demo-study.js");
         writeFileSync(demoFile, 'export const passages = [{ id: "synth-john-1-1" }];\n');
         mkdirSync(distDir, { recursive: true });
         writeFileSync(path.join(distDir, "app.js"), "bundle… synth-john-1-1 …end");
-        const explained = checkDoctrineGate({ researchDir, generatedDir: outputDir, distDir, demoFile });
+        const explained = checkDoctrineGate({ researchDir, generatedDir: outputDir, distDir, doctrine: "trinity", demoFile });
         expect(explained.failures).toEqual([]);
         expect(explained.warnings.join("\n")).toContain("demonstration study");
-        const strict = checkDoctrineGate({ researchDir, generatedDir: outputDir, distDir });
+        const strict = checkDoctrineGate({ researchDir, generatedDir: outputDir, distDir, doctrine: "trinity" });
         expect(strict.failures.length).toBeGreaterThan(0);
         expect(strict.failures.join("\n")).toContain("synth-john-1-1");
     });
@@ -458,13 +460,13 @@ describe("doctrine content gate", () => {
         // The demo carve-out applies to dist/ only: a non-published
         // id in the generated file itself is always a real leak.
         const { root, researchDir, outputDir } = writeTree(mixedTree());
-        generateDoctrineContent({ researchDir, outputDir });
+        generateDoctrineContent({ researchDir, outputDir, doctrine: "trinity" });
         const demoFile = path.join(root, "demo-study.js");
         writeFileSync(demoFile, 'export const passages = [{ id: "synth-john-1-1" }];\n');
         const study = generatedStudy(outputDir);
         study.published.passages.push({ id: "synth-john-1-1" });
         writeFileSync(path.join(outputDir, "trinity.json"), JSON.stringify(study, null, 2));
-        const { failures } = checkDoctrineGate({ researchDir, generatedDir: outputDir, demoFile });
+        const { failures } = checkDoctrineGate({ researchDir, generatedDir: outputDir, doctrine: "trinity", demoFile });
         expect(failures.length).toBeGreaterThan(0);
         expect(failures.join("\n")).toContain("synth-john-1-1");
     });
@@ -473,7 +475,7 @@ describe("doctrine content gate", () => {
 describe("doctrine non-published records", () => {
     it("lists the withheld records with their leak strings", () => {
         const { researchDir } = writeTree(mixedTree());
-        const nonPublished = findNonPublishedDoctrineRecords({ researchDir });
+        const nonPublished = findNonPublishedDoctrineRecords({ researchDir, doctrine: "trinity" });
         const byId = new Map(nonPublished.map((record) => [record.id, record]));
         expect(byId.get("synth-john-1-1").kind).toBe("passage");
         expect(byId.get("synth-john-1-1").strings).toEqual([{ type: "id", text: "synth-john-1-1" }]);
@@ -492,5 +494,36 @@ describe("doctrine non-published records", () => {
         expect(byId.has("synth-first-apology")).toBe(false);
         expect(byId.get("synth-unpublished-council").kind).toBe("milestone");
         expect(byId.has("synth-council-325")).toBe(false);
+    });
+});
+
+describe("doctrine content multi-doctrine pipeline", () => {
+    it("generateAll clears once and keeps both doctrines (wipe regression)", () => {
+        const { researchDir, outputDir } = writeTree(mixedTree());
+        // Second doctrine tree: empty records (salvation scaffold shape).
+        mkdirSync(path.join(researchDir, "salvation"), { recursive: true });
+        for (const name of ["passages", "interpretations", "milestones", "verification-records"]) {
+            writeFileSync(path.join(researchDir, "salvation", `${name}.json`), "[]");
+        }
+        const results = generateAllDoctrineContent({
+            researchDir, outputDir, doctrines: ["trinity", "salvation"],
+        });
+        expect(results.map((r) => r.doctrine)).toEqual(["trinity", "salvation"]);
+        expect(existsSync(path.join(outputDir, "trinity.json"))).toBe(true);
+        expect(existsSync(path.join(outputDir, "salvation.json"))).toBe(true);
+        const salvation = JSON.parse(readFileSync(path.join(outputDir, "salvation.json"), "utf8"));
+        expect(salvation.doctrine).toBe("salvation");
+        expect(salvation.published.passages).toEqual([]);
+        // Trinity output unchanged by the second doctrine's generation.
+        expect(generatedStudy(outputDir).published.passages.map((p) => p.id)).toEqual(["synth-gen-1-26"]);
+        const gate = checkAllDoctrineGates({
+            researchDir, generatedDir: outputDir, doctrines: ["trinity", "salvation"],
+        });
+        expect(gate.failures).toEqual([]);
+    });
+
+    it("generateAll rejects an empty doctrine list", () => {
+        expect(() => generateAllDoctrineContent({ researchDir: "/nope", outputDir: "/nope", doctrines: [] }))
+            .toThrow(/non-empty/);
     });
 });

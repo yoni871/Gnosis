@@ -169,7 +169,7 @@ export default function TraceTheDoctrinePage() {
                                     <article className="doctrine-card">
                                         <div className="doctrine-card-top">
                                             <span className="doctrine-card-numeral" aria-hidden="true">{doctrine.numeral}</span>
-                                            {doctrine.id === "trinity" ? (
+                                            {doctrine.status === "preview" ? (
                                                 <span className="doctrine-pill">Preview</span>
                                             ) : (
                                                 <span className="doctrine-pill">Coming Soon</span>
@@ -178,6 +178,9 @@ export default function TraceTheDoctrinePage() {
                                         <h3>{doctrine.title}</h3>
                                         <p>{doctrine.description}</p>
                                         {doctrine.featured && <p className="doctrine-card-featured">Featured above</p>}
+                                        {doctrine.status === "preview" && !doctrine.featured && (
+                                            <p><Link to={`/trace-the-doctrine/${doctrine.id}`}>Begin Exploring <span aria-hidden="true">→</span></Link></p>
+                                        )}
                                     </article>
                                 </li>
                             ))}

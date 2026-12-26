@@ -45,21 +45,21 @@ describe("TraceTheDoctrinePage", () => {
         expect(screen.getByRole("link", { name: "Genesis 1:26" })).toHaveAttribute("href", "/bible/Genesis/1");
         expect(screen.getByRole("link", { name: "Matthew 28:19" })).toHaveAttribute("href", "/bible/Matthew/28");
         expect(screen.getByText("Historical Timeline")).toBeInTheDocument();
-        const action = screen.getByRole("link", { name: /Begin Exploring/ });
+        const action = screen.getAllByRole("link", { name: /Begin Exploring/ })[0];
         expect(action).toHaveAttribute("href", "/trace-the-doctrine/trinity");
         expect(screen.getByText("The Trinity study workspace is available as a preview — its historical entries are demonstration data pending research.")).toBeInTheDocument();
     });
 
-    it("lists all six planned doctrines, the Trinity as Preview and the other five Coming Soon", () => {
+    it("lists all six planned doctrines, Trinity + Salvation as Preview and the other four Coming Soon", () => {
         renderPage();
         const directory = document.getElementById("doctrines");
         for (const title of ["The Trinity", "The Incarnation", "Salvation", "The Holy Spirit", "The Church", "The Resurrection"]) {
             expect(within(directory).getByRole("heading", { level: 3, name: title })).toBeInTheDocument();
         }
-        // One Preview pill on the featured panel, one on the Trinity
-        // card, and one Coming Soon pill per remaining directory card.
-        expect(screen.getAllByText("Preview")).toHaveLength(2);
-        expect(screen.getAllByText("Coming Soon")).toHaveLength(5);
+        // Featured panel + Trinity card + Salvation card Preview;
+        // Coming Soon for the four planned doctrines.
+        expect(screen.getAllByText("Preview")).toHaveLength(3);
+        expect(screen.getAllByText("Coming Soon")).toHaveLength(4);
         expect(screen.getByText("Planned categories for future studies. Each will trace its doctrine from the biblical text through centuries of Christian thought — none is published yet.")).toBeInTheDocument();
     });
 
@@ -108,11 +108,11 @@ describe("TraceTheDoctrinePage", () => {
         expect(within(menu).getByRole("link", { name: /Biblical History/ })).toBeInTheDocument();
     });
 
-    it("keeps the directory cards non-interactive: no dead links imply a published study", () => {
+    it("directory links only to preview workspaces (Salvation), never planned studies", () => {
         renderPage();
         const directory = document.getElementById("doctrines");
-        expect(directory).not.toBeNull();
         const cardLinks = within(directory).queryAllByRole("link");
-        expect(cardLinks).toHaveLength(0);
+        expect(cardLinks).toHaveLength(1);
+        expect(cardLinks[0]).toHaveAttribute("href", "/trace-the-doctrine/salvation");
     });
 });

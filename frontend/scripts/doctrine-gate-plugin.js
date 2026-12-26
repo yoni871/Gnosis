@@ -15,7 +15,8 @@
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 
-import { checkDoctrineGate, generateDoctrineContent } from "./doctrine-content-lib.js";
+import { checkAllDoctrineGates, generateAllDoctrineContent } from "./doctrine-content-lib.js";
+import { STUDY_DOCTRINE_IDS } from "../src/data/doctrines.js";
 
 const scriptsDir = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(scriptsDir, "..");
@@ -42,16 +43,17 @@ export function doctrineGatePlugin() {
             // generated directory can never leak into the bundle.
             // Throws on any validation error — the build fails closed,
             // never ships broken content.
-            generateDoctrineContent({ researchDir, outputDir, doctrine: "trinity" });
+            generateAllDoctrineContent({ researchDir, outputDir, doctrines: STUDY_DOCTRINE_IDS });
         },
         closeBundle() {
             // No early return on "nothing non-published": the leak scan
             // inside checkDoctrineGate runs on the all-published path
             // too, and its failures must fail the build.
-            const { failures } = checkDoctrineGate({
+            const { failures } = checkAllDoctrineGates({
                 researchDir,
                 generatedDir: outputDir,
                 distDir: outDir,
+                doctrines: STUDY_DOCTRINE_IDS,
                 demoFile,
             });
             if (failures.length > 0) {

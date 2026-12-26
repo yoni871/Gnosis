@@ -50,6 +50,7 @@
 // module directly, and Node ESM does not resolve extensionless
 // imports. Vite and vitest resolve the explicit extension the same way.
 import { DATE_PENDING_LABEL } from "./doctrineStudies.js";
+import { DOCTRINES as DOCTRINE_REGISTRY } from "./doctrines.js";
 
 // Lifecycle statuses, RESEARCH-STANDARDS.md §9.1.
 export const LIFECYCLE_STATUSES = [
@@ -92,7 +93,7 @@ const DATE_CERTAINTIES = ["exact", "approximate", "range", "unknown"];
 
 const MILESTONE_TYPES = ["council", "creed", "controversy", "formulation", "publication"];
 
-const DOCTRINES = ["trinity", "incarnation", "salvation", "holy-spirit", "church", "resurrection"];
+const DOCTRINES = DOCTRINE_REGISTRY.map((doctrine) => doctrine.id);
 
 const ID_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
@@ -619,9 +620,13 @@ export function adaptResearchData(bundle = {}, options = {}) {
     const excluded = [];
     if (!isPlainObject(bundle)) {
         issues.push(issue("error", "bundle", null, "not-an-object", "Research bundle must be an object."));
-        return { doctrine: "trinity", published: emptyPublished(), excluded, issues };
+        return { doctrine: null, published: emptyPublished(), excluded, issues };
     }
-    const doctrine = options.doctrine ?? bundle.doctrine ?? "trinity";
+    const doctrine = options.doctrine ?? bundle.doctrine ?? null;
+    if (!doctrine) {
+        issues.push(issue("error", "bundle", null, "missing-doctrine", "Research bundle must name its doctrine explicitly."));
+        return { doctrine: null, published: emptyPublished(), excluded, issues };
+    }
     if (!DOCTRINES.includes(doctrine)) {
         issues.push(issue("error", "bundle", null, "invalid-enum", `Unknown doctrine ${JSON.stringify(doctrine)}.`));
         return { doctrine, published: emptyPublished(), excluded, issues };
