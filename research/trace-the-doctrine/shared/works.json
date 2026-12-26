@@ -1551,5 +1551,330 @@
     "title": "Robert Bellarmine Controversies",
     "translator": null,
     "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "alexander-campbell"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1824,
+      "latest": 1824,
+      "note": "Debate held 1823."
+    },
+    "disputedAuthorship": false,
+    "edition": "Published debate record (1824)",
+    "editor": null,
+    "id": "campbell-maccalla-debate-1824",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology split timeline; edition/PD basis in timeline citation and primary-text record, pending registry verification.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "1824",
+    "shortTitle": "A Debate on Christian Baptism between W. L. Maccalla and Alexander Campbell",
+    "status": "verification-pending",
+    "title": "A Debate on Christian Baptism between W. L. Maccalla and Alexander Campbell",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "thomas-campbell"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1809,
+      "latest": 1809,
+      "note": null
+    },
+    "disputedAuthorship": false,
+    "edition": "First edition, Brown and Sample (1809)",
+    "editor": null,
+    "id": "declaration-and-address-1809",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology split timeline; edition/PD basis in timeline citation and primary-text record, pending registry verification.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "1809",
+    "shortTitle": "Declaration and Address of the Christian Association of Washington",
+    "status": "verification-pending",
+    "title": "Declaration and Address of the Christian Association of Washington",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 451,
+      "latest": 451,
+      "note": null
+    },
+    "disputedAuthorship": false,
+    "edition": "Percival, NPNF2 vol. 14 (1900)",
+    "editor": null,
+    "id": "definition-of-chalcedon-451",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology split timeline; edition/PD basis in timeline citation and primary-text record, pending registry verification.",
+    "originalLanguage": "Greek",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "1900 edition",
+    "shortTitle": "Definition of Faith of the Council of Chalcedon",
+    "status": "verification-pending",
+    "title": "Definition of Faith of the Council of Chalcedon",
+    "translator": "Henry R. Percival (ed.)",
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "michael-sattler"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1527,
+      "latest": 1527,
+      "note": "Sattler attributed chief drafter; corporate Brethren authorship."
+    },
+    "disputedAuthorship": false,
+    "edition": "McGlothlin, Baptist Confessions of Faith (1911), pp. 3-9, via Zwingli Latin",
+    "editor": null,
+    "id": "schleitheim-articles-1527",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology split timeline; edition/PD basis in timeline citation and primary-text record, pending registry verification.",
+    "originalLanguage": "German; Zwingli Latin version 1527",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "1911 translation",
+    "shortTitle": "Brotherly Union Concerning Seven Articles (Schleitheim Articles)",
+    "status": "verification-pending",
+    "title": "Brotherly Union Concerning Seven Articles (Schleitheim Articles)",
+    "translator": "W. J. McGlothlin",
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "severus-of-antioch"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 512,
+      "latest": 518,
+      "note": "Letters during/after patriarchate; I.5 dated 514-518."
+    },
+    "disputedAuthorship": false,
+    "edition": "Sixth Book, trans. E. W. Brooks (1903)",
+    "editor": null,
+    "id": "severus-of-antioch-select-letters",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology split timeline; edition/PD basis in timeline citation and primary-text record, pending registry verification.",
+    "originalLanguage": "Syriac version of Greek original",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "1903 translation",
+    "shortTitle": "Select Letters of Severus of Antioch",
+    "status": "verification-pending",
+    "title": "Select Letters of Severus of Antioch",
+    "translator": "E. W. Brooks",
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "william-j-seymour",
+      "clara-e-lum"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 1906,
+      "latest": 1908,
+      "note": "Free newspaper of Azusa Street Apostolic Faith Mission; unsigned mission teaching not solely Seymour."
+    },
+    "disputedAuthorship": false,
+    "edition": "Vol. I no. 1, September 1906",
+    "editor": null,
+    "id": "the-apostolic-faith-los-angeles-1906",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology split timeline; edition/PD basis in timeline citation and primary-text record, pending registry verification.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "1906-1908 newspaper",
+    "shortTitle": "The Apostolic Faith (Los Angeles)",
+    "status": "verification-pending",
+    "title": "The Apostolic Faith (Los Angeles)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "thomas-cranmer",
+      "matthew-parker"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 1562,
+      "latest": 1571,
+      "note": "Agreed 1562/63; English ratified 1571. Corporate formulary; authorIds are actors, not sole authors."
+    },
+    "disputedAuthorship": false,
+    "edition": "English edition 1571 in Schaff, Creeds of Christendom vol. 3 (1877)",
+    "editor": null,
+    "id": "thirty-nine-articles-1571",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology split timeline; edition/PD basis in timeline citation and primary-text record, pending registry verification.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "1571 formulary; 1877 edition",
+    "shortTitle": "Thirty-nine Articles of Religion",
+    "status": "verification-pending",
+    "title": "Thirty-nine Articles of Religion",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-wesley"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1784,
+      "latest": 1784,
+      "note": "Abridged from Thirty-nine Articles; 25th article added in America."
+    },
+    "disputedAuthorship": false,
+    "edition": "Schaff, from Doctrines and Discipline (1872)",
+    "editor": null,
+    "id": "wesley-articles-of-religion-1784",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology split timeline; edition/PD basis in timeline citation and primary-text record, pending registry verification.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "1784 abridgment",
+    "shortTitle": "Articles of Religion (Methodist, abridged 1784)",
+    "status": "verification-pending",
+    "title": "Articles of Religion (Methodist, abridged 1784)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-wesley"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1784,
+      "latest": 1784,
+      "note": "Bristol, 10 September 1784."
+    },
+    "disputedAuthorship": false,
+    "edition": "Telford, Letters vol. VII, pp. 237-239",
+    "editor": null,
+    "id": "wesley-letter-coke-asbury-1784",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Ecclesiology split timeline; edition/PD basis in timeline citation and primary-text record, pending registry verification.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "1784 letter",
+    "shortTitle": "Letter to Dr Coke, Mr Asbury, and Our Brethren in North America",
+    "status": "verification-pending",
+    "title": "Letter to Dr Coke, Mr Asbury, and Our Brethren in North America",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "athanasius"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "athanasius-letters-to-serapion",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Pneumatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Athanasius Letters to Serapion",
+    "status": "verification-pending",
+    "title": "Athanasius Letters to Serapion",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "didymus-the-blind"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "didymus-the-blind-on-the-holy-spirit",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Pneumatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Didymus the Blind On the Holy Spirit",
+    "status": "verification-pending",
+    "title": "Didymus the Blind On the Holy Spirit",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "photius-of-constantinople"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "photius-mystagogy-of-the-holy-spirit",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Pneumatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Photius Mystagogy of the Holy Spirit",
+    "status": "verification-pending",
+    "title": "Photius Mystagogy of the Holy Spirit",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "anselm-of-canterbury"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "anselm-of-canterbury-on-the-procession-of-the-holy-spirit",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Pneumatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Anselm On the Procession of the Holy Spirit",
+    "status": "verification-pending",
+    "title": "Anselm On the Procession of the Holy Spirit",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-owen"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "john-owen-pneumatologia",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Pneumatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "John Owen Pneumatologia",
+    "status": "verification-pending",
+    "title": "John Owen Pneumatologia",
+    "translator": null,
+    "verificationRecordIds": []
   }
 ]

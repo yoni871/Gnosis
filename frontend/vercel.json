@@ -2364,6 +2364,26 @@
       "source": "/biblical-history/philippians",
       "destination": "/biblical-history/philippians-to-live-is-christ",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/colossians/colossians-all-things-were-created-by-him",
+      "destination": "/biblical-history/colossians-all-things-were-created-by-him",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/colossians/colossians-rooted-and-built-up-in-him",
+      "destination": "/biblical-history/colossians-rooted-and-built-up-in-him",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/colossians/colossians-whatsoever-ye-do-do-it-heartily",
+      "destination": "/biblical-history/colossians-whatsoever-ye-do-do-it-heartily",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/colossians",
+      "destination": "/biblical-history/colossians-all-things-were-created-by-him",
+      "permanent": true
     }
   ],
   "rewrites": [

@@ -654,6 +654,27 @@ describe("researchAdapter council milestones", () => {
         });
     });
 
+    it("renders displayLabel as the node title when present (Reformation/Augsburg)", () => {
+        const bundle = publishableBundle();
+        bundle.milestones = [
+            milestoneRecord({
+                displayLabel: "Reformation (Lutheran) — Synthetic Confession (1530)",
+                splitLabel: "Reformation",
+                traditionLabel: "Reformation (Lutheran)",
+                candidatePassageIds: [],
+                passageLinkEvidence: [],
+                passageLinkStatus: "candidate-only-pending-assertion",
+            }),
+        ];
+        bundle.verificationRecords.push(
+            verificationRecord({ id: "ver-milestone-001", claimId: "milestone-claim", claimType: "milestone" }),
+        );
+        const result = adaptResearchData(bundle);
+        expect(result.issues).toEqual([]);
+        expect(result.published.councilMilestones.map((m) => m.title))
+            .toEqual(["Reformation (Lutheran) — Synthetic Confession (1530)"]);
+    });
+
     it("withholds primary text without an exact version or reproducible status", () => {
         const bundle = publishableBundle();
         bundle.milestones = [
@@ -709,6 +730,22 @@ describe("researchAdapter ecclesiology doctrine enum", () => {
         const result = adaptResearchData(bundle);
         expect(result.issues.filter((entry) => entry.severity === "error")).toEqual([]);
         expect(result.published.passages[0]).toMatchObject({ categoryId: "e2" });
+    });
+});
+
+describe("researchAdapter pneumatology doctrine enum", () => {
+    it("publishes a pneumatology passage with a generic p-category id", () => {
+        const bundle = publishableBundle();
+        bundle.doctrine = "pneumatology";
+        bundle.passages = [passageRecord({
+            id: "acts-2-1-21", doctrine: "pneumatology", book: "Acts", chapter: 2,
+            verseStart: 1, verseEnd: 21, canonicalOrder: 44, inventoryOrder: 1,
+            categoryId: "p6",
+        })];
+        bundle.interpretations = [];
+        const result = adaptResearchData(bundle);
+        expect(result.issues.filter((entry) => entry.severity === "error")).toEqual([]);
+        expect(result.published.passages[0]).toMatchObject({ categoryId: "p6" });
     });
 });
 

@@ -1,0 +1,7 @@
+# Montanism / New Prophecy (c. 165–220) — Continuing Prophecy and the Paraclete
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(D) Montanus with Priscilla and Maximilla announced a New Prophecy: the Paraclete was speaking now through prophets, with stricter fasting, discipline, and imminent expectation. Opponents in Asia Minor and beyond tested the oracles, rejected ecstatic utterance that displaced received order, and increasingly treated prophecy as subordinate to the apostolic rule — a boundary drawn by reaction, not a conciliar definition of the Spirit's person or a settled cessationist doctrine, neither of which this node decided. Dissent in its own terms: the prophets presented their speech as the Paraclete's present voice and their rigor as holiness, and the movement endured for centuries; Tertullian later received it as the Spirit's continuing discipline. Boundary: recorded for prophecy, the Paraclete, and testing of spirits (P9/P10 element); church order and unity as such are Ecclesiology's Montanist/Quartodeciman node, and continuation/cessation is recorded as dated dissent (C/D), never asserted.
+
+Citation: Eusebius, Ecclesiastical History V.16–19 (oracles and opponents as transmitted); Tertullian, On the Veiling of Virgins and Against Praxeas (Montanist-period reception). Edition/translation to be pinned at verification; no English quoted in this batch.
