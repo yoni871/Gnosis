@@ -171,6 +171,28 @@ describe("TraceTheDoctrineStudyPage", () => {
         expect(options.every((option) => !/Genesis 1:26/.test(option.textContent))).toBe(true);
     });
 
+    it("zero-published category (Trinity T1/T10) shows honest empty state, selector stays usable", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/trinity");
+        const select = screen.getByLabelText("Category");
+        for (const category of ["t1", "t10"]) {
+            await user.selectOptions(select, category);
+            expect(select).toHaveValue(category);
+            expect(screen.getByText(/No published passages in this category yet/)).toBeInTheDocument();
+            const trigger = screen.getByRole("button", { name: "Passage: No published passages yet" });
+            expect(trigger).toBeDisabled();
+            expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
+        }
+        // Leaving the empty category restores passages and the selector.
+        await user.selectOptions(select, "t2");
+        expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
+        expect(screen.getByRole("button", { name: /^Passage:/ })).not.toBeDisabled();
+        // Council mode still renders from an empty category.
+        await user.selectOptions(select, "t1");
+        await user.selectOptions(screen.getByLabelText("Timeline"), "councils");
+        expect(screen.getByRole("button", { name: "Passage: No published passages yet" })).toBeDisabled();
+    });
+
     it("Christology fathers show asserted key-passage chips", async () => {
         const user = userEvent.setup();
         renderAt("/trace-the-doctrine/christology");

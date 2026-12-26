@@ -82,10 +82,11 @@ export default function DoctrineScriptureNav({
             </button>
             <div className="doctrine-passage-picker" ref={pickerRef} onKeyDown={onPickerKeyDown}>
                 <button id="doctrine-passage-trigger" ref={triggerRef} type="button"
-                    className="doctrine-passage-trigger" aria-label={`Passage: ${selectedPassage?.label ?? "Select passage"}`}
+                    className="doctrine-passage-trigger" aria-label={`Passage: ${selectedPassage?.label ?? "No published passages yet"}`}
                     aria-haspopup="listbox" aria-expanded={open} aria-controls="doctrine-passage-listbox"
+                    disabled={passageCount === 0}
                     onClick={() => open ? setOpen(false) : openPicker()}>
-                    <span className="doctrine-passage-trigger-label">{selectedPassage?.label}</span>
+                    <span className="doctrine-passage-trigger-label">{selectedPassage?.label ?? "No published passages yet"}</span>
                     <span className="doctrine-passage-chevron" aria-hidden="true">⌄</span>
                 </button>
                 {open && (

@@ -220,19 +220,24 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
     // passages (visiblePassages) on desktop and mobile, in both
     // timeline modes. In council mode choosing a passage returns to
     // the fathers view for that passage, like a key-passage chip.
-    const passageNav = passage ? (
+    const activeCategory = categories.find((category) => category.id === categoryId) ?? null;
+    // Always render the selector, even when the active category has
+    // zero published passages (Trinity T1/T10): it shows a disabled
+    // "No published passages yet" state instead of disappearing, and
+    // the category dropdown above stays usable to leave the category.
+    const passageNav = (
         <DoctrineScriptureNav
             passageIndex={visiblePassageIndex}
             passageCount={visiblePassages.length}
-            previousLabel={visiblePassageIndex > 0 ? visiblePassages[visiblePassageIndex - 1].label : null}
-            nextLabel={visiblePassageIndex < visiblePassages.length - 1 ? visiblePassages[visiblePassageIndex + 1].label : null}
+            previousLabel={visiblePassageIndex > 0 ? visiblePassages[visiblePassageIndex - 1]?.label : null}
+            nextLabel={visiblePassageIndex < visiblePassages.length - 1 ? visiblePassages[visiblePassageIndex + 1]?.label : null}
             passages={visiblePassages}
-            passageId={passage.id}
+            passageId={passage?.id ?? null}
             onSelectPassage={(id) => { setTimelineMode("fathers"); selectPassage(id); }}
             onPrevious={() => { setTimelineMode("fathers"); selectPassage(visiblePassages[visiblePassageIndex - 1]?.id); }}
             onNext={() => { setTimelineMode("fathers"); selectPassage(visiblePassages[visiblePassageIndex + 1]?.id); }}
         />
-    ) : null;
+    );
 
     return (
         <div className="doctrine-workspace">
@@ -266,9 +271,6 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
                     </select>
                 </div>
             )}
-            {!passage ? (
-                <p className="doctrine-workspace-empty" role="note">{activeStudy.notice}</p>
-            ) : (
             <>
             <div className="doctrine-workspace-interpretation">
                 {isCouncilMode ? (
@@ -279,7 +281,7 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
                     interpretation={selectedInterpretation}
                     figure={selectedFigure}
                     work={selectedWork}
-                    passage={passage}
+                    passage={passage ?? { label: activeCategory?.label ?? "this category" }}
                     dateLabel={selectedFatherEntry?.dateLabel ?? null}
                     keyPassages={(selectedFatherEntry?.keyPassages ?? []).filter((item) => passages.some((passageItem) => passageItem.id === item.id))}
                     onSelectPassage={selectPassage}
@@ -296,6 +298,19 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
                     <DoctrineCouncilPrimaryPanel milestone={selectedCouncilMilestone} />
                     {passageNav}
                     </>
+                ) : !passage ? (
+                <>
+                <section className="doctrine-scripture-panel doctrine-scripture-empty" aria-label="Scripture">
+                    <p className="doctrine-panel-eyebrow">Scripture</p>
+                    <h2 className="doctrine-panel-title">{activeCategory?.label ?? "No passages yet"}</h2>
+                    <p className="doctrine-scripture-empty-note" role="status">
+                        No published passages in this category yet — verified
+                        research will appear here as it is approved. Choose
+                        another category above to keep reading.
+                    </p>
+                </section>
+                {passageNav}
+                </>
                 ) : (
                 <>
                 {/* Keyed by passage + translation: a change remounts
@@ -316,7 +331,6 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
                 )}
             </div>
             </>
-            )}
             <div className="doctrine-timeline-mode">
                 <label htmlFor="doctrine-timeline-mode-select">Timeline</label>
                 <select
