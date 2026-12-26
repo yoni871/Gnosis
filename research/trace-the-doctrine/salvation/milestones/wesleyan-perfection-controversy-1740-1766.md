@@ -1,0 +1,5 @@
+# Wesleyan Perfection Controversy (1740s–1766)
+
+Status: editorially-approved. Integrated from the verified Salvation content packet (2026-12-25/26).
+
+(D) John Wesley formulated entire sanctification as Christian perfection attainable in this life: not absolute or angelic perfection, not freedom from ignorance, mistake, temptation, or infirmity, and not a state that cannot grow, but perfect love of God and neighbour, salvation from sin in the sense of a heart cleansed and wholly devoted, ordinarily preceded and followed by gradual growth and sometimes received in an instantaneous change after justification. It did not claim sinless infallibility or dispense anyone from ordinances and doing good, and Wesley left the exact timing and terminology ('sinless' or not) deliberately flexible. Dissenting party: Calvinist critics (notably Augustus Toplady in the wider 1770s controversy) and many Anglican and Reformed divines rejected attainable perfection and Wesley's accompanying Arminian account of grace; some Methodist perfectionists later pressed the doctrine beyond Wesley's qualifications.

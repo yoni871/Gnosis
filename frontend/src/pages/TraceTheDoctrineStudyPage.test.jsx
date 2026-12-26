@@ -35,7 +35,7 @@ describe("doctrine registry", () => {
 });
 
 describe("TraceTheDoctrineStudyPage", () => {
-    it("renders Salvation empty state with S1-S10 category dropdown, no Trinity demo", async () => {
+    it("renders Salvation content with S1-S10 category dropdown and both timeline sets", async () => {
         const user = userEvent.setup();
         renderAt("/trace-the-doctrine/salvation");
         expect(screen.getByRole("heading", { level: 1, name: "Salvation" })).toBeInTheDocument();
@@ -45,9 +45,12 @@ describe("TraceTheDoctrineStudyPage", () => {
         expect(screen.getByRole("option", { name: /S10 · Glorification/ })).toBeInTheDocument();
         await user.selectOptions(select, "s6");
         expect(select).toHaveValue("s6");
-        expect(screen.getByText(/in preparation/)).toBeInTheDocument();
+        expect(screen.getByRole("heading", { name: "Genesis 15:6" })).toBeInTheDocument();
         expect(screen.queryByText(/Demonstration data/)).toBeNull();
-        expect(screen.queryByText(/Justin Martyr/)).toBeNull();
+        expect(screen.getByText(/Irenaeus/)).toBeInTheDocument();
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.getAllByText(/Pelagian Controversy/).length).toBeGreaterThan(0);
     });
 
     it("unknown / planned doctrine ids render 404, not a workspace", () => {

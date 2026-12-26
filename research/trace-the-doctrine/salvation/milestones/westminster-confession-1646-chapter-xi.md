@@ -1,0 +1,5 @@
+# Westminster Confession (1646) — Chapters X–XVIII, Text Chapter XI
+
+Status: editorially-approved. Integrated from the verified Salvation content packet (2026-12-25/26).
+
+(D) Chapters X–XVIII gave the classic Reformed formulation of the application of redemption: effectual calling (X), justification not by infusing righteousness but by pardoning sins and accounting persons righteous through imputation of Christ's obedience and satisfaction, received by faith alone as instrument yet never alone in the person (XI), adoption (XII), sanctification real yet imperfect with remaining corruption (XIII), saving faith, repentance, and good works as fruits that cannot merit pardon (XIV–XVI), perseverance of the saints (XVII), and assurance attainable yet shakeable (XVIII). It did not settle the extent-of-atonement debate in the later Amyraldian form, nor bind the churches that later revised its church-state chapters. Dissenting party: Arminian and later Wesleyan traditions reject its unconditional election and necessary perseverance; Roman Catholic teaching rejects its forensic justification; antinomian critics charged its law-and-works chapters with legalism.

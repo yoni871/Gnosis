@@ -91,7 +91,7 @@ const EVIDENCE_CLASSIFICATIONS = ["direct", "indirect", "historically-interprete
 
 const DATE_CERTAINTIES = ["exact", "approximate", "range", "unknown"];
 
-const MILESTONE_TYPES = ["council", "creed", "controversy", "formulation", "publication"];
+const MILESTONE_TYPES = ["council", "creed", "controversy", "formulation", "publication", "confession"];
 
 const DOCTRINES = DOCTRINE_REGISTRY.map((doctrine) => doctrine.id);
 
@@ -223,6 +223,9 @@ export function validateRecord(kind, record) {
             "canonicalOrder", "status", "evidenceClassification",
             "relationshipToDoctrine", "crossReferences",
             "interpretiveQuestions", "verificationRecordIds", "notes",
+            "endChapter", "inventoryOrder", "categoryId", "dropdownCategory",
+            "crossReferenceCategories", "reference", "segments", "claims",
+            "alternativeReading", "variantFlag",
         ]), issues, kind);
         checkEnum(record, "doctrine", DOCTRINES, issues, kind, { required: true });
         checkString(record, "book", issues, kind, { required: true });
@@ -243,6 +246,14 @@ export function validateRecord(kind, record) {
         if (isInteger(record.verseStart) && isInteger(record.verseEnd) && record.verseEnd < record.verseStart) {
             issues.push(issue("error", kind, record.id, "invalid-range", `Field "verseEnd" (${record.verseEnd}) must not be before "verseStart" (${record.verseStart}).`));
         }
+        if (record.endChapter !== undefined && (!isInteger(record.endChapter) || record.endChapter < record.chapter)) {
+            issues.push(issue("error", kind, record.id, "invalid-range", `Field "endChapter" must be an integer at or after "chapter".`));
+        }
+        if (record.segments !== undefined && (!Array.isArray(record.segments) || record.segments.some((seg) => !isPlainObject(seg) || !isInteger(seg.chapter) || !isInteger(seg.verseStart) || !isInteger(seg.verseEnd) || seg.verseEnd < seg.verseStart))) {
+            issues.push(issue("error", kind, record.id, "wrong-type", `Field "segments" must be an array of chapter/verseStart/verseEnd ranges.`));
+        }
+        checkString(record, "categoryId", issues, kind);
+        checkString(record, "reference", issues, kind);
         checkEnum(record, "status", LIFECYCLE_STATUSES, issues, kind, { required: true });
         checkEnum(record, "evidenceClassification", EVIDENCE_CLASSIFICATIONS, issues, kind, { allowNull: true });
         checkStringArray(record, "verificationRecordIds", issues, kind);
@@ -326,7 +337,7 @@ export function validateRecord(kind, record) {
             "explanation", "historicalContext", "relationshipToDoctrine",
             "citation", "alternativeReadings", "verificationRecordIds", "notes", "timeline",
         ]), issues, kind);
-        checkString(record, "passageId", issues, kind, { required: true });
+        checkString(record, "passageId", issues, kind, { required: true, allowNull: true });
         checkString(record, "authorId", issues, kind, { required: true });
         checkString(record, "workId", issues, kind, { required: true });
         checkEnum(record, "status", LIFECYCLE_STATUSES, issues, kind, { required: true });
@@ -658,7 +669,7 @@ export function adaptResearchData(bundle = {}, options = {}) {
     // dangling work reference does not exclude it — the panel already
     // renders a missing work as pending title and date.
     for (const interpretation of interpretationsById.values()) {
-        if (!passagesById.has(interpretation.passageId)) {
+        if (interpretation.passageId !== null && !passagesById.has(interpretation.passageId)) {
             issues.push(issue("error", "interpretation", interpretation.id, "dangling-reference", `Passage "${interpretation.passageId}" does not exist.`));
             excluded.push({ kind: "interpretation", id: interpretation.id, reason: "dangling-passage" });
             interpretationsById.delete(interpretation.id);
@@ -763,7 +774,8 @@ export function adaptResearchData(bundle = {}, options = {}) {
             return true;
         })
         .sort((a, b) =>
-            a.canonicalOrder - b.canonicalOrder
+            (a.inventoryOrder ?? Infinity) - (b.inventoryOrder ?? Infinity)
+            || a.canonicalOrder - b.canonicalOrder
             || a.chapter - b.chapter
             || a.verseStart - b.verseStart
             || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0),
@@ -773,10 +785,13 @@ export function adaptResearchData(bundle = {}, options = {}) {
             book: passage.book,
             startChapter: passage.chapter,
             startVerse: passage.verseStart,
-            endChapter: passage.chapter,
+            endChapter: passage.endChapter ?? passage.chapter,
             endVerse: passage.verseEnd,
-            label: buildPassageLabel(passage),
+            label: passage.reference ?? buildPassageLabel(passage),
             canonicalOrder: passage.canonicalOrder,
+            inventoryOrder: passage.inventoryOrder ?? null,
+            categoryId: passage.categoryId ?? null,
+            segments: passage.segments ?? null,
             researchStatus: passage.status,
         }));
     const publishedPassageIds = new Set(publishedPassages.map((passage) => passage.id));
@@ -903,16 +918,16 @@ export function adaptResearchData(bundle = {}, options = {}) {
             const primaryText = milestone.primaryText;
             const trustedPrimaryText = primaryText
                 && ["quote", "paraphrase", "summary-only"].includes(primaryText.displayMode)
-                && (primaryText.displayMode === "summary-only"
-                    ? isNonEmptyString(primaryText.summary)
-                    : isNonEmptyString(primaryText.text))
+                && (primaryText.displayMode === "quote"
+                    ? isNonEmptyString(primaryText.text)
+                        && REPRODUCIBLE_STATUSES.includes(primaryText.reproducibilityStatus)
+                    : isNonEmptyString(primaryText.summary))
                 && isNonEmptyString(primaryText.edition)
                 && isNonEmptyString(primaryText.citation)
                 && isNonEmptyString(primaryText.publicDomainBasis)
-                && REPRODUCIBLE_STATUSES.includes(primaryText.reproducibilityStatus)
                 ? {
                     displayMode: primaryText.displayMode,
-                    text: primaryText.displayMode === "summary-only" ? null : primaryText.text,
+                    text: primaryText.displayMode === "quote" ? primaryText.text : null,
                     summary: primaryText.summary ?? null,
                     language: primaryText.language ?? null,
                     edition: primaryText.edition,
@@ -949,22 +964,27 @@ export function adaptResearchData(bundle = {}, options = {}) {
                 excluded.push({ kind: "interpretation", id: interpretation.id, reason: "timeline-not-publishable" });
                 return false;
             }
-            return passagesById.has(interpretation.passageId)
+            return (interpretation.passageId === null || passagesById.has(interpretation.passageId))
                 && authorsById.has(interpretation.authorId);
         })
         .sort((a, b) => a.timeline.order - b.timeline.order || (a.id < b.id ? -1 : 1))
         .map((interpretation) => {
-            const rawPassage = passagesById.get(interpretation.passageId);
-            const passage = {
+            const rawPassage = interpretation.passageId
+                ? passagesById.get(interpretation.passageId)
+                : null;
+            const passage = rawPassage ? {
                 id: rawPassage.id,
                 book: rawPassage.book,
                 startChapter: rawPassage.chapter,
                 startVerse: rawPassage.verseStart,
-                endChapter: rawPassage.chapter,
+                endChapter: rawPassage.endChapter ?? rawPassage.chapter,
                 endVerse: rawPassage.verseEnd,
-                label: buildPassageLabel(rawPassage),
+                label: rawPassage.reference ?? buildPassageLabel(rawPassage),
                 canonicalOrder: rawPassage.canonicalOrder,
-            };
+                inventoryOrder: rawPassage.inventoryOrder ?? null,
+                categoryId: rawPassage.categoryId ?? null,
+                segments: rawPassage.segments ?? null,
+            } : null;
             const work = worksByIdMapped.get(interpretation.workId) ?? null;
             const figure = figuresById.get(interpretation.authorId) ?? null;
             const quotation = interpretation.quotation;
@@ -981,7 +1001,7 @@ export function adaptResearchData(bundle = {}, options = {}) {
                 keyPassages: interpretation.timeline.passageIds
                     .map((passageId) => passagesById.get(passageId))
                     .filter(Boolean)
-                    .map((item) => ({ id: item.id, label: buildPassageLabel(item) })),
+                    .map((item) => ({ id: item.id, label: item.reference ?? buildPassageLabel(item) })),
                 passage,
                 figure,
                 work,

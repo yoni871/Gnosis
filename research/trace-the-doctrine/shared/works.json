@@ -1019,5 +1019,257 @@
     "verificationRecordIds": [
       "ver-p3-e5-westminster-assembly-westminster-confession-date-001"
     ]
+  },
+  {
+    "authorIds": [
+      "athanasius"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 318,
+      "latest": 335,
+      "note": "Date disputed: traditional c. 318 (pre-Arian-controversy, NPNF introduction) vs later datings c. 325-335/336. Range records the dispute; not a settled composition date. See fathers-flags-resolution.md."
+    },
+    "disputedAuthorship": null,
+    "edition": "Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace",
+    "editor": "Philip Schaff and Henry Wace",
+    "id": "athanasius-on-the-incarnation",
+    "locator": {
+      "printCitation": "Athanasius, On the Incarnation of the Word, §54, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4 (New York: Christian Literature Publishing Co., 1892).",
+      "url": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IV/Incarnation_of_the_Word/On_the_Incarnation_of_the_Word/Chapter_54"
+    },
+    "notes": "Stub for Salvation fathers timeline entry salvation-fathers-athanasius (§54.3 quoted). Date disputed; see dateWritten note.",
+    "originalLanguage": "Greek",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "New York: Christian Literature Publishing Co., 1892",
+    "shortTitle": "On the Incarnation",
+    "status": "verification-pending",
+    "title": "On the Incarnation of the Word",
+    "translator": "Archibald Robertson",
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "gregory-of-nyssa"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": 385,
+      "latest": 390,
+      "note": "Usually dated c. 385-390 (late 380s); no firm evidence. Srawley (1903) places it after 383, probably immediately following; NPNF table gives 385. See fathers-flags-resolution.md."
+    },
+    "disputedAuthorship": null,
+    "edition": "Nicene and Post-Nicene Fathers, Second Series, vol. 5, ed. Philip Schaff and Henry Wace",
+    "editor": "Philip Schaff and Henry Wace",
+    "id": "gregory-of-nyssa-great-catechism",
+    "locator": {
+      "printCitation": "Gregory of Nyssa, The Great Catechism, ch. XXII, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Second Series, vol. 5 (Buffalo, NY: Christian Literature Publishing Co., 1893).",
+      "url": "https://www.newadvent.org/fathers/2908.htm"
+    },
+    "notes": "Stub for Salvation fathers timeline entry salvation-fathers-gregory-of-nyssa (ch. XXII quoted). Author stub is in trinity-timeline-authors-new.json, not duplicated here.",
+    "originalLanguage": "Greek",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "Buffalo, NY: Christian Literature Publishing Co., 1893",
+    "shortTitle": "Great Catechism",
+    "status": "verification-pending",
+    "title": "The Great Catechism (Oratio Catechetica)",
+    "translator": "William Moore and Henry Austin Wilson",
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "augustine"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 426,
+      "latest": 427,
+      "note": "Candidate date per Salvation fathers timeline packet (work-specific, within the 412-430 anti-Pelagian corpus); not independently verified in this pass."
+    },
+    "disputedAuthorship": null,
+    "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff",
+    "editor": "Philip Schaff",
+    "id": "augustine-on-grace-and-free-will",
+    "locator": {
+      "printCitation": "Augustine, On Grace and Free Will, ch. 27, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5 (Buffalo, NY: Christian Literature Publishing Co., 1887).",
+      "url": "https://www.newadvent.org/fathers/1510.htm"
+    },
+    "notes": "Stub for Salvation fathers timeline entry salvation-fathers-augustine (ch. 27 quoted).",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "Buffalo, NY: Christian Literature Publishing Co., 1887",
+    "shortTitle": "On Grace and Free Will",
+    "status": "verification-pending",
+    "title": "On Grace and Free Will (De gratia et libero arbitrio)",
+    "translator": "Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield",
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-cassian"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": 426,
+      "latest": 426,
+      "note": "Candidate date c. 426 per Salvation fathers timeline packet; not independently verified in this pass."
+    },
+    "disputedAuthorship": null,
+    "edition": "Nicene and Post-Nicene Fathers, Second Series, vol. 11, ed. Philip Schaff and Henry Wace",
+    "editor": "Philip Schaff and Henry Wace",
+    "id": "john-cassian-conferences",
+    "locator": {
+      "printCitation": "John Cassian, Conferences, Conference XIII, ch. 11, trans. Edgar C. S. Gibson, in Nicene and Post-Nicene Fathers, Second Series, vol. 11 (New York: Christian Literature Publishing Co., 1894).",
+      "url": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XI/John_Cassian/Conferences_of_John_Cassian,_Part_II/Conference_XIII/Chapter_11"
+    },
+    "notes": "Stub for Salvation fathers timeline entry salvation-fathers-john-cassian (Conference XIII, ch. 11 quoted).",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "New York: Christian Literature Publishing Co., 1894",
+    "shortTitle": "Conferences",
+    "status": "verification-pending",
+    "title": "Conferences (Collationes)",
+    "translator": "Edgar C. S. Gibson",
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "anselm-of-canterbury"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": 1098,
+      "latest": 1098,
+      "note": "Candidate date AD 1098 per Salvation fathers timeline packet; not independently verified in this pass."
+    },
+    "disputedAuthorship": null,
+    "edition": "Saint Anselm: Proslogium; Monologium; An Appendix in Behalf of the Fool by Gaunilon; and Cur Deus Homo (Chicago: Open Court Publishing Co., 1903)",
+    "editor": null,
+    "id": "anselm-of-canterbury-cur-deus-homo",
+    "locator": {
+      "printCitation": "Anselm of Canterbury, Cur Deus Homo, Book I, ch. 21, trans. James Gardiner Vose, in Saint Anselm: Proslogium; Monologium; An Appendix in Behalf of the Fool by Gaunilon; and Cur Deus Homo (Chicago: Open Court Publishing Co., 1903).",
+      "url": "https://www.logoslibrary.org/anselm/cur/121.html"
+    },
+    "notes": "Stub for Salvation fathers timeline entry salvation-fathers-anselm-of-canterbury (Book I, ch. 21 quoted). Translator correction: the 1903 volume's introduction credits Cur Deus Homo to James Gardiner Vose (1854-55); Sidney Norton Deane translated the Proslogium, Monologium, and Appendix only, despite the title-page credit. The Logos Library reproduction misattributes this work to Deane. See fathers-flags-resolution.md.",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "Chicago: Open Court Publishing Co., 1903 (Vose translation first published in Bibliotheca Sacra, 1854-1855)",
+    "shortTitle": "Cur Deus Homo",
+    "status": "verification-pending",
+    "title": "Cur Deus Homo",
+    "translator": "James Gardiner Vose",
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "bernard-of-clairvaux"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": null,
+      "latest": 1128,
+      "note": "Written shortly before 1128 (Williams introduction, citing Bernard's letter of c. 1128 referring to the work as recently published). Earliest bound not established here."
+    },
+    "disputedAuthorship": null,
+    "edition": "The Treatise of St. Bernard, Abbat of Clairvaux, Concerning Grace and Free Will, Addressed to William, Abbat of St. Thierry, trans. Watkin W. Williams (Translations of Christian Literature, Series II)",
+    "editor": "W. J. Sparrow-Simpson and W. K. Lowther Clarke (general editors)",
+    "id": "bernard-of-clairvaux-on-grace-and-free-choice",
+    "locator": {
+      "printCitation": "Bernard of Clairvaux, Concerning Grace and Free Will, ch. I, §2, trans. Watkin W. Williams (London: Society for Promoting Christian Knowledge; New York: Macmillan, 1920).",
+      "url": "https://ia800505.us.archive.org/32/items/treatiseofstber00bern/treatiseofstber00bern.pdf"
+    },
+    "notes": "Stub for Salvation fathers timeline entry salvation-fathers-bernard-of-clairvaux (ch. I, §2 quoted; paragraph numbering confirmed). Public-domain basis: 1920 publication; Internet Archive copy states no known copyright restrictions in the United States. Non-US status not verified. Chapter divisions follow Mabillon (Williams introduction). See fathers-flags-resolution.md.",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "London: Society for Promoting Christian Knowledge; New York: Macmillan, 1920",
+    "shortTitle": "Concerning Grace and Free Will",
+    "status": "verification-pending",
+    "title": "Concerning Grace and Free Will (De gratia et libero arbitrio)",
+    "translator": "Watkin W. Williams",
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "jacobus-arminius"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1608,
+      "latest": 1608,
+      "note": "Delivered 30 October 1608 per Salvation fathers timeline packet citation; not independently verified in this pass."
+    },
+    "disputedAuthorship": null,
+    "edition": "The Works of James Arminius, vol. 1, trans. James Nichols",
+    "editor": null,
+    "id": "jacobus-arminius-declaration-of-sentiments",
+    "locator": {
+      "printCitation": "Jacobus Arminius, A Declaration of the Sentiments of Arminius (delivered before the States of Holland, The Hague, 30 October 1608), On Predestination, in The Works of James Arminius, vol. 1, trans. James Nichols (London, 1825).",
+      "url": "https://www.ccel.org/ccel/arminius/works1.iii.vi.i.html"
+    },
+    "notes": "Stub for Salvation fathers timeline entry salvation-fathers-jacobus-arminius (fourth decree quoted). Original language not asserted (null) pending verification.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "London: Longman, Hurst, Rees, Orme, Brown, and Green, 1825",
+    "shortTitle": "Declaration of Sentiments",
+    "status": "verification-pending",
+    "title": "A Declaration of the Sentiments of Arminius",
+    "translator": "James Nichols",
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-wesley"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1746,
+      "latest": 1746,
+      "note": "Sermons on Several Occasions, first volume, 1746, per Salvation fathers timeline packet citation; not independently verified in this pass."
+    },
+    "disputedAuthorship": null,
+    "edition": "The Works of John Wesley, ed. Thomas Jackson, 3rd ed., Sermons on Several Occasions (first volume, 1746)",
+    "editor": "Thomas Jackson",
+    "id": "john-wesley-justification-by-faith-sermon",
+    "locator": {
+      "printCitation": "John Wesley, Sermon 5, Justification by Faith, §II.5, in The Works of John Wesley, ed. Thomas Jackson, 3rd ed. (London: Wesleyan Methodist Book Room, 1872).",
+      "url": "https://www.ccel.org/ccel/wesley/sermons.v.v.html"
+    },
+    "notes": "Stub for Salvation fathers timeline entry salvation-fathers-john-wesley (§II.5 quoted).",
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "London: Wesleyan Methodist Book Room, 1872 (sermon first published 1746)",
+    "shortTitle": "Justification by Faith (Sermon 5)",
+    "status": "verification-pending",
+    "title": "Sermon 5: Justification by Faith",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "jonathan-edwards"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1746,
+      "latest": 1746,
+      "note": "First published 1746 per Salvation fathers timeline packet citation; not independently verified in this pass."
+    },
+    "disputedAuthorship": null,
+    "edition": "First edition (Boston: S. Kneeland and T. Green, 1746), as reproduced by CCEL",
+    "editor": null,
+    "id": "jonathan-edwards-religious-affections",
+    "locator": {
+      "printCitation": "Jonathan Edwards, A Treatise Concerning Religious Affections (Boston: S. Kneeland and T. Green, 1746), Part III, sign VI.",
+      "url": "https://ccel.org/ccel/edwards/affections.vi.v.html"
+    },
+    "notes": "Stub for Salvation fathers timeline entry salvation-fathers-jonathan-edwards (Part III, sign VI quoted). Distinct from the existing jonathan-edwards-discourse-trinity work record.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": "Boston: S. Kneeland and T. Green, 1746",
+    "shortTitle": "Religious Affections",
+    "status": "verification-pending",
+    "title": "A Treatise Concerning Religious Affections",
+    "translator": null,
+    "verificationRecordIds": []
   }
 ]

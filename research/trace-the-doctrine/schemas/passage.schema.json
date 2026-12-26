@@ -4,19 +4,41 @@
   "additionalProperties": false,
   "description": "One passage in a doctrine's biblical inventory. Evidence classification, relationship to the doctrine, and research status. See RESEARCH-STANDARDS.md sections 1, 2, 5 and 9. A not-started record has evidenceClassification, relationshipToDoctrine and all research fields null or empty.",
   "properties": {
+    "alternativeReading": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
     "book": {
       "description": "Canonical book name, e.g. Genesis, John, Matthew, 2 Corinthians.",
       "type": "string"
     },
     "canonicalOrder": {
-      "description": "Position of the book in the Protestant canonical order (Genesis 1 … Revelation 66).",
+      "description": "Position of the book in the Protestant canonical order (Genesis 1 \u2026 Revelation 66).",
       "maximum": 66,
       "minimum": 1,
       "type": "integer"
     },
+    "categoryId": {
+      "description": "Dropdown category id, e.g. s1.",
+      "type": "string"
+    },
     "chapter": {
       "minimum": 1,
       "type": "integer"
+    },
+    "claims": {
+      "items": {
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "crossReferenceCategories": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
     },
     "crossReferences": {
       "description": "Cross-references to other passages. Empty until researched.",
@@ -51,6 +73,15 @@
       ],
       "type": "string"
     },
+    "dropdownCategory": {
+      "description": "Dropdown category label without the S-number prefix.",
+      "type": "string"
+    },
+    "endChapter": {
+      "description": "Last chapter for multi-chapter passages; defaults to chapter.",
+      "minimum": 1,
+      "type": "integer"
+    },
     "evidenceClassification": {
       "description": "See RESEARCH-STANDARDS.md section 1. Null until the classification is researched and justified.",
       "enum": [
@@ -76,12 +107,21 @@
       },
       "type": "array"
     },
+    "inventoryOrder": {
+      "description": "Frozen inventory order within the doctrine (distinct from book canonicalOrder).",
+      "minimum": 1,
+      "type": "integer"
+    },
     "notes": {
       "description": "Researcher notes. Never a substitute for a verified field.",
       "type": [
         "string",
         "null"
       ]
+    },
+    "reference": {
+      "description": "Display reference, including split ranges.",
+      "type": "string"
     },
     "relationshipToDoctrine": {
       "description": "How this passage relates to the doctrine. Null until researched. Must distinguish what the text states / what may be inferred / how historical writers read it / how doctrine was later formulated (standards section 2).",
@@ -114,6 +154,32 @@
         "null"
       ]
     },
+    "segments": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "chapter": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "verseEnd": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "verseStart": {
+            "minimum": 1,
+            "type": "integer"
+          }
+        },
+        "required": [
+          "chapter",
+          "verseStart",
+          "verseEnd"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
     "status": {
       "description": "Lifecycle status, see RESEARCH-STANDARDS.md section 9.",
       "enum": [
@@ -125,6 +191,13 @@
         "published"
       ],
       "type": "string"
+    },
+    "variantFlag": {
+      "type": [
+        "string",
+        "boolean",
+        "null"
+      ]
     },
     "verificationRecordIds": {
       "description": "Ids of verification records covering claims in this passage record.",
@@ -152,6 +225,6 @@
     "canonicalOrder",
     "status"
   ],
-  "title": "Trace the Doctrine — Biblical Passage (per doctrine)",
+  "title": "Trace the Doctrine \u2014 Biblical Passage (per doctrine)",
   "type": "object"
 }

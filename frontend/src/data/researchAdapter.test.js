@@ -271,6 +271,9 @@ describe("researchAdapter mapping", () => {
                 endVerse: 26,
                 label: "Genesis 1:26",
                 canonicalOrder: 1,
+                inventoryOrder: null,
+                categoryId: null,
+                segments: null,
                 researchStatus: "editorially-approved",
             },
         ]);
@@ -674,5 +677,70 @@ describe("researchAdapter council milestones", () => {
         const result = adaptResearchData(bundle);
         expect(result.issues.some((entry) => entry.code === "missing-field")).toBe(true);
         expect(result.published.councilMilestones).toEqual([]);
+    });
+});
+
+describe("researchAdapter salvation content shapes", () => {
+    it("publishes category, reference, and split-range segments in inventory order", () => {
+        const bundle = publishableBundle();
+        bundle.doctrine = "salvation";
+        bundle.passages = [passageRecord({
+            id: "john-3-19-20-36", doctrine: "salvation", book: "John", chapter: 3,
+            verseStart: 19, verseEnd: 36, canonicalOrder: 43, inventoryOrder: 19,
+            categoryId: "s1", reference: "John 3:19-20, 36",
+            segments: [
+                { chapter: 3, verseStart: 19, verseEnd: 20 },
+                { chapter: 3, verseStart: 36, verseEnd: 36 },
+            ],
+        })];
+        bundle.interpretations = [];
+        const result = adaptResearchData(bundle);
+        expect(result.issues.filter((entry) => entry.severity === "error")).toEqual([]);
+        expect(result.published.passages[0]).toMatchObject({
+            label: "John 3:19-20, 36", categoryId: "s1", inventoryOrder: 19,
+            segments: [{ chapter: 3, verseStart: 19, verseEnd: 20 }, { chapter: 3, verseStart: 36, verseEnd: 36 }],
+        });
+    });
+
+    it("publishes confession milestones with paraphrase and summary-only primary text", () => {
+        const bundle = publishableBundle();
+        bundle.verificationRecords.push(
+            verificationRecord({ id: "ver-milestone-001", claimId: "milestone-claim", claimType: "milestone" }),
+        );
+        bundle.milestones = [
+            milestoneRecord({
+                id: "synthetic-confession", type: "confession",
+                primaryText: {
+                    displayMode: "paraphrase", text: null, summary: "Synthetic paraphrase.",
+                    language: null, edition: "Synthetic edition", citation: "Synthetic edition",
+                    publicDomainBasis: "No verified PD translation", gloss: null,
+                    reproducibilityStatus: "not-reproducible",
+                },
+            }),
+            milestoneRecord({
+                id: "synthetic-summary", type: "controversy",
+                date: { certainty: "exact", earliest: 400, latest: null, note: null },
+                primaryText: {
+                    displayMode: "summary-only", text: null, summary: "Synthetic summary.",
+                    language: null, edition: "Synthetic sources", citation: "Synthetic sources",
+                    publicDomainBasis: "Not applicable", gloss: null,
+                    reproducibilityStatus: "not-reproducible",
+                },
+            }),
+        ];
+        const result = adaptResearchData(bundle);
+        expect(result.published.councilMilestones.map((m) => [m.type, m.primaryText.displayMode, m.primaryText.text]))
+            .toEqual([["confession", "paraphrase", null], ["controversy", "summary-only", null]]);
+    });
+
+    it("publishes a fathers timeline entry with no asserted passage link", () => {
+        const bundle = publishableBundle();
+        bundle.interpretations = [interpretationRecord({
+            passageId: null,
+            timeline: { set: "fathers", order: 0, dateLabel: "AD 175-185", entryKind: "father", passageIds: [] },
+        })];
+        const result = adaptResearchData(bundle);
+        expect(result.published.fathersTimelineEntries).toHaveLength(1);
+        expect(result.published.fathersTimelineEntries[0].passage).toBeNull();
     });
 });
