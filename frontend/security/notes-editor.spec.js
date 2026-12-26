@@ -54,13 +54,21 @@ for (const [device, viewport] of [['desktop', { width: 1440, height: 900 }], ['m
         await title.fill('First draft');
         await editor.click();
         await page.keyboard.type('First body');
+        // Wait for the draft to commit before switching: a switch that lands
+        // while the editor change is still pending drops it (the change
+        // guard ignores edits for a note that is no longer active).
+        await expect(title).toHaveValue('First draft');
+        await expect(editor).toHaveText('First body');
+        await expect(panel.getByText('Unsaved changes')).toBeVisible();
         await panel.getByRole('button', { name: 'Library' }).click();
         await panel.getByRole('button', { name: /Second note/ }).click();
         await expect(title).toHaveValue('Second note');
         await expect(editor).toHaveText('Second body');
         await title.fill('Second draft');
+        await expect(title).toHaveValue('Second draft');
         await panel.getByRole('button', { name: 'Cancel', exact: true }).click();
         await expect(title).toHaveValue('Second note');
+        await expect(panel.getByText(/^Saved/)).toBeVisible();
         await panel.getByRole('button', { name: 'Library' }).click();
         await panel.getByRole('button', { name: /Test note/ }).click();
         await expect(title).toHaveValue('First draft');
