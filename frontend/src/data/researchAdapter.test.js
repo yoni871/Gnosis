@@ -733,6 +733,22 @@ describe("researchAdapter ecclesiology doctrine enum", () => {
     });
 });
 
+describe("researchAdapter pneumatology doctrine enum", () => {
+    it("publishes a pneumatology passage with a generic p-category id", () => {
+        const bundle = publishableBundle();
+        bundle.doctrine = "pneumatology";
+        bundle.passages = [passageRecord({
+            id: "acts-2-1-21", doctrine: "pneumatology", book: "Acts", chapter: 2,
+            verseStart: 1, verseEnd: 21, canonicalOrder: 44, inventoryOrder: 1,
+            categoryId: "p6",
+        })];
+        bundle.interpretations = [];
+        const result = adaptResearchData(bundle);
+        expect(result.issues.filter((entry) => entry.severity === "error")).toEqual([]);
+        expect(result.published.passages[0]).toMatchObject({ categoryId: "p6" });
+    });
+});
+
 describe("researchAdapter salvation content shapes", () => {
     it("publishes category, reference, and split-range segments in inventory order", () => {
         const bundle = publishableBundle();
