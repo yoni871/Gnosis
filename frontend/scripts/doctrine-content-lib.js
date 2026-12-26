@@ -86,14 +86,41 @@ function readDoctrineBundle({ researchDir, doctrine }) {
         }
         return data;
     };
+    const authors = read(path.join("shared", "authors.json"));
+    const works = read(path.join("shared", "works.json"));
+    const verificationRecords = read(path.join(doctrine, "verification-records.json"));
+    // Shared authors/works carry verification records that may live in
+    // another doctrine's tree (the pool is shared; the records were
+    // filed where the work was first verified). Without them a shared
+    // approved work renders title/date pending in every other doctrine
+    // — the Salvation/Christology parity defect. Pull in only the
+    // records the shared pool references, from sibling doctrine trees.
+    const sharedRecordIds = new Set(
+        [...authors, ...works].flatMap((record) => record.verificationRecordIds ?? []),
+    );
+    const have = new Set(verificationRecords.map((record) => record.id));
+    const missing = [...sharedRecordIds].filter((id) => !have.has(id));
+    if (missing.length > 0 && existsSync(researchDir)) {
+        for (const entry of readdirSync(researchDir, { withFileTypes: true })) {
+            if (!entry.isDirectory() || entry.name === doctrine || entry.name === "shared") continue;
+            const file = path.join(researchDir, entry.name, "verification-records.json");
+            if (!existsSync(file)) continue;
+            for (const record of readJson(file)) {
+                if (missing.includes(record.id) && !have.has(record.id)) {
+                    verificationRecords.push(record);
+                    have.add(record.id);
+                }
+            }
+        }
+    }
     return {
         doctrine,
         passages: read(path.join(doctrine, "passages.json")),
-        authors: read(path.join("shared", "authors.json")),
-        works: read(path.join("shared", "works.json")),
+        authors,
+        works,
         interpretations: read(path.join(doctrine, "interpretations.json")),
         milestones: read(path.join(doctrine, "milestones.json")),
-        verificationRecords: read(path.join(doctrine, "verification-records.json")),
+        verificationRecords,
     };
 }
 

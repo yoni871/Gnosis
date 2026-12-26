@@ -261,7 +261,7 @@
     position: relative;
     display: flex;
     margin: 0;
-    padding: 4px 0 5px;
+    padding: 4px 30px 5px 0;
     list-style: none;
     overflow-x: auto;
     scroll-snap-type: x proximity;
@@ -338,6 +338,7 @@
     line-height: 1.15;
     color: var(--public-ink);
     text-align: center;
+    overflow-wrap: anywhere;
 }
 .doctrine-timeline-node-date { margin-top: 1px; font-size: .68rem; line-height: 1.2; font-style: italic; }
 .doctrine-timeline-node--current .doctrine-timeline-node-dot {
@@ -689,12 +690,14 @@
         grid-template-columns: 45% 55%;
         grid-template-areas:
             "notice notice"
+            "category category"
             "scripture interpretation"
             "timeline-mode timeline-mode"
             "timeline timeline";
-        grid-template-rows: auto minmax(0, 1fr) auto auto;
+        grid-template-rows: auto auto minmax(0, 1fr) auto auto;
     }
     .doctrine-workspace-notice { grid-area: notice; margin: 18px clamp(36px, 4.5vw, 64px) 0; }
+    .doctrine-category-mode { grid-area: category; margin-top: 0; padding: 10px clamp(36px, 4.5vw, 64px) 0; }
     .doctrine-timeline-mode { grid-area: timeline-mode; margin-top: 0; padding: 4px clamp(36px, 4.5vw, 64px) 0; }
     .doctrine-timeline {
         grid-area: timeline;
@@ -834,6 +837,10 @@
     .doctrine-translation-trigger,
     .doctrine-scripture-nav-button { min-height: 44px; }
 }
+@media (max-width: 1023px) {
+    .doctrine-category-mode { justify-content: flex-start; padding: 12px 0 0; }
+    .doctrine-category-mode select { flex: 1 1 auto; max-width: none; }
+}
 @media (max-width: 759px) {
     .doctrine-study-back { padding-inline: 9px; font-size: .72rem; }
 }
@@ -901,3 +908,7 @@
     font-size: .9rem;
     line-height: 1.6;
 }
+.doctrine-key-passage-chip { border: 0; background: transparent; color: inherit; font: inherit; cursor: pointer; padding: 0; }
+.doctrine-key-passage-chip:hover, .doctrine-key-passage-chip:focus-visible { text-decoration: underline; }
+.doctrine-interpretation-summary { font-size: 1rem; line-height: 1.75; }
+.doctrine-interpretation-citation { display: block; margin-top: 10px; color: var(--public-muted); font-size: .86rem; line-height: 1.6; }

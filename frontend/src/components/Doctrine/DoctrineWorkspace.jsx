@@ -115,9 +115,23 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
     // a passage with no entries yields the empty state. A selection
     // from another passage never leaks across: if the stored id is not
     // among this passage's interpretations, the first one wins.
-    const selectedFatherEntry = fathersTimelineEntries.find(
+    const requestedFatherEntry = fathersTimelineEntries.find(
         (entry) => entry.id === selectedInterpretationId,
     ) ?? null;
+    // Parity with Trinity's opening state (a father is always shown):
+    // when the passage has no passage-linked interpretation and the
+    // reader has not picked a timeline entry, fall back to the first
+    // fathers entry linked to the active category, else the first
+    // entry overall — never an empty panel beside a full timeline.
+    const categoryFatherEntry = categoryId === "all"
+        ? null
+        : fathersTimelineEntries.find((entry) => (entry.passageIds ?? []).some(
+            (id) => passages.find((item) => item.id === id)?.categoryId === categoryId,
+        )) ?? null;
+    const selectedFatherEntry = requestedFatherEntry
+        ?? (categories.length > 0 && interpretations.length === 0
+            ? categoryFatherEntry ?? fathersTimelineEntries[0] ?? null
+            : null);
     const selectedInterpretation = selectedFatherEntry?.interpretation
         ?? interpretations.find((entry) => entry.id === selectedInterpretationId)
         ?? interpretations[0]
@@ -128,6 +142,7 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
         ?? (selectedInterpretation ? getWork(selectedInterpretation.workId) : null);
     const timelineEntries = fathersTimelineEntries.length > 0
         ? fathersTimelineEntries.map((entry) => ({
+            dateLabel: entry.dateLabel,
             interpretation: entry.interpretation,
             figure: entry.figure,
             work: entry.work
@@ -149,7 +164,10 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
     // only the milestone set feeding it switches.
     const councilTimelineEntries = councilMilestones.map((milestone) => ({
         interpretation: { id: milestone.id },
-        figure: { name: milestone.title },
+        // Node label only: the full title (with its date parenthetical
+        // and subtitle) renders in the body panels; the strip shows the
+        // short name so the last node is not clipped by the axis arrow.
+        figure: { name: milestone.title.split(/\s+—\s+/)[0].replace(/\s*\([^)]*\)\s*$/, "") },
         work: { date: milestone.date },
     }));
     const isCouncilMode = timelineMode === "councils";
@@ -176,6 +194,11 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
 
     const selectInterpretation = (id) => {
         const fatherEntry = fathersTimelineEntries.find((entry) => entry.id === id);
+        // Keep the category filter and the displayed passage in sync:
+        // a timeline click must never leave the URL naming a passage
+        // the category filter hides (the Augustine mismatch).
+        if (fatherEntry?.passage?.categoryId) setCategoryId(fatherEntry.passage.categoryId);
+        else if (fatherEntry?.passage) setCategoryId("all");
         const next = new URLSearchParams(searchParams);
         next.set("passage", fatherEntry?.passage?.id ?? passage?.id ?? "");
         next.set("interpretation", id);
@@ -200,6 +223,7 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
                         onChange={(event) => {
                             const nextCategory = event.target.value;
                             setCategoryId(nextCategory);
+                            setTimelineMode("fathers");
                             const first = nextCategory === "all"
                                 ? passages[0]
                                 : passages.find((item) => item.categoryId === nextCategory);
@@ -219,13 +243,17 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
             <>
             <div className="doctrine-workspace-interpretation">
                 {isCouncilMode ? (
-                    <DoctrineCouncilExplanationPanel milestone={selectedCouncilMilestone} />
+                    <DoctrineCouncilExplanationPanel milestone={selectedCouncilMilestone} onSelectPassage={(id) => { setTimelineMode("fathers"); selectPassage(id); }} />
                 ) : (
                 <DoctrineInterpretationPanel
+                    key={selectedInterpretation?.id ?? "none"}
                     interpretation={selectedInterpretation}
                     figure={selectedFigure}
                     work={selectedWork}
                     passage={passage}
+                    dateLabel={selectedFatherEntry?.dateLabel ?? null}
+                    keyPassages={(selectedFatherEntry?.keyPassages ?? []).filter((item) => passages.some((passageItem) => passageItem.id === item.id))}
+                    onSelectPassage={selectPassage}
                     dataSource={activeStudy.source}
                     eyebrow={selectedFatherEntry?.entryKind === "later-formulation"
                         ? "Later Formulation"

@@ -999,7 +999,7 @@ export function adaptResearchData(bundle = {}, options = {}) {
                 entryKind: interpretation.timeline.entryKind,
                 passageIds: interpretation.timeline.passageIds,
                 keyPassages: interpretation.timeline.passageIds
-                    .map((passageId) => passagesById.get(passageId))
+                    .map((passageId) => publishedPassageById.get(passageId))
                     .filter(Boolean)
                     .map((item) => ({ id: item.id, label: item.reference ?? buildPassageLabel(item) })),
                 passage,

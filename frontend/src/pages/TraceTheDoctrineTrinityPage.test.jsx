@@ -506,7 +506,7 @@ describe("TraceTheDoctrineTrinityPage", () => {
         expect(css).toContain('"timeline timeline"');
         expect(css).toContain('"scripture interpretation"');
         expect(css.indexOf('"timeline timeline"')).toBeGreaterThan(css.indexOf('"scripture interpretation"'));
-        expect(css).toContain("grid-template-rows: auto minmax(0, 1fr) auto auto");
+        expect(css).toContain("grid-template-rows: auto auto minmax(0, 1fr) auto auto");
         expect(css).toContain('"timeline-mode timeline-mode"');
         expect(css).toContain("overflow-y: auto");
         expect(css).toContain("border-right: 1px solid var(--doctrine-rule)");
