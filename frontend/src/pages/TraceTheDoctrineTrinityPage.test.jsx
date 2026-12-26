@@ -230,7 +230,7 @@ describe("TraceTheDoctrineTrinityPage", () => {
         expect(screen.getByRole("heading", { name: "Justin Martyr" })).toBeInTheDocument();
     }, 20000);
 
-    it("shows an honest empty panel for a passage with no entries, while the fathers strip remains", async () => {
+    it("shows an honest empty panel and timeline for a passage with no commentators", async () => {
         const user = userEvent.setup();
         renderPage();
         await screen.findByText("Genesis 1 verse 26.");
@@ -238,23 +238,22 @@ describe("TraceTheDoctrineTrinityPage", () => {
         await choosePassage(user, "Hebrews 1:8");
         await screen.findByText("Hebrews 1 verse 8.", {}, { timeout: 5000 });
 
-        expect(screen.getByText("No historical interpretations have been added for Hebrews 1:8 yet.")).toBeInTheDocument();
-        // The fathers timeline set is passage-independent: its 13
-        // publishable entries remain, none implying an interpretation
-        // of this passage.
+        expect(screen.getAllByText(/No historical interpretations have been added for Hebrews 1:8 yet/).length).toBeGreaterThanOrEqual(1);
+        // The timeline follows the verse: no commentators, no nodes.
         const timeline = document.querySelector(".doctrine-timeline");
-        expect(within(timeline).queryAllByRole("button")).toHaveLength(13);
+        expect(within(timeline).queryAllByRole("button")).toHaveLength(0);
         expect(screen.queryByRole("heading", { name: "Justin Martyr" })).toBeNull();
     });
 
-    it("selects fathers timeline entries, jumping Scripture to the entry passage", async () => {
+    it("selects fathers timeline entries for the verse without moving Scripture", async () => {
         const user = userEvent.setup();
         renderPage();
         await screen.findByText("Genesis 1 verse 26.");
 
         const timeline = document.querySelector(".doctrine-timeline");
         const buttons = within(timeline).getAllByRole("button");
-        expect(buttons).toHaveLength(13);
+        // Only the six fathers commenting on Genesis 1:26.
+        expect(buttons).toHaveLength(6);
         expect(buttons[0]).toHaveAttribute("aria-current", "true");
         expect(buttons[1]).not.toHaveAttribute("aria-current");
         // Exactly one tab stop (roving tabindex).
@@ -285,7 +284,7 @@ describe("TraceTheDoctrineTrinityPage", () => {
         await user.keyboard("{ArrowLeft}");
         expect(screen.getByRole("heading", { name: "Irenaeus" })).toBeInTheDocument();
         await user.keyboard("{End}");
-        expect(screen.getByRole("heading", { name: "John Calvin" })).toBeInTheDocument();
+        expect(screen.getByRole("heading", { name: "Cyril of Alexandria" })).toBeInTheDocument();
         await user.keyboard("{Home}");
         expect(screen.getByRole("heading", { name: "Justin Martyr" })).toBeInTheDocument();
         expect(screen.queryByText(/Use the Left and Right arrow keys/)).toBeNull();
@@ -385,13 +384,13 @@ describe("TraceTheDoctrineTrinityPage", () => {
         expect(getBibleChapter).toHaveBeenCalledWith("Matthew", 28, "KJV");
         expect(passageTrigger()).toHaveTextContent("Matthew 28:19");
         // Matthew 28:19 interpretations exist — the first is selected,
-        // not an empty state; the fathers strip stays at 13 entries.
+        // not an empty state; the strip lists its eight commentators.
         expect(screen.getByRole("heading", { name: "Justin Martyr" })).toBeInTheDocument();
         expect(
             screen.queryByText("No historical interpretations have been added for Matthew 28:19 yet."),
         ).toBeNull();
         const timeline = document.querySelector(".doctrine-timeline");
-        expect(within(timeline).getAllByRole("button")).toHaveLength(13);
+        expect(within(timeline).getAllByRole("button")).toHaveLength(8);
     });
 
     it("supports keyboard passage selection and closes on outside click", async () => {
