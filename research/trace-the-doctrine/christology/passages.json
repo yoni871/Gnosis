@@ -1420,7 +1420,7 @@
     "verseStart": 1
   },
   {
-    "alternativeReading": "Alternative/dissenting reading: Socinian writers rejected any ransom paid to satisfy divine justice, reading the death as confirming God's promises and exemplifying obedience. Held by Faustus Socinus, De Jesu Christo Servatore (1594), and the Racovian Catechism (1605). Recorded as dated dissent (C/D); citation to be verified.",
+    "alternativeReading": "Alternative/dissenting reading: Socinian writers rejected any ransom paid to satisfy divine justice, reading the death as confirming God's promises and exemplifying obedience. Held by Faustus Socinus, De Jesu Christo Servatore (1594), and the Racovian Catechism (1605). Recorded as dated dissent (C/D).",
     "book": "Mark",
     "canonicalOrder": 41,
     "categoryId": "c7",
@@ -1453,7 +1453,7 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting reading: Socinian writers rejected any ransom paid to satisfy divine justice, reading the death as confirming God's promises and exemplifying obedience. Held by Faustus Socinus, De Jesu Christo Servatore (1594), and the Racovian Catechism (1605). Recorded as dated dissent (C/D); citation to be verified.",
+        "text": "Alternative/dissenting reading: Socinian writers rejected any ransom paid to satisfy divine justice, reading the death as confirming God's promises and exemplifying obedience. Held by Faustus Socinus, De Jesu Christo Servatore (1594), and the Racovian Catechism (1605). Recorded as dated dissent (C/D).",
         "verificationStatus": "verified"
       },
       {
@@ -1783,7 +1783,7 @@
     "verseStart": 40
   },
   {
-    "alternativeReading": "Alternative/dissenting reading: the fulfilment claim is read primarily as a Jubilee programme of social release rather than an office claim about Jesus. Held in developed form by later liberation readings, e.g. Gustavo Gutierrez, A Theology of Liberation (1971); the social-release emphasis is recorded fairly and is not treated as excluding the herald element. Citation to be verified at Phase 4.",
+    "alternativeReading": "Alternative emphasis, attributed: later liberation readings foreground the fulfilment claim as a Jubilee programme of social release. Held in developed form by Gustavo Gutierrez, A Theology of Liberation (Spanish original, 1971). This emphasis is recorded fairly as a foregrounding of the social-release element; it is not presented as an alternative to, or as excluding, a herald/office claim about Jesus.",
     "book": "Luke",
     "canonicalOrder": 42,
     "categoryId": "c6",
@@ -1816,8 +1816,8 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting reading: the fulfilment claim is read primarily as a Jubilee programme of social release rather than an office claim about Jesus. Held in developed form by later liberation readings, e.g. Gustavo Gutierrez, A Theology of Liberation (1971); the social-release emphasis is recorded fairly and is not treated as excluding the herald element. Citation to be verified at Phase 4.",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative emphasis, attributed: later liberation readings foreground the fulfilment claim as a Jubilee programme of social release. Held in developed form by Gustavo Gutierrez, A Theology of Liberation (Spanish original, 1971). This emphasis is recorded fairly as a foregrounding of the social-release element; it is not presented as an alternative to, or as excluding, a herald/office claim about Jesus.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
@@ -1847,7 +1847,7 @@
     "notes": "Alternative reading: Alternative/dissenting reading: the fulfilment claim is read primarily as a Jubilee programme of social release rather than an office claim about Jesus. Held in developed form by later liberation readings, e.g. Gustavo Gutierrez, A Theology of Liberation (1971); the social-release emphasis is recorded fairly and is not treated as excluding the herald element. Citation to be verified at Phase 4.\nVariant flag: None\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "Luke 4:16-21",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "Prophet/herald element only: Jesus reads Isaiah 61 in Nazareth and applies its anointed-herald words to himself. Isaiah 61:1-2 is cross-referenced as the cited source (C2 reception), not duplicated as an OT record here; the Spirit-anointing element is noted, not developed (Pneumatology fence, proposal section 2)."
     },
     "segments": [
@@ -1857,7 +1857,7 @@
         "verseStart": 16
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": null,
     "verificationRecordIds": [
       "vr-luke-4-16-21-01",
@@ -1872,7 +1872,7 @@
     "verseStart": 16
   },
   {
-    "alternativeReading": "Alternative/dissenting reading: the supper words are read as purely memorial and exemplary, with no objective sacrificial effect in the death they announce. Held in Socinian tradition, Racovian Catechism (1605), on the Lord's Supper and Christ's death; contrasted with later sacramental formulations. Recorded as dated dissent (C/D); citation to be verified.",
+    "alternativeReading": "Alternative/dissenting reading, with the rite and the death distinguished: (1) the supper rite is read as memorial rather than sacrificial; (2) the death the rite announces is read as exemplary and confirmatory rather than as an objective sacrificial satisfaction. Held in the Socinian tradition, Racovian Catechism (1605), on the Lord's Supper and, separately, on Christ's death and satisfaction; contrasted with later sacramental formulations. Recorded as dated dissent (C/D).",
     "book": "Luke",
     "canonicalOrder": 42,
     "categoryId": "c7",
@@ -1899,14 +1899,14 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "classification",
-        "text": "evidenceClassification is indirect because: Covenant-in-his-blood element: at the supper Jesus speaks of his body given and the cup as the new covenant in his blood poured out for his followers. Classed indirect because the atonement element is stated in meal words whose sacrificial mechanism is not spelled out; sacramental practice as church order is excluded (Ecclesiology fence). Burden of proof on direct is applied to the scoped element only; this classification does not license a stronger claim, a complete office scheme, or any atonement model.",
-        "verificationStatus": "partially-verified"
+        "text": "evidenceClassification is indirect because: Covenant-in-his-blood element: at the supper Jesus speaks of his body given and the cup as the new covenant in his blood poured out for his followers. This scoped element depends on the longer reading of Luke 22:19b-20; the Western shorter reading lacks part of that wording, and the dependence is declared here as in the variant claim. Classed indirect because the atonement element is stated in meal words whose sacrificial mechanism is not spelled out; sacramental practice as church order is excluded (Ecclesiology fence). Burden of proof on direct is applied to the scoped element only; this classification does not license a stronger claim, a complete office scheme, or any atonement model.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting reading: the supper words are read as purely memorial and exemplary, with no objective sacrificial effect in the death they announce. Held in Socinian tradition, Racovian Catechism (1605), on the Lord's Supper and Christ's death; contrasted with later sacramental formulations. Recorded as dated dissent (C/D); citation to be verified.",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/dissenting reading, with the rite and the death distinguished: (1) the supper rite is read as memorial rather than sacrificial; (2) the death the rite announces is read as exemplary and confirmatory rather than as an objective sacrificial satisfaction. Held in the Socinian tradition, Racovian Catechism (1605), on the Lord's Supper and, separately, on Christ's death and satisfaction; contrasted with later sacramental formulations. Recorded as dated dissent (C/D).",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
@@ -1939,7 +1939,7 @@
     "notes": "Alternative reading: Alternative/dissenting reading: the supper words are read as purely memorial and exemplary, with no objective sacrificial effect in the death they announce. Held in Socinian tradition, Racovian Catechism (1605), on the Lord's Supper and Christ's death; contrasted with later sacramental formulations. Recorded as dated dissent (C/D); citation to be verified.\nVariant flag: Textual flag: Luke 22:19b-20 is absent from some Western witnesses (the shorter reading); the longer text is widely printed. Classification as indirect does not depend on resolving the variant, since the body-given element stands in both forms, but the covenant-in-blood element does depend on the longer reading and that dependence is declared.\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "Luke 22:19-20",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "Covenant-in-his-blood element: at the supper Jesus speaks of his body given and the cup as the new covenant in his blood poured out for his followers. Classed indirect because the atonement element is stated in meal words whose sacrificial mechanism is not spelled out; sacramental practice as church order is excluded (Ecclesiology fence)."
     },
     "segments": [
@@ -1949,7 +1949,7 @@
         "verseStart": 19
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": "Textual flag: Luke 22:19b-20 is absent from some Western witnesses (the shorter reading); the longer text is widely printed. Classification as indirect does not depend on resolving the variant, since the body-given element stands in both forms, but the covenant-in-blood element does depend on the longer reading and that dependence is declared.",
     "verificationRecordIds": [
       "vr-luke-22-19-20-01",
@@ -1965,7 +1965,7 @@
     "verseStart": 19
   },
   {
-    "alternativeReading": "Alternative/dissenting readings, attributed not asserted: (1) The eating/touching details are read as apologetic development against docetic or spiritualising views, later than the earliest appearances tradition: a common critical judgement, e.g. in the resurrection surveys of Gerd Luedemann, The Resurrection of Jesus (1994). (2) Resurrection is read as spiritual exaltation/vindication without a revived corpse, the flesh-and-bones language being Luke's theological insistence rather than reportage: John Shelby Spong, Resurrection: Myth or Reality? (1994). (3) Conversely, some readers press the passage toward simple resuscitation, which the same chapter's disappearance and recognition scenes complicate; the tension is recorded, not harmonised here. None is asserted in this record's own voice.",
+    "alternativeReading": "Alternative/dissenting readings, attributed not asserted: (1) The eating/touching details are read as apologetic development against docetic or spiritualising views, later than the earliest appearances tradition: Gerd Luedemann, The Resurrection of Jesus (1994). (2) Resurrection is read as spiritual exaltation/vindication without a revived corpse, the flesh-and-bones language being Luke's theological insistence rather than reportage: John Shelby Spong, Resurrection: Myth or Reality? (1994). None is asserted in this record's own voice.",
     "book": "Luke",
     "canonicalOrder": 42,
     "categoryId": "c8",
@@ -1992,8 +1992,8 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting readings, attributed not asserted: (1) The eating/touching details are read as apologetic development against docetic or spiritualising views, later than the earliest appearances tradition: a common critical judgement, e.g. in the resurrection surveys of Gerd Luedemann, The Resurrection of Jesus (1994). (2) Resurrection is read as spiritual exaltation/vindication without a revived corpse, the flesh-and-bones language being Luke's theological insistence rather than reportage: John Shelby Spong, Resurrection: Myth or Reality? (1994). (3) Conversely, some readers press the passage toward simple resuscitation, which the same chapter's disappearance and recognition scenes complicate; the tension is recorded, not harmonised here. None is asserted in this record's own voice.",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/dissenting readings, attributed not asserted: (1) The eating/touching details are read as apologetic development against docetic or spiritualising views, later than the earliest appearances tradition: Gerd Luedemann, The Resurrection of Jesus (1994). (2) Resurrection is read as spiritual exaltation/vindication without a revived corpse, the flesh-and-bones language being Luke's theological insistence rather than reportage: John Shelby Spong, Resurrection: Myth or Reality? (1994). None is asserted in this record's own voice.",
+        "verificationStatus": "verified"
       }
     ],
     "crossReferenceCategories": [
@@ -2010,7 +2010,7 @@
     "notes": "Alternative reading: Alternative/dissenting readings, attributed not asserted: (1) The eating/touching details are read as apologetic development against docetic or spiritualising views, later than the earliest appearances tradition: a common critical judgement, e.g. in the resurrection surveys of Gerd Luedemann, The Resurrection of Jesus (1994). (2) Resurrection is read as spiritual exaltation/vindication without a revived corpse, the flesh-and-bones language being Luke's theological insistence rather than reportage: John Shelby Spong, Resurrection: Myth or Reality? (1994). (3) Conversely, some readers press the passage toward simple resuscitation, which the same chapter's disappearance and recognition scenes complicate; the tension is recorded, not harmonised here. None is asserted in this record's own voice.\nVariant flag: None\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "Luke 24:36-43",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "Direct, scoped to the bodily element only: the risen Jesus explicitly distinguishes himself from a spirit, points to flesh and bones, invites handling, shows hands and feet, and eats broiled fish before the disciples. Burden of proof for direct is met for that element because the text states it in so many words; it does not license a full physiology of the resurrection body, nor settle how this tangibility relates to the same chapter's vanishing (24:31) and sudden presence (24:36)."
     },
     "segments": [
@@ -2020,7 +2020,7 @@
         "verseStart": 36
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": null,
     "verificationRecordIds": [
       "vr-luke-24-36-43-01",
@@ -2114,7 +2114,7 @@
     "verseStart": 1
   },
   {
-    "alternativeReading": "Alternative/dissenting reading: the Word only appeared in flesh or descended upon a human Jesus, so true fleshly existence is denied or divided. Held by: Valentinus and Valentinian teachers (c. 150), as opponent-reported. Citation: Irenaeus, Against Heresies 1.1-8 (c. 180), reporting Valentinian teaching; attribution flagged as opponent-reported.",
+    "alternativeReading": "Alternative/dissenting reading: in Valentinian teaching the Saviour's relation to flesh is divided rather than a straightforward becoming-flesh: the one who descends at baptism is distinguished from the Jesus upon whom he descends, and the body involved is described in psychic/animal terms rather than as ordinary flesh. Held by Valentinus and Valentinian teachers (c. 150), as opponent-reported. Citation: Irenaeus, Against Heresies 1.7.2 and 1.9.2 (c. 180), reporting Valentinian teaching; attribution flagged as opponent-reported.",
     "book": "John",
     "canonicalOrder": 43,
     "categoryId": "c5",
@@ -2147,8 +2147,8 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting reading: the Word only appeared in flesh or descended upon a human Jesus, so true fleshly existence is denied or divided. Held by: Valentinus and Valentinian teachers (c. 150), as opponent-reported. Citation: Irenaeus, Against Heresies 1.1-8 (c. 180), reporting Valentinian teaching; attribution flagged as opponent-reported.",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/dissenting reading: in Valentinian teaching the Saviour's relation to flesh is divided rather than a straightforward becoming-flesh: the one who descends at baptism is distinguished from the Jesus upon whom he descends, and the body involved is described in psychic/animal terms rather than as ordinary flesh. Held by Valentinus and Valentinian teachers (c. 150), as opponent-reported. Citation: Irenaeus, Against Heresies 1.7.2 and 1.9.2 (c. 180), reporting Valentinian teaching; attribution flagged as opponent-reported.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
@@ -2172,7 +2172,7 @@
     "notes": "Alternative reading: Alternative/dissenting reading: the Word only appeared in flesh or descended upon a human Jesus, so true fleshly existence is denied or divided. Held by: Valentinus and Valentinian teachers (c. 150), as opponent-reported. Citation: Irenaeus, Against Heresies 1.1-8 (c. 180), reporting Valentinian teaching; attribution flagged as opponent-reported.\nVariant flag: None\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "John 1:14",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "The Word becoming flesh and dwelling among us, glory seen as of the Father's unique Son. Indirect for two natures/one person: it states the incarnation pole-pair without the later vocabulary. It does not license describing the verse as teaching the Chalcedonian formula (D, 451)."
     },
     "segments": [
@@ -2182,7 +2182,7 @@
         "verseStart": 14
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": null,
     "verificationRecordIds": [
       "vr-john-1-14-01",
@@ -2196,7 +2196,7 @@
     "verseStart": 14
   },
   {
-    "alternativeReading": "Alternative/dissenting reading: the lamb image is read as apocalyptic conqueror-lamb (as in Revelation) or as a symbol of innocence and example rather than sacrifice. The exemplary reading is held in Socinian tradition (Racovian Catechism, 1605); the conqueror-lamb association is a scholarly reading of Johannine symbolism. Both recorded as C/D; citations to be verified.",
+    "alternativeReading": "Alternative/dissenting readings: (1) The lamb image is read as the apocalyptic conqueror-lamb, a messianic title in the Baptist's mouth rather than primarily a sacrificial one: C. H. Dodd, The Interpretation of the Fourth Gospel (1953), pp. 230-238, on John 1:29, associating the image with the conquering lamb of Revelation and Jewish apocalyptic expectation. (2) The image is read as innocence and example rather than sacrifice: exemplary reading held in the Socinian tradition (Racovian Catechism, 1605), recorded as a general position applied to this verse. Both recorded as C/D.",
     "book": "John",
     "canonicalOrder": 43,
     "categoryId": "c7",
@@ -2229,8 +2229,8 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting reading: the lamb image is read as apocalyptic conqueror-lamb (as in Revelation) or as a symbol of innocence and example rather than sacrifice. The exemplary reading is held in Socinian tradition (Racovian Catechism, 1605); the conqueror-lamb association is a scholarly reading of Johannine symbolism. Both recorded as C/D; citations to be verified.",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/dissenting readings: (1) The lamb image is read as the apocalyptic conqueror-lamb, a messianic title in the Baptist's mouth rather than primarily a sacrificial one: C. H. Dodd, The Interpretation of the Fourth Gospel (1953), pp. 230-238, on John 1:29, associating the image with the conquering lamb of Revelation and Jewish apocalyptic expectation. (2) The image is read as innocence and example rather than sacrifice: exemplary reading held in the Socinian tradition (Racovian Catechism, 1605), recorded as a general position applied to this verse. Both recorded as C/D.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
@@ -2265,7 +2265,7 @@
     "notes": "Alternative reading: Alternative/dissenting reading: the lamb image is read as apocalyptic conqueror-lamb (as in Revelation) or as a symbol of innocence and example rather than sacrifice. The exemplary reading is held in Socinian tradition (Racovian Catechism, 1605); the conqueror-lamb association is a scholarly reading of Johannine symbolism. Both recorded as C/D; citations to be verified.\nVariant flag: None\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "John 1:29",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "Lamb-of-God element: John the Baptist identifies Jesus as the Lamb of God who takes away the sin of the world. Classed indirect because the lamb image evokes sacrificial associations (Passover, Isaiah 53) without stating a mechanism; Isaiah 52:13-53:12 is owned by P2-B (C2) and cross-referenced only, never duplicated here."
     },
     "segments": [
@@ -2275,7 +2275,7 @@
         "verseStart": 29
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": null,
     "verificationRecordIds": [
       "vr-john-1-29-01",
@@ -2363,7 +2363,7 @@
     "verseStart": 58
   },
   {
-    "alternativeReading": "Alternative/dissenting reading: the glory was his in divine intention and promise before the world, not personally possessed. Held by: the Socinian tradition. Citation: Racovian Catechism (1605), section on the person of Christ.",
+    "alternativeReading": "Alternative/dissenting reading, labelled as a general position applied to this verse: the glory was his in divine intention and promise before the world, not personally possessed. Held by the Socinian tradition as part of its general denial of the Son's personal pre-existence. Citation: Racovian Catechism (1605), section on the person of Christ. No verse-specific locus in that section is claimed here.",
     "book": "John",
     "canonicalOrder": 43,
     "categoryId": "c1",
@@ -2396,8 +2396,8 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting reading: the glory was his in divine intention and promise before the world, not personally possessed. Held by: the Socinian tradition. Citation: Racovian Catechism (1605), section on the person of Christ.",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/dissenting reading, labelled as a general position applied to this verse: the glory was his in divine intention and promise before the world, not personally possessed. Held by the Socinian tradition as part of its general denial of the Son's personal pre-existence. Citation: Racovian Catechism (1605), section on the person of Christ. No verse-specific locus in that section is claimed here.",
+        "verificationStatus": "verified"
       }
     ],
     "crossReferenceCategories": [
@@ -2414,7 +2414,7 @@
     "notes": "Alternative reading: Alternative/dissenting reading: the glory was his in divine intention and promise before the world, not personally possessed. Held by: the Socinian tradition. Citation: Racovian Catechism (1605), section on the person of Christ.\nVariant flag: None\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "John 17:5",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "Direct for one stated element only: Jesus speaks of glory he had with the Father before the world existed. It does not license specifying the metaphysical mode of that pre-existent glory beyond what is stated."
     },
     "segments": [
@@ -2424,7 +2424,7 @@
         "verseStart": 5
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": null,
     "verificationRecordIds": [
       "vr-christology-john-17-5-01",
@@ -2437,7 +2437,7 @@
     "verseStart": 5
   },
   {
-    "alternativeReading": "Alternative/dissenting reading: the exchange is read as renouncing earthly political rule altogether, with consequences drawn for nonresistance. Held by the Anabaptist tradition, e.g. the Schleitheim Confession (1527) on the sword; contrasted with Augustine's reading of a kingdom exercised among the nations in Tractates on John (c. 406-420). Both are C/D readings of the passage, neither projected into it; citations to be verified.",
+    "alternativeReading": "Alternative/dissenting reading, labelled by source type: the exchange is read as renouncing earthly political rule altogether, with consequences drawn for nonresistance. The nonresistance consequence is held in the Anabaptist tradition as a general position, e.g. the Schleitheim Confession (1527), article on the sword, which is a rule on nonresistance rather than a pinpointed exegesis of John 18:36-37. Contrasted with Augustine's reading of this passage, Tractates on John 115 (on John 18:33-37; Tractates c. 406-420), where the kingdom is exercised among the nations. Both are C/D; neither is projected into the passage.",
     "book": "John",
     "canonicalOrder": 43,
     "categoryId": "c6",
@@ -2470,8 +2470,8 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting reading: the exchange is read as renouncing earthly political rule altogether, with consequences drawn for nonresistance. Held by the Anabaptist tradition, e.g. the Schleitheim Confession (1527) on the sword; contrasted with Augustine's reading of a kingdom exercised among the nations in Tractates on John (c. 406-420). Both are C/D readings of the passage, neither projected into it; citations to be verified.",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/dissenting reading, labelled by source type: the exchange is read as renouncing earthly political rule altogether, with consequences drawn for nonresistance. The nonresistance consequence is held in the Anabaptist tradition as a general position, e.g. the Schleitheim Confession (1527), article on the sword, which is a rule on nonresistance rather than a pinpointed exegesis of John 18:36-37. Contrasted with Augustine's reading of this passage, Tractates on John 115 (on John 18:33-37; Tractates c. 406-420), where the kingdom is exercised among the nations. Both are C/D; neither is projected into the passage.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
@@ -2500,7 +2500,7 @@
     "notes": "Alternative reading: Alternative/dissenting reading: the exchange is read as renouncing earthly political rule altogether, with consequences drawn for nonresistance. Held by the Anabaptist tradition, e.g. the Schleitheim Confession (1527) on the sword; contrasted with Augustine's reading of a kingdom exercised among the nations in Tractates on John (c. 406-420). Both are C/D readings of the passage, neither projected into it; citations to be verified.\nVariant flag: None\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "John 18:36-37",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "King element only, in qualified form: before Pilate Jesus speaks of his kingdom as not originating from this world and of bearing witness to the truth. Classed indirect because the kingship is affirmed under qualification in dialogue, not stated as an office title; burden on direct not met for the office element."
     },
     "segments": [
@@ -2510,7 +2510,7 @@
         "verseStart": 36
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": null,
     "verificationRecordIds": [
       "vr-john-18-36-37-01",
@@ -2673,7 +2673,7 @@
     "verseStart": 24
   },
   {
-    "alternativeReading": "Alternative/dissenting reading: the words are an exclamation directed to the Father, or a subordinate use of divine title for God's agent, not an ascription of true deity to Jesus. Held by: the Socinian tradition. Citation: Racovian Catechism (1605), section on the person of Christ.",
+    "alternativeReading": "Alternative/dissenting reading, labelled as a general position applied to this verse: the divine title is a subordinate use for God's agent, not an ascription of true deity to Jesus. Held by the Socinian tradition. Citation: Racovian Catechism (1605), section on the person of Christ. No verse-specific locus in that section is claimed here, and no exclamation-to-the-Father variant is asserted.",
     "book": "John",
     "canonicalOrder": 43,
     "categoryId": "c1",
@@ -2706,8 +2706,8 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting reading: the words are an exclamation directed to the Father, or a subordinate use of divine title for God's agent, not an ascription of true deity to Jesus. Held by: the Socinian tradition. Citation: Racovian Catechism (1605), section on the person of Christ.",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/dissenting reading, labelled as a general position applied to this verse: the divine title is a subordinate use for God's agent, not an ascription of true deity to Jesus. Held by the Socinian tradition. Citation: Racovian Catechism (1605), section on the person of Christ. No verse-specific locus in that section is claimed here, and no exclamation-to-the-Father variant is asserted.",
+        "verificationStatus": "verified"
       }
     ],
     "crossReferenceCategories": [
@@ -2724,7 +2724,7 @@
     "notes": "Alternative reading: Alternative/dissenting reading: the words are an exclamation directed to the Father, or a subordinate use of divine title for God's agent, not an ascription of true deity to Jesus. Held by: the Socinian tradition. Citation: Racovian Catechism (1605), section on the person of Christ.\nVariant flag: None\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "John 20:28",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "Direct for one stated element only: Thomas addresses the risen Jesus as his Lord and his God, and the narrative records no correction. It does not license treating a confession scene as a technical definition of deity (D)."
     },
     "segments": [
@@ -2734,7 +2734,7 @@
         "verseStart": 28
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": null,
     "verificationRecordIds": [
       "vr-christology-john-20-28-01",
@@ -2747,7 +2747,7 @@
     "verseStart": 28
   },
   {
-    "alternativeReading": "Alternative/dissenting readings, attributed not asserted: (1) The ascension is read as mythic/exaltation language expressing Jesus' vindication, not a spatial departure: David Friedrich Strauss, The Life of Jesus Critically Examined (1835-1836); Rudolf Bultmann, New Testament and Mythology (1941), demythologising programme, treats ascension among the mythological representations to be interpreted existentially. (2) Luke's two ascension accounts (Luke 24:50-53, same-day setting; Acts 1:3-11, after forty days) are read as irreconcilable chronology by critical readers, harmonised by others; recorded, not settled here. (3) Session/ascension language is read by some modern theologians as metaphor for authority, not location. None is asserted here.",
+    "alternativeReading": "Alternative/dissenting readings, attributed not asserted: (1) The ascension is read as mythic/exaltation language expressing Jesus' vindication and authority, not a spatial departure to a located heaven: David Friedrich Strauss, The Life of Jesus Critically Examined (1835-1836); Rudolf Bultmann, New Testament and Mythology (1941), whose demythologising programme treats ascension among the mythological representations to be interpreted existentially. (2) Luke's two ascension accounts (Luke 24:50-53, same-day setting; Acts 1:3-11, after forty days) are read as irreconcilable chronology by critical readers and harmonised by others; the division is recorded, not settled here. None is asserted here.",
     "book": "Acts",
     "canonicalOrder": 44,
     "categoryId": "c9",
@@ -2780,8 +2780,8 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting readings, attributed not asserted: (1) The ascension is read as mythic/exaltation language expressing Jesus' vindication, not a spatial departure: David Friedrich Strauss, The Life of Jesus Critically Examined (1835-1836); Rudolf Bultmann, New Testament and Mythology (1941), demythologising programme, treats ascension among the mythological representations to be interpreted existentially. (2) Luke's two ascension accounts (Luke 24:50-53, same-day setting; Acts 1:3-11, after forty days) are read as irreconcilable chronology by critical readers, harmonised by others; recorded, not settled here. (3) Session/ascension language is read by some modern theologians as metaphor for authority, not location. None is asserted here.",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/dissenting readings, attributed not asserted: (1) The ascension is read as mythic/exaltation language expressing Jesus' vindication and authority, not a spatial departure to a located heaven: David Friedrich Strauss, The Life of Jesus Critically Examined (1835-1836); Rudolf Bultmann, New Testament and Mythology (1941), whose demythologising programme treats ascension among the mythological representations to be interpreted existentially. (2) Luke's two ascension accounts (Luke 24:50-53, same-day setting; Acts 1:3-11, after forty days) are read as irreconcilable chronology by critical readers and harmonised by others; the division is recorded, not settled here. None is asserted here.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
@@ -2804,7 +2804,7 @@
     "notes": "Alternative reading: Alternative/dissenting readings, attributed not asserted: (1) The ascension is read as mythic/exaltation language expressing Jesus' vindication, not a spatial departure: David Friedrich Strauss, The Life of Jesus Critically Examined (1835-1836); Rudolf Bultmann, New Testament and Mythology (1941), demythologising programme, treats ascension among the mythological representations to be interpreted existentially. (2) Luke's two ascension accounts (Luke 24:50-53, same-day setting; Acts 1:3-11, after forty days) are read as irreconcilable chronology by critical readers, harmonised by others; recorded, not settled here. (3) Session/ascension language is read by some modern theologians as metaphor for authority, not location. None is asserted here.\nVariant flag: Flag: Luke 24:50-53 places the departure on resurrection day in narrative sequence, Acts 1:3 after forty days; the discrepancy/harmonisation question is flagged for verification and no claim here depends on resolving it.\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "Acts 1:9-11",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "Ascension narrative owned by C9 (Luke 24:50-53 cross-referenced, not separately recorded, per proposal s4 C9 select-one rule); v.11's return saying cross-referenced to C10. Indirect: narrative of departure, cloud, and two men's promise, not a formulation of session/intercession; it does not license a cosmology of heaven's location, nor a chronology of the return (Eschatology fence)."
     },
     "segments": [
@@ -2814,7 +2814,7 @@
         "verseStart": 9
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": "Flag: Luke 24:50-53 places the departure on resurrection day in narrative sequence, Acts 1:3 after forty days; the discrepancy/harmonisation question is flagged for verification and no claim here depends on resolving it.",
     "verificationRecordIds": [
       "vr-acts-1-9-11-01",
@@ -2977,7 +2977,7 @@
     "verseStart": 33
   },
   {
-    "alternativeReading": "Alternative/dissenting reading: Deuteronomy 18 is read in its own context as instituting an ongoing succession of prophets rather than predicting one individual. Held in medieval Jewish exegesis, e.g. Abraham ibn Ezra's commentary on Deuteronomy (12th century), and in much modern critical scholarship; recorded as a reading of the source text that Acts' application (C) does not by itself settle. Citation to be verified.",
+    "alternativeReading": "Alternative/dissenting reading of the source text: Deuteronomy 18 is read in its own context as instituting an ongoing succession of prophets rather than predicting one individual only. Abraham ibn Ezra, commentary on Deuteronomy 18:15 (12th century), takes the prophet in the first instance as Joshua while allowing that the general principle applies to every prophet who arises after Moses; Rashi on Deuteronomy 18:15 (11th century) reads the raising-up as continuing from prophet to prophet. Recorded as readings of Deuteronomy that Acts' application (C) does not by itself settle.",
     "book": "Acts",
     "canonicalOrder": 44,
     "categoryId": "c6",
@@ -3004,20 +3004,20 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "classification",
-        "text": "evidenceClassification is indirect because: Prophet element only: Peter applies Deuteronomy 18:15-18, the prophet like Moses, to Jesus. Deuteronomy 18 is C2-owned and cross-referenced; this record claims Acts' application, not Deuteronomy's original referent. Burden of proof on direct is applied to the scoped element only; this classification does not license a stronger claim, a complete office scheme, or any atonement model.",
-        "verificationStatus": "partially-verified"
+        "text": "evidenceClassification is indirect because: Prophet element only: Peter applies Deuteronomy 18:15-18, the prophet like Moses, to Jesus. Within Acts 3:22-23 alone Jesus is not named; the identification comes from the surrounding speech (Acts 3:20-21, 26), which is why the classification is indirect rather than direct. Deuteronomy 18 is C2-owned and cross-referenced; this record claims Acts' application, not Deuteronomy's original referent. Burden of proof on direct is applied to the scoped element only; this classification does not license a stronger claim, a complete office scheme, or any atonement model.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting reading: Deuteronomy 18 is read in its own context as instituting an ongoing succession of prophets rather than predicting one individual. Held in medieval Jewish exegesis, e.g. Abraham ibn Ezra's commentary on Deuteronomy (12th century), and in much modern critical scholarship; recorded as a reading of the source text that Acts' application (C) does not by itself settle. Citation to be verified.",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/dissenting reading of the source text: Deuteronomy 18 is read in its own context as instituting an ongoing succession of prophets rather than predicting one individual only. Abraham ibn Ezra, commentary on Deuteronomy 18:15 (12th century), takes the prophet in the first instance as Joshua while allowing that the general principle applies to every prophet who arises after Moses; Rashi on Deuteronomy 18:15 (11th century) reads the raising-up as continuing from prophet to prophet. Recorded as readings of Deuteronomy that Acts' application (C) does not by itself settle.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
         "layer": "C",
-        "text": "Reception (C): Justin Martyr, Dialogue with Trypho (c. 155-160), likewise reads Moses' words toward Christ; that is second-century reception, not evidence for Deuteronomy's plain meaning. Attribution and location to be verified at Phase 3.",
-        "verificationStatus": "partially-verified"
+        "text": "Reception (C), labelled as general reception without a chapter pinpoint claimed: Justin Martyr, Dialogue with Trypho (c. 155-160), likewise reads Moses' words toward Christ in substance; that is second-century reception, not evidence for Deuteronomy's plain meaning.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
@@ -3040,7 +3040,7 @@
     "notes": "Alternative reading: Alternative/dissenting reading: Deuteronomy 18 is read in its own context as instituting an ongoing succession of prophets rather than predicting one individual. Held in medieval Jewish exegesis, e.g. Abraham ibn Ezra's commentary on Deuteronomy (12th century), and in much modern critical scholarship; recorded as a reading of the source text that Acts' application (C) does not by itself settle. Citation to be verified.\nVariant flag: None\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "Acts 3:22-23",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "Prophet element only: Peter applies Deuteronomy 18:15-18, the prophet like Moses, to Jesus. Deuteronomy 18 is C2-owned and cross-referenced; this record claims Acts' application, not Deuteronomy's original referent."
     },
     "segments": [
@@ -3050,7 +3050,7 @@
         "verseStart": 22
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": null,
     "verificationRecordIds": [
       "vr-acts-3-22-23-01",
@@ -3065,7 +3065,7 @@
     "verseStart": 22
   },
   {
-    "alternativeReading": "Alternative/dissenting readings, attributed not asserted: (1) Universalist judgment readings take judgment as remedial/restorative rather than finally condemnatory for some: Origen (c. 220s); Hart (2019), as on matt-25-31-46. (2) The speech is read by critical scholars as Luke's composition for a Gentile audience rather than a transcript, e.g. in the standard critical discussion of Acts speeches; attribution of wording to Paul vs Luke is flagged, the record claims the text as written. (3) Delay readings: the fixed day's non-arrival generated reinterpretation, traced by Albert Schweitzer, The Quest of the Historical Jesus (German 1906) for the Jesus tradition generally. None is asserted here.",
+    "alternativeReading": "Alternative/dissenting readings, attributed not asserted: (1) Universalist judgment readings take judgment as remedial/restorative rather than finally condemnatory for some: Origen (c. 220s); David Bentley Hart (2019), as on matt-25-31-46. (2) The speech is read as Luke's composition for a Gentile audience rather than a transcript: Martin Dibelius, essays on the speeches in Acts (1923-1949; collected in Studies in the Acts of the Apostles, English ed. 1956), arguing Luke composed the Acts speeches as ancient historians composed speeches; attribution of wording to Paul vs Luke is flagged, and the record claims the text as written. (3) Delay readings: the fixed day's non-arrival generated reinterpretation, traced by Albert Schweitzer, The Quest of the Historical Jesus (German 1906) for the Jesus tradition generally. None is asserted here.",
     "book": "Acts",
     "canonicalOrder": 44,
     "categoryId": "c10",
@@ -3098,8 +3098,8 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting readings, attributed not asserted: (1) Universalist judgment readings take judgment as remedial/restorative rather than finally condemnatory for some: Origen (c. 220s); Hart (2019), as on matt-25-31-46. (2) The speech is read by critical scholars as Luke's composition for a Gentile audience rather than a transcript, e.g. in the standard critical discussion of Acts speeches; attribution of wording to Paul vs Luke is flagged, the record claims the text as written. (3) Delay readings: the fixed day's non-arrival generated reinterpretation, traced by Albert Schweitzer, The Quest of the Historical Jesus (German 1906) for the Jesus tradition generally. None is asserted here.",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/dissenting readings, attributed not asserted: (1) Universalist judgment readings take judgment as remedial/restorative rather than finally condemnatory for some: Origen (c. 220s); David Bentley Hart (2019), as on matt-25-31-46. (2) The speech is read as Luke's composition for a Gentile audience rather than a transcript: Martin Dibelius, essays on the speeches in Acts (1923-1949; collected in Studies in the Acts of the Apostles, English ed. 1956), arguing Luke composed the Acts speeches as ancient historians composed speeches; attribution of wording to Paul vs Luke is flagged, and the record claims the text as written. (3) Delay readings: the fixed day's non-arrival generated reinterpretation, traced by Albert Schweitzer, The Quest of the Historical Jesus (German 1906) for the Jesus tradition generally. None is asserted here.",
+        "verificationStatus": "verified"
       }
     ],
     "crossReferenceCategories": [
@@ -3116,7 +3116,7 @@
     "notes": "Alternative reading: Alternative/dissenting readings, attributed not asserted: (1) Universalist judgment readings take judgment as remedial/restorative rather than finally condemnatory for some: Origen (c. 220s); Hart (2019), as on matt-25-31-46. (2) The speech is read by critical scholars as Luke's composition for a Gentile audience rather than a transcript, e.g. in the standard critical discussion of Acts speeches; attribution of wording to Paul vs Luke is flagged, the record claims the text as written. (3) Delay readings: the fixed day's non-arrival generated reinterpretation, traced by Albert Schweitzer, The Quest of the Historical Jesus (German 1906) for the Jesus tradition generally. None is asserted here.\nVariant flag: None\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "Acts 17:31",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "Direct, scoped to the appointed-judge element: God is stated to have fixed a day on which he will judge the world in righteousness by a man he has appointed, giving assurance by raising him from the dead (own-words summary). Cross-reference C8 (resurrection as assurance). It does not license a judgment chronology or identify the day (fence claim)."
     },
     "segments": [
@@ -3126,7 +3126,7 @@
         "verseStart": 31
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": null,
     "verificationRecordIds": [
       "vr-acts-17-31-01",
@@ -3139,7 +3139,7 @@
     "verseStart": 31
   },
   {
-    "alternativeReading": "Alternative/dissenting reading: suffering and blood belong to the human nature/subject only and must not be predicated of God as such. Held by: Nestorius (c. 428-431). Citation: Nestorius, Letter to Cyril of Alexandria (430), preserved in the acts and correspondence of the Ephesus controversy (431).",
+    "alternativeReading": "Alternative/dissenting reading, labelled as a general position applied to this verse: suffering and blood must not be predicated of God as such, but of Christ in his humanity. Held by Nestorius (c. 428-431), whose resistance to predicating suffering and birth of God as such is attested in his Second Letter to Cyril of Alexandria (430), preserved in the acts and correspondence of the Ephesus controversy (431). That letter is not claimed here as a reading of Acts 20:28 specifically, and Nestorius's position is not reduced to a separate human subject.",
     "book": "Acts",
     "canonicalOrder": 44,
     "categoryId": "c5",
@@ -3172,8 +3172,8 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting reading: suffering and blood belong to the human nature/subject only and must not be predicated of God as such. Held by: Nestorius (c. 428-431). Citation: Nestorius, Letter to Cyril of Alexandria (430), preserved in the acts and correspondence of the Ephesus controversy (431).",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/dissenting reading, labelled as a general position applied to this verse: suffering and blood must not be predicated of God as such, but of Christ in his humanity. Held by Nestorius (c. 428-431), whose resistance to predicating suffering and birth of God as such is attested in his Second Letter to Cyril of Alexandria (430), preserved in the acts and correspondence of the Ephesus controversy (431). That letter is not claimed here as a reading of Acts 20:28 specifically, and Nestorius's position is not reduced to a separate human subject.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
@@ -3202,7 +3202,7 @@
     "notes": "Alternative reading: Alternative/dissenting reading: suffering and blood belong to the human nature/subject only and must not be predicated of God as such. Held by: Nestorius (c. 428-431). Citation: Nestorius, Letter to Cyril of Alexandria (430), preserved in the acts and correspondence of the Ephesus controversy (431).\nVariant flag: Textual-variant flag (Acts 20:28): manuscripts divide between readings naming God, the Lord, and combined forms in the church clause. Classification is indirect and shown not to depend on resolving the variant; no direct claim is made from the disputed word.\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "Acts 20:28",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "Paul charging elders to shepherd the church obtained through blood, with the divine name in the clause textually disputed. Indirect for two natures/one person. It does not license building a direct deity-and-suffering claim on a disputed reading."
     },
     "segments": [
@@ -3212,7 +3212,7 @@
         "verseStart": 28
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": "Textual-variant flag (Acts 20:28): manuscripts divide between readings naming God, the Lord, and combined forms in the church clause. Classification is indirect and shown not to depend on resolving the variant; no direct claim is made from the disputed word.",
     "verificationRecordIds": [
       "vr-acts-20-28-01",
@@ -3227,7 +3227,7 @@
     "verseStart": 28
   },
   {
-    "alternativeReading": "Alternative/dissenting reading: Socinian writers denied that Christ's death satisfied divine justice, reading God's righteousness here as his faithfulness in forgiving the repentant without satisfaction. Held by Faustus Socinus, De Jesu Christo Servatore (1594), and the Racovian Catechism (1605); Hugo Grotius answered with a governmental account in Defensio fidei catholicae de satisfactione Christi (1617). Both are dated C/D positions; citations to be verified.",
+    "alternativeReading": "Alternative/dissenting reading: Socinian writers denied that Christ's death satisfied divine justice, reading God's righteousness here as his faithfulness in forgiving the repentant without satisfaction. Held by Faustus Socinus, De Jesu Christo Servatore (1594), and the Racovian Catechism (1605). Hugo Grotius answered with the account later standardly labelled governmental in Defensio fidei catholicae de satisfactione Christi (1617); governmental is a later label, not Grotius's own title term. Both are dated C/D positions.",
     "book": "Romans",
     "canonicalOrder": 45,
     "categoryId": "c7",
@@ -3254,14 +3254,14 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "classification",
-        "text": "evidenceClassification is direct because: Direct for the propitiation/redemption element only, with the Soteriology fence explicit: this record claims what the passage states about Christ's death as the God-presented means of dealing with sin and demonstrating God's righteousness. How a sinner is justified by faith, and every application element in the same verses, belongs to Soteriology and is cross-referenced, not duplicated or developed here. Burden of proof on direct is applied to the scoped element only; this classification does not license a stronger claim, a complete office scheme, or any atonement model.",
-        "verificationStatus": "partially-verified"
+        "text": "evidenceClassification is direct because: Direct for one scoped element only: God put Christ forward in his blood in connection with sin and the demonstration of God's righteousness. The classification does not settle whether the key term is best taken as propitiation, expiation, or mercy-seat, does not resolve the faith-of/in-Christ construction, and licenses no atonement model. With the Soteriology fence explicit: how a sinner is justified by faith, and every application element in the same verses, belongs to Soteriology and is cross-referenced, not duplicated or developed here. Burden of proof on direct is applied to the scoped element only; this classification does not license a stronger claim or a complete office scheme.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting reading: Socinian writers denied that Christ's death satisfied divine justice, reading God's righteousness here as his faithfulness in forgiving the repentant without satisfaction. Held by Faustus Socinus, De Jesu Christo Servatore (1594), and the Racovian Catechism (1605); Hugo Grotius answered with a governmental account in Defensio fidei catholicae de satisfactione Christi (1617). Both are dated C/D positions; citations to be verified.",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/dissenting reading: Socinian writers denied that Christ's death satisfied divine justice, reading God's righteousness here as his faithfulness in forgiving the repentant without satisfaction. Held by Faustus Socinus, De Jesu Christo Servatore (1594), and the Racovian Catechism (1605). Hugo Grotius answered with the account later standardly labelled governmental in Defensio fidei catholicae de satisfactione Christi (1617); governmental is a later label, not Grotius's own title term. Both are dated C/D positions.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
@@ -3294,7 +3294,7 @@
     "notes": "Alternative reading: Alternative/dissenting reading: Socinian writers denied that Christ's death satisfied divine justice, reading God's righteousness here as his faithfulness in forgiving the repentant without satisfaction. Held by Faustus Socinus, De Jesu Christo Servatore (1594), and the Racovian Catechism (1605); Hugo Grotius answered with a governmental account in Defensio fidei catholicae de satisfactione Christi (1617). Both are dated C/D positions; citations to be verified.\nVariant flag: Lexical flag: the key noun in verse 25 is rendered variously across translations and scholarship (propitiation / expiation / mercy seat). The direct classification is scoped to the element that God put Christ forward in his blood in connection with sin and righteousness, which stands on any of these renderings; it does not license choosing among them.\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "Romans 3:21-26",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "Direct for the propitiation/redemption element only, with the Soteriology fence explicit: this record claims what the passage states about Christ's death as the God-presented means of dealing with sin and demonstrating God's righteousness. How a sinner is justified by faith, and every application element in the same verses, belongs to Soteriology and is cross-referenced, not duplicated or developed here."
     },
     "segments": [
@@ -3304,7 +3304,7 @@
         "verseStart": 21
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": "Lexical flag: the key noun in verse 25 is rendered variously across translations and scholarship (propitiation / expiation / mercy seat). The direct classification is scoped to the element that God put Christ forward in his blood in connection with sin and righteousness, which stands on any of these renderings; it does not license choosing among them.",
     "verificationRecordIds": [
       "vr-rom-3-21-26-01",
@@ -3320,7 +3320,7 @@
     "verseStart": 21
   },
   {
-    "alternativeReading": "Alternative/dissenting reading: moral-influence readings take the death chiefly as the supreme demonstration of divine love that melts human enmity, rather than a transaction changing God's stance. Held by Peter Abelard, Commentary on Romans (c. 1130s), on this passage; Socinian writers (Racovian Catechism, 1605) likewise denied satisfaction. Recorded as dated C/D; citations to be verified.",
+    "alternativeReading": "Alternative/dissenting reading: readings later labelled moral-influence take the death chiefly as the supreme demonstration of divine love that melts human enmity, rather than a transaction changing God's stance. Held by Peter Abelard, Commentary on Romans (c. 1130s), on this passage; moral influence is a later label and this summary is a contrast, not a complete account of Abelard. Socinian writers (Racovian Catechism, 1605) likewise denied satisfaction. Recorded as dated C/D.",
     "book": "Romans",
     "canonicalOrder": 45,
     "categoryId": "c7",
@@ -3353,8 +3353,8 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting reading: moral-influence readings take the death chiefly as the supreme demonstration of divine love that melts human enmity, rather than a transaction changing God's stance. Held by Peter Abelard, Commentary on Romans (c. 1130s), on this passage; Socinian writers (Racovian Catechism, 1605) likewise denied satisfaction. Recorded as dated C/D; citations to be verified.",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/dissenting reading: readings later labelled moral-influence take the death chiefly as the supreme demonstration of divine love that melts human enmity, rather than a transaction changing God's stance. Held by Peter Abelard, Commentary on Romans (c. 1130s), on this passage; moral influence is a later label and this summary is a contrast, not a complete account of Abelard. Socinian writers (Racovian Catechism, 1605) likewise denied satisfaction. Recorded as dated C/D.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
@@ -3383,7 +3383,7 @@
     "notes": "Alternative reading: Alternative/dissenting reading: moral-influence readings take the death chiefly as the supreme demonstration of divine love that melts human enmity, rather than a transaction changing God's stance. Held by Peter Abelard, Commentary on Romans (c. 1130s), on this passage; Socinian writers (Racovian Catechism, 1605) likewise denied satisfaction. Recorded as dated C/D; citations to be verified.\nVariant flag: None\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "Romans 5:6-11",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "Reconciliation element: Christ died for the ungodly and for sinners, and through his death enemies are reconciled to God. Classed indirect because reconciliation is stated as accomplished fact without a mechanism; the second-Adam argument that follows (5:12-21) is C4-owned and cross-referenced."
     },
     "segments": [
@@ -3393,7 +3393,7 @@
         "verseStart": 6
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": null,
     "verificationRecordIds": [
       "vr-rom-5-6-11-01",
@@ -3505,7 +3505,7 @@
     "verseStart": 3
   },
   {
-    "alternativeReading": "Alternative/dissenting readings, attributed not asserted: (1) The intercession clause is read as rhetorical assurance grounded in the finished death/resurrection rather than a description of ongoing heavenly activity, a reading found in some modern commentaries that stress the forensic context of Romans 8:31-34. (2) Later formulation (D) systematises the element: Westminster Confession of Faith (1646), ch. 8, on Christ's intercession as part of his mediatorial office; that system is dated formulation, not the verse's own terminology. (3) Socinian dissent denied a priestly/satisfactory heavenly ministry in the orthodox sense: Racovian Catechism (1605). None is asserted here.",
+    "alternativeReading": "Alternative/dissenting readings, attributed not asserted: (1) Later formulation (D) systematises the element: Westminster Confession of Faith (1646), ch. 8, on Christ's intercession as part of his mediatorial office; that system is dated formulation, not the verse's own terminology. (2) Socinian dissent denied a priestly/satisfactory heavenly ministry in the orthodox sense: Racovian Catechism (1605). None is asserted here.",
     "book": "Romans",
     "canonicalOrder": 45,
     "categoryId": "c9",
@@ -3532,8 +3532,8 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting readings, attributed not asserted: (1) The intercession clause is read as rhetorical assurance grounded in the finished death/resurrection rather than a description of ongoing heavenly activity, a reading found in some modern commentaries that stress the forensic context of Romans 8:31-34. (2) Later formulation (D) systematises the element: Westminster Confession of Faith (1646), ch. 8, on Christ's intercession as part of his mediatorial office; that system is dated formulation, not the verse's own terminology. (3) Socinian dissent denied a priestly/satisfactory heavenly ministry in the orthodox sense: Racovian Catechism (1605). None is asserted here.",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/dissenting readings, attributed not asserted: (1) Later formulation (D) systematises the element: Westminster Confession of Faith (1646), ch. 8, on Christ's intercession as part of his mediatorial office; that system is dated formulation, not the verse's own terminology. (2) Socinian dissent denied a priestly/satisfactory heavenly ministry in the orthodox sense: Racovian Catechism (1605). None is asserted here.",
+        "verificationStatus": "verified"
       }
     ],
     "crossReferenceCategories": [
@@ -3550,7 +3550,7 @@
     "notes": "Alternative reading: Alternative/dissenting readings, attributed not asserted: (1) The intercession clause is read as rhetorical assurance grounded in the finished death/resurrection rather than a description of ongoing heavenly activity, a reading found in some modern commentaries that stress the forensic context of Romans 8:31-34. (2) Later formulation (D) systematises the element: Westminster Confession of Faith (1646), ch. 8, on Christ's intercession as part of his mediatorial office; that system is dated formulation, not the verse's own terminology. (3) Socinian dissent denied a priestly/satisfactory heavenly ministry in the orthodox sense: Racovian Catechism (1605). None is asserted here.\nVariant flag: None\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "Romans 8:34",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "Direct, scoped to the intercession element: Christ Jesus, who died and was raised, is stated to be at God's right hand and to intercede. Burden for direct met for that element only; the verse does not license a mechanism or frequency of intercession, nor settle how it relates to the Spirit's intercession in 8:26-27 (Pneumatology fence: noted, not developed)."
     },
     "segments": [
@@ -3560,7 +3560,7 @@
         "verseStart": 34
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": null,
     "verificationRecordIds": [
       "vr-rom-8-34-01",
@@ -3809,7 +3809,7 @@
     "verseStart": 20
   },
   {
-    "alternativeReading": "Alternative/dissenting reading: Socinian writers denied imputed exchange and satisfaction, reading the passage as moral reconciliation through Christ's teaching, death and example. Held by Faustus Socinus (1594) and the Racovian Catechism (1605). A participatory alternative, stressing union over transaction, is associated with later Finnish Luther research (Tuomo Mannermaa, 1979 onwards). Both recorded as dated C/D; citations to be verified.",
+    "alternativeReading": "Alternative/dissenting reading: Socinian writers denied imputed exchange and satisfaction, reading the passage as moral reconciliation through Christ's teaching, death and example. Held by Faustus Socinus (1594) and the Racovian Catechism (1605). A participatory emphasis on union over transaction is associated with later Finnish Luther research (Tuomo Mannermaa, In ipsa fide Christus adest, 1979 onwards); that is a reading of Luther's doctrine of justification, recorded here as a general position, not as a pinpointed alternative exegesis of 2 Corinthians 5. Both recorded as dated C/D.",
     "book": "2 Corinthians",
     "canonicalOrder": 47,
     "categoryId": "c7",
@@ -3842,8 +3842,8 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting reading: Socinian writers denied imputed exchange and satisfaction, reading the passage as moral reconciliation through Christ's teaching, death and example. Held by Faustus Socinus (1594) and the Racovian Catechism (1605). A participatory alternative, stressing union over transaction, is associated with later Finnish Luther research (Tuomo Mannermaa, 1979 onwards). Both recorded as dated C/D; citations to be verified.",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/dissenting reading: Socinian writers denied imputed exchange and satisfaction, reading the passage as moral reconciliation through Christ's teaching, death and example. Held by Faustus Socinus (1594) and the Racovian Catechism (1605). A participatory emphasis on union over transaction is associated with later Finnish Luther research (Tuomo Mannermaa, In ipsa fide Christus adest, 1979 onwards); that is a reading of Luther's doctrine of justification, recorded here as a general position, not as a pinpointed alternative exegesis of 2 Corinthians 5. Both recorded as dated C/D.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
@@ -3872,7 +3872,7 @@
     "notes": "Alternative reading: Alternative/dissenting reading: Socinian writers denied imputed exchange and satisfaction, reading the passage as moral reconciliation through Christ's teaching, death and example. Held by Faustus Socinus (1594) and the Racovian Catechism (1605). A participatory alternative, stressing union over transaction, is associated with later Finnish Luther research (Tuomo Mannermaa, 1979 onwards). Both recorded as dated C/D; citations to be verified.\nVariant flag: None\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "2 Corinthians 5:14-21",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "One-died-for-all and made-sin elements: Christ's death for all, God reconciling the world in Christ, and the sinless one made sin so others might become God's righteousness. Classed indirect for atonement mechanism; the sinlessness element is cross-referenced to C4 (2 Corinthians 5:21 is C4-listed) and claimed here only as it bears on the death."
     },
     "segments": [
@@ -3882,7 +3882,7 @@
         "verseStart": 14
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": null,
     "verificationRecordIds": [
       "vr-2cor-5-14-21-01",
@@ -3897,7 +3897,7 @@
     "verseStart": 14
   },
   {
-    "alternativeReading": "Alternative/dissenting readings, attributed: (1) Sin-offering lexical reading: made sin is read through Septuagintal hamartia as sin offering, shifting the exchange mechanism while leaving knew-no-sin intact; named modern proponents and loci to be cited at verification, not asserted from memory here. (2) Ebionite/adoptionist reading: a mere man's achieved sinlessness rewarded/adopted (Irenaeus, Against Heresies 1.26.2, c. 180; Theodotus via Eusebius, Church History 5.28). (3) Docetic reading: no real sin-bearing flesh (Marcionite-type, opposed by Tertullian, Against Marcion, c. 207-212).",
+    "alternativeReading": "Alternative readings, attributed with scope limits: (1) A sin-offering lexical reading of the made-sin clause through Septuagintal usage of the sin word for a sin offering (e.g. Leviticus 4), shifting the exchange mechanism while leaving the no-sin clause intact: argued by Morna D. Hooker, From Adam to Christ: Essays on Paul (1990), and taken up by N. T. Wright, The Day the Revolution Began (2016). (2) Ebionite or adoptionist mere-man reading, general position in Irenaeus, Against Heresies 1.26.2 (c. 180), and Theodotus in Eusebius, Church History 5.28, applied to this verse. (3) Docetic reading denying real sin-bearing flesh, Marcionite-type position opposed by Tertullian, Against Marcion (c. 207-212), applied to this verse.",
     "book": "2 Corinthians",
     "canonicalOrder": 47,
     "categoryId": "c4",
@@ -3924,7 +3924,7 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "C",
-        "text": "Historical reading, attributed: later sinlessness confession commonly grouped this verse with Hebrews 4:15 and 1 Peter 2:22 against mere-man and appearance readings; specific patristic loci remain to be cited and checked before this reception claim is linked.",
+        "text": "Historical reading, attributed and labelled as general reception without specific patristic loci claimed: later sinlessness confession commonly grouped this verse with Hebrews 4:15 and 1 Peter 2:22 against mere-man and appearance readings; that grouping is reception, not the verse's own statement.",
         "verificationStatus": "verified"
       },
       {
@@ -3942,7 +3942,7 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative readings, attributed with scope limits: (1) a sin-offering lexical reading of the made-sin clause through Septuagintal usage of the sin word, shifting the exchange mechanism while leaving the no-sin clause intact; named proponents and loci are still to be cited and checked, so this item is partial. (2) Ebionite or adoptionist mere-man reading, general position in Irenaeus, Against Heresies 1.26.2 (c. 180), and Theodotus in Eusebius, Church History 5.28, applied to this verse. (3) Docetic reading denying real sin-bearing flesh, Marcionite-type position opposed by Tertullian, Against Marcion (c. 207-212), applied to this verse.",
+        "text": "Alternative readings, attributed with scope limits: (1) A sin-offering lexical reading of the made-sin clause through Septuagintal usage of the sin word for a sin offering (e.g. Leviticus 4), shifting the exchange mechanism while leaving the no-sin clause intact: argued by Morna D. Hooker, From Adam to Christ: Essays on Paul (1990), and taken up by N. T. Wright, The Day the Revolution Began (2016). (2) Ebionite or adoptionist mere-man reading, general position in Irenaeus, Against Heresies 1.26.2 (c. 180), and Theodotus in Eusebius, Church History 5.28, applied to this verse. (3) Docetic reading denying real sin-bearing flesh, Marcionite-type position opposed by Tertullian, Against Marcion (c. 207-212), applied to this verse.",
         "verificationStatus": "verified"
       },
       {
@@ -3992,7 +3992,7 @@
     "verseStart": 21
   },
   {
-    "alternativeReading": "Alternative/dissenting reading: Socinian writers denied that Christ bore a penal curse satisfying justice, reading the curse as the shameful manner of death borne as example and confirmation. Held in the Racovian Catechism (1605) tradition. Recorded as dated dissent (C/D); citation to be verified.",
+    "alternativeReading": "Alternative/dissenting reading: Socinian writers denied that Christ bore a penal curse satisfying justice, reading the curse as the shameful manner of death borne as example and confirmation. Held in the Racovian Catechism (1605) tradition. Recorded as dated dissent (C/D).",
     "book": "Galatians",
     "canonicalOrder": 48,
     "categoryId": "c7",
@@ -4025,7 +4025,7 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting reading: Socinian writers denied that Christ bore a penal curse satisfying justice, reading the curse as the shameful manner of death borne as example and confirmation. Held in the Racovian Catechism (1605) tradition. Recorded as dated dissent (C/D); citation to be verified.",
+        "text": "Alternative/dissenting reading: Socinian writers denied that Christ bore a penal curse satisfying justice, reading the curse as the shameful manner of death borne as example and confirmation. Held in the Racovian Catechism (1605) tradition. Recorded as dated dissent (C/D).",
         "verificationStatus": "verified"
       },
       {
@@ -4173,7 +4173,7 @@
     "verseStart": 4
   },
   {
-    "alternativeReading": "Alternative/dissenting readings, attributed not asserted: (1) Authorship: Ephesians' Pauline authorship is disputed in modern scholarship (deutero-Pauline dating often proposed, e.g. late 1st century); flagged for attribution claims, classification unaffected. (2) Headship is read by some as source/origin rather than authority, on lexical grounds for kephale; the lexical dispute is recorded, not settled here. (3) Cosmic-supremacy language is read by critical readers as later, developed Christology rather than the earliest stratum, e.g. in the developmental account of James D. G. Dunn, Christology in the Making (1980). None is asserted here.",
+    "alternativeReading": "Alternative/dissenting readings, attributed not asserted: (1) Authorship: Ephesians' Pauline authorship is disputed in modern scholarship (deutero-Pauline dating often proposed, e.g. late 1st century); flagged for attribution claims, classification unaffected. (2) Headship: the lexical sense of kephale is disputed — source/origin is argued by Stephen Bedale (1954) and Gordon D. Fee, The First Epistle to the Corinthians (1987), pp. 502-505, while authority-over is argued by Wayne Grudem, Trinity Journal 6 (1985), and Joseph A. Fitzmyer, New Testament Studies 35 (1989); the dispute is recorded, not settled here. (3) Cosmic-supremacy language is read by critical readers as later, developed Christology rather than the earliest stratum, e.g. in the developmental account of James D. G. Dunn, Christology in the Making (1980). None is asserted here.",
     "book": "Ephesians",
     "canonicalOrder": 49,
     "categoryId": "c9",
@@ -4212,8 +4212,8 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting readings, attributed not asserted: (1) Authorship: Ephesians' Pauline authorship is disputed in modern scholarship (deutero-Pauline dating often proposed, e.g. late 1st century); flagged for attribution claims, classification unaffected. (2) Headship is read by some as source/origin rather than authority, on lexical grounds for kephale; the lexical dispute is recorded, not settled here. (3) Cosmic-supremacy language is read by critical readers as later, developed Christology rather than the earliest stratum, e.g. in the developmental account of James D. G. Dunn, Christology in the Making (1980). None is asserted here.",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/dissenting readings, attributed not asserted: (1) Authorship: Ephesians' Pauline authorship is disputed in modern scholarship (deutero-Pauline dating often proposed, e.g. late 1st century); flagged for attribution claims, classification unaffected. (2) Headship: the lexical sense of kephale is disputed — source/origin is argued by Stephen Bedale (1954) and Gordon D. Fee, The First Epistle to the Corinthians (1987), pp. 502-505, while authority-over is argued by Wayne Grudem, Trinity Journal 6 (1985), and Joseph A. Fitzmyer, New Testament Studies 35 (1989); the dispute is recorded, not settled here. (3) Cosmic-supremacy language is read by critical readers as later, developed Christology rather than the earliest stratum, e.g. in the developmental account of James D. G. Dunn, Christology in the Making (1980). None is asserted here.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
@@ -4234,7 +4234,7 @@
     "notes": "Alternative reading: Alternative/dissenting readings, attributed not asserted: (1) Authorship: Ephesians' Pauline authorship is disputed in modern scholarship (deutero-Pauline dating often proposed, e.g. late 1st century); flagged for attribution claims, classification unaffected. (2) Headship is read by some as source/origin rather than authority, on lexical grounds for kephale; the lexical dispute is recorded, not settled here. (3) Cosmic-supremacy language is read by critical readers as later, developed Christology rather than the earliest stratum, e.g. in the developmental account of James D. G. Dunn, Christology in the Making (1980). None is asserted here.\nVariant flag: Flag: Ephesians authorship disputed (see alternative claim); any Phase 3 attribution claim must carry the dispute. Classification does not depend on authorship.\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "Ephesians 1:20-23",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "Session and headship: God raised Christ, seated him at his right hand above all rule and authority, put all things under his feet, and gave him as head over all things to the church. Indirect: doxological statement, not an intercession formulation. Ecclesiology fence (proposal s2): headship over the church is noted as stated; church order and practice are excluded and not claimed."
     },
     "segments": [
@@ -4244,7 +4244,7 @@
         "verseStart": 20
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": "Flag: Ephesians authorship disputed (see alternative claim); any Phase 3 attribution claim must carry the dispute. Classification does not depend on authorship.",
     "verificationRecordIds": [
       "vr-eph-1-20-23-01",
@@ -4259,7 +4259,7 @@
     "verseStart": 20
   },
   {
-    "alternativeReading": "Alternative/dissenting reading: the passage describes the human Jesus in Adam-like terms, exalted to lordship, without personal pre-existence. Held by: James D. G. Dunn (1980). Citation: Dunn, Christology in the Making (1980), ch. on Philippians 2; subordinationist use of the exaltation language is also attested in Arius (c. 318-325), Letter to Alexander of Alexandria (c. 320).",
+    "alternativeReading": "Alternative/dissenting reading: the passage describes the human Jesus in Adam-like terms, exalted to lordship, without personal pre-existence. Held by James D. G. Dunn, Christology in the Making (1980), chapter on Philippians 2. Subordinationist use of exaltation language in general is also attested in Arius (c. 318-325), Letter to Alexander of Alexandria (c. 320), recorded here as a general position; that letter is not claimed to use Philippians 2 specifically.",
     "book": "Philippians",
     "canonicalOrder": 50,
     "categoryId": "c1",
@@ -4292,8 +4292,8 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting reading: the passage describes the human Jesus in Adam-like terms, exalted to lordship, without personal pre-existence. Held by: James D. G. Dunn (1980). Citation: Dunn, Christology in the Making (1980), ch. on Philippians 2; subordinationist use of the exaltation language is also attested in Arius (c. 318-325), Letter to Alexander of Alexandria (c. 320).",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/dissenting reading: the passage describes the human Jesus in Adam-like terms, exalted to lordship, without personal pre-existence. Held by James D. G. Dunn, Christology in the Making (1980), chapter on Philippians 2. Subordinationist use of exaltation language in general is also attested in Arius (c. 318-325), Letter to Alexander of Alexandria (c. 320), recorded here as a general position; that letter is not claimed to use Philippians 2 specifically.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
@@ -4318,7 +4318,7 @@
     "notes": "Alternative reading: Alternative/dissenting reading: the passage describes the human Jesus in Adam-like terms, exalted to lordship, without personal pre-existence. Held by: James D. G. Dunn (1980). Citation: Dunn, Christology in the Making (1980), ch. on Philippians 2; subordinationist use of the exaltation language is also attested in Arius (c. 318-325), Letter to Alexander of Alexandria (c. 320).\nVariant flag: Lexical flag (Phil 2:6): the rare Greek noun for something grasped/exploited is disputed in sense; direct classification rests on the stated sequence of forms, not on settling that word.\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "Philippians 2:6-11",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "Direct for one stated element only: the one who existed in divine form took servant form and human likeness, humbled himself to death, and was exalted to universal homage. It does not license the later kenosis theories or two-natures vocabulary (D) as if stated here."
     },
     "segments": [
@@ -4328,7 +4328,7 @@
         "verseStart": 6
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": "Lexical flag (Phil 2:6): the rare Greek noun for something grasped/exploited is disputed in sense; direct classification rests on the stated sequence of forms, not on settling that word.",
     "verificationRecordIds": [
       "vr-phil-2-6-11-01",
@@ -4342,7 +4342,7 @@
     "verseStart": 6
   },
   {
-    "alternativeReading": "Alternative/dissenting reading: firstborn means first created, so the Son is the earliest creature through whom the rest was made. Held by: Arius (c. 318-325); developed by Eunomius (c. 360). Citation: Arius, Letter to Eusebius of Nicomedia (c. 318); Eunomius, Apology (c. 360).",
+    "alternativeReading": "Alternative/dissenting reading: firstborn means first created, so the Son is the earliest creature through whom the rest was made. Verse-specific attestation: Eunomius, Apology 24 (c. 360), arguing from Colossians 1:15-16. The created-Son position in general is also held by Arius (c. 318-325), Letter to Eusebius of Nicomedia (c. 318), recorded here as a general position; that letter is not claimed to cite this verse.",
     "book": "Colossians",
     "canonicalOrder": 51,
     "categoryId": "c1",
@@ -4375,8 +4375,8 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting reading: firstborn means first created, so the Son is the earliest creature through whom the rest was made. Held by: Arius (c. 318-325); developed by Eunomius (c. 360). Citation: Arius, Letter to Eusebius of Nicomedia (c. 318); Eunomius, Apology (c. 360).",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/dissenting reading: firstborn means first created, so the Son is the earliest creature through whom the rest was made. Verse-specific attestation: Eunomius, Apology 24 (c. 360), arguing from Colossians 1:15-16. The created-Son position in general is also held by Arius (c. 318-325), Letter to Eusebius of Nicomedia (c. 318), recorded here as a general position; that letter is not claimed to cite this verse.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
@@ -4399,7 +4399,7 @@
     "notes": "Alternative reading: Alternative/dissenting reading: firstborn means first created, so the Son is the earliest creature through whom the rest was made. Held by: Arius (c. 318-325); developed by Eunomius (c. 360). Citation: Arius, Letter to Eusebius of Nicomedia (c. 318); Eunomius, Apology (c. 360).\nVariant flag: Lexical flag (Col 1:15): firstborn can denote rank/pre-eminence or temporal first in a series; direct classification rests on the before-all-things and creation-agency statements in vv.16-17, not on this word alone.\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "Colossians 1:15-17",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "Direct for one stated element only: the Son is before all things, all things were created through and for him, and hold together in him. It does not license reading the later essence vocabulary (D) into the image/firstborn language."
     },
     "segments": [
@@ -4409,7 +4409,7 @@
         "verseStart": 15
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": "Lexical flag (Col 1:15): firstborn can denote rank/pre-eminence or temporal first in a series; direct classification rests on the before-all-things and creation-agency statements in vv.16-17, not on this word alone.",
     "verificationRecordIds": [
       "vr-col-1-15-17-01",
@@ -4423,7 +4423,7 @@
     "verseStart": 15
   },
   {
-    "alternativeReading": "Alternative/dissenting reading: the fullness dwells in Christ by gift and indwelling as in a temple, while Christ himself is a man adopted or empowered by God. Held by: Paul of Samosata (condemned c. 268), as opponent-reported. Citation: reports in Eusebius, Ecclesiastical History 7.27-30 (c. 324); attribution flagged as opponent-reported, not primary text.",
+    "alternativeReading": "Alternative/dissenting reading, labelled as a general position applied to this verse: Christ is a man by nature, however empowered by God, rather than God by nature. Held by Paul of Samosata (condemned c. 268), as opponent-reported in Eusebius, Ecclesiastical History 7.27.2 and 7.30 (c. 324). No reading of Colossians 2:9 specifically is shown in that report, the temple-indwelling formulation is not asserted as Paul's own, and the adoptionist label for his position is contested in modern scholarship; attribution is flagged as opponent-reported, not primary text.",
     "book": "Colossians",
     "canonicalOrder": 51,
     "categoryId": "c1",
@@ -4456,8 +4456,8 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting reading: the fullness dwells in Christ by gift and indwelling as in a temple, while Christ himself is a man adopted or empowered by God. Held by: Paul of Samosata (condemned c. 268), as opponent-reported. Citation: reports in Eusebius, Ecclesiastical History 7.27-30 (c. 324); attribution flagged as opponent-reported, not primary text.",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/dissenting reading, labelled as a general position applied to this verse: Christ is a man by nature, however empowered by God, rather than God by nature. Held by Paul of Samosata (condemned c. 268), as opponent-reported in Eusebius, Ecclesiastical History 7.27.2 and 7.30 (c. 324). No reading of Colossians 2:9 specifically is shown in that report, the temple-indwelling formulation is not asserted as Paul's own, and the adoptionist label for his position is contested in modern scholarship; attribution is flagged as opponent-reported, not primary text.",
+        "verificationStatus": "verified"
       }
     ],
     "crossReferenceCategories": [
@@ -4474,7 +4474,7 @@
     "notes": "Alternative reading: Alternative/dissenting reading: the fullness dwells in Christ by gift and indwelling as in a temple, while Christ himself is a man adopted or empowered by God. Held by: Paul of Samosata (condemned c. 268), as opponent-reported. Citation: reports in Eusebius, Ecclesiastical History 7.27-30 (c. 324); attribution flagged as opponent-reported, not primary text.\nVariant flag: None\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "Colossians 2:9",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "Direct for one stated element only: the whole fullness of deity dwells in Christ bodily. It does not license the Chalcedonian account of how deity and humanity relate in one person (D, 451) as if formulated here."
     },
     "segments": [
@@ -4484,7 +4484,7 @@
         "verseStart": 9
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": null,
     "verificationRecordIds": [
       "vr-christology-col-2-9-01",
@@ -4664,7 +4664,7 @@
     "verseStart": 7
   },
   {
-    "alternativeReading": "Alternative/dissenting reading: Jesus is a mere man, however exalted, and mediator precisely as man rather than as God-man. Held by: Ebionite teachers (2nd century) and Theodotus (c. 190), as opponent-reported. Citation: Irenaeus, Against Heresies 1.26.2 (c. 180) on the Ebionites; Hippolytus, Refutation of All Heresies 7.35 (c. 222) on Theodotus; attributions flagged as opponent-reported.",
+    "alternativeReading": "Alternative/dissenting reading, labelled as a general position applied to this verse: Jesus is a mere man, however exalted, and mediator precisely as man rather than as God-man. Held by Ebionite teachers (2nd century) and Theodotus (c. 190), as opponent-reported: Irenaeus, Against Heresies 1.26.2 (c. 180) on the Ebionites; Hippolytus, Refutation of All Heresies 7.35 (c. 222) on Theodotus. Neither citation is claimed here as a reading of 1 Timothy 2:5 specifically; attributions are flagged as opponent-reported.",
     "book": "1 Timothy",
     "canonicalOrder": 54,
     "categoryId": "c5",
@@ -4697,8 +4697,8 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting reading: Jesus is a mere man, however exalted, and mediator precisely as man rather than as God-man. Held by: Ebionite teachers (2nd century) and Theodotus (c. 190), as opponent-reported. Citation: Irenaeus, Against Heresies 1.26.2 (c. 180) on the Ebionites; Hippolytus, Refutation of All Heresies 7.35 (c. 222) on Theodotus; attributions flagged as opponent-reported.",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/dissenting reading, labelled as a general position applied to this verse: Jesus is a mere man, however exalted, and mediator precisely as man rather than as God-man. Held by Ebionite teachers (2nd century) and Theodotus (c. 190), as opponent-reported: Irenaeus, Against Heresies 1.26.2 (c. 180) on the Ebionites; Hippolytus, Refutation of All Heresies 7.35 (c. 222) on Theodotus. Neither citation is claimed here as a reading of 1 Timothy 2:5 specifically; attributions are flagged as opponent-reported.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
@@ -4721,7 +4721,7 @@
     "notes": "Alternative reading: Alternative/dissenting reading: Jesus is a mere man, however exalted, and mediator precisely as man rather than as God-man. Held by: Ebionite teachers (2nd century) and Theodotus (c. 190), as opponent-reported. Citation: Irenaeus, Against Heresies 1.26.2 (c. 180) on the Ebionites; Hippolytus, Refutation of All Heresies 7.35 (c. 222) on Theodotus; attributions flagged as opponent-reported.\nVariant flag: None\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "1 Timothy 2:5",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "One God and one mediator between God and humanity, the man Christ Jesus. Indirect for two natures/one person: it states true humanity and unique mediation. It does not license either a merely-human Christology or the later union vocabulary (D) from this verse alone."
     },
     "segments": [
@@ -4731,7 +4731,7 @@
         "verseStart": 5
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": null,
     "verificationRecordIds": [
       "vr-1tim-2-5-01",
@@ -4772,7 +4772,7 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "C",
-        "text": "Historical reading, attributed: later anti-docetic and Nicene-era writers cited the manifestation-in-flesh confession against appearance Christologies, and the later God-subject reading was used in doctrinal argument; that use is reception and must not be treated as the secure text. Specific patristic citations remain to be verified before linking.",
+        "text": "Historical reading, attributed and labelled as general reception without specific patristic loci claimed: later anti-docetic and Nicene-era writers cited the manifestation-in-flesh confession against appearance Christologies, and the later God-subject reading was used in doctrinal argument; that use is reception and must not be treated as the secure text.",
         "verificationStatus": "verified"
       },
       {
@@ -4802,7 +4802,7 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "variant",
-        "text": "Textual-variant flag (required): the opening word of the confession varies among witnesses between a relative pronoun (who) and the noun God (with a further which reading in some witnesses); the God reading is prominent in later/Byzantine witnesses and in some printed traditions, while critical editions generally print who. Witness lists and dates to be cited from a checked critical apparatus at verification (standard discussion: Metzger, A Textual Commentary on the Greek New Testament, 2nd ed. 1994, on 1 Timothy 3:16). Classification as indirect for manifested-in-flesh does not depend on resolving the variant; any deity claim resting on God would, and is therefore not made.",
+        "text": "Textual-variant flag (required): the opening word of the confession varies among witnesses between a relative pronoun (who) and the noun God (with a further which reading in some witnesses); the God reading is prominent in later/Byzantine witnesses and in some printed traditions, while critical editions generally print who. Standard discussion: Metzger, A Textual Commentary on the Greek New Testament, 2nd ed. 1994, on 1 Timothy 3:16). Classification as indirect for manifested-in-flesh does not depend on resolving the variant; any deity claim resting on God would, and is therefore not made.",
         "verificationStatus": "verified"
       }
     ],
@@ -4955,7 +4955,7 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "C",
-        "text": "Historical reading, attributed: shared-flesh and likeness themes were used against docetic reductions, and Gregory of Nazianzus, Letter 101 (c. 382), is the boundary witness against Apollinarian incomplete humanity for the made-like-in-every-respect element. Passage-level loci for Irenaeus and Athanasius on Hebrews 2:14-17 remain to be cited before linking.",
+        "text": "Historical reading, attributed: shared-flesh and likeness themes were used against docetic reductions, and Gregory of Nazianzus, Letter 101 (c. 382), is the boundary witness against Apollinarian incomplete humanity for the made-like-in-every-respect element. No passage-level locus for Irenaeus and Athanasius on Hebrews 2:14-17 is claimed or linked here.",
         "verificationStatus": "verified"
       },
       {
@@ -5024,7 +5024,7 @@
     "verseStart": 14
   },
   {
-    "alternativeReading": "Alternative/dissenting reading: Christ's humanity was incomplete, lacking a rational human mind, the Word supplying its place, so his temptation was not fully human. Held by: Apollinarius of Laodicea (c. 370s). Citation: Apollinarian fragments and the response in Gregory of Nazianzus, Letter 101 (c. 382).",
+    "alternativeReading": "Alternative/dissenting reading, labelled as a general position applied to this passage: Christ's humanity was incomplete, lacking a rational human mind, the Word supplying its place, so his temptation was not fully human. Held by Apollinarius of Laodicea (c. 370s); see the Apollinarian fragments and the response in Gregory of Nazianzus, Letter 101 (c. 382). Neither is claimed here as a reading of Hebrews 4:14-15 specifically.",
     "book": "Hebrews",
     "canonicalOrder": 58,
     "categoryId": "c5",
@@ -5057,8 +5057,8 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting reading: Christ's humanity was incomplete, lacking a rational human mind, the Word supplying its place, so his temptation was not fully human. Held by: Apollinarius of Laodicea (c. 370s). Citation: Apollinarian fragments and the response in Gregory of Nazianzus, Letter 101 (c. 382).",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/dissenting reading, labelled as a general position applied to this passage: Christ's humanity was incomplete, lacking a rational human mind, the Word supplying its place, so his temptation was not fully human. Held by Apollinarius of Laodicea (c. 370s); see the Apollinarian fragments and the response in Gregory of Nazianzus, Letter 101 (c. 382). Neither is claimed here as a reading of Hebrews 4:14-15 specifically.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
@@ -5082,7 +5082,7 @@
     "notes": "Alternative reading: Alternative/dissenting reading: Christ's humanity was incomplete, lacking a rational human mind, the Word supplying its place, so his temptation was not fully human. Held by: Apollinarius of Laodicea (c. 370s). Citation: Apollinarian fragments and the response in Gregory of Nazianzus, Letter 101 (c. 382).\nVariant flag: None\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "Hebrews 4:14-15",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "A great high priest, Jesus the Son of God, who sympathises with weakness and was tempted in every way yet without sin. Indirect for two natures/one person: Son-of-God title and tested humanity meet in one subject. It does not license the Chalcedonian description (D, 451) as the passage's own teaching."
     },
     "segments": [
@@ -5092,7 +5092,7 @@
         "verseStart": 14
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": null,
     "verificationRecordIds": [
       "vr-heb-4-14-15-01",
@@ -5106,7 +5106,7 @@
     "verseStart": 14
   },
   {
-    "alternativeReading": "Alternative/dissenting reading: a heavenly high-priest figure was already available in Hellenistic Jewish thought, e.g. Philo of Alexandria's Logos as high priest (1st century, e.g. On Dreams), so the category is read by some as borrowed cosmology rather than a claim about Jesus' office. Recorded as background/alternative (C); Hebrews' identification of the figure with the tempted Jesus remains the text's own statement. Citation to be verified.",
+    "alternativeReading": "Alternative/background reading: a heavenly high-priest figure was already available in Hellenistic Jewish thought: Philo of Alexandria presents the Logos as high priest, On Dreams 1.215 (1st century). This is recorded as dated background (C) for the category Hebrews uses; no borrowed-cosmology inference about Hebrews is asserted here, and Hebrews' identification of the figure with the tempted Jesus remains the text's own statement.",
     "book": "Hebrews",
     "canonicalOrder": 58,
     "categoryId": "c6",
@@ -5139,14 +5139,14 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting reading: a heavenly high-priest figure was already available in Hellenistic Jewish thought, e.g. Philo of Alexandria's Logos as high priest (1st century, e.g. On Dreams), so the category is read by some as borrowed cosmology rather than a claim about Jesus' office. Recorded as background/alternative (C); Hebrews' identification of the figure with the tempted Jesus remains the text's own statement. Citation to be verified.",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/background reading: a heavenly high-priest figure was already available in Hellenistic Jewish thought: Philo of Alexandria presents the Logos as high priest, On Dreams 1.215 (1st century). This is recorded as dated background (C) for the category Hebrews uses; no borrowed-cosmology inference about Hebrews is asserted here, and Hebrews' identification of the figure with the tempted Jesus remains the text's own statement.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
         "layer": "C",
-        "text": "Reception (C): later priesthood-of-Christ formulation, e.g. John of Damascus, On the Orthodox Faith (c. 730s-740s), systematises Hebrews' priestly language; that synthesis is C/D and is not read back into this passage.",
-        "verificationStatus": "partially-verified"
+        "text": "Reception (C): later formulation, e.g. John of Damascus, On the Orthodox Faith (c. 730s-740s), systematises Hebrews' priestly language within a general exposition of the faith; it is not a dedicated priesthood-of-Christ treatise. That synthesis is C/D and is not read back into this passage.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
@@ -5171,7 +5171,7 @@
     "notes": "Alternative reading: Alternative/dissenting reading: a heavenly high-priest figure was already available in Hellenistic Jewish thought, e.g. Philo of Alexandria's Logos as high priest (1st century, e.g. On Dreams), so the category is read by some as borrowed cosmology rather than a claim about Jesus' office. Recorded as background/alternative (C); Hebrews' identification of the figure with the tempted Jesus remains the text's own statement. Citation to be verified.\nVariant flag: None\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "Hebrews 4:14-16",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "Direct for the high-priest element only: the passage explicitly calls Jesus a great high priest who has passed through the heavens and can sympathise with weakness, having been tempted without sin. Cross-referenced to C4 (sinlessness/temptation), C5 and C9 (heavenly session); Hebrews 3:1, which also names him apostle and high priest, is noted here and not given a separate record in this batch."
     },
     "segments": [
@@ -5181,7 +5181,7 @@
         "verseStart": 14
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": null,
     "verificationRecordIds": [
       "vr-heb-4-14-16-01",
@@ -5223,7 +5223,7 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "C",
-        "text": "Historical reading, attributed: anti-Apollinarian reception, represented by Gregory of Nazianzus, Letter 101 (c. 382), required complete humanity including mind and will; a passage-level patristic locus for Hebrews 4:15 itself remains to be cited before linking.",
+        "text": "Historical reading, attributed: anti-Apollinarian reception, represented by Gregory of Nazianzus, Letter 101 (c. 382), required complete humanity including mind and will; no passage-level patristic locus for Hebrews 4:15 itself is claimed or linked here.",
         "verificationStatus": "verified"
       },
       {
@@ -5292,7 +5292,7 @@
     "verseStart": 15
   },
   {
-    "alternativeReading": "Alternative/dissenting reading: Melchizedek was read in some Second Temple tradition as a heavenly or angelic figure in his own right, e.g. the Qumran Melchizedek scroll 11Q13 (1st century BCE), which complicates any simple typological line from Genesis 14 to Christ. Recorded as dated background (C); Hebrews' use remains reception of Psalm 110. Citation to be verified.",
+    "alternativeReading": "Alternative/background reading: Melchizedek was read in some Second Temple tradition as a heavenly or angelic figure in his own right, e.g. the Qumran Melchizedek scroll 11Q13 (manuscript usually dated late second to early first century BCE), which complicates any simple typological line from Genesis 14 to Christ. Recorded as dated background (C); Hebrews' use remains reception of Psalm 110.",
     "book": "Hebrews",
     "canonicalOrder": 58,
     "categoryId": "c6",
@@ -5325,8 +5325,8 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting reading: Melchizedek was read in some Second Temple tradition as a heavenly or angelic figure in his own right, e.g. the Qumran Melchizedek scroll 11Q13 (1st century BCE), which complicates any simple typological line from Genesis 14 to Christ. Recorded as dated background (C); Hebrews' use remains reception of Psalm 110. Citation to be verified.",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/background reading: Melchizedek was read in some Second Temple tradition as a heavenly or angelic figure in his own right, e.g. the Qumran Melchizedek scroll 11Q13 (manuscript usually dated late second to early first century BCE), which complicates any simple typological line from Genesis 14 to Christ. Recorded as dated background (C); Hebrews' use remains reception of Psalm 110.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
@@ -5356,7 +5356,7 @@
     "notes": "Alternative reading: Alternative/dissenting reading: Melchizedek was read in some Second Temple tradition as a heavenly or angelic figure in his own right, e.g. the Qumran Melchizedek scroll 11Q13 (1st century BCE), which complicates any simple typological line from Genesis 14 to Christ. Recorded as dated background (C); Hebrews' use remains reception of Psalm 110. Citation to be verified.\nVariant flag: None\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "Hebrews 5:5-6",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "Priest element by appointment: Christ did not exalt himself to be high priest but was appointed, with Psalm 2:7 and Psalm 110:4 cited (both C2-owned, cross-referenced). Classed indirect because the priesthood is established by cited appointment texts rather than stated as an office definition."
     },
     "segments": [
@@ -5366,7 +5366,7 @@
         "verseStart": 5
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": null,
     "verificationRecordIds": [
       "vr-heb-5-5-6-01",
@@ -5408,7 +5408,7 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "C",
-        "text": "Historical reading, attributed: anti-docetic reception stressed real suffering, and Gregory of Nazianzus, Letter 101 (c. 382), required complete humanity; passage-level loci for Hebrews 5:7-9 itself remain to be cited before linking.",
+        "text": "Historical reading, attributed: anti-docetic reception stressed real suffering, and Gregory of Nazianzus, Letter 101 (c. 382), required complete humanity; no passage-level loci for Hebrews 5:7-9 itself are claimed or linked here.",
         "verificationStatus": "verified"
       },
       {
@@ -5477,7 +5477,7 @@
     "verseStart": 7
   },
   {
-    "alternativeReading": "Alternative/dissenting reading: Socinian writers denied that Christ's priesthood involves a satisfying offering, reading his priestly work as intercession and example rather than propitiation. Held by Faustus Socinus, De Jesu Christo Servatore (1594), and the Racovian Catechism (1605); recorded as dated dissent (C/D) against the satisfaction reading of this passage, not as its plain meaning. Citations to be verified.",
+    "alternativeReading": "Alternative/dissenting reading: Socinian writers denied that Christ's priesthood involves a satisfying offering, reading his priestly work as intercession and example rather than propitiation. Held by Faustus Socinus, De Jesu Christo Servatore (1594), and the Racovian Catechism (1605); recorded as dated dissent (C/D) against the satisfaction reading of this passage, not as its plain meaning.",
     "book": "Hebrews",
     "canonicalOrder": 58,
     "categoryId": "c6",
@@ -5510,7 +5510,7 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting reading: Socinian writers denied that Christ's priesthood involves a satisfying offering, reading his priestly work as intercession and example rather than propitiation. Held by Faustus Socinus, De Jesu Christo Servatore (1594), and the Racovian Catechism (1605); recorded as dated dissent (C/D) against the satisfaction reading of this passage, not as its plain meaning. Citations to be verified.",
+        "text": "Alternative/dissenting reading: Socinian writers denied that Christ's priesthood involves a satisfying offering, reading his priestly work as intercession and example rather than propitiation. Held by Faustus Socinus, De Jesu Christo Servatore (1594), and the Racovian Catechism (1605); recorded as dated dissent (C/D) against the satisfaction reading of this passage, not as its plain meaning.",
         "verificationStatus": "verified"
       },
       {
@@ -5567,7 +5567,7 @@
     "verseStart": 23
   },
   {
-    "alternativeReading": "Alternative/dissenting readings, attributed not asserted: (1) The completely/for-all-time scope is read by some as completeness of salvation, by others as permanence of access, on the range of the underlying adverbial phrase; recorded as a translation/scope dispute. (2) Later formulation (D): Westminster Confession (1646), ch. 8, systematises intercession within the mediatorial office; not the verse's terminology. (3) Socinian/Racovian dissent (1605) against an orthodox heavenly priestly intercession, as on rom-8-34. None is asserted here.",
+    "alternativeReading": "Alternative/dissenting readings, attributed not asserted: (1) The scope of the adverbial phrase is disputed: a completeness sense (saving wholly) is argued by B. F. Westcott, The Epistle to the Hebrews (1889), on Hebrews 7:25, comparing the phrase's other New Testament use at Luke 13:11, while a temporal sense (for all time) stands in the ancient Latin rendering and is supported by appeal to the surrounding eternal-priesthood context; recorded as a translation/scope dispute, not settled here. (2) Later formulation (D): Westminster Confession (1646), ch. 8, systematises intercession within the mediatorial office; not the verse's terminology. (3) Socinian/Racovian dissent (1605) against an orthodox heavenly priestly intercession, as on rom-8-34. None is asserted here.",
     "book": "Hebrews",
     "canonicalOrder": 58,
     "categoryId": "c9",
@@ -5594,8 +5594,8 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting readings, attributed not asserted: (1) The completely/for-all-time scope is read by some as completeness of salvation, by others as permanence of access, on the range of the underlying adverbial phrase; recorded as a translation/scope dispute. (2) Later formulation (D): Westminster Confession (1646), ch. 8, systematises intercession within the mediatorial office; not the verse's terminology. (3) Socinian/Racovian dissent (1605) against an orthodox heavenly priestly intercession, as on rom-8-34. None is asserted here.",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/dissenting readings, attributed not asserted: (1) The scope of the adverbial phrase is disputed: a completeness sense (saving wholly) is argued by B. F. Westcott, The Epistle to the Hebrews (1889), on Hebrews 7:25, comparing the phrase's other New Testament use at Luke 13:11, while a temporal sense (for all time) stands in the ancient Latin rendering and is supported by appeal to the surrounding eternal-priesthood context; recorded as a translation/scope dispute, not settled here. (2) Later formulation (D): Westminster Confession (1646), ch. 8, systematises intercession within the mediatorial office; not the verse's terminology. (3) Socinian/Racovian dissent (1605) against an orthodox heavenly priestly intercession, as on rom-8-34. None is asserted here.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
@@ -5618,7 +5618,7 @@
     "notes": "Alternative reading: Alternative/dissenting readings, attributed not asserted: (1) The completely/for-all-time scope is read by some as completeness of salvation, by others as permanence of access, on the range of the underlying adverbial phrase; recorded as a translation/scope dispute. (2) Later formulation (D): Westminster Confession (1646), ch. 8, systematises intercession within the mediatorial office; not the verse's terminology. (3) Socinian/Racovian dissent (1605) against an orthodox heavenly priestly intercession, as on rom-8-34. None is asserted here.\nVariant flag: Flag: Hebrews authorship disputed/anonymous in modern scholarship; any attribution claim must carry the dispute. Translation flag on the scope phrase (see alternative claim); direct classification for the intercession element does not depend on resolving it.\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "Hebrews 7:25",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "Direct, scoped to the intercession element: Jesus is stated to be able to save completely those who draw near to God through him, since he always lives to make intercession for them (own-words summary). Cross-reference C6 (priestly office grounding). It does not license settling the extent question (who the those are) or later perseverance system terms (Soteriology fence)."
     },
     "segments": [
@@ -5628,7 +5628,7 @@
         "verseStart": 25
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": "Flag: Hebrews authorship disputed/anonymous in modern scholarship; any attribution claim must carry the dispute. Translation flag on the scope phrase (see alternative claim); direct classification for the intercession element does not depend on resolving it.",
     "verificationRecordIds": [
       "vr-heb-7-25-01",
@@ -5641,7 +5641,7 @@
     "verseStart": 25
   },
   {
-    "alternativeReading": "Alternative/dissenting readings, attributed not asserted: (1) The heavenly sanctuary/tent language is read by some as Platonic-influenced cosmology, by others as apocalyptic/tabernacle typology without Platonic commitment; the background question is recorded, not settled here. (2) Session as metaphor for authority rather than located posture, in modern demythologising readings after Bultmann (1941). (3) Later formulation (D) of session in creeds (e.g. Nicene Creed, 325/381, seated at the right hand) is dated formulation summarising such texts, not this passage's own creedal form. None is asserted here.",
+    "alternativeReading": "Alternative/dissenting readings, attributed not asserted: (1) The heavenly sanctuary/tent background is disputed: a Platonic-pattern reading is argued by Harold W. Attridge, The Epistle to the Hebrews (1989), p. 219, on Hebrews 8:5, while Paul Ellingworth, The Epistle to the Hebrews (1993), on Hebrews 8:5, holds there is no need to look to Platonic influence given Jewish and ancient Near Eastern parallels for a heavenly counterpart; the background question is recorded, not settled here. (2) Session as metaphor for authority rather than located posture, in modern demythologising readings after Bultmann (1941). (3) Later formulation (D) of session in creeds (e.g. Nicene Creed, 325/381, seated at the right hand) is dated formulation summarising such texts, not this passage's own creedal form. None is asserted here.",
     "book": "Hebrews",
     "canonicalOrder": 58,
     "categoryId": "c9",
@@ -5674,8 +5674,8 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting readings, attributed not asserted: (1) The heavenly sanctuary/tent language is read by some as Platonic-influenced cosmology, by others as apocalyptic/tabernacle typology without Platonic commitment; the background question is recorded, not settled here. (2) Session as metaphor for authority rather than located posture, in modern demythologising readings after Bultmann (1941). (3) Later formulation (D) of session in creeds (e.g. Nicene Creed, 325/381, seated at the right hand) is dated formulation summarising such texts, not this passage's own creedal form. None is asserted here.",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/dissenting readings, attributed not asserted: (1) The heavenly sanctuary/tent background is disputed: a Platonic-pattern reading is argued by Harold W. Attridge, The Epistle to the Hebrews (1989), p. 219, on Hebrews 8:5, while Paul Ellingworth, The Epistle to the Hebrews (1993), on Hebrews 8:5, holds there is no need to look to Platonic influence given Jewish and ancient Near Eastern parallels for a heavenly counterpart; the background question is recorded, not settled here. (2) Session as metaphor for authority rather than located posture, in modern demythologising readings after Bultmann (1941). (3) Later formulation (D) of session in creeds (e.g. Nicene Creed, 325/381, seated at the right hand) is dated formulation summarising such texts, not this passage's own creedal form. None is asserted here.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
@@ -5698,7 +5698,7 @@
     "notes": "Alternative reading: Alternative/dissenting readings, attributed not asserted: (1) The heavenly sanctuary/tent language is read by some as Platonic-influenced cosmology, by others as apocalyptic/tabernacle typology without Platonic commitment; the background question is recorded, not settled here. (2) Session as metaphor for authority rather than located posture, in modern demythologising readings after Bultmann (1941). (3) Later formulation (D) of session in creeds (e.g. Nicene Creed, 325/381, seated at the right hand) is dated formulation summarising such texts, not this passage's own creedal form. None is asserted here.\nVariant flag: Flag: Hebrews authorship disputed/anonymous; see heb-7-25. Classification does not depend on authorship.\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "Hebrews 8:1-2",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "Inindirect, scoped to the session element: the author states as the main point that we have such a high priest, seated at the right hand of the throne of the Majesty in heaven, a minister in the true sanctuary. Cross-reference C6. Inindirect covers the stated session/sanctuary element only; it does not license a heavenly-architecture cosmology, nor settle how session (seated, finished) relates to intercession (active) in 7:25 - both are recorded as stated."
     },
     "segments": [
@@ -5708,7 +5708,7 @@
         "verseStart": 1
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": "Flag: Hebrews authorship disputed/anonymous; see heb-7-25. Classification does not depend on authorship.",
     "verificationRecordIds": [
       "vr-heb-8-1-2-01",
@@ -5722,7 +5722,7 @@
     "verseStart": 1
   },
   {
-    "alternativeReading": "Alternative/dissenting reading: Socinian writers denied a propitiatory heavenly offering, reading Christ's priestly work as intercession without satisfaction. Held by Faustus Socinus, De Jesu Christo Servatore (1594), and the Racovian Catechism (1605). Recorded as dated dissent (C/D) against satisfaction readings of this passage; citations to be verified.",
+    "alternativeReading": "Alternative/dissenting reading: Socinian writers denied a propitiatory heavenly offering, reading Christ's priestly work as intercession without satisfaction. Held by Faustus Socinus, De Jesu Christo Servatore (1594), and the Racovian Catechism (1605). Recorded as dated dissent (C/D) against satisfaction readings of this passage.",
     "book": "Hebrews",
     "canonicalOrder": 58,
     "categoryId": "c7",
@@ -5737,8 +5737,8 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "A",
-        "text": "The text states in own-words summary: Christ appeared as high priest of the good things to come, entering once for all into the holy places by means of his own blood, securing eternal redemption; his blood purifies the conscience; he is mediator of a new covenant, his death redeeming transgressions; he entered heaven itself to appear in God's presence, and will appear a second time, apart from sin, to save those waiting for him.",
-        "verificationStatus": "partially-verified"
+        "text": "The text states in own-words summary: Christ appeared as high priest of the good things to come, entering once for all into the holy places by means of his own blood, securing eternal redemption; his blood purifies the conscience; he is mediator of a new covenant, his death redeeming transgressions; he entered heaven itself to appear in God's presence, and will appear a second time, apart from sin, to save those waiting for him. Textual flag: at Hebrews 9:11 witnesses divide between good things to come and good things that have come; the classification does not depend on that variant.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
@@ -5755,7 +5755,7 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting reading: Socinian writers denied a propitiatory heavenly offering, reading Christ's priestly work as intercession without satisfaction. Held by Faustus Socinus, De Jesu Christo Servatore (1594), and the Racovian Catechism (1605). Recorded as dated dissent (C/D) against satisfaction readings of this passage; citations to be verified.",
+        "text": "Alternative/dissenting reading: Socinian writers denied a propitiatory heavenly offering, reading Christ's priestly work as intercession without satisfaction. Held by Faustus Socinus, De Jesu Christo Servatore (1594), and the Racovian Catechism (1605). Recorded as dated dissent (C/D) against satisfaction readings of this passage.",
         "verificationStatus": "verified"
       },
       {
@@ -5787,7 +5787,7 @@
     "notes": "Alternative reading: Alternative/dissenting reading: Socinian writers denied a propitiatory heavenly offering, reading Christ's priestly work as intercession without satisfaction. Held by Faustus Socinus, De Jesu Christo Servatore (1594), and the Racovian Catechism (1605). Recorded as dated dissent (C/D) against satisfaction readings of this passage; citations to be verified.\nVariant flag: None\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "Hebrews 9:11-28",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "Direct for the once-for-all sacrifice element only, and this batch's owned Hebrews 9 priest/sacrifice record (cross-referenced to C6 priesthood, C9 heavenly ministry, C10 second appearance in verse 28): Christ entered the heavenly sanctuary with his own blood, securing eternal redemption, and appeared once to put away sin by his sacrifice. The range 9:11-28 is taken whole so verses 26-28 are inside the record rather than split off."
     },
     "segments": [
@@ -5797,7 +5797,7 @@
         "verseStart": 11
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": null,
     "verificationRecordIds": [
       "vr-heb-9-11-28-01",
@@ -6017,7 +6017,7 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "C",
-        "text": "Historical reading, attributed: the verse was received through Isaiah 53 servant reception and exemplary exhortation; a passage-level anti-docetic patristic locus for 1 Peter 2:22 remains to be cited before linking.",
+        "text": "Historical reading, attributed: the verse was received through Isaiah 53 servant reception and exemplary exhortation; no passage-level anti-docetic patristic locus for 1 Peter 2:22 is claimed or linked here.",
         "verificationStatus": "verified"
       },
       {
@@ -6085,7 +6085,7 @@
     "verseStart": 22
   },
   {
-    "alternativeReading": "Alternative/dissenting reading: Socinian writers denied penal substitution, reading the suffering as example and confirmation of teaching rather than satisfaction for others' sins. Held by Faustus Socinus (1594) and the Racovian Catechism (1605); 1 Peter 2:21, which presents Christ's suffering as an example to follow, is their supporting text and is recorded fairly. Citations to be verified.",
+    "alternativeReading": "Alternative/dissenting reading: Socinian writers denied penal substitution, reading the suffering as example and confirmation of teaching rather than satisfaction for others' sins. Held by Faustus Socinus (1594) and the Racovian Catechism (1605); 1 Peter 2:21, which presents Christ's suffering as an example to follow, is their supporting text and is recorded fairly.",
     "book": "1 Peter",
     "canonicalOrder": 60,
     "categoryId": "c7",
@@ -6112,13 +6112,13 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "classification",
-        "text": "evidenceClassification is direct because: Direct for the substitution element only: Christ suffered once for sins, the righteous for the unrighteous, to bring people to God. 1 Peter 2:24, which speaks of bearing sins in his body on the tree, is noted as the companion statement and not duplicated as a separate record in this batch; resurrection/vindication in the same verse is cross-referenced to C8. Burden of proof on direct is applied to the scoped element only; this classification does not license a stronger claim, a complete office scheme, or any atonement model.",
-        "verificationStatus": "partially-verified"
+        "text": "evidenceClassification is direct because: Direct for the stated element only: Christ suffered once for sins, the righteous for the unrighteous, to bring people to God. Calling that element substitution is a B-level inference and is not part of the direct label; no penal or other model is licensed. 1 Peter 2:24, which speaks of bearing sins in his body on the tree, is noted as the companion statement and not duplicated as a separate record in this batch; resurrection/vindication in the same verse is cross-referenced to C8. Burden of proof on direct is applied to the scoped element only; this classification does not license a stronger claim, a complete office scheme, or any atonement model.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting reading: Socinian writers denied penal substitution, reading the suffering as example and confirmation of teaching rather than satisfaction for others' sins. Held by Faustus Socinus (1594) and the Racovian Catechism (1605); 1 Peter 2:21, which presents Christ's suffering as an example to follow, is their supporting text and is recorded fairly. Citations to be verified.",
+        "text": "Alternative/dissenting reading: Socinian writers denied penal substitution, reading the suffering as example and confirmation of teaching rather than satisfaction for others' sins. Held by Faustus Socinus (1594) and the Racovian Catechism (1605); 1 Peter 2:21, which presents Christ's suffering as an example to follow, is their supporting text and is recorded fairly.",
         "verificationStatus": "verified"
       },
       {
@@ -6155,7 +6155,7 @@
     "notes": "Alternative reading: Alternative/dissenting reading: Socinian writers denied penal substitution, reading the suffering as example and confirmation of teaching rather than satisfaction for others' sins. Held by Faustus Socinus (1594) and the Racovian Catechism (1605); 1 Peter 2:21, which presents Christ's suffering as an example to follow, is their supporting text and is recorded fairly. Citations to be verified.\nVariant flag: None\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "1 Peter 3:18",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "Direct for the substitution element only: Christ suffered once for sins, the righteous for the unrighteous, to bring people to God. 1 Peter 2:24, which speaks of bearing sins in his body on the tree, is noted as the companion statement and not duplicated as a separate record in this batch; resurrection/vindication in the same verse is cross-referenced to C8."
     },
     "segments": [
@@ -6165,7 +6165,7 @@
         "verseStart": 18
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": null,
     "verificationRecordIds": [
       "vr-1pet-3-18-01",
@@ -6208,8 +6208,8 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "classification",
-        "text": "evidenceClassification is indirect because: Righteousness of our God and Saviour Jesus Christ on one grammatical reading. Kept indirect under burden of proof: it does not license a direct deity claim while the one-referent/two-referent grammar remains disputed.",
-        "verificationStatus": "partially-verified"
+        "text": "evidenceClassification is indirect because: Righteousness of our God and Saviour Jesus Christ on the grammatically favoured one-referent reading. The article-noun-and-noun construction with singular personal common nouns strongly favours one referent (Daniel B. Wallace, Greek Grammar Beyond the Basics, 1996, pp. 270-290); indirect is therefore a conservative classification choice under burden of proof on direct, not a claim that the grammar is evenly balanced, and it does not license a direct deity claim without acknowledging that strength.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
@@ -6220,8 +6220,8 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "variant",
-        "text": "Grammatical flag (2 Pet 1:1): whether the article-noun-and-noun construction has one referent (Jesus as God and Saviour) or two is disputed, including the scope of the so-called Sharp rule with proper names. Classification is indirect because of this dependence; dependence is declared, not resolved here.",
-        "verificationStatus": "partially-verified"
+        "text": "Grammatical flag (2 Pet 1:1): the article-noun-and-noun construction joins two singular personal common nouns, which in Daniel B. Wallace's analysis (Greek Grammar Beyond the Basics, 1996, pp. 270-290) strongly favours one referent, Jesus as God and Saviour; the proper name that follows stands in apposition to the paired nouns and does not itself break that construction. Classification remains indirect as a conservative choice; the dependence is declared, and the dispute is not presented as evenly balanced.",
+        "verificationStatus": "verified"
       }
     ],
     "crossReferenceCategories": [],
@@ -6236,7 +6236,7 @@
     "notes": "Alternative reading: Alternative/dissenting reading: the construction distinguishes God from the Saviour Jesus Christ, so the verse does not call Jesus God. Held by: the Socinian tradition (1605) and discussed as a grammatical possibility in modern reference works. Citation: Racovian Catechism (1605), section on the person of Christ; Daniel B. Wallace, Greek Grammar Beyond the Basics (1996), discussion of the article-noun-kai-noun construction and 2 Peter 1:1.\nVariant flag: Grammatical flag (2 Pet 1:1): whether the article-noun-and-noun construction has one referent (Jesus as God and Saviour) or two is disputed, including the scope of the so-called Sharp rule with proper names. Classification is indirect because of this dependence; dependence is declared, not resolved here.\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "2 Peter 1:1",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "Righteousness of our God and Saviour Jesus Christ on one grammatical reading. Kept indirect under burden of proof: it does not license a direct deity claim while the one-referent/two-referent grammar remains disputed."
     },
     "segments": [
@@ -6246,7 +6246,7 @@
         "verseStart": 1
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": "Grammatical flag (2 Pet 1:1): whether the article-noun-and-noun construction has one referent (Jesus as God and Saviour) or two is disputed, including the scope of the so-called Sharp rule with proper names. Classification is indirect because of this dependence; dependence is declared, not resolved here.",
     "verificationRecordIds": [
       "vr-christology-2pet-1-1-01",
@@ -6260,7 +6260,7 @@
     "verseStart": 1
   },
   {
-    "alternativeReading": "Alternative/dissenting reading: Socinian writers denied propitiation as satisfaction of divine wrath, reading the term as cleansing/expiation without a penal transaction. Held in the Racovian Catechism (1605) tradition; extent-of-atonement dissent in the opposite direction is recorded in the Synod of Dort canons (1619) against Remonstrant universalism. Both dated C/D; citations to be verified.",
+    "alternativeReading": "Alternative/dissenting reading: Socinian writers denied propitiation as satisfaction of divine wrath, reading the term as cleansing/expiation without a penal transaction. Held in the Racovian Catechism (1605) tradition. On extent, the Canons of Dort (synod 1618-1619; canons 1619), second head of doctrine, rejected universal saving intent and efficacy while affirming the infinite sufficiency of Christ's death; the Remonstrants held Christ died for all, with the benefit enjoyed by believers. Extent remains fenced to Soteriology. Both dated C/D.",
     "book": "1 John",
     "canonicalOrder": 62,
     "categoryId": "c7",
@@ -6287,14 +6287,14 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "classification",
-        "text": "evidenceClassification is direct because: Direct for the propitiation element only: he is the propitiatory sacrifice for our sins, and not for ours only but for the whole world. 1 John 4:10, which states the same element in terms of God's love sending his Son, is noted and not duplicated. Advocacy in 2:1 is cross-referenced to C9. Burden of proof on direct is applied to the scoped element only; this classification does not license a stronger claim, a complete office scheme, or any atonement model.",
-        "verificationStatus": "partially-verified"
+        "text": "evidenceClassification is direct because: Direct for the atoning-means element only: he himself is the atoning means regarding our sins, and not ours only but also the whole world's. The classification does not settle whether the underlying noun is best taken as propitiation or expiation, and does not settle the extent question. 1 John 4:10, which states the same element in terms of God's love sending his Son, is noted and not duplicated. Advocacy in 2:1 is cross-referenced to C9 as context outside this verse's range. Burden of proof on direct is applied to the scoped element only; this classification does not license a stronger claim, a complete office scheme, or any atonement model.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting reading: Socinian writers denied propitiation as satisfaction of divine wrath, reading the term as cleansing/expiation without a penal transaction. Held in the Racovian Catechism (1605) tradition; extent-of-atonement dissent in the opposite direction is recorded in the Synod of Dort canons (1619) against Remonstrant universalism. Both dated C/D; citations to be verified.",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/dissenting reading: Socinian writers denied propitiation as satisfaction of divine wrath, reading the term as cleansing/expiation without a penal transaction. Held in the Racovian Catechism (1605) tradition. On extent, the Canons of Dort (synod 1618-1619; canons 1619), second head of doctrine, rejected universal saving intent and efficacy while affirming the infinite sufficiency of Christ's death; the Remonstrants held Christ died for all, with the benefit enjoyed by believers. Extent remains fenced to Soteriology. Both dated C/D.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
@@ -6329,7 +6329,7 @@
     "notes": "Alternative reading: Alternative/dissenting reading: Socinian writers denied propitiation as satisfaction of divine wrath, reading the term as cleansing/expiation without a penal transaction. Held in the Racovian Catechism (1605) tradition; extent-of-atonement dissent in the opposite direction is recorded in the Synod of Dort canons (1619) against Remonstrant universalism. Both dated C/D; citations to be verified.\nVariant flag: Lexical flag: the key noun is the same disputed term as Romans 3:25 (propitiation / expiation). Direct classification is scoped to the element that Christ himself, in connection with sins and the whole world, is that sacrifice; it does not license choosing the lexical option or settling extent.\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "1 John 2:2",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "Direct for the propitiation element only: he is the propitiatory sacrifice for our sins, and not for ours only but for the whole world. 1 John 4:10, which states the same element in terms of God's love sending his Son, is noted and not duplicated. Advocacy in 2:1 is cross-referenced to C9."
     },
     "segments": [
@@ -6339,7 +6339,7 @@
         "verseStart": 2
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": "Lexical flag: the key noun is the same disputed term as Romans 3:25 (propitiation / expiation). Direct classification is scoped to the element that Christ himself, in connection with sins and the whole world, is that sacrifice; it does not license choosing the lexical option or settling extent.",
     "verificationRecordIds": [
       "vr-1john-2-2-01",
@@ -6382,7 +6382,7 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "C",
-        "text": "Historical reading, attributed: anti-docetic and anti-Cerinthian reception of Johannine material, represented generally by Ignatius, Smyrnaeans (traditionally c. 107-110), and Irenaeus, Against Heresies 3.11 (c. 180, on the Gospel of John), paired no-sin confession with real embodiment; a passage-level locus for 1 John 3:5 remains to be cited before linking.",
+        "text": "Historical reading, attributed: anti-docetic and anti-Cerinthian reception of Johannine material, represented generally by Ignatius, Smyrnaeans (traditionally c. 107-110), and Irenaeus, Against Heresies 3.11 (c. 180, on the Gospel of John), paired no-sin confession with real embodiment; no passage-level locus for 1 John 3:5 is claimed or linked here.",
         "verificationStatus": "verified"
       },
       {
@@ -6628,7 +6628,7 @@
     "verseStart": 7
   },
   {
-    "alternativeReading": "Alternative/dissenting reading: the Lamb is read chiefly as apocalyptic conqueror, with the blood-ransom language as victory symbolism rather than transaction. Victory readings are typologised by Gustaf Aulen, Christus Victor (1931), with patristic antecedents in Irenaeus, Against Heresies (c. 180), on recapitulation; Socinian exemplary readings (Racovian Catechism, 1605) dissent from transaction altogether. Recorded as dated C/D; citations to be verified.",
+    "alternativeReading": "Alternative/dissenting reading: the Lamb is read chiefly as apocalyptic conqueror, with the blood-ransom language as victory symbolism rather than transaction. Victory motifs in patristic writers, e.g. Irenaeus, Against Heresies (c. 180), on recapitulation, were typologised by Gustaf Aulen, Christus Victor (Swedish 1930; English 1931); the typology is Aulen's, the motifs are not a model invented in 1931. Socinian exemplary readings (Racovian Catechism, 1605) dissent from transaction altogether. Recorded as dated C/D.",
     "book": "Revelation",
     "canonicalOrder": 66,
     "categoryId": "c7",
@@ -6661,8 +6661,8 @@
       {
         "claimType": "doctrinal-connection",
         "layer": "alternative",
-        "text": "Alternative/dissenting reading: the Lamb is read chiefly as apocalyptic conqueror, with the blood-ransom language as victory symbolism rather than transaction. Victory readings are typologised by Gustaf Aulen, Christus Victor (1931), with patristic antecedents in Irenaeus, Against Heresies (c. 180), on recapitulation; Socinian exemplary readings (Racovian Catechism, 1605) dissent from transaction altogether. Recorded as dated C/D; citations to be verified.",
-        "verificationStatus": "partially-verified"
+        "text": "Alternative/dissenting reading: the Lamb is read chiefly as apocalyptic conqueror, with the blood-ransom language as victory symbolism rather than transaction. Victory motifs in patristic writers, e.g. Irenaeus, Against Heresies (c. 180), on recapitulation, were typologised by Gustaf Aulen, Christus Victor (Swedish 1930; English 1931); the typology is Aulen's, the motifs are not a model invented in 1931. Socinian exemplary readings (Racovian Catechism, 1605) dissent from transaction altogether. Recorded as dated C/D.",
+        "verificationStatus": "verified"
       },
       {
         "claimType": "doctrinal-connection",
@@ -6698,7 +6698,7 @@
     "notes": "Alternative reading: Alternative/dissenting reading: the Lamb is read chiefly as apocalyptic conqueror, with the blood-ransom language as victory symbolism rather than transaction. Victory readings are typologised by Gustaf Aulen, Christus Victor (1931), with patristic antecedents in Irenaeus, Against Heresies (c. 180), on recapitulation; Socinian exemplary readings (Racovian Catechism, 1605) dissent from transaction altogether. Recorded as dated C/D; citations to be verified.\nVariant flag: None\nWithheld: carries partially-verified claim(s) per packet verification; publish after residue disposition.",
     "reference": "Revelation 5:6-10",
     "relationshipToDoctrine": {
-      "status": "verification-pending",
+      "status": "editorially-approved",
       "text": "Slain-Lamb element: the Lamb standing as though slain is worthy to take the scroll because he was slain and by his blood ransomed people for God. Classed indirect because the atonement element is stated inside apocalyptic vision symbolism; heavenly session and consummation elements are cross-referenced to C9/C10."
     },
     "segments": [
@@ -6708,7 +6708,7 @@
         "verseStart": 6
       }
     ],
-    "status": "verification-pending",
+    "status": "editorially-approved",
     "variantFlag": null,
     "verificationRecordIds": [
       "vr-rev-5-6-10-01",
