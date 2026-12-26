@@ -1,0 +1,32 @@
+{
+  "entries": [
+    {
+      "bookNote": "Galatians 1:1-2:21 examines I Am Crucified with Christ as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-galatians-i-am-crucified-with-christ",
+      "kind": "category",
+      "narrativeOrder": 398
+    },
+    {
+      "bookNote": "Galatians 3:1-29 examines O Foolish Galatians as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-galatians-o-foolish-galatians",
+      "kind": "category",
+      "narrativeOrder": 399
+    },
+    {
+      "bookNote": "Galatians 4:1-31 examines I Travail in Birth Again as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-galatians-i-travail-in-birth-again",
+      "kind": "category",
+      "narrativeOrder": 400
+    },
+    {
+      "bookNote": "Galatians 5:1-6:18 examines Walk in the Spirit as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-galatians-walk-in-the-spirit",
+      "kind": "category",
+      "narrativeOrder": 401
+    }
+  ],
+  "id": "galatians",
+  "introduction": "Galatians presents Paul's letter to the churches of Galatia: the apostle not of men and the anathema on another gospel, the gospel by revelation and the Jerusalem visits with Titus uncircumcised and Peter withstood at Antioch, Abraham and the curse and seed and schoolmaster, the fulness of the time and the travail in birth again with the Hagar and Sarah allegory, and liberty, walking in the Spirit, and the large-letter close with the marks. These four studies follow the letter's own movement; they do not claim four independently dated historical events. Proposals for the north or south Galatian audience, the early or mid-50s dating and the Jerusalem-visit sequence beside Acts, and the identity of the opponents are carried as debated where the evidence is contested, and biblical testimony is distinguished from later interpretation.",
+  "testament": "NT",
+  "title": "Galatians"
+}
