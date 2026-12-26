@@ -261,7 +261,7 @@
     position: relative;
     display: flex;
     margin: 0;
-    padding: 4px 30px 5px 0;
+    padding: 4px 56px 5px 0;
     list-style: none;
     overflow-x: auto;
     scroll-snap-type: x proximity;

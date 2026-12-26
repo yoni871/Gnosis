@@ -102,6 +102,34 @@ describe("TraceTheDoctrineStudyPage", () => {
         expect(screen.getAllByText(/Westminster Confession \(1646\)/).length).toBeGreaterThanOrEqual(1);
     });
 
+    it("parity chips: fathers key passages render real labels in Trinity and Salvation", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/salvation");
+        await user.click(screen.getByRole("button", { name: /Augustine/ }));
+        expect(screen.getByText("Key passages")).toBeInTheDocument();
+        expect(screen.getByRole("button", { name: "Romans 11:5-7, 28-29" })).toBeInTheDocument();
+        expect(screen.queryByText(/undefined/)).toBeNull();
+    });
+
+    it("parity chips: Trinity fathers key passages and short Westminster node", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/trinity");
+        await user.click(screen.getByRole("button", { name: /Augustine/ }));
+        expect(screen.getByText("Key passages")).toBeInTheDocument();
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        await user.selectOptions(screen.getByLabelText("Timeline"), "councils");
+        expect(screen.getByRole("button", { name: /Westminster Confession of Faith\s*AD 1646/ })).toBeInTheDocument();
+        expect(screen.queryByRole("button", { name: /Chapter 2/ })).toBeNull();
+    });
+
+    it("parity chips: Christology short Westminster node, full title in body", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/christology");
+        await user.selectOptions(screen.getByLabelText("Timeline"), "councils");
+        await user.click(screen.getByRole("button", { name: /Westminster Confession\s*AD 1646/ }));
+        expect(screen.getAllByText(/Westminster Confession \(1646\), Chapter VIII/).length).toBeGreaterThanOrEqual(1);
+    });
+
     it("unknown doctrine ids render 404, not a workspace", () => {
         renderAt("/trace-the-doctrine/no-such-doctrine");
         expect(screen.queryByLabelText("Category")).toBeNull();

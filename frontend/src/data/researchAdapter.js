@@ -998,10 +998,14 @@ export function adaptResearchData(bundle = {}, options = {}) {
                 dateLabel: interpretation.timeline.dateLabel,
                 entryKind: interpretation.timeline.entryKind,
                 passageIds: interpretation.timeline.passageIds,
+                // Published passages are already in UI shape (label,
+                // startChapter/startVerse) — use their label directly,
+                // exactly like council key passages above. Rebuilding
+                // from raw fields here produced "Book undefined:undefined".
                 keyPassages: interpretation.timeline.passageIds
                     .map((passageId) => publishedPassageById.get(passageId))
                     .filter(Boolean)
-                    .map((item) => ({ id: item.id, label: item.reference ?? buildPassageLabel(item) })),
+                    .map((item) => ({ id: item.id, label: item.label })),
                 passage,
                 figure,
                 work,
