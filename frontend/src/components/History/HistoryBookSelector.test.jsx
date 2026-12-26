@@ -55,16 +55,17 @@ test("shows one canonical testament at a time, book names only, with a scroll hi
     expect(screen.getByText(/Scroll for more books/)).toBeInTheDocument();
     expect(screen.queryByText("Matthew")).toBeNull();
     await user.click(screen.getByRole("tab", { name: /New Testament/ }));
-    // Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians and
-    // 2 Corinthians are the published New Testament books: eight
-    // links, 18 Coming Soon chips.
-    expect(screen.getAllByRole("link")).toHaveLength(9);
-    expect(screen.getAllByText("Coming Soon")).toHaveLength(18);
+    // Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians,
+    // 2 Corinthians, Galatians and Ephesians are the published New
+    // Testament books: ten links, 17 Coming Soon chips.
+    expect(screen.getAllByRole("link")).toHaveLength(10);
+    expect(screen.getAllByText("Coming Soon")).toHaveLength(17);
     expect(screen.getByRole("link", { name: "Matthew" })).toHaveAttribute("href", "/biblical-history/matthew-the-book-of-the-generation");
     expect(screen.getByRole("link", { name: "Luke" })).toHaveAttribute("href", "/biblical-history/luke-my-soul-doth-magnify-the-lord");
     expect(screen.getByRole("link", { name: "John" })).toHaveAttribute("href", "/biblical-history/john-in-the-beginning-was-the-word");
     expect(screen.getByRole("link", { name: "Romans" })).toHaveAttribute("href", "/biblical-history/romans-not-ashamed-of-the-gospel");
     expect(screen.getByRole("link", { name: "2 Corinthians" })).toHaveAttribute("href", "/biblical-history/2-corinthians-the-god-of-all-comfort");
+    expect(screen.getByRole("link", { name: "Ephesians" })).toHaveAttribute("href", "/biblical-history/ephesians-by-grace-are-ye-saved");
     expect(screen.queryByRole("link", { name: "Revelation" })).toBeNull();
     expect(screen.queryByText("Genesis")).toBeNull();
 });
