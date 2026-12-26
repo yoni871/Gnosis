@@ -680,6 +680,22 @@ describe("researchAdapter council milestones", () => {
     });
 });
 
+describe("researchAdapter christology doctrine enum", () => {
+    it("publishes a christology passage with a generic c-category id", () => {
+        const bundle = publishableBundle();
+        bundle.doctrine = "christology";
+        bundle.passages = [passageRecord({
+            id: "john-1-1-14", doctrine: "christology", book: "John", chapter: 1,
+            verseStart: 1, verseEnd: 14, canonicalOrder: 43, inventoryOrder: 1,
+            categoryId: "c1",
+        })];
+        bundle.interpretations = [];
+        const result = adaptResearchData(bundle);
+        expect(result.issues.filter((entry) => entry.severity === "error")).toEqual([]);
+        expect(result.published.passages[0]).toMatchObject({ categoryId: "c1" });
+    });
+});
+
 describe("researchAdapter salvation content shapes", () => {
     it("publishes category, reference, and split-range segments in inventory order", () => {
         const bundle = publishableBundle();

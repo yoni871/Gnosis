@@ -21,7 +21,7 @@
       "type": "integer"
     },
     "categoryId": {
-      "description": "Dropdown category id, e.g. s1.",
+      "description": "Dropdown category id, e.g. s1 or c1.",
       "type": "string"
     },
     "chapter": {
@@ -69,12 +69,13 @@
         "salvation",
         "holy-spirit",
         "church",
-        "resurrection"
+        "resurrection",
+        "christology"
       ],
       "type": "string"
     },
     "dropdownCategory": {
-      "description": "Dropdown category label without the S-number prefix.",
+      "description": "Dropdown category label without the category-number prefix.",
       "type": "string"
     },
     "endChapter": {

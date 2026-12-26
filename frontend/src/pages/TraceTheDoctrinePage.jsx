@@ -8,12 +8,11 @@ import { doctrineIndexDescription, doctrineIndexTitle, pageUrl } from "../utils/
 import "./LandingPage.css";
 import "./TraceTheDoctrinePage.css";
 
-// Trace the Doctrine homepage. The Trinity study workspace exists
-// as a preview (route /trace-the-doctrine/trinity): "Begin Exploring"
-// links to it, and the featured panel carries a Preview pill. The
-// other five categories are still planned only — each carries a Coming
-// Soon state, and the search covers only the six planned categories
-// listed on this page.
+// Trace the Doctrine homepage. Preview doctrines (Trinity,
+// Salvation, Christology) link to their study workspaces
+// (/trace-the-doctrine/<id>); planned doctrines carry a Coming Soon
+// state and no link. The search covers the seven doctrines listed
+// on this page.
 
 const ERAS = ["Scripture", "Early Church", "Councils", "Reformation", "Today"];
 
@@ -84,7 +83,7 @@ export default function TraceTheDoctrinePage() {
                                     type="search"
                                     value={query}
                                     onChange={(event) => setQuery(event.target.value)}
-                                    placeholder="Search the six planned doctrines…"
+                                    placeholder="Search the seven planned doctrines…"
                                     autoComplete="off"
                                 />
                                 {searching && (
@@ -154,7 +153,7 @@ export default function TraceTheDoctrinePage() {
                 <section id="doctrines" className="doctrine-directory" aria-labelledby="doctrine-directory-heading" data-doctrine-reveal>
                     <header className="doctrine-directory-head">
                         <p className="doctrine-eyebrow">Explore Doctrines</p>
-                        <h2 id="doctrine-directory-heading">Six Doctrines, One Thread</h2>
+                        <h2 id="doctrine-directory-heading">Seven Doctrines, One Thread</h2>
                         <p>Planned categories for future studies. Each will trace its doctrine from the biblical text through centuries of Christian thought — none is published yet.</p>
                     </header>
                     {results.length === 0 ? (
