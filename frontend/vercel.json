@@ -2319,6 +2319,31 @@
       "source": "/biblical-history/galatians",
       "destination": "/biblical-history/galatians-i-am-crucified-with-christ",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/ephesians/ephesians-be-ye-followers-of-god",
+      "destination": "/biblical-history/ephesians-be-ye-followers-of-god",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ephesians/ephesians-by-grace-are-ye-saved",
+      "destination": "/biblical-history/ephesians-by-grace-are-ye-saved",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ephesians/ephesians-one-lord-one-faith-one-baptism",
+      "destination": "/biblical-history/ephesians-one-lord-one-faith-one-baptism",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ephesians/ephesians-put-on-the-whole-armour-of-god",
+      "destination": "/biblical-history/ephesians-put-on-the-whole-armour-of-god",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/ephesians",
+      "destination": "/biblical-history/ephesians-by-grace-are-ye-saved",
+      "permanent": true
     }
   ],
   "rewrites": [
