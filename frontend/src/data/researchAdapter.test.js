@@ -124,6 +124,34 @@ function interpretationRecord(overrides = {}) {
     };
 }
 
+function milestoneRecord(overrides = {}) {
+    return {
+        id: "synthetic-council-325",
+        title: "Synthetic Council",
+        type: "council",
+        status: "editorially-approved",
+        date: { certainty: "exact", earliest: 325, latest: null, note: null },
+        passageIds: ["gen-1-26"],
+        authorIds: ["justin-martyr"],
+        summary: "Synthetic council explanation for testing only.",
+        citation: "Synthetic council source for testing only.",
+        primaryText: {
+            displayMode: "quote",
+            summary: null,
+            text: "Synthetic primary text for testing only.",
+            edition: "Synthetic Version 1",
+            citation: "Synthetic citation",
+            publicDomainBasis: "synthetic public domain",
+            gloss: null,
+            language: "English",
+            reproducibilityStatus: "public-domain",
+        },
+        verificationRecordIds: ["ver-milestone-001"],
+        notes: null,
+        ...overrides,
+    };
+}
+
 // A complete, publishable bundle: one passage, one author, one work,
 // one interpretation, and the three verification records that make
 // each of them publishable.
@@ -449,7 +477,7 @@ describe("researchAdapter fallbacks for incomplete and missing data", () => {
     it("returns an honest empty view for missing data instead of crashing", () => {
         expect(adaptResearchData({})).toEqual({
             doctrine: "trinity",
-            published: { passages: [], figures: [], works: [], interpretations: [], passageInterpretations: {} },
+            published: { passages: [], figures: [], works: [], interpretations: [], passageInterpretations: {}, councilMilestones: [], fathersTimelineEntries: [] },
             excluded: [],
             issues: [],
         });
@@ -576,5 +604,77 @@ describe("researchAdapter validation", () => {
         const result = adaptResearchData(bundle);
         expect(result.published.interpretations).toEqual([]);
         expect(result.excluded).toContainEqual({ kind: "interpretation", id: "justin-martyr-gen-1-26-001", reason: "not-publishable" });
+    });
+});
+
+describe("researchAdapter council milestones", () => {
+    it("publishes gated milestones with version-exact primary text, key passages, and sources", () => {
+        const bundle = publishableBundle();
+        bundle.milestones = [
+            milestoneRecord(),
+            milestoneRecord({
+                id: "synthetic-unpublished-council",
+                title: "Synthetic Unpublished Council",
+                status: "verification-pending",
+            }),
+        ];
+        bundle.verificationRecords.push(
+            verificationRecord({ id: "ver-milestone-001", claimId: "milestone-claim", claimType: "milestone" }),
+        );
+        const result = adaptResearchData(bundle);
+        expect(result.issues).toEqual([]);
+        expect(result.published.councilMilestones).toEqual([
+            {
+                id: "synthetic-council-325",
+                title: "Synthetic Council",
+                type: "council",
+                date: { status: "verified", label: "AD 325", certainty: "exact" },
+                primaryText: {
+                    displayMode: "quote",
+                    summary: null,
+                    text: "Synthetic primary text for testing only.",
+                    edition: "Synthetic Version 1",
+            citation: "Synthetic citation",
+            publicDomainBasis: "synthetic public domain",
+            gloss: null,
+                    language: "English",
+                            reproducibilityStatus: "public-domain",
+                },
+                explanation: "Synthetic council explanation for testing only.",
+                keyPassages: [{ id: "gen-1-26", label: "Genesis 1:26" }],
+                sources: ["Synthetic council source for testing only."],
+                researchStatus: "editorially-approved",
+            },
+        ]);
+        expect(result.excluded).toContainEqual({
+            kind: "milestone",
+            id: "synthetic-unpublished-council",
+            reason: "not-publishable",
+        });
+    });
+
+    it("withholds primary text without an exact version or reproducible status", () => {
+        const bundle = publishableBundle();
+        bundle.milestones = [
+            milestoneRecord({
+                primaryText: {
+                    displayMode: "quote",
+                    summary: null,
+                    text: "Synthetic primary text for testing only.",
+                    edition: null,
+                    citation: null,
+                    publicDomainBasis: null,
+                    gloss: null,
+                    language: "English",
+                            reproducibilityStatus: "public-domain",
+                },
+            }),
+        ];
+        bundle.verificationRecords.push(
+            verificationRecord({ id: "ver-milestone-001", claimId: "milestone-claim", claimType: "milestone" }),
+        );
+        const result = adaptResearchData(bundle);
+        expect(result.issues.some((entry) => entry.code === "missing-field")).toBe(true);
+        expect(result.published.councilMilestones).toEqual([]);
     });
 });

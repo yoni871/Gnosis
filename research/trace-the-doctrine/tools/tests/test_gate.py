@@ -234,8 +234,8 @@ class GateTest(unittest.TestCase):
         self.assertEqual(len(data["passages"]), 60)
         self.assertEqual(len(data["interpretations"]), 103)
         self.assertEqual(len(data["works"]), 34)
-        self.assertEqual(len(data["authors"]), 29)
-        self.assertEqual(len(data["milestones"]), 11)
+        self.assertEqual(len(data["authors"]), 35)
+        self.assertEqual(len(data["milestones"]), 16)
         self.assertEqual(len(data["records"]), 772)
         results = {}
         for r in data["records"]:

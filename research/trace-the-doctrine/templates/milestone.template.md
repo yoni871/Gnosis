@@ -20,6 +20,10 @@ publication. Schema: `../schemas/milestone.schema.json`. Standards:
   "authorIds": [],
   "summary": null,
   "citation": null,
+  "primaryText": null,
+  "timelineSet": "councils",
+  "displayRole": "primary",
+  "suppressMilestoneIds": [],
   "verificationRecordIds": [],
   "notes": null,
   "status": "not-started"
@@ -34,6 +38,10 @@ Checklist before marking anything above `not-started`:
   until verified.
 - Every passage and author link is verified — no passage-to-milestone or
   author-to-milestone link asserted without evidence.
+- `primaryText` stays `null` until a version-exact text is checked. When
+  present it is an object with `text`, the exact `version` it was taken
+  from, `language`, `location`, and `reproducibilityStatus`; never put a
+  paraphrase or a quotation from an unnamed version in this field.
 - `summary` distinguishes what the milestone did (later formulation) from
   what earlier texts state (§2).
 - Naming a council as a *candidate to verify* in a README does not create

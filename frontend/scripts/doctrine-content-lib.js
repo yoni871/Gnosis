@@ -92,6 +92,7 @@ function readDoctrineBundle({ researchDir, doctrine }) {
         authors: read(path.join("shared", "authors.json")),
         works: read(path.join("shared", "works.json")),
         interpretations: read(path.join(doctrine, "interpretations.json")),
+        milestones: read(path.join(doctrine, "milestones.json")),
         verificationRecords: read(path.join(doctrine, "verification-records.json")),
     };
 }
@@ -115,6 +116,7 @@ function indexValidVerificationRecords(records) {
 //
 // Returns `{ doctrine, generatedAt, publishedPassages,
 // publishedInterpretations, publishedWorks, publishedFigures,
+// publishedCouncilMilestones,
 // excluded, issues }`. With nothing publishable — the state of the
 // research today — the file is still written, with empty published
 // arrays, so the page keeps rendering the demonstration study.
@@ -144,6 +146,8 @@ export function generateDoctrineContent({ researchDir, outputDir, doctrine = "tr
         publishedInterpretations: adapted.published.interpretations.length,
         publishedWorks: adapted.published.works.length,
         publishedFigures: adapted.published.figures.length,
+        publishedCouncilMilestones: adapted.published.councilMilestones.length,
+        publishedFathersTimelineEntries: adapted.published.fathersTimelineEntries.length,
         excluded: adapted.excluded,
         issues: adapted.issues,
     };
@@ -162,12 +166,16 @@ export function findNonPublishedDoctrineRecords({ researchDir, doctrine = "trini
     const adapted = adaptResearchData(bundle);
     const verificationRecordsById = indexValidVerificationRecords(bundle.verificationRecords);
     const publishedPassageIds = new Set(adapted.published.passages.map((passage) => passage.id));
-    const publishedInterpretationIds = new Set(
-        adapted.published.interpretations.map((interpretation) => interpretation.id),
+    const publishedInterpretationIds = new Set([
+        ...adapted.published.interpretations.map((interpretation) => interpretation.id),
+        ...adapted.published.fathersTimelineEntries.map((entry) => entry.id),
+    ]);
+    const fathersPassageIds = new Set(
+        adapted.published.fathersTimelineEntries.flatMap((entry) => entry.passageIds),
     );
     const nonPublished = [];
     for (const passage of bundle.passages) {
-        if (publishedPassageIds.has(passage.id)) continue;
+        if (publishedPassageIds.has(passage.id) || fathersPassageIds.has(passage.id)) continue;
         nonPublished.push({
             kind: "passage",
             id: passage.id,
@@ -186,6 +194,25 @@ export function findNonPublishedDoctrineRecords({ researchDir, doctrine = "trini
             strings.push({ type: "explanation", text: explanation });
         }
         nonPublished.push({ kind: "interpretation", id: interpretation.id, strings });
+    }
+    const publishedMilestoneIds = new Set(adapted.published.councilMilestones.map((milestone) => milestone.id));
+    for (const milestone of bundle.milestones) {
+        if (publishedMilestoneIds.has(milestone.id)) continue;
+        // Milestone titles are public historical names (like author
+        // names and passage labels) and appear in other published
+        // content; the withheld research is id/summary/primary/citation.
+        const strings = [{ type: "id", text: milestone.id }];
+        if (typeof milestone.summary === "string" && milestone.summary.length >= 40) {
+            strings.push({ type: "explanation", text: milestone.summary });
+        }
+        const primaryText = milestone.primaryText?.text;
+        if (typeof primaryText === "string" && primaryText.length > 0) {
+            strings.push({ type: "quotation", text: primaryText });
+        }
+        if (typeof milestone.citation === "string" && milestone.citation.length >= 40) {
+            strings.push({ type: "explanation", text: milestone.citation });
+        }
+        nonPublished.push({ kind: "milestone", id: milestone.id, strings });
     }
     for (const work of bundle.works) {
         // A work is trusted only when it passes the §10 gate itself —

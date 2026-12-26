@@ -139,6 +139,34 @@ function interpretationRecord(overrides = {}) {
     };
 }
 
+function milestoneRecord(overrides = {}) {
+    return {
+        id: "synth-council-325",
+        title: "Synthetic Council",
+        type: "council",
+        status: "editorially-approved",
+        date: { certainty: "exact", earliest: 325, latest: null, note: null },
+        passageIds: ["synth-gen-1-26"],
+        authorIds: ["synth-justin"],
+        summary: "Synthetic published council explanation, written for the gate test.",
+        citation: "Synthetic published council source, written for the gate test.",
+        primaryText: {
+            displayMode: "quote",
+            summary: null,
+            text: "Synthetic published primary text for the gate test.",
+            edition: "Synthetic Version 1",
+            citation: "Synthetic citation",
+            publicDomainBasis: "synthetic public domain",
+            gloss: null,
+            language: "English",
+            reproducibilityStatus: "public-domain",
+        },
+        verificationRecordIds: ["ver-synth-001"],
+        notes: null,
+        ...overrides,
+    };
+}
+
 // A tree with one publishable passage/interpretation/work and one
 // withheld set: an in-research passage with a verified-but-unapproved
 // interpretation, and an in-research work with a title and date that
@@ -189,6 +217,28 @@ function mixedTree() {
                 verificationRecordIds: ["ver-synth-002"],
             }),
         ],
+        milestones: [
+            milestoneRecord(),
+            milestoneRecord({
+                id: "synth-unpublished-council",
+                title: "Synthetic Unpublished Council",
+                status: "in-research",
+                summary: "Synthetic unpublished council explanation that must never appear.",
+                citation: "Synthetic unpublished council source that must never appear.",
+                primaryText: {
+                    displayMode: "quote",
+                    summary: null,
+                    text: "Synthetic unpublished primary text that must never appear.",
+                    edition: "Synthetic Version 1",
+            citation: "Synthetic citation",
+            publicDomainBasis: "synthetic public domain",
+            gloss: null,
+                    language: "English",
+                    reproducibilityStatus: "public-domain",
+                },
+                verificationRecordIds: [],
+            }),
+        ],
         verificationRecords: [
             verificationRecord(),
             verificationRecord({ id: "ver-synth-002", editorialApproval: null }),
@@ -204,6 +254,7 @@ function writeTree(tree) {
     mkdirSync(path.join(researchDir, "shared"), { recursive: true });
     writeFileSync(path.join(researchDir, "trinity", "passages.json"), JSON.stringify(tree.passages, null, 2));
     writeFileSync(path.join(researchDir, "trinity", "interpretations.json"), JSON.stringify(tree.interpretations, null, 2));
+    writeFileSync(path.join(researchDir, "trinity", "milestones.json"), JSON.stringify(tree.milestones ?? [], null, 2));
     writeFileSync(
         path.join(researchDir, "trinity", "verification-records.json"),
         JSON.stringify(tree.verificationRecords, null, 2),
@@ -230,6 +281,7 @@ describe("doctrine content generator", () => {
         expect(result.publishedInterpretations).toBe(1);
         expect(result.publishedWorks).toBe(2);
         expect(result.publishedFigures).toBe(1);
+        expect(result.publishedCouncilMilestones).toBe(1);
 
         const study = generatedStudy(outputDir);
         expect(study.doctrine).toBe("trinity");
@@ -252,6 +304,10 @@ describe("doctrine content generator", () => {
         expect(text).not.toContain("Synthetic unpublished quotation that must never appear in the bundle.");
         expect(text).not.toContain("synth-john-1-1");
         expect(text).not.toContain("synth-interp-002");
+        expect(study.published.councilMilestones.map((entry) => entry.id)).toEqual(["synth-council-325"]);
+        expect(text).not.toContain("Synthetic Unpublished Council");
+        expect(text).not.toContain("Synthetic unpublished primary text that must never appear.");
+        expect(text).not.toContain("synth-unpublished-council");
     });
 
     it("writes an empty study when nothing is publishable", () => {
@@ -275,6 +331,7 @@ describe("doctrine content generator", () => {
             authors: [],
             works: [],
             interpretations: [],
+            milestones: [],
             verificationRecords: [],
         });
         const result = generateDoctrineContent({ researchDir, outputDir });
@@ -433,5 +490,7 @@ describe("doctrine non-published records", () => {
         expect(byId.has("synth-gen-1-26")).toBe(false);
         expect(byId.has("synth-interp-001")).toBe(false);
         expect(byId.has("synth-first-apology")).toBe(false);
+        expect(byId.get("synth-unpublished-council").kind).toBe("milestone");
+        expect(byId.has("synth-council-325")).toBe(false);
     });
 });

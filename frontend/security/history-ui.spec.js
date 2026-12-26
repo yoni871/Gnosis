@@ -121,7 +121,8 @@ test('Trinity title aligns with Scripture and bottom timeline leaves both deskto
     expect(layout.titleHeight).toBeGreaterThanOrEqual(60);
     expect(layout.titleHeight).toBeLessThanOrEqual(70);
     expect(layout.timelineHeight).toBeGreaterThanOrEqual(75);
-    expect(layout.timelineHeight).toBeLessThanOrEqual(90);
+    // 13-entry fathers set wraps some node names to two lines.
+    expect(layout.timelineHeight).toBeLessThanOrEqual(105);
     expect(new Set([layout.titleSurface, layout.readingSurface, layout.dockSurface]).size).toBe(3);
     expect(layout.scriptureWidth / layout.workspaceWidth).toBeCloseTo(0.45, 2);
     expect(layout.timelineTop).toBeGreaterThanOrEqual(layout.panelBottom - 1);

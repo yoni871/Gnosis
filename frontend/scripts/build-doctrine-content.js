@@ -34,7 +34,8 @@ const result = generateDoctrineContent({ researchDir, outputDir, doctrine: "trin
 console.log(
     `Doctrine content: ${result.publishedPassages} published passage(s), ` +
         `${result.publishedInterpretations} published interpretation(s), ` +
-        `${result.publishedWorks} work(s), ${result.publishedFigures} figure(s) for ${result.doctrine}.`,
+        `${result.publishedWorks} work(s), ${result.publishedFigures} figure(s), ` +
+        `${result.publishedCouncilMilestones} council milestone(s), ${result.publishedFathersTimelineEntries} fathers timeline entr(ies) for ${result.doctrine}.`,
 );
 if (result.excluded.length > 0) {
     console.log(`Doctrine content: ${result.excluded.length} record(s) withheld by the publication gate.`);

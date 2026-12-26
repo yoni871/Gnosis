@@ -1,5 +1,42 @@
 [
   {
+    "authorIds": [
+      "tertullian",
+      "sabellius",
+      "hippolytus"
+    ],
+    "citation": "Tertullian, Against Praxeas, chs. 2 and 25, trans. Peter Holmes, Ante-Nicene Fathers vol. 3 (1885), public domain, https://ccel.org/ccel/tertullian/against_praxeas/anf03.v.ix.ii.html. Hippolytus, Refutation of All Heresies IX.2, 5-6, trans. J. H. MacMahon, ANF vol. 5 (1886), https://www.newadvent.org/fathers/050109.htm",
+    "date": {
+      "certainty": "range",
+      "earliest": 213,
+      "latest": 220,
+      "note": "Tertullian's Against Praxeas c. 213; Sabellius taught in Rome under Zephyrinus and Callistus, excommunicated by Callistus c. 220. No writing of Sabellius survives; known from opponents."
+    },
+    "id": "modalist-controversy-sabellius",
+    "notes": "Hostile-witness milestone. Author records for sabellius/hippolytus now supplied in trinity-timeline-authors-new.json (verification-pending). John 10:30 cited expressly Against Praxeas ch. 25. Primary-text flags: Opponent witness; Sabellius own words do not survive; Hippolytus Refutation IX.5 second witness in packet",
+    "passageIds": [
+      "john-10-30"
+    ],
+    "status": "verification-pending",
+    "summary": "(D) Modalism (Sabellianism) held Father, Son, and Holy Ghost are not three Persons but one Person under successive names/modes: the Father himself was begotten, became his own Son, and suffered (as Hippolytus reports). Tertullian answered the Unity is distributed into a Trinity of three Persons, of one substance, condition, and power; ch. 25: the Three are one essence, not one Person, reading John 10:30 as unity of substance, not singularity of number. (A) John 10:30 states neither formulation; 'person'/'substance' are later Latin terms (D).",
+    "title": "Modalism and Sabellius",
+    "type": "controversy",
+    "verificationRecordIds": [],
+    "timelineSet": "councils",
+    "displayRole": "primary",
+    "primaryText": {
+      "displayMode": "quote",
+      "text": "…this heresy, which supposes itself to possess the pure truth, in thinking that one cannot believe in One Only God in any other way than by saying that the Father, the Son, and the Holy Ghost are the very selfsame Person. As if in this way also one were not All, in that All are of One, by unity (that is) of substance; while the mystery of the dispensation is still guarded, which distributes the Unity into a Trinity, placing in their order the three Persons — the Father, the Son, and the Holy Ghost: three, however, not in condition, but in degree; not in substance, but in form; not in power, but in aspect; yet of one substance, and of one condition, and of one power, inasmuch as He is one God…",
+      "summary": null,
+      "language": "English",
+      "edition": "Tertullian, Against Praxeas ch. 2, Holmes, ANF vol. 3 (1885), CCEL",
+      "citation": "Tertullian, Against Praxeas ch. 2, Holmes, ANF vol. 3 (1885), CCEL",
+      "publicDomainBasis": "1885 translation",
+      "gloss": null,
+      "reproducibilityStatus": "public-domain"
+    }
+  },
+  {
     "id": "arian-controversy",
     "title": "Arian Controversy",
     "type": "controversy",
@@ -22,7 +59,9 @@
       "ver-p3-e2-arian-controversy-milestone-001"
     ],
     "notes": "The range 318-381 is the conventional span for the controversy as a whole, not the duration of any single dispute or council. Intermediate phases (e.g. the councils of the 350s, the exile of Athanasius and Hilary) are not separately recorded here.",
-    "status": "verification-pending"
+    "status": "verification-pending",
+    "timelineSet": "councils",
+    "displayRole": "primary"
   },
   {
     "id": "council-of-nicaea-325",
@@ -47,8 +86,24 @@
       "ver-p3-e2-council-of-nicaea-325-milestone-001",
       "ver-p3-e2-council-of-nicaea-325-creed-001"
     ],
-    "notes": "Athanasius, present at Nicaea as a deacon, is listed as an author involved; he did not author the creed. Arius is listed as the writer whose teaching was condemned. The Nicene Creed is also recorded as a separate creed milestone (nicene-creed-325).",
-    "status": "editorially-approved"
+    "notes": "Athanasius, present at Nicaea as a deacon, is listed as an author involved; he did not author the creed. Arius is listed as the writer whose teaching was condemned. The Nicene Creed is also recorded as a separate creed milestone (nicene-creed-325). Primary-text flags: Short Spirit clause + anathemas, both gone in 381; Parenthetical Greek in edition omitted; retain in note if pressed",
+    "status": "editorially-approved",
+    "timelineSet": "councils",
+    "displayRole": "primary",
+    "primaryText": {
+      "displayMode": "quote",
+      "text": "We believe in one God, the Father Almighty, maker of all things visible and invisible; and in one Lord Jesus Christ, the Son of God, the only-begotten of his Father, of the substance of the Father, God of God, Light of Light, very God of very God, begotten, not made, being of one substance with the Father. By whom all things were made, both which be in heaven and in earth. Who for us men and for our salvation came down [from heaven] and was incarnate and was made man. He suffered and the third day he rose again, and ascended into heaven. And he shall come again to judge both the quick and the dead. And [we believe] in the Holy Ghost. And whosoever shall say that there was a time when the Son of God was not, or that before he was begotten he was not, or that he was made of things that were not, or that he is of a different substance or essence [from the Father] or that he is a creature, or subject to change or conversion — all that so say, the Catholic and Apostolic Church anathematizes them.",
+      "summary": null,
+      "language": "English",
+      "edition": "Percival, NPNF2 vol. 14 (1900), via Fordham https://sourcebooks.web.fordham.edu/basis/nicea1.txt",
+      "citation": "Percival, NPNF2 vol. 14 (1900), via Fordham https://sourcebooks.web.fordham.edu/basis/nicea1.txt",
+      "publicDomainBasis": "1900 translation",
+      "gloss": null,
+      "reproducibilityStatus": "public-domain"
+    },
+    "suppressMilestoneIds": [
+      "nicene-creed-325"
+    ]
   },
   {
     "id": "nicene-creed-325",
@@ -70,7 +125,70 @@
       "ver-p3-e2-nicene-creed-325-milestone-001"
     ],
     "notes": "Recorded as a separate creed milestone because its text was verified distinctly from the council's other acts. No single author is named for the creed.",
-    "status": "editorially-approved"
+    "status": "editorially-approved",
+    "timelineSet": "councils",
+    "displayRole": "supporting"
+  },
+  {
+    "authorIds": [
+      "athanasius",
+      "basil-of-caesarea",
+      "gregory-of-nazianzus"
+    ],
+    "citation": "Constantinople (381) Canon I, trans. Percival, NPNF2 vol. 14 (1900), https://www.newadvent.org/fathers/3808.htm. Gregory of Nazianzus, Fifth Theological Oration §X, NPNF2 vol. 7 (1894). Basil, On the Holy Spirit 10.24 (Matt. 28:19). Athanasius, Letters to Serapion I.1 (position report; English provenance unstated, not left-column).",
+    "date": {
+      "certainty": "range",
+      "earliest": 360,
+      "latest": 381,
+      "note": "Macedonius deposed 360; Athanasius reports position c. 359; Basil 375; Gregory of Nazianzus 380; Constantinople Canon I anathematizes Pneumatomachi 381. Personal link to Macedonius later/disputed."
+    },
+    "id": "pneumatomachi-controversy",
+    "notes": "Name party, not Macedonius. Matt. 28:19 via Basil 10.24 only. Primary-text flags: Gregory Oration 31 §X second text in packet; Athanasius Serapion English provenance unstated",
+    "passageIds": [
+      "matt-28-19"
+    ],
+    "status": "verification-pending",
+    "summary": "(D) The Pneumatomachi ('Spirit-fighters') accepted the Son's divinity but denied the Spirit's, ranking him a creature/ministering spirit differing from angels only in degree. Basil answered from Matt. 28:19: the Lord conjoined the Spirit with Father and himself in baptism, so the Spirit is ranked with them; Gregory confessed the Spirit God and consubstantial. The 381 expanded Spirit clause is the settlement, though it never calls the Spirit God or homoousios. (A) Matt. 28:19 names Father, Son, and Holy Spirit together; it does not state consubstantiality.",
+    "title": "The Pneumatomachi (Macedonian Controversy)",
+    "type": "controversy",
+    "verificationRecordIds": [],
+    "timelineSet": "councils",
+    "displayRole": "primary",
+    "primaryText": {
+      "displayMode": "quote",
+      "text": "The Faith of the Three Hundred and Eighteen Fathers assembled at Nice in Bithynia shall not be set aside, but shall remain firm. And every heresy shall be anathematized, particularly that of the Eunomians or [Anomæans, the Arians or] Eudoxians, and that of the Semi-Arians or Pneumatomachi, and that of the Sabellians, and that of the Marcellians, and that of the Photinians, and that of the Apollinarians.",
+      "summary": null,
+      "language": "English",
+      "edition": "Constantinople (381) Canon I, Percival NPNF2 vol. 14, New Advent/Fordham",
+      "citation": "Constantinople (381) Canon I, Percival NPNF2 vol. 14, New Advent/Fordham",
+      "publicDomainBasis": "1900 translation",
+      "gloss": null,
+      "reproducibilityStatus": "public-domain"
+    }
+  },
+  {
+    "id": "constantinopolitan-creed-381",
+    "title": "Constantinopolitan Creed (Niceno-Constantinopolitan Creed)",
+    "type": "creed",
+    "date": {
+      "earliest": 381,
+      "latest": null,
+      "certainty": "approximate",
+      "note": "Received form associated with AD 381; its exact relation to the 381 council's proceedings is debated (see notes)."
+    },
+    "passageIds": [
+      "john-15-26"
+    ],
+    "authorIds": [],
+    "summary": "(D) The received form associated with 381 confesses 'one Lord Jesus Christ, the only begotten Son of God, begotten of his Father before all worlds, Light of Light, very God of very God, begotten not made, being of one substance with the Father, by whom all things were made', and adds the expanded Spirit clause: 'And [we believe] in the Holy Ghost, the Lord and Giver-of-Life, who proceedeth from the Father, who with the Father and the Son together is worshipped and glorified, who spake by the prophets.' The Spirit clause turns on John 15:26. (A) The verse itself does not state the worship clause or the creed's full form.",
+    "citation": "The Nicene Creed: 325 and 381, Nicaea I, Creed of AD 325, and Niceno-Constantinopolitan Creed, received text, in Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), ed. Henry R. Percival. Texts checked at https://apostolicatlas.com/early-church/councils/nicene-creed/ (quoting the Percival translation) and https://sourcebooks.web.fordham.edu/basis/nicea1.txt (Fordham Internet Medieval Sourcebook, Documents from the First Council of Nicea, from the same Percival edition).",
+    "verificationRecordIds": [
+      "ver-p3-e2-constantinopolitan-creed-381-milestone-001"
+    ],
+    "notes": "FLAG: the checked source states that the received 381 text's sources, its exact relation to that council's proceedings, and its connection with other fourth-century creedal forms are debated, and that the two texts (325 and 381) should not be treated as if an editor merely added one line in 381. Recorded as partially-verified.",
+    "status": "verification-pending",
+    "timelineSet": "councils",
+    "displayRole": "supporting"
   },
   {
     "id": "council-of-constantinople-381",
@@ -94,30 +212,57 @@
       "ver-p3-e2-council-of-constantinople-381-milestone-001",
       "ver-p3-e2-council-of-constantinople-381-creed-001"
     ],
-    "notes": "FLAG: the received 381 creed text's exact relation to the 381 meeting is debated (the checked source notes its compositional history and connection with the council's proceedings are discussed in scholarship, and Chalcedon's acts in 451 are an important witness to the received attribution). The milestone is therefore recorded with a partially-verified record, not verified. The Constantinopolitan Creed is also recorded as a separate creed milestone (constantinopolitan-creed-381).",
-    "status": "verification-pending"
+    "notes": "FLAG: the received 381 creed text's exact relation to the 381 meeting is debated (the checked source notes its compositional history and connection with the council's proceedings are discussed in scholarship, and Chalcedon's acts in 451 are an important witness to the received attribution). The milestone is therefore recorded with a partially-verified record, not verified. The Constantinopolitan Creed is also recorded as a separate creed milestone (constantinopolitan-creed-381). Primary-text flags: No filioque — version-exact point; Relation to 381 proceedings debated; Chalcedon acts witness",
+    "status": "verification-pending",
+    "timelineSet": "councils",
+    "displayRole": "primary",
+    "primaryText": {
+      "displayMode": "quote",
+      "text": "We believe in one God, the Father Almighty, maker of heaven and earth and of all things visible and invisible. And in one Lord Jesus Christ, the only begotten Son of God, begotten of his Father before all worlds, Light of Light, very God of very God, begotten not made, being of one substance with the Father, by whom all things were made. Who for us men and for our salvation came down from heaven and was incarnate by the Holy Ghost and the Virgin Mary, and was made man, and was crucified also for us under Pontius Pilate. He suffered and was buried, and the third day he rose again according to the Scriptures, and ascended into heaven, and sitteth at the Right Hand of the Father. And he shall come again with glory to judge both the quick and the dead. Whose kingdom shall have no end. And [we believe] in the Holy Ghost, the Lord and Giver-of-Life, who proceedeth from the Father, who with the Father and the Son together is worshipped and glorified, who spake by the prophets. And [we believe] in one, holy, Catholic and Apostolic Church. We acknowledge one Baptism for the remission of sins, [and] we look for the resurrection of the dead and the life of the world to come. Amen.",
+      "summary": null,
+      "language": "English",
+      "edition": "Percival, NPNF2 vol. 14 (1900), via Fordham https://sourcebooks.fordham.edu/basis/const1.txt",
+      "citation": "Percival, NPNF2 vol. 14 (1900), via Fordham https://sourcebooks.fordham.edu/basis/const1.txt",
+      "publicDomainBasis": "1900 translation",
+      "gloss": null,
+      "reproducibilityStatus": "public-domain"
+    },
+    "suppressMilestoneIds": [
+      "constantinopolitan-creed-381"
+    ]
   },
   {
-    "id": "constantinopolitan-creed-381",
-    "title": "Constantinopolitan Creed (Niceno-Constantinopolitan Creed)",
-    "type": "creed",
+    "authorIds": [
+      "cyril-alexandria"
+    ],
+    "citation": "Council of Ephesus (431), Canon VII, trans. Percival, NPNF2 vol. 14 (1900), https://ccel.org/ccel/schaff/npnf214/npnf214.x.xvi.x.html. Scope of heteran: Percival excursus, same volume.",
     "date": {
-      "earliest": 381,
+      "certainty": "exact",
+      "earliest": 431,
       "latest": null,
-      "certainty": "approximate",
-      "note": "Received form associated with AD 381; its exact relation to the 381 council's proceedings is debated (see notes)."
+      "note": "Council met at Ephesus 431; Canon VII in acts (Actio VI), Percival NPNF2 vol. 14."
     },
-    "passageIds": [
-      "john-15-26"
-    ],
-    "authorIds": [],
-    "summary": "(D) The received form associated with 381 confesses 'one Lord Jesus Christ, the only begotten Son of God, begotten of his Father before all worlds, Light of Light, very God of very God, begotten not made, being of one substance with the Father, by whom all things were made', and adds the expanded Spirit clause: 'And [we believe] in the Holy Ghost, the Lord and Giver-of-Life, who proceedeth from the Father, who with the Father and the Son together is worshipped and glorified, who spake by the prophets.' The Spirit clause turns on John 15:26. (A) The verse itself does not state the worship clause or the creed's full form.",
-    "citation": "The Nicene Creed: 325 and 381, Nicaea I, Creed of AD 325, and Niceno-Constantinopolitan Creed, received text, in Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), ed. Henry R. Percival. Texts checked at https://apostolicatlas.com/early-church/councils/nicene-creed/ (quoting the Percival translation) and https://sourcebooks.web.fordham.edu/basis/nicea1.txt (Fordham Internet Medieval Sourcebook, Documents from the First Council of Nicea, from the same Percival edition).",
-    "verificationRecordIds": [
-      "ver-p3-e2-constantinopolitan-creed-381-milestone-001"
-    ],
-    "notes": "FLAG: the checked source states that the received 381 text's sources, its exact relation to that council's proceedings, and its connection with other fourth-century creedal forms are debated, and that the two texts (325 and 381) should not be treated as if an editor merely added one line in 381. Recorded as partially-verified.",
-    "status": "verification-pending"
+    "id": "council-of-ephesus-431-canon-7",
+    "notes": "Canon VII only; Theotokos/Nestorius acts Christological, not retold. Cyril presiding/involved, not verified author. Primary-text flags: heteran scope disputed, both readings",
+    "passageIds": [],
+    "status": "verification-pending",
+    "summary": "(D) Ephesus issued no new creed; Canon VII decreed it unlawful to compose 'a different Faith as a rival to that established by the holy Fathers assembled with the Holy Ghost in Nicaea', deposition/anathema penalties. Recorded for the standing rule invoked in every later creed-addition dispute incl. filioque; whether heteran bans only contradictory creed or any addition is disputed, recorded not settled. (A) Canon cites no passage, states no formulation; it protects the Nicene formulation (D).",
+    "title": "Council of Ephesus (431) — Canon VII on a Different Faith",
+    "type": "council",
+    "verificationRecordIds": [],
+    "timelineSet": "councils",
+    "displayRole": "primary",
+    "primaryText": {
+      "displayMode": "quote",
+      "text": "When these things had been read, the holy Synod decreed that it is unlawful for any man to bring forward, or to write, or to compose a different (ἑτέραν) Faith as a rival to that established by the holy Fathers assembled with the Holy Ghost in Nicæa. But those who shall dare to compose a different faith, or to introduce or offer it to persons desiring to turn to the acknowledgment of the truth, whether from Heathenism or from Judaism, or from any heresy whatsoever, shall be deposed, if they be bishops or clergymen; bishops from the episcopate and clergymen from the clergy; and if they be laymen, they shall be anathematized.",
+      "summary": null,
+      "language": "English",
+      "edition": "Ephesus Canon VII (first part), Percival NPNF2 vol. 14, CCEL",
+      "citation": "Ephesus Canon VII (first part), Percival NPNF2 vol. 14, CCEL",
+      "publicDomainBasis": "1900 translation",
+      "gloss": null,
+      "reproducibilityStatus": "public-domain"
+    }
   },
   {
     "id": "council-of-toledo-589",
@@ -137,8 +282,88 @@
       "ver-p3-e3-council-of-toledo-589-milestone-001",
       "ver-p3-e4-council-of-toledo-589-milestone-001"
     ],
-    "notes": "CAVEAT: the transmitted acts are disputed — some scholarship holds the Filioque in the Toledo III acts may be a later interpolation. Schaff argues the council itself had no suspicion it was using anything but the unaltered Constantinopolitan creed, and that 589 is the earliest date at which the words are found in the Creed. The milestone is therefore recorded with its verification record marked partially-verified. No passage is listed as invoked at the council, because no specific passage was verified as cited in the acts; do not pad passageIds. (D) The Filioque is a later formulation, not part of the biblical text or of the creed as adopted at Constantinople in 381. The Councils of Ephesus (431), Chalcedon (451), and Constantinople II (553) were checked as candidates in Era 3 and omitted: they are primarily Christological, and no direct bearing on the doctrine of the Trinity was established from a checked source in that pass. Coordinator note 2026-11-21: Era 3 and Era 4 independently researched this council under different ids (third-council-of-toledo-589 / council-of-toledo-589); the entries are merged here into one, keeping both verification records.",
-    "status": "verification-pending"
+    "notes": "CAVEAT: the transmitted acts are disputed — some scholarship holds the Filioque in the Toledo III acts may be a later interpolation. Schaff argues the council itself had no suspicion it was using anything but the unaltered Constantinopolitan creed, and that 589 is the earliest date at which the words are found in the Creed. The milestone is therefore recorded with its verification record marked partially-verified. No passage is listed as invoked at the council, because no specific passage was verified as cited in the acts; do not pad passageIds. (D) The Filioque is a later formulation, not part of the biblical text or of the creed as adopted at Constantinople in 381. The Councils of Ephesus (431), Chalcedon (451), and Constantinople II (553) were checked as candidates in Era 3 and omitted: they are primarily Christological, and no direct bearing on the doctrine of the Trinity was established from a checked source in that pass. Coordinator note 2026-11-21: Era 3 and Era 4 independently researched this council under different ids (third-council-of-toledo-589 / council-of-toledo-589); the entries are merged here into one, keeping both verification records. Primary-text flags: SUMMARY-ONLY per QA resolution: no PD English acts verified; Latin clause and editorial gloss removed from display; Profession ex Patre et Filio vs recited Filioque (recorded in summary); 589 vs 653 interpolation dispute stated in summary",
+    "status": "verification-pending",
+    "timelineSet": "councils",
+    "displayRole": "primary",
+    "primaryText": {
+      "displayMode": "summary-only",
+      "text": null,
+      "summary": "Summary (no primary text displayed): at Toledo III the Visigothic converts professed the creed with the Spirit confessed as proceeding from the Father and the Son — the earliest conciliar appearance of the filioque in the creed, though whether the addition stood in the 589 acts or entered the transmitted acts later (by 653) is disputed, and the council appears to have believed it was reciting the unaltered Constantinopolitan creed.",
+      "language": null,
+      "edition": "Received Latin creed as professed at Toledo III, canon 2; Schaff Creeds of Christendom vol. 1; Percival excursus https://www.ccel.org/ccel/schaff/npnf214.ix.iv.html",
+      "citation": "Received Latin creed as professed at Toledo III, canon 2; Schaff Creeds of Christendom vol. 1; Percival excursus https://www.ccel.org/ccel/schaff/npnf214.ix.iv.html",
+      "publicDomainBasis": "ancient text",
+      "gloss": null,
+      "reproducibilityStatus": "public-domain"
+    }
+  },
+  {
+    "authorIds": [
+      "photius"
+    ],
+    "citation": "Photius, Encyclical to the Eastern Patriarchs (867), Greek in Migne PG 102 (public domain). Schaff, History IV §70, https://ccel.org/ccel/schaff/hcc4/hcc4.i.v.iv.html. Display is SUMMARY-ONLY: no PD English verified, Farrell Mystagogy 1987 copyrighted, unattributed online English not PD; no Greek text or editorial gloss is displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 867,
+      "latest": 880,
+      "note": "Photius Encyclical + counter-synod 867; Constantinople Nov. 879-Mar. 880 readopting creed, anathema vs addition/omission. Mystagogy c. 884-886 later, not milestone text."
+    },
+    "id": "photian-controversy-867-880",
+    "notes": "Author record for photius supplied in trinity-timeline-authors-new.json (verification-pending). passageIds empty: 867 text names no verse; John 15:26 in later Mystagogy, outside range. Left column summary-only per QA resolution. Primary-text flags: SUMMARY-ONLY per QA resolution: no PD English verified; Greek thesis and editorial gloss removed from display; Farrell Mystagogy 1987 copyrighted; unattributed online English not PD",
+    "passageIds": [],
+    "status": "verification-pending",
+    "summary": "(D) Photius charged the West with corrupting the Nicene Creed by inserting the Filioque, introducing two principles into the Trinity: Spirit proceeds from Father alone; second source destroys Father's monarchy/unity. 879-880 readopted creed with anathema vs addition/omission, filioque unnamed in decree. (A) 381 text: Spirit 'who proceedeth from the Father'; Western addition and 'from the Father alone' are later formulations (D), disagreement recorded not harmonised.",
+    "title": "Photian Controversy (867-880) — the Filioque Challenged",
+    "type": "controversy",
+    "verificationRecordIds": [],
+    "timelineSet": "councils",
+    "displayRole": "primary",
+    "primaryText": {
+      "displayMode": "summary-only",
+      "text": null,
+      "summary": "Summary (no primary text displayed): Photius charged the West with corrupting the creed by inserting the filioque, thereby introducing two principles into the Trinity; in his formulation the Spirit proceeds from the Father alone, and a second source would destroy the Father's monarchy and the unity of the Godhead. The 879–880 council readopted the creed with an anathema against addition or omission, without naming the filioque in the decree.",
+      "language": null,
+      "edition": "Photius, Encyclical (867) title thesis, Migne PG 102",
+      "citation": "Photius, Encyclical (867) title thesis, Migne PG 102",
+      "publicDomainBasis": "ancient text",
+      "gloss": null,
+      "reproducibilityStatus": "public-domain"
+    }
+  },
+  {
+    "authorIds": [
+      "humbert-of-silva-candida",
+      "michael-cerularius"
+    ],
+    "citation": "Humbert et al., bull 16 July 1054, Latin in Commemoratio, Will, Acta et Scripta (1861) docs. VIII–X. Schaff History IV §71. Display is SUMMARY-ONLY: English checked modern/copyrighted; no Latin text or editorial gloss is displayed.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1054,
+      "latest": null,
+      "note": "Bull laid on Hagia Sophia altar 16 July 1054; Cerularius counter-anathema. Leo IX already dead."
+    },
+    "id": "schism-of-1054",
+    "notes": "Lowest priority; rupture not formulation, first cut if shrink. Author records for humbert-of-silva-candida/michael-cerularius supplied in trinity-timeline-authors-new.json (verification-pending). Left column summary-only per QA resolution. Primary-text flags: SUMMARY-ONLY per QA resolution: English checked modern/copyrighted; Latin clause and editorial gloss removed from display",
+    "passageIds": [],
+    "status": "verification-pending",
+    "summary": "(D) Humbert's legates excommunicated Cerularius on charges including, in paraphrase, that the Greeks had removed the Spirit's procession from the Son from the creed — the Latin creed-form now treated as original, mirror image of the Eastern addition charge. No new formulation was defined; this is rupture, with the filioque charge listed among primacy, azymes, and clerical marriage. (A) No passage cited; both creed-forms are later formulations (D) of the 381 text.",
+    "title": "Schism of 1054 — the Filioque in the Mutual Anathemas",
+    "type": "controversy",
+    "verificationRecordIds": [],
+    "timelineSet": "councils",
+    "displayRole": "primary",
+    "primaryText": {
+      "displayMode": "summary-only",
+      "text": null,
+      "summary": "Summary (no primary text displayed): Humbert's legates laid a bull excommunicating Patriarch Michael Cerularius on Hagia Sophia's altar on 16 July 1054 (Leo IX already dead; a counter-anathema followed). Among the charges, in paraphrase, was that the Greeks had cut the Spirit's procession from the Son out of the creed — treating the Latin form as original. No new Trinitarian formulation was defined; the milestone marks rupture.",
+      "language": null,
+      "edition": "Humbert bull 16 July 1054, Commemoratio, Will (1861) docs VIII-X",
+      "citation": "Humbert bull 16 July 1054, Commemoratio, Will (1861) docs VIII-X",
+      "publicDomainBasis": "ancient text, 1861 edition",
+      "gloss": null,
+      "reproducibilityStatus": "public-domain"
+    }
   },
   {
     "authorIds": [],
@@ -150,7 +375,7 @@
       "note": "Fourth Lateran Council met in Rome, 11-30 November 1215, under Pope Innocent III; Canon 1 is the Firmiter credimus profession of faith."
     },
     "id": "fourth-lateran-council-1215",
-    "notes": "Canon 2 also condemns Abbot Joachim's tract against Peter Lombard and confesses with Lombard that there is one supreme entity which is truly Father, Son, and Holy Ghost, 'three persons and each one of them singly', so that in God there is only Trinity, not quaternity. Canon 2 quotes 1 John 5:7-8 (including the Johannine Comma) and John 10:29 and John 17:22 in the course of its argument; only 1john-5-7 is listed in passageIds, because it is the only one of the three that is in the 60-passage inventory (John 10:29 and John 17:22 are not). Coordinator correction 2026-11-21: thomas-aquinas removed from authorIds — Aquinas (born 1225) was not involved in the 1215 council; the link was an error in the era draft. The milestone's verification record does not assert his involvement.",
+    "notes": "Canon 2 also condemns Abbot Joachim's tract against Peter Lombard and confesses with Lombard that there is one supreme entity which is truly Father, Son, and Holy Ghost, 'three persons and each one of them singly', so that in God there is only Trinity, not quaternity. Canon 2 quotes 1 John 5:7-8 (including the Johannine Comma) and John 10:29 and John 17:22 in the course of its argument; only 1john-5-7 is listed in passageIds, because it is the only one of the three that is in the 60-passage inventory (John 10:29 and John 17:22 are not). Coordinator correction 2026-11-21: thomas-aquinas removed from authorIds — Aquinas (born 1225) was not involved in the 1215 council; the link was an error in the era draft. The milestone's verification record does not assert his involvement. Primary-text flags: essense spelling [sic] in Schroeder/Fordham text — reproduce with [sic], never silently correct; PD basis recorded (US non-renewal, TAN confirmation via Fordham)",
     "passageIds": [
       "1john-5-7"
     ],
@@ -160,11 +385,24 @@
     "type": "council",
     "verificationRecordIds": [
       "ver-p3-e4-fourth-lateran-council-1215-milestone-001"
-    ]
+    ],
+    "timelineSet": "councils",
+    "displayRole": "primary",
+    "primaryText": {
+      "displayMode": "quote",
+      "text": "We firmly believe and openly confess that there is only one true God, eternal and immense, omnipotent, unchangeable, incomprehensible, and ineffable, Father, Son, and Holy Ghost; three Persons indeed but one essense [sic], substance, or nature absolutely simple; the Father (proceeding) from no one, but the Son from the Father only, and the Holy Ghost equally from both, always without beginning and end. The Father begetting, the Son begotten, and the Holy Ghost proceeding; consubstantial and coequal, co-omnipotent and coeternal, the one principle of the universe, Creator of all things invisible and visible, spiritual and corporeal…",
+      "summary": null,
+      "language": "English",
+      "edition": "Schroeder, Disciplinary Decrees (1937), via Fordham https://sourcebooks.fordham.edu/basis/lateran4.asp",
+      "citation": "Schroeder, Disciplinary Decrees (1937), via Fordham https://sourcebooks.fordham.edu/basis/lateran4.asp",
+      "publicDomainBasis": "US public domain by copyright non-renewal: H. J. Schroeder, Disciplinary Decrees of the General Councils (St. Louis: B. Herder, 1937); B. Herder's list was bought by TAN Books, which confirmed (Jan 1996, recorded by Fordham Internet Medieval Sourcebook) that US copyright was not renewed after the statutory 28 years. Basis is US-specific; other jurisdictions may differ. Fordham: https://sourcebooks.fordham.edu/basis/lateran4.asp",
+      "gloss": null,
+      "reproducibilityStatus": "public-domain"
+    }
   },
   {
     "authorIds": [],
-    "citation": "Council of Florence, Session 6, 6 July 1439, Laetentur Caeli (Decree of Union with the Greeks), trans. in the Decrees of the Ecumenical Councils, as reproduced at Catholic Library, https://catholiclibrary.org/library/view?docId=/Magisterium-EN/XCT.285.html&chunk.id=00000065 (accessed 2026-11-20). Print: Norman P. Tanner, ed., Decrees of the Ecumenical Councils, vol. 1 (London: Sheed & Ward, 1990).",
+    "citation": "Laetentur Caeli, decree of union, 6 July 1439, DS 1300-1302 (Latin ancient text); editorial paraphrase in primaryText.summary. Tanner 1990 English translation is copyrighted and not quoted.",
     "date": {
       "certainty": "exact",
       "earliest": 1439,
@@ -172,15 +410,28 @@
       "note": "Laetentur Caeli was signed 5 July 1439 and promulgated 6 July 1439 at the Council of Florence (Session 6)."
     },
     "id": "council-of-florence-1439",
-    "notes": "The decree states that 'texts were produced from divine scriptures' in the debate, but the checked text names no specific biblical passage by reference, so no passage is listed in passageIds; do not pad. The union was rejected in the East and did not hold; Mark of Ephesus refused to sign. The decree's definition is recorded here as the Latin West's position, with the Eastern disagreement noted in the summary.",
+    "notes": "The decree states that 'texts were produced from divine scriptures' in the debate, but the checked text names no specific biblical passage by reference, so no passage is listed in passageIds; do not pad. The union was rejected in the East and did not hold; Mark of Ephesus refused to sign. The decree's definition is recorded here as the Latin West's position, with the Eastern disagreement noted in the summary. Primary-text flags: Tanner 1990 translation copyrighted — removed; display is Latin ancient text + labelled editorial paraphrase only; Existing milestone summary quotation must be replaced with replacementMilestoneSummary at integration",
     "passageIds": [],
     "status": "editorially-approved",
-    "summary": "The Council of Florence (1439), in the decree of union Laetentur Caeli, defined that 'the holy Spirit is eternally from the Father and the Son, and has his essence and his subsistent being from the Father together with the Son, and proceeds from both eternally as from one principle and a single spiration', and that the addition of 'and from the Son' (Filioque) to the creed was licitly and reasonably added. It also explained the Greek phrase 'through the Son' as meaning the Son is, like the Father, cause/principle of the Spirit's subsistence. (D) This is a fifteenth-century conciliar formulation of the filioque, not a statement of any biblical text; the Eastern churches rejected the union, and the disagreement is recorded, not harmonised.",
+    "summary": "The Council of Florence (1439), in the union decree Laetentur Caeli, defined in paraphrase that the Spirit is eternally from Father and Son, has his essence and subsistent being from the Father together with the Son, and proceeds from both as one principle by a single spiration; the creed addition was declared licit and reasonable, and the Greek 'through the Son' was explained as making the Son, like the Father, a principle of the Spirit's subsistence. (D) Fifteenth-century Latin formulation of the filioque, not a biblical statement; the Eastern churches rejected the union, and the disagreement is recorded, not harmonised. No Tanner (1990) wording is quoted anywhere in this entry.",
     "title": "Council of Florence (1439) — Laetentur Caeli on the Filioque",
     "type": "council",
     "verificationRecordIds": [
       "ver-p3-e4-council-of-florence-1439-milestone-001"
-    ]
+    ],
+    "timelineSet": "councils",
+    "displayRole": "primary",
+    "primaryText": {
+      "displayMode": "paraphrase",
+      "text": "In nomine sanctae Trinitatis, Patris et Filii et Spiritus Sancti, hoc sacro universali approbante Florentino Concilio diffinimus, ut haec fidei veritas ab omnibus Christianis credatur et suscipiatur, sicque omnes profiteantur, quod Spiritus Sanctus ex Patre et Filio aeternaliter est, et essentiam suam suumque esse subsistens habet ex Patre simul et Filio, et ex utroque aeternaliter tanquam ab uno principio et unica spiratione procedit… Diffinimus insuper, explicationem verborum illorum «Filioque» veritatis declarandae gratia, et imminente tunc necessitate, licite ac rationabiliter Symbolo fuisse appositam.",
+      "summary": "Editorial paraphrase of the Latin decree (Laetentur Caeli, 6 July 1439), not a quotation: the council defined that the Holy Spirit is eternally from the Father and the Son, receiving his essence and subsistent being from the Father together with the Son and proceeding from both as from a single principle by a single spiration; it further defined that adding the filioque wording to the creed had been done licitly and reasonably to declare the truth. The union was rejected in the East and did not hold.",
+      "language": "Latin",
+      "edition": "Laetentur Caeli, DS 1300-1302; checked catecharium.com Florence archive",
+      "citation": "Laetentur Caeli, DS 1300-1302; checked catecharium.com Florence archive",
+      "publicDomainBasis": "ancient text",
+      "gloss": "The Spirit is eternally from Father and Son, has essence/subsistent being from Father together with Son, proceeds from both as one principle/single spiration; Filioque licitly/reasonably added. (editorial gloss)",
+      "reproducibilityStatus": "public-domain"
+    }
   },
   {
     "id": "augsburg-confession-1530",
@@ -200,12 +451,25 @@
     ],
     "summary": "Article I confesses one divine essence in three coeternal persons - Father, Son, and Holy Spirit - following the decree of the Council of Nicaea, and condemns the Manichaeans, Valentinians, Arians, Eunomians, Mohammedans, and the Samosatenes old and new. (D) This is a sixteenth-century confessional formulation; it restates the Nicene doctrine and must not be presented as the wording of the biblical texts themselves. Only Matthew 28:19 is listed, because it is the passage cited in the Article itself.",
     "citation": "Philip Melanchthon, The Augsburg Confession, in Triglot Concordia, trans. F. Bente and W. H. T. Dau (St. Louis: Concordia Publishing House, 1921), Article I. Edition: Triglot Concordia, trans. F. Bente and W. H. T. Dau (St. Louis: Concordia, 1921), pp. 37-95. URL: https://christian.net/pub/resources/text/wittenberg/concord/web/augs-001.html. Accessed 2026-11-20.",
-    "notes": "",
+    "notes": "Primary-text flags: Wikisource punctuation variant; pick one transcription",
     "status": "editorially-approved",
     "verificationRecordIds": [
       "ver-p3-e5-augsburg-confession-1530-content-001",
       "ver-p3-e5-augsburg-confession-1530-date-001"
-    ]
+    ],
+    "timelineSet": "councils",
+    "displayRole": "primary",
+    "primaryText": {
+      "displayMode": "quote",
+      "text": "Our Churches, with common consent, do teach that the decree of the Council of Nicaea concerning the Unity of the Divine Essence and concerning the Three Persons, is true and to be believed without any doubting; that is to say, there is one Divine Essence which is called and which is God: eternal, without body, without parts, of infinite power, wisdom, and goodness, the Maker and Preserver of all things, visible and invisible; and yet there are three Persons, of the same essence and power, who also are coeternal, the Father the Son, and the Holy Ghost. And the term \"person\" they use as the Fathers have used it, to signify, not a part or quality in another, but that which subsists of itself.",
+      "summary": null,
+      "language": "English",
+      "edition": "Triglot Concordia, Bente & Dau (1921), Article I, https://christian.net/pub/resources/text/wittenberg/concord/web/augs-001.html",
+      "citation": "Triglot Concordia, Bente & Dau (1921), Article I, https://christian.net/pub/resources/text/wittenberg/concord/web/augs-001.html",
+      "publicDomainBasis": "1921 translation",
+      "gloss": null,
+      "reproducibilityStatus": "public-domain"
+    }
   },
   {
     "id": "racovian-catechism-1605",
@@ -230,7 +494,9 @@
     "verificationRecordIds": [
       "ver-p3-e5-racovian-catechism-1605-content-001",
       "ver-p3-e5-racovian-catechism-1605-date-001"
-    ]
+    ],
+    "timelineSet": "councils",
+    "displayRole": "primary"
   },
   {
     "id": "westminster-confession-1646",
@@ -255,12 +521,25 @@
     "authorIds": [],
     "summary": "Chapter 2 confesses one only living and true God, and that 'in the unity of the Godhead there be three Persons of one substance, power, and eternity: God the Father, God the Son, and God the Holy Ghost' (II.3), with the Son eternally begotten of the Father and the Holy Ghost eternally proceeding from the Father and the Son. (D) A seventeenth-century confessional formulation; the listed passages are the proof texts printed with Chapter 2, not the formulation itself.",
     "citation": "The Westminster Confession of Faith (1646), ch. 2. Edition: Text as in The Westminster Confession of Faith (CCEL, Creeds of Christendom); first printed December 1646. URL: http://www.ccel.org/creeds/westminster.htm. Accessed 2026-11-20.",
-    "notes": "Corporate authorship: the Westminster Assembly; authorIds is empty. The passage list is exactly the Chapter 2 proof texts that fall within the 60-passage inventory: II.1 (Deut. 6:4; 1 Cor. 8:4, 6), II.2 (Rom. 9:5), II.3 (Matt. 3:16-17; 28:19; 2 Cor. 13:14; 1 John 5:7; John 15:26). John 1:14, 18 and Gal. 4:6 are also cited in II.3 but are not in the inventory, so they are not listed.",
+    "notes": "Corporate authorship: the Westminster Assembly; authorIds is empty. The passage list is exactly the Chapter 2 proof texts that fall within the 60-passage inventory: II.1 (Deut. 6:4; 1 Cor. 8:4, 6), II.2 (Rom. 9:5), II.3 (Matt. 3:16-17; 28:19; 2 Cor. 13:14; 1 John 5:7; John 15:26). John 1:14, 18 and Gal. 4:6 are also cited in II.3 but are not in the inventory, so they are not listed. Primary-text flags: Schaff comma/capitalization variants; cite displayed edition",
     "status": "editorially-approved",
     "verificationRecordIds": [
       "ver-p3-e5-westminster-confession-1646-content-001",
       "ver-p3-e5-westminster-confession-1646-date-001",
       "ver-p3-coord-westminster-confession-1646-passages-001"
-    ]
+    ],
+    "timelineSet": "councils",
+    "displayRole": "primary",
+    "primaryText": {
+      "displayMode": "quote",
+      "text": "3. In the unity of the Godhead there be three Persons of one substance, power, and eternity: God the Father, God the Son, and God the Holy Ghost. The Father is of none, neither begotten nor proceeding; the Son is eternally begotten of the Father; the Holy Ghost eternally proceeding from the Father and the Son.",
+      "summary": null,
+      "language": "English",
+      "edition": "Westminster Confession II.3, CCEL https://www.ccel.org/creeds/westminster.htm",
+      "citation": "Westminster Confession II.3, CCEL https://www.ccel.org/creeds/westminster.htm",
+      "publicDomainBasis": "1646 text",
+      "gloss": null,
+      "reproducibilityStatus": "public-domain"
+    }
   }
 ]

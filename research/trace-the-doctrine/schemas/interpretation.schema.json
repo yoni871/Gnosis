@@ -169,6 +169,49 @@
       ],
       "type": "string"
     },
+    "timeline": {
+      "additionalProperties": false,
+      "description": "Optional timeline-strip membership. Only editorially approved interpretations are displayed; order is display sequence, not elapsed time.",
+      "properties": {
+        "dateLabel": {
+          "type": "string"
+        },
+        "entryKind": {
+          "enum": [
+            "father",
+            "later-formulation"
+          ],
+          "type": "string"
+        },
+        "order": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "passageIds": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "set": {
+          "enum": [
+            "fathers"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "set",
+        "order",
+        "dateLabel",
+        "entryKind",
+        "passageIds"
+      ],
+      "type": [
+        "object",
+        "null"
+      ]
+    },
     "verificationRecordIds": {
       "description": "Ids of verification records covering claims in this interpretation.",
       "items": {
