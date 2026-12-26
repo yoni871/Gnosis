@@ -1904,5 +1904,185 @@
     "status": "verification-pending",
     "verificationRecordIds": [],
     "notes": "Stub added 2026-12-26 with Trinity fathers timeline entry gregory-of-nyssa-deut-6-4-001; work record was missing from shared/works.json (Dev 1 packet flag 3)."
+  },
+  {
+    "authorIds": [
+      "tertullian"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "tertullian-against-marcion",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Eschatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Tertullian Against Marcion",
+    "status": "verification-pending",
+    "title": "Tertullian Against Marcion",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "augustine"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "augustine-city-of-god",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Eschatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Augustine City of God",
+    "status": "verification-pending",
+    "title": "Augustine City of God",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "gregory-the-great"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "gregory-the-great-dialogues",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Eschatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Gregory the Great Dialogues",
+    "status": "verification-pending",
+    "title": "Gregory the Great Dialogues",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "joachim-of-fiore"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "joachim-of-fiore-expositio-in-apocalypsim",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Eschatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Joachim of Fiore Expositio in Apocalypsim",
+    "status": "verification-pending",
+    "title": "Joachim of Fiore Expositio in Apocalypsim",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "martin-luther"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "martin-luther-preface-to-revelation",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Eschatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Martin Luther Preface to Revelation",
+    "status": "verification-pending",
+    "title": "Martin Luther Preface to Revelation",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "jonathan-edwards"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "jonathan-edwards-history-of-the-work-of-redemption",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Eschatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Jonathan Edwards History of the Work of Redemption",
+    "status": "verification-pending",
+    "title": "Jonathan Edwards History of the Work of Redemption",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-nelson-darby"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "john-nelson-darby-rapture-of-the-saints-and-jewish-remnant",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Eschatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "John Nelson Darby The Rapture of the Saints and the Jewish Remnant",
+    "status": "verification-pending",
+    "title": "John Nelson Darby The Rapture of the Saints and the Jewish Remnant",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "geerhardus-vos"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "geerhardus-vos-pauline-eschatology",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Eschatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Geerhardus Vos The Pauline Eschatology",
+    "status": "verification-pending",
+    "title": "Geerhardus Vos The Pauline Eschatology",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "oscar-cullmann"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "oscar-cullmann-christ-and-time",
+    "locator": null,
+    "notes": "Stub created 2026-12-26 for Eschatology fathers timeline; edition/date details in timeline-fathers.json citation, pending registry verification. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Oscar Cullmann Christ and Time",
+    "status": "verification-pending",
+    "title": "Oscar Cullmann Christ and Time",
+    "translator": null,
+    "verificationRecordIds": []
   }
 ]

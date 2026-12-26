@@ -351,18 +351,43 @@ describe("TraceTheDoctrineStudyPage", () => {
         }
     });
 
-    it("renders Eschatology honest empty state with L1-L10 category dropdown and timeline dropdown", async () => {
+    it("renders Eschatology content with L1-L10 category dropdown and both timeline sets", async () => {
         const user = userEvent.setup();
         renderAt("/trace-the-doctrine/eschatology");
         expect(screen.getByRole("heading", { level: 1, name: "The Last Things (Eschatology)" })).toBeInTheDocument();
         const select = screen.getByLabelText("Category");
         expect(screen.getByRole("option", { name: /L1 · Promise: the day of the LORD and the age to come/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /L5 · The return of Christ/ })).toBeInTheDocument();
         expect(screen.getByRole("option", { name: /L10 · Eternal life and the consummation/ })).toBeInTheDocument();
-        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
-        expect(screen.queryByText(/demonstration/i)).toBeNull();
         await user.selectOptions(select, "l5");
         expect(select).toHaveValue("l5");
-        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
+        expect(screen.getByRole("heading", { name: "John 14:1-3" })).toBeInTheDocument();
+        expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
+        expect(screen.queryByText(/demonstration/i)).toBeNull();
+        // Fathers timeline follows the selected passage: Darby is the
+        // asserted father for John 14:1-3, with his packet date label;
+        // the passage-linked interpretation row renders in the panel.
+        expect(screen.getByRole("heading", { name: "John Nelson Darby" })).toBeInTheDocument();
+        expect(screen.getAllByText(/1830s-1850s formulation/).length).toBeGreaterThanOrEqual(1);
+        expect(screen.getByLabelText("Historical interpretation: John Nelson Darby on John 14:1-3")).toBeInTheDocument();
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.getAllByText(/Montanism/).length).toBeGreaterThan(0);
+    });
+
+    it("Eschatology category counts match the frozen 80 (L1 11, L5 8, L9 7, L10 6)", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/eschatology");
+        const select = screen.getByLabelText("Category");
+        for (const [category, count] of [["l1", 11], ["l5", 8], ["l9", 7], ["l10", 6]]) {
+            await user.selectOptions(select, category);
+            const trigger = screen.getByRole("button", { name: /^Passage:/ });
+            await user.click(trigger);
+            const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+            expect(options).toHaveLength(count);
+            await user.click(options[0]);
+        }
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {
