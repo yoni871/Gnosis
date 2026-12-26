@@ -1,0 +1,316 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "Authorship, unity, date, and opponents remain debated. The letter as presented names Paul, an apostle by the will of God, and Timothy our brother, writing to the church at Corinth with all the saints in Achaia, and it already presupposes earlier writing, a changed visit, grief caused and forgiven, and many who corrupt the word of God. The Wikipedia article Second Epistle to the Corinthians reports little doubt among scholars that Paul is the author, with Timothy named as co-author and the church at Corinth and Christians in Achaea addressed, beside continuing discussion whether the epistle was originally one letter or composed from two or more of Paul's letters; it reports at least four letters to Corinth implied by the correspondence, a severe or tearful letter referred to at 2:3-4 and 7:8 that may have been written between the two canonical letters, many inferring that chapters 10-13 form part of that letter appended to the main letter, others holding the tearful letter no longer extant or chapters 10-13 a later letter, and some finding fragments of earlier letters within chapters 1-9; it reconstructs a first visit of about eighteen months, about three years in Ephesus, a second and painful visit, the letter of tears, and this letter usually dated after Paul left Ephesus for Macedonia, from Philippi or Thessalonica, indicating a desired third visit. Barnes and Henry treat the letter straightforwardly as Paul's: Barnes takes Timothy's name as confirming what Paul wished to say, and Henry's concise introduction says the second epistle probably was written about a year after the first, with the delayed visit charged as levity and change of conduct. Authorship as presented, unity or partition, date and place of writing, and the identity of opponents therefore remain debated, and no date is assigned. [D]",
+      "evidence": "The Wikipedia article Second Epistle to the Corinthians sets out the rival accounts of authorship and composition; Barnes discusses the salutation, and Henry's concise introduction discusses the interval after the first epistle and the delayed visit.",
+      "id": "clm-2-corinthians-01-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, Paul, an apostle of Jesus Christ by the will of God, and Timothy our brother write unto the church of God which is at Corinth, with all the saints which are in all Achaia, with grace and peace from God our Father and from the Lord Jesus Christ: \"Paul, an apostle of Jesus Christ by the will of God, and Timothy our brother, unto the church of God which is at Corinth, with all the saints which are in all Achaia:\" \"Grace be to you and peace from God our Father, and from the Lord Jesus Christ.\"",
+      "evidence": "The King James wording of 2 Corinthians 1:1-2.",
+      "id": "clm-2-corinthians-01-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Blessed be God, even the Father of our Lord Jesus Christ, the Father of mercies, and the God of all comfort: \"Blessed be God, even the Father of our Lord Jesus Christ, the Father of mercies, and the God of all comfort;\" Father of mercies and God of all comfort probably name God as source of mercy and consolation rather than as one comforter among others: Barnes takes the Father of mercies as a Hebrew mode for the merciful Father with more energy, mercy proceeding from God as its source, and the God of all comfort as the source of all consolation; Ellicott takes God as originator of all mercies and the word for comfort as including counsel as well as consolation, characteristic of this epistle; Henry takes all comforts as coming from God, peace spoken by remission and comfort by the Spirit.",
+      "evidence": "The King James wording of 2 Corinthians 1:3. Barnes, Ellicott, and Henry discuss this verse.",
+      "id": "clm-2-corinthians-01-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Who comforteth us in all our tribulation, that we may be able to comfort them which are in any trouble, by the comfort wherewith we ourselves are comforted of God: \"Who comforteth us in all our tribulation, that we may be able to comfort them which are in any trouble, by the comfort wherewith we ourselves are comforted of God.\" Comfort received probably qualifies its receiver to comfort others in like trouble: Barnes takes personal experience as the means of imparting consolation, by the same topics and sources that sustained the apostles; Ellicott takes the name God of all comfort as the outcome of living experience not given for private profit only but to flow forth to others; Henry takes favours bestowed not only to make believers cheerful but useful to others.",
+      "evidence": "The King James wording of 2 Corinthians 1:4. Barnes, Ellicott, and Henry discuss this verse.",
+      "id": "clm-2-corinthians-01-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "For as the sufferings of Christ abound in us, so our consolation also aboundeth by Christ: \"For as the sufferings of Christ abound in us, so our consolation also aboundeth by Christ.\" Sufferings of Christ are read, in the commentaries named here, as sufferings endured in his cause and shared with him, met by consolation through him: Barnes takes them as the same kind endured in promoting the same object, opposition, contempt, persecution, trial, and want, with comfort more than overbalancing; Ellicott takes them as Christ's earthly sufferings passing in mysterious union to every member of his body, consolation overflowing likewise; Henry takes comforts enough sent to support those who trust and serve.",
+      "evidence": "The King James wording of 2 Corinthians 1:5. Barnes, Ellicott, and Henry discuss this verse.",
+      "id": "clm-2-corinthians-01-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Whether afflicted or comforted, it is for your consolation and salvation, effectual in enduring the same sufferings; hope of you is stedfast, knowing that as ye are partakers of the sufferings, so shall ye be also of the consolation: \"And whether we be afflicted, it is for your consolation and salvation, which is effectual in the enduring of the same sufferings which we also suffer: or whether we be comforted, it is for your consolation and salvation.\" \"And our hope of you is stedfast, knowing, that as ye are partakers of the sufferings, so shall ye be also of the consolation.\" Affliction and comfort are read, in the commentaries named here, as both tending to the Corinthians' endurance and deliverance: Barnes takes patient endurance of such sufferings as promoting salvation and shared sorrows and consolations as binding believers together; Ellicott takes salvation as actual deliverance seen in steadfast endurance rather than escape, and the Corinthians as already sharers in comfort as in sufferings; Henry takes trials and mercies as ending in good to the sufferers and to others.",
+      "evidence": "The King James wording of 2 Corinthians 1:6-7. Barnes, Ellicott, and Henry discuss these verses.",
+      "id": "clm-2-corinthians-01-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "The trouble which came in Asia pressed out of measure, above strength, insomuch that we despaired even of life; the sentence of death in ourselves taught trust not in ourselves but in God which raiseth the dead, who delivered from so great a death and doth deliver, the Corinthians helping together by prayer that thanks may be given by many: \"For we would not, brethren, have you ignorant of our trouble which came to us in Asia, that we were pressed out of measure, above strength, insomuch that we despaired even of life:\" \"But we had the sentence of death in ourselves, that we should not trust in ourselves, but in God which raiseth the dead:\" \"Who delivered us from so great a death, and doth deliver: in whom we trust that he will yet deliver us;\" \"Ye also helping together by prayer for us, that for the gift bestowed upon us by the means of many persons thanks may be given by many on our behalf.\" What the Asian trouble was remains debated: Barnes reports diversity of opinion, most commentators supposing the disturbances at Ephesus by Demetrius, others a danger of fighting with wild beasts at Ephesus, others plots of the Jews, and himself gathering a group of calamities in Asia from which Paul had just escaped, the sentence of death perhaps a judicial sentence to the beasts; Ellicott allows the Demetrius tumult or some like danger, yet takes in Asia as suggesting a wider range of suffering and the language of despairing of life and the sentence of death as more vividly descriptive of collapse of illness, the word for sentence perhaps a physician's opinion on a case; Henry takes the passage as trust in God who can bring back even from death, past experience obliging trust and prayer and thanksgiving. Riot, beasts, plots, illness, or some combination remain debated. [D]",
+      "evidence": "The King James wording of 2 Corinthians 1:8-11. Barnes, Ellicott, and Henry discuss these verses.",
+      "id": "clm-2-corinthians-01-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "Rejoicing is the testimony of conscience, that in simplicity and godly sincerity, not with fleshly wisdom but by the grace of God, we have had our conversation in the world and more abundantly to you-ward; we write none other things than what ye read or acknowledge, and ye have acknowledged us in part, that we are your rejoicing even as ye also are ours in the day of the Lord Jesus: \"For our rejoicing is this, the testimony of our conscience, that in simplicity and godly sincerity, not with fleshly wisdom, but by the grace of God, we have had our conversation in the world, and more abundantly to you-ward.\" \"For we write none other things unto you, than what ye read or acknowledge; and I trust ye shall acknowledge even to the end;\" \"As also ye have acknowledged us in part, that we are your rejoicing, even as ye also are ours in the day of the Lord Jesus.\" Whether simplicity and sincerity answer a charge of craft or fickleness at Corinth, and whether a faction denied Paul's consistency, remain debated: Barnes takes simplicity as without doubleness, opposed to double-dealing and crafty plans, and acknowledged in part as part of the church conceding consistency while a faction denied it; Ellicott notes better manuscripts giving holiness instead of simplicity, takes read and acknowledge as a play on knowing fully with no hidden meaning, and in part as some though not adequate justice done; Henry takes conscience as witnessing the steady course of life, conversation well ordered under a gracious principle. [D]",
+      "evidence": "The King James wording of 2 Corinthians 1:12-14. Barnes, Ellicott, and Henry discuss these verses.",
+      "id": "clm-2-corinthians-01-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "In this confidence I was minded to come unto you before, that ye might have a second benefit, and to pass by you into Macedonia and come again out of Macedonia unto you and be brought on my way toward Judaea; when I therefore was thus minded, did I use lightness, or purpose according to the flesh, that with me there should be yea yea and nay nay: \"And in this confidence I was minded to come unto you before, that ye might have a second benefit;\" \"And to pass by you into Macedonia, and to come again out of Macedonia unto you, and of you to be brought on my way toward Judaea.\" \"When I therefore was thus minded, did I use lightness? or the things that I purpose, do I purpose according to the flesh, that with me there should be yea yea, and nay nay?\" The original plan and the charge behind lightness remain debated: Barnes takes the purpose as passing through Corinth to Macedonia and returning for a longer visit, changed for the direct way by Troas, enemies charging insincerity or fickleness, lightness as levity and inconstancy and yea yea and nay nay as ready assent changed by whim; Ellicott reconstructs an earlier plan to go straight by sea from Ephesus to Corinth, then Macedonia, then Corinth again, already modified when the first epistle was written, and asks how the Corinthians had heard of the abandoned plan, whether in a lost letter or through Timothy, either alternative possible with no evidence to decide, the yea and nay words apparently used of Paul by others, perhaps with the rule that yes should be yes quoted against him; Henry takes the apostle as clearing himself from levity and inconstancy, not changing unless for weighty reasons. Plan, channel, and charge remain debated. [D]",
+      "evidence": "The King James wording of 2 Corinthians 1:15-17. Barnes, Ellicott, and Henry discuss these verses.",
+      "id": "clm-2-corinthians-01-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "As God is true, our word toward you was not yea and nay; the Son of God preached by me and Silvanus and Timotheus was not yea and nay, but in him was yea; for all the promises of God in him are yea, and in him Amen, unto the glory of God by us: \"But as God is true, our word toward you was not yea and nay.\" \"For the Son of God, Jesus Christ, who was preached among you by us, even by me and Silvanus and Timotheus, was not yea and nay, but in him was yea.\" \"For all the promises of God in him are yea, and in him Amen, unto the glory of God by us.\" How the promises argument answers the travel charge, and the exact reading at the promises, remain debated: Barnes takes God is true as a solemn appeal, our word as preaching, promises, and declarations generally, Christ represented as true and faithful and all promises made through him certainly fulfilled, pardon, sanctification, support, guidance, peace in death, and glory; Ellicott takes as God is faithful as an oath-like formula, the defence as ethical congruity rather than forensic proof, and notes many better manuscripts giving a different reading, in him is the Yea and by him the Amen, the thought the same; Henry takes nothing as rendering God's promises more certain than his giving them through Christ. Wording and force remain debated. [D]",
+      "evidence": "The King James wording of 2 Corinthians 1:18-20. Barnes, Ellicott, and Henry discuss these verses.",
+      "id": "clm-2-corinthians-01-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "He which stablisheth us with you in Christ, and hath anointed us, is God, who hath also sealed us and given the earnest of the Spirit in our hearts: \"Now he which stablisheth us with you in Christ, and hath anointed us, is God;\" \"Who hath also sealed us, and given the earnest of the Spirit in our hearts.\" Stablished, anointed, sealed, and earnest probably gather consecration and pledge language around the Spirit: Barnes, on the anointing, takes anointing as consecration to office, applied to Christians as set apart by the Holy Spirit poured upon them; Ellicott takes stablisheth as confirmed with you, anointed at a definite moment of receiving the Spirit, sealed as the covenant seal attesting validity, and earnest as a commercial pledge, a condensed parable for commercial cities, past experience not final but pledge of greater gifts; Henry takes the Spirit as making Christians firm, his quickening an earnest of everlasting life and his comforts an earnest of everlasting joy.",
+      "evidence": "The King James wording of 2 Corinthians 1:21-22. Barnes discusses the anointing in 1:21, and Ellicott and Henry discuss both verses.",
+      "id": "clm-2-corinthians-01-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, I call God for a record upon my soul, that to spare you I came not as yet unto Corinth; not for that we have dominion over your faith, but are helpers of your joy, for by faith ye stand: \"Moreover I call God for a record upon my soul, that to spare you I came not as yet unto Corinth.\" \"Not for that we have dominion over your faith, but are helpers of your joy: for by faith ye stand.\"",
+      "evidence": "The King James wording of 2 Corinthians 1:23-24.",
+      "id": "clm-2-corinthians-01-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, I determined this with myself, that I would not come again to you in heaviness; for if I make you sorry, who is he then that maketh me glad, but the same which is made sorry by me: \"But I determined this with myself, that I would not come again to you in heaviness.\" \"For if I make you sorry, who is he then that maketh me glad, but the same which is made sorry by me?\"",
+      "evidence": "The King James wording of 2 Corinthians 2:1-2.",
+      "id": "clm-2-corinthians-01-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "I wrote this same unto you, lest when I came I should have sorrow from them of whom I ought to rejoice, having confidence that my joy is the joy of you all; out of much affliction and anguish of heart I wrote with many tears, not that ye should be grieved but that ye might know the love which I have more abundantly unto you: \"And I wrote this same unto you, lest, when I came, I should have sorrow from them of whom I ought to rejoice; having confidence in you all, that my joy is the joy of you all.\" \"For out of much affliction and anguish of heart I wrote unto you with many tears; not that ye should be grieved, but that ye might know the love which I have more abundantly unto you.\" Which writing is meant remains debated: Ellicott takes the pronoun as showing passages in the first letter stamped on Paul's memory, sharp writing meant to avoid giving and receiving pain in person, the tears proof of abounding love; Henry takes the former letter written in confidence of their removing every cause of disquiet, pain given unwillingly even when duty requires; The Wikipedia article Second Epistle to the Corinthians reports a severe or tearful letter referred to at 2:3-4 and 7:8 that the first epistle does not match, possibly written between the two canonical letters, with chapters 10-13 by many inferred to form part of it and by others the tearful letter held no longer extant. First epistle, lost severe letter, or surviving fragment remain debated. [D]",
+      "evidence": "The King James wording of 2 Corinthians 2:3-4. Ellicott and Henry discuss these verses, and the Wikipedia article Second Epistle to the Corinthians sets out the rival accounts of the letter's composition.",
+      "id": "clm-2-corinthians-01-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "If any have caused grief, he hath not grieved me, but in part, that I may not overcharge you all; sufficient to such a man is this punishment, which was inflicted of many: \"But if any have caused grief, he hath not grieved me, but in part: that I may not overcharge you all.\" \"Sufficient to such a man is this punishment, which was inflicted of many.\" Who the offender was, and what the punishment was, remain debated: Ellicott takes the unnamed man as the chief cause of sorrow, as in the first epistle's offender, the construction of in part ambiguous in three ways, the punishment perhaps censure after the pattern of delivering to Satan, followed almost certainly by exclusion, inflicted by the majority and so not unanimous, the minority perhaps a party resenting dictation or a party of license; Henry takes the person who had done wrong as aware of his fault and much afflicted under his punishment, to be received again into communion; Barnes, in his closing remarks on the chapter, takes Paul as not mentioning even the offender's name and leaving no clue by which he can be known. Identity, offence, and censure remain debated. [D]",
+      "evidence": "The King James wording of 2 Corinthians 2:5-6. Ellicott and Henry discuss these verses, and Barnes discusses the unnamed offender in his closing remarks on the chapter.",
+      "id": "clm-2-corinthians-01-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "Contrariwise ye ought rather to forgive him and comfort him, lest such a one should be swallowed up with overmuch sorrow; wherefore I beseech you that ye would confirm your love toward him: \"So that contrariwise ye ought rather to forgive him, and comfort him, lest perhaps such a one should be swallowed up with overmuch sorrow.\" \"Wherefore I beseech you that ye would confirm your love toward him.\" Whether forgive, comfort, and confirm love urge a formal, public restoration before sorrow destroys remains debated: Ellicott takes indignation passed into pity and anxiety, swallowed up suggesting despair, madness, or apostasy as possible results, and confirm as ratify by a collective act as formal and public as the rebuke; Henry takes sorrow for sin as not to unfit for duties or drive to despair; Barnes, in his closing remarks on the chapter, takes cordial reception and forgiveness of an offending brother on evidence of repentance as the duty taught. [D]",
+      "evidence": "The King James wording of 2 Corinthians 2:7-8. Ellicott and Henry discuss these verses, and Barnes discusses cordial forgiveness in his closing remarks on the chapter.",
+      "id": "clm-2-corinthians-01-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "For to this end also did I write, that I might know the proof of you, whether ye be obedient in all things; to whom ye forgive any thing, I forgive also, and if I forgave any thing, for your sakes forgave I it in the person of Christ: \"For to this end also did I write, that I might know the proof of you, whether ye be obedient in all things.\" \"To whom ye forgive any thing, I forgive also: for if I forgave any thing, to whom I forgave it, for your sakes forgave I it in the person of Christ;\" Whether the writing's test of obedience lay in forgiving, as it had in punishing, or in the punishment itself remains debated: Ellicott takes the tense as possibly epistolary, obedience now in forgiving as before in punishing preferable to making punishment itself a trial, and in the person of Christ as in the face or presence of Christ, forgiveness as authoritative as the censure; Henry takes wisdom as needed lest ministry be blamed for indulging sin or for too great severity. [D]",
+      "evidence": "The King James wording of 2 Corinthians 2:9-10. Ellicott and Henry discuss these verses.",
+      "id": "clm-2-corinthians-01-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Lest Satan should get an advantage of us, for we are not ignorant of his devices: \"Lest Satan should get an advantage of us: for we are not ignorant of his devices.\" Satan's advantage is read, in the commentaries named here, as lying in severity or refusal to restore as much as in laxity: Ellicott takes the phrase as lest we be cheated or out-manoeuvred, the sinner given over to Satan for deliverance now to be absolved lest despair or recklessness follow, devices known from wide experience; Henry takes advantage by tempting the penitent to despair and by bringing an evil report on Christians as unforgiving, making divisions; Barnes, in his closing remarks on the chapter, takes advantage in discipline by neglect, by too great severity, and by unwillingness to re-admit a penitent.",
+      "evidence": "The King James wording of 2 Corinthians 2:11. Ellicott and Henry discuss this verse, and Barnes discusses Satan's advantage in discipline in his closing remarks on the chapter.",
+      "id": "clm-2-corinthians-01-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, when I came to Troas to preach Christ's gospel, and a door was opened unto me of the Lord, I had no rest in my spirit because I found not Titus my brother, but taking my leave of them I went from thence into Macedonia: \"Furthermore, when I came to Troas to preach Christ's gospel, and a door was opened unto me of the Lord,\" \"I had no rest in my spirit, because I found not Titus my brother: but taking my leave of them, I went from thence into Macedonia.\"",
+      "evidence": "The King James wording of 2 Corinthians 2:12-13.",
+      "id": "clm-2-corinthians-01-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "Now thanks be unto God, which always causeth us to triumph in Christ, and maketh manifest the savour of his knowledge by us in every place: \"Now thanks be unto God, which always causeth us to triumph in Christ, and maketh manifest the savour of his knowledge by us in every place.\" Who triumphs, and in what procession, remains debated: Ellicott takes the rendering as who always leads us in his triumph, with no authority for the factitive causeth us to triumph, Paul not the triumphant commander but taking his place in God's procession, the imagery that of a Roman triumphal procession with incense, prisoners, and trophies, heard of rather than seen at Rome; Henry takes a believer's triumphs as all in Christ, ancient triumphs using perfumes and sweet odours, the name of Jesus as ointment poured out a sweet savour in every place; Barnes, in his closing remarks on the chapter, takes ministers as having occasion to triumph in the success of their work, Paul always meeting success of some kind. Led captive, incense-bearer, or successful minister remain debated. [D]",
+      "evidence": "The King James wording of 2 Corinthians 2:14. Ellicott and Henry discuss this verse, and Barnes discusses triumph in ministerial success in his closing remarks on the chapter.",
+      "id": "clm-2-corinthians-01-020"
+    },
+    {
+      "assessment": "probable",
+      "claim": "We are unto God a sweet savour of Christ, in them that are saved and in them that perish; to the one the savour of death unto death, to the other the savour of life unto life, and who is sufficient for these things: \"For we are unto God a sweet savour of Christ, in them that are saved, and in them that perish:\" \"To the one we are the savour of death unto death; and to the other the savour of life unto life. And who is sufficient for these things?\" One savour with two issues is read, in the commentaries named here, as the same preaching received to life or to death: Ellicott takes some in the triumph on their way to deliverance and some to perish, the incense to some a breath of Paradise and to others sickly and pestilential, sufficiency answered by God making able ministers; Henry takes the gospel to some a savour of death as they reject it to ruin, to others of life as it quickens and ends in eternal life, all sufficiency of God.",
+      "evidence": "The King James wording of 2 Corinthians 2:15-16. Ellicott and Henry discuss these verses.",
+      "id": "clm-2-corinthians-01-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "We are not as many, which corrupt the word of God, but as of sincerity, but as of God, in the sight of God speak we in Christ: \"For we are not as many, which corrupt the word of God: but as of sincerity, but as of God, in the sight of God speak we in Christ.\" Whether the many who corrupt the word were the greater number at Corinth, and how far the huckster's adulteration of wine for gain pictures their preaching, remain debated: Barnes takes the word from a small dealer in wine notorious for diluting, applied to adulterating the pure word by philosophy or tradition, sincerity as unmingled honesty in the sight of God; Ellicott takes not as most, the greater number in error, corrupt as tavern-keeper adulteration, no tricks of trade with what is preached, sincerity itself given by God; Henry takes what is done without sincerity in the sight of God as not of God. [D]",
+      "evidence": "The King James wording of 2 Corinthians 2:17. Barnes, Ellicott, and Henry discuss this verse.",
+      "id": "clm-2-corinthians-01-022"
+    }
+  ],
+  "connections": [
+    {
+      "book": "1 Corinthians",
+      "bookId": "1-corinthians",
+      "confidence": "debated",
+      "endChapter": 16,
+      "endVerse": 5,
+      "id": "conn-2-corinthians-01-001",
+      "note": "The target passage, 1 Corinthians 16:5, reads \"Now I will come unto you, when I shall pass through Macedonia: for I do pass through Macedonia.\". Passing through Macedonia to come to Corinth, beside the minded coming before, passing by Corinth into Macedonia and returning, in 2 Corinthians 1:15-16. The connection extends only so far: parallel travel intention only; order of visits differs in the two statements and the two travel statements are left side by side.",
+      "startChapter": 16,
+      "startVerse": 5,
+      "type": "direct-account"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "debated",
+      "endChapter": 18,
+      "endVerse": 5,
+      "id": "conn-2-corinthians-01-002",
+      "note": "The target passage, Acts 18:5, reads \"And when Silas and Timotheus were come from Macedonia, Paul was pressed in the spirit, and testified to the Jews that Jesus was Christ.\". Silas and Timotheus come from Macedonia to Paul at Corinth, beside the Son of God preached by me and Silvanus and Timotheus in 2 Corinthians 1:19. The connection extends only so far: parallel naming only; whether Silas and Silvanus are one person and when the preaching fell are debated.",
+      "startChapter": 18,
+      "startVerse": 5,
+      "type": "direct-account"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 5,
+      "endVerse": 37,
+      "id": "conn-2-corinthians-01-003",
+      "note": "The target passage, Matthew 5:37, reads \"But let your communication be, Yea, yea; Nay, nay: for whatsoever is more than these cometh of evil.\". Yea, yea and nay, nay as the bound of communication, beside yea yea and nay nay charged in purpose in 2 Corinthians 1:17. The connection extends only so far: thematic wording only; whether an opponent quoted the saying against Paul is debated.",
+      "startChapter": 5,
+      "startVerse": 37,
+      "type": "thematic"
+    },
+    {
+      "book": "James",
+      "bookId": "james",
+      "confidence": "debated",
+      "endChapter": 5,
+      "endVerse": 12,
+      "id": "conn-2-corinthians-01-004",
+      "note": "The target passage, James 5:12, reads \"But above all things, my brethren, swear not, neither by heaven, neither by the earth, neither by any other oath: but let your yea be yea; and your nay, nay; lest ye fall into condemnation.\". Let your yea be yea and your nay nay, beside not yea and nay in word and preaching in 2 Corinthians 1:18-19. The connection extends only so far: thematic rule only; direction of dependence between the sayings is debated.",
+      "startChapter": 5,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "Ephesians",
+      "bookId": "ephesians",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 3,
+      "id": "conn-2-corinthians-01-005",
+      "note": "The target passage, Ephesians 1:3, reads \"Blessed be the God and Father of our Lord Jesus Christ, who hath blessed us with all spiritual blessings in heavenly places in Christ:\". Blessed be the God and Father of our Lord Jesus Christ, beside blessed be God, even the Father of our Lord Jesus Christ, in 2 Corinthians 1:3. The connection extends only so far: thematic opening formula only; blessings there and comfort here differ in what follows.",
+      "startChapter": 1,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Colossians",
+      "bookId": "colossians",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 24,
+      "id": "conn-2-corinthians-01-006",
+      "note": "The target passage, Colossians 1:24, reads \"Who now rejoice in my sufferings for you, and fill up that which is behind of the afflictions of Christ in my flesh for his body's sake, which is the church:\". Rejoicing in sufferings and filling up afflictions of Christ, beside sufferings of Christ abounding and consolation abounding in 2 Corinthians 1:5. The connection extends only so far: thematic suffering language only; filling up what is behind is not said here.",
+      "startChapter": 1,
+      "startVerse": 24,
+      "type": "thematic"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "debated",
+      "endChapter": 19,
+      "endVerse": 29,
+      "id": "conn-2-corinthians-01-007",
+      "note": "The target passage, Acts 19:29, reads \"And the whole city was filled with confusion: and having caught Gaius and Aristarchus, men of Macedonia, Paul's companions in travel, they rushed with one accord into the theatre.\". The city filled with confusion and companions rushed into the theatre, beside trouble in Asia and despairing of life in 2 Corinthians 1:8. The connection extends only so far: background possibility only; Paul is not named in the theatre scene and the Asian trouble's identity is debated.",
+      "startChapter": 19,
+      "startVerse": 29,
+      "type": "background"
+    },
+    {
+      "book": "1 Corinthians",
+      "bookId": "1-corinthians",
+      "confidence": "debated",
+      "endChapter": 5,
+      "endVerse": 9,
+      "id": "conn-2-corinthians-01-008",
+      "note": "The target passage, 1 Corinthians 5:9, reads \"I wrote unto you in an epistle not to company with fornicators:\". I wrote unto you in an epistle, beside I wrote this same unto you with many tears in 2 Corinthians 2:3-4. The connection extends only so far: parallel earlier writing only; whether the tearful writing is that epistle, the first canonical letter, or a lost letter is debated.",
+      "startChapter": 5,
+      "startVerse": 9,
+      "type": "direct-account"
+    },
+    {
+      "book": "1 Corinthians",
+      "bookId": "1-corinthians",
+      "confidence": "debated",
+      "endChapter": 5,
+      "endVerse": 5,
+      "id": "conn-2-corinthians-01-009",
+      "note": "The target passage, 1 Corinthians 5:5, reads \"To deliver such an one unto Satan for the destruction of the flesh, that the spirit may be saved in the day of the Lord Jesus.\". Deliver such an one unto Satan for destruction of the flesh, beside punishment inflicted of many and forgiveness urged in 2 Corinthians 2:6-7. The connection extends only so far: parallel discipline only; whether the offender is the same man is debated and the two cases are left side by side.",
+      "startChapter": 5,
+      "startVerse": 5,
+      "type": "direct-account"
+    },
+    {
+      "book": "Song of Solomon",
+      "bookId": "song-of-solomon",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 3,
+      "id": "conn-2-corinthians-01-010",
+      "note": "The target passage, Song of Solomon 1:3, reads \"Because of the savour of thy good ointments thy name is as ointment poured forth, therefore do the virgins love thee.\". Savour of good ointments and name as ointment poured forth, beside savour of his knowledge and sweet savour of Christ in 2 Corinthians 2:14-15. The connection extends only so far: thematic savour imagery only; the link is one of savour imagery.",
+      "startChapter": 1,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Corinthians",
+      "bookId": "2-corinthians",
+      "confidence": "debated",
+      "endChapter": 7,
+      "endVerse": 6,
+      "id": "conn-2-corinthians-01-011",
+      "note": "The target passage, 2 Corinthians 7:6, reads \"Nevertheless God, that comforteth those that are cast down, comforted us by the coming of Titus;\". God that comforteth those cast down comforted us by the coming of Titus, beside no rest at Troas for not finding Titus in 2 Corinthians 2:13. The connection extends only so far: later notice in the same letter only; where Titus was met and how the notices order the journey are debated.",
+      "startChapter": 7,
+      "startVerse": 6,
+      "type": "direct-account"
+    }
+  ],
+  "date": {
+    "label": "Undated 2 Corinthians 1:1–2:17",
+    "note": "The letter names Paul and Timothy as senders as presented; authorship, unity and partition, dating and the visit sequence, and the opponents are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "2-corinthians",
+  "fullRange": {
+    "book": "2 Corinthians",
+    "bookId": "2-corinthians",
+    "endChapter": 2,
+    "endVerse": 17,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-2-corinthians-the-god-of-all-comfort",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "2 Corinthians",
+    "bookId": "2-corinthians",
+    "endChapter": 2,
+    "endVerse": 17,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "2 Corinthians category 01 (narrativeOrder 392) built from the approved research after source registration. 22 claims ({'debated': 11, 'established': 4, 'probable': 7}), 11 connection objects from 11 connection rows (exact-target), coverage 2 Corinthians 1:1–2:17. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (4) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-2-corinthians",
+    "source-ellicott-commentary-2-corinthians",
+    "source-henry-commentary-2-corinthians",
+    "source-king-james-version-2-corinthians",
+    "source-wikipedia-second-epistle-to-the-corinthians"
+  ],
+  "status": "in-review",
+  "title": "The God of All Comfort",
+  "topics": []
+}
