@@ -90,6 +90,8 @@ const EVIDENCE_CLASSIFICATIONS = ["direct", "indirect", "historically-interprete
 
 const DATE_CERTAINTIES = ["exact", "approximate", "range", "unknown"];
 
+const MILESTONE_TYPES = ["council", "creed", "controversy", "formulation", "publication"];
+
 const DOCTRINES = ["trinity", "incarnation", "salvation", "holy-spirit", "church", "resurrection"];
 
 const ID_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*$/;
@@ -321,7 +323,7 @@ export function validateRecord(kind, record) {
         checkUnknownFields(record, new Set([
             "id", "passageId", "authorId", "workId", "status", "quotation",
             "explanation", "historicalContext", "relationshipToDoctrine",
-            "citation", "alternativeReadings", "verificationRecordIds", "notes",
+            "citation", "alternativeReadings", "verificationRecordIds", "notes", "timeline",
         ]), issues, kind);
         checkString(record, "passageId", issues, kind, { required: true });
         checkString(record, "authorId", issues, kind, { required: true });
@@ -346,6 +348,24 @@ export function validateRecord(kind, record) {
                 checkEnum({ ...quotation, id: record.id }, "reproducibilityStatus", [...REPRODUCIBLE_STATUSES, "not-reproducible"], issues, kind, { allowNull: true });
             }
         }
+        const timeline = record.timeline;
+        if (timeline !== null && timeline !== undefined) {
+            if (!isPlainObject(timeline)) {
+                issues.push(issue("error", kind, record.id, "wrong-type", `Field "timeline" must be an object or null.`));
+            } else {
+                checkEnum({ ...timeline, id: record.id }, "set", ["fathers"], issues, kind, { required: true });
+                if (!isInteger(timeline.order) || timeline.order < 0) {
+                    issues.push(issue("error", kind, record.id, "out-of-range", `Field "timeline.order" must be a non-negative integer.`));
+                }
+                if (!isNonEmptyString(timeline.dateLabel)) {
+                    issues.push(issue("error", kind, record.id, "missing-field", `Field "timeline.dateLabel" is required.`));
+                }
+                checkEnum({ ...timeline, id: record.id }, "entryKind", ["father", "later-formulation"], issues, kind, { required: true });
+                if (!Array.isArray(timeline.passageIds) || timeline.passageIds.some((id) => !isNonEmptyString(id))) {
+                    issues.push(issue("error", kind, record.id, "wrong-type", `Field "timeline.passageIds" must be an array of passage ids.`));
+                }
+            }
+        }
         const alternatives = record.alternativeReadings;
         if (alternatives !== undefined) {
             if (!Array.isArray(alternatives)) {
@@ -357,6 +377,47 @@ export function validateRecord(kind, record) {
                         break;
                     }
                 }
+            }
+        }
+    }
+
+    if (kind === "milestone") {
+        checkUnknownFields(record, new Set([
+            "id", "title", "type", "status", "date", "passageIds", "authorIds",
+            "summary", "citation", "primaryText", "verificationRecordIds", "notes",
+            "timelineSet", "displayRole",
+        ]), issues, kind);
+        checkString(record, "title", issues, kind, { required: true, allowNull: true });
+        checkEnum(record, "type", MILESTONE_TYPES, issues, kind, { required: true });
+        checkEnum(record, "status", LIFECYCLE_STATUSES, issues, kind, { required: true });
+        checkDateObject(record.date, "date", issues, kind, record.id);
+        checkStringArray(record, "passageIds", issues, kind);
+        checkStringArray(record, "authorIds", issues, kind);
+        for (const field of ["summary", "citation", "notes"]) {
+            checkString(record, field, issues, kind, { allowNull: true });
+        }
+        checkStringArray(record, "verificationRecordIds", issues, kind);
+        checkEnum(record, "timelineSet", ["councils"], issues, kind);
+        checkEnum(record, "displayRole", ["primary", "supporting"], issues, kind);
+        const primaryText = record.primaryText;
+        if (primaryText !== null && primaryText !== undefined) {
+            if (!isPlainObject(primaryText)) {
+                issues.push(issue("error", kind, record.id, "wrong-type", `Field "primaryText" must be an object or null.`));
+            } else {
+                for (const field of ["text", "language", "edition", "citation", "publicDomainBasis", "gloss"]) {
+                    if (primaryText[field] === undefined) {
+                        issues.push(issue("error", kind, record.id, "missing-field", `Missing required field "primaryText.${field}".`));
+                    } else if (primaryText[field] !== null && typeof primaryText[field] !== "string") {
+                        issues.push(issue("error", kind, record.id, "wrong-type", `Field "primaryText.${field}" must be a string or null.`));
+                    }
+                }
+                if (isNonEmptyString(primaryText.text)
+                    && (!isNonEmptyString(primaryText.edition)
+                        || !isNonEmptyString(primaryText.citation)
+                        || !isNonEmptyString(primaryText.publicDomainBasis))) {
+                    issues.push(issue("error", kind, record.id, "missing-field", `Fields "primaryText.edition", "primaryText.citation", and "primaryText.publicDomainBasis" are required when primary text is present.`));
+                }
+                checkEnum({ ...primaryText, id: record.id }, "reproducibilityStatus", [...REPRODUCIBLE_STATUSES, "not-reproducible"], issues, kind, { allowNull: true });
             }
         }
     }
@@ -530,12 +591,12 @@ function indexValid(records, kind, issues, excluded) {
 // Input — every array optional (a missing file just means no records
 // of that kind yet; today there is no interpretations file at all):
 //   { doctrine?, passages?, authors?, works?, interpretations?,
-//     verificationRecords? }
+//     milestones?, verificationRecords? }
 //
 // Output:
 //   { doctrine,
 //     published: { passages, figures, works, interpretations,
-//                  passageInterpretations },
+//                  passageInterpretations, councilMilestones },
 //     excluded: [{ kind, id, reason }],
 //     issues: [{ severity, kind, id, code, message }] }
 //
@@ -573,6 +634,9 @@ export function adaptResearchData(bundle = {}, options = {}) {
     );
     const interpretationsById = indexValid(
         asArray(bundle.interpretations, "interpretations", "interpretation", issues), "interpretation", issues, excluded,
+    );
+    const milestonesById = indexValid(
+        asArray(bundle.milestones, "milestones", "milestone", issues), "milestone", issues, excluded,
     );
 
     // Cross-reference checks. A dangling passage or author reference
@@ -614,6 +678,24 @@ export function adaptResearchData(bundle = {}, options = {}) {
         for (const authorId of work.authorIds ?? []) {
             if (!authorsById.has(authorId)) {
                 issues.push(issue("warning", "work", work.id, "dangling-reference", `Author "${authorId}" does not exist and is dropped from the work's authors.`));
+            }
+        }
+    }
+
+    for (const milestone of milestonesById.values()) {
+        for (const passageId of milestone.passageIds ?? []) {
+            if (!passagesById.has(passageId)) {
+                issues.push(issue("warning", "milestone", milestone.id, "dangling-reference", `Passage "${passageId}" does not exist and is dropped from key passages.`));
+            }
+        }
+        for (const authorId of milestone.authorIds ?? []) {
+            if (!authorsById.has(authorId)) {
+                issues.push(issue("warning", "milestone", milestone.id, "dangling-reference", `Author "${authorId}" does not exist and is dropped from the milestone.`));
+            }
+        }
+        for (const recordId of milestone.verificationRecordIds ?? []) {
+            if (!verificationRecordsById.has(recordId)) {
+                issues.push(issue("error", "milestone", milestone.id, "dangling-reference", `Verification record "${recordId}" does not exist; the milestone cannot be publishable.`));
             }
         }
     }
@@ -774,6 +856,133 @@ export function adaptResearchData(bundle = {}, options = {}) {
             });
     }
 
+    // Council/controversy milestones: publishable ones only, in date
+    // order. The research summary becomes the explanation; a primary
+    // text passes through only with its exact version and a
+    // reproducible status. Key passages are limited to published
+    // passages so an unpublished passage id never reaches the UI.
+    const publishedPassageById = new Map(publishedPassages.map((passage) => [passage.id, passage]));
+    const councilMilestones = [...milestonesById.values()]
+        .filter((milestone) => {
+            if (!isPublishable(milestone, verificationRecordsById)) {
+                excluded.push({ kind: "milestone", id: milestone.id, reason: "not-publishable" });
+                return false;
+            }
+            if (milestone.displayRole === "supporting") {
+                excluded.push({ kind: "milestone", id: milestone.id, reason: "supporting-duplicate" });
+                return false;
+            }
+            return true;
+        })
+        .sort((a, b) =>
+            (a.date?.earliest ?? Infinity) - (b.date?.earliest ?? Infinity)
+            || (a.date?.latest ?? a.date?.earliest ?? Infinity) - (b.date?.latest ?? b.date?.earliest ?? Infinity)
+            || String(a.title ?? "").localeCompare(String(b.title ?? ""))
+            || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0),
+        )
+        .map((milestone) => {
+            const primaryText = milestone.primaryText;
+            const trustedPrimaryText = primaryText
+                && isNonEmptyString(primaryText.text)
+                && isNonEmptyString(primaryText.edition)
+                && isNonEmptyString(primaryText.citation)
+                && isNonEmptyString(primaryText.publicDomainBasis)
+                && REPRODUCIBLE_STATUSES.includes(primaryText.reproducibilityStatus)
+                ? {
+                    text: primaryText.text,
+                    language: primaryText.language ?? null,
+                    edition: primaryText.edition,
+                    citation: primaryText.citation,
+                    publicDomainBasis: primaryText.publicDomainBasis,
+                    gloss: primaryText.gloss ?? null,
+                    reproducibilityStatus: primaryText.reproducibilityStatus,
+                }
+                : null;
+            return {
+                id: milestone.id,
+                title: milestone.title ?? null,
+                type: milestone.type,
+                date: formatWorkDate(milestone.date),
+                primaryText: trustedPrimaryText,
+                explanation: milestone.summary ?? null,
+                keyPassages: (milestone.passageIds ?? [])
+                    .map((passageId) => publishedPassageById.get(passageId))
+                    .filter(Boolean)
+                    .map((passage) => ({ id: passage.id, label: passage.label })),
+                sources: milestone.citation ? [milestone.citation] : [],
+                researchStatus: milestone.status,
+            };
+        });
+
+    // Fathers timeline set: marked interpretations that pass the §10
+    // gate on their own record. The passage object is reference
+    // metadata only (book/chapter/verses/label); the passage record's
+    // own relationship claims are not published through this entry.
+    const fathersTimelineEntries = [...interpretationsById.values()]
+        .filter((interpretation) => interpretation.timeline?.set === "fathers")
+        .filter((interpretation) => {
+            if (!isPublishable(interpretation, verificationRecordsById)) {
+                excluded.push({ kind: "interpretation", id: interpretation.id, reason: "timeline-not-publishable" });
+                return false;
+            }
+            return passagesById.has(interpretation.passageId)
+                && authorsById.has(interpretation.authorId);
+        })
+        .sort((a, b) => a.timeline.order - b.timeline.order || (a.id < b.id ? -1 : 1))
+        .map((interpretation) => {
+            const rawPassage = passagesById.get(interpretation.passageId);
+            const passage = {
+                id: rawPassage.id,
+                book: rawPassage.book,
+                startChapter: rawPassage.chapter,
+                startVerse: rawPassage.verseStart,
+                endChapter: rawPassage.chapter,
+                endVerse: rawPassage.verseEnd,
+                label: buildPassageLabel(rawPassage),
+                canonicalOrder: rawPassage.canonicalOrder,
+            };
+            const work = worksByIdMapped.get(interpretation.workId) ?? null;
+            const figure = figuresById.get(interpretation.authorId) ?? null;
+            const quotation = interpretation.quotation;
+            const quotationText = quotation
+                && REPRODUCIBLE_STATUSES.includes(quotation.reproducibilityStatus)
+                ? quotation.text ?? null
+                : null;
+            return {
+                id: interpretation.id,
+                order: interpretation.timeline.order,
+                dateLabel: interpretation.timeline.dateLabel,
+                entryKind: interpretation.timeline.entryKind,
+                passageIds: interpretation.timeline.passageIds,
+                keyPassages: interpretation.timeline.passageIds
+                    .map((passageId) => passagesById.get(passageId))
+                    .filter(Boolean)
+                    .map((item) => ({ id: item.id, label: buildPassageLabel(item) })),
+                passage,
+                figure,
+                work,
+                interpretation: {
+                    id: interpretation.id,
+                    figureId: interpretation.authorId,
+                    workId: interpretation.workId,
+                    passageId: interpretation.passageId,
+                    quotation: quotationText,
+                    quotationSummary: quotation?.summary ?? null,
+                    quotationLocation: quotation?.location ?? null,
+                    explanation: interpretation.explanation ?? null,
+                    citation: renderCitation(
+                        { ...interpretation, quotationLocation: quotation?.location ?? null },
+                        work,
+                        figure,
+                    ),
+                    placeholder: false,
+                    demonstration: false,
+                    researchStatus: interpretation.status,
+                    order: interpretation.timeline.order,
+                },
+            };
+        });
+
     return {
         doctrine,
         published: {
@@ -782,6 +991,8 @@ export function adaptResearchData(bundle = {}, options = {}) {
             works,
             interpretations: publishedInterpretations,
             passageInterpretations,
+            councilMilestones,
+            fathersTimelineEntries,
         },
         excluded,
         issues,
@@ -789,5 +1000,5 @@ export function adaptResearchData(bundle = {}, options = {}) {
 }
 
 function emptyPublished() {
-    return { passages: [], figures: [], works: [], interpretations: [], passageInterpretations: {} };
+    return { passages: [], figures: [], works: [], interpretations: [], passageInterpretations: {}, councilMilestones: [], fathersTimelineEntries: [] };
 }

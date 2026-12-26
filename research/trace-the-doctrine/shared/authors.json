@@ -354,5 +354,59 @@
     "verificationRecordIds": [
       "ver-p5-racovian-catechism-attribution-001"
     ]
+  },
+  {
+    "id": "gregory-of-nyssa",
+    "displayName": "Gregory of Nyssa",
+    "status": "not-started",
+    "bio": null,
+    "dates": null,
+    "verificationRecordIds": [],
+    "notes": "Registry stub created for Trinity timeline content packet 2026-12-25; no biographical claim is published from this record."
+  },
+  {
+    "id": "sabellius",
+    "displayName": "Sabellius",
+    "status": "not-started",
+    "bio": null,
+    "dates": null,
+    "verificationRecordIds": [],
+    "notes": "Registry stub created for Trinity timeline content packet 2026-12-25; no biographical claim is published from this record."
+  },
+  {
+    "id": "hippolytus",
+    "displayName": "Hippolytus",
+    "status": "not-started",
+    "bio": null,
+    "dates": null,
+    "verificationRecordIds": [],
+    "notes": "Registry stub created for Trinity timeline content packet 2026-12-25; no biographical claim is published from this record."
+  },
+  {
+    "id": "photius",
+    "displayName": "Photius",
+    "status": "not-started",
+    "bio": null,
+    "dates": null,
+    "verificationRecordIds": [],
+    "notes": "Registry stub created for Trinity timeline content packet 2026-12-25; no biographical claim is published from this record."
+  },
+  {
+    "id": "humbert-of-silva-candida",
+    "displayName": "Humbert of Silva Candida",
+    "status": "not-started",
+    "bio": null,
+    "dates": null,
+    "verificationRecordIds": [],
+    "notes": "Registry stub created for Trinity timeline content packet 2026-12-25; no biographical claim is published from this record."
+  },
+  {
+    "id": "michael-cerularius",
+    "displayName": "Michael Cerularius",
+    "status": "not-started",
+    "bio": null,
+    "dates": null,
+    "verificationRecordIds": [],
+    "notes": "Registry stub created for Trinity timeline content packet 2026-12-25; no biographical claim is published from this record."
   }
 ]

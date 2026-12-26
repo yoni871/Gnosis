@@ -23,7 +23,18 @@
       "ver-p3-e1-justin-martyr-gen-1-26-001-passage-link-001"
     ],
     "notes": null,
-    "status": "editorially-approved"
+    "status": "editorially-approved",
+    "timeline": {
+      "set": "fathers",
+      "order": 0,
+      "dateLabel": "AD 155–160",
+      "entryKind": "father",
+      "passageIds": [
+        "gen-1-26",
+        "gen-18-1",
+        "gen-19-24"
+      ]
+    }
   },
   {
     "id": "justin-martyr-gen-18-1-001",
@@ -101,7 +112,19 @@
       "ver-p3-e1-irenaeus-gen-1-26-001-passage-link-001"
     ],
     "notes": null,
-    "status": "editorially-approved"
+    "status": "editorially-approved",
+    "timeline": {
+      "set": "fathers",
+      "order": 1,
+      "dateLabel": "AD 175–185",
+      "entryKind": "father",
+      "passageIds": [
+        "gen-1-26",
+        "john-1-1",
+        "matt-28-19",
+        "1cor-8-6"
+      ]
+    }
   },
   {
     "id": "irenaeus-gen-19-24-001",
@@ -153,7 +176,18 @@
       "ver-p3-e1-theophilus-of-antioch-gen-1-1-001-passage-link-001"
     ],
     "notes": "Secondary literature commonly describes this as the earliest surviving Christian use of the word 'Trinity' (Greek Trias); that claim was not independently verified in this pass.",
-    "status": "editorially-approved"
+    "status": "editorially-approved",
+    "timeline": {
+      "set": "fathers",
+      "order": 2,
+      "dateLabel": "c. AD 180",
+      "entryKind": "father",
+      "passageIds": [
+        "gen-1-1",
+        "gen-1-26",
+        "john-1-1"
+      ]
+    }
   },
   {
     "id": "theophilus-of-antioch-gen-1-26-001",
@@ -206,7 +240,18 @@
       "ver-p4-team-b-date-tertullian-against-praxeas-001"
     ],
     "notes": "No dissenting reading of this passage from a named writer in this era was verified in the sources checked for this task. Tertullian also records the reading he rejects, that God spoke to the angels; that rejected reading is described in the explanation above.",
-    "status": "editorially-approved"
+    "status": "editorially-approved",
+    "timeline": {
+      "set": "fathers",
+      "order": 3,
+      "dateLabel": "AD 207–213",
+      "entryKind": "father",
+      "passageIds": [
+        "gen-1-26",
+        "john-1-1",
+        "matt-28-19"
+      ]
+    }
   },
   {
     "id": "augustine-gen-1-26-001",
@@ -1354,7 +1399,20 @@
       "ver-p4-team-b-date-basil-on-the-holy-spirit-001"
     ],
     "notes": "No dissenting reading of this passage from a named writer in this era was verified in the sources checked for this task.",
-    "status": "editorially-approved"
+    "status": "editorially-approved",
+    "timeline": {
+      "set": "fathers",
+      "order": 6,
+      "dateLabel": "c. AD 375",
+      "entryKind": "father",
+      "passageIds": [
+        "john-1-1",
+        "john-15-26",
+        "acts-5-3",
+        "1cor-12-4",
+        "2cor-13-14"
+      ]
+    }
   },
   {
     "id": "gregory-nazianzus-john-14-16-001",
@@ -1408,7 +1466,17 @@
       "ver-p4-team-b-date-gregory-nazianzus-fifth-theological-oration-001"
     ],
     "notes": "No dissenting reading of this passage from a named writer in this era was verified in the sources checked for this task.",
-    "status": "editorially-approved"
+    "status": "editorially-approved",
+    "timeline": {
+      "set": "fathers",
+      "order": 7,
+      "dateLabel": "c. AD 380",
+      "entryKind": "father",
+      "passageIds": [
+        "john-14-16",
+        "john-15-26"
+      ]
+    }
   },
   {
     "id": "augustine-john-1-1-001",
@@ -1460,7 +1528,20 @@
       "ver-p3-e3-augustine-john-10-30-001-passage-link-001"
     ],
     "notes": null,
-    "status": "editorially-approved"
+    "status": "editorially-approved",
+    "timeline": {
+      "set": "fathers",
+      "order": 9,
+      "dateLabel": "AD 399–422",
+      "entryKind": "father",
+      "passageIds": [
+        "gen-1-26",
+        "matt-28-19",
+        "john-1-1",
+        "john-10-30",
+        "john-15-26"
+      ]
+    }
   },
   {
     "id": "augustine-john-14-26-001",
@@ -1582,7 +1663,17 @@
       "ver-p3-e3-cyril-alexandria-john-10-30-001-passage-link-001"
     ],
     "notes": "No book number is asserted for this passage: the commentary survives in parts on elpenor.org, and Books VII and VIII are lost. The quotation is located by the Gospel passage (John 10:29-30) and the elpenor part/page.",
-    "status": "editorially-approved"
+    "status": "editorially-approved",
+    "timeline": {
+      "set": "fathers",
+      "order": 10,
+      "dateLabel": "AD 425–428",
+      "entryKind": "father",
+      "passageIds": [
+        "gen-1-26",
+        "john-10-30"
+      ]
+    }
   },
   {
     "id": "leo-i-john-15-26-001",
@@ -1649,7 +1740,18 @@
       "ver-p3-e3-john-of-damascus-john-15-26-001-passage-link-001"
     ],
     "notes": null,
-    "status": "editorially-approved"
+    "status": "editorially-approved",
+    "timeline": {
+      "set": "fathers",
+      "order": 11,
+      "dateLabel": "AD 730–743",
+      "entryKind": "father",
+      "passageIds": [
+        "matt-28-19",
+        "john-15-26",
+        "rom-8-9"
+      ]
+    }
   },
   {
     "alternativeReadings": [],
@@ -1728,7 +1830,19 @@
       "ver-p3-e4-thomas-aquinas-john-10-30-quotation-001",
       "ver-p3-e4-thomas-aquinas-john-10-30-attribution-001"
     ],
-    "workId": "thomas-aquinas-summa-theologiae"
+    "workId": "thomas-aquinas-summa-theologiae",
+    "timeline": {
+      "set": "fathers",
+      "order": 12,
+      "dateLabel": "AD 1265–1274",
+      "entryKind": "later-formulation",
+      "passageIds": [
+        "deut-6-4",
+        "john-1-1",
+        "john-10-30",
+        "matt-28-19"
+      ]
+    }
   },
   {
     "alternativeReadings": [],
@@ -2091,7 +2205,19 @@
       "ver-p5-athanasius-rom-9-5-attribution-002"
     ],
     "notes": "The modern dispute over the punctuation and referent of Romans 9:5 is noted in the relationshipToDoctrine field; no modern scholarly source was checked for this note, and it is flagged for the verifier rather than asserted as a verified claim. Authorship: Discourse IV is of disputed authorship. The New Catholic Encyclopedia states a fourth Discourse 'is now considered as definitely spurious', and Quasten holds the first three discourses form a single continuous work by Athanasius while the fourth 'was added later by an unknown author' and 'differs in address, content, and style'. This interpretation is of the text as printed under Athanasius's name in NPNF2 vol. 4, not an assertion that Athanasius wrote Discourse IV.",
-    "status": "editorially-approved"
+    "status": "editorially-approved",
+    "timeline": {
+      "set": "fathers",
+      "order": 5,
+      "dateLabel": "AD 356–360",
+      "entryKind": "father",
+      "passageIds": [
+        "john-1-1",
+        "john-10-30",
+        "rom-9-5",
+        "phil-2-5"
+      ]
+    }
   },
   {
     "id": "john-of-damascus-rom-8-9-001",
@@ -2633,7 +2759,18 @@
       "ver-p4-team-b-date-origen-de-principiis-001"
     ],
     "notes": "No dissenting reading of this passage from a named writer in this era was verified in the sources checked for this task. The Arian use of 'first-born of every creature' to argue the Son is a creature is recorded generally in arius-john-1-1-001 and in the Arian controversy milestone; no Arian reading of Colossians 1:15 specifically was verified in the sources checked.",
-    "status": "editorially-approved"
+    "status": "editorially-approved",
+    "timeline": {
+      "set": "fathers",
+      "order": 4,
+      "dateLabel": "c. AD 220–230",
+      "entryKind": "father",
+      "passageIds": [
+        "john-1-1",
+        "col-1-15",
+        "heb-1-3"
+      ]
+    }
   },
   {
     "id": "hilary-col-2-9-001",
@@ -2713,7 +2850,19 @@
     "verificationRecordIds": [
       "ver-p3-e5-john-calvin-heb-1-3-001-quotation-001",
       "ver-p3-e5-john-calvin-institutes-date-001"
-    ]
+    ],
+    "timeline": {
+      "set": "fathers",
+      "order": 13,
+      "dateLabel": "AD 1559",
+      "entryKind": "later-formulation",
+      "passageIds": [
+        "heb-1-3",
+        "matt-28-19",
+        "john-1-1",
+        "rom-9-5"
+      ]
+    }
   },
   {
     "id": "cyprian-1john-5-7-001",

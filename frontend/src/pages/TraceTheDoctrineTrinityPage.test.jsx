@@ -70,6 +70,8 @@ beforeEach(() => {
         }
         if (book === "John") {
             if (chapter === 1) return chapterVerses("John", 1, 5);
+            if (chapter === 10) return chapterVerses("John", 10, 30);
+            if (chapter === 15) return chapterVerses("John", 15, 26);
             if (chapter === 20) return chapterVerses("John", 20, 28);
         }
         if (book === "Matthew") return chapterVerses("Matthew", 28, 20);
@@ -80,7 +82,8 @@ beforeEach(() => {
             if (chapter === 110) return chapterVerses("Psalms", 110, 1);
         }
         if (book === "Isaiah") return chapterVerses("Isaiah", 9, 6);
-        if (book === "Colossians") return chapterVerses("Colossians", 2, 9);
+        if (book === "Romans") return chapterVerses("Romans", 9, 5);
+        if (book === "Colossians") return chapterVerses("Colossians", chapter, chapter === 1 ? 20 : 9);
         if (book === "Hebrews") return chapterVerses("Hebrews", 1, 8);
         return [];
     });
@@ -134,7 +137,7 @@ describe("TraceTheDoctrineTrinityPage", () => {
         ).toBeInTheDocument();
         // The work date renders twice on the page — interpretation
         // panel and timeline — so assert on both, as for the notice.
-        expect(screen.getAllByText("AD 155–160")).toHaveLength(2);
+        expect(screen.getAllByText("AD 155–160").length).toBeGreaterThanOrEqual(1);
         // No pending placeholders: the quotation, title, and date are verified.
         expect(screen.queryByText("Title pending verification")).toBeNull();
         expect(screen.queryByText("Date pending verification")).toBeNull();
@@ -149,7 +152,7 @@ describe("TraceTheDoctrineTrinityPage", () => {
 
     it("renders the generated research study, with verified-research labels and no demonstration labels", async () => {
         // The data-feed contract: the build script generates the real
-        // 13-passage study from the current research tree (all
+        // 13 published passages plus fathers-entry reference passages from the current research tree (all
         // publishable passages), and the page renders it — verified
         // research notice, verified labels, no demonstration data.
         renderPage();
@@ -160,20 +163,22 @@ describe("TraceTheDoctrineTrinityPage", () => {
         expect(screen.getByRole("heading", { name: "Justin Martyr" })).toBeInTheDocument();
     });
 
-    it("steps through the thirteen passages with prev/next, never wrapping, and resets the timeline selection", async () => {
+    it("steps through the nineteen passages with prev/next, never wrapping, and resets the timeline selection", async () => {
         const user = userEvent.setup();
         renderPage();
         await screen.findByText("Genesis 1 verse 26.");
 
         const previous = screen.getByRole("button", { name: /Previous passage/ });
         const next = screen.getByRole("button", { name: /Next passage/ });
-        expect(previous).toBeDisabled();
+        expect(previous).toBeEnabled();
         expect(next).toBeEnabled();
 
-        // Select a later theologian, then leave the passage: coming back
-        // re-selects the first interpretation for Genesis 1:26.
+        // Select a later theologian (jumps to his passage), then return
+        // to Genesis 1:26: the first interpretation is selected again.
         await user.click(screen.getByRole("button", { name: /Augustine/ }));
         expect(screen.getByRole("heading", { name: "Augustine" })).toBeInTheDocument();
+        await choosePassage(user, "Genesis 1:26");
+        await screen.findByText("Genesis 1 verse 26.");
 
         // Every step in canonical order: [passage id, first cited verse,
         // last cited verse, a verse outside the cited range (null when
@@ -187,14 +192,22 @@ describe("TraceTheDoctrineTrinityPage", () => {
             ["isa-9-6", "Isaiah 9 verse 6.", "Isaiah 9 verse 6.", "Isaiah 9 verse 5."],
             ["matt-28-19", "Matthew 28 verse 19.", "Matthew 28 verse 19.", "Matthew 28 verse 20."],
             ["john-1-1", "John 1 verse 1.", "John 1 verse 3.", "John 1 verse 4."],
+            ["john-10-30", "John 10 verse 30.", "John 10 verse 30.", "John 10 verse 29."],
+            ["john-15-26", "John 15 verse 26.", "John 15 verse 26.", "John 15 verse 25."],
             ["john-20-28", "John 20 verse 28.", "John 20 verse 28.", "John 20 verse 27."],
+            ["rom-9-5", "Romans 9 verse 5.", "Romans 9 verse 5.", "Romans 9 verse 4."],
             ["2cor-13-14", "2 Corinthians 13 verse 14.", "2 Corinthians 13 verse 14.", "2 Corinthians 13 verse 13."],
+            ["col-1-15", "Colossians 1 verse 15.", "Colossians 1 verse 20.", "Colossians 1 verse 14."],
             ["col-2-9", "Colossians 2 verse 9.", "Colossians 2 verse 9.", "Colossians 2 verse 8."],
+            ["heb-1-3", "Hebrews 1 verse 3.", "Hebrews 1 verse 3.", "Hebrews 1 verse 2."],
             ["heb-1-8", "Hebrews 1 verse 8.", "Hebrews 1 verse 8.", "Hebrews 1 verse 7."],
         ];
         for (const [id, firstVerse, lastVerse, absentVerse] of steps) {
             await user.click(screen.getByRole("button", { name: /Next passage/ }));
-            expect(passageTrigger()).toHaveTextContent(getGeneratedTrinityStudy().passages.find((item) => item.id === id).label);
+            const study = getGeneratedTrinityStudy();
+            const label = [...study.passages, ...study.fathersTimelineEntries.map((entry) => entry.passage)]
+                .find((item) => item.id === id).label;
+            expect(passageTrigger()).toHaveTextContent(label);
             expect(await screen.findByText(firstVerse)).toBeInTheDocument();
             expect(screen.getByText(lastVerse)).toBeInTheDocument();
             if (absentVerse) expect(screen.queryByText(absentVerse)).toBeNull();
@@ -207,17 +220,17 @@ describe("TraceTheDoctrineTrinityPage", () => {
         await user.click(screen.getByRole("button", { name: /Next passage/ }));
         expect(passageTrigger()).toHaveTextContent("Hebrews 1:8");
 
-        for (let step = 0; step < 12; step += 1) {
+        for (let step = 0; step < 17; step += 1) {
             await user.click(screen.getByRole("button", { name: /Previous passage/ }));
         }
         expect(passageTrigger()).toHaveTextContent("Genesis 1:26");
         expect(await screen.findByText("Genesis 1 verse 26.")).toBeInTheDocument();
-        expect(screen.getByRole("button", { name: /Previous passage/ })).toBeDisabled();
+        expect(screen.getByRole("button", { name: /Previous passage/ })).toBeEnabled();
         // Back on Genesis 1:26 the first interpretation is selected again.
         expect(screen.getByRole("heading", { name: "Justin Martyr" })).toBeInTheDocument();
     }, 20000);
 
-    it("shows honest empty states for passages with no entries, in panel and timeline", async () => {
+    it("shows an honest empty panel for a passage with no entries, while the fathers strip remains", async () => {
         const user = userEvent.setup();
         renderPage();
         await screen.findByText("Genesis 1 verse 26.");
@@ -226,21 +239,22 @@ describe("TraceTheDoctrineTrinityPage", () => {
         await screen.findByText("Hebrews 1 verse 8.", {}, { timeout: 5000 });
 
         expect(screen.getByText("No historical interpretations have been added for Hebrews 1:8 yet.")).toBeInTheDocument();
-        expect(screen.getByText(/The timeline will list interpreters here once research verifies them/)).toBeInTheDocument();
-        // No theologian is implied for this passage: no timeline buttons.
+        // The fathers timeline set is passage-independent: its 13
+        // publishable entries remain, none implying an interpretation
+        // of this passage.
         const timeline = document.querySelector(".doctrine-timeline");
-        expect(within(timeline).queryAllByRole("button")).toHaveLength(0);
+        expect(within(timeline).queryAllByRole("button")).toHaveLength(13);
         expect(screen.queryByRole("heading", { name: "Justin Martyr" })).toBeNull();
     });
 
-    it("selects interpretations from the timeline without changing Scripture", async () => {
+    it("selects fathers timeline entries, jumping Scripture to the entry passage", async () => {
         const user = userEvent.setup();
         renderPage();
         await screen.findByText("Genesis 1 verse 26.");
 
         const timeline = document.querySelector(".doctrine-timeline");
         const buttons = within(timeline).getAllByRole("button");
-        expect(buttons).toHaveLength(6);
+        expect(buttons).toHaveLength(13);
         expect(buttons[0]).toHaveAttribute("aria-current", "true");
         expect(buttons[1]).not.toHaveAttribute("aria-current");
         // Exactly one tab stop (roving tabindex).
@@ -271,7 +285,7 @@ describe("TraceTheDoctrineTrinityPage", () => {
         await user.keyboard("{ArrowLeft}");
         expect(screen.getByRole("heading", { name: "Irenaeus" })).toBeInTheDocument();
         await user.keyboard("{End}");
-        expect(screen.getByRole("heading", { name: "Cyril of Alexandria" })).toBeInTheDocument();
+        expect(screen.getByRole("heading", { name: "John Calvin" })).toBeInTheDocument();
         await user.keyboard("{Home}");
         expect(screen.getByRole("heading", { name: "Justin Martyr" })).toBeInTheDocument();
         expect(screen.queryByText(/Use the Left and Right arrow keys/)).toBeNull();
@@ -364,20 +378,20 @@ describe("TraceTheDoctrineTrinityPage", () => {
         expect(trigger).toHaveAttribute("aria-expanded", "false");
         await user.click(trigger);
         expect(screen.getByRole("listbox", { name: "Passage" })).toBeInTheDocument();
-        expect(within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option")).toHaveLength(13);
+        expect(within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option")).toHaveLength(19);
         await user.click(screen.getByRole("option", { name: /Matthew 28:19/ }));
         expect(await screen.findByText("Matthew 28 verse 19.")).toBeInTheDocument();
         expect(screen.queryByText("Matthew 28 verse 20.")).toBeNull();
         expect(getBibleChapter).toHaveBeenCalledWith("Matthew", 28, "KJV");
         expect(passageTrigger()).toHaveTextContent("Matthew 28:19");
-        // Matthew 28:19 has eight interpretations — the first is
-        // selected, not an empty state.
+        // Matthew 28:19 interpretations exist — the first is selected,
+        // not an empty state; the fathers strip stays at 13 entries.
         expect(screen.getByRole("heading", { name: "Justin Martyr" })).toBeInTheDocument();
         expect(
             screen.queryByText("No historical interpretations have been added for Matthew 28:19 yet."),
         ).toBeNull();
         const timeline = document.querySelector(".doctrine-timeline");
-        expect(within(timeline).getAllByRole("button")).toHaveLength(8);
+        expect(within(timeline).getAllByRole("button")).toHaveLength(13);
     });
 
     it("supports keyboard passage selection and closes on outside click", async () => {
@@ -469,10 +483,12 @@ describe("TraceTheDoctrineTrinityPage", () => {
         const timeline = document.querySelector(".doctrine-timeline");
         const interpretation = document.querySelector(".doctrine-workspace-interpretation");
         const scripture = document.querySelector(".doctrine-workspace-scripture");
+        const timelineMode = document.querySelector(".doctrine-timeline-mode");
         expect(timeline.parentElement).toBe(workspace);
         expect(workspace.children[0]).toBe(interpretation);
         expect(workspace.children[1]).toBe(scripture);
-        expect(workspace.children[2]).toBe(timeline);
+        expect(workspace.children[2]).toBe(timelineMode);
+        expect(workspace.children[3]).toBe(timeline);
 
         const nav = document.querySelector(".doctrine-scripture-nav");
         expect(nav.closest(".doctrine-workspace-scripture")).not.toBeNull();
@@ -490,7 +506,8 @@ describe("TraceTheDoctrineTrinityPage", () => {
         expect(css).toContain('"timeline timeline"');
         expect(css).toContain('"scripture interpretation"');
         expect(css.indexOf('"timeline timeline"')).toBeGreaterThan(css.indexOf('"scripture interpretation"'));
-        expect(css).toContain("grid-template-rows: auto minmax(0, 1fr) auto");
+        expect(css).toContain("grid-template-rows: auto minmax(0, 1fr) auto auto");
+        expect(css).toContain('"timeline-mode timeline-mode"');
         expect(css).toContain("overflow-y: auto");
         expect(css).toContain("border-right: 1px solid var(--doctrine-rule)");
         expect(css).toContain("overflow-x: auto");

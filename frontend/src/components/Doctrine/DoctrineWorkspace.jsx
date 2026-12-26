@@ -26,6 +26,10 @@ import { useEffect, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { demonstrationStudy } from "../../data/doctrineStudy";
 import { getTranslations } from "../../services/bibleService";
+import {
+    DoctrineCouncilExplanationPanel,
+    DoctrineCouncilPrimaryPanel,
+} from "./DoctrineCouncilPanels";
 import DoctrineInterpretationPanel from "./DoctrineInterpretationPanel";
 import DoctrineScriptureNav from "./DoctrineScriptureNav";
 import DoctrineScripturePanel from "./DoctrineScripturePanel";
@@ -40,10 +44,27 @@ export default function DoctrineWorkspace({ study }) {
     // demonstration study. The page passes nothing today, so the
     // workspace renders the labeled demonstration data.
     const activeStudy = study ?? demonstrationStudy;
-    const { passages, getFigure, getInterpretationsForPassage, getWork } = activeStudy;
+    const { getFigure, getInterpretationsForPassage, getWork } = activeStudy;
+    const fathersTimelineEntries = activeStudy.fathersTimelineEntries ?? [];
+    // Scripture navigation covers published passages plus the reference
+    // passages of fathers timeline entries (approved interpretations),
+    // in canonical order. No unpublished passage claims render.
+    const passages = [
+        ...activeStudy.passages,
+        ...fathersTimelineEntries
+            .map((entry) => entry.passage)
+            .filter((item) => !activeStudy.passages.some((passage) => passage.id === item.id)),
+    ]
+        .filter((item, index, all) => all.findIndex((passage) => passage.id === item.id) === index);
+    if (fathersTimelineEntries.length > 0) {
+        passages.sort((a, b) => (a.canonicalOrder ?? 0) - (b.canonicalOrder ?? 0)
+            || a.startChapter - b.startChapter
+            || a.startVerse - b.startVerse);
+    }
     const [searchParams, setSearchParams] = useSearchParams();
     const requestedPassageIndex = passages.findIndex((item) => item.id === searchParams.get("passage"));
-    const passageIndex = requestedPassageIndex >= 0 ? requestedPassageIndex : 0;
+    const defaultPassageIndex = Math.max(0, passages.findIndex((item) => item.id === "gen-1-26"));
+    const passageIndex = requestedPassageIndex >= 0 ? requestedPassageIndex : defaultPassageIndex;
     const selectedInterpretationId = searchParams.get("interpretation");
     const [translation, setTranslation] = useState(DOCTRINE_DEFAULT_TRANSLATION);
     const [translations, setTranslations] = useState([]);
@@ -54,6 +75,8 @@ export default function DoctrineWorkspace({ study }) {
     // focus on load.
     const [passageFocusSignal, setPassageFocusSignal] = useState(0);
     const [translationFocusSignal, setTranslationFocusSignal] = useState(0);
+    const [timelineMode, setTimelineMode] = useState("fathers");
+    const [selectedCouncilMilestoneId, setSelectedCouncilMilestoneId] = useState(null);
 
     // The translation catalog (GET /api/translations, the same call the
     // reader uses). A failed catalog load is not fatal: the selector
@@ -78,21 +101,44 @@ export default function DoctrineWorkspace({ study }) {
     // a passage with no entries yields the empty state. A selection
     // from another passage never leaks across: if the stored id is not
     // among this passage's interpretations, the first one wins.
-    const selectedInterpretation =
-        interpretations.find((entry) => entry.id === selectedInterpretationId) ??
-        interpretations[0] ??
+    const selectedFatherEntry = fathersTimelineEntries.find(
+        (entry) => entry.id === selectedInterpretationId,
+    ) ?? null;
+    const selectedInterpretation = selectedFatherEntry?.interpretation
+        ?? interpretations.find((entry) => entry.id === selectedInterpretationId)
+        ?? interpretations[0]
+        ?? null;
+    const selectedFigure = selectedFatherEntry?.figure
+        ?? (selectedInterpretation ? getFigure(selectedInterpretation.figureId) : null);
+    const selectedWork = selectedFatherEntry?.work
+        ?? (selectedInterpretation ? getWork(selectedInterpretation.workId) : null);
+    const timelineEntries = fathersTimelineEntries.length > 0
+        ? fathersTimelineEntries.map((entry) => ({
+            interpretation: entry.interpretation,
+            figure: entry.figure,
+            work: entry.work
+                ? { ...entry.work, date: { ...entry.work.date, label: entry.dateLabel } }
+                : { date: { label: entry.dateLabel } },
+        }))
+        : interpretations.map((interpretation) => ({
+            interpretation,
+            figure: getFigure(interpretation.figureId),
+            work: getWork(interpretation.workId),
+        }));
+    const councilMilestones = activeStudy.councilMilestones ?? [];
+    const selectedCouncilMilestone =
+        councilMilestones.find((milestone) => milestone.id === selectedCouncilMilestoneId) ??
+        councilMilestones[0] ??
         null;
-    const selectedFigure = selectedInterpretation
-        ? getFigure(selectedInterpretation.figureId)
-        : null;
-    const selectedWork = selectedInterpretation
-        ? getWork(selectedInterpretation.workId)
-        : null;
-    const timelineEntries = interpretations.map((interpretation) => ({
-        interpretation,
-        figure: getFigure(interpretation.figureId),
-        work: getWork(interpretation.workId),
+    // Adapt milestones to the existing timeline's entry shape. The
+    // horizontal timeline component and its styling are unchanged;
+    // only the milestone set feeding it switches.
+    const councilTimelineEntries = councilMilestones.map((milestone) => ({
+        interpretation: { id: milestone.id },
+        figure: { name: milestone.title },
+        work: { date: milestone.date },
     }));
+    const isCouncilMode = timelineMode === "councils";
 
     const goToPassage = (index) => {
         if (index < 0 || index >= passages.length) return;
@@ -115,8 +161,9 @@ export default function DoctrineWorkspace({ study }) {
     };
 
     const selectInterpretation = (id) => {
+        const fatherEntry = fathersTimelineEntries.find((entry) => entry.id === id);
         const next = new URLSearchParams(searchParams);
-        next.set("passage", passage.id);
+        next.set("passage", fatherEntry?.passage.id ?? passage.id);
         next.set("interpretation", id);
         setSearchParams(next, { replace: true });
     };
@@ -131,15 +178,26 @@ export default function DoctrineWorkspace({ study }) {
                 </p>
             )}
             <div className="doctrine-workspace-interpretation">
+                {isCouncilMode ? (
+                    <DoctrineCouncilExplanationPanel milestone={selectedCouncilMilestone} />
+                ) : (
                 <DoctrineInterpretationPanel
                     interpretation={selectedInterpretation}
                     figure={selectedFigure}
                     work={selectedWork}
                     passage={passage}
                     dataSource={activeStudy.source}
+                    eyebrow={selectedFatherEntry?.entryKind === "later-formulation"
+                        ? "Later Formulation"
+                        : "What the Fathers Said"}
                 />
+                )}
             </div>
             <div className="doctrine-workspace-scripture">
+                {isCouncilMode ? (
+                    <DoctrineCouncilPrimaryPanel milestone={selectedCouncilMilestone} />
+                ) : (
+                <>
                 {/* Keyed by passage + translation: a change remounts
                     the panel, resetting its loading state — the same
                     pattern as the History Scripture companion. */}
@@ -164,12 +222,25 @@ export default function DoctrineWorkspace({ study }) {
                         onNext={() => goToPassage(passageIndex + 1)}
                     />
                 </DoctrineScripturePanel>
+                </>
+                )}
+            </div>
+            <div className="doctrine-timeline-mode">
+                <label htmlFor="doctrine-timeline-mode-select">Timeline</label>
+                <select
+                    id="doctrine-timeline-mode-select"
+                    value={timelineMode}
+                    onChange={(event) => setTimelineMode(event.target.value)}
+                >
+                    <option value="fathers">Fathers &amp; Interpretations</option>
+                    <option value="councils">Councils &amp; Controversies</option>
+                </select>
             </div>
             <DoctrineTimeline
-                entries={timelineEntries}
-                selectedId={selectedInterpretation?.id ?? null}
-                passage={passage}
-                onSelect={selectInterpretation}
+                entries={isCouncilMode ? councilTimelineEntries : timelineEntries}
+                selectedId={isCouncilMode ? selectedCouncilMilestone?.id ?? null : selectedInterpretation?.id ?? null}
+                passage={isCouncilMode ? { label: "Councils & Controversies" } : passage}
+                onSelect={isCouncilMode ? setSelectedCouncilMilestoneId : selectInterpretation}
                 dataSource={activeStudy.source}
             />
         </div>

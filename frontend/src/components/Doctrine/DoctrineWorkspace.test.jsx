@@ -133,10 +133,49 @@ function researchBundle(overrides = {}) {
                 notes: null,
             },
         ],
+        milestones: [
+            {
+                id: "synthetic-council-325",
+                title: "Synthetic Council",
+                type: "council",
+                status: "editorially-approved",
+                date: { certainty: "exact", earliest: 325, latest: null, note: null },
+                passageIds: ["gen-1-26"],
+                authorIds: ["justin-martyr"],
+                summary: "Synthetic council explanation for testing only.",
+                citation: "Synthetic council source for testing only.",
+                primaryText: {
+                    text: "Synthetic primary text for testing only.",
+                    edition: "Synthetic Version 1",
+            citation: "Synthetic citation",
+            publicDomainBasis: "synthetic public domain",
+            gloss: null,
+                    language: "English",
+                            reproducibilityStatus: "public-domain",
+                },
+                verificationRecordIds: ["ver-milestone-001"],
+                notes: null,
+            },
+            {
+                id: "synthetic-controversy-381",
+                title: "Synthetic Controversy",
+                type: "controversy",
+                status: "editorially-approved",
+                date: { certainty: "range", earliest: 318, latest: 381, note: null },
+                passageIds: ["gen-1-26"],
+                authorIds: [],
+                summary: "Synthetic controversy explanation for testing only.",
+                citation: "Synthetic controversy source for testing only.",
+                primaryText: null,
+                verificationRecordIds: ["ver-milestone-001"],
+                notes: null,
+            },
+        ],
         verificationRecords: [
             verificationRecord(),
             verificationRecord({ id: "ver-work-justin-001", claimId: "work-title-claim", claimType: "attribution" }),
             verificationRecord({ id: "ver-interp-justin-001", claimId: "interp-claim", claimType: "quotation" }),
+            verificationRecord({ id: "ver-milestone-001", claimId: "milestone-claim", claimType: "milestone" }),
         ],
         ...overrides,
     };
@@ -187,6 +226,34 @@ describe("DoctrineWorkspace study wiring", () => {
         expect(screen.getAllByText("c. AD 155").length).toBeGreaterThanOrEqual(2);
         await user.click(screen.getByRole("button", { name: "Source details" }));
         expect(screen.getByText("Verified research — editorially-approved")).toBeInTheDocument();
+    });
+
+    it("switches the timeline to councils and back without changing fathers state", async () => {
+        const { study } = buildStudyFromResearch(researchBundle());
+        const user = userEvent.setup();
+        renderWorkspace(study);
+        expect(await screen.findByText("Genesis 1 verse 26.")).toBeInTheDocument();
+        expect(screen.getByRole("heading", { name: "Justin Martyr" })).toBeInTheDocument();
+
+        await user.selectOptions(screen.getByLabelText("Timeline"), "councils");
+        expect(screen.getByText("Primary Text")).toBeInTheDocument();
+        // Date order puts the 318-381 controversy before the 325 council.
+        expect(screen.getByText(/Primary text pending verification/)).toBeInTheDocument();
+        expect(screen.getByText("Synthetic controversy explanation for testing only.")).toBeInTheDocument();
+        expect(screen.queryByText("Genesis 1 verse 26.")).toBeNull();
+
+        await user.click(screen.getByRole("button", { name: /Synthetic Council/ }));
+        expect(screen.getByText("Synthetic primary text for testing only.")).toBeInTheDocument();
+        expect(screen.getByText(/Synthetic Version 1/)).toBeInTheDocument();
+        expect(screen.getByText("Synthetic council explanation for testing only.")).toBeInTheDocument();
+        expect(screen.getByText("Key passages")).toBeInTheDocument();
+        expect(screen.getAllByText("Genesis 1:26").length).toBeGreaterThanOrEqual(1);
+        expect(screen.getByText("Synthetic council source for testing only.")).toBeInTheDocument();
+
+        await user.selectOptions(screen.getByLabelText("Timeline"), "fathers");
+        expect(await screen.findByText("Genesis 1 verse 26.")).toBeInTheDocument();
+        expect(screen.getByRole("heading", { name: "Justin Martyr" })).toBeInTheDocument();
+        expect(screen.getByText("Synthetic quotation text for testing only.")).toBeInTheDocument();
     });
 
     it("falls back to the demonstration data when the bundle has nothing publishable", async () => {

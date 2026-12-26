@@ -57,6 +57,8 @@ export const demonstrationStudy = {
     works: demoWorks,
     interpretations: demoInterpretations,
     passageInterpretations: demoPassageInterpretations,
+    councilMilestones: [],
+    fathersTimelineEntries: [],
     getPassage: getDemoPassage,
     getFigure: getDemoFigure,
     getWork: getDemoWork,
@@ -108,6 +110,8 @@ export function studyFromPublished(published) {
         works: published.works,
         interpretations: published.interpretations,
         passageInterpretations: published.passageInterpretations,
+        councilMilestones: published.councilMilestones ?? [],
+        fathersTimelineEntries: published.fathersTimelineEntries ?? [],
         ...buildLookups(published),
     };
 }

@@ -61,6 +61,14 @@
         "null"
       ]
     },
+    "displayRole": {
+      "description": "Primary milestones get a timeline node; supporting milestones (e.g. a creed duplicating its council) do not.",
+      "enum": [
+        "primary",
+        "supporting"
+      ],
+      "type": "string"
+    },
     "id": {
       "description": "Stable slug, e.g. council-of-nicaea-325.",
       "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
@@ -80,6 +88,74 @@
       },
       "type": "array"
     },
+    "primaryText": {
+      "additionalProperties": false,
+      "description": "Version-exact primary text for the milestone, when researched. Publishable only with edition/citation/public-domain basis named; gloss is an editorial translation and must be labelled as such.",
+      "properties": {
+        "citation": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "edition": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "gloss": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "language": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "publicDomainBasis": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reproducibilityStatus": {
+          "enum": [
+            "public-domain",
+            "fair-use",
+            "permission-granted",
+            "not-reproducible",
+            null
+          ],
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "text",
+        "language",
+        "edition",
+        "citation",
+        "publicDomainBasis",
+        "gloss",
+        "reproducibilityStatus"
+      ],
+      "type": [
+        "object",
+        "null"
+      ]
+    },
     "status": {
       "description": "Lifecycle status, see RESEARCH-STANDARDS.md section 9.",
       "enum": [
@@ -98,6 +174,13 @@
         "string",
         "null"
       ]
+    },
+    "timelineSet": {
+      "description": "Timeline dropdown set membership.",
+      "enum": [
+        "councils"
+      ],
+      "type": "string"
     },
     "title": {
       "description": "Title of the milestone. Null until verified.",

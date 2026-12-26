@@ -25,7 +25,7 @@ import { scrollExpandedIntoView } from "./scrollExpandedIntoView";
 // toggle at all.
 const QUOTATION_COLLAPSE_CHARS = 280;
 
-export default function DoctrineInterpretationPanel({ interpretation, figure, work, passage, dataSource = "demonstration" }) {
+export default function DoctrineInterpretationPanel({ interpretation, figure, work, passage, dataSource = "demonstration", eyebrow = "What the Fathers Said" }) {
     const [explanationOpen, setExplanationOpen] = useState(false);
     const [sourceDetailsOpen, setSourceDetailsOpen] = useState(false);
     const [quotationOpen, setQuotationOpen] = useState(false);
@@ -60,7 +60,7 @@ export default function DoctrineInterpretationPanel({ interpretation, figure, wo
         return (
             <section className="doctrine-interpretation-panel" aria-label="Historical interpretation">
                 <header className="doctrine-panel-header">
-                    <p className="doctrine-panel-eyebrow">What the Fathers Said</p>
+                    <p className="doctrine-panel-eyebrow">{eyebrow}</p>
                     </header>
                 <p className="doctrine-interpretation-empty" role="status">
                     No historical interpretations have been added for {passage?.label ?? "this passage"} yet.
@@ -85,7 +85,7 @@ export default function DoctrineInterpretationPanel({ interpretation, figure, wo
             aria-label={`Historical interpretation: ${figure.name} on ${passage?.label ?? ""}`}
         >
             <header className="doctrine-panel-header">
-                <p className="doctrine-panel-eyebrow">What the Fathers Said</p>
+                <p className="doctrine-panel-eyebrow">{eyebrow}</p>
             </header>
             <h2 className="doctrine-interpretation-name">{figure.name}</h2>
             <p className="doctrine-interpretation-source">
