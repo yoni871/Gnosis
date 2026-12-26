@@ -1,5 +1,5 @@
-import { describe, expect, it, vi } from "vitest";
-import { render, screen } from "@testing-library/react";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter, Route, Routes } from "react-router-dom";
 import AuthContext from "../context/AuthContext";
@@ -46,6 +46,7 @@ describe("doctrine registry", () => {
 });
 
 describe("TraceTheDoctrineStudyPage", () => {
+    afterEach(() => vi.unstubAllGlobals());
     it("renders Salvation content with S1-S10 category dropdown and both timeline sets", async () => {
         const user = userEvent.setup();
         renderAt("/trace-the-doctrine/salvation");
@@ -75,7 +76,7 @@ describe("TraceTheDoctrineStudyPage", () => {
         expect(select).toHaveValue("c2");
         expect(screen.getByRole("heading", { name: "Genesis 3:15" })).toBeInTheDocument();
         expect(screen.queryByText(/Demonstration data/)).toBeNull();
-        expect(screen.getByRole("heading", { name: "Ignatius of Antioch" })).toBeInTheDocument();
+        expect(screen.getByRole("heading", { name: "Gregory of Nazianzus" })).toBeInTheDocument();
         const timeline = screen.getByLabelText("Timeline");
         await user.selectOptions(timeline, "councils");
         expect(screen.getAllByText(/Docetism Controversy/).length).toBeGreaterThan(0);
@@ -128,6 +129,57 @@ describe("TraceTheDoctrineStudyPage", () => {
         await user.selectOptions(screen.getByLabelText("Timeline"), "councils");
         await user.click(screen.getByRole("button", { name: /Westminster Confession\s*AD 1646/ }));
         expect(screen.getAllByText(/Westminster Confession \(1646\), Chapter VIII/).length).toBeGreaterThanOrEqual(1);
+    });
+
+
+    it("verse selector renders on mobile with the verse disclosure closed, enumerating the category", async () => {
+        // Mobile viewport: matchMedia min-width 1024 does not match, so
+        // the verse body starts hidden — the passage selector must
+        // still render (it previously sat inside the hidden body).
+        vi.stubGlobal("matchMedia", vi.fn(() => ({
+            matches: false, addEventListener: vi.fn(), removeEventListener: vi.fn(),
+        })));
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/salvation");
+        expect(screen.getByRole("button", { name: "Show verse" })).toBeInTheDocument();
+        await user.selectOptions(screen.getByLabelText("Category"), "s6");
+        const trigger = screen.getByRole("button", { name: "Passage: Genesis 15:6" });
+        expect(trigger).toBeVisible();
+        await user.click(trigger);
+        const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+        // S6 published passages only, enumerated with positions.
+        expect(options.length).toBeGreaterThan(1);
+        expect(options[0]).toHaveTextContent("Genesis 15:6");
+        expect(options[0]).toHaveTextContent(`1 of ${options.length}`);
+        expect(screen.getByRole("option", { name: /Romans 3:21-28/ })).toBeInTheDocument();
+        await user.click(screen.getByRole("option", { name: /Romans 3:21-28/ }));
+        expect(screen.getByRole("heading", { name: "Romans 3:21-28" })).toBeInTheDocument();
+    });
+
+    it("Trinity T1-T10 category dropdown filters passages and verse list", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/trinity");
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: "T1 · One God, the Father" })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: "T10 · Three at work together" })).toBeInTheDocument();
+        await user.selectOptions(select, "t9");
+        expect(select).toHaveValue("t9");
+        const trigger = screen.getByRole("button", { name: /^Passage:/ });
+        await user.click(trigger);
+        const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+        expect(options.length).toBeGreaterThan(0);
+        expect(options.every((option) => !/Genesis 1:26/.test(option.textContent))).toBe(true);
+    });
+
+    it("Christology fathers show asserted key-passage chips", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/christology");
+        await user.click(screen.getByRole("button", { name: /Tertullian/ }));
+        expect(screen.getByText("Key passages")).toBeInTheDocument();
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        // Verse selector also present in council mode.
+        await user.selectOptions(screen.getByLabelText("Timeline"), "councils");
+        expect(screen.getByRole("button", { name: /^Passage:/ })).toBeInTheDocument();
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {

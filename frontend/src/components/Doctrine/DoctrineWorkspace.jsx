@@ -129,7 +129,7 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
             (id) => passages.find((item) => item.id === id)?.categoryId === categoryId,
         )) ?? null;
     const selectedFatherEntry = requestedFatherEntry
-        ?? (categories.length > 0 && interpretations.length === 0
+        ?? (categories.length > 0 && doctrine?.id !== "trinity" && interpretations.length === 0
             ? categoryFatherEntry ?? fathersTimelineEntries[0] ?? null
             : null);
     const selectedInterpretation = selectedFatherEntry?.interpretation
@@ -205,13 +205,34 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
         // Keep the category filter and the displayed passage in sync:
         // a timeline click must never leave the URL naming a passage
         // the category filter hides (the Augustine mismatch).
-        if (fatherEntry?.passage?.categoryId) setCategoryId(fatherEntry.passage.categoryId);
-        else if (fatherEntry?.passage) setCategoryId("all");
+        // Only follow when a category filter is active: from
+        // "All categories" a timeline click must not silently narrow
+        // the verse list to the clicked passage's category.
+        if (categoryId !== "all" && fatherEntry?.passage?.categoryId) setCategoryId(fatherEntry.passage.categoryId);
+        else if (categoryId !== "all" && fatherEntry?.passage) setCategoryId("all");
         const next = new URLSearchParams(searchParams);
         next.set("passage", fatherEntry?.passage?.id ?? passage?.id ?? "");
         next.set("interpretation", id);
         setSearchParams(next, { replace: true });
     };
+
+    // Verse/passage selector: enumerates the active category's
+    // passages (visiblePassages) on desktop and mobile, in both
+    // timeline modes. In council mode choosing a passage returns to
+    // the fathers view for that passage, like a key-passage chip.
+    const passageNav = passage ? (
+        <DoctrineScriptureNav
+            passageIndex={visiblePassageIndex}
+            passageCount={visiblePassages.length}
+            previousLabel={visiblePassageIndex > 0 ? visiblePassages[visiblePassageIndex - 1].label : null}
+            nextLabel={visiblePassageIndex < visiblePassages.length - 1 ? visiblePassages[visiblePassageIndex + 1].label : null}
+            passages={visiblePassages}
+            passageId={passage.id}
+            onSelectPassage={(id) => { setTimelineMode("fathers"); selectPassage(id); }}
+            onPrevious={() => { setTimelineMode("fathers"); selectPassage(visiblePassages[visiblePassageIndex - 1]?.id); }}
+            onNext={() => { setTimelineMode("fathers"); selectPassage(visiblePassages[visiblePassageIndex + 1]?.id); }}
+        />
+    ) : null;
 
     return (
         <div className="doctrine-workspace">
@@ -271,7 +292,10 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
             </div>
             <div className="doctrine-workspace-scripture">
                 {isCouncilMode ? (
+                    <>
                     <DoctrineCouncilPrimaryPanel milestone={selectedCouncilMilestone} />
+                    {passageNav}
+                    </>
                 ) : (
                 <>
                 {/* Keyed by passage + translation: a change remounts
@@ -286,17 +310,7 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
                     focusHeadingSignal={passageFocusSignal}
                     focusTranslationSignal={translationFocusSignal}
                 >
-                    <DoctrineScriptureNav
-                        passageIndex={visiblePassageIndex}
-                        passageCount={visiblePassages.length}
-                        previousLabel={visiblePassageIndex > 0 ? visiblePassages[visiblePassageIndex - 1].label : null}
-                        nextLabel={visiblePassageIndex < visiblePassages.length - 1 ? visiblePassages[visiblePassageIndex + 1].label : null}
-                        passages={visiblePassages}
-                        passageId={passage.id}
-                        onSelectPassage={selectPassage}
-                        onPrevious={() => selectPassage(visiblePassages[visiblePassageIndex - 1]?.id)}
-                        onNext={() => selectPassage(visiblePassages[visiblePassageIndex + 1]?.id)}
-                    />
+                    {passageNav}
                 </DoctrineScripturePanel>
                 </>
                 )}
