@@ -1,0 +1,340 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Who wrote Hebrews, when, to whom, and from where each remain argued. The range as presented names no author and no destination, urging brethren to draw near, hold fast, remember former days, and live by faith before the elders' roll. Wikipedia reports no author named, traditional Paul with manuscript placement among Paul's letters, Roman doubt reported by Eusebius, modern authorship unknown with Paul mostly rejected, deliberate imitation by a minority, Apollos or Priscilla and Aquila contended, candidates Clement, Barnabas, Paul, Luke, Silas, Apollos, and Priscilla and Aquila, Origen on diction against matter with Clement or Luke accounts and an amanuensis reading of Origen, Jerome and Augustine for Paul with Timothy and Italy arguments, pupil or associate and Jewish-congregation leader views, Jerusalem believed by some and Rome concluded by Jülicher, tabernacle terminology used for 63 or 64 in the Catholic Encyclopedia as Wikipedia reports it against Attridge and Aitken at 70 to 100, perseverance under persecution, sermon form, and Septuagint references. Barnes presumes the apostle keeping Hebrews from relapsing into Judaism; Moulton's Hebrews notes in the Ellicott series speak of writer and readers and make the bonds reading important for authorship; Henry's Concise exposition presents the apostle. Paul, associate, named candidate, and anonymous writer, and dates before or after the temple's destruction, remain argued. No date is assigned.",
+      "evidence": "King James wording of Hebrews 10:19-11:40. The authorship, dating, audience, purpose, and style positions reported in the Wikipedia article's lead, Composition, Authorship, Date, Audience, Purpose, and Style sections, Barnes's notes on Hebrews 10 from 10:19 and Hebrews 11, Moulton's Hebrews notes in the Ellicott series, and Henry's Concise exposition.",
+      "id": "clm-hebrews-06-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Boldness to enter the holiest by Jesus' blood, a new and living way through the veil his flesh, and an high priest over God's house ground the exhortation: Barnes analyses 10:19-25 as consequences of one unrepeated offering, drawing near, holding fast, exhorting, and assembling; Moulton's Hebrews notes in the Ellicott series connect the priestly character of God's people at 10:22 with Exodus and Revelation language as there cited; Henry's Concise exposition takes doctrine applied to holy boldness in access through Jesus Christ, blood as merit of atoning sacrifice, and contempt in keeping distance. Barnes reads the verses as consequences of one offering, Moulton connects God's people at 10:22 with Exodus and Revelation language, and Henry reads holy boldness through Christ. \"Having therefore, brethren, boldness to enter into the holiest by the blood of Jesus,\" \"By a new and living way, which he hath consecrated for us, through the veil, that is to say, his flesh;\" \"And having an high priest over the house of God;\"",
+      "evidence": "King James wording of Hebrews 10:19-21. Barnes's analysis of Hebrews 10, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-06-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Let us draw near with a true heart in full assurance, hearts sprinkled and bodies washed, and hold fast without wavering, joins access to profession; sprinkling, washing, and profession carry rival emphases: Barnes takes draw near in prayer and praise, sincere heart, unwavering confidence, conscience sprinkled by Jesus' blood, bodies washed as emblematic purity applied in baptism with quantity of water not material and whole-body washing not required by the argument; Moulton's Hebrews notes in the Ellicott series take true as sincere and fulness of faith beside fulness of hope; Henry's Concise exposition takes drawing near by blood and merit, communion helping steadfastness. Barnes reads washed bodies as emblematic purity in baptism and does not settle quantity of water or mode; Moulton and Henry read true heart and drawing near as stated. \"Let us draw near with a true heart in full assurance of faith, having our hearts sprinkled from an evil conscience, and our bodies washed with pure water.\" \"Let us hold fast the profession of our faith without wavering; (for he is faithful that promised;)\"",
+      "evidence": "King James wording of Hebrews 10:22-23. Barnes's notes on Hebrews 10, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-06-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Consider one another to provoke unto love and good works, not forsaking assembling but exhorting as the day approaches, probably turns holding fast outward: Barnes analyses exhorting one another to fidelity and good works and assembling for public worship among the consequences; Henry's Concise exposition takes mutual love and duty, communion of saints helping steadfastness and perseverance, and a trying day coming. \"And let us consider one another to provoke unto love and to good works:\" \"Not forsaking the assembling of ourselves together, as the manner of some is; but exhorting one another: and so much the more, as ye see the day approaching.\"",
+      "evidence": "King James wording of Hebrews 10:24-25. Barnes's analysis of Hebrews 10 and Henry's Concise exposition.",
+      "id": "clm-hebrews-06-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Sinning wilfully after knowledge of the truth, no more sacrifice, and fearful judgment form the warning's core: Barnes takes converted true Christians apostatizing deliberately, much difference of opinion acknowledged, natural reading and scope against returning to Judaism, wilfully as deliberate abandonment not every voluntary sin or the unpardonable sin as commonly named, no other sacrifice, and whether such apostasy in fact occurs another question; Moulton's Hebrews notes in the Ellicott series take wilful and continued sin as result and expression of apostasy, not falling under temptation, full knowledge received, sanctified in covenant blood, earlier sacrifices abolished and no other provided; Henry's Concise exposition takes total final falling away with fixed will despising Christ, resisting the Spirit, and renouncing the gospel after knowing and professing. Barnes, Moulton, and Henry all read deliberate apostasy after knowledge or profession, Barnes leaving whether such apostasy in fact occurs as another question; later doctrine of perseverance is attributed reception. \"For if we sin wilfully after that we have received the knowledge of the truth, there remaineth no more sacrifice for sins,\" \"But a certain fearful looking for of judgment and fiery indignation, which shall devour the adversaries.\"",
+      "evidence": "King James wording of Hebrews 10:26-27. Barnes's notes on Hebrews 10, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition. Scope note: all three cited sources argue the deliberate-apostasy side; no professing-only or merely hypothetical advocate is presented in them.",
+      "id": "clm-hebrews-06-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Despising Moses' law dying without mercy under witnesses, against sorer punishment for treading the Son under foot, counting covenant blood unholy, and despite to the Spirit of grace, argues lesser to greater: Barnes's analysis takes rejection after acquaintance with truth as certain destruction and his remarks guard against apostasy with no renewal if a sincere Christian apostatized; Moulton's Hebrews notes in the Ellicott series join sanctified in covenant blood to full knowledge and deliberate rejection of the only offering; Henry's Concise exposition joins despising Christ the Saviour and resisting the Spirit the Sanctifier in total apostasy. Barnes, Moulton, and Henry join sanctified in covenant blood to deliberate rejection and despite to the Spirit as stated. \"He that despised Moses' law died without mercy under two or three witnesses:\" \"Of how much sorer punishment, suppose ye, shall he be thought worthy, who hath trodden under foot the Son of God, and hath counted the blood of the covenant, wherewith he was sanctified, an unholy thing, and hath done despite unto the Spirit of grace?\"",
+      "evidence": "King James wording of Hebrews 10:28-29. Barnes's analysis and remarks on Hebrews 10, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition. Scope note: the cited sources land the same way on rejection after knowledge; no counter-reading of sanctified is presented in them.",
+      "id": "clm-hebrews-06-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Vengeance, recompense, the Lord judging his people, and falling into the living God's hands close the warning with quoted judgment: Moulton's Hebrews notes in the Ellicott series take living God as a living God with force from earlier passages as there cited; Barnes's analysis takes the consequence of rejecting the atonement after acquaintance as certain destruction; Henry's Concise exposition heads 10:26-31 danger of apostacy urged by strong reasons. \"For we know him that hath said, Vengeance belongeth unto me, I will recompense, saith the Lord. And again, The Lord shall judge his people.\" \"It is a fearful thing to fall into the hands of the living God.\"",
+      "evidence": "King James wording of Hebrews 10:30-31. Barnes's analysis of Hebrews 10, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-06-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Former days after illumination, great fight of afflictions, gazingstock reproaches, companionship, compassion in bonds, and joyful spoiling of goods recall endurance; occasion, bonds, and substance remain unsettled: Barnes takes severe present trials with danger of apostatizing, a former similar trial borne with resignation, gazingstock as public spectacle and scorn, companions sympathizing and imparting property; Moulton's Hebrews notes in the Ellicott series take warning turning to encouragement, imitating themselves, enlightened for illuminated, conflict of sufferings, theatre exposure probably figurative, sharers not companions only, and according to the true reading sympathy with them that were in bonds rather than compassion of me in my bonds, important for authorship, with yourselves for a better possession as there presented; Henry's Concise exposition heads sufferings of believers and encouragement to maintain profession. Writer in bonds, others in bonds, and the former occasion's date and place remain argued. \"But call to remembrance the former days, in which, after ye were illuminated, ye endured a great fight of afflictions;\" \"Partly, whilst ye were made a gazingstock both by reproaches and afflictions; and partly, whilst ye became companions of them that were so used.\" \"For ye had compassion of me in my bonds, and took joyfully the spoiling of your goods, knowing in yourselves that ye have in heaven a better and an enduring substance.\"",
+      "evidence": "King James wording of Hebrews 10:32-34. Barnes's notes on Hebrews 10, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-06-008"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Cast not away confidence with great recompence, and patience to do God's will and receive the promise, probably answers former endurance: Moulton's Hebrews notes in the Ellicott series take boldness rather than confidence, opposite drawing back, belonging to endurance; Henry's Concise exposition takes those kept faithful in past trials hoping for grace to live by faith till receiving salvation's end. \"Cast not away therefore your confidence, which hath great recompence of reward.\" \"For ye have need of patience, that, after ye have done the will of God, ye might receive the promise.\"",
+      "evidence": "King James wording of Hebrews 10:35-36. Moulton's Hebrews notes in the Ellicott series and Henry's Concise exposition.",
+      "id": "clm-hebrews-06-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Yet a little while, he that shall come will come, the just shall live by faith, drawing back displeases, and we believe to saving of soul, quotes and applies Habakkuk; coming referent, faith or faithfulness, his or my, and who draws back remain unsettled: Barnes takes little while probably from Habakkuk with deliverance not far, he that shall come doubtless Messiah and most probably coming to destroy Jerusalem as he argues, just living by continued confidence in Habakkuk's sense, drawing back from the Septuagint not the Hebrew with general sense retained, and we as true Christians none expected to apostatize; Moulton's Hebrews notes in the Ellicott series take Habakkuk clauses transposed and altered from the Septuagint text, my righteous one probable, Hebrew lifted-up soul seeming to refer to the haughty Chaldean invader, righteous living by his faithfulness or faith, Greek forms varying between my soul and my faithfulness or faith in me and my righteous one by faith, faithfulness as usual sense joined to trust, and righteous one subject of both clauses against if any man; Henry's Concise exposition takes drawing back toward perdition and living and dying by faith safe for ever. Habakkuk's original referent is not settled by Hebrews, Romans, or Galatians use. \"For yet a little while, and he that shall come will come, and will not tarry.\" \"Now the just shall live by faith: but if any man draw back, my soul shall have no pleasure in him.\" \"But we are not of them who draw back unto perdition; but of them that believe to the saving of the soul.\"",
+      "evidence": "King James wording of Hebrews 10:37-39. Barnes's notes on Hebrews 10, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition. Scope note: the cited sources agree that the just live by faith or faithfulness and that drawing back displeases, differing on his or my, faith or faithfulness, and who draws back as stated; no counter-reading to living by faith is presented in them.",
+      "id": "clm-hebrews-06-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Faith is the substance of things hoped for, evidence of things not seen, and elders obtained a good report; definition, description, substance, and evidence are taken in rival senses: Barnes takes margin ground or confidence, Stuart confidence and Chrysostom giving reality as he reports them, substance as ground basis and reality against unreal, faith imparting reality in the mind and acting as if seen, elders as ancients and patriarchs witnessed of; Moulton's Hebrews notes in the Ellicott series render giving substance to what is hoped for and testing things not seen, faith holding God's word investing future blessings with present existence, elders having witness borne in such faith; Henry's Concise exposition takes firm persuasion and expectation giving subsistence or reality by firstfruits, proving unseen reality, full approval of revelation. Confidence in Barnes, reality-giving and testing in Moulton, and persuasion in Henry remain attributed; the verse alone does not settle later doctrine of faith. \"Now faith is the substance of things hoped for, the evidence of things not seen.\" \"For by it the elders obtained a good report.\"",
+      "evidence": "King James wording of Hebrews 11:1-2. Barnes's notes on Hebrews 11, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-06-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Through faith worlds framed by God's word, seen not made of things which do appear, probably opens the roll with creation as the verse presents it: Barnes analyses steady belief God made the worlds before named examples; Moulton's Hebrews notes in the Ellicott series take by faith as following verses and first place to faith's achievements not elders; Henry's Concise exposition takes creation by God's word not pre-existent matter but out of nothing as he states it. \"Through faith we understand that the worlds were framed by the word of God, so that things which are seen were not made of things which do appear.\"",
+      "evidence": "King James wording of Hebrews 11:3. Barnes's analysis of Hebrews 11, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition. Bound: probable only for the verse's place opening the roll as presented; Henry's out-of-nothing reading is attributed to Henry, and no special-creation limb is carried.",
+      "id": "clm-hebrews-06-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Abel's more excellent sacrifice and speaking dead, Enoch translated pleasing God, and without faith impossible to please him, join worship, translation, and seeking; excellence, speaking, and translation are explained differently: Barnes analyses Abel and Enoch among particular examples keeping mind and heart in trials; Moulton's Hebrews notes in the Ellicott series take more excellent literally more than Cain's and sacrifice wording from the Septuagint as there presented; Henry's Concise exposition takes Abel's atonement sacrifice hoping through the great Sacrifice, Cain's envy and persecution, Abel speaking by example, Enoch removed to heaven, and coming to God believing he is as revealed. Why Abel's offering is more excellent and how Enoch's translation is to be pictured remain attributed. \"By faith Abel offered unto God a more excellent sacrifice than Cain, by which he obtained witness that he was righteous, God testifying of his gifts: and by it he being dead yet speaketh.\" \"By faith Enoch was translated that he should not see death; and was not found, because God had translated him: for before his translation he had this testimony, that he pleased God.\" \"But without faith it is impossible to please him: for he that cometh to God must believe that he is, and that he is a rewarder of them that diligently seek him.\"",
+      "evidence": "King James wording of Hebrews 11:4-6. Barnes's analysis of Hebrews 11, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition. Scope note: Barnes is cited at analysis level, Moulton for wording, and Henry for explanation; no counter-reading of Abel, Enoch, or pleasing God is presented in them.",
+      "id": "clm-hebrews-06-013"
+    },
+    {
+      "assessment": "probable",
+      "claim": "As presented, Noah warned of things not seen, moved with fear, prepared an ark, condemned the world, and became heir of righteousness by faith, probably setting unseen warning against visible preparation in the roll: Barnes analyses Noah among particular examples of faith's power in trials; Henry's Concise exposition heads instances from Abel to Noah as faith the principle of obedience, services, and sufferings. \"By faith Noah, being warned of God of things not seen as yet, moved with fear, prepared an ark to the saving of his house; by the which he condemned the world, and became heir of the righteousness which is by faith.\"",
+      "evidence": "King James wording of Hebrews 11:7. Barnes's analysis of Hebrews 11 and Henry's Concise exposition. Bound: probable only for Noah's place in the roll as presented; the ark event is not asserted as historical fact on heading-level sources.",
+      "id": "clm-hebrews-06-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Abraham called, obeying, going out not knowing whither, sojourning in tabernacles with heirs, looking for a city with foundations, makes promise and strangeness one movement; call timing, land, and city remain argued: Barnes takes Abraham influenced by faith with Genesis belief expressly declared, two extraordinary instances leaving country and offering son, city reference doubted with Grotius and others supposing as he reports, stranger yet expecting fixed habitation; Moulton's Hebrews notes in the Ellicott series take obeyed to go out in older versions, promise timing not simply at call, a land of the promise made his own yet sojourned as foreign, home in tents, and the city which hath the foundations; Henry's Concise exposition takes leaving worldly connexions and obeying not knowing what may befall. Barnes reports the city reference doubted, Moulton hears the city which hath the foundations, and Henry stresses leaving and obeying. \"By faith Abraham, when he was called to go out into a place which he should after receive for an inheritance, obeyed; and he went out, not knowing whither he went.\" \"By faith he sojourned in the land of promise, as in a strange country, dwelling in tabernacles with Isaac and Jacob, the heirs with him of the same promise:\" \"For he looked for a city which hath foundations, whose builder and maker is God.\"",
+      "evidence": "King James wording of Hebrews 11:8-10. Barnes's notes on Hebrews 11, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-06-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Sara herself receiving strength past age judging him faithful, and multitudes from one as good as dead, credits faith where probability failed, with timing discussed by Barnes: Barnes takes Sara's incredulity at announcement overcome, authority and particular timing unstated, simple trust where human probabilities opposed, past ninety as he states; Moulton's Hebrews notes in the Ellicott series take by faith Sarah herself, even Sarah herself; Henry's Concise exposition takes Sarah receiving promise as God's and judging he could and would perform it. Moulton and Henry credit Sara herself; Barnes leaves authority and timing unstated. \"Through faith also Sara herself received strength to conceive seed, and was delivered of a child when she was past age, because she judged him faithful who had promised.\" \"Therefore sprang there even of one, and him as good as dead, so many as the stars of the sky in multitude, and as the sand which is by the sea shore innumerable.\"",
+      "evidence": "King James wording of Hebrews 11:11-12. Barnes's notes on Hebrews 11, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition. Scope note: the cited sources land the same way on Sara herself receiving strength; no counter-reading crediting another's faith instead is presented in them.",
+      "id": "clm-hebrews-06-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] These all died in faith not receiving promises, seeing afar, persuaded, embracing, confessing strangers and pilgrims, seeking and desiring a better heavenly country, gathers the patriarchs; these all scope, persuaded wording, and country remain unsettled: Barnes takes these all as Abraham, Isaac, Jacob, and Sarah just mentioned, strangers in Canaan and on earth not permanent home; Moulton's Hebrews notes in the Ellicott series take persuaded as not belonging to the true text and embraced as greeted or saluted, seen and greeted from far, strangers and sojourners, as there presented; Henry's Concise exposition takes faith laying hold of distant blessings and desiring heavenly inheritance. Promises is plural in 11:13 beside promise singular in 11:39. \"These all died in faith, not having received the promises, but having seen them afar off, and were persuaded of them, and embraced them, and confessed that they were strangers and pilgrims on the earth.\" \"For they that say such things declare plainly that they seek a country.\" \"And truly, if they had been mindful of that country from whence they came out, they might have had opportunity to have returned.\" \"But now they desire a better country, that is, an heavenly: wherefore God is not ashamed to be called their God: for he hath prepared for them a city.\"",
+      "evidence": "King James wording of Hebrews 11:13-16. Barnes's notes on Hebrews 11, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-06-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Abraham tried offering Isaac, promises received, seed called in Isaac, accounting God able to raise him, receiving him in a figure, makes obedience and resurrection reasoning one act: Barnes analyses offering son as second extraordinary Abraham instance requiring extraordinary confidence; Moulton's Hebrews notes in the Ellicott series note tried beside Genesis wording as there cited; Henry's Concise exposition takes trial as simply and fully obeying and reasoning down doubts by God's power and promise. Barnes stresses extraordinary confidence, Moulton notes tried beside Genesis wording, and Henry stresses obeying and reasoning down doubts. \"By faith Abraham, when he was tried, offered up Isaac: and he that had received the promises offered up his only begotten son,\" \"Of whom it was said, That in Isaac shall thy seed be called:\" \"Accounting that God was able to raise him up, even from the dead; from whence also he received him in a figure.\"",
+      "evidence": "King James wording of Hebrews 11:17-19. Barnes's analysis of Hebrews 11, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-06-018"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Isaac blessing Jacob and Esau, Jacob dying blessing Joseph's sons worshipping on his staff, and Joseph mentioning departing and bones, probably carries promise through deathbed speech: Moulton's Hebrews notes in the Ellicott series take Isaac looking far through revelation giving each son designed blessing, Joseph drawing to his end, departing literally exodus, bones later taken and buried as there cited; Henry's Concise exposition heads Jacob, Joseph, Moses, Israelites, and Rahab together. \"By faith Isaac blessed Jacob and Esau concerning things to come.\" \"By faith Jacob, when he was a dying, blessed both the sons of Joseph; and worshipped, leaning upon the top of his staff.\" \"By faith Joseph, when he died, made mention of the departing of the children of Israel; and gave commandment concerning his bones.\"",
+      "evidence": "King James wording of Hebrews 11:20-22. Moulton's Hebrews notes in the Ellicott series and Henry's Concise exposition.",
+      "id": "clm-hebrews-06-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Moses hid by parents not fearing the king, refusing Pharaoh's daughter, choosing affliction, esteeming reproach of Christ above Egypt's treasures, joins parents' faith to Moses' choice; proper child, refusal timing, and reproach remain argued: Moulton's Hebrews notes in the Ellicott series take come to years as grown up and forty in Acts as there cited, Exodus wording for associating with oppressed people, deliberate choice joining people of God, reproach of the Christ against reproach for Christ or similar reproach, Psalm anointed language and type, Messiah already in Israel as there argued; Barnes takes reproach either for belief Messiah would come, such reproaches as Christ suffered, or technical phrase for religion's sufferings, original admitting either, treasures prospect voluntarily given up; Henry's Concise exposition heads Moses among faith instances. Anachronism, type, and technical phrase remain attributed. \"By faith Moses, when he was born, was hid three months of his parents, because they saw he was a proper child; and they were not afraid of the king's commandment.\" \"By faith Moses, when he was come to years, refused to be called the son of Pharaoh's daughter;\" \"Choosing rather to suffer affliction with the people of God, than to enjoy the pleasures of sin for a season;\" \"Esteeming the reproach of Christ greater riches than the treasures in Egypt: for he had respect unto the recompence of the reward.\"",
+      "evidence": "King James wording of Hebrews 11:23-26. Barnes's notes on Hebrews 11, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-06-020"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Forsaking Egypt not fearing wrath, enduring as seeing invisible, keeping passover and sprinkling blood lest firstborn destroyer touch them, joins forsaking Egypt to passover in the order stated: Barnes analyses Moses among particular examples of perseverance; Henry's Concise exposition heads Moses and Israelites in one faith movement. The verses order forsaking before passover, and no harmonizing chronology is asserted. \"By faith he forsook Egypt, not fearing the wrath of the king: for he endured, as seeing him who is invisible.\" \"Through faith he kept the passover, and the sprinkling of blood, lest he that destroyed the firstborn should touch them.\"",
+      "evidence": "King James wording of Hebrews 11:27-28. Barnes's analysis of Hebrews 11 and Henry's Concise exposition. Scope note: Barnes and Henry are cited at analysis and heading level and land the same way on Moses' perseverance; no counter-reading of the forsaking or the passover agency is presented in them.",
+      "id": "clm-hebrews-06-021"
+    },
+    {
+      "assessment": "probable",
+      "claim": "As presented, they passed Red sea as dry land while Egyptians drowned, Jericho walls fell after seven days compassing, and Rahab perished not receiving spies with peace, probably widening faith from Moses to people and outsider in the roll: Barnes analyses Rahab among particular named examples before unnamed others; Henry's Concise exposition takes Rahab justified by works declared, not justified by faulty works as he argues. \"By faith they passed through the Red sea as by dry land: which the Egyptians assaying to do were drowned.\" \"By faith the walls of Jericho fell down, after they were compassed about seven days.\" \"By faith the harlot Rahab perished not with them that believed not, when she had received the spies with peace.\"",
+      "evidence": "King James wording of Hebrews 11:29-31. Barnes's analysis of Hebrews 11 and Henry's Concise exposition. Bound: probable only for the widening movement in the roll as presented; the sea, Jericho, and Rahab events are not asserted as historical fact on heading-level or absent sources.",
+      "id": "clm-hebrews-06-022"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Gedeon Barak Samson Jephthae David Samuel prophets, kingdoms subdued, lions stopped, fire quenched, sword escaped, strength from weakness, women receiving dead, others tortured mocked bound stoned sawn asunder slain wandering destitute, compresses named victories and unnamed suffering; identifications remain attributed and unsettled: Barnes analyses numerous unnamed examples after named ones, women as Zarephath and Shunammite, tortured instrument and scourging, deliverance refused for better resurrection, Eleazer in 2 Maccabees possibly in eye, sawn asunder commonly supposed Isaiah, tempted perplexing critics; Moulton's Hebrews notes in the Ellicott series take subdued as overcame, deliverers and David, obtained promises as winning future promises or fulfilled deliverance possibly both, lions pointing to Daniel as there presented; Henry's Concise exposition heads other Old Testament believers. Named, unnamed, Maccabean, and traditional identifications remain open. \"And what shall I more say? for the time would fail me to tell of Gedeon, and of Barak, and of Samson, and of Jephthae; of David also, and Samuel, and of the prophets:\" \"Who through faith subdued kingdoms, wrought righteousness, obtained promises, stopped the mouths of lions,\" \"Quenched the violence of fire, escaped the edge of the sword, out of weakness were made strong, waxed valiant in fight, turned to flight the armies of the aliens.\" \"Women received their dead raised to life again: and others were tortured, not accepting deliverance; that they might obtain a better resurrection:\" \"And others had trial of cruel mockings and scourgings, yea, moreover of bonds and imprisonment:\" \"They were stoned, they were sawn asunder, were tempted, were slain with the sword: they wandered about in sheepskins and goatskins; being destitute, afflicted, tormented;\" \"(Of whom the world was not worthy:) they wandered in deserts, and in mountains, and in dens and caves of the earth.\"",
+      "evidence": "King James wording of Hebrews 11:32-38. Barnes's analysis and notes on Hebrews 11, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-06-023"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] These all obtaining good report through faith received not the promise, God providing some better thing for us that they without us should not be made perfect, closes roll and exhortation together: Moulton's Hebrews notes in the Ellicott series resume good report from 11:2, promise as promised blessing future beyond this life, Abraham obtained promise and readers may receive promise kept together with this verse, better thing concerning us better than they received, perfection together in knowledge privilege and final consummation as there presented; Barnes analyses examples before readers so they adhere steadfastly; Henry's Concise exposition takes world not worthy, better things provided for gospel believers, obedience patience and labour expected, made perfect with them in holiness and happiness. Moulton reads promised blessing future beyond this life and perfection together; Henry reads better things for gospel believers made perfect with the elders. \"And these all, having obtained a good report through faith, received not the promise:\" \"God having provided some better thing for us, that they without us should not be made perfect.\"",
+      "evidence": "King James wording of Hebrews 11:39-40. Barnes's analysis of Hebrews 11, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-06-024"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Habakkuk",
+      "bookId": "habakkuk",
+      "confidence": "debated",
+      "endChapter": 2,
+      "endVerse": 4,
+      "id": "conn-hebrews-06-001",
+      "note": "Targets Habakkuk 2:4 (\"Behold, his soul which is lifted up is not upright in him: but the just shall live by his faith.\"). Just live by his faith beside just live by faith and drawing back in Hebrews 10:38. Limits: quotation relation only as Barnes and Moulton present Septuagint form and transposed clauses; Habakkuk 2:4 lifted-up soul against Hebrews 10:38 any man or righteous one drawing back; original referent, faith or faithfulness, and his or my remain unsettled and are not harmonized. Sources:,,,.",
+      "startChapter": 2,
+      "startVerse": 4,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "debated",
+      "endChapter": 32,
+      "endVerse": 35,
+      "id": "conn-hebrews-06-002",
+      "note": "Targets Deuteronomy 32:35 (\"To me belongeth vengeance, and recompence; their foot shall slide in due time: for the day of their calamity is at hand, and the things that shall come upon them make haste.\"). Vengeance and recompence beside vengeance belongeth unto me in Hebrews 10:30. Limits: parallel vengeance wording only, foot sliding and calamity in Deuteronomy 32:35 against Lord judging his people in Hebrews 10:30; the parallel does not settle quotation source, people, or judgment occasion. Sources:,.",
+      "startChapter": 32,
+      "startVerse": 35,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 4,
+      "id": "conn-hebrews-06-003",
+      "note": "Targets Genesis 4:4 (\"And Abel, he also brought of the firstlings of his flock and of the fat thereof. And the LORD had respect unto Abel and to his offering:\"). Abel firstlings and respect to offering beside more excellent sacrifice in Hebrews 11:4. Limits: offering background only, firstlings and fat in Genesis 4:4 against righteous witness and speaking dead in Hebrews 11:4; why more excellent is not settled. Sources:,.",
+      "startChapter": 4,
+      "startVerse": 4,
+      "type": "background"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "debated",
+      "endChapter": 5,
+      "endVerse": 24,
+      "id": "conn-hebrews-06-004",
+      "note": "Targets Genesis 5:24 (\"And Enoch walked with God: and he was not; for God took him.\"). Enoch walked, was not, God took him, beside translated not seeing death in Hebrews 11:5. Limits: disappearance background only, walked with God in Genesis 5:24 against pleased God testimony in Hebrews 11:5; manner of translation is not settled. Sources:,.",
+      "startChapter": 5,
+      "startVerse": 24,
+      "type": "background"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 1,
+      "id": "conn-hebrews-06-005",
+      "note": "Targets Genesis 12:1 (\"Now the LORD had said unto Abram, Get thee out of thy country, and from thy kindred, and from thy father's house, unto a land that I will shew thee:\"). Abram get thee out to land shewed, beside Abraham called obeying not knowing whither in Hebrews 11:8. Limits: call background only, country kindred and father's house in Genesis 12:1 against inheritance and not knowing in Hebrews 11:8; timing of promise is not settled. Sources:,.",
+      "startChapter": 12,
+      "startVerse": 1,
+      "type": "background"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "debated",
+      "endChapter": 22,
+      "endVerse": 12,
+      "id": "conn-hebrews-06-006",
+      "note": "Targets Genesis 22:12 (\"And he said, Lay not thine hand upon the lad, neither do thou any thing unto him: for now I know that thou fearest God, seeing thou hast not withheld thy son, thine only son from me.\"). Lay not hand, not withheld son, beside offered Isaac and received in figure in Hebrews 11:17-19. Limits: trial background only, fearing God in Genesis 22:12 against accounting resurrection in Hebrews 11:19; offered and figure remain attributed. Sources:,.",
+      "startChapter": 22,
+      "startVerse": 12,
+      "type": "background"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 2,
+      "id": "conn-hebrews-06-007",
+      "note": "Targets Exodus 2:2 (\"And the woman conceived, and bare a son: and when she saw him that he was a goodly child, she hid him three months.\"). Goodly child hid three months beside Moses hid by parents in Hebrews 11:23. Limits: hiding background only, mother seeing goodly child in Exodus 2:2 against parents not fearing king in Hebrews 11:23; agency and motive are not harmonized. Sources:,.",
+      "startChapter": 2,
+      "startVerse": 2,
+      "type": "background"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 13,
+      "id": "conn-hebrews-06-008",
+      "note": "Targets Exodus 12:13 (\"And the blood shall be to you for a token upon the houses where ye are: and when I see the blood, I will pass over you, and the plague shall not be upon you to destroy you, when I smite the land of Egypt.\"). Blood token and pass over beside passover sprinkling lest destroyer touch in Hebrews 11:28. Limits: passover background only, houses and token in Exodus 12:13 against Moses keeping passover in Hebrews 11:28; agency is not settled. Sources:,.",
+      "startChapter": 12,
+      "startVerse": 13,
+      "type": "background"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 14,
+      "endVerse": 22,
+      "id": "conn-hebrews-06-009",
+      "note": "Targets Exodus 14:22 (\"And the children of Israel went into the midst of the sea upon the dry ground: and the waters were a wall unto them on their right hand, and on their left.\"). Sea midst upon dry ground beside passed Red sea as dry land in Hebrews 11:29. Limits: crossing background only, waters wall in Exodus 14:22 against Egyptians drowned in Hebrews 11:29; no geography is pinned. Sources:,.",
+      "startChapter": 14,
+      "startVerse": 22,
+      "type": "background"
+    },
+    {
+      "book": "Joshua",
+      "bookId": "joshua",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 20,
+      "id": "conn-hebrews-06-010",
+      "note": "Targets Joshua 6:20 (\"So the people shouted when the priests blew with the trumpets: and it came to pass, when the people heard the sound of the trumpet, and the people shouted with a great shout, that the wall fell down flat, so that the people went up into the city, every man straight before him, and they took the city.\"). Shouted, wall fell flat, beside walls fell after seven days in Hebrews 11:30. Limits: Jericho background only, shout and going up in Joshua 6:20 against compassing seven days in Hebrews 11:30; mechanism is not settled. Sources:,.",
+      "startChapter": 6,
+      "startVerse": 20,
+      "type": "background"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "debated",
+      "endChapter": 6,
+      "endVerse": 22,
+      "id": "conn-hebrews-06-011",
+      "note": "Targets Daniel 6:22 (\"My God hath sent his angel, and hath shut the lions' mouths, that they have not hurt me: forasmuch as before him innocency was found in me; and also before thee, O king, have I done no hurt.\"). Angel shut lions' mouths beside stopped mouths of lions in Hebrews 11:33. Limits: possible identification only as Moulton presents Daniel pointing; innocency before God and king in Daniel 6:22 against unnamed roll in Hebrews 11:33; identification is not asserted. Sources:,,.",
+      "startChapter": 6,
+      "startVerse": 22,
+      "type": "background"
+    },
+    {
+      "book": "Romans",
+      "bookId": "romans",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 17,
+      "id": "conn-hebrews-06-012",
+      "note": "Targets Romans 1:17 (\"For therein is the righteousness of God revealed from faith to faith: as it is written, The just shall live by faith.\"). Just live by faith in righteousness revealed beside just live by faith and drawing back in Hebrews 10:38. Limits: parallel Habakkuk use only, faith to faith in Romans 1:17 against patience promise and perdition in Hebrews 10:36-39; dependence, authorship, and Habakkuk referent are not settled. Sources:,.",
+      "startChapter": 1,
+      "startVerse": 17,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Hebrews 10:19–11:40",
+    "note": "The book opens without naming its writer and carries no sender greeting, as presented; whether Paul, a pupil or associate, Apollos, Priscilla with or without Aquila, Barnabas, Clement, Luke, Silas, or another hand wrote it, when and to whom it was written, and how its warnings, priesthood, covenant, and faith roll are to be read are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "hebrews",
+  "fullRange": {
+    "book": "Hebrews",
+    "bookId": "hebrews",
+    "endChapter": 11,
+    "endVerse": 40,
+    "startChapter": 10,
+    "startVerse": 19
+  },
+  "id": "category-hebrews-faith-is-the-substance",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Hebrews",
+    "bookId": "hebrews",
+    "endChapter": 11,
+    "endVerse": 40,
+    "startChapter": 10,
+    "startVerse": 19
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-27",
+    "notes": "Hebrews category 06 (narrativeOrder 431) built from the approved research after source registration. 24 claims ({'debated': 18, 'probable': 6}), 12 connection objects from 12 connection rows (exact-target), coverage Hebrews 10:19–11:40. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (3) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-hebrews",
+    "source-henry-commentary-hebrews",
+    "source-king-james-version-hebrews",
+    "source-moulton-ellicott-commentary-hebrews",
+    "source-wikipedia-epistle-to-the-hebrews"
+  ],
+  "status": "in-review",
+  "title": "Faith Is the Substance",
+  "topics": []
+}
