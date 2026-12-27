@@ -2439,6 +2439,26 @@
       "source": "/biblical-history/1-timothy",
       "destination": "/biblical-history/1-timothy-teach-no-other-doctrine",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-timothy/2-timothy-i-have-fought-a-good-fight",
+      "destination": "/biblical-history/2-timothy-i-have-fought-a-good-fight",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-timothy/2-timothy-rightly-dividing-the-word-of-truth",
+      "destination": "/biblical-history/2-timothy-rightly-dividing-the-word-of-truth",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-timothy/2-timothy-stir-up-the-gift-of-god",
+      "destination": "/biblical-history/2-timothy-stir-up-the-gift-of-god",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-timothy",
+      "destination": "/biblical-history/2-timothy-stir-up-the-gift-of-god",
+      "permanent": true
     }
   ],
   "rewrites": [
