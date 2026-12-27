@@ -1,0 +1,7 @@
+# Modern Dignity Controversies (1948- ) - Rights, Personhood, Disability, AI
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(D) Modern dignity language developed in several own-literature idioms that do not agree with one another. Human-rights instruments ground inherent dignity and equal rights in membership in the human family. Gaudium et Spes and later Catholic teaching ground dignity in creation in God's image and redemption in Christ, in that tradition's own terms. Bioethics writers divide over whether personhood and moral status track image-bearing, rational capacity, sentience, or relational recognition, with pro-life and pro-choice, and euthanasia-supporting and opposing, positions stated in their own terms. Disability writers variously reclaim image language against capacity-based definitions or criticize it. Animal-rights, AI, and transhumanist writers variously extend, revise, or reject human uniqueness, with critics answering in their own terms. Rights, personhood, and dignity as modern systems are D formulations; the record pairs them, describes living traditions from their own literature, and never adjudicates modern applications.
+
+Citation: Modern literature described from its own sources: Universal Declaration of Human Rights (1948) and later rights instruments; Vatican II, Gaudium et Spes (1965); bioethics and personhood literature on both sides; disability theology and advocacy literature; animal-standing, artificial-intelligence, and transhumanist literature and their critics. No text displayed.

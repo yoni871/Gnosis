@@ -1263,5 +1263,23 @@
     "notes": "Stub 2026-12-26 God and His Attributes fathers; no overlap in other doctrine parity authors checked.",
     "status": "verification-pending",
     "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Clement of Alexandria",
+    "id": "clement-of-alexandria",
+    "notes": "Stub 2026-12-26 Imago Dei fathers; no overlap in god-attributes/angels/prayer-worship authors-parity (nor other doctrine parity authors checked).",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "John Paul II",
+    "id": "john-paul-ii",
+    "notes": "Stub 2026-12-26 Imago Dei fathers; no overlap in god-attributes/angels/prayer-worship authors-parity (nor other doctrine parity authors checked).",
+    "status": "verification-pending",
+    "verificationRecordIds": []
   }
 ]
