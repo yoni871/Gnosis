@@ -191,6 +191,27 @@ export const DOCTRINES = [
             { id: "b10", label: "B10 · Power and purpose" },
         ],
     },
+    {
+        id: "angels",
+        numeral: "XII",
+        title: "Angels (Angelology)",
+        description: "The heavenly hosts — created messengers and ministers, the angel of the LORD, fallen angels and demons, and angels at the last things.",
+        keywords: ["angels", "angelology", "heavenly hosts", "archangel", "michael", "gabriel", "demons", "fallen angels"],
+        featured: false,
+        status: "preview",
+        categories: [
+            { id: "a1", label: "A1 · Created hosts: the heavenly court" },
+            { id: "a2", label: "A2 · Nature, kinds, and names" },
+            { id: "a3", label: "A3 · The angel of the LORD" },
+            { id: "a4", label: "A4 · Messengers: word and revelation" },
+            { id: "a5", label: "A5 · Guardians and ministers" },
+            { id: "a6", label: "A6 · Worship and rejoicing" },
+            { id: "a7", label: "A7 · Angels and Jesus" },
+            { id: "a8", label: "A8 · Fallen angels, Satan, and demons" },
+            { id: "a9", label: "A9 · Conflict and resistance" },
+            { id: "a10", label: "A10 · Angels and the last things" },
+        ],
+    },
 ];
 
 export function searchDoctrines(query) {

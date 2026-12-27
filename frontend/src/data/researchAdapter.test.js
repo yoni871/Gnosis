@@ -781,6 +781,22 @@ describe("researchAdapter scripture doctrine enum", () => {
     });
 });
 
+describe("researchAdapter angels doctrine enum", () => {
+    it("publishes an angels passage with a generic a-category id", () => {
+        const bundle = publishableBundle();
+        bundle.doctrine = "angels";
+        bundle.passages = [passageRecord({
+            id: "heb-1-14", doctrine: "angels", book: "Hebrews", chapter: 1,
+            verseStart: 14, verseEnd: 14, canonicalOrder: 58, inventoryOrder: 1,
+            categoryId: "a5",
+        })];
+        bundle.interpretations = [];
+        const result = adaptResearchData(bundle);
+        expect(result.issues.filter((entry) => entry.severity === "error")).toEqual([]);
+        expect(result.published.passages[0]).toMatchObject({ categoryId: "a5" });
+    });
+});
+
 describe("researchAdapter salvation content shapes", () => {
     it("publishes category, reference, and split-range segments in inventory order", () => {
         const bundle = publishableBundle();
