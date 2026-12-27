@@ -212,6 +212,27 @@ export const DOCTRINES = [
             { id: "a10", label: "A10 · Angels and the last things" },
         ],
     },
+    {
+        id: "prayer-worship",
+        numeral: "XIII",
+        title: "Prayer and Worship",
+        description: "Approaching the God who is worthy — asking in faith, Jesus teaching and praying, confession and praise, intercession, gathered worship, and the worship of heaven.",
+        keywords: ["prayer", "worship", "intercession", "praise", "thanksgiving", "lament", "lord's prayer", "gathered worship"],
+        featured: false,
+        status: "preview",
+        categories: [
+            { id: "w1", label: "W1 · God worthy: holy, glorious, named" },
+            { id: "w2", label: "W2 · Approaching God: reverence and truth" },
+            { id: "w3", label: "W3 · Asking: prayer, faith, and God's will" },
+            { id: "w4", label: "W4 · Jesus teaches and prays" },
+            { id: "w5", label: "W5 · Confession, lament, thanksgiving, praise" },
+            { id: "w6", label: "W6 · Intercession: praying for others" },
+            { id: "w7", label: "W7 · Gathered worship: assembly, word, song" },
+            { id: "w8", label: "W8 · Sacrifice and whole-life worship" },
+            { id: "w9", label: "W9 · Access: through Christ, in the Spirit" },
+            { id: "w10", label: "W10 · Heavenly and final worship" },
+        ],
+    },
 ];
 
 export function searchDoctrines(query) {
