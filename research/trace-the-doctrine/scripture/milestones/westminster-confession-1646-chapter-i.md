@@ -1,0 +1,7 @@
+# Westminster Confession I (1646) - Of the Holy Scripture
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(D) Chapter I formulated the Reformed doctrine of Scripture: revelation committed wholly to writing as most necessary now that former ways have ceased (I.1, displayed); the Old and New Testament books listed, all given by inspiration of God as the rule of faith and life (I.2); the Apocrypha excluded from the canon and from church authority (I.3); Scripture's authority resting wholly on God its author, not on any man or church (I.4); the whole counsel of God for his glory and human salvation, faith and life either expressly set down or deducible by good and necessary consequence, with nothing added by new revelations or traditions of men (I.6); clarity in things necessary to be known, believed and observed (I.7); Scripture interpreting Scripture (I.9); and the Holy Spirit speaking in Scripture as supreme judge of controversies (I.10). Dissent in its own terms: Catholic teaching receives the deuterocanonical books as canonical and unwritten tradition with Scripture as the church's rule, interpreted by the magisterium; Orthodox teaching likewise receives a wider canon and holy tradition. Boundary: Reformed formulation (D), dated; shared Salvation/Ecclesiology node candidate, different chapters.
+
+Citation: Westminster Confession of Faith, Chapter I.1 (displayed) and I.2-10 (summarized), CCEL text, https://www.ccel.org/creeds/westminster.htm - CCEL edition only, Schaff variants flagged in prior batches.

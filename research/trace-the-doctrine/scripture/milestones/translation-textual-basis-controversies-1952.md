@@ -1,0 +1,7 @@
+# Translation and Textual-Basis Controversies (1952- ) - RSV Reception and the KJV-Only Movement
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(D) The Revised Standard Version (complete Bible 1952), translated from critical editions of the Hebrew and Greek texts, was received by many churches as a scholarly modern rendering and rejected by others, some objecting to particular renderings they regarded as doctrinally weakening and to the critical textual basis behind it. From the 1970s a KJV-only movement, in its own terms defending the King James Version and its underlying Received Text as God's preserved word in English, contended that modern versions resting on critical texts corrupt Scripture; defenders of critical texts and modern translations, in their own terms, contend that earlier and wider manuscript evidence recovers the original text more exactly and that translation into current English serves understanding. Textual-basis and translation-philosophy questions remain live and church-dividing in places. This record states the positions, quotes no translation's wording, and commends or condemns no translation. Boundary: transmission/translation as timeline material only (scope section 2); variant facts are flags in passage records, never settled by assertion here.
+
+Citation: Revised Standard Version reception (1952) and KJV-only movement literature (1970s- ), summarized only. No translation wording quoted anywhere in this record; no translation commended or condemned by the record.

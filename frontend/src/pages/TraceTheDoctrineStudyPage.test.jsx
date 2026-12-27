@@ -397,18 +397,44 @@ describe("TraceTheDoctrineStudyPage", () => {
         }
     });
 
-    it("renders Scripture honest empty state with B1-B10 category dropdown and timeline dropdown", async () => {
+    it("renders Scripture content with B1-B10 category dropdown and both timeline sets", async () => {
         const user = userEvent.setup();
         renderAt("/trace-the-doctrine/scripture");
         expect(screen.getByRole("heading", { level: 1, name: "Scripture (Bibliology)" })).toBeInTheDocument();
         const select = screen.getByLabelText("Category");
         expect(screen.getByRole("option", { name: /B1 · God speaks: revelation/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /B5 · Inspiration: God-breathed/ })).toBeInTheDocument();
         expect(screen.getByRole("option", { name: /B10 · Power and purpose/ })).toBeInTheDocument();
-        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        await user.selectOptions(select, "b4");
+        expect(select).toHaveValue("b4");
+        expect(screen.getByRole("heading", { name: "Luke 1:1-4" })).toBeInTheDocument();
+        expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
         expect(screen.queryByText(/demonstration/i)).toBeNull();
-        await user.selectOptions(select, "b5");
-        expect(select).toHaveValue("b5");
-        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
+        // Fathers timeline follows the selected passage: Athanasius is
+        // the asserted father for Luke 1:1-4, with his packet date
+        // label; the passage-linked interpretation row renders.
+        expect(screen.getByRole("heading", { name: "Athanasius" })).toBeInTheDocument();
+        expect(screen.getAllByText(/AD 367/).length).toBeGreaterThanOrEqual(1);
+        expect(screen.getByLabelText("Historical interpretation: Athanasius on Luke 1:1-4")).toBeInTheDocument();
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.getAllByText(/Montanism/).length).toBeGreaterThan(0);
+        expect(screen.getAllByText(/Muratorian/).length).toBeGreaterThan(0);
+    });
+
+    it("Scripture category counts match the frozen 80 (B1-B10 exactly 8 each)", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/scripture");
+        const select = screen.getByLabelText("Category");
+        for (const category of ["b1", "b2", "b3", "b4", "b5", "b6", "b7", "b8", "b9", "b10"]) {
+            await user.selectOptions(select, category);
+            const trigger = screen.getByRole("button", { name: /^Passage:/ });
+            await user.click(trigger);
+            const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+            expect(options).toHaveLength(8);
+            await user.click(options[0]);
+        }
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {

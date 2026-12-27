@@ -2084,5 +2084,223 @@
     "title": "Oscar Cullmann Christ and Time",
     "translator": null,
     "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "tertullian"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 200,
+      "latest": 203,
+      "note": "c. AD 200-203"
+    },
+    "disputedAuthorship": null,
+    "edition": "Tertullian, The Prescription Against Heretics, chs. 19-22, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0311.htm",
+    "editor": null,
+    "id": "tertullian-prescription-against-heretics",
+    "locator": {
+      "printCitation": "The Prescription Against Heretics, ch. 21",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Scripture fathers; reuse existing registry id if present; father citation/quoteLocation authoritative over registry locator.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Tertullian Prescription Against Heretics",
+    "status": "verification-pending",
+    "title": "Tertullian Prescription Against Heretics",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "athanasius"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 367,
+      "latest": null,
+      "note": "AD 367"
+    },
+    "disputedAuthorship": null,
+    "edition": "Athanasius, Festal Letter 39 (for AD 367), secs. 3-7, trans. from the Oxford Library of the Fathers (1854), rev. Jessie Payne Smith, in Nicene and Post-Nicene Fathers, Series II, vol. 4, ed. Archibald Robertson (New York: Christian Literature Co., 1892; public domain); https://www.newadvent.org/fathers/2806039.htm",
+    "editor": null,
+    "id": "athanasius-festal-letter-39",
+    "locator": {
+      "printCitation": "Festal Letter 39, sec. 6",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Scripture fathers; reuse existing registry id if present; father citation/quoteLocation authoritative over registry locator.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Athanasius Festal Letter 39",
+    "status": "verification-pending",
+    "title": "Athanasius Festal Letter 39",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "jerome"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": 391,
+      "latest": null,
+      "note": "c. AD 391 (Vulgate prefaces c. 391-406)"
+    },
+    "disputedAuthorship": null,
+    "edition": "Jerome, Preface to the Books of Samuel and Kings (the 'Helmeted Preface', c. AD 391), trans. W. H. Fremantle with G. Lewis and W. G. Martley, in Nicene and Post-Nicene Fathers, Series II, vol. 6, ed. Philip Schaff and Henry Wace (New York: Christian Literature Co., 1893; public domain); https://sacred-texts.com/book/nicene-and-post-nicene-fathers-ser-ii-vol-vi/the-books-of-samuel-and-kings",
+    "editor": null,
+    "id": "jerome-preface-to-samuel-and-kings",
+    "locator": {
+      "printCitation": "Preface to Samuel and Kings, closing paragraph",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Scripture fathers; reuse existing registry id if present; father citation/quoteLocation authoritative over registry locator.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Jerome Preface To Samuel And Kings",
+    "status": "verification-pending",
+    "title": "Jerome Preface To Samuel And Kings",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "augustine"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 397,
+      "latest": 426,
+      "note": "AD 397-426"
+    },
+    "disputedAuthorship": null,
+    "edition": "Augustine, On Christian Doctrine II.8 (begun AD 397, completed 426), trans. J. F. Shaw, in Nicene and Post-Nicene Fathers, Series I, vol. 2, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain); https://www.ccel.org/ccel/augustine/doctrine.ix_1.html",
+    "editor": null,
+    "id": "augustine-on-christian-doctrine",
+    "locator": {
+      "printCitation": "On Christian Doctrine II.8.12",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Scripture fathers; reuse existing registry id if present; father citation/quoteLocation authoritative over registry locator.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Augustine On Christian Doctrine",
+    "status": "verification-pending",
+    "title": "Augustine On Christian Doctrine",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-wycliffe"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 1377,
+      "latest": 1378,
+      "note": "c. AD 1377-1378 (English translation work 1380s)"
+    },
+    "disputedAuthorship": null,
+    "edition": "John Wycliffe, De veritate sacrae scripturae (On the Truth of Holy Scripture, c. AD 1377-1378), Latin text ed. Rudolf Buddensieg, Wyclif's Latin Works vol. 18 (London: Wyclif Society / Trubner, 1905-1907; Latin text public domain); no checked pre-1929 public-domain English translation verified in this batch (the Levy translation is modern, 2001), so quote is null and the entry is own-words summary only. Bibliographic check: https://catalog.hathitrust.org/Record/007128562",
+    "editor": null,
+    "id": "john-wycliffe-de-veritate-sacrae-scripturae",
+    "locator": null,
+    "notes": "Stub 2026-12-26 Scripture fathers; reuse existing registry id if present; father citation/quoteLocation authoritative over registry locator. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "John Wycliffe De Veritate Sacrae Scripturae",
+    "status": "verification-pending",
+    "title": "John Wycliffe De Veritate Sacrae Scripturae",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "martin-luther"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1520,
+      "latest": null,
+      "note": "AD 1520"
+    },
+    "disputedAuthorship": null,
+    "edition": "Martin Luther, To the Christian Nobility of the German Nation (AD 1520), trans. C. M. Jacobs, in Works of Martin Luther, vol. 2 (Philadelphia: A. J. Holman, 1915; public domain); https://www.projectwittenberg.org/pub/resources/text/wittenberg/luther/nblty-03.txt",
+    "editor": null,
+    "id": "martin-luther-to-the-christian-nobility",
+    "locator": {
+      "printCitation": "To the Christian Nobility, I. The Three Walls of the Romanists (second wall)",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Scripture fathers; reuse existing registry id if present; father citation/quoteLocation authoritative over registry locator.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Martin Luther To The Christian Nobility",
+    "status": "verification-pending",
+    "title": "Martin Luther To The Christian Nobility",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "francis-turretin"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 1679,
+      "latest": 1685,
+      "note": "AD 1679-1685"
+    },
+    "disputedAuthorship": null,
+    "edition": "Francis Turretin, Institutio theologiae elencticae (Institutes of Elenctic Theology), Topic II, 'The Holy Scriptures' (Geneva, AD 1679-1685); Latin text public domain; the standard English translation by George Musgrave Giger (ed. James T. Dennison Jr., Phillipsburg: P&R, 1992-1997) is in copyright and no checked pre-1929 public-domain English translation was verified in this batch, so quote is null and the entry is own-words summary only. Contents/locator check: https://www.academia.edu/22137458/Turretin_Contents",
+    "editor": null,
+    "id": "francis-turretin-institutes-of-elenctic-theology",
+    "locator": null,
+    "notes": "Stub 2026-12-26 Scripture fathers; reuse existing registry id if present; father citation/quoteLocation authoritative over registry locator. Public-domain status pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Francis Turretin Institutes Of Elenctic Theology",
+    "status": "verification-pending",
+    "title": "Francis Turretin Institutes Of Elenctic Theology",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "benjamin-breckinridge-warfield"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1915,
+      "latest": null,
+      "note": "AD 1915 (Princeton formulation 1881-1915)"
+    },
+    "disputedAuthorship": null,
+    "edition": "Benjamin Breckinridge Warfield, 'Inspiration', in The International Standard Bible Encyclopaedia, ed. James Orr, vol. 3 (Chicago: Howard-Severance Co., 1915), pp. 1473-1483 (public domain; author died 1921, pre-1929 publication); https://www.bible-researcher.com/warfield3.html",
+    "editor": null,
+    "id": "benjamin-breckinridge-warfield-inspiration-isbe",
+    "locator": {
+      "printCitation": "'Inspiration', sec. 1 (Meaning of Terms)",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Scripture fathers; reuse existing registry id if present; father citation/quoteLocation authoritative over registry locator.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Benjamin Breckinridge Warfield Inspiration Isbe",
+    "status": "verification-pending",
+    "title": "Benjamin Breckinridge Warfield Inspiration Isbe",
+    "translator": null,
+    "verificationRecordIds": []
   }
 ]

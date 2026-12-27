@@ -1,0 +1,7 @@
+# Chicago Statement on Biblical Inerrancy (1978) - A Modern Formulation
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(D) The Chicago Statement, signed by evangelical scholars and church leaders, formulated inerrancy as the position that Scripture, in its original manuscripts, is without error or fault in all its teaching, including history and science as well as faith and conduct, while affirming that copies and translations are the word of God to the extent they faithfully represent the originals, and denying that inerrancy is negated by phenomena such as non-technical language, round numbers, or differing parallel accounts. It presented itself as a restatement of the church's historic confession, not a new doctrine. Dissent in its own terms: other evangelical and mainline theologians hold Scripture infallible or authoritative in faith and practice without the statement's extension to every historical and scientific detail, or regard the autograph qualification as removing inerrancy from any text actually possessed; Catholic and Orthodox teaching locates the guarantee within the church's tradition and magisterium rather than in this formulation. This record states the positions and does not adjudicate them. Boundary: modern formulation (D), dated, own-statement terms; inerrancy and autographs are D vocabulary, never layer A.
+
+Citation: Chicago Statement on Biblical Inerrancy (1978), cited by document/year only. Text in copyright - summary-only per scope 6.2 item 13, stated in the statement's own terms, never quoted.

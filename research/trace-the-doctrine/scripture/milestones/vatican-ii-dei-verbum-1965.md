@@ -1,0 +1,7 @@
+# Vatican II, Dei Verbum (1965) - Scripture and Tradition
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(D) Dei Verbum taught that God reveals himself in deeds and words bound together, culminating in Christ; that sacred tradition and sacred Scripture form one sacred deposit of the word of God committed to the church, flowing from the same divine wellspring and tending to the same end; that the task of authentically interpreting the word, written or handed on, is entrusted to the church's living teaching office, which is not above the word but serves it; that the books of Scripture, written under the inspiration of the Holy Spirit, have God as author and teach firmly, faithfully and without error the truth God willed to be recorded for the sake of salvation, with human authors as true authors in their own literary forms; and it urged wider access to Scripture, including translations, for all the faithful. Dissent in its own terms: Protestant confessions continue to hold Scripture alone as final norm and a narrower canon; Orthodox churches affirm holy tradition and a wider canon while rejecting the Roman magisterium's claims. Boundary: Scripture/tradition element here; church element is Ecclesiology's Vatican II node - shared-node candidate.
+
+Citation: Vatican II, Dei Verbum (1965), cited by document/chapter only. Official translations in copyright - summary-only per scope 6.2 item 12, never quoted.
