@@ -845,6 +845,22 @@ describe("researchAdapter imago-dei doctrine enum", () => {
     });
 });
 
+describe("researchAdapter law-covenants doctrine enum", () => {
+    it("publishes a law-covenants passage with a generic v-category id", () => {
+        const bundle = publishableBundle();
+        bundle.doctrine = "law-covenants";
+        bundle.passages = [passageRecord({
+            id: "exod-20-1-17", doctrine: "law-covenants", book: "Exodus", chapter: 20,
+            verseStart: 1, verseEnd: 17, canonicalOrder: 2, inventoryOrder: 1,
+            categoryId: "v3",
+        })];
+        bundle.interpretations = [];
+        const result = adaptResearchData(bundle);
+        expect(result.issues.filter((entry) => entry.severity === "error")).toEqual([]);
+        expect(result.published.passages[0]).toMatchObject({ categoryId: "v3" });
+    });
+});
+
 describe("researchAdapter salvation content shapes", () => {
     it("publishes category, reference, and split-range segments in inventory order", () => {
         const bundle = publishableBundle();

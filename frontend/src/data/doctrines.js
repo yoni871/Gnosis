@@ -275,6 +275,27 @@ export const DOCTRINES = [
             { id: "i10", label: "I10 · Bearing the heavenly image" },
         ],
     },
+    {
+        id: "law-covenants",
+        numeral: "XVI",
+        title: "Law and Covenants",
+        description: "God's covenants and law together — promise and oath, Sinai command, blessing and curse, royal promise, the prophets' new covenant, Jesus and the apostles, and the new covenant in Christ.",
+        keywords: ["law", "covenant", "covenants", "sinai", "torah", "promise", "oath", "new covenant", "commandments"],
+        featured: false,
+        status: "preview",
+        categories: [
+            { id: "v1", label: "V1 · God covenants: promise, oath, and sign" },
+            { id: "v2", label: "V2 · Promise to Noah and Abraham" },
+            { id: "v3", label: "V3 · Sinai: the law given" },
+            { id: "v4", label: "V4 · The law's shape: worship, holiness, justice" },
+            { id: "v5", label: "V5 · Blessing, curse, exile, restoration" },
+            { id: "v6", label: "V6 · The royal covenant: David and Zion" },
+            { id: "v7", label: "V7 · Prophets: broken covenant, new covenant promised" },
+            { id: "v8", label: "V8 · Jesus and the law" },
+            { id: "v9", label: "V9 · Apostles: law, freedom, and Gentiles" },
+            { id: "v10", label: "V10 · The new covenant in Christ" },
+        ],
+    },
 ];
 
 export function searchDoctrines(query) {

@@ -27,8 +27,8 @@ function renderAt(path) {
 }
 
 describe("doctrine registry", () => {
-    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god + imago-dei, in registry order", () => {
-        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei"]);
+    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god + imago-dei + law-covenants, in registry order", () => {
+        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants"]);
         expect(DOCTRINES.find((d) => d.id === "salvation").categories).toHaveLength(10);
         const christology = DOCTRINES.find((d) => d.id === "christology");
         expect(christology.numeral).toBe("VII");
@@ -110,6 +110,13 @@ describe("doctrine registry", () => {
         expect(imagoDei.categories[0]).toEqual({ id: "i1", label: "I1 · Created in the image of God" });
         expect(imagoDei.categories[9].id).toBe("i10");
         expect(searchDoctrines("imago").map((d) => d.id)).toEqual(["imago-dei"]);
+        const lawCovenants = DOCTRINES.find((d) => d.id === "law-covenants");
+        expect(lawCovenants.numeral).toBe("XVI");
+        expect(lawCovenants.status).toBe("preview");
+        expect(lawCovenants.categories).toHaveLength(10);
+        expect(lawCovenants.categories[0]).toEqual({ id: "v1", label: "V1 · God covenants: promise, oath, and sign" });
+        expect(lawCovenants.categories[9].id).toBe("v10");
+        expect(searchDoctrines("sinai").map((d) => d.id)).toEqual(["law-covenants"]);
     });
 });
 
@@ -636,6 +643,20 @@ describe("TraceTheDoctrineStudyPage", () => {
             expect(options).toHaveLength(8);
             await user.click(options[0]);
         }
+    });
+
+    it("renders Law and Covenants honest empty state with V1-V10 category dropdown and timeline dropdown", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/law-covenants");
+        expect(screen.getByRole("heading", { level: 1, name: "Law and Covenants" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: /V1 · God covenants: promise, oath, and sign/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /V10 · The new covenant in Christ/ })).toBeInTheDocument();
+        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(screen.queryByText(/demonstration/i)).toBeNull();
+        await user.selectOptions(select, "v3");
+        expect(select).toHaveValue("v3");
+        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {
