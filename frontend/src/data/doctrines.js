@@ -233,6 +233,27 @@ export const DOCTRINES = [
             { id: "w10", label: "W10 · Heavenly and final worship" },
         ],
     },
+    {
+        id: "god",
+        numeral: "XIV",
+        title: "God and His Attributes",
+        description: "The one God, none beside him — eternal and unchanging, Creator and sovereign ruler, all-knowing and wise, everywhere present, holy, just, loving, faithful, and personal.",
+        keywords: ["god", "attributes", "theology proper", "aseity", "omnipotence", "omniscience", "omnipresence", "sovereignty", "holiness"],
+        featured: false,
+        status: "preview",
+        categories: [
+            { id: "g1", label: "G1 · One God, none beside him" },
+            { id: "g2", label: "G2 · Eternal and unchanging" },
+            { id: "g3", label: "G3 · Creator and sovereign ruler" },
+            { id: "g4", label: "G4 · All-knowing and wise" },
+            { id: "g5", label: "G5 · Everywhere present, not contained" },
+            { id: "g6", label: "G6 · Holy and glorious" },
+            { id: "g7", label: "G7 · Righteous and just judge" },
+            { id: "g8", label: "G8 · Loving, merciful, gracious" },
+            { id: "g9", label: "G9 · Faithful, truthful, and good" },
+            { id: "g10", label: "G10 · God personal: speaks, wills, relents" },
+        ],
+    },
 ];
 
 export function searchDoctrines(query) {
