@@ -3052,5 +3052,201 @@
     "title": "Church Dogmatics II/1, The Doctrine of God",
     "translator": null,
     "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "clement-of-alexandria"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 190,
+      "latest": 215,
+      "note": "c. AD 190-215"
+    },
+    "disputedAuthorship": null,
+    "edition": "Clement of Alexandria, Stromata II.22, trans. William Wilson, in Ante-Nicene Fathers, vol. 2 (1885; public domain)",
+    "editor": null,
+    "id": "clement-of-alexandria-stromata",
+    "locator": {
+      "printCitation": "Stromata II.22",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Imago Dei fathers; new work, no duplicate in prior parity works checked.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Stromata",
+    "status": "verification-pending",
+    "title": "Stromata",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "gregory-of-nyssa"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 375,
+      "latest": 390,
+      "note": "c. AD 375-390"
+    },
+    "disputedAuthorship": null,
+    "edition": "Gregory of Nyssa, On the Making of Man IV, XVI, trans. William Moore and Henry Austin Wilson, in NPNF Series II, vol. 5 (1893; public domain)",
+    "editor": null,
+    "id": "gregory-of-nyssa-on-the-making-of-man",
+    "locator": {
+      "printCitation": "On the Making of Man IV.1; XVI.3-4",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Imago Dei fathers; scope work-record gap — gregory-of-nyssa-against-eunomius and gregory-of-nyssa-great-catechism exist elsewhere, no duplicate.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "On the Making of Man",
+    "status": "verification-pending",
+    "title": "On the Making of Man",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "augustine"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 399,
+      "latest": 426,
+      "note": "AD 399-426"
+    },
+    "disputedAuthorship": null,
+    "edition": "Augustine, On the Trinity XIV.8, trans. Arthur West Haddan, rev. W. G. T. Shedd, in NPNF Series I, vol. 3 (1887; public domain)",
+    "editor": null,
+    "id": "augustine-on-the-trinity",
+    "locator": {
+      "printCitation": "On the Trinity XIV.8.11",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Imago Dei fathers; augustine-confessions / augustine-city-of-god exist elsewhere, no duplicate.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "On the Trinity",
+    "status": "verification-pending",
+    "title": "On the Trinity",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "maximus-the-confessor"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 628,
+      "latest": 630,
+      "note": "c. AD 628-630 (ad Joannem)"
+    },
+    "disputedAuthorship": null,
+    "edition": "Maximus the Confessor, Ambigua ad Joannem, Greek text in Patrologia Graeca, vol. 91 (1865); no PD English verified",
+    "editor": null,
+    "id": "maximus-the-confessor-ambigua",
+    "locator": {
+      "printCitation": "Ambigua 7; 41 (summary)",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Imago Dei fathers; maximus-the-confessor-disputation-with-pyrrhus exists elsewhere, no duplicate. Quote-null. Public-domain status public-domain-original; English translations in copyright pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Ambigua",
+    "status": "verification-pending",
+    "title": "Ambigua",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "martin-luther"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 1535,
+      "latest": 1545,
+      "note": "AD 1535-1545"
+    },
+    "disputedAuthorship": null,
+    "edition": "Martin Luther, Lectures on Genesis on Gen 1:26, in Commentary on Genesis Vol. 1, trans. John Nicholas Lenker (1904; public domain)",
+    "editor": null,
+    "id": "martin-luther-lectures-on-genesis",
+    "locator": {
+      "printCitation": "On Genesis 1:26a-26b",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Imago Dei fathers; student-notes transmission flag. No duplicate in prior parity works checked.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Lectures on Genesis",
+    "status": "verification-pending",
+    "title": "Lectures on Genesis",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-wesley"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1760,
+      "latest": null,
+      "note": "AD 1760 (first published)"
+    },
+    "disputedAuthorship": null,
+    "edition": "John Wesley, Sermon 45, in Works, ed. Thomas Jackson, 3rd ed. (1872; public domain)",
+    "editor": null,
+    "id": "john-wesley-the-new-birth",
+    "locator": {
+      "printCitation": "The New Birth I.1",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Imago Dei fathers; Jackson Works wording discipline. No duplicate in prior parity works checked.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "The New Birth (Sermon 45)",
+    "status": "verification-pending",
+    "title": "The New Birth (Sermon 45)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-paul-ii"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 1979,
+      "latest": 1984,
+      "note": "AD 1979-1984"
+    },
+    "disputedAuthorship": null,
+    "edition": "John Paul II, General Audiences 1979-1984; texts in copyright, summary-only",
+    "editor": null,
+    "id": "john-paul-ii-theology-of-the-body",
+    "locator": {
+      "printCitation": "Audiences esp. 14 Nov 1979 (summary)",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Imago Dei fathers; no duplicate. Quote-null.",
+    "originalLanguage": null,
+    "publicDomainStatus": "in-copyright",
+    "publicationInfo": null,
+    "shortTitle": "Theology of the Body (General Audiences)",
+    "status": "verification-pending",
+    "title": "Theology of the Body (General Audiences)",
+    "translator": null,
+    "verificationRecordIds": []
   }
 ]

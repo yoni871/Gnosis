@@ -595,18 +595,47 @@ describe("TraceTheDoctrineStudyPage", () => {
         }
     });
 
-    it("renders Imago Dei honest empty state with I1-I10 category dropdown and timeline dropdown", async () => {
+    it("renders Imago Dei content with I1-I10 category dropdown and both timeline sets", async () => {
         const user = userEvent.setup();
         renderAt("/trace-the-doctrine/imago-dei");
         expect(screen.getByRole("heading", { level: 1, name: "Imago Dei: The Image of God" })).toBeInTheDocument();
         const select = screen.getByLabelText("Category");
         expect(screen.getByRole("option", { name: /I1 · Created in the image of God/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /I6 · Dignity of every person/ })).toBeInTheDocument();
         expect(screen.getByRole("option", { name: /I10 · Bearing the heavenly image/ })).toBeInTheDocument();
-        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        await user.selectOptions(select, "i1");
+        expect(select).toHaveValue("i1");
+        expect(screen.getByRole("heading", { name: "Genesis 1:26-28" })).toBeInTheDocument();
+        expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
         expect(screen.queryByText(/demonstration/i)).toBeNull();
-        await user.selectOptions(select, "i6");
-        expect(select).toHaveValue("i6");
-        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
+        // Fathers timeline follows the selected passage: Gregory of Nyssa
+        // is an asserted father for Genesis 1:26-28, with his packet date
+        // label; the passage-linked interpretation row renders.
+        expect(screen.getByRole("heading", { name: "Gregory of Nyssa" })).toBeInTheDocument();
+        expect(screen.getAllByText(/c\. AD 375-390/).length).toBeGreaterThanOrEqual(1);
+        expect(screen.getByLabelText("Historical interpretation: Gregory of Nyssa on Genesis 1:26-28")).toBeInTheDocument();
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        // Councils mode hides category + verse controls.
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.queryByLabelText("Category")).toBeNull();
+        expect(screen.queryByRole("button", { name: /^Passage:/ })).toBeNull();
+        expect(screen.getAllByText(/Second Temple Image Language/).length).toBeGreaterThan(0);
+        expect(screen.getAllByText(/Westminster Confession IV-V/).length).toBeGreaterThan(0);
+    });
+
+    it("Imago Dei category counts match the frozen 80 (I1-I10 exactly 8 each)", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/imago-dei");
+        const select = screen.getByLabelText("Category");
+        for (const category of ["i1", "i2", "i3", "i4", "i5", "i6", "i7", "i8", "i9", "i10"]) {
+            await user.selectOptions(select, category);
+            const trigger = screen.getByRole("button", { name: /^Passage:/ });
+            await user.click(trigger);
+            const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+            expect(options).toHaveLength(8);
+            await user.click(options[0]);
+        }
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {
