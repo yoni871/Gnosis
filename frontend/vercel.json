@@ -2474,6 +2474,16 @@
       "source": "/biblical-history/titus",
       "destination": "/biblical-history/titus-set-in-order-the-things-that-are-wanting",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/philemon/philemon-receive-him-as-myself",
+      "destination": "/biblical-history/philemon-receive-him-as-myself",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/philemon",
+      "destination": "/biblical-history/philemon-receive-him-as-myself",
+      "permanent": true
     }
   ],
   "rewrites": [
