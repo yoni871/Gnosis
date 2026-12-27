@@ -27,8 +27,8 @@ function renderAt(path) {
 }
 
 describe("doctrine registry", () => {
-    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels, in registry order", () => {
-        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels"]);
+    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship, in registry order", () => {
+        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship"]);
         expect(DOCTRINES.find((d) => d.id === "salvation").categories).toHaveLength(10);
         const christology = DOCTRINES.find((d) => d.id === "christology");
         expect(christology.numeral).toBe("VII");
@@ -89,6 +89,13 @@ describe("doctrine registry", () => {
         expect(angels.categories[0]).toEqual({ id: "a1", label: "A1 · Created hosts: the heavenly court" });
         expect(angels.categories[9].id).toBe("a10");
         expect(searchDoctrines("angelology").map((d) => d.id)).toEqual(["angels"]);
+        const prayerWorship = DOCTRINES.find((d) => d.id === "prayer-worship");
+        expect(prayerWorship.numeral).toBe("XIII");
+        expect(prayerWorship.status).toBe("preview");
+        expect(prayerWorship.categories).toHaveLength(10);
+        expect(prayerWorship.categories[0]).toEqual({ id: "w1", label: "W1 · God worthy: holy, glorious, named" });
+        expect(prayerWorship.categories[9].id).toBe("w10");
+        expect(searchDoctrines("intercession").map((d) => d.id)).toEqual(["prayer-worship"]);
     });
 });
 
@@ -485,6 +492,20 @@ describe("TraceTheDoctrineStudyPage", () => {
             expect(options).toHaveLength(8);
             await user.click(options[0]);
         }
+    });
+
+    it("renders Prayer and Worship honest empty state with W1-W10 category dropdown and timeline dropdown", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/prayer-worship");
+        expect(screen.getByRole("heading", { level: 1, name: "Prayer and Worship" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: /W1 · God worthy: holy, glorious, named/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /W10 · Heavenly and final worship/ })).toBeInTheDocument();
+        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(screen.queryByText(/demonstration/i)).toBeNull();
+        await user.selectOptions(select, "w6");
+        expect(select).toHaveValue("w6");
+        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {

@@ -43,8 +43,16 @@ if (!existsSync(distDir)) {
     console.log("Doctrine gate: dist/ not present — skipping the bundle scan (generated-file check only).");
 }
 
+// The same explained string is warned about once per dist/ file it
+// could have leaked into — hundreds of identical lines. Print each
+// distinct warning once, with its occurrence count, so CI logs stay
+// readable (and short) without hiding any distinct warning.
+const warningCounts = new Map();
 for (const warning of warnings) {
-    console.log(`Doctrine gate warning: ${warning}`);
+    warningCounts.set(warning, (warningCounts.get(warning) ?? 0) + 1);
+}
+for (const [warning, count] of warningCounts) {
+    console.log(`Doctrine gate warning: ${warning}${count > 1 ? ` (×${count})` : ""}`);
 }
 if (failures.length > 0) {
     for (const failure of failures) {
