@@ -3640,5 +3640,117 @@
     "title": "Original Sin (Sermon 44)",
     "translator": null,
     "verificationRecordIds": []
+  },
+  {
+    "id": "tertullian-against-hermogenes",
+    "title": "Against Hermogenes (Adversus Hermogenem)",
+    "shortTitle": "Against Hermogenes",
+    "authorIds": [
+      "tertullian"
+    ],
+    "edition": "Ante-Nicene Fathers vol. 3 (1885; public domain)",
+    "editor": null,
+    "translator": "Peter Holmes",
+    "originalLanguage": "Latin",
+    "publicationInfo": null,
+    "locator": {
+      "printCitation": "ch. 18",
+      "url": null
+    },
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 200,
+      "latest": 206,
+      "note": "c. AD 200-206"
+    },
+    "disputedAuthorship": null,
+    "publicDomainStatus": "public-domain",
+    "status": "editorially-approved",
+    "verificationRecordIds": [],
+    "notes": "Stub 2026-12-27 Creation fathers."
+  },
+  {
+    "id": "basil-of-caesarea-hexaemeron",
+    "title": "Hexaemeron (Homilies on the Six Days)",
+    "shortTitle": "Hexaemeron",
+    "authorIds": [
+      "basil-of-caesarea"
+    ],
+    "edition": "Nicene and Post-Nicene Fathers, second series, vol. 8 (1895; public domain)",
+    "editor": null,
+    "translator": "Blomfield Jackson",
+    "originalLanguage": "Greek",
+    "publicationInfo": null,
+    "locator": {
+      "printCitation": "Homily 1",
+      "url": null
+    },
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 370,
+      "latest": null,
+      "note": "c. AD 370"
+    },
+    "disputedAuthorship": null,
+    "publicDomainStatus": "public-domain",
+    "status": "editorially-approved",
+    "verificationRecordIds": [],
+    "notes": "Stub 2026-12-27 Creation fathers."
+  },
+  {
+    "id": "ambrose-of-milan-hexaemeron",
+    "title": "Hexaemeron",
+    "shortTitle": "Hexaemeron",
+    "authorIds": [
+      "ambrose-of-milan"
+    ],
+    "edition": "No pre-1929 public-domain English edition pinned; Savage 1961 not used",
+    "editor": null,
+    "translator": null,
+    "originalLanguage": "Latin",
+    "publicationInfo": null,
+    "locator": {
+      "printCitation": "creation week structure",
+      "url": null
+    },
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 386,
+      "latest": 390,
+      "note": "c. AD 386-390"
+    },
+    "disputedAuthorship": null,
+    "publicDomainStatus": "unknown",
+    "status": "editorially-approved",
+    "verificationRecordIds": [],
+    "notes": "Stub 2026-12-27 Creation fathers; quote-null summary-only. Public-domain status summary-only pending verification (recorded unknown)."
+  },
+  {
+    "id": "john-wesley-general-deliverance-sermon",
+    "title": "Sermon 60: The General Deliverance",
+    "shortTitle": "The General Deliverance",
+    "authorIds": [
+      "john-wesley"
+    ],
+    "edition": "Works of John Wesley, Jackson edition (1872; public domain)",
+    "editor": null,
+    "translator": null,
+    "originalLanguage": "English",
+    "publicationInfo": null,
+    "locator": {
+      "printCitation": "III.3",
+      "url": null
+    },
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1781,
+      "latest": null,
+      "note": "1781 (Arminian Magazine Jan-Feb 1782; retitled 1788)"
+    },
+    "disputedAuthorship": null,
+    "publicDomainStatus": "public-domain",
+    "status": "editorially-approved",
+    "verificationRecordIds": [],
+    "notes": "Stub 2026-12-27 Creation fathers; Jackson wording discipline."
   }
 ]

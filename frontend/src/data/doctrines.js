@@ -317,6 +317,27 @@ export const DOCTRINES = [
             { id: "n10", label: "N10 · Confession, cleansing, and sin's end" },
         ],
     },
+    {
+        id: "creation",
+        numeral: "XVIII",
+        title: "Creation",
+        description: "Creation named and traced — God creates all things by his Word and Spirit, heavens and earth ordered, living creatures fruitful, humanity formed and placed, very good with Sabbath, dominion, and care, sustained in providence, cursed and groaning, Christ and creation, and new creation and renewal.",
+        keywords: ["creation", "creator", "providence", "sabbath", "dominion", "groaning", "new creation", "heavens and earth"],
+        featured: false,
+        status: "preview",
+        categories: [
+            { id: "r1", label: "R1 · God creates all things" },
+            { id: "r2", label: "R2 · By his Word and Spirit" },
+            { id: "r3", label: "R3 · Heavens and earth ordered" },
+            { id: "r4", label: "R4 · Living creatures fruitful" },
+            { id: "r5", label: "R5 · Humanity formed and placed" },
+            { id: "r6", label: "R6 · Very good: Sabbath, dominion, care" },
+            { id: "r7", label: "R7 · Sustained: providence and seasons" },
+            { id: "r8", label: "R8 · Cursed and groaning" },
+            { id: "r9", label: "R9 · Christ and creation" },
+            { id: "r10", label: "R10 · New creation and renewal" },
+        ],
+    },
 ];
 
 export function searchDoctrines(query) {
