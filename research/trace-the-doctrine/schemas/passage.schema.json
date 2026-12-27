@@ -73,7 +73,8 @@
         "christology",
         "ecclesiology",
         "pneumatology",
-        "eschatology"
+        "eschatology",
+        "scripture"
       ],
       "type": "string"
     },

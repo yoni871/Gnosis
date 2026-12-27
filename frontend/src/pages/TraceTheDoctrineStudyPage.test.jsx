@@ -27,8 +27,8 @@ function renderAt(path) {
 }
 
 describe("doctrine registry", () => {
-    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology, in registry order", () => {
-        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology"]);
+    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture, in registry order", () => {
+        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture"]);
         expect(DOCTRINES.find((d) => d.id === "salvation").categories).toHaveLength(10);
         const christology = DOCTRINES.find((d) => d.id === "christology");
         expect(christology.numeral).toBe("VII");
@@ -75,6 +75,13 @@ describe("doctrine registry", () => {
         expect(resurrection.numeral).toBe("VI");
         expect(resurrection.status).toBe("planned");
         expect(searchDoctrines("eschatology").map((d) => d.id)).toEqual(["eschatology"]);
+        const scripture = DOCTRINES.find((d) => d.id === "scripture");
+        expect(scripture.numeral).toBe("XI");
+        expect(scripture.status).toBe("preview");
+        expect(scripture.categories).toHaveLength(10);
+        expect(scripture.categories[0]).toEqual({ id: "b1", label: "B1 · God speaks: revelation" });
+        expect(scripture.categories[9].id).toBe("b10");
+        expect(searchDoctrines("bibliology").map((d) => d.id)).toEqual(["scripture"]);
     });
 });
 
@@ -388,6 +395,20 @@ describe("TraceTheDoctrineStudyPage", () => {
             expect(options).toHaveLength(count);
             await user.click(options[0]);
         }
+    });
+
+    it("renders Scripture honest empty state with B1-B10 category dropdown and timeline dropdown", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/scripture");
+        expect(screen.getByRole("heading", { level: 1, name: "Scripture (Bibliology)" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: /B1 · God speaks: revelation/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /B10 · Power and purpose/ })).toBeInTheDocument();
+        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(screen.queryByText(/demonstration/i)).toBeNull();
+        await user.selectOptions(select, "b5");
+        expect(select).toHaveValue("b5");
+        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {
