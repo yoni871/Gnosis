@@ -765,6 +765,22 @@ describe("researchAdapter eschatology doctrine enum", () => {
     });
 });
 
+describe("researchAdapter scripture doctrine enum", () => {
+    it("publishes a scripture passage with a generic b-category id", () => {
+        const bundle = publishableBundle();
+        bundle.doctrine = "scripture";
+        bundle.passages = [passageRecord({
+            id: "2-tim-3-16-17", doctrine: "scripture", book: "2 Timothy", chapter: 3,
+            verseStart: 16, verseEnd: 17, canonicalOrder: 55, inventoryOrder: 1,
+            categoryId: "b5",
+        })];
+        bundle.interpretations = [];
+        const result = adaptResearchData(bundle);
+        expect(result.issues.filter((entry) => entry.severity === "error")).toEqual([]);
+        expect(result.published.passages[0]).toMatchObject({ categoryId: "b5" });
+    });
+});
+
 describe("researchAdapter salvation content shapes", () => {
     it("publishes category, reference, and split-range segments in inventory order", () => {
         const bundle = publishableBundle();

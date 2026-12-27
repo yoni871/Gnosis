@@ -170,6 +170,27 @@ export const DOCTRINES = [
             { id: "l10", label: "L10 · Eternal life and the consummation" },
         ],
     },
+    {
+        id: "scripture",
+        numeral: "XI",
+        title: "Scripture (Bibliology)",
+        description: "God's word spoken and written — revelation, inspiration, canon, authority, and use.",
+        keywords: ["scripture", "bibliology", "canon", "inspiration", "authority of scripture", "sola scriptura"],
+        featured: false,
+        status: "preview",
+        categories: [
+            { id: "b1", label: "B1 · God speaks: revelation" },
+            { id: "b2", label: "B2 · The written word given and guarded" },
+            { id: "b3", label: "B3 · Jesus and the Scriptures" },
+            { id: "b4", label: "B4 · Apostolic witness and writings" },
+            { id: "b5", label: "B5 · Inspiration: God-breathed" },
+            { id: "b6", label: "B6 · Canon: the writings recognized" },
+            { id: "b7", label: "B7 · Authority and truth" },
+            { id: "b8", label: "B8 · Clarity and sufficiency" },
+            { id: "b9", label: "B9 · Reading, interpreting, teaching" },
+            { id: "b10", label: "B10 · Power and purpose" },
+        ],
+    },
 ];
 
 export function searchDoctrines(query) {
