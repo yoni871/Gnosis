@@ -1200,5 +1200,41 @@
     "notes": "Stub created 2026-12-26 for Scripture timeline; life dates null pending verification; reuse existing registry id if present, do not duplicate.",
     "status": "verification-pending",
     "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Pseudo-Dionysius the Areopagite",
+    "id": "pseudo-dionysius",
+    "notes": "Stub created 2026-12-26 for Angels timeline. Pseudonymous: author wrote under the name of Dionysius the Areopagite (Acts 17:34), c. AD 500; display must retain Pseudo-. No overlap in scripture/ecclesiology parity authors or other doctrine timelines checked; new id.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "C. S. Lewis",
+    "id": "c-s-lewis",
+    "notes": "Stub created 2026-12-26 for Angels timeline; modern author, works in copyright, summary-only. No overlap in scripture/ecclesiology parity authors or other doctrine timelines checked; new id.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Étienne Tempier",
+    "id": "etienne-tempier",
+    "notes": "Stub created 2026-12-26 for Angels timeline (Paris condemnations of 1277); reuse existing registry id if present, do not duplicate.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Joseph Smith",
+    "id": "joseph-smith",
+    "notes": "Stub created 2026-12-26 for Angels timeline (restorationist angel claims, 1830s); reuse existing registry id if present, do not duplicate.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
   }
 ]
