@@ -2529,6 +2529,26 @@
       "source": "/biblical-history/hebrews",
       "destination": "/biblical-history/hebrews-the-brightness-of-his-glory",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/james/james-count-it-all-joy",
+      "destination": "/biblical-history/james-count-it-all-joy",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/james/james-draw-nigh-to-god",
+      "destination": "/biblical-history/james-draw-nigh-to-god",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/james/james-faith-without-works-is-dead",
+      "destination": "/biblical-history/james-faith-without-works-is-dead",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/james",
+      "destination": "/biblical-history/james-count-it-all-joy",
+      "permanent": true
     }
   ],
   "rewrites": [
