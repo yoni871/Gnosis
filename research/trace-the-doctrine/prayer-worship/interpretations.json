@@ -1,1 +1,1176 @@
-[]
+[
+  {
+    "alternativeReadings": [],
+    "authorId": "didache",
+    "citation": "Didache chs. 8-10, trans. M. B. Riddle, in Ante-Nicene Fathers, vol. 7, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1886; public domain); https://www.newadvent.org/fathers/0714.htm",
+    "explanation": "(C) An anonymous church order directs fasting on set days, gives the Lord's Prayer as the commanded form to be prayed three times a day, and supplies thanksgiving prayers over cup and broken bread (chs. 9-10), with prophets permitted to give thanks at length. Earliest set-form reception in this set; recorded as practice, not as a biblical command.",
+    "historicalContext": "c. AD 50-120 (anonymous, dating disputed)",
+    "id": "prayer-worship-fathers-didache",
+    "notes": "FLAG: anonymous; dating disputed (c. 50-120 proposed in scope; late-1st/early-2nd c. commonly held) — never display a single settled date or apostolic authorship. Composite/transmission history possible. New author/work stubs needed. Packet entryKind: new (mapped by the established doctrine pattern: Didache-John of Damascus father, Aquinas onward later-formulation). Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): acts-2-42-47. Unmapped evidenced references outside the frozen 80 (retained here only, not asserted): Matthew 6:16.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Didache chs. 8-10, trans. M. B. Riddle, in Ante-Nicene Fathers, vol. 7, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1886; public domain); https://www.newadvent.org/fathers/0714.htm",
+      "language": "English",
+      "location": "Didache 8.2 (with 8.3: thrice-daily direction, paraphrased in summary to avoid reproducing the prayer text)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Neither pray as the hypocrites; but as the Lord commanded in His Gospel, thus pray",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Set-form, thrice-daily use of the Lord's Prayer and fixed thanksgivings (W4/W5/W7). (D) Later office/liturgical systems must not be projected back. Evidenced references: Matthew 6:9-13, Matthew 6:16 (asserted-pending-freeze); candidate: Acts 2:42-47.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "acts-2-42-47"
+      ],
+      "dateLabel": "c. AD 50-120 (anonymous, dating disputed)",
+      "entryKind": "father",
+      "order": 0,
+      "passageIds": [
+        "matt-6-9-13"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "evidence": "explicit: the Lord's Prayer given as commanded in the Gospel, in a form close to Matthew with doxology element (reference only, wording not reproduced)",
+          "evidenceLocator": "Didache 8.2",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "matt-6-9-13",
+          "reference": "Matthew 6:9-13",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "thematic thanksgiving/assembly link only; candidate-only",
+          "evidenceLocator": "Didache 9-10, 14",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "acts-2-42-47",
+          "reference": "Acts 2:42-47",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-prayer-worship-fathers-didache-001"
+    ],
+    "workId": "didache-teaching"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "justin-martyr",
+    "citation": null,
+    "explanation": "(C) Justin describes the Sunday assembly to outsiders: readings from apostolic memoirs and prophets, exhortation, common prayer standing, bread/wine/water brought, president's prayers and thanksgivings as he is able, people's Amen, distribution and collection for the needy; Sunday is grounded in creation and resurrection. Fullest early assembly description in this set.",
+    "historicalContext": "c. AD 150-160",
+    "id": "prayer-worship-fathers-justin-martyr",
+    "notes": "Author reused; work stub to confirm/reuse. Interpolation claims about ch. 67 exist in fringe literature; standard text retained, verifier to note only if editorially required. Packet entryKind: new (mapped by the established doctrine pattern: Didache-John of Damascus father, Aquinas onward later-formulation). Citation (no URL in packet; recorded null): Justin Martyr, First Apology chs. 65-67, trans. Marcus Dods and George Reith, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): acts-2-42-47, 1tim-4-13, prayer-worship-acts-20-7-12.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Justin Martyr, First Apology chs. 65-67, trans. Marcus Dods and George Reith, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "First Apology, ch. 67",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "And on the day called Sunday, all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read, as long as time permits; then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things. Then we all rise together and pray",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Gathered worship order as described practice (W7), thanksgiving prayer (W5). (D) Later fixed liturgies and office titles must not be read back; president's prayer is expressly according to ability. Evidenced references: none cited by verse in ch. 67 (honest zero asserted); candidates: Acts 2:42-47, 1 Timothy 4:13, Acts 20:7-12.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "acts-2-42-47",
+        "1tim-4-13",
+        "prayer-worship-acts-20-7-12"
+      ],
+      "dateLabel": "c. AD 150-160",
+      "entryKind": "father",
+      "order": 1,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "evidence": "thematic assembly/teaching/prayer/bread link, no citation; candidate-only",
+          "evidenceLocator": "First Apology ch. 67",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "acts-2-42-47",
+          "reference": "Acts 2:42-47",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "thematic public reading/exhortation link; candidate-only",
+          "evidenceLocator": "First Apology ch. 67",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1tim-4-13",
+          "reference": "1 Timothy 4:13",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "thematic first-day gathering link; candidate-only",
+          "evidenceLocator": "First Apology ch. 67",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "prayer-worship-acts-20-7-12",
+          "reference": "Acts 20:7-12",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-prayer-worship-fathers-justin-martyr-001"
+    ],
+    "workId": "justin-martyr-first-apology"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": "Tertullian, On Prayer ch. 1, trans. S. Thelwall, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.tertullian.org/fathers2/ANF-03/anf03-51.htm",
+    "explanation": "(C) Tertullian expounds the Lord's Prayer clause by clause as Christ's new form of prayer for disciples of the new covenant, then treats posture, place, times, fasting, and conduct in prayer. The prayer is both pattern and epitome, not a bare formula.",
+    "historicalContext": "c. AD 198-206",
+    "id": "prayer-worship-fathers-tertullian",
+    "notes": "Author reused; work stub new. Date settled: c. AD 198-206 sustained (Fredouille/Braun range; Barnes 198-203 within it); ANF editorial c. 192 is outdated and not displayed. sortYear 202 retained. Packet entryKind: new (mapped by the established doctrine pattern: Didache-John of Damascus father, Aquinas onward later-formulation). Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): luke-11-1-4. Unmapped evidenced references outside the frozen 80 (retained here only, not asserted): Matthew 6:5-8.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Tertullian, On Prayer ch. 1, trans. S. Thelwall, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.tertullian.org/fathers2/ANF-03/anf03-51.htm",
+      "language": "English",
+      "location": "On Prayer, ch. 1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For it has embraced not only the special duties of prayer, be it veneration of God or petition for man, but almost every discourse of the Lord, every record of His Discipline; so that, in fact, in the Prayer is comprised an epitome of the whole Gospel.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Lord's Prayer exposition and prayer discipline (W4/W2/W3). (D) Later penitential/office systems not projected back. Evidenced references: Matthew 6:9-13 (asserted-pending-freeze); candidate: Luke 11:1-4, Matthew 6:5-8.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "luke-11-1-4"
+      ],
+      "dateLabel": "c. AD 198-206",
+      "entryKind": "father",
+      "order": 2,
+      "passageIds": [
+        "matt-6-9-13"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "evidence": "explicit clause-by-clause exposition of the Lord's Prayer",
+          "evidenceLocator": "On Prayer chs. 1-9",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "matt-6-9-13",
+          "reference": "Matthew 6:9-13",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "John's disciples taught to pray mentioned; Luke form not distinctly expounded in checked locus; candidate-only",
+          "evidenceLocator": "On Prayer ch. 1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "luke-11-1-4",
+          "reference": "Luke 11:1-4",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-prayer-worship-fathers-tertullian-001"
+    ],
+    "workId": "tertullian-on-prayer"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": null,
+    "explanation": "(C) Origen answers objections to prayer (foreknowledge/free will), distinguishes prayer kinds, argues prayer in the strict sense is addressed to the Father through the Son as high priest and advocate — not apart from him, asking in his name — and expounds the Lord's Prayer petition by petition, closing with posture, place, and the Spirit's help. Recorded as his reading; later address/invocation systems on all sides must not be projected back.",
+    "historicalContext": "c. AD 233-234",
+    "id": "prayer-worship-fathers-origen",
+    "notes": "QUOTE-NULL SUSTAINED: no verified PD English edition. CCEL labels the Curtis translation public domain and Curtis died in 1944, but no printed source/date for that translation is established, so US PD basis is unproven; Oulton/Jay 1954 in copyright. Author reused; work stub new. Packet entryKind: new (mapped by the established doctrine pattern: Didache-John of Damascus father, Aquinas onward later-formulation). Citation (no URL in packet; recorded null): Origen, On Prayer chs. 10-15, 18-30 (Greek text, Koetschau 1899, public domain). No verified public-domain English edition: ANF did not translate it; William A. Curtis translation circulating online gives no printed source/date, status unestablished; Oulton/O'Meara/Jay translations 1954 are in copyright. Summary from the treatise's argument as described in checked sources; no English wording quoted. Quote-null sustained: no version-exact public-domain English edition established for Origen, On Prayer; own-words summary only, no quotation displayed. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): prayer-worship-rom-8-26-27. Unmapped evidenced references outside the frozen 80 (retained here only, not asserted): Hebrews 7:23-28.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Addressee/access element (W9/W4) and Lord's Prayer exposition. (D) Origen's strict address rule is his formulation, dated, paired at display with invocation dissent material, no referee. Evidenced references: Matthew 6:9-13, Luke 11:1-4, John 16:23-27 (asserted-pending-freeze); candidate: Romans 8:26-27, Hebrews 7:23-28.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "prayer-worship-rom-8-26-27"
+      ],
+      "dateLabel": "c. AD 233-234",
+      "entryKind": "father",
+      "order": 3,
+      "passageIds": [
+        "matt-6-9-13",
+        "luke-11-1-4",
+        "john-14-13-14-16-23-24"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "evidence": "explicit petition-by-petition commentary on the Lord's Prayer (Matthew form)",
+          "evidenceLocator": "On Prayer chs. 18-30",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "matt-6-9-13",
+          "reference": "Matthew 6:9-13",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        },
+        {
+          "asserted": true,
+          "evidence": "explicit: teach-us-to-pray request and Father address treated",
+          "evidenceLocator": "On Prayer ch. 15",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "luke-11-1-4",
+          "reference": "Luke 11:1-4",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        },
+        {
+          "asserted": true,
+          "evidence": "explicit asking-the-Father-in-my-name argument (reference only)",
+          "evidenceLocator": "On Prayer ch. 15",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "john-14-13-14-16-23-24",
+          "reference": "John 16:23-27",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "Spirit-help theme; locus not verified in PD text; candidate-only",
+          "evidenceLocator": "On Prayer chs. 2, 14",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "prayer-worship-rom-8-26-27",
+          "reference": "Romans 8:26-27",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-prayer-worship-fathers-origen-001"
+    ],
+    "workId": "origen-on-prayer"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "cyprian",
+    "citation": null,
+    "explanation": "(C) Cyprian expounds the Lord's Prayer as Christ's own form: prayer is public and common, for the whole people not oneself alone, quiet and disciplined, watchful, and extended through set hours including morning prayer for the resurrection, ending in unceasing prayer and thanksgiving.",
+    "historicalContext": "c. AD 251-252",
+    "id": "prayer-worship-fathers-cyprian",
+    "notes": "New author/work stubs likely needed. Dating c. 251-252 per scope; early-250s generally. Packet entryKind: new (mapped by the established doctrine pattern: Didache-John of Damascus father, Aquinas onward later-formulation). Citation (no URL in packet; recorded null): Cyprian, On the Lord's Prayer §§2-3, 8, 28, 31, 35-36, trans. Robert Ernest Wallis, in Ante-Nicene Fathers, vol. 5, ed. Alexander Roberts and James Donaldson, rev. A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1886; public domain) Unmapped evidenced references outside the frozen 80 (retained here only, not asserted): 1 Thessalonians 5:16-18.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Cyprian, On the Lord's Prayer §§2-3, 8, 28, 31, 35-36, trans. Robert Ernest Wallis, in Ante-Nicene Fathers, vol. 5, ed. Alexander Roberts and James Donaldson, rev. A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1886; public domain)",
+      "language": "English",
+      "location": "On the Lord's Prayer, §3",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Let us therefore, brethren beloved, pray as God our Teacher has taught us. It is a loving and friendly prayer to beseech God with His own word, to come up to His ears in the prayer of Christ.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Common/set-form prayer and hours (W4/W6/W7). (D) Later canonical-hours system not projected back. Evidenced references: Matthew 6:9-13 (asserted-pending-freeze); candidate: 1 Thessalonians 5:16-18, Daniel 3 (three children, §8; outside shortlist, coordinator disposition).",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [],
+      "dateLabel": "c. AD 251-252",
+      "entryKind": "father",
+      "order": 4,
+      "passageIds": [
+        "matt-6-9-13"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "evidence": "explicit exposition of each petition as Christ's taught form",
+          "evidenceLocator": "On the Lord's Prayer §§2-28",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "matt-6-9-13",
+          "reference": "Matthew 6:9-13",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-prayer-worship-fathers-cyprian-001"
+    ],
+    "workId": "cyprian-on-the-lords-prayer"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "basil-of-caesarea",
+    "citation": null,
+    "explanation": "(C) Basil defends giving glory to the Father with the Son together with the Holy Spirit, as well as through the Son in the Spirit, arguing both forms are in use and that unwritten practices — signing with the cross, turning east in prayer, standing prayer on the first day, words over baptism and thanksgiving — carry apostolic tradition. Worship practice is his evidence for the Spirit's rank; Trinitarian formulation cross-referenced, not restated.",
+    "historicalContext": "c. AD 375",
+    "id": "prayer-worship-fathers-basil",
+    "notes": "Author reused; work stub to confirm. Quote contains translator's quotation marks around a phrase, retained as in edition. Packet entryKind: new (mapped by the established doctrine pattern: Didache-John of Damascus father, Aquinas onward later-formulation). Citation (no URL in packet; recorded null): Basil of Caesarea, On the Holy Spirit chs. 1, 25, 27, trans. Blomfield Jackson, in Nicene and Post-Nicene Fathers, Second Series, vol. 8, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1895; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): john-4-19-24. Unmapped evidenced references outside the frozen 80 (retained here only, not asserted): Matthew 28:19.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Basil of Caesarea, On the Holy Spirit chs. 1, 25, 27, trans. Blomfield Jackson, in Nicene and Post-Nicene Fathers, Second Series, vol. 8, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1895; public domain)",
+      "language": "English",
+      "location": "On the Holy Spirit, ch. 27 §66",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Of the beliefs and practices whether generally accepted or publicly enjoined which are preserved in the Church some we possess derived from written teaching; others we have received delivered to us “in a mystery” by the tradition of the apostles; and both of these in relation to true religion have the same force.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Doxology/address and unwritten worship practice (W1/W7/W9); Trinity cross-ref. (D) Later tradition/scripture system labels dated, not projected back. Evidenced references: Matthew 28:19 (asserted-pending-freeze, outside W shortlist); candidate: John 4:19-24, Ephesians 5:18-21.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "john-4-19-24"
+      ],
+      "dateLabel": "c. AD 375",
+      "entryKind": "father",
+      "order": 5,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "evidence": "thematic worship-practice link only; candidate-only",
+          "evidenceLocator": "On the Holy Spirit ch. 27",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "john-4-19-24",
+          "reference": "John 4:19-24",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-prayer-worship-fathers-basil-001"
+    ],
+    "workId": "basil-on-the-holy-spirit"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": "Augustine, Letter 130 to Proba, trans. J. G. Cunningham, in Nicene and Post-Nicene Fathers, First Series, vol. 1, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain); https://www.logoslibrary.org/augustine/letters/130.html",
+    "explanation": "(C) Writing to the widow Proba, Augustine teaches prayer as continual desire for the happy/eternal life, recalled at set hours by spoken words lest desire cool; the Lord's Prayer patterns all asking, faith/hope/charity lead the one who prays, and fasting and almsgiving assist prayer. Confessions praise element noted in scope, not quoted here.",
+    "historicalContext": "AD 412 (Letter 130; scope range 412-430)",
+    "id": "prayer-worship-fathers-augustine",
+    "notes": "Author reused; work stub new. Scope dated 412-430 across Letter 130/Confessions; entry anchored to Letter 130 (412) actually quoted. Packet entryKind: new (mapped by the established doctrine pattern: Didache-John of Damascus father, Aquinas onward later-formulation). Unmapped evidenced references outside the frozen 80 (retained here only, not asserted): 1 Thessalonians 5:16-18, Luke 2:36-38.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Augustine, Letter 130 to Proba, trans. J. G. Cunningham, in Nicene and Post-Nicene Fathers, First Series, vol. 1, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain); https://www.logoslibrary.org/augustine/letters/130.html",
+      "language": "English",
+      "location": "Letter 130, ch. 9 §18 (Cunningham numbering)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "This, therefore, let us desire continually from the Lord our God; and thus let us pray continually.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Continual prayer, desire, set hours, Lord's Prayer pattern (W3/W4). (D) Later contemplative-technique labels not projected back. Evidenced references: 1 Thessalonians 5:17, Matthew 6:9-13, Romans 8:26 (asserted-pending-freeze); candidate: 1 Timothy 5:5, Luke 2:36-37.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [],
+      "dateLabel": "AD 412 (Letter 130; scope range 412-430)",
+      "entryKind": "father",
+      "order": 6,
+      "passageIds": [
+        "matt-6-9-13",
+        "prayer-worship-rom-8-26-27"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "evidence": "explicit Lord's Prayer pattern exposition",
+          "evidenceLocator": "Letter 130 chs. 11-12",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "matt-6-9-13",
+          "reference": "Matthew 6:9-13",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        },
+        {
+          "asserted": true,
+          "evidence": "explicit we-know-not-what-to-pray discussion (v.26 element)",
+          "evidenceLocator": "Letter 130 ch. 14",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "prayer-worship-rom-8-26-27",
+          "reference": "Romans 8:26-27",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-prayer-worship-fathers-augustine-001"
+    ],
+    "workId": "augustine-letter-130"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": "John of Damascus, On Holy Images, Part I, trans. Mary H. Allies (London: Thomas Baker, 1898; public domain); https://www.gutenberg.org/files/49917/49917-0.txt",
+    "explanation": "(C) Against iconoclasm John distinguishes worship of latreia owed to God alone by nature from honour/veneration shown to saints, places, and images for God's sake, arguing matter is honoured through the incarnate Word and images teach and recall. Paired dissent (iconoclast/Reformation rejections) recorded in councils set, own-confession terms, no referee.",
+    "historicalContext": "c. AD 730-749",
+    "id": "prayer-worship-fathers-john-of-damascus",
+    "notes": "Author reused; work stub new (distinct from Exposition). Three treatises c. 726-749; composite dating flag. Packet entryKind: new (mapped by the established doctrine pattern: Didache-John of Damascus father, Aquinas onward later-formulation). Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): rev-19-1-10, col-2-18-19.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John of Damascus, On Holy Images, Part I, trans. Mary H. Allies (London: Thomas Baker, 1898; public domain); https://www.gutenberg.org/files/49917/49917-0.txt",
+      "language": "English",
+      "location": "On Holy Images, Part I (degrees of worship)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Worship is the symbol of veneration and of honour. Let us understand that there are different degrees of worship. First of all the worship of latreia, which we show to God, who alone by nature is worthy of worship.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C/D) Worship/veneration distinction as formulated defence (W1/W2/W9); icon dissent paired. Evidenced references: Exodus 20:1-6 (asserted-pending-freeze); candidate: Joshua 5:13-15, Revelation 19:10, Colossians 2:18-19.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "rev-19-1-10",
+        "col-2-18-19"
+      ],
+      "dateLabel": "c. AD 730-749",
+      "entryKind": "father",
+      "order": 7,
+      "passageIds": [
+        "exod-20-1-6"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "evidence": "explicit image/idol distinction argument from the commandments and tabernacle imagery",
+          "evidenceLocator": "On Holy Images Part I",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "exod-20-1-6",
+          "reference": "Exodus 20:1-6",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "angel-worship refusal theme via Joshua/Daniel examples; verse locus unverified; candidate-only",
+          "evidenceLocator": "On Holy Images Part I",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rev-19-1-10",
+          "reference": "Revelation 19:10",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "thematic angel-worship link; candidate-only",
+          "evidenceLocator": "On Holy Images Part I",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "col-2-18-19",
+          "reference": "Colossians 2:18-19",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-prayer-worship-fathers-john-of-damascus-001"
+    ],
+    "workId": "john-of-damascus-on-holy-images"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae II-II q. 83, trans. Fathers of the English Dominican Province (2nd rev. ed., London, 1920; public domain); https://www.ccel.org/a/aquinas/summa/SS/SS083.html",
+    "explanation": "(C/D) Aquinas systematises religion as a virtue: devotion, prayer as act of reason/petition (fitting, to God, for self and others and enemies, vocal and attentive, meritorious and impetrating), adoration, sacrifice, offerings, vows, and praise. Saints-in-heaven praying for us is treated in q.83 a.11 — recorded as his position, paired with dissent, no referee.",
+    "historicalContext": "AD 1265-1274 (II-II c. 1271-1272)",
+    "id": "prayer-worship-fathers-aquinas",
+    "notes": "Author/work reused. Benziger 1947 reprint is of the 1920 PD translation; cite 1920 edition. Packet entryKind: new (mapped by the established doctrine pattern: Didache-John of Damascus father, Aquinas onward later-formulation). Unmapped evidenced references outside the frozen 80 (retained here only, not asserted): Matthew 6:5-8.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae II-II q. 83, trans. Fathers of the English Dominican Province (2nd rev. ed., London, 1920; public domain); https://www.ccel.org/a/aquinas/summa/SS/SS083.html",
+      "language": "English",
+      "location": "Summa II-II q. 83 a. 2, reply to objection 1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We need to pray to God, not in order to make known to Him our needs or desires but that we ourselves may be reminded of the necessity of having recourse to God's help in these matters.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Scholastic formulation dated 13th c., never projected back (W2/W3/W6/W8/W9). Evidenced references: Luke 18:1, Matthew 6:8, Matthew 6:9-13 (asserted-pending-freeze); candidate: 1 Timothy 2:1-8, James 5:13-18.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [],
+      "dateLabel": "AD 1265-1274 (II-II c. 1271-1272)",
+      "entryKind": "later-formulation",
+      "order": 8,
+      "passageIds": [
+        "luke-18-1-8",
+        "matt-6-9-13"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "evidence": "explicit sed contra always-pray citation (v.1 element)",
+          "evidenceLocator": "Summa II-II q.83 a.2",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "luke-18-1-8",
+          "reference": "Luke 18:1-8",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        },
+        {
+          "asserted": true,
+          "evidence": "explicit seven-petitions article",
+          "evidenceLocator": "Summa II-II q.83 a.9",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "matt-6-9-13",
+          "reference": "Matthew 6:9-13",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-prayer-worship-fathers-aquinas-001"
+    ],
+    "workId": "aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": "Martin Luther, Large Catechism Part III, Of Prayer, trans. F. Bente and W. H. T. Dau, in Triglot Concordia (St. Louis: Concordia Publishing House, 1921; public domain); https://christian.net/pub/resources/text/wittenberg/luther/catechism/cat-11.txt",
+    "explanation": "(C/D) Luther teaches prayer as commanded calling on God's name in every need, taught mode and words by Christ in the Lord's Prayer, prayed in undoubting faith in the promise (Amen), for daily bread and against evil; invocation of saints and mass-sacrifice rejections belong to his wider 1520s-30s corpus (summary element, paired dissent in councils set). A Simple Way to Pray (1535) expansion summarised only — checked English translations are modern/copyright.",
+    "historicalContext": "AD 1529 (Large Catechism); scope 1520s-1530s",
+    "id": "prayer-worship-fathers-luther",
+    "notes": "Author reused; work stub new. Quote-null risk from scope resolved via 1921 Triglot PD translation of Large Catechism; Simple Way translations checked (Trapp 1983) not quoted. Packet entryKind: new (mapped by the established doctrine pattern: Didache-John of Damascus father, Aquinas onward later-formulation). Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): 1-tim-2-1-8. Unmapped evidenced references outside the frozen 80 (retained here only, not asserted): Exodus 20:7.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Martin Luther, Large Catechism Part III, Of Prayer, trans. F. Bente and W. H. T. Dau, in Triglot Concordia (St. Louis: Concordia Publishing House, 1921; public domain); https://christian.net/pub/resources/text/wittenberg/luther/catechism/cat-11.txt",
+      "language": "English",
+      "location": "Large Catechism, Part III, Of Prayer (introduction)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For to call upon the name of God is nothing else than to pray. Prayer is therefore as strictly and earnestly commanded as all other commandments",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Reformation formulation dated, own-confession terms (W3/W4/W9). Evidenced references: Exodus 20:7, Matthew 6:9-13, James 1:5-8 (asserted-pending-freeze); candidate: 1 Timothy 2:5-6.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "1-tim-2-1-8"
+      ],
+      "dateLabel": "AD 1529 (Large Catechism); scope 1520s-1530s",
+      "entryKind": "later-formulation",
+      "order": 9,
+      "passageIds": [
+        "matt-6-9-13",
+        "jas-1-5-8"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "evidence": "explicit petition-by-petition exposition",
+          "evidenceLocator": "Large Catechism Part III",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "matt-6-9-13",
+          "reference": "Matthew 6:9-13",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        },
+        {
+          "asserted": true,
+          "evidence": "explicit ask-in-faith citation (v.6 element)",
+          "evidenceLocator": "Large Catechism Part III, Seventh Petition §123",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "jas-1-5-8",
+          "reference": "James 1:5-8",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "mediator/invocation theme, locus not in quoted work; candidate-only",
+          "evidenceLocator": "wider corpus summary",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1-tim-2-1-8",
+          "reference": "1 Timothy 2:5-6",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-prayer-worship-fathers-luther-001"
+    ],
+    "workId": "luther-large-catechism"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-cranmer",
+    "citation": null,
+    "explanation": "(C/D) Cranmer's prayer book gives English set forms for morning/evening prayer, litany, communion, and collects — largely translated/adapted from Latin (Sarum) and continental sources, revised 1552 and thereafter (1559, 1662). Set-form element paired with directory/free-prayer dissent in councils set, own-confession terms.",
+    "historicalContext": "AD 1549/1552",
+    "id": "prayer-worship-fathers-cranmer",
+    "notes": "FLAGS: compiler/translator, not sole author; Collect for Purity adapted from Sarum Latin vesting prayer; source texts accreted/translated; revised 1552/1559/1662 with spelling modernised. Quote verified in 1549 facsimile spelling (vnto, loue). New author/work stubs. Packet entryKind: new (mapped by the established doctrine pattern: Didache-John of Damascus father, Aquinas onward later-formulation). Citation (no URL in packet; recorded null): Book of Common Prayer (1549), Collect for Purity, opening the Communion service; text as in 1549 spelling, public domain. Compiler Thomas Cranmer, translating/adapting Sarum and other Latin sources — transmission flag mandatory. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): ps-24-3-6, matt-6-9-13.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Book of Common Prayer (1549), Collect for Purity, opening the Communion service; text as in 1549 spelling, public domain. Compiler Thomas Cranmer, translating/adapting Sarum and other Latin sources — transmission flag mandatory.",
+      "language": "English",
+      "location": "Book of Common Prayer 1549, Communion, Collect for Purity (1549 spelling)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "ALMIGHTIE God, vnto whom all hartes bee open, and all desyres knowen, and from whom no secretes are hid: clense the thoughtes of our hartes, by the inspiracion of thy holy spirite: that we may perfectly loue thee, and worthely magnifie thy holy name: through Christ our Lorde. Amen.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Set-form liturgical formulation dated 1549/1552 (W5/W7). Evidenced references: none asserted from the collect itself (honest zero); candidates: Psalms 24:3-6, Matthew 6:9-13 (Lord's Prayer in services).",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ps-24-3-6",
+        "matt-6-9-13"
+      ],
+      "dateLabel": "AD 1549/1552",
+      "entryKind": "later-formulation",
+      "order": 10,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "evidence": "thematic clean-heart/approach link, no citation; candidate-only",
+          "evidenceLocator": "BCP 1549 Collect for Purity",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-24-3-6",
+          "reference": "Psalms 24:3-6",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "Lord's Prayer appointed in services; form-use link, candidate pending service locus",
+          "evidenceLocator": "BCP 1549 services",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-6-9-13",
+          "reference": "Matthew 6:9-13",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-prayer-worship-fathers-cranmer-001"
+    ],
+    "workId": "book-of-common-prayer-1549"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "(C/D) Calvin treats prayer as perpetual exercise of faith: access to riches stored with the Father, rules of reverence, need, humility, and confident hope, invocation through Christ the sole mediator (rejecting saint-intercession as mediator of intercession, §§20-27), and exposition of the Lord's Prayer as perfect form. Paired dissent recorded, no referee.",
+    "historicalContext": "AD 1559 (final Institutes; prayer chapter from 1536)",
+    "id": "prayer-worship-fathers-calvin",
+    "notes": "Author/work reused. Beveridge spelling retained (experiences). Packet entryKind: new (mapped by the established doctrine pattern: Didache-John of Damascus father, Aquinas onward later-formulation). Citation (no URL in packet; recorded null): John Calvin, Institutes III.20 §§1-2, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): 1-tim-2-1-8. Unmapped evidenced references outside the frozen 80 (retained here only, not asserted): Romans 10:14.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Calvin, Institutes III.20 §§1-2, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain)",
+      "language": "English",
+      "location": "Institutes III.20.2 (Beveridge)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For there is a kind of intercourse between God and men, by which, having entered the upper sanctuary, they appear before Him and appeal to his promises, that when necessity requires they may learn by experiences that what they believed merely on the authority of his word was not in vain.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Reformation formulation dated (W3/W4/W9). Evidenced references: Romans 10:14, Matthew 6:9-13 (asserted-pending-freeze); candidate: 1 Timothy 2:1-8, Hebrews 4:14-16.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "1-tim-2-1-8"
+      ],
+      "dateLabel": "AD 1559 (final Institutes; prayer chapter from 1536)",
+      "entryKind": "later-formulation",
+      "order": 11,
+      "passageIds": [
+        "matt-6-9-13"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "evidence": "explicit Lord's Prayer exposition as perfect form of invocation",
+          "evidenceLocator": "Institutes III.20.34-50",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "matt-6-9-13",
+          "reference": "Matthew 6:9-13",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "mediator/invocation argument; verse locus to verify; candidate-only",
+          "evidenceLocator": "Institutes III.20.17-27",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1-tim-2-1-8",
+          "reference": "1 Timothy 2:1-8",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-prayer-worship-fathers-calvin-001"
+    ],
+    "workId": "calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wesley",
+    "citation": "John Wesley, Sermon 16, The Means of Grace, in Sermons on Several Occasions (text of 1872 Thomas Jackson edition; public domain); https://ccel.org/ccel/wesley/sermons.v.xvi.html",
+    "explanation": "(C/D) Wesley defends prayer, Scripture-searching, and the Supper as ordained means/channels of grace against stillness/quietist neglect, while denying inherent power or merit in the means themselves; hymnody element (Charles Wesley hymns, scope) noted, not quoted here.",
+    "historicalContext": "AD 1746 (sermon; scope 1730s-1780s)",
+    "id": "prayer-worship-fathers-wesley",
+    "notes": "Author reused; work stub new. Sermon first published 1746; 1872 edition wording quoted. Packet entryKind: new (mapped by the established doctrine pattern: Didache-John of Damascus father, Aquinas onward later-formulation). Unmapped evidenced references outside the frozen 80 (retained here only, not asserted): Malachi 3:7.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Wesley, Sermon 16, The Means of Grace, in Sermons on Several Occasions (text of 1872 Thomas Jackson edition; public domain); https://ccel.org/ccel/wesley/sermons.v.xvi.html",
+      "language": "English",
+      "location": "The Means of Grace, II.1 (1872 ed.)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The chief of these means are prayer, whether in secret or with the great congregation; searching the Scriptures; (which implies reading, hearing, and meditating thereon;) and receiving the Lord’s Supper, eating bread and drinking wine in remembrance of Him: And these we believe to be ordained of God, as the ordinary channels of conveying his grace to the souls of men.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Means-of-grace formulation as Wesley uses it, dated (W3/W7). Evidenced references: Malachi 3:7, Matthew 7:7-11 (asserted-pending-freeze); candidate: 1 Thessalonians 5:16-18.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [],
+      "dateLabel": "AD 1746 (sermon; scope 1730s-1780s)",
+      "entryKind": "later-formulation",
+      "order": 12,
+      "passageIds": [
+        "matt-7-7-11"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "evidence": "explicit ask/seek/knock direction to pray (vv.7-8 element)",
+          "evidenceLocator": "Means of Grace III.1",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "matt-7-7-11",
+          "reference": "Matthew 7:7-11",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory not yet frozen; reference string only, coordinator maps to passageId, no passageId invented"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-prayer-worship-fathers-wesley-001"
+    ],
+    "workId": "wesley-means-of-grace"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "jonathan-edwards",
+    "citation": "Jonathan Edwards, An Humble Attempt to Promote Explicit Agreement and Visible Union of God's People in Extraordinary Prayer (Boston, 1747; public domain), Part I §1, as in Works vol. 2 (CCEL); https://ccel.org/ccel/edwards/works2.viii.iii.i.html",
+    "explanation": "(C/D) Edwards promotes a concert of united, extraordinary prayer for revival and Christ's kingdom, grounded in Zechariah's prophecy, and in Religious Affections (1746) distinguishes gracious affections from mere height of feeling or fluency in prayer. Experiential/revival claims recorded as claims, paired dissent in councils set.",
+    "historicalContext": "AD 1746-1747 (scope 1730s-1740s)",
+    "id": "prayer-worship-fathers-edwards",
+    "notes": "New author/work stubs likely. Quote ends mid-sentence in source excerpt; verifier may extend to full sentence. Packet entryKind: new (mapped by the established doctrine pattern: Didache-John of Damascus father, Aquinas onward later-formulation). Unmapped evidenced references outside the frozen 80 (retained here only, not asserted): Zechariah 8:20-22, Matthew 18:19-20, Acts 4:23-31.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Jonathan Edwards, An Humble Attempt to Promote Explicit Agreement and Visible Union of God's People in Extraordinary Prayer (Boston, 1747; public domain), Part I §1, as in Works vol. 2 (CCEL); https://ccel.org/ccel/edwards/works2.viii.iii.i.html",
+      "language": "English",
+      "location": "An Humble Attempt, Part I, Sect. I",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "From the whole we may infer, that it is a very suitable thing, and well-pleasing to God, for many people, in different parts of the world, by express agreement, to come into a visible union in extraordinary, speedy, fervent, and constant prayer, for those great effusions of the Holy Spirit, which shall bring on that advancement of Christ's church and kingdom, that God has so often promised shall be in the latter ages of the world.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Revival/concert-of-prayer formulation dated 1740s (W3/W6/W7). Evidenced references: Zechariah 8:20-22 (asserted-pending-freeze, outside W shortlist); candidate: Matthew 18:19-20, Acts 4:23-31.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [],
+      "dateLabel": "AD 1746-1747 (scope 1730s-1740s)",
+      "entryKind": "later-formulation",
+      "order": 13,
+      "passageIds": [],
+      "passageLinkEvidence": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-prayer-worship-fathers-edwards-001"
+    ],
+    "workId": "edwards-humble-attempt"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "didache",
+    "citation": "Didache chs. 8-10, trans. M. B. Riddle, in Ante-Nicene Fathers, vol. 7, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1886; public domain); https://www.newadvent.org/fathers/0714.htm",
+    "explanation": "explicit: the Lord's Prayer given as commanded in the Gospel, in a form close to Matthew with doxology element (reference only, wording not reproduced)",
+    "historicalContext": "c. AD 50-120 (anonymous, dating disputed)",
+    "id": "didache-matt-6-9-13-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry prayer-worship-fathers-didache); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "matt-6-9-13",
+    "quotation": {
+      "edition": "Didache chs. 8-10, trans. M. B. Riddle, in Ante-Nicene Fathers, vol. 7, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1886; public domain); https://www.newadvent.org/fathers/0714.htm",
+      "language": "English",
+      "location": "Didache 8.2 (with 8.3: thrice-daily direction, paraphrased in summary to avoid reproducing the prayer text)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Neither pray as the hypocrites; but as the Lord commanded in His Gospel, thus pray",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Set-form, thrice-daily use of the Lord's Prayer and fixed thanksgivings (W4/W5/W7). (D) Later office/liturgical systems must not be projected back. Evidenced references: Matthew 6:9-13, Matthew 6:16 (asserted-pending-freeze); candidate: Acts 2:42-47.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-didache-matt-6-9-13-001-001"
+    ],
+    "workId": "didache-teaching"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": "Tertullian, On Prayer ch. 1, trans. S. Thelwall, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.tertullian.org/fathers2/ANF-03/anf03-51.htm",
+    "explanation": "explicit clause-by-clause exposition of the Lord's Prayer",
+    "historicalContext": "c. AD 198-206",
+    "id": "tertullian-matt-6-9-13-006",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry prayer-worship-fathers-tertullian); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "matt-6-9-13",
+    "quotation": {
+      "edition": "Tertullian, On Prayer ch. 1, trans. S. Thelwall, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.tertullian.org/fathers2/ANF-03/anf03-51.htm",
+      "language": "English",
+      "location": "On Prayer, ch. 1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For it has embraced not only the special duties of prayer, be it veneration of God or petition for man, but almost every discourse of the Lord, every record of His Discipline; so that, in fact, in the Prayer is comprised an epitome of the whole Gospel.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Lord's Prayer exposition and prayer discipline (W4/W2/W3). (D) Later penitential/office systems not projected back. Evidenced references: Matthew 6:9-13 (asserted-pending-freeze); candidate: Luke 11:1-4, Matthew 6:5-8.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-tertullian-matt-6-9-13-006-001"
+    ],
+    "workId": "tertullian-on-prayer"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": null,
+    "explanation": "explicit petition-by-petition commentary on the Lord's Prayer (Matthew form)",
+    "historicalContext": "c. AD 233-234",
+    "id": "origen-matt-6-9-13-008",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry prayer-worship-fathers-origen); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL. Quote-null sustained (Origen): no version-exact public-domain English edition established; summary only.",
+    "passageId": "matt-6-9-13",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Addressee/access element (W9/W4) and Lord's Prayer exposition. (D) Origen's strict address rule is his formulation, dated, paired at display with invocation dissent material, no referee. Evidenced references: Matthew 6:9-13, Luke 11:1-4, John 16:23-27 (asserted-pending-freeze); candidate: Romans 8:26-27, Hebrews 7:23-28.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-origen-matt-6-9-13-008-001"
+    ],
+    "workId": "origen-on-prayer"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": null,
+    "explanation": "explicit: teach-us-to-pray request and Father address treated",
+    "historicalContext": "c. AD 233-234",
+    "id": "origen-luke-11-1-4-009",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry prayer-worship-fathers-origen); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL. Quote-null sustained (Origen): no version-exact public-domain English edition established; summary only.",
+    "passageId": "luke-11-1-4",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Addressee/access element (W9/W4) and Lord's Prayer exposition. (D) Origen's strict address rule is his formulation, dated, paired at display with invocation dissent material, no referee. Evidenced references: Matthew 6:9-13, Luke 11:1-4, John 16:23-27 (asserted-pending-freeze); candidate: Romans 8:26-27, Hebrews 7:23-28.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-origen-luke-11-1-4-009-001"
+    ],
+    "workId": "origen-on-prayer"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": null,
+    "explanation": "explicit asking-the-Father-in-my-name argument (reference only)",
+    "historicalContext": "c. AD 233-234",
+    "id": "origen-john-14-13-14-16-23-24-010",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry prayer-worship-fathers-origen); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL. Quote-null sustained (Origen): no version-exact public-domain English edition established; summary only.",
+    "passageId": "john-14-13-14-16-23-24",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Addressee/access element (W9/W4) and Lord's Prayer exposition. (D) Origen's strict address rule is his formulation, dated, paired at display with invocation dissent material, no referee. Evidenced references: Matthew 6:9-13, Luke 11:1-4, John 16:23-27 (asserted-pending-freeze); candidate: Romans 8:26-27, Hebrews 7:23-28.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-origen-john-14-13-14-16-23-24-010-001"
+    ],
+    "workId": "origen-on-prayer"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "cyprian",
+    "citation": null,
+    "explanation": "explicit exposition of each petition as Christ's taught form",
+    "historicalContext": "c. AD 251-252",
+    "id": "cyprian-matt-6-9-13-012",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry prayer-worship-fathers-cyprian); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "matt-6-9-13",
+    "quotation": {
+      "edition": "Cyprian, On the Lord's Prayer §§2-3, 8, 28, 31, 35-36, trans. Robert Ernest Wallis, in Ante-Nicene Fathers, vol. 5, ed. Alexander Roberts and James Donaldson, rev. A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1886; public domain)",
+      "language": "English",
+      "location": "On the Lord's Prayer, §3",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Let us therefore, brethren beloved, pray as God our Teacher has taught us. It is a loving and friendly prayer to beseech God with His own word, to come up to His ears in the prayer of Christ.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Common/set-form prayer and hours (W4/W6/W7). (D) Later canonical-hours system not projected back. Evidenced references: Matthew 6:9-13 (asserted-pending-freeze); candidate: 1 Thessalonians 5:16-18, Daniel 3 (three children, §8; outside shortlist, coordinator disposition).",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-cyprian-matt-6-9-13-012-001"
+    ],
+    "workId": "cyprian-on-the-lords-prayer"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": "Augustine, Letter 130 to Proba, trans. J. G. Cunningham, in Nicene and Post-Nicene Fathers, First Series, vol. 1, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain); https://www.logoslibrary.org/augustine/letters/130.html",
+    "explanation": "explicit Lord's Prayer pattern exposition",
+    "historicalContext": "AD 412 (Letter 130; scope range 412-430)",
+    "id": "augustine-matt-6-9-13-014",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry prayer-worship-fathers-augustine); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "matt-6-9-13",
+    "quotation": {
+      "edition": "Augustine, Letter 130 to Proba, trans. J. G. Cunningham, in Nicene and Post-Nicene Fathers, First Series, vol. 1, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain); https://www.logoslibrary.org/augustine/letters/130.html",
+      "language": "English",
+      "location": "Letter 130, ch. 9 §18 (Cunningham numbering)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "This, therefore, let us desire continually from the Lord our God; and thus let us pray continually.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Continual prayer, desire, set hours, Lord's Prayer pattern (W3/W4). (D) Later contemplative-technique labels not projected back. Evidenced references: 1 Thessalonians 5:17, Matthew 6:9-13, Romans 8:26 (asserted-pending-freeze); candidate: 1 Timothy 5:5, Luke 2:36-37.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-matt-6-9-13-014-001"
+    ],
+    "workId": "augustine-letter-130"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": "Augustine, Letter 130 to Proba, trans. J. G. Cunningham, in Nicene and Post-Nicene Fathers, First Series, vol. 1, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain); https://www.logoslibrary.org/augustine/letters/130.html",
+    "explanation": "explicit we-know-not-what-to-pray discussion (v.26 element)",
+    "historicalContext": "AD 412 (Letter 130; scope range 412-430)",
+    "id": "augustine-rom-8-26-27-015",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry prayer-worship-fathers-augustine); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "prayer-worship-rom-8-26-27",
+    "quotation": {
+      "edition": "Augustine, Letter 130 to Proba, trans. J. G. Cunningham, in Nicene and Post-Nicene Fathers, First Series, vol. 1, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain); https://www.logoslibrary.org/augustine/letters/130.html",
+      "language": "English",
+      "location": "Letter 130, ch. 9 §18 (Cunningham numbering)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "This, therefore, let us desire continually from the Lord our God; and thus let us pray continually.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Continual prayer, desire, set hours, Lord's Prayer pattern (W3/W4). (D) Later contemplative-technique labels not projected back. Evidenced references: 1 Thessalonians 5:17, Matthew 6:9-13, Romans 8:26 (asserted-pending-freeze); candidate: 1 Timothy 5:5, Luke 2:36-37.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-rom-8-26-27-015-001"
+    ],
+    "workId": "augustine-letter-130"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": "John of Damascus, On Holy Images, Part I, trans. Mary H. Allies (London: Thomas Baker, 1898; public domain); https://www.gutenberg.org/files/49917/49917-0.txt",
+    "explanation": "explicit image/idol distinction argument from the commandments and tabernacle imagery",
+    "historicalContext": "c. AD 730-749",
+    "id": "john-of-damascus-exod-20-1-6-016",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry prayer-worship-fathers-john-of-damascus); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "exod-20-1-6",
+    "quotation": {
+      "edition": "John of Damascus, On Holy Images, Part I, trans. Mary H. Allies (London: Thomas Baker, 1898; public domain); https://www.gutenberg.org/files/49917/49917-0.txt",
+      "language": "English",
+      "location": "On Holy Images, Part I (degrees of worship)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Worship is the symbol of veneration and of honour. Let us understand that there are different degrees of worship. First of all the worship of latreia, which we show to God, who alone by nature is worthy of worship.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C/D) Worship/veneration distinction as formulated defence (W1/W2/W9); icon dissent paired. Evidenced references: Exodus 20:1-6 (asserted-pending-freeze); candidate: Joshua 5:13-15, Revelation 19:10, Colossians 2:18-19.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-of-damascus-exod-20-1-6-016-001"
+    ],
+    "workId": "john-of-damascus-on-holy-images"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae II-II q. 83, trans. Fathers of the English Dominican Province (2nd rev. ed., London, 1920; public domain); https://www.ccel.org/a/aquinas/summa/SS/SS083.html",
+    "explanation": "explicit sed contra always-pray citation (v.1 element)",
+    "historicalContext": "AD 1265-1274 (II-II c. 1271-1272)",
+    "id": "thomas-aquinas-luke-18-1-8-019",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry prayer-worship-fathers-aquinas); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "luke-18-1-8",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae II-II q. 83, trans. Fathers of the English Dominican Province (2nd rev. ed., London, 1920; public domain); https://www.ccel.org/a/aquinas/summa/SS/SS083.html",
+      "language": "English",
+      "location": "Summa II-II q. 83 a. 2, reply to objection 1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We need to pray to God, not in order to make known to Him our needs or desires but that we ourselves may be reminded of the necessity of having recourse to God's help in these matters.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Scholastic formulation dated 13th c., never projected back (W2/W3/W6/W8/W9). Evidenced references: Luke 18:1, Matthew 6:8, Matthew 6:9-13 (asserted-pending-freeze); candidate: 1 Timothy 2:1-8, James 5:13-18.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-luke-18-1-8-019-001"
+    ],
+    "workId": "aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae II-II q. 83, trans. Fathers of the English Dominican Province (2nd rev. ed., London, 1920; public domain); https://www.ccel.org/a/aquinas/summa/SS/SS083.html",
+    "explanation": "explicit seven-petitions article",
+    "historicalContext": "AD 1265-1274 (II-II c. 1271-1272)",
+    "id": "thomas-aquinas-matt-6-9-13-020",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry prayer-worship-fathers-aquinas); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "matt-6-9-13",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae II-II q. 83, trans. Fathers of the English Dominican Province (2nd rev. ed., London, 1920; public domain); https://www.ccel.org/a/aquinas/summa/SS/SS083.html",
+      "language": "English",
+      "location": "Summa II-II q. 83 a. 2, reply to objection 1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We need to pray to God, not in order to make known to Him our needs or desires but that we ourselves may be reminded of the necessity of having recourse to God's help in these matters.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Scholastic formulation dated 13th c., never projected back (W2/W3/W6/W8/W9). Evidenced references: Luke 18:1, Matthew 6:8, Matthew 6:9-13 (asserted-pending-freeze); candidate: 1 Timothy 2:1-8, James 5:13-18.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-matt-6-9-13-020-001"
+    ],
+    "workId": "aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": "Martin Luther, Large Catechism Part III, Of Prayer, trans. F. Bente and W. H. T. Dau, in Triglot Concordia (St. Louis: Concordia Publishing House, 1921; public domain); https://christian.net/pub/resources/text/wittenberg/luther/catechism/cat-11.txt",
+    "explanation": "explicit petition-by-petition exposition",
+    "historicalContext": "AD 1529 (Large Catechism); scope 1520s-1530s",
+    "id": "martin-luther-matt-6-9-13-021",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry prayer-worship-fathers-luther); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "matt-6-9-13",
+    "quotation": {
+      "edition": "Martin Luther, Large Catechism Part III, Of Prayer, trans. F. Bente and W. H. T. Dau, in Triglot Concordia (St. Louis: Concordia Publishing House, 1921; public domain); https://christian.net/pub/resources/text/wittenberg/luther/catechism/cat-11.txt",
+      "language": "English",
+      "location": "Large Catechism, Part III, Of Prayer (introduction)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For to call upon the name of God is nothing else than to pray. Prayer is therefore as strictly and earnestly commanded as all other commandments",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Reformation formulation dated, own-confession terms (W3/W4/W9). Evidenced references: Exodus 20:7, Matthew 6:9-13, James 1:5-8 (asserted-pending-freeze); candidate: 1 Timothy 2:5-6.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-martin-luther-matt-6-9-13-021-001"
+    ],
+    "workId": "luther-large-catechism"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": "Martin Luther, Large Catechism Part III, Of Prayer, trans. F. Bente and W. H. T. Dau, in Triglot Concordia (St. Louis: Concordia Publishing House, 1921; public domain); https://christian.net/pub/resources/text/wittenberg/luther/catechism/cat-11.txt",
+    "explanation": "explicit ask-in-faith citation (v.6 element)",
+    "historicalContext": "AD 1529 (Large Catechism); scope 1520s-1530s",
+    "id": "martin-luther-jas-1-5-8-022",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry prayer-worship-fathers-luther); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "jas-1-5-8",
+    "quotation": {
+      "edition": "Martin Luther, Large Catechism Part III, Of Prayer, trans. F. Bente and W. H. T. Dau, in Triglot Concordia (St. Louis: Concordia Publishing House, 1921; public domain); https://christian.net/pub/resources/text/wittenberg/luther/catechism/cat-11.txt",
+      "language": "English",
+      "location": "Large Catechism, Part III, Of Prayer (introduction)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For to call upon the name of God is nothing else than to pray. Prayer is therefore as strictly and earnestly commanded as all other commandments",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Reformation formulation dated, own-confession terms (W3/W4/W9). Evidenced references: Exodus 20:7, Matthew 6:9-13, James 1:5-8 (asserted-pending-freeze); candidate: 1 Timothy 2:5-6.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-martin-luther-jas-1-5-8-022-001"
+    ],
+    "workId": "luther-large-catechism"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "explicit Lord's Prayer exposition as perfect form of invocation",
+    "historicalContext": "AD 1559 (final Institutes; prayer chapter from 1536)",
+    "id": "john-calvin-matt-6-9-13-026",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry prayer-worship-fathers-calvin); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "matt-6-9-13",
+    "quotation": {
+      "edition": "John Calvin, Institutes III.20 §§1-2, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain)",
+      "language": "English",
+      "location": "Institutes III.20.2 (Beveridge)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For there is a kind of intercourse between God and men, by which, having entered the upper sanctuary, they appear before Him and appeal to his promises, that when necessity requires they may learn by experiences that what they believed merely on the authority of his word was not in vain.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Reformation formulation dated (W3/W4/W9). Evidenced references: Romans 10:14, Matthew 6:9-13 (asserted-pending-freeze); candidate: 1 Timothy 2:1-8, Hebrews 4:14-16.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-matt-6-9-13-026-001"
+    ],
+    "workId": "calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wesley",
+    "citation": "John Wesley, Sermon 16, The Means of Grace, in Sermons on Several Occasions (text of 1872 Thomas Jackson edition; public domain); https://ccel.org/ccel/wesley/sermons.v.xvi.html",
+    "explanation": "explicit ask/seek/knock direction to pray (vv.7-8 element)",
+    "historicalContext": "AD 1746 (sermon; scope 1730s-1780s)",
+    "id": "john-wesley-matt-7-7-11-028",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry prayer-worship-fathers-wesley); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "matt-7-7-11",
+    "quotation": {
+      "edition": "John Wesley, Sermon 16, The Means of Grace, in Sermons on Several Occasions (text of 1872 Thomas Jackson edition; public domain); https://ccel.org/ccel/wesley/sermons.v.xvi.html",
+      "language": "English",
+      "location": "The Means of Grace, II.1 (1872 ed.)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The chief of these means are prayer, whether in secret or with the great congregation; searching the Scriptures; (which implies reading, hearing, and meditating thereon;) and receiving the Lord’s Supper, eating bread and drinking wine in remembrance of Him: And these we believe to be ordained of God, as the ordinary channels of conveying his grace to the souls of men.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Means-of-grace formulation as Wesley uses it, dated (W3/W7). Evidenced references: Malachi 3:7, Matthew 7:7-11 (asserted-pending-freeze); candidate: 1 Thessalonians 5:16-18.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-wesley-matt-7-7-11-028-001"
+    ],
+    "workId": "wesley-means-of-grace"
+  }
+]
