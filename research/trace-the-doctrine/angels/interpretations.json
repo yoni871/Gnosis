@@ -1,1 +1,1731 @@
-[]
+[
+  {
+    "alternativeReadings": [],
+    "authorId": "justin-martyr",
+    "citation": "Justin Martyr, Dialogue with Trypho chs. 56, 60, 127, and Second Apology ch. 5, trans. Marcus Dods and George Reith, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/01285.htm",
+    "explanation": "(C) Justin reads the angel-of-the-LORD appearances (Mamre, the bush) as the pre-incarnate Word, called Angel because he announces the Maker's will, and in Second Apology 5 explains demons as offspring of angels who transgressed their appointed care of humankind. Recorded as his reading, not as layer-A settlement of the identity question (A3 fence).",
+    "historicalContext": "c. AD 150-160",
+    "id": "angels-fathers-justin-martyr",
+    "notes": "Author/work ids reused (christology/eschatology/trinity timelines). Genesis 6 is not in scope §4 shortlists; recorded because evidenced, disposition resolved at freeze (evidence-only, unresolved). Freeze resolution (2026-12-26): passageIds ['exod-3-1-15']; candidatePassageIds []; unresolved evidence-only references ['Genesis 18:1-33', 'Genesis 6:1-4', 'Genesis 19:24']. Scope/candidate links are never upgraded to citation. Verification correction: Verify/replace built URL (newadvent.org/fathers/0127.htm); Dialogue chs. 55-68 verified at newadvent.org/fathers/01285.htm during this check. Packet entryKind: new.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Justin Martyr, Dialogue with Trypho chs. 56, 60, 127, and Second Apology ch. 5, trans. Marcus Dods and George Reith, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/01285.htm",
+      "language": "English",
+      "location": "Dialogue with Trypho, ch. 56",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "I shall attempt to persuade you, since you have understood the Scriptures, [of the truth] of what I say, that there is, and that there is said to be, another God and Lord subject to the Maker of all things; who is also called an Angel, because He announces to men whatsoever the Maker of all things—above whom there is no other God—wishes to announce to them.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Second-century reception: angel-of-the-LORD identification and fallen-angel origin of demons. (D) Later Trinitarian precision and later demonology systems must not be projected back. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Genesis 18:1-33, Exodus 3:2-4, Genesis 6:1-4 (partial, distinctive); other evidenced references (candidate/unresolved unless listed in passageIds): Genesis 19:24.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [],
+      "dateLabel": "c. AD 150-160",
+      "entryKind": "father",
+      "order": 0,
+      "passageIds": [
+        "angels-exod-3-1-15"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "evidence": "Asserted-partial: explicit discussion of Exodus 3:2-4 (Angel of the Lord at the bush) in Dialogue ch. 60; only vv. 2-4 of frozen exod-3-1-15 treated.",
+          "evidenceLocator": "Dialogue ch. 60",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted-pending-freeze",
+          "passageId": "angels-exod-3-1-15",
+          "reference": "Exodus 3:2-4",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-angels-fathers-justin-martyr-001"
+    ],
+    "workId": "justin-martyr-dialogue-with-trypho"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies II.2 and IV.41, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103202.htm",
+    "explanation": "(C) Against Gnostic systems Irenaeus insists the world was not formed by angels against the Father's will: God made the angels themselves, assigned each order its nature, and the devil is a creature of God like the other angels, apostate by disobedience not by nature.",
+    "historicalContext": "c. AD 175-185",
+    "id": "angels-fathers-irenaeus",
+    "notes": "Author/work reused. Quote is a sentence fragment ending before the subordinate clause completes; verifier may extend. Freeze resolution (2026-12-26): passageIds []; candidatePassageIds ['ps-148-2-5', 'col-1-16', 'heb-1-14']; unresolved evidence-only references ['Genesis 1:1', 'John 1:3', 'Matthew 25:41']. Scope/candidate links are never upgraded to citation. Packet entryKind: new. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): ps-148-2-5, col-1-16, heb-1-14.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies II.2 and IV.41, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103202.htm",
+      "language": "English",
+      "location": "Against Heresies II.2.4",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "But it will not be regarded as at all probable by those who know that God stands in need of nothing, and that He created and made all things by His Word, while He neither required angels to assist Him in the production of those things which are made, nor of any power greatly inferior to Himself",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Created, subordinate angels; fall by disobedience. (D) No ninefold hierarchy or guardian system is stated here. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Genesis 1:1, John 1:3, Matthew 25:41; other evidenced references (candidate/unresolved unless listed in passageIds): Psalms 148:2-5, Colossians 1:16, Hebrews 1:14.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ps-148-2-5",
+        "col-1-16",
+        "heb-1-14"
+      ],
+      "dateLabel": "c. AD 175-185",
+      "entryKind": "father",
+      "order": 1,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "evidence": "Candidate-partial: Against Heresies IV.41.1 cites the Davidic saying that the angels were commanded and created (Psalm 148:5 element) among creation witnesses; only v. 5 of frozen ps-148-2-5 in view; no angelology exposition of the psalm.",
+          "evidenceLocator": "Against Heresies IV.41.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-thematic-do-not-display",
+          "passageId": "ps-148-2-5",
+          "reference": "Psalms 148:2-5",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "thematic created-powers link only in checked locus; candidate-only",
+          "evidenceLocator": "Against Heresies II.2",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-thematic-do-not-display",
+          "passageId": "col-1-16",
+          "reference": "Colossians 1:16",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "thematic ministering-spirits link only; candidate-only",
+          "evidenceLocator": "Against Heresies II.2",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-thematic-do-not-display",
+          "passageId": "heb-1-14",
+          "reference": "Hebrews 1:14",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-angels-fathers-irenaeus-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": null,
+    "explanation": "(C) Tertullian affirms spiritual essences, angels and demons, against pagan philosophy and cult: fallen angels' offspring seek human ruin and sacrificial food, and a possessed person bidden by a Christian confesses himself a demon (ch. 23 exorcism testimony).",
+    "historicalContext": "c. AD 197 (Apology)",
+    "id": "angels-fathers-tertullian",
+    "notes": "Author reused; work stub new. Scope proposal dated the element c. 200-212; Apology itself is c. 197, date tightened to the work quoted. Freeze resolution (2026-12-26): passageIds []; candidatePassageIds ['eph-6-12']; unresolved evidence-only references ['Genesis 6:1-4', '1 Corinthians 10:20-21']. Scope/candidate links are never upgraded to citation. Packet entryKind: new. Citation (no URL in packet; recorded null): Tertullian, Apology chs. 22-23, trans. S. Thelwall, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): eph-6-12.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Tertullian, Apology chs. 22-23, trans. S. Thelwall, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "Apology, ch. 22",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We are instructed, moreover, by our sacred books how from certain angels, who fell of their own free-will, there sprang a more wicked demon-brood, condemned of God along with the authors of their race, and that chief we have referred to.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Early-third-century (work c. 197) reception: free-will fall, demons behind idolatry, exorcism as public proof. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): none in checked locus (honest zero — 'sacred books' appeal is general, no verse cited); other evidenced references (candidate/unresolved unless listed in passageIds): Genesis 6:1-4, 1 Corinthians 10:20-21, Ephesians 6:12.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "eph-6-12"
+      ],
+      "dateLabel": "c. AD 197 (Apology)",
+      "entryKind": "father",
+      "order": 2,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "evidence": "thematic spiritual-wickedness link, not cited; candidate-only",
+          "evidenceLocator": "Apology chs. 22-23",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-thematic-do-not-display",
+          "passageId": "eph-6-12",
+          "reference": "Ephesians 6:12",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-angels-fathers-tertullian-001"
+    ],
+    "workId": "tertullian-apology"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": null,
+    "explanation": "(C) Origen orders rational natures — holy angels as ministering spirits, thrones/dominions/principalities/powers, contrary powers, and struggling humans — by free-will advance or decline from an original unity, with restoration held out at the end. Pre-existence and apokatastasis elements are his speculative system, later condemned in part; recorded, not endorsed.",
+    "historicalContext": "c. AD 220-230",
+    "id": "angels-fathers-origen",
+    "notes": "Author/work reused. Text flag: Rufinus Latin (ANF Crombie); quote wording is that PD translation's. Freeze resolution (2026-12-26): passageIds ['eph-6-12', 'col-1-16', 'heb-1-14']; candidatePassageIds ['dan-10-13-20-21', 'rev-12-7-12']; unresolved evidence-only references ['Ephesians 1:21']. Scope/candidate links are never upgraded to citation. Packet entryKind: new. Citation (no URL in packet; recorded null): Origen, On First Principles (De Principiis) I.5-6, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); read in Rufinus's Latin, flagged Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): dan-10-13-20-21, rev-12-7-12.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Origen, On First Principles (De Principiis) I.5-6, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); read in Rufinus's Latin, flagged",
+      "language": "English",
+      "location": "On First Principles I.5.2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Every rational creature, therefore, is capable of earning praise and censure: of praise, if, in conformity to that reason which he possesses, he advance to better things; of censure, if he fall away from the plan and course of rectitude, for which reason he is justly liable to pains and penalties. And this also is to be held as applying to the devil himself, and those who are with him, and are called his angels.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) First systematic angelology; (D) his rank-by-merit scheme and restoration of fallen rational creatures are later-formulation/speculation labels, never layer A. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Hebrews 1:14, Ephesians 1:21, Colossians 1:16 (partial, names), Ephesians 6:12; other evidenced references (candidate/unresolved unless listed in passageIds): Daniel 10:13, Revelation 12:7.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "dan-10-13-20-21",
+        "rev-12-7-12"
+      ],
+      "dateLabel": "c. AD 220-230",
+      "entryKind": "father",
+      "order": 3,
+      "passageIds": [
+        "eph-6-12",
+        "col-1-16",
+        "heb-1-14"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "evidence": "explicit: holy angels termed ministering spirits sent to minister to heirs of salvation (reference-level, wording paraphrased here)",
+          "evidenceLocator": "On First Principles I.5.1",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted-pending-freeze",
+          "passageId": "heb-1-14",
+          "reference": "Hebrews 1:14",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": true,
+          "evidence": "partial: thrones, dominions, principalities, powers named as Pauline designations in the same locus",
+          "evidenceLocator": "On First Principles I.5.1",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted-pending-freeze",
+          "passageId": "col-1-16",
+          "reference": "Colossians 1:16",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": true,
+          "evidence": "explicit: principalities and powers with whom we wrestle, rulers of darkness",
+          "evidenceLocator": "On First Principles I.5.2",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted-pending-freeze",
+          "passageId": "eph-6-12",
+          "reference": "Ephesians 6:12",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "thematic princes link only in checked locus; candidate-only",
+          "evidenceLocator": "On First Principles I.5",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-thematic-do-not-display",
+          "passageId": "dan-10-13-20-21",
+          "reference": "Daniel 10:13",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "thematic war-in-heaven link only; candidate-only",
+          "evidenceLocator": "On First Principles I.5-6",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-thematic-do-not-display",
+          "passageId": "rev-12-7-12",
+          "reference": "Revelation 12:7",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-angels-fathers-origen-001"
+    ],
+    "workId": "origen-de-principiis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": "Athanasius, Life of Antony §§9, 51-53, trans. H. Ellershaw, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Co., 1892; public domain); https://archive.sacred-texts.com/chr/ecf/204/2040229.htm",
+    "explanation": "(C) The Life portrays Antony enduring demonic assault, apparitions, and temptation, discerning and dismissing demons by faith, prayer, and the sign of the cross; §§21-43 (his address) teaches discernment of spirits. Attribution to Athanasius is traditional and flagged in scope; experiential claims recorded as the text's claims.",
+    "historicalContext": "c. AD 356-362",
+    "id": "angels-fathers-athanasius",
+    "notes": "Author reused; work stub new. Attribution flag travels with entry. Freeze resolution (2026-12-26): passageIds ['eph-6-10-11-13-18', 'eph-6-12']; candidatePassageIds ['job-1-6-12']; unresolved evidence-only references ['Matthew 8:28-34']. Scope/candidate links are never upgraded to citation. Verification correction: eph-6-10-11-13-18 is candidate-only (do-not-display as asserted), not asserted. Verification correction: job-1-6-12 is asserted (asserted-partial), not candidate-only. Packet entryKind: new. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): eph-6-10-11-13-18.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Athanasius, Life of Antony §§9, 51-53, trans. H. Ellershaw, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Co., 1892; public domain); https://archive.sacred-texts.com/chr/ecf/204/2040229.htm",
+      "language": "English",
+      "location": "Life of Antony, §51",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Surely it was a marvellous thing that a man, alone in such a desert, feared neither the demons who rose up against him, nor the fierceness of the four-footed beasts and creeping things, for all they were so many.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Fourth-century monastic reception: demonic conflict and discernment. (D) Later deliverance programmes must not be read back. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Ephesians 6:12 (partial within 6:10-18); other evidenced references (candidate/unresolved unless listed in passageIds): Job 1:6-12, Matthew 8:28-34. Verification correction: eph-6-10-11-13-18 is candidate-only (do-not-display as asserted), not asserted. Verification correction: job-1-6-12 is asserted (asserted-partial), not candidate-only.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "eph-6-10-11-13-18"
+      ],
+      "dateLabel": "c. AD 356-362",
+      "entryKind": "father",
+      "order": 4,
+      "passageIds": [
+        "eph-6-12",
+        "job-1-6-12"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "evidence": "candidate-scope only (armor context around the v.12 citation in Life of Antony §51).",
+          "evidenceLocator": "Life of Antony §51",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "asserted-pending-freeze",
+          "passageId": "eph-6-10-11-13-18",
+          "reference": "Ephesians 6:10-18",
+          "resolutionNote": "Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record. Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record.",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented",
+          "verificationCorrection": "Timeline verification 2026-12-26: downgrade-link eph-6-10-11-13-18."
+        },
+        {
+          "asserted": true,
+          "evidence": "candidate-scope only (armor context around the v.12 citation in Life of Antony §51).",
+          "evidenceLocator": "Life of Antony §51",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted-pending-freeze",
+          "passageId": "eph-6-12",
+          "reference": "Ephesians 6:10-18",
+          "resolutionNote": "Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record. Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record.",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented",
+          "verificationCorrection": "Timeline verification 2026-12-26: downgrade-link eph-6-10-11-13-18."
+        },
+        {
+          "asserted": true,
+          "evidence": "asserted-partial, Life of Antony §29 explicitly retells Job's losses (children, cattle, ulcers) and the devil asking and receiving permission; permission motif treated distinctively, no citation formula.",
+          "evidenceLocator": "Life of Antony §29",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "candidate-thematic-do-not-display",
+          "passageId": "job-1-6-12",
+          "reference": "Job 1:6-12",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented",
+          "verificationCorrection": "Timeline verification 2026-12-26: upgrade-link job-1-6-12."
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-angels-fathers-athanasius-001"
+    ],
+    "workId": "athanasius-life-of-antony"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "(C) Augustine founds the two cities in the separation of good and bad angels: angels were created by God (argued from the psalm's praise of angels and hosts and from Genesis), created good with a good will given by grace, and the evil angels became evil by voluntary defection, not by nature.",
+    "historicalContext": "AD 413-426 (Books XI-XII c. 417)",
+    "id": "angels-fathers-augustine",
+    "notes": "Author/work reused (eschatology works parity). Freeze resolution (2026-12-26): passageIds ['ps-148-2-5']; candidatePassageIds ['job-38-4-7', 'col-1-16']; unresolved evidence-only references ['Genesis 1:1-2']. Scope/candidate links are never upgraded to citation. Verification correction: job-38-4-7 is asserted (asserted-partial), not candidate-only. Packet entryKind: new. Citation (no URL in packet; recorded null): Augustine, City of God XI.9 and XII.1, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): col-1-16.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Augustine, City of God XI.9 and XII.1, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "City of God XI.9",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Here the angels are most expressly and by divine authority said to have been made by God",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Good/bad angels and the two cities. (D) Later scholastic questions (instant of fall, confirmation) are developments, not Augustine verbatim. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Psalms 148:1-5, Genesis 1:1-2; other evidenced references (candidate/unresolved unless listed in passageIds): Job 38:4-7, Colossians 1:16. Verification correction: job-38-4-7 is asserted (asserted-partial), not candidate-only.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "col-1-16"
+      ],
+      "dateLabel": "AD 413-426 (Books XI-XII c. 417)",
+      "entryKind": "father",
+      "order": 5,
+      "passageIds": [
+        "ps-148-2-5",
+        "job-38-4-7"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "evidence": "Asserted-partial: City of God XI.9 explicitly cites Psalm 148:1-5 (angels as part of creation praise, created not co-eternal); frozen ps-148-2-5 is the vv. 2-5 portion of the cited range.",
+          "evidenceLocator": "City of God XI.9",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted-pending-freeze",
+          "passageId": "ps-148-2-5",
+          "reference": "Psalms 148:1-5",
+          "resolutionNote": "Partial overlap: evidence reference extends beyond the frozen range(s); resolved to the frozen record(s) it overlaps, element-level only.",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": true,
+          "evidence": "asserted-partial, City of God XI.9 explicitly cites Job 38:7 in Septuagintal form (angels praising when the stars were made); only v. 7 of frozen job-38-4-7 treated.",
+          "evidenceLocator": "City of God XI",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "candidate-thematic-do-not-display",
+          "passageId": "job-38-4-7",
+          "reference": "Job 38:4-7",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented",
+          "verificationCorrection": "Timeline verification 2026-12-26: upgrade-link job-38-4-7."
+        },
+        {
+          "asserted": false,
+          "evidence": "thematic created-powers link; candidate-only",
+          "evidenceLocator": "City of God XI-XII",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-thematic-do-not-display",
+          "passageId": "col-1-16",
+          "reference": "Colossians 1:16",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-angels-fathers-augustine-001"
+    ],
+    "workId": "augustine-city-of-god"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "pseudo-dionysius",
+    "citation": "Pseudo-Dionysius the Areopagite, On the Celestial Hierarchy VI and IX, trans. John Parker, in The Works of Dionysius the Areopagite (London: James Parker and Co., 1897-1899; public domain); https://www.ccel.org/ccel/dionysius/celestial.x.html",
+    "explanation": "(C/D) Writing under the name of Paul's Athenian convert (Acts 17:34) — pseudonymity flag mandatory — the author arranges scriptural names (seraphim, cherubim, thrones; dominions, virtues, powers; principalities, archangels, angels) into nine orders in three triads mediating divine illumination downward, with angels assigned over nations and Michael over Israel.",
+    "historicalContext": "c. AD 500 (pseudonymous)",
+    "id": "angels-fathers-pseudo-dionysius",
+    "notes": "NEW author/work stubs. Display name must carry Pseudo-; never present as the apostolic Dionysius. Freeze resolution (2026-12-26): passageIds ['deut-32-8-9', 'isa-6-2-4-7', 'isa-6-3', 'ezek-1-4-28', 'dan-10-13-20-21']; candidatePassageIds ['col-1-16', 'heb-1-14']; unresolved evidence-only references []. Scope/candidate links are never upgraded to citation. Packet entryKind: new. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): col-1-16, heb-1-14.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Pseudo-Dionysius the Areopagite, On the Celestial Hierarchy VI and IX, trans. John Parker, in The Works of Dionysius the Areopagite (London: James Parker and Co., 1897-1899; public domain); https://www.ccel.org/ccel/dionysius/celestial.x.html",
+      "language": "English",
+      "location": "Celestial Hierarchy, ch. VI",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The Word of God has designated the whole Heavenly Beings as nine, by appellations, which shew their functions. These our Divine Initiator divides into three threefold Orders.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) The ninefold hierarchy as a ranked system is this treatise's formulation, dated c. 500, never projected back onto the passages naming cherubim, seraphim, or powers. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Isaiah 6:2-3, Ezekiel 1:4-28 (partial, cherubim names), Deuteronomy 32:8-9, Daniel 10:13 (partial, Michael); other evidenced references (candidate/unresolved unless listed in passageIds): Colossians 1:16, Hebrews 1:14.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "col-1-16",
+        "heb-1-14"
+      ],
+      "dateLabel": "c. AD 500 (pseudonymous)",
+      "entryKind": "father",
+      "order": 6,
+      "passageIds": [
+        "deut-32-8-9",
+        "isa-6-2-4-7",
+        "isa-6-3",
+        "ezek-1-4-28",
+        "dan-10-13-20-21"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "evidence": "Asserted-partial each: Isaiah 6 seraphim (vv. 2-3 elements of isa-6-2-4-7/isa-6-3) and Ezekiel 1 cherubim elements expounded as order names in Celestial Hierarchy VI-VII; whole frozen ranges not treated verse by verse. Pseudonymity flag travels with every display.",
+          "evidenceLocator": "Celestial Hierarchy VI-VII",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted-pending-freeze",
+          "passageId": "isa-6-2-4-7",
+          "reference": "Isaiah 6:2-3",
+          "resolutionNote": "Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record. Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record.",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": true,
+          "evidence": "Asserted-partial each: Isaiah 6 seraphim (vv. 2-3 elements of isa-6-2-4-7/isa-6-3) and Ezekiel 1 cherubim elements expounded as order names in Celestial Hierarchy VI-VII; whole frozen ranges not treated verse by verse. Pseudonymity flag travels with every display.",
+          "evidenceLocator": "Celestial Hierarchy VI-VII",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted-pending-freeze",
+          "passageId": "isa-6-3",
+          "reference": "Isaiah 6:2-3",
+          "resolutionNote": "Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record. Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record.",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": true,
+          "evidence": "Asserted-partial each: Isaiah 6 seraphim (vv. 2-3 elements of isa-6-2-4-7/isa-6-3) and Ezekiel 1 cherubim elements expounded as order names in Celestial Hierarchy VI-VII; whole frozen ranges not treated verse by verse. Pseudonymity flag travels with every display.",
+          "evidenceLocator": "Celestial Hierarchy VI-VII",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted-pending-freeze",
+          "passageId": "ezek-1-4-28",
+          "reference": "Ezekiel 1:4-28",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": true,
+          "evidence": "explicit, Septuagint form: borders of nations according to number of angels of God (variant flag travels)",
+          "evidenceLocator": "Celestial Hierarchy IX.2",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted-pending-freeze",
+          "passageId": "deut-32-8-9",
+          "reference": "Deuteronomy 32:8-9",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": true,
+          "evidence": "partial: Michael named ruler of the Jewish people, other angels over other nations",
+          "evidenceLocator": "Celestial Hierarchy IX.2",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted-pending-freeze",
+          "passageId": "dan-10-13-20-21",
+          "reference": "Daniel 10:13",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "names gathered from Pauline lists; verse-specific locus not fixed in checked text; candidate-only",
+          "evidenceLocator": "Celestial Hierarchy VI",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-thematic-do-not-display",
+          "passageId": "col-1-16",
+          "reference": "Colossians 1:16",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "thematic messenger-office link; candidate-only",
+          "evidenceLocator": "Celestial Hierarchy V, IX",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-thematic-do-not-display",
+          "passageId": "heb-1-14",
+          "reference": "Hebrews 1:14",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-angels-fathers-pseudo-dionysius-001"
+    ],
+    "workId": "pseudo-dionysius-celestial-hierarchy"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-the-great",
+    "citation": null,
+    "explanation": "(C) Preaching on the lost sheep and coin, Gregory receives the nine orders, proves the nine names from Scripture (angels/archangels, cherubim/seraphim, and Paul's principalities, powers, virtues, dominations with thrones), assigns each order its office, and makes redeemed humanity the tenth completing the number. His order of the middle ranks differs from Pseudo-Dionysius; recorded, not harmonised.",
+    "historicalContext": "AD 591 (Homily 34; Homilies on the Gospels delivered c. 590-592)",
+    "id": "angels-fathers-gregory-the-great",
+    "notes": "Author reused (ecclesiology authors parity); work stub new. Quote-null risk sustained for the full homily: only the PD Catena excerpt is quoted. Freeze resolution (2026-12-26): passageIds ['luke-15-7-10', 'col-1-16']; candidatePassageIds ['isa-6-2-4-7', 'isa-6-3', 'ezek-28-11-19']; unresolved evidence-only references ['Ephesians 1:21']. Scope/candidate links are never upgraded to citation. Verification note: Quote SUSTAINED, not demoted to quote-null: verbatim Catena Aurea excerpt on Luke 15:8-10 (Newman et al. 1841-1845, PD), attributed there to Gregory Homily 34; excerpt-only mediation flag must never be dropped in display. Packet entryKind: new. Citation (no URL in packet; recorded null): Gregory the Great, Homilies on the Gospels, Homily 34 (on Luke 15:1-10), §7; Latin text public domain; English excerpt as quoted in Thomas Aquinas, Catena Aurea on Luke 15:8-10, trans. John Henry Newman et al. (Oxford, 1841-1845; public domain). No checked pre-1929 PD English translation of the full homily verified; quote is the Catena excerpt only, flagged Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): isa-6-2-4-7, isa-6-3, ezek-28-11-19.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Gregory the Great, Homilies on the Gospels, Homily 34 (on Luke 15:1-10), §7; Latin text public domain; English excerpt as quoted in Thomas Aquinas, Catena Aurea on Luke 15:8-10, trans. John Henry Newman et al. (Oxford, 1841-1845; public domain). No checked pre-1929 PD English translation of the full homily verified; quote is the Catena excerpt only, flagged",
+      "language": "English",
+      "location": "Homily 34, via Catena Aurea on Luke 15:8-10",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The woman then had ten pieces of silver, because there are nine orders of angels, but that the number of the elect might be filled up, man the tenth was created.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Western transmission of the ninefold scheme into preaching. (D) The system remains Dionysian formulation, not a passage claim. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Luke 15:7-10, Ephesians 1:21, Colossians 1:16; other evidenced references (candidate/unresolved unless listed in passageIds): Isaiah 6:2-3, Ezekiel 28:11-19.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "isa-6-2-4-7",
+        "isa-6-3",
+        "ezek-28-11-19"
+      ],
+      "dateLabel": "AD 591 (Homily 34; Homilies on the Gospels delivered c. 590-592)",
+      "entryKind": "father",
+      "order": 7,
+      "passageIds": [
+        "luke-15-7-10",
+        "col-1-16"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "evidence": "explicit framing text: joy before the angels over one repenting sinner, nine-coin exposition",
+          "evidenceLocator": "Homily 34 §§1-7",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted-pending-freeze",
+          "passageId": "luke-15-7-10",
+          "reference": "Luke 15:7-10",
+          "resolutionNote": "Partial overlap: evidence reference extends beyond the frozen range(s); resolved to the frozen record(s) it overlaps, element-level only.",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": true,
+          "evidence": "explicit in the same proof: thrones joined to the Pauline four (order follows Colossians)",
+          "evidenceLocator": "Homily 34 §7",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted-pending-freeze",
+          "passageId": "col-1-16",
+          "reference": "Colossians 1:16",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "seraphim named from the prophets generally in checked summary; candidate-only",
+          "evidenceLocator": "Homily 34 §7",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-thematic-do-not-display",
+          "passageId": "isa-6-2-4-7",
+          "reference": "Isaiah 6:2-3",
+          "resolutionNote": "Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record. Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record.",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "seraphim named from the prophets generally in checked summary; candidate-only",
+          "evidenceLocator": "Homily 34 §7",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-thematic-do-not-display",
+          "passageId": "isa-6-3",
+          "reference": "Isaiah 6:2-3",
+          "resolutionNote": "Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record. Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record.",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "partial: nine precious stones applied to the first angel; taunt/lament fence applies; candidate-only",
+          "evidenceLocator": "Homily 34 §7",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-thematic-do-not-display",
+          "passageId": "ezek-28-11-19",
+          "reference": "Ezekiel 28:11-19",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-angels-fathers-gregory-the-great-001"
+    ],
+    "workId": "gregory-the-great-homilies-on-the-gospels"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": "John of Damascus, Exposition of the Orthodox Faith II.3-4, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Co., 1899; public domain); https://www.newadvent.org/fathers/33042.htm",
+    "explanation": "(C) John systematises the Eastern formulation: angels created from nothing through the Word, incorporeal, rational, free, circumscribed, guardians of nations and regions, singing praise and doing God's will, with the nine names received from Dionysius; the devil and his angels fell by free choice and have no power beyond God's concession (II.4).",
+    "historicalContext": "c. AD 730-743",
+    "id": "angels-fathers-john-of-damascus",
+    "notes": "Author/work reused. Freeze resolution (2026-12-26): passageIds ['job-1-6-12', 'heb-1-7']; candidatePassageIds ['deut-32-8-9', 'dan-10-13-20-21']; unresolved evidence-only references ['Psalms 104:4', 'Matthew 8:28-34']. Scope/candidate links are never upgraded to citation. Verification correction: heb-1-7 is candidate-only (do-not-display as asserted), not asserted. Packet entryKind: new. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): deut-32-8-9, dan-10-13-20-21, heb-1-7.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John of Damascus, Exposition of the Orthodox Faith II.3-4, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Co., 1899; public domain); https://www.newadvent.org/fathers/33042.htm",
+      "language": "English",
+      "location": "Exposition II.3",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "An angel, then, is an intelligent essence, in perpetual motion, with free-will, incorporeal, ministering to God, having obtained by grace an immortal nature: and the Creator alone knows the form and limitation of its essence.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Eastern formulation; nine names explicitly received from Dionysius (D source named). Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Psalms 104:4, Hebrews 1:7 (partial), Job 1:6-12 (partial), Matthew 8:28-34 (partial); other evidenced references (candidate/unresolved unless listed in passageIds): Deuteronomy 32:8-9, Daniel 10:13. Verification correction: heb-1-7 is candidate-only (do-not-display as asserted), not asserted.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "deut-32-8-9",
+        "dan-10-13-20-21",
+        "heb-1-7"
+      ],
+      "dateLabel": "c. AD 730-743",
+      "entryKind": "father",
+      "order": 8,
+      "passageIds": [
+        "job-1-6-12"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "evidence": "candidate, same-saying link only — Exposition II.3 quotes Psalm 104:4 (angels as spirits, ministers as flame); Hebrews 1:7 carries the same psalm element but is not the cited text.",
+          "evidenceLocator": "Exposition II.3",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "asserted-pending-freeze",
+          "passageId": "heb-1-7",
+          "reference": "Hebrews 1:7",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented",
+          "verificationCorrection": "Timeline verification 2026-12-26: downgrade-link heb-1-7."
+        },
+        {
+          "asserted": true,
+          "evidence": "partial, explicit mention: demons have no power except by concession, as against Job",
+          "evidenceLocator": "Exposition II.4",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted-pending-freeze",
+          "passageId": "job-1-6-12",
+          "reference": "Job 1:6-12",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "thematic guardians-of-nations link, verse not cited in checked locus; candidate-only",
+          "evidenceLocator": "Exposition II.3",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-thematic-do-not-display",
+          "passageId": "deut-32-8-9",
+          "reference": "Deuteronomy 32:8-9",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "thematic nation-guardian link; candidate-only",
+          "evidenceLocator": "Exposition II.3",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-thematic-do-not-display",
+          "passageId": "dan-10-13-20-21",
+          "reference": "Daniel 10:13",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-angels-fathers-john-of-damascus-001"
+    ],
+    "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae I, qq. 50-64, 106-114, trans. Fathers of the English Dominican Province (2nd and revised ed., London: Burns, Oates and Washbourne, 1920; public domain); https://www.ccel.org/ccel/aquinas/summa/FP/FP050.html",
+    "explanation": "(D) Aquinas systematises angelology scholastically: angels as incorporeal intellectual substances, their knowledge, will, creation and fall, orders and hierarchies received from Dionysius and Gregory, missions, and individual guardian angels appointed to each person (q. 113).",
+    "historicalContext": "AD 1265-1274 (Summa begun 1265)",
+    "id": "angels-fathers-thomas-aquinas",
+    "notes": "Author/work reused. Flag: q. 113 a. 2 sed contra in some PD reproductions misprints the Matthew locus; reference is Matthew 18:10, verifier to confirm against 1920 edition. Freeze resolution (2026-12-26): passageIds ['ps-91-11-12', 'ps-148-2-5', 'matt-18-10']; candidatePassageIds ['eph-6-12', 'col-1-16']; unresolved evidence-only references ['Psalms 104:4']. Scope/candidate links are never upgraded to citation. Verification note: AD 1265-1274 is the whole-Summa span; the angelology questions (I qq.50-64, 106-114) sit in Part I, earlier in that span. Sort year 1270 is an ordering point. Packet entryKind: later-formulation. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): eph-6-12, col-1-16.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae I, qq. 50-64, 106-114, trans. Fathers of the English Dominican Province (2nd and revised ed., London: Burns, Oates and Washbourne, 1920; public domain); https://www.ccel.org/ccel/aquinas/summa/FP/FP050.html",
+      "language": "English",
+      "location": "Summa I, q. 113, a. 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Each man has an angel guardian appointed to him. This rests upon the fact that the guardianship of angels belongs to the execution of Divine providence concerning men.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation label: guardian-angel system and hierarchy mechanics are scholastic development, dated, never layer A. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Psalms 148:2-5, Psalms 104:4, Matthew 18:10, Psalms 91:11-12 (partial v. 11); other evidenced references (candidate/unresolved unless listed in passageIds): Colossians 1:16, Ephesians 6:12.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "eph-6-12",
+        "col-1-16"
+      ],
+      "dateLabel": "AD 1265-1274 (Summa begun 1265)",
+      "entryKind": "later-formulation",
+      "order": 9,
+      "passageIds": [
+        "ps-91-11-12",
+        "ps-148-2-5",
+        "matt-18-10"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "evidence": "ps-148-2-5: asserted-partial via Summa I q.50 a.1 objection 3 (not the respondeo), Psalm 148 vv. 2 and 5 elements only. matt-18-10: asserted, I q.113 a.2 sed contra quoting Jerome on their angels in heaven; some PD reproductions misprint the locus as Matthew 8:10, intended reference is Matthew 18:10.",
+          "evidenceLocator": "Summa I, q. 50, a. 1, obj. 3",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted-pending-freeze",
+          "passageId": "ps-148-2-5",
+          "reference": "Psalms 148:2-5",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": true,
+          "evidence": "ps-148-2-5: asserted-partial via Summa I q.50 a.1 objection 3 (not the respondeo), Psalm 148 vv. 2 and 5 elements only. matt-18-10: asserted, I q.113 a.2 sed contra quoting Jerome on their angels in heaven; some PD reproductions misprint the locus as Matthew 8:10, intended reference is Matthew 18:10.",
+          "evidenceLocator": "Summa I, q. 113, a. 2, sed contra",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted-pending-freeze",
+          "passageId": "matt-18-10",
+          "reference": "Matthew 18:10",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": true,
+          "evidence": "partial (v. 11): guardianship attributed to angels in the psalm (Ps. 90 Vulgate numbering)",
+          "evidenceLocator": "Summa Theologiae I, q. 113, a. 1, sed contra",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted-pending-freeze",
+          "passageId": "ps-91-11-12",
+          "reference": "Psalms 91:11-12",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "thematic orders link, locus not fixed in this batch; candidate-only",
+          "evidenceLocator": "Summa I, q. 108",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-thematic-do-not-display",
+          "passageId": "col-1-16",
+          "reference": "Colossians 1:16",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "thematic warfare-of-angels link; candidate-only",
+          "evidenceLocator": "Summa I, q. 114",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-thematic-do-not-display",
+          "passageId": "eph-6-12",
+          "reference": "Ephesians 6:12",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-angels-fathers-thomas-aquinas-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": "Martin Luther, Smalcald Articles, Part II, Article II, §§25-28 (Of the Invocation of Saints), trans. F. Bente and W. H. T. Dau, in Concordia Triglotta (St. Louis: Concordia Publishing House, 1921; public domain); https://www.gutenberg.org/cache/epub/273/pg273.txt",
+    "explanation": "(D) Luther affirms angels pray for Christians yet rejects invocation and adoration of angels and saints as idolatry conflicting with the chief article: neither commanded nor counselled nor exemplified in Scripture. Paired dissent: traditions practising invocation describe it in their own confessional terms elsewhere; this entry states Luther's position only.",
+    "historicalContext": "AD 1537 (written 1536-1537)",
+    "id": "angels-fathers-martin-luther",
+    "notes": "Author reused; work stub new. Quote-null risk from scope avoided via the PD Triglotta translation, not the prefaces. Freeze resolution (2026-12-26): passageIds []; candidatePassageIds ['heb-1-14', 'rev-19-10-22-8-9']; unresolved evidence-only references ['Revelation 8:3-5']. Scope/candidate links are never upgraded to citation. Packet entryKind: later-formulation. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): heb-1-14, rev-19-10-22-8-9.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Martin Luther, Smalcald Articles, Part II, Article II, §§25-28 (Of the Invocation of Saints), trans. F. Bente and W. H. T. Dau, in Concordia Triglotta (St. Louis: Concordia Publishing House, 1921; public domain); https://www.gutenberg.org/cache/epub/273/pg273.txt",
+      "language": "English",
+      "location": "Smalcald Articles II.2.26",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "And although the angels in heaven pray for us (as Christ Himself also does), as also do the saints on earth, and perhaps also in heaven, yet it does not follow thence that we should invoke and adore the angels and saints",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Reformation formulation on invocation. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): none in checked locus (honest zero; Scripture appeal is general); other evidenced references (candidate/unresolved unless listed in passageIds): Revelation 19:10, Revelation 22:8-9, Hebrews 1:14, Revelation 8:3-5.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "heb-1-14",
+        "rev-19-10-22-8-9"
+      ],
+      "dateLabel": "AD 1537 (written 1536-1537)",
+      "entryKind": "later-formulation",
+      "order": 10,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "evidence": "thematic worship-refusal link, not cited in locus; candidate-only",
+          "evidenceLocator": "Smalcald Articles II.2.25-28",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-thematic-do-not-display",
+          "passageId": "rev-19-10-22-8-9",
+          "reference": "Revelation 19:10",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "thematic worship-refusal link, not cited; candidate-only",
+          "evidenceLocator": "Smalcald Articles II.2.25-28",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-thematic-do-not-display",
+          "passageId": "rev-19-10-22-8-9",
+          "reference": "Revelation 22:8-9",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "thematic ministering-angels link; candidate-only",
+          "evidenceLocator": "Smalcald Articles II.2.26",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-thematic-do-not-display",
+          "passageId": "heb-1-14",
+          "reference": "Hebrews 1:14",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-angels-fathers-martin-luther-001"
+    ],
+    "workId": "martin-luther-smalcald-articles"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "(D) Calvin treats angels as real heavenly spirits and God's ministers for his people's protection, notes angels set over kingdoms and children, refuses to define their number and orders or to indulge curiosity and speculation, and treats bad angels as fallen spiritual essences under God's government (I.14.3-20). Guardian-angel conclusion is left deliberately uncertain.",
+    "historicalContext": "AD 1559 (final edition)",
+    "id": "angels-fathers-john-calvin",
+    "notes": "Author/work reused. Freeze resolution (2026-12-26): passageIds ['dan-10-13-20-21', 'matt-18-10', 'heb-1-14']; candidatePassageIds ['ps-91-11-12']; unresolved evidence-only references ['Colossians 2:18']. Scope/candidate links are never upgraded to citation. Packet entryKind: later-formulation. Citation (no URL in packet; recorded null): John Calvin, Institutes of the Christian Religion I.14, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): ps-91-11-12.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion I.14, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain)",
+      "language": "English",
+      "location": "Institutes I.14.9",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "There is one point, however, which though called into doubt by certain restless individuals, we ought to hold for certain—viz. that angels are ministering spirits (Heb. 1:14); whose service God employs for the protection of his people, and by whose means he distributes his favours among men, and also executes other works.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Reformation formulation; anti-speculation fence is Calvin's own. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Hebrews 1:14, Daniel 10:13 (partial within 10:4-21), Matthew 18:10; other evidenced references (candidate/unresolved unless listed in passageIds): Psalms 91:11-12, Colossians 2:18.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ps-91-11-12"
+      ],
+      "dateLabel": "AD 1559 (final edition)",
+      "entryKind": "later-formulation",
+      "order": 11,
+      "passageIds": [
+        "dan-10-13-20-21",
+        "matt-18-10",
+        "heb-1-14"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "evidence": "explicit citation for ministering spirits (reference in quote)",
+          "evidenceLocator": "Institutes I.14.9",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted-pending-freeze",
+          "passageId": "heb-1-14",
+          "reference": "Hebrews 1:14",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": true,
+          "evidence": "partial: angel of the Persians and angel of the Greeks signifying angels presiding over kingdoms",
+          "evidenceLocator": "Institutes I.14.7",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted-pending-freeze",
+          "passageId": "dan-10-13-20-21",
+          "reference": "Daniel 10:4-21",
+          "resolutionNote": "Partial overlap: evidence reference extends beyond the frozen range(s); resolved to the frozen record(s) it overlaps, element-level only.",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": true,
+          "evidence": "explicit: angels of children beholding the Father's face, charged with their safety (reference-level)",
+          "evidenceLocator": "Institutes I.14.7",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted-pending-freeze",
+          "passageId": "matt-18-10",
+          "reference": "Matthew 18:10",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "thematic protection link, locus not fixed in checked text; candidate-only",
+          "evidenceLocator": "Institutes I.14",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-thematic-do-not-display",
+          "passageId": "ps-91-11-12",
+          "reference": "Psalms 91:11-12",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-angels-fathers-john-calvin-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wesley",
+    "citation": null,
+    "explanation": "(D) Wesley preaches good angels as ministering spirits to heirs of salvation: spirits endued with understanding, will, and liberty, of great knowledge and strength, ministering to souls and bodies, preventing dangers and delivering God's people, while revelation alone gives a clear account of them.",
+    "historicalContext": "AD 1783 (written January 1783; Arminian Magazine 1783)",
+    "id": "angels-fathers-john-wesley",
+    "notes": "Author reused (salvation authors parity: john-wesley); work stub new. Wording variants across PD reprints flagged for verifier against Jackson edition. Freeze resolution (2026-12-26): passageIds ['ps-91-11-12', 'dan-6-22', 'heb-1-14']; candidatePassageIds ['matt-18-10', 'rev-12-7-12']; unresolved evidence-only references ['Psalms 104:4']. Scope/candidate links are never upgraded to citation. Packet entryKind: later-formulation. Citation (no URL in packet; recorded null): John Wesley, Sermon 71, Of Good Angels, in The Works of the Rev. John Wesley, ed. Thomas Jackson (London, 1829-1831; public domain). Date correction: scope proposal said 1787; sermon written January 1783 and published in Arminian Magazine 1783, later in Sermons on Several Occasions VI Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): matt-18-10, rev-12-7-12.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Wesley, Sermon 71, Of Good Angels, in The Works of the Rev. John Wesley, ed. Thomas Jackson (London, 1829-1831; public domain). Date correction: scope proposal said 1787; sermon written January 1783 and published in Arminian Magazine 1783, later in Sermons on Several Occasions VI",
+      "language": "English",
+      "location": "Of Good Angels, I.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "And hence we learn, First, that with regard to their essence, or nature, they are all spirits; not material beings; not clogged with flesh and blood like us",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation / preaching reception; guardian/ministry element stated as Wesley's exposition. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Hebrews 1:14, Psalms 104:4, Psalms 91:11-12 (partial), Daniel 6:22; other evidenced references (candidate/unresolved unless listed in passageIds): Matthew 18:10, Revelation 12:7.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "matt-18-10",
+        "rev-12-7-12"
+      ],
+      "dateLabel": "AD 1783 (written January 1783; Arminian Magazine 1783)",
+      "entryKind": "later-formulation",
+      "order": 12,
+      "passageIds": [
+        "ps-91-11-12",
+        "dan-6-22",
+        "heb-1-14"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "evidence": "explicit sermon text: ministering spirits sent to minister to heirs of salvation (reference-level)",
+          "evidenceLocator": "Of Good Angels, text and I.1",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted-pending-freeze",
+          "passageId": "heb-1-14",
+          "reference": "Hebrews 1:14",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": true,
+          "evidence": "partial, distinctive: God gave his angels charge over us, bearing up in hands",
+          "evidenceLocator": "Of Good Angels, II.3",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted-pending-freeze",
+          "passageId": "ps-91-11-12",
+          "reference": "Psalms 91:11-12",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": true,
+          "evidence": "explicit mention: God sent his angel and shut the lions' mouths (reference-level)",
+          "evidenceLocator": "Of Good Angels, II.3",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted-pending-freeze",
+          "passageId": "dan-6-22",
+          "reference": "Daniel 6:22",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "thematic guardian link, locus not fixed in checked text; candidate-only",
+          "evidenceLocator": "Of Good Angels",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-thematic-do-not-display",
+          "passageId": "matt-18-10",
+          "reference": "Matthew 18:10",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "thematic Michael/warfare link; candidate-only",
+          "evidenceLocator": "Of Good Angels",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-thematic-do-not-display",
+          "passageId": "rev-12-7-12",
+          "reference": "Revelation 12:7",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-angels-fathers-john-wesley-001"
+    ],
+    "workId": "john-wesley-of-good-angels"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "c-s-lewis",
+    "citation": null,
+    "explanation": "(D, summary-only) Lewis's epistolary fiction presents demonic temptation from the tempter's viewpoint: a senior demon instructs a junior in exploiting distraction, pride, and spiritual complacency, with the human's guardian angel and divine love as the opposing reality the demons cannot comprehend. Modern literary node; no wording quoted.",
+    "historicalContext": "AD 1942",
+    "id": "angels-fathers-c-s-lewis",
+    "notes": "NEW author/work stubs. Quote-null sustained: 1942 work in copyright, summary-only fallback per scope §6.1. Freeze resolution (2026-12-26): passageIds []; candidatePassageIds ['eph-6-12', 'jas-4-7']; unresolved evidence-only references ['1 Peter 5:8-9']. Scope/candidate links are never upgraded to citation. Verification note: Quote-null SUSTAINED: The Screwtape Letters (1942) in copyright, summary-only, no wording quoted; asserted-zero with candidate-only thematic links stands. Packet entryKind: later-formulation. Citation (no URL in packet; recorded null): C. S. Lewis, The Screwtape Letters (London: Geoffrey Bles, 1942). In copyright: summary-only, no quotation. displayMode: summary-only Quote-null sustained: C. S. Lewis, Screwtape Letters (1942) in copyright; own-words summary only, no quotation displayed. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): eph-6-12, jas-4-7.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Modern formulation/reception, summary-only by copyright. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): none (no checked explicit citation locus claimed from a copyright text in this batch); other evidenced references (candidate/unresolved unless listed in passageIds): Ephesians 6:12, 1 Peter 5:8-9, James 4:7 — thematic, do not display.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "eph-6-12",
+        "jas-4-7"
+      ],
+      "dateLabel": "AD 1942",
+      "entryKind": "later-formulation",
+      "order": 13,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "evidence": "thematic spiritual-conflict link only; candidate-only, do not display",
+          "evidenceLocator": "The Screwtape Letters (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-thematic-do-not-display",
+          "passageId": "eph-6-12",
+          "reference": "Ephesians 6:12",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        },
+        {
+          "asserted": false,
+          "evidence": "thematic resist-the-devil link only; candidate-only",
+          "evidenceLocator": "The Screwtape Letters (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-thematic-do-not-display",
+          "passageId": "jas-4-7",
+          "reference": "James 4:7",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26; passage inventory frozen 2026-12-26; reference resolved to frozen passageId(s) or flagged unresolved, no passageId invented"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-angels-fathers-c-s-lewis-001"
+    ],
+    "workId": "c-s-lewis-screwtape-letters"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "justin-martyr",
+    "citation": "Justin Martyr, Dialogue with Trypho chs. 56, 60, 127, and Second Apology ch. 5, trans. Marcus Dods and George Reith, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/01285.htm",
+    "explanation": "(C) Justin reads the angel-of-the-LORD appearances (Mamre, the bush) as the pre-incarnate Word, called Angel because he announces the Maker's will, and in Second Apology 5 explains demons as offspring of angels who transgressed their appointed care of humankind. Recorded as his reading, not as layer-A settlement of the identity question (A3 fence).",
+    "historicalContext": "c. AD 150-160",
+    "id": "justin-martyr-exod-3-1-15-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry angels-fathers-justin-martyr); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "angels-exod-3-1-15",
+    "quotation": {
+      "edition": "Justin Martyr, Dialogue with Trypho chs. 56, 60, 127, and Second Apology ch. 5, trans. Marcus Dods and George Reith, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/01285.htm",
+      "language": "English",
+      "location": "Dialogue with Trypho, ch. 56",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "I shall attempt to persuade you, since you have understood the Scriptures, [of the truth] of what I say, that there is, and that there is said to be, another God and Lord subject to the Maker of all things; who is also called an Angel, because He announces to men whatsoever the Maker of all things—above whom there is no other God—wishes to announce to them.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Second-century reception: angel-of-the-LORD identification and fallen-angel origin of demons. (D) Later Trinitarian precision and later demonology systems must not be projected back. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Genesis 18:1-33, Exodus 3:2-4, Genesis 6:1-4 (partial, distinctive); other evidenced references (candidate/unresolved unless listed in passageIds): Genesis 19:24.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-justin-martyr-exod-3-1-15-001-001"
+    ],
+    "workId": "justin-martyr-dialogue-with-trypho"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": null,
+    "explanation": "(C) Origen orders rational natures — holy angels as ministering spirits, thrones/dominions/principalities/powers, contrary powers, and struggling humans — by free-will advance or decline from an original unity, with restoration held out at the end. Pre-existence and apokatastasis elements are his speculative system, later condemned in part; recorded, not endorsed.",
+    "historicalContext": "c. AD 220-230",
+    "id": "origen-eph-6-12-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry angels-fathers-origen); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "eph-6-12",
+    "quotation": {
+      "edition": "Origen, On First Principles (De Principiis) I.5-6, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); read in Rufinus's Latin, flagged",
+      "language": "English",
+      "location": "On First Principles I.5.2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Every rational creature, therefore, is capable of earning praise and censure: of praise, if, in conformity to that reason which he possesses, he advance to better things; of censure, if he fall away from the plan and course of rectitude, for which reason he is justly liable to pains and penalties. And this also is to be held as applying to the devil himself, and those who are with him, and are called his angels.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) First systematic angelology; (D) his rank-by-merit scheme and restoration of fallen rational creatures are later-formulation/speculation labels, never layer A. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Hebrews 1:14, Ephesians 1:21, Colossians 1:16 (partial, names), Ephesians 6:12; other evidenced references (candidate/unresolved unless listed in passageIds): Daniel 10:13, Revelation 12:7.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-origen-eph-6-12-001-001"
+    ],
+    "workId": "origen-de-principiis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": null,
+    "explanation": "(C) Origen orders rational natures — holy angels as ministering spirits, thrones/dominions/principalities/powers, contrary powers, and struggling humans — by free-will advance or decline from an original unity, with restoration held out at the end. Pre-existence and apokatastasis elements are his speculative system, later condemned in part; recorded, not endorsed.",
+    "historicalContext": "c. AD 220-230",
+    "id": "origen-col-1-16-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry angels-fathers-origen); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "col-1-16",
+    "quotation": {
+      "edition": "Origen, On First Principles (De Principiis) I.5-6, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); read in Rufinus's Latin, flagged",
+      "language": "English",
+      "location": "On First Principles I.5.2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Every rational creature, therefore, is capable of earning praise and censure: of praise, if, in conformity to that reason which he possesses, he advance to better things; of censure, if he fall away from the plan and course of rectitude, for which reason he is justly liable to pains and penalties. And this also is to be held as applying to the devil himself, and those who are with him, and are called his angels.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) First systematic angelology; (D) his rank-by-merit scheme and restoration of fallen rational creatures are later-formulation/speculation labels, never layer A. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Hebrews 1:14, Ephesians 1:21, Colossians 1:16 (partial, names), Ephesians 6:12; other evidenced references (candidate/unresolved unless listed in passageIds): Daniel 10:13, Revelation 12:7.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-origen-col-1-16-001-001"
+    ],
+    "workId": "origen-de-principiis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": null,
+    "explanation": "(C) Origen orders rational natures — holy angels as ministering spirits, thrones/dominions/principalities/powers, contrary powers, and struggling humans — by free-will advance or decline from an original unity, with restoration held out at the end. Pre-existence and apokatastasis elements are his speculative system, later condemned in part; recorded, not endorsed.",
+    "historicalContext": "c. AD 220-230",
+    "id": "origen-heb-1-14-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry angels-fathers-origen); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "heb-1-14",
+    "quotation": {
+      "edition": "Origen, On First Principles (De Principiis) I.5-6, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); read in Rufinus's Latin, flagged",
+      "language": "English",
+      "location": "On First Principles I.5.2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Every rational creature, therefore, is capable of earning praise and censure: of praise, if, in conformity to that reason which he possesses, he advance to better things; of censure, if he fall away from the plan and course of rectitude, for which reason he is justly liable to pains and penalties. And this also is to be held as applying to the devil himself, and those who are with him, and are called his angels.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) First systematic angelology; (D) his rank-by-merit scheme and restoration of fallen rational creatures are later-formulation/speculation labels, never layer A. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Hebrews 1:14, Ephesians 1:21, Colossians 1:16 (partial, names), Ephesians 6:12; other evidenced references (candidate/unresolved unless listed in passageIds): Daniel 10:13, Revelation 12:7.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-origen-heb-1-14-001-001"
+    ],
+    "workId": "origen-de-principiis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": "Athanasius, Life of Antony §§9, 51-53, trans. H. Ellershaw, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Co., 1892; public domain); https://archive.sacred-texts.com/chr/ecf/204/2040229.htm",
+    "explanation": "(C) The Life portrays Antony enduring demonic assault, apparitions, and temptation, discerning and dismissing demons by faith, prayer, and the sign of the cross; §§21-43 (his address) teaches discernment of spirits. Attribution to Athanasius is traditional and flagged in scope; experiential claims recorded as the text's claims.",
+    "historicalContext": "c. AD 356-362",
+    "id": "athanasius-eph-6-12-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry angels-fathers-athanasius); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "eph-6-12",
+    "quotation": {
+      "edition": "Athanasius, Life of Antony §§9, 51-53, trans. H. Ellershaw, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Co., 1892; public domain); https://archive.sacred-texts.com/chr/ecf/204/2040229.htm",
+      "language": "English",
+      "location": "Life of Antony, §51",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Surely it was a marvellous thing that a man, alone in such a desert, feared neither the demons who rose up against him, nor the fierceness of the four-footed beasts and creeping things, for all they were so many.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Fourth-century monastic reception: demonic conflict and discernment. (D) Later deliverance programmes must not be read back. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Ephesians 6:12 (partial within 6:10-18); other evidenced references (candidate/unresolved unless listed in passageIds): Job 1:6-12, Matthew 8:28-34. Verification correction: eph-6-10-11-13-18 is candidate-only (do-not-display as asserted), not asserted. Verification correction: job-1-6-12 is asserted (asserted-partial), not candidate-only.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-athanasius-eph-6-12-001-001"
+    ],
+    "workId": "athanasius-life-of-antony"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": "Athanasius, Life of Antony §§9, 51-53, trans. H. Ellershaw, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Co., 1892; public domain); https://archive.sacred-texts.com/chr/ecf/204/2040229.htm",
+    "explanation": "(C) The Life portrays Antony enduring demonic assault, apparitions, and temptation, discerning and dismissing demons by faith, prayer, and the sign of the cross; §§21-43 (his address) teaches discernment of spirits. Attribution to Athanasius is traditional and flagged in scope; experiential claims recorded as the text's claims.",
+    "historicalContext": "c. AD 356-362",
+    "id": "athanasius-job-1-6-12-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry angels-fathers-athanasius); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "job-1-6-12",
+    "quotation": {
+      "edition": "Athanasius, Life of Antony §§9, 51-53, trans. H. Ellershaw, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Co., 1892; public domain); https://archive.sacred-texts.com/chr/ecf/204/2040229.htm",
+      "language": "English",
+      "location": "Life of Antony, §51",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Surely it was a marvellous thing that a man, alone in such a desert, feared neither the demons who rose up against him, nor the fierceness of the four-footed beasts and creeping things, for all they were so many.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Fourth-century monastic reception: demonic conflict and discernment. (D) Later deliverance programmes must not be read back. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Ephesians 6:12 (partial within 6:10-18); other evidenced references (candidate/unresolved unless listed in passageIds): Job 1:6-12, Matthew 8:28-34. Verification correction: eph-6-10-11-13-18 is candidate-only (do-not-display as asserted), not asserted. Verification correction: job-1-6-12 is asserted (asserted-partial), not candidate-only.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-athanasius-job-1-6-12-001-001"
+    ],
+    "workId": "athanasius-life-of-antony"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "(C) Augustine founds the two cities in the separation of good and bad angels: angels were created by God (argued from the psalm's praise of angels and hosts and from Genesis), created good with a good will given by grace, and the evil angels became evil by voluntary defection, not by nature.",
+    "historicalContext": "AD 413-426 (Books XI-XII c. 417)",
+    "id": "augustine-ps-148-2-5-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry angels-fathers-augustine); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "ps-148-2-5",
+    "quotation": {
+      "edition": "Augustine, City of God XI.9 and XII.1, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "City of God XI.9",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Here the angels are most expressly and by divine authority said to have been made by God",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Good/bad angels and the two cities. (D) Later scholastic questions (instant of fall, confirmation) are developments, not Augustine verbatim. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Psalms 148:1-5, Genesis 1:1-2; other evidenced references (candidate/unresolved unless listed in passageIds): Job 38:4-7, Colossians 1:16. Verification correction: job-38-4-7 is asserted (asserted-partial), not candidate-only.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-ps-148-2-5-001-001"
+    ],
+    "workId": "augustine-city-of-god"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "(C) Augustine founds the two cities in the separation of good and bad angels: angels were created by God (argued from the psalm's praise of angels and hosts and from Genesis), created good with a good will given by grace, and the evil angels became evil by voluntary defection, not by nature.",
+    "historicalContext": "AD 413-426 (Books XI-XII c. 417)",
+    "id": "augustine-job-38-4-7-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry angels-fathers-augustine); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "job-38-4-7",
+    "quotation": {
+      "edition": "Augustine, City of God XI.9 and XII.1, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "City of God XI.9",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Here the angels are most expressly and by divine authority said to have been made by God",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Good/bad angels and the two cities. (D) Later scholastic questions (instant of fall, confirmation) are developments, not Augustine verbatim. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Psalms 148:1-5, Genesis 1:1-2; other evidenced references (candidate/unresolved unless listed in passageIds): Job 38:4-7, Colossians 1:16. Verification correction: job-38-4-7 is asserted (asserted-partial), not candidate-only.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-job-38-4-7-001-001"
+    ],
+    "workId": "augustine-city-of-god"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "pseudo-dionysius",
+    "citation": "Pseudo-Dionysius the Areopagite, On the Celestial Hierarchy VI and IX, trans. John Parker, in The Works of Dionysius the Areopagite (London: James Parker and Co., 1897-1899; public domain); https://www.ccel.org/ccel/dionysius/celestial.x.html",
+    "explanation": "(C/D) Writing under the name of Paul's Athenian convert (Acts 17:34) — pseudonymity flag mandatory — the author arranges scriptural names (seraphim, cherubim, thrones; dominions, virtues, powers; principalities, archangels, angels) into nine orders in three triads mediating divine illumination downward, with angels assigned over nations and Michael over Israel.",
+    "historicalContext": "c. AD 500 (pseudonymous)",
+    "id": "pseudo-dionysius-deut-32-8-9-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry angels-fathers-pseudo-dionysius); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "deut-32-8-9",
+    "quotation": {
+      "edition": "Pseudo-Dionysius the Areopagite, On the Celestial Hierarchy VI and IX, trans. John Parker, in The Works of Dionysius the Areopagite (London: James Parker and Co., 1897-1899; public domain); https://www.ccel.org/ccel/dionysius/celestial.x.html",
+      "language": "English",
+      "location": "Celestial Hierarchy, ch. VI",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The Word of God has designated the whole Heavenly Beings as nine, by appellations, which shew their functions. These our Divine Initiator divides into three threefold Orders.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) The ninefold hierarchy as a ranked system is this treatise's formulation, dated c. 500, never projected back onto the passages naming cherubim, seraphim, or powers. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Isaiah 6:2-3, Ezekiel 1:4-28 (partial, cherubim names), Deuteronomy 32:8-9, Daniel 10:13 (partial, Michael); other evidenced references (candidate/unresolved unless listed in passageIds): Colossians 1:16, Hebrews 1:14.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-pseudo-dionysius-deut-32-8-9-001-001"
+    ],
+    "workId": "pseudo-dionysius-celestial-hierarchy"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "pseudo-dionysius",
+    "citation": "Pseudo-Dionysius the Areopagite, On the Celestial Hierarchy VI and IX, trans. John Parker, in The Works of Dionysius the Areopagite (London: James Parker and Co., 1897-1899; public domain); https://www.ccel.org/ccel/dionysius/celestial.x.html",
+    "explanation": "(C/D) Writing under the name of Paul's Athenian convert (Acts 17:34) — pseudonymity flag mandatory — the author arranges scriptural names (seraphim, cherubim, thrones; dominions, virtues, powers; principalities, archangels, angels) into nine orders in three triads mediating divine illumination downward, with angels assigned over nations and Michael over Israel.",
+    "historicalContext": "c. AD 500 (pseudonymous)",
+    "id": "pseudo-dionysius-isa-6-2-4-7-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry angels-fathers-pseudo-dionysius); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "isa-6-2-4-7",
+    "quotation": {
+      "edition": "Pseudo-Dionysius the Areopagite, On the Celestial Hierarchy VI and IX, trans. John Parker, in The Works of Dionysius the Areopagite (London: James Parker and Co., 1897-1899; public domain); https://www.ccel.org/ccel/dionysius/celestial.x.html",
+      "language": "English",
+      "location": "Celestial Hierarchy, ch. VI",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The Word of God has designated the whole Heavenly Beings as nine, by appellations, which shew their functions. These our Divine Initiator divides into three threefold Orders.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) The ninefold hierarchy as a ranked system is this treatise's formulation, dated c. 500, never projected back onto the passages naming cherubim, seraphim, or powers. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Isaiah 6:2-3, Ezekiel 1:4-28 (partial, cherubim names), Deuteronomy 32:8-9, Daniel 10:13 (partial, Michael); other evidenced references (candidate/unresolved unless listed in passageIds): Colossians 1:16, Hebrews 1:14.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-pseudo-dionysius-isa-6-2-4-7-001-001"
+    ],
+    "workId": "pseudo-dionysius-celestial-hierarchy"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "pseudo-dionysius",
+    "citation": "Pseudo-Dionysius the Areopagite, On the Celestial Hierarchy VI and IX, trans. John Parker, in The Works of Dionysius the Areopagite (London: James Parker and Co., 1897-1899; public domain); https://www.ccel.org/ccel/dionysius/celestial.x.html",
+    "explanation": "(C/D) Writing under the name of Paul's Athenian convert (Acts 17:34) — pseudonymity flag mandatory — the author arranges scriptural names (seraphim, cherubim, thrones; dominions, virtues, powers; principalities, archangels, angels) into nine orders in three triads mediating divine illumination downward, with angels assigned over nations and Michael over Israel.",
+    "historicalContext": "c. AD 500 (pseudonymous)",
+    "id": "pseudo-dionysius-isa-6-3-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry angels-fathers-pseudo-dionysius); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "isa-6-3",
+    "quotation": {
+      "edition": "Pseudo-Dionysius the Areopagite, On the Celestial Hierarchy VI and IX, trans. John Parker, in The Works of Dionysius the Areopagite (London: James Parker and Co., 1897-1899; public domain); https://www.ccel.org/ccel/dionysius/celestial.x.html",
+      "language": "English",
+      "location": "Celestial Hierarchy, ch. VI",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The Word of God has designated the whole Heavenly Beings as nine, by appellations, which shew their functions. These our Divine Initiator divides into three threefold Orders.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) The ninefold hierarchy as a ranked system is this treatise's formulation, dated c. 500, never projected back onto the passages naming cherubim, seraphim, or powers. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Isaiah 6:2-3, Ezekiel 1:4-28 (partial, cherubim names), Deuteronomy 32:8-9, Daniel 10:13 (partial, Michael); other evidenced references (candidate/unresolved unless listed in passageIds): Colossians 1:16, Hebrews 1:14.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-pseudo-dionysius-isa-6-3-001-001"
+    ],
+    "workId": "pseudo-dionysius-celestial-hierarchy"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "pseudo-dionysius",
+    "citation": "Pseudo-Dionysius the Areopagite, On the Celestial Hierarchy VI and IX, trans. John Parker, in The Works of Dionysius the Areopagite (London: James Parker and Co., 1897-1899; public domain); https://www.ccel.org/ccel/dionysius/celestial.x.html",
+    "explanation": "(C/D) Writing under the name of Paul's Athenian convert (Acts 17:34) — pseudonymity flag mandatory — the author arranges scriptural names (seraphim, cherubim, thrones; dominions, virtues, powers; principalities, archangels, angels) into nine orders in three triads mediating divine illumination downward, with angels assigned over nations and Michael over Israel.",
+    "historicalContext": "c. AD 500 (pseudonymous)",
+    "id": "pseudo-dionysius-ezek-1-4-28-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry angels-fathers-pseudo-dionysius); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "ezek-1-4-28",
+    "quotation": {
+      "edition": "Pseudo-Dionysius the Areopagite, On the Celestial Hierarchy VI and IX, trans. John Parker, in The Works of Dionysius the Areopagite (London: James Parker and Co., 1897-1899; public domain); https://www.ccel.org/ccel/dionysius/celestial.x.html",
+      "language": "English",
+      "location": "Celestial Hierarchy, ch. VI",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The Word of God has designated the whole Heavenly Beings as nine, by appellations, which shew their functions. These our Divine Initiator divides into three threefold Orders.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) The ninefold hierarchy as a ranked system is this treatise's formulation, dated c. 500, never projected back onto the passages naming cherubim, seraphim, or powers. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Isaiah 6:2-3, Ezekiel 1:4-28 (partial, cherubim names), Deuteronomy 32:8-9, Daniel 10:13 (partial, Michael); other evidenced references (candidate/unresolved unless listed in passageIds): Colossians 1:16, Hebrews 1:14.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-pseudo-dionysius-ezek-1-4-28-001-001"
+    ],
+    "workId": "pseudo-dionysius-celestial-hierarchy"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "pseudo-dionysius",
+    "citation": "Pseudo-Dionysius the Areopagite, On the Celestial Hierarchy VI and IX, trans. John Parker, in The Works of Dionysius the Areopagite (London: James Parker and Co., 1897-1899; public domain); https://www.ccel.org/ccel/dionysius/celestial.x.html",
+    "explanation": "(C/D) Writing under the name of Paul's Athenian convert (Acts 17:34) — pseudonymity flag mandatory — the author arranges scriptural names (seraphim, cherubim, thrones; dominions, virtues, powers; principalities, archangels, angels) into nine orders in three triads mediating divine illumination downward, with angels assigned over nations and Michael over Israel.",
+    "historicalContext": "c. AD 500 (pseudonymous)",
+    "id": "pseudo-dionysius-dan-10-13-20-21-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry angels-fathers-pseudo-dionysius); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "dan-10-13-20-21",
+    "quotation": {
+      "edition": "Pseudo-Dionysius the Areopagite, On the Celestial Hierarchy VI and IX, trans. John Parker, in The Works of Dionysius the Areopagite (London: James Parker and Co., 1897-1899; public domain); https://www.ccel.org/ccel/dionysius/celestial.x.html",
+      "language": "English",
+      "location": "Celestial Hierarchy, ch. VI",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The Word of God has designated the whole Heavenly Beings as nine, by appellations, which shew their functions. These our Divine Initiator divides into three threefold Orders.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) The ninefold hierarchy as a ranked system is this treatise's formulation, dated c. 500, never projected back onto the passages naming cherubim, seraphim, or powers. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Isaiah 6:2-3, Ezekiel 1:4-28 (partial, cherubim names), Deuteronomy 32:8-9, Daniel 10:13 (partial, Michael); other evidenced references (candidate/unresolved unless listed in passageIds): Colossians 1:16, Hebrews 1:14.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-pseudo-dionysius-dan-10-13-20-21-001-001"
+    ],
+    "workId": "pseudo-dionysius-celestial-hierarchy"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-the-great",
+    "citation": null,
+    "explanation": "(C) Preaching on the lost sheep and coin, Gregory receives the nine orders, proves the nine names from Scripture (angels/archangels, cherubim/seraphim, and Paul's principalities, powers, virtues, dominations with thrones), assigns each order its office, and makes redeemed humanity the tenth completing the number. His order of the middle ranks differs from Pseudo-Dionysius; recorded, not harmonised.",
+    "historicalContext": "AD 591 (Homily 34; Homilies on the Gospels delivered c. 590-592)",
+    "id": "gregory-the-great-luke-15-7-10-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry angels-fathers-gregory-the-great); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "luke-15-7-10",
+    "quotation": {
+      "edition": "Gregory the Great, Homilies on the Gospels, Homily 34 (on Luke 15:1-10), §7; Latin text public domain; English excerpt as quoted in Thomas Aquinas, Catena Aurea on Luke 15:8-10, trans. John Henry Newman et al. (Oxford, 1841-1845; public domain). No checked pre-1929 PD English translation of the full homily verified; quote is the Catena excerpt only, flagged",
+      "language": "English",
+      "location": "Homily 34, via Catena Aurea on Luke 15:8-10",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The woman then had ten pieces of silver, because there are nine orders of angels, but that the number of the elect might be filled up, man the tenth was created.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Western transmission of the ninefold scheme into preaching. (D) The system remains Dionysian formulation, not a passage claim. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Luke 15:7-10, Ephesians 1:21, Colossians 1:16; other evidenced references (candidate/unresolved unless listed in passageIds): Isaiah 6:2-3, Ezekiel 28:11-19.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-gregory-the-great-luke-15-7-10-001-001"
+    ],
+    "workId": "gregory-the-great-homilies-on-the-gospels"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-the-great",
+    "citation": null,
+    "explanation": "(C) Preaching on the lost sheep and coin, Gregory receives the nine orders, proves the nine names from Scripture (angels/archangels, cherubim/seraphim, and Paul's principalities, powers, virtues, dominations with thrones), assigns each order its office, and makes redeemed humanity the tenth completing the number. His order of the middle ranks differs from Pseudo-Dionysius; recorded, not harmonised.",
+    "historicalContext": "AD 591 (Homily 34; Homilies on the Gospels delivered c. 590-592)",
+    "id": "gregory-the-great-col-1-16-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry angels-fathers-gregory-the-great); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "col-1-16",
+    "quotation": {
+      "edition": "Gregory the Great, Homilies on the Gospels, Homily 34 (on Luke 15:1-10), §7; Latin text public domain; English excerpt as quoted in Thomas Aquinas, Catena Aurea on Luke 15:8-10, trans. John Henry Newman et al. (Oxford, 1841-1845; public domain). No checked pre-1929 PD English translation of the full homily verified; quote is the Catena excerpt only, flagged",
+      "language": "English",
+      "location": "Homily 34, via Catena Aurea on Luke 15:8-10",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The woman then had ten pieces of silver, because there are nine orders of angels, but that the number of the elect might be filled up, man the tenth was created.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Western transmission of the ninefold scheme into preaching. (D) The system remains Dionysian formulation, not a passage claim. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Luke 15:7-10, Ephesians 1:21, Colossians 1:16; other evidenced references (candidate/unresolved unless listed in passageIds): Isaiah 6:2-3, Ezekiel 28:11-19.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-gregory-the-great-col-1-16-001-001"
+    ],
+    "workId": "gregory-the-great-homilies-on-the-gospels"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": "John of Damascus, Exposition of the Orthodox Faith II.3-4, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Co., 1899; public domain); https://www.newadvent.org/fathers/33042.htm",
+    "explanation": "(C) John systematises the Eastern formulation: angels created from nothing through the Word, incorporeal, rational, free, circumscribed, guardians of nations and regions, singing praise and doing God's will, with the nine names received from Dionysius; the devil and his angels fell by free choice and have no power beyond God's concession (II.4).",
+    "historicalContext": "c. AD 730-743",
+    "id": "john-of-damascus-job-1-6-12-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry angels-fathers-john-of-damascus); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "job-1-6-12",
+    "quotation": {
+      "edition": "John of Damascus, Exposition of the Orthodox Faith II.3-4, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Co., 1899; public domain); https://www.newadvent.org/fathers/33042.htm",
+      "language": "English",
+      "location": "Exposition II.3",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "An angel, then, is an intelligent essence, in perpetual motion, with free-will, incorporeal, ministering to God, having obtained by grace an immortal nature: and the Creator alone knows the form and limitation of its essence.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Eastern formulation; nine names explicitly received from Dionysius (D source named). Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Psalms 104:4, Hebrews 1:7 (partial), Job 1:6-12 (partial), Matthew 8:28-34 (partial); other evidenced references (candidate/unresolved unless listed in passageIds): Deuteronomy 32:8-9, Daniel 10:13. Verification correction: heb-1-7 is candidate-only (do-not-display as asserted), not asserted.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-of-damascus-job-1-6-12-001-001"
+    ],
+    "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae I, qq. 50-64, 106-114, trans. Fathers of the English Dominican Province (2nd and revised ed., London: Burns, Oates and Washbourne, 1920; public domain); https://www.ccel.org/ccel/aquinas/summa/FP/FP050.html",
+    "explanation": "(D) Aquinas systematises angelology scholastically: angels as incorporeal intellectual substances, their knowledge, will, creation and fall, orders and hierarchies received from Dionysius and Gregory, missions, and individual guardian angels appointed to each person (q. 113).",
+    "historicalContext": "AD 1265-1274 (Summa begun 1265)",
+    "id": "thomas-aquinas-ps-91-11-12-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry angels-fathers-thomas-aquinas); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "ps-91-11-12",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae I, qq. 50-64, 106-114, trans. Fathers of the English Dominican Province (2nd and revised ed., London: Burns, Oates and Washbourne, 1920; public domain); https://www.ccel.org/ccel/aquinas/summa/FP/FP050.html",
+      "language": "English",
+      "location": "Summa I, q. 113, a. 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Each man has an angel guardian appointed to him. This rests upon the fact that the guardianship of angels belongs to the execution of Divine providence concerning men.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation label: guardian-angel system and hierarchy mechanics are scholastic development, dated, never layer A. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Psalms 148:2-5, Psalms 104:4, Matthew 18:10, Psalms 91:11-12 (partial v. 11); other evidenced references (candidate/unresolved unless listed in passageIds): Colossians 1:16, Ephesians 6:12.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-ps-91-11-12-001-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae I, qq. 50-64, 106-114, trans. Fathers of the English Dominican Province (2nd and revised ed., London: Burns, Oates and Washbourne, 1920; public domain); https://www.ccel.org/ccel/aquinas/summa/FP/FP050.html",
+    "explanation": "(D) Aquinas systematises angelology scholastically: angels as incorporeal intellectual substances, their knowledge, will, creation and fall, orders and hierarchies received from Dionysius and Gregory, missions, and individual guardian angels appointed to each person (q. 113).",
+    "historicalContext": "AD 1265-1274 (Summa begun 1265)",
+    "id": "thomas-aquinas-ps-148-2-5-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry angels-fathers-thomas-aquinas); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "ps-148-2-5",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae I, qq. 50-64, 106-114, trans. Fathers of the English Dominican Province (2nd and revised ed., London: Burns, Oates and Washbourne, 1920; public domain); https://www.ccel.org/ccel/aquinas/summa/FP/FP050.html",
+      "language": "English",
+      "location": "Summa I, q. 113, a. 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Each man has an angel guardian appointed to him. This rests upon the fact that the guardianship of angels belongs to the execution of Divine providence concerning men.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation label: guardian-angel system and hierarchy mechanics are scholastic development, dated, never layer A. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Psalms 148:2-5, Psalms 104:4, Matthew 18:10, Psalms 91:11-12 (partial v. 11); other evidenced references (candidate/unresolved unless listed in passageIds): Colossians 1:16, Ephesians 6:12.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-ps-148-2-5-001-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae I, qq. 50-64, 106-114, trans. Fathers of the English Dominican Province (2nd and revised ed., London: Burns, Oates and Washbourne, 1920; public domain); https://www.ccel.org/ccel/aquinas/summa/FP/FP050.html",
+    "explanation": "(D) Aquinas systematises angelology scholastically: angels as incorporeal intellectual substances, their knowledge, will, creation and fall, orders and hierarchies received from Dionysius and Gregory, missions, and individual guardian angels appointed to each person (q. 113).",
+    "historicalContext": "AD 1265-1274 (Summa begun 1265)",
+    "id": "thomas-aquinas-matt-18-10-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry angels-fathers-thomas-aquinas); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "matt-18-10",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae I, qq. 50-64, 106-114, trans. Fathers of the English Dominican Province (2nd and revised ed., London: Burns, Oates and Washbourne, 1920; public domain); https://www.ccel.org/ccel/aquinas/summa/FP/FP050.html",
+      "language": "English",
+      "location": "Summa I, q. 113, a. 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Each man has an angel guardian appointed to him. This rests upon the fact that the guardianship of angels belongs to the execution of Divine providence concerning men.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation label: guardian-angel system and hierarchy mechanics are scholastic development, dated, never layer A. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Psalms 148:2-5, Psalms 104:4, Matthew 18:10, Psalms 91:11-12 (partial v. 11); other evidenced references (candidate/unresolved unless listed in passageIds): Colossians 1:16, Ephesians 6:12.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-matt-18-10-001-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "(D) Calvin treats angels as real heavenly spirits and God's ministers for his people's protection, notes angels set over kingdoms and children, refuses to define their number and orders or to indulge curiosity and speculation, and treats bad angels as fallen spiritual essences under God's government (I.14.3-20). Guardian-angel conclusion is left deliberately uncertain.",
+    "historicalContext": "AD 1559 (final edition)",
+    "id": "john-calvin-dan-10-13-20-21-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry angels-fathers-john-calvin); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "dan-10-13-20-21",
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion I.14, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain)",
+      "language": "English",
+      "location": "Institutes I.14.9",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "There is one point, however, which though called into doubt by certain restless individuals, we ought to hold for certain—viz. that angels are ministering spirits (Heb. 1:14); whose service God employs for the protection of his people, and by whose means he distributes his favours among men, and also executes other works.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Reformation formulation; anti-speculation fence is Calvin's own. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Hebrews 1:14, Daniel 10:13 (partial within 10:4-21), Matthew 18:10; other evidenced references (candidate/unresolved unless listed in passageIds): Psalms 91:11-12, Colossians 2:18.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-dan-10-13-20-21-001-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "(D) Calvin treats angels as real heavenly spirits and God's ministers for his people's protection, notes angels set over kingdoms and children, refuses to define their number and orders or to indulge curiosity and speculation, and treats bad angels as fallen spiritual essences under God's government (I.14.3-20). Guardian-angel conclusion is left deliberately uncertain.",
+    "historicalContext": "AD 1559 (final edition)",
+    "id": "john-calvin-matt-18-10-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry angels-fathers-john-calvin); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "matt-18-10",
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion I.14, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain)",
+      "language": "English",
+      "location": "Institutes I.14.9",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "There is one point, however, which though called into doubt by certain restless individuals, we ought to hold for certain—viz. that angels are ministering spirits (Heb. 1:14); whose service God employs for the protection of his people, and by whose means he distributes his favours among men, and also executes other works.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Reformation formulation; anti-speculation fence is Calvin's own. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Hebrews 1:14, Daniel 10:13 (partial within 10:4-21), Matthew 18:10; other evidenced references (candidate/unresolved unless listed in passageIds): Psalms 91:11-12, Colossians 2:18.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-matt-18-10-001-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "(D) Calvin treats angels as real heavenly spirits and God's ministers for his people's protection, notes angels set over kingdoms and children, refuses to define their number and orders or to indulge curiosity and speculation, and treats bad angels as fallen spiritual essences under God's government (I.14.3-20). Guardian-angel conclusion is left deliberately uncertain.",
+    "historicalContext": "AD 1559 (final edition)",
+    "id": "john-calvin-heb-1-14-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry angels-fathers-john-calvin); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "heb-1-14",
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion I.14, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain)",
+      "language": "English",
+      "location": "Institutes I.14.9",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "There is one point, however, which though called into doubt by certain restless individuals, we ought to hold for certain—viz. that angels are ministering spirits (Heb. 1:14); whose service God employs for the protection of his people, and by whose means he distributes his favours among men, and also executes other works.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Reformation formulation; anti-speculation fence is Calvin's own. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Hebrews 1:14, Daniel 10:13 (partial within 10:4-21), Matthew 18:10; other evidenced references (candidate/unresolved unless listed in passageIds): Psalms 91:11-12, Colossians 2:18.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-heb-1-14-001-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wesley",
+    "citation": null,
+    "explanation": "(D) Wesley preaches good angels as ministering spirits to heirs of salvation: spirits endued with understanding, will, and liberty, of great knowledge and strength, ministering to souls and bodies, preventing dangers and delivering God's people, while revelation alone gives a clear account of them.",
+    "historicalContext": "AD 1783 (written January 1783; Arminian Magazine 1783)",
+    "id": "john-wesley-ps-91-11-12-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry angels-fathers-john-wesley); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "ps-91-11-12",
+    "quotation": {
+      "edition": "John Wesley, Sermon 71, Of Good Angels, in The Works of the Rev. John Wesley, ed. Thomas Jackson (London, 1829-1831; public domain). Date correction: scope proposal said 1787; sermon written January 1783 and published in Arminian Magazine 1783, later in Sermons on Several Occasions VI",
+      "language": "English",
+      "location": "Of Good Angels, I.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "And hence we learn, First, that with regard to their essence, or nature, they are all spirits; not material beings; not clogged with flesh and blood like us",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation / preaching reception; guardian/ministry element stated as Wesley's exposition. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Hebrews 1:14, Psalms 104:4, Psalms 91:11-12 (partial), Daniel 6:22; other evidenced references (candidate/unresolved unless listed in passageIds): Matthew 18:10, Revelation 12:7.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-wesley-ps-91-11-12-001-001"
+    ],
+    "workId": "john-wesley-of-good-angels"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wesley",
+    "citation": null,
+    "explanation": "(D) Wesley preaches good angels as ministering spirits to heirs of salvation: spirits endued with understanding, will, and liberty, of great knowledge and strength, ministering to souls and bodies, preventing dangers and delivering God's people, while revelation alone gives a clear account of them.",
+    "historicalContext": "AD 1783 (written January 1783; Arminian Magazine 1783)",
+    "id": "john-wesley-dan-6-22-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry angels-fathers-john-wesley); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "dan-6-22",
+    "quotation": {
+      "edition": "John Wesley, Sermon 71, Of Good Angels, in The Works of the Rev. John Wesley, ed. Thomas Jackson (London, 1829-1831; public domain). Date correction: scope proposal said 1787; sermon written January 1783 and published in Arminian Magazine 1783, later in Sermons on Several Occasions VI",
+      "language": "English",
+      "location": "Of Good Angels, I.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "And hence we learn, First, that with regard to their essence, or nature, they are all spirits; not material beings; not clogged with flesh and blood like us",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation / preaching reception; guardian/ministry element stated as Wesley's exposition. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Hebrews 1:14, Psalms 104:4, Psalms 91:11-12 (partial), Daniel 6:22; other evidenced references (candidate/unresolved unless listed in passageIds): Matthew 18:10, Revelation 12:7.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-wesley-dan-6-22-001-001"
+    ],
+    "workId": "john-wesley-of-good-angels"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wesley",
+    "citation": null,
+    "explanation": "(D) Wesley preaches good angels as ministering spirits to heirs of salvation: spirits endued with understanding, will, and liberty, of great knowledge and strength, ministering to souls and bodies, preventing dangers and delivering God's people, while revelation alone gives a clear account of them.",
+    "historicalContext": "AD 1783 (written January 1783; Arminian Magazine 1783)",
+    "id": "john-wesley-heb-1-14-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry angels-fathers-john-wesley); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "heb-1-14",
+    "quotation": {
+      "edition": "John Wesley, Sermon 71, Of Good Angels, in The Works of the Rev. John Wesley, ed. Thomas Jackson (London, 1829-1831; public domain). Date correction: scope proposal said 1787; sermon written January 1783 and published in Arminian Magazine 1783, later in Sermons on Several Occasions VI",
+      "language": "English",
+      "location": "Of Good Angels, I.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "And hence we learn, First, that with regard to their essence, or nature, they are all spirits; not material beings; not clogged with flesh and blood like us",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation / preaching reception; guardian/ministry element stated as Wesley's exposition. Evidenced references (post-freeze asserted/candidate/unresolved per passageIds/candidatePassageIds): Hebrews 1:14, Psalms 104:4, Psalms 91:11-12 (partial), Daniel 6:22; other evidenced references (candidate/unresolved unless listed in passageIds): Matthew 18:10, Revelation 12:7.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-wesley-heb-1-14-001-001"
+    ],
+    "workId": "john-wesley-of-good-angels"
+  }
+]

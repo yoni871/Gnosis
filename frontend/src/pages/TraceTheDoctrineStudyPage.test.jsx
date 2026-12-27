@@ -444,18 +444,47 @@ describe("TraceTheDoctrineStudyPage", () => {
         }
     });
 
-    it("renders Angels honest empty state with A1-A10 category dropdown and timeline dropdown", async () => {
+    it("renders Angels content with A1-A10 category dropdown and both timeline sets", async () => {
         const user = userEvent.setup();
         renderAt("/trace-the-doctrine/angels");
         expect(screen.getByRole("heading", { level: 1, name: "Angels (Angelology)" })).toBeInTheDocument();
         const select = screen.getByLabelText("Category");
         expect(screen.getByRole("option", { name: /A1 · Created hosts: the heavenly court/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /A5 · Guardians and ministers/ })).toBeInTheDocument();
         expect(screen.getByRole("option", { name: /A10 · Angels and the last things/ })).toBeInTheDocument();
-        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        await user.selectOptions(select, "a1");
+        expect(select).toHaveValue("a1");
+        expect(screen.getByRole("heading", { name: "Deuteronomy 32:8-9" })).toBeInTheDocument();
+        expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
         expect(screen.queryByText(/demonstration/i)).toBeNull();
-        await user.selectOptions(select, "a8");
-        expect(select).toHaveValue("a8");
-        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
+        // Fathers timeline follows the selected passage: Pseudo-Dionysius
+        // is the asserted father for Deuteronomy 32:8-9, with his packet
+        // date label; the passage-linked interpretation row renders.
+        expect(screen.getByRole("heading", { name: "Pseudo-Dionysius the Areopagite" })).toBeInTheDocument();
+        expect(screen.getAllByText(/c\. AD 500/).length).toBeGreaterThanOrEqual(1);
+        expect(screen.getByLabelText("Historical interpretation: Pseudo-Dionysius the Areopagite on Deuteronomy 32:8-9")).toBeInTheDocument();
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        // Councils mode hides category + verse controls.
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.queryByLabelText("Category")).toBeNull();
+        expect(screen.queryByRole("button", { name: /^Passage:/ })).toBeNull();
+        expect(screen.getAllByText(/Second Temple Angelology/).length).toBeGreaterThan(0);
+        expect(screen.getAllByText(/Lateran/).length).toBeGreaterThan(0);
+    });
+
+    it("Angels category counts match the frozen 80 (A1-A10 exactly 8 each)", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/angels");
+        const select = screen.getByLabelText("Category");
+        for (const category of ["a1", "a2", "a3", "a4", "a5", "a6", "a7", "a8", "a9", "a10"]) {
+            await user.selectOptions(select, category);
+            const trigger = screen.getByRole("button", { name: /^Passage:/ });
+            await user.click(trigger);
+            const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+            expect(options).toHaveLength(8);
+            await user.click(options[0]);
+        }
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {

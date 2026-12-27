@@ -2302,5 +2302,198 @@
     "title": "Benjamin Breckinridge Warfield Inspiration Isbe",
     "translator": null,
     "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "tertullian"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": 197,
+      "latest": null,
+      "note": "c. AD 197"
+    },
+    "disputedAuthorship": null,
+    "edition": "Ante-Nicene Fathers vol. 3, trans. S. Thelwall (1885; public domain)",
+    "editor": null,
+    "id": "tertullian-apology",
+    "locator": {
+      "printCitation": "Apology chs. 22-23",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Angels fathers; new work (tertullian-prescription-against-heretics, tertullian-against-praxeas, tertullian-against-marcion exist elsewhere, no duplicate).",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Tertullian Apology",
+    "status": "verification-pending",
+    "title": "Tertullian Apology",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "athanasius"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 356,
+      "latest": 362,
+      "note": "c. AD 356-362"
+    },
+    "disputedAuthorship": true,
+    "edition": "Nicene and Post-Nicene Fathers, Second Series, vol. 4, trans. H. Ellershaw (1892; public domain)",
+    "editor": null,
+    "id": "athanasius-life-of-antony",
+    "locator": {
+      "printCitation": "Life of Antony §§9, 51-53",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Angels fathers; attribution to Athanasius traditional, flagged.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Athanasius Life of Antony",
+    "status": "verification-pending",
+    "title": "Athanasius Life of Antony",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "pseudo-dionysius"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": 500,
+      "latest": null,
+      "note": "c. AD 500"
+    },
+    "disputedAuthorship": true,
+    "edition": "The Works of Dionysius the Areopagite, trans. John Parker (1897-1899; public domain)",
+    "editor": null,
+    "id": "pseudo-dionysius-celestial-hierarchy",
+    "locator": {
+      "printCitation": "Celestial Hierarchy VI, IX",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Angels fathers; pseudonymous corpus, flag mandatory.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Pseudo-Dionysius Celestial Hierarchy",
+    "status": "verification-pending",
+    "title": "Pseudo-Dionysius Celestial Hierarchy",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "gregory-the-great"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 591,
+      "latest": null,
+      "note": "AD 591"
+    },
+    "disputedAuthorship": null,
+    "edition": "Latin text public domain; English excerpt via Catena Aurea on Luke, trans. Newman et al. (1841-1845; public domain); no checked PD English of full homily",
+    "editor": null,
+    "id": "gregory-the-great-homilies-on-the-gospels",
+    "locator": {
+      "printCitation": "Homily 34 §7",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Angels fathers; new work (gregory-the-great-pastoral-rule, gregory-the-great-dialogues exist elsewhere).",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Gregory the Great Homilies on the Gospels",
+    "status": "verification-pending",
+    "title": "Gregory the Great Homilies on the Gospels",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "martin-luther"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1537,
+      "latest": null,
+      "note": "AD 1537"
+    },
+    "disputedAuthorship": null,
+    "edition": "Concordia Triglotta, trans. Bente and Dau (1921; public domain)",
+    "editor": null,
+    "id": "martin-luther-smalcald-articles",
+    "locator": {
+      "printCitation": "Part II, Article II, §§25-28",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Angels fathers; new work (other Luther works exist elsewhere, no duplicate).",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Martin Luther Smalcald Articles",
+    "status": "verification-pending",
+    "title": "Martin Luther Smalcald Articles",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-wesley"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1783,
+      "latest": null,
+      "note": "AD 1783"
+    },
+    "disputedAuthorship": null,
+    "edition": "Works of the Rev. John Wesley, ed. Thomas Jackson (1829-1831; public domain)",
+    "editor": null,
+    "id": "john-wesley-of-good-angels",
+    "locator": {
+      "printCitation": "Sermon 71, I.1",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Angels fathers; new work (john-wesley-justification-by-faith-sermon, wesley-articles-of-religion-1784 exist elsewhere).",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "John Wesley Of Good Angels",
+    "status": "verification-pending",
+    "title": "John Wesley Of Good Angels",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "c-s-lewis"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1942,
+      "latest": null,
+      "note": "AD 1942"
+    },
+    "disputedAuthorship": null,
+    "edition": null,
+    "editor": null,
+    "id": "c-s-lewis-screwtape-letters",
+    "locator": null,
+    "notes": "Stub 2026-12-26 Angels fathers; summary-only, never quote. Summary-only: no quotation displayed (in copyright).",
+    "originalLanguage": null,
+    "publicDomainStatus": "in-copyright",
+    "publicationInfo": null,
+    "shortTitle": "C. S. Lewis Screwtape Letters",
+    "status": "verification-pending",
+    "title": "C. S. Lewis Screwtape Letters",
+    "translator": null,
+    "verificationRecordIds": []
   }
 ]
