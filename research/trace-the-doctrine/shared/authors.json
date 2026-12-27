@@ -1245,5 +1245,23 @@
     "notes": "Stub 2026-12-26 Prayer/Worship fathers; no overlap in other doctrine parity authors checked.",
     "status": "verification-pending",
     "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Anselm",
+    "id": "anselm",
+    "notes": "Stub 2026-12-26 God and His Attributes fathers; no overlap in other doctrine parity authors checked.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Karl Barth",
+    "id": "karl-barth",
+    "notes": "Stub 2026-12-26 God and His Attributes fathers; no overlap in other doctrine parity authors checked.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
   }
 ]

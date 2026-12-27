@@ -1,0 +1,7 @@
+# Hesychast Controversy and Essence-Energies (1330s-1351) - Unknowable Essence, Uncreated Energies
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(D) Athonite monks practised stillness and repeated invocation of Jesus' name and reported experience of divine light. Barlaam charged in his own terms that uncreated light could not be seen with bodily eyes and that the hesychast claims divided God; Akindynos continued the opposition. Palamas answered in Eastern Orthodox terms by distinguishing God's unknowable essence from his uncreated energies, in which believers truly participate without comprehending or becoming the essence, and Constantinopolitan councils (1341, 1347, 1351) upheld his teaching, which remains normative in Eastern Orthodox confession. Western reception has varied from rejection to sympathetic study, stated in each tradition's own terms. Experiential claims are recorded as claims, never verified or refuted, and the record does not referee the essence-energies distinction. Boundary: incomprehensibility and participation elements here; prayer method cross-referenced to Prayer/Worship.
+
+Citation: Gregory Palamas, Triads in Defence of the Holy Hesychasts (c. 1338-1341); synodal tomos of Constantinople (1351); Barlaam of Calabria and Gregory Akindynos as opposing witnesses. Modern English translations are in copyright; Greek originals are public domain with no English excerpt pinned.
