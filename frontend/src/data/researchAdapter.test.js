@@ -861,6 +861,22 @@ describe("researchAdapter law-covenants doctrine enum", () => {
     });
 });
 
+describe("researchAdapter sin doctrine enum", () => {
+    it("publishes a sin passage with a generic n-category id", () => {
+        const bundle = publishableBundle();
+        bundle.doctrine = "sin";
+        bundle.passages = [passageRecord({
+            id: "gen-3-1-7", doctrine: "sin", book: "Genesis", chapter: 3,
+            verseStart: 1, verseEnd: 7, canonicalOrder: 1, inventoryOrder: 1,
+            categoryId: "n2",
+        })];
+        bundle.interpretations = [];
+        const result = adaptResearchData(bundle);
+        expect(result.issues.filter((entry) => entry.severity === "error")).toEqual([]);
+        expect(result.published.passages[0]).toMatchObject({ categoryId: "n2" });
+    });
+});
+
 describe("researchAdapter salvation content shapes", () => {
     it("publishes category, reference, and split-range segments in inventory order", () => {
         const bundle = publishableBundle();

@@ -27,8 +27,8 @@ function renderAt(path) {
 }
 
 describe("doctrine registry", () => {
-    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god + imago-dei + law-covenants, in registry order", () => {
-        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants"]);
+    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god + imago-dei + law-covenants + sin, in registry order", () => {
+        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin"]);
         expect(DOCTRINES.find((d) => d.id === "salvation").categories).toHaveLength(10);
         const christology = DOCTRINES.find((d) => d.id === "christology");
         expect(christology.numeral).toBe("VII");
@@ -117,6 +117,13 @@ describe("doctrine registry", () => {
         expect(lawCovenants.categories[0]).toEqual({ id: "v1", label: "V1 · God covenants: promise, oath, and sign" });
         expect(lawCovenants.categories[9].id).toBe("v10");
         expect(searchDoctrines("sinai").map((d) => d.id)).toEqual(["law-covenants"]);
+        const sin = DOCTRINES.find((d) => d.id === "sin");
+        expect(sin.numeral).toBe("XVII");
+        expect(sin.status).toBe("preview");
+        expect(sin.categories).toHaveLength(10);
+        expect(sin.categories[0]).toEqual({ id: "n1", label: "N1 · Sin named: rebellion and guilt" });
+        expect(sin.categories[9]).toEqual({ id: "n10", label: "N10 · Confession, cleansing, and sin's end" });
+        expect(searchDoctrines("hamartiology").map((d) => d.id)).toEqual(["sin"]);
     });
 });
 
@@ -680,6 +687,20 @@ describe("TraceTheDoctrineStudyPage", () => {
             expect(options).toHaveLength(8);
             await user.click(options[0]);
         }
+    });
+
+    it("renders Sin honest empty state with N1-N10 category dropdown and timeline dropdown", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/sin");
+        expect(screen.getByRole("heading", { level: 1, name: "Sin (Hamartiology)" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: /N1 · Sin named: rebellion and guilt/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /N10 · Confession, cleansing, and sin's end/ })).toBeInTheDocument();
+        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(screen.queryByText(/demonstration/i)).toBeNull();
+        await user.selectOptions(select, "n2");
+        expect(select).toHaveValue("n2");
+        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {
