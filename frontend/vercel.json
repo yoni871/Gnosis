@@ -2419,6 +2419,26 @@
       "source": "/biblical-history/2-thessalonians",
       "destination": "/biblical-history/2-thessalonians-we-are-bound-to-thank-god",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-timothy/1-timothy-exercise-thyself-rather-unto-godliness",
+      "destination": "/biblical-history/1-timothy-exercise-thyself-rather-unto-godliness",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-timothy/1-timothy-fight-the-good-fight-of-faith",
+      "destination": "/biblical-history/1-timothy-fight-the-good-fight-of-faith",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-timothy/1-timothy-teach-no-other-doctrine",
+      "destination": "/biblical-history/1-timothy-teach-no-other-doctrine",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-timothy",
+      "destination": "/biblical-history/1-timothy-teach-no-other-doctrine",
+      "permanent": true
     }
   ],
   "rewrites": [
