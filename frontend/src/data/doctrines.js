@@ -296,6 +296,27 @@ export const DOCTRINES = [
             { id: "v10", label: "V10 · The new covenant in Christ" },
         ],
     },
+    {
+        id: "sin",
+        numeral: "XVII",
+        title: "Sin (Hamartiology)",
+        description: "Sin named and traced — rebellion and guilt, the fall, sin spreading to all, the deceitful heart, idolatry and injustice, bondage and death, exposure by law and conscience, Christ bearing sin, and confession, cleansing, and sin's end.",
+        keywords: ["sin", "hamartiology", "fall", "rebellion", "guilt", "idolatry", "original sin", "confession"],
+        featured: false,
+        status: "preview",
+        categories: [
+            { id: "n1", label: "N1 · Sin named: rebellion and guilt" },
+            { id: "n2", label: "N2 · The fall: disobedience and curse" },
+            { id: "n3", label: "N3 · Sin spreads: all have sinned" },
+            { id: "n4", label: "N4 · The heart: desire, deceit, uncleanness" },
+            { id: "n5", label: "N5 · Idolatry: turning from God" },
+            { id: "n6", label: "N6 · Against neighbor: injustice and harm" },
+            { id: "n7", label: "N7 · Guilt, bondage, death, and judgment" },
+            { id: "n8", label: "N8 · Exposed: law, conscience, and conviction" },
+            { id: "n9", label: "N9 · Christ bears and defeats sin" },
+            { id: "n10", label: "N10 · Confession, cleansing, and sin's end" },
+        ],
+    },
 ];
 
 export function searchDoctrines(query) {
