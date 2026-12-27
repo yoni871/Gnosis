@@ -1,0 +1,1065 @@
+[
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "creation-prov-8-22-31",
+      "ps-104-1-9",
+      "heb-11-3"
+    ],
+    "citation": "Wisdom of Solomon, Sirach, 2 Maccabees, 1-2 Enoch, and Jubilees, cited by locus only; traditions receiving these writings described from their own sources where extant. No English wording displayed; modern translations copyrighted or unpinned.",
+    "date": {
+      "certainty": "range",
+      "earliest": -200,
+      "latest": 100,
+      "note": "Packet date label: c. 200 BC-AD 100 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "second-temple-creation-traditions-c200bc-ad100",
+    "notes": "BACKGROUND/DISSENT only per scope sections 2 and 6.2 node 1. Shared-node candidate: Angels (Enochic host element). AuthorIds []: diffuse/accreted texts, no single author date. Split ruling: none; composite node by scope design. Verification-pending; researcher does not verify own work. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Background/dissent only; receiving traditions described from own sources; Accreted/composite texts flagged; no single author date asserted; Shared-node dedupe candidate: Angels Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): creation-prov-8-22-31, ps-104-1-9, heb-11-3.",
+    "passageIds": [
+      "creation-gen-1-1",
+      "gen-2-8-14",
+      "creation-gen-3-14-19"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit-allusion",
+        "locator": "Jubilees 2 (creation-week retelling)",
+        "note": "Jubilees distinctively retells the Genesis creation account day by day; locator: Jubilees 2 (creation-week retelling) [packet reference: Genesis 1:1; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "creation-gen-1-1"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit-allusion",
+        "locator": "Jubilees 3 (garden retelling)",
+        "note": "Jubilees distinctively retells humanity placed in the garden; locator: Jubilees 3 (garden retelling) [packet reference: Genesis 2:8-14; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "gen-2-8-14"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit-allusion",
+        "locator": "Jubilees 3 (transgression and sentence retelling)",
+        "note": "Jubilees distinctively retells the transgression and its sentences; locator: Jubilees 3 (transgression and sentence retelling) [packet reference: Genesis 3:14-19; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "creation-gen-3-14-19"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: wisdom beside the maker element paired with Wisdom of Solomon wisdom-at-creation element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Proverbs 8:22-31; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-prov-8-22-31"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: ordered heavens and bounded waters element paired with Sirach/Wisdom ordering accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Psalms 104:1-9; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-104-1-9"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: seen-from-unseen element paired with 2 Maccabees not-from-existing-things element; formula history not settled; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Hebrews 11:3; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "heb-11-3"
+      }
+    ],
+    "primaryText": {
+      "citation": "Wisdom, Sirach, 2 Maccabees, 1-2 Enoch, and Jubilees cited by locus only. No edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Wisdom, Sirach, 2 Maccabees, 1-2 Enoch, and Jubilees cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: English translations are modern and copyrighted or unpinned in this batch; paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only: Second Temple creation accounts from own sources where extant, without displaying any translation wording.",
+      "text": "[Paraphrase in own words, not a quotation] In these writings God makes heaven and earth and all in them, wisdom is with him in ordering the world, the Genesis week and garden are retold under covenant discipline, and created order stands under angelic transgression and coming judgment."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Background/dissent only, never passage records. In their own surviving sources, Second Temple writings variously confessed God making all things (including, in 2 Maccabees' martyrdom speech, heaven and earth not from things that existed), wisdom present with God at the ordering of the world, creation ordered and sustained for Israel and the nations, and, in Jubilees, the Genesis creation week and garden retold under a calendar and covenant discipline; Enochic writings joined creation order to angelic transgression and judgment. Receiving traditions (Roman Catholic, Orthodox, Ethiopian, and Jewish traditions for their respective writings) are described in their own terms; the 66-book inventory records none of these as passage records, and no account here settles ex nihilo as a later formula, chronology, or mechanism.",
+    "timelineSet": "councils",
+    "title": "Second Temple Creation Traditions (c. 200 BC-AD 100) - Wisdom, Sirach, 2 Maccabees, Enoch, Jubilees",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-second-temple-creation-traditions-c200bc-ad100-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "creation-gen-1-1",
+      "isa-45-7-12",
+      "creation-john-1-1-3",
+      "creation-col-1-15-17",
+      "gen-1-31-2-3"
+    ],
+    "citation": "Marcionite and Valentinian and related teachings as reported by Irenaeus, Against Heresies, and Tertullian, Against Marcion, with Nag Hammadi writings cited by locus only. Sources fragmentary and in part hostile; no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 140,
+      "latest": 200,
+      "note": "Packet date label: c. 140-200 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "gnostic-marcionite-creator-controversies-c140-200",
+    "notes": "Shared-node dedupe candidates: Angels, Sin (scope 6.3). Fragmentary/hostile sources mandatory flag. AuthorIds []: diffuse movements; marcion/valentinus stub candidates named here, none asserted. Verification-pending; researcher does not verify own work. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; FRAGMENTARY/HOSTILE SOURCES: opponent reports flagged, never presented as own wording; Paired dissent own-source terms where extant; no referee; Shared-node dedupe candidates: Angels, Sin Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): creation-gen-1-1, isa-45-7-12, creation-john-1-1-3, creation-col-1-15-17, gen-1-31-2-3.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: maker element contested between demiurge and one-God accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 1:1; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-gen-1-1"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: light/darkness and maker element central to Marcionite and anti-Marcionite argument; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Isaiah 45:7-12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-45-7-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Word and all-things-through-him element in Gnostic and catholic readings; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: John 1:1-3; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-john-1-1-3"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: all things created and holding together element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Colossians 1:15-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-col-1-15-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: very good element against matter-devaluing accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 1:31-2:3; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-1-31-2-3"
+      }
+    ],
+    "primaryText": {
+      "citation": "Marcionite and Gnostic teachings via Irenaeus and Tertullian reports and Nag Hammadi writings, cited by locus only. No edition pinned for display.",
+      "displayMode": "summary-only",
+      "edition": "Marcionite and Gnostic teachings via Irenaeus and Tertullian reports and Nag Hammadi writings, cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: surviving sources are fragmentary, translations modern or unpinned, and opponent reports must not be presented as the movements' own wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: fragmentary and hostile sources; demiurge, alien God, and matter accounts stated in the milestone summary in each side's own terms, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) In the second century, Marcion distinguished the creator God of Israel's Scriptures, in his reading just and wrathful, from the previously unknown good God revealed by Christ, and edited a canon accordingly; various Gnostic teachers, in their own surviving writings where extant and in opponents' reports where not, assigned the material cosmos to a lesser demiurge or to a fall within the divine realm, with matter and body devalued against spirit and knowledge. Irenaeus and Tertullian answered, in their own terms, that the one God is maker of heaven and earth and Father of Christ, and that created matter is his work and good. Each side is stated in its own terms; hostile-report elements are flagged, and no referee verdict is recorded.",
+    "timelineSet": "councils",
+    "title": "Gnostic and Marcionite Creator Controversies (c. 140-200) - Demiurge, Alien God, Matter",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-gnostic-marcionite-creator-controversies-c140-200-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "creation-gen-1-26-28",
+      "creation-prov-8-22-31",
+      "rom-8-18-22",
+      "1-cor-15-35-44",
+      "col-1-18-20"
+    ],
+    "citation": "Origen, On First Principles (Rufinus Latin transmission, with Greek fragments), cited by locus; later Origenist controversy and the 553 anathemas as transmitted, cited by locus only. Transmission flags mandatory; no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 220,
+      "latest": 553,
+      "note": "Packet date label: c. 220-553 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "origenist-creation-restoration-controversy-c220-553",
+    "notes": "Shared-node dedupe candidates: Eschatology, Imago Dei (scope 6.3). AuthorIds []: origen author record exists in shared registry candidate, reuse not asserted in this batch. Rufinus/transmission flag mandatory. Verification-pending; researcher does not verify own work. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; TRANSMISSION FLAG: Rufinus Latin and fragmentary Greek; attribution of propositions disputed; Condemnations reported, never adopted; paired dissent own terms; Shared-node dedupe candidates: Eschatology, Imago Dei Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): creation-gen-1-26-28, creation-prov-8-22-31, rom-8-18-22, 1-cor-15-35-44, col-1-18-20.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: image and humanity element in pre-existence and embodiment accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 1:26-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-gen-1-26-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: wisdom element in Origen's account of the Son and creation; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Proverbs 8:22-31; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-prov-8-22-31"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: creation subjected and liberated element in restoration accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 8:18-22; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-8-18-22"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: resurrection body element in Origenist and anti-Origenist argument; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 1 Corinthians 15:35-44; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-cor-15-35-44"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: reconciling all things element in restoration accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Colossians 1:18-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "col-1-18-20"
+      }
+    ],
+    "primaryText": {
+      "citation": "Origen, On First Principles, Rufinus Latin transmission with Greek fragments, cited by locus only. No edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Origen, On First Principles, Rufinus Latin transmission with Greek fragments, cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: the work survives chiefly in Rufinus's Latin, whose fidelity is itself disputed, and English translations are modern or unpinned; paraphrase avoids presenting transmitted wording as settled Origen.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only: Origenist creation and restoration account as transmitted, with transmission flagged and no wording displayed.",
+      "text": "[Paraphrase in own words, not a quotation] As transmitted, rational beings created by God turned from him in varying measure before embodied life, are schooled through successive ages, and are hoped to be restored, while later condemnations rejected pre-existence and the propositions built on it."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Origen taught, as transmitted chiefly through Rufinus's Latin with Greek fragments preserved by others, a creation of rational beings whose varying turning from God preceded embodied states, successive ages under divine pedagogy, and a hoped-for restoration of all things; later readers and controversialists disputed which of these were Origen's, which were his followers' developments, and which were opponents' constructions, and sixth-century condemnations rejected pre-existence of souls and related propositions in their own terms. Defenders in the Alexandrian and Cappadocian traditions received Origen selectively, in their own terms. Transmission is flagged at every step; no element here settles pre-existence, restoration scope, or resurrection-body questions.",
+    "timelineSet": "councils",
+    "title": "Origenist Creation and Restoration Controversy (c. 220-553) - Pre-existence, Fall of Minds, Restoration",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-origenist-creation-restoration-controversy-c220-553-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "creation-gen-1-1",
+      "isa-45-7-12",
+      "gen-1-31-2-3",
+      "rom-8-18-22"
+    ],
+    "citation": "Mani and Manichaean writings in surviving fragments and translations cited by locus only, with Augustine, Against Faustus and Confessions, as opponent report. No wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 240,
+      "latest": 400,
+      "note": "Packet date label: c. 240-400 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "manichaean-dualism-creation-c240-400",
+    "notes": "Shared-node dedupe candidate: Sin (scope 6.3), dedupe default. AuthorIds []: mani stub candidate, not asserted. Fragmentary/hostile-source flag travels. Verification-pending; researcher does not verify own work. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; FRAGMENTARY/HOSTILE SOURCES: opponent-report elements flagged; Paired dissent own-source terms where extant; no referee; Shared-node dedupe candidate: Sin Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): creation-gen-1-1, isa-45-7-12, gen-1-31-2-3, rom-8-18-22.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: one maker element against two-principles account; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 1:1; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-gen-1-1"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: light and darkness formed element in dualist and anti-dualist argument; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Isaiah 45:7-12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-45-7-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: very good element against mixture account; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 1:31-2:3; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-1-31-2-3"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: groaning and liberation element read within rival accounts of matter; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 8:18-22; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-8-18-22"
+      }
+    ],
+    "primaryText": {
+      "citation": "Manichaean fragments and Augustine's anti-Manichaean works cited by locus only. No edition pinned for display.",
+      "displayMode": "summary-only",
+      "edition": "Manichaean fragments and Augustine's anti-Manichaean works cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: Manichaean sources survive fragmentarily in modern translations, and Augustine is an opponent witness; summary avoids unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: two-principles and mixture account and Augustine's answer stated in the milestone summary in each side's own terms, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Mani's teaching, in Manichaean sources where extant, told of two eternal principles, light and darkness, whose conflict and mixture produced the present cosmos and humanity, with salvation as the separation and return of trapped light; its adherents presented this as a universal, missionary account of evil and release. Augustine, himself formerly a Manichaean hearer, answered in his own terms that evil is not a substance or rival kingdom, that God made all things good, and that corruption is a privation in created goods. Both accounts are stated in their own terms; fragmentary transmission and opponent-report elements are flagged, and no referee verdict is recorded.",
+    "timelineSet": "councils",
+    "title": "Manichaean Dualism (c. 240-400) - Light and Darkness, Creation as Mixture",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-manichaean-dualism-creation-c240-400-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "creation-gen-1-1",
+      "creation-neh-9-6",
+      "creation-col-1-15-17",
+      "rev-4-11",
+      "heb-11-3"
+    ],
+    "citation": "Fourth Lateran Council, constitution 1 (Firmiter), trans. H. J. Schroeder, Disciplinary Decrees of the General Councils (B. Herder, 1937), via Fordham Internet Medieval Sourcebook transcription. Proofread-against-scan flag travels.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1215,
+      "latest": null,
+      "note": "Packet date label: 1215 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "lateran-iv-firmiter-creation-1215",
+    "notes": "Shared-node dedupe candidates: God, Angels, Ecclesiology, Eschatology, Imago Dei (different elements of constitution 1). AuthorIds []: conciliar act. Verification-pending; researcher does not verify own work. Primary-text flags: QUOTE: version-exact to Schroeder 1937 as transmitted by Fordham, including punctuation; excerpt begins mid-sentence at the Creator clause; PROOFREAD FLAG: proofread-against-scan Lateran Schroeder required before publication; verified against Fordham transcription in prior lanes only; Trinity, incarnation, and judgment elements summarized in milestone, not displayed; Shared-node dedupe candidates: God, Angels, Ecclesiology, Eschatology, Imago Dei Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): creation-gen-1-1, creation-neh-9-6, creation-col-1-15-17, rev-4-11, heb-11-3.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: maker of heavens and earth element behind visible/invisible formulation; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 1:1; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-gen-1-1"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: maker of heaven, earth, seas, and host element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Nehemiah 9:6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-neh-9-6"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: visible and invisible created element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Colossians 1:15-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-col-1-15-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: worthy creator, all things by his will element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Revelation 4:11; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rev-4-11"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: seen from unseen element paired with from-nothing formula; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Hebrews 11:3; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "heb-11-3"
+      }
+    ],
+    "primaryText": {
+      "citation": "H. J. Schroeder, Disciplinary Decrees of the General Councils (B. Herder, 1937), Fourth Lateran Council, constitution 1; via Fordham Internet Medieval Sourcebook transcription, https://sourcebooks.fordham.edu/basis/lateran4.asp (exact reuse of the Angels/Imago Dei packet text).",
+      "displayMode": "quote",
+      "edition": "H. J. Schroeder, Disciplinary Decrees of the General Councils (B. Herder, 1937), Fourth Lateran Council, constitution 1; via Fordham Internet Medieval Sourcebook transcription, https://sourcebooks.fordham.edu/basis/lateran4.asp (exact reuse of the Angels/Imago Dei packet text).",
+      "gloss": null,
+      "language": "English (translation)",
+      "publicDomainBasis": "Schroeder 1937 translation: Fordham records TAN Books, which bought B. Herder's list, confirmed US copyright was not renewed after the statutory 28 years and the text is public domain in the US; basis US-specific. Verified verbatim against the Fordham transcription and the prior packets; proofread against the Schroeder scan still required before publication.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Excerpt of Firmiter: God makes spiritual, corporeal, and then human creatures from nothing; demons created good became bad through themselves.",
+      "text": "who from the beginning of time and by His omnipotent power made from nothing creatures both spiritual and corporeal, angelic, namely, and mundane, and then human, as it were, common, composed of spirit and body. The devil and the other demons were indeed created by God good by nature but they became bad through themselves; man, however, sinned at the suggestion of the devil."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The opening constitution of Lateran IV confessed, in the Roman Catholic Church's own conciliar terms, one true God, Father, Son, and Holy Spirit, creator of all things visible and invisible, who from the beginning of time made from nothing spiritual and corporeal creatures and then the human creature composed of spirit and body; demons were created good by nature and became bad through themselves. The constitution answered, among others, Cathar dualist accounts of a rival evil principle and Joachimite Trinitarian teaching, each describable in its own terms; Eastern churches not party to the council state creation in their own confessional terms. The from-nothing formula is dated formulation, never projected back as a passage's own wording.",
+    "timelineSet": "councils",
+    "title": "Lateran IV, Firmiter (1215) - Creator of All Visible and Invisible",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-lateran-iv-firmiter-creation-1215-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "creation-gen-1-1",
+      "creation-prov-8-22-31",
+      "heb-11-3",
+      "isa-40-21-26"
+    ],
+    "citation": "Paris condemnations of 1270 and 1277 (Bishop Stephen Tempier's articles), cited by locus only; Aquinas, On the Eternity of the World, and Bonaventure on creation, cited by locus. No wording displayed.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1270,
+      "latest": null,
+      "note": "Packet date label: 1270-1277 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "paris-condemnations-eternity-world-1270-1277",
+    "notes": "Shared-node dedupe candidate: God (scope 6.3). AuthorIds []: aquinas/bonaventure/tempier stub-or-reuse candidates, none asserted. Condemned propositions survive as a list; attribution to named masters is disputed and flagged. Verification-pending; researcher does not verify own work. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Condemned propositions reported, never adopted; attribution to named masters disputed; Paired dissent own terms: Aquinas and Bonaventure stated separately; Shared-node dedupe candidate: God Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): creation-gen-1-1, creation-prov-8-22-31, heb-11-3, isa-40-21-26.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: beginning element in eternity-of-the-world dispute; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 1:1; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-gen-1-1"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: wisdom before the ages element in eternity arguments; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Proverbs 8:22-31; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-prov-8-22-31"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: ages framed by God's word element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Hebrews 11:3; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "heb-11-3"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: creator of the ends of the earth element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Isaiah 40:21-26; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-40-21-26"
+      }
+    ],
+    "primaryText": {
+      "citation": "Paris articles of 1270 and 1277, Aquinas On the Eternity of the World, and Bonaventure cited by locus only. No edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Paris articles of 1270 and 1277, Aquinas On the Eternity of the World, and Bonaventure cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no version-exact public-domain translation of the articles was pinned and proofread in this batch; paraphrase avoids unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only: eternity-of-the-world dispute and condemnations in own words; no proposition wording displayed.",
+      "text": "[Paraphrase in own words, not a quotation] Paris masters disputed whether an eternal created world is possible, whether a beginning is demonstrable or held by faith, and whether divine action is bound by necessity, and the 1277 articles condemned propositions asserting the world's eternity and limits on divine power."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Thirteenth-century Paris disputed whether the world could be eternal, whether creation from nothing and a beginning in time could be demonstrated or were held by faith, and how divine freedom relates to necessity in emanation accounts drawn from Aristotle and his commentators. Aquinas argued in his own terms that an eternal created world involves no contradiction and that beginning is known by faith; Bonaventure argued in his own terms that an eternal world is impossible; the 1277 articles condemned, among many propositions, claims limiting divine power and the eternity of the world as asserted against faith. Each position is stated in its own terms; the condemnations are reported, never adopted as referee, and no element settles cosmology or chronology.",
+    "timelineSet": "councils",
+    "title": "Paris Condemnations and the Eternity of the World (1270-1277) - Creation, Eternity, Necessity",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-paris-condemnations-eternity-world-1270-1277-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "creation-gen-1-1",
+      "creation-gen-1-26-28",
+      "gen-1-31-2-3",
+      "creation-exod-20-8-11",
+      "ps-104-24-28",
+      "creation-acts-17-24-28"
+    ],
+    "citation": "Augsburg Confession (1530) and Westminster Confession of Faith IV-V (1646), CCEL transcription for the displayed Westminster excerpt; restored-1646 discipline flagged. Augsburg cited by locus only.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1530,
+      "latest": null,
+      "note": "Packet date label: 1530-1646 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "reformation-confessions-creation-providence-1530-1646",
+    "notes": "Shared-node dedupe candidates: God, Sin (scope 6.3). Type formulation, never confession. AuthorIds []: corporate confessional acts. CCEL/restored-1646 flag travels; proof-text apparatus grounds no passage links. Verification-pending; researcher does not verify own work. Primary-text flags: QUOTE: version-exact public-domain text as in CCEL (1646), IV.2 only; PROOFREAD FLAG: CCEL/restored Westminster discipline; American revisions distinguished, never substituted; Augsburg, Westminster IV.1 and V summarized in milestone, not displayed; proof texts are not confession text and ground no passage links; Shared-node dedupe candidates: God, Sin Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): creation-gen-1-1, creation-gen-1-26-28, gen-1-31-2-3, creation-exod-20-8-11, ps-104-24-28, creation-acts-17-24-28.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: maker element behind Augsburg and Westminster IV formulation; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 1:1; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-gen-1-1"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: image, male and female, dominion element confessed in Westminster IV.2; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 1:26-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-gen-1-26-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: very good and seventh-day element behind six-days formulation; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 1:31-2:3; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-1-31-2-3"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Sabbath grounded in making and resting element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Exodus 20:8-11; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-exod-20-8-11"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: creatures waiting and breath element behind providence formulation; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Psalms 104:24-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-104-24-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: maker, life and breath, boundaries element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Acts 17:24-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-acts-17-24-28"
+      }
+    ],
+    "primaryText": {
+      "citation": "Westminster Confession of Faith IV.2 (1646), CCEL transcription, whose spelling is modernized (Besides/fulfill for restored-1646 Beside/fulfil); restored-1646 printing distinguished and not substituted, American revisions distinguished (exact reuse of the Imago Dei packet text).",
+      "displayMode": "quote",
+      "edition": "Westminster Confession of Faith IV.2 (1646), CCEL transcription, whose spelling is modernized (Besides/fulfill for restored-1646 Beside/fulfil); restored-1646 printing distinguished and not substituted, American revisions distinguished (exact reuse of the Imago Dei packet text).",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1646 confession text public domain; displayed text is version-exact to CCEL, not letter-exact to the restored-1646 printing. Proofread flag travels.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Westminster IV.2 displayed; IV.1 (creation of nothing in six days, all very good), chapter V (providence), and Augsburg are summarized in the milestone, not displayed.",
+      "text": "After God had made all other creatures, he created man, male and female, with reasonable and immortal souls, endued with knowledge, righteousness, and true holiness after his own image, having the law of God written in their hearts, and power to fulfill it; and yet under a possibility of transgressing, being left to the liberty of their own will, which was subject unto change. Besides this law written in their hearts, they received a command not to eat of the tree of the knowledge of good and evil; which while they kept were happy in their communion with God, and had dominion over the creatures."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Reformation confessions stated creation and providence in their own confessional terms: Augsburg confessed one God, creator and preserver of all things visible and invisible, against Manichaean dualism among others; Westminster IV confessed God creating or making of nothing the world and all things in it, visible and invisible, in the space of six days, and all very good, and humanity male and female after his image with dominion, while Westminster V confessed his upholding, directing, and governing of all creatures and actions by providence. Roman Catholic, Eastern Orthodox, Anabaptist, and later Reformed and Lutheran traditions state creation and providence in their own confessions, including differing accounts of the six days in later reception; each is described in its own terms and none is referee. Six-days and providence-system language is dated formulation, never projected back.",
+    "timelineSet": "councils",
+    "title": "Reformation Confessions on Creation and Providence (1530-1646) - Augsburg and Westminster IV-V",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-reformation-confessions-creation-providence-1530-1646-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "creation-ps-19-1-6",
+      "creation-rom-1-18-32",
+      "acts-14-15-17",
+      "creation-acts-17-24-28",
+      "job-38-4-11"
+    ],
+    "citation": "Deist and natural-theology literature cited by locus only, including Herbert of Cherbury, Toland, Tindal, Butler, and Paley, Natural Theology (1802). Public-domain candidates exist but none pinned or proofread in this batch; no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1600,
+      "latest": 1899,
+      "note": "Packet date label: 1600s-1800s (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "deism-natural-theology-1600s-1800s",
+    "notes": "Shared-node dedupe candidate: God. AuthorIds []: diffuse literature; paley/butler/hume stub candidates, none asserted. Deist label is partly opponents' usage and is flagged. Verification-pending; researcher does not verify own work. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Upgrade path: pin a Paley or Butler excerpt from a named public-domain edition and proofread it before any quote display; Deist label partly opponents' usage, flagged; paired dissent own-source terms; Shared-node dedupe candidate: God Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): creation-ps-19-1-6, creation-rom-1-18-32, acts-14-15-17, creation-acts-17-24-28, job-38-4-11.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: heavens declaring element in design and natural-theology argument; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Psalms 19:1-6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-ps-19-1-6"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: created things and glory exchanged element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 1:18-32; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-rom-1-18-32"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: living God making heaven, earth, and sea element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Acts 14:15-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-14-15-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: maker not housed in temples element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Acts 17:24-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-acts-17-24-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: foundations and bounded sea element against watchmaker reduction; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Job 38:4-11; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "job-38-4-11"
+      }
+    ],
+    "primaryText": {
+      "citation": "Herbert, Toland, Tindal, Butler, Hume, and Paley, Natural Theology (1802), cited by locus only. Public-domain candidates not pinned or proofread in this batch.",
+      "displayMode": "paraphrase",
+      "edition": "Herbert, Toland, Tindal, Butler, Hume, and Paley, Natural Theology (1802), cited by locus only. Public-domain candidates not pinned or proofread in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: although Paley and Butler are public-domain authors, no excerpt was pinned and proofread against a named edition in this batch; paraphrase avoids unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only: deism and natural theology in own words; no excerpt pinned.",
+      "text": "[Paraphrase in own words, not a quotation] Deist and natural-theology writers argued from the order and contrivance of nature to a creator known by reason, with revelation and intervention variously reduced, while respondents defended revelation, analogy, and design inference in differing combinations."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) From the seventeenth century, writers labelled deists argued in their own terms for a creator known by reason and the order of nature, with revelation, miracle, and providential intervention variously reduced or denied; the watchmaker image belongs to this design-argument literature in its several forms. Respondents argued in their own terms: Butler for analogy between nature and revelation, Paley for design inference from contrivance, and confessional theologians for creation known through Scripture with nature as a subordinate witness. Later critics, including Hume on design inference, are paired in their own terms. Natural theology and general revelation as system terms are dated formulations, never projected back onto heavens-declaring or without-excuse passages.",
+    "timelineSet": "councils",
+    "title": "Deism and Natural Theology (1600s-1800s) - Watchmaker, Design, Revelation",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-deism-natural-theology-1600s-1800s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-1-20-25",
+      "creation-gen-2-7",
+      "creation-gen-3-14-19",
+      "rom-8-18-22",
+      "ps-104-10-23",
+      "1-cor-15-45-49"
+    ],
+    "citation": "Modern literature cited by locus only: Darwin, On the Origin of Species (1859) and The Descent of Man (1871), geological and later evolutionary literature, and theological responses across traditions. Summary-only; no wording displayed.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1859,
+      "latest": null,
+      "note": "Packet date label: 1859- (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "darwin-geology-human-origins-1859",
+    "notes": "Modern node: summary-only own-literature terms, paired dissent, never adjudicated. Shared-node dedupe candidates: Imago Dei, Sin, Eschatology. AuthorIds []: darwin stub candidate, not asserted. Open-ended latest 2026 is as-of-writing reception, not an end date. Verification-pending; researcher does not verify own work. Primary-text flags: SUMMARY-ONLY: text null; modern node, own-literature terms; Darwin 1859/1871 public domain but no excerpt pinned; modern literature summary-only; Paired dissent, never adjudicated; living traditions from own confessions and literature; Programme labels are dated D formulations, never projected back; Shared-node dedupe candidates: Imago Dei, Sin, Eschatology Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-1-20-25, creation-gen-2-7, creation-gen-3-14-19, rom-8-18-22, ps-104-10-23, 1-cor-15-45-49.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: creatures and kinds element in origins accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 1:20-25; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-1-20-25"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: dust formed and breath given element in human-origins accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 2:7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-gen-2-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: curse, thorns, and dust element in death-before-the-fall accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 3:14-19; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-gen-3-14-19"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: groaning and decay element in animal-suffering accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 8:18-22; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-8-18-22"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: creatures, lions, and provision element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Psalms 104:10-23; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-104-10-23"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: first man dust, second man heaven element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 1 Corinthians 15:45-49; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-cor-15-45-49"
+      }
+    ],
+    "primaryText": {
+      "citation": "Modern literature cited by locus only in the milestone citation. No edition pinned for display.",
+      "displayMode": "summary-only",
+      "edition": "Modern literature cited by locus only in the milestone citation. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: Darwin 1859/1871 are public domain by publication date, but no excerpt was pinned and proofread in this batch, and the later geological, evolutionary, and theological literature is modern, copyrighted, and diffuse; summary-only in own-literature terms, paired and never adjudicated.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: modern literature described in the milestone summary in each side's own-literature terms, paired and never adjudicated, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Modern accounts are described from their own literature on every side and never adjudicated. Geological and evolutionary literature states, in its own terms, deep time, common descent with modification by natural selection and other mechanisms, and human origins within that history, with death and animal suffering long preceding humanity. Theological responses across living traditions state, in their own confessional and scholarly terms, a range of accounts: rejection of common descent, old-earth and day-age and framework readings, evolutionary creation, and varied positions on Adam, the fall, and death before the fall. No side is used as referee over a passage's own claim, and no passage record settles age, mechanism, or human origins.",
+    "timelineSet": "councils",
+    "title": "Darwin, Geology, and Human Origins (1859- ) - Evolution, Deep Time, Death Before the Fall",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-darwin-geology-human-origins-1859-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "creation-gen-1-1",
+      "gen-1-14-19",
+      "creation-gen-2-18-25",
+      "heb-11-3"
+    ],
+    "citation": "Modern literature cited by locus only: The Fundamentals (1910-1915), modernist and fundamentalist writings, and the Scopes trial record (1925). Summary-only; no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1900,
+      "latest": 1929,
+      "note": "Packet date label: 1900s-1920s (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "fundamentalist-modernist-controversy-1900s-1920s",
+    "notes": "Modern node: summary-only own-literature terms, paired dissent, never adjudicated. Shared-node dedupe candidate: Scripture (scope 6.3). AuthorIds []: diffuse movements. Verification-pending; researcher does not verify own work. Primary-text flags: SUMMARY-ONLY: text null; modern node, own-literature terms; Pre-1929 items public domain but no excerpt pinned; wider literature summary-only; Paired dissent, never adjudicated; living traditions from own confessions and literature; Programme labels are dated D formulations, never projected back; Shared-node dedupe candidate: Scripture Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): creation-gen-1-1, gen-1-14-19, creation-gen-2-18-25, heb-11-3.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: beginning and maker element in authority and genre dispute; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 1:1; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-gen-1-1"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: lights, signs, and seasons element in days dispute; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 1:14-19; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-1-14-19"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: helper, naming, one flesh element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 2:18-25; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-gen-2-18-25"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: ages framed by God's word element in authority accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Hebrews 11:3; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "heb-11-3"
+      }
+    ],
+    "primaryText": {
+      "citation": "Modern literature cited by locus only in the milestone citation. No edition pinned for display.",
+      "displayMode": "summary-only",
+      "edition": "Modern literature cited by locus only in the milestone citation. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: The Fundamentals (1910-1915) and other pre-1929 items are public domain by publication date, but no excerpt was pinned and proofread in this batch, and the wider fundamentalist, modernist, and mediating literature is diffuse and in part copyrighted; summary-only in own-literature terms, paired and never adjudicated.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: modern literature described in the milestone summary in each side's own-literature terms, paired and never adjudicated, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) In the early twentieth century, fundamentalist writers stated in their own terms that biblical authority, including Genesis read as straightforward history, stood against evolutionary accounts and modernist criticism; modernist writers stated in their own terms that Scripture should be read with historical criticism and that evolution and faith could be reconciled; mediating and confessional positions across traditions stated their own accounts of authority, Genesis genre, and science. The Scopes trial is recorded as a legal and cultural event, not a doctrinal referee. Labels fundamentalist and modernist are dated party terms, partly opponents' usage, never projected back; living traditions are described from their own confessions and literature.",
+    "timelineSet": "councils",
+    "title": "Fundamentalist-Modernist Controversy (1900s-1920s) - Genesis, Evolution, Authority",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-fundamentalist-modernist-controversy-1900s-1920s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-1-11-13",
+      "creation-gen-1-26-28",
+      "ps-104-29-30",
+      "creation-col-1-15-17",
+      "rom-8-18-22"
+    ],
+    "citation": "Modern literature cited by locus only, from early twentieth-century theistic-evolution writers through later evolutionary-creation organisations and scholars, with critics paired. Summary-only; no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1900,
+      "latest": 2026,
+      "note": "Packet date label: 1900s- (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "theistic-evolution-evolutionary-creation-1900s",
+    "notes": "Modern node: summary-only own-literature terms, paired dissent, never adjudicated. Split ruling candidate: process-theology separate node only if approved (scope 6.2 excluded list). AuthorIds []: diffuse literature. Open-ended latest 2026 is as-of-writing reception. Verification-pending; researcher does not verify own work. Primary-text flags: SUMMARY-ONLY: text null; modern node, own-literature terms; Paired dissent, never adjudicated; living traditions from own confessions and literature; Programme labels are dated D formulations, never projected back Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-1-11-13, creation-gen-1-26-28, ps-104-29-30, creation-col-1-15-17, rom-8-18-22.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: earth sprouting plants element in mediated-creation accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 1:11-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-1-11-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: image and dominion element in human-origins accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 1:26-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-gen-1-26-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: breath taken, Spirit sent, face renewed element in providence accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Psalms 104:29-30; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-104-29-30"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: all things through him and holding together element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Colossians 1:15-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-col-1-15-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: groaning and liberation element in death-before-the-fall accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 8:18-22; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-8-18-22"
+      }
+    ],
+    "primaryText": {
+      "citation": "Modern literature cited by locus only in the milestone citation. No edition pinned for display.",
+      "displayMode": "summary-only",
+      "edition": "Modern literature cited by locus only in the milestone citation. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: modern literature is in copyright; summary-only in own-literature terms avoids excerpting and unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: modern literature described in the milestone summary in each side's own-literature terms, paired and never adjudicated, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Theistic-evolution and evolutionary-creation writers state in their own literature that God creates and sustains through evolutionary processes, with varied accounts of providence and secondary causes, Adam and human origins, the image of God, and death before the fall; some distinguish the two labels, others use them interchangeably, and that usage is recorded as theirs. Critics in young-earth, old-earth, intelligent-design, and philosophical literature state contrary accounts in their own terms, as do confessional traditions that reject or restrict the position. Paired with the Darwin and creation-science nodes; the labels are dated formulations, never projected back, and nothing here is adjudicated.",
+    "timelineSet": "councils",
+    "title": "Theistic-Evolution and Evolutionary-Creation Formulations (1900s- ) - Mechanism, Providence, Human Origins",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-theistic-evolution-evolutionary-creation-1900s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-1-6-10",
+      "gen-1-20-25",
+      "gen-6-5-13",
+      "creation-exod-20-8-11"
+    ],
+    "citation": "Modern literature cited by locus only, including Whitcomb and Morris, The Genesis Flood (1961), and later creation-science and young-earth organisations' own literature, with critics' literature paired. Summary-only; no wording displayed.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1961,
+      "latest": null,
+      "note": "Packet date label: 1961- (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "creation-science-young-earth-formulations-1961",
+    "notes": "Modern node: summary-only own-literature terms, paired dissent, never adjudicated. AuthorIds []: diffuse movement literature. Open-ended latest 2026 is as-of-writing reception. Verification-pending; researcher does not verify own work. Primary-text flags: SUMMARY-ONLY: text null; modern node, own-literature terms; Paired dissent, never adjudicated; living traditions from own confessions and literature; Programme labels are dated D formulations, never projected back Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-1-6-10, gen-1-20-25, gen-6-5-13, creation-exod-20-8-11.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: light, expanse, waters, and land element in days and chronology accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 1:6-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-1-6-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: creatures according to kinds element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 1:20-25; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-1-20-25"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: corruption and flood announced element in flood-geology accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 6:5-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-6-5-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: six days and Sabbath element in chronology accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Exodus 20:8-11; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-exod-20-8-11"
+      }
+    ],
+    "primaryText": {
+      "citation": "Modern literature cited by locus only in the milestone citation. No edition pinned for display.",
+      "displayMode": "summary-only",
+      "edition": "Modern literature cited by locus only in the milestone citation. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: modern literature is in copyright; summary-only in own-literature terms avoids excerpting and unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: modern literature described in the milestone summary in each side's own-literature terms, paired and never adjudicated, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Creation-science and young-earth writers state in their own literature a recent creation in six literal days, a global flood accounting for much of the geological record, created kinds with variation within limits, and human origins from a historical Adam and Eve, presenting these as both biblical and scientific claims. Critics in geological, biological, and theological literature state in their own terms contrary accounts of age, flood geology, kinds, and Genesis genre, and old-earth and evolutionary-creation writers state theirs. Every side is described from its own literature; creation science, scientific creationism, and young-earth are dated programme labels, never projected back, and nothing here is adjudicated.",
+    "timelineSet": "councils",
+    "title": "Creation-Science and Young-Earth Formulations (1961- ) - Flood Geology, Kinds, Chronology",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-creation-science-young-earth-formulations-1961-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "creation-gen-1-26-28",
+      "creation-gen-2-15",
+      "creation-gen-9-1-7",
+      "creation-ps-24-1-2",
+      "rom-8-18-22",
+      "lev-25-1-7"
+    ],
+    "citation": "Modern literature cited by locus only, from White, The Historical Roots of Our Ecologic Crisis (1967), through denominational creation-care statements, Laudato Si (2015), and animal-theology literature, with critics paired. Summary-only; no wording displayed.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1967,
+      "latest": null,
+      "note": "Packet date label: 1967- (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "ecological-stewardship-creation-care-1967",
+    "notes": "Modern node: summary-only own-literature terms, paired dissent, never adjudicated. SPLIT RULING (scope 6.2 node 14): dominion/care, climate, and animal welfare held as one node here; split into separate nodes, and animal-theology as its own node, only if Yonatan rules so. AuthorIds []: diffuse literature. Open-ended latest 2026 is as-of-writing reception. Verification-pending; researcher does not verify own work. Primary-text flags: SUMMARY-ONLY: text null; modern node, own-literature terms; Paired dissent, never adjudicated; living traditions from own confessions and literature; Programme labels are dated D formulations, never projected back; SPLIT RULING FLAG: node 14 held as one node; dominion/care, climate, animal welfare, and animal-theology split only on Yonatan's ruling Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): creation-gen-1-26-28, creation-gen-2-15, creation-gen-9-1-7, creation-ps-24-1-2, rom-8-18-22, lev-25-1-7.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: image, blessing, and dominion element in stewardship accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 1:26-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-gen-1-26-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: garden worked and kept element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 2:15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-gen-2-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: blessing, dominion, food, and blood element in animal accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 9:1-7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-gen-9-1-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: earth and fullness owned element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Psalms 24:1-2; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-ps-24-1-2"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: creation groaning element in ecological accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 8:18-22; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-8-18-22"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: land Sabbath element in care accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Leviticus 25:1-7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "lev-25-1-7"
+      }
+    ],
+    "primaryText": {
+      "citation": "Modern literature cited by locus only in the milestone citation. No edition pinned for display.",
+      "displayMode": "summary-only",
+      "edition": "Modern literature cited by locus only in the milestone citation. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: modern literature is in copyright; summary-only in own-literature terms avoids excerpting and unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: modern literature described in the milestone summary in each side's own-literature terms, paired and never adjudicated, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Ecological-stewardship and creation-care writers state in their own literature that dominion is rightly read with keeping, Sabbath limits, and creaturely dependence, and draw obligations concerning land, climate, consumption, and animal welfare; Roman Catholic, Orthodox, Protestant, and evangelical statements state these in their own confessional terms, and animal-theology writers state stronger creaturely-standing accounts in theirs. Critics state in their own terms that dominion, human distinctiveness, or development obligations are misread by such programmes, or that particular policies do not follow. Stewardship, creation care, cultural mandate, and ecotheology are dated programme labels, never projected back onto dominion or keeping passages, and nothing here is adjudicated.",
+    "timelineSet": "councils",
+    "title": "Ecological Stewardship and Creation-Care Formulations (1967- ) - Dominion, Care, Climate, Animal Welfare",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-ecological-stewardship-creation-care-1967-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "creation-ps-19-1-6",
+      "creation-rom-1-18-32",
+      "gen-1-20-25"
+    ],
+    "citation": "Modern literature cited by locus only, including Johnson, Darwin on Trial (1991), Behe, Darwin's Black Box (1996), and Dembski on design inference, with scientific and theological critics paired; Kitzmiller v. Dover (2005) as legal record. Summary-only; no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1990,
+      "latest": 2026,
+      "note": "Packet date label: 1990s- (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "intelligent-design-formulations-1990s",
+    "notes": "Modern node: summary-only own-literature terms, paired dissent, never adjudicated. AuthorIds []: diffuse movement literature. Open-ended latest 2026 is as-of-writing reception. Verification-pending; researcher does not verify own work. Primary-text flags: SUMMARY-ONLY: text null; modern node, own-literature terms; Paired dissent, never adjudicated; living traditions from own confessions and literature; Programme labels are dated D formulations, never projected back Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): creation-ps-19-1-6, creation-rom-1-18-32, gen-1-20-25.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: heavens declaring element in design-inference accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Psalms 19:1-6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-ps-19-1-6"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: created things element in design and knowledge accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 1:18-32; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "creation-rom-1-18-32"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: creatures and kinds element in complexity accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 1:20-25; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-1-20-25"
+      }
+    ],
+    "primaryText": {
+      "citation": "Modern literature cited by locus only in the milestone citation. No edition pinned for display.",
+      "displayMode": "summary-only",
+      "edition": "Modern literature cited by locus only in the milestone citation. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: modern literature is in copyright; summary-only in own-literature terms avoids excerpting and unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: modern literature described in the milestone summary in each side's own-literature terms, paired and never adjudicated, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Intelligent-design writers state in their own literature that certain features of living things, described by them as irreducibly complex or bearing specified complexity, are best explained by an intelligent cause and that design can be inferred scientifically without identifying the designer in the argument itself. Critics in biological, philosophical, and theological literature state in their own terms that the inference fails scientifically or theologically, or that it conflates categories; young-earth and evolutionary-creation writers also state their differing relations to the programme in their own terms. The Dover judgment is recorded as a legal event, not a doctrinal referee. Intelligent design is a dated programme label, never projected back, and nothing here is adjudicated.",
+    "timelineSet": "councils",
+    "title": "Intelligent-Design Formulations (1990s- ) - Design Inference, Irreducible Complexity",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-intelligent-design-formulations-1990s-001"
+    ]
+  }
+]
