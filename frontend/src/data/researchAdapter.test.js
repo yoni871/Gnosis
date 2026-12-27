@@ -311,12 +311,12 @@ describe("researchAdapter mapping", () => {
         expect(result.published.passageInterpretations).toEqual({ "gen-1-26": ["justin-martyr-gen-1-26-001"] });
     });
 
-    it("sorts passages by canonical order, then chapter, then verse", () => {
+    it("sorts passages by canonical order, then chapter, then verse, ahead of packet inventory order", () => {
         const bundle = publishableBundle();
         bundle.passages = [
-            passageRecord({ id: "john-1-1", book: "John", chapter: 1, verseStart: 1, verseEnd: 3, canonicalOrder: 43, verificationRecordIds: ["ver-john-001"] }),
-            passageRecord({ id: "matt-28-19", book: "Matthew", chapter: 28, verseStart: 19, verseEnd: 19, canonicalOrder: 40, verificationRecordIds: ["ver-matt-001"] }),
-            passageRecord(),
+            passageRecord({ id: "john-1-1", book: "John", chapter: 1, verseStart: 1, verseEnd: 3, canonicalOrder: 43, inventoryOrder: 1, verificationRecordIds: ["ver-john-001"] }),
+            passageRecord({ id: "matt-28-19", book: "Matthew", chapter: 28, verseStart: 19, verseEnd: 19, canonicalOrder: 40, inventoryOrder: 2, verificationRecordIds: ["ver-matt-001"] }),
+            passageRecord({ inventoryOrder: 3 }),
         ];
         bundle.verificationRecords.push(
             verificationRecord({ id: "ver-john-001", claimId: "john-claim" }),

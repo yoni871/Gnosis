@@ -136,7 +136,7 @@ function researchBundle(overrides = {}) {
         milestones: [
             {
                 id: "synthetic-council-325",
-                title: "Synthetic Council",
+                title: "Synthetic Council - Synthetic hyphen subtitle",
                 type: "council",
                 status: "editorially-approved",
                 date: { certainty: "exact", earliest: 325, latest: null, note: null },
@@ -160,7 +160,7 @@ function researchBundle(overrides = {}) {
             },
             {
                 id: "synthetic-controversy-381",
-                title: "Synthetic Controversy",
+                title: "Synthetic Controversy — Synthetic em-dash subtitle",
                 type: "controversy",
                 status: "editorially-approved",
                 date: { certainty: "range", earliest: 318, latest: 381, note: null },
@@ -244,7 +244,12 @@ describe("DoctrineWorkspace study wiring", () => {
         expect(screen.getByText("Synthetic controversy explanation for testing only.")).toBeInTheDocument();
         expect(screen.queryByText("Genesis 1 verse 26.")).toBeNull();
 
-        await user.click(screen.getByRole("button", { name: /Synthetic Council/ }));
+        // Timeline node labels drop hyphen and em-dash subtitles alike.
+        const councilNode = screen.getByRole("button", { name: /Synthetic Council/ });
+        expect(councilNode.textContent).not.toContain("Synthetic hyphen subtitle");
+        const controversyNode = screen.getByRole("button", { name: /Synthetic Controversy/ });
+        expect(controversyNode.textContent).not.toContain("Synthetic em-dash subtitle");
+        await user.click(councilNode);
         expect(screen.getByText("Synthetic primary text for testing only.")).toBeInTheDocument();
         expect(screen.getByText(/Synthetic Version 1/)).toBeInTheDocument();
         expect(screen.getByText("Synthetic council explanation for testing only.")).toBeInTheDocument();

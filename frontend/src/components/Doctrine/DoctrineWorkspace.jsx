@@ -57,10 +57,11 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
     ]
         .filter((item, index, all) => all.findIndex((passage) => passage.id === item.id) === index);
     if (fathersTimelineEntries.length > 0) {
-        passages.sort((a, b) => (a.inventoryOrder ?? Infinity) - (b.inventoryOrder ?? Infinity)
-            || (a.canonicalOrder ?? 0) - (b.canonicalOrder ?? 0)
+        passages.sort((a, b) => (a.canonicalOrder ?? 0) - (b.canonicalOrder ?? 0)
             || a.startChapter - b.startChapter
-            || a.startVerse - b.startVerse);
+            || a.startVerse - b.startVerse
+            || (a.inventoryOrder ?? Infinity) - (b.inventoryOrder ?? Infinity)
+            || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
     }
     const [searchParams, setSearchParams] = useSearchParams();
     const requestedPassageIndex = passages.findIndex((item) => item.id === searchParams.get("passage"));
@@ -191,13 +192,13 @@ export default function DoctrineWorkspace({ study, doctrine = null }) {
         // Node label only: the full title (with its date parenthetical
         // and subtitle) renders in the body panels; the strip shows the
         // short name so the last node is not clipped by the axis arrow.
-        // Drop the em-dash subtitle, any ", Chapter …" suffix, and a
+        // Drop the hyphen/em-dash subtitle, any ", Chapter …" suffix, and a
         // trailing date parenthetical, so every doctrine's Westminster
         // node reads the same short form ("Westminster Confession" /
         // "Westminster Confession of Faith") instead of carrying its
         // chapter locator into the strip.
         figure: { name: milestone.title
-            .split(/\s+—\s+/)[0]
+            .split(/\s+[-—]\s+/)[0]
             .replace(/,\s*Chapter\b.*$/, "")
             .replace(/\s*\([^)]*\)\s*$/, "") },
         work: { date: milestone.date },

@@ -759,6 +759,9 @@ describe("TraceTheDoctrineStudyPage", () => {
     it("Creation category counts match the frozen 80 (R1-R10 exactly 8 each)", async () => {
         const user = userEvent.setup();
         renderAt("/trace-the-doctrine/creation");
+        // All-categories order is canonical, so the default passage is
+        // Genesis 1:1, not the packet's first inventory entry.
+        expect(screen.getByRole("heading", { name: "Genesis 1:1" })).toBeInTheDocument();
         const select = screen.getByLabelText("Category");
         for (const category of ["r1", "r2", "r3", "r4", "r5", "r6", "r7", "r8", "r9", "r10"]) {
             await user.selectOptions(select, category);
