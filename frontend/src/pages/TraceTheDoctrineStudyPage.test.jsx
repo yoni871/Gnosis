@@ -645,18 +645,41 @@ describe("TraceTheDoctrineStudyPage", () => {
         }
     });
 
-    it("renders Law and Covenants honest empty state with V1-V10 category dropdown and timeline dropdown", async () => {
+    it("renders Law and Covenants content with V1-V10 category dropdown and both timeline sets", async () => {
         const user = userEvent.setup();
-        renderAt("/trace-the-doctrine/law-covenants");
+        renderAt("/trace-the-doctrine/law-covenants?passage=law-covenants-jer-31-31-34");
         expect(screen.getByRole("heading", { level: 1, name: "Law and Covenants" })).toBeInTheDocument();
         const select = screen.getByLabelText("Category");
         expect(screen.getByRole("option", { name: /V1 · God covenants: promise, oath, and sign/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /V7 · Prophets: broken covenant, new covenant promised/ })).toBeInTheDocument();
         expect(screen.getByRole("option", { name: /V10 · The new covenant in Christ/ })).toBeInTheDocument();
-        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(select).toHaveValue("all");
+        expect(screen.getByRole("heading", { name: "Jeremiah 31:31-34" })).toBeInTheDocument();
+        expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
         expect(screen.queryByText(/demonstration/i)).toBeNull();
-        await user.selectOptions(select, "v3");
-        expect(select).toHaveValue("v3");
-        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
+        // Fathers timeline follows the selected passage: Justin Martyr is
+        // an asserted father for Jeremiah 31:31-34.
+        expect(screen.getByRole("heading", { name: "Justin Martyr" })).toBeInTheDocument();
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        // Councils mode hides category + verse controls.
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.queryByLabelText("Category")).toBeNull();
+        expect(screen.queryByRole("button", { name: /^Passage:/ })).toBeNull();
+    });
+
+    it("Law and Covenants category counts match the frozen 80 (V1-V10 exactly 8 each)", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/law-covenants");
+        const select = screen.getByLabelText("Category");
+        for (const category of ["v1", "v2", "v3", "v4", "v5", "v6", "v7", "v8", "v9", "v10"]) {
+            await user.selectOptions(select, category);
+            const trigger = screen.getByRole("button", { name: /^Passage:/ });
+            await user.click(trigger);
+            const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+            expect(options).toHaveLength(8);
+            await user.click(options[0]);
+        }
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {

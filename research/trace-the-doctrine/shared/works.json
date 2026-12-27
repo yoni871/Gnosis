@@ -3248,5 +3248,229 @@
     "title": "Theology of the Body (General Audiences)",
     "translator": null,
     "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "augustine"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 412,
+      "latest": null,
+      "note": "AD 412"
+    },
+    "disputedAuthorship": null,
+    "edition": "Augustine, On the Spirit and the Letter 33-35, in Nicene and Post-Nicene Fathers, First Series, vol. 5 (1887; public domain)",
+    "editor": null,
+    "id": "augustine-on-the-spirit-and-the-letter",
+    "locator": {
+      "printCitation": "chs. 33-35",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Law and Covenants fathers; new work, no duplicate in prior parity works checked.",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Spirit and Letter",
+    "status": "verification-pending",
+    "title": "On the Spirit and the Letter",
+    "translator": "Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield",
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-chrysostom"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 390,
+      "latest": 400,
+      "note": "c. AD 390-400"
+    },
+    "disputedAuthorship": null,
+    "edition": "John Chrysostom, Commentary on Galatians, Oxford translation rev. Gross Alexander, in Nicene and Post-Nicene Fathers, First Series, vol. 13 (1889; public domain)",
+    "editor": null,
+    "id": "john-chrysostom-commentary-on-galatians",
+    "locator": {
+      "printCitation": "on Gal 5:1-3",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Law and Covenants fathers; new author and work.",
+    "originalLanguage": "Greek",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Commentary on Galatians",
+    "status": "verification-pending",
+    "title": "Commentary on Galatians",
+    "translator": "Oxford translation, rev. Gross Alexander",
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "martin-luther"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 1531,
+      "latest": 1535,
+      "note": "AD 1531 lectures; published 1535"
+    },
+    "disputedAuthorship": null,
+    "edition": "Martin Luther, Lectures on Galatians (1531, student notes of George Roerer), Latin edition 1535; summary only in this batch, no checked public-domain English locus",
+    "editor": null,
+    "id": "martin-luther-commentary-on-galatians",
+    "locator": {
+      "printCitation": "on Gal 4:21-31",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Law and Covenants fathers; student-notes transmission; quote-null, see batch note. Public-domain status summary-only pending verification (recorded unknown).",
+    "originalLanguage": "Latin (lectures as taken down by hearers)",
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Commentary on Galatians",
+    "status": "verification-pending",
+    "title": "Commentary on Galatians (1535 lectures)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "heinrich-bullinger"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1534,
+      "latest": null,
+      "note": "AD 1534"
+    },
+    "disputedAuthorship": null,
+    "edition": "Heinrich Bullinger, De testamento seu foedere Dei unico et aeterno (Zurich, 1534), Latin; English translation 1991 in copyright",
+    "editor": null,
+    "id": "heinrich-bullinger-de-testamento",
+    "locator": {
+      "printCitation": "whole treatise",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Law and Covenants fathers; new author and work; quote-null. Public-domain status summary-only pending verification (recorded unknown).",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "De testamento",
+    "status": "verification-pending",
+    "title": "De testamento seu foedere Dei unico et aeterno",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "johannes-cocceius"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1648,
+      "latest": null,
+      "note": "AD 1648"
+    },
+    "disputedAuthorship": null,
+    "edition": "Johannes Cocceius, Summa doctrinae de foedere et testamento Dei (Franeker, 1648; enlarged 1654, 1660), Latin",
+    "editor": null,
+    "id": "johannes-cocceius-summa-doctrinae-de-foedere",
+    "locator": {
+      "printCitation": "whole work",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Law and Covenants fathers; new author and work; quote-null. Public-domain status summary-only pending verification (recorded unknown).",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Summa de foedere",
+    "status": "verification-pending",
+    "title": "Summa doctrinae de foedere et testamento Dei",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "herman-witsius"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1677,
+      "latest": null,
+      "note": "AD 1677"
+    },
+    "disputedAuthorship": null,
+    "edition": "Herman Witsius, De oeconomia foederum Dei cum hominibus (Leeuwarden, 1677); English trans. William Crookshank (1763; reprinted 1837), public domain, no excerpt pinned/proofread in this batch",
+    "editor": null,
+    "id": "herman-witsius-economy-of-the-covenants",
+    "locator": {
+      "printCitation": "Book I, ch. 1",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Law and Covenants fathers; new author and work; quote-null. Public-domain status summary-only pending verification (recorded unknown).",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Economy of the Covenants",
+    "status": "verification-pending",
+    "title": "The Economy of the Covenants between God and Man (De oeconomia foederum)",
+    "translator": "William Crookshank (1763)",
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-owen"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 1668,
+      "latest": 1684,
+      "note": "AD 1668-1684"
+    },
+    "disputedAuthorship": null,
+    "edition": "John Owen, Exposition of Hebrews, in Works, vol. 22, ed. William H. Goold (1855; public domain)",
+    "editor": "William H. Goold",
+    "id": "john-owen-exposition-of-hebrews",
+    "locator": {
+      "printCitation": "on Hebrews 8",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Law and Covenants fathers; new work for existing author john-owen.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Exposition of Hebrews",
+    "status": "verification-pending",
+    "title": "An Exposition of the Epistle to the Hebrews",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-wesley"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1750,
+      "latest": null,
+      "note": "AD 1750"
+    },
+    "disputedAuthorship": null,
+    "edition": "John Wesley, Sermons 35-36, in Works, ed. Thomas Jackson (1872 edition; public domain)",
+    "editor": "Thomas Jackson",
+    "id": "john-wesley-the-law-established-through-faith",
+    "locator": {
+      "printCitation": "Sermon 35, sec. 3",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Law and Covenants fathers; new work for existing author john-wesley.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Law Established through Faith",
+    "status": "verification-pending",
+    "title": "The Law Established through Faith (Sermons 35-36)",
+    "translator": null,
+    "verificationRecordIds": []
   }
 ]

@@ -1281,5 +1281,41 @@
     "notes": "Stub 2026-12-26 Imago Dei fathers; no overlap in god-attributes/angels/prayer-worship authors-parity (nor other doctrine parity authors checked).",
     "status": "verification-pending",
     "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "John Chrysostom",
+    "id": "john-chrysostom",
+    "notes": "Stub 2026-12-26 Law and Covenants fathers; verified absent from all prior doctrine authors-parity/authors-new checked in workspace.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Heinrich Bullinger",
+    "id": "heinrich-bullinger",
+    "notes": "Stub 2026-12-26 Law and Covenants fathers; verified absent from all prior doctrine authors-parity/authors-new checked in workspace.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Johannes Cocceius",
+    "id": "johannes-cocceius",
+    "notes": "Stub 2026-12-26 Law and Covenants fathers; verified absent from all prior doctrine authors-parity/authors-new checked in workspace.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Herman Witsius",
+    "id": "herman-witsius",
+    "notes": "Stub 2026-12-26 Law and Covenants fathers; verified absent from all prior doctrine authors-parity/authors-new checked in workspace.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
   }
 ]
