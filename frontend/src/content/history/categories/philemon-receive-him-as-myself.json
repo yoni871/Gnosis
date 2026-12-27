@@ -1,0 +1,358 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Who wrote the letter, when, and from what imprisonment remain argued, though not evenly. The letter as presented has Paul, a prisoner, with Timothy named beside him, appealing to Philemon for Onesimus and expecting lodging through their prayers. Wikipedia's article reports a prison letter authored by Paul with Timothy mentioned in the opening, generally regarded as one of the undisputed works of Paul, attribution rarely questioned, numbered with six others among the undisputed letters widely considered authentically Pauline, the main challenge coming from the nineteenth-century Tubingen School and Ferdinand Christian Baur, whose suspicion and Christian-romance reading the article reports as now largely outdated with no support in modern scholarship; Timothy named in the salutation need not make him co-author, since Paul regularly mentions others connected with the recipient, Timothy perhaps having encountered Philemon with Paul in Ephesus as that article presents it. The same article dates composition around AD 57-62, in prison at Caesarea Maritima on an early date or from Rome on a later date, with scholars who accept Colossians often holding both were composed together. Barnes's chapter notes presume Paul a prisoner at Rome and Timothy come to him and acquainted with Philemon; the Ellicott-series notes take the letter as emphatically Paul's alone though Timothy is joined in salutation, without arguing a year; Henry's Concise exposition presents Paul praying, beseeching, and promising without naming a place or year. Paul himself with Timothy named, Baur's later romance reading as reported and rejected in the article, Caesarea, Rome, and an Ephesian encounter behind Timothy's naming are each presented as the sources give them, with Pauline authorship widely accepted in the article's account and no fringe manufacture. No date is assigned.",
+      "evidence": "King James wording of Philemon 1:1-25. Authorship, composition, and Timothy positions in the Wikipedia article's lead, Composition, and Authorship sections, Barnes's chapter notes, the Ellicott-series notes, and Henry's Concise exposition.",
+      "id": "clm-philemon-01-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The opening names Paul a prisoner and Timothy our brother, addressed to Philemon dearly beloved and fellowlabourer, and opens with prisoner rather than apostle and with Timothy beside Paul; the sources differ over what prisoner, Timothy's role, and fellowlabourer each imply: Wikipedia reports Paul not identifying as an apostle with authority but as a prisoner, Timothy as our brother and associate presumably known to the recipient, Philemon as fellow labourer and brother and a leader in the Colossian church, possibly a bishop of the church in his home at Colossae and wealthy; Barnes takes a prisoner at Rome in Christ's cause, Timothy come to Paul and doubtless acquainted with Philemon from that region and travels, fellowlabourer as co-worker or helper determining no office, whether preacher, deacon, or private Christian unascertained; the Ellicott-series notes take prisoner appealing to sympathy in place of apostle embodying authority, captivity here for sympathy rather than glory as in other epistles of the period, Timothy implying closeness as Paul's own son in the faith yet the letter emphatically Paul's alone. Prisoner as physical imprisonment, sympathy appeal, or both, Timothy as co-sender in form or named associate, and Philemon as office-holder, leader, or fellow-worker without office are disputed among the sources. \"Paul, a prisoner of Jesus Christ, and Timothy our brother, unto Philemon our dearly beloved, and fellowlabourer,\"",
+      "evidence": "King James wording of Philemon 1:1. Wikipedia article lead, Authorship, and Content sections, Barnes's chapter notes, the Ellicott-series notes.",
+      "id": "clm-philemon-01-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] And to our beloved Apphia, and Archippus our fellowsoldier, and to the church in thy house, widens the address beyond Philemon; the sources differ over Apphia's relation, Archippus's relation and office, and the church's extent: Wikipedia reports the letter addressed to Philemon, Apphia, Archippus, and the church in Philemon's house, Apphia probably Philemon's wife, Archippus sometimes speculated son of Philemon and Apphia, and John Knox's proposal that Archippus was Onesimus's owner and real addressee, Philemon to press him to release Onesimus, a view the article reports without widespread support and challenged from Philemon named first and the house phrase, with public reading to pressure Archippus also disputed for contradicting the letter's tone; Barnes takes Apphia probably Philemon's wife, Archippus supposed his son and one of his family, fellowsoldier applied to a minister of the gospel, church in thy house either commonly meeting there or more probably composed of his own family; the Ellicott-series notes take Apphia usually Roman Appia but perhaps a native Phrygian name, little doubt she was Philemon's wife though not fellow-labourer or partner, Archippus certainly a family member and ordinary conjecture his son, fellowsoldier denoting ministerial office agreeing with the Colossians charge, and the domestic character not limiting church to Philemon's own family, the joining of the church not preventing address to Philemon and family interested in Onesimus. The sources take Apphia as probably or with little doubt Philemon's wife; whether Archippus was son or fellow-soldier minister, whether the church was household family or gathered church, and whether Philemon or Archippus was the one who must release Onesimus are disputed among them. \"And to our beloved Apphia, and Archippus our fellowsoldier, and to the church in thy house:\"",
+      "evidence": "King James wording of Philemon 1:2. Wikipedia article Recipient and Content sections, Barnes's chapter notes, the Ellicott-series notes.",
+      "id": "clm-philemon-01-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, grace to you, and peace, from God our Father and the Lord Jesus Christ. \"Grace to you, and peace, from God our Father and the Lord Jesus Christ.\" The presented greeting is claimed as stated.",
+      "evidence": "King James wording of Philemon 1:3.",
+      "id": "clm-philemon-01-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Thanksgiving with mention always in prayers probably opens thanksgiving as habitual named prayer for Philemon before any request: Barnes takes thanks for what he hears of Philemon, mention in private devotions by name for churches and individuals, a prisoner finding secret devotion amid cares and trial; Henry takes Paul in private prayers particular in remembering friends, Christian friends remembered often as cases need. \"I thank my God, making mention of thee always in my prayers,\"",
+      "evidence": "King James wording of Philemon 1:4. Barnes's chapter notes, Henry's Concise exposition.",
+      "id": "clm-philemon-01-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Hearing of thy love and faith, which thou hast toward the Lord Jesus, and toward all saints, joins love and faith to Lord and saints in an order the commentaries untangle in different ways: Barnes takes hearing either by Onesimus after conversion or by others come from Colosse to Rome, faith referring to the Lord Jesus and love to the saints by a uniting of two things though Greek order matches the version, strong faith and ardent love to Christians; the Ellicott-series notes take faith directed to Lord and saints as perplexing, fidelity as one explanation hardly accepted for so technical a phrase, preposition distinctions as artificial, Colossians faith in the Lord and love toward saints clearing the matter by chiasmus, love to the saints running through the letter with faith as its origin, and some manuscripts bringing out the sense by a natural correction as those notes present it; Henry takes inquiry into truth, growth, and fruitfulness of graces, faith in Christ and love to him and to all saints. Love toward Lord and faith toward saints as written, faith toward Lord and love toward saints by crossing, and the correction the Ellicott-series notes report are disputed, the wording site carried only as those notes present it. \"Hearing of thy love and faith, which thou hast toward the Lord Jesus, and toward all saints;\"",
+      "evidence": "King James wording of Philemon 1:5. Barnes's chapter notes, the Ellicott-series notes, Henry's Concise exposition.",
+      "id": "clm-philemon-01-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] That the communication of thy faith may become effectual by the acknowledging of every good thing which is in you in Christ Jesus, prays faith into effect; communication, effectual, and acknowledging carry rival glosses: Barnes takes a prayer that communication of faith receive proper acknowledgment of the good done, making faith common to others by good deeds, energetic and operative, others seeing true piety, every good principle and benevolent trait expressed toward Christ, an opportunity now furnished in Onesimus's case; the Ellicott-series notes take faith become effectual, energetic and perfected in full knowledge, the captivity-epistles prayer pattern, communication unique and better communion or fellowship of thy faith, fellowship with God and man both, knowledge of every good thing in you or in us toward Christ, Philemon's house a centre of Christian life and growth toward Christ characteristic of the group; Henry takes the good Philemon did as joy and comfort, desired to continue and abound in good fruits. Sharing faith by deeds, fellowship in faith with God and man, acknowledgment by others, and full knowledge in the believer can each be stressed. \"That the communication of thy faith may become effectual by the acknowledging of every good thing which is in you in Christ Jesus.\"",
+      "evidence": "King James wording of Philemon 1:6. Barnes's chapter notes, the Ellicott-series notes, Henry's Concise exposition.",
+      "id": "clm-philemon-01-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] For we have great joy and consolation in thy love, because the bowels of the saints are refreshed by thee, brother, grounds the appeal in refreshed saints; the sources differ over joy's wording and bowels' sense: Barnes takes joy and consolation in love toward Christians, the word rendered joy properly grace with a large number of manuscripts having joy as he presents it and named editors adopting that reading, bowels probably minds or hearts and affections, kindness making saints happy; the Ellicott-series notes take hearts of the saints refreshed through Philemon by communion of faith and active love, refresh as rest given by Christian fellowship, brother here and at verse 20 with marked affection and special intimacy perhaps from Ephesus rather than Colossae, Philemon perhaps Paul's equal in age and convert not addressed as son, brother to all in Christ's family; Henry takes good done to others as matter of joy and comfort desired to abound. Grace or joy in the wording site Barnes reports, bowels as hearts, and brother as intimacy, equality, or family title are disputed, the wording site carried only as Barnes presents it. \"For we have great joy and consolation in thy love, because the bowels of the saints are refreshed by thee, brother.\"",
+      "evidence": "King James wording of Philemon 1:7. Barnes's chapter notes, the Ellicott-series notes, Henry's Concise exposition.",
+      "id": "clm-philemon-01-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Though I might be much bold in Christ to enjoin thee that which is convenient, yet for love's sake I rather beseech thee, being such an one as Paul the aged, and now also a prisoner of Jesus Christ, sets command aside for entreaty; the sources differ over how much authority is waived and how old aged makes Paul: Wikipedia reports boldness to command what would be right preferred over by appeal to Philemon's love and generosity; Barnes takes much boldness as apostle invested with authority to enjoin what ought to be done, convenient as fit or proper, asking as favour usually better than commanding, love's sake as love borne to Paul and common cause, aged with exact age unascertainable and estimates in his notes ranging by supposition, prisoner for making Christ known and not to be refused lightly; the Ellicott-series notes take love to saints running on, not commanding as apostle what is seemly but entreating as brother, Paul between fifty and sixty and aged after unexampled labour perhaps in relation to needing Onesimus's ministry, Lightfoot's ambassador suggestion reported and weighed against pathos of weakness in chains; Henry takes condescending to beseech where strict right might command as no lowering, arguing from love rather than authority for one converted through him. Apostolic command waived, brotherly entreaty, aged as years, labour-worn weakness, or ambassador wordplay as reported are disputed among the sources. \"Wherefore, though I might be much bold in Christ to enjoin thee that which is convenient,\" \"Yet for love's sake I rather beseech thee, being such an one as Paul the aged, and now also a prisoner of Jesus Christ.\"",
+      "evidence": "King James wording of Philemon 1:8-9. Wikipedia article Content section, Barnes's chapter notes, the Ellicott-series notes, Henry's Concise exposition.",
+      "id": "clm-philemon-01-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] I beseech thee for my son Onesimus, whom I have begotten in my bonds, names the subject only after son and bonds; the sources differ over son, begotten, and how Onesimus came to Paul: Wikipedia reports the most common interpretation of a runaway slave who wronged his owner, flight itself illegal, stealing money often assumed from the account verse, contact with Paul unclear, perhaps arrested and imprisoned alongside him or travelling to him for help having heard his name, then becoming a Christian believer; Barnes takes son in the gospel and spiritual father, tact in not saying thy servant Onesimus at once, name reserved last in Greek order so son and conversion in prison reach the heart before ingratitude is remembered, begotten as converted by his efforts as prisoner, nothing said how they became acquainted; the Ellicott-series notes take my own child begotten in bonds, name withheld till interest doubly engaged, own child elsewhere for Timothy and Titus, begotten under imprisonment hardships, Onesimus known only here and Colossians with later bishop traditions reported, name common especially among slaves; Henry takes one converted through Paul's means. Runaway, arrested companion, help-seeker, estranged brother in Callahan's challenge as Wikipedia reports it, and son by conversion in bonds are disputed among the sources. \"I beseech thee for my son Onesimus, whom I have begotten in my bonds:\"",
+      "evidence": "King James wording of Philemon 1:10. Wikipedia article Occasion section, Barnes's chapter notes, the Ellicott-series notes, Henry's Concise exposition.",
+      "id": "clm-philemon-01-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Which in time past was to thee unprofitable, but now profitable to thee and to me, probably plays on Onesimus's name to mark changed usefulness to both men: Barnes takes unprofitable by indolence, wrong, or running away, possible allusion to Onesimus denoting profitable and now answering his name, profitable as very useful, found useful as Christian brother in bonds; the Ellicott-series notes take Onesimus meaning useful or profitable from a different root, play on words hardly avoidable though old Greek commentators do not notice it, belied his name in past and more than deserving it now, to thee for sending back and to me for ministrations to his spiritual father; Henry takes name signifying profitable, unprofitable in time past hastened past to profitable change, unholy unprofitable and conversion making useful, religious servants treasures in a family. \"Which in time past was to thee unprofitable, but now profitable to thee and to me:\"",
+      "evidence": "King James wording of Philemon 1:11. Barnes's chapter notes, the Ellicott-series notes, Henry's Concise exposition.",
+      "id": "clm-philemon-01-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Whom I have sent again: thou therefore receive him, that is, mine own bowels, sends Onesimus back as Paul's own heart; whether sending was voluntary, compelled, or requested, and the receive wording, are argued: Barnes takes sent again to Philemon doubtless at Onesimus's own request, no evidence of compulsion or urging, Paul with no civil power, guard, or sheriff to convey him, reasons to desire return in friends, repaired wrong, poverty, or disappointment, the passage not proving runaway slaves should be sent back against consent or laws requiring magistrates to do it, aid and a letter right if he desires return, bowels as tenderly loved carrying Paul's heart; the Ellicott-series notes take receive not in the best manuscripts as they present it, supplied from verse 17 apparently rightly for sense to fill a broken construction, bowels as own heart dear as own soul with child usage weighed; Henry takes returning to neglected duties as evidence of repentance, withdrawn to master's injury in unconverted state and now willing and desirous to return. Voluntary return, requested letter, sent bearer, and receive supplied or original are disputed, the wording site carried only as the Ellicott-series notes present it. \"Whom I have sent again: thou therefore receive him, that is, mine own bowels:\"",
+      "evidence": "King James wording of Philemon 1:12. Barnes's chapter notes, the Ellicott-series notes, Henry's Concise exposition.",
+      "id": "clm-philemon-01-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Whom I would have retained with me, that in thy stead he might have ministered unto me in the bonds of the gospel, but without thy mind would I do nothing, that thy benefit should not be as it were of necessity, but willingly, makes retention wait on consent; the sources differ over whose right, benefit, and necessity are in view: Wikipedia reports Paul glad to keep Onesimus but recognising it right to send him back, verses 13-14 suggesting Philemon send him back to Paul possibly freeing him, a missionary colleague hope in the Themes summary; Barnes takes retained service as what Philemon would render if present, ministered as assistance a prisoner needs, nothing without cordial consent, no occasion for complaint that Paul induced leaving or kept one who owed or wronged, consistent with voluntary return and no compulsion, not necessary to suppose slave or Philemon's right to services, hired servant or apprentice meeting the case, benefit as favour of Onesimus's services bestowed by Philemon, necessity as detaining without assent; the Ellicott-series notes take wish against will in the verbs, in thy stead with slave as master's property acting only by consent, Paul sure love would give consent, benefit acknowledged as Philemon's, not keeping and asking by letter lest semblance of constraint; Henry takes no prospect of usefulness neglecting obligations or obedience to superiors. Consent to retain, consent to free, property right, hired service, and benefit as service or favour are disputed among the sources. \"Whom I would have retained with me, that in thy stead he might have ministered unto me in the bonds of the gospel:\" \"But without thy mind would I do nothing; that thy benefit should not be as it were of necessity, but willingly.\"",
+      "evidence": "King James wording of Philemon 1:13-14. Wikipedia article Occasion and Themes sections, Barnes's chapter notes, the Ellicott-series notes, Henry's Concise exposition.",
+      "id": "clm-philemon-01-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] For perhaps he therefore departed for a season, that thou shouldest receive him for ever, reframes departure as perhaps providential; departed, perhaps, and for ever carry rival senses: Barnes takes perhaps permitted in Providence so Onesimus might be brought under the gospel and more serviceable as Christian, calamity and wrong permitted for higher benefit, receive for ever in higher relation of Christian friend and brother, endearing in present life and bonds of love in a world never ending; the Ellicott-series notes take departed or was parted as euphemistic phrase suggesting running away overruled by a higher hand, God parting for a season to receive for ever, for ever as eternal word with relative perpetual or life-long service weighed against absolute fellowship in life eternal; Henry takes little known of purposes for changed situations or undertakings perhaps from evil motives, Lord overruling ungodly projects. Flight, parting, providential permission, life-long return, and eternal brotherhood are disputed among the sources. \"For perhaps he therefore departed for a season, that thou shouldest receive him for ever;\"",
+      "evidence": "King James wording of Philemon 1:15. Barnes's chapter notes, the Ellicott-series notes, Henry's Concise exposition.",
+      "id": "clm-philemon-01-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Not now as a servant, but above a servant, a brother beloved, specially to me, but how much more unto thee, both in the flesh, and in the Lord, is the letter's crux; servant or slave, brother in flesh, and what reception requires have been received in sharply different ways, dated and attributed rather than settled as later doctrine: Wikipedia reports receive not as slave but beloved brother, no explicit condemnation of slavery yet master-servant reframed in spiritual terms, Callahan arguing nothing beyond this verse conclusively indicates chattel status and proposing brothers by blood and religion estranged, Witherington challenging that as misreading rhetoric and Mitchell showing pre-Chrysostom writers assuming runaway slave as the article presents them, Themes reporting return not as slave but familial love, no punishment suggested though Roman law allowed nearly unlimited punishment, Christ rather than Philemon claiming honour and obedience; Barnes takes not now as no longer implying former condition, servant word not necessarily slave nor proved slave anywhere in the epistle, voluntary servant or apprentice meeting the case, brother beloved as Christian brother, in the flesh as any present-world relation of blood, business, friendship, family, voluntary or involuntary servitude, and in his remarks no certain evidence of slavery, Paul not meaning return as slave, no force or advice proved, compliance incompatible with holding as chattel, principles carried out ending slavery; the Ellicott-series notes take principle absolutely destructive of slavery, slave as living chattel first brother with duties and rights, brother beloved, in the Lord bought by Christ, brotherhood slowly assuming reality only by that conception, specially to me and more to thee as natural love to nursling of his house and spiritual love lost and found; Henry takes communion of saints not destroying distinction of property, Onesimus a poor slave besought for as great thing, duties to others directed not done away. Slave, hired servant, apprentice, estranged blood brother, manumission implied, brotherhood within property, and brotherhood destructive of slavery are disputed among the sources. \"Not now as a servant, but above a servant, a brother beloved, specially to me, but how much more unto thee, both in the flesh, and in the Lord?\"",
+      "evidence": "King James wording of Philemon 1:16. Wikipedia article lead, Occasion, and Themes sections, Barnes's chapter notes and Remarks, the Ellicott-series notes, Henry's Concise exposition.",
+      "id": "clm-philemon-01-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] If thou count me therefore a partner, receive him as myself, makes partnership the ground of reception; the sources differ over partner's bond and as myself's extent: Barnes takes partner as partaker or companion sharing principles, hopes, religion, and common interest, receiving Onesimus as Paul would be received and as proof of shared gospel hopes, actuated by same principles with claim as Christian brother; the Ellicott-series notes take partner peculiar in singular absolute use, hardly general Christian fellowship without defining words, some peculiar bond between Paul and Philemon, convert yet addressed as brother, leader at Colossae with bishop tradition reported, partner in common work or special familiarity; Wikipedia reports specific request to welcome Onesimus as Philemon would welcome Paul, namely as Christian brother. General fellowship, peculiar partnership, convert-brother bond, and reception equal to Paul or as brother are disputed among the sources. \"If thou count me therefore a partner, receive him as myself.\"",
+      "evidence": "King James wording of Philemon 1:17. Wikipedia article Content section, Barnes's chapter notes, the Ellicott-series notes.",
+      "id": "clm-philemon-01-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] If he hath wronged thee, or oweth thee ought, put that on mine account, offers Paul's account for wrong or debt; what wrong, what owing, and what account each mean remain argued: Wikipedia reports stealing money often assumed, charge to Paul's account, offer to repay any debt from departure; Barnes takes wrong by escaping, failing agreed service, unfaithfulness, or taking property, impossible to determine, delicacy in supposition rather than assertion, oweth implying capacity to hold property or contract debts, borrowed money, tenant rent, or owed service all conjecture, account as reckon or impute what Paul voluntarily assumes, unjust to charge without consent and no inference it would be right otherwise; the Ellicott-series notes take wronged referring to escape time, oweth in all probability allusion to theft couched hypothetically implying no doubt, account as commercial metaphor without regular debtor-creditor account between Philemon and Paul; Henry takes imputed to one what another contracted, answerable by voluntary engagement freeing from punishment, read by him toward Christ bearing punishment as his attributed exposition. Escape, theft, debt, rent, unperformed service, hypothetical delicacy, and assumed liability are disputed among the sources, and Henry's doctrinal application is his reception, not the letter's settled teaching. \"If he hath wronged thee, or oweth thee ought, put that on mine account;\"",
+      "evidence": "King James wording of Philemon 1:18. Wikipedia article lead and Occasion sections, Barnes's chapter notes, the Ellicott-series notes, Henry's Concise exposition.",
+      "id": "clm-philemon-01-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] I Paul have written it with mine own hand, I will repay it: albeit I do not say to thee how thou owest unto me even thine own self besides, signs the undertaking and reverses the debt; the sources differ over own hand's extent, repay's expectation, and owest self: Barnes takes inferred whole epistle in Paul's hand contrary to usual practice, special favour and security for promise, repay as security not probably rigidly exacted yet bound if exacted, Philemon converted by Paul and owing eternal welfare, small matter beside that and exacting unlikely; the Ellicott-series notes take regular bond in legal form with own hand, perhaps whole letter so written, willing to stand to bond while knowing Philemon would not accept, Paul having money of his own from Ephesus work or Philippi offerings in Rome as they present possibilities, not to say escaping business promise to spiritual relations, owed new self in Christ a debt not repayable; Henry takes Philemon Paul's son in faith entreated as brother. Bond only or whole letter autograph, real payment expected or offered knowing refusal, and self owed by conversion are disputed among the sources. \"I Paul have written it with mine own hand, I will repay it: albeit I do not say to thee how thou owest unto me even thine own self besides.\"",
+      "evidence": "King James wording of Philemon 1:19. Barnes's chapter notes, the Ellicott-series notes, Henry's Concise exposition.",
+      "id": "clm-philemon-01-018"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Yea, brother, let me have joy of thee in the Lord: refresh my bowels in the Lord, probably asks Philemon's reception of Onesimus to refresh Paul as Philemon refreshed saints: Barnes takes joy by showing favour in receiving his friend and brother, in the Lord as recognising the Lord's hand, bowels as seat of affections and tender concern, refresh as rest from sorrow by receiving Onesimus; the Ellicott-series notes take pleasure or profit from thee as from children, emphatic I pleading what Onesimus could not, profit root of Onesimus's name and Philemon found a true Onesimus; Henry takes Christians doing what gives joy to one another and comfort in one another. \"Yea, brother, let me have joy of thee in the Lord: refresh my bowels in the Lord.\"",
+      "evidence": "King James wording of Philemon 1:20. Barnes's chapter notes, the Ellicott-series notes, Henry's Concise exposition.",
+      "id": "clm-philemon-01-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Having confidence in thy obedience I wrote unto thee, knowing that thou wilt also do more than I say, closes entreaty with obedience and more; the sources differ over what more means: Wikipedia reports confidence Philemon would do even more, perhaps indicating desire for Onesimus to return to work alongside Paul; Barnes takes confidence in compliance with expressed desires, more in receiving Onesimus and kind treatment beyond great favour asked; the Ellicott-series notes take glide from entreaty as equal to authority of superior, obedience relied on though love preferred, more hardly anything except manumission and possibly sending back to Paul, Christianity working release not by command but inference from brotherhood; Henry's block presents joy, comfort, trust, prayer, and grace without specifying what more means. Kinder reception, manumission, return to Paul, or unspecified beyond-asking are disputed among the sources. \"Having confidence in thy obedience I wrote unto thee, knowing that thou wilt also do more than I say.\"",
+      "evidence": "King James wording of Philemon 1:21. Wikipedia article Content section, Barnes's chapter notes, the Ellicott-series notes, Henry's Concise exposition.",
+      "id": "clm-philemon-01-020"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] But withal prepare me also a lodging: for I trust that through your prayers I shall be given unto you, asks lodging on hoped release; the sources differ over lodging, given, and the expected visit's force: Wikipedia reports wish to visit and guest room prepared; Barnes takes at same time another favour, accustomed kindness and perhaps prior hospitality, lodging as guest-right, hospitality, entertainment, then place for guest, hope of release probably occurring, through prayers, given as permitted return regarded as favour, hardly turning Onesimus away expecting Paul soon in his chapter analysis; the Ellicott-series notes take lodging often hospitality generally in his house yet not suggested lightly, given as favour from supreme authority, Caesar instrumentally and God ultimately, expectation of release to visit East, no similar allusion in Colossians sent with this as they present it; Henry takes trust and hope in God when mercies taken away, prayer prevailing without meriting. Guest room, hospitality, imminent visit as pressure, hoped release, and prayer-grounded trust are disputed among the sources. \"But withal prepare me also a lodging: for I trust that through your prayers I shall be given unto you.\"",
+      "evidence": "King James wording of Philemon 1:22. Wikipedia article Content section, Barnes's chapter notes, the Ellicott-series notes, Henry's Concise exposition.",
+      "id": "clm-philemon-01-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Salutations from Epaphras the fellowprisoner and from Marcus, Aristarchus, Demas, and Lucas the fellowlabourers close with five named greeters; the sources differ over their identity, Epaphras's imprisonment, and the Colossians overlap: Wikipedia reports greetings from five co-workers; Barnes takes same persons greeting here and at Colossians' close as high evidence Philemon resided at Colosse, Epaphras member of church there, fellowprisoner in Christ's cause not mentioned in parallel Colossians place yet nothing more probable, Marcus, Aristarchus, Demas, and Lucas referred by Barnes to his Colossians notes; the Ellicott-series notes take salutations corresponding exactly in substance though condensed with Colossians, Jesus called Justus omitted probably unknown to Philemon, fellowprisoner compared with Colossians; Henry's block presents suffering together and grace without naming the greeters' histories. Same circle at same sending, condensed parallel, fellowprisoner literally or in cause, and Colosse residence inferred or assumed are disputed among the sources. \"There salute thee Epaphras, my fellowprisoner in Christ Jesus;\" \"Marcus, Aristarchus, Demas, Lucas, my fellowlabourers.\"",
+      "evidence": "King James wording of Philemon 1:23-24. Wikipedia article Content section, Barnes's chapter notes, the Ellicott-series notes, Henry's Concise exposition.",
+      "id": "clm-philemon-01-022"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The grace of our Lord Jesus Christ be with your spirit. Amen, probably closes to the whole addressed household and church, not Philemon alone: the Ellicott-series notes take this blessing form also in Galatians, Philippians, and 2 Timothy as they present it, your addressed to all Philemon's family and church in his house; Henry takes grace best wish beginning and ending, all grace from Christ purchased and bestowed, grace with spirit desired now. \"The grace of our Lord Jesus Christ be with your spirit. Amen.\"",
+      "evidence": "King James wording of Philemon 1:25. The Ellicott-series notes, Henry's Concise exposition.",
+      "id": "clm-philemon-01-023"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Reception on slavery and brotherhood across the appeal has been dated and attributed in incompatible directions and is never settled here: Wikipedia's lead and Themes report reconciliation, forgiveness, fellowship, slavery and freedom in Roman social context, no explicit condemnation yet spiritual reframing, comfort to some slaves, no value judgments on the institution in its summary, abolitionist as insurrectionist in a quoted judgment it reports, institutions soon passing in apocalyptic view, return not as slave but familial love without punishment, undermining dehumanizing institution, and Significance reporting early Christian community and classical slavery economy with later encyclical reception transforming society from within; Barnes's Remarks report advocates of slavery appealing to the epistle for slavery right and duty to send back runaways, most commentaries sustaining that view as he presents it, then his five replies of no positive slave evidence, no force or persuasion proved, no return as slave intended, compliance incompatible with chattel treatment, and principles leading to universal abolition; the Ellicott-series notes take courtesy and delicacy with authority not asserted, Onesimus doubly welcomed as son and brother, truth to look to as destruction of slavery in theory and practice, release by inference not command; Henry takes duties directed not done away, property distinction not destroyed by communion, poor slave besought for, example encouraging return to God without boldness in evil. Sanction, return duty, property preserved, brotherhood destructive of slavery, abolition by principle, and transformation from within remain attributed receptions, none presented as the letter's settled doctrine.",
+      "evidence": "King James wording of Philemon 1:8-21. Wikipedia article lead, Themes, and Significance sections, Barnes's chapter notes and Remarks, the Ellicott-series notes, Henry's Concise exposition.",
+      "id": "clm-philemon-01-024"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Relation to Colossians through Onesimus, Archippus, Epaphras, Marcus, Aristarchus, Demas, and Lucas draws competing accounts: Wikipedia reports Philemon leader in Colossian church at Colossae, composition together held by scholars accepting Colossians, Onesimus and Archippus members of church there in Colossians, only extant Onesimus information apart from this letter in Colossians 4:7-9 as faithful and beloved brother, Apphia wife and Archippus son speculations, Knox's Archippus-owner reconstruction and public-reading pressure disputed; Barnes takes hearing from Colosse to Rome as one possibility, Archippus minister clear from Colossians charge, greeters same as Colossians close furnishing high evidence of Colosse residence, Epaphras church member there; the Ellicott-series notes take captivity epistles group, Colossian letter borne by Onesimus, thanksgiving coincidence with Colossians, Archippus ministry charge, Philemon leader at Colossae, salutations corresponding condensed with Justus omitted, no lodging allusion in Colossians sent with this; Henry's Concise blocks make no Colossians argument. Same sending, same circle at different times, Colossae assumed from overlap, and Archippus owner or fellow-soldier are disputed among the sources, and the parallels stand as connections, not harmonizations.",
+      "evidence": "King James wording of Philemon 1:1-25. Wikipedia article lead, Composition, Occasion, Recipient, and Content sections, Barnes's chapter notes, the Ellicott-series notes, Henry's Concise exposition.",
+      "id": "clm-philemon-01-025"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Colossians",
+      "bookId": "colossians",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 9,
+      "id": "conn-philemon-01-001",
+      "note": "Targets Colossians 4:9 (\"With Onesimus, a faithful and beloved brother, who is one of you. They shall make known unto you all things which are done here.\"). Onesimus faithful and beloved brother, one of you, beside my son Onesimus sent again and brother beloved in Philemon 1:10-16. Limits: shared name and brother title only; the verse does not establish runaway, slave status, same journey, or sequence between letters.",
+      "startChapter": 4,
+      "startVerse": 9,
+      "type": "background"
+    },
+    {
+      "book": "Colossians",
+      "bookId": "colossians",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 17,
+      "id": "conn-philemon-01-002",
+      "note": "Targets Colossians 4:17 (\"And say to Archippus, Take heed to the ministry which thou hast received in the Lord, that thou fulfil it.\"). Say to Archippus, take heed to ministry received in the Lord and fulfil it, beside Archippus our fellowsoldier in Philemon 1:2. Limits: shared name and ministry charge only; the verse does not establish sonship, ownership of Onesimus, or primary addressee.",
+      "startChapter": 4,
+      "startVerse": 17,
+      "type": "background"
+    },
+    {
+      "book": "Colossians",
+      "bookId": "colossians",
+      "confidence": "debated",
+      "endChapter": 4,
+      "endVerse": 10,
+      "id": "conn-philemon-01-003",
+      "note": "Targets Colossians 4:10 (\"Aristarchus my fellowprisoner saluteth you, and Marcus, sister's son to Barnabas, (touching whom ye received commandments: if he come unto you, receive him;)\"). Aristarchus fellowprisoner and Marcus sister's son to Barnabas, receive him if he come, beside Marcus and Aristarchus fellowlabourers and Epaphras fellowprisoner in Philemon 1:23-24. Limits: shared names with fellowprisoner attached to different men; the parallel does not establish same sending, place, or date.",
+      "startChapter": 4,
+      "startVerse": 10,
+      "type": "background"
+    },
+    {
+      "book": "Colossians",
+      "bookId": "colossians",
+      "confidence": "debated",
+      "endChapter": 4,
+      "endVerse": 12,
+      "id": "conn-philemon-01-004",
+      "note": "Targets Colossians 4:12 (\"Epaphras, who is one of you, a servant of Christ, saluteth you, always labouring fervently for you in prayers, that ye may stand perfect and complete in all the will of God.\"). Epaphras one of you, servant of Christ, labouring in prayers, beside Epaphras my fellowprisoner in Philemon 1:23. Limits: shared name only, servant and prayer in Colossians 4:12 against fellowprisoner in Philemon 1:23; the parallel does not establish imprisonment, residence, or sequence.",
+      "startChapter": 4,
+      "startVerse": 12,
+      "type": "background"
+    },
+    {
+      "book": "Colossians",
+      "bookId": "colossians",
+      "confidence": "debated",
+      "endChapter": 4,
+      "endVerse": 14,
+      "id": "conn-philemon-01-005",
+      "note": "Targets Colossians 4:14 (\"Luke, the beloved physician, and Demas, greet you.\"). Luke beloved physician and Demas greet you, beside Demas and Lucas my fellowlabourers in Philemon 1:24. Limits: shared names only, physician title in Colossians 4:14 against fellowlabourers in Philemon 1:24; the parallel does not establish authorship, secretary role, or same occasion.",
+      "startChapter": 4,
+      "startVerse": 14,
+      "type": "background"
+    },
+    {
+      "book": "Galatians",
+      "bookId": "galatians",
+      "confidence": "debated",
+      "endChapter": 3,
+      "endVerse": 28,
+      "id": "conn-philemon-01-006",
+      "note": "Targets Galatians 3:28 (\"There is neither Jew nor Greek, there is neither bond nor free, there is neither male nor female: for ye are all one in Christ Jesus.\"). Neither bond nor free, all one in Christ Jesus, beside not now as a servant but brother beloved in Philemon 1:16. Limits: parallel bond-and-free unity only, Jew and Greek and male and female in Galatians 3:28 against household reception in Philemon 1:16; the parallel does not establish manumission, abolition teaching, or dependence.",
+      "startChapter": 3,
+      "startVerse": 28,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Corinthians",
+      "bookId": "1-corinthians",
+      "confidence": "debated",
+      "endChapter": 7,
+      "endVerse": 21,
+      "id": "conn-philemon-01-007",
+      "note": "Targets 1 Corinthians 7:21 (\"Art thou called being a servant? care not for it: but if thou mayest be made free, use it rather.\"). Called being a servant, care not, if made free use it rather, beside receive him not now as a servant in Philemon 1:16 and do more than I say in 1:21. Limits: parallel servant-and-freedom only, called servant addressed in 1 Corinthians 7:21 against Philemon addressed in Philemon; the parallel does not establish Onesimus's status or that freedom was requested.",
+      "startChapter": 7,
+      "startVerse": 21,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Corinthians",
+      "bookId": "1-corinthians",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 22,
+      "id": "conn-philemon-01-008",
+      "note": "Targets 1 Corinthians 7:22 (\"For he that is called in the Lord, being a servant, is the Lord's freeman: likewise also he that is called, being free, is Christ's servant.\"). Servant called in the Lord is the Lord's freeman, free called is Christ's servant, beside brother beloved both in the flesh and in the Lord in Philemon 1:16. Limits: parallel reversed belonging only; the verse does not establish legal status change, household practice, or dependence.",
+      "startChapter": 7,
+      "startVerse": 22,
+      "type": "thematic"
+    },
+    {
+      "book": "Ephesians",
+      "bookId": "ephesians",
+      "confidence": "debated",
+      "endChapter": 6,
+      "endVerse": 5,
+      "id": "conn-philemon-01-009",
+      "note": "Targets Ephesians 6:5 (\"Servants, be obedient to them that are your masters according to the flesh, with fear and trembling, in singleness of your heart, as unto Christ;\"). Servants obedient to masters according to the flesh as unto Christ, beside Onesimus sent again to Philemon in Philemon 1:12-14. Limits: parallel servant obedience only, command to servants in Ephesians 6:5 against appeal to Philemon in Philemon; the parallel does not establish slave status, forced return, or sanction.",
+      "startChapter": 6,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Ephesians",
+      "bookId": "ephesians",
+      "confidence": "debated",
+      "endChapter": 6,
+      "endVerse": 9,
+      "id": "conn-philemon-01-010",
+      "note": "Targets Ephesians 6:9 (\"And, ye masters, do the same things unto them, forbearing threatening: knowing that your Master also is in heaven; neither is there respect of persons with him.\"). Masters do same things, forbearing threatening, Master in heaven, no respect of persons, beside receive him as myself and refresh my bowels in Philemon 1:17-20. Limits: parallel master restraint only, threatening and heavenly Master in Ephesians 6:9 against partner and account in Philemon; the parallel does not establish manumission or identical household order.",
+      "startChapter": 6,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Colossians",
+      "bookId": "colossians",
+      "confidence": "debated",
+      "endChapter": 4,
+      "endVerse": 1,
+      "id": "conn-philemon-01-011",
+      "note": "Targets Colossians 4:1 (\"Masters, give unto your servants that which is just and equal; knowing that ye also have a Master in heaven.\"). Masters give servants just and equal, Master in heaven, beside brother beloved and put that on mine account in Philemon 1:16-18. Limits: parallel just treatment only, masters addressed generally in Colossians 4:1 against one named reception in Philemon; the parallel does not establish same occasion, status, or outcome.",
+      "startChapter": 4,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "debated",
+      "endChapter": 23,
+      "endVerse": 15,
+      "id": "conn-philemon-01-012",
+      "note": "Targets Deuteronomy 23:15 (\"Thou shalt not deliver unto his master the servant which is escaped from his master unto thee:\"). Not deliver unto his master the servant escaped from his master unto thee, beside departed for a season and sent again in Philemon 1:12-15, a verse Barnes cites in his note on Philemon 1:16 as he presents the Hebrew principle. Limits: fugitive-servant background only, escaped servant sheltered in Deuteronomy 23:15 against voluntary return argued in Philemon; the parallel does not establish Onesimus escaped, that Paul cites the law, or a return rule.",
+      "startChapter": 23,
+      "startVerse": 15,
+      "type": "background"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "debated",
+      "endChapter": 16,
+      "endVerse": 1,
+      "id": "conn-philemon-01-013",
+      "note": "Targets Acts 16:1 (\"Then came he to Derbe and Lystra: and, behold, a certain disciple was there, named Timotheus, the son of a certain woman, which was a Jewess, and believed; but his father was a Greek:\"). Timotheus disciple at Derbe and Lystra, son of believing Jewess and Greek father, beside Timothy our brother in Philemon 1:1. Limits: shared name and disciple origin only; the verse does not establish co-authorship, presence with Paul, or acquaintance with Philemon.",
+      "startChapter": 16,
+      "startVerse": 1,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Undated Philemon 1:1–1:25",
+    "note": "The letter names Paul, a prisoner of Jesus Christ, and Timothy our brother, writing to Philemon, dearly beloved and fellowlabourer, as presented; whether it is Paul's own prison letter, where and when it was written, and its sequence against Colossians are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "philemon",
+  "fullRange": {
+    "book": "Philemon",
+    "bookId": "philemon",
+    "endChapter": 1,
+    "endVerse": 25,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-philemon-receive-him-as-myself",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Philemon",
+    "bookId": "philemon",
+    "endChapter": 1,
+    "endVerse": 25,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-27",
+    "notes": "Philemon category 01 (narrativeOrder 425) built from the approved research after source registration. 25 claims ({'debated': 20, 'established': 1, 'probable': 4}), 13 connection objects from 13 connection rows (exact-target), coverage Philemon 1:1–1:25. Sources list 5 appendix-cited verified registry entries at exact scope; related-passage King James appendix sites (2) stripped, the prose already naming Colossians and Galatians at both sites. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-philemon",
+    "source-ellicott-commentary-philemon",
+    "source-henry-commentary-philemon",
+    "source-king-james-version-philemon",
+    "source-wikipedia-epistle-to-philemon"
+  ],
+  "status": "in-review",
+  "title": "Receive Him As Myself",
+  "topics": []
+}
