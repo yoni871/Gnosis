@@ -3472,5 +3472,173 @@
     "title": "The Law Established through Faith (Sermons 35-36)",
     "translator": null,
     "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "tertullian"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 200,
+      "latest": 213,
+      "note": "c. AD 200-213"
+    },
+    "disputedAuthorship": null,
+    "edition": "Tertullian, A Treatise on the Soul 40-41, in Ante-Nicene Fathers, vol. 3 (1885; public domain)",
+    "editor": null,
+    "id": "tertullian-on-the-soul",
+    "locator": {
+      "printCitation": "chs. 40-41",
+      "url": null
+    },
+    "notes": "Stub 2026-12-27 Sin fathers; verified absent from audit-src/works.json and all prior doctrine works-parity/works-new checked in workspace.",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "On the Soul",
+    "status": "verification-pending",
+    "title": "A Treatise on the Soul (De anima)",
+    "translator": "Peter Holmes",
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "augustine"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 418,
+      "latest": null,
+      "note": "AD 418"
+    },
+    "disputedAuthorship": null,
+    "edition": "Augustine, On the Grace of Christ, and on Original Sin II.34, in Nicene and Post-Nicene Fathers, First Series, vol. 5 (1887; public domain)",
+    "editor": null,
+    "id": "augustine-on-the-grace-of-christ-and-on-original-sin",
+    "locator": {
+      "printCitation": "Book II, ch. 34 [XXIX]",
+      "url": null
+    },
+    "notes": "Stub 2026-12-27 Sin fathers; verified absent from audit-src/works.json and all prior doctrine works-parity/works-new checked in workspace.",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Grace of Christ and Original Sin",
+    "status": "verification-pending",
+    "title": "On the Grace of Christ, and on Original Sin",
+    "translator": "Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield",
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "pelagius"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 413,
+      "latest": 414,
+      "note": "c. AD 413-414"
+    },
+    "disputedAuthorship": null,
+    "edition": "Pelagius, Letter to Demetrias (Latin in Patrologia Latina 30; Rees English translation 1991 in copyright — summary only)",
+    "editor": null,
+    "id": "pelagius-letter-to-demetrias",
+    "locator": {
+      "printCitation": "chs. 2-3, 8",
+      "url": null
+    },
+    "notes": "Stub 2026-12-27 Sin fathers; verified absent from audit-src/works.json and all prior doctrine works-parity/works-new checked in workspace. Packet publicDomainStatus in-copyright-translation mapped to schema value in-copyright.",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "in-copyright",
+    "publicationInfo": null,
+    "shortTitle": "Letter to Demetrias",
+    "status": "verification-pending",
+    "title": "Letter to Demetrias",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "martin-luther"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1525,
+      "latest": null,
+      "note": "AD 1525"
+    },
+    "disputedAuthorship": null,
+    "edition": "Martin Luther, On the Bondage of the Will, trans. Henry Cole (London, 1823; public domain)",
+    "editor": null,
+    "id": "martin-luther-on-the-bondage-of-the-will",
+    "locator": {
+      "printCitation": "Conclusion, sect. CLXVII",
+      "url": null
+    },
+    "notes": "Stub 2026-12-27 Sin fathers; verified absent from audit-src/works.json and all prior doctrine works-parity/works-new checked in workspace.",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Bondage of the Will",
+    "status": "verification-pending",
+    "title": "On the Bondage of the Will",
+    "translator": "Henry Cole",
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "jonathan-edwards"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1758,
+      "latest": null,
+      "note": "AD 1758"
+    },
+    "disputedAuthorship": null,
+    "edition": "Jonathan Edwards, The Great Christian Doctrine of Original Sin Defended (Boston: S. Kneeland, 1758; public domain)",
+    "editor": null,
+    "id": "jonathan-edwards-the-great-christian-doctrine-of-original-sin-defended",
+    "locator": {
+      "printCitation": "Author's Preface; Part II, sect. II",
+      "url": null
+    },
+    "notes": "Stub 2026-12-27 Sin fathers; verified absent from audit-src/works.json and all prior doctrine works-parity/works-new checked in workspace.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Original Sin Defended",
+    "status": "verification-pending",
+    "title": "The Great Christian Doctrine of Original Sin Defended",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-wesley"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1759,
+      "latest": null,
+      "note": "AD 1759"
+    },
+    "disputedAuthorship": null,
+    "edition": "John Wesley, Original Sin, Sermon 44, in Works, ed. Thomas Jackson (1872; public domain)",
+    "editor": null,
+    "id": "john-wesley-original-sin-sermon",
+    "locator": {
+      "printCitation": "Sermon 44",
+      "url": null
+    },
+    "notes": "Stub 2026-12-27 Sin fathers; verified absent from audit-src/works.json and all prior doctrine works-parity/works-new checked in workspace.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Original Sin (Sermon 44)",
+    "status": "verification-pending",
+    "title": "Original Sin (Sermon 44)",
+    "translator": null,
+    "verificationRecordIds": []
   }
 ]
