@@ -27,8 +27,8 @@ function renderAt(path) {
 }
 
 describe("doctrine registry", () => {
-    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god + imago-dei + law-covenants + sin, in registry order", () => {
-        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin"]);
+    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god + imago-dei + law-covenants + sin + creation, in registry order", () => {
+        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin", "creation"]);
         expect(DOCTRINES.find((d) => d.id === "salvation").categories).toHaveLength(10);
         const christology = DOCTRINES.find((d) => d.id === "christology");
         expect(christology.numeral).toBe("VII");
@@ -124,6 +124,13 @@ describe("doctrine registry", () => {
         expect(sin.categories[0]).toEqual({ id: "n1", label: "N1 · Sin named: rebellion and guilt" });
         expect(sin.categories[9]).toEqual({ id: "n10", label: "N10 · Confession, cleansing, and sin's end" });
         expect(searchDoctrines("hamartiology").map((d) => d.id)).toEqual(["sin"]);
+        const creation = DOCTRINES.find((d) => d.id === "creation");
+        expect(creation.numeral).toBe("XVIII");
+        expect(creation.status).toBe("preview");
+        expect(creation.categories).toHaveLength(10);
+        expect(creation.categories[0]).toEqual({ id: "r1", label: "R1 · God creates all things" });
+        expect(creation.categories[9]).toEqual({ id: "r10", label: "R10 · New creation and renewal" });
+        expect(searchDoctrines("providence").map((d) => d.id)).toEqual(["creation"]);
     });
 });
 
@@ -724,6 +731,20 @@ describe("TraceTheDoctrineStudyPage", () => {
             expect(options).toHaveLength(8);
             await user.click(options[0]);
         }
+    });
+
+    it("renders Creation honest empty state with R1-R10 category dropdown and timeline dropdown", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/creation");
+        expect(screen.getByRole("heading", { level: 1, name: "Creation" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: /R1 · God creates all things/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /R10 · New creation and renewal/ })).toBeInTheDocument();
+        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(screen.queryByText(/demonstration/i)).toBeNull();
+        await user.selectOptions(select, "r2");
+        expect(select).toHaveValue("r2");
+        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {

@@ -877,6 +877,22 @@ describe("researchAdapter sin doctrine enum", () => {
     });
 });
 
+describe("researchAdapter creation doctrine enum", () => {
+    it("publishes a creation passage with a generic r-category id", () => {
+        const bundle = publishableBundle();
+        bundle.doctrine = "creation";
+        bundle.passages = [passageRecord({
+            id: "gen-1-1-2", doctrine: "creation", book: "Genesis", chapter: 1,
+            verseStart: 1, verseEnd: 2, canonicalOrder: 1, inventoryOrder: 1,
+            categoryId: "r1",
+        })];
+        bundle.interpretations = [];
+        const result = adaptResearchData(bundle);
+        expect(result.issues.filter((entry) => entry.severity === "error")).toEqual([]);
+        expect(result.published.passages[0]).toMatchObject({ categoryId: "r1" });
+    });
+});
+
 describe("researchAdapter salvation content shapes", () => {
     it("publishes category, reference, and split-range segments in inventory order", () => {
         const bundle = publishableBundle();
