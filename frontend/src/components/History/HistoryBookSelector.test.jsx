@@ -57,10 +57,11 @@ test("shows one canonical testament at a time, book names only, with a scroll hi
     await user.click(screen.getByRole("tab", { name: /New Testament/ }));
     // Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians,
     // 2 Corinthians, Galatians, Ephesians, Philippians, Colossians,
-    // 1 Thessalonians and 2 Thessalonians are the published New
-    // Testament books: fourteen links, 12 Coming Soon chips.
-    expect(screen.getAllByRole("link")).toHaveLength(15);
-    expect(screen.getAllByText("Coming Soon")).toHaveLength(12);
+    // 1 Thessalonians, 2 Thessalonians, 1 Timothy and 2 Timothy are
+    // the published New Testament books: sixteen links, 11 Coming
+    // Soon chips.
+    expect(screen.getAllByRole("link")).toHaveLength(16);
+    expect(screen.getAllByText("Coming Soon")).toHaveLength(11);
     expect(screen.getByRole("link", { name: "Matthew" })).toHaveAttribute("href", "/biblical-history/matthew-the-book-of-the-generation");
     expect(screen.getByRole("link", { name: "Luke" })).toHaveAttribute("href", "/biblical-history/luke-my-soul-doth-magnify-the-lord");
     expect(screen.getByRole("link", { name: "John" })).toHaveAttribute("href", "/biblical-history/john-in-the-beginning-was-the-word");
@@ -70,6 +71,8 @@ test("shows one canonical testament at a time, book names only, with a scroll hi
     expect(screen.getByRole("link", { name: "Colossians" })).toHaveAttribute("href", "/biblical-history/colossians-all-things-were-created-by-him");
     expect(screen.getByRole("link", { name: "1 Thessalonians" })).toHaveAttribute("href", "/biblical-history/1-thessalonians-ye-were-ensamples");
     expect(screen.getByRole("link", { name: "2 Thessalonians" })).toHaveAttribute("href", "/biblical-history/2-thessalonians-we-are-bound-to-thank-god");
+    expect(screen.getByRole("link", { name: "1 Timothy" })).toHaveAttribute("href", "/biblical-history/1-timothy-teach-no-other-doctrine");
+    expect(screen.getByRole("link", { name: "2 Timothy" })).toHaveAttribute("href", "/biblical-history/2-timothy-stir-up-the-gift-of-god");
     expect(screen.queryByRole("link", { name: "Revelation" })).toBeNull();
     expect(screen.queryByText("Genesis")).toBeNull();
 });
