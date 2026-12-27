@@ -254,6 +254,27 @@ export const DOCTRINES = [
             { id: "g10", label: "G10 · God personal: speaks, wills, relents" },
         ],
     },
+    {
+        id: "imago-dei",
+        numeral: "XV",
+        title: "Imago Dei: The Image of God",
+        description: "Humanity created in the image of God, male and female — fallen yet image-bearing, dignified, renewed into the image of Christ, and destined to bear the heavenly image.",
+        keywords: ["imago dei", "image of god", "likeness", "dominion", "dignity", "anthropology", "creation", "renewal"],
+        featured: false,
+        status: "preview",
+        categories: [
+            { id: "i1", label: "I1 · Created in the image of God" },
+            { id: "i2", label: "I2 · Male and female, body and breath" },
+            { id: "i3", label: "I3 · Rule and care: dominion given" },
+            { id: "i4", label: "I4 · No carved image" },
+            { id: "i5", label: "I5 · Fallen yet image-bearing" },
+            { id: "i6", label: "I6 · Dignity of every person" },
+            { id: "i7", label: "I7 · Christ, the image of God" },
+            { id: "i8", label: "I8 · Renewed into his image" },
+            { id: "i9", label: "I9 · Image in community" },
+            { id: "i10", label: "I10 · Bearing the heavenly image" },
+        ],
+    },
 ];
 
 export function searchDoctrines(query) {
