@@ -6,7 +6,7 @@
 // the real Creation record. The page is ordinary page content: no
 // dialog, no backdrop, no focus trap, no sheet, no modal close.
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { render, screen, waitFor } from "@testing-library/react";
+import { act, render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter, Route, Routes } from "react-router-dom";
 import AuthContext from "../../context/AuthContext";
@@ -16,7 +16,7 @@ import BiblicalHistoryEventPage from "../../pages/BiblicalHistoryEventPage";
 import BiblicalHistoryIndexPage from "../../pages/BiblicalHistoryIndexPage";
 import HistoryEventStudy from "./HistoryEventStudy";
 import { getBibleChapter } from "../../services/bibleService";
-import { loadCategorySections, loadEventSections } from "../../services/historyService";
+import { getSource, loadCategorySections, loadEventSections, loadSources } from "../../services/historyService";
 
 // The companion fetches the passage with the reader's chapter loader;
 // the fixture verses cover the mocked range (Genesis 1:1–2:3).
@@ -43,6 +43,13 @@ const FIXTURE_EVENT = {
     locations: [],
     topics: [],
     relatedEvents: [],
+    connectionCount: 1,
+    sourceCount: 1,
+    bookNote: "The opening of the biblical story.",
+};
+
+const FULL_FIXTURE_EVENT = {
+    ...FIXTURE_EVENT,
     connections: [
         {
             book: "Genesis", bookId: "genesis", startChapter: 1, startVerse: 1, endChapter: 2, endVerse: 3,
@@ -51,7 +58,6 @@ const FIXTURE_EVENT = {
         },
     ],
     sources: ["source-bdb-lexicon"],
-    bookNote: "The opening of the biblical story.",
 };
 
 const FIXTURE_SECTIONS = {
@@ -79,14 +85,8 @@ const FIXTURE_CATEGORY = {
     locations: [],
     topics: [],
     relatedEvents: [],
-    connections: [
-        {
-            book: "Genesis", bookId: "genesis", startChapter: 12, startVerse: 1, endChapter: 12, endVerse: 3,
-            type: "direct-account", confidence: "traditional",
-            note: "The call of Abram.",
-        },
-    ],
-    sources: ["source-bdb-lexicon"],
+    connectionCount: 1,
+    sourceCount: 1,
     bookNote: "The patriarchal era in brief.",
 };
 
@@ -95,8 +95,19 @@ const FIXTURE_CATEGORY = {
 // file's entries. The mocked service mirrors that shape, so the page
 // must copy kind from the entry onto the record it hands to the study
 // (QA F1); a mock that returned kind would hide the defect.
-const FIXTURE_CATEGORY_RECORD = { ...FIXTURE_CATEGORY };
-delete FIXTURE_CATEGORY_RECORD.kind;
+const FIXTURE_CATEGORY_METADATA = { ...FIXTURE_CATEGORY };
+delete FIXTURE_CATEGORY_METADATA.kind;
+const FIXTURE_CATEGORY_RECORD = {
+    ...FIXTURE_CATEGORY_METADATA,
+    connections: [
+        {
+            book: "Genesis", bookId: "genesis", startChapter: 12, startVerse: 1, endChapter: 12, endVerse: 3,
+            type: "direct-account", confidence: "traditional",
+            note: "The call of Abram.",
+        },
+    ],
+    sources: ["source-bdb-lexicon"],
+};
 
 const FIXTURE_CATEGORY_SECTIONS = {
     overview: { markdown: "Patriarchs overview prose.", footnotes: [] },
@@ -134,8 +145,8 @@ vi.mock("../../services/historyService", async (importOriginal) => {
         getPublishedHistoryRoute: (slug) => slug === "creation"
             ? { bookId: "genesis", entry: FIXTURE_ENTRIES[0] }
             : slug === "patriarchs" ? { bookId: "genesis", entry: FIXTURE_ENTRIES[1] } : null,
-        getCategoryBySlug: (slug) => (slug === "patriarchs" ? FIXTURE_CATEGORY_RECORD : null),
-        getCategory: (id) => (id === FIXTURE_CATEGORY.id ? FIXTURE_CATEGORY_RECORD : null),
+        getCategoryBySlug: (slug) => (slug === "patriarchs" ? FIXTURE_CATEGORY_METADATA : null),
+        getCategory: (id) => (id === FIXTURE_CATEGORY.id ? FIXTURE_CATEGORY_METADATA : null),
         categorySlug: (id) => String(id).replace(/^category-/, ""),
         listBookEntries: (bookId) => (bookId === "genesis" ? FIXTURE_ENTRIES : []),
         buildBookTimeline: (bookId) => (bookId === "genesis" ? FIXTURE_ENTRIES : []),
@@ -148,8 +159,11 @@ vi.mock("../../services/historyService", async (importOriginal) => {
             { id: "genesis", title: "Genesis" },
             { id: "exodus", title: "Exodus" },
         ],
+        loadSources: vi.fn(actual.loadSources),
+        getSource: vi.fn(actual.getSource),
         loadEventSections: vi.fn(async () => FIXTURE_SECTIONS),
         loadCategorySections: vi.fn(async () => FIXTURE_CATEGORY_SECTIONS),
+        loadHistoryRecord: vi.fn(async (kind) => kind === "category" ? FIXTURE_CATEGORY_RECORD : FULL_FIXTURE_EVENT),
     };
 });
 
@@ -251,12 +265,15 @@ describe("HistoryEventStudy", () => {
 
     it("shows Sources as its own section, not under the other sections", async () => {
         const user = userEvent.setup();
+        expect(FIXTURE_EVENT).not.toHaveProperty("sources");
+        expect(FIXTURE_EVENT).not.toHaveProperty("connections");
         renderStudy();
         await waitFor(() => expect(screen.getByText("Overview prose here.")).toBeInTheDocument());
         expect(screen.queryByRole("heading", { name: "Sources" })).toBeNull();
         await user.click(screen.getByRole("tab", { name: "Sources" }));
-        expect(screen.getByRole("heading", { name: "Sources" })).toBeInTheDocument();
+        expect(await screen.findByRole("heading", { name: "Sources" })).toBeInTheDocument();
         expect(screen.getByText(/A Hebrew and English Lexicon of the Old Testament/)).toBeInTheDocument();
+        expect(document.getElementById("source-source-bdb-lexicon")).toBeInTheDocument();
         await user.click(screen.getByRole("tab", { name: "Story" }));
         expect(screen.queryByRole("heading", { name: "Sources" })).toBeNull();
     });
@@ -446,10 +463,68 @@ describe("HistoryEventStudy — category record", () => {
         expect(screen.getByText("In review — unpublished editorial content")).toBeInTheDocument();
         await waitFor(() => expect(screen.getByText("Patriarchs overview prose.")).toBeInTheDocument());
         expect(screen.getByText("Patriarchs why it matters prose.")).toBeInTheDocument();
-        expect(vi.mocked(loadCategorySections)).toHaveBeenCalledWith("category-patriarchs");
+        expect(vi.mocked(loadCategorySections)).toHaveBeenCalledWith("category-patriarchs", FIXTURE_CATEGORY_RECORD.sources);
         expect(vi.mocked(loadEventSections)).not.toHaveBeenCalled();
         // The book note lives in the Story's Key Takeaway, as for events.
         expect(screen.getByText("The patriarchal era in brief.")).toBeInTheDocument();
+    });
+
+    it("resolves a category footnote clicked before lazy sources finish loading, then works after loading", async () => {
+        const user = userEvent.setup();
+        let releaseSources;
+        const pendingSources = new Promise((resolve) => { releaseSources = resolve; });
+        const citation = { id: "source-bdb-lexicon", author: "Brown, Driver, and Briggs", title: "Deferred BDB citation" };
+        const originalScrollIntoView = Object.getOwnPropertyDescriptor(HTMLElement.prototype, "scrollIntoView");
+        const scrollIntoView = vi.fn();
+        Object.defineProperty(HTMLElement.prototype, "scrollIntoView", { configurable: true, value: scrollIntoView });
+        const citedScrolls = () => scrollIntoView.mock.contexts.filter((element) => element.id === `source-${citation.id}`);
+        vi.mocked(loadSources).mockImplementationOnce(() => pendingSources);
+        const actualService = await vi.importActual("../../services/historyService");
+        vi.mocked(getSource).mockImplementation((id) => id === citation.id ? citation : null);
+        vi.mocked(loadCategorySections).mockResolvedValueOnce({
+            ...FIXTURE_CATEGORY_SECTIONS,
+            overview: { markdown: "Patriarchs overview prose.[1](#source-source-bdb-lexicon)", footnotes: [citation.id] },
+        });
+        const unhandled = [];
+        const onUnhandled = (event) => unhandled.push(event.reason);
+        window.addEventListener("unhandledrejection", onUnhandled);
+        try {
+            expect(FIXTURE_CATEGORY).not.toHaveProperty("sources");
+            expect(FIXTURE_CATEGORY).not.toHaveProperty("connections");
+            expect(FIXTURE_CATEGORY_METADATA).not.toHaveProperty("sources");
+            expect(FIXTURE_CATEGORY_METADATA).not.toHaveProperty("connections");
+            renderCategoryStudy();
+            const reference = await screen.findByRole("link", { name: "1" });
+            expect(vi.mocked(loadCategorySections)).toHaveBeenCalledWith(FIXTURE_CATEGORY.id, FIXTURE_CATEGORY_RECORD.sources);
+            expect(reference).toHaveAttribute("href", "#source-source-bdb-lexicon");
+            await user.click(reference);
+            expect(screen.getByRole("tab", { name: "Sources" })).toHaveAttribute("aria-selected", "true");
+            expect(screen.getByText("Loading sources…")).toBeInTheDocument();
+            expect(document.getElementById("source-source-bdb-lexicon")).toBeNull();
+            expect(citedScrolls()).toHaveLength(0);
+            expect(screen.queryByText("Wrong citation")).toBeNull();
+            await act(async () => { releaseSources({ [citation.id]: citation }); await pendingSources; });
+            expect(await screen.findByText(/Deferred BDB citation/)).toBeInTheDocument();
+            const source = document.getElementById("source-source-bdb-lexicon");
+            expect(source).toHaveTextContent("Deferred BDB citation");
+            await waitFor(() => expect(citedScrolls()).toHaveLength(1));
+            expect(citedScrolls()[0]).toBe(source);
+            expect(vi.mocked(getSource)).toHaveBeenCalledWith(citation.id);
+            expect(screen.queryByRole("alert")).toBeNull();
+            await user.click(screen.getByRole("tab", { name: "Story" }));
+            await user.click(screen.getByRole("link", { name: "1" }));
+            expect(await screen.findByText(/Deferred BDB citation/)).toBeInTheDocument();
+            const sourceAfterLoaded = document.getElementById("source-source-bdb-lexicon");
+            expect(sourceAfterLoaded).toHaveTextContent("Deferred BDB citation");
+            await waitFor(() => expect(citedScrolls()).toHaveLength(2));
+            expect(citedScrolls()[1]).toBe(sourceAfterLoaded);
+            expect(unhandled).toEqual([]);
+        } finally {
+            window.removeEventListener("unhandledrejection", onUnhandled);
+            vi.mocked(getSource).mockImplementation(actualService.getSource);
+            if (originalScrollIntoView) Object.defineProperty(HTMLElement.prototype, "scrollIntoView", originalScrollIntoView);
+            else delete HTMLElement.prototype.scrollIntoView;
+        }
     });
 
     it("renders the top-level Ancient World prose in the Context tab when a category has no ### subsections (Joshua)", async () => {
@@ -548,7 +623,7 @@ describe("HistoryEventStudy — category page (mocked service, routes mirror App
         renderCategoryPage("/biblical-history/patriarchs");
         await waitFor(() => expect(screen.getByText("Patriarchs overview prose.")).toBeInTheDocument());
         expect(screen.getByText("Patriarchs why it matters prose.")).toBeInTheDocument();
-        expect(vi.mocked(loadCategorySections)).toHaveBeenCalledWith("category-patriarchs");
+        expect(vi.mocked(loadCategorySections)).toHaveBeenCalledWith("category-patriarchs", FIXTURE_CATEGORY_RECORD.sources);
         expect(vi.mocked(loadEventSections)).not.toHaveBeenCalled();
     });
 
