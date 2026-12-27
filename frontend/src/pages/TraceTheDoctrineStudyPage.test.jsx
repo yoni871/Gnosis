@@ -494,18 +494,48 @@ describe("TraceTheDoctrineStudyPage", () => {
         }
     });
 
-    it("renders Prayer and Worship honest empty state with W1-W10 category dropdown and timeline dropdown", async () => {
+    it("renders Prayer and Worship content with W1-W10 category dropdown and both timeline sets", async () => {
         const user = userEvent.setup();
         renderAt("/trace-the-doctrine/prayer-worship");
         expect(screen.getByRole("heading", { level: 1, name: "Prayer and Worship" })).toBeInTheDocument();
         const select = screen.getByLabelText("Category");
         expect(screen.getByRole("option", { name: /W1 · God worthy: holy, glorious, named/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /W4 · Jesus teaches and prays/ })).toBeInTheDocument();
         expect(screen.getByRole("option", { name: /W10 · Heavenly and final worship/ })).toBeInTheDocument();
-        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        await user.selectOptions(select, "w4");
+        expect(select).toHaveValue("w4");
+        expect(screen.getByRole("heading", { name: "Matthew 6:9-13" })).toBeInTheDocument();
+        expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
         expect(screen.queryByText(/demonstration/i)).toBeNull();
-        await user.selectOptions(select, "w6");
-        expect(select).toHaveValue("w6");
-        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
+        // Fathers timeline follows the selected passage: the Didache is an
+        // asserted father for Matthew 6:9-13, with its packet date label
+        // (anonymous, dating disputed); the passage-linked interpretation
+        // row renders.
+        expect(screen.getByRole("heading", { name: "Didache (anonymous)" })).toBeInTheDocument();
+        expect(screen.getAllByText(/c\. AD 50-120/).length).toBeGreaterThanOrEqual(1);
+        expect(screen.getByLabelText("Historical interpretation: Didache (anonymous) on Matthew 6:9-13")).toBeInTheDocument();
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        // Councils mode hides category + verse controls.
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.queryByLabelText("Category")).toBeNull();
+        expect(screen.queryByRole("button", { name: /^Passage:/ })).toBeNull();
+        expect(screen.getAllByText(/Temple, Synagogue, and House-Church Transition/).length).toBeGreaterThan(0);
+        expect(screen.getAllByText(/Council of Trent on the Mass/).length).toBeGreaterThan(0);
+    });
+
+    it("Prayer and Worship category counts match the frozen 80 (W1-W10 exactly 8 each)", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/prayer-worship");
+        const select = screen.getByLabelText("Category");
+        for (const category of ["w1", "w2", "w3", "w4", "w5", "w6", "w7", "w8", "w9", "w10"]) {
+            await user.selectOptions(select, category);
+            const trigger = screen.getByRole("button", { name: /^Passage:/ });
+            await user.click(trigger);
+            const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+            expect(options).toHaveLength(8);
+            await user.click(options[0]);
+        }
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {

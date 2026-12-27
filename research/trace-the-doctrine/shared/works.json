@@ -2495,5 +2495,338 @@
     "title": "C. S. Lewis Screwtape Letters",
     "translator": null,
     "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "didache"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": 120,
+      "latest": null,
+      "note": "c. AD 50-120 (anonymous, dating disputed)"
+    },
+    "disputedAuthorship": null,
+    "edition": "Didache chs. 8-10, trans. M. B. Riddle, in Ante-Nicene Fathers, vol. 7, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1886; public domain); https://www.newadvent.org/fathers/0714.htm",
+    "editor": null,
+    "id": "didache-teaching",
+    "locator": {
+      "printCitation": "Didache 8.2 (with 8.3: thrice-daily direction, paraphrased in summary to avoid reproducing the prayer text)",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Prayer/Worship fathers.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Didache (Teaching of the Twelve Apostles)",
+    "status": "verification-pending",
+    "title": "Didache (Teaching of the Twelve Apostles)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "tertullian"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 198,
+      "latest": 206,
+      "note": "c. AD 198-206"
+    },
+    "disputedAuthorship": null,
+    "edition": "Tertullian, On Prayer ch. 1, trans. S. Thelwall, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.tertullian.org/fathers2/ANF-03/anf03-51.htm",
+    "editor": null,
+    "id": "tertullian-on-prayer",
+    "locator": {
+      "printCitation": "On Prayer, ch. 1",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Prayer/Worship fathers.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "On Prayer (De oratione)",
+    "status": "verification-pending",
+    "title": "On Prayer (De oratione)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "origen"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 233,
+      "latest": 234,
+      "note": "c. AD 233-234"
+    },
+    "disputedAuthorship": null,
+    "edition": "Origen, On Prayer chs. 10-15, 18-30 (Greek text, Koetschau 1899, public domain). No verified public-domain English edition: ANF did not translate it; William A. Curtis translation circulating online gives no printed source/date, status unestablished; Oulton/O'Meara/Jay translations 1954 are in copyright. Summary from the treatise's argument as described in checked sources; no English wording quoted.",
+    "editor": null,
+    "id": "origen-on-prayer",
+    "locator": null,
+    "notes": "Stub 2026-12-26 Prayer/Worship fathers. Public-domain status verification-pending pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "On Prayer (De oratione / Peri euches)",
+    "status": "verification-pending",
+    "title": "On Prayer (De oratione / Peri euches)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "cyprian"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 251,
+      "latest": 252,
+      "note": "c. AD 251-252"
+    },
+    "disputedAuthorship": null,
+    "edition": "Cyprian, On the Lord's Prayer §§2-3, 8, 28, 31, 35-36, trans. Robert Ernest Wallis, in Ante-Nicene Fathers, vol. 5, ed. Alexander Roberts and James Donaldson, rev. A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1886; public domain)",
+    "editor": null,
+    "id": "cyprian-on-the-lords-prayer",
+    "locator": {
+      "printCitation": "On the Lord's Prayer, §3",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Prayer/Worship fathers.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "On the Lord's Prayer (De dominica oratione)",
+    "status": "verification-pending",
+    "title": "On the Lord's Prayer (De dominica oratione)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "augustine"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 412,
+      "latest": null,
+      "note": "AD 412 (Letter 130; scope range 412-430)"
+    },
+    "disputedAuthorship": null,
+    "edition": "Augustine, Letter 130 to Proba, trans. J. G. Cunningham, in Nicene and Post-Nicene Fathers, First Series, vol. 1, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain); https://www.logoslibrary.org/augustine/letters/130.html",
+    "editor": null,
+    "id": "augustine-letter-130",
+    "locator": {
+      "printCitation": "Letter 130, ch. 9 §18 (Cunningham numbering)",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Prayer/Worship fathers.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Letter 130 to Proba (on prayer)",
+    "status": "verification-pending",
+    "title": "Letter 130 to Proba (on prayer)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-of-damascus"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 730,
+      "latest": 749,
+      "note": "c. AD 730-749"
+    },
+    "disputedAuthorship": null,
+    "edition": "John of Damascus, On Holy Images, Part I, trans. Mary H. Allies (London: Thomas Baker, 1898; public domain); https://www.gutenberg.org/files/49917/49917-0.txt",
+    "editor": null,
+    "id": "john-of-damascus-on-holy-images",
+    "locator": {
+      "printCitation": "On Holy Images, Part I (degrees of worship)",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Prayer/Worship fathers.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "On the Divine Images (On Holy Images)",
+    "status": "verification-pending",
+    "title": "On the Divine Images (On Holy Images)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "thomas-aquinas"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 1265,
+      "latest": 1274,
+      "note": "AD 1265-1274 (II-II c. 1271-1272)"
+    },
+    "disputedAuthorship": null,
+    "edition": "Thomas Aquinas, Summa Theologiae II-II q. 83, trans. Fathers of the English Dominican Province (2nd rev. ed., London, 1920; public domain); https://www.ccel.org/a/aquinas/summa/SS/SS083.html",
+    "editor": null,
+    "id": "aquinas-summa-theologiae",
+    "locator": {
+      "printCitation": "Summa II-II q. 83 a. 2, reply to objection 1",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Prayer/Worship fathers.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Summa Theologiae II-II qq. 81-91 (religion, devotion, prayer)",
+    "status": "verification-pending",
+    "title": "Summa Theologiae II-II qq. 81-91 (religion, devotion, prayer)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "martin-luther"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1529,
+      "latest": null,
+      "note": "AD 1529 (Large Catechism); scope 1520s-1530s"
+    },
+    "disputedAuthorship": null,
+    "edition": "Martin Luther, Large Catechism Part III, Of Prayer, trans. F. Bente and W. H. T. Dau, in Triglot Concordia (St. Louis: Concordia Publishing House, 1921; public domain); https://christian.net/pub/resources/text/wittenberg/luther/catechism/cat-11.txt",
+    "editor": null,
+    "id": "luther-large-catechism",
+    "locator": {
+      "printCitation": "Large Catechism, Part III, Of Prayer (introduction)",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Prayer/Worship fathers.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Large Catechism, Part III: Of Prayer (1529); A Simple Way to Pray (1535, summary only)",
+    "status": "verification-pending",
+    "title": "Large Catechism, Part III: Of Prayer (1529); A Simple Way to Pray (1535, summary only)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "thomas-cranmer"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 1549,
+      "latest": 1552,
+      "note": "AD 1549/1552"
+    },
+    "disputedAuthorship": null,
+    "edition": "Book of Common Prayer (1549), Collect for Purity, opening the Communion service; text as in 1549 spelling, public domain. Compiler Thomas Cranmer, translating/adapting Sarum and other Latin sources — transmission flag mandatory.",
+    "editor": null,
+    "id": "book-of-common-prayer-1549",
+    "locator": {
+      "printCitation": "Book of Common Prayer 1549, Communion, Collect for Purity (1549 spelling)",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Prayer/Worship fathers.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Book of Common Prayer (1549; rev. 1552)",
+    "status": "verification-pending",
+    "title": "Book of Common Prayer (1549; rev. 1552)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-calvin"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1559,
+      "latest": null,
+      "note": "AD 1559 (final Institutes; prayer chapter from 1536)"
+    },
+    "disputedAuthorship": null,
+    "edition": "John Calvin, Institutes III.20 §§1-2, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain)",
+    "editor": null,
+    "id": "calvin-institutes",
+    "locator": {
+      "printCitation": "Institutes III.20.2 (Beveridge)",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Prayer/Worship fathers.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Institutes of the Christian Religion III.20 (Of Prayer)",
+    "status": "verification-pending",
+    "title": "Institutes of the Christian Religion III.20 (Of Prayer)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-wesley"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1746,
+      "latest": null,
+      "note": "AD 1746 (sermon; scope 1730s-1780s)"
+    },
+    "disputedAuthorship": null,
+    "edition": "John Wesley, Sermon 16, The Means of Grace, in Sermons on Several Occasions (text of 1872 Thomas Jackson edition; public domain); https://ccel.org/ccel/wesley/sermons.v.xvi.html",
+    "editor": null,
+    "id": "wesley-means-of-grace",
+    "locator": {
+      "printCitation": "The Means of Grace, II.1 (1872 ed.)",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Prayer/Worship fathers.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Sermon 16, The Means of Grace (1746)",
+    "status": "verification-pending",
+    "title": "Sermon 16, The Means of Grace (1746)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "jonathan-edwards"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 1746,
+      "latest": 1747,
+      "note": "AD 1746-1747 (scope 1730s-1740s)"
+    },
+    "disputedAuthorship": null,
+    "edition": "Jonathan Edwards, An Humble Attempt to Promote Explicit Agreement and Visible Union of God's People in Extraordinary Prayer (Boston, 1747; public domain), Part I §1, as in Works vol. 2 (CCEL); https://ccel.org/ccel/edwards/works2.viii.iii.i.html",
+    "editor": null,
+    "id": "edwards-humble-attempt",
+    "locator": {
+      "printCitation": "An Humble Attempt, Part I, Sect. I",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 Prayer/Worship fathers.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "An Humble Attempt (1747); Religious Affections (1746, summary element)",
+    "status": "verification-pending",
+    "title": "An Humble Attempt (1747); Religious Affections (1746, summary element)",
+    "translator": null,
+    "verificationRecordIds": []
   }
 ]

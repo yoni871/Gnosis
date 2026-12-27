@@ -1,1 +1,752 @@
-[]
+[
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "john-4-19-24",
+      "acts-2-42-47",
+      "prayer-worship-acts-20-7-12"
+    ],
+    "citation": "Acts 2:42-47; 3:1; 5:42; Luke 4:16-21; John 4:19-24 by reference only, no translation wording quoted; Josephus and rabbinic tradition as background candidates to verify, not displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 30,
+      "latest": 100,
+      "note": "SortYear 70 marks the destruction of the Jerusalem temple, a conventional ordering point inside a longer transition, not a single switch of worship form; continuity and parting-of-the-ways timing are disputed and flagged."
+    },
+    "displayRole": "primary",
+    "id": "temple-synagogue-house-church-transition-1st-century",
+    "notes": "BACKGROUND NODE, not a council. Synagogue worship is described as a living Jewish tradition in its own terms, not merely as a precursor. D labels house-church and synagogue-pattern systems are dated descriptions, never projected back as a prescribed order. Shared-node candidate: Ecclesiology gathered-worship nodes (coordinator dedupe). AuthorIds []: composite background, no author stub asserted. Passage links pending freeze: passageIds and candidatePassageIds empty, no ids invented; evidenced references stored in passageLinkEvidence with basis explicit or scope; scope is never upgraded to citation. Status verification-pending; researcher does not verify own work. Primary-text flags: SUMMARY-ONLY: no text displayed; Background node: never a passage record, never layer A; Separation timing and synagogue-influence extent disputed, flagged not smoothed; Living Jewish tradition described in its own terms Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): john-4-19-24, acts-2-42-47, prayer-worship-acts-20-7-12. Unmapped evidenced references outside the frozen 80 (retained here only, not asserted): Luke 4:16-21. Packet sortYear 70 (display sorts by earliest).",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Place-of-worship question, mountain and Jerusalem element",
+        "note": "Scope element; later sacred-space settlements are C/D, not the passage claim [packet reference: John 4:19-24; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "john-4-19-24"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Teaching, fellowship, breaking bread, and prayers element",
+        "note": "Scope element; assembly description, not a prescribed order [packet reference: Acts 2:42-47; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-2-42-47"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "First-day gathering and breaking-bread element",
+        "note": "Scope element only [packet reference: Acts 20:7-12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "prayer-worship-acts-20-7-12"
+      }
+    ],
+    "primaryText": {
+      "citation": "Acts and Luke passages by reference only; Josephus and rabbinic sources are background candidates, none pinned for display.",
+      "displayMode": "summary-only",
+      "edition": "Acts and Luke passages by reference only; Josephus and rabbinic sources are background candidates, none pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: composite background with no single primary text, and biblical passages are cited by reference only, never in licensed-translation wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: temple and synagogue worship alongside home gatherings in the first generation, sacrificial worship ending with the temple in AD 70, and synagogue prayer and Christian assembly thereafter developing on distinguishable paths whose separation timing is disputed. No single primary text represents the transition, so no text is displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D/background) Jesus and the earliest believers are shown worshipping in temple and synagogue settings while also gathering in homes for teaching, fellowship, breaking of bread, and prayers. After the temple destruction in AD 70, sacrificial worship at Jerusalem ended; synagogue prayer, Scripture reading, and teaching continued and developed in Jewish tradition on its own terms, while Christian assemblies increasingly met in houses and later dedicated spaces, centred on reading, prayer, singing, and the table. How quickly and how completely the communities separated, and how much house-church practice owed to synagogue patterns, remain disputed; the record states the transition without smoothing it into one dated change. Boundary: background node only, never a passage record; temple cult as such belongs to Biblical History, the prayer and worship element is here.",
+    "timelineSet": "councils",
+    "title": "Temple, Synagogue, and House-Church Transition (1st Century) - Place and Form of Worship",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-temple-synagogue-house-church-transition-1st-century-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "1cor-14-26-40"
+    ],
+    "citation": "Eusebius, Church History V (transmitting hostile reports and fragments); Epiphanius, Panarion 48-49; Tertullian, later Montanist-leaning works (On Fasting, On Modesty) as sympathetic witnesses. Ante-Nicene Fathers editions are public-domain candidates, none pinned for display.",
+    "date": {
+      "certainty": "range",
+      "earliest": 156,
+      "latest": 220,
+      "note": "Conventional opening c.156 in Phrygia (dating disputed, some place the beginnings later in the 2nd century); controversy and condemnations run into the 3rd century. SortYear 156 is the conventional span opening."
+    },
+    "displayRole": "primary",
+    "id": "montanist-prophecy-prayer-controversy-c156-200s",
+    "notes": "HOSTILE/FRAGMENTARY transmission flag mandatory. Shared-node candidate: Pneumatology Montanist node (scope 6.3, coordinator dedupe). Dating of Montanus disputed. AuthorIds []: fragmentary corporate movement; stub candidates montanus, priscilla-montanist, maximilla, tertullian (reuse if registered). Passage links pending freeze: passageIds and candidatePassageIds empty, no ids invented; evidenced references stored in passageLinkEvidence with basis explicit or scope; scope is never upgraded to citation. Status verification-pending; researcher does not verify own work. Primary-text flags: SUMMARY-ONLY: no text displayed; Hostile/fragmentary transmission; dissent stated only as far as witnesses allow; Opening date c.156 disputed; Shared-node candidate: Pneumatology Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): 1cor-14-26-40. Unmapped evidenced references outside the frozen 80 (retained here only, not asserted): Joel 2:28-32, Acts 2:17-21, John 16:13.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Prophecy, tongues, intelligibility, and order element",
+        "note": "Scope element; later prophecy claims are C/D, never the passage claim [packet reference: 1 Corinthians 14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1cor-14-26-40"
+      }
+    ],
+    "primaryText": {
+      "citation": "Eusebius, Church History V, and Epiphanius, Panarion 48-49, transmitting opponents and fragments; Tertullian sympathetic works. Public-domain Ante-Nicene Fathers translations are candidates, not pinned.",
+      "displayMode": "summary-only",
+      "edition": "Eusebius, Church History V, and Epiphanius, Panarion 48-49, transmitting opponents and fragments; Tertullian sympathetic works. Public-domain Ante-Nicene Fathers translations are candidates, not pinned.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: hostile and fragmentary transmission; a single excerpt would display one side only and risk unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: ecstatic prophecy and rigorous discipline in the New Prophecy movement, defended in part by the later Tertullian and rejected by synods and church writers whose hostile reports preserve most of what survives. No text is displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The movement its adherents called the New Prophecy, associated with Montanus, Priscilla, and Maximilla, emphasised ecstatic prophecy, rigorous fasting, and expectation of the Spirit speaking in the assembly; Tertullian in his later years defended elements of its discipline and prophecy. Opponents in the wider church charged false prophecy, disorder, and innovation, and synods in Asia Minor rejected the movement. Because the surviving reports are largely hostile or fragmentary and the prophets' own oracles survive only as quoted by others, the other side can be stated only partially and is flagged as such; the record does not reconstruct Montanist prayer beyond the witnesses. Boundary: prophecy-in-assembly and prayer element here; the gift element is cross-referenced to Pneumatology.",
+    "timelineSet": "councils",
+    "title": "Montanist Prophecy and Prayer Controversy (c. 156-200s) - New Prophecy and Ecstatic Utterance",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-montanist-prophecy-prayer-controversy-c156-200s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "exod-20-1-6",
+      "rev-19-1-10"
+    ],
+    "citation": "Decree of Nicaea II (787), session 7; Hiereia definition (754) as transmitted by its opponents; John of Damascus, On the Divine Images (fathers lane). Percival, Nicene and Post-Nicene Fathers series 2 vol.14 (1900, public domain) is a candidate edition, not pinned or proofread for display.",
+    "date": {
+      "certainty": "range",
+      "earliest": 726,
+      "latest": 787,
+      "note": "Iconoclast measures under Leo III from c.726; council of Hiereia 754; Second Council of Nicaea 787. SortYear 726 is the span opening. A second iconoclast period (815-843) lies outside this node and is flagged in notes."
+    },
+    "displayRole": "primary",
+    "id": "iconoclasm-nicaea-ii-726-787",
+    "notes": "PAIRED DISSENT: Hiereia survives through opponents, flagged. Second iconoclasm 815-843 and the Frankish response are reception beyond the span, not silently included. Shared-node candidates: Angels invocation material, Ecclesiology council nodes (coordinator dedupe). AuthorIds []: conciliar and imperial acts, multiple hands; stub candidates leo-iii, irene, tarasios; john-of-damascus reuse if registered. Passage links pending freeze: passageIds and candidatePassageIds empty, no ids invented; evidenced references stored in passageLinkEvidence with basis explicit or scope; scope is never upgraded to citation. Status verification-pending; researcher does not verify own work. Primary-text flags: QUOTE: version-exact public-domain text, proofread against named edition by verifier 2026-12-26; Paired dissent stated in milestone summary in own-confession terms; quote displays one side's own text, no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): exod-20-1-6, rev-19-1-10. Unmapped evidenced references outside the frozen 80 (retained here only, not asserted): Exodus 25:18-22, John 1:14, Colossians 1:15.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "No other gods and no carved image element, read by both sides",
+        "note": "Scope element; both readings are C/D, the record does not settle them [packet reference: Exodus 20:1-6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "exod-20-1-6"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Angel refusing worship element, paired with the veneration distinction",
+        "note": "Scope element; worship-direction fence, Angels A6 cross-reference [packet reference: Revelation 19:10; 22:8-9; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rev-19-1-10"
+      }
+    ],
+    "primaryText": {
+      "citation": "Decree of Nicaea II (787), operative definition, trans. Henry R. Percival, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), p. 549. Greek terms for salutation/honourable reverence and true worship printed in edition, omitted in display text and glossed in summary.",
+      "displayMode": "quote",
+      "edition": "Decree of Nicaea II (787), operative definition, trans. Henry R. Percival, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), p. 549. Greek terms for salutation/honourable reverence and true worship printed in edition, omitted in display text and glossed in summary.",
+      "gloss": null,
+      "language": "English (translation)",
+      "publicDomainBasis": "Percival NPNF2-14 (1900) public domain; excerpt pinned and proofread by verifier against CCEL and St-Takla reproductions of the same edition, 2026-12-26. Paired Hiereia dissent remains in milestone summary (hostile transmission flagged); quote displays the council's own terms only.",
+      "reproducibilityStatus": "public-domain",
+      "summary": "Paraphrase (not a quotation): the Nicaea II decree directs that images of Christ, the Mother of God, angels, and saints be set up in churches, homes, and public places and be given greeting and veneration of honour, while reserving true worship for God alone, on the ground that honour to the image is directed to the one depicted. The Hiereia position it answers rejected image-making and veneration as idolatry.",
+      "text": "We, therefore, following the royal pathway and the divinely inspired authority of our Holy Fathers and the traditions of the Catholic Church (for, as we all know, the Holy Spirit indwells her), define with all certitude and accuracy that just as the figure of the precious and life-giving Cross, so also the venerable and holy images, as well in painting and mosaic as of other fit materials, should be set forth in the holy churches of God, and on the sacred vessels and on the vestments and on hangings and in pictures both in houses and by the wayside, to wit, the figure of our Lord God and Saviour Jesus Christ, of our spotless Lady, the Mother of God, of the honourable Angels, of all Saints and of all pious people. For by so much more frequently as they are seen in artistic representation, by so much more readily are men lifted up to the memory of their prototypes, and to a longing after them; and to these should be given due salutation and honourable reverence, not indeed that true worship of faith which pertains alone to the divine nature; but to these, as to the figure of the precious and life-giving Cross and to the Book of the Gospels and to the other holy objects, incense and lights may be offered according to ancient pious custom. For the honour which is paid to the image passes on to that which the image represents, and he who reveres the image reveres in it the subject represented."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Byzantine emperors and the council of Hiereia (754) rejected the making and veneration of images, arguing in their own terms that image veneration was idolatry and that depicting Christ either divided or confused his natures. Nicaea II (787) restored the images and distinguished, in its own terms, the veneration of honour given to images of Christ, the Mother of God, angels, and saints from the worship due to God alone, holding that honour shown to the image passes to the prototype. Eastern Orthodox and Roman Catholic traditions receive Nicaea II in those terms; many Protestant confessions reject invocation and veneration of images in their own terms, and Frankish writers after 787 also dissented from parts of the decree. The record states each position from its own confession and does not referee. Boundary: images and invocation element here; angel and saint elements cross-referenced.",
+    "timelineSet": "councils",
+    "title": "Iconoclasm and Nicaea II (726-787) - Images, Veneration, and Worship",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-iconoclasm-nicaea-ii-726-787-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "1-tim-2-1-8"
+    ],
+    "citation": "John Wycliffe, On the Eucharist and Trialogus (Latin, public-domain originals); Jan Hus, On the Church (1413); Constance condemnations (1415); late-medieval devotional practice (hours, rosary, Corpus Christi processions) as background. No single excerpt pinned.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1300,
+      "latest": 1415,
+      "note": "Late-medieval devotional span from the 1300s; Wycliffe's eucharistic teaching c.1380-1382; Hus condemned at Constance 1415. SortYear 1380 is a conventional ordering point for the controversy element, not a founding date."
+    },
+    "displayRole": "primary",
+    "id": "late-medieval-devotion-wycliffe-hus-1300s-1415",
+    "notes": "Spectrum node: devotion, Wycliffe, Lollardy, and Hus are distinct strands, not one movement. Paired dissent in own terms. AuthorIds [] in this batch; stub candidates john-wycliffe, jan-hus. Passage links pending freeze: passageIds and candidatePassageIds empty, no ids invented; evidenced references stored in passageLinkEvidence with basis explicit or scope; scope is never upgraded to citation. Status verification-pending; researcher does not verify own work. Primary-text flags: SUMMARY-ONLY: no text displayed; Spectrum: distinct strands not flattened into one movement; Paired dissent in own terms; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): 1-tim-2-1-8. Unmapped evidenced references outside the frozen 80 (retained here only, not asserted): Matthew 26:26-28, John 6:51-58, 1 Corinthians 11:17-34, Matthew 15:1-9. Packet sortYear 1380 (display sorts by earliest).",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "One mediator element in the invocation controversy",
+        "note": "Scope element; mediation fence W9 [packet reference: 1 Timothy 2:5-6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-tim-2-1-8"
+      }
+    ],
+    "primaryText": {
+      "citation": "Wycliffe and Hus works and Constance acts as named in the milestone citation; none pinned for display.",
+      "displayMode": "summary-only",
+      "edition": "Wycliffe and Hus works and Constance acts as named in the milestone citation; none pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: spectrum node with paired dissent; a single excerpt would display one strand only.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: a devotional world of Mass, hours, invocation, and processions, criticised by Wycliffe and Lollards on images, invocation, and eucharistic formulation, and by Hus on preaching, reform, and communion in both kinds, ending in his condemnation at Constance. No single text represents the spectrum, so no text is displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Late-medieval Western devotion centred on the Mass, the hours of prayer, invocation of Mary and the saints, pilgrimage, and eucharistic processions, described by its own tradition as honouring Christ and seeking the intercession of the saints. Wycliffe and the Lollards who followed him criticised, in their own terms, transubstantiation as then formulated, invocation, images, and pilgrimages, and promoted vernacular Scripture and prayer. Hus pressed for preaching, moral reform, and communion in both kinds for the laity, and was condemned and burned at Constance in 1415. The record pairs the devotional tradition and its critics in their own terms and does not referee the Mass or invocation questions. Boundary: worship and invocation element here; eucharistic administration cross-referenced to Ecclesiology.",
+    "timelineSet": "councils",
+    "title": "Late-Medieval Devotion and Wycliffe/Hus Controversies (1300s-1415) - Mass, Invocation, and Vernacular Prayer",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-late-medieval-devotion-wycliffe-hus-1300s-1415-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [],
+    "citation": "Gregory Palamas, Triads in Defence of the Holy Hesychasts (c.1338-1341); synodal tomos of 1351; Barlaam and Gregory Akindynos as opposing witnesses. Modern English translations are in copyright; the Greek originals are public domain but no English excerpt is pinned.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1337,
+      "latest": 1351,
+      "note": "Barlaam of Calabria attacks on hesychast practice from c.1337; Constantinopolitan councils 1341, 1347, and 1351 uphold Gregory Palamas. SortYear 1337 is the span opening."
+    },
+    "displayRole": "primary",
+    "id": "hesychast-controversy-1330s-1351",
+    "notes": "Experiential claims recorded as claims, never verified or refuted. D labels hesychasm as a system and Jesus Prayer technique are dated descriptions. AuthorIds [] in this batch; stub candidates gregory-palamas, barlaam-of-calabria, gregory-akindynos. Passage links pending freeze: passageIds and candidatePassageIds empty, no ids invented; evidenced references stored in passageLinkEvidence with basis explicit or scope; scope is never upgraded to citation. Status verification-pending; researcher does not verify own work. Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Modern translation copyright; Greek original not displayed; Experiential claims recorded, not verified; Essence and energies distinction in Orthodox confessional terms; no referee Unmapped evidenced references outside the frozen 80 (retained here only, not asserted): Matthew 6:5-8, 1 Thessalonians 5:16-18, Matthew 17:1-8, 2 Peter 1:3-4.",
+    "passageIds": [],
+    "passageLinkEvidence": [],
+    "primaryText": {
+      "citation": "Gregory Palamas, Triads (c.1338-1341), and the 1351 synodal tomos; English translations in copyright, Greek originals public domain with no pinned excerpt.",
+      "displayMode": "paraphrase",
+      "edition": "Gregory Palamas, Triads (c.1338-1341), and the 1351 synodal tomos; English translations in copyright, Greek originals public domain with no pinned excerpt.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; paraphrase retained because available English translations are in copyright and no public-domain English excerpt was pinned. Never lift unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): Palamas defends the hesychasts by holding that God remains beyond knowledge in essence while truly giving himself in his uncreated energies, so that the light reported in stillness and invocation of Jesus name is God's own activity and not a created effect. Barlaams opposing case denied that uncreated light could be seen bodily.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Athonite monks practised stillness and repeated invocation of Jesus name in prayer, and reported experience of divine light. Barlaam charged that claims to see uncreated light with bodily eyes were theologically impossible and mocked the prayer method; Akindynos continued the opposition. Palamas answered, in Eastern Orthodox terms, by distinguishing God's unknowable essence from his uncreated energies in which believers truly participate, and councils at Constantinople (1341-1351) upheld his teaching, which remains normative in Eastern Orthodox confession. Western reception has varied, from rejection to sympathetic study; the record states the positions and does not verify experiential claims or referee the essence and energies distinction. Boundary: prayer method and participation element here.",
+    "timelineSet": "councils",
+    "title": "Hesychast Controversy (1330s-1351) - Jesus Prayer, Stillness, and Uncreated Light",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-hesychast-controversy-1330s-1351-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "1cor-14-26-40",
+      "prayer-worship-col-3-16-17",
+      "matt-6-9-13",
+      "john-4-19-24"
+    ],
+    "citation": "Augsburg Confession XXIV and Apology XXIV (1530-1531); Luther, German Mass (1526) and Smalcald Articles (1537); Calvin, Institutes III.20 (1559, fathers lane) and Genevan order; Cranmer, Book of Common Prayer (1549/1552, fathers lane). Triglot Concordia (1921, public domain) is a candidate edition, not pinned for display.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1520,
+      "latest": 1563,
+      "note": "Reforming worship changes from the 1520s; Augsburg Confession 1530; span closes with Trent Session XXII on the Mass (1562) and Session XXV (1563), treated in the next node. SortYear 1530 is a conventional ordering point."
+    },
+    "displayRole": "primary",
+    "id": "reformation-worship-controversy-1520s-1563",
+    "notes": "PAIRED DISSENT with Trent node; internal Protestant diversity not flattened. Shared-node candidate: Ecclesiology Augsburg and Trent nodes (different articles and sessions). AuthorIds [] in this batch; reuse candidates philip-melanchthon, martin-luther, john-calvin, thomas-cranmer if registered. Passage links pending freeze: passageIds and candidatePassageIds empty, no ids invented; evidenced references stored in passageLinkEvidence with basis explicit or scope; scope is never upgraded to citation. Status verification-pending; researcher does not verify own work. Primary-text flags: QUOTE: version-exact public-domain text, proofread against named edition by verifier 2026-12-26; Paired dissent stated in milestone summary in own-confession terms; quote displays one side's own text, no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): 1cor-14-26-40, prayer-worship-col-3-16-17, matt-6-9-13, john-4-19-24. Unmapped evidenced references outside the frozen 80 (retained here only, not asserted): Hebrews 10:1-18. Packet sortYear 1530 (display sorts by earliest).",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Intelligibility and order element in worship reform",
+        "note": "Scope element; order systems are D [packet reference: 1 Corinthians 14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1cor-14-26-40"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Singing and thanksgiving element",
+        "note": "Scope element only [packet reference: Colossians 3:16-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "prayer-worship-col-3-16-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Lords Prayer as pattern and set form element",
+        "note": "Scope element; set-form and pattern uses are C/D [packet reference: Matthew 6:9-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-6-9-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Spirit and truth element as read by reformers",
+        "note": "Scope element only [packet reference: John 4:19-24; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "john-4-19-24"
+      }
+    ],
+    "primaryText": {
+      "citation": "Augsburg Confession, Article XXIV Of the Mass, §§1-4, trans. F. Bente and W. H. T. Dau, Triglot Concordia (St. Louis: Concordia Publishing House, 1921). Bracketed words are the Triglot's, supplied from the German text.",
+      "displayMode": "quote",
+      "edition": "Augsburg Confession, Article XXIV Of the Mass, §§1-4, trans. F. Bente and W. H. T. Dau, Triglot Concordia (St. Louis: Concordia Publishing House, 1921). Bracketed words are the Triglot's, supplied from the German text.",
+      "gloss": null,
+      "language": "English (translation)",
+      "publicDomainBasis": "Triglot Concordia (1921) public domain; excerpt pinned and proofread by verifier against Project Wittenberg and Book of Concord reproductions of the 1921 text, 2026-12-26. Lutheran confessional voice only; Reformed/English diversity and Trent dissent remain paired in milestone summary and Trent node.",
+      "reproducibilityStatus": "public-domain",
+      "summary": "Paraphrase (not a quotation): Augsburg Confession XXIV and its Apology hold that the Mass is retained among Lutherans as the Lords Supper celebrated with reverence and in a language the people understand, while rejecting the teaching that it is a work that merits grace or a sacrifice for the living and the dead, and rejecting invocation of the saints as mediators. Reformed and English settlements differed in form while sharing the rejection of the sacrificial Mass.",
+      "text": "Falsely are our churches accused of abolishing the Mass; for the Mass is retained among us, and celebrated with the highest reverence. Nearly all the usual ceremonies are also preserved, save that the parts sung in Latin are interspersed here and there with German hymns, which have been added to teach the people. For ceremonies are needed to this end alone that the unlearned be taught [what they need to know of Christ]. And not only has Paul commanded to use in the church a language understood by the people 1 Cor. 14,2. 9, but it has also been so ordained by man's law."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Reformers in differing confessional terms rejected the Mass as a propitiatory sacrifice offered by the priest, invocation of saints, and ceremonies they judged contrary to the gospel, while differing among themselves: Lutheran confessions retained many ceremonies and historic forms as matters of Christian freedom, Reformed churches ordered worship more strictly by what they held Scripture prescribed and removed images, and the English prayer book kept set forms in the vernacular. Roman Catholic teaching answered at Trent (next node). Later labels such as regulative and normative principle are D formulations, dated and never projected back onto the passages. The record states each tradition in its own confessional terms and does not referee. Boundary: worship, ceremonies, and invocation element here; church order cross-referenced to Ecclesiology.",
+    "timelineSet": "councils",
+    "title": "Reformation Worship Controversy (1520s-1563) - Mass, Ceremonies, and Prayer",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-reformation-worship-controversy-1520s-1563-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [],
+    "citation": "Trent, Session XXII, chapters 1-9 and canons 1-9 (1562); Waterworth, Canons and Decrees of the Council of Trent (1848, public domain) is a candidate edition, not pinned or proofread for display.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1562,
+      "latest": null,
+      "note": "Session XXII, doctrine and canons on the sacrifice of the Mass, 17 September 1562. Invocation and images follow in Session XXV (1563), flagged as adjacent."
+    },
+    "displayRole": "primary",
+    "id": "trent-on-the-mass-1562",
+    "notes": "PAIRED DISSENT with Reformation node. Session XXV (1563) on invocation of saints, images, and relics is adjacent reception, not silently merged into Session XXII. Shared-node candidate: Ecclesiology Trent node. AuthorIds []: conciliar act, corporate. Passage links pending freeze: passageIds and candidatePassageIds empty, no ids invented; evidenced references stored in passageLinkEvidence with basis explicit or scope; scope is never upgraded to citation. Status verification-pending; researcher does not verify own work. Primary-text flags: QUOTE: version-exact public-domain text, proofread against named edition by verifier 2026-12-26; Paired dissent stated in milestone summary in own-confession terms; quote displays one side's own text, no referee Unmapped evidenced references outside the frozen 80 (retained here only, not asserted): Luke 22:19-20, 1 Corinthians 11:23-26, Hebrews 9:11-14; 10:11-14.",
+    "passageIds": [
+      "mal-1-6-14"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Trent Session XXII chapter 1 reads the pure offering among the nations as the Mass",
+        "note": "Explicit distinctive treatment in the decree itself, reference only; the reading is C/D, never layer A [packet reference: Malachi 1:11; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "mal-1-6-14"
+      }
+    ],
+    "primaryText": {
+      "citation": "Council of Trent, Session XXII (17 September 1562), Doctrine on the Sacrifice of the Mass, Chapter I, trans. J. Waterworth, The Canons and Decrees of the Sacred and Oecumenical Council of Trent (London: Dolman, 1848).",
+      "displayMode": "quote",
+      "edition": "Council of Trent, Session XXII (17 September 1562), Doctrine on the Sacrifice of the Mass, Chapter I, trans. J. Waterworth, The Canons and Decrees of the Sacred and Oecumenical Council of Trent (London: Dolman, 1848).",
+      "gloss": null,
+      "language": "English (translation)",
+      "publicDomainBasis": "Waterworth (1848) public domain; excerpt pinned and proofread by verifier against Hanover and Morals of the Church reproductions of Waterworth, 2026-12-26. Council's own confessional terms; Protestant dissent paired in Reformation node. Malachi 1:11 explicit link verified at this locus (reference only in link record).",
+      "reproducibilityStatus": "public-domain",
+      "summary": "Paraphrase (not a quotation): Session XXII teaches that Christ instituted a visible sacrifice at the Last Supper, that the Mass offered through the ministry of priests is that same sacrifice in an unbloody manner and is propitiatory for sins of the living and the dead, and it anathematises denial of these claims while retaining the canon and ceremonies and declining vernacular celebration as inexpedient.",
+      "text": "And this is indeed that clean oblation, which cannot be defiled by any unworthiness, or malice of those that offer (it); which the Lord foretold by Malachias was to be offered in every place, clean to his name, which was to be great amongst the Gentiles; and which the apostle Paul, writing to the Corinthians, has not obscurely indicated, when he says, that they who are defiled by the participation of the table of devils, cannot be partakers of the table of the Lord; by the table, meaning in both places the altar."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Trent taught, in Roman Catholic confessional terms, that the Mass is a true and proper sacrifice in which Christ is offered in an unbloody manner, that it is propitiatory for the living and the dead, that its canon and ceremonies are to be retained, and that celebration in the vernacular tongue was not expedient, though the people were to be instructed in its meaning. Protestant confessions rejected the sacrificial and propitiatory claims in their own terms (previous node). The record states both positions from their own confessions and does not referee the sacrifice question. Boundary: Mass as worship element here; eucharistic administration cross-referenced to Ecclesiology.",
+    "timelineSet": "councils",
+    "title": "Council of Trent on the Mass (1562) - Sacrifice of the Mass",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-trent-on-the-mass-1562-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "1cor-14-26-40",
+      "acts-2-42-47",
+      "neh-8-1-12",
+      "matt-6-9-13"
+    ],
+    "citation": "A Directory for the Publick Worship of God (1645, public-domain original); Westminster Confession XXI (1646) as adjacent confession. No excerpt pinned or proofread for display.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1644,
+      "latest": 1645,
+      "note": "Directory approved by the Westminster Assembly 1644 and by Parliament 1645, replacing the Book of Common Prayer in England and adopted in Scotland. SortYear 1644 is the span opening."
+    },
+    "displayRole": "primary",
+    "id": "westminster-directory-public-worship-1644-1645",
+    "notes": "Shared-node candidate: Ecclesiology Westminster node. Set-form against free-prayer dissent paired with the Cranmer fathers node. AuthorIds []: assembly and parliamentary act, corporate. Passage links pending freeze: passageIds and candidatePassageIds empty, no ids invented; evidenced references stored in passageLinkEvidence with basis explicit or scope; scope is never upgraded to citation. Status verification-pending; researcher does not verify own work. Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Directory against set-liturgy distinction in own terms; Proofread-against-edition flag travels with any future quote; Shared-node candidate: Ecclesiology Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): 1cor-14-26-40, acts-2-42-47, neh-8-1-12, matt-6-9-13. Unmapped evidenced references outside the frozen 80 (retained here only, not asserted): Ephesians 5:18-21; Colossians 3:16-17.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Order and intelligibility element in directory worship",
+        "note": "Scope element; prescribed order is D [packet reference: 1 Corinthians 14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1cor-14-26-40"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Teaching, fellowship, breaking bread, and prayers element",
+        "note": "Scope element only [packet reference: Acts 2:42; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-2-42-47"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Public reading and explanation element",
+        "note": "Scope element only [packet reference: Nehemiah 8:1-12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "neh-8-1-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Lords Prayer element; pattern and form question",
+        "note": "Scope element; uses are C/D [packet reference: Matthew 6:9-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-6-9-13"
+      }
+    ],
+    "primaryText": {
+      "citation": "A Directory for the Publick Worship of God (1645, public-domain original); no excerpt pinned or proofread for display.",
+      "displayMode": "paraphrase",
+      "edition": "A Directory for the Publick Worship of God (1645, public-domain original); no excerpt pinned or proofread for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; paraphrase retained because no excerpt was pinned and proofread against the 1645 edition. Upgrade path: pin a chapter excerpt from a named public-domain transcription and proofread it.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): the Directory sets out the parts and manner of public worship, Scripture reading with explanation, preaching, minister-led prayer before and after the sermon, psalm singing, baptism and the Lords Supper, and sanctifying the Lords Day, as directions for ministers rather than a prescribed liturgy of fixed prayers.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The Westminster Assembly produced a directory rather than a set liturgy: it directed the parts of public worship, reading and preaching of Scripture, prayer led by the minister, singing of psalms, the sacraments, and the Lords Day, while leaving the wording of prayer largely to the minister rather than prescribing fixed forms. Presbyterian tradition received it in those terms as ordering worship by Scripture; defenders of the Book of Common Prayer and Independents dissented in their own terms, the former for set forms and historic liturgy, the latter against imposed national forms. The record states the positions and does not referee set form against directory. Boundary: public worship order element here; church government cross-referenced to Ecclesiology.",
+    "timelineSet": "councils",
+    "title": "Westminster Directory for Public Worship (1644-1645) - Directory, Not Set Liturgy",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-westminster-directory-public-worship-1644-1645-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "john-4-19-24",
+      "1cor-14-26-40"
+    ],
+    "citation": "George Fox, Journal (1694, public-domain original); Robert Barclay, Apology for the True Christian Divinity (1678 English edition, public-domain original). No excerpt pinned; modern Quaker statements are in copyright.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1650,
+      "latest": 2026,
+      "note": "Movement from the early 1650s (Fox's Pendle Hill experience conventionally 1652); latest 2026 is as-of-writing for a living tradition, not an end date. SortYear 1652 is a conventional ordering point."
+    },
+    "displayRole": "primary",
+    "id": "quaker-silent-worship-1650s",
+    "notes": "Living tradition described from its own confessions and statements. Shared-node candidate: Pneumatology inner-light node. AuthorIds [] in this batch; stub candidates george-fox, robert-barclay. Passage links pending freeze: passageIds and candidatePassageIds empty, no ids invented; evidenced references stored in passageLinkEvidence with basis explicit or scope; scope is never upgraded to citation. Status verification-pending; researcher does not verify own work. Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Living tradition: own-confession terms, internal diversity flagged; Shared-node candidate: Pneumatology Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): john-4-19-24, 1cor-14-26-40. Unmapped evidenced references outside the frozen 80 (retained here only, not asserted): Habakkuk 2:20, Matthew 18:19-20. Packet sortYear 1652 (display sorts by earliest).",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Spirit and truth element in Friends account of worship",
+        "note": "Scope element; waiting-worship system is D [packet reference: John 4:19-24; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "john-4-19-24"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Prophecy, order, and silence element read by both sides",
+        "note": "Scope element only [packet reference: 1 Corinthians 14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1cor-14-26-40"
+      }
+    ],
+    "primaryText": {
+      "citation": "Robert Barclay, Apology (1678, public-domain original), proposition on worship; no excerpt pinned or proofread for display.",
+      "displayMode": "paraphrase",
+      "edition": "Robert Barclay, Apology (1678, public-domain original), proposition on worship; no excerpt pinned or proofread for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; paraphrase retained because no excerpt was pinned and proofread, and because a 17th-century excerpt alone would not represent a diverse living tradition.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): Barclay's Apology presents worship as waiting upon God in silence for the inward motion of the Spirit, with prayer and ministry spoken only as led, and treats outward ceremonies and set forms as shadows superseded by inward reality. Modern unprogrammed Friends continue gathered silence; programmed Friends add planned elements.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The Religious Society of Friends practises waiting worship: gathered silence in expectation of the Inward Light, with vocal prayer or ministry offered as participants feel led, and without set liturgy, ordained clergy in the historic sense, or outward sacraments, which Friends describe in their own terms as inward and spiritual realities. Other Christian traditions dissent in their own terms, holding outward baptism and the Supper and ordered ministry to be commanded. Modern Friends are diverse, including unprogrammed silent worship and programmed worship with pastors and hymns; the record does not flatten that diversity or referee the sacrament and form questions. Boundary: waiting worship element here; inner-light formulation cross-referenced to Pneumatology.",
+    "timelineSet": "councils",
+    "title": "Quaker Silent Worship (1650s- ) - Waiting Worship",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-quaker-silent-worship-1650s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "acts-2-42-47"
+    ],
+    "citation": "Jonathan Edwards, A Humble Attempt (1747) and Religious Affections (1746), public-domain originals; George Whitefield, Journals (1740s); hymnody of Isaac Watts and the Wesleys (fathers lane). No excerpt pinned for display.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1730,
+      "latest": 1749,
+      "note": "Revivals of the 1730s-1740s in Britain and British North America; Edwards concert-of-prayer proposal published 1747. SortYear 1735 is a conventional ordering point, not a founding date."
+    },
+    "displayRole": "primary",
+    "id": "great-awakening-revival-prayer-1730s-1740s",
+    "notes": "PAIRED DISSENT: enthusiasm charges recorded factually in critics' own terms. AuthorIds [] in this batch; reuse candidate jonathan-edwards; stub candidates george-whitefield, john-wesley (reuse if registered), charles-wesley. Passage links pending freeze: passageIds and candidatePassageIds empty, no ids invented; evidenced references stored in passageLinkEvidence with basis explicit or scope; scope is never upgraded to citation. Status verification-pending; researcher does not verify own work. Primary-text flags: QUOTE: version-exact public-domain text, proofread against named edition by verifier 2026-12-26; Paired dissent stated in milestone summary in own-confession terms; quote displays one side's own text, no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): acts-2-42-47. Unmapped evidenced references outside the frozen 80 (retained here only, not asserted): Matthew 18:19-20, Joel 2:12-17, Zechariah 12:10. Packet sortYear 1735 (display sorts by earliest).",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Corporate prayer and devotion element as revival model",
+        "note": "Scope element; revival programme is D [packet reference: Acts 2:42-47; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-2-42-47"
+      }
+    ],
+    "primaryText": {
+      "citation": "Jonathan Edwards, An Humble Attempt to Promote Explicit Agreement and Visible Union of God's People in Extraordinary Prayer (Boston, 1747), Part I, Sect. I, as in Works vol. 2 (CCEL).",
+      "displayMode": "quote",
+      "edition": "Jonathan Edwards, An Humble Attempt to Promote Explicit Agreement and Visible Union of God's People in Extraordinary Prayer (Boston, 1747), Part I, Sect. I, as in Works vol. 2 (CCEL).",
+      "gloss": null,
+      "language": "English (original)",
+      "publicDomainBasis": "1747 original public domain; excerpt pinned and proofread by verifier against CCEL Works vol. 2, 2026-12-26 (same verified text as fathers Edwards entry). Revivalist voice only; enthusiasm/disorder dissent remains paired in milestone summary.",
+      "reproducibilityStatus": "public-domain",
+      "summary": "Paraphrase (not a quotation): Edwards's Humble Attempt proposes that Christians in many places unite at set times in extraordinary prayer for revival and the advance of Christ's kingdom, arguing from prophecy and promise that God delights to answer such united prayer. Critics answered that itinerancy and revival measures produced disorder and enthusiasm.",
+      "text": "From the whole we may infer, that it is a very suitable thing, and well-pleasing to God, for many people, in different parts of the world, by express agreement, to come into a visible union in extraordinary, speedy, fervent, and constant prayer, for those great effusions of the Holy Spirit, which shall bring on that advancement of Christ's church and kingdom, that God has so often promised shall be in the latter ages of the world."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Revival movements associated with Edwards, Whitefield, and the Wesleys emphasised new birth, itinerant preaching, extempore and concerted prayer across congregations, and congregational hymn singing beyond psalmody. Supporters described these in their own terms as a work of the Spirit answering prayer; critics in established and Old Light churches charged enthusiasm, disorder, and intrusion into settled parishes, in their own terms. Experiential reports are recorded as claims, never verified or refuted by the record, and the record does not referee revival authenticity. Boundary: revival prayer and hymnody element here; conversion element cross-referenced to Salvation.",
+    "timelineSet": "councils",
+    "title": "Great Awakening and Revival Prayer (1730s-1740s) - Concert of Prayer, Itinerancy, Hymnody",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-great-awakening-revival-prayer-1730s-1740s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "heb-13-15-16",
+      "rev-4-5"
+    ],
+    "citation": "Tracts for the Times (1833-1841); John Henry Newman, Tract 90 (1841); ritualist practice and prosecutions as background. Public-domain originals; no single excerpt pinned.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1833,
+      "latest": 1910,
+      "note": "Keble's Assize Sermon and the first Tracts for the Times in 1833; ritualist controversies through the later 19th century into the 1900s. SortYear 1833 is the span opening."
+    },
+    "displayRole": "primary",
+    "id": "oxford-movement-ritualism-1833-1900s",
+    "notes": "Spectrum node: tractarian doctrine and later ritualism are related but distinct phases. Paired dissent in own terms. AuthorIds [] in this batch; stub candidates john-keble, john-henry-newman, edward-pusey. Passage links pending freeze: passageIds and candidatePassageIds empty, no ids invented; evidenced references stored in passageLinkEvidence with basis explicit or scope; scope is never upgraded to citation. Status verification-pending; researcher does not verify own work. Primary-text flags: SUMMARY-ONLY: no text displayed; Spectrum: tractarian and ritualist phases distinguished; Paired dissent in own terms; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): heb-13-15-16, rev-4-5. Unmapped evidenced references outside the frozen 80 (retained here only, not asserted): Psalm 141:2, 1 Corinthians 11:17-34.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Sacrifice of praise element in liturgical argument",
+        "note": "Scope element; ceremonial system is D [packet reference: Hebrews 13:15-16; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "heb-13-15-16"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Incense and prayers of the saints element as later read",
+        "note": "Scope element; invocation fence W9 [packet reference: Revelation 5:8; 8:3-4; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rev-4-5"
+      }
+    ],
+    "primaryText": {
+      "citation": "Tracts for the Times and Tract 90 as named in the milestone citation; public-domain originals, none pinned.",
+      "displayMode": "summary-only",
+      "edition": "Tracts for the Times and Tract 90 as named in the milestone citation; public-domain originals, none pinned.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: spectrum node with paired dissent; a single excerpt would display one phase or party only.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: a movement to recover catholic doctrine and ceremonial within Anglicanism, from the 1833 Tracts through ritualist practice and prosecution, answered by evangelical charges of Romanising and continuing in Anglo-Catholic liturgical tradition. No single text represents the spectrum, so no text is displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The Oxford Movement sought, in its own Anglican terms, to recover catholic doctrine and practice within the Church of England: apostolic succession, sacramental worship, fasting, and reverent liturgy, later expressed in ritualist ceremonial such as vestments, incense, and eucharistic reservation. Evangelical Anglicans and other Protestants dissented in their own terms, charging that the movement reintroduced Roman doctrines the Reformation had rejected; some leaders, including Newman, eventually joined the Roman Catholic Church. Anglo-Catholic tradition continues the liturgical emphasis in its own terms. The record states the positions and does not referee the catholicity or ceremony questions. Boundary: liturgical revival element here; ministry and sacrament administration cross-referenced to Ecclesiology.",
+    "timelineSet": "councils",
+    "title": "Oxford Movement and Ritualism Controversies (1833-1900s) - Liturgical Revival",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-oxford-movement-ritualism-1833-1900s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "jas-5-13-18"
+    ],
+    "citation": "Apostolic Faith papers, Azusa Street (1906-1908, public-domain candidate, not pinned); modern Pentecostal and Charismatic confessions and statements in copyright, described from their own literature.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1906,
+      "latest": 2026,
+      "note": "Azusa Street revival 1906 as movement marker; Charismatic renewal in mainline and Catholic churches from the 1960s; latest 2026 is as-of-writing for living traditions. SortYear 1906 is the span opening."
+    },
+    "displayRole": "primary",
+    "id": "pentecostal-charismatic-worship-1906",
+    "notes": "Living traditions described from their own confessions; internal diversity on initial evidence flagged. Shared-node candidates: Ecclesiology and Pneumatology Azusa nodes, Angels spiritual-warfare node (different element). AuthorIds [] in this batch; reuse candidates william-j-seymour, charles-f-parham, clara-e-lum if registered. Passage links pending freeze: passageIds and candidatePassageIds empty, no ids invented; evidenced references stored in passageLinkEvidence with basis explicit or scope; scope is never upgraded to citation. Status verification-pending; researcher does not verify own work. Primary-text flags: SUMMARY-ONLY: no text displayed; Living traditions: own-confession terms, internal diversity flagged; Experiential claims recorded, not verified; Shared-node candidates: Ecclesiology, Pneumatology, Angels Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): jas-5-13-18. Unmapped evidenced references outside the frozen 80 (retained here only, not asserted): Acts 2:1-4, Acts 10:44-48; 19:1-7, Mark 16:17-18.",
+    "passageIds": [
+      "1cor-14-26-40"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Tongues, prophecy, interpretation, and order distinctively treated in Pentecostal and cessationist argument",
+        "note": "Explicit distinctive treatment by both sides, reference only; systems are C/D [packet reference: 1 Corinthians 12-14; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "1cor-14-26-40"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Prayer for the sick and healing element",
+        "note": "Scope element only [packet reference: James 5:13-18; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "jas-5-13-18"
+      }
+    ],
+    "primaryText": {
+      "citation": "Apostolic Faith papers (1906-1908) as public-domain candidate not pinned; modern confessions in copyright.",
+      "displayMode": "summary-only",
+      "edition": "Apostolic Faith papers (1906-1908) as public-domain candidate not pinned; modern confessions in copyright.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: living, diverse traditions and modern copyright; a single early excerpt would not represent the spectrum.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: Spirit baptism with tongues, healing prayer, prophecy, and expressive worship from Azusa Street onward, carried into Charismatic renewal, with internal diversity on initial evidence and cessationist and order-focused dissent stated in its own terms. No text is displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Pentecostal traditions describe, in their own confessional terms, baptism in the Holy Spirit with speaking in tongues, divine healing in answer to prayer, prophecy, and expressive gathered worship; many hold tongues to be the initial evidence of Spirit baptism, while others within the movement differ. Charismatic renewal carried related practices into mainline Protestant and Roman Catholic churches from the 1960s. Cessationist and order-focused critics dissent in their own terms on the continuation of tongues and prophecy and on intelligibility in assembly. Experiential claims are recorded as claims, never verified or refuted, and the record does not referee the gifts questions. Boundary: tongues and healing prayer in gathered worship element here; gift element cross-referenced to Pneumatology.",
+    "timelineSet": "councils",
+    "title": "Pentecostal and Charismatic Worship (1906- ) - Tongues, Healing Prayer, Expressive Worship",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-pentecostal-charismatic-worship-1906-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "acts-2-42-47",
+      "prayer-worship-col-3-16-17",
+      "1cor-14-26-40"
+    ],
+    "citation": "Sacrosanctum Concilium (1963), copyright text, summarised from the Roman Catholic Church's own promulgated document; no text displayed.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1963,
+      "latest": null,
+      "note": "Constitution on the Sacred Liturgy promulgated 4 December 1963; implementation, including the revised Roman Missal (1969), is reception beyond the node date and flagged."
+    },
+    "displayRole": "primary",
+    "id": "vatican-ii-sacrosanctum-concilium-1963",
+    "notes": "COPYRIGHT: summary-only. Implementation and traditionalist dissent are reception, distinguished from the 1963 constitution itself. Shared-node candidate: Ecclesiology Vatican II node. AuthorIds []: conciliar act, corporate. Passage links pending freeze: passageIds and candidatePassageIds empty, no ids invented; evidenced references stored in passageLinkEvidence with basis explicit or scope; scope is never upgraded to citation. Status verification-pending; researcher does not verify own work. Primary-text flags: SUMMARY-ONLY: no text displayed; Copyright text; summary only; Implementation distinguished from the 1963 constitution; Living tradition in own-confession terms; dissent paired Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): acts-2-42-47, prayer-worship-col-3-16-17, 1cor-14-26-40. Unmapped evidenced references outside the frozen 80 (retained here only, not asserted): Luke 24:13-35.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Teaching, fellowship, breaking bread, and prayers element in liturgy reform",
+        "note": "Scope element; reform programme is D [packet reference: Acts 2:42; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-2-42-47"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Word dwelling, singing, and thanksgiving element",
+        "note": "Scope element only [packet reference: Colossians 3:16-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "prayer-worship-col-3-16-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Intelligibility element in vernacular argument",
+        "note": "Scope element only [packet reference: 1 Corinthians 14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1cor-14-26-40"
+      }
+    ],
+    "primaryText": {
+      "citation": "Sacrosanctum Concilium (1963); copyright text, no excerpt displayed.",
+      "displayMode": "summary-only",
+      "edition": "Sacrosanctum Concilium (1963); copyright text, no excerpt displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: modern conciliar text in copyright; summary in own words from the promulgated document, never unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: a conciliar programme of liturgical reform, fuller participation, wider vernacular use, restored intercessions and expanded readings, with post-conciliar implementation and traditionalist dissent distinguished as reception. No text is displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The Second Vatican Council directed reform of the Roman liturgy in the Catholic Church's own terms: fuller participation of the faithful in the liturgy, wider use of vernacular languages, restoration of the prayer of the faithful and of a fuller cycle of Scripture readings, and revision of the Mass and other rites under competent authority. Implementation after the council, including the 1969 Missal, is reception history; traditionalist Catholic critics dissent in their own terms over aspects of the reform and its implementation, while other Christian traditions received the liturgical renewal variously. The record states the positions and does not referee the reform. Boundary: liturgy reform element here; wider conciliar ecclesiology cross-referenced.",
+    "timelineSet": "councils",
+    "title": "Vatican II, Sacrosanctum Concilium (1963) - Liturgy Reform",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-vatican-ii-sacrosanctum-concilium-1963-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "ps-150",
+      "prayer-worship-col-3-16-17"
+    ],
+    "citation": "Word of Faith and contemporary-worship literature in copyright, described from the movement's own books, confessions, and church statements; no text displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1970,
+      "latest": 2026,
+      "note": "Word of Faith teaching and contemporary-worship programmes expand from the 1970s; latest 2026 is as-of-writing for living movements. SortYear 1970 is a conventional ordering point. Split ruling flagged: scope 6.2 node 14 allows separate nodes if approved."
+    },
+    "displayRole": "primary",
+    "id": "modern-word-of-faith-contemporary-worship-1970s",
+    "notes": "SPLIT RULING FLAGGED: two strands in one node per scope 6.2; coordinator to confirm or split. Living movements from own literature; guarantee-formula and programme labels are D, dated, never projected back. AuthorIds []: diffuse modern literature, no author asserted. Passage links pending freeze: passageIds and candidatePassageIds empty, no ids invented; evidenced references stored in passageLinkEvidence with basis explicit or scope; scope is never upgraded to citation. Status verification-pending; researcher does not verify own work. Primary-text flags: SUMMARY-ONLY: no text displayed; Two strands paired; split ruling flagged for coordinator; Living movements: own-literature terms, no disparagement, no referee; Experiential and prosperity claims recorded, not verified Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): ps-150, prayer-worship-col-3-16-17. Unmapped evidenced references outside the frozen 80 (retained here only, not asserted): Romans 4:17, Hebrews 11:1, James 4:1-3; Luke 18:1-8.",
+    "passageIds": [
+      "mark-11-20-25"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Word of Faith teaching distinctively treats believing and speaking in prayer as a confession pattern",
+        "note": "Explicit distinctive treatment in the movement's own literature, reference only; guarantee formulation is D [packet reference: Mark 11:20-24; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "mark-11-20-25"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Instruments and praise element in contemporary-worship argument",
+        "note": "Scope element; music programme is D [packet reference: Psalm 150; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-150"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Singing and thanksgiving element read by both sides",
+        "note": "Scope element only [packet reference: Colossians 3:16-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "prayer-worship-col-3-16-17"
+      }
+    ],
+    "primaryText": {
+      "citation": "Modern movement literature in copyright, described from its own books and statements; no excerpt displayed.",
+      "displayMode": "summary-only",
+      "edition": "Modern movement literature in copyright, described from its own books and statements; no excerpt displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: modern copyright and living movements; summary from their own literature, never disparaged and never unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: Word of Faith confession, healing, and provision teaching answered by sovereignty, suffering, and delay counter-arguments, paired with contemporary-worship and seeker-sensitive programmes defended as outreach and criticised over reverence and content, each side in its own terms. No text is displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Two modern strands are paired in this node pending a split ruling. Word of Faith teachers describe, in their own terms, faith-filled confession of Gods promises, authority of the believer, and divine healing and provision received by faith. Critics in other evangelical and Pentecostal traditions answer in their own terms from Gods sovereignty, suffering, delay, and the conditions stated in the prayer texts themselves. Separately, contemporary-worship and seeker-sensitive programmes, labels that are themselves D formulations, use bands, projected lyrics, and accessible services to reach unchurched people, defended by their churches in those terms and criticised by traditional and liturgical writers in their own terms over reverence, content, and consumer shaping. The record describes both strands from their own literature, never disparages them, records experiential and prosperity claims as claims, and does not referee. Boundary: prayer-claims and worship-programme element here.",
+    "timelineSet": "councils",
+    "title": "Modern Prayer and Worship Controversies (1970s- ) - Word of Faith and Contemporary Worship",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-modern-word-of-faith-contemporary-worship-1970s-001"
+    ]
+  }
+]
