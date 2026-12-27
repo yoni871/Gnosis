@@ -1317,5 +1317,14 @@
     "notes": "Stub 2026-12-26 Law and Covenants fathers; verified absent from all prior doctrine authors-parity/authors-new checked in workspace.",
     "status": "verification-pending",
     "verificationRecordIds": []
+  },
+  {
+    "id": "ambrose-of-milan",
+    "displayName": "Ambrose of Milan",
+    "status": "editorially-approved",
+    "bio": null,
+    "dates": null,
+    "notes": "Stub 2026-12-27 Creation fathers; verified absent from prior doctrine authors-parity checked in workspace (timeline verification). Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "verificationRecordIds": []
   }
 ]

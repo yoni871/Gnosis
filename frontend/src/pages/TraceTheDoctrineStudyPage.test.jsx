@@ -27,8 +27,8 @@ function renderAt(path) {
 }
 
 describe("doctrine registry", () => {
-    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god + imago-dei + law-covenants + sin, in registry order", () => {
-        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin"]);
+    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god + imago-dei + law-covenants + sin + creation, in registry order", () => {
+        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin", "creation"]);
         expect(DOCTRINES.find((d) => d.id === "salvation").categories).toHaveLength(10);
         const christology = DOCTRINES.find((d) => d.id === "christology");
         expect(christology.numeral).toBe("VII");
@@ -124,6 +124,13 @@ describe("doctrine registry", () => {
         expect(sin.categories[0]).toEqual({ id: "n1", label: "N1 · Sin named: rebellion and guilt" });
         expect(sin.categories[9]).toEqual({ id: "n10", label: "N10 · Confession, cleansing, and sin's end" });
         expect(searchDoctrines("hamartiology").map((d) => d.id)).toEqual(["sin"]);
+        const creation = DOCTRINES.find((d) => d.id === "creation");
+        expect(creation.numeral).toBe("XVIII");
+        expect(creation.status).toBe("preview");
+        expect(creation.categories).toHaveLength(10);
+        expect(creation.categories[0]).toEqual({ id: "r1", label: "R1 · God creates all things" });
+        expect(creation.categories[9]).toEqual({ id: "r10", label: "R10 · New creation and renewal" });
+        expect(searchDoctrines("providence").map((d) => d.id)).toEqual(["creation"]);
     });
 });
 
@@ -717,6 +724,43 @@ describe("TraceTheDoctrineStudyPage", () => {
         renderAt("/trace-the-doctrine/sin");
         const select = screen.getByLabelText("Category");
         for (const category of ["n1", "n2", "n3", "n4", "n5", "n6", "n7", "n8", "n9", "n10"]) {
+            await user.selectOptions(select, category);
+            const trigger = screen.getByRole("button", { name: /^Passage:/ });
+            await user.click(trigger);
+            const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+            expect(options).toHaveLength(8);
+            await user.click(options[0]);
+        }
+    });
+
+    it("renders Creation content with R1-R10 category dropdown and both timeline sets", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/creation?passage=isa-40-21-26");
+        expect(screen.getByRole("heading", { level: 1, name: "Creation" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: /R1 · God creates all things/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /R2 · By his Word and Spirit/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /R10 · New creation and renewal/ })).toBeInTheDocument();
+        expect(select).toHaveValue("all");
+        expect(screen.getByRole("heading", { name: "Isaiah 40:21-26" })).toBeInTheDocument();
+        expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
+        expect(screen.queryByText(/demonstration/i)).toBeNull();
+        // Fathers timeline follows the selected passage: John Calvin is
+        // an asserted father for Isaiah 40:21-26.
+        expect(screen.getByRole("heading", { name: "John Calvin" })).toBeInTheDocument();
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        // Councils mode hides category + verse controls.
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.queryByLabelText("Category")).toBeNull();
+        expect(screen.queryByRole("button", { name: /^Passage:/ })).toBeNull();
+    });
+
+    it("Creation category counts match the frozen 80 (R1-R10 exactly 8 each)", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/creation");
+        const select = screen.getByLabelText("Category");
+        for (const category of ["r1", "r2", "r3", "r4", "r5", "r6", "r7", "r8", "r9", "r10"]) {
             await user.selectOptions(select, category);
             const trigger = screen.getByRole("button", { name: /^Passage:/ });
             await user.click(trigger);
