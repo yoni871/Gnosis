@@ -1146,5 +1146,59 @@
     "notes": "Stub created 2026-12-26 for Eschatology timeline; life dates null per standards s5, pending verification.",
     "status": "verification-pending",
     "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Jerome",
+    "id": "jerome",
+    "notes": "Stub created 2026-12-26 for Scripture timeline; life dates null pending verification; reuse existing registry id if present, do not duplicate.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Francis Turretin",
+    "id": "francis-turretin",
+    "notes": "Stub created 2026-12-26 for Scripture timeline; life dates null pending verification; reuse existing registry id if present, do not duplicate.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Benjamin Breckinridge Warfield",
+    "id": "benjamin-breckinridge-warfield",
+    "notes": "Stub created 2026-12-26 for Scripture timeline; life dates null pending verification; reuse existing registry id if present, do not duplicate.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Marcion",
+    "id": "marcion",
+    "notes": "Stub created 2026-12-26 for Scripture timeline; life dates null pending verification; reuse existing registry id if present, do not duplicate.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Thomas Arundel",
+    "id": "thomas-arundel",
+    "notes": "Stub created 2026-12-26 for Scripture timeline; life dates null pending verification; reuse existing registry id if present, do not duplicate.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Johann Eck",
+    "id": "johann-eck",
+    "notes": "Stub created 2026-12-26 for Scripture timeline; life dates null pending verification; reuse existing registry id if present, do not duplicate.",
+    "status": "verification-pending",
+    "verificationRecordIds": []
   }
 ]
