@@ -1,0 +1,328 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Who wrote Hebrews, when, and to whom each remain argued, and the opening itself names no author and carries no sender greeting. Wikipedia's article \"Epistle to the Hebrews\" reports that the text does not mention its author, was traditionally attributed to Paul, and is considered of unknown authorship in modern biblical scholarship with Pauline authorship mostly rejected; a minority views it as deliberate imitation of Paul's style, with some contending Apollos or Priscilla and Aquila authored it. The same article reports no consensus by the end of the first century and suggestions of Clement of Rome, Barnabas, Paul, Luke, Silas, Apollos, and Priscilla and Aquila; Origen, as there reported, held the matter to be the Apostle's but the phraseology another's who remembered the Apostle's teaching, with accounts naming Clement of Rome or Luke, while Matthew J Thomas there argues Origen meant Paul used an amanuensis. Wikipedia also reports Jerome and Augustine supporting Paul, the church including Hebrews as Paul's fourteenth letter until the Reformation, many scholars now taking the author as one of Paul's pupils or associates on stylistic differences, recent scholarship favouring a leader of a predominantly Jewish congregation, A J Gordon and Adolf von Harnack proposing Priscilla, Harnack placing writing in Rome to an inner circle, Ruth Hoppin and Gilbert Bilezikian also holding Priscilla, tabernacle terminology used to date it before the temple's destruction with the Catholic Encyclopedia's most probable date in the second half of 63 or beginning of 64, and Harold Attridge and Ellen Aitken holding a later date between 70 and 100. For audience Wikipedia reports some scholars believing Jewish Christians in Jerusalem, Adolf Julicher arguing for Rome where it first appeared, others positing a Jewish audience in debate with proto-rabbinical Judaism, and purpose as exhorting perseverance under persecution lest believers turn back. Barnes presumes Paul wrote, varying his usual opening, writing to Christians in Palestine in danger of relapsing into the Jewish system; Moulton's Hebrews notes in the Ellicott series treat the Pauline title and Italy subscription as destitute of authority, no ancient manuscript adding more than the simple words To the Hebrews, set out translation from a Hebrew original by Paul as Clement reported, Paul's substance in a companion's diction as Origen reported, and Tertullian's Barnabas attribution, then conclude the writer was in close relation with Paul but not Paul himself, doubt Barnabas, Clement, and Luke, and favour Apollos, the Alexandrian Jew mighty in the Scriptures, following Luther, while acknowledging no express ancient evidence; Moulton also argues for a particular Jewish-Christian community, perhaps in Palestine with Jerusalem itself possibly excluded by the second-generation hearing, notes Rome and Alexandria opinions, leaves the Italy greeting pointing either way, and dates composition probably about the year 60, before Jerusalem's destruction. Paul, Paul through a secretary or translator, a pupil or associate, Barnabas, Apollos, Priscilla with or without Aquila, Clement, Luke, Silas, and an unnamed leader of a Jewish congregation remain argued, as do Jerusalem, Rome, and other destinations and dates before or after 70.",
+      "evidence": "King James wording of Hebrews 1:1-2:18. The authorship, dating, audience, and purpose positions reported in the Wikipedia article's lead, Composition, Authorship, Date, Audience, Purpose for writing, Style, and Christology sections, Barnes's notes on Hebrews 1-2, Moulton's Hebrews introduction and notes in the Ellicott series.",
+      "id": "clm-hebrews-01-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] God speaking in time past to the fathers by the prophets and in these last days by his Son, appointed heir of all things and maker of the worlds, opens without greeting; sundry, last days, in or by his Son, heir, and worlds draw different readings: Barnes takes sundry times as in many parts, revelation given piecemeal by history prophecy poetry proverbs and message against the oneness given by the Son, divers manners as dreams visions and direct communication, last days as the final dispensation which might be very long and longest of all, Son as unique relation understood by Jews to denote equality with God, heir as rank and dignity not literal inheritance after a father's death, and worlds as the universe or creation; Moulton's Hebrews notes in the Ellicott series render at the end of these days God spake in a Son, many portions and many ways with truths successively unveiled through law prophecy and promise, and heir as constituted in the divine counsels; Henry takes successive generations and divers manners as personal directions dreams visions and influences on prophets' minds, the gospel excellent as revelation by his Son. Barnes's final dispensation, possibly very long, Moulton's end of these days and speaking in a Son, and Barnes's worlds as universe remain the rival accounts. \"God, who at sundry times and in divers manners spake in time past unto the fathers by the prophets,\" \"Hath in these last days spoken unto us by his Son, whom he hath appointed heir of all things, by whom also he made the worlds;\"",
+      "evidence": "King James wording of Hebrews 1:1-2. Barnes's notes on Hebrews 1, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-01-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Brightness of his glory, express image of his person, upholding all things, purging sins by himself, sitting on the right hand of the Majesty, and becoming better than the angels with a more excellent name by inheritance, join dignity to work; brightness, image, purged, and being made are taken in more than one sense: Barnes takes brightness as reflected splendour or radiance by which God is made known, express image as exact resemblance as a stamp to its impression, the description referring to the incarnate Son as divine in human flesh rather than mainly to a period before incarnation, upholding by his powerful command, purged by his own blood not bulls and lambs, and more excellent name as Son above servants in a household; Moulton's Hebrews notes in the Ellicott series take effulgence and exact image of substance, call person an unfortunate rendering where earlier versions had substance, report older manuscripts omitting by himself and our so that purification of sins stands without them as he presents it, take sat down as rest after accomplished work and waiting for enemies' subjection, and being made better as having become, speaking not of glory ever his but of glory that became his after purification of sins, the name Son being his by essential right; Barnes likewise takes person as substance or essential nature; Henry takes beholding the Son as beholding the Father's power wisdom and goodness, fulness of the Godhead really in him, sustaining a world breaking under wrath, and sufferings given merit by glory of person and office. Moulton's glory that became his after purification and Barnes's description of the incarnate Son remain side by side. \"Who being the brightness of his glory, and the express image of his person, and upholding all things by the word of his power, when he had by himself purged our sins, sat down on the right hand of the Majesty on high;\" \"Being made so much better than the angels, as he hath by inheritance obtained a more excellent name than they.\"",
+      "evidence": "King James wording of Hebrews 1:3-4. Moulton alone reports the 1:3 wording variant; Barnes and Henry offer no reading of that variant. Barnes's notes on Hebrews 1, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-01-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] To which of the angels was it ever said, Thou art my Son, this day have I begotten thee, and again, I will be to him a Father and he shall be to me a Son, begins the chain of quotations; the original referent of each saying is unsettled: Barnes takes no angel in this chain addressed with the title Son, the second psalm usually believed particularly Messianic, this day applied to resurrection rather than eternal generation, begotten as constituted or appointed, and the Samuel promise originally referring to Solomon or David's heir, including the Messiah as descendant and terminating in him, its chastening clause belonging to the type rather than to Christ personally; Moulton's Hebrews notes in the Ellicott series take the second psalm as probably Davidic in first meaning, this day first signifying establishment as chosen king and son, later understood as distinct Messiah prophecy, with resurrection and an eternal Now also discussed, and the Samuel promise first belonging to an earthly ruler of David's seed, then taking higher meaning through successive disappointments; Henry takes several Old Testament passages brought to compare what God says of angels with what he says to Christ, the inferiority of angels plainly appearing. A Davidic king in the first instance, a promised son of David's house, the Messiah alone in the speaker's thought, and a saying applied beyond its first referent remain argued, and no original context is settled from Hebrews 1:5 alone. \"For unto which of the angels said he at any time, Thou art my Son, this day have I begotten thee? And again, I will be to him a Father, and he shall be to me a Son?\"",
+      "evidence": "King James wording of Hebrews 1:5. Barnes's analysis and notes on Hebrews 1, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-01-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] When he bringeth in the firstbegotten into the world, let all the angels of God worship him, set against angels made spirits and ministers a flame of fire, turns worship and service; again, firstbegotten, the quotation's source, and spirits or winds remain argued: Barnes joins again with the argument, another place, not with a second bringing of the Son into the world, takes firstbegotten by eminence as principal heir, rejects the Greek Deuteronomy clause as the intended worship source since it is absent in Hebrew and the context is not Messianic, and prefers the Greek psalm wording about angels or gods worshipping, with the surrounding psalms regarded as Messianic by Rashi and Kimchi as he reports them, angels being merely God's messengers like winds and lightning; Moulton's Hebrews notes in the Ellicott series join again with leadeth, rendering when he again leadeth the Firstborn into the world of men for judgment and inheritance, hold the quotation cannot directly be that psalm, and find identical words in Greek copies of Deuteronomy, absent in Hebrew with no sufficient reason to suppose Hebrew loss, and render angels winds rather than spirits, defending angels as wind-like and fire-like messengers against inversion of the psalm line; Henry takes many Jews paying angels religious homage as mediators, so Christ must be shown Creator of angels and risen Messiah to whom angels are subject, angels being God's ministers or servants. Barnes's again as another place against Moulton's again leadeth the Firstborn into the world for judgment and inheritance, and spirits against winds for angels, remain open, with the quotation's original referent unsettled. \"And again, when he bringeth in the firstbegotten into the world, he saith, And let all the angels of God worship him.\" \"And of the angels he saith, Who maketh his angels spirits, and his ministers a flame of fire.\"",
+      "evidence": "King James wording of Hebrews 1:6-7. Barnes's analysis and notes on Hebrews 1, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-01-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Unto the Son, Thy throne, O God, is for ever and ever, a sceptre of righteousness, loved righteousness and hated iniquity, anointed with oil of gladness above fellows, addresses the Son as God and anointed king; throne, fellows, and the psalm's first referent are argued: Barnes takes the psalm, in his account, as originally of the Messiah alone, not Solomon in the first instance, the Son addressed as God in the natural and proper sense with throne for ever, rejecting God is thy throne, and fellows as other kings rather than angels; Moulton's Hebrews notes in the Ellicott series take the psalm first as a marriage celebration for a Davidic king, Solomon not excluded, not altogether prophetic of Messiah alone, received by a Targum as King Messiah, report two Greek manuscripts he calls the oldest reading his kingdom, discuss God is thy throne with hesitation, and take fellows first as other earthly kings; Henry takes the name Messiah from being anointed, fellows only as man and anointed with the Holy Spirit, above prophets priests and kings. A royal wedding song first, a King Messiah address, and Messiah alone from the first remain rival accounts. \"But unto the Son he saith, Thy throne, O God, is for ever and ever: a sceptre of righteousness is the sceptre of thy kingdom.\" \"Thou hast loved righteousness, and hated iniquity; therefore God, even thy God, hath anointed thee with the oil of gladness above thy fellows.\"",
+      "evidence": "King James wording of Hebrews 1:8-9. Moulton alone reports the 1:8 wording variant; Barnes and Henry offer no reading of that variant. Barnes's analysis and notes on Hebrews 1, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-01-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Thou, Lord, in the beginning laid the foundation of the earth, heavens the works of thine hands, they shall perish and wax old as a garment and be folded up, but thou remainest the same and thy years shall not fail, sets created change against changelessness; who is addressed first and garment wording remain open: Barnes takes the psalm itself addressing the Lord as Creator, its application to the Messiah resting on contemporary interpretation, hopes for Zion, and the maker-of-worlds claim, Thou, Lord being Greek wording rather than the Hebrew psalm's, the present frame perishing against the immutable Creator; Moulton's Hebrews notes in the Ellicott series likewise take the words first as addressed to God as Creator, Zion hopes and Messianic fulfilment explaining application to Jesus, and as a garment added here according to authorities Moulton calls the best; Henry takes almighty power in creating and changing the world, Christ folding it up as a garment and remaining sovereign still. The Lord addressed in the psalm's first setting, the Son as creator here, and garment present or added remain argued. \"And, Thou, Lord, in the beginning hast laid the foundation of the earth; and the heavens are the works of thine hands:\" \"They shall perish; but thou remainest; and they all shall wax old as doth a garment;\" \"And as a vesture shalt thou fold them up, and they shall be changed: but thou art the same, and thy years shall not fail.\"",
+      "evidence": "King James wording of Hebrews 1:10-12. Moulton alone reports the 1:12 wording variant; Barnes and Henry offer no reading of that variant. Barnes's analysis and notes on Hebrews 1, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-01-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] To which of the angels was it said, Sit on my right hand until enemies are made a footstool, against all ministering spirits sent to minister for heirs of salvation, closes the chain; angels' ministry scope remains argued: Barnes takes the sitting psalm repeatedly Messianic, applied by Jesus and Peter as he presents it, enemies entirely subdued under a mediatorial throne, no angel so addressed, angels aiding heirs in interest, redemption, protection, temptation, affliction, and conducting dying saints; Moulton's Hebrews notes in the Ellicott series take that psalm as regularly understood Messianic and most probably simply prophetic, in Moulton's account not addressed to angels or an earthly king, right hand as dominion, rest, and waiting, and ministering spirits sent continually to do service to God for the heirs' sake rather than simply servants of man; Henry takes enemies made a footstool by submission or destruction, most exalted angels mere servants executing commands, ministering to saints by opposing evil, protecting bodies, instructing and comforting souls, and gathering saints at the last day. Barnes and Moulton both read the sitting psalm as Messianic, Henry offers no rival first referent for it, and ministry to heirs in present protection or final gathering remains argued. \"But to which of the angels said he at any time, Sit on my right hand, until I make thine enemies thy footstool?\" \"Are they not all ministering spirits, sent forth to minister for them who shall be heirs of salvation?\"",
+      "evidence": "King James wording of Hebrews 1:13-14. Barnes's analysis and notes on Hebrews 1, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-01-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Therefore give more earnest heed to things heard lest they slip, for the word spoken by angels was stedfast and every transgression and disobedience received just recompence, turns exaltation into warning; slip or drift and word by angels are heard differently: Barnes takes things gliding by as a river or leaking away through inattention, business, pleasure, lost opportunity, and delay, the old revelation given by Yahweh yet commonly held by Hebrews to be by angels' ministry, stedfast as firm in denouncing punishment; Moulton's Hebrews notes in the Ellicott series render lest we drift away, the man carried by the current rather than things slipping, word through angels as God's word with angels the medium, denoting divine commands especially of the Mosaic law, joining passages on angels in giving the law, with Philo and Josephus showing such ministration a tenet of Jewish belief in the apostolic age as Moulton reports them, and transgression against thou shalt not beside disobedience against thou shalt; Henry takes minds and memories as a leaky vessel not retaining what is poured in. Things slipping, hearers drifting, and law through angels as common opinion or tenet remain side by side. \"Therefore we ought to give the more earnest heed to the things which we have heard, lest at any time we should let them slip.\" \"For if the word spoken by angels was stedfast, and every transgression and disobedience received a just recompence of reward;\"",
+      "evidence": "King James wording of Hebrews 2:1-2. Barnes's notes on Hebrews 2, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-01-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] How escape if we neglect so great salvation, first spoken by the Lord, confirmed by them that heard him, God bearing witness with signs wonders miracles and gifts of the Holy Ghost according to his will, presses neglect; who heard, who confirms, and the writer's generation remain argued: Barnes takes escape from just recompence, neglect alone enough to ruin without murder or adultery, salvation great from its author the Son superior to angels and called God and maker of all; Moulton's Hebrews notes in the Ellicott series render spoken through the Lord and made sure by them that heard, the writer classing himself with those who had not immediately heard Jesus, in striking contrast with Paul's claim to have received doctrine directly from the Lord, and God bearing witness with them by signs wonders and powers and distributions of the Holy Ghost according to his will; Henry takes partial neglect not escaping rebuke, setting forth continued and confirmed by hearers, evangelists and apostles, with gifts of the Holy Ghost. Moulton's writer classing himself with those who had not immediately heard Jesus, against Henry's hearers as evangelists and apostles, leaves the writer's generation argued. \"How shall we escape, if we neglect so great salvation; which at the first began to be spoken by the Lord, and was confirmed unto us by them that heard him;\" \"God also bearing them witness, both with signs and wonders, and with divers miracles, and gifts of the Holy Ghost, according to his own will?\"",
+      "evidence": "King James wording of Hebrews 2:3-4. Barnes's notes on Hebrews 2, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-01-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Unto angels he hath not put in subjection the world to come, but one in a certain place testified, What is man that thou art mindful of him, or the son of man that thou visitest him, turns from angels to man; world to come and the unnamed witness are taken differently: Barnes takes the world to come as the world or dispensation under the Messiah succeeding the Jewish, placed under Christ not angels, and the witness unnamed for readers familiar with Hebrew Scriptures; Moulton's Hebrews notes in the Ellicott series take world as inhabited earth or world of man, the period succeeding Christ's exaltation with present and future stages of Messiah's kingdom blended in prophecy's perspective, somewhere as perfectly indefinite citation avoiding the human prophet's name, and the quotation agreeing verbally with the Greek version; Henry takes neither the church's present state nor its restored state left to angels' government, Christ taking great power and reigning. Present kingdom, future world, and blended perspective remain argued, as does the quotation's first referent. \"For unto the angels hath he not put in subjection the world to come, whereof we speak.\" \"But one in a certain place testified, saying, What is man, that thou art mindful of him? or the son of man, that thou visitest him?\"",
+      "evidence": "King James wording of Hebrews 2:5-6. Barnes's analysis and notes on Hebrews 2, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-01-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Made a little lower than the angels, crowned with glory and honour, set over works of hands, all things put in subjection under feet yet now not yet seen put under him, holds honour and incompletion together; little lower, the closing clause, and not yet draw rival readings: Barnes takes the general principle that all things were put under man fulfilled only in Jesus made a little lower and crowned; Moulton's Hebrews notes in the Ellicott series report the last clause of the quotation absent in some ancient authorities he calls very good, external evidence in its favour yet a scribe possibly introducing it from familiarity with the psalm, the Hebrew having a little less than God against the Greek a little lower than the angels, translators toning down bold expressions, no stress laid on angels, the psalm amazement that God remembers man with dominion from the primal blessing, David probably thinking no more than that blessing implied, the psalm not directly Messianic and relating to man yet fulfilled through the Man Christ Jesus, and subjection in divine purpose not yet fulfilled for the race; Henry takes unlimited dominion as reward of humiliation, ancient scripture fulfilled in Christ. Man generally, Jesus only in fulfilment, little less than God, and a little lower than angels remain argued. \"Thou madest him a little lower than the angels; thou crownedst him with glory and honour, and didst set him over the works of thy hands:\" \"Thou hast put all things in subjection under his feet. For in that he put all in subjection under him, he left nothing that is not put under him. But now we see not yet all things put under him.\"",
+      "evidence": "King James wording of Hebrews 2:7-8. Moulton alone reports the 2:7 wording variant; Barnes and Henry offer no reading of that variant. Barnes's analysis and notes on Hebrews 2, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-01-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] We see Jesus made a little lower than the angels for the suffering of death, crowned with glory and honour, by grace of God tasting death for every man, names Jesus where man was spoken of; for or because of suffering and every man scope remain argued, while a little while is rated much less probable by Moulton: Barnes takes for as on account of, Jesus crowned with highest honour on account of sufferings of death at God's right hand, humiliation no inconsistency with dignity; Moulton's Hebrews notes in the Ellicott series render him made a little lower, Jesus, because of suffering of death crowned, a little while much less probable, words denoting dignity in the psalm here denoting humiliation yet in each case man's position, assumption of human nature a descent to a lower sphere; Moulton also reports apart from God as a variant for by the grace of God in two late Greek manuscripts and many copies known to Origen, almost certainly incorrect in his judgment; Barnes takes taste death as experiencing death's bitterness and for every man as each and all, Jew or Gentile, arguing an unlimited atonement, while an unnamed gloss printed with Barnes's note, contrary to Barnes, urges general and special aspects together; Henry takes grace of God as moving cause and dominion as reward of humiliation in suffering death. Lower in rank, crowned because of death or for death's suffering, and death for every man, with Barnes arguing no limit and the contrary gloss urging general and special aspects together, remain open. \"But we see Jesus, who was made a little lower than the angels for the suffering of death, crowned with glory and honour; that he by the grace of God should taste death for every man.\"",
+      "evidence": "King James wording of Hebrews 2:9. Moulton rates a little while much less probable, and Barnes and Henry offer no such reading. Moulton alone reports the 2:9 wording variant; Barnes and Henry offer no reading of that variant. Barnes's analysis and notes on Hebrews 2, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-01-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] It became him for whom and by whom are all things, in bringing many sons unto glory, to make the captain of their salvation perfect through sufferings, gives suffering a fittingness; captain and perfect are explained in competing ways: Barnes takes becoming man and suffering as proper from relation to man, Redeemer and people identified, humiliation an added reason to hear him; Moulton's Hebrews notes in the Ellicott series take Christ's death ordained by grace, sufferings as path to kingdom worthy of God for whose glory and through whose power all things exist, captain best rendered Author yet leading not set aside, perfect through sufferings as bearing sins, offering perfect obedience, and becoming perfect representative of man; Henry takes peculiar glory in the cross, becoming him who displays perfections in bringing many sons to glory to make the Author perfect through sufferings. Captain as leader, Author in Moulton's and Henry's rendering, and perfected representative remain side by side. \"For it became him, for whom are all things, and by whom are all things, in bringing many sons unto glory, to make the captain of their salvation perfect through sufferings.\"",
+      "evidence": "King James wording of Hebrews 2:10. Barnes's analysis and notes on Hebrews 2, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-01-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] He that sanctifieth and they who are sanctified are all of one, he is not ashamed to call them brethren, declaring God's name in the church, putting trust in him, and behold I and the children God hath given me, gathers brethren and children; all of one, brethren, and the quoted voices' first referents remain argued: Barnes takes sanctify as consecrating in its richest sense against Stuart, Bloomfield, and Rosenmuller limiting it to expiation as he reports them, all of one as family, spirit, Father, or nature, the name-declaring psalm as commonly and originally Messianic with much that cannot be applied to David, the trust saying most probably from Isaiah's waiting saying in Greek wording, its primary reference to Isaiah and his children as signs, resemblance and contemporary Messianic regard explaining application, and children as intimate family relation; Moulton's Hebrews notes in the Ellicott series take sanctify as bringing into fellowship with God, all of one Father, the psalm as typically prophetic from actual experience rather than simply and directly prophetic without historic foreground, trust from Isaiah, and children first Isaiah's sons representing brethren, the type not answering in every respect; Henry takes Christ sanctifying by purchased and sent Spirit, true believers set apart, Christ and believers all of one heavenly Father, not ashamed expressing Christ's superiority to human nature, shown from three Scripture texts he names. Barnes's family, spirit, Father, or nature, Moulton's and Henry's one Father, and each quotation's original speaker and children remain open. \"For both he that sanctifieth and they who are sanctified are all of one: for which cause he is not ashamed to call them brethren,\" \"Saying, I will declare thy name unto my brethren, in the midst of the church will I sing praise unto thee.\" \"And again, I will put my trust in him. And again, Behold I and the children which God hath given me.\"",
+      "evidence": "King James wording of Hebrews 2:11-13. Barnes's analysis and notes on Hebrews 2, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-01-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Children partakers of flesh and blood, he likewise took part, through death destroying him that had power of death, the devil, and delivering them who through fear of death were lifetime subject to bondage, joins incarnation to deliverance; destroy, power of death, and bondage are heard differently: Barnes takes destroy as subduing or crushing dominion rather than killing, the devil as cause and introducer of death making it terrible, rabbinic Sammael as angel of death reported without Scripture affirming particular infliction, and deliverance from dread of death and ultimately from death itself; Moulton's Hebrews notes in the Ellicott series take destroy as bringing to nought or annulling the devil's power as lord of sin and death's sting, salvation won by the Son for sons and only by means of death; Henry takes price enough and suitable for all in our nature, atonement making way for deliverance from Satan's bondage and pardon through faith, dread of death answered by seeking pardon peace grace and hope. Destroying the devil's power, annulling death's hold, and deliverance from fear or bondage itself remain argued. \"Forasmuch then as the children are partakers of flesh and blood, he also himself likewise took part of the same; that through death he might destroy him that had the power of death, that is, the devil;\" \"And deliver them who through fear of death were all their lifetime subject to bondage.\"",
+      "evidence": "King James wording of Hebrews 2:14-15. Barnes's analysis and notes on Hebrews 2, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-01-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] He took not on him the nature of angels, but took on him the seed of Abraham, draws the line between angels and Abraham's seed; took on, help, and seed scope remain argued: Barnes takes the margin he taketh not hold of angels but of the seed of Abraham, laying hold to aid or help, descendants of Abraham addressed without excluding death for the whole human race; Moulton's Hebrews notes in the Ellicott series likewise take the margin nearer the true meaning, not angels but seed of Abraham that he taketh hold of, suggesting help, seed including inheritors of Abraham's faith in Paul's teaching as Moulton states it; Henry takes fallen angels without hope, with no design in Christ to save fallen angels or take their nature, angels' nature unable to be an atoning sacrifice for man's sin. Taking nature, taking hold to help, seed as Abraham's descendants, and seed as those of Abraham's faith remain argued. \"For verily he took not on him the nature of angels; but he took on him the seed of Abraham.\"",
+      "evidence": "King James wording of Hebrews 2:16. Barnes's analysis and notes on Hebrews 2, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-01-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] In all things made like unto his brethren, merciful and faithful high priest in things pertaining to God, making reconciliation for sins of the people, himself suffered being tempted and able to succour the tempted, joins likeness to priestly help, while the scope of likeness and temptation remains argued: Barnes takes in all things as body, soul, rank, and innocent sympathies, merciful as compassionate and faithful in high-priestly functions, the Jewish high priest successor of Aaron entering the most holy place once a year, reconciliation as propitiating God in reference to sins, and tempted as tried by affliction and by inducement to evil, succour as qualified sympathy rather than new power; Moulton's Hebrews notes in the Ellicott series take in all respects like brethren, liable to temptation, sorrow, pain, and death, compassionate and faithful High Priest, reconciliation or propitiation, and help by sympathy, knowledge, and gained position; Henry takes remembrance of sorrows making Christ mindful and ready to help, tempted yet perfectly free from sin, every way qualified to succour. Barnes's innocent sympathies and temptation by inducement, Moulton's liability to temptation, sorrow, pain, and death, and Henry's tempted yet free from sin leave the exception and scope of likeness argued. \"Wherefore in all things it behoved him to be made like unto his brethren, that he might be a merciful and faithful high priest in things pertaining to God, to make reconciliation for the sins of the people.\" \"For in that he himself hath suffered being tempted, he is able to succour them that are tempted.\"",
+      "evidence": "King James wording of Hebrews 2:17-18. Barnes's analysis and notes on Hebrews 2, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-01-018"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The chain from Son begotten through angels worshipping, spirits and flame, throne and anointing, foundation and folding garment, to sitting at the right hand and ministering spirits, proves superiority by quotation in the argument; whether each quotation was Messianic from the first, royal then applied, or gathered by Greek wording remains argued: Barnes structures proofs that angels in this chain were not called Son, worship the Son, are messengers, while the Son is God enthroned, immutable creator, seated, and angels minister; Moulton's Hebrews notes in the Ellicott series hold some passages already applied to Messiah by universal consent and others recognisable when suggested, with no mere accommodation in his view, difficulty at the worship quotation's source, a Davidic marriage psalm received as King Messiah, Creator words applied through Zion hopes, and the sitting psalm most probably simply prophetic; Barnes instead presumes the passages applied to Messiah in his author's time and admitted by readers, difficulty increasing after the opening sayings; Henry takes passages compared to show angels' inferiority and Christ qualified and confirmed as Mediator. Original referents remain argued apart from the chain's use.",
+      "evidence": "King James wording of Hebrews 1:5-14. Barnes's analysis of Hebrews 1, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-01-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Better than angels, word through angels stedfast, world to come not subjected to angels, man a little lower crowned, and Jesus a little lower crowned through death, set angels, man, and Jesus in one movement; whether lower is dignity, humiliation, or rank remains argued: Barnes takes incarnate honour showing right to be heard, principle of all under man fulfilled only in Jesus; Moulton's Hebrews notes in the Ellicott series take Hebrew a little less than God against Greek a little lower than angels, psalm relating to man and not directly Messianic yet fulfilled through Man Christ Jesus, dignity words becoming humiliation in Jesus, a little while less probable; Henry takes sufferings no objection to pre-eminence, church not left to angels, dominion reward of humiliation. Angels above man, man crowned over works, Jesus below angels then crowned, and subjection not yet seen remain held together in tension.",
+      "evidence": "King James wording of Hebrews 1:4-2:9. Barnes's analyses of Hebrews 1-2, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-01-020"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Many sons to glory, sanctifier and sanctified brethren, children of flesh and blood, seed of Abraham, and a merciful faithful high priest succouring the tempted, explain in rival accounts why the exalted Son became man and suffered: Barnes analyses why he became man and was subjected to severe sufferings, Redeemer and people identified; Moulton's Hebrews notes in the Ellicott series take it as needful that Jesus as Author of salvation be made like those he saves, suffer and die, and become merciful faithful High Priest; Henry takes reason of sufferings and fitness, taking man's nature not angels' necessary to priestly office. Moulton's needful likeness, Henry's taking man's nature as necessary to priestly office, and Barnes's identification of Redeemer and people leave necessity and scope argued.",
+      "evidence": "King James wording of Hebrews 2:10-18. Barnes's analysis of Hebrews 2, Moulton's Hebrews notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-01-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Exaltation of the Son, quotation chain, earnest heed, little lower, brethren, and high priest form sermon, letter opening, or exhortation in competing accounts: Wikipedia reports a consciously literary document, expositional and hortatory strands, no traditional prescript, modern scholars generally taking it originally as sermon or homily possibly modified with travel plans greetings and closing, Old Testament references specifically to the Greek text, Jesus as exalted Son and High Priest, purpose preventing apostasy or return to synagogue or pagan ritual in rival senses; Barnes takes main object commending Christian religion to prevent defection and relapse into the Mosaic system, superiority to prophets angels and law; Moulton's Hebrews notes in the Ellicott series take a known Jewish-Christian community addressed, rejecting a mere homily or general treatise because the closing verses address that community, the whole a word of exhortation showing Christianity's superiority to Judaism, Son above angels, law through angels, salvation through the Son, suffering, death, and true High Priest; Henry takes epistle showing Christ end foundation body and truth of law's figures against Jews drawing brethren back. Sermon or homily, epistle, and word of exhortation remain argued, and genre settles neither author nor date.",
+      "evidence": "King James wording of Hebrews 1:1-2:18. Wikipedia article lead, Composition, Audience, Purpose for writing, Style, and Christology sections, Barnes's analyses of Hebrews 1-2, Moulton's Hebrews introduction and notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-hebrews-01-022"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 2,
+      "endVerse": 7,
+      "id": "conn-hebrews-01-001",
+      "note": "Targets Psalms 2:7 (\"I will declare the decree: the LORD hath said unto me, Thou art my Son; this day have I begotten thee.\"). Thou art my Son, this day have I begotten thee, beside the same saying asked of no angel in Hebrews 1:5. Limits: quotation parallel only; the psalm verse names a decree declared, while Hebrews 1:5 asks to which angel it was said, and the parallel does not settle the psalm's original referent, a Davidic king, or Messiah alone.",
+      "startChapter": 2,
+      "startVerse": 7,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "confidence": "debated",
+      "endChapter": 7,
+      "endVerse": 14,
+      "id": "conn-hebrews-01-002",
+      "note": "Targets 2 Samuel 7:14 (\"I will be his father, and he shall be my son. If he commit iniquity, I will chasten him with the rod of men, and with the stripes of the children of men:\"). I will be his father and he shall be my son, with chastening if he commit iniquity, beside I will be to him a Father and he shall be to me a Son in Hebrews 1:5. Limits: partial quotation only; the target verse includes iniquity and stripes absent from Hebrews 1:5, and the parallel does not settle whether a son of David's house, Solomon, or a later son is first meant.",
+      "startChapter": 7,
+      "startVerse": 14,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "debated",
+      "endChapter": 32,
+      "endVerse": 43,
+      "id": "conn-hebrews-01-003",
+      "note": "Targets Deuteronomy 32:43 (\"Rejoice, O ye nations, with his people: for he will avenge the blood of his servants, and will render vengeance to his adversaries, and will be merciful unto his land, and to his people.\"). Rejoice ye nations, vengeance and mercy to land and people, beside let all the angels of God worship him in Hebrews 1:6. Limits: the target verse has no angels worshipping clause, while Hebrews 1:6 has that clause, and the parallel does not settle the quotation's source or original referent.",
+      "startChapter": 32,
+      "startVerse": 43,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 104,
+      "endVerse": 4,
+      "id": "conn-hebrews-01-004",
+      "note": "Targets Psalms 104:4 (\"Who maketh his angels spirits; his ministers a flaming fire:\"). Maketh his angels spirits and ministers a flaming fire, beside who maketh his angels spirits and ministers a flame of fire in Hebrews 1:7. Limits: close wording parallel only; flaming fire in the target stands against flame of fire in Hebrews 1:7, and spirits against winds remains open.",
+      "startChapter": 104,
+      "startVerse": 4,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 45,
+      "endVerse": 6,
+      "id": "conn-hebrews-01-005",
+      "note": "Targets Psalms 45:6 (\"Thy throne, O God, is for ever and ever: the sceptre of thy kingdom is a right sceptre.\"). Thy throne, O God, for ever and ever, sceptre of thy kingdom a right sceptre, beside thy throne, O God, for ever and ever, sceptre of righteousness in Hebrews 1:8. Limits: quotation parallel only, right sceptre in the target against sceptre of righteousness in Hebrews 1:8; the parallel does not settle a royal addressee first, King Messiah reception, or Messiah alone.",
+      "startChapter": 45,
+      "startVerse": 6,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 102,
+      "endVerse": 25,
+      "id": "conn-hebrews-01-006",
+      "note": "Targets Psalms 102:25 (\"Of old hast thou laid the foundation of the earth: and the heavens are the work of thy hands.\"). Of old laid foundation of earth, heavens work of thy hands, beside thou, Lord, in the beginning laid foundation of earth and heavens works of thine hands in Hebrews 1:10. Limits: quotation parallel only, of old in the target against in the beginning and Lord in Hebrews 1:10; the parallel does not settle who is first addressed in the psalm or transfer that referent without argument.",
+      "startChapter": 102,
+      "startVerse": 25,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 110,
+      "endVerse": 1,
+      "id": "conn-hebrews-01-007",
+      "note": "Targets Psalms 110:1 (\"The LORD said unto my Lord, Sit thou at my right hand, until I make thine enemies thy footstool.\"). The LORD said unto my Lord, sit at my right hand until enemies are thy footstool, beside sit on my right hand until enemies are made thy footstool in Hebrews 1:13. Limits: quotation parallel only; the target verse distinguishes the LORD and my Lord, while Hebrews 1:13 asks to which angel it was said, and the parallel does not settle the psalm's first king or speaker.",
+      "startChapter": 110,
+      "startVerse": 1,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 8,
+      "endVerse": 5,
+      "id": "conn-hebrews-01-008",
+      "note": "Targets Psalms 8:5 (\"For thou hast made him a little lower than the angels, and hast crowned him with glory and honour.\"). Made him a little lower than the angels and crowned him with glory and honour, beside made a little lower than the angels and crowned with glory and honour in Hebrews 2:7. Limits: quotation parallel only; the target verse speaks of him, while Hebrews 2:7 quotes it in speaking of man, and the parallel does not settle who him first meant, nor the sense of a little lower.",
+      "startChapter": 8,
+      "startVerse": 5,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 22,
+      "endVerse": 22,
+      "id": "conn-hebrews-01-009",
+      "note": "Targets Psalms 22:22 (\"I will declare thy name unto my brethren: in the midst of the congregation will I praise thee.\"). Declare thy name unto my brethren, praise in the congregation, beside declare thy name unto my brethren and sing praise in the church in Hebrews 2:12. Limits: quotation parallel only, congregation in the target against church in Hebrews 2:12; the parallel does not settle the psalm speaker's first setting or make brethren identical in scope.",
+      "startChapter": 22,
+      "startVerse": 22,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 8,
+      "endVerse": 18,
+      "id": "conn-hebrews-01-010",
+      "note": "Targets Isaiah 8:18 (\"Behold, I and the children whom the LORD hath given me are for signs and for wonders in Israel from the LORD of hosts, which dwelleth in mount Zion.\"). Behold I and the children the LORD hath given me for signs and wonders in Israel, beside behold I and the children God hath given me in Hebrews 2:13. Limits: partial quotation only; signs, wonders, Israel, and mount Zion in the target verse are absent from Hebrews 2:13, and the parallel does not settle Isaiah and his children first against Jesus and brethren here.",
+      "startChapter": 8,
+      "startVerse": 18,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "debated",
+      "endChapter": 7,
+      "endVerse": 53,
+      "id": "conn-hebrews-01-011",
+      "note": "Targets Acts 7:53 (\"Who have received the law by the disposition of angels, and have not kept it.\"). Received the law by the disposition of angels and have not kept it, beside word spoken by angels stedfast and transgression recompensed in Hebrews 2:2. Limits: background parallel only; the target verse charges hearers with not keeping law received through angels, while Hebrews 2:2 warns against neglecting greater salvation, and the parallel does not establish dependence, date, or authorship.",
+      "startChapter": 7,
+      "startVerse": 53,
+      "type": "background"
+    },
+    {
+      "book": "Galatians",
+      "bookId": "galatians",
+      "confidence": "debated",
+      "endChapter": 3,
+      "endVerse": 19,
+      "id": "conn-hebrews-01-012",
+      "note": "Targets Galatians 3:19 (\"Wherefore then serveth the law? It was added because of transgressions, till the seed should come to whom the promise was made; and it was ordained by angels in the hand of a mediator.\"). Law added because of transgressions, ordained by angels in a mediator's hand, beside word spoken by angels in Hebrews 2:2. Limits: background parallel only; the target verse gives law a temporary added role until seed should come, absent from Hebrews 2:2, and the parallel does not establish common authorship or dependence.",
+      "startChapter": 3,
+      "startVerse": 19,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Undated Hebrews 1:1–2:18",
+    "note": "The book opens without naming its writer and carries no sender greeting, as presented; whether Paul, a pupil or associate, Apollos, Priscilla with or without Aquila, Barnabas, Clement, Luke, Silas, or another hand wrote it, when and to whom it was written, and how its warnings, priesthood, covenant, and faith roll are to be read are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "hebrews",
+  "fullRange": {
+    "book": "Hebrews",
+    "bookId": "hebrews",
+    "endChapter": 2,
+    "endVerse": 18,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-hebrews-the-brightness-of-his-glory",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Hebrews",
+    "bookId": "hebrews",
+    "endChapter": 2,
+    "endVerse": 18,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-27",
+    "notes": "Hebrews category 01 (narrativeOrder 426) built from the approved research after source registration. 22 claims ({'debated': 22}), 12 connection objects from 12 connection rows (exact-target), coverage Hebrews 1:1–2:18. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (1) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-hebrews",
+    "source-henry-commentary-hebrews",
+    "source-king-james-version-hebrews",
+    "source-moulton-ellicott-commentary-hebrews",
+    "source-wikipedia-epistle-to-the-hebrews"
+  ],
+  "status": "in-review",
+  "title": "The Brightness of His Glory",
+  "topics": []
+}
