@@ -31,6 +31,7 @@ import {
     getBooksForCategory,
     getBooksForEvent,
     getBookTitle,
+    loadHistoryRecord,
     loadCategorySections,
     loadEventSections,
 } from "../../services/historyService";
@@ -52,6 +53,9 @@ export default function HistoryEventStudy({ record, bookId, onBackToBooks }) {
     const [activeTab, setActiveTab] = useState("overview");
     const [sections, setSections] = useState(null);
     const [sectionsError, setSectionsError] = useState("");
+    const [fullRecord, setFullRecord] = useState(null);
+    const [sourcesLoaded, setSourcesLoaded] = useState(0);
+    const handleSourcesLoaded = useCallback(() => setSourcesLoaded((count) => count + 1), []);
     // The companion opens by default with the record's primary passage
     // (Creation: Genesis 1:1–2:3), so the reader meets the Scripture
     // beside the Story without a click — and only that passage, never
@@ -108,9 +112,12 @@ export default function HistoryEventStudy({ record, bookId, onBackToBooks }) {
         const loadError = isCategory
             ? "The category text could not be loaded."
             : "The event text could not be loaded.";
-        loadSections(record.id)
-            .then((loaded) => {
+        loadHistoryRecord(isCategory ? "category" : "event", record.id)
+            .then(async (loadedRecord) => {
+                if (!loadedRecord) throw new Error("Missing History record");
+                const loaded = await loadSections(record.id, loadedRecord.sources ?? []);
                 if (cancelled) return;
+                setFullRecord(loadedRecord);
                 if (!loaded) setSectionsError(loadError);
                 else setSections(loaded);
             })
@@ -170,11 +177,12 @@ export default function HistoryEventStudy({ record, bookId, onBackToBooks }) {
     useEffect(() => {
         if (activeTab !== "sources" || !pendingFootnoteRef.current) return;
         const id = pendingFootnoteRef.current;
+        if (!document.getElementById(id)) return;
         pendingFootnoteRef.current = null;
         const reduced = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
         // jsdom (tests) has no scrollIntoView; guard the call.
         document.getElementById(id)?.scrollIntoView?.({ behavior: reduced ? "auto" : "smooth", block: "nearest" });
-    }, [activeTab, sections]);
+    }, [activeTab, sections, sourcesLoaded]);
 
     const activeSection = HISTORY_SECTIONS.find((section) => section.id === activeTab) ?? HISTORY_SECTIONS[0];
 
@@ -241,14 +249,14 @@ export default function HistoryEventStudy({ record, bookId, onBackToBooks }) {
                     {!sections && !sectionsError && (
                         <p className="history-study-status" role="status">Loading…</p>
                     )}
-                    {sections && (
+                    {sections && fullRecord && (
                         <div
                             role="tabpanel"
                             id={`history-section-${activeSection.id}`}
                             aria-labelledby={`history-tab-${activeSection.id}`}
                         >
                             {activeTab === "overview" && (
-                                <HistoryOverview sections={sections} event={record} />
+                                <HistoryOverview sections={sections} event={{ ...fullRecord, bookNote: record.bookNote }} />
                             )}
                             {activeTab === "ancient-world" && (
                                 <HistoryAncientWorld
@@ -257,10 +265,10 @@ export default function HistoryEventStudy({ record, bookId, onBackToBooks }) {
                                 />
                             )}
                             {activeTab === "scripture" && (
-                                <HistoryScriptureTab event={record} onOpenPassage={openCompanion} />
+                                <HistoryScriptureTab event={fullRecord} onOpenPassage={openCompanion} />
                             )}
                             {activeTab === "sources" && (
-                                <HistorySourcesList sourceIds={record.sources ?? []} />
+                                <HistorySourcesList sourceIds={fullRecord.sources ?? []} onLoaded={handleSourcesLoaded} />
                             )}
                         </div>
                     )}
