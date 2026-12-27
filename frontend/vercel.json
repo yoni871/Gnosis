@@ -2459,6 +2459,21 @@
       "source": "/biblical-history/2-timothy",
       "destination": "/biblical-history/2-timothy-stir-up-the-gift-of-god",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/titus/titus-careful-to-maintain-good-works",
+      "destination": "/biblical-history/titus-careful-to-maintain-good-works",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/titus/titus-set-in-order-the-things-that-are-wanting",
+      "destination": "/biblical-history/titus-set-in-order-the-things-that-are-wanting",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/titus",
+      "destination": "/biblical-history/titus-set-in-order-the-things-that-are-wanting",
+      "permanent": true
     }
   ],
   "rewrites": [
