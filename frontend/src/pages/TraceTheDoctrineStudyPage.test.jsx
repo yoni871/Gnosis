@@ -733,18 +733,41 @@ describe("TraceTheDoctrineStudyPage", () => {
         }
     });
 
-    it("renders Creation honest empty state with R1-R10 category dropdown and timeline dropdown", async () => {
+    it("renders Creation content with R1-R10 category dropdown and both timeline sets", async () => {
         const user = userEvent.setup();
-        renderAt("/trace-the-doctrine/creation");
+        renderAt("/trace-the-doctrine/creation?passage=isa-40-21-26");
         expect(screen.getByRole("heading", { level: 1, name: "Creation" })).toBeInTheDocument();
         const select = screen.getByLabelText("Category");
         expect(screen.getByRole("option", { name: /R1 · God creates all things/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /R2 · By his Word and Spirit/ })).toBeInTheDocument();
         expect(screen.getByRole("option", { name: /R10 · New creation and renewal/ })).toBeInTheDocument();
-        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(select).toHaveValue("all");
+        expect(screen.getByRole("heading", { name: "Isaiah 40:21-26" })).toBeInTheDocument();
+        expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
         expect(screen.queryByText(/demonstration/i)).toBeNull();
-        await user.selectOptions(select, "r2");
-        expect(select).toHaveValue("r2");
-        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
+        // Fathers timeline follows the selected passage: John Calvin is
+        // an asserted father for Isaiah 40:21-26.
+        expect(screen.getByRole("heading", { name: "John Calvin" })).toBeInTheDocument();
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        // Councils mode hides category + verse controls.
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.queryByLabelText("Category")).toBeNull();
+        expect(screen.queryByRole("button", { name: /^Passage:/ })).toBeNull();
+    });
+
+    it("Creation category counts match the frozen 80 (R1-R10 exactly 8 each)", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/creation");
+        const select = screen.getByLabelText("Category");
+        for (const category of ["r1", "r2", "r3", "r4", "r5", "r6", "r7", "r8", "r9", "r10"]) {
+            await user.selectOptions(select, category);
+            const trigger = screen.getByRole("button", { name: /^Passage:/ });
+            await user.click(trigger);
+            const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+            expect(options).toHaveLength(8);
+            await user.click(options[0]);
+        }
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {
