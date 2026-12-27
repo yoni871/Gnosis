@@ -27,8 +27,8 @@ function renderAt(path) {
 }
 
 describe("doctrine registry", () => {
-    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship, in registry order", () => {
-        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship"]);
+    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god, in registry order", () => {
+        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god"]);
         expect(DOCTRINES.find((d) => d.id === "salvation").categories).toHaveLength(10);
         const christology = DOCTRINES.find((d) => d.id === "christology");
         expect(christology.numeral).toBe("VII");
@@ -96,6 +96,13 @@ describe("doctrine registry", () => {
         expect(prayerWorship.categories[0]).toEqual({ id: "w1", label: "W1 · God worthy: holy, glorious, named" });
         expect(prayerWorship.categories[9].id).toBe("w10");
         expect(searchDoctrines("intercession").map((d) => d.id)).toEqual(["prayer-worship"]);
+        const god = DOCTRINES.find((d) => d.id === "god");
+        expect(god.numeral).toBe("XIV");
+        expect(god.status).toBe("preview");
+        expect(god.categories).toHaveLength(10);
+        expect(god.categories[0]).toEqual({ id: "g1", label: "G1 · One God, none beside him" });
+        expect(god.categories[9].id).toBe("g10");
+        expect(searchDoctrines("aseity").map((d) => d.id)).toEqual(["god"]);
     });
 });
 
@@ -536,6 +543,20 @@ describe("TraceTheDoctrineStudyPage", () => {
             expect(options).toHaveLength(8);
             await user.click(options[0]);
         }
+    });
+
+    it("renders God and His Attributes honest empty state with G1-G10 category dropdown and timeline dropdown", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/god");
+        expect(screen.getByRole("heading", { level: 1, name: "God and His Attributes" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: /G1 · One God, none beside him/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /G10 · God personal: speaks, wills, relents/ })).toBeInTheDocument();
+        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(screen.queryByText(/demonstration/i)).toBeNull();
+        await user.selectOptions(select, "g6");
+        expect(select).toHaveValue("g6");
+        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {

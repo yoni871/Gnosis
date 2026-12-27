@@ -813,6 +813,22 @@ describe("researchAdapter prayer-worship doctrine enum", () => {
     });
 });
 
+describe("researchAdapter god doctrine enum", () => {
+    it("publishes a god passage with a generic g-category id", () => {
+        const bundle = publishableBundle();
+        bundle.doctrine = "god";
+        bundle.passages = [passageRecord({
+            id: "deut-6-4", doctrine: "god", book: "Deuteronomy", chapter: 6,
+            verseStart: 4, verseEnd: 4, canonicalOrder: 5, inventoryOrder: 1,
+            categoryId: "g1",
+        })];
+        bundle.interpretations = [];
+        const result = adaptResearchData(bundle);
+        expect(result.issues.filter((entry) => entry.severity === "error")).toEqual([]);
+        expect(result.published.passages[0]).toMatchObject({ categoryId: "g1" });
+    });
+});
+
 describe("researchAdapter salvation content shapes", () => {
     it("publishes category, reference, and split-range segments in inventory order", () => {
         const bundle = publishableBundle();
