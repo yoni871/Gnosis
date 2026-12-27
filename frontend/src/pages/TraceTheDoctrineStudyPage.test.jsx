@@ -689,18 +689,41 @@ describe("TraceTheDoctrineStudyPage", () => {
         }
     });
 
-    it("renders Sin honest empty state with N1-N10 category dropdown and timeline dropdown", async () => {
+    it("renders Sin content with N1-N10 category dropdown and both timeline sets", async () => {
         const user = userEvent.setup();
-        renderAt("/trace-the-doctrine/sin");
+        renderAt("/trace-the-doctrine/sin?passage=rom-5-12-14");
         expect(screen.getByRole("heading", { level: 1, name: "Sin (Hamartiology)" })).toBeInTheDocument();
         const select = screen.getByLabelText("Category");
         expect(screen.getByRole("option", { name: /N1 · Sin named: rebellion and guilt/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /N2 · The fall: disobedience and curse/ })).toBeInTheDocument();
         expect(screen.getByRole("option", { name: /N10 · Confession, cleansing, and sin's end/ })).toBeInTheDocument();
-        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(select).toHaveValue("all");
+        expect(screen.getByRole("heading", { name: "Romans 5:12-14" })).toBeInTheDocument();
+        expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
         expect(screen.queryByText(/demonstration/i)).toBeNull();
-        await user.selectOptions(select, "n2");
-        expect(select).toHaveValue("n2");
-        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
+        // Fathers timeline follows the selected passage: Irenaeus is
+        // an asserted father for Romans 5:12-14.
+        expect(screen.getByRole("heading", { name: "Irenaeus" })).toBeInTheDocument();
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        // Councils mode hides category + verse controls.
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.queryByLabelText("Category")).toBeNull();
+        expect(screen.queryByRole("button", { name: /^Passage:/ })).toBeNull();
+    });
+
+    it("Sin category counts match the frozen 80 (N1-N10 exactly 8 each)", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/sin");
+        const select = screen.getByLabelText("Category");
+        for (const category of ["n1", "n2", "n3", "n4", "n5", "n6", "n7", "n8", "n9", "n10"]) {
+            await user.selectOptions(select, category);
+            const trigger = screen.getByRole("button", { name: /^Passage:/ });
+            await user.click(trigger);
+            const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+            expect(options).toHaveLength(8);
+            await user.click(options[0]);
+        }
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {
