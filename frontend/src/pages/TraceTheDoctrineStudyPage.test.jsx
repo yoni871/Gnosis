@@ -27,8 +27,8 @@ function renderAt(path) {
 }
 
 describe("doctrine registry", () => {
-    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture, in registry order", () => {
-        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture"]);
+    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels, in registry order", () => {
+        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels"]);
         expect(DOCTRINES.find((d) => d.id === "salvation").categories).toHaveLength(10);
         const christology = DOCTRINES.find((d) => d.id === "christology");
         expect(christology.numeral).toBe("VII");
@@ -82,6 +82,13 @@ describe("doctrine registry", () => {
         expect(scripture.categories[0]).toEqual({ id: "b1", label: "B1 · God speaks: revelation" });
         expect(scripture.categories[9].id).toBe("b10");
         expect(searchDoctrines("bibliology").map((d) => d.id)).toEqual(["scripture"]);
+        const angels = DOCTRINES.find((d) => d.id === "angels");
+        expect(angels.numeral).toBe("XII");
+        expect(angels.status).toBe("preview");
+        expect(angels.categories).toHaveLength(10);
+        expect(angels.categories[0]).toEqual({ id: "a1", label: "A1 · Created hosts: the heavenly court" });
+        expect(angels.categories[9].id).toBe("a10");
+        expect(searchDoctrines("angelology").map((d) => d.id)).toEqual(["angels"]);
     });
 });
 
@@ -435,6 +442,20 @@ describe("TraceTheDoctrineStudyPage", () => {
             expect(options).toHaveLength(8);
             await user.click(options[0]);
         }
+    });
+
+    it("renders Angels honest empty state with A1-A10 category dropdown and timeline dropdown", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/angels");
+        expect(screen.getByRole("heading", { level: 1, name: "Angels (Angelology)" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: /A1 · Created hosts: the heavenly court/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /A10 · Angels and the last things/ })).toBeInTheDocument();
+        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(screen.queryByText(/demonstration/i)).toBeNull();
+        await user.selectOptions(select, "a8");
+        expect(select).toHaveValue("a8");
+        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {
