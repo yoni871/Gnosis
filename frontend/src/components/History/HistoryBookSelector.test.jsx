@@ -57,11 +57,11 @@ test("shows one canonical testament at a time, book names only, with a scroll hi
     await user.click(screen.getByRole("tab", { name: /New Testament/ }));
     // Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians,
     // 2 Corinthians, Galatians, Ephesians, Philippians, Colossians,
-    // 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus
-    // and Philemon are the published New Testament books: eighteen
-    // links, 8 Coming Soon chips.
-    expect(screen.getAllByRole("link")).toHaveLength(19);
-    expect(screen.getAllByText("Coming Soon")).toHaveLength(8);
+    // 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus,
+    // Philemon, Hebrews and James are the published New Testament
+    // books: twenty links, 7 Coming Soon chips.
+    expect(screen.getAllByRole("link")).toHaveLength(20);
+    expect(screen.getAllByText("Coming Soon")).toHaveLength(7);
     expect(screen.getByRole("link", { name: "Matthew" })).toHaveAttribute("href", "/biblical-history/matthew-the-book-of-the-generation");
     expect(screen.getByRole("link", { name: "Luke" })).toHaveAttribute("href", "/biblical-history/luke-my-soul-doth-magnify-the-lord");
     expect(screen.getByRole("link", { name: "John" })).toHaveAttribute("href", "/biblical-history/john-in-the-beginning-was-the-word");
@@ -74,6 +74,7 @@ test("shows one canonical testament at a time, book names only, with a scroll hi
     expect(screen.getByRole("link", { name: "1 Timothy" })).toHaveAttribute("href", "/biblical-history/1-timothy-teach-no-other-doctrine");
     expect(screen.getByRole("link", { name: "2 Timothy" })).toHaveAttribute("href", "/biblical-history/2-timothy-stir-up-the-gift-of-god");
     expect(screen.getByRole("link", { name: "Philemon" })).toHaveAttribute("href", "/biblical-history/philemon-receive-him-as-myself");
+    expect(screen.getByRole("link", { name: "James" })).toHaveAttribute("href", "/biblical-history/james-count-it-all-joy");
     expect(screen.queryByRole("link", { name: "Revelation" })).toBeNull();
     expect(screen.queryByText("Genesis")).toBeNull();
 });
