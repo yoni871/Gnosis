@@ -2484,6 +2484,51 @@
       "source": "/biblical-history/philemon",
       "destination": "/biblical-history/philemon-receive-him-as-myself",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/hebrews/hebrews-a-kingdom-which-cannot-be-moved",
+      "destination": "/biblical-history/hebrews-a-kingdom-which-cannot-be-moved",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/hebrews/hebrews-an-anchor-of-the-soul",
+      "destination": "/biblical-history/hebrews-an-anchor-of-the-soul",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/hebrews/hebrews-consider-the-apostle-and-high-priest",
+      "destination": "/biblical-history/hebrews-consider-the-apostle-and-high-priest",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/hebrews/hebrews-faith-is-the-substance",
+      "destination": "/biblical-history/hebrews-faith-is-the-substance",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/hebrews/hebrews-he-ever-liveth-to-make-intercession",
+      "destination": "/biblical-history/hebrews-he-ever-liveth-to-make-intercession",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/hebrews/hebrews-into-heaven-itself",
+      "destination": "/biblical-history/hebrews-into-heaven-itself",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/hebrews/hebrews-jesus-christ-the-same-yesterday-and-to-day-and-for-ever",
+      "destination": "/biblical-history/hebrews-jesus-christ-the-same-yesterday-and-to-day-and-for-ever",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/hebrews/hebrews-the-brightness-of-his-glory",
+      "destination": "/biblical-history/hebrews-the-brightness-of-his-glory",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/hebrews",
+      "destination": "/biblical-history/hebrews-the-brightness-of-his-glory",
+      "permanent": true
     }
   ],
   "rewrites": [
