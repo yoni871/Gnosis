@@ -829,6 +829,22 @@ describe("researchAdapter god doctrine enum", () => {
     });
 });
 
+describe("researchAdapter imago-dei doctrine enum", () => {
+    it("publishes an imago-dei passage with a generic i-category id", () => {
+        const bundle = publishableBundle();
+        bundle.doctrine = "imago-dei";
+        bundle.passages = [passageRecord({
+            id: "gen-1-26-28", doctrine: "imago-dei", book: "Genesis", chapter: 1,
+            verseStart: 26, verseEnd: 28, canonicalOrder: 1, inventoryOrder: 1,
+            categoryId: "i1",
+        })];
+        bundle.interpretations = [];
+        const result = adaptResearchData(bundle);
+        expect(result.issues.filter((entry) => entry.severity === "error")).toEqual([]);
+        expect(result.published.passages[0]).toMatchObject({ categoryId: "i1" });
+    });
+});
+
 describe("researchAdapter salvation content shapes", () => {
     it("publishes category, reference, and split-range segments in inventory order", () => {
         const bundle = publishableBundle();

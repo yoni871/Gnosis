@@ -27,8 +27,8 @@ function renderAt(path) {
 }
 
 describe("doctrine registry", () => {
-    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god, in registry order", () => {
-        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god"]);
+    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god + imago-dei, in registry order", () => {
+        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei"]);
         expect(DOCTRINES.find((d) => d.id === "salvation").categories).toHaveLength(10);
         const christology = DOCTRINES.find((d) => d.id === "christology");
         expect(christology.numeral).toBe("VII");
@@ -103,6 +103,13 @@ describe("doctrine registry", () => {
         expect(god.categories[0]).toEqual({ id: "g1", label: "G1 · One God, none beside him" });
         expect(god.categories[9].id).toBe("g10");
         expect(searchDoctrines("aseity").map((d) => d.id)).toEqual(["god"]);
+        const imagoDei = DOCTRINES.find((d) => d.id === "imago-dei");
+        expect(imagoDei.numeral).toBe("XV");
+        expect(imagoDei.status).toBe("preview");
+        expect(imagoDei.categories).toHaveLength(10);
+        expect(imagoDei.categories[0]).toEqual({ id: "i1", label: "I1 · Created in the image of God" });
+        expect(imagoDei.categories[9].id).toBe("i10");
+        expect(searchDoctrines("imago").map((d) => d.id)).toEqual(["imago-dei"]);
     });
 });
 
@@ -586,6 +593,20 @@ describe("TraceTheDoctrineStudyPage", () => {
             expect(options).toHaveLength(8);
             await user.click(options[0]);
         }
+    });
+
+    it("renders Imago Dei honest empty state with I1-I10 category dropdown and timeline dropdown", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/imago-dei");
+        expect(screen.getByRole("heading", { level: 1, name: "Imago Dei: The Image of God" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: /I1 · Created in the image of God/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /I10 · Bearing the heavenly image/ })).toBeInTheDocument();
+        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(screen.queryByText(/demonstration/i)).toBeNull();
+        await user.selectOptions(select, "i6");
+        expect(select).toHaveValue("i6");
+        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {
