@@ -27,8 +27,8 @@ function renderAt(path) {
 }
 
 describe("doctrine registry", () => {
-    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship, in registry order", () => {
-        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship"]);
+    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god, in registry order", () => {
+        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god"]);
         expect(DOCTRINES.find((d) => d.id === "salvation").categories).toHaveLength(10);
         const christology = DOCTRINES.find((d) => d.id === "christology");
         expect(christology.numeral).toBe("VII");
@@ -96,6 +96,13 @@ describe("doctrine registry", () => {
         expect(prayerWorship.categories[0]).toEqual({ id: "w1", label: "W1 · God worthy: holy, glorious, named" });
         expect(prayerWorship.categories[9].id).toBe("w10");
         expect(searchDoctrines("intercession").map((d) => d.id)).toEqual(["prayer-worship"]);
+        const god = DOCTRINES.find((d) => d.id === "god");
+        expect(god.numeral).toBe("XIV");
+        expect(god.status).toBe("preview");
+        expect(god.categories).toHaveLength(10);
+        expect(god.categories[0]).toEqual({ id: "g1", label: "G1 · One God, none beside him" });
+        expect(god.categories[9].id).toBe("g10");
+        expect(searchDoctrines("aseity").map((d) => d.id)).toEqual(["god"]);
     });
 });
 
@@ -529,6 +536,49 @@ describe("TraceTheDoctrineStudyPage", () => {
         renderAt("/trace-the-doctrine/prayer-worship");
         const select = screen.getByLabelText("Category");
         for (const category of ["w1", "w2", "w3", "w4", "w5", "w6", "w7", "w8", "w9", "w10"]) {
+            await user.selectOptions(select, category);
+            const trigger = screen.getByRole("button", { name: /^Passage:/ });
+            await user.click(trigger);
+            const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+            expect(options).toHaveLength(8);
+            await user.click(options[0]);
+        }
+    });
+
+    it("renders God and His Attributes content with G1-G10 category dropdown and both timeline sets", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/god");
+        expect(screen.getByRole("heading", { level: 1, name: "God and His Attributes" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: /G1 · One God, none beside him/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /G3 · Creator and sovereign ruler/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /G10 · God personal: speaks, wills, relents/ })).toBeInTheDocument();
+        await user.selectOptions(select, "g3");
+        expect(select).toHaveValue("g3");
+        expect(screen.getByRole("heading", { name: "Genesis 1:1" })).toBeInTheDocument();
+        expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
+        expect(screen.queryByText(/demonstration/i)).toBeNull();
+        // Fathers timeline follows the selected passage: Augustine is an
+        // asserted father for Genesis 1:1, with his packet date label;
+        // the passage-linked interpretation row renders.
+        expect(screen.getByRole("heading", { name: "Augustine" })).toBeInTheDocument();
+        expect(screen.getAllByText(/AD 397-401/).length).toBeGreaterThanOrEqual(1);
+        expect(screen.getByLabelText("Historical interpretation: Augustine on Genesis 1:1")).toBeInTheDocument();
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        // Councils mode hides category + verse controls.
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.queryByLabelText("Category")).toBeNull();
+        expect(screen.queryByRole("button", { name: /^Passage:/ })).toBeNull();
+        expect(screen.getAllByText(/Marcion and Gnostic Dualism/).length).toBeGreaterThan(0);
+        expect(screen.getAllByText(/Westminster Confession II/).length).toBeGreaterThan(0);
+    });
+
+    it("God and His Attributes category counts match the frozen 80 (G1-G10 exactly 8 each)", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/god");
+        const select = screen.getByLabelText("Category");
+        for (const category of ["g1", "g2", "g3", "g4", "g5", "g6", "g7", "g8", "g9", "g10"]) {
             await user.selectOptions(select, category);
             const trigger = screen.getByRole("button", { name: /^Passage:/ });
             await user.click(trigger);

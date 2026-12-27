@@ -1,0 +1,1230 @@
+[
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies II.1, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103201.htm",
+    "explanation": "(C) Against Valentinian and Marcionite systems Irenaeus argues there is one God the Creator, nothing above or after him, who made all things of his own free will and contains all while contained by none. The Creator is not the fruit of a defect and no rival fulness stands over him.",
+    "historicalContext": "c. AD 180-200",
+    "id": "god-attributes-fathers-irenaeus",
+    "notes": "FLAG: Greek original largely lost; ANF English from Latin version (with Greek fragments elsewhere) — transmission flag. Date circa. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): god-gen-1-1, isa-43-10-13, 1-cor-8-4-6.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies II.1, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103201.htm",
+      "language": "English",
+      "location": "Against Heresies II.1.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "since He is the only God, the only Lord, the only Creator, the only Father, alone containing all things, and Himself commanding all things into existence",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) One God, Creator, containing all (G1/G3/G5). (D) Later attribute schemes and technical omnipresence/aseity systems must not be projected back. Checked locus cites no frozen-80 verse explicitly; honest zero asserted.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "god-gen-1-1",
+        "isa-43-10-13",
+        "1-cor-8-4-6"
+      ],
+      "dateLabel": "c. AD 180-200",
+      "entryKind": "father",
+      "order": 0,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "Creator of heaven and earth element, no verse citation in checked locus; candidate-only",
+          "evidenceLocator": "AH II.1.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "god-gen-1-1",
+          "reference": "Genesis 1:1"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "none beside him element thematic; candidate-only",
+          "evidenceLocator": "AH II.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "isa-43-10-13",
+          "reference": "Isaiah 43:10-13"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "one God/one Lord element thematic; candidate-only",
+          "evidenceLocator": "AH II.1.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1-cor-8-4-6",
+          "reference": "1 Corinthians 8:4-6"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-god-attributes-fathers-irenaeus-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": null,
+    "explanation": "(C) Tertullian confesses one only God under the dispensation/economy, Father, Son and Holy Ghost of one substance, condition and power, and defends the monarchia — single rule — as not destroyed by the Son and Spirit, only by a rival god set against the Creator.",
+    "historicalContext": "c. AD 213 (c. 200-220)",
+    "id": "god-attributes-fathers-tertullian",
+    "notes": "FLAG: Montanist-period work; Paraclete appeal in ch.2 noted, not endorsed by record. Date circa, commonly c.213. Packet entryKind: father. Citation (no URL in packet; recorded null): Tertullian, Against Praxeas chs. 2-3, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): god-deut-6-4-9, 1-cor-8-4-6, isa-44-6-11.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Tertullian, Against Praxeas chs. 2-3, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "Against Praxeas ch. 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "believe that there is one only God, but under the following dispensation, or oikonomia, as it is called, that this one only God has also a Son, His Word, who proceeded from Himself",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Oneness/monarchia held with personal distinction (G1; Trinity fence: persons stay Trinity). (D) Later monarchia/modalism party labels and attribute systems not projected back. Checked locus: honest zero asserted frozen links.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "god-deut-6-4-9",
+        "1-cor-8-4-6",
+        "isa-44-6-11"
+      ],
+      "dateLabel": "c. AD 213 (c. 200-220)",
+      "entryKind": "father",
+      "order": 1,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "one God confession thematic, no citation in checked locus; candidate-only",
+          "evidenceLocator": "Against Praxeas ch.2",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "god-deut-6-4-9",
+          "reference": "Deuteronomy 6:4-9"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "one God element thematic; candidate-only",
+          "evidenceLocator": "Against Praxeas ch.2",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1-cor-8-4-6",
+          "reference": "1 Corinthians 8:4-6"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "none beside/first-last element thematic; candidate-only",
+          "evidenceLocator": "Against Praxeas chs.2-3",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "isa-44-6-11",
+          "reference": "Isaiah 44:6-11"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-god-attributes-fathers-tertullian-001"
+    ],
+    "workId": "tertullian-against-praxeas"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": null,
+    "explanation": "(C) Origen argues God is incorporeal: scriptural fire, spirit and light language does not make God a body; God is intellectual nature, incomprehensible and inestimable, known through his works and Word as rays indicate the sun, not grasped in essence by human understanding.",
+    "historicalContext": "c. AD 220-230",
+    "id": "god-attributes-fathers-origen",
+    "notes": "FLAG (mandatory): transmission — Greek largely lost; surviving text mainly Rufinus's Latin (c.398), who admitted omitting/altering/softening passages; quote is Rufinus-mediated, never present as unmediated Origen wording. Later condemnations noted as reception, not adjudicated. Packet entryKind: father. Citation (no URL in packet; recorded null): Origen, On First Principles I.1, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain), from Rufinus's Latin version Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): exod-33-12-23, 1-john-4-7-12, isa-40-13-14.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Origen, On First Principles I.1, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain), from Rufinus's Latin version",
+      "language": "English",
+      "location": "On First Principles I.1.5 (Rufinus Latin)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "what is so superior to all others—so unspeakably and incalculably superior—as God, whose nature cannot be grasped or seen by the power of any human understanding, even the purest and brightest?",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Incorporeality/incomprehensibility (G5/G6), personal not corporeal (G10 fence). (D) Later incorporeality/simplicity systems not projected back. Checked locus cites texts outside frozen 80; honest zero asserted.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "exod-33-12-23",
+        "1-john-4-7-12",
+        "isa-40-13-14"
+      ],
+      "dateLabel": "c. AD 220-230",
+      "entryKind": "father",
+      "order": 2,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "glory/face not seen, incomprehensibility thematic; candidate-only",
+          "evidenceLocator": "De Principiis I.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "exod-33-12-23",
+          "reference": "Exodus 33:12-23"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "light/love element thematic only in checked locus; candidate-only",
+          "evidenceLocator": "De Principiis I.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1-john-4-7-12",
+          "reference": "1 John 4:7-12"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "knowledge beyond measure thematic; candidate-only",
+          "evidenceLocator": "De Principiis I.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "isa-40-13-14",
+          "reference": "Isaiah 40:13-14"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-god-attributes-fathers-origen-001"
+    ],
+    "workId": "origen-on-first-principles"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": null,
+    "explanation": "(C) Athanasius refutes idolatry and plurality of gods: God Maker and King of all, beyond substance and human discovery, good and noble, made humanity through his Word; the one ordered universe points to one Maker/King, not many gods, and idols are nothing.",
+    "historicalContext": "c. AD 318-335 (traditional c. 318-323; later dating proposed)",
+    "id": "god-attributes-fathers-athanasius",
+    "notes": "FLAG: genuine loci only — Contra Gentes (with De Incarnatione) is genuine early work; Discourse IV against the Arians is spurious and is NOT used. Date c.318-323 debated (some later dating proposed); circa retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Athanasius, Against the Heathen secs. 2, 39-40, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1892; public domain; Oxford translation rev. Archibald Robertson) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): god-gen-1-1, isa-44-6-11, deut-4-32-40.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Athanasius, Against the Heathen secs. 2, 39-40, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1892; public domain; Oxford translation rev. Archibald Robertson)",
+      "language": "English",
+      "location": "Against the Heathen sec. 39.6",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Creation, then, being one, and the Universe one, and its order one, we must perceive that its King and Artificer also is one.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) One uncreated Creator, idols nothing, beyond discovery (G1/G3/G5). (D) Later essence/attribute systems not projected back. Checked loci: honest zero asserted frozen links.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "god-gen-1-1",
+        "isa-44-6-11",
+        "deut-4-32-40"
+      ],
+      "dateLabel": "c. AD 318-335 (traditional c. 318-323; later dating proposed)",
+      "entryKind": "father",
+      "order": 3,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "one Maker of universe thematic; candidate-only",
+          "evidenceLocator": "Contra Gentes secs.39-40",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "god-gen-1-1",
+          "reference": "Genesis 1:1"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "idols nothing / none beside thematic; candidate-only",
+          "evidenceLocator": "Contra Gentes secs.23,39",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "isa-44-6-11",
+          "reference": "Isaiah 44:6-11"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "no other besides thematic; candidate-only",
+          "evidenceLocator": "Contra Gentes sec.39",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "deut-4-32-40",
+          "reference": "Deuteronomy 4:32-40"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-god-attributes-fathers-athanasius-001"
+    ],
+    "workId": "athanasius-against-the-heathen"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "basil-of-caesarea",
+    "citation": "Basil of Caesarea, Letter 234.1, trans. Blomfield Jackson, in Nicene and Post-Nicene Fathers, Second Series, vol. 8, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1895; public domain); https://www.newadvent.org/fathers/3202234.htm",
+    "explanation": "(C) Against Eunomian claims to know the essence, Basil distinguishes knowing God's greatness, power, wisdom, goodness, providence and just judgment from knowing his very essence: we know God from his operations/energies, essence simple and beyond reach; that God exists is known by faith.",
+    "historicalContext": "c. AD 376",
+    "id": "god-attributes-fathers-basil-of-caesarea",
+    "notes": "FLAG: work is a letter to Amphilochius, not the Against Eunomius treatise (no verified PD English of that treatise used). Letter 234 placed in 376 (NPNF2-8 footnote); scope c.364-375 range does not date this letter. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): rom-11-33-36, isa-40-13-14, god-ps-13.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Basil of Caesarea, Letter 234.1, trans. Blomfield Jackson, in Nicene and Post-Nicene Fathers, Second Series, vol. 8, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1895; public domain); https://www.newadvent.org/fathers/3202234.htm",
+      "language": "English",
+      "location": "Letter 234.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The operations are various, and the essence simple, but we say that we know our God from His operations, but do not undertake to approach near to His essence. His operations come down to us, but His essence remains beyond our reach.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Attributes known, essence incomprehensible (G4/G5/G7/G8 elements as enumerated). (D) Later essence-energies system (Palamite formulation) is dated later and must not be projected back as Basil's system; 'operations' is NPNF rendering of energeiai.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "rom-11-33-36",
+        "isa-40-13-14",
+        "god-ps-13"
+      ],
+      "dateLabel": "c. AD 376",
+      "entryKind": "father",
+      "order": 4,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "wisdom/knowledge depth thematic; candidate-only",
+          "evidenceLocator": "Letter 234.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rom-11-33-36",
+          "reference": "Romans 11:33-36"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "who taught him knowledge thematic; candidate-only",
+          "evidenceLocator": "Letter 234.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "isa-40-13-14",
+          "reference": "Isaiah 40:13-14"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "known by God vs essence thematic; candidate-only",
+          "evidenceLocator": "Letter 234",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "god-ps-13",
+          "reference": "Psalms 139:1-6,13-18"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-god-attributes-fathers-basil-of-caesarea-001"
+    ],
+    "workId": "basil-of-caesarea-letter-234"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-of-nyssa",
+    "citation": "Gregory of Nyssa, Against Eunomius VIII.1, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Second Series, vol. 5, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1893; public domain); https://www.newadvent.org/fathers/290108.htm",
+    "explanation": "(C) Gregory argues true Godhead is eternal and infinite in being, always the same, neither growing nor consumed, with no beginning or end; a being once not, or ceasing, would mutilate eternity, and worship of a new god is idolatry. Divine name/nature remains incomprehensible (wonder).",
+    "historicalContext": "c. AD 380-383",
+    "id": "god-attributes-fathers-gregory-of-nyssa",
+    "notes": "FLAG: NPNF 13-book numbering differs from modern critical numbering; locus cited as NPNF Against Eunomius VIII.1. Scope flagged work-record gap: stub to create, not invented here beyond kebab id. Isaiah citation conflated (see passageLinkEvidence). Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): isa-41-4, mal-3-6.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Gregory of Nyssa, Against Eunomius VIII.1, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Second Series, vol. 5, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1893; public domain); https://www.newadvent.org/fathers/290108.htm",
+      "language": "English",
+      "location": "Against Eunomius VIII.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We think it right, then, to believe that to be alone truly Divine which is represented as eternal and infinite in respect of being",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Eternity/infinity, unchanging sameness, incomprehensibility (G2/G5). (D) Later infinity/simplicity systems not projected back. Asserted links from explicit citations in VIII.1 (scripture wording not reproduced).",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "isa-41-4",
+        "mal-3-6"
+      ],
+      "dateLabel": "c. AD 380-383",
+      "entryKind": "father",
+      "order": 5,
+      "passageIds": [
+        "exod-3-13-15",
+        "ps-102-24-28",
+        "isa-44-6-11"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit",
+          "evidence": "explicit citation of the name revealed to Moses (element at v.14) as mark of true Godhead",
+          "evidenceLocator": "Against Eunomius VIII.1",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "exod-3-13-15",
+          "reference": "Exodus 3:13-15"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit",
+          "evidence": "explicit David citation, same/years element (v.27), for abiding for ever",
+          "evidenceLocator": "Against Eunomius VIII.1",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "ps-102-24-28",
+          "reference": "Psalms 102:24-28"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit",
+          "evidence": "explicit Isaiah first/hereafter citation in VIII.1; NPNF note (on V.1, cross-referred at VIII.1) identifies the conflated LXX form (cf. Isaiah 41:4, 44:6, 48:12) with opening words from Isaiah 44:6, inside frozen 44:6-11",
+          "evidenceLocator": "Against Eunomius VIII.1",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "isa-44-6-11",
+          "reference": "Isaiah 44:6-11"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "conflated Isaiah citation (cf. 41:4, 44:6, 48:12) cannot be pinned to 41:4 alone; candidate-only for this reference, asserted link stored at Isaiah 44:6-11",
+          "evidenceLocator": "Against Eunomius VIII.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "isa-41-4",
+          "reference": "Isaiah 41:4"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "does-not-change element thematic in checked locus; candidate-only",
+          "evidenceLocator": "Against Eunomius VIII.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "mal-3-6",
+          "reference": "Malachi 3:6"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-god-attributes-fathers-gregory-of-nyssa-001"
+    ],
+    "workId": "gregory-of-nyssa-against-eunomius"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "(C) Expounding Genesis 1:1, Augustine argues God created time itself; eternity is ever-present, neither past nor future, will unaltered by times, God Creator of all ages — 'what was God doing before?' fails because there was no then when time was not. Timeless-eternity element, paired in doctrine with everlasting-duration readings, not adjudicated.",
+    "historicalContext": "AD 397-401 (scope c. 400-430)",
+    "id": "god-attributes-fathers-augustine",
+    "notes": "FLAG: Pusey translation wording differs — quote is Pilkington/NPNF only, do not mix. Simplicity element in scope is from other works (e.g. City of God/Trinity), not claimed from this locus. Packet entryKind: father. Citation (no URL in packet; recorded null): Augustine, Confessions XI.11,13, trans. J. G. Pilkington, in Nicene and Post-Nicene Fathers, First Series, vol. 1, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1886; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): ps-90-1-4, mal-3-6.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Augustine, Confessions XI.11,13, trans. J. G. Pilkington, in Nicene and Post-Nicene Fathers, First Series, vol. 1, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1886; public domain)",
+      "language": "English",
+      "location": "Confessions XI.11.13",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "but that in the Eternal nothing passeth away, but that the whole is present; but no time is wholly present",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Eternity/immutability/Creator of time (G2/G3). (D) Technical timelessness system labelled later formulation in reception; never projected onto passages as their stated element.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ps-90-1-4",
+        "mal-3-6"
+      ],
+      "dateLabel": "AD 397-401 (scope c. 400-430)",
+      "entryKind": "father",
+      "order": 6,
+      "passageIds": [
+        "god-gen-1-1",
+        "ps-102-24-28"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit",
+          "evidence": "Book XI is explicit exposition of the opening creation words (reference only)",
+          "evidenceLocator": "Confessions XI.3,13",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "god-gen-1-1",
+          "reference": "Genesis 1:1"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit",
+          "evidence": "explicit years-shall-not-end citation element (v.27) in XI.13",
+          "evidenceLocator": "Confessions XI.13.16",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "ps-102-24-28",
+          "reference": "Psalms 102:24-28"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "everlasting/thousand-years element thematic in checked locus; candidate-only",
+          "evidenceLocator": "Confessions XI.11-13",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-90-1-4",
+          "reference": "Psalms 90:1-4"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "unchanging will element thematic; candidate-only",
+          "evidenceLocator": "Confessions XI.10-11",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "mal-3-6",
+          "reference": "Malachi 3:6"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-god-attributes-fathers-augustine-001"
+    ],
+    "workId": "augustine-confessions"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": "John of Damascus, An Exact Exposition of the Orthodox Faith I.4-5, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1899; public domain); https://www.newadvent.org/fathers/33041.htm",
+    "explanation": "(C) John synthesises: God one, perfect, uncircumscribed, maker/preserver/governor; essence incomprehensible and unnameable, incorporeal, simple not compound, immutable and passionless; affirmations (good, just, wise) show qualities of nature, not nature itself.",
+    "historicalContext": "c. AD 743-749",
+    "id": "god-attributes-fathers-john-of-damascus",
+    "notes": "FLAG: translator is S. D. F. Salmond (NPNF2-9 title page for the Exposition, assisted by James L. Salmond); Watson/Pullan credited on some web pages translated Hilary in the same volume, not John. 'Shew' spelling retained from edition. Quote verified verbatim Salmond I.4; asserted Deuteronomy 6:4-9 (v.4) and Isaiah 43:10-13 (v.10) explicit in I.5. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): exod-33-12-23.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John of Damascus, An Exact Exposition of the Orthodox Faith I.4-5, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1899; public domain); https://www.newadvent.org/fathers/33041.htm",
+      "language": "English",
+      "location": "Exposition I.4",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "God then is infinite and incomprehensible and all that is comprehensible about Him is His infinity and incomprehensibility. But all that we can affirm concerning God does not shew forth God's nature, but only the qualities of His nature.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Oneness, incomprehensibility, attribute affirmations (G1/G5/G6). (D) Later attribute/essence systems and Palamite formulation dated later, not projected back. Asserted links explicit in I.5 (wording not reproduced).",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "exod-33-12-23"
+      ],
+      "dateLabel": "c. AD 743-749",
+      "entryKind": "father",
+      "order": 7,
+      "passageIds": [
+        "god-deut-6-4-9",
+        "isa-43-10-13"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit",
+          "evidence": "explicit Shema citation element (v.4) for God one in I.5",
+          "evidenceLocator": "Exposition I.5",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "god-deut-6-4-9",
+          "reference": "Deuteronomy 6:4-9"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit",
+          "evidence": "explicit Isaiah citation element (v.10) beside-me-none in I.5",
+          "evidenceLocator": "Exposition I.5",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "isa-43-10-13",
+          "reference": "Isaiah 43:10-13"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "incomprehensibility/glory thematic; candidate-only",
+          "evidenceLocator": "Exposition I.4",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "exod-33-12-23",
+          "reference": "Exodus 33:12-23"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-god-attributes-fathers-john-of-damascus-001"
+    ],
+    "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "anselm",
+    "citation": null,
+    "explanation": "(D) Later formulation: in prayer seeking understanding of faith, Anselm argues that than which nothing greater can be conceived exists in understanding and reality, and so truly that it cannot be conceived not to exist — God as greatest conceivable, necessary being element.",
+    "historicalContext": "AD 1077-1078",
+    "id": "god-attributes-fathers-anselm",
+    "notes": "FLAG: (D) later-formulation label mandatory. Argument validity disputed in reception (Gaunilo onward) — recorded, not adjudicated. Deane archaic pronouns retained. Packet entryKind: later-formulation. Citation (no URL in packet; recorded null): Anselm, Proslogium chs. 2-3, trans. Sidney Norton Deane, in St. Anselm: Proslogium; Monologium; An Appendix in Behalf of the Fool by Gaunilon; and Cur Deus Homo (Chicago: Open Court Publishing Co., 1903; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): isa-44-6-11, exod-3-13-15, ps-111-9-10.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Anselm, Proslogium chs. 2-3, trans. Sidney Norton Deane, in St. Anselm: Proslogium; Monologium; An Appendix in Behalf of the Fool by Gaunilon; and Cur Deus Homo (Chicago: Open Court Publishing Co., 1903; public domain)",
+      "language": "English",
+      "location": "Proslogion ch. 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "And indeed, we believe that thou art a being than which nothing greater can be conceived.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Greatness/necessary existence formulation (G1/G2/G6 elements), dated 1077-78, never projected back onto biblical passages. Checked locus cites Psalm 14 (outside frozen 80); honest zero asserted.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "isa-44-6-11",
+        "exod-3-13-15",
+        "ps-111-9-10"
+      ],
+      "dateLabel": "AD 1077-1078",
+      "entryKind": "later-formulation",
+      "order": 8,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "none beside/greatness thematic; candidate-only",
+          "evidenceLocator": "Proslogion chs.2-3",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "isa-44-6-11",
+          "reference": "Isaiah 44:6-11"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "being/existence element thematic; candidate-only",
+          "evidenceLocator": "Proslogion ch.3",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "exod-3-13-15",
+          "reference": "Exodus 3:13-15"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "holy/awesome greatness thematic; candidate-only",
+          "evidenceLocator": "Proslogion ch.2",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-111-9-10",
+          "reference": "Psalms 111:9-10"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-god-attributes-fathers-anselm-001"
+    ],
+    "workId": "anselm-proslogion"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": null,
+    "explanation": "(D) Later formulation: Aquinas orders qq.3-26 — simplicity (no composition of matter/form, essence/existence, genus/difference, subject/accident), perfection, infinity, immutability, unity, eternity, knowledge and will — arguing God pure act, altogether immutable, change language metaphorical.",
+    "historicalContext": "AD 1265-1274 (Prima Pars c. 1265-1268)",
+    "id": "god-attributes-fathers-aquinas",
+    "notes": "FLAG: (D) later-formulation. Dominican translation pre-1929 PD basis; Benziger reprints do not change basis. Scope qq.3-26, checked loci qq.3,9 only — other questions candidate-level. Packet entryKind: later-formulation. Citation (no URL in packet; recorded null): Thomas Aquinas, Summa Theologica I, qq.3, 9, literally translated by Fathers of the English Dominican Province, Second and Revised Edition (London: Burns, Oates & Washbourne, 1920; public domain; first ed. 1911-12) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): jas-1-17, god-num-23-19, rom-11-33-36.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologica I, qq.3, 9, literally translated by Fathers of the English Dominican Province, Second and Revised Edition (London: Burns, Oates & Washbourne, 1920; public domain; first ed. 1911-12)",
+      "language": "English",
+      "location": "Summa I, q.3, a.7, respondeo",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Therefore, it is clear that God is nowise composite, but is altogether simple.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Simplicity/immutability/eternity/knowledge system (G2/G4/G5), dated 13th c., never projected back. Asserted link explicit in q.9 a.1 sed contra (wording not reproduced).",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "jas-1-17",
+        "god-num-23-19",
+        "rom-11-33-36"
+      ],
+      "dateLabel": "AD 1265-1274 (Prima Pars c. 1265-1268)",
+      "entryKind": "later-formulation",
+      "order": 9,
+      "passageIds": [
+        "mal-3-6"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit",
+          "evidence": "explicit sed contra citation in q.9 a.1 for immutability",
+          "evidenceLocator": "Summa I, q.9, a.1",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "mal-3-6",
+          "reference": "Malachi 3:6"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "no-variation element thematic in checked loci; candidate-only",
+          "evidenceLocator": "Summa I, q.9",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "jas-1-17",
+          "reference": "James 1:17"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "does-not-lie/repent element thematic; candidate-only",
+          "evidenceLocator": "Summa I, q.9",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "god-num-23-19",
+          "reference": "Numbers 23:19"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "knowledge/wisdom depth thematic; candidate-only",
+          "evidenceLocator": "Summa I, qq.3,9 (scope qq.14-15 unchecked)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rom-11-33-36",
+          "reference": "Romans 11:33-36"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-god-attributes-fathers-aquinas-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "(D) Later formulation: Calvin teaches special providence — God not a momentary Creator but Governor/Preserver, omnipotence vigilant and active, governing heaven and earth so nothing happens without his counsel, opposed to fortune/chance and to idle general motion; comfort use follows in I.17.",
+    "historicalContext": "AD 1559 (final Latin edition)",
+    "id": "god-attributes-fathers-calvin",
+    "notes": "FLAG: (D) later-formulation. Beveridge (1845) wording used; Allen translation differs — do not mix. Modernised online Beveridge variants exist; quote follows CCEL Beveridge text checked. Packet entryKind: later-formulation. Citation (no URL in packet; recorded null): John Calvin, Institutes of the Christian Religion I.16, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain), CCEL text Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): god-gen-1-1, isa-46-9-11, dan-4-34-37, rom-9-14-24.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion I.16, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain), CCEL text",
+      "language": "English",
+      "location": "Institutes I.16.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "After learning that there is a Creator, it must forthwith infer that he is also a Governor and Preserver, and that, not by producing a kind of general motion in the machine of the globe as well as in each of its parts, but by a special providence sustaining, cherishing, superintending, all the things which he has made, to the very minutest, even to a sparrow.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Sovereignty/providence/omnipotence system (G3/G4), dated 1559 form, never projected back; paired with responsibility texts in doctrine, not adjudicated. Checked locus cites Ps 33/115, Matt 10 (outside frozen 80); honest zero asserted.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "god-gen-1-1",
+        "isa-46-9-11",
+        "dan-4-34-37",
+        "rom-9-14-24"
+      ],
+      "dateLabel": "AD 1559 (final Latin edition)",
+      "entryKind": "later-formulation",
+      "order": 10,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "Creator element thematic in I.16.1 (citations are Heb 11/Ps 33); candidate-only",
+          "evidenceLocator": "Institutes I.16.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "god-gen-1-1",
+          "reference": "Genesis 1:1"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "purpose stands thematic; candidate-only",
+          "evidenceLocator": "Institutes I.16.3-4",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "isa-46-9-11",
+          "reference": "Isaiah 46:9-11"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "none can stay his hand thematic; candidate-only",
+          "evidenceLocator": "Institutes I.16",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "dan-4-34-37",
+          "reference": "Daniel 4:34-37"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "sovereign mercy/hardening thematic in Book I locus; candidate-only (Book III unchecked)",
+          "evidenceLocator": "Institutes I.16",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rom-9-14-24",
+          "reference": "Romans 9:14-24"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-god-attributes-fathers-calvin-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "francis-turretin",
+    "citation": null,
+    "explanation": "(D) Later formulation (summary only): Turretin's Topic III treats God's existence, unity, simplicity, infinity, immutability, eternity, knowledge, will and decrees in scholastic elenctic form, distinguishing attributes while denying composition, against Socinian and other opponents named in his own terms.",
+    "historicalContext": "AD 1679-1685 (Latin)",
+    "id": "god-attributes-fathers-turretin",
+    "notes": "FLAG QUOTE-NULL SUSTAINED: Giger died 1865 so his manuscript translation is old, but it was unpublished until Dennison's edited 1992-97 edition (copyright claimed); exact PD English wording could not be verified via web without lifting that edition — quote null, never invent. Latin PD basis exists for future verifier with scan. (D) label mandatory. Packet entryKind: later-formulation. Citation (no URL in packet; recorded null): Francis Turretin, Institutio Theologiae Elencticae, Topic III (God and his attributes) (Geneva, 1679-1685, Latin; public domain). English: Institutes of Elenctic Theology, trans. George Musgrave Giger (1822-1865), ed. James T. Dennison Jr. (Phillipsburg, NJ: Presbyterian and Reformed, 1992-1997) — edited edition in copyright; no verified public-domain English text checked Quote-null sustained per packet (see flag above): own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): mal-3-6, god-num-23-19, jas-1-17, god-deut-6-4-9.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Attribute/immutability/decree system (G1-G4), dated 1679-85, never projected back. No asserted links: Latin text not checked verse-by-verse in this batch; candidates thematic only.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "mal-3-6",
+        "god-num-23-19",
+        "jas-1-17",
+        "god-deut-6-4-9"
+      ],
+      "dateLabel": "AD 1679-1685 (Latin)",
+      "entryKind": "later-formulation",
+      "order": 11,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "immutability element thematic, locus unchecked in Latin; candidate-only",
+          "evidenceLocator": "Institutio Topic III",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "mal-3-6",
+          "reference": "Malachi 3:6"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "cannot-lie/repent element thematic; candidate-only",
+          "evidenceLocator": "Institutio Topic III",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "god-num-23-19",
+          "reference": "Numbers 23:19"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "no-variation element thematic; candidate-only",
+          "evidenceLocator": "Institutio Topic III",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "jas-1-17",
+          "reference": "James 1:17"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "unity element thematic; candidate-only",
+          "evidenceLocator": "Institutio Topic III",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "god-deut-6-4-9",
+          "reference": "Deuteronomy 6:4-9"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-god-attributes-fathers-turretin-001"
+    ],
+    "workId": "francis-turretin-institutes-of-elenctic-theology"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "jonathan-edwards",
+    "citation": "Jonathan Edwards, 'God Glorified in the Work of Redemption, by the Greatness of Man's Dependence upon Him in the Whole of It,' in The Works of Jonathan Edwards, vol. 2, ed. Edward Hickman (London, 1834; public domain), via CCEL; https://www.ccel.org/ccel/edwards/works2.ii.ii.html",
+    "explanation": "(D) Later formulation: Edwards' first published sermon argues the redeemed depend absolutely, immediately and entirely on God for all good, so God is exalted in wisdom, power, holiness, grace and sovereignty/excellency, and human glorying is excluded. Sovereignty/excellency element in revival-era preaching.",
+    "historicalContext": "AD 1731 (preached 8 July 1731; scope 1730s-1750s)",
+    "id": "god-attributes-fathers-edwards",
+    "notes": "FLAG: (D) later-formulation. Scope 1730s-1750s broader corpus (Affections 1746 etc.) not used; single dated sermon locus only. Hickman spelling/punctuation retained; scripture epigraph not reproduced. Packet entryKind: later-formulation. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): rom-11-33-36, god-isa-6-1-8, gen-50-19-20.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Jonathan Edwards, 'God Glorified in the Work of Redemption, by the Greatness of Man's Dependence upon Him in the Whole of It,' in The Works of Jonathan Edwards, vol. 2, ed. Edward Hickman (London, 1834; public domain), via CCEL; https://www.ccel.org/ccel/edwards/works2.ii.ii.html",
+      "language": "English",
+      "location": "God Glorified in Man's Dependence, Doctrine statement, Works vol. 2 (Hickman 1834)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "God is glorified in the work of redemption in this, that there appears in it so absolute and universal a dependence of the redeemed on him.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Sovereignty/excellency/glory formulation (G3/G6/G8), dated 1731, never projected back. Sermon text is 1 Cor 1:29-31 (outside frozen 80); honest zero asserted.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "rom-11-33-36",
+        "god-isa-6-1-8",
+        "gen-50-19-20"
+      ],
+      "dateLabel": "AD 1731 (preached 8 July 1731; scope 1730s-1750s)",
+      "entryKind": "later-formulation",
+      "order": 12,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "wisdom/glory depth thematic; candidate-only",
+          "evidenceLocator": "God Glorified, Doctrine-II",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rom-11-33-36",
+          "reference": "Romans 11:33-36"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "holiness/glory thematic; candidate-only",
+          "evidenceLocator": "God Glorified, II",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "god-isa-6-1-8",
+          "reference": "Isaiah 6:1-8"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "sovereign good-from-evil thematic; candidate-only",
+          "evidenceLocator": "God Glorified, I-II",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-50-19-20",
+          "reference": "Genesis 50:19-20"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-god-attributes-fathers-edwards-001"
+    ],
+    "workId": "jonathan-edwards-god-glorified-in-mans-dependence"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "karl-barth",
+    "citation": null,
+    "explanation": "(D) Modern summary only: Barth treats God's being as the one who loves in freedom — God seeks and creates fellowship, is Father, Son and Holy Spirit without needing the world, has his life from himself; perfections of divine loving (grace, holiness, mercy, righteousness, patience, wisdom) and of divine freedom (unity, omnipresence, constancy, omnipotence, eternity, glory) are expounded from revelation in Christ, in his own literature's terms.",
+    "historicalContext": "AD 1932-1967 (II/1 German 1940)",
+    "id": "god-attributes-fathers-barth",
+    "notes": "FLAG QUOTE-NULL: Barth in copyright — summary-only per brief, no verbatim quotation, including section thesis wording paraphrased. EntryKind modern. Reception/controversy recorded elsewhere, not adjudicated here. Packet entryKind: modern. Mapped to schema entryKind later-formulation (schema enum is father/later-formulation); modern label kept here. Citation (no URL in packet; recorded null): Karl Barth, Church Dogmatics, vol. II/1, The Doctrine of God, secs. 28-31 (sec. 28 'The Being of God as the One Who Loves in Freedom'; sec. 30 perfections of divine loving; sec. 31 perfections of divine freedom) (German Die kirchliche Dogmatik II/1, 1940; English trans. T. & T. Clark, in copyright) — summary only, no quotation Quote-null sustained per packet (see flag above): own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): 1-john-4-7-12, exod-34-6-7, god-deut-6-4-9.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Modern formulation (G1/G2/G5/G8), dated 20th c., never projected back; described from own literature, not opponents. No asserted links (copyright text not quoted/checked verse-by-verse); candidates thematic only.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "1-john-4-7-12",
+        "exod-34-6-7",
+        "god-deut-6-4-9"
+      ],
+      "dateLabel": "AD 1932-1967 (II/1 German 1940)",
+      "entryKind": "later-formulation",
+      "order": 13,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "God is love element thematic; candidate-only",
+          "evidenceLocator": "CD II/1 sec.28",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1-john-4-7-12",
+          "reference": "1 John 4:7-12"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "mercy/justice perfections thematic; candidate-only",
+          "evidenceLocator": "CD II/1 secs.28-31",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "exod-34-6-7",
+          "reference": "Exodus 34:6-7"
+        },
+        {
+          "asserted": false,
+          "basis": "thematic",
+          "evidence": "unity element thematic; candidate-only",
+          "evidenceLocator": "CD II/1 sec.31 (summary level)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "god-deut-6-4-9",
+          "reference": "Deuteronomy 6:4-9"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-god-attributes-fathers-barth-001"
+    ],
+    "workId": "karl-barth-church-dogmatics"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-of-nyssa",
+    "citation": "Gregory of Nyssa, Against Eunomius VIII.1, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Second Series, vol. 5, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1893; public domain); https://www.newadvent.org/fathers/290108.htm",
+    "explanation": "explicit citation of the name revealed to Moses (element at v.14) as mark of true Godhead",
+    "historicalContext": "c. AD 380-383",
+    "id": "gregory-of-nyssa-exod-3-13-15-016",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry god-attributes-fathers-gregory-of-nyssa); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "exod-3-13-15",
+    "quotation": {
+      "edition": "Gregory of Nyssa, Against Eunomius VIII.1, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Second Series, vol. 5, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1893; public domain); https://www.newadvent.org/fathers/290108.htm",
+      "language": "English",
+      "location": "Against Eunomius VIII.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We think it right, then, to believe that to be alone truly Divine which is represented as eternal and infinite in respect of being",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Eternity/infinity, unchanging sameness, incomprehensibility (G2/G5). (D) Later infinity/simplicity systems not projected back. Asserted links from explicit citations in VIII.1 (scripture wording not reproduced).",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-gregory-of-nyssa-exod-3-13-15-016-001"
+    ],
+    "workId": "gregory-of-nyssa-against-eunomius"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-of-nyssa",
+    "citation": "Gregory of Nyssa, Against Eunomius VIII.1, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Second Series, vol. 5, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1893; public domain); https://www.newadvent.org/fathers/290108.htm",
+    "explanation": "explicit David citation, same/years element (v.27), for abiding for ever",
+    "historicalContext": "c. AD 380-383",
+    "id": "gregory-of-nyssa-ps-102-24-28-017",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry god-attributes-fathers-gregory-of-nyssa); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "ps-102-24-28",
+    "quotation": {
+      "edition": "Gregory of Nyssa, Against Eunomius VIII.1, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Second Series, vol. 5, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1893; public domain); https://www.newadvent.org/fathers/290108.htm",
+      "language": "English",
+      "location": "Against Eunomius VIII.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We think it right, then, to believe that to be alone truly Divine which is represented as eternal and infinite in respect of being",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Eternity/infinity, unchanging sameness, incomprehensibility (G2/G5). (D) Later infinity/simplicity systems not projected back. Asserted links from explicit citations in VIII.1 (scripture wording not reproduced).",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-gregory-of-nyssa-ps-102-24-28-017-001"
+    ],
+    "workId": "gregory-of-nyssa-against-eunomius"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-of-nyssa",
+    "citation": "Gregory of Nyssa, Against Eunomius VIII.1, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Second Series, vol. 5, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1893; public domain); https://www.newadvent.org/fathers/290108.htm",
+    "explanation": "explicit Isaiah first/hereafter citation in VIII.1; NPNF note (on V.1, cross-referred at VIII.1) identifies the conflated LXX form (cf. Isaiah 41:4, 44:6, 48:12) with opening words from Isaiah 44:6, inside frozen 44:6-11",
+    "historicalContext": "c. AD 380-383",
+    "id": "gregory-of-nyssa-isa-44-6-11-018",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry god-attributes-fathers-gregory-of-nyssa); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "isa-44-6-11",
+    "quotation": {
+      "edition": "Gregory of Nyssa, Against Eunomius VIII.1, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Second Series, vol. 5, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1893; public domain); https://www.newadvent.org/fathers/290108.htm",
+      "language": "English",
+      "location": "Against Eunomius VIII.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We think it right, then, to believe that to be alone truly Divine which is represented as eternal and infinite in respect of being",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Eternity/infinity, unchanging sameness, incomprehensibility (G2/G5). (D) Later infinity/simplicity systems not projected back. Asserted links from explicit citations in VIII.1 (scripture wording not reproduced).",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-gregory-of-nyssa-isa-44-6-11-018-001"
+    ],
+    "workId": "gregory-of-nyssa-against-eunomius"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "Book XI is explicit exposition of the opening creation words (reference only)",
+    "historicalContext": "AD 397-401 (scope c. 400-430)",
+    "id": "augustine-gen-1-1-021",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry god-attributes-fathers-augustine); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "god-gen-1-1",
+    "quotation": {
+      "edition": "Augustine, Confessions XI.11,13, trans. J. G. Pilkington, in Nicene and Post-Nicene Fathers, First Series, vol. 1, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1886; public domain)",
+      "language": "English",
+      "location": "Confessions XI.11.13",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "but that in the Eternal nothing passeth away, but that the whole is present; but no time is wholly present",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Eternity/immutability/Creator of time (G2/G3). (D) Technical timelessness system labelled later formulation in reception; never projected onto passages as their stated element.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-gen-1-1-021-001"
+    ],
+    "workId": "augustine-confessions"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "explicit years-shall-not-end citation element (v.27) in XI.13",
+    "historicalContext": "AD 397-401 (scope c. 400-430)",
+    "id": "augustine-ps-102-24-28-022",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry god-attributes-fathers-augustine); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "ps-102-24-28",
+    "quotation": {
+      "edition": "Augustine, Confessions XI.11,13, trans. J. G. Pilkington, in Nicene and Post-Nicene Fathers, First Series, vol. 1, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1886; public domain)",
+      "language": "English",
+      "location": "Confessions XI.11.13",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "but that in the Eternal nothing passeth away, but that the whole is present; but no time is wholly present",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Eternity/immutability/Creator of time (G2/G3). (D) Technical timelessness system labelled later formulation in reception; never projected onto passages as their stated element.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-ps-102-24-28-022-001"
+    ],
+    "workId": "augustine-confessions"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": "John of Damascus, An Exact Exposition of the Orthodox Faith I.4-5, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1899; public domain); https://www.newadvent.org/fathers/33041.htm",
+    "explanation": "explicit Shema citation element (v.4) for God one in I.5",
+    "historicalContext": "c. AD 743-749",
+    "id": "john-of-damascus-deut-6-4-9-025",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry god-attributes-fathers-john-of-damascus); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "god-deut-6-4-9",
+    "quotation": {
+      "edition": "John of Damascus, An Exact Exposition of the Orthodox Faith I.4-5, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1899; public domain); https://www.newadvent.org/fathers/33041.htm",
+      "language": "English",
+      "location": "Exposition I.4",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "God then is infinite and incomprehensible and all that is comprehensible about Him is His infinity and incomprehensibility. But all that we can affirm concerning God does not shew forth God's nature, but only the qualities of His nature.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Oneness, incomprehensibility, attribute affirmations (G1/G5/G6). (D) Later attribute/essence systems and Palamite formulation dated later, not projected back. Asserted links explicit in I.5 (wording not reproduced).",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-of-damascus-deut-6-4-9-025-001"
+    ],
+    "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": "John of Damascus, An Exact Exposition of the Orthodox Faith I.4-5, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1899; public domain); https://www.newadvent.org/fathers/33041.htm",
+    "explanation": "explicit Isaiah citation element (v.10) beside-me-none in I.5",
+    "historicalContext": "c. AD 743-749",
+    "id": "john-of-damascus-isa-43-10-13-026",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry god-attributes-fathers-john-of-damascus); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "isa-43-10-13",
+    "quotation": {
+      "edition": "John of Damascus, An Exact Exposition of the Orthodox Faith I.4-5, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1899; public domain); https://www.newadvent.org/fathers/33041.htm",
+      "language": "English",
+      "location": "Exposition I.4",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "God then is infinite and incomprehensible and all that is comprehensible about Him is His infinity and incomprehensibility. But all that we can affirm concerning God does not shew forth God's nature, but only the qualities of His nature.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Oneness, incomprehensibility, attribute affirmations (G1/G5/G6). (D) Later attribute/essence systems and Palamite formulation dated later, not projected back. Asserted links explicit in I.5 (wording not reproduced).",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-of-damascus-isa-43-10-13-026-001"
+    ],
+    "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": null,
+    "explanation": "explicit sed contra citation in q.9 a.1 for immutability",
+    "historicalContext": "AD 1265-1274 (Prima Pars c. 1265-1268)",
+    "id": "thomas-aquinas-mal-3-6-031",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry god-attributes-fathers-aquinas); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "mal-3-6",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologica I, qq.3, 9, literally translated by Fathers of the English Dominican Province, Second and Revised Edition (London: Burns, Oates & Washbourne, 1920; public domain; first ed. 1911-12)",
+      "language": "English",
+      "location": "Summa I, q.3, a.7, respondeo",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Therefore, it is clear that God is nowise composite, but is altogether simple.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Simplicity/immutability/eternity/knowledge system (G2/G4/G5), dated 13th c., never projected back. Asserted link explicit in q.9 a.1 sed contra (wording not reproduced).",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-mal-3-6-031-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  }
+]

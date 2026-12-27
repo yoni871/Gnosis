@@ -2828,5 +2828,229 @@
     "title": "An Humble Attempt (1747); Religious Affections (1746, summary element)",
     "translator": null,
     "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "origen"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 220,
+      "latest": 230,
+      "note": "c. AD 220-230"
+    },
+    "disputedAuthorship": null,
+    "edition": "Origen, On First Principles I.1, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain), from Rufinus's Latin version",
+    "editor": null,
+    "id": "origen-on-first-principles",
+    "locator": {
+      "printCitation": "On First Principles I.1.5 (Rufinus Latin)",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 God and His Attributes fathers.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "On First Principles (De Principiis)",
+    "status": "verification-pending",
+    "title": "On First Principles (De Principiis)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "athanasius"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 318,
+      "latest": 335,
+      "note": "c. AD 318-335 (traditional c. 318-323; later dating proposed)"
+    },
+    "disputedAuthorship": null,
+    "edition": "Athanasius, Against the Heathen secs. 2, 39-40, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1892; public domain; Oxford translation rev. Archibald Robertson)",
+    "editor": null,
+    "id": "athanasius-against-the-heathen",
+    "locator": {
+      "printCitation": "Against the Heathen sec. 39.6",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 God and His Attributes fathers.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Against the Heathen (Contra Gentes)",
+    "status": "verification-pending",
+    "title": "Against the Heathen (Contra Gentes)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "basil-of-caesarea"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": 376,
+      "latest": null,
+      "note": "c. AD 376"
+    },
+    "disputedAuthorship": null,
+    "edition": "Basil of Caesarea, Letter 234.1, trans. Blomfield Jackson, in Nicene and Post-Nicene Fathers, Second Series, vol. 8, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1895; public domain); https://www.newadvent.org/fathers/3202234.htm",
+    "editor": null,
+    "id": "basil-of-caesarea-letter-234",
+    "locator": {
+      "printCitation": "Letter 234.1",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 God and His Attributes fathers.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Letter 234 (to Amphilochius)",
+    "status": "verification-pending",
+    "title": "Letter 234 (to Amphilochius)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "gregory-of-nyssa"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 380,
+      "latest": 383,
+      "note": "c. AD 380-383"
+    },
+    "disputedAuthorship": null,
+    "edition": "Gregory of Nyssa, Against Eunomius VIII.1, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Second Series, vol. 5, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1893; public domain); https://www.newadvent.org/fathers/290108.htm",
+    "editor": null,
+    "id": "gregory-of-nyssa-against-eunomius",
+    "locator": {
+      "printCitation": "Against Eunomius VIII.1",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 God and His Attributes fathers.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Against Eunomius",
+    "status": "verification-pending",
+    "title": "Against Eunomius",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "augustine"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 397,
+      "latest": 401,
+      "note": "AD 397-401 (scope c. 400-430)"
+    },
+    "disputedAuthorship": null,
+    "edition": "Augustine, Confessions XI.11,13, trans. J. G. Pilkington, in Nicene and Post-Nicene Fathers, First Series, vol. 1, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1886; public domain)",
+    "editor": null,
+    "id": "augustine-confessions",
+    "locator": {
+      "printCitation": "Confessions XI.11.13",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 God and His Attributes fathers.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Confessions",
+    "status": "verification-pending",
+    "title": "Confessions",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "anselm"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 1077,
+      "latest": 1078,
+      "note": "AD 1077-1078"
+    },
+    "disputedAuthorship": null,
+    "edition": "Anselm, Proslogium chs. 2-3, trans. Sidney Norton Deane, in St. Anselm: Proslogium; Monologium; An Appendix in Behalf of the Fool by Gaunilon; and Cur Deus Homo (Chicago: Open Court Publishing Co., 1903; public domain)",
+    "editor": null,
+    "id": "anselm-proslogion",
+    "locator": {
+      "printCitation": "Proslogion ch. 2",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 God and His Attributes fathers.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Proslogion (Proslogium)",
+    "status": "verification-pending",
+    "title": "Proslogion (Proslogium)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "jonathan-edwards"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1731,
+      "latest": null,
+      "note": "AD 1731 (preached 8 July 1731; scope 1730s-1750s)"
+    },
+    "disputedAuthorship": null,
+    "edition": "Jonathan Edwards, 'God Glorified in the Work of Redemption, by the Greatness of Man's Dependence upon Him in the Whole of It,' in The Works of Jonathan Edwards, vol. 2, ed. Edward Hickman (London, 1834; public domain), via CCEL; https://www.ccel.org/ccel/edwards/works2.ii.ii.html",
+    "editor": null,
+    "id": "jonathan-edwards-god-glorified-in-mans-dependence",
+    "locator": {
+      "printCitation": "God Glorified in Man's Dependence, Doctrine statement",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 God and His Attributes fathers.",
+    "originalLanguage": null,
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "God Glorified in Man's Dependence (sermon)",
+    "status": "verification-pending",
+    "title": "God Glorified in Man's Dependence (sermon)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "karl-barth"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 1932,
+      "latest": 1967,
+      "note": "AD 1932-1967 (II/1 German 1940)"
+    },
+    "disputedAuthorship": null,
+    "edition": "Karl Barth, Church Dogmatics, vol. II/1, The Doctrine of God, secs. 28-31 (sec. 28 'The Being of God as the One Who Loves in Freedom'; sec. 30 perfections of divine loving; sec. 31 perfections of divine freedom) (German Die kirchliche Dogmatik II/1, 1940; English trans. T. & T. Clark, in copyright) — summary only, no quotation",
+    "editor": null,
+    "id": "karl-barth-church-dogmatics",
+    "locator": {
+      "printCitation": "CD II/1 sec.28 — quote-null, summary-only (copyright)",
+      "url": null
+    },
+    "notes": "Stub 2026-12-26 God and His Attributes fathers. Public-domain status verification-pending pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Church Dogmatics II/1, The Doctrine of God",
+    "status": "verification-pending",
+    "title": "Church Dogmatics II/1, The Doctrine of God",
+    "translator": null,
+    "verificationRecordIds": []
   }
 ]
