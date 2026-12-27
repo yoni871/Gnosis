@@ -272,7 +272,7 @@ export function findNonPublishedDoctrineRecords({ researchDir, doctrine }) {
 // — a title too generic to match safely, or a string that also
 // appears in published content (its presence is explained by the
 // published record) — and never clear a failure.
-export function checkDoctrineGate({ researchDir, generatedDir, distDir, doctrine, demoFile = null, extraExplainedText = "" }) {
+export function checkDoctrineGate({ researchDir, generatedDir, distDir, doctrine, demoFile = null, extraExplainedText = "", distTextCache = null }) {
     const failures = [];
     const warnings = [];
     const generatedPath = path.join(generatedDir, `${doctrine}.json`);
@@ -333,11 +333,44 @@ export function checkDoctrineGate({ researchDir, generatedDir, distDir, doctrine
     // explained by the demo. A title too generic to check by
     // substring is skipped the same way — a bare short word matches
     // published prose that merely mentions it.
+    // Whether a leak string is explained (or too generic to check)
+    // depends only on the explained text, not on the file being
+    // scanned — but dist/ holds hundreds of files and the explained
+    // text is megabytes, so re-running `explainedText.includes` for
+    // every entry in every file made this gate take minutes and
+    // pushed CI jobs past their timeout. Classify each entry once
+    // per (explainedText, allowIdSkip) pair; the per-file loop below
+    // still emits the same warnings and failures in the same order.
+    const dispositionCaches = [];
+    const dispositionsFor = (explainedText, allowIdSkip) => {
+        let cache = dispositionCaches.find(
+            (candidate) => candidate.explainedText === explainedText && candidate.allowIdSkip === allowIdSkip,
+        );
+        if (!cache) {
+            const dispositions = new Map();
+            for (const record of nonPublished) {
+                for (const entry of record.strings) {
+                    if (entry.type === "id") {
+                        dispositions.set(entry, allowIdSkip && explainedText.includes(entry.text) ? "id-explained" : "check");
+                    } else if (entry.type === "title" && (entry.text.length < 10 || !/[\s\-:;,.]/.test(entry.text))) {
+                        dispositions.set(entry, "generic");
+                    } else {
+                        dispositions.set(entry, explainedText.includes(entry.text) ? "explained" : "check");
+                    }
+                }
+            }
+            cache = { explainedText, allowIdSkip, dispositions };
+            dispositionCaches.push(cache);
+        }
+        return cache.dispositions;
+    };
     const checkText = (label, text, explainedText, allowIdSkip) => {
+        const dispositions = dispositionsFor(explainedText, allowIdSkip);
         for (const record of nonPublished) {
             for (const entry of record.strings) {
+                const disposition = dispositions.get(entry);
                 if (entry.type === "id") {
-                    if (allowIdSkip && explainedText.includes(entry.text)) {
+                    if (disposition === "id-explained") {
                         warnings.push(
                             `non-published ${record.kind} id "${entry.text}" also appears in published content or the demonstration study — the occurrence in ${label} is explained by that source.`,
                         );
@@ -348,13 +381,13 @@ export function checkDoctrineGate({ researchDir, generatedDir, distDir, doctrine
                     }
                     continue;
                 }
-                if (entry.type === "title" && (entry.text.length < 10 || !/[\s\-:;,.]/.test(entry.text))) {
+                if (disposition === "generic") {
                     warnings.push(
                         `non-published ${record.kind} title "${entry.text}" (id "${record.id}") is too generic to check by substring — the id check still applies.`,
                     );
                     continue;
                 }
-                if (explainedText.includes(entry.text)) {
+                if (disposition === "explained") {
                     warnings.push(
                         `non-published ${record.kind} ${entry.type} "${truncate(entry.text)}" (id "${record.id}") also appears in published content or the demonstration study — the id check still applies.`,
                     );
@@ -374,11 +407,14 @@ export function checkDoctrineGate({ researchDir, generatedDir, distDir, doctrine
     }
     if (distDir && existsSync(distDir)) {
         for (const file of listFilesRecursive(distDir)) {
-            let text;
-            try {
-                text = readFileSync(file, "utf8");
-            } catch {
-                continue;
+            let text = distTextCache?.get(file);
+            if (text === undefined) {
+                try {
+                    text = readFileSync(file, "utf8");
+                } catch {
+                    continue;
+                }
+                distTextCache?.set(file, text);
             }
             checkText(`dist/${path.relative(distDir, file)}`, text, `${publishedText}\n${demoText}\n${extraExplainedText}`, true);
         }
@@ -409,11 +445,15 @@ export function checkAllDoctrineGates({ researchDir, generatedDir, distDir, doct
         const file = path.join(generatedDir, `${doctrine}.json`);
         return existsSync(file) ? readFileSync(file, "utf8") : "";
     }).join("\n");
+    // Every doctrine scans the same dist/ tree; read each file once
+    // and share the texts across the per-doctrine gates.
+    const distTextCache = new Map();
     for (const doctrine of doctrines) {
         const result = checkDoctrineGate({
             researchDir, generatedDir, distDir, doctrine,
             demoFile: doctrine === demoDoctrine ? demoFile : null,
             extraExplainedText: unionPublishedText,
+            distTextCache,
         });
         failures.push(...result.failures);
         warnings.push(...result.warnings);
