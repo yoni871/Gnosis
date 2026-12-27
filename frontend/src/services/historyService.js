@@ -13,6 +13,7 @@
 // pages work with the backend down.
 
 import bibleChapters from "../data/bibleChapters.json";
+import historyIndex from "../generated/history/index.json";
 import { chapterPath } from "../utils/seo";
 import {
     slugifyBookName,
@@ -28,58 +29,50 @@ export { slugifyBookName, formatScriptureRange };
 const BOOK_NAMES = Object.keys(bibleChapters);
 const OLD_TESTAMENT_COUNT = 39;
 
-function eagerValues(modules) {
-    return Object.entries(modules).map(([key, mod]) => ({
-        key,
-        value: mod && mod.default !== undefined ? mod.default : mod,
-    }));
+const generatedBooks = new Map(Object.entries(historyIndex.books));
+const generatedEvents = new Map(Object.entries(historyIndex.events));
+const generatedCategories = new Map(Object.entries(historyIndex.categories));
+const generatedTopics = new Map();
+for (const module of Object.values(import.meta.glob("../generated/history/topics/*/*.json", { eager: true }))) {
+    const topic = module.default;
+    if (topic?.id) generatedTopics.set(topic.id, topic);
 }
-
-// Generated content, read once at module load. In a production build the
-// directory holds only published records; with zero published records
-// every glob matches nothing and every list is empty.
-const generatedBooks = new Map();
-for (const { value } of eagerValues(
-    import.meta.glob("../generated/history/books/*.json", { eager: true }),
-)) {
-    if (value && typeof value.id === "string") generatedBooks.set(value.id, value);
-}
-const generatedEvents = new Map();
-for (const { value } of eagerValues(
-    import.meta.glob("../generated/history/events/*.json", { eager: true }),
-)) {
-    if (value && typeof value.id === "string") generatedEvents.set(value.id, value);
-}
+const eventRecordLoaders = import.meta.glob("../generated/history/events/*.json");
+const categoryRecordLoaders = import.meta.glob("../generated/history/categories/*.json");
 // Event prose is code-split per event and fetched only when its study page opens.
 const eventMarkdownLoaders = import.meta.glob("../generated/history/events/*.md", {
     query: "?raw",
     import: "default",
 });
-// Generated categories, read once at module load like the events above.
-// The generated book records carry a unified `entries` array (kind
-// "event" | "category"); a category entry's categoryId resolves here.
-const generatedCategories = new Map();
-for (const { value } of eagerValues(
-    import.meta.glob("../generated/history/categories/*.json", { eager: true }),
-)) {
-    if (value && typeof value.id === "string") generatedCategories.set(value.id, value);
-}
 // Category prose is code-split per category, like event prose.
 const categoryMarkdownLoaders = import.meta.glob("../generated/history/categories/*.md", {
     query: "?raw",
     import: "default",
 });
-const generatedTopics = new Map();
-for (const { value } of eagerValues(
-    import.meta.glob("../generated/history/topics/*/*.json", { eager: true }),
-)) {
-    if (value && typeof value.id === "string") generatedTopics.set(value.id, value);
+let generatedSources = null;
+let sourcesPromise;
+export async function loadSources() {
+    if (generatedSources) return generatedSources;
+    sourcesPromise ??= import("../generated/history/sources.json")
+        .then((module) => {
+            generatedSources = module.default;
+            return generatedSources;
+        })
+        .catch((error) => {
+            sourcesPromise = undefined;
+            throw error;
+        });
+    return sourcesPromise;
 }
-let generatedSources = {};
-for (const { value } of eagerValues(
-    import.meta.glob("../generated/history/sources.json", { eager: true }),
-)) {
-    if (value && typeof value === "object") generatedSources = value;
+
+export async function loadHistoryRecord(kind, id) {
+    const loaders = kind === "category" ? categoryRecordLoaders : kind === "event" ? eventRecordLoaders : null;
+    if (!loaders) return null;
+    const slug = kind === "category" ? categorySlug(id) : eventSlug(id);
+    const loader = loaders[`../generated/history/${kind === "category" ? "categories" : "events"}/${slug}.json`];
+    if (!loader) return null;
+    const module = await loader();
+    return module.default;
 }
 
 export function listBooks() {
@@ -228,11 +221,11 @@ export function getTopic(topicId) {
 }
 
 export function getSource(sourceId) {
-    return generatedSources[sourceId] ?? null;
+    return generatedSources?.[sourceId] ?? null;
 }
 
 export function listSources() {
-    return Object.values(generatedSources);
+    return Object.values(generatedSources ?? {});
 }
 
 // Every book that carries this event (for the cross-book connection chips).
@@ -256,13 +249,13 @@ export function getBooksForCategory(categoryId) {
 
 // Load one event's prose and split it into its contract sections, with
 // [^source-id] footnotes resolved to numbered links into the sources list.
-export async function loadEventSections(eventId) {
+export async function loadEventSections(eventId, sourceIds) {
     const slug = eventSlug(eventId);
     const loader = eventMarkdownLoaders[`../generated/history/events/${slug}.md`];
     if (!loader) return null;
     const mdText = await loader();
     const parsed = parseHistoryMarkdown(mdText);
-    const known = Object.keys(generatedSources);
+    const known = sourceIds ?? (await loadHistoryRecord("event", eventId))?.sources ?? [];
     // One shared footnote list threads through every section so footnote
     // numbers run continuously through the event instead of restarting
     // at 1 in each section (editorial fix, 2026-11-11).
@@ -284,13 +277,13 @@ export async function loadEventSections(eventId) {
 // numbering. A category's fullRange is never used here (and never passed
 // to the companion): the companion passage is always primaryScripture,
 // chosen by the study page.
-export async function loadCategorySections(categoryId) {
+export async function loadCategorySections(categoryId, sourceIds) {
     const slug = categorySlug(categoryId);
     const loader = categoryMarkdownLoaders[`../generated/history/categories/${slug}.md`];
     if (!loader) return null;
     const mdText = await loader();
     const parsed = parseHistoryMarkdown(mdText);
-    const known = Object.keys(generatedSources);
+    const known = sourceIds ?? (await loadHistoryRecord("category", categoryId))?.sources ?? [];
     // One shared footnote list threads through every section so footnote
     // numbers run continuously through the category instead of restarting
     // at 1 in each section (editorial fix, 2026-11-11).

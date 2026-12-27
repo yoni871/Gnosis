@@ -7,7 +7,8 @@
 // rendered here: the public list shows author, title, publication
 // details, and the original-source link only. Contested-interpretation
 // qualifications live in the prose and connection notes, not in badges.
-import { getSource } from "../../services/historyService";
+import { useEffect, useState } from "react";
+import { getSource, loadSources } from "../../services/historyService";
 
 function formatSource(source) {
     const parts = [];
@@ -19,7 +20,21 @@ function formatSource(source) {
     return parts.join(". ");
 }
 
-export default function HistorySourcesList({ sourceIds = [] }) {
+export default function HistorySourcesList({ sourceIds = [], onLoaded }) {
+    const [loaded, setLoaded] = useState(sourceIds.length === 0);
+    const [error, setError] = useState(false);
+    useEffect(() => {
+        if (sourceIds.length === 0) {
+            onLoaded?.();
+            return;
+        }
+        let active = true;
+        loadSources().then(() => { if (active) { setLoaded(true); onLoaded?.(); } })
+            .catch(() => { if (active) setError(true); });
+        return () => { active = false; };
+    }, [onLoaded, sourceIds.length]);
+    if (error) return <p role="alert">Sources could not be loaded.</p>;
+    if (!loaded) return <p role="status">Loading sources…</p>;
     const sources = sourceIds.map((id) => ({ id, source: getSource(id) })).filter((entry) => entry.source);
     if (sources.length === 0) return null;
     return (

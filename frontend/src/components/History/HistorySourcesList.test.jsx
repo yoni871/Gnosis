@@ -4,10 +4,11 @@
 // a not-independently-verified source and a verified source must both
 // render without any verification text.
 import { describe, expect, it, vi } from "vitest";
-import { render, screen } from "@testing-library/react";
+import { render, screen, waitFor } from "@testing-library/react";
 import HistorySourcesList from "./HistorySourcesList";
 
 vi.mock("../../services/historyService", () => ({
+    loadSources: async () => ({}),
     getSource: (id) => {
         if (id === "source-unverified") {
             return {
@@ -40,9 +41,9 @@ vi.mock("../../services/historyService", () => ({
 }));
 
 describe("HistorySourcesList", () => {
-    it("renders authors, titles, details, and links without verification labels", () => {
+    it("renders authors, titles, details, and links without verification labels", async () => {
         render(<HistorySourcesList sourceIds={["source-unverified", "source-verified"]} />);
-        expect(screen.getByText(/Catherine McDowell/)).toBeInTheDocument();
+        expect(await screen.findByText(/Catherine McDowell/)).toBeInTheDocument();
         expect(screen.getByText(/Human Identity and Purpose Redefined/)).toBeInTheDocument();
         expect(screen.getByText(/Nicole Brisch/)).toBeInTheDocument();
         expect(screen.getByText(/Marduk \(god\)/)).toBeInTheDocument();
@@ -52,8 +53,8 @@ describe("HistorySourcesList", () => {
         expect(document.querySelector(".history-source-verification")).toBeNull();
     });
 
-    it("renders nothing when no sources resolve", () => {
+    it("renders nothing when no sources resolve", async () => {
         const { container } = render(<HistorySourcesList sourceIds={["source-missing"]} />);
-        expect(container).toBeEmptyDOMElement();
+        await waitFor(() => expect(container).toBeEmptyDOMElement());
     });
 });

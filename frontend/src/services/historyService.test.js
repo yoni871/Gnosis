@@ -3,11 +3,10 @@
 // published events ARE present: Genesis has ten events and every
 // other book is "Upcoming". Dev-mode loading is covered by the content-lib
 // tests (which generate into temp dirs) and the local dev-flag preview.
-import { mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
-import process from "node:process";
 import { fileURLToPath } from "node:url";
-import { afterAll, beforeAll, describe, expect, it, vi } from "vitest";
+import { describe, expect, it } from "vitest";
 import { bookById, readTreeInventory } from "./historyTestHelpers";
 import {
     buildBookTimeline,
@@ -22,11 +21,14 @@ import {
     getEvent,
     getEventBySlug,
     getFirstPublishedEvent,
+    getSource,
     listBookEntries,
     listBooks,
     listCategoriesForBook,
     listEventsForBook,
     loadCategorySections,
+    loadHistoryRecord,
+    loadSources,
     readerLinkFor,
     slugifyBookName,
 } from "./historyService";
@@ -453,7 +455,7 @@ describe("category lookups in a production build (twenty-seven categories publis
         expect(getCategoryBySlug("patriarchs")).toBeNull();
         expect(getCategory("category-primeval-origins")).toBeNull();
     });
-    it("lists the four published categories for Genesis and the seven for Exodus, none for other books", () => {
+    it("lists the four published categories for Genesis and the seven for Exodus, none for other books", async () => {
         const categories = listCategoriesForBook("genesis");
         expect(categories.map((category) => category.id)).toEqual([
             "category-nations-and-babel",
@@ -475,7 +477,8 @@ describe("category lookups in a production build (twenty-seven categories publis
         expect(exodusCategories.map((category) => category.narrativeOrder)).toEqual([15, 16, 17, 18, 19, 20, 21]);
         expect(exodusCategories.every((category) => category.status === "published")).toBe(true);
         expect(exodusCategories.every((category) => !("claims" in category) && !("review" in category))).toBe(true);
-        expect(exodusCategories[0].sources).toEqual([
+        // Exact source IDs live in lazy records; metadata retains only counts.
+        expect((await loadHistoryRecord("category", exodusCategories[0].id)).sources).toEqual([
             "source-augustine-city-of-god",
             "source-bdb-lexicon",
             "source-bible-gateway-kjv",
@@ -494,7 +497,7 @@ describe("category lookups in a production build (twenty-seven categories publis
             "source-philo-life-of-moses",
             "source-sinuhe-gardiner",
         ]);
-        expect(exodusCategories[1].sources).toEqual([
+        expect((await loadHistoryRecord("category", exodusCategories[1].id)).sources).toEqual([
             "source-augustine-city-of-god",
             "source-bdb-lexicon",
             "source-bible-gateway-kjv",
@@ -512,7 +515,7 @@ describe("category lookups in a production build (twenty-seven categories publis
             "source-nets-septuagint-exodus",
             "source-philo-life-of-moses",
         ]);
-        expect(exodusCategories[2].sources).toEqual([
+        expect((await loadHistoryRecord("category", exodusCategories[2].id)).sources).toEqual([
             "source-augustine-city-of-god",
             "source-bdb-lexicon",
             "source-bible-gateway-kjv",
@@ -532,7 +535,7 @@ describe("category lookups in a production build (twenty-seven categories publis
             "source-philo-life-of-moses",
             "source-philo-questions-exodus",
         ]);
-        expect(exodusCategories[3].sources).toEqual([
+        expect((await loadHistoryRecord("category", exodusCategories[3].id)).sources).toEqual([
             "source-augustine-city-of-god",
             "source-bdb-lexicon",
             "source-bible-gateway-kjv",
@@ -551,7 +554,7 @@ describe("category lookups in a production build (twenty-seven categories publis
             "source-philo-life-of-moses",
             "source-sarna-exodus",
         ]);
-        expect(exodusCategories[4].sources).toEqual([
+        expect((await loadHistoryRecord("category", exodusCategories[4].id)).sources).toEqual([
             "source-augustine-city-of-god",
             "source-bdb-lexicon",
             "source-bible-gateway-kjv",
@@ -571,7 +574,7 @@ describe("category lookups in a production build (twenty-seven categories publis
             "source-philo-life-of-moses",
             "source-talmud-shabbat",
         ]);
-        expect(exodusCategories[5].sources).toEqual([
+        expect((await loadHistoryRecord("category", exodusCategories[5].id)).sources).toEqual([
             "source-augustine-city-of-god",
             "source-bdb-lexicon",
             "source-bible-gateway-kjv",
@@ -588,7 +591,7 @@ describe("category lookups in a production build (twenty-seven categories publis
             "source-nets-septuagint-exodus",
             "source-philo-life-of-moses",
         ]);
-        expect(exodusCategories[6].sources).toEqual([
+        expect((await loadHistoryRecord("category", exodusCategories[6].id)).sources).toEqual([
             "source-augustine-city-of-god",
             "source-bdb-lexicon",
             "source-bible-gateway-kjv",
@@ -675,148 +678,98 @@ describe("category lookups in a production build (twenty-seven categories publis
 // here: the sort is one comparator over the unified entries array, and
 // it is covered for events (Genesis, above) and for categories (below),
 // with the interleaved case covered by the sitemap fixture tests.
-describe("category fixtures (generated-content globs)", () => {
-    const generatedDir = path.join(process.cwd(), "src", "generated", "history");
-    const categoriesDir = path.join(generatedDir, "categories");
-    const fixtureCategoryA = {
-        id: "category-primeval-origins",
-        title: "Primeval Origins",
-        category: "category",
-        status: "published",
-        primaryScripture: { book: "Genesis", bookId: "genesis", startChapter: 1, startVerse: 1, endChapter: 2, endVerse: 3 },
-        fullRange: { book: "Genesis", bookId: "genesis", startChapter: 1, startVerse: 1, endChapter: 11, endVerse: 32 },
-        era: "primeval",
-        date: { type: "unknown", label: "No established date", yearStart: null, yearEnd: null },
-        locations: [],
-        topics: [],
-        relatedEvents: ["event-creation"],
-        connections: [],
-        sources: [],
-        review: {},
-    };
-    const fixtureCategoryB = {
-        id: "category-patriarchal-era",
-        title: "The Patriarchal Era",
-        category: "category",
-        status: "published",
-        primaryScripture: { book: "Genesis", bookId: "genesis", startChapter: 12, startVerse: 1, endChapter: 12, endVerse: 3 },
-        fullRange: { book: "Genesis", bookId: "genesis", startChapter: 12, startVerse: 1, endChapter: 50, endVerse: 26 },
-        era: "patriarchal",
-        date: { type: "unknown", label: "No established date", yearStart: null, yearEnd: null },
-        locations: [],
-        topics: [],
-        relatedEvents: [],
-        connections: [],
-        sources: [],
-        review: {},
-    };
-    const fixtureMarkdown = [
-        "## Overview",
-        "",
-        "Primeval origins overview prose. [^source-test-alpha]",
-        "",
-        "## Ancient World",
-        "",
-        "### Primeval stories and divine sovereignty",
-        "",
-        "Ancient world subsection prose. [^source-test-beta]",
-        "",
-        "## Why This Context Matters",
-        "",
-        "Why primeval origins matter prose. [^source-test-alpha]",
-        "",
-    ].join("\n");
-    const fixtureBook = {
-        id: "fixture-book",
-        title: "Fixture Book",
-        testament: "OT",
-        introduction: "Fixture book: categories only, no events.",
-        entries: [
-            // Deliberately out of narrative order in the file: the
-            // loader must sort by narrativeOrder, not file order.
-            { kind: "category", categoryId: "category-patriarchal-era", narrativeOrder: 2, bookNote: "The patriarchal era in brief." },
-            { kind: "category", categoryId: "category-primeval-origins", narrativeOrder: 1, bookNote: "The primeval era in brief." },
-        ],
-    };
-    const fixturePaths = [
-        path.join(categoriesDir, "category-primeval-origins.json"),
-        path.join(categoriesDir, "category-patriarchal-era.json"),
-        path.join(categoriesDir, "primeval-origins.md"),
-        path.join(generatedDir, "books", "fixture-book.json"),
-    ];
-
-    let svc;
-    beforeAll(async () => {
-        // Self-healing: a previous crashed run may have left fixtures
-        // behind; remove them before writing fresh ones.
-        for (const file of fixturePaths) rmSync(file, { force: true });
-        mkdirSync(categoriesDir, { recursive: true });
-        writeFileSync(fixturePaths[0], JSON.stringify(fixtureCategoryA, null, 2));
-        writeFileSync(fixturePaths[1], JSON.stringify(fixtureCategoryB, null, 2));
-        writeFileSync(fixturePaths[2], fixtureMarkdown);
-        writeFileSync(fixturePaths[3], JSON.stringify(fixtureBook, null, 2));
-        // Fresh module instance: the service reads the generated globs
-        // once at import time, so the fixtures must exist first. The
-        // query string forces Vite to re-transform the module — without
-        // it, the cached transform keeps the stale (pre-fixture) glob
-        // expansion even after vi.resetModules().
-        vi.resetModules();
-        svc = await import("./historyService?category-fixture");
-    });
-    afterAll(() => {
-        for (const file of fixturePaths) rmSync(file, { force: true });
+describe("lazy category behavior", () => {
+    it("resolves slugs to the correct compact record and full lazy record", async () => {
+        const metadata = getCategoryBySlug("nations-and-babel");
+        expect(metadata).toMatchObject({ id: "category-nations-and-babel", title: "The Nations and Babel" });
+        expect(categorySlug(metadata.id)).toBe("nations-and-babel");
+        const full = await loadHistoryRecord("category", metadata.id);
+        expect(full).toMatchObject({ id: metadata.id, title: metadata.title, primaryScripture: metadata.primaryScripture });
+        expect(getCategoryBySlug("no-such-category")).toBeNull();
+        await expect(loadHistoryRecord("category", "category-no-such-category")).resolves.toBeNull();
     });
 
-    it("resolves a fixture category by id and by slug", () => {
-        expect(svc.getCategory("category-primeval-origins")).toEqual(fixtureCategoryA);
-        expect(svc.getCategoryBySlug("primeval-origins")).toEqual(fixtureCategoryA);
-        expect(svc.getCategory("category-patriarchal-era")).toEqual(fixtureCategoryB);
-        expect(svc.categorySlug("category-patriarchal-era")).toBe("patriarchal-era");
-        expect(svc.getCategory("category-no-such")).toBeNull();
-    });
-    it("lists the fixture book's categories in narrative order, not file order", () => {
-        const categories = svc.listCategoriesForBook("fixture-book");
-        expect(categories.map((category) => category.id)).toEqual([
-            "category-primeval-origins",
-            "category-patriarchal-era",
+    it("keeps exact narrative order and book notes in the lazy index", () => {
+        const entries = listBookEntries("genesis").filter((entry) => entry.kind === "category");
+        expect(entries.map(({ id, narrativeOrder }) => [id, narrativeOrder])).toEqual([
+            ["category-nations-and-babel", 11],
+            ["category-abraham-and-sarah", 12],
+            ["category-isaac-jacob-and-esau", 13],
+            ["category-joseph-and-israel-in-egypt", 14],
         ]);
-        expect(categories[0].bookNote).toBe("The primeval era in brief.");
-        expect(categories[0].narrativeOrder).toBe(1);
-        expect(categories[1].bookNote).toBe("The patriarchal era in brief.");
-        expect(categories[1].narrativeOrder).toBe(2);
-        // The fresh module instance still sees the real generated
-        // content: Genesis carries its four published categories.
-        expect(svc.listCategoriesForBook("genesis").map((category) => category.id)).toEqual([
-            "category-nations-and-babel",
-            "category-abraham-and-sarah",
-            "category-isaac-jacob-and-esau",
-            "category-joseph-and-israel-in-egypt",
-        ]);
+        expect(entries[0].bookNote).toContain("Genesis 10:1-11:32");
+        expect(buildBookTimeline("genesis")).toEqual(listBookEntries("genesis"));
     });
-    it("listBookEntries tags each entry with its kind and narrative order", () => {
-        const entries = svc.listBookEntries("fixture-book");
-        expect(entries).toHaveLength(2);
-        expect(entries[0]).toMatchObject({ id: "category-primeval-origins", kind: "category", narrativeOrder: 1 });
-        expect(entries[1]).toMatchObject({ id: "category-patriarchal-era", kind: "category", narrativeOrder: 2 });
-        expect(svc.buildBookTimeline("fixture-book")).toEqual(entries);
+
+    it("finds the exact book carrying a category", () => {
+        expect(getBooksForCategory("category-nations-and-babel").map((book) => book.id)).toEqual(["genesis"]);
+        expect(getBooksForCategory("category-no-such-category")).toEqual([]);
     });
-    it("finds the books carrying a fixture category", () => {
-        const books = svc.getBooksForCategory("category-primeval-origins");
-        expect(books.map((book) => book.id)).toEqual(["fixture-book"]);
-        expect(svc.getBooksForCategory("category-no-such")).toEqual([]);
+
+    it("numbers repeated footnotes continuously across lazy-loaded sections", async () => {
+        const id = "category-nations-and-babel";
+        const full = await loadHistoryRecord("category", id);
+        const sections = await loadCategorySections(id, full.sources);
+        expect(sections.overview.markdown).toContain("[1](#source-source-bible-gateway-kjv)");
+        expect(sections.overview.markdown).toContain("[2](#source-source-speiser-genesis-anchor-bible)");
+        const context = [sections.ancientWorld.markdown, ...sections.ancientWorldSubsections.map((part) => part.markdown)].join("\n");
+        expect(context).toContain("[2](#source-source-speiser-genesis-anchor-bible)");
+        expect(context).toContain("[8](#source-source-keil-delitzsch-genesis)");
+        expect(sections.whyItMatters.markdown).toContain("[1](#source-source-bible-gateway-kjv)");
+        expect(sections.whyItMatters.markdown).toContain("[7](#source-source-westermann-genesis)");
+        await expect(loadCategorySections("category-no-such-category", [])).resolves.toBeNull();
     });
-    it("loads a fixture category's sections with continuous footnote numbering", async () => {
-        const sections = await svc.loadCategorySections("category-primeval-origins");
-        expect(sections).not.toBeNull();
-        expect(sections.overview.markdown).toContain("Primeval origins overview prose.");
-        expect(sections.overview.markdown).toContain("[1](#source-source-test-alpha)");
-        expect(sections.ancientWorldSubsections).toHaveLength(1);
-        expect(sections.ancientWorldSubsections[0].heading).toBe("Primeval stories and divine sovereignty");
-        expect(sections.ancientWorldSubsections[0].markdown).toContain("[2](#source-source-test-beta)");
-        // The same source cited again in Why It Matters keeps its first
-        // number instead of restarting at 1.
-        expect(sections.whyItMatters.markdown).toContain("[1](#source-source-test-alpha)");
-        expect(sections.whyItMatters.markdown).toContain("Why primeval origins matter prose.");
-        await expect(svc.loadCategorySections("category-no-such")).resolves.toBeNull();
+});
+
+describe("lazy History records", () => {
+    it("indexes every published category without dropping navigation or count data", () => {
+        const dir = path.resolve(here, "../generated/history/categories");
+        for (const name of readdirSync(dir).filter((file) => file.endsWith(".json"))) {
+            const full = JSON.parse(readFileSync(path.join(dir, name), "utf8"));
+            const metadata = getCategory(full.id);
+            expect(metadata, name).toMatchObject({
+                id: full.id, title: full.title, status: full.status,
+                date: full.date, primaryScripture: full.primaryScripture,
+                connectionCount: full.connections.length,
+                sourceCount: full.sources.length,
+            });
+            expect(metadata).not.toHaveProperty("connections");
+            expect(metadata).not.toHaveProperty("sources");
+        }
+    });
+    it("keeps study-only connections out of route metadata", async () => {
+        const category = getCategory("category-oppression-and-moses-early-life");
+        expect(category).not.toBeNull();
+        expect(category).not.toHaveProperty("connections");
+        expect(category).not.toHaveProperty("sources");
+        const full = await loadHistoryRecord("category", category.id);
+        expect(full.id).toBe(category.id);
+        expect(full.primaryScripture).toEqual(category.primaryScripture);
+        expect(full.connections).toHaveLength(category.connectionCount);
+        expect(full.sources).toHaveLength(category.sourceCount);
+        await expect(loadHistoryRecord("category", "category-no-such")).resolves.toBeNull();
+    });
+    it("resolves exact Exodus source references through the lazy source registry", async () => {
+        const full = await loadHistoryRecord("category", "category-oppression-and-moses-early-life");
+        await loadSources();
+        expect(full.sources).toContain("source-bible-odyssey-moses");
+        expect(full.sources).toContain("source-bdb-lexicon");
+        expect(full.sources.every((id) => getSource(id)?.id === id)).toBe(true);
+        expect(getSource("source-bible-odyssey-moses")).toMatchObject({
+            id: "source-bible-odyssey-moses", title: "Moses (Bible Odyssey)",
+        });
+        expect(getSource("source-bdb-lexicon")).toMatchObject({
+            id: "source-bdb-lexicon", title: "A Hebrew and English Lexicon of the Old Testament",
+        });
+        expect(getSource("source-no-such-source")).toBeNull();
+    });
+    it("resolves deep links and timelines from metadata", () => {
+        const entries = listBookEntries("exodus");
+        expect(entries[0]).toMatchObject({
+            id: "category-oppression-and-moses-early-life",
+            kind: "category",
+            narrativeOrder: 15,
+        });
+        expect(buildBookTimeline("exodus")).toEqual(entries);
     });
 });

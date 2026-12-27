@@ -1037,7 +1037,7 @@ export function checkHistoryGate({ contentDir, generatedDir, distDir }) {
     for (const dir of [path.join(generatedDir, "events"), path.join(generatedDir, "topics"), path.join(generatedDir, "categories")]) {
         for (const file of listFilesRecursive(dir)) {
             if (!file.endsWith(".json")) continue;
-            let parsed = null;
+            let parsed;
             try {
                 parsed = JSON.parse(readFileSync(file, "utf8"));
             } catch {
@@ -1313,6 +1313,27 @@ export function generateHistoryContent({ contentDir, outputDir, includeUnpublish
         }
     }
     writeFileSync(path.join(outputDir, "sources.json"), JSON.stringify(filtered, null, 2));
+
+    // This is the only History JSON needed to render the directory, resolve
+    // flat URLs, and draw timelines. Study-only connections and source details
+    // stay in the per-record chunks and the separately loaded registry.
+    const metadata = { books: {}, events: {}, categories: {} };
+    for (const kind of ["books", "events", "categories"]) {
+        for (const file of listFilesRecursive(path.join(outputDir, kind))) {
+            if (!file.endsWith(".json")) continue;
+            const data = readJson(file);
+            metadata[kind][data.id] = kind === "books" ? data : {
+                id: data.id,
+                title: data.title,
+                status: data.status,
+                date: data.date,
+                primaryScripture: data.primaryScripture,
+                connectionCount: (data.connections ?? []).length,
+                sourceCount: (data.sources ?? []).length,
+            };
+        }
+    }
+    writeFileSync(path.join(outputDir, "index.json"), JSON.stringify(metadata));
 
     manifest.events.sort();
     manifest.categories.sort();
