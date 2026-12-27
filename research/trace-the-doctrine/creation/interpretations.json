@@ -1,1 +1,1533 @@
-[]
+[
+  {
+    "alternativeReadings": [],
+    "authorId": "theophilus-of-antioch",
+    "citation": "Theophilus of Antioch, To Autolycus II.10, trans. Marcus Dods, in Ante-Nicene Fathers, vol. 2, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/02042.htm",
+    "explanation": "(C) Theophilus argues against Platonic accounts in which matter is uncreated alongside God: nothing was coeval with God, who needed nothing, existed before the ages, prepared the world for humanity, and made all things by his own Word emitted with his wisdom. In the surrounding chapters he expounds the Genesis creation account day by day as the prophets' consistent teaching. His is a second-century apologetic reading, recorded as reception.",
+    "historicalContext": "c. AD 180",
+    "id": "creation-fathers-theophilus-of-antioch",
+    "notes": "FLAG: apologetic setting against pagan philosophy; ANF chapter headings are editors'. Scripture wording in his citations not reproduced. Author and work stubs needed: theophilus-of-antioch, theophilus-of-antioch-to-autolycus (neither id found in existing doctrine timeline files). Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-1-2-3, creation-john-1-1-3, creation-prov-8-22-31.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Theophilus of Antioch, To Autolycus II.10, trans. Marcus Dods, in Ante-Nicene Fathers, vol. 2, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/02042.htm",
+      "language": "English",
+      "location": "To Autolycus II.10",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "they taught us with one consent that God made all things out of nothing; for nothing was coeval with God",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Maker, Word-and-wisdom, and out-of-nothing element (R1/R2). (D) 'Creation ex nihilo' as a technical formula is a later label for this element and must be dated when used, never projected back as his system term.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-1-2-3",
+        "creation-john-1-1-3",
+        "creation-prov-8-22-31"
+      ],
+      "dateLabel": "c. AD 180",
+      "entryKind": "father",
+      "order": 0,
+      "passageIds": [
+        "creation-gen-1-1"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "distinctive exposition of the Genesis creation account beginning at Gen 1:1, maker and Word element",
+          "evidenceLocator": "To Autolycus II.10-13",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "creation-gen-1-1",
+          "reference": "Genesis 1:1"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "light and first-day element treated in exposition, candidate only in this batch",
+          "evidenceLocator": "To Autolycus II.13",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-1-2-3",
+          "reference": "Genesis 1:2-3"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Word as helper in creation element thematic",
+          "evidenceLocator": "To Autolycus II.10",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "creation-john-1-1-3",
+          "reference": "John 1:1-3"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "wisdom with God before all things element thematic",
+          "evidenceLocator": "To Autolycus II.10",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "creation-prov-8-22-31",
+          "reference": "Proverbs 8:22-31"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-creation-fathers-theophilus-of-antioch-001"
+    ],
+    "workId": "theophilus-of-antioch-to-autolycus"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies II.10.4, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103210.htm",
+    "explanation": "(C) Against Valentinian accounts deriving matter from an aeon's passion, Irenaeus holds that the one God, needing nothing and influenced by none, freely created heaven, earth, and all things by his Word, calling the very substance of creation into being when it had no previous existence; the created order is therefore God's good work, not the fruit of a defect, and is ordered toward humanity's growth and recapitulation in Christ. Recorded as second-century anti-Gnostic reception.",
+    "historicalContext": "c. AD 180-200",
+    "id": "creation-fathers-irenaeus",
+    "notes": "FLAG: ANF text follows the old Latin version; Greek fragments preserved elsewhere. Scripture wording in his citations not reproduced. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): creation-john-1-1-3, heb-11-3, gen-1-31-2-3.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies II.10.4, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103210.htm",
+      "language": "English",
+      "location": "Against Heresies II.10.4",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "While men, indeed, cannot make anything out of nothing, but only out of matter already existing, yet God is in this point pre-eminently superior to men, that He Himself called into being the substance of His creation, when previously it had no existence.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) One maker, free creation, and goodness-of-matter element (R1/R2/R6). (D) Later ex nihilo systems and recapitulation schemes must not be projected back onto his anti-Gnostic argument.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "creation-john-1-1-3",
+        "heb-11-3",
+        "gen-1-31-2-3"
+      ],
+      "dateLabel": "c. AD 180-200",
+      "entryKind": "father",
+      "order": 1,
+      "passageIds": [
+        "creation-gen-1-1"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "distinctive treatment of God the Creator who made heaven and earth and all things therein, Gen 1:1 element",
+          "evidenceLocator": "Against Heresies II.1.1",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "creation-gen-1-1",
+          "reference": "Genesis 1:1"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "created and made all things by his Word element thematic",
+          "evidenceLocator": "Against Heresies II.2",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "creation-john-1-1-3",
+          "reference": "John 1:1-3"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "calling into being what had no existence element thematic",
+          "evidenceLocator": "Against Heresies II.10.4",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "heb-11-3",
+          "reference": "Hebrews 11:3"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "goodness of created substance element thematic",
+          "evidenceLocator": "Against Heresies II.10",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-1-31-2-3",
+          "reference": "Genesis 1:31-2:3"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-creation-fathers-irenaeus-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": null,
+    "explanation": "(C) Against Hermogenes, who placed eternal unmade matter alongside the Lord, Tertullian argues that God made all things of nothing through his own Wisdom and Word: wisdom was with God, counselled and compacted the works, and only God alone is unbegotten and uncreated, so nothing extrinsic to God can be without beginning or set before the Son. Evil therefore cannot be charged to eternal matter, and creation is God's own free work. Recorded as reception; his soul-origin teaching elsewhere is flagged in the Sin lane and is not this entry's element.",
+    "historicalContext": "c. AD 200-206",
+    "id": "creation-fathers-tertullian",
+    "notes": "FLAG: traducian element flagged per scope (his soul-origin theory, treated in Sin fathers); ANF chapter headings are editors'. Work stub needed: tertullian-against-hermogenes not in existing timeline workIds. Scripture wording in his citations not reproduced. Packet entryKind: father. Citation (no URL in packet; recorded null): Tertullian, Against Hermogenes 18, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): creation-gen-1-1, isa-40-21-26.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Tertullian, Against Hermogenes 18, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "Against Hermogenes 18",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "If any material was necessary to God in the creation of the world, as Hermogenes supposed, God had a far nobler and more suitable one in His own wisdom",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Matter, wisdom, and Word element (R1/R2). (D) 'Traducianism' as a named system and later ex nihilo formulations are dated labels; his polemic is not renamed as a later system.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "creation-gen-1-1",
+        "isa-40-21-26"
+      ],
+      "dateLabel": "c. AD 200-206",
+      "entryKind": "father",
+      "order": 2,
+      "passageIds": [
+        "creation-prov-8-22-31",
+        "creation-john-1-1-3"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation and treatment of Prov 8:27-31, wisdom present at creation element",
+          "evidenceLocator": "Against Hermogenes 18",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "creation-prov-8-22-31",
+          "reference": "Proverbs 8:22-31"
+        },
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "distinctive allusive treatment of the John 1:3 element, nothing made without the Word",
+          "evidenceLocator": "Against Hermogenes 18",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "creation-john-1-1-3",
+          "reference": "John 1:1-3"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "beginning and wisdom element thematic in checked locus",
+          "evidenceLocator": "Against Hermogenes 20",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "creation-gen-1-1",
+          "reference": "Genesis 1:1"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "counsel and wisdom element thematic",
+          "evidenceLocator": "Against Hermogenes 18",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "isa-40-21-26",
+          "reference": "Isaiah 40:21-26"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-creation-fathers-tertullian-001"
+    ],
+    "workId": "tertullian-against-hermogenes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": null,
+    "explanation": "(C) Origen sets down as apostolic teaching that one God created and arranged all things, calling them into being when nothing existed, with Christ the Word servant of the Father in the creation of all things; the diverse world of rational beings, bodies, animals, heaven, earth, and waters is held together by God's wisdom and providence toward one end of perfection, without compulsion against free will. In his wider speculative account rational beings fell from an earlier state and embodiment follows that fall, with restoration in view; that pre-existence element is his speculative reading, recorded as reception and paired with dissent.",
+    "historicalContext": "c. AD 220-230",
+    "id": "creation-fathers-origen",
+    "notes": "FLAG: transmission/Rufinus mediation mandatory — quote is Rufinus's Latin in Crombie's English, never unmediated Origen; Rufinus omitted, altered, and supplemented passages by his own prologue's account. Pre-existence element flagged. Scripture wording in his citations not reproduced. Packet entryKind: father. Citation (no URL in packet; recorded null): Origen, On First Principles, Preface 4 and II.1, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain), from the Latin of Rufinus Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): creation-gen-1-1, creation-col-1-15-17, creation-rev-21-1-8.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Origen, On First Principles, Preface 4 and II.1, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain), from the Latin of Rufinus",
+      "language": "English",
+      "location": "On First Principles, Preface 4 (Rufinus Latin)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "there is one God, who created and arranged all things, and who, when nothing existed, called all things into being",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Creator, Word, providence, and world-order element (R1/R2/R7), with pre-existence/restoration element (R8/R10) paired, no referee. (D) Later Origenist system labels must be dated and never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "creation-gen-1-1",
+        "creation-col-1-15-17",
+        "creation-rev-21-1-8"
+      ],
+      "dateLabel": "c. AD 220-230",
+      "entryKind": "father",
+      "order": 3,
+      "passageIds": [
+        "creation-john-1-1-3"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation of the John 1:3 element, all things made through the Word",
+          "evidenceLocator": "On First Principles, Preface 4",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "creation-john-1-1-3",
+          "reference": "John 1:1-3"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "beginning and end of the world element thematic",
+          "evidenceLocator": "On First Principles II.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "creation-gen-1-1",
+          "reference": "Genesis 1:1"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "one power holding together the diversity of the world element thematic",
+          "evidenceLocator": "On First Principles II.1.2-3",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "creation-col-1-15-17",
+          "reference": "Colossians 1:15-17"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "end and restoration element thematic, speculative framing flagged",
+          "evidenceLocator": "On First Principles II.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "creation-rev-21-1-8",
+          "reference": "Revelation 21:1-8"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-creation-fathers-origen-001"
+    ],
+    "workId": "origen-de-principiis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": "Athanasius, On the Incarnation 3, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892; public domain); https://www.ccel.org/ccel/schaff/npnf204.vii.ii.iii.html",
+    "explanation": "(C) Athanasius rejects both spontaneous origin and creation from pre-existing matter as godlessness: God, essentially good and grudging existence to none, made the universe out of nothing through his Word, and gave humanity, unable by its created condition to continue in one stay, the further gift of the image and a share in the Word's power, secured by command and garden. Creation and renewal are thus one Word's work. Recorded as fourth-century reception.",
+    "historicalContext": "c. AD 318-335 (scope c. 318-360; date disputed)",
+    "id": "creation-fathers-athanasius",
+    "notes": "FLAG: date disputed (traditional c. 318-323, later dating proposed; scope range retained). Robertson NPNF wording only — the widely circulated Lawson translation is in copyright and was not used. Scripture wording in his citations not reproduced. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): creation-john-1-1-3, creation-gen-1-26-28.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Athanasius, On the Incarnation 3, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892; public domain); https://www.ccel.org/ccel/schaff/npnf204.vii.ii.iii.html",
+      "language": "English",
+      "location": "On the Incarnation 3.3",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "grudging existence to none, He has made all things out of nothing by His own Word, Jesus Christ our Lord",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Out-of-nothing, Word, goodness, and image-gift element (R1/R2/R5/R6). (D) Later ex nihilo and image systems must not be projected back onto his argument.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "creation-john-1-1-3",
+        "creation-gen-1-26-28"
+      ],
+      "dateLabel": "c. AD 318-335 (scope c. 318-360; date disputed)",
+      "entryKind": "father",
+      "order": 4,
+      "passageIds": [
+        "creation-gen-1-1",
+        "heb-11-3"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation of Gen 1:1, God creating heaven and earth element",
+          "evidenceLocator": "On the Incarnation 3.1",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "creation-gen-1-1",
+          "reference": "Genesis 1:1"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation of Heb 11:3, worlds framed by God's word element",
+          "evidenceLocator": "On the Incarnation 3.2",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "heb-11-3",
+          "reference": "Hebrews 11:3"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "all things made by the Word element thematic",
+          "evidenceLocator": "On the Incarnation 3.3",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "creation-john-1-1-3",
+          "reference": "John 1:1-3"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "image gift element thematic in checked locus",
+          "evidenceLocator": "On the Incarnation 3.3",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "creation-gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-creation-fathers-athanasius-001"
+    ],
+    "workId": "athanasius-on-the-incarnation"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "basil-of-caesarea",
+    "citation": null,
+    "explanation": "(C) Preaching through the six days, Basil insists the world is neither eternal, spontaneous, nor given to chance: Moses first establishes a beginning, then names God as Creator, teaching that at God's will the world arose, that God did not make the thing itself the cause of its existence, and that, being good, wise, and powerful, he made it useful, beautiful, and very great; the homilies then follow the ordering of light, waters, land, plants, lights, and living creatures as a school for knowing the Maker. Recorded as fourth-century reception.",
+    "historicalContext": "c. AD 378 (date disputed)",
+    "id": "creation-fathers-basil-of-caesarea",
+    "notes": "FLAG: homily genre, preached in a Lenten week; Basil/Ambrose dependence flagged — Ambrose's Hexaemeron adapts Basil (see Ambrose entry), so the pair is not two independent witnesses. Work stub needed: basil-of-caesarea-hexaemeron. Scripture wording in his citations not reproduced. Packet entryKind: father. Citation (no URL in packet; recorded null): Basil of Caesarea, Hexaemeron, Homily I.1, trans. Blomfield Jackson, in Nicene and Post-Nicene Fathers, Second Series, vol. 8, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1895; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-1-2-3, gen-1-6-10, gen-1-14-19, ps-104-1-9.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Basil of Caesarea, Hexaemeron, Homily I.1, trans. Blomfield Jackson, in Nicene and Post-Nicene Fathers, Second Series, vol. 8, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1895; public domain)",
+      "language": "English",
+      "location": "Hexaemeron, Homily I.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "I am about to speak of the creation of heaven and earth, which was not spontaneous, as some have imagined, but drew its origin from God.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Beginning, ordering, lights, and creature element (R1/R3/R4). (D) Later days schemes (young/old-earth, day-age, framework as named programmes) are dated formulations and must not be projected back onto his homilies.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-1-2-3",
+        "gen-1-6-10",
+        "gen-1-14-19",
+        "ps-104-1-9"
+      ],
+      "dateLabel": "c. AD 378 (date disputed)",
+      "entryKind": "father",
+      "order": 5,
+      "passageIds": [
+        "creation-gen-1-1"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "distinctive exposition of Gen 1:1, beginning and Creator element",
+          "evidenceLocator": "Hexaemeron, Homily I",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "creation-gen-1-1",
+          "reference": "Genesis 1:1"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "light and Spirit element treated across homilies, candidate only in this batch",
+          "evidenceLocator": "Hexaemeron, Homilies I-II",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-1-2-3",
+          "reference": "Genesis 1:2-3"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "expanse and waters element thematic",
+          "evidenceLocator": "Hexaemeron, Homilies II-III",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-1-6-10",
+          "reference": "Genesis 1:6-10"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "lights and seasons element thematic",
+          "evidenceLocator": "Hexaemeron, Homily VI",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-1-14-19",
+          "reference": "Genesis 1:14-19"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "heavens stretched and waters bounded element thematic",
+          "evidenceLocator": "Hexaemeron, Homily I",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-104-1-9",
+          "reference": "Psalm 104:1-9"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-creation-fathers-basil-of-caesarea-001"
+    ],
+    "workId": "basil-of-caesarea-hexaemeron"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "ambrose-of-milan",
+    "citation": null,
+    "explanation": "(C) In nine sermons on the six days, Ambrose follows the Genesis order — light, expanse, waters and land, plants, lights, creatures of water and air, land animals and humanity — against accounts making the world eternal or matter uncreated, presenting the Creator's work as ordered, purposeful, and good, and drawing moral instruction from the creatures for his Milanese hearers. His treatment adapts Basil's Hexaemeron for a Latin audience, with reminiscences of his wider reading. Recorded as fourth-century reception, in summary only.",
+    "historicalContext": "c. AD 386-389 (date disputed)",
+    "id": "creation-fathers-ambrose-of-milan",
+    "notes": "QUOTE-NULL sustained: no pre-1929 public-domain English edition checked (Savage 1961 is the standard English and is not used for quotation). FLAG: Basil/Ambrose dependence mandatory — Ambrose adapts Basil, so the pair is not two independent witnesses. Author and work stubs needed: ambrose-of-milan, ambrose-of-milan-hexaemeron (no Ambrose authorId in existing doctrine timeline files). All passage links candidate-only until a checked edition locus is pinned; honest zero asserted. Packet entryKind: father. Citation (no URL in packet; recorded null): Ambrose of Milan, Hexaemeron I-VI (Latin text in Patrologia Latina 14; standard English translation by John J. Savage, The Fathers of the Church, vol. 42, 1961, not a pre-1929 public-domain edition). Summary only; no quotation. Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): creation-gen-1-1, gen-1-14-19, gen-1-6-10, creation-gen-1-26-28.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Creation week, ordering, and creature element (R1/R3/R4/R6). (D) Later days schemes as named programmes are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "creation-gen-1-1",
+        "gen-1-14-19",
+        "gen-1-6-10",
+        "creation-gen-1-26-28"
+      ],
+      "dateLabel": "c. AD 386-389 (date disputed)",
+      "entryKind": "father",
+      "order": 6,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "distinctive exposition of Gen 1:1 opening the six-days sermons, beginning and Creator element",
+          "evidenceLocator": "Hexaemeron I (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "creation-gen-1-1",
+          "reference": "Genesis 1:1"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "distinctive treatment of the fourth-day lights element in the sermon sequence",
+          "evidenceLocator": "Hexaemeron IV (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-1-14-19",
+          "reference": "Genesis 1:14-19"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "expanse, waters, and land element thematic",
+          "evidenceLocator": "Hexaemeron II-III (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-1-6-10",
+          "reference": "Genesis 1:6-10"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "humanity formed element thematic",
+          "evidenceLocator": "Hexaemeron VI (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "creation-gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-creation-fathers-ambrose-of-milan-001"
+    ],
+    "workId": "ambrose-of-milan-hexaemeron"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "(C) Augustine argues the world is neither eternal nor created by a new decree in an unchangeable God: since time requires creaturely movement and change, the world was made not in time but simultaneously with time, its morning-and-evening order unfolding across the first six days to the seventh day's rest. In his literal Genesis commentary he develops simultaneous creation with causal seeds unfolding in time. Recorded as fifth-century reception, paired with Basil's and Ambrose's day-by-day exposition, no referee.",
+    "historicalContext": "AD 413-426 (Book XI c. 416-417; Literal Commentary on Genesis 401-415 in scope range)",
+    "id": "creation-fathers-augustine",
+    "notes": "FLAG: simultaneous-creation and seeds elements are from the Literal Commentary, flagged as wider-corpus, not the checked City of God locus. Scripture wording in his citations not reproduced. Packet entryKind: father. Citation (no URL in packet; recorded null): Augustine, City of God XI.6, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-1-31-2-3, ps-33-6-9, creation-john-1-1-3.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Augustine, City of God XI.6, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "City of God XI.6",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "then assuredly the world was made, not in time, but simultaneously with time",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Beginning, time, days, and rest element (R1/R3/R6). (D) Later days schemes and seed/development systems as named programmes are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-1-31-2-3",
+        "ps-33-6-9",
+        "creation-john-1-1-3"
+      ],
+      "dateLabel": "AD 413-426 (Book XI c. 416-417; Literal Commentary on Genesis 401-415 in scope range)",
+      "entryKind": "father",
+      "order": 7,
+      "passageIds": [
+        "creation-gen-1-1"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation and treatment of Gen 1:1, beginning element",
+          "evidenceLocator": "City of God XI.6",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "creation-gen-1-1",
+          "reference": "Genesis 1:1"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "six days finished and seventh-day rest element thematic",
+          "evidenceLocator": "City of God XI.6",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-1-31-2-3",
+          "reference": "Genesis 1:31-2:3"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "word and making element thematic",
+          "evidenceLocator": "City of God XI",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-33-6-9",
+          "reference": "Psalm 33:6-9"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Word and creation element thematic",
+          "evidenceLocator": "City of God XI",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "creation-john-1-1-3",
+          "reference": "John 1:1-3"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-creation-fathers-augustine-001"
+    ],
+    "workId": "augustine-city-of-god"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": "John of Damascus, An Exact Exposition of the Orthodox Faith II.2, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1899; public domain); https://www.newadvent.org/fathers/33042.htm",
+    "explanation": "(C) Summarising earlier teaching, John holds that God, good and more than good and not satisfied with self-contemplation, in exceeding goodness willed things to exist to share his benefits, bringing all things, invisible and visible, humanity compounded of both, out of nothing into being; he creates by thought, the Word filling the work and the Spirit perfecting it, and he who creates also provides for and maintains all things. The following chapters treat ages, angels, visible creation, heaven, and light in order. Recorded as eighth-century systematising reception.",
+    "historicalContext": "c. AD 743-749",
+    "id": "creation-fathers-john-of-damascus",
+    "notes": "FLAG: systematic-summary genre dependent on earlier fathers (Gregory of Nazianzus and Dionysius among his sources); not an independent early witness. Honest zero asserted from checked locus — no explicit frozen-range verse citation in II.2. Scripture wording in his citations not reproduced. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): creation-gen-1-1, creation-heb-1-1-3, ps-104-1-9.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John of Damascus, An Exact Exposition of the Orthodox Faith II.2, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1899; public domain); https://www.newadvent.org/fathers/33042.htm",
+      "language": "English",
+      "location": "Exact Exposition II.2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "He brought all things out of nothing into being and created them, both what is invisible and what is visible.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Goodness, out-of-nothing, Word-and-Spirit, and providence element (R1/R2/R7). (D) Later providence systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "creation-gen-1-1",
+        "creation-heb-1-1-3",
+        "ps-104-1-9"
+      ],
+      "dateLabel": "c. AD 743-749",
+      "entryKind": "father",
+      "order": 8,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "heaven and earth and all they contain element thematic",
+          "evidenceLocator": "Exact Exposition II.5",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "creation-gen-1-1",
+          "reference": "Genesis 1:1"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "ages created through the Son element thematic",
+          "evidenceLocator": "Exact Exposition II.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "creation-heb-1-1-3",
+          "reference": "Hebrews 1:1-3"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "visible creation and heaven element thematic",
+          "evidenceLocator": "Exact Exposition II.5-7",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-104-1-9",
+          "reference": "Psalm 104:1-9"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-creation-fathers-john-of-damascus-001"
+    ],
+    "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae I, q. 45, a. 1, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1920; public domain); https://www.newadvent.org/summa/1045.htm",
+    "explanation": "(D) Aquinas systematises creation as the emanation of all being from God the universal cause, presupposing no being before it, so to create is to make something from nothing and belongs to God alone; in the surrounding questions he treats the distinction of things, the six days, providence and government, and whether the world could have existed from eternity, holding its beginning as an article of faith rather than a demonstration. A dated scholastic formulation, recorded as formulation, not projected back.",
+    "historicalContext": "AD 1265-1274 (Prima Pars c. 1265-1268)",
+    "id": "creation-fathers-thomas-aquinas",
+    "notes": "FLAG: later-formulation entry per scope. Scholastic disputed-question genre — objections state opponents' arguments, not Aquinas's position. Scripture wording in his citations not reproduced. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): heb-11-3, creation-col-1-15-17, ps-33-6-9.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae I, q. 45, a. 1, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1920; public domain); https://www.newadvent.org/summa/1045.htm",
+      "language": "English",
+      "location": "Summa Theologiae I, q. 45, a. 1, respondeo",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "we must consider not only the emanation of a particular being from a particular agent, but also the emanation of all being from the universal cause, which is God; and this emanation we designate by the name of creation",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation: creation, distinction, eternity question, and providence element (R1/R3/R7), never projected back onto the passages. (C) Later Thomist system labels are dated formulations beyond his own wording here.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "heb-11-3",
+        "creation-col-1-15-17",
+        "ps-33-6-9"
+      ],
+      "dateLabel": "AD 1265-1274 (Prima Pars c. 1265-1268)",
+      "entryKind": "father",
+      "order": 9,
+      "passageIds": [
+        "creation-gen-1-1"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation of Gen 1:1 in the sed contra gloss, to create is to make from nothing element",
+          "evidenceLocator": "Summa I, q. 45, a. 1, sed contra",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "creation-gen-1-1",
+          "reference": "Genesis 1:1"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "seen from unseen element thematic",
+          "evidenceLocator": "Summa I, q. 45",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "heb-11-3",
+          "reference": "Hebrews 11:3"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "all being from the universal cause element thematic",
+          "evidenceLocator": "Summa I, q. 44-45",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "creation-col-1-15-17",
+          "reference": "Colossians 1:15-17"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "word and making element thematic",
+          "evidenceLocator": "Summa I, q. 45",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-33-6-9",
+          "reference": "Psalm 33:6-9"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-creation-fathers-thomas-aquinas-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": null,
+    "explanation": "(D) Lecturing on Genesis in his last decade, Luther insists Moses spoke literally and plainly: the world had a beginning, was created by God out of nothing by his Word in six days, heaven and earth first an unformed mass then adorned and distinguished, humanity made last as the most glorious work; he resists allegorical and philosophical entanglements and leaves the manner's full majesty to God. A dated Reformation formulation, paired with Augustine's simultaneous-creation reading which Luther himself names and rejects, no referee.",
+    "historicalContext": "AD 1535-1545",
+    "id": "creation-fathers-martin-luther",
+    "notes": "FLAG: later-formulation entry per scope. QUOTE-NULL RISK flagged and mitigated only in part: Lenker 1904 is public domain but is an abridged, mediated rendering (Cole's Latin-based translation, student-recorded lectures edited after Luther's death); quote wording must be re-verified against the Weimar text before publication, and no modern Luther's Works translation was used. Scripture wording in his citations not reproduced. Packet entryKind: father. Citation (no URL in packet; recorded null): Martin Luther, Lectures on Genesis, on Genesis 1, in Commentary on Genesis, Vol. 1: Luther on the Creation, trans. John Nicholas Lenker (Minneapolis: Lutherans in All Lands Co., 1904; public domain), based on Henry Cole's translation from the Latin Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-1-31-2-3, creation-john-1-1-3.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Martin Luther, Lectures on Genesis, on Genesis 1, in Commentary on Genesis, Vol. 1: Luther on the Creation, trans. John Nicholas Lenker (Minneapolis: Lutherans in All Lands Co., 1904; public domain), based on Henry Cole's translation from the Latin",
+      "language": "English",
+      "location": "Lectures on Genesis, Introduction to Genesis 1 (Lenker)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the world had a beginning and was created by God out of nothing",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation: literal six days, Word, and humanity element (R1/R2/R3/R5), never projected back. (C) Later young-earth party labels are dated formulations beyond his own wording here.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-1-31-2-3",
+        "creation-john-1-1-3"
+      ],
+      "dateLabel": "AD 1535-1545",
+      "entryKind": "father",
+      "order": 10,
+      "passageIds": [
+        "creation-gen-1-1",
+        "creation-gen-1-26-28"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "distinctive exposition of Gen 1:1, beginning, heavens and earth, and Word element",
+          "evidenceLocator": "Lectures on Genesis 1:1 (Lenker)",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "creation-gen-1-1",
+          "reference": "Genesis 1:1"
+        },
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "distinctive exposition of Gen 1:26, humanity and image element",
+          "evidenceLocator": "Lectures on Genesis 1:26 (Lenker)",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "creation-gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "finished work and seventh-day rest element thematic",
+          "evidenceLocator": "Lectures on Genesis 2:1-3 (Lenker)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-1-31-2-3",
+          "reference": "Genesis 1:31-2:3"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Word with God from the beginning element thematic",
+          "evidenceLocator": "Lectures on Genesis 1 (Lenker)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "creation-john-1-1-3",
+          "reference": "John 1:1-3"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-creation-fathers-martin-luther-001"
+    ],
+    "workId": "martin-luther-lectures-on-genesis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "(D) Calvin reads the creation history as God's self-portrayal distinguishing the true God from fictitious gods: by the power of his Word and Spirit God created heavens and earth out of nothing, produced animate and inanimate kinds in admirable order with proper natures and stations, provides for each species' perpetuation, and made humanity last in the adorned mansion; in the following chapters he treats providence as God's continuing governance, with accommodation in the history's manner of speaking. A dated Reformation formulation, recorded as formulation.",
+    "historicalContext": "AD 1554-1559 (Institutes final Latin edition 1559; Genesis commentary 1554)",
+    "id": "creation-fathers-john-calvin",
+    "notes": "FLAG: later-formulation entry per scope. Beveridge 1845 wording only; Battles translation in copyright, not used. Scripture wording in his citations not reproduced. Packet entryKind: father. Citation (no URL in packet; recorded null): John Calvin, Institutes of the Christian Religion I.14.20, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): ps-104-1-9, isa-45-7-12, gen-1-14-19.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion I.14.20, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain)",
+      "language": "English",
+      "location": "Institutes I.14.20 (Beveridge)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "From this history we learn that God, by the power of his Word and his Spirit, created the heavens and the earth out of nothing",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation: Word-and-Spirit creation, order, and providence element (R1/R2/R3/R7), never projected back. (C) Later accommodation and providence system labels are dated formulations when used beyond his wording.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ps-104-1-9",
+        "isa-45-7-12",
+        "gen-1-14-19"
+      ],
+      "dateLabel": "AD 1554-1559 (Institutes final Latin edition 1559; Genesis commentary 1554)",
+      "entryKind": "father",
+      "order": 11,
+      "passageIds": [
+        "isa-40-21-26",
+        "creation-gen-1-1"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation of Isa 40:21, foundations of the earth and circle of the heavens element",
+          "evidenceLocator": "Institutes I.14.1",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "isa-40-21-26",
+          "reference": "Isaiah 40:21-26"
+        },
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "distinctive summary treatment of the Genesis creation history beginning at Gen 1:1, heavens and earth out of nothing element",
+          "evidenceLocator": "Institutes I.14.20",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "creation-gen-1-1",
+          "reference": "Genesis 1:1"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "ordered heavens and earth element thematic",
+          "evidenceLocator": "Institutes I.14",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-104-1-9",
+          "reference": "Psalm 104:1-9"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "maker and providence element thematic",
+          "evidenceLocator": "Institutes I.14-17",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "isa-45-7-12",
+          "reference": "Isaiah 45:7-12"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "kinds, natures, and stations element thematic",
+          "evidenceLocator": "Institutes I.14.20",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-1-14-19",
+          "reference": "Genesis 1:14-19"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-creation-fathers-john-calvin-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wesley",
+    "citation": "John Wesley, The General Deliverance, Sermon 60, in The Works of the Rev. John Wesley, ed. Thomas Jackson (London: Wesleyan Conference Office, 1872; public domain); https://ccel.org/ccel/wesley/sermons.vi.vii.html",
+    "explanation": "(D) Preaching on the Romans groaning text, Wesley asks after the brute creation's original, present, and future state: originally paradisiacal and perfectly happy under humanity as God's vicegerent and channel of blessing, presently disordered and suffering since humanity rebelled against its Maker, and finally to be restored at the manifestation of God's children beyond even their created vigour, understanding, and liberty, with no rage or cruelty remaining. A dated Methodist formulation on animal suffering and renewal, recorded as formulation and paired with other readings of the groaning element, no referee.",
+    "historicalContext": "AD 1781 (Sermon 60; Jackson Works text 1872)",
+    "id": "creation-fathers-john-wesley",
+    "notes": "FLAG: later-formulation entry per scope. Sermon genre; Jackson 1872 wording discipline — quote is Jackson Works wording only. Sermon dated 1781; first published in the Arminian Magazine, January-February 1782, under a different title, and retitled The General Deliverance for the 1788 collection; wording variants across printings to be checked before publication (Angels precedent). Work stub needed: john-wesley-general-deliverance-sermon. Scripture wording in the sermon text and citations not reproduced. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): ps-104-1-9, creation-rev-21-1-8.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Wesley, The General Deliverance, Sermon 60, in The Works of the Rev. John Wesley, ed. Thomas Jackson (London: Wesleyan Conference Office, 1872; public domain); https://ccel.org/ccel/wesley/sermons.vi.vii.html",
+      "language": "English",
+      "location": "Sermon 60, III.3 (Jackson Works)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The whole brute creation will then, undoubtedly, be restored, not only to the vigour, strength, and swiftness which they had at their creation, but to a far higher degree of each than they ever enjoyed.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation: animal suffering, dominion-as-channel, and creaturely renewal element (R4/R6/R8/R10), never projected back. (C) Later animal-theology and stewardship programme labels are dated formulations.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ps-104-1-9",
+        "creation-rev-21-1-8"
+      ],
+      "dateLabel": "AD 1781 (Sermon 60; Jackson Works text 1872)",
+      "entryKind": "father",
+      "order": 12,
+      "passageIds": [
+        "rom-8-18-22",
+        "creation-gen-1-26-28"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "sermon text Rom 8:19-22 inside the frozen Rom 8:18-22 range, with distinctive exposition, groaning and deliverance element",
+          "evidenceLocator": "Sermon 60, text and Parts I-III (Jackson)",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "rom-8-18-22",
+          "reference": "Romans 8:18-22"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation of Gen 1:28, dominion over creatures element",
+          "evidenceLocator": "Sermon 60, I (Jackson)",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "creation-gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "provision for creatures element thematic",
+          "evidenceLocator": "Sermon 60, introduction (Jackson)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-104-1-9",
+          "reference": "Psalm 104:1-9"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "renewal and restoration element thematic",
+          "evidenceLocator": "Sermon 60, III (Jackson)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "creation-rev-21-1-8",
+          "reference": "Revelation 21:1-8"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-creation-fathers-john-wesley-001"
+    ],
+    "workId": "john-wesley-general-deliverance-sermon"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "karl-barth",
+    "citation": null,
+    "explanation": "(D) Summary only, in his own literature's terms: Barth treats creation christologically, as the external basis of the covenant and the covenant as creation's internal basis, so the world is made by the triune God in Jesus Christ, humanity is created as God's covenant partner in the image, and creation's goodness, order, and preservation are known from Christ rather than from a general cosmology or natural theology read off the world. A dated twentieth-century formulation, paired with natural-theology and other modern readings in the councils lane, no referee.",
+    "historicalContext": "AD 1945-1950 (Church Dogmatics III/1-III/3, German)",
+    "id": "creation-fathers-karl-barth",
+    "notes": "QUOTE-NULL sustained: in copyright — summary-only per scope. FLAG: later-formulation/modern entry per scope. Primary text not checked verbatim; honest zero asserted, candidates thematic only. Packet entryKind: father. Citation (no URL in packet; recorded null): Karl Barth, Church Dogmatics III/1, sections 40-42; III/2, sections 43-47; III/3, sections 48-51 (German 1945-1950; English translation in copyright). Summary only; no quotation. Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): creation-gen-1-1, creation-gen-1-26-28, creation-john-1-1-3.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Later formulation: creation-and-covenant, image, and preservation element (R1/R5/R7/R9), never projected back onto the passages.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "creation-gen-1-1",
+        "creation-gen-1-26-28",
+        "creation-john-1-1-3"
+      ],
+      "dateLabel": "AD 1945-1950 (Church Dogmatics III/1-III/3, German)",
+      "entryKind": "father",
+      "order": 13,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "beginning and maker element thematic, summary-only",
+          "evidenceLocator": "Church Dogmatics III/1 (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "creation-gen-1-1",
+          "reference": "Genesis 1:1"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "image and covenant-partner element thematic",
+          "evidenceLocator": "Church Dogmatics III/1-III/2 (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "creation-gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "creation through Christ element thematic",
+          "evidenceLocator": "Church Dogmatics III/1 (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "creation-john-1-1-3",
+          "reference": "John 1:1-3"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-creation-fathers-karl-barth-001"
+    ],
+    "workId": "karl-barth-church-dogmatics"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "theophilus-of-antioch",
+    "citation": "Theophilus of Antioch, To Autolycus II.10, trans. Marcus Dods, in Ante-Nicene Fathers, vol. 2, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/02042.htm",
+    "explanation": "distinctive exposition of the Genesis creation account beginning at Gen 1:1, maker and Word element",
+    "historicalContext": "c. AD 180",
+    "id": "creation-theophilus-of-antioch-gen-1-1-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry creation-fathers-theophilus-of-antioch); explanation is the packet passageLinkEvidence element.",
+    "passageId": "creation-gen-1-1",
+    "quotation": {
+      "edition": "Theophilus of Antioch, To Autolycus II.10, trans. Marcus Dods, in Ante-Nicene Fathers, vol. 2, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/02042.htm",
+      "language": "English",
+      "location": "To Autolycus II.10",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "they taught us with one consent that God made all things out of nothing; for nothing was coeval with God",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Maker, Word-and-wisdom, and out-of-nothing element (R1/R2). (D) 'Creation ex nihilo' as a technical formula is a later label for this element and must be dated when used, never projected back as his system term.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-creation-theophilus-of-antioch-gen-1-1-001-001"
+    ],
+    "workId": "theophilus-of-antioch-to-autolycus"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies II.10.4, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103210.htm",
+    "explanation": "distinctive treatment of God the Creator who made heaven and earth and all things therein, Gen 1:1 element",
+    "historicalContext": "c. AD 180-200",
+    "id": "irenaeus-gen-1-1-005",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry creation-fathers-irenaeus); explanation is the packet passageLinkEvidence element.",
+    "passageId": "creation-gen-1-1",
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies II.10.4, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103210.htm",
+      "language": "English",
+      "location": "Against Heresies II.10.4",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "While men, indeed, cannot make anything out of nothing, but only out of matter already existing, yet God is in this point pre-eminently superior to men, that He Himself called into being the substance of His creation, when previously it had no existence.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) One maker, free creation, and goodness-of-matter element (R1/R2/R6). (D) Later ex nihilo systems and recapitulation schemes must not be projected back onto his anti-Gnostic argument.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-irenaeus-gen-1-1-005-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": null,
+    "explanation": "explicit citation and treatment of Prov 8:27-31, wisdom present at creation element",
+    "historicalContext": "c. AD 200-206",
+    "id": "tertullian-prov-8-22-31-009",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry creation-fathers-tertullian); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "creation-prov-8-22-31",
+    "quotation": {
+      "edition": "Tertullian, Against Hermogenes 18, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "Against Hermogenes 18",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "If any material was necessary to God in the creation of the world, as Hermogenes supposed, God had a far nobler and more suitable one in His own wisdom",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Matter, wisdom, and Word element (R1/R2). (D) 'Traducianism' as a named system and later ex nihilo formulations are dated labels; his polemic is not renamed as a later system.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-tertullian-prov-8-22-31-009-001"
+    ],
+    "workId": "tertullian-against-hermogenes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": null,
+    "explanation": "distinctive allusive treatment of the John 1:3 element, nothing made without the Word",
+    "historicalContext": "c. AD 200-206",
+    "id": "tertullian-john-1-1-3-010",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry creation-fathers-tertullian); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "creation-john-1-1-3",
+    "quotation": {
+      "edition": "Tertullian, Against Hermogenes 18, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "Against Hermogenes 18",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "If any material was necessary to God in the creation of the world, as Hermogenes supposed, God had a far nobler and more suitable one in His own wisdom",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Matter, wisdom, and Word element (R1/R2). (D) 'Traducianism' as a named system and later ex nihilo formulations are dated labels; his polemic is not renamed as a later system.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-tertullian-john-1-1-3-010-001"
+    ],
+    "workId": "tertullian-against-hermogenes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": null,
+    "explanation": "explicit citation of the John 1:3 element, all things made through the Word",
+    "historicalContext": "c. AD 220-230",
+    "id": "origen-john-1-1-3-013",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry creation-fathers-origen); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "creation-john-1-1-3",
+    "quotation": {
+      "edition": "Origen, On First Principles, Preface 4 and II.1, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain), from the Latin of Rufinus",
+      "language": "English",
+      "location": "On First Principles, Preface 4 (Rufinus Latin)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "there is one God, who created and arranged all things, and who, when nothing existed, called all things into being",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Creator, Word, providence, and world-order element (R1/R2/R7), with pre-existence/restoration element (R8/R10) paired, no referee. (D) Later Origenist system labels must be dated and never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-origen-john-1-1-3-013-001"
+    ],
+    "workId": "origen-de-principiis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": "Athanasius, On the Incarnation 3, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892; public domain); https://www.ccel.org/ccel/schaff/npnf204.vii.ii.iii.html",
+    "explanation": "explicit citation of Gen 1:1, God creating heaven and earth element",
+    "historicalContext": "c. AD 318-335 (scope c. 318-360; date disputed)",
+    "id": "athanasius-gen-1-1-017",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry creation-fathers-athanasius); explanation is the packet passageLinkEvidence element.",
+    "passageId": "creation-gen-1-1",
+    "quotation": {
+      "edition": "Athanasius, On the Incarnation 3, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892; public domain); https://www.ccel.org/ccel/schaff/npnf204.vii.ii.iii.html",
+      "language": "English",
+      "location": "On the Incarnation 3.3",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "grudging existence to none, He has made all things out of nothing by His own Word, Jesus Christ our Lord",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Out-of-nothing, Word, goodness, and image-gift element (R1/R2/R5/R6). (D) Later ex nihilo and image systems must not be projected back onto his argument.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-athanasius-gen-1-1-017-001"
+    ],
+    "workId": "athanasius-on-the-incarnation"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": "Athanasius, On the Incarnation 3, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892; public domain); https://www.ccel.org/ccel/schaff/npnf204.vii.ii.iii.html",
+    "explanation": "explicit citation of Heb 11:3, worlds framed by God's word element",
+    "historicalContext": "c. AD 318-335 (scope c. 318-360; date disputed)",
+    "id": "athanasius-heb-11-3-018",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry creation-fathers-athanasius); explanation is the packet passageLinkEvidence element.",
+    "passageId": "heb-11-3",
+    "quotation": {
+      "edition": "Athanasius, On the Incarnation 3, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892; public domain); https://www.ccel.org/ccel/schaff/npnf204.vii.ii.iii.html",
+      "language": "English",
+      "location": "On the Incarnation 3.3",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "grudging existence to none, He has made all things out of nothing by His own Word, Jesus Christ our Lord",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Out-of-nothing, Word, goodness, and image-gift element (R1/R2/R5/R6). (D) Later ex nihilo and image systems must not be projected back onto his argument.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-athanasius-heb-11-3-018-001"
+    ],
+    "workId": "athanasius-on-the-incarnation"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "basil-of-caesarea",
+    "citation": null,
+    "explanation": "distinctive exposition of Gen 1:1, beginning and Creator element",
+    "historicalContext": "c. AD 378 (date disputed)",
+    "id": "basil-of-caesarea-gen-1-1-021",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry creation-fathers-basil-of-caesarea); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "creation-gen-1-1",
+    "quotation": {
+      "edition": "Basil of Caesarea, Hexaemeron, Homily I.1, trans. Blomfield Jackson, in Nicene and Post-Nicene Fathers, Second Series, vol. 8, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1895; public domain)",
+      "language": "English",
+      "location": "Hexaemeron, Homily I.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "I am about to speak of the creation of heaven and earth, which was not spontaneous, as some have imagined, but drew its origin from God.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Beginning, ordering, lights, and creature element (R1/R3/R4). (D) Later days schemes (young/old-earth, day-age, framework as named programmes) are dated formulations and must not be projected back onto his homilies.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-basil-of-caesarea-gen-1-1-021-001"
+    ],
+    "workId": "basil-of-caesarea-hexaemeron"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "explicit citation and treatment of Gen 1:1, beginning element",
+    "historicalContext": "AD 413-426 (Book XI c. 416-417; Literal Commentary on Genesis 401-415 in scope range)",
+    "id": "augustine-gen-1-1-030",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry creation-fathers-augustine); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "creation-gen-1-1",
+    "quotation": {
+      "edition": "Augustine, City of God XI.6, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "City of God XI.6",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "then assuredly the world was made, not in time, but simultaneously with time",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Beginning, time, days, and rest element (R1/R3/R6). (D) Later days schemes and seed/development systems as named programmes are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-gen-1-1-030-001"
+    ],
+    "workId": "augustine-city-of-god"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae I, q. 45, a. 1, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1920; public domain); https://www.newadvent.org/summa/1045.htm",
+    "explanation": "explicit citation of Gen 1:1 in the sed contra gloss, to create is to make from nothing element",
+    "historicalContext": "AD 1265-1274 (Prima Pars c. 1265-1268)",
+    "id": "thomas-aquinas-gen-1-1-037",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry creation-fathers-thomas-aquinas); explanation is the packet passageLinkEvidence element.",
+    "passageId": "creation-gen-1-1",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae I, q. 45, a. 1, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1920; public domain); https://www.newadvent.org/summa/1045.htm",
+      "language": "English",
+      "location": "Summa Theologiae I, q. 45, a. 1, respondeo",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "we must consider not only the emanation of a particular being from a particular agent, but also the emanation of all being from the universal cause, which is God; and this emanation we designate by the name of creation",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation: creation, distinction, eternity question, and providence element (R1/R3/R7), never projected back onto the passages. (C) Later Thomist system labels are dated formulations beyond his own wording here.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-gen-1-1-037-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": null,
+    "explanation": "distinctive exposition of Gen 1:1, beginning, heavens and earth, and Word element",
+    "historicalContext": "AD 1535-1545",
+    "id": "martin-luther-gen-1-1-041",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry creation-fathers-martin-luther); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "creation-gen-1-1",
+    "quotation": {
+      "edition": "Martin Luther, Lectures on Genesis, on Genesis 1, in Commentary on Genesis, Vol. 1: Luther on the Creation, trans. John Nicholas Lenker (Minneapolis: Lutherans in All Lands Co., 1904; public domain), based on Henry Cole's translation from the Latin",
+      "language": "English",
+      "location": "Lectures on Genesis, Introduction to Genesis 1 (Lenker)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the world had a beginning and was created by God out of nothing",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation: literal six days, Word, and humanity element (R1/R2/R3/R5), never projected back. (C) Later young-earth party labels are dated formulations beyond his own wording here.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-martin-luther-gen-1-1-041-001"
+    ],
+    "workId": "martin-luther-lectures-on-genesis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": null,
+    "explanation": "distinctive exposition of Gen 1:26, humanity and image element",
+    "historicalContext": "AD 1535-1545",
+    "id": "martin-luther-gen-1-26-28-042",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry creation-fathers-martin-luther); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "creation-gen-1-26-28",
+    "quotation": {
+      "edition": "Martin Luther, Lectures on Genesis, on Genesis 1, in Commentary on Genesis, Vol. 1: Luther on the Creation, trans. John Nicholas Lenker (Minneapolis: Lutherans in All Lands Co., 1904; public domain), based on Henry Cole's translation from the Latin",
+      "language": "English",
+      "location": "Lectures on Genesis, Introduction to Genesis 1 (Lenker)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the world had a beginning and was created by God out of nothing",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation: literal six days, Word, and humanity element (R1/R2/R3/R5), never projected back. (C) Later young-earth party labels are dated formulations beyond his own wording here.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-martin-luther-gen-1-26-28-042-001"
+    ],
+    "workId": "martin-luther-lectures-on-genesis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "explicit citation of Isa 40:21, foundations of the earth and circle of the heavens element",
+    "historicalContext": "AD 1554-1559 (Institutes final Latin edition 1559; Genesis commentary 1554)",
+    "id": "john-calvin-isa-40-21-26-045",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry creation-fathers-john-calvin); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "isa-40-21-26",
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion I.14.20, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain)",
+      "language": "English",
+      "location": "Institutes I.14.20 (Beveridge)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "From this history we learn that God, by the power of his Word and his Spirit, created the heavens and the earth out of nothing",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation: Word-and-Spirit creation, order, and providence element (R1/R2/R3/R7), never projected back. (C) Later accommodation and providence system labels are dated formulations when used beyond his wording.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-isa-40-21-26-045-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "distinctive summary treatment of the Genesis creation history beginning at Gen 1:1, heavens and earth out of nothing element",
+    "historicalContext": "AD 1554-1559 (Institutes final Latin edition 1559; Genesis commentary 1554)",
+    "id": "john-calvin-gen-1-1-046",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry creation-fathers-john-calvin); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "creation-gen-1-1",
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion I.14.20, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain)",
+      "language": "English",
+      "location": "Institutes I.14.20 (Beveridge)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "From this history we learn that God, by the power of his Word and his Spirit, created the heavens and the earth out of nothing",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation: Word-and-Spirit creation, order, and providence element (R1/R2/R3/R7), never projected back. (C) Later accommodation and providence system labels are dated formulations when used beyond his wording.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-gen-1-1-046-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wesley",
+    "citation": "John Wesley, The General Deliverance, Sermon 60, in The Works of the Rev. John Wesley, ed. Thomas Jackson (London: Wesleyan Conference Office, 1872; public domain); https://ccel.org/ccel/wesley/sermons.vi.vii.html",
+    "explanation": "sermon text Rom 8:19-22 inside the frozen Rom 8:18-22 range, with distinctive exposition, groaning and deliverance element",
+    "historicalContext": "AD 1781 (Sermon 60; Jackson Works text 1872)",
+    "id": "john-wesley-rom-8-18-22-050",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry creation-fathers-john-wesley); explanation is the packet passageLinkEvidence element.",
+    "passageId": "rom-8-18-22",
+    "quotation": {
+      "edition": "John Wesley, The General Deliverance, Sermon 60, in The Works of the Rev. John Wesley, ed. Thomas Jackson (London: Wesleyan Conference Office, 1872; public domain); https://ccel.org/ccel/wesley/sermons.vi.vii.html",
+      "language": "English",
+      "location": "Sermon 60, III.3 (Jackson Works)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The whole brute creation will then, undoubtedly, be restored, not only to the vigour, strength, and swiftness which they had at their creation, but to a far higher degree of each than they ever enjoyed.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation: animal suffering, dominion-as-channel, and creaturely renewal element (R4/R6/R8/R10), never projected back. (C) Later animal-theology and stewardship programme labels are dated formulations.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-wesley-rom-8-18-22-050-001"
+    ],
+    "workId": "john-wesley-general-deliverance-sermon"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wesley",
+    "citation": "John Wesley, The General Deliverance, Sermon 60, in The Works of the Rev. John Wesley, ed. Thomas Jackson (London: Wesleyan Conference Office, 1872; public domain); https://ccel.org/ccel/wesley/sermons.vi.vii.html",
+    "explanation": "explicit citation of Gen 1:28, dominion over creatures element",
+    "historicalContext": "AD 1781 (Sermon 60; Jackson Works text 1872)",
+    "id": "john-wesley-gen-1-26-28-051",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry creation-fathers-john-wesley); explanation is the packet passageLinkEvidence element.",
+    "passageId": "creation-gen-1-26-28",
+    "quotation": {
+      "edition": "John Wesley, The General Deliverance, Sermon 60, in The Works of the Rev. John Wesley, ed. Thomas Jackson (London: Wesleyan Conference Office, 1872; public domain); https://ccel.org/ccel/wesley/sermons.vi.vii.html",
+      "language": "English",
+      "location": "Sermon 60, III.3 (Jackson Works)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The whole brute creation will then, undoubtedly, be restored, not only to the vigour, strength, and swiftness which they had at their creation, but to a far higher degree of each than they ever enjoyed.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation: animal suffering, dominion-as-channel, and creaturely renewal element (R4/R6/R8/R10), never projected back. (C) Later animal-theology and stewardship programme labels are dated formulations.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-wesley-gen-1-26-28-051-001"
+    ],
+    "workId": "john-wesley-general-deliverance-sermon"
+  }
+]
