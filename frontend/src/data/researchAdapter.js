@@ -797,10 +797,10 @@ export function adaptResearchData(bundle = {}, options = {}) {
             return true;
         })
         .sort((a, b) =>
-            (a.inventoryOrder ?? Infinity) - (b.inventoryOrder ?? Infinity)
-            || a.canonicalOrder - b.canonicalOrder
+            a.canonicalOrder - b.canonicalOrder
             || a.chapter - b.chapter
             || a.verseStart - b.verseStart
+            || (a.inventoryOrder ?? Infinity) - (b.inventoryOrder ?? Infinity)
             || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0),
         )
         .map((passage) => ({
