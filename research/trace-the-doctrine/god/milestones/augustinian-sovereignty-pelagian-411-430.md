@@ -1,0 +1,7 @@
+# Augustinian Sovereignty and the Pelagian Controversy (411-430) - Grace, Will, Governance
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(D) Pelagius and Caelestius taught, in their own terms, that human beings retain free will to choose good, that Adam's sin harmed his descendants chiefly by example, and that grace assists rather than replaces human willing. Augustine answered in his own terms that fallen human willing is bound and wounded, that grace precedes and effects good willing, and that God's governance and predestination stand behind salvation, while human responsibility remains. African councils and later Western reception largely followed Augustine on grace, with continuing debate over predestination and the extent of grace; Eastern traditions state the synergy of grace and freedom in their own terms. Sovereignty and predestination systems are D formulations, dated and never projected back onto the passages. The record pairs the positions and does not referee. Boundary: governance/grace attribute element here; election as applied to believers stays Salvation.
+
+Citation: Augustine, On the Spirit and the Letter (412), On Nature and Grace (415), On Grace and Free Will (426), On the Predestination of the Saints (428-429); Pelagius and Caelestius as transmitted and in surviving writings; councils of Carthage (411, 418) and papal rulings. Nicene and Post-Nicene Fathers series 1 translations are public-domain candidates, none pinned.

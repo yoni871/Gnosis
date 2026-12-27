@@ -75,7 +75,9 @@
         "pneumatology",
         "eschatology",
         "scripture",
-        "angels"
+        "angels",
+        "prayer-worship",
+        "god"
       ],
       "type": "string"
     },
