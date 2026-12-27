@@ -545,18 +545,47 @@ describe("TraceTheDoctrineStudyPage", () => {
         }
     });
 
-    it("renders God and His Attributes honest empty state with G1-G10 category dropdown and timeline dropdown", async () => {
+    it("renders God and His Attributes content with G1-G10 category dropdown and both timeline sets", async () => {
         const user = userEvent.setup();
         renderAt("/trace-the-doctrine/god");
         expect(screen.getByRole("heading", { level: 1, name: "God and His Attributes" })).toBeInTheDocument();
         const select = screen.getByLabelText("Category");
         expect(screen.getByRole("option", { name: /G1 · One God, none beside him/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /G3 · Creator and sovereign ruler/ })).toBeInTheDocument();
         expect(screen.getByRole("option", { name: /G10 · God personal: speaks, wills, relents/ })).toBeInTheDocument();
-        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        await user.selectOptions(select, "g3");
+        expect(select).toHaveValue("g3");
+        expect(screen.getByRole("heading", { name: "Genesis 1:1" })).toBeInTheDocument();
+        expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
         expect(screen.queryByText(/demonstration/i)).toBeNull();
-        await user.selectOptions(select, "g6");
-        expect(select).toHaveValue("g6");
-        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
+        // Fathers timeline follows the selected passage: Augustine is an
+        // asserted father for Genesis 1:1, with his packet date label;
+        // the passage-linked interpretation row renders.
+        expect(screen.getByRole("heading", { name: "Augustine" })).toBeInTheDocument();
+        expect(screen.getAllByText(/AD 397-401/).length).toBeGreaterThanOrEqual(1);
+        expect(screen.getByLabelText("Historical interpretation: Augustine on Genesis 1:1")).toBeInTheDocument();
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        // Councils mode hides category + verse controls.
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.queryByLabelText("Category")).toBeNull();
+        expect(screen.queryByRole("button", { name: /^Passage:/ })).toBeNull();
+        expect(screen.getAllByText(/Marcion and Gnostic Dualism/).length).toBeGreaterThan(0);
+        expect(screen.getAllByText(/Westminster Confession II/).length).toBeGreaterThan(0);
+    });
+
+    it("God and His Attributes category counts match the frozen 80 (G1-G10 exactly 8 each)", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/god");
+        const select = screen.getByLabelText("Category");
+        for (const category of ["g1", "g2", "g3", "g4", "g5", "g6", "g7", "g8", "g9", "g10"]) {
+            await user.selectOptions(select, category);
+            const trigger = screen.getByRole("button", { name: /^Passage:/ });
+            await user.click(trigger);
+            const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+            expect(options).toHaveLength(8);
+            await user.click(options[0]);
+        }
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {

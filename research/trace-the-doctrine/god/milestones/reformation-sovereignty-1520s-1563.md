@@ -1,0 +1,7 @@
+# Reformation Sovereignty Controversies (1520s-1563) - Providence, Predestination, Hidden and Revealed
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(D) Reformers confessed in differing confessional terms that God governs all things by providence and that salvation rests on God's gracious election rather than human merit: Luther distinguishing the hidden God from God revealed in Christ and denying free will in spiritual matters, Calvin teaching providence and predestination in his own terms, Lutheran confessions retaining election as comfort while rejecting speculation beyond the revealed word. Roman Catholic teaching at Trent answered in its own terms on grace, free will, and cooperation, and Anabaptist and later Arminian traditions dissented in their own terms on predestination and human response, the latter as reception beyond the span. Sovereignty, providence, and predestination systems are D formulations, dated and never projected back onto the passages. The record pairs the confessions and does not referee. Boundary: governance element here; election as applied stays Salvation.
+
+Citation: Martin Luther, On the Bondage of the Will (1525) and the hidden/revealed God distinction; John Calvin, Institutes I.16-18 and III.21-24 (1559); Augsburg Confession and Apology (1530-1531); Council of Trent, Session VI on justification (1547) as paired response; Heidelberg Catechism (1563) on providence. Triglot Concordia (1921, public domain) is a candidate edition, none pinned for this element.

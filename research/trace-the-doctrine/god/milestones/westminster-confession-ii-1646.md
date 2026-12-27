@@ -1,0 +1,7 @@
+# Westminster Confession II (1646) - God and the Holy Trinity, Attributes Confessed
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(D) The Westminster Confession confesses in Reformed confessional terms that there is one living and true God, infinite in being and perfection, a most pure spirit, invisible, without body or parts, immutable, immense, eternal, incomprehensible, almighty, most wise, most holy, most free and absolute, working all things according to his unchangeable and righteous will, most loving, gracious, merciful, long-suffering, abundant in goodness and truth, forgiving iniquity, and most just in judgment; and that in the unity of the Godhead there are three persons of one substance, power, and eternity. Other traditions, Roman Catholic, Orthodox, Lutheran, Baptist, and non-Trinitarian, state agreement and difference in their own confessional terms. The attribute list is a D formulation, dated 1646 and never projected back onto the passages. The record states the confession and does not referee. Boundary: attribute element here; per-person claims stay Trinity, election application stays Salvation.
+
+Citation: Westminster Confession of Faith, chapter II, Of God and of the Holy Trinity (1646). Restored-1646/CCEL text discipline (Ecclesiology precedent): any displayed wording must be pinned to the restored 1646 text as in CCEL, with later American revisions distinguished and never silently substituted.
