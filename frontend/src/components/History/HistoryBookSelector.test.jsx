@@ -58,10 +58,10 @@ test("shows one canonical testament at a time, book names only, with a scroll hi
     // Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians,
     // 2 Corinthians, Galatians, Ephesians, Philippians, Colossians,
     // 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus,
-    // Philemon, Hebrews and James are the published New Testament
-    // books: twenty links, 6 Coming Soon chips.
-    expect(screen.getAllByRole("link")).toHaveLength(21);
-    expect(screen.getAllByText("Coming Soon")).toHaveLength(6);
+    // Philemon, Hebrews, James, 1 Peter and 2 Peter are the published
+    // New Testament books: twenty-two links, 5 Coming Soon chips.
+    expect(screen.getAllByRole("link")).toHaveLength(22);
+    expect(screen.getAllByText("Coming Soon")).toHaveLength(5);
     expect(screen.getByRole("link", { name: "Matthew" })).toHaveAttribute("href", "/biblical-history/matthew-the-book-of-the-generation");
     expect(screen.getByRole("link", { name: "Luke" })).toHaveAttribute("href", "/biblical-history/luke-my-soul-doth-magnify-the-lord");
     expect(screen.getByRole("link", { name: "John" })).toHaveAttribute("href", "/biblical-history/john-in-the-beginning-was-the-word");
