@@ -9419,5 +9419,61 @@
     "url": "https://studylight.org/commentaries/eng/mhn/2-john-1.html",
     "verification": "verified",
     "verificationDetail": "Verified (2026-12-27): 1 dossier key folded (SJNN-S01-06). Per-key exact scope/exclusions load-bearing, not flattened: SJNN-S01-06 (SJ01): Henry's Concise Commentary on the Bible — 2 John 1 (bibliographic line on the page read: Concise Commentary on 2 John 1, in Henry's Concise Commentary on the Whole Bible) — Concise blocks on verses 1–3, 4–6, 7–11, and 12–13, read as presented; no book introduction was presented on the page read, none relied on and not encoded as scope [https://studylight.org/commentaries/eng/mhn/2-john-1.html] Venue: StudyLight.org (public-domain reprint of the Concise commentary; Concise named in the page title and bibliographic line as read). Year: 1706 as stated in the bibliographic line on the page read (accessed 2026-12-27). Author as recorded: Matthew Henry. Basis: Verified for scope stated — Concise (never Complete) title form and block ranges 1–3, 4–6, 7–11, and 12–13 confirmed on page evidence, each limb located in its stated block, absence limbs (no place or year named, sister not identified, no sequence argument) confirmed against the four blocks. Concise Henry only; never merged with Complete Henry in other dossiers. Encode venue, title form, year form, URL, and block ranges per key exactly, not flattened across dossiers."
+  },
+  "source-king-james-version-3-john": {
+    "id": "source-king-james-version-3-john",
+    "author": "King James Version (public domain)",
+    "title": "The Third Epistle of John — King James Version",
+    "publisher": "King James Version (public domain text)",
+    "year": "1611 (accessed 2026-12-28)",
+    "pagesOrSection": "3 John 1:1–14 in the King James Version (14 verses), with the King James wording of the other passages cited alongside it.",
+    "verification": "verified",
+    "licenseNote": "Public domain text (King James Version).",
+    "verificationDetail": "Verified (2026-12-28): 2 dossier keys folded (TJNN-S01-01, TJNN-S01-02). Per-key exact scope/exclusions load-bearing, not flattened: TJNN-S01-01 (TJ01): 3 John 1:1–14 — 3 John 1:1–14 read in full; this key encodes that range only [(No public URL)] Venue: King James text. Year: n.d. (accessed 2026-12-28). Author as recorded: King James Version. Basis: Verified — workbook sandboxed read, sheet `KJV`, Reference column: 14 verses 1:1–14, neighbours 2 John 1:13 and Jude 1:1; stored text extracted to `3-john/kjv-3-john.txt`, tiling 14/14. | TJNN-S01-02 (TJ01): King James wordings of the related passages listed here — 2 John 1:1; 2 John 1:4; Romans 12:13; Hebrews 13:2; Titus 3:13; 1 Corinthians 9:18; 2 John 1:10; Luke 6:22; 1 John 3:10; John 21:24; 2 John 1:12; John 15:14; Acts 20:4 — these listed verses only [(No public URL)] Venue: King James text. Year: n.d. (accessed 2026-12-28). Author as recorded: King James Version. Basis: Verified — each listed verse read directly from stored text."
+  },
+  "source-wikipedia-third-epistle-of-john": {
+    "id": "source-wikipedia-third-epistle-of-john",
+    "author": "Wikipedia contributors",
+    "title": "Third Epistle of John",
+    "publisher": "Wikipedia",
+    "year": "n.d. (accessed 2026-12-28)",
+    "pagesOrSection": "The article lead and its Content, Authorship, and Canonical history sections.",
+    "url": "https://en.wikipedia.org/wiki/Third_Epistle_of_John",
+    "verification": "verified",
+    "licenseNote": "CC BY-SA; paraphrase-only.",
+    "verificationDetail": "Verified (2026-12-28): 1 dossier keys folded (TJNN-S01-03). Revision pin owed before registry, none invented and no oldid obtained; named limbs to be verified locatable in the scoped sections of the pinned revision, any limb not found to be dropped or re-attributed. Per-key exact scope/exclusions load-bearing, not flattened: TJNN-S01-03 (TJ01): Third Epistle of John — Article body read for the sections relied on here: lead, Content (Greeting and introduction, Verse 2, Missionaries, Opposition of Diotrephes, Final greetings and conclusion), Authorship (identity discussion, including the Baum, Brooke, Dodd, Schnackenburg, and Jerome limbs, and Date and location of writing and Manuscripts subsections), and Canonical history only; See also, Notes, References, Bibliography, and External links not relied on and not encoded as scope [https://en.wikipedia.org/wiki/Third_Epistle_of_John] Venue: Wikipedia. Year: n.d. (accessed 2026-12-28). Author as recorded: Wikipedia contributors. Basis: Verified for scope stated — paraphrase-only; licensed quotations inside article excluded. Revision pin owed before registry; none invented and no oldid obtained from the page read. Named limbs relied on (Plummer on Catholic Epistles, Brown on the Name and dates, Baum on elder, Brooke on common authorship and one sheet, Dodd on identity, vocabulary, leadership conflict, Demetrius, place, Gaius probably wealthy, Gaius probably not a member of Diotrephes's church, and Muratorian reading, Schnackenburg on Presbyter and opposition, Jerome reporting the Presbyter opinion without accepting it, Robinson, Marshall, Rensberger dates, Stott on Gaius, Painter on earlier letter and closing, Bultmann as reported by Brown, Marshall on Muratorian three, and the reception witnesses Polycarp, Papias, Irenaeus, Origen, Dionysius, Eusebius, Athanasius, Hippo, Carthage, and Didymus) to be verified locatable in the lead, Content, Authorship (identity discussion and Date and location of writing and Manuscripts subsections), and Canonical history sections of the pinned revision before registry; any limb not found there to be dropped or re-attributed. Encode author, title, venue, and this narrowed scope per key exactly, not flattened across dossiers."
+  },
+  "source-barnes-notes-3-john": {
+    "id": "source-barnes-notes-3-john",
+    "author": "Albert Barnes",
+    "title": "Barnes' Notes on the Bible — 3 John",
+    "publisher": "BibleHub (public-domain reprint)",
+    "year": "No year stated on the page (accessed 2026-12-28)",
+    "pagesOrSection": "The introduction and analysis, notes on 3 John 1:1–14, and Practical Remarks.",
+    "url": "http://biblehub.com/commentaries/barnes/3_john/1.htm",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-28): 1 dossier keys folded (TJNN-S01-04). Variant site at 1:9 (I wrote against I would have written) unencoded until the source-read check lands; no manuscript list asserted. Per-key exact scope/exclusions load-bearing, not flattened: TJNN-S01-04 (TJ01): Barnes' Notes — 3 John 1 — Introduction and analysis of the epistle, notes on 1:1–14, and Practical Remarks (1)–(9) as presented, read; cross-referenced notes on 2 John and elsewhere were not relied on, are not encoded as scope, and are cited nowhere here beyond referral stated [http://biblehub.com/commentaries/barnes/3_john/1.htm] Venue: BibleHub (public-domain reprint; chapter 1 page). Year: No year stated in the scope read (accessed 2026-12-28); none supplied. Author as recorded: Albert Barnes. Basis: Verified for scope stated — aged apostle presumed, Gaius uncertain and Derbe if any, wish concerning all things, brethren returned, children converted, strangers commended, second journey, name's sake and Gentiles, fellowhelpers supporting, lost commendation letter with I would have written rejected, office undetermined, casting out strangers, Demetrius of Gaius's church preferred, friends mutual, Remarks on support and receiving cast out paraphrased; partial scope exact, no gloss beyond read. Encode author form, venue, year form, and scope per key exactly, not flattened across dossiers."
+  },
+  "source-sinclair-ellicott-commentary-3-john": {
+    "id": "source-sinclair-ellicott-commentary-3-john",
+    "author": "W. M. Sinclair, in Ellicott (ed.), Commentary for English Readers",
+    "title": "Ellicott's Commentary for English Readers — 3 John",
+    "publisher": "BibleHub (public-domain reprint)",
+    "year": "No year stated on the page (accessed 2026-12-28)",
+    "pagesOrSection": "The joint introduction to 2–3 John and notes on 3 John 1:1–14 in Ellicott (ed.), Commentary for English Readers; the notes are W. M. Sinclair's, not the series editor's own.",
+    "url": "http://biblehub.com/commentaries/ellicott/3_john/1.htm",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-28): 1 dossier keys folded (TJNN-S01-05). Sinclair in Ellicott (ed.), never Ellicott reads. Variant site at 1:5 (and to strangers against and that, strangers) unencoded until the source-read check lands; no manuscript list asserted. Per-key exact scope/exclusions load-bearing, not flattened: TJNN-S01-05 (TJ01): Notes on 3 John in Ellicott (ed.), Commentary for English Readers — 3 John 1 — Joint introduction to 2–3 John (I. Who wrote them; II. Date; III. Character and Scope; IV. Where written; V. Literature) and notes on 1:1–14 as presented, read, including outline misprint at (2f) printing 1:12 for notes treating second half of 1:11; cross-referenced notes elsewhere were not relied on beyond referral stated [http://biblehub.com/commentaries/ellicott/3_john/1.htm] Venue: BibleHub (public-domain reprint; chapter 1 page; author list naming 1, 2, 3 John: W. M. Sinclair). Year: No year stated in the scope read (accessed 2026-12-28); none supplied. Author as recorded: W. M. Sinclair. Basis: Verified for scope stated — Sinclair-in-Ellicott, never Ellicott reads; Apostle John argued, elder age or office undecided, second Elder rejected, no year in joint introduction, Ephesus probable, Gaius unidentified, health as support, children under care, strangers reading at 1:5, church where writer was, worthily of God, fellowhelpers with them, earlier writing left open, casting out not necessarily formal, Demetrius bearer, peace and the friends paraphrased; partial scope exact, no gloss beyond read. Encode author as W. M. Sinclair in Ellicott (ed.), venue, and scope per key exactly, not flattened to another dossier's Ellicott form."
+  },
+  "source-henry-commentary-3-john": {
+    "id": "source-henry-commentary-3-john",
+    "author": "Matthew Henry",
+    "title": "Matthew Henry's Concise Commentary on the Bible — 3 John",
+    "publisher": "BibleHub (public-domain reprint of the Concise commentary)",
+    "year": "No year stated on the page (accessed 2026-12-28)",
+    "pagesOrSection": "The Concise introduction and exposition of 3 John 1:1–14; the Concise form is used throughout, not the Complete form.",
+    "url": "http://biblehub.com/commentaries/mhc/3_john/1.htm",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-28): 1 dossier keys folded (TJNN-S01-06). Per-key exact scope/exclusions load-bearing, not flattened: TJNN-S01-06 (TJ01): Henry's Concise Commentary on the Bible — 3 John (introduction and chapter 1 blocks) — Concise introduction and blocks on verses 1–8, 9–12, and 13,14 as printed, read; Demetrius material stands inside the printed 1:13,14 block and is cited to that block, not reassigned to 1:12; no Complete commentary material relied on [http://biblehub.com/commentaries/mhc/3_john/1.htm] Venue: BibleHub (public-domain reprint of the Concise commentary; Concise named in the venue pages as read). Year: No year stated in the scope read (accessed 2026-12-28); none supplied. Author as recorded: Matthew Henry. Basis: Verified for scope stated — Concise (never Complete); apostle to converted Gentile assumed, soul-prosperity and health, hospitality and fellow-helping, Diotrephes pride hindering, doing good born of God, Demetrius good report under 1:13,14 block, conversation sparing letter mistakes paraphrased, each limb located in its stated block; absence limbs (no date, place, office, or variants) confirmed against introduction and three blocks. Encode venue, title form, year form, and block ranges per key exactly, not flattened across dossiers."
   }
 }
