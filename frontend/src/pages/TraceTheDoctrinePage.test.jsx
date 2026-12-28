@@ -30,7 +30,7 @@ describe("TraceTheDoctrinePage", () => {
         expect(screen.getByText("Explore how Christian doctrines have been understood, explained, and debated throughout church history — beginning with the biblical text.")).toBeInTheDocument();
         expect(screen.getByRole("searchbox", { name: "Search planned doctrines" })).toHaveAttribute(
             "placeholder",
-            "Search the eighteen planned doctrines…",
+            "Search the nineteen planned doctrines…",
         );
         expect(screen.getByText("Search covers the planned doctrines below — no studies are published yet.")).toBeInTheDocument();
         for (const era of ["Scripture", "Early Church", "Councils", "Reformation", "Today"]) {
@@ -50,17 +50,17 @@ describe("TraceTheDoctrinePage", () => {
         expect(screen.getByText("The Trinity study workspace is available as a preview — its historical entries are demonstration data pending research.")).toBeInTheDocument();
     });
 
-    it("lists all eighteen doctrines, Trinity + Salvation + Christology + Ecclesiology + Pneumatology + Eschatology + Scripture + Angels + Prayer and Worship + God and His Attributes + Imago Dei + Law and Covenants + Sin + Creation as Preview and the other four Coming Soon", () => {
+    it("lists all nineteen doctrines, Trinity + Salvation + Christology + Ecclesiology + Pneumatology + Eschatology + Scripture + Angels + Prayer and Worship + God and His Attributes + Imago Dei + Law and Covenants + Sin + Creation + Atonement as Preview and the other four Coming Soon", () => {
         renderPage();
         const directory = document.getElementById("doctrines");
-        for (const title of ["The Trinity", "The Incarnation", "Salvation", "The Holy Spirit", "The Church", "The Resurrection", "Christology", "The Church (Ecclesiology)", "The Holy Spirit (Pneumatology)", "The Last Things (Eschatology)", "Scripture (Bibliology)", "Angels (Angelology)", "Prayer and Worship", "God and His Attributes", "Imago Dei: The Image of God", "Law and Covenants", "Sin (Hamartiology)", "Creation"]) {
+        for (const title of ["The Trinity", "The Incarnation", "Salvation", "The Holy Spirit", "The Church", "The Resurrection", "Christology", "The Church (Ecclesiology)", "The Holy Spirit (Pneumatology)", "The Last Things (Eschatology)", "Scripture (Bibliology)", "Angels (Angelology)", "Prayer and Worship", "God and His Attributes", "Imago Dei: The Image of God", "Law and Covenants", "Sin (Hamartiology)", "Creation", "Atonement: The Death of Christ"]) {
             expect(within(directory).getByRole("heading", { level: 3, name: title })).toBeInTheDocument();
         }
         // Featured panel + Trinity/Salvation/Christology cards Preview;
         // Coming Soon for the four planned doctrines (Incarnation II
         // stays planned, separate from Christology VII).
-        expect(screen.getByRole("heading", { level: 2, name: "Eighteen Doctrines, One Thread" })).toBeInTheDocument();
-        expect(screen.getAllByText("Preview")).toHaveLength(15);
+        expect(screen.getByRole("heading", { level: 2, name: "Nineteen Doctrines, One Thread" })).toBeInTheDocument();
+        expect(screen.getAllByText("Preview")).toHaveLength(16);
         expect(screen.getAllByText("Coming Soon")).toHaveLength(4);
         expect(screen.getByText("Planned categories for future studies. Each will trace its doctrine from the biblical text through centuries of Christian thought — none is published yet.")).toBeInTheDocument();
     });
@@ -71,7 +71,7 @@ describe("TraceTheDoctrinePage", () => {
         const directory = () => document.getElementById("doctrines");
         const search = screen.getByRole("searchbox", { name: "Search planned doctrines" });
         await user.type(search, "pentecost");
-        expect(screen.getByText("Showing 2 of 18 planned doctrines.")).toBeInTheDocument();
+        expect(screen.getByText("Showing 2 of 19 planned doctrines.")).toBeInTheDocument();
         expect(within(directory()).getByRole("heading", { name: "The Holy Spirit" })).toBeInTheDocument();
         expect(within(directory()).getByRole("heading", { name: "The Holy Spirit (Pneumatology)" })).toBeInTheDocument();
         expect(within(directory()).queryByRole("heading", { name: "The Trinity" })).toBeNull();
@@ -111,11 +111,11 @@ describe("TraceTheDoctrinePage", () => {
         expect(within(menu).getByRole("link", { name: /Biblical History/ })).toBeInTheDocument();
     });
 
-    it("directory links only to preview workspaces (Salvation, Christology, Ecclesiology, Pneumatology, Eschatology, Scripture, Angels, Prayer and Worship, God, Imago Dei, Law and Covenants, Sin, Creation), never planned studies", () => {
+    it("directory links only to preview workspaces (Salvation, Christology, Ecclesiology, Pneumatology, Eschatology, Scripture, Angels, Prayer and Worship, God, Imago Dei, Law and Covenants, Sin, Creation, Atonement), never planned studies", () => {
         renderPage();
         const directory = document.getElementById("doctrines");
         const cardLinks = within(directory).queryAllByRole("link");
-        expect(cardLinks).toHaveLength(13);
+        expect(cardLinks).toHaveLength(14);
         expect(cardLinks[0]).toHaveAttribute("href", "/trace-the-doctrine/salvation");
         expect(cardLinks[1]).toHaveAttribute("href", "/trace-the-doctrine/christology");
         expect(cardLinks[2]).toHaveAttribute("href", "/trace-the-doctrine/ecclesiology");
@@ -129,5 +129,6 @@ describe("TraceTheDoctrinePage", () => {
         expect(cardLinks[10]).toHaveAttribute("href", "/trace-the-doctrine/law-covenants");
         expect(cardLinks[11]).toHaveAttribute("href", "/trace-the-doctrine/sin");
         expect(cardLinks[12]).toHaveAttribute("href", "/trace-the-doctrine/creation");
+        expect(cardLinks[13]).toHaveAttribute("href", "/trace-the-doctrine/atonement");
     });
 });

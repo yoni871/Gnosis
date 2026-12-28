@@ -893,6 +893,22 @@ describe("researchAdapter creation doctrine enum", () => {
     });
 });
 
+describe("researchAdapter atonement doctrine enum", () => {
+    it("publishes an atonement passage with a generic x-category id", () => {
+        const bundle = publishableBundle();
+        bundle.doctrine = "atonement";
+        bundle.passages = [passageRecord({
+            id: "lev-16-15-22", doctrine: "atonement", book: "Leviticus", chapter: 16,
+            verseStart: 15, verseEnd: 22, canonicalOrder: 1, inventoryOrder: 1,
+            categoryId: "x1",
+        })];
+        bundle.interpretations = [];
+        const result = adaptResearchData(bundle);
+        expect(result.issues.filter((entry) => entry.severity === "error")).toEqual([]);
+        expect(result.published.passages[0]).toMatchObject({ categoryId: "x1" });
+    });
+});
+
 describe("researchAdapter salvation content shapes", () => {
     it("publishes category, reference, and split-range segments in inventory order", () => {
         const bundle = publishableBundle();

@@ -338,6 +338,27 @@ export const DOCTRINES = [
             { id: "r10", label: "R10 · New creation and renewal" },
         ],
     },
+    {
+        id: "atonement",
+        numeral: "XIX",
+        title: "Atonement: The Death of Christ",
+        description: "The saving work of Christ's death named and traced — sacrifice and blood, Passover and exodus, the servant who bears sin, Jesus giving his life, the cross where curse and sin are borne, propitiation, reconciliation and peace, victory over death and powers, redemption, and the once-for-all offering with its fruit and access.",
+        keywords: ["atonement", "cross", "sacrifice", "propitiation", "reconciliation", "redemption", "ransom", "christus victor"],
+        featured: false,
+        status: "preview",
+        categories: [
+            { id: "x1", label: "X1 · Sacrifice and blood: the offering pattern" },
+            { id: "x2", label: "X2 · Passover and exodus: redemption remembered" },
+            { id: "x3", label: "X3 · The servant who bears sin" },
+            { id: "x4", label: "X4 · Jesus gives his life" },
+            { id: "x5", label: "X5 · The cross: curse and sin borne" },
+            { id: "x6", label: "X6 · Propitiation: wrath and righteousness" },
+            { id: "x7", label: "X7 · Reconciliation and peace" },
+            { id: "x8", label: "X8 · Victory: death and powers defeated" },
+            { id: "x9", label: "X9 · Redemption: bought and set free" },
+            { id: "x10", label: "X10 · Once for all: fruit and access" },
+        ],
+    },
 ];
 
 export function searchDoctrines(query) {
