@@ -2614,6 +2614,16 @@
       "source": "/biblical-history/2-john",
       "destination": "/biblical-history/2-john-whom-i-love-in-the-truth",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/3-john/3-john-fellowhelpers-to-the-truth",
+      "destination": "/biblical-history/3-john-fellowhelpers-to-the-truth",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/3-john",
+      "destination": "/biblical-history/3-john-fellowhelpers-to-the-truth",
+      "permanent": true
     }
   ],
   "rewrites": [
