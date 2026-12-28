@@ -27,8 +27,8 @@ function renderAt(path) {
 }
 
 describe("doctrine registry", () => {
-    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god + imago-dei + law-covenants + sin + creation, in registry order", () => {
-        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin", "creation"]);
+    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god + imago-dei + law-covenants + sin + creation + atonement, in registry order", () => {
+        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin", "creation", "atonement"]);
         expect(DOCTRINES.find((d) => d.id === "salvation").categories).toHaveLength(10);
         const christology = DOCTRINES.find((d) => d.id === "christology");
         expect(christology.numeral).toBe("VII");
@@ -131,6 +131,13 @@ describe("doctrine registry", () => {
         expect(creation.categories[0]).toEqual({ id: "r1", label: "R1 · God creates all things" });
         expect(creation.categories[9]).toEqual({ id: "r10", label: "R10 · New creation and renewal" });
         expect(searchDoctrines("providence").map((d) => d.id)).toEqual(["creation"]);
+        const atonement = DOCTRINES.find((d) => d.id === "atonement");
+        expect(atonement.numeral).toBe("XIX");
+        expect(atonement.status).toBe("preview");
+        expect(atonement.categories).toHaveLength(10);
+        expect(atonement.categories[0]).toEqual({ id: "x1", label: "X1 · Sacrifice and blood: the offering pattern" });
+        expect(atonement.categories[9]).toEqual({ id: "x10", label: "X10 · Once for all: fruit and access" });
+        expect(searchDoctrines("propitiation").map((d) => d.id)).toEqual(["atonement"]);
     });
 });
 
@@ -771,6 +778,20 @@ describe("TraceTheDoctrineStudyPage", () => {
             expect(options).toHaveLength(8);
             await user.click(options[0]);
         }
+    });
+
+    it("renders Atonement honest empty state with X1-X10 category dropdown and timeline dropdown", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/atonement");
+        expect(screen.getByRole("heading", { level: 1, name: "Atonement: The Death of Christ" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: /X1 · Sacrifice and blood: the offering pattern/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /X10 · Once for all: fruit and access/ })).toBeInTheDocument();
+        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(screen.queryByText(/demonstration/i)).toBeNull();
+        await user.selectOptions(select, "x2");
+        expect(select).toHaveValue("x2");
+        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {
