@@ -38,7 +38,9 @@
 }
 .landing-why-gnosis a:hover { text-decoration: underline; }
 .landing-why-gnosis a:focus-visible { outline: 2px solid #783440; outline-offset: 4px; }
-[data-theme="dark"] .landing-why-gnosis { background: #1e1813; color: #f0e7d9; }
-[data-theme="dark"] .landing-page .landing-why-gnosis h2 { color: #b4c7b8; }
+[data-theme="dark"] .landing-why-gnosis { background: #3b3734; color: #e5d9cb; }
+[data-theme="dark"] .landing-page .landing-why-gnosis h2 { color: #fff7e9; }
 [data-theme="dark"] .landing-why-eyebrow,
-[data-theme="dark"] .landing-why-gnosis a { color: #dc8c99; }
+[data-theme="dark"] .landing-why-gnosis a { color: #edb3bf; }
+[data-theme="dark"] .landing-why-gnosis a:hover { color: #fff7e9; }
+[data-theme="dark"] .landing-why-gnosis a:focus-visible { outline-color: #edb3bf; box-shadow: none; }

@@ -30,6 +30,9 @@ export function mountLandingMotion(root) {
             const { desktop, mobile } = context.conditions;
             const select = selector => root.querySelector(selector);
             const all = selector => [...root.querySelectorAll(selector)];
+            const hero = select(".landing-hero-shell");
+            const showcaseElement = select(".landing-study-showcase");
+            if (!hero || !showcaseElement || getComputedStyle(hero).display === "none" || getComputedStyle(showcaseElement).display === "none") return;
             const chapters = [];
             const timeline = (trigger, options = {}) => {
                 const result = gsap.timeline({
@@ -40,13 +43,11 @@ export function mountLandingMotion(root) {
                 return result;
             };
             root.dataset.scrollNarrative = "active";
-            const hero = select(".landing-hero-shell");
             const heroPin = desktop && hero.offsetHeight <= innerHeight;
             timeline(hero, {
                 start: "top top", end: () => `+=${Math.round(innerHeight * (heroPin ? .6 : .55))}`,
-                pin: heroPin, pinSpacing: true, anticipatePin: heroPin ? 1 : 0,
+                pin: heroPin, pinSpacing: false, anticipatePin: heroPin ? 1 : 0,
             })
-                .to(select(".landing-hero-img"), { scale: mobile ? 1.035 : 1.10, yPercent: mobile ? -1 : -4, transformOrigin: "50% 65%", duration: 1.2 }, 0)
                 .to(all(".landing-hero-copy h1 span"), { y: mobile ? -34 : -82, stagger: .1, duration: .7 }, .06)
                 .to(select(".landing-hero-copy > p:not(.public-eyebrow)"), { y: mobile ? -28 : -58, opacity: .35, duration: .62 }, .16)
                 .to(select(".landing-hero-ctas"), { y: mobile ? -20 : -42, opacity: 0, duration: .48 }, .25)
@@ -54,7 +55,7 @@ export function mountLandingMotion(root) {
                 .to(select(".landing-hero-copy"), { opacity: 0, duration: .3 }, .55)
                 .to(hero, { "--hero-ivory-transition": 1, duration: .5 }, .7);
 
-            const showcase = timeline(select(".landing-study-showcase"), { start: "top 82%", end: "bottom 58%" });
+            const showcase = timeline(showcaseElement, { start: "top 82%", end: "bottom 58%" });
             showcase.fromTo(select(".landing-study-showcase-intro"), { y: 32 }, { y: 0, duration: .45, ease: "power2.out" }, 0);
             all(".landing-study-showcase-column").forEach((column, index) => {
                 showcase.fromTo(column, { y: mobile ? 20 : 36 }, { y: 0, duration: .5, ease: "power2.out" }, .2 + index * .15);

@@ -16,46 +16,66 @@ export default function ArchitecturalBackdrop() {
         const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
         const mobile = window.matchMedia("(max-width: 767px)");
         let frame = 0;
+        let measureFrame = 0;
         let start = 0;
         let distance = 1;
+        let lastScale;
+        let lastTop;
 
         const paint = () => {
             frame = 0;
             if (motion.matches) {
-                layer.style.setProperty("--architecture-scale", "1");
+                if (lastScale !== "1") layer.style.setProperty("--architecture-scale", "1");
+                lastScale = "1";
                 return;
             }
             const progress = Math.min(1, Math.max(0, (window.scrollY - start) / distance));
             const range = mobile.matches ? 0.05 : 0.16;
-            layer.style.setProperty("--architecture-scale", (1 + range * (1 - progress)).toFixed(4));
+            const scale = (1 + range * (1 - progress)).toFixed(4);
+            if (scale !== lastScale) layer.style.setProperty("--architecture-scale", scale);
+            lastScale = scale;
         };
         const schedule = () => { if (!frame) frame = requestAnimationFrame(paint); };
         const measure = () => {
+            measureFrame = 0;
+            if (!layer.isConnected || !showcase.isConnected || !why.isConnected) return;
             const mainTop = main.getBoundingClientRect().top + window.scrollY;
             const showcaseTop = showcase.getBoundingClientRect().top + window.scrollY;
             const whyBottom = why.getBoundingClientRect().bottom + window.scrollY;
-            layer.style.top = `${showcaseTop - mainTop}px`;
+            const top = `${showcaseTop - mainTop}px`;
+            if (top !== lastTop) layer.style.top = top;
+            lastTop = top;
             start = showcaseTop - window.innerHeight;
             distance = Math.max(1, whyBottom - start - window.innerHeight * 0.45);
             schedule();
         };
+        const scheduleMeasure = () => {
+            if (!measureFrame) measureFrame = requestAnimationFrame(measure);
+        };
 
-        const resize = new ResizeObserver(measure);
+        const resize = new ResizeObserver(scheduleMeasure);
         resize.observe(showcase);
         resize.observe(why);
-        resize.observe(main.querySelector(".landing-hero-shell"));
+        const hero = main.querySelector(".landing-hero-shell");
+        if (hero) resize.observe(hero);
+        // GSAP inserts and removes the hero pin spacer without resizing the
+        // showcase. Recheck its document position only when that DOM changes.
+        const pinChanges = new MutationObserver(scheduleMeasure);
+        if (hero) pinChanges.observe(hero.parentElement, { childList: true });
         window.addEventListener("scroll", schedule, { passive: true });
-        window.addEventListener("resize", measure);
-        motion.addEventListener("change", measure);
-        mobile.addEventListener("change", measure);
+        window.addEventListener("resize", scheduleMeasure);
+        motion.addEventListener("change", scheduleMeasure);
+        mobile.addEventListener("change", scheduleMeasure);
         measure();
         return () => {
             window.removeEventListener("scroll", schedule);
-            window.removeEventListener("resize", measure);
-            motion.removeEventListener("change", measure);
-            mobile.removeEventListener("change", measure);
+            window.removeEventListener("resize", scheduleMeasure);
+            motion.removeEventListener("change", scheduleMeasure);
+            mobile.removeEventListener("change", scheduleMeasure);
             resize.disconnect();
+            pinChanges.disconnect();
             cancelAnimationFrame(frame);
+            cancelAnimationFrame(measureFrame);
         };
     }, []);
 

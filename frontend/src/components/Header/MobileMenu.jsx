@@ -10,6 +10,7 @@ import ThemeContext from "../../context/ThemeContext";
 import useClickOutside from "../../hooks/useClickOutside";
 import AuthContext from "../../context/AuthContext";
 import AuthActions from "./AuthActions";
+import ReaderExplore from "./ReaderExplore";
 
 export default function MobileMenu({ showSearch, variant, translation }) {
     const menuButtonRef = useRef(null);
@@ -83,7 +84,15 @@ export default function MobileMenu({ showSearch, variant, translation }) {
                     </div>
                 )}
 
-                
+                {variant === "default" && (
+                    <ReaderExplore
+                        mobile
+                        onNavigate={() => {
+                            setIsMenuOpen(false);
+                            setIsMobileProfileOpen(false);
+                        }}
+                    />
+                )}
 
                 <button
                     className="

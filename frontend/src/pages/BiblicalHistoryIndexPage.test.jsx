@@ -19,13 +19,16 @@ function renderIndex(initialEntries = ["/biblical-history"]) {
 }
 
 describe("BiblicalHistoryIndexPage", () => {
-    it("presents the editorial introduction with the book directory behind Browse Books", async () => {
+    it("presents the hero with the book directory behind Browse Books", async () => {
         const user = userEvent.setup();
         renderIndex();
         expect(screen.getByRole("navigation", { name: "Primary" })).toBeInTheDocument();
         expect(screen.getByRole("button", { name: "Explore" })).toBeInTheDocument();
         expect(screen.getByRole("heading", { level: 1, name: "Discover the History Behind Scripture." })).toBeInTheDocument();
-        expect(screen.getByRole("heading", { name: "What Is Biblical History?" })).toBeInTheDocument();
+        for (const heading of ["What Is Biblical History?", "How Gnosis Helps You Explore", "Where Should You Begin?"]) {
+            expect(screen.queryByRole("heading", { name: heading })).toBeNull();
+        }
+        expect(screen.queryByRole("link", { name: "Explore Creation" })).toBeNull();
         expect(screen.getByRole("button", { name: /Browse Books/ })).toHaveAttribute("aria-expanded", "false");
         expect(screen.queryByRole("tabpanel")).toBeNull();
         expect(screen.queryByText("Upcoming")).toBeNull();
@@ -55,11 +58,10 @@ describe("BiblicalHistoryIndexPage", () => {
         expect(screen.getByRole("link", { name: "Leviticus" })).toHaveAttribute("href", "/biblical-history/leviticus-sacrificial-system");
     });
 
-    it("links its actions to the recommendation and Creation event", async () => {
+    it("keeps the book directory and Creation event accessible", async () => {
         const user = userEvent.setup();
         renderIndex();
         expect(screen.queryByRole("link", { name: "Start Exploring" })).toBeNull();
-        expect(screen.getByRole("link", { name: "Explore Creation" })).toHaveAttribute("href", "/biblical-history/creation");
         expect(screen.getByRole("heading", { name: "Explore by Scripture" })).toBeInTheDocument();
         await user.click(screen.getByRole("button", { name: /Browse Books/ }));
         expect(screen.getByRole("link", { name: "Genesis" })).toHaveAttribute("href", "/biblical-history/creation");

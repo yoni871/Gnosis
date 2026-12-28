@@ -14,3 +14,7 @@
     will-change: opacity;
     pointer-events: none;
 }
+[data-theme="dark"] .landing-page[data-scroll-narrative="active"] .landing-hero-shell,
+[data-theme="dark"] .landing-page[data-scroll-narrative="active"] .landing-hero-shell::after {
+    background: #383431;
+}

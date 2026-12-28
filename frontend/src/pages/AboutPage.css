@@ -45,7 +45,6 @@
 .about-study-note { color:var(--text-editorial-muted); font-size:.85rem; border-left:2px solid var(--about-rule); padding-left:20px; margin-top:28px; }
 .about-page .about-study-button { margin-top:20px; background:var(--button-forest); border-color:var(--button-forest); color:var(--button-forest-text); border-radius:999px; min-height:50px; padding-inline:26px; }
 .about-page a:focus-visible,.about-page button:focus-visible { outline:2px solid var(--about-gold); outline-offset:5px; }
-.about-page .landing-closing-footer h2 { margin:0 0 14px; font-family:inherit; font-size:.8rem; font-weight:600; line-height:1.6; letter-spacing:.08em; color:var(--palette-ivory); }
 @media (hover:hover) and (pointer:fine) {
  .about-read-link:hover { text-decoration:underline; }
  .about-read-link:hover > span { transform:translateX(4px); }

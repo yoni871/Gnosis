@@ -1,6 +1,6 @@
 import { useContext, useRef, useState, useId } from "react";
 import { Link } from "react-router-dom";
-import { ChevronDown, Menu, Moon, Sun, X } from "lucide-react";
+import { ArrowUpRight, ChevronDown, Menu, Moon, Sun, X } from "lucide-react";
 
 import AuthContext from "../context/AuthContext";
 import ThemeContext from "../context/ThemeContext";
@@ -8,11 +8,21 @@ import useClickOutside from "../hooks/useClickOutside";
 import { shouldCloseDisclosureOnBlur } from "../utils/disclosureFocus";
 import ExploreDropdown from "./ExploreDropdown";
 import ShowcaseScrollLink from "./ShowcaseScrollLink";
+// The header depends on the shared public-page tokens (--public-*) and the
+// .landing-btn base; importing them here keeps every route that renders the
+// header correct, instead of relying on the landing page's CSS happening to
+// be in the main bundle. LandingNavbar.css owns everything header-specific.
+import "../pages/LandingPage.css";
 import "./LandingNavbar.css";
 
-// Shared public navigation. The hero layout also supports a solid background
-// in normal flow for About. Both reuse the same logo, disclosures and actions;
-// no session/authentication contract changes.
+// Shared public navigation for every public route (Home, About, Biblical
+// History, Trace the Doctrine, legal pages, Settings, 404). `hero` is the
+// transparent header all of them use; `solid` keeps it in normal flow instead of
+// overlaying the page; `onDark` switches the transparent bar to ivory ink
+// for a page that puts it over a dark hero; `separated` adds the thin border
+// and shadow that set it apart from a study interface; `showExploreAction`
+// adds "Start Exploring →", which only the homepage uses. The Bible reader and Search use
+// their own application header (components/Header) and do not render this.
 
 function initials(user) {
     const first = user?.first_name?.[0] ?? "";
@@ -22,7 +32,7 @@ function initials(user) {
 }
 
 // Desktop and mobile disclosures must own separate refs and state.
-function AuthLinks({ closeAll, hero = false, hideExploreAction = false }) {
+function AuthLinks({ closeAll, hero = false, showExploreAction = false }) {
     const { user, logout } = useContext(AuthContext);
     const { theme, setTheme } = useContext(ThemeContext);
     const [accountOpen, setAccountOpen] = useState(false);
@@ -37,7 +47,7 @@ function AuthLinks({ closeAll, hero = false, hideExploreAction = false }) {
 
     return user ? (
         <>
-            {!hideExploreAction && (hero ? <ShowcaseScrollLink
+            {(!hero || showExploreAction) && (hero ? <ShowcaseScrollLink
                 className="landing-btn landing-btn-primary"
                 onNavigate={closeAll}
             >
@@ -109,10 +119,11 @@ function AuthLinks({ closeAll, hero = false, hideExploreAction = false }) {
         </>
     ) : (
         <>
-            <Link to="/login" className="landing-link" onClick={closeAll}>
+            <Link to="/login" className="landing-link landing-sign-in" onClick={closeAll}>
                 {hero ? "Sign In" : "Sign in"}
+                <ArrowUpRight size={14} strokeWidth={1.8} aria-hidden="true" />
             </Link>
-            {!hideExploreAction && (hero ? <ShowcaseScrollLink
+            {(!hero || showExploreAction) && (hero ? <ShowcaseScrollLink
                 className="landing-btn landing-btn-primary"
                 onNavigate={closeAll}
             >
@@ -127,7 +138,7 @@ function AuthLinks({ closeAll, hero = false, hideExploreAction = false }) {
 
 }
 
-export default function LandingHeader({ hero = false, solid = false, hideExploreAction = false }) {
+export default function LandingHeader({ hero = false, solid = false, onDark = false, separated = false, showExploreAction = false }) {
     const { user, isAuthLoading } = useContext(AuthContext);
     const { theme, setTheme } = useContext(ThemeContext);
     const [mobileOpen, setMobileOpen] = useState(false);
@@ -136,7 +147,7 @@ export default function LandingHeader({ hero = false, solid = false, hideExplore
     const closeAll = () => setMobileOpen(false);
 
     return (
-        <header ref={headerRef} className={`landing-header${hero ? " landing-header-hero" : ""}${solid ? " landing-header-solid" : ""}`}
+        <header ref={headerRef} className={`landing-header${hero ? " landing-header-hero" : ""}${solid ? " landing-header-solid" : ""}${onDark ? " landing-header-on-dark" : ""}${separated ? " landing-header-separated" : ""}`}
             onBlur={(event) => {
                 if (shouldCloseDisclosureOnBlur(event)) closeAll();
             }}
@@ -174,7 +185,7 @@ export default function LandingHeader({ hero = false, solid = false, hideExplore
                 </nav>
                 {hero && (
                     <nav className="landing-nav-desktop landing-nav-actions" aria-label="Account">
-                        {!isAuthLoading && <AuthLinks closeAll={closeAll} hero hideExploreAction={hideExploreAction} />}
+                        {!isAuthLoading && <AuthLinks closeAll={closeAll} hero showExploreAction={showExploreAction} />}
                     </nav>
                 )}
 
@@ -201,7 +212,7 @@ export default function LandingHeader({ hero = false, solid = false, hideExplore
                     <Link to="/about" onClick={closeAll}>
                         {hero ? "About" : "About Us"}
                     </Link>
-                    {!isAuthLoading && <AuthLinks closeAll={closeAll} hero={hero} hideExploreAction={hideExploreAction} />}
+                    {!isAuthLoading && <AuthLinks closeAll={closeAll} hero={hero} showExploreAction={showExploreAction} />}
                     {/* Logged-out visitors have no account menu, so the
                         theme control lives here on mobile; logged-in
                         visitors get it inside the account dropdown

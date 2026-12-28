@@ -1,8 +1,16 @@
-import { expect, test, vi } from "vitest";
-import { render, screen, within } from "@testing-library/react";
+import { beforeAll, expect, test, vi } from "vitest";
+import { render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
+import { useState } from "react";
 import { MemoryRouter } from "react-router-dom";
 import NotesPanel from "./NotesPanel";
+
+beforeAll(() => {
+    if (!Range.prototype.getClientRects) Range.prototype.getClientRects = () => [];
+    if (!Range.prototype.getBoundingClientRect) Range.prototype.getBoundingClientRect = () => ({
+        left: 0, right: 0, top: 0, bottom: 0, width: 0, height: 0,
+    });
+});
 
 const BOOKS = [
     { id: 45, name: "Romans" },
@@ -135,7 +143,7 @@ test("New Note creates an independent document for the current passage", async (
     const user = userEvent.setup();
     const state = baseState({ editingNoteId: 1, editContent: "God works all things together for good." });
     renderPanel(state);
-    expect(screen.getByRole("textbox", { name: "Note content" })).toBeInTheDocument();
+    expect(await screen.findByRole("textbox", { name: "Note content" }, { timeout: 5000 })).toBeInTheDocument();
     await user.click(screen.getByRole("button", { name: /New Note/ }));
     expect(state.handleCreateDocument).toHaveBeenCalledWith({
         bookId: 45, startChapter: 8, startVerse: 28, endChapter: 8, endVerse: 28,
@@ -145,7 +153,7 @@ test("New Note creates an independent document for the current passage", async (
 test("shows the selected note with title, rich editor, save controls, and delete", async () => {
     renderPanel(baseState({ editingNoteId: 2, editContent: "The Lord is my shepherd." }));
     expect(screen.getByRole("textbox", { name: "Note title" })).toHaveValue("");
-    expect(screen.getByRole("textbox", { name: "Note content" })).toHaveTextContent("The Lord is my shepherd.");
+    expect(await screen.findByRole("textbox", { name: "Note content" })).toHaveTextContent("The Lord is my shepherd.");
     expect(screen.getByText(/^Saved/)).toBeInTheDocument();
     expect(screen.getByRole("button", { name: "Delete" })).toBeInTheDocument();
     expect(screen.getByRole("button", { name: "Save" })).toBeDisabled();
@@ -162,10 +170,49 @@ test("shows the empty library state when there are no notes", async () => {
 test("keeps the rich editor mounted while the drawer opens and closes", async () => {
     const user = userEvent.setup();
     renderPanel(baseState({ editingNoteId: 1, editContent: "draft in progress" }));
-    const editor = screen.getByRole("textbox", { name: "Note content" });
+    const editor = await screen.findByRole("textbox", { name: "Note content" });
     expect(editor).toHaveTextContent("draft in progress");
     await user.click(screen.getByRole("button", { name: /Library/ }));
     await user.keyboard("{Escape}");
     expect(screen.getByRole("textbox", { name: "Note content" })).toHaveTextContent("draft in progress");
     expect(editor).toBe(screen.getByRole("textbox", { name: "Note content" }));
+});
+
+test("loads the editor on demand, edits a note, and saves the draft", async () => {
+    const user = userEvent.setup();
+    const saveDocument = vi.fn();
+    function EditablePanel() {
+        const [doc, setDoc] = useState({ title: "", content: "<p>Grace</p>", saved: { title: "", content: "<p>Grace</p>" }, saving: false, error: "" });
+        const notesState = baseState({
+            editingNoteId: 1,
+            documents: { 1: doc },
+            changeDocument: (_id, patch) => setDoc(current => ({ ...current, ...patch })),
+            saveDocument,
+        });
+        return <NotesPanel book="Romans" chapter={8} selectedVerse={28} books={BOOKS} notesState={notesState} />;
+    }
+    render(<MemoryRouter><EditablePanel /></MemoryRouter>);
+    expect(await screen.findByRole("textbox", { name: "Note content" }, { timeout: 5000 })).toHaveTextContent("Grace");
+    await user.type(screen.getByRole("textbox", { name: "Note title" }), "Peace");
+    expect(screen.getByText("Unsaved changes")).toBeInTheDocument();
+    await user.click(screen.getByRole("button", { name: "Save" }));
+    expect(saveDocument).toHaveBeenCalledWith(1);
+});
+
+test("selecting a note on mobile focuses the lazy editor after it loads", async () => {
+    const user = userEvent.setup();
+    function SelectablePanel() {
+        const [selected, setSelected] = useState(null);
+        const notesState = baseState({
+            editingNoteId: selected?.id ?? null,
+            documents: selected ? { [selected.id]: { title: "", content: selected.content, saved: { title: "", content: selected.content }, saving: false, error: "" } } : {},
+            handleStartEdit: setSelected,
+        });
+        return <NotesPanel mobile book="Romans" chapter={8} selectedVerse={28} books={BOOKS} notesState={notesState} />;
+    }
+    render(<MemoryRouter><SelectablePanel /></MemoryRouter>);
+    await user.click(screen.getByRole("button", { name: /Library/ }));
+    await user.click(screen.getByRole("button", { name: /Psalms 23:1/ }));
+    const editor = await screen.findByRole("textbox", { name: "Note content" });
+    await waitFor(() => expect(editor).toHaveFocus());
 });

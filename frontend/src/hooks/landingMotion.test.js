@@ -21,12 +21,14 @@ import { mountLandingMotion } from './landingMotion';
 afterEach(() => { mock.conditions = {}; mock.timelines = []; mock.cleanup = null; mock.fail = false; vi.clearAllMocks(); document.body.innerHTML = ''; });
 function page(desktop = true) {
     mock.conditions = { desktop, mobile: !desktop, reduce: false };
-    document.body.innerHTML = `<main><div class="landing-hero-shell"><div class="landing-hero-copy"><a href="/">Explore</a></div><img class="landing-hero-img" /></div><section class="landing-study-showcase"><div class="landing-study-showcase-intro"></div><div class="landing-study-showcase-column"><a href="/bible/Genesis/1">Scripture</a></div><div class="landing-study-showcase-column"><a href="/biblical-history">History</a></div><div class="landing-study-showcase-column"><a href="/trace-the-doctrine">Doctrine</a></div></section></main>`;
+    document.body.innerHTML = `<main><div class="landing-hero-shell"><div class="landing-hero-copy"><a href="/">Explore</a></div></div><section class="landing-study-showcase"><div class="landing-study-showcase-intro"></div><div class="landing-study-showcase-column"><a href="/bible/Genesis/1">Scripture</a></div><div class="landing-study-showcase-column"><a href="/biblical-history">History</a></div><div class="landing-study-showcase-column"><a href="/trace-the-doctrine">Doctrine</a></div></section></main>`;
     return document.querySelector('main');
 }
 test('only the hero pins on suitable desktops; every chapter scrubs', () => {
     const stop = mountLandingMotion(page());
     expect(mock.timelines.filter(t => t.options.scrollTrigger.pin)).toHaveLength(1);
+    expect(mock.timelines[0].options.scrollTrigger.pinSpacing).toBe(false);
+    expect(mock.timelines[0].calls.some(call => call[1]?.classList?.contains('landing-hero-img'))).toBe(false);
     expect(mock.timelines.every(t => t.options.scrollTrigger.scrub)).toBe(true);
     expect(mock.queries.desktop).toContain('min-height: 900px');
     expect(mock.queries.desktop).toContain('pointer: fine'); stop();

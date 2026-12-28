@@ -14,7 +14,7 @@
 
 import bibleChapters from "../data/bibleChapters.json";
 import historyIndex from "../generated/history/index.json";
-import { chapterPath } from "../utils/seo";
+import { readerLinkFor } from "../utils/readerLink";
 import {
     slugifyBookName,
     formatScriptureRange,
@@ -299,17 +299,9 @@ export async function loadCategorySections(categoryId, sourceIds) {
     };
 }
 
-// Reader links target the range's START chapter and verse (the About page
-// pattern): chapterPath handles the encoding, so History never hand-builds
-// a /bible/… string. No translation param — the reader applies its own
-// default or the reader's saved preference.
-export function readerLinkFor(ref) {
-    if (!ref) return null;
-    const to = chapterPath(ref.book, ref.startChapter);
-    return ref.startVerse !== null && ref.startVerse !== undefined
-        ? `${to}?verse=${ref.startVerse}`
-        : to;
-}
+// Lives in utils/readerLink so the Doctrine studies can link to the reader
+// without importing this service; re-exported for History callers.
+export { readerLinkFor };
 
 // A date label is not a confidence label: the date axis renders through
 // this helper only, with the uncertainty class always stated as text.

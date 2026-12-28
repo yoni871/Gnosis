@@ -12,7 +12,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { getBibleChapter } from "../../services/bibleService";
-import { readerLinkFor } from "../../services/historyService";
+import { readerLinkFor } from "../../utils/readerLink";
 import { scrollExpandedIntoView } from "./scrollExpandedIntoView";
 import DoctrineTranslationPicker from "./DoctrineTranslationPicker";
 

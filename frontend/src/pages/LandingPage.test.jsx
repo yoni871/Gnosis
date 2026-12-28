@@ -96,7 +96,7 @@ describe("LandingPage", () => {
         expect(scrollIntoView).toHaveBeenCalledWith({ behavior: reduce ? "instant" : "smooth", block: "start" });
     });
 
-    test("hero image and copy share a stage inside main, with navigation outside main", () => {
+    test("hero copy and CSS artwork share a stage inside main, with navigation outside main", () => {
         renderLanding(LOGGED_OUT);
         const shell = document.querySelector(".landing-hero-shell");
         const main = screen.getByRole("main");
@@ -104,8 +104,8 @@ describe("LandingPage", () => {
         expect(main).not.toContainElement(screen.getByRole("banner"));
         expect(shell).toContainElement(screen.getByRole("heading", { level: 1 }));
         expect(screen.getByRole("link", { name: "Skip to main content" })).toHaveAttribute("href", "#landing-main");
-        expect(shell).toContainElement(screen.getByRole("img", { name: /laptop and a phone/ }));
-        expect(document.querySelectorAll(".landing-hero-img")).toHaveLength(1);
+        expect(shell.querySelector("picture, img")).toBeNull();
+        expect(shell.querySelector(".landing-hero-media")).not.toBeNull();
         const home = within(screen.getByRole("banner")).getByRole("link", { name: "Gnosis home" });
         expect(home).toHaveAttribute("href", "/");
         expect(home.querySelector("img")).toHaveAttribute("src", "/gnosis.svg");
@@ -375,14 +375,7 @@ describe("LandingPage", () => {
         );
         expect(html).not.toContain('rel="canonical"');
         renderLanding(LOGGED_OUT);
-        const image = screen.getByRole("img", { name: /laptop and a phone/ });
-        expect(image).toHaveAttribute("width", "1672");
-        expect(image).toHaveAttribute("height", "941");
-        expect(image).toHaveAttribute("fetchpriority", "high");
-        for (const source of image.closest("picture").querySelectorAll("source")) {
-            expect(source.srcset).toContain("/images/landing/sunset-hero-images/hero-480.");
-            expect(source.srcset).toContain("1672w");
-        }
+        expect(document.querySelector(".landing-hero-shell picture, .landing-hero-shell img")).toBeNull();
     });
 
     test("renders nothing in the header auth area while auth is loading", () => {

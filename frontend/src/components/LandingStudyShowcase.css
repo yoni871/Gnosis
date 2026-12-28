@@ -71,10 +71,12 @@
     .landing-study-showcase-label { margin-bottom: 18px; }
     .landing-study-showcase-description { margin-bottom: 16px; }
 }
-[data-theme="dark"] .landing-study-showcase { background: #171310; color: #f0e7d9; }
+[data-theme="dark"] .landing-study-showcase { background: #383431; color: #e5d9cb; }
 [data-theme="dark"] .landing-page .landing-study-showcase h2,
-[data-theme="dark"] .landing-page .landing-study-showcase h3 { color: #b4c7b8; }
-[data-theme="dark"] .landing-study-showcase-label { color: #c6ad96; }
+[data-theme="dark"] .landing-page .landing-study-showcase h3 { color: #fff7e9; }
+[data-theme="dark"] .landing-study-showcase-label { color: #dec7b5; }
 [data-theme="dark"] .landing-study-showcase-label span,
-[data-theme="dark"] .landing-study-showcase-column > a { color: #dc8c99; }
-[data-theme="dark"] .landing-study-showcase-column + .landing-study-showcase-column { border-color: #473b31; }
+[data-theme="dark"] .landing-study-showcase-column > a { color: #edb3bf; }
+[data-theme="dark"] .landing-study-showcase-column > a:hover { color: #fff7e9; }
+[data-theme="dark"] .landing-study-showcase-column > a:focus-visible { outline-color: #edb3bf; box-shadow: none; }
+[data-theme="dark"] .landing-study-showcase-column + .landing-study-showcase-column { border-color: #e8d8c633; }

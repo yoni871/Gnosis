@@ -26,13 +26,10 @@ import "./LandingHero.css";
 // warm sandstone, cream, burgundy, deep charcoal, literary serif
 // headings, clean sans-serif body.
 //
-// The original hero image remains mounted for the existing scroll motion
-// and social preview, while the homepage now shows a CSS parchment scene.
+// The CSS parchment scene is visible; the image asset remains available for
+// social previews through the page metadata.
 // Headings, actions, and navigation remain semantic HTML below.
 
-const HERO_BASE = "/images/landing/sunset-hero-images/hero";
-const HERO_WIDTH = 1672;
-const HERO_HEIGHT = 941;
 const HERO_ALT =
     "A laptop and a phone showing the Gnosis Bible study app, resting on desert sand at sunset";
 
@@ -52,8 +49,6 @@ export default function LandingPage() {
 
     return (
         <div className="public-page landing-page" ref={pageRef}>
-            <link rel="preload" href="/fonts/hero/cormorant-garamond-latin-600.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
-            <link rel="preload" href="/fonts/hero/inter-latin-variable.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
             <Seo
                 title={LANDING_TITLE}
                 description={LANDING_DESCRIPTION}
@@ -74,37 +69,10 @@ export default function LandingPage() {
                 }}
             />
 
-            <LandingHeader hero />
+            <LandingHeader hero showExploreAction />
             <main id="landing-main" tabIndex={-1}>
                 <div className="landing-hero-shell">
                     <div className="landing-hero-media">
-                        <div
-                            className="landing-hero-scrim"
-                            aria-hidden="true"
-                        />
-                        <picture>
-                            <source
-                                type="image/webp"
-                                srcSet={`${HERO_BASE}-480.webp 480w, ${HERO_BASE}-800.webp 800w, ${HERO_BASE}-1280.webp 1280w, ${HERO_BASE}-1672.webp 1672w`}
-                                sizes="(max-width: 1199px) max(178svh, 100vw), 100vw"
-                            />
-                            <source
-                                type="image/jpeg"
-                                srcSet={`${HERO_BASE}-480.jpg 480w, ${HERO_BASE}-800.jpg 800w, ${HERO_BASE}-1280.jpg 1280w, ${HERO_BASE}-1672.jpg 1672w`}
-                                sizes="(max-width: 1199px) max(178svh, 100vw), 100vw"
-                            />
-                            <img
-                                className="landing-hero-img"
-                                src={`${HERO_BASE}-1280.jpg`}
-                                srcSet={`${HERO_BASE}-480.jpg 480w, ${HERO_BASE}-800.jpg 800w, ${HERO_BASE}-1280.jpg 1280w, ${HERO_BASE}-1672.jpg 1672w`}
-                                sizes="(max-width: 1199px) max(178svh, 100vw), 100vw"
-                                width={HERO_WIDTH}
-                                height={HERO_HEIGHT}
-                                fetchPriority="high"
-                                decoding="async"
-                                alt={HERO_ALT}
-                            />
-                        </picture>
                     </div>
                     <section className="landing-hero" aria-labelledby="landing-hero-heading">
                         <div className="landing-hero-copy">

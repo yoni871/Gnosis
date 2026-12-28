@@ -1,0 +1,157 @@
+/* Explore in the Bible reader header: the landing header's limestone
+   trigger and warm popover, scaled to the reader's 34px controls.
+   Selectors are prefixed with .reader-explore (one class more specific
+   than LandingNavbar.css's unscoped .landing-explore-* rules), so the
+   result is the same whether or not that stylesheet has loaded. */
+.reader-explore {
+    --reader-explore-ink: #382b28;
+    --reader-explore-muted: #71625b;
+    --reader-explore-accent: #783540;
+    --reader-explore-stone: #e9dfce;
+    --reader-explore-stone-hover: #ded2be;
+    --reader-explore-panel: #fffaf1;
+    --reader-explore-panel-border: #d8c9b9;
+    --reader-explore-item-hover: #e4c99033;
+    flex-shrink: 0;
+}
+[data-theme="dark"] .reader-explore {
+    --reader-explore-ink: #fff7e9;
+    --reader-explore-muted: #d4c5b6;
+    --reader-explore-accent: #edb3bf;
+    --reader-explore-stone: #493e36;
+    --reader-explore-stone-hover: #5b4c41;
+    --reader-explore-panel: #403a37;
+    --reader-explore-panel-border: #6a5a50;
+    --reader-explore-item-hover: #edb3bf1f;
+}
+
+.reader-explore .landing-explore-dropdown { position: relative; }
+
+.reader-explore .landing-explore-trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 34px;
+    min-height: 34px;
+    padding: 0 12px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    background: var(--reader-explore-stone);
+    color: var(--reader-explore-ink);
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .015em;
+    line-height: 1;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 160ms ease, color 160ms ease;
+}
+.reader-explore .landing-explore-trigger:hover,
+.reader-explore .landing-explore-trigger[aria-expanded="true"] {
+    background: var(--reader-explore-stone-hover);
+    color: var(--reader-explore-accent);
+}
+.reader-explore .landing-explore-trigger:focus-visible {
+    outline: 2px solid var(--reader-explore-accent);
+    outline-offset: 2px;
+}
+.reader-explore .landing-explore-trigger svg {
+    width: 13px;
+    height: 13px;
+    opacity: .8;
+    transition: transform 160ms ease;
+}
+.reader-explore .landing-explore-trigger[aria-expanded="true"] svg { transform: rotate(180deg); }
+
+.reader-explore .landing-nav-popover {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    z-index: 60;
+    width: 280px;
+    max-width: calc(100vw - 32px);
+    margin: 0;
+    padding: 6px;
+    list-style: none;
+    background: var(--reader-explore-panel);
+    color: var(--reader-explore-ink);
+    border: 1px solid var(--reader-explore-panel-border);
+    border-radius: 8px;
+    box-shadow: 0 4px 10px #2117130a, 0 14px 32px #21171324;
+    text-align: left;
+}
+.reader-explore .landing-nav-popover a {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    width: 100%;
+    min-height: 44px;
+    padding: 12px;
+    border-radius: 4px;
+    color: inherit;
+    font-size: 13px;
+    line-height: 1.5;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    transition: background-color 140ms ease;
+}
+.reader-explore .landing-nav-popover a:hover { background: var(--reader-explore-item-hover); }
+.reader-explore .landing-nav-popover a:focus-visible {
+    outline: 2px solid var(--reader-explore-accent);
+    outline-offset: -2px;
+}
+.reader-explore .landing-explore-title { font-size: 14px; font-weight: 600; line-height: 1.5; }
+.reader-explore .landing-explore-description { font-size: 12.5px; font-weight: 400; line-height: 1.55; color: var(--reader-explore-muted); }
+
+/* Inside the mobile menu: full-width trigger, panel flows in place. */
+.reader-explore--mobile { margin-bottom: 12px; }
+.reader-explore--mobile .landing-explore-trigger {
+    width: 100%;
+    height: 40px;
+    min-height: 40px;
+    justify-content: space-between;
+    font-size: 14px;
+}
+.reader-explore--mobile .landing-nav-popover {
+    position: static;
+    width: 100%;
+    max-width: 100%;
+    margin-top: 6px;
+    box-shadow: none;
+}
+
+/* 768–1099px: the reader header is already near full (below ~970px it
+   was crowded before Explore existed), so the trigger collapses to a
+   34px compass icon. The visible label is hidden with font-size: 0 but
+   stays the button's accessible name ("Explore"); the panel is unchanged. */
+@media (max-width: 1099px) {
+    .reader-explore:not(.reader-explore--mobile) .landing-explore-trigger {
+        justify-content: center;
+        width: 34px;
+        gap: 0;
+        padding: 0;
+        font-size: 0;
+        letter-spacing: 0;
+    }
+    .reader-explore:not(.reader-explore--mobile) .landing-explore-trigger::before {
+        content: "";
+        width: 15px;
+        height: 15px;
+        background-color: currentColor;
+        -webkit-mask: var(--reader-explore-compass) center / contain no-repeat;
+        mask: var(--reader-explore-compass) center / contain no-repeat;
+    }
+    /* Icon-only square, like the theme toggle: the chevron returns at 1100px. */
+    .reader-explore:not(.reader-explore--mobile) .landing-explore-trigger svg { display: none; }
+}
+.reader-explore {
+    --reader-explore-compass: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z'/%3E%3C/svg%3E");
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reader-explore .landing-explore-trigger,
+    .reader-explore .landing-explore-trigger svg,
+    .reader-explore .landing-nav-popover a { transition: none; }
+}

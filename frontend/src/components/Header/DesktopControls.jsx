@@ -11,6 +11,7 @@ import ProfileMenu from "./ProfileMenu";
 import ThemeContext from "../../context/ThemeContext";
 import AuthContext from "../../context/AuthContext";
 import AuthActions from "./AuthActions";
+import ReaderExplore from "./ReaderExplore";
 
 export default function DesktopControls({
     showSearch,
@@ -24,6 +25,10 @@ export default function DesktopControls({
 
     return (
         <div className="hidden items-center gap-2.5 md:flex">
+
+            {/* Explore (shared dropdown) sits just before search, in the
+                reader header only — not on the search-results variant. */}
+            {variant === "default" && <ReaderExplore />}
 
             {showSearch && (
                 <SearchBar 
