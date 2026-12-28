@@ -1,1 +1,1206 @@
-[]
+[
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies V.6.1, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103506.htm",
+    "explanation": "(C) Irenaeus reads humanity as God's handiwork whole, not a part: flesh moulded, soul, and spirit are each part of the human being, and their commingling and union constitutes the complete human, saved as a whole. Against teachers who disparaged flesh, he argues the Word recapitulated Adam, taking the ancient formation into himself so that what was lost in Adam is restored, and the flesh itself is capable of incorruption and life. Formation, fall, and renewal are one arc in his reading, with growth toward maturity rather than instant perfection.",
+    "historicalContext": "c. AD 180",
+    "id": "humanity-fathers-irenaeus",
+    "notes": "FLAG: Greek largely lost; ANF English rests substantially on the ancient Latin version. Scripture wording in his citation (1 Thess 5:23) is not reproduced; locus only. Author/work ids reused. Passage links asserted at freeze: 1 asserted, 1 candidate-do-not-display (thematic only); only frozen-80 ids retained. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): humanity-gen-2-7.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies V.6.1, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103506.htm",
+      "language": "English",
+      "location": "Against Heresies V.6.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the commingling and union of all these constitutes the perfect man",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Formed whole person, flesh and Spirit, recapitulation and last-Adam element (H1/H2/H9/H10). (D) 'Recapitulation' as a named system label and later trichotomy/dichotomy classifications of his soul-spirit language are dated formulations, never projected back as his party label; image element fenced to Imago Dei.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "humanity-gen-2-7"
+      ],
+      "dateLabel": "c. AD 180",
+      "entryKind": "father",
+      "order": 0,
+      "passageIds": [
+        "1-thess-5-23"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "Gen/1 Thess reference: spirit, soul and body preserved whole quoted and applied (1 Thess 5:23)",
+          "evidenceLocator": "Against Heresies V.6.1",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "1-thess-5-23",
+          "reference": "1 Thessalonians 5:23"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "breath of life united to what was fashioned element thematic (Gen 2:7)",
+          "evidenceLocator": "Against Heresies V.1.3, V.6.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "humanity-gen-2-7",
+          "reference": "Genesis 2:7"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-humanity-fathers-irenaeus-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies V.6.1, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103506.htm",
+    "explanation": "Gen/1 Thess reference: spirit, soul and body preserved whole quoted and applied (1 Thess 5:23)",
+    "historicalContext": "c. AD 180",
+    "id": "irenaeus-1-thess-5-23",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry humanity-fathers-irenaeus); explanation is the packet passageLinkEvidence element.",
+    "passageId": "1-thess-5-23",
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies V.6.1, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103506.htm",
+      "language": "English",
+      "location": "Against Heresies V.6.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the commingling and union of all these constitutes the perfect man",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Formed whole person, flesh and Spirit, recapitulation and last-Adam element (H1/H2/H9/H10). (D) 'Recapitulation' as a named system label and later trichotomy/dichotomy classifications of his soul-spirit language are dated formulations, never projected back as his party label; image element fenced to Imago Dei.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-irenaeus-1-thess-5-23-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": null,
+    "explanation": "(C) Tertullian argues the soul is embodied in its own way, born with the body rather than inserted ready-made, and transmitted with human generation, so that corruption of origin and the evil spirit's intervention both mark it, yet a remnant of original good remains and is rekindled by grace. His traducian account of the soul's origin is his own flagged theory, paired with creationist and pre-existence accounts in other entries, with no referee. The body is not a prison to escape but the soul's companion in resurrection.",
+    "historicalContext": "c. AD 210-213",
+    "id": "humanity-fathers-tertullian",
+    "notes": "FLAG: traducian reading is his own soul-origin theory, flagged per scope; ANF chapter headings are editors', not Tertullian's. Author/work ids reused. Passage links asserted at freeze: 0 asserted, 3 candidate-do-not-display (thematic only); only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Tertullian, A Treatise on the Soul 40-41, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): humanity-gen-2-7, ps-51-1-9, humanity-eccl-12-7.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Tertullian, A Treatise on the Soul 40-41, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "A Treatise on the Soul 41",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "There is, then, besides the evil which supervenes on the soul from the intervention of the evil spirit, an antecedent, and in a certain sense natural, evil which arises from its corrupt origin.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Soul's origin, embodiment, and corrupt-origin element (H2/H8). (D) 'Traducianism' as a named system and later constitution labels are dated formulations, never projected back as a settled party label.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "humanity-gen-2-7",
+        "ps-51-1-9",
+        "humanity-eccl-12-7"
+      ],
+      "dateLabel": "c. AD 210-213",
+      "entryKind": "father",
+      "order": 1,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "soul and formed body origin element thematic (Gen 2:7)",
+          "evidenceLocator": "A Treatise on the Soul 40-41",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "humanity-gen-2-7",
+          "reference": "Genesis 2:7"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "corrupt origin element thematic (Ps 51:1-9)",
+          "evidenceLocator": "A Treatise on the Soul 41",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-51-1-9",
+          "reference": "Psalm 51:1-9"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "spirit/soul at death element thematic (Eccl 12:7)",
+          "evidenceLocator": "A Treatise on the Soul, whole work",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "humanity-eccl-12-7",
+          "reference": "Ecclesiastes 12:7"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-humanity-fathers-tertullian-001"
+    ],
+    "workId": "tertullian-on-the-soul"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": "Origen, On First Principles III.1.1, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain), from the Latin of Rufinus; https://www.newadvent.org/fathers/04123.htm",
+    "explanation": "(C) Origen reads rational creatures as free and responsible, capable of praise or censure, with embodiment and present condition following earlier choices in his speculative account of pre-existent minds and a hoped-for restoration. The pre-existence and restoration elements are flagged as his reading, contested already in antiquity and paired with Tertullian's and John of Damascus's contrary accounts, with no referee. Human freedom and responsibility, not a constitution mechanism, carry the argument at the quoted locus.",
+    "historicalContext": "c. AD 220-240",
+    "id": "humanity-fathers-origen",
+    "notes": "FLAG: Rufinus mediation mandatory — quote is Rufinus's Latin in Crombie's English, never unmediated Origen; Greek Philocalia parallel exists for III.1. Pre-existence/restoration flagged, not settled. Duplicate work id origen-de-principiis exists in other doctrines; coordinator dedupe. Author/work ids reused. Passage links asserted at freeze: 0 asserted, 2 candidate-do-not-display (thematic only); only frozen-80 ids retained. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): rom-7-15-25, humanity-gen-1-26-28.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Origen, On First Principles III.1.1, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain), from the Latin of Rufinus; https://www.newadvent.org/fathers/04123.htm",
+      "language": "English",
+      "location": "On First Principles III.1.1 (Rufinus Latin)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "it is within our own power to devote ourselves either to a life that is worthy of praise, or to one that is worthy of censure",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Free will, responsibility, pre-existence and restoration element (H4/H8/H10). (D) 'Origenism' and later universalist system labels are dated formulations, never projected back as his party label.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "rom-7-15-25",
+        "humanity-gen-1-26-28"
+      ],
+      "dateLabel": "c. AD 220-240",
+      "entryKind": "father",
+      "order": 2,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "willing, choosing and responsibility element thematic (Rom 7:15-25)",
+          "evidenceLocator": "On First Principles III.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rom-7-15-25",
+          "reference": "Romans 7:15-25"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "humanity made element thematic (Gen 1:26-28)",
+          "evidenceLocator": "On First Principles, whole work",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "humanity-gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-humanity-fathers-origen-001"
+    ],
+    "workId": "origen-on-first-principles"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": null,
+    "explanation": "(C) Athanasius reads humanity as made from nothing by the Word, given rationality and contemplation of God, then turning away, devising evil, and falling under corruption and death's reign. Renewal comes not by repentance alone, in his argument, but by the Word taking a body like ours and restoring what was corrupted. Corruption is both moral turning and mortal dissolution; the two are not separated into rival systems here.",
+    "historicalContext": "c. AD 318-335",
+    "id": "humanity-fathers-athanasius",
+    "notes": "FLAG: date disputed (traditional c. 318-323, later dating proposed); Robertson NPNF wording only — the widely circulated Lawson translation is in copyright and was not used. Author/work ids reused. Passage links asserted at freeze: 0 asserted, 3 candidate-do-not-display (thematic only); only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Athanasius, On the Incarnation 3-4, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): humanity-gen-1-26-28, gen-3-19, heb-2-14-18.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Athanasius, On the Incarnation 3-4, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892; public domain)",
+      "language": "English",
+      "location": "On the Incarnation 4",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "men, having despised and rejected the contemplation of God, and devised and contrived evil for themselves",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Humanity made, corruption and renewal element (H1/H7/H8/H9). (D) Later corruption/depravity system labels are dated formulations, never projected back; atonement-model claims fenced to Atonement.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "humanity-gen-1-26-28",
+        "gen-3-19",
+        "heb-2-14-18"
+      ],
+      "dateLabel": "c. AD 318-335",
+      "entryKind": "father",
+      "order": 3,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "humanity made element thematic (Gen 1:26-28)",
+          "evidenceLocator": "On the Incarnation 3",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "humanity-gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "death and return to corruption element thematic (Gen 3:19)",
+          "evidenceLocator": "On the Incarnation 4",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-3-19",
+          "reference": "Genesis 3:19"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Word sharing flesh and blood element thematic (Heb 2:14-18)",
+          "evidenceLocator": "On the Incarnation, whole work",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "heb-2-14-18",
+          "reference": "Hebrews 2:14-18"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-humanity-fathers-athanasius-001"
+    ],
+    "workId": "athanasius-on-the-incarnation"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-of-nyssa",
+    "citation": "Gregory of Nyssa, On the Making of Man XVI-XVII, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Series II, vol. 5, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1893; public domain); https://ccel.org/ccel/schaff/npnf205.x.ii.ii.xvii.html",
+    "explanation": "(C) Gregory reads the making of humanity as in a sense twofold: made like to God, and divided male and female, a distinction he says has no reference to the divine archetype and belongs to our mortal, passible condition and provision for reproduction. He offers this expressly as conjecture and theoretical speculation, not authoritative definition, and pairs it with resurrection hope in which marriage and death no longer structure life. His whole-race reading of the first creation is his C-layer account, paired with other readings, no referee.",
+    "historicalContext": "c. AD 375-390",
+    "id": "humanity-fathers-gregory-of-nyssa",
+    "notes": "FLAG: Gregory himself labels the twofold account conjecture/speculation (XVI.15); do not present as conciliar definition — no council defined a complete doctrine of humanity. Author/work ids reused. Passage links asserted at freeze: 3 asserted, 0 candidate-do-not-display (thematic only); only frozen-80 ids retained. Packet entryKind: father.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Gregory of Nyssa, On the Making of Man XVI-XVII, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Series II, vol. 5, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1893; public domain); https://ccel.org/ccel/schaff/npnf205.x.ii.ii.xvii.html",
+      "language": "English",
+      "location": "On the Making of Man XVI.8",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Thus the creation of our nature is in a sense twofold: one made like to God, one divided according to this distinction",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Formation, male and female, mortality and resurrection element (H1/H3/H7/H10). (D) Later complementarian/egalitarian party labels and gender system terms are dated formulations, never projected back; image definition fenced to Imago Dei.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [],
+      "dateLabel": "c. AD 375-390",
+      "entryKind": "father",
+      "order": 4,
+      "passageIds": [
+        "humanity-gen-1-26-28",
+        "humanity-gal-3-26-29",
+        "humanity-matt-22-23-33"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "Gen 1:27 male and female quoted and examined",
+          "evidenceLocator": "On the Making of Man XVI.5-8",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "humanity-gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "Gal 3:28 neither male nor female cited inside the shortlist range",
+          "evidenceLocator": "On the Making of Man XVI.7",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "humanity-gal-3-26-29",
+          "reference": "Galatians 3:26-29"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "resurrection and marriage saying discussed (Matt 22:23-33)",
+          "evidenceLocator": "On the Making of Man XVII.2",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "humanity-matt-22-23-33",
+          "reference": "Matthew 22:23-33"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-humanity-fathers-gregory-of-nyssa-001"
+    ],
+    "workId": "gregory-of-nyssa-on-the-making-of-man"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-of-nyssa",
+    "citation": "Gregory of Nyssa, On the Making of Man XVI-XVII, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Series II, vol. 5, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1893; public domain); https://ccel.org/ccel/schaff/npnf205.x.ii.ii.xvii.html",
+    "explanation": "Gen 1:27 male and female quoted and examined",
+    "historicalContext": "c. AD 375-390",
+    "id": "gregory-of-nyssa-gen-1-26-28",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry humanity-fathers-gregory-of-nyssa); explanation is the packet passageLinkEvidence element.",
+    "passageId": "humanity-gen-1-26-28",
+    "quotation": {
+      "edition": "Gregory of Nyssa, On the Making of Man XVI-XVII, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Series II, vol. 5, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1893; public domain); https://ccel.org/ccel/schaff/npnf205.x.ii.ii.xvii.html",
+      "language": "English",
+      "location": "On the Making of Man XVI.8",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Thus the creation of our nature is in a sense twofold: one made like to God, one divided according to this distinction",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Formation, male and female, mortality and resurrection element (H1/H3/H7/H10). (D) Later complementarian/egalitarian party labels and gender system terms are dated formulations, never projected back; image definition fenced to Imago Dei.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-gregory-of-nyssa-gen-1-26-28-001"
+    ],
+    "workId": "gregory-of-nyssa-on-the-making-of-man"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-of-nyssa",
+    "citation": "Gregory of Nyssa, On the Making of Man XVI-XVII, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Series II, vol. 5, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1893; public domain); https://ccel.org/ccel/schaff/npnf205.x.ii.ii.xvii.html",
+    "explanation": "Gal 3:28 neither male nor female cited inside the shortlist range",
+    "historicalContext": "c. AD 375-390",
+    "id": "gregory-of-nyssa-gal-3-26-29",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry humanity-fathers-gregory-of-nyssa); explanation is the packet passageLinkEvidence element.",
+    "passageId": "humanity-gal-3-26-29",
+    "quotation": {
+      "edition": "Gregory of Nyssa, On the Making of Man XVI-XVII, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Series II, vol. 5, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1893; public domain); https://ccel.org/ccel/schaff/npnf205.x.ii.ii.xvii.html",
+      "language": "English",
+      "location": "On the Making of Man XVI.8",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Thus the creation of our nature is in a sense twofold: one made like to God, one divided according to this distinction",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Formation, male and female, mortality and resurrection element (H1/H3/H7/H10). (D) Later complementarian/egalitarian party labels and gender system terms are dated formulations, never projected back; image definition fenced to Imago Dei.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-gregory-of-nyssa-gal-3-26-29-001"
+    ],
+    "workId": "gregory-of-nyssa-on-the-making-of-man"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-of-nyssa",
+    "citation": "Gregory of Nyssa, On the Making of Man XVI-XVII, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Series II, vol. 5, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1893; public domain); https://ccel.org/ccel/schaff/npnf205.x.ii.ii.xvii.html",
+    "explanation": "resurrection and marriage saying discussed (Matt 22:23-33)",
+    "historicalContext": "c. AD 375-390",
+    "id": "gregory-of-nyssa-matt-22-23-33",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry humanity-fathers-gregory-of-nyssa); explanation is the packet passageLinkEvidence element.",
+    "passageId": "humanity-matt-22-23-33",
+    "quotation": {
+      "edition": "Gregory of Nyssa, On the Making of Man XVI-XVII, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Series II, vol. 5, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1893; public domain); https://ccel.org/ccel/schaff/npnf205.x.ii.ii.xvii.html",
+      "language": "English",
+      "location": "On the Making of Man XVI.8",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Thus the creation of our nature is in a sense twofold: one made like to God, one divided according to this distinction",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Formation, male and female, mortality and resurrection element (H1/H3/H7/H10). (D) Later complementarian/egalitarian party labels and gender system terms are dated formulations, never projected back; image definition fenced to Imago Dei.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-gregory-of-nyssa-matt-22-23-33-001"
+    ],
+    "workId": "gregory-of-nyssa-on-the-making-of-man"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "(C) Augustine reads human nature as corrupted in the first Adam and healed only by the second Adam as physician: soul and body together are disordered by a will turned from God, and grace restores rather than merely assists. Paired and fenced: in the Donatist controversy he also came to accept imperial coercion against schismatics as corrective discipline, and his account of slavery in the fallen order is recorded as entanglement, neither celebrated nor hidden. Critics and defenders are paired with no referee.",
+    "historicalContext": "AD 418",
+    "id": "humanity-fathers-augustine",
+    "notes": "FLAG: anti-Pelagian polemical setting; coercion and slavery entanglement recorded per scope, never hidden. Scripture wording in his citations not reproduced. Author/work ids reused. Passage links asserted at freeze: 1 asserted, 2 candidate-do-not-display (thematic only); only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Augustine, On the Grace of Christ, and on Original Sin II.34 [XXIX], trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): humanity-gen-3-1-13, humanity-1-cor-15-45-49.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Augustine, On the Grace of Christ, and on Original Sin II.34 [XXIX], trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "On the Grace of Christ, and on Original Sin II.34",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "whoever maintains that human nature at any period required not the second Adam for its physician, because it was not corrupted in the first Adam, is convicted as an enemy to the grace of God",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Soul and body, fallenness, grace and second-Adam element (H2/H4/H8/H9). (D) 'Total depravity' and later transmission/imputation system labels are dated formulations, never projected back; guilt/transmission systems fenced to Sin.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "humanity-gen-3-1-13",
+        "humanity-1-cor-15-45-49"
+      ],
+      "dateLabel": "AD 418",
+      "entryKind": "father",
+      "order": 5,
+      "passageIds": [
+        "humanity-rom-5-12-19"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "first Adam/second Adam corruption and healing treated distinctively (Rom 5:12-19)",
+          "evidenceLocator": "On the Grace of Christ, and on Original Sin II.34",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "humanity-rom-5-12-19",
+          "reference": "Romans 5:12-19"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "fall element thematic (Gen 3:1-13)",
+          "evidenceLocator": "On the Grace of Christ, and on Original Sin, whole work",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "humanity-gen-3-1-13",
+          "reference": "Genesis 3:1-13"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "last Adam element thematic (1 Cor 15:45-49)",
+          "evidenceLocator": "On the Grace of Christ, and on Original Sin II.34",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "humanity-1-cor-15-45-49",
+          "reference": "1 Corinthians 15:45-49"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-humanity-fathers-augustine-001"
+    ],
+    "workId": "augustine-on-the-grace-of-christ-and-on-original-sin"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "first Adam/second Adam corruption and healing treated distinctively (Rom 5:12-19)",
+    "historicalContext": "AD 418",
+    "id": "augustine-rom-5-12-19",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry humanity-fathers-augustine); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "humanity-rom-5-12-19",
+    "quotation": {
+      "edition": "Augustine, On the Grace of Christ, and on Original Sin II.34 [XXIX], trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "On the Grace of Christ, and on Original Sin II.34",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "whoever maintains that human nature at any period required not the second Adam for its physician, because it was not corrupted in the first Adam, is convicted as an enemy to the grace of God",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Soul and body, fallenness, grace and second-Adam element (H2/H4/H8/H9). (D) 'Total depravity' and later transmission/imputation system labels are dated formulations, never projected back; guilt/transmission systems fenced to Sin.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-rom-5-12-19-001"
+    ],
+    "workId": "augustine-on-the-grace-of-christ-and-on-original-sin"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "maximus-the-confessor",
+    "citation": null,
+    "explanation": "(C) Maximus defends a true human will in Christ alongside the divine will, arguing that willing belongs to nature, so Christ's humanity is complete rather than swallowed or merely apparent, and human willing is healed rather than abolished. In the Ambigua he likewise reads the divisions of created nature, including male and female, as overcome in Christ without creation being despised. His account is recorded as his reading in controversy, paired with monothelite positions from their own sources where preserved, no referee.",
+    "historicalContext": "c. AD 645",
+    "id": "humanity-fathers-maximus-the-confessor",
+    "notes": "FLAG: summary-only fallback per scope; quote null sustained, no PD English verified in this batch. Controversy setting — opponents' voices largely mediated. Author/work ids reused. Passage links asserted at freeze: 0 asserted, 2 candidate-do-not-display (thematic only); only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Maximus the Confessor, Disputation with Pyrrhus (c. 645) — summary-only in this batch, quote null: no checked public-domain English edition pinned (circulating English renditions are modern copyright translations) Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): humanity-heb-4-14-16, humanity-gal-3-26-29.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Human will and Christ's true humanity element (H4/H9). (D) Later will/personhood system labels are dated formulations, never projected back; two-natures settlement fenced to Christology.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "humanity-heb-4-14-16",
+        "humanity-gal-3-26-29"
+      ],
+      "dateLabel": "c. AD 645",
+      "entryKind": "father",
+      "order": 6,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Christ tempted, human willing element thematic (Heb 4:14-16)",
+          "evidenceLocator": "Disputation with Pyrrhus",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "humanity-heb-4-14-16",
+          "reference": "Hebrews 4:14-16"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "divisions overcome in Christ element thematic (Gal 3:26-29)",
+          "evidenceLocator": "Ambigua 41 (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "humanity-gal-3-26-29",
+          "reference": "Galatians 3:26-29"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-humanity-fathers-maximus-the-confessor-001"
+    ],
+    "workId": "maximus-the-confessor-disputation-with-pyrrhus"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": "John of Damascus, Exposition of the Orthodox Faith II.12, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1899; public domain); https://www.newadvent.org/fathers/33042.htm",
+    "explanation": "(C) John presents the human being as a compound of visible and invisible nature: body formed of earth, reasoning soul bestowed by God's inbreathing, body and soul formed at one and the same time against Origen's supposition as he reports it. The soul is living, reasoning, free and mutable because created; the human being is a microcosm, earthly and heavenly, spirit and flesh. This is a systematising exposition, recorded as his C-layer synthesis, not a conciliar definition.",
+    "historicalContext": "c. AD 730-749",
+    "id": "humanity-fathers-john-of-damascus",
+    "notes": "FLAG: exact-exposition genre systematises earlier fathers; his report of Origen is his reading, paired with the Origen entry. Author/work ids reused. Passage links asserted at freeze: 2 asserted, 1 candidate-do-not-display (thematic only); only frozen-80 ids retained. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): humanity-eccl-12-7.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John of Damascus, Exposition of the Orthodox Faith II.12, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1899; public domain); https://www.newadvent.org/fathers/33042.htm",
+      "language": "English",
+      "location": "Exposition of the Orthodox Faith II.12",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "body and soul were formed at one and the same time, not first the one and then the other",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Human constitution, body and soul together element (H1/H2/H4). (D) 'Immortal soul' as a settled technical formula and later dichotomy system labels are dated formulations, never projected back as conciliar definition.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "humanity-eccl-12-7"
+      ],
+      "dateLabel": "c. AD 730-749",
+      "entryKind": "father",
+      "order": 7,
+      "passageIds": [
+        "humanity-gen-2-7",
+        "humanity-gen-1-26-28"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "body of earth and soul by inbreathing treated distinctively (Gen 2:7)",
+          "evidenceLocator": "Exposition II.12",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "humanity-gen-2-7",
+          "reference": "Genesis 2:7"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "made after image and likeness cited (Gen 1:26-28); image element fenced to Imago Dei",
+          "evidenceLocator": "Exposition II.12",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "humanity-gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "soul and death element thematic (Eccl 12:7)",
+          "evidenceLocator": "Exposition II.12",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "humanity-eccl-12-7",
+          "reference": "Ecclesiastes 12:7"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-humanity-fathers-john-of-damascus-001"
+    ],
+    "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": "John of Damascus, Exposition of the Orthodox Faith II.12, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1899; public domain); https://www.newadvent.org/fathers/33042.htm",
+    "explanation": "body of earth and soul by inbreathing treated distinctively (Gen 2:7)",
+    "historicalContext": "c. AD 730-749",
+    "id": "john-of-damascus-gen-2-7",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry humanity-fathers-john-of-damascus); explanation is the packet passageLinkEvidence element.",
+    "passageId": "humanity-gen-2-7",
+    "quotation": {
+      "edition": "John of Damascus, Exposition of the Orthodox Faith II.12, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1899; public domain); https://www.newadvent.org/fathers/33042.htm",
+      "language": "English",
+      "location": "Exposition of the Orthodox Faith II.12",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "body and soul were formed at one and the same time, not first the one and then the other",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Human constitution, body and soul together element (H1/H2/H4). (D) 'Immortal soul' as a settled technical formula and later dichotomy system labels are dated formulations, never projected back as conciliar definition.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-of-damascus-gen-2-7-001"
+    ],
+    "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": "John of Damascus, Exposition of the Orthodox Faith II.12, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1899; public domain); https://www.newadvent.org/fathers/33042.htm",
+    "explanation": "made after image and likeness cited (Gen 1:26-28); image element fenced to Imago Dei",
+    "historicalContext": "c. AD 730-749",
+    "id": "john-of-damascus-gen-1-26-28",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry humanity-fathers-john-of-damascus); explanation is the packet passageLinkEvidence element.",
+    "passageId": "humanity-gen-1-26-28",
+    "quotation": {
+      "edition": "John of Damascus, Exposition of the Orthodox Faith II.12, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1899; public domain); https://www.newadvent.org/fathers/33042.htm",
+      "language": "English",
+      "location": "Exposition of the Orthodox Faith II.12",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "body and soul were formed at one and the same time, not first the one and then the other",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Human constitution, body and soul together element (H1/H2/H4). (D) 'Immortal soul' as a settled technical formula and later dichotomy system labels are dated formulations, never projected back as conciliar definition.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-of-damascus-gen-1-26-28-001"
+    ],
+    "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae I, q. 76, a. 1, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1920; public domain); https://www.newadvent.org/summa/1076.htm",
+    "explanation": "(C) Aquinas argues the intellectual soul is the form of the human body: one human being nourishes, senses, moves and understands by the same soul, which is not merged in matter and retains existence after the body's dissolution, yet is naturally united to this body. Human acts, habits and virtues are then analysed in the second part. His hylomorphic account is paired with dualist and materialist accounts in the timeline, with no referee, and is not read back into passage vocabulary.",
+    "historicalContext": "AD 1265-1274",
+    "id": "humanity-fathers-thomas-aquinas",
+    "notes": "FLAG: scholastic disputation genre; Aristotle is an explicit interlocutor, recorded as such. Author/work ids reused. Passage links asserted at freeze: 0 asserted, 3 candidate-do-not-display (thematic only); only frozen-80 ids retained. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): humanity-gen-2-7, humanity-matt-10-28, 1-thess-5-23.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae I, q. 76, a. 1, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1920; public domain); https://www.newadvent.org/summa/1076.htm",
+      "language": "English",
+      "location": "Summa Theologiae I, q. 76, a. 1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We must assert that the intellect which is the principle of intellectual operation is the form of the human body.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Soul as form of body and human acts element (H2/H4). (D) Hylomorphism as a named constitution system, and later physicalist/dualist labels, are dated formulations, never projected back onto passages.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "humanity-gen-2-7",
+        "humanity-matt-10-28",
+        "1-thess-5-23"
+      ],
+      "dateLabel": "AD 1265-1274",
+      "entryKind": "father",
+      "order": 8,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "formed body and soul element thematic (Gen 2:7)",
+          "evidenceLocator": "Summa Theologiae I, qq. 75-76",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "humanity-gen-2-7",
+          "reference": "Genesis 2:7"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "soul and body in death element thematic (Matt 10:28)",
+          "evidenceLocator": "Summa Theologiae I, q. 75",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "humanity-matt-10-28",
+          "reference": "Matthew 10:28"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "whole-person vocabulary element thematic (1 Thess 5:23)",
+          "evidenceLocator": "Summa Theologiae I, q. 76",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1-thess-5-23",
+          "reference": "1 Thessalonians 5:23"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-humanity-fathers-thomas-aquinas-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": null,
+    "explanation": "(C) Luther reads the fallen human will as bound: even in the godly, the flesh strives against the good, and apart from the Spirit nothing in a person turns itself toward God. The whole person — not a detachable part — stands before God, and renewal is God's work received in faith. His polemical exchange with Erasmus is recorded with Erasmus's dissent named; paired readings of will and responsibility stand with no referee.",
+    "historicalContext": "AD 1525",
+    "id": "humanity-fathers-martin-luther",
+    "notes": "FLAG: polemical treatise against Erasmus; Cole 1823 wording only, modern translations in copyright not used. Author/work ids reused. Passage links asserted at freeze: 0 asserted, 2 candidate-do-not-display (thematic only); only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Martin Luther, On the Bondage of the Will, Conclusion, sect. CLXVII, trans. Henry Cole (London: printed by T. Bensley for W. Simpkin and R. Marshall, 1823; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): rom-7-15-25, humanity-eph-2-1-3.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Martin Luther, On the Bondage of the Will, Conclusion, sect. CLXVII, trans. Henry Cole (London: printed by T. Bensley for W. Simpkin and R. Marshall, 1823; public domain)",
+      "language": "English",
+      "location": "On the Bondage of the Will, Conclusion, sect. CLXVII (Cole)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "If we believe that original sin has so destroyed us, that even in the godly who are led by the Spirit, it causes the utmost molestation by striving against that which is good; it is manifest, that there can be nothing left in a man devoid of the Spirit, which can turn itself towards good, but which must turn towards evil!",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Bondage of the will and whole-person element (H4/H8). (D) Later depravity and free-will party system labels are dated formulations, never projected back; transmission systems fenced to Sin.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "rom-7-15-25",
+        "humanity-eph-2-1-3"
+      ],
+      "dateLabel": "AD 1525",
+      "entryKind": "father",
+      "order": 9,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "willing and doing divided element thematic (Rom 7:15-25)",
+          "evidenceLocator": "On the Bondage of the Will, whole work",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rom-7-15-25",
+          "reference": "Romans 7:15-25"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "dead in trespasses element thematic (Eph 2:1-3)",
+          "evidenceLocator": "On the Bondage of the Will, whole work",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "humanity-eph-2-1-3",
+          "reference": "Ephesians 2:1-3"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-humanity-fathers-martin-luther-001"
+    ],
+    "workId": "martin-luther-on-the-bondage-of-the-will"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": "John Calvin, Institutes of the Christian Religion I.15.2, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iii.xvi.html",
+    "explanation": "(C) Calvin reads humanity as created body and soul, the soul an immortal though created essence, endowed with mind, will and conscience, then fallen so that every faculty is corrupted yet the human being remains addressed and responsible. Knowledge of God and knowledge of ourselves are joined at the opening of the Institutes, and renewal in Christ restores what was lost. His account is paired with Wesley's and others' readings of fallenness and grace, no referee.",
+    "historicalContext": "AD 1559",
+    "id": "humanity-fathers-john-calvin",
+    "notes": "FLAG: final Latin edition 1559; Beveridge wording only. Scripture wording in his citations (Eccl 12:7) not reproduced; locus only. Author/work ids reused (duplicate calvin-institutes id exists elsewhere; coordinator dedupe). Passage links asserted at freeze: 2 asserted, 1 candidate-do-not-display (thematic only); only frozen-80 ids retained. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): humanity-matt-10-28.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion I.15.2, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iii.xvi.html",
+      "language": "English",
+      "location": "Institutes I.15.2 (Beveridge)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "there can be no question that man consists of a body and a soul; meaning by soul, an immortal though created essence, which is his nobler part",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Humanity created, fallen and renewed element (H1/H2/H4/H8/H9). (D) Later depravity, dichotomy and personhood system labels are dated formulations, never projected back; image definition fenced to Imago Dei.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "humanity-matt-10-28"
+      ],
+      "dateLabel": "AD 1559",
+      "entryKind": "father",
+      "order": 10,
+      "passageIds": [
+        "humanity-eccl-12-7",
+        "humanity-gen-2-7"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "Eccl 12:7 spirit returns to God cited for soul/spirit vocabulary",
+          "evidenceLocator": "Institutes I.15.2",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "humanity-eccl-12-7",
+          "reference": "Ecclesiastes 12:7"
+        },
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "Adam formed and made alive treated distinctively (Gen 2:7)",
+          "evidenceLocator": "Institutes I.15.1-2",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "humanity-gen-2-7",
+          "reference": "Genesis 2:7"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "soul beyond body element thematic (Matt 10:28)",
+          "evidenceLocator": "Institutes I.15.2",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "humanity-matt-10-28",
+          "reference": "Matthew 10:28"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-humanity-fathers-john-calvin-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": "John Calvin, Institutes of the Christian Religion I.15.2, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iii.xvi.html",
+    "explanation": "Eccl 12:7 spirit returns to God cited for soul/spirit vocabulary",
+    "historicalContext": "AD 1559",
+    "id": "john-calvin-eccl-12-7",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry humanity-fathers-john-calvin); explanation is the packet passageLinkEvidence element.",
+    "passageId": "humanity-eccl-12-7",
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion I.15.2, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iii.xvi.html",
+      "language": "English",
+      "location": "Institutes I.15.2 (Beveridge)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "there can be no question that man consists of a body and a soul; meaning by soul, an immortal though created essence, which is his nobler part",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Humanity created, fallen and renewed element (H1/H2/H4/H8/H9). (D) Later depravity, dichotomy and personhood system labels are dated formulations, never projected back; image definition fenced to Imago Dei.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-eccl-12-7-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": "John Calvin, Institutes of the Christian Religion I.15.2, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iii.xvi.html",
+    "explanation": "Adam formed and made alive treated distinctively (Gen 2:7)",
+    "historicalContext": "AD 1559",
+    "id": "john-calvin-gen-2-7",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry humanity-fathers-john-calvin); explanation is the packet passageLinkEvidence element.",
+    "passageId": "humanity-gen-2-7",
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion I.15.2, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iii.xvi.html",
+      "language": "English",
+      "location": "Institutes I.15.2 (Beveridge)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "there can be no question that man consists of a body and a soul; meaning by soul, an immortal though created essence, which is his nobler part",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Humanity created, fallen and renewed element (H1/H2/H4/H8/H9). (D) Later depravity, dichotomy and personhood system labels are dated formulations, never projected back; image definition fenced to Imago Dei.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-gen-2-7-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wesley",
+    "citation": "John Wesley, Original Sin, Sermon 44, in The Works of the Rev. John Wesley, ed. Thomas Jackson (London: Wesleyan Conference Office, 1872; public domain); https://www.ccel.org/ccel/wesley/sermons.v.xliv.html",
+    "explanation": "(C) Wesley preaches humanity as wholly corrupted by nature and wholly renewed by grace: the image marred in understanding, will and affections, yet grace goes before, awakens and restores, so responsibility and renewal belong together in his account. Entire-sanctification and prevenient-grace elements come from his wider corpus and are flagged as such, not from this sermon's checked locus. Paired with Calvin's and Luther's readings, no referee.",
+    "historicalContext": "AD 1759",
+    "id": "humanity-fathers-john-wesley",
+    "notes": "FLAG: sermon genre; Jackson 1872 wording only. Scripture wording in the sermon text and citations not reproduced. Author/work ids reused. Passage links asserted at freeze: 0 asserted, 2 candidate-do-not-display (thematic only); only frozen-80 ids retained. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): ps-51-10-17, humanity-rom-5-12-19.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Wesley, Original Sin, Sermon 44, in The Works of the Rev. John Wesley, ed. Thomas Jackson (London: Wesleyan Conference Office, 1872; public domain); https://www.ccel.org/ccel/wesley/sermons.v.xliv.html",
+      "language": "English",
+      "location": "Sermon 44, conclusion (Jackson Works)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "By nature ye are wholly corrupted. By grace ye shall be wholly renewed.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Image, fallenness and renewal element (H4/H8/H9). (D) Later party labels for grace and depravity systems are dated formulations, never projected back; image definition fenced to Imago Dei.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ps-51-10-17",
+        "humanity-rom-5-12-19"
+      ],
+      "dateLabel": "AD 1759",
+      "entryKind": "father",
+      "order": 11,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "clean heart and renewal element thematic (Ps 51:10-17)",
+          "evidenceLocator": "Sermon 44, conclusion",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-51-10-17",
+          "reference": "Psalm 51:10-17"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Adam and renewal element thematic (Rom 5:12-19)",
+          "evidenceLocator": "Sermon 44, whole sermon",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "humanity-rom-5-12-19",
+          "reference": "Romans 5:12-19"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-humanity-fathers-john-wesley-001"
+    ],
+    "workId": "john-wesley-original-sin-sermon"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "karl-barth",
+    "citation": null,
+    "explanation": "(C/D) Barth reads humanity from Jesus Christ outward: the human being is the creature addressed by God in covenant, made for encounter, and man and woman are ordered in mutual relation as his account presents it. This covenantal, Christological framing is a modern formulation, contested from within and outside his tradition — including by feminist and other critics in their own literature — and is paired with those readings, never presented as an ancient label or a referee over the passages.",
+    "historicalContext": "AD 1948-1960",
+    "id": "humanity-fathers-karl-barth",
+    "notes": "FLAG: summary-only modern work, quote null, in copyright per scope. Work id reused; registered title in other doctrines names II/1, locus here is III/2-III/4. Author/work ids reused. Passage links asserted at freeze: 2 asserted, 0 candidate-do-not-display (thematic only); only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Karl Barth, Church Dogmatics III/2, section 45 (German 1948), and III/4 (German 1951) — in copyright, summary-only, quote null Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Humanity-in-covenant and man-and-woman ordering are 1948-1951 formulations, dated and never projected back onto passages or earlier writers. (C) His historical claims are attributed to him. Image definition fenced to Imago Dei; office systems fenced to Ecclesiology.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [],
+      "dateLabel": "AD 1948-1960",
+      "entryKind": "father",
+      "order": 12,
+      "passageIds": [
+        "humanity-gen-1-26-28",
+        "humanity-gen-2-18-25"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "Gen 1:26-28 male and female treated distinctively in covenant account",
+          "evidenceLocator": "Church Dogmatics III/2, section 45",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "humanity-gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "Gen 2:18-25 helper and one flesh treated distinctively",
+          "evidenceLocator": "Church Dogmatics III/2, section 45; III/4",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "humanity-gen-2-18-25",
+          "reference": "Genesis 2:18-25"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-humanity-fathers-karl-barth-001"
+    ],
+    "workId": "karl-barth-church-dogmatics"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "karl-barth",
+    "citation": null,
+    "explanation": "Gen 1:26-28 male and female treated distinctively in covenant account",
+    "historicalContext": "AD 1948-1960",
+    "id": "karl-barth-gen-1-26-28",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry humanity-fathers-karl-barth); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "humanity-gen-1-26-28",
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Humanity-in-covenant and man-and-woman ordering are 1948-1951 formulations, dated and never projected back onto passages or earlier writers. (C) His historical claims are attributed to him. Image definition fenced to Imago Dei; office systems fenced to Ecclesiology.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-karl-barth-gen-1-26-28-001"
+    ],
+    "workId": "karl-barth-church-dogmatics"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "karl-barth",
+    "citation": null,
+    "explanation": "Gen 2:18-25 helper and one flesh treated distinctively",
+    "historicalContext": "AD 1948-1960",
+    "id": "karl-barth-gen-2-18-25",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry humanity-fathers-karl-barth); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "humanity-gen-2-18-25",
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Humanity-in-covenant and man-and-woman ordering are 1948-1951 formulations, dated and never projected back onto passages or earlier writers. (C) His historical claims are attributed to him. Image definition fenced to Imago Dei; office systems fenced to Ecclesiology.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-karl-barth-gen-2-18-25-001"
+    ],
+    "workId": "karl-barth-church-dogmatics"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-paul-ii",
+    "citation": null,
+    "explanation": "(C/D) In his own confession's terms, John Paul II reads the body as expressing the person: created male and female for communion, fallen and subject to concupiscence as he presents it, and redeemed toward a resurrection life in which marriage as now known does not continue. The theology-of-the-body framework is a modern formulation, received and contested within and outside Roman Catholicism, and is paired with other attested readings described from their own literature, with no referee.",
+    "historicalContext": "AD 1979-1984",
+    "id": "humanity-fathers-john-paul-ii",
+    "notes": "FLAG: summary-only modern work, quote null, in copyright per scope; own-confession description, paired, no referee. Author/work ids reused. Passage links asserted at freeze: 3 asserted, 0 candidate-do-not-display (thematic only); only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): John Paul II, General Audiences on the theology of the body, 5 September 1979 - 28 November 1984 (129 audiences) — in copyright, summary-only, quote null Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Theology of the body, communion-of-persons and related frameworks are 1979-1984 formulations, dated and never projected back onto passages. (C) Described in his own confession's terms per scope; office and identity systems fenced to Ecclesiology and timeline C/D.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [],
+      "dateLabel": "AD 1979-1984",
+      "entryKind": "father",
+      "order": 13,
+      "passageIds": [
+        "humanity-gen-2-18-25",
+        "humanity-gen-1-26-28",
+        "matt-19-3-9"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "Gen 2:18-25 one flesh treated distinctively",
+          "evidenceLocator": "General Audiences 1979-1980",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "humanity-gen-2-18-25",
+          "reference": "Genesis 2:18-25"
+        },
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "Gen 1:26-28 male and female treated distinctively",
+          "evidenceLocator": "General Audiences 1979-1980",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "humanity-gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "Matt 19:3-9 marriage saying treated distinctively",
+          "evidenceLocator": "General Audiences 1979-1980",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "matt-19-3-9",
+          "reference": "Matthew 19:3-9"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-humanity-fathers-john-paul-ii-001"
+    ],
+    "workId": "john-paul-ii-theology-of-the-body"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-paul-ii",
+    "citation": null,
+    "explanation": "Gen 2:18-25 one flesh treated distinctively",
+    "historicalContext": "AD 1979-1984",
+    "id": "john-paul-ii-gen-2-18-25",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry humanity-fathers-john-paul-ii); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "humanity-gen-2-18-25",
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Theology of the body, communion-of-persons and related frameworks are 1979-1984 formulations, dated and never projected back onto passages. (C) Described in his own confession's terms per scope; office and identity systems fenced to Ecclesiology and timeline C/D.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-paul-ii-gen-2-18-25-001"
+    ],
+    "workId": "john-paul-ii-theology-of-the-body"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-paul-ii",
+    "citation": null,
+    "explanation": "Gen 1:26-28 male and female treated distinctively",
+    "historicalContext": "AD 1979-1984",
+    "id": "john-paul-ii-gen-1-26-28",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry humanity-fathers-john-paul-ii); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "humanity-gen-1-26-28",
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Theology of the body, communion-of-persons and related frameworks are 1979-1984 formulations, dated and never projected back onto passages. (C) Described in his own confession's terms per scope; office and identity systems fenced to Ecclesiology and timeline C/D.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-paul-ii-gen-1-26-28-001"
+    ],
+    "workId": "john-paul-ii-theology-of-the-body"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-paul-ii",
+    "citation": null,
+    "explanation": "Matt 19:3-9 marriage saying treated distinctively",
+    "historicalContext": "AD 1979-1984",
+    "id": "john-paul-ii-matt-19-3-9",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry humanity-fathers-john-paul-ii); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "matt-19-3-9",
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Theology of the body, communion-of-persons and related frameworks are 1979-1984 formulations, dated and never projected back onto passages. (C) Described in his own confession's terms per scope; office and identity systems fenced to Ecclesiology and timeline C/D.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-paul-ii-matt-19-3-9-001"
+    ],
+    "workId": "john-paul-ii-theology-of-the-body"
+  }
+]
