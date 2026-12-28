@@ -27,8 +27,8 @@ function renderAt(path) {
 }
 
 describe("doctrine registry", () => {
-    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god + imago-dei + law-covenants + sin + creation + atonement + mission, in registry order", () => {
-        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin", "creation", "atonement", "mission"]);
+    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god + imago-dei + law-covenants + sin + creation + atonement + mission + humanity, in registry order", () => {
+        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin", "creation", "atonement", "mission", "humanity"]);
         expect(DOCTRINES.find((d) => d.id === "salvation").categories).toHaveLength(10);
         const christology = DOCTRINES.find((d) => d.id === "christology");
         expect(christology.numeral).toBe("VII");
@@ -145,6 +145,13 @@ describe("doctrine registry", () => {
         expect(mission.categories[0]).toEqual({ id: "m1", label: "M1 · Blessing promised to the nations" });
         expect(mission.categories[9]).toEqual({ id: "m10", label: "M10 · The nations gathered" });
         expect(searchDoctrines("missio dei").map((d) => d.id)).toEqual(["mission"]);
+        const humanity = DOCTRINES.find((d) => d.id === "humanity");
+        expect(humanity.numeral).toBe("XXI");
+        expect(humanity.status).toBe("preview");
+        expect(humanity.categories).toHaveLength(10);
+        expect(humanity.categories[0]).toEqual({ id: "h1", label: "H1 · Formed from dust, given breath" });
+        expect(humanity.categories[9]).toEqual({ id: "h10", label: "H10 · Raised, transformed, and made whole" });
+        expect(searchDoctrines("dust and breath").map((d) => d.id)).toEqual(["humanity"]);
     });
 });
 
@@ -865,6 +872,20 @@ describe("TraceTheDoctrineStudyPage", () => {
             expect(options).toHaveLength(8);
             await user.click(options[0]);
         }
+    });
+
+    it("renders Humanity honest empty state with H1-H10 category dropdown and timeline dropdown", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/humanity");
+        expect(screen.getByRole("heading", { level: 1, name: "Humanity: Dust and Breath" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: /H1 · Formed from dust, given breath/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /H10 · Raised, transformed, and made whole/ })).toBeInTheDocument();
+        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(screen.queryByText(/demonstration/i)).toBeNull();
+        await user.selectOptions(select, "h2");
+        expect(select).toHaveValue("h2");
+        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {
