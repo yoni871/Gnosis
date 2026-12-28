@@ -27,8 +27,8 @@ function renderAt(path) {
 }
 
 describe("doctrine registry", () => {
-    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god + imago-dei + law-covenants + sin + creation + atonement + mission + humanity, in registry order", () => {
-        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin", "creation", "atonement", "mission", "humanity"]);
+    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god + imago-dei + law-covenants + sin + creation + atonement + mission + humanity + providence, in registry order", () => {
+        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin", "creation", "atonement", "mission", "humanity", "providence"]);
         expect(DOCTRINES.find((d) => d.id === "salvation").categories).toHaveLength(10);
         const christology = DOCTRINES.find((d) => d.id === "christology");
         expect(christology.numeral).toBe("VII");
@@ -130,7 +130,7 @@ describe("doctrine registry", () => {
         expect(creation.categories).toHaveLength(10);
         expect(creation.categories[0]).toEqual({ id: "r1", label: "R1 · God creates all things" });
         expect(creation.categories[9]).toEqual({ id: "r10", label: "R10 · New creation and renewal" });
-        expect(searchDoctrines("providence").map((d) => d.id)).toEqual(["creation"]);
+        expect(searchDoctrines("providence").map((d) => d.id)).toEqual(["creation", "providence"]);
         const atonement = DOCTRINES.find((d) => d.id === "atonement");
         expect(atonement.numeral).toBe("XIX");
         expect(atonement.status).toBe("preview");
@@ -152,6 +152,13 @@ describe("doctrine registry", () => {
         expect(humanity.categories[0]).toEqual({ id: "h1", label: "H1 · Formed from dust, given breath" });
         expect(humanity.categories[9]).toEqual({ id: "h10", label: "H10 · Raised, transformed, and made whole" });
         expect(searchDoctrines("dust and breath").map((d) => d.id)).toEqual(["humanity"]);
+        const providence = DOCTRINES.find((d) => d.id === "providence");
+        expect(providence.numeral).toBe("XXII");
+        expect(providence.status).toBe("preview");
+        expect(providence.categories).toHaveLength(10);
+        expect(providence.categories[0]).toEqual({ id: "d1", label: "D1 · God rules and upholds all things" });
+        expect(providence.categories[9]).toEqual({ id: "d10", label: "D10 · All things carried to their end" });
+        expect(searchDoctrines("hidden providence").map((d) => d.id)).toEqual(["providence"]);
     });
 });
 
@@ -912,6 +919,20 @@ describe("TraceTheDoctrineStudyPage", () => {
             expect(options).toHaveLength(8);
             await user.click(options[0]);
         }
+    });
+
+    it("renders Providence honest empty state with D1-D10 category dropdown and timeline dropdown", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/providence");
+        expect(screen.getByRole("heading", { level: 1, name: "Providence: God Governs All Things" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: /D1 · God rules and upholds all things/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /D10 · All things carried to their end/ })).toBeInTheDocument();
+        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(screen.queryByText(/demonstration/i)).toBeNull();
+        await user.selectOptions(select, "d2");
+        expect(select).toHaveValue("d2");
+        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {

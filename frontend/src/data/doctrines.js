@@ -401,6 +401,27 @@ export const DOCTRINES = [
             { id: "h10", label: "H10 · Raised, transformed, and made whole" },
         ],
     },
+    {
+        id: "providence",
+        numeral: "XXII",
+        title: "Providence: God Governs All Things",
+        description: "God's ongoing governance of all he has made — ruling and upholding all things, providing seasons and daily bread, ordering times, peoples, and nations, guiding steps within human planning, working through means and agents, overruling evil for good, disciplining, testing, and refining, remaining hidden under lament and delay, preserving and keeping his people, and carrying all things to their end.",
+        keywords: ["providence", "god governs", "god rules", "daily bread", "hidden providence", "overrules evil", "preserves his people"],
+        featured: false,
+        status: "preview",
+        categories: [
+            { id: "d1", label: "D1 · God rules and upholds all things" },
+            { id: "d2", label: "D2 · God provides: seasons and daily bread" },
+            { id: "d3", label: "D3 · God orders times, peoples, and nations" },
+            { id: "d4", label: "D4 · God guides steps within human planning" },
+            { id: "d5", label: "D5 · God works through means and agents" },
+            { id: "d6", label: "D6 · God overrules evil for good" },
+            { id: "d7", label: "D7 · God disciplines, tests, and refines" },
+            { id: "d8", label: "D8 · Hidden providence: lament and delay" },
+            { id: "d9", label: "D9 · God preserves and keeps his people" },
+            { id: "d10", label: "D10 · All things carried to their end" },
+        ],
+    },
 ];
 
 export function searchDoctrines(query) {
