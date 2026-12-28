@@ -2549,6 +2549,26 @@
       "source": "/biblical-history/james",
       "destination": "/biblical-history/james-count-it-all-joy",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-peter/1-peter-a-lively-hope",
+      "destination": "/biblical-history/1-peter-a-lively-hope",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-peter/1-peter-ready-always-to-give-an-answer",
+      "destination": "/biblical-history/1-peter-ready-always-to-give-an-answer",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-peter/1-peter-the-end-of-all-things-is-at-hand",
+      "destination": "/biblical-history/1-peter-the-end-of-all-things-is-at-hand",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-peter",
+      "destination": "/biblical-history/1-peter-a-lively-hope",
+      "permanent": true
     }
   ],
   "rewrites": [
