@@ -968,18 +968,44 @@ describe("TraceTheDoctrineStudyPage", () => {
         }
     });
 
-    it("renders Kingdom honest empty state with K1-K10 category dropdown and timeline dropdown", async () => {
+    it("renders Kingdom content with K1-K10 category dropdown and both timeline sets", async () => {
         const user = userEvent.setup();
-        renderAt("/trace-the-doctrine/kingdom");
+        renderAt("/trace-the-doctrine/kingdom?passage=rev-20-1-10");
         expect(screen.getByRole("heading", { level: 1, name: "Kingdom: God Reigns, Christ Announces" })).toBeInTheDocument();
         const select = screen.getByLabelText("Category");
         expect(screen.getByRole("option", { name: /K1 · The LORD reigns: enthroned over the nations/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /K3 · The kingdom announced: drawn near in Jesus/ })).toBeInTheDocument();
         expect(screen.getByRole("option", { name: /K10 · The kingdom consummated: feast and handing over/ })).toBeInTheDocument();
-        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(select).toHaveValue("all");
+        expect(screen.getByRole("heading", { name: "Revelation 20:1-10" })).toBeInTheDocument();
+        expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
         expect(screen.queryByText(/demonstration/i)).toBeNull();
-        await user.selectOptions(select, "k3");
-        expect(select).toHaveValue("k3");
-        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
+        // Fathers timeline follows the selected passage: Augustine is an
+        // asserted father for Revelation 20:1-10.
+        expect(screen.getAllByText(/Augustine/).length).toBeGreaterThan(0);
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        // Councils mode hides category + verse controls.
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.queryByLabelText("Category")).toBeNull();
+        expect(screen.queryByRole("button", { name: /^Passage:/ })).toBeNull();
+    });
+
+    it("Kingdom category counts match the frozen 80 (K1-K10 exactly 8 each)", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/kingdom");
+        // All-categories order is canonical, so the default passage is
+        // Genesis 12:1-3.
+        expect(screen.getByRole("heading", { name: "Genesis 12:1-3" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        for (const category of ["k1", "k2", "k3", "k4", "k5", "k6", "k7", "k8", "k9", "k10"]) {
+            await user.selectOptions(select, category);
+            const trigger = screen.getByRole("button", { name: /^Passage:/ });
+            await user.click(trigger);
+            const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+            expect(options).toHaveLength(8);
+            await user.click(options[0]);
+        }
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {
