@@ -1344,5 +1344,86 @@
     "dates": null,
     "notes": "Stub 2026-12-27 Atonement fathers; verified absent from other doctrine timeline-fathers.json and authors-parity.json checked in workspace. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
     "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Eusebius of Caesarea",
+    "id": "eusebius-of-caesarea",
+    "notes": "Stub 2026-12-27 Mission fathers; verified absent from shared authors registry at integration. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "status": "editorially-approved",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Patrick",
+    "id": "patrick",
+    "notes": "Stub 2026-12-27 Mission fathers; verified absent from shared authors registry at integration. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "status": "editorially-approved",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Boniface",
+    "id": "boniface",
+    "notes": "Stub 2026-12-27 Mission fathers; verified absent from shared authors registry at integration. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "status": "editorially-approved",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Francis Xavier",
+    "id": "francis-xavier",
+    "notes": "Stub 2026-12-27 Mission fathers; verified absent from shared authors registry at integration. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "status": "editorially-approved",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Bartolomé de las Casas",
+    "id": "bartolome-de-las-casas",
+    "notes": "Stub 2026-12-27 Mission fathers; verified absent from shared authors registry at integration. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "status": "editorially-approved",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "William Carey",
+    "id": "william-carey",
+    "notes": "Stub 2026-12-27 Mission fathers; verified absent from shared authors registry at integration. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "status": "editorially-approved",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Samuel Ajayi Crowther",
+    "id": "samuel-ajayi-crowther",
+    "notes": "Stub 2026-12-27 Mission fathers; verified absent from shared authors registry at integration. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "status": "editorially-approved",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "V. S. Azariah",
+    "id": "v-s-azariah",
+    "notes": "Stub 2026-12-27 Mission fathers; verified absent from shared authors registry at integration. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "status": "editorially-approved",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "David J. Bosch",
+    "id": "david-j-bosch",
+    "notes": "Stub 2026-12-27 Mission fathers; verified absent from shared authors registry at integration. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "status": "editorially-approved",
+    "verificationRecordIds": []
   }
 ]

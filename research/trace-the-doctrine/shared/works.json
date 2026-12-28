@@ -3948,5 +3948,313 @@
     "status": "editorially-approved",
     "verificationRecordIds": [],
     "notes": "Stub 2026-12-27 Atonement fathers; quote-null summary-only. Public-domain status summary-only pending verification (recorded unknown)."
+  },
+  {
+    "authorIds": [
+      "origen"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 248,
+      "latest": 248,
+      "note": "c. AD 248"
+    },
+    "disputedAuthorship": null,
+    "edition": "Origen, Against Celsus III.9, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+    "editor": null,
+    "id": "origen-against-celsus",
+    "locator": {
+      "printCitation": "Against Celsus III.9",
+      "url": null
+    },
+    "notes": "Stub 2026-12-27 Mission fathers.",
+    "originalLanguage": null,
+    "publicationInfo": null,
+    "publicDomainStatus": "public-domain",
+    "shortTitle": "Against Celsus",
+    "status": "editorially-approved",
+    "title": "Against Celsus",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "eusebius-of-caesarea"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 313,
+      "latest": 325,
+      "note": "c. AD 313-325"
+    },
+    "disputedAuthorship": null,
+    "edition": "Eusebius of Caesarea, Church History III.37, trans. Arthur Cushman McGiffert, in Nicene and Post-Nicene Fathers, Second Series, vol. 1, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1890; public domain)",
+    "editor": null,
+    "id": "eusebius-of-caesarea-church-history",
+    "locator": {
+      "printCitation": "Church History III.37.2",
+      "url": null
+    },
+    "notes": "Stub 2026-12-27 Mission fathers.",
+    "originalLanguage": null,
+    "publicationInfo": null,
+    "publicDomainStatus": "public-domain",
+    "shortTitle": "Church History",
+    "status": "editorially-approved",
+    "title": "Church History",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "patrick"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 440,
+      "latest": 500,
+      "note": "5th century AD"
+    },
+    "disputedAuthorship": null,
+    "edition": "Patrick, Confession (5th c.) — summary-only in this batch, quote null: no checked public-domain English edition pinned (online translation provenance unverified)",
+    "editor": null,
+    "id": "patrick-confession",
+    "locator": {
+      "printCitation": "Confession, whole work (esp. 34-40)",
+      "url": null
+    },
+    "notes": "Stub 2026-12-27 Mission fathers. Quote-null summary-only per packet. Public-domain status summary-only/pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicationInfo": null,
+    "publicDomainStatus": "unknown",
+    "shortTitle": "Confession",
+    "status": "editorially-approved",
+    "title": "Confession",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "gregory-the-great"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 601,
+      "latest": null,
+      "note": "AD 601"
+    },
+    "disputedAuthorship": null,
+    "edition": "Gregory the Great, Register of Epistles XI.76, trans. James Barmby, in Nicene and Post-Nicene Fathers, Second Series, vol. 13, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1898; public domain); https://www.newadvent.org/fathers/360211076.htm",
+    "editor": null,
+    "id": "gregory-the-great-register-of-epistles",
+    "locator": {
+      "printCitation": "Register of Epistles XI.76",
+      "url": null
+    },
+    "notes": "Stub 2026-12-27 Mission fathers.",
+    "originalLanguage": null,
+    "publicationInfo": null,
+    "publicDomainStatus": "public-domain",
+    "shortTitle": "Register of Epistles, Book XI, Letter 76 (to Mellitus)",
+    "status": "editorially-approved",
+    "title": "Register of Epistles, Book XI, Letter 76 (to Mellitus)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "boniface"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 716,
+      "latest": 754,
+      "note": "AD 716-754"
+    },
+    "disputedAuthorship": null,
+    "edition": "Boniface, Letter XXVI to Daniel of Winchester (742-746), in The English Correspondence of Saint Boniface, trans. Edward Kylie (London: Chatto & Windus, 1911; public domain)",
+    "editor": null,
+    "id": "boniface-letters",
+    "locator": {
+      "printCitation": "Letter XXVI (Kylie)",
+      "url": null
+    },
+    "notes": "Stub 2026-12-27 Mission fathers.",
+    "originalLanguage": null,
+    "publicationInfo": null,
+    "publicDomainStatus": "public-domain",
+    "shortTitle": "Letters (English Correspondence)",
+    "status": "editorially-approved",
+    "title": "Letters (English Correspondence)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "francis-xavier"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 1542,
+      "latest": 1552,
+      "note": "AD 1542-1552"
+    },
+    "disputedAuthorship": null,
+    "edition": "Francis Xavier, Letters from India and Japan (1542-1552), in Henry James Coleridge, The Life and Letters of St. Francis Xavier (London: Burns and Oates, 1872; public domain) — summary-only in this batch, quote null: checked online text is modernized, not verbatim to the edition",
+    "editor": null,
+    "id": "francis-xavier-letters",
+    "locator": {
+      "printCitation": "Letters, esp. 1549 to Ignatius; 1551 from Japan",
+      "url": null
+    },
+    "notes": "Stub 2026-12-27 Mission fathers. Quote-null summary-only per packet. Public-domain status summary-only/pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicationInfo": null,
+    "publicDomainStatus": "unknown",
+    "shortTitle": "Letters",
+    "status": "editorially-approved",
+    "title": "Letters",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "bartolome-de-las-casas"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1552,
+      "latest": null,
+      "note": "AD 1552"
+    },
+    "disputedAuthorship": null,
+    "edition": "Bartolomé de las Casas, Brevísima relación de la destrucción de las Indias and Thirty Propositions (Seville, 1552) — summary-only in this batch, quote null: no checked public-domain English edition of the locus pinned",
+    "editor": null,
+    "id": "bartolome-de-las-casas-short-account",
+    "locator": {
+      "printCitation": "Short Account / Thirty Propositions (1552), whole works",
+      "url": null
+    },
+    "notes": "Stub 2026-12-27 Mission fathers. Quote-null summary-only per packet. Public-domain status summary-only/pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicationInfo": null,
+    "publicDomainStatus": "unknown",
+    "shortTitle": "A Short Account of the Destruction of the Indies; Thirty Propositions",
+    "status": "editorially-approved",
+    "title": "A Short Account of the Destruction of the Indies; Thirty Propositions",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "william-carey"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1792,
+      "latest": null,
+      "note": "AD 1792"
+    },
+    "disputedAuthorship": null,
+    "edition": "William Carey, An Enquiry into the Obligations of Christians, to Use Means for the Conversion of the Heathens (Leicester, 1792; public domain; Project Gutenberg eBook 11449)",
+    "editor": null,
+    "id": "william-carey-enquiry",
+    "locator": {
+      "printCitation": "Enquiry, Introduction",
+      "url": null
+    },
+    "notes": "Stub 2026-12-27 Mission fathers.",
+    "originalLanguage": null,
+    "publicationInfo": null,
+    "publicDomainStatus": "public-domain",
+    "shortTitle": "An Enquiry into the Obligations of Christians to Use Means for the Conversion of the Heathens",
+    "status": "editorially-approved",
+    "title": "An Enquiry into the Obligations of Christians to Use Means for the Conversion of the Heathens",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "samuel-ajayi-crowther"
+    ],
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 1841,
+      "latest": 1864,
+      "note": "AD 1841-1864"
+    },
+    "disputedAuthorship": null,
+    "edition": "Samuel Ajayi Crowther, journals of the 1841 and 1854 Niger expeditions and Gospel on the Banks of the Niger (London, 1859) — summary-only in this batch, quote null: no checked public-domain edition locus pinned",
+    "editor": null,
+    "id": "samuel-ajayi-crowther-journals",
+    "locator": {
+      "printCitation": "Journals 1841-1858; consecration 1864",
+      "url": null
+    },
+    "notes": "Stub 2026-12-27 Mission fathers. Quote-null summary-only per packet. Public-domain status summary-only/pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicationInfo": null,
+    "publicDomainStatus": "unknown",
+    "shortTitle": "Journals of the Niger Expeditions; Gospel on the Banks of the Niger",
+    "status": "editorially-approved",
+    "title": "Journals of the Niger Expeditions; Gospel on the Banks of the Niger",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "v-s-azariah"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1910,
+      "latest": null,
+      "note": "AD 1910"
+    },
+    "disputedAuthorship": null,
+    "edition": "V. S. Azariah, The Problem of Co-operation Between Foreign and Native Workers, address 20 June 1910, in World Missionary Conference 1910: History and Records of the Conference (Edinburgh and London: Oliphant, Anderson & Ferrier, 1910; public domain)",
+    "editor": null,
+    "id": "v-s-azariah-edinburgh-address-1910",
+    "locator": {
+      "printCitation": "Edinburgh address, opening",
+      "url": null
+    },
+    "notes": "Stub 2026-12-27 Mission fathers.",
+    "originalLanguage": null,
+    "publicationInfo": null,
+    "publicDomainStatus": "public-domain",
+    "shortTitle": "The Problem of Co-operation Between Foreign and Native Workers (Edinburgh address)",
+    "status": "editorially-approved",
+    "title": "The Problem of Co-operation Between Foreign and Native Workers (Edinburgh address)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "david-j-bosch"
+    ],
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1991,
+      "latest": null,
+      "note": "AD 1991"
+    },
+    "disputedAuthorship": null,
+    "edition": "David J. Bosch, Transforming Mission: Paradigm Shifts in Theology of Mission (Maryknoll, NY: Orbis Books, 1991) — in copyright, summary-only, quote null",
+    "editor": null,
+    "id": "david-j-bosch-transforming-mission",
+    "locator": {
+      "printCitation": "Transforming Mission (1991), whole work",
+      "url": null
+    },
+    "notes": "Stub 2026-12-27 Mission fathers. Quote-null summary-only per packet. Public-domain status summary-only/pending verification (recorded unknown).",
+    "originalLanguage": null,
+    "publicationInfo": null,
+    "publicDomainStatus": "unknown",
+    "shortTitle": "Transforming Mission: Paradigm Shifts in Theology of Mission",
+    "status": "editorially-approved",
+    "title": "Transforming Mission: Paradigm Shifts in Theology of Mission",
+    "translator": null,
+    "verificationRecordIds": []
   }
 ]

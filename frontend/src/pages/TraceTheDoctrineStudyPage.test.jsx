@@ -827,18 +827,44 @@ describe("TraceTheDoctrineStudyPage", () => {
         }
     });
 
-    it("renders Mission honest empty state with M1-M10 category dropdown and timeline dropdown", async () => {
+    it("renders Mission content with M1-M10 category dropdown and both timeline sets", async () => {
         const user = userEvent.setup();
-        renderAt("/trace-the-doctrine/mission");
+        renderAt("/trace-the-doctrine/mission?passage=matt-28-16-20");
         expect(screen.getByRole("heading", { level: 1, name: "Mission: Sent to the Nations" })).toBeInTheDocument();
         const select = screen.getByLabelText("Category");
         expect(screen.getByRole("option", { name: /M1 · Blessing promised to the nations/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /M2 · Israel: a light and a witness/ })).toBeInTheDocument();
         expect(screen.getByRole("option", { name: /M10 · The nations gathered/ })).toBeInTheDocument();
-        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(select).toHaveValue("all");
+        expect(screen.getByRole("heading", { name: "Matthew 28:16-20" })).toBeInTheDocument();
+        expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
         expect(screen.queryByText(/demonstration/i)).toBeNull();
-        await user.selectOptions(select, "m2");
-        expect(select).toHaveValue("m2");
-        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
+        // Fathers timeline follows the selected passage: Patrick is
+        // an asserted father for Matthew 28:16-20.
+        expect(screen.getByRole("heading", { name: "Patrick" })).toBeInTheDocument();
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        // Councils mode hides category + verse controls.
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.queryByLabelText("Category")).toBeNull();
+        expect(screen.queryByRole("button", { name: /^Passage:/ })).toBeNull();
+    });
+
+    it("Mission category counts match the frozen 80 (M1-M10 exactly 8 each)", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/mission");
+        // All-categories order is canonical, so the default passage is
+        // Genesis 12:1-3.
+        expect(screen.getByRole("heading", { name: "Genesis 12:1-3" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        for (const category of ["m1", "m2", "m3", "m4", "m5", "m6", "m7", "m8", "m9", "m10"]) {
+            await user.selectOptions(select, category);
+            const trigger = screen.getByRole("button", { name: /^Passage:/ });
+            await user.click(trigger);
+            const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+            expect(options).toHaveLength(8);
+            await user.click(options[0]);
+        }
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {
