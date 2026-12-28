@@ -2624,6 +2624,16 @@
       "source": "/biblical-history/3-john",
       "destination": "/biblical-history/3-john-fellowhelpers-to-the-truth",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/jude/jude-earnestly-contend-for-the-faith",
+      "destination": "/biblical-history/jude-earnestly-contend-for-the-faith",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/jude",
+      "destination": "/biblical-history/jude-earnestly-contend-for-the-faith",
+      "permanent": true
     }
   ],
   "rewrites": [
