@@ -2584,6 +2584,26 @@
       "source": "/biblical-history/2-peter",
       "destination": "/biblical-history/2-peter-a-more-sure-word-of-prophecy",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-john/1-john-abide-in-him",
+      "destination": "/biblical-history/1-john-abide-in-him",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-john/1-john-god-is-love",
+      "destination": "/biblical-history/1-john-god-is-love",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-john/1-john-walk-in-the-light",
+      "destination": "/biblical-history/1-john-walk-in-the-light",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/1-john",
+      "destination": "/biblical-history/1-john-walk-in-the-light",
+      "permanent": true
     }
   ],
   "rewrites": [
