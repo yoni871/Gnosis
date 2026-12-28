@@ -1326,5 +1326,23 @@
     "dates": null,
     "notes": "Stub 2026-12-27 Creation fathers; verified absent from prior doctrine authors-parity checked in workspace (timeline verification). Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
     "verificationRecordIds": []
+  },
+  {
+    "id": "hugo-grotius",
+    "displayName": "Hugo Grotius",
+    "status": "editorially-approved",
+    "bio": null,
+    "dates": null,
+    "notes": "Stub 2026-12-27 Atonement fathers; verified absent from other doctrine timeline-fathers.json and authors-parity.json checked in workspace. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "verificationRecordIds": []
+  },
+  {
+    "id": "gustaf-aulen",
+    "displayName": "Gustaf Aulén",
+    "status": "editorially-approved",
+    "bio": null,
+    "dates": null,
+    "notes": "Stub 2026-12-27 Atonement fathers; verified absent from other doctrine timeline-fathers.json and authors-parity.json checked in workspace. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "verificationRecordIds": []
   }
 ]
