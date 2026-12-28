@@ -1,0 +1,328 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Who wrote the letter, when, from where, and to whom in Pontus, Galatia, Cappadocia, Asia, and Bithynia, each is debated. The letter as presented names Peter, an apostle of Jesus Christ, writing to the strangers scattered throughout those five named regions, and its close names Silvanus, by whom the writer says he has written, and the church at Babylon greeting the readers, with Marcus his son. Wikipedia's article \"First Epistle of Peter\" reports the author presenting himself as Peter the Apostle, an ending implying writing from Babylon which may refer to Rome, chosen pilgrims of the diaspora in Asia Minor suffering religious persecution, and a conclusion reported in the article that the letter expresses a Christian tradition at Rome associated with Peter rather than the apostle himself, while scholars debate social discrimination against official Roman oppression. The same article reports traditional attribution to Peter from the name at 1:1; many scholars arguing formal education in rhetoric and philosophy and advanced Greek unusual for a Galilean fisherman; Graham Stanton rejecting Petrine authorship on a Domitian setting in AD 81 with widespread persecution long after Peter's death; Travis Williams answering that the persecution need not be official Roman persecution after Peter's death and does not directly rule out an early date; Babylon reported in the article as a claim of writing from Rome, with Rome called Babylon believed in that report to follow the Temple's destruction in AD 70; dependence on Pauline letters argued from shared motifs with Ephesians, Colossians, and the Pastoral Epistles; the secretarial hypothesis of Peter dictating and Silvanus writing the Greek at 5:12; John Elliott answering that Silvanus as secretary, author, or drafter raises more problems than it solves and reading 5:12 as courier or bearer; some seeing Mark as contributive amanuensis; Bart D. Ehrman and others finding language, dating, style, and structure implausible for Peter and an example of early Christian pseudonymity; others arguing similarities with Peter's speeches in Acts, allusions to sayings of Jesus as eyewitness testimony, and early attestation in 2 Peter and Clement; Richard Carrier dating it to the 60s AD and possibly authentic, with Peter as learned Hellenized Jew; and Karen Jobes leaning to Peter as author with amanuensis help possible but not necessary, authorship remaining contested. Barnes, in his chapter introduction and notes, presumes Peter the apostle writing to people in severe trials and probably persecution, comforting them and showing the sustaining power of the gospel; Mason, in his chapter 1 salutation introduction and notes in the Ellicott series, presumes Peter assuming his full titles with unquestioned claim, Silas and Mark with him yet not joined in the greeting, and Jewish readers in the named provinces; Henry, in his concise introduction and exposition, presents the apostle blessing God and addressing believers in general. Peter himself (traditional attribution in the Wikipedia article, presumed by Barnes and Mason and presented by Henry), Peter through Silvanus as secretary (the secretarial hypothesis reported in the Wikipedia article), Silvanus as bearer only (Elliott, as the article reports him), Mark helping (some readers reported in the article), a Roman tradition associated with Peter (the conclusion reported in the article), and a later writer in Peter's name (Ehrman on pseudonymity, as the article reports him) are each debated, as are Babylon as Rome after AD 70 (reported in the article) and an early date not ruled out (Williams, as the article reports him). The date is debated.",
+      "evidence": "King James wording of 1 Peter 1:1-2:10 and of frame verses 5:12-13 (Silvanus, Babylon, Marcus), as encoded in the source list. The authorship, dating, place, destination, and persecution positions reported in the Wikipedia article's lead, Authorship, Audience, and Context sections, Barnes's chapter introductions (chapter 2 parts I–II only) and notes on 1 Peter 1-2 to 2:10, Mason's chapter 1 salutation introduction and notes and chapter 2 introduction II and notes in the Ellicott series to 2:10, and Henry's concise introduction lines and exposition blocks on 1:1-2:10. Absence of a year or place in Barnes, Mason, or Henry is recorded here as scope only and is not cited in the claim text as a dating or place position.",
+      "id": "clm-1-peter-01-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Peter an apostle to the strangers scattered throughout Pontus, Galatia, Cappadocia, Asia, and Bithynia, elect according to the foreknowledge of God the Father through sanctification of the Spirit unto obedience and sprinkling of the blood of Jesus Christ, with grace and peace multiplied, opens with destination and election together; who the strangers were, what foreknowledge grounds, and what sprinkling evokes are taken in more than one sense: Wikipedia reports elect resident aliens in five Roman provinces in Asia Minor, the order perhaps reflecting a messenger's route for a circular letter, exiles of the Dispersion, and social makeup debatable between Christians longing for heaven, literal strangers, and an Old Testament adaptation for believers; Barnes takes elect strangers as Christians as such without reference to origin scattered through Asia Minor, probably not strangers to Peter in every case, elect as in fact chosen without the word itself deciding an eternal purpose, foreknowledge as in some sense accordance whose content must not be assumed to be foreseen disposition alone and may cover many reasons God saw, sanctification as being made holy and renewed, and sprinkling as cleansing from sin; Mason's 1 Peter notes in the Ellicott series take elect sojourners of the dispersion of Pontus as dispersed Jews resident among strangers, Palestine rather than heaven as the tacit home, the apostle of the circumcision writing to those of the circumcision made Christian, provinces that in Mason's description make up nearly all Asia Minor, in no meaningful order with Galatia and Asia owing origin to Paul, election individual and personal yet not certainty of salvation, foreknowledge as fore-arranged scheme and decision rather than mere perception, sanctification as the course in which election works out, and sprinkling as admission to the new covenant after the Sinai sprinkling of the people rather than Passover houses, renewed as covenant is broken; Henry takes believers in general, strangers in every place, ascribing salvation to electing love of the Father, redemption of the Son, and sanctification of the Holy Ghost. Converted Jews of the dispersion (Mason), Christians without reference to origin (Barnes), and believers in general (Henry), and foreknowledge as unspecified accordance (Barnes) against fore-arranged decision (Mason), are debated. \"Peter, an apostle of Jesus Christ, to the strangers scattered throughout Pontus, Galatia, Cappadocia, Asia, and Bithynia,\" \"Elect according to the foreknowledge of God the Father, through sanctification of the Spirit, unto obedience and sprinkling of the blood of Jesus Christ: Grace unto you, and peace, be multiplied.\"",
+      "evidence": "King James wording of 1 Peter 1:1-2. Wikipedia article lead, Authorship, and Audience sections, Barnes's notes on 1 Peter 1, Mason's 1 Peter notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-1-peter-01-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Blessed be the God and Father of our Lord Jesus Christ, who according to abundant mercy hath begotten us again unto a lively hope by the resurrection, to an inheritance incorruptible, undefiled, and unfading, reserved in heaven, kept by God's power through faith unto salvation ready to be revealed in the last time, joins new birth, hope, and keeping, with the sense of salvation debated: Barnes takes begotten again as second life by regeneration, lively as living with vital power rather than merely active, inheritance imperishable and pure and undimmed, reserved for you with a margin reading us as Barnes reports it, Barnes judging the sense not materially affected, kept as garrisoned by God's power through faith he excites, and salvation as final keeping rather than brief preservation; Mason's 1 Peter notes in the Ellicott series take begat again at the resurrection as complete change, living hope as definite energetic expectation, inheritance as estate explaining the hope, incorruptible against fleeting earthly tenure, undefiled against pollution, unfading as unchanging beauty, reserved as kept until the readers came or with a view to them, heirs guarded as inheritance is preserved, faith as trustful fidelity required on the readers' part, and salvation primarily as deliverance from trials into peace and rest ready to be unveiled at the last time; Henry takes living hope enlivening and comforting in distress, mercy as spring, inheritance incorruptible, undefiled, and ever the same, and God preserving his people unto glory. Salvation as final keeping (Barnes) against salvation primarily as deliverance from trials into peace and rest (Mason), and reserved for you in the King James wording against the margin reading us Barnes reports, are debated. \"Blessed be the God and Father of our Lord Jesus Christ, which according to his abundant mercy hath begotten us again unto a lively hope by the resurrection of Jesus Christ from the dead,\" \"To an inheritance incorruptible, and undefiled, and that fadeth not away, reserved in heaven for you,\" \"Who are kept by the power of God through faith unto salvation ready to be revealed in the last time.\"",
+      "evidence": "King James wording of 1 Peter 1:3-5. Barnes's notes on 1 Peter 1, Mason's 1 Peter notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-1-peter-01-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Great rejoicing with heaviness for a season, if need be, through manifold temptations, so that the trial of faith, more precious than gold tried with fire, might be found unto praise, honour, and glory at Christ's appearing, sets joy inside trial; what the temptations were and what is precious are debated: Wikipedia reports various trials, tested by fire as metaphor for spiritual warfare rather than physical reference, undeserved suffering in John Elliott's summary as Wikipedia reports it, and debate between social discrimination, largely verbal derision, and official persecution with court trials and executions, including a Domitian setting AD 81-96, Paul Achtemeier noting no evidence of official policy against Christians as Wikipedia reports him, Duane Warden disputing Domitian's influence in senatorial Asia, and Pliny's Bithynia-Pontus trials in AD 112 with John Knox on the name and others on defence with gentleness, a Pliny setting that social-discrimination readers are reported in the article as rejecting; Barnes takes manifold temptations as many kinds of trials including poverty, persecution, sickness, and efforts to make readers renounce religion, need as good accomplished through affliction, and the testing or proving of faith, rather than faith itself, as more important than testing gold; Mason's 1 Peter notes in the Ellicott series take wherein as the whole hope of glory rather than the last time alone, temptations unknown in kind and not one type for all, chiefly probably unkind Gentile neighbours, if need be as hope suffering may not be required, and trial as attested worth or genuine character, faith's genuineness more valuable than gold; Henry takes sharp trials appointed in wise love, faith made firm and multiplied by troubles while gold lessens in fire, and trial found to praise, honour, and glory. Social discrimination (reported in the Wikipedia article; Mason's unkind Gentile neighbours), official persecution (reported in the Wikipedia article), and many kinds of trial including poverty and sickness (Barnes) are debated, as are proving process (Barnes) against attested genuineness (Mason). \"Wherein ye greatly rejoice, though now for a season, if need be, ye are in heaviness through manifold temptations:\" \"That the trial of your faith, being much more precious than of gold that perisheth, though it be tried with fire, might be found unto praise and honour and glory at the appearing of Jesus Christ:\"",
+      "evidence": "King James wording of 1 Peter 1:6-7. Wikipedia article Context section including its social-discrimination and official-persecution parts, Barnes's notes on 1 Peter 1, Mason's 1 Peter notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-1-peter-01-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Whom having not seen, ye love, and now not seeing yet believing, rejoice with joy unspeakable and full of glory, receiving the end of faith, even the salvation of souls, makes unseen love and present joy the readers' mark, with the wording at 1:8 debated: Barnes takes readers who had not personally seen the Lord yet learned to love him, faith making invisible things real, rejoicing as actual happiness, joy unspeakable yet experienced, glory as anticipated and present, and receiving as surely obtaining salvation with present peace as evidence; Mason's 1 Peter notes in the Ellicott series take love already though Christ is not yet revealed, tender pity from one who had seen, another reading, without knowing him, which Mason reports and judges weaker in sense and authority, calm attachment, believing as ground of rejoicing, faith as evidence of things not seen against sight rather than against works, and joy glorified to its ideal pitch; Henry takes certainty of hope as if believers had already received it. Whom having not seen, ye love in the King James wording against another reading, without knowing him, which Mason reports and judges weaker in sense and authority, is debated, with Mason judging that other reading weaker in sense and authority. Mason's gloss concerns 1:8. \"Whom having not seen, ye love; in whom, though now ye see him not, yet believing, ye rejoice with joy unspeakable and full of glory:\" \"Receiving the end of your faith, even the salvation of your souls.\"",
+      "evidence": "King James wording of 1 Peter 1:8-9. Barnes's notes on 1 Peter 1, Mason's 1 Peter notes in the Ellicott series on 1:8 only (verse 9 heading without note text, encoded in the source list), Henry's Concise exposition.",
+      "id": "clm-1-peter-01-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Of which salvation the prophets enquired and searched diligently, prophesying of grace to come, searching what or what manner of time the Spirit of Christ in them signified in testifying beforehand Christ's sufferings and following glory, revealed as ministering not to themselves but to the readers in things now reported by gospel preachers with the Holy Ghost sent down, which angels desire to look into, gives earlier prophecy a searching posture; what the prophets sought, how much they understood, and what Spirit of Christ means are divided: Barnes takes prophets scrutinizing revelations to understand the salvation, becoming students of their own predictions, grace as favour in the gospel terminating on the readers, searching what as inquiry into the person, his rank, character, and work rather than time alone, with Bloomfield and others named by Barnes taking time and Macknight people as Barnes reports them, manner of time as character of the age, Spirit of Christ as actually Christ's Spirit though prophets need not have known it so, sufferings and glory seen without clear apprehension of their full import, ministry mainly for future ages, and angels desiring to stoop and look into redemption; Mason's 1 Peter notes in the Ellicott series take inquiry as private longing rather than the writing itself, prophets endeavouring to understand what they had written, grace as favour in reserve, searching to whom or what period the Spirit pointed, a Messiah foreseen without foreseeing Jesus or his place in history, Spirit of Christ as Messiah-spirit rather than proof of pre-existence or procession as Mason argues, sufferings in reserve for Messiah with earlier prophecy chiefly in view as Mason presents it, and glories plural after sufferings; Henry takes Christ as main subject of the prophets' studies, sufferings and following glories leading to the whole gospel, and prophets' and apostles' doctrine agreeing from the same Spirit. Searching the person (Barnes), time (Bloomfield and others named by Barnes), people (Macknight, named by Barnes), and manner of time as character of the age (Barnes) are debated, as is Spirit of Christ as Christ's own Spirit though prophets need not have known it so (Barnes) against Messiah-spirit (Mason). Mason's gloss concerns 1:10–11. \"Of which salvation the prophets have enquired and searched diligently, who prophesied of the grace that should come unto you:\" \"Searching what, or what manner of time the Spirit of Christ which was in them did signify, when it testified beforehand the sufferings of Christ, and the glory that should follow.\" \"Unto whom it was revealed, that not unto themselves, but unto us they did minister the things, which are now reported unto you by them that have preached the gospel unto you with the Holy Ghost sent down from heaven; which things the angels desire to look into.\"",
+      "evidence": "King James wording of 1 Peter 1:10-12. Barnes's notes on 1 Peter 1, Mason's 1 Peter notes in the Ellicott series on 1:10-11 only (verse 12 heading without note text, encoded in the source list), Henry's Concise exposition.",
+      "id": "clm-1-peter-01-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Gird up the loins of your mind, be sober, hope to the end for grace at Christ's revelation, as obedient children not fashioning yourselves to former lusts in ignorance, but holy in all conversation as the caller is holy, because it is written, Be ye holy, for I am holy, turns hope into conduct; girding, hoping, former lusts, and the written command's form draw different readings: Barnes takes loose robes bound for running, fighting, or business, minds prepared for duties and trials, hope to the end as not fainting under opposition with margin perfectly as Barnes reports it, obedient children under God's commands, former lusts as pre-conversion selfishness and conformity, holiness in all conduct after God's character, and the Leviticus command first to Israelites now addressed to Christians as God's people; Mason's 1 Peter notes in the Ellicott series take flowing dress gathered for energetic action, mind as practical intelligence, sober as alert wakefulness, hope perfectly as unhalf-hearted hope on the strength of grace being brought, children of obedience in keeping with begotten-again character, former lusts and ignorance argued by some as Gentile origin yet answerable for Jewish readers as Mason presents the dispute, holy as set apart for God's peculiar use in every part of conduct, and ye shall be holy, which Mason judges the better reading, still command rather than promise in Mason's judgement, from Leviticus to all the people; Henry takes traveller, racer, warrior, and labourer gathering garments, sober watchfulness, strong trust with endeavour, holiness in all affairs and conditions, and the written word as, in Henry's judgement, the surest rule. Hope to the end (Barnes, Henry) against hope perfectly on grace (Mason), former lusts as Gentile past (argued by some, as Mason presents the dispute) against former lusts and ignorance answerable for Jewish readers (Mason), and be ye holy in the King James wording against ye shall be holy, which Mason judges the better reading, are debated. \"Wherefore gird up the loins of your mind, be sober, and hope to the end for the grace that is to be brought unto you at the revelation of Jesus Christ;\" \"As obedient children, not fashioning yourselves according to the former lusts in your ignorance:\" \"But as he which hath called you is holy, so be ye holy in all manner of conversation;\" \"Because it is written, Be ye holy; for I am holy.\"",
+      "evidence": "King James wording of 1 Peter 1:13-16; King James wording of Leviticus 11:44 as listed in the source list for the written holiness command. Barnes's notes on 1 Peter 1, Mason's 1 Peter notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-1-peter-01-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] If ye call on the Father, who without respect of persons judgeth according to every man's work, pass the time of your sojourning here in fear, joins Fatherhood to impartial judgment; calling, judging, sojourning, and fear are heard differently: Barnes takes calling on the Father as true piety, Father as God father of the universe and tender parent rather than Father against Son, without respect of persons as impartiality toward rank and wealth, judging by character and deeds, sojourning as temporary residence on earth, and fear as reverence for God and his law; Mason's 1 Peter notes in the Ellicott series take calling by the title Father, judging as present deciding of appeals without favour for regenerate children or Hebrew race, work as conduct in the lump, sojourning as metaphorical residence before entering the inheritance, and fear as fortitude before God rather than timidity toward hostile people; Henry takes holy confidence in God as Father and awful fear of him as Judge agreeing together, reverence deepening as fatherly nearness grows. Earthly sojourn (Barnes) against residence before inheritance (Mason), and present deciding (Mason) beside final character judgment (Barnes), are the rival emphases, and are debated. \"And if ye call on the Father, who without respect of persons judgeth according to every man's work, pass the time of your sojourning here in fear:\"",
+      "evidence": "King James wording of 1 Peter 1:17. Barnes's notes on 1 Peter 1, Mason's 1 Peter notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-1-peter-01-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Not redeemed with corruptible silver and gold from vain conversation received by tradition from fathers, but with the precious blood of Christ, as of a lamb without blemish and without spot, prices redemption against inherited life; vain conversation, ransom, blood, and lamb admit competing accounts: Barnes takes redeemed as rescued from sin and death by Christ's blood as valuable consideration answering justice, silver and gold as captives' ransom price surpassed in itself and effect, vain conversation as former idol worship and its abominations handed down by custom, precious as costly worth above silver and gold, and lamb as sacrificial symbol required unblemished and pure; Mason's 1 Peter notes in the Ellicott series take blood as not material and natural blood as sign of inward redemption, redeem as ransom from slavery or captivity with metaphor not to be pressed into equivalent payment, vain traditional conversation as Jewish daily tradition taught father to son rather than careless Gentile sensuality, Judaism in its then form as bondage from which Christ ransoms, precious as costly in itself, Messiah's death freeing readers historically by new insight and mysteriously in God's sight, and lamb as simile of sufficient sacrificial victim, whiteness, helplessness, innocence, and patience, recalling the Baptist's Messiah and Lamb; Henry takes precious blood as price of redemption, unprofitable conversation dangerous though pleaded from forefathers, and forefather custom no defence. Idolatrous inherited worship (Barnes) against Jewish traditional manner of life (Mason), and blood as consideration answering justice (Barnes) against sign of inward redemption with ransom metaphor unpressed (Mason), are debated. Neither Barnes nor Mason settles a later theory of atonement as the letter's own teaching. \"Forasmuch as ye know that ye were not redeemed with corruptible things, as silver and gold, from your vain conversation received by tradition from your fathers;\" \"But with the precious blood of Christ, as of a lamb without blemish and without spot:\"",
+      "evidence": "King James wording of 1 Peter 1:18-19. Barnes's notes on 1 Peter 1, Mason's 1 Peter notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-1-peter-01-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Foreordained before the foundation of the world and manifest in these last times for you, through whom believers believe in God who raised him and gave him glory, that faith and hope might be in God, sets eternal appointment beside recent manifestation; foreordained, manifest, last times, and believing draw rival readings: Barnes takes foreordained as plan formed and arrangements made before creation, atonement no afterthought, manifest as revealed, last times as last dispensation, and faith in God founded on resurrection and exaltation; Mason's 1 Peter notes in the Ellicott series take foreknown before the foundation as knowledge with decision who should be Messiah and what his history should be, manifest as pointed out and identified as Jesus the Messiah and Lamb rather than merely visible life, last times as end of the times with world end not far distant, faithful toward God, a reading Mason judges better supported, joining trust and loyal observance in Mason's account, and faith and hope toward God not stopping short in Jesus; Henry takes purposes of special favour long before manifestation, with clearer light and ordinances since Christ came. Foreordained plan (Barnes) against foreknown person and history (Mason), and believe in God in the King James wording against faithful toward God, which Mason judges the better supported reading, are debated. \"Who verily was foreordained before the foundation of the world, but was manifest in these last times for you,\" \"Who by him do believe in God, that raised him up from the dead, and gave him glory; that your faith and hope might be in God.\"",
+      "evidence": "King James wording of 1 Peter 1:20-21. Barnes's notes on 1 Peter 1, Mason's 1 Peter notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-1-peter-01-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Purified souls in obeying the truth through the Spirit unto unfeigned love of the brethren, love one another with a pure heart fervently, being born again not of corruptible seed but incorruptible, by God's word which liveth and abideth for ever, grounds brotherly love in new birth; purification agency, pure, seed, and liveth are disputed in the readings: Barnes takes personal intention and effort in purifying, truth as gospel system, Spirit exciting effort as seed needs rain and sun, unfeigned love as sincere and intense, corruptible seed as descent from human parents resulting in decay, incorruptible as truth communicating undecaying life, and liveth and abideth as more naturally God ever-living though critics Barnes names incline to the word, Greek bearing either; Mason's 1 Peter notes in the Ellicott series take obedience the truth demands, through the Spirit as, in Mason's report, a copyist gloss not in the original text, purification from selfish aims into brotherly love possibly across Jewish and Gentile coolness, pure as, in Mason's report, not part of the original text, begotten again as ground not exhortation, corruptible seed as Abrahamic descent against God's seed with Gentile converts equal, word as sowing and seed itself, gospel preaching especially resurrection, incorruptible as living and abiding with for ever, in Mason's report, not true text; Henry takes soul purified before giving up desires, word planted by the Holy Ghost stirring to duty and eternal life. Human descent (Barnes) against Abrahamic descent (Mason), liveth of God (Barnes, judging it more natural) against liveth of the word (critics Barnes names), and through the Spirit and pure present in the King James wording against Mason's reported omissions of each, are debated. \"Seeing ye have purified your souls in obeying the truth through the Spirit unto unfeigned love of the brethren, see that ye love one another with a pure heart fervently:\" \"Being born again, not of corruptible seed, but of incorruptible, by the word of God, which liveth and abideth for ever.\"",
+      "evidence": "King James wording of 1 Peter 1:22-23. Barnes's notes on 1 Peter 1, Mason's 1 Peter notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-1-peter-01-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] All flesh as grass and man's glory as flower of grass, grass withering and flower falling, but the Lord's word enduring for ever, this word by the gospel preached to the readers, contrasts fading human glory with abiding gospel, with the form of the Isaiah wording debated: Barnes takes all human beings unstable, wealth rank talents beauty learning splendour fading, Isaiah's grass and flower, word of the Lord as word of our God in Isaiah with sense not materially varied, and gospel as the word Isaiah referred to; Mason's 1 Peter notes in the Ellicott series take Isaiah 40:6-8 varying between Hebrew and Greek forms, context of return to Sion and Messianic kingdom, omitted words on people as grass and glory revealed, opposition of carnal and spiritual Israel and temporary and eternal dispensations, glory thereof, which Mason judges the better text, against glory of man, word of the Lord for word of our God, and preached as was preached, gospel of Jew and Gentile equality as abiding revelation; Henry takes natural man as grass and flower, renewed man in contrast, and holy living word lodged in hearts as treasure and pledge of glory. Hebrew against Greek form of Isaiah 40:6-8 (Mason), glory of man in the King James wording against glory thereof, which Mason judges the better text, and word of the Lord against word of our God in Isaiah (Barnes, Mason), are debated. \"For all flesh is as grass, and all the glory of man as the flower of grass. The grass withereth, and the flower thereof falleth away:\" \"But the word of the Lord endureth for ever. And this is the word which by the gospel is preached unto you.\"",
+      "evidence": "King James wording of 1 Peter 1:24-25; King James wording of Isaiah 40:8 as listed in the source list. Barnes's notes on 1 Peter 1, Mason's 1 Peter notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-1-peter-01-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Laying aside malice, guile, hypocrisies, envies, and evil speakings, as newborn babes desire the sincere milk of the word to grow thereby, if so be ye have tasted that the Lord is gracious, makes infancy and milk follow new birth; sincere, of the word, grow, and tasted are read in competing ways: Barnes takes laying aside as putting off clothes and renouncing evil, malice as all evil, newborn as just begun spiritual life, sincere milk as pure unadulterated gospel in simplest elementary form adapted to babes, of the word as rational nourishment for the soul, growth on proper nutriment, and tasted as since tasted without doubt, experienced grace increasing desire; Mason's 1 Peter notes in the Ellicott series take malice, guile, hypocrisies, and jealousies as concealed malice perhaps of Hebrew against Gentile brethren, newborn as lately born and immature, sincere as guileless against guile, of the word as a rendering Mason rejects, reasonable or mental milk taken in by reason yet in fact milk of the word and Pauline evangelical religion, grow with unto salvation added in manuscripts and versions Mason judges best, emancipation from Jewish superstitions as part of salvation, and tasted as past conversion taste, gracious adapted from Psalm 34:8 and applied to Christ; Henry takes evil-speaking as sign of malice and guile hindering profit, new life needing suitable food, infants' endeavours as pattern for desire after God's word, and best servants having only a taste of consolations. Pure elementary milk of the word (Barnes) against guileless reasonable milk (Mason), and grow thereby in the King James wording against grow unto salvation, the addition Mason reports from manuscripts and versions Mason judges best, are debated. \"Wherefore laying aside all malice, and all guile, and hypocrisies, and envies, and all evil speakings,\" \"As newborn babes, desire the sincere milk of the word, that ye may grow thereby:\" \"If so be ye have tasted that the Lord is gracious.\"",
+      "evidence": "King James wording of 1 Peter 2:1-3; King James wording of Psalms 34:8 as listed in the source list for the tasted saying. Barnes's notes on 1 Peter 2, Mason's 1 Peter notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-1-peter-01-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Coming to a living stone disallowed of men but chosen of God and precious, ye also as lively stones built up a spiritual house, an holy priesthood, to offer spiritual sacrifices acceptable to God by Jesus Christ, turns seed into temple; coming, built up, priesthood, and sacrifices carry rival accounts: Barnes takes coming to the Lord Jesus for salvation, living stone as foundation imparting life to a temple of redeemed people rather than Jerusalem stone, disallowed first by Jews then by rejecters generally, lively as living materials throughout, spiritual house as redeemed souls, holy priesthood as whole body of Christians with every Christian a priest and no particular priestly class beside Christ the Great High Priest, and spiritual sacrifices as prayer, praise, and holy life acceptable through Christ's merits; Mason's 1 Peter notes in the Ellicott series take coming as joining as proselytes, living stone as selected hewn stone not native rock and no direct help on Peter's surname, disallowed after trial by human builders against God, chosen and honoured for corner-stone place, built up as imperative be built up upon him rather than indicative process though grammar allows either, lively as living in conformation to Christ, spiritual house as palace-temple for God's inhabitation consoling Hebrews for vanishing Jerusalem privileges, holy priesthood as organised body or college of priests with degrees implied rather than individual priesthood alone, and sacrifices as self and will, worship, thanks, and praise offered for others through the Great High Priest, mediatorial system extended; Henry takes Christ as protection, security, and foundation, precious in nature, office, and services, true believers as holy priesthood sacred to God and serviceable to others, and spiritual sacrifices acceptable only through Christ. Every Christian priest without a priestly class (Barnes) against organised priestly body with degrees (Mason), and are built up in the King James wording against be built up (Mason), are debated. Neither Barnes nor Mason settles later office doctrine from these verses. \"To whom coming, as unto a living stone, disallowed indeed of men, but chosen of God, and precious,\" \"Ye also, as lively stones, are built up a spiritual house, an holy priesthood, to offer up spiritual sacrifices, acceptable to God by Jesus Christ.\"",
+      "evidence": "King James wording of 1 Peter 2:4-5. Barnes's notes on 1 Peter 2, Mason's 1 Peter notes in the Ellicott series on verses 4-5, Henry's Concise exposition. Mason's limbs are from his verse 4 and verse 5 notes only; the long sermon excursus printed between those notes is not Mason's note and is not relied on for this claim, as the source list records.",
+      "id": "clm-1-peter-01-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Scripture laying in Sion a chief corner stone elect and precious, believers not confounded, precious to believers but to disobedient the builders' disallowed stone made head of the corner, a stone of stumbling and rock of offence to those stumbling at the word in disobedience, whereunto they were appointed, sets honour against stumbling; confounded, precious, disobedient, and appointed are divided: Barnes takes Isaiah 28:16 substantially in Greek form, chief corner stone as principal foundation stone, not confounded as not ashamed against Hebrew not make haste, precious as believers' estimate of Christ's inestimable value rather than honour of believing, disobedient as unwilling to be persuaded, builders primarily Jews refusing God's foundation, stumbling and offence as ruin through rejection, and appointed as divine arrangement in which rejection was foreseen and entered the plan without forcing rejecters, with Calvin, Bloomfield, Doddridge, Rosenmuller, Clement, Macknight, Whitby, and Clark named by Barnes for designated destruction, permitted fall, punishment, or prophesied fall as Barnes reports them; Mason's 1 Peter notes in the Ellicott series take because, which Mason judges the right reading, rather than wherefore also, Isaiah adapted from Hebrew and Greek with early Jewish Messianic explanation and later rabbinical Hezekiah as Mason reports Gesenius, context of judgment and refuge of lies, Sion as clinging to Zion by attaching to Jesus, not confounded as not flee or confidence not misplaced, precious as honour belonging to believers reflecting Christ's honour, disbelieve, which Mason judges the better reading, than disobedient, Psalm stone first as Israel then fulfilled in Christ with builders as Jewish rulers, Isaiah 8:14 rock on the road for fugitives, and appointed to stumbling as marked in prophecy and, in a certain sense, appointed by God without glance at after-death condition; Henry takes chief Corner-stone uniting believers into everlasting temple, elected everlasting foundation, precious beyond compare, built on Christ as believing, and not confounded though world frame falls. Precious Christ (Barnes, Henry) against honour belonging to believers (Mason), disobedient in the King James wording against disbelieve, which Mason judges the better reading, wherefore also in the King James wording against because, which Mason judges the right reading, and appointed as foreseen plan (Barnes), punishment, permitted fall, or prophesied fall (readers Barnes names), designation to destruction (readers Barnes names), or marked in prophecy (Mason) are debated. \"Wherefore also it is contained in the scripture, Behold, I lay in Sion a chief corner stone, elect, precious: and he that believeth on him shall not be confounded.\" \"Unto you therefore which believe he is precious: but unto them which be disobedient, the stone which the builders disallowed, the same is made the head of the corner,\" \"And a stone of stumbling, and a rock of offence, even to them which stumble at the word, being disobedient: whereunto also they were appointed.\"",
+      "evidence": "King James wording of 1 Peter 2:6-8; King James wordings of Isaiah 28:16, Psalms 118:22, and Isaiah 8:14 as listed in the source list for the stone sayings. Barnes's notes on 1 Peter 2, Mason's 1 Peter notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-1-peter-01-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A chosen generation, a royal priesthood, an holy nation, a peculiar people, to shew forth the praises of him who called you out of darkness into marvellous light, heaps Israel's titles on the readers; generation, royal, peculiar, praises, and darkness are explained in competing ways: Barnes takes chosen generation against disobedient rejecters, royal priesthood as dignity of kings with sanctity of priests or priestly dignity and kingdom of priests from Exodus 19:6, holy nation from Exodus applied to Christian church in place of rejected Hebrews, peculiar people as people for God's possession rather than merely singular or purchased, praises as excellences proclaimed in worship, friendship, instruction, and life, and darkness primarily as pagan ignorance and misery yet true of all conversion; Mason's 1 Peter notes in the Ellicott series take chosen race as new clan selected from Abraham's clan and consolidated beyond physical descent, royal priesthood and holy nation as direct Exodus 19:6 in Greek form, royal as belonging to the King rather than every Christian a king, priesthood restoring organisation, peculiar as people for special reservation, God's very own, praises as virtues or excellencies proclaimed to those without, calling by the Father through preachers, and darkness as pre-Christian Jewish state as well as Gentile; Henry takes chosen generation as one family distinct in spirit, principle, and practice, chosen in Christ and sanctified, darkness as gross first state, light as joy, pleasure, and prosperity, praises shown by profession and conduct. Kings and priests (Barnes) against belonging to the King in organised priesthood (Mason), and darkness primarily pagan (Barnes) against Jewish darkness also (Mason), are debated. \"But ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people; that ye should shew forth the praises of him who hath called you out of darkness into his marvellous light:\"",
+      "evidence": "King James wording of 1 Peter 2:9; King James wording of Exodus 19:6 as listed in the source list. Barnes's notes on 1 Peter 2, Mason's 1 Peter notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-1-peter-01-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Which in time past were not a people, but are now the people of God, which had not obtained mercy, but now have obtained mercy, closes the movement with reversal; whose past this was is debated: Barnes takes not a people as formerly not regarded as God's people, Hosea 2:23 alluded to without same original subject, Hosea on Israelites received after rejection, Peter mainly on Gentiles never recognised as God's people, and not obtained mercy as unpardoned pagan condition; Mason's 1 Peter notes in the Ellicott series take Hosea's unpitied and rejected Israel scattered and restored with Gentiles joining, Hebrew readers and Gentile brethren fulfilling the promise together, not a people as dispersion breaking Jewish unity rather than merely not God's people, scattering become sowing, and peoplehood recovered in union with Gentiles; Henry takes vast obligation to him who made them his people and showed mercy, without mercy a woeful state, and right thoughts of mercy working repentance. Mainly Gentiles formerly unrecognised (Barnes) against dispersed Hebrews restored with Gentiles (Mason) are the rival accounts and are debated; Hosea's original referent, Israelites received after rejection in Barnes's account and unpitied Israel restored in Mason's, stands separately from both. \"Which in time past were not a people, but are now the people of God: which had not obtained mercy, but now have obtained mercy.\"",
+      "evidence": "King James wording of 1 Peter 2:10; King James wording of Hosea 2:23 as listed in the source list. Barnes's notes on 1 Peter 2, Mason's 1 Peter notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-1-peter-01-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented in the King James wording, the range moves from strangers scattered and elect, through lively hope, manifold temptations, prophets searching, holiness, precious blood, and born again of incorruptible seed, to sincere milk, living stones, chosen generation, royal priesthood, and not a people become the people of God. This claim carries that presented movement only: sincere milk and holy and royal priesthood stand as the presented phrases, and what those phrases mean is debated in the verse claims.",
+      "evidence": "King James wording of 1 Peter 1:1-2:10.",
+      "id": "clm-1-peter-01-018"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The readers' identity across the range draws competing accounts: Wikipedia reports elect resident aliens and exiles of the Dispersion in five Asia Minor provinces, social makeup debatable between heaven-longing Christians, literal strangers, and Old Testament adaptation; Barnes takes Christians as such without reference to origin, former idol worship in vain conversation, darkness primarily pagan, and not a people mainly Gentiles; Mason's 1 Peter notes in the Ellicott series take dispersed Jews in Pontus and the other provinces, apostle of the circumcision to circumcision, former lusts and ignorance answerable for Jews, vain tradition as Jewish manner of life, seed as Abrahamic descent, malice perhaps Hebrew against Gentile, and not a people as dispersed Hebrews restored with Gentiles; Henry takes believers in general, strangers everywhere, chosen family distinct from the world. Dispersed Jewish Christians (Mason), mainly Gentile readers formerly unrecognised (Barnes), dispersed Hebrews restored with Gentiles joining (Mason), heaven-longing Christians, literal strangers, or an Old Testament adaptation for believers (reported in the Wikipedia article), and believers in general (Henry) are debated.",
+      "evidence": "King James wording of 1 Peter 1:1-2:10. Wikipedia article lead, Audience, and Context sections, Barnes's notes on 1 Peter 1-2 to 2:10, Mason's 1 Peter notes in the Ellicott series on chapters 1-2 to 2:10, Henry's Concise exposition on 1:1-2:10.",
+      "id": "clm-1-peter-01-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Suffering in the range is presented without its civic form being settled: Wikipedia reports religious persecution in its lead, various trials and tested by fire as spiritual warfare, undeserved suffering in John Elliott's summary as Wikipedia reports it, social discrimination in verbal derision against official persecution with Domitian AD 81-96 and court trials, Achtemeier's lack of evidence for official anti-Christian policy and Warden's senatorial-Asia objection as Wikipedia reports them, and Pliny in Bithynia-Pontus in AD 112 with Knox on the name, a Pliny setting social-discrimination readers are reported in the article as rejecting; Barnes takes severe trials and probably persecution, manifold trials including poverty, sickness, and pressure to renounce; Mason's 1 Peter notes in the Ellicott series take temptations unknown, probably unkind Gentile neighbours as chief test, and fiery trial testing faith's genuineness; Henry takes sharp trials appointed in wise love. Social discrimination (reported in the Wikipedia article; Mason's unkind Gentile neighbours), many kinds of trial including poverty, sickness, and pressure to renounce (Barnes), official persecution and a Domitian setting (reported in the Wikipedia article), and a Pliny setting (reported in the Wikipedia article, and reported in the article as rejected by social-discrimination readers) are debated.",
+      "evidence": "King James wording of 1 Peter 1:6-7. Wikipedia article lead and Context section including its social-discrimination and official-persecution parts, Barnes's notes on 1 Peter 1, Mason's 1 Peter notes in the Ellicott series, Henry's Concise exposition.",
+      "id": "clm-1-peter-01-020"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Salutation, praise for lively hope and inheritance, joy in trials, prophets and angels, holiness and redemption, brotherly love and abiding word, milk, living stones, and chosen peoplehood form one exhortation to realise new birth as a holy people, with the division of the range debated: Barnes, in his chapter introductions, analyses chapter 1 as comfort in trials through election, hope, inheritance, tested faith, prophets, holiness, redemption price, brotherly love, and fading flesh, and 2:1-10 as laying aside evil, newborn nourishment, and privileges of living stone, priesthood, cornerstone, and chosen people; Mason's headings in the Ellicott series head 1:3-12 praise of the gospel from a Hebrew point of view, 1:13-25 general application in holiness, reverence, and charity, and 2:1-10 exhortation to realise the new Israel as temple, hierarchy, and theocracy; Henry's block headings head 1:1-9 benefits through Christ, 1:10-12 prophecy, 1:13-16 holy conversation, 1:17-25 suitable conduct, and 2:1-10 temper suitable to born-again character. Barnes's two-chapter analysis, Mason's three headings, and Henry's five block headings are three non-identical divisions and are debated.",
+      "evidence": "King James wording of 1 Peter 1:1-2:10. Barnes's chapter 1 introduction and chapter 2 introduction parts I–II (part III excluded, as the source list records) for the analysis limbs, with his notes on 1 Peter 1-2 to 2:10; Mason's chapter headings and notes in the Ellicott series to 2:10 (his chapter 1 salutation introduction concerns 1:1–2 and is not a structural division here); Henry's concise block headings and exposition on 1:1-2:10.",
+      "id": "clm-1-peter-01-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Relation to Paul and Pauline letters draws competing accounts: Wikipedia reports dependence on Pauline epistles argued from shared motifs with Ephesians, Colossians, and the Pastoral Epistles, others answering that ascription to Peter makes little sense if Paul could have been named, and similarities with Peter's Acts speeches and Jesus sayings argued for Petrine origin; Barnes repeatedly treats Peter and Paul as distinct witnesses to election, keeping, priesthood, and temple, with Peter illustrating what Paul taught on living temple and every Christian priest; Mason's 1 Peter notes in the Ellicott series take salutation as common early Christian form rather than distinctively Pauline, foreknowledge familiar to Peter before Paul's conversion, sanctification wording near 2 Thessalonians with different exact meaning, former lusts possibly borrowed from Romans, milk and stone sayings as common property or Peter present hearing Jesus, Pauline teaching bringing Gentiles level with Jews as correct, gospel delivered by Paul and followers praised, and calling through Paul and his followers. Dependence on Pauline letters (argued in the Wikipedia article from shared motifs), common early Christian teaching (Mason on the salutation form and on milk and stone sayings as common property), Peter and Paul as distinct witnesses with Peter illustrating what Paul taught (Barnes), and Petrine origin argued from Acts speeches and Jesus sayings (reported in the Wikipedia article) are debated; which direction any dependence ran is debated.",
+      "evidence": "King James wording of 1 Peter 1:1-2:10. Wikipedia article Authorship section, Barnes's notes on 1 Peter 1-2 to 2:10, Mason's 1 Peter notes in the Ellicott series on chapters 1-2 to 2:10.",
+      "id": "clm-1-peter-01-022"
+    }
+  ],
+  "connections": [
+    {
+      "book": "James",
+      "bookId": "james",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 1,
+      "id": "conn-1-peter-01-001",
+      "note": "(\"James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are scattered abroad, greeting.\"). Twelve tribes scattered abroad, greeting, beside strangers scattered throughout Pontus, Galatia, Cappadocia, Asia, and Bithynia in 1 Peter 1:1. parallel scattered address only, twelve tribes in James 1:1 against five named regions and strangers scattered in 1 Peter 1:1; the parallel does not settle same readers, Jewish or Gentile makeup, sequence, dependence, or authorship.",
+      "startChapter": 1,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "debated",
+      "endChapter": 2,
+      "endVerse": 9,
+      "id": "conn-1-peter-01-002",
+      "note": "(\"Parthians, and Medes, and Elamites, and the dwellers in Mesopotamia, and in Judaea, and Cappadocia, in Pontus, and Asia,\"). Dwellers in Cappadocia, Pontus, and Asia among many peoples, beside Pontus, Galatia, Cappadocia, Asia, and Bithynia in 1 Peter 1:1. place-name background only, Cappadocia, Pontus, and Asia in Acts 2:9 against five regions including Galatia and Bithynia in 1 Peter 1:1; Acts 2:9 does not settle that its dwellers founded the addressed churches, a route, a date, or authorship.",
+      "startChapter": 2,
+      "startVerse": 9,
+      "type": "background"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 12,
+      "endVerse": 35,
+      "id": "conn-1-peter-01-003",
+      "note": "(\"Let your loins be girded about, and your lights burning;\"). Loins girded and lights burning, beside gird up the loins of your mind, be sober, and hope in 1 Peter 1:13. parallel girded readiness only, loins and lights in Luke 12:35 against loins of the mind, sobriety, and hope for grace in 1 Peter 1:13; the parallel does not settle eyewitness memory, direct borrowing, or dependence.",
+      "startChapter": 12,
+      "startVerse": 35,
+      "type": "thematic"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "debated",
+      "endChapter": 11,
+      "endVerse": 44,
+      "id": "conn-1-peter-01-004",
+      "note": "(\"For I am the LORD your God: ye shall therefore sanctify yourselves, and ye shall be holy; for I am holy: neither shall ye defile yourselves with any manner of creeping thing that creepeth upon the earth.\"). Be holy, for I am holy, beside because it is written, Be ye holy; for I am holy, in 1 Peter 1:16. holiness command only, sanctify yourselves and creeping-thing defilement in Leviticus 11:44 against the written command as cited in 1 Peter 1:16; the parallel does not settle which Leviticus occurrence is cited or identical purity rules.",
+      "startChapter": 11,
+      "startVerse": 44,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 29,
+      "id": "conn-1-peter-01-005",
+      "note": "(\"The next day John seeth Jesus coming unto him, and saith, Behold the Lamb of God, which taketh away the sin of the world.\"). Lamb of God taking away the sin of the world, beside precious blood of Christ, as of a lamb without blemish and without spot, in 1 Peter 1:19. parallel lamb language only, Lamb of God and sin of the world in John 1:29 against precious blood, blemish, and spot in 1 Peter 1:19; the parallel does not settle Passover or any single sacrificial background, memory, or dependence.",
+      "startChapter": 1,
+      "startVerse": 29,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 40,
+      "endVerse": 8,
+      "id": "conn-1-peter-01-006",
+      "note": "(\"The grass withereth, the flower fadeth: but the word of our God shall stand for ever.\"). Grass withering and flower fading, beside grass withering and flower falling away in 1 Peter 1:24. grass-and-flower parallel only, word of our God standing for ever in Isaiah 40:8 against flesh as grass and glory as flower in 1 Peter 1:24; the parallel does not settle identical referent for word or settle Hebrew against Greek form.",
+      "startChapter": 40,
+      "startVerse": 8,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 34,
+      "endVerse": 8,
+      "id": "conn-1-peter-01-007",
+      "note": "(\"O taste and see that the LORD is good: blessed is the man that trusteth in him.\"). Taste and see that the LORD is good, beside tasted that the Lord is gracious in 1 Peter 2:3. tasting parallel only, taste and see and trust in Psalms 34:8 against tasted that the Lord is gracious in 1 Peter 2:3; the parallel does not settle that the psalm originally named Christ or settle gracious against good.",
+      "startChapter": 34,
+      "startVerse": 8,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 28,
+      "endVerse": 16,
+      "id": "conn-1-peter-01-008",
+      "note": "(\"Therefore thus saith the Lord GOD, Behold, I lay in Zion for a foundation a stone, a tried stone, a precious corner stone, a sure foundation: he that believeth shall not make haste.\"). Stone laid in Zion, tried, precious corner stone, sure foundation, believer not making haste, beside chief corner stone in Sion, elect, precious, believer not confounded, in 1 Peter 2:6. corner-stone parallel only, Zion, tried stone, and not make haste in Isaiah 28:16 against Sion, elect, and not confounded in 1 Peter 2:6; the parallel does not settle original referent, identical wording source, or dependence.",
+      "startChapter": 28,
+      "startVerse": 16,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 118,
+      "endVerse": 22,
+      "id": "conn-1-peter-01-009",
+      "note": "(\"The stone which the builders refused is become the head stone of the corner.\"). Stone refused by builders become head stone of the corner, beside stone disallowed by builders made head of the corner in 1 Peter 2:7. refused-stone parallel only, refused in Psalms 118:22 against disallowed, precious to believers, and disobedient in 1 Peter 2:7; the parallel does not settle original speaker or builders, or harmonise the psalm with Isaiah's stone.",
+      "startChapter": 118,
+      "startVerse": 22,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 8,
+      "endVerse": 14,
+      "id": "conn-1-peter-01-010",
+      "note": "(\"And he shall be for a sanctuary; but for a stone of stumbling and for a rock of offence to both the houses of Israel, for a gin and for a snare to the inhabitants of Jerusalem.\"). Sanctuary, stone of stumbling, and rock of offence to both houses of Israel, beside stone of stumbling and rock of offence to those stumbling at the word in 1 Peter 2:8. stumbling-stone parallel only, sanctuary and both houses of Israel in Isaiah 8:14 against disobedience and appointed in 1 Peter 2:8; the parallel does not settle identical audience, appointment sense, or dependence.",
+      "startChapter": 8,
+      "startVerse": 14,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "debated",
+      "endChapter": 19,
+      "endVerse": 6,
+      "id": "conn-1-peter-01-011",
+      "note": "(\"And ye shall be unto me a kingdom of priests, and an holy nation. These are the words which thou shalt speak unto the children of Israel.\"). Kingdom of priests and holy nation spoken to Israel, beside royal priesthood and holy nation in 1 Peter 2:9. priesthood and nation parallel only, kingdom of priests in Exodus 19:6 against royal priesthood, chosen generation, peculiar people, and darkness to light in 1 Peter 2:9; the parallel does not settle identical peoplehood, office structure, or replacement.",
+      "startChapter": 19,
+      "startVerse": 6,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Hosea",
+      "bookId": "hosea",
+      "confidence": "debated",
+      "endChapter": 2,
+      "endVerse": 23,
+      "id": "conn-1-peter-01-012",
+      "note": "(\"And I will sow her unto me in the earth; and I will have mercy upon her that had not obtained mercy; and I will say to them which were not my people, Thou art my people; and they shall say, Thou art my God.\"). Mercy on her that had not obtained mercy, not my people called my people, beside not a people now people of God and mercy now obtained in 1 Peter 2:10. people-and-mercy parallel only, sowing, her, and Thou art my God in Hosea 2:23 against people of God in 1 Peter 2:10; the parallel does not settle same original subject, Gentile against dispersed-Hebrew readers, or harmonised fulfilment.",
+      "startChapter": 2,
+      "startVerse": 23,
+      "type": "prophetic-reference"
+    }
+  ],
+  "date": {
+    "label": "Undated 1 Peter 1:1–2:10",
+    "note": "The letter names Peter, an apostle of Jesus Christ, writing to the strangers scattered throughout Pontus, Galatia, Cappadocia, Asia, and Bithynia, by Silvanus, with the church at Babylon and Marcus his son saluting, as presented; whether Peter himself, Silvanus as secretary, Mark, or a later hand in Peter's name wrote it, when and from where, who the readers were, and how submission, the spirits in prison, baptism, the end of all things, and the elders are to be read are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "1-peter",
+  "fullRange": {
+    "book": "1 Peter",
+    "bookId": "1-peter",
+    "endChapter": 2,
+    "endVerse": 10,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-1-peter-a-lively-hope",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "1 Peter",
+    "bookId": "1-peter",
+    "endChapter": 2,
+    "endVerse": 10,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-27",
+    "notes": "1 Peter category 01 (narrativeOrder 437) built from the approved research after source registration. 22 claims ({'debated': 21, 'established': 1}), 12 connection objects from 12 connection rows (exact-target), coverage 1 Peter 1:1–2:10. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (3) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-1-peter",
+    "source-henry-commentary-1-peter",
+    "source-king-james-version-1-peter",
+    "source-mason-ellicott-commentary-1-peter",
+    "source-wikipedia-first-epistle-of-peter"
+  ],
+  "status": "in-review",
+  "title": "A Lively Hope",
+  "topics": []
+}
