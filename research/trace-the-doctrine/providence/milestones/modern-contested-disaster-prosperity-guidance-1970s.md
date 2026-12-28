@@ -1,0 +1,7 @@
+# Modern Contested Classifications (1970s- ) - Disaster and Theodicy, Prosperity, Guidance Techniques
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(C/D) Modern contested classifications gather, from 1970s-onward literature with earlier roots, three live disputes in their own literature's terms: disaster, disease, and theodicy schemes (free-will, soul-making, greater-good, and protest or lament responses); prosperity and health-and-wealth programmes paired with neither-poverty-nor-riches and lament accounts; and guidance techniques (signs, impressions, open doors) paired with planning, counsel, and responsibility accounts. Theodicy as a named discipline and every scheme here is a dated D formulation, paired with no referee; no classification is applied in layer A to any living person's suffering, poverty, illness, or disaster, and lament stays unresolved where the texts leave it. Structural honesty: no ecumenical council defined a complete doctrine of providence; the creeds confess God maker and ruler and Christ coming to judge without canonising a concurrence, permission, or future-knowledge system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of providence.
+
+Citation: Modern theodicy, prosperity, and guidance literature cited by locus only, each in own terms. No English wording displayed.

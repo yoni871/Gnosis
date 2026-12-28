@@ -1,1 +1,836 @@
-[]
+[
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies II.1.1, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103201.htm",
+    "explanation": "(C) Against Valentinian and Marcionite systems Irenaeus argues there is one God, Creator and Father, containing all things and commanding all into existence, with no rival fulness, defect, or fate above him; the same Word recapitulates Adam and orders humanity's growth toward maturity. Governance is thus the one Creator's own, not a divided rule between a good god and a maker, and human freedom and growth remain in his account beside divine ordering. He is not reduced to a later sovereignty system.",
+    "historicalContext": "c. AD 180",
+    "id": "providence-fathers-irenaeus",
+    "notes": "FLAG: Greek largely lost; ANF English rests substantially on the ancient Latin version. Author/work ids reused (audit-src + humanity). Passage links asserted at freeze: 0 asserted, 2 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): ps-103-19, providence-dan-4-34-37.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies II.1.1, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103201.htm",
+      "language": "English",
+      "location": "Against Heresies II.1.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "since He is the only God, the only Lord, the only Creator, the only Father, alone containing all things, and Himself commanding all things into existence",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) One Creator ruling and containing all, against fate/dualism element (category D1/D3/D10). (D) 'Providence' as a technical system and later sovereignty/decree labels are dated formulations, never projected back; recapitulation is his C-layer term.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ps-103-19",
+        "providence-dan-4-34-37"
+      ],
+      "dateLabel": "c. AD 180",
+      "entryKind": "father",
+      "order": 0,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "kingdom rules over all element thematic",
+          "evidenceLocator": "Against Heresies II.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-103-19",
+          "reference": "Psalms 103:19"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "dominion and divine will element thematic",
+          "evidenceLocator": "Against Heresies II.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "providence-dan-4-34-37",
+          "reference": "Daniel 4:34-37"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-providence-fathers-irenaeus-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "clement-of-alexandria",
+    "citation": null,
+    "explanation": "(C) Clement presents the Son, the Father's Word and Wisdom, as ordering all things according to the Father's will and holding the helm of the universe, his providence at work in private, in public, and everywhere, training believers and correcting the hard of heart. He engages Greek philosophy in its own terms, receiving what he judges true and contesting fate and atheism, while insisting human choice is not prevented. Philosophy is neither simply baptised nor simply dismissed in his reading.",
+    "historicalContext": "c. AD 190-215",
+    "id": "providence-fathers-clement-of-alexandria",
+    "notes": "FLAG: Stromata is miscellaneous and dating circa; Book VIII fragmentary (not used). Author/work ids reused from Imago Dei timeline; not in audit-src authors/works (stub/registry check for coordinator, no duplicate invented). Passage links asserted at freeze: 0 asserted, 1 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Packet entryKind: father. Citation (no URL in packet; recorded null): Clement of Alexandria, Stromata VII.2, trans. William Wilson, in Ante-Nicene Fathers, vol. 2, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): prov-3-5-6.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Clement of Alexandria, Stromata VII.2, trans. William Wilson, in Ante-Nicene Fathers, vol. 2, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "Stromata VII.2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Thence His providence is in private, in public, and everywhere.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Word ordering all things, providence everywhere, training/correction element (category D1/D4/D7). (D) Later general/special providence schemes and fate-system labels are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "prov-3-5-6"
+      ],
+      "dateLabel": "c. AD 190-215",
+      "entryKind": "father",
+      "order": 1,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "guidance and training element thematic",
+          "evidenceLocator": "Stromata VII.2",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "prov-3-5-6",
+          "reference": "Proverbs 3:5-6"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-providence-fathers-clement-of-alexandria-001"
+    ],
+    "workId": "clement-of-alexandria-stromata"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": "Origen, On First Principles III.1.1, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain), from the Latin of Rufinus; https://www.newadvent.org/fathers/04123.htm",
+    "explanation": "(C) Origen reads rational creatures as free and responsible within God's providential ordering, capable of praise or censure, with present condition and embodiment following earlier choices in his speculative account of pre-existent minds and a hoped-for restoration. The pre-existence and restoration elements are flagged as his contested reading, paired with Tertullian's and John of Damascus's contrary accounts, with no referee. Providence for him educates and heals over ages rather than overriding choice.",
+    "historicalContext": "c. AD 220-230",
+    "id": "providence-fathers-origen",
+    "notes": "FLAG: Rufinus mediation mandatory — quote is Rufinus's Latin in Crombie's English. Duplicate work ids origen-on-first-principles / origen-de-principiis exist; humanity id reused, coordinator dedupe. Passage links asserted at freeze: 0 asserted, 2 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): prov-16-1-9-33, providence-rom-8-28-30.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Origen, On First Principles III.1.1, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain), from the Latin of Rufinus; https://www.newadvent.org/fathers/04123.htm",
+      "language": "English",
+      "location": "On First Principles III.1.1 (Rufinus Latin)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "it is within our own power to devote ourselves either to a life that is worthy of praise, or to one that is worthy of censure",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Providence, free will, restoration questions element (category D4/D7/D10). (D) 'Origenism' and later universalist/decree system labels are dated formulations, never projected back as his party label.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "prov-16-1-9-33",
+        "providence-rom-8-28-30"
+      ],
+      "dateLabel": "c. AD 220-230",
+      "entryKind": "father",
+      "order": 2,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "human plans and responsibility element thematic",
+          "evidenceLocator": "On First Principles III.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "prov-16-1-9-33",
+          "reference": "Proverbs 16:1-9, 33"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "all things toward good/restoration element thematic; Salvation fence",
+          "evidenceLocator": "On First Principles, whole work",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "providence-rom-8-28-30",
+          "reference": "Romans 8:28-30"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-providence-fathers-origen-001"
+    ],
+    "workId": "origen-on-first-principles"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": null,
+    "explanation": "(C) Athanasius presupposes the Word's universal providence and power: the Good Father through the Word orders all things, and the same Word who made the universe renews it when humanity falls into corruption, rather than abandoning his work. Ordering, upholding, and renewal are one Word's work, with the incarnation and cross as its centre, not an impersonal mechanism. Paired readings stand beside it: the treatise answers Jewish and Greek objections in its own terms, and later Arian controversy readings are not read back into its disputed early date. Creation-order element is fenced to Creation; governance/renewal element is claimed here.",
+    "historicalContext": "c. AD 318-335",
+    "id": "providence-fathers-athanasius",
+    "notes": "FLAG: date disputed (traditional c. 318-323, later dating proposed); Robertson NPNF wording only, Lawson translation in copyright not used. Author/work ids reused. Passage links asserted at freeze: 0 asserted, 2 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Packet entryKind: father. Citation (no URL in packet; recorded null): Athanasius, On the Incarnation 1, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): providence-heb-1-3, ps-104-10-30.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Athanasius, On the Incarnation 1, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892; public domain)",
+      "language": "English",
+      "location": "On the Incarnation 1.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the Good Father through Him orders all things, and all things are moved by Him, and in Him are quickened",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Word ordering/upholding all things and renewing creation element (category D1/D6/D9/D10). (D) Later concurrence/upholding system labels are dated formulations, never projected back; atonement work fenced to Atonement.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "providence-heb-1-3",
+        "ps-104-10-30"
+      ],
+      "dateLabel": "c. AD 318-335",
+      "entryKind": "father",
+      "order": 3,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Word upholding all things element thematic",
+          "evidenceLocator": "On the Incarnation 1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "providence-heb-1-3",
+          "reference": "Hebrews 1:3"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "ordered provision element thematic; Creation fence",
+          "evidenceLocator": "On the Incarnation 1-3",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-104-10-30",
+          "reference": "Psalms 104:10-30"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-providence-fathers-athanasius-001"
+    ],
+    "workId": "athanasius-on-the-incarnation"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "basil-of-caesarea",
+    "citation": "Basil of Caesarea, Hexaemeron, Homily I.2, trans. Blomfield Jackson, in Nicene and Post-Nicene Fathers, Second Series, vol. 8, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1895; public domain); https://www.newadvent.org/fathers/32011.htm",
+    "explanation": "(C) The quoted sentence reports the philosophers' error Basil rejects, not Basil's own assertion. Preaching the six days, Basil rejects a world spontaneous, eternal, or given up to chance and astral fate: an intelligent cause presides, the world was made for a useful end and the advantage of beings, and the ordered provision of light, waters, land, plants, and living creatures schools hearers to know the Maker. In Homily VI he likewise contests astrological necessity over virtue and vice, preserving responsibility and judgment. Homily genre and pastoral aim shape the account.",
+    "historicalContext": "c. AD 378",
+    "id": "providence-fathers-basil-of-caesarea",
+    "notes": "FLAG: quote reports opponents' view Basil rejects, not Basil's assertion — attribution inside locus mandatory. Homily genre; date circa/disputed. Author id reused; work id reused from Creation timeline, stub needed in registry (not audit-src). Passage links asserted at freeze: 0 asserted, 3 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): ps-104-10-30, eccl-9-11-12, gen-8-22.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Basil of Caesarea, Hexaemeron, Homily I.2, trans. Blomfield Jackson, in Nicene and Post-Nicene Fathers, Second Series, vol. 8, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1895; public domain); https://www.newadvent.org/fathers/32011.htm",
+      "language": "English",
+      "location": "Hexaemeron, Homily I.2 (reporting the philosophers' error Basil rejects)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "it appeared to them that nothing governed or ruled the universe, and that was all was given up to chance",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Governance against chance/astral fate, ordered provision element (category D1/D2/D4). (D) Fate/chance metaphysical systems and later natural-law schemes are dated formulations, never projected back; created order fenced to Creation.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ps-104-10-30",
+        "eccl-9-11-12",
+        "gen-8-22"
+      ],
+      "dateLabel": "c. AD 378",
+      "entryKind": "father",
+      "order": 4,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "seasons and creaturely provision element thematic; Creation fence",
+          "evidenceLocator": "Hexaemeron, whole work",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-104-10-30",
+          "reference": "Psalms 104:10-30"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "time and chance element thematic, paired",
+          "evidenceLocator": "Hexaemeron I.2; VI",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "eccl-9-11-12",
+          "reference": "Ecclesiastes 9:11-12"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "seedtime and harvest element thematic",
+          "evidenceLocator": "Hexaemeron, whole work",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-8-22",
+          "reference": "Genesis 8:22"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-providence-fathers-basil-of-caesarea-001"
+    ],
+    "workId": "basil-of-caesarea-hexaemeron"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "(C) Augustine argues the rise and fall of kingdoms, Rome included, is neither fortuitous nor astral fate: human kingdoms are established by divine providence, God gives power to pious and impious rulers as he pleases, and his motives may be hid without being unjust. Beside this stand his accounts of evil as privation, the two cities, and human willing not ruled by necessity, and the entanglement of his later acceptance of imperial coercion against Donatists, recorded neither celebrated nor hidden. Critics and defenders are paired, no referee.",
+    "historicalContext": "AD 413-426",
+    "id": "providence-fathers-augustine",
+    "notes": "FLAG: Book V early in 413-426 composition; anti-pagan apologetic setting after 410. Author id reused; work id reused from other doctrines, not audit-src works (registry stub check). Scripture wording in his citations not reproduced. Passage links asserted at freeze: 0 asserted, 3 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Packet entryKind: father. Citation (no URL in packet; recorded null): Augustine, City of God V.1, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): dan-2-20-23, providence-acts-17-24-28, ps-73-1-28.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Augustine, City of God V.1, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "City of God V.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "In a word, human kingdoms are established by divine providence.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Providence over kingdoms, evil, hidden motives element (category D3/D6/D8). (D) Decree/predestination systems and later theodicy schemes are dated formulations, never projected back; election/application fenced to Salvation.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "dan-2-20-23",
+        "providence-acts-17-24-28",
+        "ps-73-1-28"
+      ],
+      "dateLabel": "AD 413-426",
+      "entryKind": "father",
+      "order": 5,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "kings removed and set up element thematic",
+          "evidenceLocator": "City of God V.1, V.11, V.21",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "dan-2-20-23",
+          "reference": "Daniel 2:20-23"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "times and boundaries of nations element thematic",
+          "evidenceLocator": "City of God V.11",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "providence-acts-17-24-28",
+          "reference": "Acts 17:24-28"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "prosperity of wicked / hidden motives element thematic",
+          "evidenceLocator": "City of God V, whole book",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-73-1-28",
+          "reference": "Psalms 73:1-28"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-providence-fathers-augustine-001"
+    ],
+    "workId": "augustine-city-of-god"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "boethius",
+    "citation": null,
+    "explanation": "(C) In prison awaiting execution, Boethius has Lady Philosophy distinguish providence — divine reason disposing all things in unity — from fate, the temporal unfolding of that order in movable things, and argue that apparent fortune, wicked prosperity, and suffering do not show a rulerless world. Book V then distinguishes God's eternal seeing from temporal foreknowledge to preserve human freedom. The dialogue's philosophical, consolatory genre and sparse explicit Scripture citation are recorded as presented, not converted into a biblical system.",
+    "historicalContext": "c. AD 524",
+    "id": "providence-fathers-boethius",
+    "notes": "FLAG: dialogue with personified Philosophy; Christian authorship/context debated in scholarship, recorded not settled. STUBS NEEDED: author boethius and work boethius-consolation-of-philosophy absent from audit-src and other timeline-fathers checked — coordinator to add stubs, no duplicate. Passage links asserted at freeze: 0 asserted, 1 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Packet entryKind: father. Citation (no URL in packet; recorded null): Boethius, Consolation of Philosophy IV, prose 6, trans. H. R. James (London: Elliot Stock, 1897; public domain; Project Gutenberg ebook 14328) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): prov-16-1-9-33.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Boethius, Consolation of Philosophy IV, prose 6, trans. H. R. James (London: Elliot Stock, 1897; public domain; Project Gutenberg ebook 14328)",
+      "language": "English",
+      "location": "Consolation of Philosophy IV, prose 6 (James)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Providence is the Divine reason itself, seated in the Supreme Being, which disposes all things; fate is the disposition inherent in all things which move, through which providence joins all things in their proper order.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Providence and fate distinguished, fortune and suffering element (category D1/D6/D8). (D) Fate as a metaphysical system and later eternity/foreknowledge formulations are dated, in his own terms, never projected back onto passages.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "prov-16-1-9-33"
+      ],
+      "dateLabel": "c. AD 524",
+      "entryKind": "father",
+      "order": 6,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "human plans and freedom element thematic",
+          "evidenceLocator": "Consolation V",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "prov-16-1-9-33",
+          "reference": "Proverbs 16:1-9, 33"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-providence-fathers-boethius-001"
+    ],
+    "workId": "boethius-consolation-of-philosophy"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": null,
+    "explanation": "(C) John systematises earlier teaching: providence is God's care and will through which existing things receive their fitting issue, the Creator being also Provider. Works of providence are partly according to God's good-will and partly according to permission — Job's misfortune revealing hidden virtue is his example — while choice remains in our hands, foreknowledge does not predetermine all things, and the ways of providence exceed explanation. This is his C-layer synthesis, dependent on Nemesius and earlier fathers, not a conciliar definition.",
+    "historicalContext": "c. AD 730-749",
+    "id": "providence-fathers-john-of-damascus",
+    "notes": "FLAG: exact-exposition genre systematises earlier fathers (Nemesius cited in edition notes); not an independent early witness. Author/work ids reused (audit-src + humanity). Scripture wording in his citations not reproduced. Ps 115:3 demoted to candidate: II.29 cites Ps 135:6, not Ps 115:3 (see passageLinkEvidence). Passage links asserted at freeze: 1 asserted, 2 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Packet entryKind: father. Citation (no URL in packet; recorded null): John of Damascus, Exposition of the Orthodox Faith II.29, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1899; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): ps-121-1-8, ps-115-3.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John of Damascus, Exposition of the Orthodox Faith II.29, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1899; public domain)",
+      "language": "English",
+      "location": "Exposition of the Orthodox Faith II.29",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Providence, then, is the care that God takes over existing things.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Providence, permission language, free choice element (category D1/D6/D7/D8). (D) Permission/concurrence as technical schemes and antecedent/consequent-will system labels are dated formulations in his own terms, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ps-121-1-8",
+        "ps-115-3"
+      ],
+      "dateLabel": "c. AD 730-749",
+      "entryKind": "father",
+      "order": 7,
+      "passageIds": [
+        "job-1-6-22-2-1-10"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "permitted misfortune of Job treated distinctively",
+          "evidenceLocator": "Exposition II.29",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "job-1-6-22-2-1-10",
+          "reference": "Job 1:6-22; 2:1-10"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "does-whatever-he-pleases element thematic via Ps 135:6 citation, not Ps 115:3",
+          "evidenceLocator": "Exposition II.29",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-115-3",
+          "reference": "Psalms 115:3"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "keeper preserving element thematic",
+          "evidenceLocator": "Exposition II.29",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-121-1-8",
+          "reference": "Psalms 121:1-8"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-providence-fathers-john-of-damascus-001"
+    ],
+    "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": null,
+    "explanation": "permitted misfortune of Job treated distinctively",
+    "historicalContext": "c. AD 730-749",
+    "id": "john-of-damascus-job-1-6-22-2-1-10",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry providence-fathers-john-of-damascus); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "job-1-6-22-2-1-10",
+    "quotation": {
+      "edition": "John of Damascus, Exposition of the Orthodox Faith II.29, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1899; public domain)",
+      "language": "English",
+      "location": "Exposition of the Orthodox Faith II.29",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Providence, then, is the care that God takes over existing things.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Providence, permission language, free choice element (category D1/D6/D7/D8). (D) Permission/concurrence as technical schemes and antecedent/consequent-will system labels are dated formulations in his own terms, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-of-damascus-job-1-6-22-2-1-10-001"
+    ],
+    "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae I, q. 103, a. 6, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1920; public domain); https://www.newadvent.org/summa/1103.htm",
+    "explanation": "(D) Aquinas formulates providence as the type of order of things toward their end pre-existing in the divine mind (I, q. 22), and government as its temporal execution, in which God governs some things by means of others and secondary causes truly act, imparted the dignity of causality. Chance, contingency, and evil are treated within, not outside, that order, without providence imposing necessity on all things. A dated scholastic formulation, paired with permission and other accounts, no referee, never read back into passage vocabulary.",
+    "historicalContext": "AD 1265-1274",
+    "id": "providence-fathers-thomas-aquinas",
+    "notes": "FLAG: scholastic disputation genre; objections state opponents' arguments, not Aquinas's position. Author/work ids reused (duplicate aquinas-summa-theologiae variant exists in Prayer/Worship; coordinator dedupe). Passage links asserted at freeze: 0 asserted, 2 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): prov-21-1, ps-33-10-15.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae I, q. 103, a. 6, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1920; public domain); https://www.newadvent.org/summa/1103.htm",
+      "language": "English",
+      "location": "Summa Theologiae I, q. 103, a. 6, respondeo",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "As to the design of government, God governs all things immediately; whereas in its execution, He governs some things by means of others.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Primary/secondary causation and providence/government distinction are 1265-1274 formulations, dated and never projected back. (C) His historical claims attributed to him. Category D1/D5/D6 element.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "prov-21-1",
+        "ps-33-10-15"
+      ],
+      "dateLabel": "AD 1265-1274",
+      "entryKind": "father",
+      "order": 8,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "king's heart turned / government element thematic",
+          "evidenceLocator": "Summa Theologiae I, qq. 22, 103",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "prov-21-1",
+          "reference": "Proverbs 21:1"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "counsel of nations and divine order element thematic",
+          "evidenceLocator": "Summa Theologiae I, q. 22",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-33-10-15",
+          "reference": "Psalms 33:10-15"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-providence-fathers-thomas-aquinas-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": null,
+    "explanation": "(C) Luther reads God's governance under hiddenness: the will apart from the Spirit is bound and cannot turn itself toward good, God works even through evil instruments without being author of evil as Luther presents it, and faith clings to the revealed God amid suffering and apparent contradiction. His polemical exchange with Erasmus is recorded with Erasmus's dissent named; paired readings of will, responsibility, and hiddenness stand with no referee. He is not reduced to a decree system.",
+    "historicalContext": "AD 1525",
+    "id": "providence-fathers-martin-luther",
+    "notes": "FLAG: polemical treatise against Erasmus; Cole 1823 wording only, modern translations in copyright not used. Hidden-God element also in wider corpus, flagged, not only checked locus. Author/work ids reused. Passage links asserted at freeze: 0 asserted, 3 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Packet entryKind: father. Citation (no URL in packet; recorded null): Martin Luther, On the Bondage of the Will, Conclusion, sect. CLXVII, trans. Henry Cole (London: printed by T. Bensley for W. Simpkin and R. Marshall, 1823; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): isa-45-15, providence-rom-8-28-30, job-1-6-22-2-1-10.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Martin Luther, On the Bondage of the Will, Conclusion, sect. CLXVII, trans. Henry Cole (London: printed by T. Bensley for W. Simpkin and R. Marshall, 1823; public domain)",
+      "language": "English",
+      "location": "On the Bondage of the Will, Conclusion, sect. CLXVII (Cole)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "there can be nothing left in a man devoid of the Spirit, which can turn itself towards good",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Hidden God, bondage, providence in suffering element (category D6/D8/D4). (D) Later depravity/decree party system labels are dated formulations, never projected back; transmission systems fenced to Sin.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "isa-45-15",
+        "providence-rom-8-28-30",
+        "job-1-6-22-2-1-10"
+      ],
+      "dateLabel": "AD 1525",
+      "entryKind": "father",
+      "order": 9,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "God who hides himself element thematic",
+          "evidenceLocator": "On the Bondage of the Will, whole work",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "isa-45-15",
+          "reference": "Isaiah 45:15"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "all things toward good under hiddenness element thematic; Salvation fence",
+          "evidenceLocator": "On the Bondage of the Will, whole work",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "providence-rom-8-28-30",
+          "reference": "Romans 8:28-30"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "permitted evil and suffering element thematic",
+          "evidenceLocator": "On the Bondage of the Will, whole work",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "job-1-6-22-2-1-10",
+          "reference": "Job 1:6-22; 2:1-10"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-providence-fathers-martin-luther-001"
+    ],
+    "workId": "martin-luther-on-the-bondage-of-the-will"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": "John Calvin, Institutes of the Christian Religion I.16.4, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iii.xvii.html",
+    "explanation": "(C/D) Calvin argues God is not a momentary Creator but Governor and Preserver by special providence sustaining, cherishing, and superintending all he made to the minutest, opposed to fortune and fortuitous causes, holding the helm and overruling all events, while human responsibility, means, and secondary agents remain and permission language is handled in his own terms in I.17-18. A dated Reformation formulation, paired with dissenting readings of decree and responsibility, no referee, never projected back as a passage's own system.",
+    "historicalContext": "AD 1559",
+    "id": "providence-fathers-john-calvin",
+    "notes": "FLAG: final Latin edition 1559; Beveridge wording only, Battles in copyright not used. Author/work ids reused (duplicate calvin-institutes variant exists; coordinator dedupe). Scripture wording in his citations not reproduced. Passage links asserted at freeze: 0 asserted, 1 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): prov-16-1-9-33.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion I.16.4, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iii.xvii.html",
+      "language": "English",
+      "location": "Institutes I.16.4 (Beveridge)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the providence we mean is not one by which the Deity, sitting idly in heaven, looks on at what is taking place in the world, but one by which he, as it were, holds the helms and overrules all events",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Special providence, secret counsel, and permission formulations are 1559 formulations, dated and never projected back. (C) Historical claims attributed. Category D1/D2/D5/D6 element; election fenced to Salvation.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "prov-16-1-9-33"
+      ],
+      "dateLabel": "AD 1559",
+      "entryKind": "father",
+      "order": 10,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "plans, steps and lot element thematic",
+          "evidenceLocator": "Institutes I.16-18",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "prov-16-1-9-33",
+          "reference": "Proverbs 16:1-9, 33"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-providence-fathers-john-calvin-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "francis-turretin",
+    "citation": null,
+    "explanation": "(D) Later formulation (summary only): Turretin treats God's decrees and providence in scholastic elenctic form, distinguishing decree, concurrence, and permission in his own terms against Socinian, Arminian/Remonstrant, and other opponents named in his literature, while affirming secondary causes and human responsibility as he presents them. Paired with Remonstrant and other dissenting formulations from their own sources, no referee. Not reduced to a party label.",
+    "historicalContext": "AD 1679-1685",
+    "id": "providence-fathers-francis-turretin",
+    "notes": "FLAG QUOTE-NULL SUSTAINED: Latin PD basis exists for future verifier with scan; English Giger/Dennison edition in copyright, wording not lifted. Author/work ids reused from God/Scripture timelines. Passage links asserted at freeze: 0 asserted, 2 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Packet entryKind: father. Citation (no URL in packet; recorded null): Francis Turretin, Institutio Theologiae Elencticae, Topics III (decrees) and VI (providence) (Geneva, 1679-1685, Latin; public domain) — summary-only in this batch, quote null: no checked public-domain English pinned (Giger translation published only in Dennison's edited 1992-1997 edition, in copyright) Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-50-19-21, prov-21-1.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Decree and concurrence formulation is a 1679-1685 formulation, dated and never projected back onto passages or earlier writers. Category D1/D5/D6 element; election fenced to Salvation.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-50-19-21",
+        "prov-21-1"
+      ],
+      "dateLabel": "AD 1679-1685",
+      "entryKind": "father",
+      "order": 11,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "evil meant, good intended element thematic",
+          "evidenceLocator": "Institutio, Topic VI (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-50-19-21",
+          "reference": "Genesis 50:19-21"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "king's heart and government element thematic",
+          "evidenceLocator": "Institutio, Topic VI (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "prov-21-1",
+          "reference": "Proverbs 21:1"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-providence-fathers-francis-turretin-001"
+    ],
+    "workId": "francis-turretin-institutes-of-elenctic-theology"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "jonathan-edwards",
+    "citation": "Jonathan Edwards, 'God Glorified in the Work of Redemption, by the Greatness of Man's Dependence upon Him in the Whole of It,' in The Works of Jonathan Edwards, vol. 2, ed. Edward Hickman (London, 1834; public domain), via CCEL; https://www.ccel.org/ccel/edwards/works2.ii.ii.html",
+    "explanation": "(D) Edwards argues the redeemed depend absolutely, immediately, and entirely on God for all good, so God is exalted in wisdom, power, holiness, grace, and sovereignty and human glorying is excluded; in his wider corpus, notably the History of the Work of Redemption sermons, he traces God's governance of history toward its end. A dated eighteenth-century formulation in revival-era preaching, paired with dissenting accounts of agency, no referee.",
+    "historicalContext": "AD 1731",
+    "id": "providence-fathers-jonathan-edwards",
+    "notes": "FLAG: sermon genre, preached 8 July 1731; History of the Work of Redemption element is wider-corpus (preached 1739-1740, published 1774), flagged not checked locus. Hickman spelling retained; scripture epigraph not reproduced. Author/work ids reused. Passage links asserted at freeze: 0 asserted, 2 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): providence-rom-11-33-36, dan-2-20-23.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Jonathan Edwards, 'God Glorified in the Work of Redemption, by the Greatness of Man's Dependence upon Him in the Whole of It,' in The Works of Jonathan Edwards, vol. 2, ed. Edward Hickman (London, 1834; public domain), via CCEL; https://www.ccel.org/ccel/edwards/works2.ii.ii.html",
+      "language": "English",
+      "location": "Works vol. 2, God Glorified in Man's Dependence, Doctrine statement",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "God is glorified in the work of redemption in this, that there appears in it so absolute and universal a dependence of the redeemed on him.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Divine sovereignty and dependence formulation is a 1731 formulation, dated and never projected back. (C) Historical claims attributed. Category D1/D9/D10 element; application fenced to Salvation.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "providence-rom-11-33-36",
+        "dan-2-20-23"
+      ],
+      "dateLabel": "AD 1731",
+      "entryKind": "father",
+      "order": 12,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "from, through, to him element thematic",
+          "evidenceLocator": "God Glorified in Man's Dependence, whole sermon",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "providence-rom-11-33-36",
+          "reference": "Romans 11:33-36"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "times, seasons and kings in history element thematic",
+          "evidenceLocator": "History of the Work of Redemption (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "dan-2-20-23",
+          "reference": "Daniel 2:20-23"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-providence-fathers-jonathan-edwards-001"
+    ],
+    "workId": "jonathan-edwards-god-glorified-in-mans-dependence"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "karl-barth",
+    "citation": null,
+    "explanation": "(C/D) Barth reads providence from God's covenant faithfulness in Jesus Christ outward: God the Father almighty, as Creator, preserves, accompanies, and rules his creature, and history is governed toward its end in Christ rather than by fate, chance, or an abstract sovereignty detached from the gospel, as his account presents it. This Christological, covenantal framing is a modern formulation, contested from within and outside his tradition, and is paired with classical, process, and open-future formulations in their own literature, never presented as an ancient label or referee.",
+    "historicalContext": "AD 1950",
+    "id": "providence-fathers-karl-barth",
+    "notes": "FLAG: summary-only modern work, quote null, in copyright per scope. Author/work ids reused; registered title in other doctrines varies by volume, locus here III/3 section 49. Passage links asserted at freeze: 0 asserted, 2 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Packet entryKind: father. Citation (no URL in packet; recorded null): Karl Barth, Church Dogmatics III/3, section 49 (German 1950), doctrine of providence — in copyright, summary-only, quote null Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): providence-rom-8-28-30, ps-121-1-8.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Providence-in-covenant framing is a 1950 formulation, dated and never projected back onto passages or earlier writers. (C) Historical claims attributed. Category D1/D9/D10 element.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "providence-rom-8-28-30",
+        "ps-121-1-8"
+      ],
+      "dateLabel": "AD 1950",
+      "entryKind": "father",
+      "order": 13,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "all things toward good element thematic; Salvation fence",
+          "evidenceLocator": "Church Dogmatics III/3, section 49 (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "providence-rom-8-28-30",
+          "reference": "Romans 8:28-30"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "keeper preserving element thematic",
+          "evidenceLocator": "Church Dogmatics III/3, section 49 (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-121-1-8",
+          "reference": "Psalms 121:1-8"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-providence-fathers-karl-barth-001"
+    ],
+    "workId": "karl-barth-church-dogmatics"
+  }
+]

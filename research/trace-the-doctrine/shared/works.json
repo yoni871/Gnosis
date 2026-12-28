@@ -4256,5 +4256,33 @@
     "title": "Transforming Mission: Paradigm Shifts in Theology of Mission",
     "translator": null,
     "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "boethius"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": 524,
+      "latest": null,
+      "note": "c. AD 524"
+    },
+    "disputedAuthorship": null,
+    "edition": "James 1897 public-domain English (see timeline-fathers citation)",
+    "editor": null,
+    "id": "boethius-consolation-of-philosophy",
+    "locator": {
+      "printCitation": "IV.6",
+      "url": null
+    },
+    "notes": "Stub 2026-12-27 Providence fathers. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Consolation of Philosophy",
+    "status": "editorially-approved",
+    "title": "Consolation of Philosophy",
+    "translator": null,
+    "verificationRecordIds": []
   }
 ]

@@ -1425,5 +1425,14 @@
     "notes": "Stub 2026-12-27 Mission fathers; verified absent from shared authors registry at integration. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
     "status": "editorially-approved",
     "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Boethius",
+    "id": "boethius",
+    "notes": "Stub 2026-12-27 Providence fathers; genuinely new, absent from audit-src and other doctrine registries checked. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "status": "editorially-approved",
+    "verificationRecordIds": []
   }
 ]
