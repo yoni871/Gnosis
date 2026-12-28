@@ -1,0 +1,7 @@
+# Second Temple Soul, Body, and Resurrection Traditions (c. 200 BC-AD 70) - Background and Dissent
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(C/D) Background/dissent only, never passage records. Second Temple traditions did not speak with one voice about the human creature: Wisdom commends the righteous dead to God's hand and hope of immortality, Sirach dwells on dust, mortality, and the limits of human knowledge, 2 Maccabees narrates martyrs expecting the Creator to restore breath and life and raise the dead, and Qumran writings order human life under opposed spirits and the frailty of flesh. Jewish traditions receiving these writings, and Roman Catholic and Orthodox traditions receiving Wisdom, Sirach, and 2 Maccabees as Scripture, are described from their own sources, never as a foil, and none of these accounts is flattened into a single soul-body system. Structural honesty: no ecumenical council ever defined a complete doctrine of humanity; the creeds confess Christ truly human and the resurrection of the body without canonising a constitution system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of humanity.
+
+Citation: Wisdom, Sirach, 2 Maccabees, and Qumran writings cited by locus only; described from the traditions that receive them. No English wording displayed.

@@ -1,0 +1,7 @@
+# Modern Contested Classifications (1970s- ) - Constitution, Identity, Disability, and Personhood
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(C/D) From the 1970s onward, contested classifications of the human creature have multiplied, each described from its own literature and never adjudicated: constitution debates among dichotomy, trichotomy, monism, physicalism, and emergentism; sex, gender, marriage, and office debates under complementarian and egalitarian party labels; disability, mental-health, and personhood accounts, including the own-voice literature of the people described; bioethics at life's beginning and end; psychology and neuroscience accounts of mind and will; and artificial-intelligence and transhumanist personhood frameworks. Every system term here is a dated formulation, none is projected back onto the texts, and no living person or group is classified by this node. Structural honesty: no ecumenical council ever defined a complete doctrine of humanity; the creeds confess Christ truly human and the resurrection of the body without canonising a constitution system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of humanity.
+
+Citation: Modern theological, philosophical, clinical, scientific, and own-voice literature cited by locus only; summary-only, never adjudicated.

@@ -1,0 +1,7 @@
+# Lateran IV and Medieval Constitution Accounts (1215-1277) - Rational Soul and Form of the Body
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(C/D) Lateran IV in 1215 confessed, in its own terms, one Creator of spiritual and corporeal creatures and the human creature composed of spirit and body, against dualist accounts of two principles. Medieval schools then contested the constitution that confession left open: Aquinas taught the rational soul as the one substantial form of the body, Franciscan and other masters defended plurality of forms or a distinct corporeal form, and the Paris condemnations of 1277 censured propositions on both sides of related questions. Lateran IV is a council of the Western church, not an ecumenical definition of humanity's constitution, and the school debate is recorded paired, with no referee. Structural honesty: no ecumenical council ever defined a complete doctrine of humanity; the creeds confess Christ truly human and the resurrection of the body without canonising a constitution system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of humanity.
+
+Citation: Lateran IV Firmiter element (Schroeder basis, proofread flag travels) and medieval school writings cited by locus only; PD quote candidate downgraded to paraphrase, no wording displayed.
