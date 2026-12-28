@@ -84,18 +84,18 @@ export default function ArchitecturalBackdrop() {
             <svg className="landing-architecture-art" viewBox="0 0 1600 1400" preserveAspectRatio="xMidYMid slice" focusable="false">
                 <defs>
                     <linearGradient id="architecture-stone" x1="0" y1="0" x2="1" y2="1">
-                        <stop stopColor="#d3c8b8" stopOpacity=".18" />
-                        <stop offset=".5" stopColor="#f7f3e9" stopOpacity=".02" />
-                        <stop offset="1" stopColor="#b8ab98" stopOpacity=".16" />
+                        <stop style={{ stopColor: "var(--architecture-stone)" }} stopOpacity=".18" />
+                        <stop offset=".5" style={{ stopColor: "var(--palette-ivory)" }} stopOpacity=".02" />
+                        <stop offset="1" style={{ stopColor: "var(--architecture-shade)" }} stopOpacity=".16" />
                     </linearGradient>
                 </defs>
-                <g className="landing-architecture-arches" fill="url(#architecture-stone)" stroke="#aa9b87" strokeOpacity=".18" strokeWidth="7">
+                <g className="landing-architecture-arches" fill="url(#architecture-stone)" style={{ stroke: "var(--architecture-line)" }} strokeOpacity=".18" strokeWidth="7">
                     <path d="M-260 950V290C-260 55-85-95 150-95S560 55 560 290V950" />
                     <path d="M-190 950V300C-190 108-42-18 150-18S490 108 490 300V950" fill="none" strokeWidth="3" />
                     <path d="M1040 950V290C1040 55 1215-95 1450-95S1860 55 1860 290V950" />
                     <path d="M1110 950V300C1110 108 1258-18 1450-18S1790 108 1790 300V950" fill="none" strokeWidth="3" />
                 </g>
-                <g className="landing-architecture-vault" fill="none" stroke="#a99b89" strokeOpacity=".17" strokeWidth="3">
+                <g className="landing-architecture-vault" fill="none" style={{ stroke: "var(--architecture-line)" }} strokeOpacity=".17" strokeWidth="3">
                     <path d="M-260 1100Q800 320 1860 1100" />
                     <path d="M-260 1220Q800 440 1860 1220" />
                     <path d="M-260 1340Q800 560 1860 1340" />

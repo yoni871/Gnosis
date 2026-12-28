@@ -1,14 +1,14 @@
 .landing-why-gnosis {
     padding: clamp(5rem, 9vw, 8rem) var(--public-gutter);
-    background: #f5f0e8;
-    color: #383a35;
+    background: var(--bg-landing-alt);
+    color: var(--text-landing);
     font-family: "Gnosis Hero Inter", var(--public-font-ui);
     text-align: center;
 }
 .landing-why-gnosis-inner { max-width: 760px; margin-inline: auto; }
 .landing-why-eyebrow {
     margin: 0 0 24px;
-    color: #783440;
+    color: var(--color-landing-accent);
     font-size: .68rem;
     font-weight: 600;
     letter-spacing: .18em;
@@ -16,7 +16,7 @@
 }
 .landing-page .landing-why-gnosis h2 {
     margin: 0 0 30px;
-    color: #233e34;
+    color: var(--text-landing-heading);
     font-family: "Gnosis Hero Cormorant", "Gnosis Hero Georgia Fallback", Georgia, serif;
     font-size: clamp(2.8rem, 4.5vw, 4.4rem);
     font-weight: 600;
@@ -30,17 +30,13 @@
     display: inline-block;
     min-height: 44px;
     padding-block: 10px;
-    color: #783440;
+    color: var(--color-landing-accent);
     font-size: .95rem;
     font-weight: 600;
     text-decoration: none;
     text-underline-offset: 5px;
 }
 .landing-why-gnosis a:hover { text-decoration: underline; }
-.landing-why-gnosis a:focus-visible { outline: 2px solid #783440; outline-offset: 4px; }
-[data-theme="dark"] .landing-why-gnosis { background: #3b3734; color: #e5d9cb; }
-[data-theme="dark"] .landing-page .landing-why-gnosis h2 { color: #fff7e9; }
-[data-theme="dark"] .landing-why-eyebrow,
-[data-theme="dark"] .landing-why-gnosis a { color: #edb3bf; }
-[data-theme="dark"] .landing-why-gnosis a:hover { color: #fff7e9; }
-[data-theme="dark"] .landing-why-gnosis a:focus-visible { outline-color: #edb3bf; box-shadow: none; }
+.landing-why-gnosis a:focus-visible { outline: 2px solid var(--color-landing-accent); outline-offset: 4px; }
+[data-theme="dark"] .landing-why-gnosis a:hover { color: var(--palette-cream); }
+[data-theme="dark"] .landing-why-gnosis a:focus-visible { box-shadow: none; }

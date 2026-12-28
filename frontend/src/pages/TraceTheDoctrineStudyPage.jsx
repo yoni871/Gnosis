@@ -14,43 +14,18 @@ import Seo from "../components/Seo";
 import DoctrineWorkspace from "../components/Doctrine/DoctrineWorkspace";
 import { getDoctrine, STUDY_DOCTRINE_IDS } from "../data/doctrines";
 import { emptyStudy, getGeneratedStudy } from "../data/doctrineStudy";
+import useDoctrineReveal from "../hooks/useDoctrineReveal";
 import { doctrineStudyDescription, doctrineStudyTitle, pageUrl } from "../utils/seo";
 import NotFoundPage from "./NotFoundPage";
 import "./TraceTheDoctrinePage.css";
 import "./TraceTheDoctrineTrinityPage.css";
-
-function useReveal(rootRef) {
-    useEffect(() => {
-        const root = rootRef.current;
-        if (!root) return undefined;
-        const targets = root.querySelectorAll("[data-doctrine-reveal]");
-        if (!("IntersectionObserver" in window)) {
-            targets.forEach((el) => el.classList.add("is-visible"));
-            return undefined;
-        }
-        root.classList.add("doctrine-reveal-ready");
-        const observer = new IntersectionObserver(
-            (entries) => {
-                for (const entry of entries) {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add("is-visible");
-                        observer.unobserve(entry.target);
-                    }
-                }
-            },
-            { rootMargin: "0px 0px -8% 0px", threshold: 0.1 },
-        );
-        root.querySelectorAll("[data-doctrine-reveal]").forEach((el) => observer.observe(el));
-        return () => { observer.disconnect(); root.classList.remove("doctrine-reveal-ready"); };
-    }, [rootRef]);
-}
 
 export default function TraceTheDoctrineStudyPage({ doctrineId: doctrineIdProp }) {
     const params = useParams();
     const doctrineId = doctrineIdProp ?? params.doctrineId;
     const doctrine = getDoctrine(doctrineId);
     const pageRef = useRef(null);
-    useReveal(pageRef);
+    useDoctrineReveal(pageRef);
     useEffect(() => {
         const page = pageRef.current;
         const header = page?.querySelector('.landing-header');
@@ -80,7 +55,7 @@ export default function TraceTheDoctrineStudyPage({ doctrineId: doctrineIdProp }
                 canonical={pageUrl(`/trace-the-doctrine/${doctrine.id}`)}
                 robots="noindex, nofollow"
             />
-            <LandingHeader hero solid hideExploreAction />
+            <LandingHeader hero solid separated />
             <main id="landing-main" tabIndex={-1}>
                 <header className="doctrine-study-head" aria-labelledby="doctrine-study-heading" data-doctrine-reveal>
                     <div>

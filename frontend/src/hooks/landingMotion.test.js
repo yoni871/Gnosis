@@ -61,6 +61,10 @@ test('partial initialization reverts safely to the static page', () => {
 });
 test('hero transition surface follows the active theme instead of flashing light', () => {
     const css = readFileSync(join(process.cwd(), 'src/hooks/landingMotion.css'), 'utf8');
-    expect(css).toContain('background: var(--public-panel)');
+    // Both the shell and its transition layer paint the theme-aware token.
+    expect(css.match(/background: var\(--bg-landing\);/g)).toHaveLength(2);
+    const [light, dark] = readFileSync(join(process.cwd(), 'src/styles/colors.css'), 'utf8').split('[data-theme="dark"]');
+    expect(light).toMatch(/--bg-landing: var\(--bg-panel\);/);
+    expect(dark).toMatch(/--bg-landing: #383431;/i);
     expect(css).not.toMatch(/landing-hero-shell::after\s*\{[^}]*background:\s*#faf7ef;/s);
 });

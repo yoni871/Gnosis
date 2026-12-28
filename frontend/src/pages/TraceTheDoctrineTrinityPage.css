@@ -851,6 +851,8 @@
 [data-doctrine-reveal] { transition: opacity .6s ease, transform .6s ease; }
 .doctrine-reveal-ready [data-doctrine-reveal] { opacity: 0; transform: translateY(18px); }
 .doctrine-reveal-ready [data-doctrine-reveal].is-visible { opacity: 1; transform: translateY(0); }
+/* Keyboard focus never lands on hidden content. */
+.doctrine-reveal-ready [data-doctrine-reveal]:focus-within { opacity: 1; transform: none; transition: none; }
 
 /* A transformed ancestor would re-anchor the fixed mobile dock to the
    workspace instead of the viewport. Keep this one wrapper untransformed. */

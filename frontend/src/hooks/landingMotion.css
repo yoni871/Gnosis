@@ -2,19 +2,15 @@
    remain unchanged; the approved photo is scaled as one intact scene. */
 .landing-page[data-scroll-narrative="active"] .landing-hero-shell {
     isolation: isolate;
-    background: var(--public-panel);
+    background: var(--bg-landing);
 }
 .landing-page[data-scroll-narrative="active"] .landing-hero-shell::after {
     content: "";
     position: absolute;
     inset: 0;
     z-index: 3;
-    background: var(--public-panel);
+    background: var(--bg-landing);
     opacity: var(--hero-ivory-transition, 0);
     will-change: opacity;
     pointer-events: none;
-}
-[data-theme="dark"] .landing-page[data-scroll-narrative="active"] .landing-hero-shell,
-[data-theme="dark"] .landing-page[data-scroll-narrative="active"] .landing-hero-shell::after {
-    background: #383431;
 }

@@ -3,9 +3,8 @@
 // a /bible/… string. No translation param — the reader applies its own
 // default or the reader's saved preference.
 //
-// Lives outside historyService on purpose: historyService eagerly bundles
-// the whole Biblical History dataset, and the Trinity doctrine study only
-// needs this one helper. historyService re-exports it for History callers.
+// Lives outside historyService so the Doctrine studies can link to the
+// reader without importing the Biblical History service.
 import { chapterPath } from "./seo";
 
 export function readerLinkFor(ref) {

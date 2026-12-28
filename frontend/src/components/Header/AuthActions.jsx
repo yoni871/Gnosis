@@ -7,7 +7,7 @@ export default function AuthActions() {
                 to="/login"
                 className="
                     flex h-[30px]
-                    items-center justify-center
+                    items-center justify-center whitespace-nowrap
                     rounded-l-lg
                     border
                     border-r-0
@@ -29,7 +29,7 @@ export default function AuthActions() {
                 to="/register"
                 className="
                     flex h-[34px]
-                    items-center justify-center
+                    items-center justify-center whitespace-nowrap
                     rounded-lg
                     border
                     border-[var(--color-brand)]

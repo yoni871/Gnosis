@@ -7,7 +7,7 @@
     opacity: .38;
     overflow: hidden;
     pointer-events: none;
-    mask-image: linear-gradient(to bottom, transparent, #000 15%, #000 78%, transparent);
+    mask-image: linear-gradient(to bottom, transparent, var(--palette-black) 15%, var(--palette-black) 78%, transparent);
 }
 .landing-architecture-art {
     display: block;

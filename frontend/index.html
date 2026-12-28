@@ -3,32 +3,6 @@
   <head>
     <meta charset="UTF-8" />
     <script src="/theme-init.js"></script>
-    <!--
-      Preload the shared header/display faces (Gnosis Hero Cormorant and
-      Inter, declared in src/components/LandingNavbar.css) while the shell
-      is still parsing. They used to be preloaded by React-rendered <link>s,
-      which the browser only saw after the JavaScript bundle ran — late
-      enough that the CSS @font-face request was already in flight, so each
-      file downloaded twice. The hrefs and crossorigin must match the
-      @font-face src exactly so the CSS reuses the preloaded response.
-      The shell is served for every route, so the preload is skipped on
-      the app routes that never render the public header (reader, search,
-      auth and sessions) — they use Lora, which the main stylesheet finds
-      early on its own.
-    -->
-    <script>
-      if (!/^\/(bible|search|login|register|verify-email|forgot-password|reset-password|sessions)(\/|$)/.test(window.location.pathname)) {
-        ["/fonts/hero/cormorant-garamond-latin-600.woff2", "/fonts/hero/inter-latin-variable.woff2"].forEach(function (href) {
-          var fontPreload = document.createElement("link");
-          fontPreload.rel = "preload";
-          fontPreload.as = "font";
-          fontPreload.type = "font/woff2";
-          fontPreload.crossOrigin = "anonymous";
-          fontPreload.href = href;
-          document.head.appendChild(fontPreload);
-        });
-      }
-    </script>
     <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/favicon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />

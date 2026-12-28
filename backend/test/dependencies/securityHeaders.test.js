@@ -117,15 +117,19 @@ test("CSP is enforced with a hash for the one inline script, not unsafe-inline",
     assert.match(CONTENT_SECURITY_POLICY, /object-src 'none'/);
 });
 
-test("CSP script hash matches the inline script in frontend/index.html", () => {
+test("every executable inline script in frontend/index.html is allowed by the CSP hash", () => {
     const html = fs.readFileSync(
         path.resolve(__dirname, "../../../frontend/index.html"),
         "utf8"
     );
-    const match = html.match(/<script>([\s\S]*?)<\/script>/);
-    assert.ok(match, "expected one inline <script> in frontend/index.html");
-    const hash = crypto.createHash("sha256").update(match[1], "utf8").digest("base64");
-    assert.equal(hash, INLINE_SCRIPT_SHA256);
+    const scripts = [...html.replace(/<!--[\s\S]*?-->/g, "").matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)];
+    assert.ok(scripts.length > 0, "expected scripts in frontend/index.html");
+    // External scripts are covered by 'self'; JSON-LD is data and never runs.
+    for (const [tag, attributes, body] of scripts) {
+        if (/\bsrc=/.test(attributes) || /type="application\/ld\+json"/.test(attributes)) continue;
+        const hash = crypto.createHash("sha256").update(body, "utf8").digest("base64");
+        assert.equal(hash, INLINE_SCRIPT_SHA256, `CSP blocks this inline script: ${tag.slice(0, 120)}`);
+    }
     assert.ok(CONTENT_SECURITY_POLICY.includes(`'sha256-${INLINE_SCRIPT_SHA256}'`));
 });
 

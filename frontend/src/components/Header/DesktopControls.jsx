@@ -24,7 +24,9 @@ export default function DesktopControls({
     const { isAuthenticated, isAuthLoading } = useContext(AuthContext);
 
     return (
-        <div className="hidden items-center gap-2.5 md:flex">
+        // The search field is the one flexible item: it gives up width first,
+        // so the logo and account actions never wrap or overlap.
+        <div className="hidden min-w-0 flex-1 items-center justify-end gap-2.5 pl-4 md:flex">
 
             {/* Explore (shared dropdown) sits just before search, in the
                 reader header only — not on the search-results variant. */}
@@ -40,7 +42,7 @@ export default function DesktopControls({
             {showSearch &&  variant === "default" && (
                 <div className="
                     relative
-                    flex h-[34px] min-w-[140px]
+                    flex h-[34px] min-w-[140px] shrink-0
                     items-center gap-[2px]
                     rounded-lg border border-[var(--border)]
                     bg-[var(--bg-surface)] p-[3px]
@@ -108,7 +110,7 @@ export default function DesktopControls({
 
             <button
                 className="
-                    flex h-[34px] w-[34px]
+                    flex h-[34px] w-[34px] shrink-0
                     items-center justify-center
                     rounded-[7px]
                     border border-[var(--color-accent)]
@@ -134,10 +136,12 @@ export default function DesktopControls({
                     className="
                         ml-3
                         flex
+                        shrink-0
                         items-center
                         border-l
                         border-[var(--border)]
-                        pl-12
+                        pl-3
+                        lg:pl-12
                     "
                 />
             ) : isAuthenticated ? (
@@ -147,10 +151,12 @@ export default function DesktopControls({
                     className="
                         ml-3
                         flex
+                        shrink-0
                         items-center
                         border-l
                         border-[var(--border)]
-                        pl-12
+                        pl-3
+                        lg:pl-12
                     "
                 >
                     <AuthActions />

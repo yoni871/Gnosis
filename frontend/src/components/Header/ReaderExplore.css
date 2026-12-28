@@ -3,27 +3,7 @@
    Selectors are prefixed with .reader-explore (one class more specific
    than LandingNavbar.css's unscoped .landing-explore-* rules), so the
    result is the same whether or not that stylesheet has loaded. */
-.reader-explore {
-    --reader-explore-ink: #382b28;
-    --reader-explore-muted: #71625b;
-    --reader-explore-accent: #783540;
-    --reader-explore-stone: #e9dfce;
-    --reader-explore-stone-hover: #ded2be;
-    --reader-explore-panel: #fffaf1;
-    --reader-explore-panel-border: #d8c9b9;
-    --reader-explore-item-hover: #e4c99033;
-    flex-shrink: 0;
-}
-[data-theme="dark"] .reader-explore {
-    --reader-explore-ink: #fff7e9;
-    --reader-explore-muted: #d4c5b6;
-    --reader-explore-accent: #edb3bf;
-    --reader-explore-stone: #493e36;
-    --reader-explore-stone-hover: #5b4c41;
-    --reader-explore-panel: #403a37;
-    --reader-explore-panel-border: #6a5a50;
-    --reader-explore-item-hover: #edb3bf1f;
-}
+.reader-explore { flex-shrink: 0; }
 
 .reader-explore .landing-explore-dropdown { position: relative; }
 
@@ -36,8 +16,8 @@
     padding: 0 12px;
     border: 1px solid transparent;
     border-radius: 7px;
-    background: var(--reader-explore-stone);
-    color: var(--reader-explore-ink);
+    background: var(--nav-stone);
+    color: var(--nav-ink);
     font-family: inherit;
     font-size: 12px;
     font-weight: 600;
@@ -49,11 +29,11 @@
 }
 .reader-explore .landing-explore-trigger:hover,
 .reader-explore .landing-explore-trigger[aria-expanded="true"] {
-    background: var(--reader-explore-stone-hover);
-    color: var(--reader-explore-accent);
+    background: var(--nav-stone-hover);
+    color: var(--nav-burgundy);
 }
 .reader-explore .landing-explore-trigger:focus-visible {
-    outline: 2px solid var(--reader-explore-accent);
+    outline: 2px solid var(--nav-burgundy);
     outline-offset: 2px;
 }
 .reader-explore .landing-explore-trigger svg {
@@ -74,11 +54,11 @@
     margin: 0;
     padding: 6px;
     list-style: none;
-    background: var(--reader-explore-panel);
-    color: var(--reader-explore-ink);
-    border: 1px solid var(--reader-explore-panel-border);
+    background: var(--nav-panel);
+    color: var(--nav-ink);
+    border: 1px solid var(--nav-popover-border);
     border-radius: 8px;
-    box-shadow: 0 4px 10px #2117130a, 0 14px 32px #21171324;
+    box-shadow: 0 4px 10px color-mix(in srgb, var(--shadow-umber) 4%, transparent), 0 14px 32px color-mix(in srgb, var(--shadow-umber) 14%, transparent);
     text-align: left;
 }
 .reader-explore .landing-nav-popover a {
@@ -97,13 +77,13 @@
     overflow-wrap: anywhere;
     transition: background-color 140ms ease;
 }
-.reader-explore .landing-nav-popover a:hover { background: var(--reader-explore-item-hover); }
+.reader-explore .landing-nav-popover a:hover { background: var(--nav-item-hover); }
 .reader-explore .landing-nav-popover a:focus-visible {
-    outline: 2px solid var(--reader-explore-accent);
+    outline: 2px solid var(--nav-burgundy);
     outline-offset: -2px;
 }
 .reader-explore .landing-explore-title { font-size: 14px; font-weight: 600; line-height: 1.5; }
-.reader-explore .landing-explore-description { font-size: 12.5px; font-weight: 400; line-height: 1.55; color: var(--reader-explore-muted); }
+.reader-explore .landing-explore-description { font-size: 12.5px; font-weight: 400; line-height: 1.55; color: var(--nav-muted); }
 
 /* Inside the mobile menu: full-width trigger, panel flows in place. */
 .reader-explore--mobile { margin-bottom: 12px; }
@@ -147,7 +127,7 @@
     .reader-explore:not(.reader-explore--mobile) .landing-explore-trigger svg { display: none; }
 }
 .reader-explore {
-    --reader-explore-compass: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z'/%3E%3C/svg%3E");
+    --reader-explore-compass: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z'/%3E%3C/svg%3E");
 }
 
 @media (prefers-reduced-motion: reduce) {
