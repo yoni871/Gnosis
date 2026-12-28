@@ -909,6 +909,22 @@ describe("researchAdapter atonement doctrine enum", () => {
     });
 });
 
+describe("researchAdapter mission doctrine enum", () => {
+    it("publishes a mission passage with a generic m-category id", () => {
+        const bundle = publishableBundle();
+        bundle.doctrine = "mission";
+        bundle.passages = [passageRecord({
+            id: "gen-12-1-3", doctrine: "mission", book: "Genesis", chapter: 12,
+            verseStart: 1, verseEnd: 3, canonicalOrder: 1, inventoryOrder: 1,
+            categoryId: "m1",
+        })];
+        bundle.interpretations = [];
+        const result = adaptResearchData(bundle);
+        expect(result.issues.filter((entry) => entry.severity === "error")).toEqual([]);
+        expect(result.published.passages[0]).toMatchObject({ categoryId: "m1" });
+    });
+});
+
 describe("researchAdapter salvation content shapes", () => {
     it("publishes category, reference, and split-range segments in inventory order", () => {
         const bundle = publishableBundle();

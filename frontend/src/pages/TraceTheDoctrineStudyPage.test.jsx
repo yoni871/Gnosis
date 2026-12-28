@@ -27,8 +27,8 @@ function renderAt(path) {
 }
 
 describe("doctrine registry", () => {
-    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god + imago-dei + law-covenants + sin + creation + atonement, in registry order", () => {
-        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin", "creation", "atonement"]);
+    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god + imago-dei + law-covenants + sin + creation + atonement + mission, in registry order", () => {
+        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin", "creation", "atonement", "mission"]);
         expect(DOCTRINES.find((d) => d.id === "salvation").categories).toHaveLength(10);
         const christology = DOCTRINES.find((d) => d.id === "christology");
         expect(christology.numeral).toBe("VII");
@@ -138,6 +138,13 @@ describe("doctrine registry", () => {
         expect(atonement.categories[0]).toEqual({ id: "x1", label: "X1 · Sacrifice and blood: the offering pattern" });
         expect(atonement.categories[9]).toEqual({ id: "x10", label: "X10 · Once for all: fruit and access" });
         expect(searchDoctrines("propitiation").map((d) => d.id)).toEqual(["atonement"]);
+        const mission = DOCTRINES.find((d) => d.id === "mission");
+        expect(mission.numeral).toBe("XX");
+        expect(mission.status).toBe("preview");
+        expect(mission.categories).toHaveLength(10);
+        expect(mission.categories[0]).toEqual({ id: "m1", label: "M1 · Blessing promised to the nations" });
+        expect(mission.categories[9]).toEqual({ id: "m10", label: "M10 · The nations gathered" });
+        expect(searchDoctrines("missio dei").map((d) => d.id)).toEqual(["mission"]);
     });
 });
 
@@ -818,6 +825,20 @@ describe("TraceTheDoctrineStudyPage", () => {
             expect(options).toHaveLength(8);
             await user.click(options[0]);
         }
+    });
+
+    it("renders Mission honest empty state with M1-M10 category dropdown and timeline dropdown", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/mission");
+        expect(screen.getByRole("heading", { level: 1, name: "Mission: Sent to the Nations" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: /M1 · Blessing promised to the nations/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /M10 · The nations gathered/ })).toBeInTheDocument();
+        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(screen.queryByText(/demonstration/i)).toBeNull();
+        await user.selectOptions(select, "m2");
+        expect(select).toHaveValue("m2");
+        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {
