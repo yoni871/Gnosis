@@ -1,1 +1,1125 @@
-[]
+[
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": null,
+    "explanation": "(C) Irenaeus reads recapitulation toward a coming earthly reign of the righteous after Antichrist's destruction, with creation renewed and the promises to the fathers fulfilled in their own terms, against readings that spiritualise those promises away or assign them to a lesser god. His millennial expectation is recorded as his reading, paired with Origen's and Augustine's contrary readings, no referee, and not reduced to a later premillennial system; recapitulation, growth, and the one Creator's rule stand beside it.",
+    "historicalContext": "c. AD 180",
+    "id": "kingdom-fathers-irenaeus",
+    "notes": "FLAG: Greek largely lost for much of the work; ANF English rests substantially on ancient Latin version. Author/work ids reused. Passage links: 2 asserted, 2 candidate-do-not-display; only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Irenaeus, Against Heresies V.35.1, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): kingdom-dan-7-9-14, 1-cor-15-20-28.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies V.35.1, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "Against Heresies V.35.1 (fragment; sentence continues)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For all these and other words were unquestionably spoken in reference to the resurrection of the just, which takes place after the coming of Antichrist, and the destruction of all nations under his rule; in [the times of] which [resurrection] the righteous shall reign in the earth, waxing stronger by the sight of the Lord",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Coming kingdom, righteous reigning, recapitulation element (K2/K9/K10). (D) Premillennial/amillennial system labels are later formulations, dated, never projected back; sequence fenced to Eschatology.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "kingdom-dan-7-9-14",
+        "1-cor-15-20-28"
+      ],
+      "dateLabel": "c. AD 180",
+      "entryKind": "father",
+      "order": 0,
+      "passageIds": [
+        "kingdom-isa-11-1-10",
+        "rev-20-1-10"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "renewed creation / righteous reign treated in V.33-35",
+          "evidenceLocator": "Against Heresies V.33-35",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "kingdom-isa-11-1-10",
+          "reference": "Isaiah 11:1-10"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "thousand-year reign treated in V.30-36",
+          "evidenceLocator": "Against Heresies V.30-36",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "rev-20-1-10",
+          "reference": "Revelation 20:1-10"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "dominion given element thematic",
+          "evidenceLocator": "Against Heresies V",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "kingdom-dan-7-9-14",
+          "reference": "Daniel 7:9-14"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "kingdom handed over element thematic",
+          "evidenceLocator": "Against Heresies V.36",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1-cor-15-20-28",
+          "reference": "1 Corinthians 15:20-28"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-kingdom-fathers-irenaeus-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": null,
+    "explanation": "renewed creation / righteous reign treated in V.33-35",
+    "historicalContext": "c. AD 180",
+    "id": "irenaeus-isa-11-1-10",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry kingdom-fathers-irenaeus); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "kingdom-isa-11-1-10",
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies V.35.1, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "Against Heresies V.35.1 (fragment; sentence continues)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For all these and other words were unquestionably spoken in reference to the resurrection of the just, which takes place after the coming of Antichrist, and the destruction of all nations under his rule; in [the times of] which [resurrection] the righteous shall reign in the earth, waxing stronger by the sight of the Lord",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Coming kingdom, righteous reigning, recapitulation element (K2/K9/K10). (D) Premillennial/amillennial system labels are later formulations, dated, never projected back; sequence fenced to Eschatology.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-irenaeus-isa-11-1-10-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": null,
+    "explanation": "thousand-year reign treated in V.30-36",
+    "historicalContext": "c. AD 180",
+    "id": "irenaeus-rev-20-1-10",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry kingdom-fathers-irenaeus); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "rev-20-1-10",
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies V.35.1, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "Against Heresies V.35.1 (fragment; sentence continues)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For all these and other words were unquestionably spoken in reference to the resurrection of the just, which takes place after the coming of Antichrist, and the destruction of all nations under his rule; in [the times of] which [resurrection] the righteous shall reign in the earth, waxing stronger by the sight of the Lord",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Coming kingdom, righteous reigning, recapitulation element (K2/K9/K10). (D) Premillennial/amillennial system labels are later formulations, dated, never projected back; sequence fenced to Eschatology.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-irenaeus-rev-20-1-10-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": null,
+    "explanation": "(C) Origen reads kingdom promises spiritually: the saints' future is nourishment by the Word and progress in understanding, not a literal earthly banquet or city as he presents literal readings, and in his wider work the kingdom is spoken of in relation to Christ present among and within believers. Paired directly against Irenaeus's earthly-reign reading, with neither made referee; his speculative pre-existence/restoration elements and Rufinus mediation are flagged, and he is not reduced to an allegory system label.",
+    "historicalContext": "c. AD 220-230",
+    "id": "kingdom-fathers-origen",
+    "notes": "FLAG: Rufinus mediation mandatory. Duplicate work ids origen-on-first-principles / origen-de-principiis exist; coordinator dedupe. Author id reused. Passage links: 0 asserted, 3 candidate-do-not-display; only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Origen, On First Principles II.11.3, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain), from the Latin of Rufinus Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): kingdom-luke-17-20-21, matt-13-1-23, rev-20-1-10.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Origen, On First Principles II.11.3, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain), from the Latin of Rufinus",
+      "language": "English",
+      "location": "On First Principles II.11.3 (Rufinus Latin; fragment, sentence continues)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Those, however, who receive the representations of Scripture according to the understanding of the apostles, entertain the hope that the saints will eat indeed, but that it will be the bread of life",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Spiritual kingdom reading, kingdom among/within element (K3/K10). (D) Realized-kingdom and allegorical system labels are later formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "kingdom-luke-17-20-21",
+        "matt-13-1-23",
+        "rev-20-1-10"
+      ],
+      "dateLabel": "c. AD 220-230",
+      "entryKind": "father",
+      "order": 1,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "kingdom among/within element thematic",
+          "evidenceLocator": "On First Principles II.11; wider work",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "kingdom-luke-17-20-21",
+          "reference": "Luke 17:20-21"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "secrets of kingdom / spiritual reading element thematic",
+          "evidenceLocator": "On First Principles IV",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-13-1-23",
+          "reference": "Matthew 13:1-23"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "millennial reading contested element thematic",
+          "evidenceLocator": "On First Principles II.11",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rev-20-1-10",
+          "reference": "Revelation 20:1-10"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-kingdom-fathers-origen-001"
+    ],
+    "workId": "origen-on-first-principles"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "eusebius-of-caesarea",
+    "citation": null,
+    "explanation": "(C) Eusebius narrates the church's passage from persecution to imperial favour as God's providential ordering, presenting Constantine's rule and the church's public standing in triumphal terms in his own voice, while also preserving martyrdom, heresy, and division in his history. That kingdom-and-empire reading is paired with its critics, ancient and modern, and with Anabaptist and Barthian counter-readings in this timeline; no conciliar kingdom definition is claimed from his narrative, and he is not reduced to a theocracy label.",
+    "historicalContext": "c. AD 313-339",
+    "id": "kingdom-fathers-eusebius",
+    "notes": "FLAG QUOTE-NULL: PD edition pinned by locus, wording not lifted unverified. Author/work ids reused (mission); Life of Constantine work stub may be needed if split. Passage links: 0 asserted, 3 candidate-do-not-display; only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Eusebius of Caesarea, Church History and Life of Constantine, trans. Arthur Cushman McGiffert and Ernest Cushing Richardson, in Nicene and Post-Nicene Fathers, Second Series, vol. 1, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1890; public domain) — summary-only in this batch, quote null: no kingdom-locus wording pinned verbatim Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): kingdom-dan-7-9-14, rev-11-15-19, kingdom-matt-28-16-20.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Kingdom, empire, and church history element (K6/K8/K9). (D) Christendom/theocracy system labels are later formulations, dated, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "kingdom-dan-7-9-14",
+        "rev-11-15-19",
+        "kingdom-matt-28-16-20"
+      ],
+      "dateLabel": "c. AD 313-339",
+      "entryKind": "father",
+      "order": 2,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "dominion over kingdoms element thematic",
+          "evidenceLocator": "Church History; Life of Constantine",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "kingdom-dan-7-9-14",
+          "reference": "Daniel 7:9-14"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "kingdom of world become Christ's element thematic",
+          "evidenceLocator": "Life of Constantine",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rev-11-15-19",
+          "reference": "Revelation 11:15-19"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "nations/disciple element thematic",
+          "evidenceLocator": "Church History III",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "kingdom-matt-28-16-20",
+          "reference": "Matthew 28:16-20"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-kingdom-fathers-eusebius-001"
+    ],
+    "workId": "eusebius-of-caesarea-church-history"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "(C) Augustine distinguishes the city of God and the earthly city by their loves, reads the thousand years as the church's present age in which saints already reign with Christ otherwise than hereafter, and keeps the church on pilgrimage mixed, wheat and weeds together until harvest. Kingdom-and-church relation is stated in his own terms, paired with distinction readings (Menno, Barth) and with Irenaeus's future earthly reign, no referee; his acceptance of imperial coercion against Donatists is recorded beside it, neither celebrated nor hidden. Not reduced to an amillennial system label.",
+    "historicalContext": "AD 413-426",
+    "id": "kingdom-fathers-augustine",
+    "notes": "FLAG: Book XX late in 413-426 composition. Author/work ids reused. Scripture wording in his citations not reproduced. Passage links: 2 asserted, 2 candidate-do-not-display; only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Augustine, City of God XX.9, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): ps-145-10-13, john-18-33-38.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Augustine, City of God XX.9, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "City of God XX.9 (fragment; sentence continues)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Therefore the Church even now is the kingdom of Christ, and the kingdom of heaven. Accordingly, even now His saints reign with Him, though otherwise than as they shall reign hereafter",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Two cities, church now kingdom, mixed pilgrimage element (K4/K6/K10). (D) Amillennial and kingdom-equals-church system labels are later formulations, never projected back as party names.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ps-145-10-13",
+        "john-18-33-38"
+      ],
+      "dateLabel": "AD 413-426",
+      "entryKind": "father",
+      "order": 3,
+      "passageIds": [
+        "rev-20-1-10",
+        "kingdom-matt-13-24-30-36-43"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "thousand years distinctively treated XX.7-9",
+          "evidenceLocator": "City of God XX.7-9",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "rev-20-1-10",
+          "reference": "Revelation 20:1-10"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "wheat and weeds / mixed church element",
+          "evidenceLocator": "City of God XX.9; XVIII.49",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "kingdom-matt-13-24-30-36-43",
+          "reference": "Matthew 13:24-30, 36-43"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "everlasting kingdom element thematic",
+          "evidenceLocator": "City of God, whole work",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-145-10-13",
+          "reference": "Psalms 145:10-13"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "kingdom not of this world element thematic",
+          "evidenceLocator": "City of God, whole work",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "john-18-33-38",
+          "reference": "John 18:33-38"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-kingdom-fathers-augustine-001"
+    ],
+    "workId": "augustine-city-of-god"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "thousand years distinctively treated XX.7-9",
+    "historicalContext": "AD 413-426",
+    "id": "augustine-rev-20-1-10",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry kingdom-fathers-augustine); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "rev-20-1-10",
+    "quotation": {
+      "edition": "Augustine, City of God XX.9, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "City of God XX.9 (fragment; sentence continues)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Therefore the Church even now is the kingdom of Christ, and the kingdom of heaven. Accordingly, even now His saints reign with Him, though otherwise than as they shall reign hereafter",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Two cities, church now kingdom, mixed pilgrimage element (K4/K6/K10). (D) Amillennial and kingdom-equals-church system labels are later formulations, never projected back as party names.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-rev-20-1-10-001"
+    ],
+    "workId": "augustine-city-of-god"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "wheat and weeds / mixed church element",
+    "historicalContext": "AD 413-426",
+    "id": "augustine-matt-13-24-30-36-43",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry kingdom-fathers-augustine); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "kingdom-matt-13-24-30-36-43",
+    "quotation": {
+      "edition": "Augustine, City of God XX.9, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "City of God XX.9 (fragment; sentence continues)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Therefore the Church even now is the kingdom of Christ, and the kingdom of heaven. Accordingly, even now His saints reign with Him, though otherwise than as they shall reign hereafter",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Two cities, church now kingdom, mixed pilgrimage element (K4/K6/K10). (D) Amillennial and kingdom-equals-church system labels are later formulations, never projected back as party names.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-matt-13-24-30-36-43-001"
+    ],
+    "workId": "augustine-city-of-god"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "joachim-of-fiore",
+    "citation": null,
+    "explanation": "(C/D) Joachim reads history in concordances of the two Testaments and three ages/statuses associated with Father, Son, and Holy Spirit, expecting a coming age of spiritual understanding and a purified church, in his own figural terms. Reception is recorded both ways: influence on later apocalyptic and reform movements, and condemnation of propositions drawn from his teaching after his death, without making him author of every later Joachimite claim. Paired with Augustine's present-age reading; not reduced to a dispensational or progress system.",
+    "historicalContext": "c. AD 1180-1200",
+    "id": "kingdom-fathers-joachim-of-fiore",
+    "notes": "FLAG QUOTE-NULL SUSTAINED: Latin public-domain basis for future verifier with scan; no public-domain English pinned. Author/work ids reused from Eschatology timeline; registry stub check. Passage links after verification: 0 asserted, 5 candidate-do-not-display (three Apocalypse-commentary scope links demoted, no checked locus pinned); only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Joachim of Fiore, Expositio in Apocalypsim (Venice, 1527, Latin; public domain) — summary-only in this batch, quote null: no checked public-domain English pinned Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): rev-20-1-10, rev-11-15-19, kingdom-rev-22-1-5, dan-7-27, kingdom-isa-11-1-10.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Three-ages formulation is a twelfth-century formulation, dated, never projected back. (C) Historical claims attributed. Category K9/K10 element; sequence fenced to Eschatology.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "rev-20-1-10",
+        "rev-11-15-19",
+        "kingdom-rev-22-1-5",
+        "dan-7-27",
+        "kingdom-isa-11-1-10"
+      ],
+      "dateLabel": "c. AD 1180-1200",
+      "entryKind": "father",
+      "order": 4,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: scope",
+          "evidence": "thousand years in Apocalypse exposition (scope only, candidate)",
+          "evidenceLocator": "Expositio in Apocalypsim",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rev-20-1-10",
+          "reference": "Revelation 20:1-10"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: scope",
+          "evidence": "kingdom proclaimed in Apocalypse exposition (scope only, candidate)",
+          "evidenceLocator": "Expositio in Apocalypsim",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rev-11-15-19",
+          "reference": "Revelation 11:15-19"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: scope",
+          "evidence": "servants reigning in Apocalypse exposition (scope only, candidate)",
+          "evidenceLocator": "Expositio in Apocalypsim",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "kingdom-rev-22-1-5",
+          "reference": "Revelation 22:1-5"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "saints receive kingdom element thematic",
+          "evidenceLocator": "Expositio in Apocalypsim",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "dan-7-27",
+          "reference": "Daniel 7:27"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "coming age of peace element thematic",
+          "evidenceLocator": "Liber Concordiae (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "kingdom-isa-11-1-10",
+          "reference": "Isaiah 11:1-10"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-kingdom-fathers-joachim-of-fiore-001"
+    ],
+    "workId": "joachim-of-fiore-expositio-in-apocalypsim"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": null,
+    "explanation": "(D) Aquinas orders kingship to the common good, distinguishes law's kinds and ends, and treats Christ's headship and the kingdom's final end as the measure of earthly rule, with tyranny named as rule turned to private good in his own terms. Earthly kingship is neither simply identified with God's kingdom nor placed outside God's government. Paired with Menno's gathered-community reading and Luther's two regiments; a dated scholastic formulation, not reduced to a natural-law or theocracy system label. De Regno authorship/completion is flagged.",
+    "historicalContext": "AD 1265-1274",
+    "id": "kingdom-fathers-aquinas",
+    "notes": "FLAG QUOTE-NULL: PD edition pinned by locus, wording not lifted unverified. De Regno unfinished/disputed completion. Author/work ids reused; De Regno work stub needed if split. Passage links: 0 asserted, 3 candidate-do-not-display; only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Thomas Aquinas, Summa Theologiae I-II and III, and De Regno I, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1920; public domain) — summary-only in this batch, quote null: no kingdom-locus wording pinned verbatim Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): 1-sam-8-4-9, ps-72-1-17, kingdom-matt-5-17-20.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Kingship, common good, law and final end formulation, 1265-1274, dated, never projected back. (C) Historical claims attributed. Category K1/K5/K6 element.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "1-sam-8-4-9",
+        "ps-72-1-17",
+        "kingdom-matt-5-17-20"
+      ],
+      "dateLabel": "AD 1265-1274",
+      "entryKind": "father",
+      "order": 5,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "demand for king / kingship element thematic",
+          "evidenceLocator": "De Regno I",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1-sam-8-4-9",
+          "reference": "1 Samuel 8:4-9"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "king judging poor element thematic",
+          "evidenceLocator": "De Regno I; Summa",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-72-1-17",
+          "reference": "Psalms 72:1-17"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "righteousness and law element thematic",
+          "evidenceLocator": "Summa I-II qq.107-108",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "kingdom-matt-5-17-20",
+          "reference": "Matthew 5:17-20"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-kingdom-fathers-aquinas-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "menno-simons",
+    "citation": null,
+    "explanation": "(C) Menno presents the kingdom as Christ's gathered, obedient, suffering community: believers' baptism, separation from the world's coercion, nonresistance, and discipline within the congregation, in Anabaptist own voice and under persecution. Paired against both Eusebian empire readings and the distinct Münster theocracy, with which he must not be conflated, and beside Augustine's mixed-church reading, no referee. Not reduced to a sectarian or pacifist system label; his pastoral and polemical settings are recorded.",
+    "historicalContext": "AD 1539-1540",
+    "id": "kingdom-fathers-menno-simons",
+    "notes": "FLAG QUOTE-NULL SUSTAINED: Dutch original PD; English wording not lifted from in-copyright translation. STUBS NEEDED: author menno-simons and work menno-simons-foundation-of-christian-doctrine (new). Passage links: 0 asserted, 4 candidate-do-not-display; only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Menno Simons, Foundation of Christian Doctrine (1539-1540, Dutch; public domain original) — summary-only in this batch, quote null: standard English translation in copyright, no checked public-domain English pinned Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): matt-5-3-12, kingdom-matt-18-15-20, acts-2-37-47, john-18-33-38.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Gathered suffering community, kingdom and coercion element (K5/K6/K9). (D) Two-kingdoms/Anabaptist system labels are later formulations in his own terms, dated, never projected back; office/discipline process fenced to Ecclesiology.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "matt-5-3-12",
+        "kingdom-matt-18-15-20",
+        "acts-2-37-47",
+        "john-18-33-38"
+      ],
+      "dateLabel": "AD 1539-1540",
+      "entryKind": "father",
+      "order": 6,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "poor/persecuted kingdom element thematic",
+          "evidenceLocator": "Foundation of Christian Doctrine",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-5-3-12",
+          "reference": "Matthew 5:3-12"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "discipline/binding element thematic",
+          "evidenceLocator": "Foundation of Christian Doctrine",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "kingdom-matt-18-15-20",
+          "reference": "Matthew 18:15-20"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "gathered common life element thematic",
+          "evidenceLocator": "Foundation of Christian Doctrine",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "acts-2-37-47",
+          "reference": "Acts 2:37-47"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "kingdom not of this world element thematic",
+          "evidenceLocator": "Foundation of Christian Doctrine",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "john-18-33-38",
+          "reference": "John 18:33-38"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-kingdom-fathers-menno-simons-001"
+    ],
+    "workId": "menno-simons-foundation-of-christian-doctrine"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": null,
+    "explanation": "(C) Luther distinguishes God's two regiments/kingdoms in his own terms: the spiritual regiment where Christ rules by Word and Spirit among Christians, and the temporal regiment where law and sword restrain evil for neighbour's sake, with Christians serving in both and coercion refused in matters of faith as he presents it. Paired readings are recorded, including critics of later two-kingdoms uses and his own later harsh writings on peasants and Jews, neither hidden nor made the whole account. Not reduced to a later two-kingdoms system.",
+    "historicalContext": "AD 1523",
+    "id": "kingdom-fathers-luther",
+    "notes": "FLAG QUOTE-NULL: German original PD; English wording not lifted unverified. Author id reused; STUB NEEDED: work martin-luther-temporal-authority if not registered. Passage links: 0 asserted, 3 candidate-do-not-display; only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Martin Luther, Temporal Authority (1523, German; public domain original) — summary-only in this batch, quote null: no checked public-domain English wording pinned at the kingdom locus Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): matt-5-3-12, john-18-33-38, matt-20-20-28.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Two regiments, spiritual/temporal rule element (K6/K9). (D) Two-kingdoms doctrine as a system is a later formulation, dated, never projected back onto passages.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "matt-5-3-12",
+        "john-18-33-38",
+        "matt-20-20-28"
+      ],
+      "dateLabel": "AD 1523",
+      "entryKind": "father",
+      "order": 7,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Sermon on Mount / non-coercion element thematic",
+          "evidenceLocator": "Temporal Authority I",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-5-3-12",
+          "reference": "Matthew 5:3-12"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "kingdom not of this world element thematic",
+          "evidenceLocator": "Temporal Authority I-II",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "john-18-33-38",
+          "reference": "John 18:33-38"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "greatness as service element thematic",
+          "evidenceLocator": "Temporal Authority",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-20-20-28",
+          "reference": "Matthew 20:20-28"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-kingdom-fathers-luther-001"
+    ],
+    "workId": "martin-luther-temporal-authority"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "(C/D) Calvin confesses Christ appointed Prophet, King, and Priest, distinguishes Christ's spiritual kingdom, ruled by Word and Spirit, from civil government ordained for outward order, and rejects a literal thousand-year earthly blessedness in the quoted locus. Spiritual and civil rule are distinguished without being separated from God's sovereignty as he presents it. Paired with Menno's separation, Luther's regiments, and Irenaeus's millennial expectation, no referee; Geneva practice and its critics are recorded beside the formulation. Not reduced to a theocracy or two-kingdoms label.",
+    "historicalContext": "AD 1559",
+    "id": "kingdom-fathers-calvin",
+    "notes": "FLAG: final Latin edition 1559; Beveridge wording only. Author/work ids reused (duplicate calvin-institutes variant exists; coordinator dedupe). Passage links: 1 asserted, 3 candidate-do-not-display; only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): John Calvin, Institutes of the Christian Religion III.25.5 and IV.20, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): ps-72-1-17, kingdom-matt-16-13-20, col-1-12-14.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion III.25.5 and IV.20, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain)",
+      "language": "English",
+      "location": "Institutes III.25.5 (Beveridge)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "This fiction is too puerile to need or to deserve refutation. Nor do they receive any countenance from the Apocalypse, from which it is known that they extracted a gloss for their error (Rev. 20:4), since the thousand years there mentioned refer not to the eternal blessedness of the Church, but only to the various troubles which await the Church militant in this world.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Spiritual kingdom / civil government distinction is a 1559 formulation, dated, never projected back. (C) Historical claims attributed. Category K6/K10 element; office fenced to Ecclesiology.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ps-72-1-17",
+        "kingdom-matt-16-13-20",
+        "col-1-12-14"
+      ],
+      "dateLabel": "AD 1559",
+      "entryKind": "father",
+      "order": 8,
+      "passageIds": [
+        "rev-20-1-10"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "thousand years explicitly cited Rev 20:4",
+          "evidenceLocator": "Institutes III.25.5",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "rev-20-1-10",
+          "reference": "Revelation 20:1-10"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "king judging poor / civil order element thematic",
+          "evidenceLocator": "Institutes IV.20",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-72-1-17",
+          "reference": "Psalms 72:1-17"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "keys/kingdom element thematic",
+          "evidenceLocator": "Institutes IV",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "kingdom-matt-16-13-20",
+          "reference": "Matthew 16:13-20"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "transferred into Son's kingdom element thematic",
+          "evidenceLocator": "Institutes II.15",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "col-1-12-14",
+          "reference": "Colossians 1:12-14"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-kingdom-fathers-calvin-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "thousand years explicitly cited Rev 20:4",
+    "historicalContext": "AD 1559",
+    "id": "john-calvin-rev-20-1-10",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry kingdom-fathers-calvin); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "rev-20-1-10",
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion III.25.5 and IV.20, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain)",
+      "language": "English",
+      "location": "Institutes III.25.5 (Beveridge)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "This fiction is too puerile to need or to deserve refutation. Nor do they receive any countenance from the Apocalypse, from which it is known that they extracted a gloss for their error (Rev. 20:4), since the thousand years there mentioned refer not to the eternal blessedness of the Church, but only to the various troubles which await the Church militant in this world.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Spiritual kingdom / civil government distinction is a 1559 formulation, dated, never projected back. (C) Historical claims attributed. Category K6/K10 element; office fenced to Ecclesiology.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-rev-20-1-10-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "jonathan-edwards",
+    "citation": null,
+    "explanation": "(D) Edwards traces redemption history from creation to consummation as one divine work, expecting a latter-day advancement of Christ's kingdom on earth through revival, missions, and the fall of opposing powers as he presents it, before final judgment. His postmillennial-leaning expectation is recorded in his own terms, paired with premillennial and amillennial counter-readings and with his own warnings against date-setting excess, no referee. Revival-era preaching genre and posthumous publication are flagged; not reduced to a progress system.",
+    "historicalContext": "AD 1739-1774",
+    "id": "kingdom-fathers-jonathan-edwards",
+    "notes": "FLAG: sermon series, posthumous publication 1774; Hickman wording retained. Author id reused; work id reused from Eschatology timeline. Passage links: 0 asserted, 3 candidate-do-not-display; only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Jonathan Edwards, A History of the Work of Redemption, Part VIII, in The Works of Jonathan Edwards, ed. Edward Hickman (London, 1834; public domain); preached 1739-1740, first published 1774 Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): kingdom-isa-2-1-5, dan-7-27, rev-11-15-19.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Jonathan Edwards, A History of the Work of Redemption, Part VIII, in The Works of Jonathan Edwards, ed. Edward Hickman (London, 1834; public domain); preached 1739-1740, first published 1774",
+      "language": "English",
+      "location": "History of the Work of Redemption, Part VIII, section I.1 (fragment of numbered observation)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "That this is most properly the time of the kingdom of heaven upon earth",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) History-of-redemption / latter-day glory formulation, preached 1739-1740, dated, never projected back. Category K8/K10 element; sequence fenced to Eschatology.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "kingdom-isa-2-1-5",
+        "dan-7-27",
+        "rev-11-15-19"
+      ],
+      "dateLabel": "AD 1739-1774",
+      "entryKind": "father",
+      "order": 9,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "nations streaming element thematic",
+          "evidenceLocator": "History of the Work of Redemption VIII",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "kingdom-isa-2-1-5",
+          "reference": "Isaiah 2:1-5"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "saints receive kingdom element thematic",
+          "evidenceLocator": "History of the Work of Redemption",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "dan-7-27",
+          "reference": "Daniel 7:27"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "kingdom become Christ's element thematic",
+          "evidenceLocator": "History of the Work of Redemption VIII",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rev-11-15-19",
+          "reference": "Revelation 11:15-19"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-kingdom-fathers-jonathan-edwards-001"
+    ],
+    "workId": "jonathan-edwards-history-of-the-work-of-redemption"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "albrecht-ritschl",
+    "citation": null,
+    "explanation": "(D) Ritschl presents the kingdom of God as the ethical commonwealth/community of love realised through Christ's vocation and the church's moral action in history, with justification and reconciliation ordered toward that end in his own terms. Paired with Schweitzer's future-apocalyptic reading, which arose partly against liberal kingdom readings, and with critics who charged reduction of the kingdom to ethics, no referee. Not reduced to a social-gospel label, which belongs to a later, distinct movement.",
+    "historicalContext": "AD 1870-1874",
+    "id": "kingdom-fathers-albrecht-ritschl",
+    "notes": "FLAG QUOTE-NULL: German original PD; English wording not lifted unverified (later English translation rights to verify). STUBS NEEDED: author albrecht-ritschl and work albrecht-ritschl-justification-and-reconciliation (new). Passage links: 0 asserted, 3 candidate-do-not-display; only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Albrecht Ritschl, Die christliche Lehre von der Rechtfertigung und Versoehnung, vol. 3 (Bonn, 1874, German; public domain original) — summary-only in this batch, quote null: no checked public-domain English wording pinned at the kingdom locus Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): matt-5-3-12, rom-14-17-19, kingdom-mark-1-14-15.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Kingdom as ethical commonwealth is a 1870-1874 formulation, dated, never projected back. Category K3/K5/K6 element.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "matt-5-3-12",
+        "rom-14-17-19",
+        "kingdom-mark-1-14-15"
+      ],
+      "dateLabel": "AD 1870-1874",
+      "entryKind": "father",
+      "order": 10,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "kingdom ethics / poor element thematic",
+          "evidenceLocator": "Justification and Reconciliation III",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-5-3-12",
+          "reference": "Matthew 5:3-12"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "righteousness peace joy element thematic",
+          "evidenceLocator": "Justification and Reconciliation III",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rom-14-17-19",
+          "reference": "Romans 14:17-19"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "kingdom announcement element thematic",
+          "evidenceLocator": "Justification and Reconciliation III",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "kingdom-mark-1-14-15",
+          "reference": "Mark 1:14-15"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-kingdom-fathers-albrecht-ritschl-001"
+    ],
+    "workId": "albrecht-ritschl-justification-and-reconciliation"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "albert-schweitzer",
+    "citation": null,
+    "explanation": "(C/D) Schweitzer reads Jesus as an apocalyptic prophet expecting the imminent coming of the kingdom and Son of Man, whose mission discourse and suffering are interpreted within that consistent future expectation in his own reconstruction. Paired with realized-kingdom readings and with Ritschl's ethical kingdom, and with later critics of his reconstruction, no referee. His historical-Jesus method and its limits are flagged; not reduced to a failed-prophecy label.",
+    "historicalContext": "AD 1906-1910",
+    "id": "kingdom-fathers-albert-schweitzer",
+    "notes": "FLAG QUOTE-NULL: German original and 1910 English are public-domain-age, wording not lifted unverified. STUBS NEEDED: author albert-schweitzer and work albert-schweitzer-quest-of-the-historical-jesus (new). Passage links after verification: 1 asserted, 3 candidate-do-not-display (Matthew 10 demoted, distinctive saying outside the frozen range); only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Albert Schweitzer, Von Reimarus zu Wrede (1906, German; public domain original), English The Quest of the Historical Jesus, trans. W. Montgomery (London, 1910) — summary-only in this batch, quote null: no wording pinned verbatim Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): matt-10-5-15, kingdom-mark-1-14-15, matt-24-36-51.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Consistent-eschatology formulation is a 1906 formulation, dated, never projected back as a passage's own system. (C) Historical claims attributed. Category K3/K9 element; timing fenced to Eschatology.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "matt-10-5-15",
+        "kingdom-mark-1-14-15",
+        "matt-24-36-51"
+      ],
+      "dateLabel": "AD 1906-1910",
+      "entryKind": "father",
+      "order": 11,
+      "passageIds": [
+        "matt-11-2-15"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "John/Jesus kingdom sayings distinctively treated",
+          "evidenceLocator": "Quest, concluding chapters",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "matt-11-2-15",
+          "reference": "Matthew 11:2-15"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "mission discourse element thematic (distinctive saying outside frozen range)",
+          "evidenceLocator": "Quest, mission-discourse chapters",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-10-5-15",
+          "reference": "Matthew 10:5-15"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "kingdom at hand element thematic",
+          "evidenceLocator": "Quest",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "kingdom-mark-1-14-15",
+          "reference": "Mark 1:14-15"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "unknown day/watch element thematic",
+          "evidenceLocator": "Quest",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-24-36-51",
+          "reference": "Matthew 24:36-51"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-kingdom-fathers-albert-schweitzer-001"
+    ],
+    "workId": "albert-schweitzer-quest-of-the-historical-jesus"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "albert-schweitzer",
+    "citation": null,
+    "explanation": "John/Jesus kingdom sayings distinctively treated",
+    "historicalContext": "AD 1906-1910",
+    "id": "albert-schweitzer-matt-11-2-15",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry kingdom-fathers-albert-schweitzer); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "matt-11-2-15",
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Consistent-eschatology formulation is a 1906 formulation, dated, never projected back as a passage's own system. (C) Historical claims attributed. Category K3/K9 element; timing fenced to Eschatology.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-albert-schweitzer-matt-11-2-15-001"
+    ],
+    "workId": "albert-schweitzer-quest-of-the-historical-jesus"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "karl-barth",
+    "citation": null,
+    "explanation": "(C/D) Summary only: Barth reads the kingdom from God's lordship revealed in Jesus Christ, with the church as witness and provisional representation of the coming kingdom rather than its possessor, and the state placed under Christ's lordship without the church seizing political rule, in his own terms across dogmatics and occasional writings. Paired with Eusebian empire readings, Menno's separation, and critics from within and outside his tradition, no referee. Not reduced to a neo-orthodox or political system label.",
+    "historicalContext": "AD 1932-1967",
+    "id": "kingdom-fathers-karl-barth",
+    "notes": "FLAG SUMMARY-ONLY QUOTE-NULL per scope: in copyright, no wording reproduced. Author/work ids reused. Passage links: 0 asserted, 3 candidate-do-not-display; only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Karl Barth, Church Dogmatics II/1, III, IV and related writings on church, state, and politics (German 1932-1967) — in copyright, summary-only, quote null per scope Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): kingdom-matt-6-9-13, john-18-33-38, heb-12-22-29.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Kingdom/church/politics formulation is a twentieth-century formulation, dated, never projected back. Category K6/K9/K10 element.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "kingdom-matt-6-9-13",
+        "john-18-33-38",
+        "heb-12-22-29"
+      ],
+      "dateLabel": "AD 1932-1967",
+      "entryKind": "father",
+      "order": 12,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "your kingdom come element thematic",
+          "evidenceLocator": "Church Dogmatics (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "kingdom-matt-6-9-13",
+          "reference": "Matthew 6:9-13"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "kingdom not of this world element thematic",
+          "evidenceLocator": "Church Dogmatics (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "john-18-33-38",
+          "reference": "John 18:33-38"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "unshakable kingdom element thematic",
+          "evidenceLocator": "Church Dogmatics (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "heb-12-22-29",
+          "reference": "Hebrews 12:22-29"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-kingdom-fathers-karl-barth-001"
+    ],
+    "workId": "karl-barth-church-dogmatics"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "n-t-wright",
+    "citation": null,
+    "explanation": "(C/D) Summary only: Wright reads Jesus's kingdom announcement within Israel's exile-and-restoration story, as God's reign arriving in Jesus's ministry, death, and resurrection and launching new creation, in his own terms. Paired with Schweitzer's future-apocalyptic reading, realized readings, and critics of his historical reconstruction, no referee. Not reduced to a new-perspective system label, and his reading is not presented as a passage's own claim.",
+    "historicalContext": "AD 1996-2012",
+    "id": "kingdom-fathers-n-t-wright",
+    "notes": "FLAG SUMMARY-ONLY QUOTE-NULL per scope: in copyright, no wording reproduced. STUBS NEEDED: author n-t-wright and work n-t-wright-jesus-and-the-victory-of-god (new; How God Became King stub if split). Passage links: 0 asserted, 3 candidate-do-not-display; only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): N. T. Wright, Jesus and the Victory of God (1996) and How God Became King (2012) — in copyright, summary-only, quote null per scope Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): kingdom-mark-1-14-15, kingdom-luke-4-16-21, kingdom-matt-28-16-20.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Exile/restoration kingdom formulation is a late twentieth/early twenty-first-century formulation, dated, never projected back. Category K3/K8/K10 element.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "kingdom-mark-1-14-15",
+        "kingdom-luke-4-16-21",
+        "kingdom-matt-28-16-20"
+      ],
+      "dateLabel": "AD 1996-2012",
+      "entryKind": "father",
+      "order": 13,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "kingdom announcement element thematic",
+          "evidenceLocator": "Jesus and the Victory of God (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "kingdom-mark-1-14-15",
+          "reference": "Mark 1:14-15"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "today fulfilled / poor element thematic",
+          "evidenceLocator": "How God Became King (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "kingdom-luke-4-16-21",
+          "reference": "Luke 4:16-21"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "all authority/nations element thematic",
+          "evidenceLocator": "How God Became King (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "kingdom-matt-28-16-20",
+          "reference": "Matthew 28:16-20"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-kingdom-fathers-n-t-wright-001"
+    ],
+    "workId": "n-t-wright-jesus-and-the-victory-of-god"
+  }
+]

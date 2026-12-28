@@ -1434,5 +1434,41 @@
     "notes": "Stub 2026-12-27 Providence fathers; genuinely new, absent from audit-src and other doctrine registries checked. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
     "status": "editorially-approved",
     "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Menno Simons",
+    "id": "menno-simons",
+    "notes": "Stub 2026-12-28 Kingdom fathers; genuinely new, absent from shared author registry checked. Bio/life dates null — flag travels. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "status": "editorially-approved",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Albrecht Ritschl",
+    "id": "albrecht-ritschl",
+    "notes": "Stub 2026-12-28 Kingdom fathers; genuinely new, absent from shared author registry checked. Bio/life dates null — flag travels. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "status": "editorially-approved",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Albert Schweitzer",
+    "id": "albert-schweitzer",
+    "notes": "Stub 2026-12-28 Kingdom fathers; genuinely new, absent from shared author registry checked. Bio/life dates null — flag travels. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "status": "editorially-approved",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "N. T. Wright",
+    "id": "n-t-wright",
+    "notes": "Stub 2026-12-28 Kingdom fathers; genuinely new, absent from shared author registry checked. Bio/life dates null — flag travels. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "status": "editorially-approved",
+    "verificationRecordIds": []
   }
 ]

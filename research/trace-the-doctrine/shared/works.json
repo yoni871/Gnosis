@@ -4284,5 +4284,105 @@
     "title": "Consolation of Philosophy",
     "translator": null,
     "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "menno-simons"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": "Dutch original 1539-1540 (see timeline-fathers citation); standard English in copyright, summary-only",
+    "editor": null,
+    "id": "menno-simons-foundation-of-christian-doctrine",
+    "locator": null,
+    "notes": "Quote-null sustained. Stub 2026-12-28 Kingdom fathers; dateWritten null — flag travels. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "Dutch",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Foundation of Christian Doctrine",
+    "status": "editorially-approved",
+    "title": "Foundation of Christian Doctrine",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "martin-luther"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": "German original 1523 (see timeline-fathers citation); English not pinned at locus, summary-only",
+    "editor": null,
+    "id": "martin-luther-temporal-authority",
+    "locator": null,
+    "notes": "Quote-null sustained. Stub 2026-12-28 Kingdom fathers; dateWritten null — flag travels. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "German",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Temporal Authority: To What Extent It Should Be Obeyed",
+    "status": "editorially-approved",
+    "title": "Temporal Authority: To What Extent It Should Be Obeyed",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "albrecht-ritschl"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": "German original, vol. 3 (Bonn, 1874; see timeline-fathers citation); English not pinned, summary-only",
+    "editor": null,
+    "id": "albrecht-ritschl-justification-and-reconciliation",
+    "locator": null,
+    "notes": "Quote-null sustained. Stub 2026-12-28 Kingdom fathers; dateWritten null — flag travels. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "German",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "The Christian Doctrine of Justification and Reconciliation",
+    "status": "editorially-approved",
+    "title": "The Christian Doctrine of Justification and Reconciliation",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "albert-schweitzer"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": "German original 1906; English 1910 of public-domain age, wording not pinned, summary-only (see timeline-fathers citation)",
+    "editor": null,
+    "id": "albert-schweitzer-quest-of-the-historical-jesus",
+    "locator": null,
+    "notes": "Quote-null sustained. Stub 2026-12-28 Kingdom fathers; dateWritten null — flag travels. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "German",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "The Quest of the Historical Jesus",
+    "status": "editorially-approved",
+    "title": "The Quest of the Historical Jesus",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "n-t-wright"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": "In copyright (1996; with How God Became King, 2012) — summary-only, citation locus only, no wording",
+    "editor": null,
+    "id": "n-t-wright-jesus-and-the-victory-of-god",
+    "locator": null,
+    "notes": "Quote-null sustained; in copyright. Stub 2026-12-28 Kingdom fathers; dateWritten null — flag travels. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "in-copyright",
+    "publicationInfo": null,
+    "shortTitle": "Jesus and the Victory of God",
+    "status": "editorially-approved",
+    "title": "Jesus and the Victory of God",
+    "translator": null,
+    "verificationRecordIds": []
   }
 ]

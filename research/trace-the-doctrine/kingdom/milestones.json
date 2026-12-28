@@ -1,1 +1,1069 @@
-[]
+[
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "kingdom-dan-7-9-14",
+      "dan-7-27",
+      "kingdom-isa-11-1-10",
+      "kingdom-mic-5-2-5",
+      "2-sam-7-8-16"
+    ],
+    "citation": "Second Temple apocalyptic, sectarian, and messianic writings cited by locus only, each described from the traditions that receive it. No English wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": -200,
+      "latest": 70,
+      "note": "Packet date label: c. 200 BC-AD 70 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "second-temple-kingdom-expectations-c200bc-ad70",
+    "notes": "Background/dissent only. Summary-only: composite, no single primary text. authorIds empty: diffuse. Dedupe: distinct kingdom-expectation element vs Eschatology resurrection/apocalyptic nodes and other doctrines' Second Temple nodes; cross-referenced, never copied. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Paired accounts from own literature; no referee; never adjudicated; Composite background node; traditions described from own sources, never as a foil Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): kingdom-dan-7-9-14, dan-7-27, kingdom-isa-11-1-10, kingdom-mic-5-2-5, 2-sam-7-8-16.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: everlasting dominion element in apocalyptic expectation; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Daniel 7:9-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "kingdom-dan-7-9-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: kingdom given to the saints element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Daniel 7:27; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "dan-7-27"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: righteous ruler and peace element in restoration hope; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Isaiah 11:1-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "kingdom-isa-11-1-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: ruler from Bethlehem element in messianic hope; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Micah 5:2-5; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "kingdom-mic-5-2-5"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Davidic house and throne element behind later hopes; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 2 Samuel 7:8-16; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "2-sam-7-8-16"
+      }
+    ],
+    "primaryText": {
+      "citation": "Second Temple apocalyptic, sectarian, and messianic writings cited by locus only, each described from the traditions that receive it. No English wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Second Temple writings cited by locus only; no English wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: composite background node with no single primary text; traditions are summarised from their own literature. Any future quote requires one pinned, proofread, version-exact public-domain excerpt named by edition.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Second Temple Kingdom Expectations (c. 200 BC-AD 70) - Background and Dissent stated in the milestone summary from own sources where extant, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Background and dissent only, never passage records. Jewish traditions of the Second Temple period did not hold one kingdom expectation: apocalyptic writings set present empires under a coming divine judgment and an everlasting dominion given to the saints, sectarian community rules ordered a separated community awaiting God's intervention, and other hopes centred on a Davidic or priestly anointed figure, restoration of Israel, or God's direct rule. These expectations are recorded in their own terms from their own literature, Jewish readings never treated as a foil, and none is flattened into a single timetable or read back into the canonical texts as their settled meaning. Paired expectations stand with no referee. Structural honesty: no ecumenical council defined a complete doctrine of the kingdom or canonised a millennial scheme; this node records background, controversy, or a confessional or modern formulation in its own terms, not a conciliar definition of the kingdom.",
+    "timelineSet": "councils",
+    "title": "Second Temple Kingdom Expectations (c. 200 BC-AD 70) - Background and Dissent",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-second-temple-kingdom-expectations-c200bc-ad70-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "ps-47-1-9",
+      "ps-72-1-17",
+      "kingdom-isa-2-1-5",
+      "john-18-33-38",
+      "dan-7-27"
+    ],
+    "citation": "Eusebius and contemporary critics and later historians cited by locus only. No English wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 312,
+      "latest": 380,
+      "note": "Packet date label: 312-380 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "constantinian-turn-empire-church-312-380",
+    "notes": "Summary-only: composite turn, no single primary text pinned. Dedupe: shared-node candidate vs Ecclesiology/Mission/Providence Constantinian nodes; kingdom-and-empire element only here. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen list given for this batch. sortYear 337 anchors the turn at Constantine's death within the 312-380 range, preserving scope order after the creedal node. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Paired accounts from own literature; no referee; never adjudicated; Triumphal and critical readings paired; neither adopted Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): ps-47-1-9, ps-72-1-17, kingdom-isa-2-1-5, john-18-33-38, dan-7-27.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: king over all the earth element read beside empire; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Psalms 47:1-9; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-47-1-9"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: righteous king and dominion element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Psalms 72:1-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-72-1-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: nations streaming element in triumphal readings; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Isaiah 2:1-5; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "kingdom-isa-2-1-5"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: kingdom not of this world element in critical readings; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: John 18:33-38; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "john-18-33-38"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: kingdom given to the saints element against imperial identification; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Daniel 7:27; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "dan-7-27"
+      }
+    ],
+    "primaryText": {
+      "citation": "Eusebius and contemporary critics and later historians cited by locus only. No English wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Eusebian and critical sources cited by locus only; no English wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: composite turn with no single primary text pinned; triumphal and critical sources are summarised in own words. Any future quote requires one pinned, proofread, version-exact public-domain excerpt named by edition.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: The Constantinian Turn (312-380) - Empire and Church, Triumphal Reading and Its Critics stated in the milestone summary from own sources where extant, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) From Constantine's favour toward the church through Theodosius, Christian writers had to relate God's reign to a Christianising empire. Eusebius read imperial peace and patronage as providential vindication and a foretaste of Christ's rule; other voices, then and since, warned that imperial favour compromised the church's witness, while still others received legalisation with gratitude without identifying empire and kingdom. Identification, foretaste, and corruption readings are paired from their own literature, dated, and never projected back onto the announcement texts; no council of the period defined the kingdom's relation to empire. Structural honesty: no ecumenical council defined a complete doctrine of the kingdom or canonised a millennial scheme; this node records background, controversy, or a confessional or modern formulation in its own terms, not a conciliar definition of the kingdom.",
+    "timelineSet": "councils",
+    "title": "The Constantinian Turn (312-380) - Empire and Church, Triumphal Reading and Its Critics",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-constantinian-turn-empire-church-312-380-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "kingdom-matt-25-31-46",
+      "rev-11-15-19",
+      "dan-7-27",
+      "1-cor-15-20-28",
+      "ps-145-10-13"
+    ],
+    "citation": "Creeds of Nicaea (325) and Constantinople (381) cited by article only; paraphrased in own words, no version-exact wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 325,
+      "latest": 381,
+      "note": "Packet date label: 325-381 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "creedal-confession-nicaea-constantinople-325-381",
+    "notes": "Council type: ecumenical councils, stated exactly. Paraphrase: no pinned version-exact public-domain creed text proofread in this batch; quote upgrade only with a named edition. Dedupe: shared creedal node with Christology/Trinity/Eschatology creed nodes; kingdom element only here. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact public-domain excerpt pinned and proofread; Paired accounts from own sources; no referee; What the creed does not define is recorded beside what it confesses Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): kingdom-matt-25-31-46, rev-11-15-19, dan-7-27, 1-cor-15-20-28, ps-145-10-13.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: coming king and judgment element confessed without definition; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 25:31-46; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "kingdom-matt-25-31-46"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: kingdom become the Lord's and his Christ's element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Revelation 11:15-19; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rev-11-15-19"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: everlasting kingdom element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Daniel 7:27; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "dan-7-27"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: kingdom handed over element the creed does not sequence; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Corinthians 15:20-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-cor-15-20-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: everlasting kingdom element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Psalms 145:10-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-145-10-13"
+      }
+    ],
+    "primaryText": {
+      "citation": "Creeds of Nicaea (325) and Constantinople (381) cited by article only; paraphrased in own words, no version-exact wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Creeds of Nicaea and Constantinople cited by article only; public-domain quote candidate downgraded to paraphrase, no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (public-domain quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: The creeds, paraphrased in own words, confess one Lord Jesus Christ, through whom all things were made, who came down, was crucified, rose, ascended, and will come again in glory to judge the living and the dead; the Constantinople confession of 381, paraphrased in own words, adds that his kingdom will have no end and confesses the Holy Spirit, one holy catholic and apostolic church, one baptism, the resurrection of the dead, and the life of the age to come, without defining the kingdom's present form or any millennial chronology.",
+      "text": "[Paraphrase in own words, not a quotation] The creeds, paraphrased in own words, confess one Lord Jesus Christ, through whom all things were made, who came down, was crucified, rose, ascended, and will come again in glory to judge the living and the dead; the Constantinople confession of 381, paraphrased in own words, adds that his kingdom will have no end and confesses the Holy Spirit, one holy catholic and apostolic church, one baptism, the resurrection of the dead, and the life of the age to come, without defining the kingdom's present form or any millennial chronology."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) The ecumenical creeds confess the Son's kingdom as without end and his coming again to judge the living and the dead, within confessions chiefly about his person and the Spirit. They do not define the kingdom's present form, its relation to the church, the place of Israel and the nations within it, or any thousand-year chronology, and later millennial, dispensational, and political schemes may not claim creedal definition. What the creeds confess and what they leave undefined are both recorded; the confession is a boundary marker for later kingdom formulations, not a complete kingdom doctrine. Structural honesty: no ecumenical council defined a complete doctrine of the kingdom or canonised a millennial scheme; this node records background, controversy, or a confessional or modern formulation in its own terms, not a conciliar definition of the kingdom.",
+    "timelineSet": "councils",
+    "title": "Creedal Confession: Nicaea and Constantinople (325-381) - Kingdom Without End Confessed, Not Defined",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-creedal-confession-nicaea-constantinople-325-381-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "john-18-33-38",
+      "luke-22-24-30",
+      "matt-20-20-28",
+      "ps-93-1-5"
+    ],
+    "citation": "Gregorian and imperial writings and Boniface VIII, Unam Sanctam (1302), cited by locus only; paraphrased in own words. Public-domain wording not pinned.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1075,
+      "latest": 1302,
+      "note": "Packet date label: 1075-1302 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "medieval-two-swords-investiture-1075-1302",
+    "notes": "Paraphrase: medieval primary-text public-domain risk flagged; no version-exact excerpt pinned. Dedupe: vs Ecclesiology medieval office/investiture nodes; two-powers kingdom element only here. Verification-pending. Passage links: 1 asserted (explicit basis only), 4 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact public-domain excerpt pinned and proofread; Paired accounts from own sources; no referee; Both powers' claims stated from own literature; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): john-18-33-38, luke-22-24-30, matt-20-20-28, ps-93-1-5.",
+    "passageIds": [
+      "kingdom-matt-16-13-20"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Unam Sanctam (1302), explicit citation of Matthew 16:19",
+        "note": "Explicit evidence: Unam Sanctam (1302) explicitly cites the binding-and-loosing saying of Matthew 16:19, inside this frozen range, as divine authority given to Peter and his successors. Asserted on that explicit citation inside the frozen range only; scope is never citation. [packet reference: Matthew 16:13-20; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "kingdom-matt-16-13-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: kingdom not of this world element used on both sides; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: John 18:33-38; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "john-18-33-38"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: kingdom assigned and thrones element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Luke 22:24-30; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "luke-22-24-30"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: greatness as service element against lordship claims; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 20:20-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-20-20-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: the LORD reigns element above both powers; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Psalms 93:1-5; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-93-1-5"
+      }
+    ],
+    "primaryText": {
+      "citation": "Gregorian and imperial writings and Boniface VIII, Unam Sanctam (1302), cited by locus only; paraphrased in own words. Public-domain wording not pinned.",
+      "displayMode": "paraphrase",
+      "edition": "Gregorian, imperial, and Unam Sanctam loci cited only; public-domain quote candidate downgraded to paraphrase, no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (public-domain quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: Papal writers, paraphrased in own words, argued that the one church holds both the spiritual sword and, through her authority, direction of the temporal sword, so that kings are judged by the church and no one may rightly resist the Roman pontiff's God-given authority; imperial and royal writers, paraphrased in own words, answered that temporal rule comes from God without papal mediation and that the church's kingdom authority is spiritual, not a licence to depose kings or confer crowns.",
+      "text": "[Paraphrase in own words, not a quotation] Papal writers, paraphrased in own words, argued that the one church holds both the spiritual sword and, through her authority, direction of the temporal sword, so that kings are judged by the church and no one may rightly resist the Roman pontiff's God-given authority; imperial and royal writers, paraphrased in own words, answered that temporal rule comes from God without papal mediation and that the church's kingdom authority is spiritual, not a licence to depose kings or confer crowns."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Medieval Latin Christendom contested how Christ's rule is exercised through spiritual and temporal powers: papal writers argued the church's authority stands over kings and may judge them, imperial and royal writers argued temporal rule is given by God directly and is not the church's to confer or remove, and investiture disputes made the argument concrete in who appoints bishops. Two-swords and related schemes are dated formulations recorded from both sides' own literature, never read back as what the keys or kingdom sayings themselves teach, and no ecumenical council settled the relation of the two powers as kingdom doctrine. Structural honesty: no ecumenical council defined a complete doctrine of the kingdom or canonised a millennial scheme; this node records background, controversy, or a confessional or modern formulation in its own terms, not a conciliar definition of the kingdom.",
+    "timelineSet": "councils",
+    "title": "Medieval Two Swords and Investiture (1075-1302) - Spiritual and Temporal Rule Contested",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-medieval-two-swords-investiture-1075-1302-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "matt-5-3-12",
+      "john-18-33-38",
+      "kingdom-matt-18-15-20",
+      "rev-20-1-10",
+      "acts-2-37-47"
+    ],
+    "citation": "Schleitheim Confession (1527) and Munster writings and accounts cited by locus only; paraphrased in own words, hostile-source mediation flagged.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1527,
+      "latest": 1535,
+      "note": "Packet date label: 1527-1535 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "anabaptist-kingdom-munster-1527-1535",
+    "notes": "Paraphrase; Munster sources partly hostile-mediated, flags travel. Dedupe: vs Ecclesiology Anabaptist nodes; kingdom-community element here, church order fenced there. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact public-domain excerpt pinned and proofread; Paired accounts from own sources; no referee; Schleitheim and Munster paired as distinct cases, never conflated; Hostile-source mediation flag travels with Munster material Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): matt-5-3-12, john-18-33-38, kingdom-matt-18-15-20, rev-20-1-10, acts-2-37-47.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: poor and persecuted inheriting the kingdom element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 5:3-12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-5-3-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: kingdom not of this world element in separation readings; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: John 18:33-38; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "john-18-33-38"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: gathered community and binding element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 18:15-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "kingdom-matt-18-15-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: thousand years element in Munster expectation; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Revelation 20:1-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rev-20-1-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: common life element in gathered-community readings; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Acts 2:37-47; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-2-37-47"
+      }
+    ],
+    "primaryText": {
+      "citation": "Schleitheim Confession (1527) and Munster writings and accounts cited by locus only; paraphrased in own words, hostile-source mediation flagged.",
+      "displayMode": "paraphrase",
+      "edition": "Schleitheim Confession and Munster loci cited only; public-domain quote candidate downgraded to paraphrase, no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (public-domain quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: The Schleitheim articles, paraphrased in own words, confessed a community separated from the world's order, baptised on confession of faith, refusing the sword and the magistrate's office because Christ's kingdom is not maintained by coercion; the Munster regime, paraphrased in own words from its writings and mediated accounts, claimed the opposite course, seizing the city to establish God's kingdom by force in expectation of the end, a claim other Anabaptists rejected as no part of their confession.",
+      "text": "[Paraphrase in own words, not a quotation] The Schleitheim articles, paraphrased in own words, confessed a community separated from the world's order, baptised on confession of faith, refusing the sword and the magistrate's office because Christ's kingdom is not maintained by coercion; the Munster regime, paraphrased in own words from its writings and mediated accounts, claimed the opposite course, seizing the city to establish God's kingdom by force in expectation of the end, a claim other Anabaptists rejected as no part of their confession."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Two distinct cases, never conflated. The Schleitheim articles confessed a gathered, separated community under Christ's rule, refusing the sword and magistracy as outside Christ's kingdom order. At Munster in 1534-1535, a radical regime claimed to establish God's kingdom in the city by force, with coercive rule in the name of the coming reign, and was destroyed by besieging forces. Mainstream Anabaptist traditions have consistently distinguished their confession from Munster, and opponents who merged the two are reported, never adopted. Separation and theocracy readings are paired as dated formulations with no referee. Structural honesty: no ecumenical council defined a complete doctrine of the kingdom or canonised a millennial scheme; this node records background, controversy, or a confessional or modern formulation in its own terms, not a conciliar definition of the kingdom.",
+    "timelineSet": "councils",
+    "title": "Anabaptist Kingdom and Munster (1527-1535) - Gathered Separation and Theocracy as Distinct Cases",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-anabaptist-kingdom-munster-1527-1535-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "kingdom-matt-16-13-20",
+      "rom-14-17-19",
+      "col-1-12-14"
+    ],
+    "citation": "Augsburg Confession (1530), Belgic Confession (1561), and Heidelberg Catechism (1563) cited by article/question only; paraphrased in own words.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1530,
+      "latest": 1563,
+      "note": "Packet date label: 1530-1563 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "reformation-confessions-kingdom-civil-order-1530-1563",
+    "notes": "Paraphrase: confessions are public-domain quote candidates, downgraded until a version-exact excerpt is pinned and proofread. Dedupe: vs Ecclesiology/Providence Reformation-confessions nodes; kingdom-and-civil-order element only here. Verification-pending. Passage links: 2 asserted (explicit basis only), 3 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact public-domain excerpt pinned and proofread; Paired accounts from own sources; no referee; Confessional schemes dated and paired; no system projected back Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): kingdom-matt-16-13-20, rom-14-17-19, col-1-12-14.",
+    "passageIds": [
+      "john-18-33-38",
+      "kingdom-matt-6-9-13"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Augsburg Confession XXVIII, explicit citation of John 18:36 for the distinction between ecclesiastical and civil power",
+        "note": "Explicit evidence: Augsburg Confession XXVIII, explicit citation of John 18:36 for the distinction between ecclesiastical and civil power. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: John 18:33-38; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "john-18-33-38"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Heidelberg Catechism Question 123, distinctive treatment of the second petition",
+        "note": "Explicit evidence: Heidelberg Catechism Question 123, distinctive treatment of the second petition of the Lord’s Prayer (Question 122 treats the first petition). Asserted on that distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Matthew 6:9-13; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "kingdom-matt-6-9-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: keys element contested between confessions; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 16:13-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "kingdom-matt-16-13-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: kingdom as righteousness, peace, and joy element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Romans 14:17-19; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-14-17-19"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: transferred into the Son's kingdom element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Colossians 1:12-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "col-1-12-14"
+      }
+    ],
+    "primaryText": {
+      "citation": "Augsburg Confession (1530), Belgic Confession (1561), and Heidelberg Catechism (1563) cited by article/question only; paraphrased in own words.",
+      "displayMode": "paraphrase",
+      "edition": "Augsburg, Belgic, and Heidelberg loci cited only; public-domain quote candidate downgraded to paraphrase, no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (public-domain quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: The Augsburg Confession, paraphrased in own words, distinguished the power of bishops, exercised by preaching and administering the sacraments, from civil power, which deals with outward order, citing Christ's word to Pilate that his kingdom is not of this world; Reformed confessions, paraphrased in own words, likewise confessed Christ's spiritual kingdom under his word while honouring the magistrate's God-given office, and the Heidelberg Catechism expounded the petition for God's kingdom to come as prayer that God rule his people by word and Spirit and destroy every power raised against him.",
+      "text": "[Paraphrase in own words, not a quotation] The Augsburg Confession, paraphrased in own words, distinguished the power of bishops, exercised by preaching and administering the sacraments, from civil power, which deals with outward order, citing Christ's word to Pilate that his kingdom is not of this world; Reformed confessions, paraphrased in own words, likewise confessed Christ's spiritual kingdom under his word while honouring the magistrate's God-given office, and the Heidelberg Catechism expounded the petition for God's kingdom to come as prayer that God rule his people by word and Spirit and destroy every power raised against him."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Lutheran and Reformed confessions distinguished Christ's spiritual kingdom, exercised through word and sacrament, from civil order, which they confessed as God's ordinance for outward peace, while disagreeing among themselves and with Roman Catholic and Anabaptist contemporaries on magistrates, resistance, and the church's coercive power. Two-kingdoms and related schemes in their confessional forms are dated formulations, recorded from each confession's own articles and paired, never projected back onto the kingdom sayings as a complete political system. Structural honesty: no ecumenical council defined a complete doctrine of the kingdom or canonised a millennial scheme; this node records background, controversy, or a confessional or modern formulation in its own terms, not a conciliar definition of the kingdom.",
+    "timelineSet": "councils",
+    "title": "Reformation Confessions (1530-1563) - Christ's Kingdom and Civil Order Distinguished",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-reformation-confessions-kingdom-civil-order-1530-1563-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "col-1-12-14",
+      "ps-145-10-13",
+      "rev-11-15-19",
+      "dan-7-27"
+    ],
+    "citation": "Westminster Confession and Catechisms (1646-1648) and Covenanter writings cited by chapter/question only; paraphrased in own words.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1646,
+      "latest": 1689,
+      "note": "Packet date label: 1646-1680s (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "westminster-crown-rights-christ-1646-1680s",
+    "notes": "Paraphrase: Westminster texts are first-rank public-domain quote candidates, downgraded until pinned version-exact. Dedupe: vs Ecclesiology/Eschatology Westminster nodes; kingdom and crown-rights element only here. Verification-pending. Passage links: 1 asserted (explicit basis only), 4 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact public-domain excerpt pinned and proofread; Paired accounts from own sources; no referee; Confessional language and contested applications kept distinct Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): col-1-12-14, ps-145-10-13, rev-11-15-19, dan-7-27.",
+    "passageIds": [
+      "kingdom-matt-6-9-13"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Larger Catechism Q.191, distinctive exposition of the second petition of the Lord's Prayer",
+        "note": "Explicit evidence: Westminster Larger Catechism Q.191, distinctive exposition of the second petition of the Lord's Prayer. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Matthew 6:9-13; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "kingdom-matt-6-9-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Son's kingdom element in confessional kingdom language; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Colossians 1:12-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "col-1-12-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: everlasting kingdom element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Psalms 145:10-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-145-10-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: kingdom of the world become Christ's element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Revelation 11:15-19; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rev-11-15-19"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: kingdom given to the saints element in Covenanter readings; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Daniel 7:27; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "dan-7-27"
+      }
+    ],
+    "primaryText": {
+      "citation": "Westminster Confession and Catechisms (1646-1648) and Covenanter writings cited by chapter/question only; paraphrased in own words.",
+      "displayMode": "paraphrase",
+      "edition": "Westminster standards and Covenanter loci cited only; public-domain quote candidate downgraded to paraphrase, no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (public-domain quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: The Westminster standards, paraphrased in own words, confessed the visible church as the kingdom of the Lord Jesus Christ under his sole headship, limited the magistrate to civil matters, and expounded the second petition as prayer that Satan's kingdom be destroyed, the gospel spread, and Christ rule in hearts and finally come in glory; Covenanter writers, paraphrased in own words, pressed Christ's crown rights against any royal claim to govern his church, while their opponents contested the political conclusions drawn from the confession.",
+      "text": "[Paraphrase in own words, not a quotation] The Westminster standards, paraphrased in own words, confessed the visible church as the kingdom of the Lord Jesus Christ under his sole headship, limited the magistrate to civil matters, and expounded the second petition as prayer that Satan's kingdom be destroyed, the gospel spread, and Christ rule in hearts and finally come in glory; Covenanter writers, paraphrased in own words, pressed Christ's crown rights against any royal claim to govern his church, while their opponents contested the political conclusions drawn from the confession."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) The Westminster standards confessed Christ as king and head of the church, the visible church as his kingdom, and prayed in catechism exposition for his kingdom to come, while assigning the civil magistrate a distinct, limited office. Scottish Covenanters pressed the crown rights of Christ against royal supremacy over the church and suffered for the claim; other Reformed and Anglican writers contested its political conclusions. Confessional kingdom language and its contested political applications are recorded as dated formulations from their own sources, paired, with no referee and no scheme read back into the texts. Structural honesty: no ecumenical council defined a complete doctrine of the kingdom or canonised a millennial scheme; this node records background, controversy, or a confessional or modern formulation in its own terms, not a conciliar definition of the kingdom.",
+    "timelineSet": "councils",
+    "title": "Westminster and the Crown Rights of Christ (1646-1680s) - Confessional Kingdom Language Contested",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-westminster-crown-rights-christ-1646-1680s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "rev-20-1-10",
+      "kingdom-isa-11-1-10",
+      "ps-72-1-17",
+      "matt-13-31-35",
+      "kingdom-isa-2-1-5"
+    ],
+    "citation": "Jonathan Edwards and awakening and missionary writings cited by locus only; paraphrased in own words.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1730,
+      "latest": 1899,
+      "note": "Packet date label: 1730s-1800s (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "awakenings-postmillennial-expectation-1730s-1800s",
+    "notes": "Paraphrase. Dedupe: vs Eschatology millennial nodes and Mission awakening nodes; kingdom-expectation element here, sequence fenced to Eschatology. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact public-domain excerpt pinned and proofread; Paired accounts from own sources; no referee; Millennial labels dated; counter-expectations paired Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): rev-20-1-10, kingdom-isa-11-1-10, ps-72-1-17, matt-13-31-35, kingdom-isa-2-1-5.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: thousand years element in postmillennial readings; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Revelation 20:1-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rev-20-1-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: peace and nations seeking element in latter-day hope; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Isaiah 11:1-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "kingdom-isa-11-1-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: dominion to the ends of the earth element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Psalms 72:1-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-72-1-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: mustard seed and leaven growth element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 13:31-35; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-13-31-35"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: nations streaming element in missionary hope; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Isaiah 2:1-5; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "kingdom-isa-2-1-5"
+      }
+    ],
+    "primaryText": {
+      "citation": "Jonathan Edwards and awakening and missionary writings cited by locus only; paraphrased in own words.",
+      "displayMode": "paraphrase",
+      "edition": "Edwards and awakening/missionary loci cited only; public-domain quote candidate downgraded to paraphrase, no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (public-domain quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: Edwards and many awakening and missionary writers, paraphrased in own words, expected the gospel to spread through the nations, opposition to fall, and a long age of the church's flourishing under Christ's reign before his return, and they prayed and organised missions in that hope; contemporaries who expected worsening apostasy or Christ's return before any such age, paraphrased in own words, read the same promises as fulfilled only after his coming, and the two expectations are recorded side by side.",
+      "text": "[Paraphrase in own words, not a quotation] Edwards and many awakening and missionary writers, paraphrased in own words, expected the gospel to spread through the nations, opposition to fall, and a long age of the church's flourishing under Christ's reign before his return, and they prayed and organised missions in that hope; contemporaries who expected worsening apostasy or Christ's return before any such age, paraphrased in own words, read the same promises as fulfilled only after his coming, and the two expectations are recorded side by side."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) In the awakenings and the century after, many writers expected a latter-day advance of Christ's kingdom through preaching, prayer, and missions before his return, reading revival and global evangelisation as signs of the coming millennial age; others expected decline, persecution, or a return preceding any such age, and millennial labels themselves were still forming. Postmillennial expectation is a dated formulation recorded in its holders' own terms and paired with its counter-expectations, never projected back onto the parables of growth or the thousand years as their settled meaning. Structural honesty: no ecumenical council defined a complete doctrine of the kingdom or canonised a millennial scheme; this node records background, controversy, or a confessional or modern formulation in its own terms, not a conciliar definition of the kingdom.",
+    "timelineSet": "councils",
+    "title": "Awakenings and Postmillennial Expectation (1730s-1800s) - Latter-Day Glory and Missionary Hope",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-awakenings-postmillennial-expectation-1730s-1800s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "kingdom-luke-4-16-21",
+      "kingdom-matt-6-9-13",
+      "matt-5-3-12",
+      "rev-20-1-10",
+      "kingdom-matt-25-31-46"
+    ],
+    "citation": "Social gospel and fundamentalist writings cited by locus only; paraphrased in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1900,
+      "latest": 1930,
+      "note": "Packet date label: 1900-1930 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "social-gospel-fundamentalist-modernist-1900-1930",
+    "notes": "Paraphrase; in-copyright risk on some period English, no wording displayed. Dedupe: vs Eschatology/Mission fundamentalist-modernist nodes; kingdom-programme element only here. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact public-domain excerpt pinned and proofread; Paired accounts from own sources; no referee; Paired programmes from own literature; labels reported, never adopted Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): kingdom-luke-4-16-21, kingdom-matt-6-9-13, matt-5-3-12, rev-20-1-10, kingdom-matt-25-31-46.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: good news to the poor element in social readings; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Luke 4:16-21; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "kingdom-luke-4-16-21"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: your kingdom come and your will be done element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 6:9-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "kingdom-matt-6-9-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: poor and meek inheriting element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 5:3-12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-5-3-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: thousand years element in premillennial reaction; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Revelation 20:1-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rev-20-1-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: judgment and least of these element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 25:31-46; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "kingdom-matt-25-31-46"
+      }
+    ],
+    "primaryText": {
+      "citation": "Social gospel and fundamentalist writings cited by locus only; paraphrased in own words, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Social gospel and fundamentalist loci cited only; paraphrase avoids in-copyright English and any licensed wording.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (public-domain quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: Social gospel writers, paraphrased in own words, taught that Jesus proclaimed God's kingdom as a righteous social order to be built through justice, mercy, and reform, and that a kingdom postponed entirely to heaven or the future evaded his teaching; fundamentalist writers, paraphrased in own words, answered that Scripture's kingdom is established by Christ's return, that social reform without regeneration mistakes the gospel, and that the church's task is proclamation until he comes, and the two readings are recorded as paired, dated formulations.",
+      "text": "[Paraphrase in own words, not a quotation] Social gospel writers, paraphrased in own words, taught that Jesus proclaimed God's kingdom as a righteous social order to be built through justice, mercy, and reform, and that a kingdom postponed entirely to heaven or the future evaded his teaching; fundamentalist writers, paraphrased in own words, answered that Scripture's kingdom is established by Christ's return, that social reform without regeneration mistakes the gospel, and that the church's task is proclamation until he comes, and the two readings are recorded as paired, dated formulations."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Social gospel writers read the kingdom chiefly as God's reign to be realised in a just social order and criticised a purely individual or future-only kingdom; fundamentalist writers answered that the kingdom awaits Christ's return, read social-gospel readings as modernist reduction, and often joined the answer to premillennial expectation. Each side is stated from its own literature, opponents' labels reported and never adopted, and both the social-order programme and the premillennial reaction are dated formulations, neither projected back onto the announcement, parable, or entry texts as their complete meaning. Structural honesty: no ecumenical council defined a complete doctrine of the kingdom or canonised a millennial scheme; this node records background, controversy, or a confessional or modern formulation in its own terms, not a conciliar definition of the kingdom.",
+    "timelineSet": "councils",
+    "title": "Social Gospel and Fundamentalist-Modernist Controversy (1900-1930) - Kingdom as Social Order and Premillennial Reaction",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-social-gospel-fundamentalist-modernist-1900-1930-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "matt-21-43",
+      "kingdom-rom-11-11-32",
+      "dan-7-27"
+    ],
+    "citation": "Scofield Reference Bible notes (1909, 1917) and later dispensational writings cited by locus only; paraphrased in own words.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1909,
+      "latest": 2026,
+      "note": "Packet date label: 1909- (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "dispensational-kingdom-postponement-1909",
+    "notes": "Paraphrase; later dispensational literature in copyright, no wording displayed. Latest year is as-of-writing reception, not an end date. Dedupe: vs Eschatology dispensational nodes; postponement element here, sequence fenced there. Verification-pending. Passage links: 2 asserted (explicit basis only), 3 candidate-do-not-display; all ids from the frozen list given for this batch. Packet milestone id dispensational-kingdom-postponement-1909- trailing hyphen trimmed for schema id pattern. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact public-domain excerpt pinned and proofread; Paired accounts from own sources; no referee; Postponement and parenthesis dated C/D; counter-readings paired Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): matt-21-43, kingdom-rom-11-11-32, dan-7-27.",
+    "passageIds": [
+      "matt-3-1-12",
+      "matt-4-17"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Scofield Reference Bible note at Matthew 3:2, distinctive treatment of the kingdom announcement as offered to Israel",
+        "note": "Explicit evidence: Scofield Reference Bible note at Matthew 3:2, distinctive treatment of the kingdom announcement as offered to Israel. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Matthew 3:1-12; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "matt-3-1-12"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Scofield Reference Bible note at Matthew 4:17, distinctive treatment of Jesus' kingdom announcement within the postponement scheme",
+        "note": "Explicit evidence: Scofield Reference Bible note at Matthew 4:17, distinctive treatment of Jesus' kingdom announcement within the postponement scheme. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Matthew 4:17; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "matt-4-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: kingdom taken and given element contested between schemes; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 21:43; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-21-43"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Israel and grafting element contested between schemes; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Romans 11:11-32; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "kingdom-rom-11-11-32"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: kingdom given to the saints element in future-kingdom readings; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Daniel 7:27; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "dan-7-27"
+      }
+    ],
+    "primaryText": {
+      "citation": "Scofield Reference Bible notes (1909, 1917) and later dispensational writings cited by locus only; paraphrased in own words.",
+      "displayMode": "paraphrase",
+      "edition": "Scofield notes and later loci cited only; paraphrase avoids in-copyright English and any licensed wording.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (public-domain quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: Dispensational writers, paraphrased in own words, taught that John and Jesus offered the promised Davidic kingdom to Israel, that Israel's rejection postponed that kingdom until Christ returns to reign, and that the church age intervenes as a parenthesis not described in the kingdom prophecies; covenant and inaugurated-kingdom writers, paraphrased in own words, answered that the kingdom arrived in Jesus' ministry, that the church is gathered under his present reign, and that postponement divides what the texts join, and the formulations are paired with no referee.",
+      "text": "[Paraphrase in own words, not a quotation] Dispensational writers, paraphrased in own words, taught that John and Jesus offered the promised Davidic kingdom to Israel, that Israel's rejection postponed that kingdom until Christ returns to reign, and that the church age intervenes as a parenthesis not described in the kingdom prophecies; covenant and inaugurated-kingdom writers, paraphrased in own words, answered that the kingdom arrived in Jesus' ministry, that the church is gathered under his present reign, and that postponement divides what the texts join, and the formulations are paired with no referee."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) In the Scofield-era dispensational formulation, the kingdom announced to Israel was offered, rejected, and postponed until Christ's return, with the present church age as a parenthesis between Israel's past and future, and kingdom-of-heaven and kingdom-of-God phrases distinguished within the system. Covenant and other readings answer that the kingdom was inaugurated in Jesus' ministry and that the church shares Israel's promises in Christ. Postponement, parenthesis, and phrase distinctions are dated formulations recorded in their holders' own terms and paired, never described as what the announcement texts themselves teach. Structural honesty: no ecumenical council defined a complete doctrine of the kingdom or canonised a millennial scheme; this node records background, controversy, or a confessional or modern formulation in its own terms, not a conciliar definition of the kingdom.",
+    "timelineSet": "councils",
+    "title": "Dispensational Kingdom Postponement (1909-) - Offer, Rejection, and Church-Age Parenthesis",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-dispensational-kingdom-postponement-1909-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "john-18-33-38",
+      "col-1-12-14",
+      "matt-20-20-28",
+      "1-pet-2-4-10"
+    ],
+    "citation": "Barmen Declaration theses (1934) cited by thesis only; paraphrased in own words, English translation basis not pinned.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1934,
+      "latest": null,
+      "note": "Packet date label: 1934 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "barmen-declaration-1934",
+    "notes": "Paraphrase: primary-text public-domain basis to verify (German original 1934; English translations not pinned), so no wording displayed. Dedupe: vs Ecclesiology Barmen node if present; lordship-versus-total-claim element here. Verification-pending. Passage links: 0 asserted (explicit basis only), 4 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact public-domain excerpt pinned and proofread; Paired accounts from own sources; no referee; Crisis confession dated; no programme generalised from it Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): john-18-33-38, col-1-12-14, matt-20-20-28, 1-pet-2-4-10.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: kingdom not of this world element beside lordship confession; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: John 18:33-38; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "john-18-33-38"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: transferred into the Son's kingdom element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Colossians 1:12-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "col-1-12-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: greatness as service element against domination; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 20:20-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-20-20-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: royal priesthood and holy nation element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Peter 2:4-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-pet-2-4-10"
+      }
+    ],
+    "primaryText": {
+      "citation": "Barmen Declaration theses (1934) cited by thesis only; paraphrased in own words, English translation basis not pinned.",
+      "displayMode": "paraphrase",
+      "edition": "Barmen theses cited by number only; paraphrase, public-domain basis for any English wording unverified.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (public-domain quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: The Barmen theses, paraphrased in own words, confessed Jesus Christ as the one Word of God to be heard, trusted, and obeyed in life and in death, claimed every area of life for his lordship, described the church as his possession ordered by his word alone, honoured the state's limited task of justice and peace, and rejected the false doctrine that the state, the nation, or any other power may become the church's lord or a second source of its proclamation.",
+      "text": "[Paraphrase in own words, not a quotation] The Barmen theses, paraphrased in own words, confessed Jesus Christ as the one Word of God to be heard, trusted, and obeyed in life and in death, claimed every area of life for his lordship, described the church as his possession ordered by his word alone, honoured the state's limited task of justice and peace, and rejected the false doctrine that the state, the nation, or any other power may become the church's lord or a second source of its proclamation."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Against a state and a compliant church movement claiming total authority over life and doctrine, the Barmen synod confessed Jesus Christ as the one Word of God, his lordship over every area of life, the church as his possession, and the state's limited, God-given task, rejecting any other lordship or source of proclamation. The declaration is a dated confessional formulation in a concrete crisis, recorded in its own terms beside the positions it rejected; it defined no complete kingdom doctrine and canonised no political programme for other settings. Structural honesty: no ecumenical council defined a complete doctrine of the kingdom or canonised a millennial scheme; this node records background, controversy, or a confessional or modern formulation in its own terms, not a conciliar definition of the kingdom.",
+    "timelineSet": "councils",
+    "title": "Barmen Declaration (1934) - Christ's Lordship Against the State's Total Claim",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-barmen-declaration-1934-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "kingdom-luke-17-20-21",
+      "matt-12-22-30",
+      "rev-20-1-10",
+      "kingdom-isa-2-1-5",
+      "matt-21-43"
+    ],
+    "citation": "Modern liberation, theonomy/dominion, inaugurated-eschatology, and kingdom-politics literature cited by locus only; summary in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1960,
+      "latest": 2026,
+      "note": "Packet date label: 1960s- (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "kingdom-modern-contested-classifications-1960s",
+    "notes": "Summary-only: living, in-copyright literature. Combined node; split ruling flagged. Latest year is as-of-writing reception. Dedupe: vs Eschatology modern nodes; classification element here, sequence fenced there. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen list given for this batch. sortYear 1975 anchors the combined node in the decade its named classifications crystallised, within the 1960s- range, preserving scope order after Lausanne. Packet milestone id modern-contested-classifications-1960s- trailing hyphen trimmed for schema id pattern. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Paired accounts from own literature; no referee; never adjudicated; Summary-only: living literature, summary in own words; Combined node; split ruling flagged, held combined Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): kingdom-luke-17-20-21, matt-12-22-30, rev-20-1-10, kingdom-isa-2-1-5, matt-21-43.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: kingdom among/within you element in present-kingdom schemes; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Luke 17:20-21; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "kingdom-luke-17-20-21"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: kingdom come upon you and strong man element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 12:22-30; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-12-22-30"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: thousand years element in modern millennial classifications; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Revelation 20:1-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rev-20-1-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: nations and peace element in political readings; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Isaiah 2:1-5; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "kingdom-isa-2-1-5"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: kingdom taken and given element in contested continuity schemes; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 21:43; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-21-43"
+      }
+    ],
+    "primaryText": {
+      "citation": "Modern liberation, theonomy/dominion, inaugurated-eschatology, and kingdom-politics literature cited by locus only; summary in own words, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Modern literature cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: living and in-copyright modern literature, held as one combined node pending any split ruling, summarised in own words only.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Modern Contested Classifications (1960s-) - Liberation, Theonomy, Inaugurated Kingdom, and Kingdom Politics stated in the milestone summary from own sources where extant, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Modern kingdom classifications remain contested: liberation readings centre God's reign on the poor and oppressed and their historical liberation; theonomy and dominion readings press biblical law or Christian cultural rule as kingdom order; inaugurated-eschatology readings systematise present-and-future kingdom statements; and kingdom-politics debates contest every mapping of the reign onto parties, states, and economic programmes, including readings that refuse such mapping. Each is a dated formulation stated from its own literature and paired with its critics, none projected back onto the texts, and the combined node is held pending any split ruling. Structural honesty: no ecumenical council defined a complete doctrine of the kingdom or canonised a millennial scheme; this node records background, controversy, or a confessional or modern formulation in its own terms, not a conciliar definition of the kingdom.",
+    "timelineSet": "councils",
+    "title": "Modern Contested Classifications (1960s-) - Liberation, Theonomy, Inaugurated Kingdom, and Kingdom Politics",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-kingdom-modern-contested-classifications-1960s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "kingdom-mark-1-14-15",
+      "matt-13-31-35",
+      "col-1-12-14",
+      "heb-12-22-29"
+    ],
+    "citation": "Lumen Gentium (1964) cited by paragraph only; paraphrased in own words, no quotation without a pinned basis.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1964,
+      "latest": null,
+      "note": "Packet date label: 1964 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "vatican-ii-lumen-gentium-1964",
+    "notes": "Council type: council of a particular communion, stated exactly. Paraphrase/summary expected per scope; no quotation without pinned basis. Dedupe: vs Ecclesiology Vatican II node; kingdom-seed element here, church order fenced there. Verification-pending. Passage links: 1 asserted (explicit basis only), 4 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact public-domain excerpt pinned and proofread; Paired accounts from own sources; no referee; Own-communion council stated exactly; kingdom-church schemes paired Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): kingdom-mark-1-14-15, matt-13-31-35, col-1-12-14, heb-12-22-29.",
+    "passageIds": [
+      "1-pet-2-4-10"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Lumen Gentium 9, explicit citation of 1 Peter 2:9-10 for the people of God as royal priesthood",
+        "note": "Explicit evidence: Lumen Gentium 9, explicit citation of 1 Peter 2:9-10 for the people of God as royal priesthood. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: 1 Peter 2:4-10; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "1-pet-2-4-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: kingdom at hand announcement element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Mark 1:14-15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "kingdom-mark-1-14-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: seed growth element beside seed-and-beginning language; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 13:31-35; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-13-31-35"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: transferred into the Son's kingdom element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Colossians 1:12-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "col-1-12-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: receiving an unshakable kingdom element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Hebrews 12:22-29; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "heb-12-22-29"
+      }
+    ],
+    "primaryText": {
+      "citation": "Lumen Gentium (1964) cited by paragraph only; paraphrased in own words, no quotation without a pinned basis.",
+      "displayMode": "paraphrase",
+      "edition": "Lumen Gentium cited by paragraph only; paraphrase, no quotation without a pinned public-domain basis.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (public-domain quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: Lumen Gentium, paraphrased in own words, taught that Christ inaugurated God's kingdom on earth, that the church receives the kingdom's mysteries and is its seed and beginning here, that the people of God, a royal priesthood gathered from the nations, press through trial toward the kingdom's completion, and that the church's pilgrim form must not be confused with the kingdom in its final fullness, a relation other traditions state differently and which is recorded here in paired form.",
+      "text": "[Paraphrase in own words, not a quotation] Lumen Gentium, paraphrased in own words, taught that Christ inaugurated God's kingdom on earth, that the church receives the kingdom's mysteries and is its seed and beginning here, that the people of God, a royal priesthood gathered from the nations, press through trial toward the kingdom's completion, and that the church's pilgrim form must not be confused with the kingdom in its final fullness, a relation other traditions state differently and which is recorded here in paired form."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) The Second Vatican Council's constitution on the church described the church as the seed and beginning of God's kingdom on earth, the people of God gathered under Christ's reign and pressing toward the kingdom's completion, while distinguishing the church's present pilgrim form from the kingdom in its fullness. Roman Catholic teaching is stated in its own terms; Protestant, Orthodox, and other readings of the kingdom-church relation, including identity and sharper distinction schemes, are paired beside it with no referee, and the council, a council of one communion, defined no complete kingdom doctrine for the whole church. Structural honesty: no ecumenical council defined a complete doctrine of the kingdom or canonised a millennial scheme; this node records background, controversy, or a confessional or modern formulation in its own terms, not a conciliar definition of the kingdom.",
+    "timelineSet": "councils",
+    "title": "Vatican II, Lumen Gentium (1964) - Church as the Kingdom's Seed and Beginning",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-vatican-ii-lumen-gentium-1964-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "kingdom-matt-28-16-20",
+      "kingdom-luke-4-16-21",
+      "kingdom-matt-6-9-13",
+      "kingdom-isa-49-1-7"
+    ],
+    "citation": "Lausanne Covenant (1974) and later integral-mission statements cited by paragraph only; summary in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1974,
+      "latest": 2026,
+      "note": "Packet date label: 1974- (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "lausanne-integral-mission-1974",
+    "notes": "Summary-only per scope; statements in copyright, no wording displayed. Latest year is as-of-writing reception. Dedupe: vs Mission Lausanne node; kingdom-proclamation element here, mission programme fenced there. Verification-pending. Passage links: 0 asserted (explicit basis only), 4 candidate-do-not-display; all ids from the frozen list given for this batch. Packet milestone id lausanne-integral-mission-1974- trailing hyphen trimmed for schema id pattern. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Paired accounts from own literature; no referee; never adjudicated; Summary-only: in-copyright statements, summary in own words; Balance contested from several directions; paired, no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): kingdom-matt-28-16-20, kingdom-luke-4-16-21, kingdom-matt-6-9-13, kingdom-isa-49-1-7.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: all authority and make disciples element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 28:16-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "kingdom-matt-28-16-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: good news to the poor element in integral readings; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Luke 4:16-21; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "kingdom-luke-4-16-21"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: your kingdom come element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 6:9-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "kingdom-matt-6-9-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: light to the nations element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Isaiah 49:1-7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "kingdom-isa-49-1-7"
+      }
+    ],
+    "primaryText": {
+      "citation": "Lausanne Covenant (1974) and later integral-mission statements cited by paragraph only; summary in own words, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Lausanne Covenant and integral-mission statements cited by paragraph only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: the covenant and later integral-mission statements are in copyright and are summarised in own words only.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Lausanne and Integral Mission (1974-) - Kingdom Proclamation and Social Responsibility stated in the milestone summary from own sources where extant, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) The Lausanne Covenant joined evangelistic proclamation of Christ's kingdom with Christian social responsibility, confessing that evangelism and socio-political involvement both belong to Christian duty while distinguishing them, and later integral-mission formulations pressed the unity further. Critics from several directions have contested the balance, some fearing the gospel's reduction to social action, others its reduction to proclamation without justice. Integral mission is a dated formulation recorded from its own statements and paired with its critics, never projected back as a complete kingdom programme taught by the commission texts. Structural honesty: no ecumenical council defined a complete doctrine of the kingdom or canonised a millennial scheme; this node records background, controversy, or a confessional or modern formulation in its own terms, not a conciliar definition of the kingdom.",
+    "timelineSet": "councils",
+    "title": "Lausanne and Integral Mission (1974-) - Kingdom Proclamation and Social Responsibility",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-lausanne-integral-mission-1974-001"
+    ]
+  }
+]
