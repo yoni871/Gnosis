@@ -61,8 +61,8 @@ test("shows one canonical testament at a time, book names only, with a scroll hi
     // Philemon, Hebrews, James, 1 Peter, 2 Peter, 1 John and 2 John are
     // the published New Testament books: twenty-four links, 3 Coming
     // Soon chips.
-    expect(screen.getAllByRole("link")).toHaveLength(24);
-    expect(screen.getAllByText("Coming Soon")).toHaveLength(3);
+    expect(screen.getAllByRole("link")).toHaveLength(25);
+    expect(screen.getAllByText("Coming Soon")).toHaveLength(2);
     expect(screen.getByRole("link", { name: "Matthew" })).toHaveAttribute("href", "/biblical-history/matthew-the-book-of-the-generation");
     expect(screen.getByRole("link", { name: "Luke" })).toHaveAttribute("href", "/biblical-history/luke-my-soul-doth-magnify-the-lord");
     expect(screen.getByRole("link", { name: "John" })).toHaveAttribute("href", "/biblical-history/john-in-the-beginning-was-the-word");
