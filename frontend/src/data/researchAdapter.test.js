@@ -973,6 +973,22 @@ describe("researchAdapter kingdom doctrine enum", () => {
     });
 });
 
+describe("researchAdapter ethics doctrine enum", () => {
+    it("publishes an ethics passage with a generic o-category id", () => {
+        const bundle = publishableBundle();
+        bundle.doctrine = "ethics";
+        bundle.passages = [passageRecord({
+            id: "lev-19-9-18", doctrine: "ethics", book: "Leviticus", chapter: 19,
+            verseStart: 9, verseEnd: 18, canonicalOrder: 3, inventoryOrder: 1,
+            categoryId: "o1",
+        })];
+        bundle.interpretations = [];
+        const result = adaptResearchData(bundle);
+        expect(result.issues.filter((entry) => entry.severity === "error")).toEqual([]);
+        expect(result.published.passages[0]).toMatchObject({ categoryId: "o1" });
+    });
+});
+
 describe("researchAdapter salvation content shapes", () => {
     it("publishes category, reference, and split-range segments in inventory order", () => {
         const bundle = publishableBundle();

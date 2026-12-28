@@ -443,6 +443,27 @@ export const DOCTRINES = [
             { id: "k10", label: "K10 · The kingdom consummated: feast and handing over" },
         ],
     },
+    {
+        id: "ethics",
+        numeral: "XXIV",
+        title: "Ethics: Love God, Love Neighbour",
+        description: "The conduct of God's people as Scripture presents it — love of God and neighbour as the summary of the law, the heart and character formed for good, truthful speech, wealth held and given, the body and household, justice and mercy toward the vulnerable, forgiveness and peace toward enemies, work and rest, life under authority and conscience, and doing good under suffering in hope of judgment and reward.",
+        keywords: ["ethics", "love god love neighbour", "love your neighbour", "christian conduct", "truthful speech", "generosity", "forgiveness and enemies"],
+        featured: false,
+        status: "preview",
+        categories: [
+            { id: "o1", label: "O1 · Love God, love neighbour: the summary" },
+            { id: "o2", label: "O2 · Heart, desires, and character" },
+            { id: "o3", label: "O3 · Truthful speech" },
+            { id: "o4", label: "O4 · Wealth, possessions, and generosity" },
+            { id: "o5", label: "O5 · Body, marriage, and household" },
+            { id: "o6", label: "O6 · Justice and mercy to the vulnerable" },
+            { id: "o7", label: "O7 · Forgiveness, enemies, and peace" },
+            { id: "o8", label: "O8 · Work, rest, and stewardship" },
+            { id: "o9", label: "O9 · Authority, conscience, and public life" },
+            { id: "o10", label: "O10 · Doing good under suffering" },
+        ],
+    },
 ];
 
 export function searchDoctrines(query) {
