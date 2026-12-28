@@ -17,7 +17,7 @@
     "preview": "vite preview",
     "test": "env -u HISTORY_INCLUDE_UNPUBLISHED node scripts/build-history-content.js && node scripts/build-doctrine-content.js && vitest run",
     "test:watch": "vitest",
-    "build:check": "node scripts/check-build.js",
+    "build:check": "node scripts/check-build.js && node scripts/check-bundle-budgets.js",
     "test:security-browser": "node scripts/check-build.js && playwright test"
   },
   "dependencies": {

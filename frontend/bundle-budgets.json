@@ -1,0 +1,62 @@
+{
+  "$comment": "Bundle-size budgets (R7). Bytes; raw = on-disk, gzip = level 9 with build hashes normalized. Checked by scripts/check-bundle-budgets.js in `npm run build:check`. Change only as described in docs/performance/bundle-budgets.md.",
+  "baseline": {
+    "$comment": "Measured sizes the budgets were derived from. Update together with the budgets. Measured from main at `commit`, which contains R1 (#798) and all 66 published History books, with only the R7 files added.",
+    "commit": "ed2c0cd1b933e56b545be552a44efe0961892af7",
+    "date": "2026-12-28",
+    "publishedHistoryCategories": 447,
+    "initialJs": { "raw": 889945, "gzip": 266764 },
+    "initialCss": { "raw": 107050, "gzip": 20628 },
+    "historyIndexJs": { "raw": 654178, "gzip": 106025 },
+    "historyIndexCss": { "raw": 31821, "gzip": 6226 },
+    "historyStudyJs": { "raw": 829451, "gzip": 158097 },
+    "historySourcesJs": { "raw": 368591, "gzip": 74481 },
+    "doctrineStudyCode": { "raw": 58873 },
+    "historyCategoryProseMax": { "raw": 18060, "gzip": 6519 },
+    "historyCategoryRecordMax": { "raw": 87655, "gzip": 16356 },
+    "historyCategoryRecordAvg": { "raw": 8021, "gzip": 2586 },
+    "cssTotal": { "raw": 197232, "gzip": 39860 }
+  },
+  "headroom": {
+    "initialJs": 0.05,
+    "initialCss": 0.05,
+    "historyIndexJs": 0.1,
+    "historyIndexCss": 0.1,
+    "historyStudyJs": 0.07,
+    "historySourcesJs": 0.077,
+    "doctrineStudyCode": 0.06,
+    "historyCategoryProseMax": 0.15,
+    "historyCategoryRecordMax": 0.1,
+    "historyCategoryRecordAvg": 0.12,
+    "cssTotal": 0.07
+  },
+  "budgets": {
+    "initialJs": { "raw": 934912, "gzip": 280576 },
+    "initialCss": { "raw": 112640, "gzip": 22528 },
+    "historyIndexJs": { "raw": 719872, "gzip": 116736 },
+    "historyIndexCss": { "raw": 35840, "gzip": 7168 },
+    "historyStudyJs": { "raw": 887808, "gzip": 169984 },
+    "historySourcesJs": { "raw": 397312, "gzip": 80896 },
+    "doctrineStudyCode": { "raw": 62464 },
+    "historyCategoryProseMax": { "raw": 21504, "gzip": 8192 },
+    "historyCategoryRecordMax": { "raw": 97280, "gzip": 18432 },
+    "historyCategoryRecordAvg": { "raw": 9024, "gzip": 2944 },
+    "cssTotal": { "raw": 211968, "gzip": 43008 }
+  },
+  "rules": {
+    "$comment": "Module globs (root-relative) that must never be statically reachable from a route. Content growth can never reach the initial route; History records, prose and the source registry stay lazy on every History and Doctrine route.",
+    "initialForbiddenModules": [
+      "src/content/history/**",
+      "src/generated/history/**",
+      "src/services/historyService.js"
+    ],
+    "lazyHistoryModules": [
+      "src/content/history/**",
+      "src/generated/history/events/*.md",
+      "src/generated/history/events/*.json",
+      "src/generated/history/categories/*.md",
+      "src/generated/history/categories/*.json",
+      "src/generated/history/sources.json"
+    ]
+  }
+}
