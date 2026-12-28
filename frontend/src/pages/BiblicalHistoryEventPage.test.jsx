@@ -89,25 +89,6 @@ describe("BiblicalHistoryEventPage", () => {
         expect(screen.queryByRole("navigation", { name: "Breadcrumb" })).toBeNull();
     });
 
-    it("redirects a book with no published events to the homepage, where it is marked Coming Soon", async () => {
-        renderStudy("/biblical-history/revelation");
-        // No Upcoming page any more: the book URL lands on the index
-        // book directory, opened at Revelation, with its Coming Soon chip
-        // focused — and nothing else claims the book has events.
-        expect(screen.getByRole("heading", { level: 1, name: "Discover the History Behind Scripture." })).toBeInTheDocument();
-        expect(screen.queryByText(/No historical events published yet/)).toBeNull();
-        expect(screen.queryByRole("heading", { level: 1, name: "Page not found" })).toBeNull();
-        expect(screen.getByRole("button", { name: /Close Books/ })).toHaveAttribute("aria-expanded", "true");
-        const chip = document.querySelector('[data-history-book="revelation"]');
-        expect(chip).not.toBeNull();
-        expect(chip).toHaveTextContent("Coming Soon");
-        expect(chip.tagName).not.toBe("A");
-        await waitFor(() => expect(chip).toHaveFocus());
-        expect(document.activeElement).not.toBe(document.body);
-        // The homepage keeps its own indexable metadata.
-        expect(document.title).toBe("Biblical History | Gnosis");
-        expect(canonicalHref()).toBe("https://studygnosis.com/biblical-history");
-    });
 
     it("renders the 404 page for an unknown book slug", () => {
         renderStudy("/biblical-history/not-a-book");

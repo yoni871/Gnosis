@@ -2634,6 +2634,66 @@
       "source": "/biblical-history/jude",
       "destination": "/biblical-history/jude-earnestly-contend-for-the-faith",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/revelation/revelation-behold-i-make-all-things-new",
+      "destination": "/biblical-history/revelation-behold-i-make-all-things-new",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/revelation/revelation-behold-i-stand-at-the-door",
+      "destination": "/biblical-history/revelation-behold-i-stand-at-the-door",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/revelation/revelation-come-out-of-her-my-people",
+      "destination": "/biblical-history/revelation-come-out-of-her-my-people",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/revelation/revelation-great-and-marvellous-are-thy-works",
+      "destination": "/biblical-history/revelation-great-and-marvellous-are-thy-works",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/revelation/revelation-here-is-the-patience-of-the-saints",
+      "destination": "/biblical-history/revelation-here-is-the-patience-of-the-saints",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/revelation/revelation-i-am-alpha-and-omega",
+      "destination": "/biblical-history/revelation-i-am-alpha-and-omega",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/revelation/revelation-king-of-kings-and-lord-of-lords",
+      "destination": "/biblical-history/revelation-king-of-kings-and-lord-of-lords",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/revelation/revelation-the-bottomless-pit",
+      "destination": "/biblical-history/revelation-the-bottomless-pit",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/revelation/revelation-they-overcame-him-by-the-blood-of-the-lamb",
+      "destination": "/biblical-history/revelation-they-overcame-him-by-the-blood-of-the-lamb",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/revelation/revelation-white-robes",
+      "destination": "/biblical-history/revelation-white-robes",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/revelation/revelation-worthy-is-the-lamb",
+      "destination": "/biblical-history/revelation-worthy-is-the-lamb",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/revelation",
+      "destination": "/biblical-history/revelation-i-am-alpha-and-omega",
+      "permanent": true
     }
   ],
   "rewrites": [
