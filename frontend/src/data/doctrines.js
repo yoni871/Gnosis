@@ -359,6 +359,27 @@ export const DOCTRINES = [
             { id: "x10", label: "X10 · Once for all: fruit and access" },
         ],
     },
+    {
+        id: "mission",
+        numeral: "XX",
+        title: "Mission: Sent to the Nations",
+        description: "God's sending and the witness borne to the nations — blessing promised to Abraham for all the families of the earth, Israel set among the nations as a priestly people and a light, the Son sent and sending, the risen Christ commissioning witnesses to all nations, the Spirit empowering that witness from Jerusalem outward, the gospel crossing the Jew-Gentile boundary, the message proclaimed and reasoned, sent ones sustained by sending churches, witness maintained under opposition, and the nations finally gathered in worship.",
+        keywords: ["mission", "missio dei", "nations", "witness", "sending", "commission", "gentiles", "proclamation"],
+        featured: false,
+        status: "preview",
+        categories: [
+            { id: "m1", label: "M1 · Blessing promised to the nations" },
+            { id: "m2", label: "M2 · Israel: a light and a witness" },
+            { id: "m3", label: "M3 · Jesus sent, and sending" },
+            { id: "m4", label: "M4 · Commissioned to all nations" },
+            { id: "m5", label: "M5 · The Spirit empowers witness" },
+            { id: "m6", label: "M6 · Jews and Gentiles: one people" },
+            { id: "m7", label: "M7 · Proclaiming the message" },
+            { id: "m8", label: "M8 · Sent ones and sending churches" },
+            { id: "m9", label: "M9 · Witness under opposition" },
+            { id: "m10", label: "M10 · The nations gathered" },
+        ],
+    },
 ];
 
 export function searchDoctrines(query) {
