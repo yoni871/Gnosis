@@ -2604,6 +2604,16 @@
       "source": "/biblical-history/1-john",
       "destination": "/biblical-history/1-john-walk-in-the-light",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-john/2-john-whom-i-love-in-the-truth",
+      "destination": "/biblical-history/2-john-whom-i-love-in-the-truth",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-john",
+      "destination": "/biblical-history/2-john-whom-i-love-in-the-truth",
+      "permanent": true
     }
   ],
   "rewrites": [
