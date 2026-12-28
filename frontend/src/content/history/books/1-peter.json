@@ -1,0 +1,26 @@
+{
+  "entries": [
+    {
+      "bookNote": "1 Peter 1:1-2:10 examines A Lively Hope as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-1-peter-a-lively-hope",
+      "kind": "category",
+      "narrativeOrder": 437
+    },
+    {
+      "bookNote": "1 Peter 2:11-3:22 examines Ready Always to Give an Answer as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-1-peter-ready-always-to-give-an-answer",
+      "kind": "category",
+      "narrativeOrder": 438
+    },
+    {
+      "bookNote": "1 Peter 4:1-5:14 examines The End of All Things Is at Hand as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-1-peter-the-end-of-all-things-is-at-hand",
+      "kind": "category",
+      "narrativeOrder": 439
+    }
+  ],
+  "id": "1-peter",
+  "introduction": "Peter, an apostle of Jesus Christ, to the strangers scattered throughout Pontus, Galatia, Cappadocia, Asia, and Bithynia, elect according to the foreknowledge of God the Father, through sanctification of the Spirit, unto obedience and sprinkling of the blood of Jesus Christ: blessed be God, who hath begotten us again unto a lively hope by the resurrection of Jesus Christ from the dead, kept by the power of God through faith, redeemed with the precious blood of Christ as of a lamb without blemish, born again of incorruptible seed, and built up as lively stones, a spiritual house and royal priesthood, a chosen generation that had not obtained mercy but now has obtained mercy; as strangers and pilgrims, submit to every ordinance of man for the Lord's sake, servants subject to masters, Christ leaving an example who did no sin, wives and husbands as heirs together of the grace of life, ready always to give an answer to every man that asketh a reason of the hope that is in you, Christ once suffered for sins, the just for the unjust, preaching to the spirits in prison, baptism doth also now save us, and angels and authorities made subject unto him; arm yourselves with the same mind, for the end of all things is at hand, be sober and watch unto prayer, charity covering a multitude of sins, stewards of the manifold grace of God, the fiery trial, judgment beginning at the house of God, elders feeding the flock of God neither as lords over God's heritage, the chief Shepherd appearing with a crown of glory that fadeth not away, the devil as a roaring lion, and the church at Babylon with Marcus my son saluting. These three studies follow the letter's own movement; they do not claim three independently dated historical events. Proposals for Peter himself against Silvanus as secretary, Mark, or later composition in Peter's name, the date, place, and readers, and the submission, spirits in prison, baptism, end, and elder passages are carried as debated where the evidence is contested, and biblical testimony is distinguished from later interpretation.",
+  "testament": "NT",
+  "title": "1 Peter"
+}
