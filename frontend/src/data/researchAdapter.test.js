@@ -925,6 +925,22 @@ describe("researchAdapter mission doctrine enum", () => {
     });
 });
 
+describe("researchAdapter humanity doctrine enum", () => {
+    it("publishes a humanity passage with a generic h-category id", () => {
+        const bundle = publishableBundle();
+        bundle.doctrine = "humanity";
+        bundle.passages = [passageRecord({
+            id: "gen-2-7", doctrine: "humanity", book: "Genesis", chapter: 2,
+            verseStart: 7, verseEnd: 7, canonicalOrder: 1, inventoryOrder: 1,
+            categoryId: "h1",
+        })];
+        bundle.interpretations = [];
+        const result = adaptResearchData(bundle);
+        expect(result.issues.filter((entry) => entry.severity === "error")).toEqual([]);
+        expect(result.published.passages[0]).toMatchObject({ categoryId: "h1" });
+    });
+});
+
 describe("researchAdapter salvation content shapes", () => {
     it("publishes category, reference, and split-range segments in inventory order", () => {
         const bundle = publishableBundle();

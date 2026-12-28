@@ -380,6 +380,27 @@ export const DOCTRINES = [
             { id: "m10", label: "M10 · The nations gathered" },
         ],
     },
+    {
+        id: "humanity",
+        numeral: "XXI",
+        title: "Humanity: Dust and Breath",
+        description: "The human creature as Scripture presents humanity — formed from the ground and given breath, embodied and whole in body and soul, male and female in household and family, inwardly alive in heart, mind, conscience, and will, working and resting within creaturely limits, living among neighbour, people, and nations, mortal and suffering and returning to dust, fallen under sin and death, met by Christ the true human and last Adam, and finally raised, transformed, and made whole.",
+        keywords: ["humanity", "dust and breath", "body and soul", "male and female", "heart", "conscience", "mortality", "last adam"],
+        featured: false,
+        status: "preview",
+        categories: [
+            { id: "h1", label: "H1 · Formed from dust, given breath" },
+            { id: "h2", label: "H2 · Body and soul: the whole person" },
+            { id: "h3", label: "H3 · Male and female, household and children" },
+            { id: "h4", label: "H4 · Heart, mind, conscience, and will" },
+            { id: "h5", label: "H5 · Work, rest, and creaturely limits" },
+            { id: "h6", label: "H6 · Neighbour, people, and nations" },
+            { id: "h7", label: "H7 · Mortal, suffering, and returning to dust" },
+            { id: "h8", label: "H8 · Fallen humanity under sin and death" },
+            { id: "h9", label: "H9 · Christ the true human, the last Adam" },
+            { id: "h10", label: "H10 · Raised, transformed, and made whole" },
+        ],
+    },
 ];
 
 export function searchDoctrines(query) {
