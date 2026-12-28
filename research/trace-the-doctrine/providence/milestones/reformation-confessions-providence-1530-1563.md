@@ -1,0 +1,7 @@
+# Reformation Confessions on Providence (1530-1563) - Providence Articles in Own Terms
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(C/D) Reformation confessions stated providence in their own terms and at different lengths: the Belgic Confession devotes an article to God's governing and upholding of all things while denying that God is author of sin or that human responsibility is removed; the Heidelberg Catechism teaches providence as fatherly upholding of heaven, earth, and all creatures, and comfort under adversity; Augsburg has no providence article; its adjacent element is stated in its articles on free will and the cause of sin, where God is not made author of sin. Each is described from its own confession, paired with the Trent node that follows and with Anabaptist and other dissenting accounts in their own terms, with no referee and no system label projected back. Structural honesty: no ecumenical council defined a complete doctrine of providence; the creeds confess God maker and ruler and Christ coming to judge without canonising a concurrence, permission, or future-knowledge system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of providence.
+
+Citation: Augsburg Confession (1530), Belgic Confession (1561), and Heidelberg Catechism (1563) providence loci cited by article/question only; PD quote candidate downgraded to paraphrase, no confessional wording displayed.

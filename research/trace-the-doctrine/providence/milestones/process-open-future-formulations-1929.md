@@ -1,0 +1,7 @@
+# Process and Open-Future Formulations (1929- ) - Divine Knowledge and Power
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(C/D) Process formulations from Whitehead onward, and open-future or open-theism formulations from the late twentieth century, state in their own terms that God's power is persuasive rather than coercive, or that the future is partly open even to God, so that providence is responsive and risk-involving; classical respondents in their own terms confess exhaustive divine knowledge of the future and meticulous or general governance without risk. Middle knowledge and Molinism, a sixteenth-century formulation paired here for contrast and not a 1929 origin, are a further dated formulation of providence and future contingents. All are D systems, paired with no referee, described in terms their own literature uses, and none is projected back onto the passage records. Structural honesty: no ecumenical council defined a complete doctrine of providence; the creeds confess God maker and ruler and Christ coming to judge without canonising a concurrence, permission, or future-knowledge system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of providence.
+
+Citation: Process and open-future writings and classical respondents cited by locus only, each in own terms. No English wording displayed.

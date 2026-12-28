@@ -921,18 +921,44 @@ describe("TraceTheDoctrineStudyPage", () => {
         }
     });
 
-    it("renders Providence honest empty state with D1-D10 category dropdown and timeline dropdown", async () => {
+    it("renders Providence content with D1-D10 category dropdown and both timeline sets", async () => {
         const user = userEvent.setup();
-        renderAt("/trace-the-doctrine/providence");
+        renderAt("/trace-the-doctrine/providence?passage=job-1-6-22-2-1-10");
         expect(screen.getByRole("heading", { level: 1, name: "Providence: God Governs All Things" })).toBeInTheDocument();
         const select = screen.getByLabelText("Category");
         expect(screen.getByRole("option", { name: /D1 · God rules and upholds all things/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /D2 · God provides: seasons and daily bread/ })).toBeInTheDocument();
         expect(screen.getByRole("option", { name: /D10 · All things carried to their end/ })).toBeInTheDocument();
-        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(select).toHaveValue("all");
+        expect(screen.getByRole("heading", { name: "Job 1:6-22; 2:1-10" })).toBeInTheDocument();
+        expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
         expect(screen.queryByText(/demonstration/i)).toBeNull();
-        await user.selectOptions(select, "d2");
-        expect(select).toHaveValue("d2");
-        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
+        // Fathers timeline follows the selected passage: John of
+        // Damascus is the asserted father for Job 1:6-22; 2:1-10.
+        expect(screen.getByRole("heading", { name: "John of Damascus" })).toBeInTheDocument();
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        // Councils mode hides category + verse controls.
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.queryByLabelText("Category")).toBeNull();
+        expect(screen.queryByRole("button", { name: /^Passage:/ })).toBeNull();
+    });
+
+    it("Providence category counts match the frozen 80 (D1-D10 exactly 8 each)", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/providence");
+        // All-categories order is canonical, so the default passage is
+        // Genesis 8:22.
+        expect(screen.getByRole("heading", { name: "Genesis 8:22" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        for (const category of ["d1", "d2", "d3", "d4", "d5", "d6", "d7", "d8", "d9", "d10"]) {
+            await user.selectOptions(select, category);
+            const trigger = screen.getByRole("button", { name: /^Passage:/ });
+            await user.click(trigger);
+            const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+            expect(options).toHaveLength(8);
+            await user.click(options[0]);
+        }
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {
