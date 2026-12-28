@@ -86,7 +86,8 @@
         "mission",
         "humanity",
         "providence",
-        "kingdom"
+        "kingdom",
+        "ethics"
       ],
       "type": "string"
     },

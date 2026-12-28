@@ -27,8 +27,8 @@ function renderAt(path) {
 }
 
 describe("doctrine registry", () => {
-    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god + imago-dei + law-covenants + sin + creation + atonement + mission + humanity + providence + kingdom, in registry order", () => {
-        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin", "creation", "atonement", "mission", "humanity", "providence", "kingdom"]);
+    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god + imago-dei + law-covenants + sin + creation + atonement + mission + humanity + providence + kingdom + ethics, in registry order", () => {
+        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin", "creation", "atonement", "mission", "humanity", "providence", "kingdom", "ethics"]);
         expect(DOCTRINES.find((d) => d.id === "salvation").categories).toHaveLength(10);
         const christology = DOCTRINES.find((d) => d.id === "christology");
         expect(christology.numeral).toBe("VII");
@@ -166,6 +166,13 @@ describe("doctrine registry", () => {
         expect(kingdom.categories[0]).toEqual({ id: "k1", label: "K1 · The LORD reigns: enthroned over the nations" });
         expect(kingdom.categories[9]).toEqual({ id: "k10", label: "K10 · The kingdom consummated: feast and handing over" });
         expect(searchDoctrines("kingdom announced").map((d) => d.id)).toEqual(["kingdom"]);
+        const ethics = DOCTRINES.find((d) => d.id === "ethics");
+        expect(ethics.numeral).toBe("XXIV");
+        expect(ethics.status).toBe("preview");
+        expect(ethics.categories).toHaveLength(10);
+        expect(ethics.categories[0]).toEqual({ id: "o1", label: "O1 · Love God, love neighbour: the summary" });
+        expect(ethics.categories[9]).toEqual({ id: "o10", label: "O10 · Doing good under suffering" });
+        expect(searchDoctrines("love god love neighbour").map((d) => d.id)).toEqual(["ethics"]);
     });
 });
 
@@ -1006,6 +1013,20 @@ describe("TraceTheDoctrineStudyPage", () => {
             expect(options).toHaveLength(8);
             await user.click(options[0]);
         }
+    });
+
+    it("renders Ethics honest empty state with O1-O10 category dropdown and timeline dropdown", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/ethics");
+        expect(screen.getByRole("heading", { level: 1, name: "Ethics: Love God, Love Neighbour" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: /O1 · Love God, love neighbour: the summary/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /O10 · Doing good under suffering/ })).toBeInTheDocument();
+        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(screen.queryByText(/demonstration/i)).toBeNull();
+        await user.selectOptions(select, "o3");
+        expect(select).toHaveValue("o3");
+        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {
