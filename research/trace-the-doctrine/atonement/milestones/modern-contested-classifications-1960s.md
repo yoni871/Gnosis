@@ -1,0 +1,7 @@
+# Modern Contested Classifications (1960s- ) - Liberation, Feminist, and Penal Debates
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(C/D) Liberation theologians argued, in their own literature, that the cross must be read with God's solidarity with the oppressed and liberation from structural sin, contesting accounts they described as purely individual and otherworldly; feminist theologians argued, in their own literature, that some sacrificial and submission language has functioned to sanctify suffering and, in divine-abuse critiques, to portray a Father requiring a Son's suffering, while other feminist and evangelical writers answered in their own literature distinguishing the cross from abuse and defending substitution; penal-substitution defenders and critics likewise stated, in their own literature, whether wrath, justice, and love cohere in a penal account or require its revision or rejection. Every position is described from its own literature, paired, never adjudicated, and no classification here reclassifies a passage. Structural honesty: no ecumenical council defined an atonement mechanism or canonised one model; this node records confession, controversy, or formulation, not a conciliar definition of how Christ's death saves.
+
+Citation: Liberation, feminist, and penal-substitution literature from the 1960s onward, cited by tradition and locus only in the summary. Summary-only: in copyright, no text displayed.

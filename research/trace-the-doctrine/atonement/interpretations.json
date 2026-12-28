@@ -1,1 +1,1613 @@
-[]
+[
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies V.1.1, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103501.htm",
+    "explanation": "(C) Irenaeus holds several strands together: recapitulation, in which Christ retraces and reverses Adam's disobedience by obedience; recovery or ransom of captives from the apostasy that tyrannised humanity unjustly, done righteously and by persuasion rather than violence so that justice is not infringed; and exchange, his soul and flesh given for ours, with the Spirit poured out for union of God and humanity. No single later model name is his; the strands are recorded together.",
+    "historicalContext": "c. AD 180",
+    "id": "atonement-fathers-irenaeus",
+    "notes": "FLAG: Greek largely lost; ANF English rests on the ancient Latin version. Scripture wording in his citations not reproduced. Honest zero asserted links: the quote locus cites no frozen passage explicitly; links are candidate-only. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): atonement-mark-10-45, eph-1-7-10, gen-3-14-15.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies V.1.1, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103501.htm",
+      "language": "English",
+      "location": "Against Heresies V.1.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "redeeming us by His own blood in a manner consonant to reason, gave Himself as a redemption for those who had been led into captivity",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Recapitulation, ransom/recovery, obedience-answering-disobedience and exchange elements (X4/X8/X9). (D) 'Recapitulation' as a system label and 'ransom theory' are later formulations, dated when used, never projected back as his party label.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "atonement-mark-10-45",
+        "eph-1-7-10",
+        "gen-3-14-15"
+      ],
+      "dateLabel": "c. AD 180",
+      "entryKind": "father",
+      "order": 0,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "ransom/redemption-for-captives element thematic",
+          "evidenceLocator": "Against Heresies V.1.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "atonement-mark-10-45",
+          "reference": "Mark 10:45"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "redemption through blood and summing-up element thematic",
+          "evidenceLocator": "Against Heresies III.16-19; V.1.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "eph-1-7-10",
+          "reference": "Ephesians 1:7-10"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Adam reversal and serpent-defeat element thematic",
+          "evidenceLocator": "Against Heresies III.23; V.21",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-3-14-15",
+          "reference": "Genesis 3:14-15"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-atonement-fathers-irenaeus-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": null,
+    "explanation": "(C) Origen asks to whom the ransom was given and answers that it was not given to God but to the evil one who held humanity captive, yet the captor was deceived and could not hold the soul of Jesus, who became free among the dead and stronger than death, setting free those who follow him. Ransom, victory over death and the powers, purchase by precious blood, and example or following strands stand together in his treatment; a universal-scope element elsewhere in his work is flagged, not settled here.",
+    "historicalContext": "c. AD 246-248",
+    "id": "atonement-fathers-origen",
+    "notes": "FLAG: quote null summary-only — the checked English of this locus is modern and in copyright; the public-domain ANF 9 Patrick translation covers only books 10-14, so 16.8 has no pre-1929 PD English pinned. Rufinus-mediation flag applies to other Origen works transmitted in his Latin, not asserted for this Greek locus. Work stub needed: origen-commentary-on-matthew. Mark 10:45 is candidate-only (Matthean parallel treated, Mark not explicitly cited). Packet entryKind: father. Citation (no URL in packet; recorded null): Origen, Commentary on Matthew 16.8 (on the ransom saying, Matt 20:28), Greek text; no pre-1929 public-domain English edition of this locus checked — summary-only, quote null. Modern English renderings not used for quotation. Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): atonement-mark-10-45, col-2-13-15, heb-2-14-15, atonement-1-cor-6-19-20.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Ransom-to-the-captor, victory, purchase and following/example elements (X8/X9). (D) 'Ransom theory' as a named model is a later label, dated when used. Universal-scope element flagged for pairing, not adjudicated.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "atonement-mark-10-45",
+        "col-2-13-15",
+        "heb-2-14-15",
+        "atonement-1-cor-6-19-20"
+      ],
+      "dateLabel": "c. AD 246-248",
+      "entryKind": "father",
+      "order": 1,
+      "passageIds": [
+        "1-pet-1-17-19"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit appeal to redemption by precious blood in the same locus, purchase element",
+          "evidenceLocator": "Commentary on Matthew 16.8",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "1-pet-1-17-19",
+          "reference": "1 Peter 1:17-19"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "ransom element thematic via the Matthean parallel (Matt 20:28) treated at 16.8; the Markan passage itself is not explicitly cited there",
+          "evidenceLocator": "Commentary on Matthew 16.8",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "atonement-mark-10-45",
+          "reference": "Mark 10:45"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "powers defeated element thematic",
+          "evidenceLocator": "Commentary on Matthew 16.8",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "col-2-13-15",
+          "reference": "Colossians 2:13-15"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "death's power broken and captives freed element thematic",
+          "evidenceLocator": "Commentary on Matthew 16.8",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "heb-2-14-15",
+          "reference": "Hebrews 2:14-15"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "bought-with-a-price element thematic",
+          "evidenceLocator": "Commentary on Matthew 16.8",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "atonement-1-cor-6-19-20",
+          "reference": "1 Corinthians 6:19-20"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-atonement-fathers-origen-001"
+    ],
+    "workId": "origen-commentary-on-matthew"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": null,
+    "explanation": "(C) Athanasius argues the Word took a mortal body so that, offered in the stead of all as an unstained offering and sacrifice, the debt of death owing from all might be paid, corruption undone, and death and the devil brought to nought, with incorruption and resurrection life clothed on humanity. Debt-paid, sacrifice, substitutionary stead, victory over death, and renewal or deification strands are inseparable in the argument and are recorded together.",
+    "historicalContext": "c. AD 318-335 (scope c. 318; date disputed)",
+    "id": "atonement-fathers-athanasius",
+    "notes": "FLAG: date c. 318 as scoped; composition dating is discussed and verification-pending. Scripture wording in his citations not reproduced. Packet entryKind: father. Citation (no URL in packet; recorded null): Athanasius, On the Incarnation 9.2, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, second series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): isa-53-4-6, john-10-11-18.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Athanasius, On the Incarnation 9.2, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, second series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892; public domain)",
+      "language": "English",
+      "location": "On the Incarnation 9.2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the Word of God naturally by offering His own temple and corporeal instrument for the life of all satisfied the debt by His death",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Debt, sacrifice, stead-of-all, victory and incorruption elements (X1/X5/X8/X10). (D) Later satisfaction or victory model labels must be dated and not read back as his system.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "isa-53-4-6",
+        "john-10-11-18"
+      ],
+      "dateLabel": "c. AD 318-335 (scope c. 318; date disputed)",
+      "entryKind": "father",
+      "order": 2,
+      "passageIds": [
+        "heb-2-14-15",
+        "2-cor-5-14-21"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation of death destroying the one who had the power of death, victory element",
+          "evidenceLocator": "On the Incarnation 10.4; 20.5",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "heb-2-14-15",
+          "reference": "Hebrews 2:14-15"
+        },
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "distinctive treatment keyed to the one-died-for-all element (2 Cor 5:14-15) within the frozen range",
+          "evidenceLocator": "On the Incarnation 10",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "2-cor-5-14-21",
+          "reference": "2 Corinthians 5:14-21"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "sin-bearing offering element thematic",
+          "evidenceLocator": "On the Incarnation 9-10",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "isa-53-4-6",
+          "reference": "Isaiah 53:4-6"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "life laid down for others element thematic",
+          "evidenceLocator": "On the Incarnation 9-10",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "john-10-11-18",
+          "reference": "John 10:11-18"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-atonement-fathers-athanasius-001"
+    ],
+    "workId": "athanasius-on-the-incarnation"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-of-nazianzus",
+    "citation": "Gregory of Nazianzus, Oration 45.22, trans. Charles Gordon Browne and James Edward Swallow, in Nicene and Post-Nicene Fathers, second series, vol. 7, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894; public domain); https://www.newadvent.org/fathers/310245.htm",
+    "explanation": "(C) Gregory refuses both crude answers to his own question: the blood was not a ransom paid to the evil one, which he calls an outrage, nor did the Father demand or delight in it as though he had oppressed humanity, since the Father would not receive Isaac but substituted the ram. Rather the Father accepts the offering because humanity must be sanctified by the humanity of God, who delivers humanity himself, overcomes the tyrant, and draws humanity to himself through the mediation of his Son. Sacrifice, ransom-questioning, victory, mediation and sanctification strands stand together.",
+    "historicalContext": "c. AD 383 (scope c. 380)",
+    "id": "atonement-fathers-gregory-of-nazianzus",
+    "notes": "FLAG: paschal oration setting; his reserve at the end of the section is part of the record. Work stub needed: gregory-of-nazianzus-oration-45. Scripture wording not reproduced. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): atonement-mark-10-45, heb-9-11-14, 1-pet-1-17-19.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Gregory of Nazianzus, Oration 45.22, trans. Charles Gordon Browne and James Edward Swallow, in Nicene and Post-Nicene Fathers, second series, vol. 7, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894; public domain); https://www.newadvent.org/fathers/310245.htm",
+      "language": "English",
+      "location": "Oration 45.22",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "To Whom was that Blood offered that was shed for us, and why was It shed?",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Ransom-payee critique, sacrifice, victory-over-tyrant, mediation and sanctification elements (X1/X8/X9/X10). (D) Later anti-ransom or moral labels are dated formulations, not his party name.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "atonement-mark-10-45",
+        "heb-9-11-14",
+        "1-pet-1-17-19"
+      ],
+      "dateLabel": "c. AD 383 (scope c. 380)",
+      "entryKind": "father",
+      "order": 3,
+      "passageIds": [
+        "gen-22-1-14"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit Isaac and substituted-ram reference in the quote locus, offering element",
+          "evidenceLocator": "Oration 45.22",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "gen-22-1-14",
+          "reference": "Genesis 22:1-14"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "ransom element thematic, payee questioned",
+          "evidenceLocator": "Oration 45.22",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "atonement-mark-10-45",
+          "reference": "Mark 10:45"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "high-priest and sacrifice element thematic",
+          "evidenceLocator": "Oration 45.22",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "heb-9-11-14",
+          "reference": "Hebrews 9:11-14"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "precious blood element thematic",
+          "evidenceLocator": "Oration 45.22",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1-pet-1-17-19",
+          "reference": "1 Peter 1:17-19"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-atonement-fathers-gregory-of-nazianzus-001"
+    ],
+    "workId": "gregory-of-nazianzus-oration-45"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": "Augustine, On the Trinity XIII.13.17, trans. Arthur West Haddan, rev. William G. T. Shedd, in Nicene and Post-Nicene Fathers, first series, vol. 3, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain); https://www.newadvent.org/fathers/130113.htm",
+    "explanation": "(C) Augustine teaches that humanity, justly held under the devil through sin, is rescued not by raw power but by righteousness: the sinless Christ, slain unjustly though he owed no death, pays what he did not owe, so debtors are dismissed free, justified in his blood, reconciled to God, and taught by his humility and example to conquer by righteousness before power. Mediator, sacrifice, debt, devil-defeated-by-justice, reconciliation and example strands are held together; extent and predestination questions are fenced to Salvation.",
+    "historicalContext": "c. AD 400-420",
+    "id": "atonement-fathers-augustine",
+    "notes": "FLAG: On the Trinity was composed over many years; date label is the scoped range, verification-pending. Scripture wording in his citations not reproduced. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): col-2-13-15, heb-2-14-15, atonement-rom-3-21-26.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Augustine, On the Trinity XIII.13.17, trans. Arthur West Haddan, rev. William G. T. Shedd, in Nicene and Post-Nicene Fathers, first series, vol. 3, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain); https://www.newadvent.org/fathers/130113.htm",
+      "language": "English",
+      "location": "On the Trinity XIII.13.17",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "But the devil was to be overcome, not by the power of God, but by His righteousness",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Mediator, sacrifice, debt, justice-defeats-devil, reconciliation and example elements (X6/X7/X8). (D) Later satisfaction, penal or victory system labels must be dated, not projected back whole.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "col-2-13-15",
+        "heb-2-14-15",
+        "atonement-rom-3-21-26"
+      ],
+      "dateLabel": "c. AD 400-420",
+      "entryKind": "father",
+      "order": 4,
+      "passageIds": [
+        "rom-5-9-11"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit justified-in-his-blood treatment keyed to Rom 5:9 in the chapters at the quote locus, wrath/reconciliation element",
+          "evidenceLocator": "On the Trinity XIII.14.18",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "rom-5-9-11",
+          "reference": "Romans 5:9-11"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "powers defeated element thematic",
+          "evidenceLocator": "On the Trinity XIII.13-15",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "col-2-13-15",
+          "reference": "Colossians 2:13-15"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "devil and death defeated element thematic",
+          "evidenceLocator": "On the Trinity XIII.13-15",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "heb-2-14-15",
+          "reference": "Hebrews 2:14-15"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "righteousness and justification element thematic",
+          "evidenceLocator": "On the Trinity XIII.11-14",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "atonement-rom-3-21-26",
+          "reference": "Romans 3:21-26"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-atonement-fathers-augustine-001"
+    ],
+    "workId": "augustine-on-the-trinity"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "anselm-of-canterbury",
+    "citation": null,
+    "explanation": "(C) Anselm argues in dialogue with Boso that sin is failure to render God his due honour, leaving a debt that must be repaid by satisfaction or followed by punishment if the order of the universe is not to be violated; since none but God can make a satisfaction greater than all besides God, and none but a human ought to make it, the God-man freely gives his unowed life, whose reward passes to humanity. He rejects any rights of the devil over humanity. Honour, debt, satisfaction-or-punishment, fittingness or necessity, free self-gift and ransom language in his closing chapters stand together; his account is not later penal substitution under another name.",
+    "historicalContext": "AD 1098",
+    "id": "atonement-fathers-anselm-of-canterbury",
+    "notes": "FLAG: dialogue argument proceeds largely by reason, bracketing Christ at the outset; honest zero asserted links, candidate-only. Boso's objections are not Anselm's position. Packet entryKind: father. Citation (no URL in packet; recorded null): Anselm of Canterbury, Cur Deus Homo II.7, trans. Sidney Norton Deane, in St. Anselm: Proslogium; Monologium; Cur Deus Homo (Chicago: Open Court, 1903; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): isa-53-10-12, atonement-mark-10-45, heb-9-11-14.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Anselm of Canterbury, Cur Deus Homo II.7, trans. Sidney Norton Deane, in St. Anselm: Proslogium; Monologium; Cur Deus Homo (Chicago: Open Court, 1903; public domain)",
+      "language": "English",
+      "location": "Cur Deus Homo II.7",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "it is necessary that the same being should be perfect God and perfect man, in order to make this atonement",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Satisfaction, honour, debt and God-man elements (X5/X6/X10). (D) 'Satisfaction theory' as a model label, and any penal-substitution reading of Anselm, are later formulations to be dated and paired, never assumed.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "isa-53-10-12",
+        "atonement-mark-10-45",
+        "heb-9-11-14"
+      ],
+      "dateLabel": "AD 1098",
+      "entryKind": "father",
+      "order": 5,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "offering for sin element thematic",
+          "evidenceLocator": "Cur Deus Homo I-II",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "isa-53-10-12",
+          "reference": "Isaiah 53:10-12"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "ransom language element thematic",
+          "evidenceLocator": "Cur Deus Homo II.20",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "atonement-mark-10-45",
+          "reference": "Mark 10:45"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "once-for-all offering element thematic",
+          "evidenceLocator": "Cur Deus Homo II",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "heb-9-11-14",
+          "reference": "Hebrews 9:11-14"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-atonement-fathers-anselm-of-canterbury-001"
+    ],
+    "workId": "anselm-of-canterbury-cur-deus-homo"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "peter-abelard",
+    "citation": null,
+    "explanation": "(C) Abelard, commenting on Romans 3, locates justification in the blood of Christ and reconciliation with God in the matchless grace by which the Son took human nature and, teaching by word and example, persevered to death, binding humanity to himself through love so that, kindled by so great a benefit, true charity fears to endure nothing for his sake. He also rejects a ransom owed to the devil and questions whether God required the death as a price, while retaining redemption and liberation-from-sin language elsewhere. Love-awakened, example, teaching, reconciliation and liberation strands are recorded together and paired with Anselm, never caricatured as example only.",
+    "historicalContext": "c. AD 1130s",
+    "id": "atonement-fathers-peter-abelard",
+    "notes": "FLAG: quote null summary-only per scope fallback. Author id peter-abelard already exists in christology authors-new/authors-parity — reused, no new author stub. Work stub needed: peter-abelard-commentary-on-romans. Packet entryKind: father. Citation (no URL in packet; recorded null): Peter Abelard, Commentary on Romans, on Rom 3:25-26 (c. 1130s); no pre-1929 public-domain English edition of this locus checked — summary-only, quote null. Modern English renderings not used for quotation. Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): rom-5-6-8, john-15-9-14, 1-pet-2-21-25.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Love-awakened, example, reconciliation and liberation elements (X6/X7). (D) 'Moral influence' or 'moral example theory' as a party label is a later formulation, dated when used.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "rom-5-6-8",
+        "john-15-9-14",
+        "1-pet-2-21-25"
+      ],
+      "dateLabel": "c. AD 1130s",
+      "entryKind": "father",
+      "order": 6,
+      "passageIds": [
+        "atonement-rom-3-21-26"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "distinctive treatment inside the frozen range at the quote locus, justification and reconciliation element",
+          "evidenceLocator": "Commentary on Romans, on Rom 3:25-26",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "atonement-rom-3-21-26",
+          "reference": "Romans 3:21-26"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "love shown in Christ's death element thematic",
+          "evidenceLocator": "Commentary on Romans, on Rom 3:25-26",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rom-5-6-8",
+          "reference": "Romans 5:6-8"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "love and laying down life element thematic",
+          "evidenceLocator": "Commentary on Romans, on Rom 3:25-26",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "john-15-9-14",
+          "reference": "John 15:9-14"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "example-to-follow element thematic",
+          "evidenceLocator": "Commentary on Romans, on Rom 3:25-26",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1-pet-2-21-25",
+          "reference": "1 Peter 2:21-25"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-atonement-fathers-peter-abelard-001"
+    ],
+    "workId": "peter-abelard-commentary-on-romans"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": null,
+    "explanation": "(C) Aquinas treats the Passion under several heads at once: by way of merit, of satisfaction (rendered atonement in the Dominican English), of sacrifice, of redemption, and of efficient causality, with Christ as head whose satisfaction belongs to his members. Suffering out of love and obedience, he argues, Christ gave more than compensation for the offence of the whole human race, by his charity, the dignity of his God-man life, and the extent of his grief, so the Passion is sufficient and superabundant. Merit, satisfaction, sacrifice, redemption, head-and-members and exemplary strands are recorded together.",
+    "historicalContext": "AD 1272-1273 (Tertia Pars; scope c. 1270s)",
+    "id": "atonement-fathers-thomas-aquinas",
+    "notes": "FLAG: objections in each article are opponents' arguments, not Aquinas's position. Dominican 'atonement' renders satisfactio; Latin term retained in summary. Packet entryKind: father. Citation (no URL in packet; recorded null): Thomas Aquinas, Summa Theologiae III, q. 48, a. 2, trans. Fathers of the English Dominican Province, second and revised edition (London: Burns, Oates and Washbourne, 1920; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): lev-16-15-22, isa-53-4-6.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae III, q. 48, a. 2, trans. Fathers of the English Dominican Province, second and revised edition (London: Burns, Oates and Washbourne, 1920; public domain)",
+      "language": "English",
+      "location": "Summa Theologiae III, q. 48, a. 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "He properly atones for an offense who offers something which the offended one loves equally, or even more than he detested the offense",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Merit, satisfaction, sacrifice, redemption and efficient/exemplary causality elements (X1/X6/X9/X10). (D) Scholastic distinctions and later merit-system labels are dated formulations, not passage claims.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "lev-16-15-22",
+        "isa-53-4-6"
+      ],
+      "dateLabel": "AD 1272-1273 (Tertia Pars; scope c. 1270s)",
+      "entryKind": "father",
+      "order": 7,
+      "passageIds": [
+        "1-john-2-1-2",
+        "1-pet-1-17-19"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation closing the respondeo at the quote locus, propitiation element",
+          "evidenceLocator": "Summa Theologiae III, q. 48, a. 2",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "1-john-2-1-2",
+          "reference": "1 John 2:1-2"
+        },
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "distinctive redemption-by-price treatment in the same question, redemption element",
+          "evidenceLocator": "Summa Theologiae III, q. 48, a. 4",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "1-pet-1-17-19",
+          "reference": "1 Peter 1:17-19"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "sacrifice element thematic",
+          "evidenceLocator": "Summa Theologiae III, q. 48, a. 3",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "lev-16-15-22",
+          "reference": "Leviticus 16:15-22"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "sin-bearing element thematic",
+          "evidenceLocator": "Summa Theologiae III, q. 48",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "isa-53-4-6",
+          "reference": "Isaiah 53:4-6"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-atonement-fathers-thomas-aquinas-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": null,
+    "explanation": "(C) Luther insists the weight lies on 'for us': Christ, innocent in his own person, sustains the person of all sinners, takes their sins on himself, is made a curse and sin for them, and dies under wrath, so that blessing, righteousness and life transfer to believers in the happy exchange. Curse-borne, sin-bearing sacrifice, exchange, and devil, death and law defeated strands stand together in his preaching and commentary; he is not reduced to a later penal system label.",
+    "historicalContext": "AD 1531-1535 (Galatians lectures/published; scope 1517-1535)",
+    "id": "atonement-fathers-martin-luther",
+    "notes": "FLAG: translation-mediation — Middleton English of the Latin commentary, itself edited from lectures; happy-exchange strand is from his wider 1517-1535 work, quote locus is Galatians. Scripture wording in citations not reproduced beyond his own prose. Packet entryKind: father. Citation (no URL in packet; recorded null): Martin Luther, Commentary on Galatians, on Gal 3:13 (lectures 1531, published 1535), trans. Erasmus Middleton (London, 1807; public domain; later reprints) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): isa-53-4-6, col-2-13-15.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Martin Luther, Commentary on Galatians, on Gal 3:13 (lectures 1531, published 1535), trans. Erasmus Middleton (London, 1807; public domain; later reprints)",
+      "language": "English",
+      "location": "Commentary on Galatians, on Gal 3:13",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For he saith not, that Christ was made a curse for himself, but for us",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Curse-borne, exchange, sacrifice and victory-over-devil/death/law elements (X5/X6/X8). (D) 'Penal substitution' as a system label postdates Luther and must be dated when used.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "isa-53-4-6",
+        "col-2-13-15"
+      ],
+      "dateLabel": "AD 1531-1535 (Galatians lectures/published; scope 1517-1535)",
+      "entryKind": "father",
+      "order": 8,
+      "passageIds": [
+        "gal-3-10-14",
+        "deut-21-22-23",
+        "2-cor-5-21"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit exposition inside the frozen range at the quote locus, curse element",
+          "evidenceLocator": "Commentary on Galatians, on Gal 3:13",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "gal-3-10-14",
+          "reference": "Galatians 3:10-14"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit hanging-on-a-tree reference at the quote locus, curse element",
+          "evidenceLocator": "Commentary on Galatians, on Gal 3:13",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "deut-21-22-23",
+          "reference": "Deuteronomy 21:22-23"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit made-sin-for-us appeal in the same exposition, sin-borne element",
+          "evidenceLocator": "Commentary on Galatians, on Gal 3:13",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "2-cor-5-21",
+          "reference": "2 Corinthians 5:21"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "sin-bearing element thematic",
+          "evidenceLocator": "Commentary on Galatians, on Gal 3:13",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "isa-53-4-6",
+          "reference": "Isaiah 53:4-6"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "law and powers defeated element thematic",
+          "evidenceLocator": "Commentary on Galatians, on Gal 3:13",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "col-2-13-15",
+          "reference": "Colossians 2:13-15"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-atonement-fathers-martin-luther-001"
+    ],
+    "workId": "martin-luther-commentary-on-galatians"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "(C) Calvin expounds Christ's death as condemnation and curse transferred to him as criminal and surety, expiation and propitiation satisfying righteous judgment, the penalty borne in body and soul including the descent element, and yet also victory: by enduring the curse he repressed, broke and annihilated its force, and by resurrection triumphs over death. Penal, sacrificial, ransom-price, reconciliation, merit-by-obedience and victory strands are held together, with his own limit that God was not made hostile to the Son.",
+    "historicalContext": "AD 1559",
+    "id": "atonement-fathers-john-calvin",
+    "notes": "FLAG: Beveridge wording discipline; final Latin edition 1559. Scripture wording in his citations not reproduced. Packet entryKind: father. Citation (no URL in packet; recorded null): John Calvin, Institutes of the Christian Religion II.xvi.5 (1559), trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): atonement-rom-3-21-26, lev-16-15-22.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion II.xvi.5 (1559), trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain)",
+      "language": "English",
+      "location": "Institutes II.xvi.5",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the guilt which made us liable to punishment was transferred to the head of the Son of God",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Penal transfer, expiation, curse, descent, victory and reconciliation elements (X5/X6/X7/X8). (D) 'Penal substitution' as a named system is a later label, dated when used, not Calvin's party name.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "atonement-rom-3-21-26",
+        "lev-16-15-22"
+      ],
+      "dateLabel": "AD 1559",
+      "entryKind": "father",
+      "order": 9,
+      "passageIds": [
+        "gal-3-10-14",
+        "isa-53-4-6",
+        "2-cor-5-21"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "distinctive curse-transferred treatment keyed to Gal 3:10, 13 near the quote locus, curse element",
+          "evidenceLocator": "Institutes II.xvi.6",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "gal-3-10-14",
+          "reference": "Galatians 3:10-14"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit servant reference (Isa 53:5-6, 10) in the same section, guilt laid on him element",
+          "evidenceLocator": "Institutes II.xvi.6",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "isa-53-4-6",
+          "reference": "Isaiah 53:4-6"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit made-sin appeal in the same section, sin-borne element",
+          "evidenceLocator": "Institutes II.xvi.6",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "2-cor-5-21",
+          "reference": "2 Corinthians 5:21"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "propitiation and righteousness element thematic",
+          "evidenceLocator": "Institutes II.xvi.2-6",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "atonement-rom-3-21-26",
+          "reference": "Romans 3:21-26"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "sacrificial sin-bearing element thematic",
+          "evidenceLocator": "Institutes II.xvi.6",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "lev-16-15-22",
+          "reference": "Leviticus 16:15-22"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-atonement-fathers-john-calvin-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "hugo-grotius",
+    "citation": null,
+    "explanation": "(C) Grotius defends satisfaction against Socinus by arguing God must be considered not as a private creditor who may simply waive a debt, but as Ruler of the universe, for whom punishment and liberation from punishment are acts of government. Christ's suffering, inflicted on account of sins, has the character of punishment and serves as the public, costly ground on which God relaxes or dispenses the law's sentence while upholding its honour and deterring sin. Satisfaction, punishment-borne, rectoral or governmental justice, propitiation, reconciliation, redemption and expiation strands are argued chapter by chapter and recorded together.",
+    "historicalContext": "AD 1617",
+    "id": "atonement-fathers-hugo-grotius",
+    "notes": "FLAG: Foster translation from the 1679 Amsterdam theological works. Author and work stubs needed: hugo-grotius, hugo-grotius-defence-of-the-catholic-faith (neither found in existing doctrine files). Packet entryKind: father. Citation (no URL in packet; recorded null): Hugo Grotius, A Defence of the Catholic Faith Concerning the Satisfaction of Christ, against Faustus Socinus, ch. 2 (1617), trans. Frank Hugh Foster (Andover, MA: Warren F. Draper, 1889; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): atonement-rom-3-21-26, 1-john-2-1-2.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Hugo Grotius, A Defence of the Catholic Faith Concerning the Satisfaction of Christ, against Faustus Socinus, ch. 2 (1617), trans. Frank Hugh Foster (Andover, MA: Warren F. Draper, 1889; public domain)",
+      "language": "English",
+      "location": "Defence, ch. 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "In all this subject God must be treated as a Ruler",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Rectoral/governmental, satisfaction, punishment and reconciliation elements (X6/X7). (D) 'Governmental theory' is a later name for this account, dated when used; Grotius presented it as defence of catholic faith.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "atonement-rom-3-21-26",
+        "1-john-2-1-2"
+      ],
+      "dateLabel": "AD 1617",
+      "entryKind": "father",
+      "order": 10,
+      "passageIds": [
+        "isa-53-4-6",
+        "2-cor-5-21"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "distinctive treatment of the servant bearing sins in the scriptural survey opening the work, punishment-borne element",
+          "evidenceLocator": "Defence, ch. 1",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "isa-53-4-6",
+          "reference": "Isaiah 53:4-6"
+        },
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "distinctive made-sin treatment in the same scriptural survey, sin-borne element",
+          "evidenceLocator": "Defence, ch. 1",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "2-cor-5-21",
+          "reference": "2 Corinthians 5:21"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "propitiation and righteousness element thematic",
+          "evidenceLocator": "Defence, chs. 1, 6",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "atonement-rom-3-21-26",
+          "reference": "Romans 3:21-26"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "propitiation element thematic",
+          "evidenceLocator": "Defence, ch. 6",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1-john-2-1-2",
+          "reference": "1 John 2:1-2"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-atonement-fathers-hugo-grotius-001"
+    ],
+    "workId": "hugo-grotius-defence-of-the-catholic-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-owen",
+    "citation": null,
+    "explanation": "(C) Owen argues Christ by his death made full satisfaction to the justice of God for those for whom he died, taking and bearing their sins laid on him, undergoing the punishment and wrath due to them in their stead as surety, paying a valuable price and ransom into the Father's hands, and thereby actually procuring pardon, reconciliation and eternal life for the elect rather than merely making salvation possible for all. Satisfaction, substitution, ransom-price, scapegoat, wrath-borne and definite-intent strands stand together, paired with extent dissent elsewhere in the timeline.",
+    "historicalContext": "AD 1647-1648",
+    "id": "atonement-fathers-john-owen",
+    "notes": "FLAG: first published 1647, dated 1648 in some issues; scoped range retained. Work stub needed: john-owen-the-death-of-death-in-the-death-of-christ. Scripture wording in citations not reproduced. Packet entryKind: father. Citation (no URL in packet; recorded null): John Owen, The Death of Death in the Death of Christ, Book III, ch. vii (1647), in The Works of John Owen, vol. 10, ed. William H. Goold (Edinburgh: Johnstone and Hunter, 1852; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): john-10-11-18, atonement-rom-8-31-39.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Owen, The Death of Death in the Death of Christ, Book III, ch. vii (1647), in The Works of John Owen, vol. 10, ed. William H. Goold (Edinburgh: Johnstone and Hunter, 1852; public domain)",
+      "language": "English",
+      "location": "Death of Death, Book III, ch. vii",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Satisfaction is a term borrowed from the law, applied properly to things, thence translated and accommodated unto persons; and it is a full compensation of the creditor from the debtor",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Satisfaction, surety, ransom and definite/particular redemption elements (X5/X6/X9). (D) 'Definite atonement' and 'particular redemption' as system terms are dated formulations, paired with universal-provision readings, no referee.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "john-10-11-18",
+        "atonement-rom-8-31-39"
+      ],
+      "dateLabel": "AD 1647-1648",
+      "entryKind": "father",
+      "order": 11,
+      "passageIds": [
+        "lev-16-15-22",
+        "isa-53-10-12"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "distinctive sent-away-goat bearing sins treatment at the quote locus, sin-bearing element",
+          "evidenceLocator": "Death of Death, Book III, ch. vii",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "lev-16-15-22",
+          "reference": "Leviticus 16:15-22"
+        },
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "distinctive soul-as-offering-for-sin treatment in the same chapter, offering element",
+          "evidenceLocator": "Death of Death, Book III, ch. vii",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "isa-53-10-12",
+          "reference": "Isaiah 53:10-12"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "life laid down for the sheep element thematic, extent argued",
+          "evidenceLocator": "Death of Death, Book III",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "john-10-11-18",
+          "reference": "John 10:11-18"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "God giving up his Son for us element thematic",
+          "evidenceLocator": "Death of Death, Book III, ch. ix",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "atonement-rom-8-31-39",
+          "reference": "Romans 8:31-39"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-atonement-fathers-john-owen-001"
+    ],
+    "workId": "john-owen-the-death-of-death-in-the-death-of-christ"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wesley",
+    "citation": null,
+    "explanation": "(C) Wesley preaches grace free in all and free for all: salvation depends on no power or merit in the receiver, and Christ's death and God's giving of his Son are for all, against a decree restricting the provision to a chosen few. Universal provision, unmerited grace, love for the world and the ungodly, and the call to all who will come stand together; his wider teaching retains satisfaction and substitution language for Christ's death, so he is not reduced to an extent slogan. Paired with Owen and Dort, no referee.",
+    "historicalContext": "AD 1740 (18th c.)",
+    "id": "atonement-fathers-john-wesley",
+    "notes": "FLAG: Jackson wording and capitalisation retained; sermon numbering varies by edition (Jackson 128). Work stub needed: john-wesley-free-grace-sermon. Scripture wording in the sermon text not reproduced in the quote. Packet entryKind: father. Citation (no URL in packet; recorded null): John Wesley, Free Grace, sermon preached at Bristol (1740, per the Jackson edition heading), in The Works of John Wesley, Jackson edition, vol. 7 (London: Wesleyan Conference Office, 1872; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): 1-john-2-1-2, john-3-14-17.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Wesley, Free Grace, sermon preached at Bristol (1740, per the Jackson edition heading), in The Works of John Wesley, Jackson edition, vol. 7 (London: Wesleyan Conference Office, 1872; public domain)",
+      "language": "English",
+      "location": "Free Grace, para. 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The grace or love of God, whence cometh our salvation, is FREE IN ALL, and FREE FOR ALL",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Universal provision and Arminian extent element (X6/X7/X9). (D) 'Unlimited atonement' as a system term is a later label, dated when used.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "1-john-2-1-2",
+        "john-3-14-17"
+      ],
+      "dateLabel": "AD 1740 (18th c.)",
+      "entryKind": "father",
+      "order": 12,
+      "passageIds": [
+        "atonement-rom-8-31-39",
+        "rom-5-6-8"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit sermon text inside the frozen range at the quote locus, Son given up for us all element",
+          "evidenceLocator": "Free Grace, text Rom 8:32, paras. 1-2",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "atonement-rom-8-31-39",
+          "reference": "Romans 8:31-39"
+        },
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "distinctive Christ-died-for-the-ungodly treatment opening the sermon, love-for-sinners element",
+          "evidenceLocator": "Free Grace, para. 1",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "rom-5-6-8",
+          "reference": "Romans 5:6-8"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "propitiation for the whole world element thematic, extent argued",
+          "evidenceLocator": "Free Grace, paras. 20-22",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1-john-2-1-2",
+          "reference": "1 John 2:1-2"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "God loving the world element thematic",
+          "evidenceLocator": "Free Grace, paras. 1-4",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "john-3-14-17",
+          "reference": "John 3:14-17"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-atonement-fathers-john-wesley-001"
+    ],
+    "workId": "john-wesley-free-grace-sermon"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gustaf-aulen",
+    "citation": null,
+    "explanation": "(C/D) Aulén proposes a three-type historical scheme: a classic or dramatic type, continuous from the New Testament through Irenaeus and the Greek fathers and recovered by Luther, in which God in Christ does battle with and triumphs over sin, death and the devil and reconciles the world to himself; a Latin or objective type from Anselm, in which satisfaction is offered by Christ as man to God; and a subjective type from Abelard, in which the cross works by moral influence. He advocates the classic type and argues the fathers' ransom language meant liberation from bondage, not a literal business transaction with the devil. The scheme itself, including its typology and its patristic claim, is a modern formulation and is contested; it is recorded as such, never as a patristic label, and paired with satisfaction and penal readings with no referee.",
+    "historicalContext": "AD 1931",
+    "id": "atonement-fathers-gustaf-aulen",
+    "notes": "FLAG: summary-only, quote null, in copyright per scope. Author and work stubs needed: gustaf-aulen, gustaf-aulen-christus-victor (neither found in existing doctrine files). Honest zero asserted links: historical survey, no single passage locus. Packet entryKind: father. Citation (no URL in packet; recorded null): Gustaf Aulén, Christus Victor: An Historical Study of the Three Main Types of the Idea of Atonement (Swedish 1930; English trans. A. G. Hebert, London: SPCK, 1931) — in copyright, summary-only, quote null Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): col-2-13-15, heb-2-14-15, atonement-mark-10-45.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) 'Christus Victor' as a named theory and the classic/Latin/subjective typology are Aulén's 1930-1931 formulations, dated and never projected back onto the fathers or passages. (C) His historical claim about earlier writers is attributed to him.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "col-2-13-15",
+        "heb-2-14-15",
+        "atonement-mark-10-45"
+      ],
+      "dateLabel": "AD 1931",
+      "entryKind": "father",
+      "order": 13,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "powers triumphed over element thematic",
+          "evidenceLocator": "Christus Victor (1931)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "col-2-13-15",
+          "reference": "Colossians 2:13-15"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "death and devil defeated element thematic",
+          "evidenceLocator": "Christus Victor (1931)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "heb-2-14-15",
+          "reference": "Hebrews 2:14-15"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "ransom reinterpreted as liberation element thematic",
+          "evidenceLocator": "Christus Victor (1931)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "atonement-mark-10-45",
+          "reference": "Mark 10:45"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-atonement-fathers-gustaf-aulen-001"
+    ],
+    "workId": "gustaf-aulen-christus-victor"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": null,
+    "explanation": "explicit appeal to redemption by precious blood in the same locus, purchase element",
+    "historicalContext": "c. AD 246-248",
+    "id": "origen-1-pet-1-17-19-004",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry atonement-fathers-origen); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL. Quote-null sustained per packet; summary only.",
+    "passageId": "1-pet-1-17-19",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Ransom-to-the-captor, victory, purchase and following/example elements (X8/X9). (D) 'Ransom theory' as a named model is a later label, dated when used. Universal-scope element flagged for pairing, not adjudicated.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-origen-1-pet-1-17-19-004-001"
+    ],
+    "workId": "origen-commentary-on-matthew"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": null,
+    "explanation": "explicit citation of death destroying the one who had the power of death, victory element",
+    "historicalContext": "c. AD 318-335 (scope c. 318; date disputed)",
+    "id": "athanasius-heb-2-14-15-009",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry atonement-fathers-athanasius); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "heb-2-14-15",
+    "quotation": {
+      "edition": "Athanasius, On the Incarnation 9.2, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, second series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892; public domain)",
+      "language": "English",
+      "location": "On the Incarnation 9.2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the Word of God naturally by offering His own temple and corporeal instrument for the life of all satisfied the debt by His death",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Debt, sacrifice, stead-of-all, victory and incorruption elements (X1/X5/X8/X10). (D) Later satisfaction or victory model labels must be dated and not read back as his system.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-athanasius-heb-2-14-15-009-001"
+    ],
+    "workId": "athanasius-on-the-incarnation"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": null,
+    "explanation": "distinctive treatment keyed to the one-died-for-all element (2 Cor 5:14-15) within the frozen range",
+    "historicalContext": "c. AD 318-335 (scope c. 318; date disputed)",
+    "id": "athanasius-2-cor-5-14-21-010",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry atonement-fathers-athanasius); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "2-cor-5-14-21",
+    "quotation": {
+      "edition": "Athanasius, On the Incarnation 9.2, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, second series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892; public domain)",
+      "language": "English",
+      "location": "On the Incarnation 9.2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the Word of God naturally by offering His own temple and corporeal instrument for the life of all satisfied the debt by His death",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Debt, sacrifice, stead-of-all, victory and incorruption elements (X1/X5/X8/X10). (D) Later satisfaction or victory model labels must be dated and not read back as his system.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-athanasius-2-cor-5-14-21-010-001"
+    ],
+    "workId": "athanasius-on-the-incarnation"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-of-nazianzus",
+    "citation": "Gregory of Nazianzus, Oration 45.22, trans. Charles Gordon Browne and James Edward Swallow, in Nicene and Post-Nicene Fathers, second series, vol. 7, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894; public domain); https://www.newadvent.org/fathers/310245.htm",
+    "explanation": "explicit Isaac and substituted-ram reference in the quote locus, offering element",
+    "historicalContext": "c. AD 383 (scope c. 380)",
+    "id": "gregory-of-nazianzus-gen-22-1-14-013",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry atonement-fathers-gregory-of-nazianzus); explanation is the packet passageLinkEvidence element.",
+    "passageId": "gen-22-1-14",
+    "quotation": {
+      "edition": "Gregory of Nazianzus, Oration 45.22, trans. Charles Gordon Browne and James Edward Swallow, in Nicene and Post-Nicene Fathers, second series, vol. 7, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894; public domain); https://www.newadvent.org/fathers/310245.htm",
+      "language": "English",
+      "location": "Oration 45.22",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "To Whom was that Blood offered that was shed for us, and why was It shed?",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Ransom-payee critique, sacrifice, victory-over-tyrant, mediation and sanctification elements (X1/X8/X9/X10). (D) Later anti-ransom or moral labels are dated formulations, not his party name.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-gregory-of-nazianzus-gen-22-1-14-013-001"
+    ],
+    "workId": "gregory-of-nazianzus-oration-45"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": "Augustine, On the Trinity XIII.13.17, trans. Arthur West Haddan, rev. William G. T. Shedd, in Nicene and Post-Nicene Fathers, first series, vol. 3, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain); https://www.newadvent.org/fathers/130113.htm",
+    "explanation": "explicit justified-in-his-blood treatment keyed to Rom 5:9 in the chapters at the quote locus, wrath/reconciliation element",
+    "historicalContext": "c. AD 400-420",
+    "id": "augustine-rom-5-9-11-017",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry atonement-fathers-augustine); explanation is the packet passageLinkEvidence element.",
+    "passageId": "rom-5-9-11",
+    "quotation": {
+      "edition": "Augustine, On the Trinity XIII.13.17, trans. Arthur West Haddan, rev. William G. T. Shedd, in Nicene and Post-Nicene Fathers, first series, vol. 3, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain); https://www.newadvent.org/fathers/130113.htm",
+      "language": "English",
+      "location": "On the Trinity XIII.13.17",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "But the devil was to be overcome, not by the power of God, but by His righteousness",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Mediator, sacrifice, debt, justice-defeats-devil, reconciliation and example elements (X6/X7/X8). (D) Later satisfaction, penal or victory system labels must be dated, not projected back whole.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-rom-5-9-11-017-001"
+    ],
+    "workId": "augustine-on-the-trinity"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "peter-abelard",
+    "citation": null,
+    "explanation": "distinctive treatment inside the frozen range at the quote locus, justification and reconciliation element",
+    "historicalContext": "c. AD 1130s",
+    "id": "peter-abelard-rom-3-21-26-024",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry atonement-fathers-peter-abelard); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL. Quote-null sustained per packet; summary only.",
+    "passageId": "atonement-rom-3-21-26",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Love-awakened, example, reconciliation and liberation elements (X6/X7). (D) 'Moral influence' or 'moral example theory' as a party label is a later formulation, dated when used.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-peter-abelard-rom-3-21-26-024-001"
+    ],
+    "workId": "peter-abelard-commentary-on-romans"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": null,
+    "explanation": "explicit citation closing the respondeo at the quote locus, propitiation element",
+    "historicalContext": "AD 1272-1273 (Tertia Pars; scope c. 1270s)",
+    "id": "thomas-aquinas-1-john-2-1-2-028",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry atonement-fathers-thomas-aquinas); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "1-john-2-1-2",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae III, q. 48, a. 2, trans. Fathers of the English Dominican Province, second and revised edition (London: Burns, Oates and Washbourne, 1920; public domain)",
+      "language": "English",
+      "location": "Summa Theologiae III, q. 48, a. 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "He properly atones for an offense who offers something which the offended one loves equally, or even more than he detested the offense",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Merit, satisfaction, sacrifice, redemption and efficient/exemplary causality elements (X1/X6/X9/X10). (D) Scholastic distinctions and later merit-system labels are dated formulations, not passage claims.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-1-john-2-1-2-028-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": null,
+    "explanation": "distinctive redemption-by-price treatment in the same question, redemption element",
+    "historicalContext": "AD 1272-1273 (Tertia Pars; scope c. 1270s)",
+    "id": "thomas-aquinas-1-pet-1-17-19-029",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry atonement-fathers-thomas-aquinas); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "1-pet-1-17-19",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae III, q. 48, a. 2, trans. Fathers of the English Dominican Province, second and revised edition (London: Burns, Oates and Washbourne, 1920; public domain)",
+      "language": "English",
+      "location": "Summa Theologiae III, q. 48, a. 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "He properly atones for an offense who offers something which the offended one loves equally, or even more than he detested the offense",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Merit, satisfaction, sacrifice, redemption and efficient/exemplary causality elements (X1/X6/X9/X10). (D) Scholastic distinctions and later merit-system labels are dated formulations, not passage claims.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-1-pet-1-17-19-029-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": null,
+    "explanation": "explicit exposition inside the frozen range at the quote locus, curse element",
+    "historicalContext": "AD 1531-1535 (Galatians lectures/published; scope 1517-1535)",
+    "id": "martin-luther-gal-3-10-14-032",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry atonement-fathers-martin-luther); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "gal-3-10-14",
+    "quotation": {
+      "edition": "Martin Luther, Commentary on Galatians, on Gal 3:13 (lectures 1531, published 1535), trans. Erasmus Middleton (London, 1807; public domain; later reprints)",
+      "language": "English",
+      "location": "Commentary on Galatians, on Gal 3:13",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For he saith not, that Christ was made a curse for himself, but for us",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Curse-borne, exchange, sacrifice and victory-over-devil/death/law elements (X5/X6/X8). (D) 'Penal substitution' as a system label postdates Luther and must be dated when used.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-martin-luther-gal-3-10-14-032-001"
+    ],
+    "workId": "martin-luther-commentary-on-galatians"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": null,
+    "explanation": "explicit hanging-on-a-tree reference at the quote locus, curse element",
+    "historicalContext": "AD 1531-1535 (Galatians lectures/published; scope 1517-1535)",
+    "id": "martin-luther-deut-21-22-23-033",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry atonement-fathers-martin-luther); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "deut-21-22-23",
+    "quotation": {
+      "edition": "Martin Luther, Commentary on Galatians, on Gal 3:13 (lectures 1531, published 1535), trans. Erasmus Middleton (London, 1807; public domain; later reprints)",
+      "language": "English",
+      "location": "Commentary on Galatians, on Gal 3:13",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For he saith not, that Christ was made a curse for himself, but for us",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Curse-borne, exchange, sacrifice and victory-over-devil/death/law elements (X5/X6/X8). (D) 'Penal substitution' as a system label postdates Luther and must be dated when used.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-martin-luther-deut-21-22-23-033-001"
+    ],
+    "workId": "martin-luther-commentary-on-galatians"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": null,
+    "explanation": "explicit made-sin-for-us appeal in the same exposition, sin-borne element",
+    "historicalContext": "AD 1531-1535 (Galatians lectures/published; scope 1517-1535)",
+    "id": "martin-luther-2-cor-5-21-034",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry atonement-fathers-martin-luther); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "2-cor-5-21",
+    "quotation": {
+      "edition": "Martin Luther, Commentary on Galatians, on Gal 3:13 (lectures 1531, published 1535), trans. Erasmus Middleton (London, 1807; public domain; later reprints)",
+      "language": "English",
+      "location": "Commentary on Galatians, on Gal 3:13",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For he saith not, that Christ was made a curse for himself, but for us",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Curse-borne, exchange, sacrifice and victory-over-devil/death/law elements (X5/X6/X8). (D) 'Penal substitution' as a system label postdates Luther and must be dated when used.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-martin-luther-2-cor-5-21-034-001"
+    ],
+    "workId": "martin-luther-commentary-on-galatians"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "distinctive curse-transferred treatment keyed to Gal 3:10, 13 near the quote locus, curse element",
+    "historicalContext": "AD 1559",
+    "id": "john-calvin-gal-3-10-14-037",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry atonement-fathers-john-calvin); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "gal-3-10-14",
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion II.xvi.5 (1559), trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain)",
+      "language": "English",
+      "location": "Institutes II.xvi.5",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the guilt which made us liable to punishment was transferred to the head of the Son of God",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Penal transfer, expiation, curse, descent, victory and reconciliation elements (X5/X6/X7/X8). (D) 'Penal substitution' as a named system is a later label, dated when used, not Calvin's party name.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-gal-3-10-14-037-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "explicit servant reference (Isa 53:5-6, 10) in the same section, guilt laid on him element",
+    "historicalContext": "AD 1559",
+    "id": "john-calvin-isa-53-4-6-038",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry atonement-fathers-john-calvin); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "isa-53-4-6",
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion II.xvi.5 (1559), trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain)",
+      "language": "English",
+      "location": "Institutes II.xvi.5",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the guilt which made us liable to punishment was transferred to the head of the Son of God",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Penal transfer, expiation, curse, descent, victory and reconciliation elements (X5/X6/X7/X8). (D) 'Penal substitution' as a named system is a later label, dated when used, not Calvin's party name.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-isa-53-4-6-038-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "explicit made-sin appeal in the same section, sin-borne element",
+    "historicalContext": "AD 1559",
+    "id": "john-calvin-2-cor-5-21-039",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry atonement-fathers-john-calvin); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "2-cor-5-21",
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion II.xvi.5 (1559), trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain)",
+      "language": "English",
+      "location": "Institutes II.xvi.5",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the guilt which made us liable to punishment was transferred to the head of the Son of God",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Penal transfer, expiation, curse, descent, victory and reconciliation elements (X5/X6/X7/X8). (D) 'Penal substitution' as a named system is a later label, dated when used, not Calvin's party name.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-2-cor-5-21-039-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "hugo-grotius",
+    "citation": null,
+    "explanation": "distinctive treatment of the servant bearing sins in the scriptural survey opening the work, punishment-borne element",
+    "historicalContext": "AD 1617",
+    "id": "hugo-grotius-isa-53-4-6-042",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry atonement-fathers-hugo-grotius); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "isa-53-4-6",
+    "quotation": {
+      "edition": "Hugo Grotius, A Defence of the Catholic Faith Concerning the Satisfaction of Christ, against Faustus Socinus, ch. 2 (1617), trans. Frank Hugh Foster (Andover, MA: Warren F. Draper, 1889; public domain)",
+      "language": "English",
+      "location": "Defence, ch. 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "In all this subject God must be treated as a Ruler",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Rectoral/governmental, satisfaction, punishment and reconciliation elements (X6/X7). (D) 'Governmental theory' is a later name for this account, dated when used; Grotius presented it as defence of catholic faith.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-hugo-grotius-isa-53-4-6-042-001"
+    ],
+    "workId": "hugo-grotius-defence-of-the-catholic-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "hugo-grotius",
+    "citation": null,
+    "explanation": "distinctive made-sin treatment in the same scriptural survey, sin-borne element",
+    "historicalContext": "AD 1617",
+    "id": "hugo-grotius-2-cor-5-21-043",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry atonement-fathers-hugo-grotius); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "2-cor-5-21",
+    "quotation": {
+      "edition": "Hugo Grotius, A Defence of the Catholic Faith Concerning the Satisfaction of Christ, against Faustus Socinus, ch. 2 (1617), trans. Frank Hugh Foster (Andover, MA: Warren F. Draper, 1889; public domain)",
+      "language": "English",
+      "location": "Defence, ch. 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "In all this subject God must be treated as a Ruler",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Rectoral/governmental, satisfaction, punishment and reconciliation elements (X6/X7). (D) 'Governmental theory' is a later name for this account, dated when used; Grotius presented it as defence of catholic faith.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-hugo-grotius-2-cor-5-21-043-001"
+    ],
+    "workId": "hugo-grotius-defence-of-the-catholic-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-owen",
+    "citation": null,
+    "explanation": "distinctive sent-away-goat bearing sins treatment at the quote locus, sin-bearing element",
+    "historicalContext": "AD 1647-1648",
+    "id": "john-owen-lev-16-15-22-046",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry atonement-fathers-john-owen); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "lev-16-15-22",
+    "quotation": {
+      "edition": "John Owen, The Death of Death in the Death of Christ, Book III, ch. vii (1647), in The Works of John Owen, vol. 10, ed. William H. Goold (Edinburgh: Johnstone and Hunter, 1852; public domain)",
+      "language": "English",
+      "location": "Death of Death, Book III, ch. vii",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Satisfaction is a term borrowed from the law, applied properly to things, thence translated and accommodated unto persons; and it is a full compensation of the creditor from the debtor",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Satisfaction, surety, ransom and definite/particular redemption elements (X5/X6/X9). (D) 'Definite atonement' and 'particular redemption' as system terms are dated formulations, paired with universal-provision readings, no referee.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-owen-lev-16-15-22-046-001"
+    ],
+    "workId": "john-owen-the-death-of-death-in-the-death-of-christ"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-owen",
+    "citation": null,
+    "explanation": "distinctive soul-as-offering-for-sin treatment in the same chapter, offering element",
+    "historicalContext": "AD 1647-1648",
+    "id": "john-owen-isa-53-10-12-047",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry atonement-fathers-john-owen); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "isa-53-10-12",
+    "quotation": {
+      "edition": "John Owen, The Death of Death in the Death of Christ, Book III, ch. vii (1647), in The Works of John Owen, vol. 10, ed. William H. Goold (Edinburgh: Johnstone and Hunter, 1852; public domain)",
+      "language": "English",
+      "location": "Death of Death, Book III, ch. vii",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Satisfaction is a term borrowed from the law, applied properly to things, thence translated and accommodated unto persons; and it is a full compensation of the creditor from the debtor",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Satisfaction, surety, ransom and definite/particular redemption elements (X5/X6/X9). (D) 'Definite atonement' and 'particular redemption' as system terms are dated formulations, paired with universal-provision readings, no referee.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-owen-isa-53-10-12-047-001"
+    ],
+    "workId": "john-owen-the-death-of-death-in-the-death-of-christ"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wesley",
+    "citation": null,
+    "explanation": "explicit sermon text inside the frozen range at the quote locus, Son given up for us all element",
+    "historicalContext": "AD 1740 (18th c.)",
+    "id": "john-wesley-rom-8-31-39-050",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry atonement-fathers-john-wesley); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "atonement-rom-8-31-39",
+    "quotation": {
+      "edition": "John Wesley, Free Grace, sermon preached at Bristol (1740, per the Jackson edition heading), in The Works of John Wesley, Jackson edition, vol. 7 (London: Wesleyan Conference Office, 1872; public domain)",
+      "language": "English",
+      "location": "Free Grace, para. 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The grace or love of God, whence cometh our salvation, is FREE IN ALL, and FREE FOR ALL",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Universal provision and Arminian extent element (X6/X7/X9). (D) 'Unlimited atonement' as a system term is a later label, dated when used.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-wesley-rom-8-31-39-050-001"
+    ],
+    "workId": "john-wesley-free-grace-sermon"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wesley",
+    "citation": null,
+    "explanation": "distinctive Christ-died-for-the-ungodly treatment opening the sermon, love-for-sinners element",
+    "historicalContext": "AD 1740 (18th c.)",
+    "id": "john-wesley-rom-5-6-8-051",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry atonement-fathers-john-wesley); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "rom-5-6-8",
+    "quotation": {
+      "edition": "John Wesley, Free Grace, sermon preached at Bristol (1740, per the Jackson edition heading), in The Works of John Wesley, Jackson edition, vol. 7 (London: Wesleyan Conference Office, 1872; public domain)",
+      "language": "English",
+      "location": "Free Grace, para. 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The grace or love of God, whence cometh our salvation, is FREE IN ALL, and FREE FOR ALL",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Universal provision and Arminian extent element (X6/X7/X9). (D) 'Unlimited atonement' as a system term is a later label, dated when used.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-wesley-rom-5-6-8-051-001"
+    ],
+    "workId": "john-wesley-free-grace-sermon"
+  }
+]

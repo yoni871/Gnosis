@@ -3752,5 +3752,201 @@
     "status": "editorially-approved",
     "verificationRecordIds": [],
     "notes": "Stub 2026-12-27 Creation fathers; Jackson wording discipline."
+  },
+  {
+    "id": "origen-commentary-on-matthew",
+    "title": "Commentary on Matthew",
+    "shortTitle": "Commentary on Matthew",
+    "authorIds": [
+      "origen"
+    ],
+    "edition": "No pre-1929 public-domain English edition of 16.8 pinned (ANF 9 Patrick translation covers only books 10-14); modern English not used",
+    "editor": null,
+    "translator": null,
+    "originalLanguage": "Greek",
+    "publicationInfo": null,
+    "locator": {
+      "printCitation": "16.8",
+      "url": null
+    },
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 246,
+      "latest": 248,
+      "note": "c. AD 246-248"
+    },
+    "disputedAuthorship": null,
+    "publicDomainStatus": "unknown",
+    "status": "editorially-approved",
+    "verificationRecordIds": [],
+    "notes": "Stub 2026-12-27 Atonement fathers; quote-null summary-only. Public-domain status summary-only pending verification (recorded unknown)."
+  },
+  {
+    "id": "gregory-of-nazianzus-oration-45",
+    "title": "Oration 45 (Second Oration on Easter)",
+    "shortTitle": "Oration 45",
+    "authorIds": [
+      "gregory-of-nazianzus"
+    ],
+    "edition": "Nicene and Post-Nicene Fathers, second series, vol. 7 (1894; public domain)",
+    "editor": "Philip Schaff and Henry Wace",
+    "translator": "Charles Gordon Browne and James Edward Swallow",
+    "originalLanguage": "Greek",
+    "publicationInfo": null,
+    "locator": {
+      "printCitation": "45.22",
+      "url": null
+    },
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 383,
+      "latest": null,
+      "note": "c. AD 383"
+    },
+    "disputedAuthorship": null,
+    "publicDomainStatus": "public-domain",
+    "status": "editorially-approved",
+    "verificationRecordIds": [],
+    "notes": "Stub 2026-12-27 Atonement fathers."
+  },
+  {
+    "id": "peter-abelard-commentary-on-romans",
+    "title": "Commentary on the Epistle to the Romans",
+    "shortTitle": "Commentary on Romans",
+    "authorIds": [
+      "peter-abelard"
+    ],
+    "edition": "No pre-1929 public-domain English edition of the Rom 3 locus pinned; modern English not used",
+    "editor": null,
+    "translator": null,
+    "originalLanguage": "Latin",
+    "publicationInfo": null,
+    "locator": {
+      "printCitation": "on Rom 3:25-26",
+      "url": null
+    },
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1130,
+      "latest": null,
+      "note": "c. AD 1130s"
+    },
+    "disputedAuthorship": null,
+    "publicDomainStatus": "unknown",
+    "status": "editorially-approved",
+    "verificationRecordIds": [],
+    "notes": "Stub 2026-12-27 Atonement fathers; quote-null summary-only. Author id reused from christology. Public-domain status summary-only pending verification (recorded unknown)."
+  },
+  {
+    "id": "hugo-grotius-defence-of-the-catholic-faith",
+    "title": "A Defence of the Catholic Faith Concerning the Satisfaction of Christ, against Faustus Socinus",
+    "shortTitle": "Defence of the Catholic Faith",
+    "authorIds": [
+      "hugo-grotius"
+    ],
+    "edition": "Foster translation (Andover, 1889; public domain)",
+    "editor": null,
+    "translator": "Frank Hugh Foster",
+    "originalLanguage": "Latin",
+    "publicationInfo": null,
+    "locator": {
+      "printCitation": "ch. 2",
+      "url": null
+    },
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1617,
+      "latest": null,
+      "note": "AD 1617"
+    },
+    "disputedAuthorship": null,
+    "publicDomainStatus": "public-domain",
+    "status": "editorially-approved",
+    "verificationRecordIds": [],
+    "notes": "Stub 2026-12-27 Atonement fathers."
+  },
+  {
+    "id": "john-owen-the-death-of-death-in-the-death-of-christ",
+    "title": "The Death of Death in the Death of Christ",
+    "shortTitle": "The Death of Death",
+    "authorIds": [
+      "john-owen"
+    ],
+    "edition": "Works of John Owen, vol. 10, Goold edition (1852; public domain)",
+    "editor": "William H. Goold",
+    "translator": null,
+    "originalLanguage": "English",
+    "publicationInfo": null,
+    "locator": {
+      "printCitation": "Book III, ch. vii",
+      "url": null
+    },
+    "dateWritten": {
+      "certainty": "range",
+      "earliest": 1647,
+      "latest": 1648,
+      "note": "AD 1647-1648"
+    },
+    "disputedAuthorship": null,
+    "publicDomainStatus": "public-domain",
+    "status": "editorially-approved",
+    "verificationRecordIds": [],
+    "notes": "Stub 2026-12-27 Atonement fathers."
+  },
+  {
+    "id": "john-wesley-free-grace-sermon",
+    "title": "Free Grace (Sermon 128, Jackson edition)",
+    "shortTitle": "Free Grace",
+    "authorIds": [
+      "john-wesley"
+    ],
+    "edition": "Works of John Wesley, Jackson edition, vol. 7 (1872; public domain)",
+    "editor": null,
+    "translator": null,
+    "originalLanguage": "English",
+    "publicationInfo": null,
+    "locator": {
+      "printCitation": "paras. 1-2",
+      "url": null
+    },
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1740,
+      "latest": null,
+      "note": "AD 1740"
+    },
+    "disputedAuthorship": null,
+    "publicDomainStatus": "public-domain",
+    "status": "editorially-approved",
+    "verificationRecordIds": [],
+    "notes": "Stub 2026-12-27 Atonement fathers; Jackson wording discipline."
+  },
+  {
+    "id": "gustaf-aulen-christus-victor",
+    "title": "Christus Victor: An Historical Study of the Three Main Types of the Idea of Atonement",
+    "shortTitle": "Christus Victor",
+    "authorIds": [
+      "gustaf-aulen"
+    ],
+    "edition": "English translation by A. G. Hebert (SPCK, 1931; in copyright)",
+    "editor": null,
+    "translator": "A. G. Hebert",
+    "originalLanguage": "Swedish",
+    "publicationInfo": null,
+    "locator": {
+      "printCitation": "whole work",
+      "url": null
+    },
+    "dateWritten": {
+      "certainty": "exact",
+      "earliest": 1930,
+      "latest": null,
+      "note": "AD 1930 (Swedish); 1931 (English)"
+    },
+    "disputedAuthorship": null,
+    "publicDomainStatus": "unknown",
+    "status": "editorially-approved",
+    "verificationRecordIds": [],
+    "notes": "Stub 2026-12-27 Atonement fathers; quote-null summary-only. Public-domain status summary-only pending verification (recorded unknown)."
   }
 ]

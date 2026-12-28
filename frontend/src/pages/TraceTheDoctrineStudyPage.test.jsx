@@ -780,18 +780,44 @@ describe("TraceTheDoctrineStudyPage", () => {
         }
     });
 
-    it("renders Atonement honest empty state with X1-X10 category dropdown and timeline dropdown", async () => {
+    it("renders Atonement content with X1-X10 category dropdown and both timeline sets", async () => {
         const user = userEvent.setup();
-        renderAt("/trace-the-doctrine/atonement");
+        renderAt("/trace-the-doctrine/atonement?passage=isa-53-4-6");
         expect(screen.getByRole("heading", { level: 1, name: "Atonement: The Death of Christ" })).toBeInTheDocument();
         const select = screen.getByLabelText("Category");
         expect(screen.getByRole("option", { name: /X1 · Sacrifice and blood: the offering pattern/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /X2 · Passover and exodus: redemption remembered/ })).toBeInTheDocument();
         expect(screen.getByRole("option", { name: /X10 · Once for all: fruit and access/ })).toBeInTheDocument();
-        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(select).toHaveValue("all");
+        expect(screen.getByRole("heading", { name: "Isaiah 53:4-6" })).toBeInTheDocument();
+        expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
         expect(screen.queryByText(/demonstration/i)).toBeNull();
-        await user.selectOptions(select, "x2");
-        expect(select).toHaveValue("x2");
-        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
+        // Fathers timeline follows the selected passage: John Calvin is
+        // an asserted father for Isaiah 53:4-6.
+        expect(screen.getByRole("heading", { name: "John Calvin" })).toBeInTheDocument();
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        // Councils mode hides category + verse controls.
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.queryByLabelText("Category")).toBeNull();
+        expect(screen.queryByRole("button", { name: /^Passage:/ })).toBeNull();
+    });
+
+    it("Atonement category counts match the frozen 80 (X1-X10 exactly 8 each)", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/atonement");
+        // All-categories order is canonical, so the default passage is
+        // Genesis 3:14-15, not the packet's first inventory entry.
+        expect(screen.getByRole("heading", { name: "Genesis 3:14-15" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        for (const category of ["x1", "x2", "x3", "x4", "x5", "x6", "x7", "x8", "x9", "x10"]) {
+            await user.selectOptions(select, category);
+            const trigger = screen.getByRole("button", { name: /^Passage:/ });
+            await user.click(trigger);
+            const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+            expect(options).toHaveLength(8);
+            await user.click(options[0]);
+        }
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {
