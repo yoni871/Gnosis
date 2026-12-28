@@ -422,6 +422,27 @@ export const DOCTRINES = [
             { id: "d10", label: "D10 · All things carried to their end" },
         ],
     },
+    {
+        id: "kingdom",
+        numeral: "XXIII",
+        title: "Kingdom: God Reigns, Christ Announces",
+        description: "God's reign as Scripture presents it — the LORD enthroned over the nations, the promised king and everlasting kingdom, the kingdom announced and drawn near in Jesus, its parables of hidden growth, entering and inheriting it, the community living under the reign, its power against Satan and demons, its reach to Israel and the nations, its presence under suffering, delay, and watchfulness, and its consummation in feast and handing over.",
+        keywords: ["kingdom", "kingdom of god", "kingdom of heaven", "god reigns", "kingdom announced", "parables of the kingdom", "entering the kingdom"],
+        featured: false,
+        status: "preview",
+        categories: [
+            { id: "k1", label: "K1 · The LORD reigns: enthroned over the nations" },
+            { id: "k2", label: "K2 · The promised king and everlasting kingdom" },
+            { id: "k3", label: "K3 · The kingdom announced: drawn near in Jesus" },
+            { id: "k4", label: "K4 · Parables of the kingdom: hidden and growing" },
+            { id: "k5", label: "K5 · Entering and inheriting the kingdom" },
+            { id: "k6", label: "K6 · The kingdom and its community" },
+            { id: "k7", label: "K7 · Kingdom power: Satan bound, demons cast out" },
+            { id: "k8", label: "K8 · Israel, the nations, and the kingdom" },
+            { id: "k9", label: "K9 · The kingdom under suffering, delay, and watchfulness" },
+            { id: "k10", label: "K10 · The kingdom consummated: feast and handing over" },
+        ],
+    },
 ];
 
 export function searchDoctrines(query) {

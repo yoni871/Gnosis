@@ -957,6 +957,22 @@ describe("researchAdapter providence doctrine enum", () => {
     });
 });
 
+describe("researchAdapter kingdom doctrine enum", () => {
+    it("publishes a kingdom passage with a generic k-category id", () => {
+        const bundle = publishableBundle();
+        bundle.doctrine = "kingdom";
+        bundle.passages = [passageRecord({
+            id: "mark-1-14-15", doctrine: "kingdom", book: "Mark", chapter: 1,
+            verseStart: 14, verseEnd: 15, canonicalOrder: 41, inventoryOrder: 1,
+            categoryId: "k3",
+        })];
+        bundle.interpretations = [];
+        const result = adaptResearchData(bundle);
+        expect(result.issues.filter((entry) => entry.severity === "error")).toEqual([]);
+        expect(result.published.passages[0]).toMatchObject({ categoryId: "k3" });
+    });
+});
+
 describe("researchAdapter salvation content shapes", () => {
     it("publishes category, reference, and split-range segments in inventory order", () => {
         const bundle = publishableBundle();
