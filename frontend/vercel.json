@@ -2569,6 +2569,21 @@
       "source": "/biblical-history/1-peter",
       "destination": "/biblical-history/1-peter-a-lively-hope",
       "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-peter/2-peter-a-more-sure-word-of-prophecy",
+      "destination": "/biblical-history/2-peter-a-more-sure-word-of-prophecy",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-peter/2-peter-the-day-of-the-lord-will-come-as-a-thief",
+      "destination": "/biblical-history/2-peter-the-day-of-the-lord-will-come-as-a-thief",
+      "permanent": true
+    },
+    {
+      "source": "/biblical-history/2-peter",
+      "destination": "/biblical-history/2-peter-a-more-sure-word-of-prophecy",
+      "permanent": true
     }
   ],
   "rewrites": [
