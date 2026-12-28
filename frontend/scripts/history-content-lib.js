@@ -945,6 +945,15 @@ const TITLE_COLLISION_ALLOWLIST = new Set([
     // The id check still applies. (Flagged C1 deviation: one allowlist
     // line in the shared gate lib, added by the Galatians batch PR.)
     "source-wikipedia-epistle-to-the-galatians",
+    // Jude JU01: "Epistle of Jude" is ordinary published prose naming
+    // the letter — the published 2 Peter categories
+    // 2-peter-a-more-sure-word-of-prophecy.json and
+    // 2-peter-the-day-of-the-lord-will-come-as-a-thief.json cite a
+    // "Relationship with the Epistle of Jude" section — not a citation
+    // of the Wikipedia Epistle of Jude source. The id check still
+    // applies. (Flagged deviation: one allowlist entry in the shared
+    // gate lib, added by the Jude batch PR.)
+    "source-wikipedia-epistle-of-jude",
 ]);
 
 // A non-published title is a leak signal only as a whole phrase on word
