@@ -9475,5 +9475,61 @@
     "url": "http://biblehub.com/commentaries/mhc/3_john/1.htm",
     "verification": "verified",
     "verificationDetail": "Verified (2026-12-28): 1 dossier keys folded (TJNN-S01-06). Per-key exact scope/exclusions load-bearing, not flattened: TJNN-S01-06 (TJ01): Henry's Concise Commentary on the Bible — 3 John (introduction and chapter 1 blocks) — Concise introduction and blocks on verses 1–8, 9–12, and 13,14 as printed, read; Demetrius material stands inside the printed 1:13,14 block and is cited to that block, not reassigned to 1:12; no Complete commentary material relied on [http://biblehub.com/commentaries/mhc/3_john/1.htm] Venue: BibleHub (public-domain reprint of the Concise commentary; Concise named in the venue pages as read). Year: No year stated in the scope read (accessed 2026-12-28); none supplied. Author as recorded: Matthew Henry. Basis: Verified for scope stated — Concise (never Complete); apostle to converted Gentile assumed, soul-prosperity and health, hospitality and fellow-helping, Diotrephes pride hindering, doing good born of God, Demetrius good report under 1:13,14 block, conversation sparing letter mistakes paraphrased, each limb located in its stated block; absence limbs (no date, place, office, or variants) confirmed against introduction and three blocks. Encode venue, title form, year form, and block ranges per key exactly, not flattened across dossiers."
+  },
+  "source-king-james-version-jude": {
+    "id": "source-king-james-version-jude",
+    "author": "King James Version (public domain)",
+    "title": "The General Epistle of Jude — King James Version",
+    "publisher": "King James Version (public domain text)",
+    "year": "1611 (accessed 2026-12-28)",
+    "pagesOrSection": "Jude 1:1–25 in the King James Version (25 verses), with the King James wording of the other passages cited alongside it, each at the exact scope preserved in the verification detail.",
+    "verification": "verified",
+    "licenseNote": "Public domain text (King James Version).",
+    "verificationDetail": "Verified (2026-12-28): 2 keys folded (JUNN-S01-01, JUNN-S01-02). Per-key exact scope/exclusions load-bearing, not flattened: JUNN-S01-01 (JU01): Jude 1:1–25 read in full from stored text, tiling 25/25; this key encodes that range only, not any other passage [(No public URL)] Venue: King James text. Year: n.d. (accessed 2026-12-28). Author as recorded: King James Version. Basis: Verified — Jude 1:1–25 read in full from stored text. | JUNN-S01-02 (JU01): King James wordings of the related passages listed here — Matthew 13:55; Genesis 19:24; Numbers 16:32; Numbers 22:7; Deuteronomy 33:2; Zechariah 3:2; 2 Peter 2:1; 2 Peter 2:4; 2 Peter 2:6; 2 Peter 2:10; 2 Peter 2:11; 2 Peter 2:12; 2 Peter 2:15; 2 Peter 2:17; 2 Peter 3:3 — these 15 listed verses only, no verse beyond them [(No public URL)] Venue: King James text. Year: n.d. (accessed 2026-12-28). Author as recorded: King James Version. Basis: Verified — each listed verse read directly from stored text."
+  },
+  "source-wikipedia-epistle-of-jude": {
+    "id": "source-wikipedia-epistle-of-jude",
+    "author": "Wikipedia contributors",
+    "title": "Epistle of Jude",
+    "publisher": "Wikipedia",
+    "year": "n.d. (accessed 2026-12-28)",
+    "pagesOrSection": "The article sections read for the page that cites them — lead, Authorship including Date, Content, Style and audience, Canonical status, Identity of the opponents, Similarity to 2 Peter, References to other books, and Influence only, at the exact scope preserved in the verification detail; the article's back matter was not relied on, and licensed quotations inside the article are not reproduced here.",
+    "url": "https://en.wikipedia.org/wiki/Epistle_of_Jude",
+    "verification": "verified",
+    "licenseNote": "CC BY-SA; paraphrase-only. Revision pin owed (Epistle of Jude); none invented.",
+    "verificationDetail": "Verified (2026-12-28): 1 key folded (JUNN-S01-03). Per-key exact scope/exclusions load-bearing, not flattened: JUNN-S01-03 (JU01): Epistle of Jude — sections relied on here only: lead, Authorship including Date, Content, Style and audience, Canonical status, Identity of the opponents, Similarity to 2 Peter, References to other books, and Influence; Surviving early manuscripts, See also, Notes, References, and External links out of scope and unencoded [https://en.wikipedia.org/wiki/Epistle_of_Jude] Venue: Wikipedia. Year: n.d. (accessed 2026-12-28). Author as recorded: Wikipedia contributors. Basis: Verified for scope stated — paraphrase-only; licensed quotations inside the article excluded and never quoted. Revision pin owed; none invented and no oldid obtained from the page read; every named limb in those sections confirmed in the fetched copy (crawl stamp 2026-11-26), which is not a pin; named limbs to be re-verified against the pinned revision's scoped sections, any limb not found there to be dropped or re-attributed. Encode author, title, venue, URL as read, and narrowed scope per key exactly, not flattened across books."
+  },
+  "source-barnes-notes-jude": {
+    "id": "source-barnes-notes-jude",
+    "author": "Albert Barnes",
+    "title": "Notes on the Bible — Jude Chapter 1",
+    "publisher": "King James Bible Online (public-domain reprint)",
+    "year": "No year stated on the page read (accessed 2026-12-28); none supplied",
+    "pagesOrSection": "The chapter 1 analysis outline and notes on Jude 1:1–25 as presented for the page that cites them, at the exact scope preserved in the verification detail; the book introduction was not relied on, and notes elsewhere reached only by cross-reference were not read, the referrals being relied on as referrals only.",
+    "url": "https://m.kingjamesbibleonline.org/commentary/Jude-Chapter-1",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-28): 1 key folded (JUNN-S01-04). Per-key exact scope/exclusions load-bearing, not flattened: JUNN-S01-04 (JU01): Notes on the Bible — Jude Chapter 1 — chapter 1 analysis outline headed Introduction on the page read, and notes on 1:1–25 only; book introduction not read, not encoded, cited nowhere, relation/addressee referrals to it carried as referrals only [https://m.kingjamesbibleonline.org/commentary/Jude-Chapter-1] Venue: King James Bible Online (public-domain reprint; chapter 1 page). Year: no year stated on the page read; none supplied, not flattened to a bracketed-year form from other Barnes pages. Author as recorded: Albert Barnes. Basis: Verified for scope stated, complete on a freshly crawled copy, all limbs located. Cross-referenced notes not read; no claim rests on them beyond any referral stated. Wording sites stay unencoded pending a source-read check; no manuscript list is asserted. Encode author form, venue, no-year form, chapter title, URL, and scope per key exactly, not flattened across books."
+  },
+  "source-ellicott-commentary-jude": {
+    "id": "source-ellicott-commentary-jude",
+    "author": "Charles Ellicott",
+    "title": "Commentary for English Readers — Jude 1",
+    "publisher": "BibleCollab (public-domain reprint)",
+    "year": "No year stated on the page read (accessed 2026-12-28); none supplied",
+    "pagesOrSection": "The chapter 1 notes on Jude as presented for the page that cites them, at the exact scope preserved in the verification detail; the book introduction and Excursus beyond the chapter page were not relied on, and notes elsewhere reached only by cross-reference were not read beyond any referral stated.",
+    "url": "https://www.biblecollab.org/english/commentaries/ellicott/Jude/1",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-28): 1 key folded (JUNN-S01-05). Per-key exact scope/exclusions load-bearing, not flattened: JUNN-S01-05 (JU01): Commentary for English Readers — Jude 1 — chapter 1 notes as presented on verses 1–2, 3–4, 5–7, 8–10, 11, 12–19, 20–21, 22–23, and 24–25, including verse notes within those blocks; book introduction and Excursus beyond the chapter page not read and unencoded, Introduction/Excursus referrals carried as referrals only [https://www.biblecollab.org/english/commentaries/ellicott/Jude/1] Venue: BibleCollab (public-domain reprint; chapter page naming Charles Ellicott in the page title). Year: no year stated on the page read; none supplied. Author as recorded: Charles Ellicott as named on the BibleCollab chapter page. Basis: Verified for scope stated, complete on a freshly crawled copy, all limbs located. Cross-references not read beyond any referral stated; no claim rests on them. Wording sites stay unencoded pending a source-read check; no manuscript list is asserted. Encode author form exactly Charles Ellicott as the page names him, venue, no-year form, chapter title, URL, and scope per key exactly, not flattened to another book's Ellicott form."
+  },
+  "source-henry-commentary-jude": {
+    "id": "source-henry-commentary-jude",
+    "author": "Matthew Henry",
+    "title": "Matthew Henry (concise) — Jude 1 Bible Commentary",
+    "publisher": "Christianity.com (public-domain Concise reprint)",
+    "year": "No year stated on the page read (accessed 2026-12-28); none supplied",
+    "pagesOrSection": "The Concise exposition of Jude 1 in the blocks presented for the page that cites it, at the exact scope preserved in the verification detail; the Concise form is used throughout and is not merged with the Complete form cited for other books, and no book introduction beyond the Chapter Contents was presented on the page read or relied on.",
+    "url": "https://www.christianity.com/bible/commentary/matthew-henry-concise/jude/1",
+    "verification": "verified",
+    "verificationDetail": "Verified (2026-12-28): 1 key folded (JUNN-S01-06). Per-key exact scope/exclusions load-bearing, not flattened: JUNN-S01-06 (JU01): Matthew Henry (concise) — Jude 1 Bible Commentary — Concise title form, Chapter Contents, and blocks 1–4, 5–7, 8–16, 17–23, and 24–25 confirmed on page evidence; no book introduction beyond Chapter Contents presented, none relied on, not encoded as scope [https://www.christianity.com/bible/commentary/matthew-henry-concise/jude/1] Venue: Christianity.com (public-domain Concise reprint). Year: no year stated on the page read; none supplied, not flattened to a year form from other Henry pages. Author as recorded: Matthew Henry. Basis: Verified for scope stated — Concise (never Complete), every limb located in its stated block, including absence limbs (no place or letter year named, no dependence argument). Concise Henry only; never merged with Complete Henry in other books. Encode venue, title form, no-year form, URL, and block ranges per key exactly, not flattened across books."
   }
 }
