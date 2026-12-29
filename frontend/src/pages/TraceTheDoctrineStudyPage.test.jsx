@@ -1109,18 +1109,43 @@ describe("TraceTheDoctrineStudyPage", () => {
         }
     });
 
-    it("renders Sabbath honest empty state with Q1-Q10 category dropdown and timeline dropdown", async () => {
+    it("renders Sabbath content with Q1-Q10 category dropdown and both timeline sets", async () => {
         const user = userEvent.setup();
-        renderAt("/trace-the-doctrine/sabbath");
+        renderAt("/trace-the-doctrine/sabbath?passage=ezek-20-12");
         expect(screen.getByRole("heading", { level: 1, name: "Sabbath: God's Rest and the Seventh Day" })).toBeInTheDocument();
         const select = screen.getByLabelText("Category");
         expect(screen.getByRole("option", { name: /Q1 · God rests: the seventh day blessed and holy/ })).toBeInTheDocument();
         expect(screen.getByRole("option", { name: /Q10 · Eternal rest: new creation and the weary at rest/ })).toBeInTheDocument();
-        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(select).toHaveValue("all");
+        expect(screen.getByRole("heading", { name: "Ezekiel 20:12" })).toBeInTheDocument();
+        expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
         expect(screen.queryByText(/demonstration/i)).toBeNull();
-        await user.selectOptions(select, "q6");
-        expect(select).toHaveValue("q6");
-        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
+        // Fathers timeline follows the selected passage: Justin Martyr is an
+        // asserted father for Ezekiel 20:12.
+        expect(screen.getAllByText(/Justin/).length).toBeGreaterThan(0);
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        // Councils mode hides category + verse controls.
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.queryByLabelText("Category")).toBeNull();
+        expect(screen.queryByRole("button", { name: /^Passage:/ })).toBeNull();
+    });
+
+    it("Sabbath category counts match the frozen 80 (Q1-Q10 exactly 8 each)", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/sabbath");
+        // All-categories order is canonical, so the default passage is
+        // Genesis 2:1-3.
+        expect(screen.getByRole("heading", { name: "Genesis 2:1-3" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        for (const category of ["q1", "q2", "q3", "q4", "q5", "q6", "q7", "q8", "q9", "q10"]) {
+            await user.selectOptions(select, category);
+            const trigger = screen.getByRole("button", { name: /^Passage:/ });
+            await user.click(trigger);
+            const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+            expect(options).toHaveLength(8);
+            await user.click(options[0]);
+        }
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {

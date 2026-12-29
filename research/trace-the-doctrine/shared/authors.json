@@ -1497,5 +1497,23 @@
     "notes": "Stub 2026-12-28 Ethics fathers; genuinely new, absent from shared author registry checked. Bio/life dates null — flag travels. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
     "status": "editorially-approved",
     "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Ellen White",
+    "id": "ellen-white",
+    "notes": "Stub 2026-12-29 Sabbath fathers; absent from audit-src, ids follow other doctrine packets - dedupe Dev2. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "status": "editorially-approved",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Abraham Joshua Heschel",
+    "id": "abraham-joshua-heschel",
+    "notes": "Stub 2026-12-29 Sabbath fathers; absent from audit-src, ids follow other doctrine packets - dedupe Dev2. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "status": "editorially-approved",
+    "verificationRecordIds": []
   }
 ]
