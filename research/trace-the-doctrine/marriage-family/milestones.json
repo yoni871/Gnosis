@@ -1,1 +1,1086 @@
-[]
+[
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-2-24-25",
+      "lev-18-6-18",
+      "marriage-family-mal-2-13-16"
+    ],
+    "citation": "Damascus Document columns 4-5, Mishnah Gittin 9:10 recording Hillel and Shammai traditions, and Tobit and Sirach marriage teaching cited by locus only; described in own terms, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": -200,
+      "latest": 200,
+      "note": "Packet date label: c. 200 BC-AD 200 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "second-temple-marriage-divorce-traditions-c200bc-ad200",
+    "notes": "Background/dissent only per scope fence; Tobit/Sirach are timeline/dissent, never canonical passages. sortYear -100 anchors the floruit. Dedupe vs Law/covenants and Ethics Second Temple nodes and Humanity male/female nodes; marriage/divorce element only. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition. Verification-pending. Passage links: 2 asserted (explicit basis only), 3 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: Composite background node; Jewish traditions described from own sources, never as a foil; Upgrade only with pinned, proofread, version-exact public-domain excerpts named by edition, paired so restrictive and permissive divorce readings are not displayed alone Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-2-24-25, lev-18-6-18, marriage-family-mal-2-13-16.",
+    "passageIds": [
+      "marriage-family-gen-1-26-28",
+      "deut-24-1-4"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Damascus Document column 4, explicit appeal to the creation of male and female in the argument against taking two wives",
+        "note": "Explicit evidence: Damascus Document column 4, explicit appeal to the creation of male and female in the argument against taking two wives. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Genesis 1:26-28; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "marriage-family-gen-1-26-28"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Mishnah Gittin 9:10, distinctive treatment of the Deuteronomy 24 divorce ground in the Hillel and Shammai traditions",
+        "note": "Explicit evidence: Mishnah Gittin 9:10, distinctive treatment of the Deuteronomy 24 divorce ground in the Hillel and Shammai traditions. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Deuteronomy 24:1-4; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "deut-24-1-4"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: one flesh element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Genesis 2:24-25; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-2-24-25"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: prohibited degrees element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Leviticus 18:6-18; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "lev-18-6-18"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: covenant wife and faithlessness element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Malachi 2:13-16; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "marriage-family-mal-2-13-16"
+      }
+    ],
+    "primaryText": {
+      "citation": "Damascus Document columns 4-5, Mishnah Gittin 9:10 recording Hillel and Shammai traditions, and Tobit and Sirach marriage teaching cited by locus only; described in own terms, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Damascus Document, Mishnah Gittin, Tobit, and Sirach cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Second Temple marriage and divorce traditions summarised in own words from Jewish sources in their own terms; composite node, no single primary text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Background and dissent only, never canonical passage records. Jewish marriage teaching in the Second Temple and early rabbinic periods was not one position: Qumran rules argue from creation against taking two wives and regulate marriage and purity in their own terms; the Hillel and Shammai traditions dispute the ground on which a husband may divorce, reading the Deuteronomy certificate text differently; Tobit narrates a marriage joined with prayer and kinship duty, and Sirach gives household instruction in its own wisdom voice. Restrictive and permissive divorce readings, sectarian discipline, and wisdom counsel stand paired in Jewish sources themselves, with no referee and no single Judaism flattened from them. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition.",
+    "timelineSet": "councils",
+    "title": "Second Temple Marriage and Divorce Traditions: Qumran, Hillel and Shammai, Tobit and Sirach (c. 200 BC-AD 200) - Background and Dissent Only",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-second-temple-marriage-divorce-traditions-c200bc-ad200-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "matt-5-31-32",
+      "1cor-7-10-16",
+      "1cor-7-39-40",
+      "1tim-5-3-16",
+      "1cor-7-25-35"
+    ],
+    "citation": "Shepherd of Hermas Mandate 4, Athenagoras Legatio chapter 33, Tertullian on monogamy and remarriage, and early church-order material on widows and virgins cited by locus only; paraphrased in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 90,
+      "latest": 300,
+      "note": "Packet date label: c. 90-300 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "early-church-discipline-remarriage-widows-virgins-c90-300",
+    "notes": "Composite discipline node; asserted links held at zero pending per-author locus pinning. Dedupe vs Ecclesiology discipline/office nodes and Ethics household-conduct nodes; marriage element only. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Upgrade only with pinned, proofread, version-exact public-domain excerpts named by edition, paired rigorist and pastoral readings Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): matt-5-31-32, 1cor-7-10-16, 1cor-7-39-40, 1tim-5-3-16, 1cor-7-25-35.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: divorce and remarriage saying element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 5:31-32; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-5-31-32"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: separation and unbelieving spouse element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Corinthians 7:10-16; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1cor-7-10-16"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: widow free to remarry element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Corinthians 7:39-40; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1cor-7-39-40"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: widows honoured and enrolled element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Timothy 5:3-16; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1tim-5-3-16"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: virgins and unmarried devotion element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Corinthians 7:25-35; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1cor-7-25-35"
+      }
+    ],
+    "primaryText": {
+      "citation": "Shepherd of Hermas Mandate 4, Athenagoras Legatio chapter 33, Tertullian on monogamy and remarriage, and early church-order material on widows and virgins cited by locus only; paraphrased in own words, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Hermas, Athenagoras, Tertullian, and church orders cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: early church discipline on remarriage, widows, virgins, and mixed marriage summarised in own words; composite node, no single primary text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Early Christian discipline addressed particular cases rather than defining marriage whole: the Shepherd of Hermas requires separation from an adulterous spouse without remarriage in its own terms, Athenagoras presents second marriage after a spouse's death as a concession his community declines, Tertullian argues rigor on remarriage with increasing strictness across his works, and church orders enrol widows and honour virgins beside married households. Mixed marriage, widow remarriage, and virginity were each argued differently by place and author; rigorist and more permissive pastoral readings stand paired with no referee. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition.",
+    "timelineSet": "councils",
+    "title": "Early Church Discipline: Remarriage, Widows, Virgins, and Mixed Marriage (c. 90-300)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-early-church-discipline-remarriage-widows-virgins-c90-300-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "marriage-family-gen-1-26-28",
+      "1cor-7-6-9",
+      "matt-19-7-12",
+      "gen-2-24-25"
+    ],
+    "citation": "Augustine, On Marriage and Concupiscence, On the Good of Marriage, and Against Julian, with Pelagian and Julian of Eclanum counter-positions, cited by locus only; paraphrased in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 412,
+      "latest": 430,
+      "note": "Packet date label: 412-430 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "augustine-pelagian-controversy-marriage-412-430",
+    "notes": "sortYear 412 anchors the Pelagian controversy opening. Dedupe vs Sin original-sin/concupiscence nodes, Humanity nodes, and Ethics nodes; marriage goods element only. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition. Verification-pending. Passage links: 1 asserted (explicit basis only), 4 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: PARAPHRASE: text null; paraphrase in own words; Upgrade only with pinned, proofread, version-exact public-domain excerpts named by edition, paired with Julian's own-voice reply Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): marriage-family-gen-1-26-28, 1cor-7-6-9, matt-19-7-12, gen-2-24-25.",
+    "passageIds": [
+      "marriage-family-eph-5-25-32"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Augustine, On the Good of Marriage and On Marriage and Concupiscence, distinctive treatment of the Ephesians 5 mystery in the sacramentum argument",
+        "note": "Explicit evidence: Augustine, On the Good of Marriage and On Marriage and Concupiscence, distinctive treatment of the Ephesians 5 mystery in the sacramentum argument. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Ephesians 5:25-32; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "marriage-family-eph-5-25-32"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: male and female, fruitful blessing element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Genesis 1:26-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "marriage-family-gen-1-26-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: gift, marriage, and burning element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Corinthians 7:6-9; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1cor-7-6-9"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: eunuchs for the kingdom element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 19:7-12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-19-7-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: one flesh element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Genesis 2:24-25; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-2-24-25"
+      }
+    ],
+    "primaryText": {
+      "citation": "Augustine, On Marriage and Concupiscence, On the Good of Marriage, and Against Julian, with Pelagian and Julian of Eclanum counter-positions, cited by locus only; paraphrased in own words, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Augustine and Julian cited by locus only; no edition pinned in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase: Augustine's goods of marriage and concupiscence argument, with Julian's counter-charge, paraphrased in own words; no wording displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Against Pelagian and later Julian's charges, Augustine defends marriage as good in its own terms, naming offspring, fidelity, and the sacramental bond as its goods, while teaching that sexual desire as now experienced carries concupiscence transmitted to children; virginity he ranks above marriage while denying that marriage is evil. Julian answers in his own voice that Augustine's account condemns what God made and the marriage bed itself. Defence of marriage, ranking of virginity, and the charge against that defence stand paired with no referee. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition.",
+    "timelineSet": "councils",
+    "title": "Augustine and the Pelagian Controversy: Goods of Marriage and Concupiscence (412-430)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-augustine-pelagian-controversy-marriage-412-430-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-2-24-25",
+      "marriage-family-eph-5-25-32",
+      "lev-18-6-18",
+      "1cor-7-25-35",
+      "matt-19-4-6"
+    ],
+    "citation": "Lateran councils of 1123, 1139, and 1215 on clerical marriage and impediments, Gratian's Decretum on consent, and medieval canon-law material cited by locus only; summarised in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1074,
+      "latest": 1215,
+      "note": "Packet date label: c. 1074-1215 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "medieval-sacrament-celibacy-lateran-c1074-1215",
+    "notes": "Type council records the Lateran councils exactly as Western councils, never upgraded to ecumenical definitions of marriage. sortYear 1215 anchors Lateran IV. Dedupe vs Ecclesiology office/celibacy nodes and Law/covenants nodes; sacrament/consent/impediment element only. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Upgrade only with pinned, proofread, version-exact public-domain excerpts named by edition, paired with Eastern clerical-marriage practice in its own terms Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-2-24-25, marriage-family-eph-5-25-32, lev-18-6-18, 1cor-7-25-35, matt-19-4-6.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: one flesh and joining element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Genesis 2:24-25; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-2-24-25"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: mystery element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Ephesians 5:25-32; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "marriage-family-eph-5-25-32"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: prohibited degrees element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Leviticus 18:6-18; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "lev-18-6-18"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: unmarried devotion element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Corinthians 7:25-35; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1cor-7-25-35"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: joined by God element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 19:4-6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-19-4-6"
+      }
+    ],
+    "primaryText": {
+      "citation": "Lateran councils of 1123, 1139, and 1215 on clerical marriage and impediments, Gratian's Decretum on consent, and medieval canon-law material cited by locus only; summarised in own words, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Lateran canons and Gratian cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: medieval sacrament, consent, impediments, and clerical celibacy summarised in own words across canons and canon law; composite node, no single primary text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Medieval Western canon law built marriage discipline piece by piece: reforming councils required clerical celibacy and dissolved clerical marriages in their own terms, canonists argued whether consent alone or consent with consummation makes a marriage, and impediments of kinship, affinity, and prior bond were listed, dispensed, and narrowed, notably at Lateran IV. Eastern churches, which ordained married men and treated clerical marriage differently, and lay couples whose unions canon law judged, stand in their own terms beside the Western canons; no single medieval practice is asserted. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition.",
+    "timelineSet": "councils",
+    "title": "Medieval Sacrament, Consent, Impediments, and Clerical Celibacy (c. 1074-1215)",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-medieval-sacrament-celibacy-lateran-c1074-1215-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-2-24-25",
+      "1cor-7-10-16",
+      "matt-12-46-50",
+      "1tim-5-3-16",
+      "eph-5-21-24"
+    ],
+    "citation": "Schleitheim Confession (1527), Dordrecht Confession (1632), Anabaptist marriage and separation discipline, and Münster records (1534-1535) cited by locus only; summarised in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1525,
+      "latest": 1700,
+      "note": "Packet date label: 1525-1700 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "anabaptist-radical-household-munster-paired-1525-1700",
+    "notes": "Münster paired distinct, never merged with Anabaptist confessional household teaching. sortYear 1670 anchors later Anabaptist household discipline to preserve scope order after Westminster; Münster and Schleitheim material is earlier and overlaps, stated exactly. Composite paired node; asserted links held at zero pending per-source locus pinning. Dedupe vs Ecclesiology Anabaptist nodes and Ethics community-of-goods nodes; household element only. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Paired distinct positions; Münster never merged with Anabaptist confessions; upgrade only with pinned, proofread, version-exact public-domain excerpts from both, never Münster alone as the Anabaptist voice Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-2-24-25, 1cor-7-10-16, matt-12-46-50, 1tim-5-3-16, eph-5-21-24.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: one flesh element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Genesis 2:24-25; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-2-24-25"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: separation and unbelieving spouse element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Corinthians 7:10-16; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1cor-7-10-16"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: family redefined by obedience element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 12:46-50; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-12-46-50"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: widows and household provision element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Timothy 5:3-16; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1tim-5-3-16"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: household order element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Ephesians 5:21-24; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "eph-5-21-24"
+      }
+    ],
+    "primaryText": {
+      "citation": "Schleitheim Confession (1527), Dordrecht Confession (1632), Anabaptist marriage and separation discipline, and Münster records (1534-1535) cited by locus only; summarised in own words, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Schleitheim, Dordrecht, and Münster records cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Anabaptist confessional household teaching and the Münster regime summarised in own words as paired, distinct positions, never merged; no single primary text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Two distinct positions are paired, never merged. Mainstream Anabaptist confessions teach believer marriage within the congregation, separation from an unbelieving or disciplined spouse in defined cases, and shared goods and mutual aid as household practice in their own terms. The Münster regime of 1534-1535, distinct from those confessions and rejected by most Anabaptists then and since, imposed polygamy and communal arrangements by coercive rule in its own stated terms; it is recorded as its own case and is never used to describe Anabaptist household teaching generally. Magisterial critics of both stand beside them, with no referee. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition.",
+    "timelineSet": "councils",
+    "title": "Anabaptist and Radical Household, with Münster Paired and Distinct, Never Merged (1525-1700)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-anabaptist-radical-household-munster-paired-1525-1700-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "marriage-family-gen-1-26-28",
+      "matt-19-7-12",
+      "eph-5-21-24"
+    ],
+    "citation": "Augsburg Confession articles 16 and 23 and its Apology, Thirty-nine Articles article 32, Heidelberg Catechism questions 108-109, and Calvin on divorce cited by locus only; paraphrased in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1530,
+      "latest": 1563,
+      "note": "Packet date label: 1530-1563 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "reformation-confessions-marriage-1530-1563",
+    "notes": "sortYear 1530 anchors Augsburg. Dedupe vs Ecclesiology sacrament/office nodes and Law/covenants Reformation node; marriage element only. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition. Verification-pending. Passage links: 2 asserted (explicit basis only), 3 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: PARAPHRASE: text null; paraphrase in own words; Upgrade only with pinned, proofread, version-exact public-domain confessional texts named by edition, paired with Trent and Anabaptist positions Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): marriage-family-gen-1-26-28, matt-19-7-12, eph-5-21-24.",
+    "passageIds": [
+      "heb-13-4",
+      "1cor-7-6-9"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Augsburg Confession article 23, explicit appeal to marriage held in honour in the clergy-marriage argument",
+        "note": "Explicit evidence: Augsburg Confession article 23, explicit appeal to marriage held in honour in the clergy-marriage argument. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Hebrews 13:4; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "heb-13-4"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Augsburg Confession article 23, explicit citation of the 1 Corinthians 7 better-to-marry teaching in the clergy-marriage argument",
+        "note": "Explicit evidence: Augsburg Confession article 23, explicit citation of the 1 Corinthians 7 better-to-marry teaching in the clergy-marriage argument. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: 1 Corinthians 7:6-9; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "1cor-7-6-9"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: male and female created element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Genesis 1:26-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "marriage-family-gen-1-26-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: hardness and exception element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 19:7-12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-19-7-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: household order element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Ephesians 5:21-24; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "eph-5-21-24"
+      }
+    ],
+    "primaryText": {
+      "citation": "Augsburg Confession articles 16 and 23 and its Apology, Thirty-nine Articles article 32, Heidelberg Catechism questions 108-109, and Calvin on divorce cited by locus only; paraphrased in own words, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Augsburg Confession/Apology, Thirty-nine Articles, and Heidelberg Catechism cited by locus only; no edition pinned in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase: Reformation confessional teaching on marriage, clergy marriage, and divorce paraphrased in own words across Augsburg, the Articles, and Heidelberg; no single text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Reformation confessions teach in their own terms that marriage is a created estate and civil matter rather than a sacrament, that clergy may marry, and that the household is a place of vocation; divorce is treated unevenly across the confessions, with adultery and desertion named as grounds in some Reformed teaching and stricter readings held by others. Roman Catholic sacramental teaching, stated at Trent in the next node, and Anabaptist household discipline stand beside these confessions in their own terms, paired with no referee. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition.",
+    "timelineSet": "councils",
+    "title": "Reformation Confessions: Marriage Not a Sacrament, Clergy Marriage, Divorce Element (1530-1563)",
+    "type": "confession",
+    "verificationRecordIds": [
+      "ver-reformation-confessions-marriage-1530-1563-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "mark-10-2-12",
+      "1cor-7-39-40",
+      "marriage-family-mal-2-13-16"
+    ],
+    "citation": "Council of Trent, Session 24 (1563), doctrinal preface and canons on matrimony, cited by locus only; paraphrased in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1563,
+      "latest": 1563,
+      "note": "Packet date label: 1563 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "trent-marriage-sacrament-indissolubility-1563",
+    "notes": "Type council records the Roman Catholic council exactly; its canons bind its own communion and are not recorded as an ecumenical definition. sortYear 1563 is Session 24. Dedupe vs Ecclesiology Trent/sacrament nodes; marriage element only. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition. Verification-pending. Passage links: 2 asserted (explicit basis only), 3 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: PARAPHRASE: text null; paraphrase in own words; Upgrade only with a pinned, proofread, version-exact public-domain translation named by edition, paired with Reformation and Eastern positions in their own terms Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): mark-10-2-12, 1cor-7-39-40, marriage-family-mal-2-13-16.",
+    "passageIds": [
+      "matt-19-4-6",
+      "marriage-family-eph-5-25-32"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Trent Session 24 doctrinal preface, explicit appeal to the Matthew 19 joining teaching",
+        "note": "Explicit evidence: Trent Session 24 doctrinal preface, explicit appeal to the Matthew 19 joining teaching. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Matthew 19:4-6; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "matt-19-4-6"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Trent Session 24 doctrinal preface, explicit appeal to the Ephesians 5 mystery in the sacrament argument",
+        "note": "Explicit evidence: Trent Session 24 doctrinal preface, explicit appeal to the Ephesians 5 mystery in the sacrament argument. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Ephesians 5:25-32; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "marriage-family-eph-5-25-32"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: divorce and remarriage element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Mark 10:2-12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "mark-10-2-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: widow free to remarry element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Corinthians 7:39-40; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1cor-7-39-40"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: covenant wife element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Malachi 2:13-16; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "marriage-family-mal-2-13-16"
+      }
+    ],
+    "primaryText": {
+      "citation": "Council of Trent, Session 24 (1563), doctrinal preface and canons on matrimony, cited by locus only; paraphrased in own words, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Trent Session 24 cited by locus only; no edition pinned in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase: Trent Session 24 teaching on sacrament, indissolubility, impediments, and celibacy paraphrased in own words; no wording displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Trent's Session 24 teaches in its own terms that marriage is a sacrament instituted by Christ, that the bond is indissoluble, that the church may establish impediments and judge matrimonial causes, and that virginity and celibacy are superior to marriage; its canons anathematise contrary positions as it states them. Reformation confessions, which deny the sacrament and permit clergy marriage and some divorce grounds, and Eastern practice on remarriage after divorce stand beside Trent in their own terms, paired with no referee. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition.",
+    "timelineSet": "councils",
+    "title": "Trent: Marriage as Sacrament, Indissolubility, and Celibacy Canons (1563)",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-trent-marriage-sacrament-indissolubility-1563-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "marriage-family-gen-1-26-28",
+      "marriage-family-exod-20-12",
+      "matt-19-4-6",
+      "marriage-family-ps-127-3-5",
+      "eph-6-1-4"
+    ],
+    "citation": "Slave codes and court rulings on enslaved marriage, proslavery defences, and abolitionist own-voice records including Frederick Douglass (1845) and Harriet Jacobs (1861), cited by locus only; summarised in own words, no wording displayed, paired excerpts required at build.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1619,
+      "latest": 1865,
+      "note": "Packet date label: 1619-1865 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "slavery-family-separation-abolition-1619-1865",
+    "notes": "Paired excerpts required at build: abolitionist own-voice records must be displayed beside, never replaced by, the legal and proslavery record; upgrade only with paired pinned excerpts. sortYear 1835 anchors the abolitionist print campaign; the legal regime begins earlier. Dedupe vs Ethics slavery/justice nodes and Humanity/Imago Dei dignity nodes; marriage/family separation element only. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Paired excerpts required at build: abolitionist own-voice records beside the legal/proslavery record, never one voice alone; Upgrade only with paired pinned, proofread, version-exact public-domain excerpts named by edition Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): marriage-family-gen-1-26-28, marriage-family-exod-20-12, matt-19-4-6, marriage-family-ps-127-3-5, eph-6-1-4.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: male and female created element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Genesis 1:26-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "marriage-family-gen-1-26-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: honour father and mother element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Exodus 20:12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "marriage-family-exod-20-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: joined by God element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 19:4-6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-19-4-6"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: children as heritage element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Psalms 127:3-5; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "marriage-family-ps-127-3-5"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: children and fathers element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Ephesians 6:1-4; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "eph-6-1-4"
+      }
+    ],
+    "primaryText": {
+      "citation": "Slave codes and court rulings on enslaved marriage, proslavery defences, and abolitionist own-voice records including Frederick Douglass (1845) and Harriet Jacobs (1861), cited by locus only; summarised in own words, no wording displayed, paired excerpts required at build.",
+      "displayMode": "summary-only",
+      "edition": "Slave codes, proslavery writings, Douglass (1845), and Jacobs (1861) cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: slavery, family separation, and abolition summarised in own words across slave law, proslavery defence, and abolitionist own-voice records; composite node, no single primary text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Paired positions in their own terms. Slave law in the American South generally denied enslaved people legal marriage, treated their unions as dissoluble by sale, and separated spouses, parents, and children by sale and forced migration; proslavery writers defended the system, including its household order, in their own stated terms. Enslaved and formerly enslaved writers answer in their own voice: Douglass narrates separation from his mother and grandmother and the denial of family ties as he experienced them, and Jacobs narrates motherhood under slavery and hiding to remain near her children, in their own terms. Abolitionist argument from marriage and family integrity stands beside both, with no referee and no position softened into another's terms. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition.",
+    "timelineSet": "councils",
+    "title": "Slavery, Family Separation, and Abolition: Enslaved Marriages Denied and Recognised (1619-1865)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-slavery-family-separation-abolition-1619-1865-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "eph-5-21-24",
+      "prov-31-10-31"
+    ],
+    "citation": "Westminster Confession chapter 24 on marriage and divorce and the catechisms on household duties cited by locus only; paraphrased in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1646,
+      "latest": 1647,
+      "note": "Packet date label: 1646-1647 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "westminster-puritan-household-1646-1647",
+    "notes": "sortYear 1646 anchors the Confession. Sabbatarian element fenced to Sabbath doctrine; dedupe vs Sabbath Westminster node, Ethics household node, and Law/covenants Westminster node. Asserted links rest on the Confession's own proof-text apparatus. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition. Verification-pending. Passage links: 4 asserted (explicit basis only), 2 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: PARAPHRASE: text null; paraphrase in own words; Quote-upgrade candidate once a version-exact public-domain excerpt is pinned and proofread with edition named, paired with permanence and indissolubility counter-readings Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): eph-5-21-24, prov-31-10-31.",
+    "passageIds": [
+      "gen-2-24-25",
+      "matt-5-31-32",
+      "1cor-7-10-16",
+      "heb-13-4"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession 24.2 proof texts, explicit citation of Genesis 2:24",
+        "note": "Explicit evidence: Westminster Confession 24.2 proof texts, explicit citation of Genesis 2:24. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Genesis 2:24-25; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "gen-2-24-25"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession 24.5-6 proof texts, explicit citation of Matthew 5:31-32 in the divorce argument",
+        "note": "Explicit evidence: Westminster Confession 24.5-6 proof texts, explicit citation of Matthew 5:31-32 in the divorce argument. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Matthew 5:31-32; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "matt-5-31-32"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession 24.6 proof texts, explicit citation of 1 Corinthians 7:15 in the desertion argument",
+        "note": "Explicit evidence: Westminster Confession 24.6 proof texts, explicit citation of 1 Corinthians 7:15 in the desertion argument. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: 1 Corinthians 7:10-16; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "1cor-7-10-16"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession 24.2 proof texts, explicit citation of Hebrews 13:4",
+        "note": "Explicit evidence: Westminster Confession 24.2 proof texts, explicit citation of Hebrews 13:4. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Hebrews 13:4; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "heb-13-4"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: household order element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Ephesians 5:21-24; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "eph-5-21-24"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: excellent wife household element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Proverbs 31:10-31; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "prov-31-10-31"
+      }
+    ],
+    "primaryText": {
+      "citation": "Westminster Confession chapter 24 on marriage and divorce and the catechisms on household duties cited by locus only; paraphrased in own words, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Westminster Confession chapter 24 cited by locus only; no edition pinned in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase: Westminster chapter 24 teaching on marriage, its ends, and divorce grounds paraphrased in own words; proof texts recorded as theirs.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) The Westminster Confession devotes a chapter to marriage in its own terms: marriage is between one man and one woman, its ends include mutual help, increase, and prevention of uncleanness as it states them, and divorce is permitted only for adultery or wilful desertion as it defines them, with remarriage after lawful divorce allowed. Its proof-text apparatus is recorded as theirs. Stricter permanence readings, wider-grounds readings, and Roman Catholic indissolubility stand beside it in their own terms, paired with no referee; any Sabbatarian household element is fenced to Sabbath. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition.",
+    "timelineSet": "councils",
+    "title": "Westminster and the Puritan Household: Marriage Confession Chapter (1646-1647)",
+    "type": "confession",
+    "verificationRecordIds": [
+      "ver-westminster-puritan-household-1646-1647-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "marriage-family-gen-1-26-28",
+      "num-27-1-11",
+      "prov-31-10-31",
+      "eph-5-21-24",
+      "1pet-3-1-7"
+    ],
+    "citation": "Seneca Falls Declaration of Sentiments (1848), married women's property acts, suffrage literature in women's own voice, and counter-arguments cited by locus only; summarised in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1848,
+      "latest": 1920,
+      "note": "Packet date label: 1848-1920 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "women-property-suffrage-household-reform-1848-1920",
+    "notes": "Own-voice records required at build for women on more than one side. Civil law recorded as civil. Dedupe vs Ethics justice/household nodes, Humanity male/female nodes, and Imago Dei nodes; marriage/household element only. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Own-voice records for women on more than one side required; upgrade only with pinned, proofread, version-exact public-domain excerpts paired from both sides Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): marriage-family-gen-1-26-28, num-27-1-11, prov-31-10-31, eph-5-21-24, 1pet-3-1-7.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: male and female created element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Genesis 1:26-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "marriage-family-gen-1-26-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: daughters' inheritance element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Numbers 27:1-11; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "num-27-1-11"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: excellent wife household element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Proverbs 31:10-31; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "prov-31-10-31"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: household order element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Ephesians 5:21-24; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "eph-5-21-24"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: wives, husbands, heirs together element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Peter 3:1-7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1pet-3-1-7"
+      }
+    ],
+    "primaryText": {
+      "citation": "Seneca Falls Declaration of Sentiments (1848), married women's property acts, suffrage literature in women's own voice, and counter-arguments cited by locus only; summarised in own words, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Seneca Falls, property acts, and suffrage literature cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: women, property, suffrage, and household reform summarised in own words across reform and counter-arguments; composite node, no single primary text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Nineteenth- and early-twentieth-century reformers argued in their own terms, many in women's own voice, that coverture denied married women property, earnings, custody, and the vote, and sought married women's property acts, custody reform, temperance protection for households, and suffrage. Defenders of the existing household order answered in their own terms that distinct spheres, male headship, and protection within marriage ordered the home rightly, and some women writers defended that order themselves. Both classifications of the household stand paired with no referee; legal change is recorded as civil action, not church canon. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition.",
+    "timelineSet": "councils",
+    "title": "Women, Property, Suffrage, and Household Reform (1848-1920)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-women-property-suffrage-household-reform-1848-1920-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "marriage-family-gen-1-26-28",
+      "matt-19-7-12",
+      "1cor-7-3-5",
+      "marriage-family-ps-127-3-5",
+      "eph-5-21-24"
+    ],
+    "citation": "The Fundamentals, early-twentieth-century divorce and birth-control debates including Lambeth Conference 1930 resolution 15, and modernist writings cited by locus only; summarised in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1900,
+      "latest": 1930,
+      "note": "Packet date label: 1900-1930 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "fundamentalist-modernist-family-debates-1900-1930",
+    "notes": "sortYear 1910 anchors The Fundamentals. Element only; dedupe vs Scripture/Christology Fundamentalist-Modernist nodes and Ethics family nodes. Asserted links held at zero: composite node, no per-author locus pinned. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Element only, not the controversy's centre; upgrade only with pinned, proofread, version-exact public-domain excerpts paired from the several camps Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): marriage-family-gen-1-26-28, matt-19-7-12, 1cor-7-3-5, marriage-family-ps-127-3-5, eph-5-21-24.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: fruitful blessing element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Genesis 1:26-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "marriage-family-gen-1-26-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: hardness and exception element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 19:7-12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-19-7-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: mutual conjugal rights element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Corinthians 7:3-5; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1cor-7-3-5"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: children as heritage element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Psalms 127:3-5; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "marriage-family-ps-127-3-5"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: household order element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Ephesians 5:21-24; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "eph-5-21-24"
+      }
+    ],
+    "primaryText": {
+      "citation": "The Fundamentals, early-twentieth-century divorce and birth-control debates including Lambeth Conference 1930 resolution 15, and modernist writings cited by locus only; summarised in own words, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "The Fundamentals, Lambeth 1930, and contemporary writings cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: early-twentieth-century family debates summarised in own words across fundamentalist, modernist, Anglican, and Roman Catholic positions; composite node, no single primary text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Marriage and family figured as contested elements, not the centre, of wider debates: fundamentalist writers defended permanence of marriage, household authority, and large families in their own terms and opposed easier divorce; modernist and mainline writers argued historical development and pastoral accommodation, and the Anglican bishops at Lambeth in 1930 permitted contraception within marriage under stated conditions in their own terms, while Roman Catholic teaching reaffirmed its prohibition the same year. Each position stands in its own terms, paired with no referee. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition.",
+    "timelineSet": "councils",
+    "title": "Fundamentalist-Modernist and Early-Twentieth-Century Family Debates (1900-1930)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-fundamentalist-modernist-family-debates-1900-1930-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "marriage-family-gen-1-26-28",
+      "gen-2-24-25",
+      "eph-5-21-24",
+      "matt-19-7-12",
+      "1cor-7-10-16"
+    ],
+    "citation": "Modern complementarian, egalitarian, Roman Catholic, Orthodox, mainline, Anabaptist, and civil-law literature cited by locus only; summarised in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1960,
+      "latest": 2026,
+      "note": "Packet date label: 1960-2026 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "modern-contested-classifications-marriage-family-1960-2026",
+    "notes": "Combined node per scope; split ruling flagged for Yonatan, held combined. sortYear 2000 anchors the modern debate floruit. No living person, couple, parent, child, church, or state classified. Dedupe vs Ethics modern household node, Humanity/Imago Dei gender nodes, and Ecclesiology office nodes; marriage/family element only. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Modern/copyrighted node: summary-only; Combined node; split ruling flagged, held combined; every position in own terms, no referee; No living person, couple, parent, child, church, or state classified Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): marriage-family-gen-1-26-28, gen-2-24-25, eph-5-21-24, matt-19-7-12, 1cor-7-10-16.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: male and female created element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Genesis 1:26-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "marriage-family-gen-1-26-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: leaving, cleaving, one flesh element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Genesis 2:24-25; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-2-24-25"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: mutual submission and household order element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Ephesians 5:21-24; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "eph-5-21-24"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: hardness, exception, eunuchs element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 19:7-12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-19-7-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: separation and unbelieving spouse element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Corinthians 7:10-16; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1cor-7-10-16"
+      }
+    ],
+    "primaryText": {
+      "citation": "Modern complementarian, egalitarian, Roman Catholic, Orthodox, mainline, Anabaptist, and civil-law literature cited by locus only; summarised in own words, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Modern literature cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: modern contested marriage and family classifications summarised in own words across living traditions; composite node, no single primary text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Combined node, every position in its own terms, no referee. Complementarian writers teach male headship and distinct roles as created order in their own terms; egalitarian writers teach mutual submission and shared leadership as the texts' intent in their own terms. Permanence, exception-clause, Pauline-privilege, and pastoral-accommodation accounts of divorce and remarriage each state their rule and grounds. Churches and civil jurisdictions that recognise same-sex marriage state their grounds, and churches and jurisdictions that restrict marriage to man and woman state theirs. Cohabitation is defended as prudent preparation and opposed as marriage without covenant, each in its own terms. Pronatalist, family-planning, fertility-treatment, and adoption programmes likewise state their own goods and limits. No position is recorded in another's terms and none is adjudicated here. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition.",
+    "timelineSet": "councils",
+    "title": "Modern Contested Classifications: Household Order, Divorce, Same-Sex Marriage, Cohabitation, Fertility and Adoption (1960-2026)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-modern-contested-classifications-marriage-family-1960-2026-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "marriage-family-gen-1-26-28",
+      "marriage-family-ps-127-3-5",
+      "1cor-7-3-5"
+    ],
+    "citation": "Gaudium et Spes paragraphs 47-52 (1965) cited by locus only; paraphrased in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1962,
+      "latest": 1965,
+      "note": "Packet date label: 1962-1965 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "vatican-ii-gaudium-et-spes-marriage-1962-1965",
+    "notes": "Type council records the Roman Catholic council exactly. sortYear 1962 anchors the council opening; Gaudium et Spes is 1965. Dedupe vs Ecclesiology Vatican II node and Ethics family node; marriage/family element only. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition. Verification-pending. Passage links: 2 asserted (explicit basis only), 3 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: PARAPHRASE: text null; paraphrase in own words; Modern/copyrighted translations: no quote upgrade without a licensed or public-domain basis; Roman Catholic council stated exactly, not ecumenical definition Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): marriage-family-gen-1-26-28, marriage-family-ps-127-3-5, 1cor-7-3-5.",
+    "passageIds": [
+      "matt-19-4-6",
+      "marriage-family-eph-5-25-32"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Gaudium et Spes paragraph 48, explicit appeal to the Matthew 19 one-flesh teaching in the covenant argument",
+        "note": "Explicit evidence: Gaudium et Spes paragraph 48, explicit appeal to the Matthew 19 one-flesh teaching in the covenant argument. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Matthew 19:4-6; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "matt-19-4-6"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Gaudium et Spes paragraph 48, explicit appeal to the Ephesians 5 Christ-and-church analogy",
+        "note": "Explicit evidence: Gaudium et Spes paragraph 48, explicit appeal to the Ephesians 5 Christ-and-church analogy. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Ephesians 5:25-32; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "marriage-family-eph-5-25-32"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: male and female, fruitful element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Genesis 1:26-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "marriage-family-gen-1-26-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: children as heritage element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Psalms 127:3-5; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "marriage-family-ps-127-3-5"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: mutual belonging element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Corinthians 7:3-5; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1cor-7-3-5"
+      }
+    ],
+    "primaryText": {
+      "citation": "Gaudium et Spes paragraphs 47-52 (1965) cited by locus only; paraphrased in own words, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Gaudium et Spes paragraphs 47-52 cited by locus only; no edition pinned in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase: Gaudium et Spes teaching on marriage as covenant partnership, conjugal love, and children paraphrased in own words; no wording displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Vatican II, a Roman Catholic council, treats marriage and family in Gaudium et Spes in its own terms: marriage as an intimate partnership of life and love established by covenant, ordered to the good of the spouses and to children, with conjugal love, responsible parenthood, and the family's social role developed at length. Orthodox, Protestant, and other readings of covenant, procreation, contraception, and divorce differ in their own terms and stand beside it, paired with no referee; the document is not recorded as an ecumenical definition binding every tradition. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition.",
+    "timelineSet": "councils",
+    "title": "Vatican II: Gaudium et Spes on Marriage and Family (1962-1965)",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-vatican-ii-gaudium-et-spes-marriage-1962-1965-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "isa-1-17",
+      "matt-12-46-50",
+      "rom-8-14-23",
+      "1tim-5-3-16"
+    ],
+    "citation": "Lausanne Covenant (1974), Manila Manifesto (1989), and Cape Town Commitment (2010) cited by locus only; paraphrased in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1974,
+      "latest": 2010,
+      "note": "Packet date label: 1974-2010 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "lausanne-evangelical-social-concern-family-element-1974-2010",
+    "notes": "ELEMENT-ONLY: inclusion ruling required before publication; if ruled out, remove this node rather than padding it into a marriage definition it does not state. sortYear 1974 anchors the Lausanne Covenant. Dedupe vs Ethics/Mission Lausanne nodes; family/justice element only. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition. Verification-pending. Passage links: 0 asserted (explicit basis only), 4 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: PARAPHRASE: text null; paraphrase in own words; ELEMENT-ONLY: inclusion ruling required before publication; Modern/copyrighted documents: no quote upgrade without a licensed or public-domain basis; Honesty flag: family/justice element only; the statements define no marriage doctrine Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): isa-1-17, matt-12-46-50, rom-8-14-23, 1tim-5-3-16.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: orphan and widow justice element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Isaiah 1:17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-1-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: family of obedience element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 12:46-50; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-12-46-50"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: adoption and heirs element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Romans 8:14-23; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-8-14-23"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: widows and household provision element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Timothy 5:3-16; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1tim-5-3-16"
+      }
+    ],
+    "primaryText": {
+      "citation": "Lausanne Covenant (1974), Manila Manifesto (1989), and Cape Town Commitment (2010) cited by locus only; paraphrased in own words, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Lausanne Covenant, Manila Manifesto, and Cape Town Commitment cited by locus only; no edition pinned in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase: Lausanne social-concern teaching paraphrased in own words; family and household appear as elements only and no doctrine of marriage is defined in the documents.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Element only, flagged for an inclusion ruling: the Lausanne documents address justice, the poor, creation care, and the church's social responsibility, with family and household appearing as elements within that wider concern rather than as a defined doctrine of marriage. No marriage definition, household order, or divorce rule is stated in them, and none is recorded here. Whether an element-only node belongs in this timeline at all is flagged for a ruling at build, following the Sabbath precedent. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition.",
+    "timelineSet": "councils",
+    "title": "Lausanne and Evangelical Social Concern: Family and Household Element Only (1974-2010) - Inclusion Ruling Flagged",
+    "type": "confession",
+    "verificationRecordIds": [
+      "ver-lausanne-evangelical-social-concern-family-element-1974-2010-001"
+    ]
+  }
+]

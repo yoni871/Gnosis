@@ -1,0 +1,7 @@
+# Second Temple Marriage and Divorce Traditions: Qumran, Hillel and Shammai, Tobit and Sirach (c. 200 BC-AD 200) - Background and Dissent Only
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(C/D) Background and dissent only, never canonical passage records. Jewish marriage teaching in the Second Temple and early rabbinic periods was not one position: Qumran rules argue from creation against taking two wives and regulate marriage and purity in their own terms; the Hillel and Shammai traditions dispute the ground on which a husband may divorce, reading the Deuteronomy certificate text differently; Tobit narrates a marriage joined with prayer and kinship duty, and Sirach gives household instruction in its own wisdom voice. Restrictive and permissive divorce readings, sectarian discipline, and wisdom counsel stand paired in Jewish sources themselves, with no referee and no single Judaism flattened from them. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition.
+
+Citation: Damascus Document columns 4-5, Mishnah Gittin 9:10 recording Hillel and Shammai traditions, and Tobit and Sirach marriage teaching cited by locus only; described in own terms, no wording displayed.

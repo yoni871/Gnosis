@@ -1156,18 +1156,43 @@ describe("TraceTheDoctrineStudyPage", () => {
         }
     });
 
-    it("renders Marriage and Family honest empty state with F1-F10 category dropdown and timeline dropdown", async () => {
+    it("renders Marriage and Family content with F1-F10 category dropdown and both timeline sets", async () => {
         const user = userEvent.setup();
-        renderAt("/trace-the-doctrine/marriage-family");
+        renderAt("/trace-the-doctrine/marriage-family?passage=marriage-family-eph-5-25-32");
         expect(screen.getByRole("heading", { level: 1, name: "Marriage and Family: One Flesh, One Household" })).toBeInTheDocument();
         const select = screen.getByLabelText("Category");
         expect(screen.getByRole("option", { name: /F1 · Created male and female: blessed and fruitful/ })).toBeInTheDocument();
         expect(screen.getByRole("option", { name: /F10 · Family of God and the household to come/ })).toBeInTheDocument();
-        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(select).toHaveValue("all");
+        expect(screen.getByRole("heading", { name: "Ephesians 5:25-32" })).toBeInTheDocument();
+        expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
         expect(screen.queryByText(/demonstration/i)).toBeNull();
-        await user.selectOptions(select, "f2");
-        expect(select).toHaveValue("f2");
-        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
+        // Fathers timeline follows the selected passage: John Chrysostom and
+        // John Calvin are asserted fathers for Ephesians 5:25-32.
+        expect(screen.getAllByText(/Chrysostom/).length).toBeGreaterThan(0);
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        // Councils mode hides category + verse controls.
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.queryByLabelText("Category")).toBeNull();
+        expect(screen.queryByRole("button", { name: /^Passage:/ })).toBeNull();
+    });
+
+    it("Marriage and Family category counts match the frozen 80 (F1-F10 exactly 8 each)", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/marriage-family");
+        // All-categories order is canonical, so the default passage is
+        // Genesis 1:26-28.
+        expect(screen.getByRole("heading", { name: "Genesis 1:26-28" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        for (const category of ["f1", "f2", "f3", "f4", "f5", "f6", "f7", "f8", "f9", "f10"]) {
+            await user.selectOptions(select, category);
+            const trigger = screen.getByRole("button", { name: /^Passage:/ });
+            await user.click(trigger);
+            const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+            expect(options).toHaveLength(8);
+            await user.click(options[0]);
+        }
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {
