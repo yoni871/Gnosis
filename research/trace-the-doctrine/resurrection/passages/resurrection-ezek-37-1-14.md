@@ -1,0 +1,5 @@
+# Ezekiel 37:1-14
+
+Status: editorially-approved. Integrated from the verified Resurrection content packet (2026-12-28). Category Z2 · The promised awakening.
+
+Indirect, scoped to one element: in a vision the prophet is set in a valley of very many very dry bones, prophesies at the LORD's command so that bones come together with sinews, flesh, and skin, then prophesies to the breath so breath enters and they live and stand as a vast army, and the vision is then explained inside the range as the whole house of Israel saying its bones are dried and hope lost, with the promise that the LORD will open their graves, raise them from their graves, bring them into the land of Israel, and put his Spirit in them so they live. Does-not-license: it does not license erasing the stated national-restoration explanation into an individual last-day claim only, erasing the grave-opening promise into metaphor with no stated raising language, transferring Israel's restoration to the nations or to Christ in layer A, or deriving a timetable or body physics.
