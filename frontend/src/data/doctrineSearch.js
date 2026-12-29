@@ -118,6 +118,10 @@ const SEARCH_METADATA = {
         description: "The Sabbath and God's rest as Scripture presents them — God resting on the seventh day, blessing it and making it holy, the Sabbath given and commanded to Israel with its differing stated grounds kept unharmonised, rest extended to household, servants, animals, and land with the sabbatical year and jubilee element, the Sabbath as sign of the covenant, holy and sanctifying, a delight, the Sabbath profaned with warning, judgment, and exile beside mercy, Jesus teaching, healing, and claiming lordship in Sabbath controversies, the first day and the Lord's day as narrated and named, apostolic teaching on days, conscience, and shadow, a sabbath rest remaining and God's rest entered by faith, and eternal rest in the new creation, the weary at rest.",
         keywords: ["sabbath", "god's rest", "seventh day", "lord's day", "sabbath rest remains", "eternal rest"],
     },
+    "marriage-family": {
+        description: "Marriage and family as Scripture presents them — humankind created male and female, blessed and fruitful, leaving, cleaving, and joined in one flesh, husband and wife in love, honour, and household order as passages state it, sexual faithfulness with the marriage bed honoured, children as gift, nurtured and disciplined, parents and generations honoured in the wider household, marriages broken by adultery, divorce, and remarriage stated and disputed, singleness, widowhood, and celibacy honoured beside marriage, God and Christ as bridegroom with his people as bride, and the family of God with the household to come.",
+        keywords: ["marriage", "one flesh", "husband and wife", "children and parents", "singleness and widowhood", "bridegroom and bride"],
+    },
 };
 
 // Registry entries merged with their directory/search metadata, in

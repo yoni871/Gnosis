@@ -28,8 +28,8 @@ function renderAt(path) {
 }
 
 describe("doctrine registry", () => {
-    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god + imago-dei + law-covenants + sin + creation + atonement + mission + humanity + providence + kingdom + ethics + resurrection + sabbath, in registry order", () => {
-        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin", "creation", "atonement", "mission", "humanity", "providence", "kingdom", "ethics", "resurrection", "sabbath"]);
+    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god + imago-dei + law-covenants + sin + creation + atonement + mission + humanity + providence + kingdom + ethics + resurrection + sabbath + marriage-family, in registry order", () => {
+        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin", "creation", "atonement", "mission", "humanity", "providence", "kingdom", "ethics", "resurrection", "sabbath", "marriage-family"]);
         expect(DOCTRINES.find((d) => d.id === "salvation").categories).toHaveLength(10);
         const christology = DOCTRINES.find((d) => d.id === "christology");
         expect(christology.numeral).toBe("VII");
@@ -189,6 +189,14 @@ describe("doctrine registry", () => {
         expect(sabbath.categories[9]).toEqual({ id: "q10", label: "Q10 · Eternal rest: new creation and the weary at rest" });
         expect(searchDoctrines("eternal rest").map((d) => d.id)).toEqual(["sabbath"]);
         expect(searchDoctrines("sabbath").map((d) => d.id)).toEqual(["creation", "sabbath"]);
+        const marriageFamily = DOCTRINES.find((d) => d.id === "marriage-family");
+        expect(marriageFamily.numeral).toBe("XXVII");
+        expect(marriageFamily.status).toBe("preview");
+        expect(marriageFamily.categories).toHaveLength(10);
+        expect(marriageFamily.categories[0]).toEqual({ id: "f1", label: "F1 · Created male and female: blessed and fruitful" });
+        expect(marriageFamily.categories[9]).toEqual({ id: "f10", label: "F10 · Family of God and the household to come" });
+        expect(searchDoctrines("marriage").map((d) => d.id)).toEqual(["marriage-family"]);
+        expect(searchDoctrines("one flesh").map((d) => d.id)).toEqual(["marriage-family"]);
     });
 });
 
@@ -1146,6 +1154,20 @@ describe("TraceTheDoctrineStudyPage", () => {
             expect(options).toHaveLength(8);
             await user.click(options[0]);
         }
+    });
+
+    it("renders Marriage and Family honest empty state with F1-F10 category dropdown and timeline dropdown", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/marriage-family");
+        expect(screen.getByRole("heading", { level: 1, name: "Marriage and Family: One Flesh, One Household" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: /F1 · Created male and female: blessed and fruitful/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /F10 · Family of God and the household to come/ })).toBeInTheDocument();
+        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(screen.queryByText(/demonstration/i)).toBeNull();
+        await user.selectOptions(select, "f2");
+        expect(select).toHaveValue("f2");
+        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {
