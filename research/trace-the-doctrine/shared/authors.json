@@ -1470,5 +1470,32 @@
     "notes": "Stub 2026-12-28 Kingdom fathers; genuinely new, absent from shared author registry checked. Bio/life dates null — flag travels. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
     "status": "editorially-approved",
     "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Benedict of Nursia",
+    "id": "benedict-of-nursia",
+    "notes": "Stub 2026-12-28 Ethics fathers; genuinely new, absent from shared author registry checked. Bio/life dates null — flag travels. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "status": "editorially-approved",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Dietrich Bonhoeffer",
+    "id": "dietrich-bonhoeffer",
+    "notes": "Stub 2026-12-28 Ethics fathers; genuinely new, absent from shared author registry checked. Bio/life dates null — flag travels. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "status": "editorially-approved",
+    "verificationRecordIds": []
+  },
+  {
+    "bio": null,
+    "dates": null,
+    "displayName": "Martin Luther King Jr.",
+    "id": "martin-luther-king-jr",
+    "notes": "Stub 2026-12-28 Ethics fathers; genuinely new, absent from shared author registry checked. Bio/life dates null — flag travels. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "status": "editorially-approved",
+    "verificationRecordIds": []
   }
 ]

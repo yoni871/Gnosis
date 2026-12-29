@@ -4384,5 +4384,205 @@
     "title": "Jesus and the Victory of God",
     "translator": null,
     "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "tertullian"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": "Tertullian, On Idolatry, trans. S. Thelwall, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) — summary-only in this batch, quote null: no ethics-locus wording pinned verbatim",
+    "editor": null,
+    "id": "tertullian-on-idolatry",
+    "locator": null,
+    "notes": "Quote-null sustained. Stub 2026-12-28 Ethics fathers; dateWritten null — flag travels. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "On Idolatry",
+    "status": "editorially-approved",
+    "title": "On Idolatry",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "clement-of-alexandria"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": "Clement of Alexandria, The Instructor, trans. William Wilson, in Ante-Nicene Fathers, vol. 2, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) — summary-only in this batch, quote null: no ethics-locus wording pinned verbatim",
+    "editor": null,
+    "id": "clement-of-alexandria-paedagogus",
+    "locator": null,
+    "notes": "Quote-null sustained. Stub 2026-12-28 Ethics fathers; dateWritten null — flag travels. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "Greek",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "The Instructor (Paedagogus)",
+    "status": "editorially-approved",
+    "title": "The Instructor (Paedagogus)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "basil-of-caesarea"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": "Basil of Caesarea, Homily on Luke 12, in Nicene and Post-Nicene Fathers, Second Series, vol. 8, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1895; public domain) — summary-only in this batch, quote null: no ethics-locus wording pinned verbatim",
+    "editor": null,
+    "id": "basil-of-caesarea-homily-on-luke-12",
+    "locator": null,
+    "notes": "Quote-null sustained. Stub 2026-12-28 Ethics fathers; dateWritten null — flag travels. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "Greek",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Homily on Luke 12 (I Will Pull Down My Barns)",
+    "status": "editorially-approved",
+    "title": "Homily on Luke 12 (I Will Pull Down My Barns)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-chrysostom"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": "John Chrysostom, Homilies on the Gospel of Matthew, trans. George Prevost, in Nicene and Post-Nicene Fathers, First Series, vol. 10, ed. Philip Schaff (New York: Christian Literature Publishing Co., 1888; public domain) — summary-only in this batch, quote null: no ethics-locus wording pinned verbatim",
+    "editor": null,
+    "id": "john-chrysostom-homilies-on-matthew",
+    "locator": null,
+    "notes": "Quote-null sustained. Stub 2026-12-28 Ethics fathers; dateWritten null — flag travels. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "Greek",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Homilies on the Gospel of Matthew",
+    "status": "editorially-approved",
+    "title": "Homilies on the Gospel of Matthew",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "augustine"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": "Augustine, Homilies on the First Epistle of John VII.8, trans. H. Browne, revised by Joseph H. Myers, in Nicene and Post-Nicene Fathers, First Series, vol. 7, ed. Philip Schaff (New York: Christian Literature Publishing Co., 1888; public domain)",
+    "editor": null,
+    "id": "augustine-homilies-on-first-john",
+    "locator": null,
+    "notes": "Quotation as in packet timeline entry. Stub 2026-12-28 Ethics fathers; dateWritten null — flag travels. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Homilies on the First Epistle of John",
+    "status": "editorially-approved",
+    "title": "Homilies on the First Epistle of John",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "benedict-of-nursia"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": "Benedict of Nursia, Rule of Saint Benedict, Prologue and chs. 4, 48 (Latin original, public domain) — summary-only in this batch, quote null: no checked public-domain English wording pinned at the ethics locus",
+    "editor": null,
+    "id": "benedict-of-nursia-rule",
+    "locator": null,
+    "notes": "Quote-null sustained. Stub 2026-12-28 Ethics fathers; dateWritten null — flag travels. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Rule of Saint Benedict",
+    "status": "editorially-approved",
+    "title": "Rule of Saint Benedict",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "martin-luther"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": "Martin Luther, Treatise on Good Works (1520, German; public domain original) — summary-only in this batch, quote null: no checked public-domain English wording pinned at the ethics locus",
+    "editor": null,
+    "id": "martin-luther-treatise-on-good-works",
+    "locator": null,
+    "notes": "Quote-null sustained. Stub 2026-12-28 Ethics fathers; dateWritten null — flag travels. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "German",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Treatise on Good Works",
+    "status": "editorially-approved",
+    "title": "Treatise on Good Works",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-wesley"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": "John Wesley, Sermon 50, The Use of Money, in Sermons on Several Occasions, text from the 1872 edition of The Works of John Wesley (public domain)",
+    "editor": null,
+    "id": "john-wesley-use-of-money",
+    "locator": null,
+    "notes": "Quotation as in packet timeline entry. Stub 2026-12-28 Ethics fathers; dateWritten null — flag travels. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Sermon 50, The Use of Money",
+    "status": "editorially-approved",
+    "title": "Sermon 50, The Use of Money",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "dietrich-bonhoeffer"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": "Dietrich Bonhoeffer, Discipleship (Nachfolge, 1937) — summary-only, quote null: work in copyright, citation locus only, no wording reproduced",
+    "editor": null,
+    "id": "dietrich-bonhoeffer-discipleship",
+    "locator": null,
+    "notes": "Quote-null sustained. Stub 2026-12-28 Ethics fathers; dateWritten null — flag travels. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "German",
+    "publicDomainStatus": "in-copyright",
+    "publicationInfo": null,
+    "shortTitle": "Discipleship (Nachfolge)",
+    "status": "editorially-approved",
+    "title": "Discipleship (Nachfolge)",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "martin-luther-king-jr"
+    ],
+    "dateWritten": null,
+    "disputedAuthorship": null,
+    "edition": "Martin Luther King Jr., Letter from Birmingham Jail (1963) — summary-only, quote null: work in copyright, citation locus only, no wording reproduced",
+    "editor": null,
+    "id": "martin-luther-king-jr-letter-from-birmingham-jail",
+    "locator": null,
+    "notes": "Quote-null sustained. Stub 2026-12-28 Ethics fathers; dateWritten null — flag travels. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "in-copyright",
+    "publicationInfo": null,
+    "shortTitle": "Letter from Birmingham Jail",
+    "status": "editorially-approved",
+    "title": "Letter from Birmingham Jail",
+    "translator": null,
+    "verificationRecordIds": []
   }
 ]
