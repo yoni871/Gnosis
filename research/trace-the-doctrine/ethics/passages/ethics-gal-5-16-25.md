@@ -1,0 +1,5 @@
+# Galatians 5:16-25
+
+Status: editorially-approved. Integrated from the verified Ethics content packet (2026-12-28). Category O2 · Heart, desires, and character.
+
+Direct, scoped to one element: Paul tells the Galatian believers to walk by the Spirit and so not gratify the desires of the flesh, states that flesh and Spirit desire against each other so they do not do what they want, that those led by the Spirit are not under law, lists the works of the flesh with a warning that those who do such things will not inherit the kingdom of God, lists the fruit of the Spirit against which there is no law, states that those who belong to Christ Jesus have crucified the flesh with its passions and desires, and concludes that if we live by the Spirit we should also keep in step with the Spirit. Does-not-license: it does not license a complete Spirit system here, fenced to Pneumatology, a sanctification system, fenced to Salvation, a classification of living persons by the lists, or walking by the Spirit recorded as earning acceptance with God.

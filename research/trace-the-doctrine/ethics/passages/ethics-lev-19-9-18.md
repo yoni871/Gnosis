@@ -1,0 +1,5 @@
+# Leviticus 19:9-18
+
+Status: editorially-approved. Integrated from the verified Ethics content packet (2026-12-28). Category O1 · Love God, love neighbour: the summary.
+
+Direct, scoped to one element: Israel is commanded to leave field edges and fallen fruit for the poor and the stranger, not to steal, lie, or deceive, not to swear falsely by the LORD's name and profane it, not to oppress or withhold a worker's wages overnight, not to curse the deaf or trip the blind, to judge impartially, not to slander or endanger a neighbour's life, not to hate a brother in the heart but to reprove a neighbour frankly lest sin be incurred, and not to take vengeance or bear a grudge but to love the neighbour as oneself, with the repeated self-identification of the LORD as motive. Does-not-license: it does not license a universal moral code detached from the stated addressee, an economic programme, a claim that these commands earn acceptance with God, or a settlement of who counts as neighbour in every later case.

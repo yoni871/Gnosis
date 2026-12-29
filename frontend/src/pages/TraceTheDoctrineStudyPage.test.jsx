@@ -1015,18 +1015,43 @@ describe("TraceTheDoctrineStudyPage", () => {
         }
     });
 
-    it("renders Ethics honest empty state with O1-O10 category dropdown and timeline dropdown", async () => {
+    it("renders Ethics content with O1-O10 category dropdown and both timeline sets", async () => {
         const user = userEvent.setup();
-        renderAt("/trace-the-doctrine/ethics");
+        renderAt("/trace-the-doctrine/ethics?passage=ethics-matt-25-31-46");
         expect(screen.getByRole("heading", { level: 1, name: "Ethics: Love God, Love Neighbour" })).toBeInTheDocument();
         const select = screen.getByLabelText("Category");
         expect(screen.getByRole("option", { name: /O1 · Love God, love neighbour: the summary/ })).toBeInTheDocument();
         expect(screen.getByRole("option", { name: /O10 · Doing good under suffering/ })).toBeInTheDocument();
-        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(select).toHaveValue("all");
+        expect(screen.getByRole("heading", { name: "Matthew 25:31-46" })).toBeInTheDocument();
+        expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
         expect(screen.queryByText(/demonstration/i)).toBeNull();
-        await user.selectOptions(select, "o3");
-        expect(select).toHaveValue("o3");
-        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
+        // Fathers timeline follows the selected passage: John Chrysostom is
+        // an asserted father for Matthew 25:31-46.
+        expect(screen.getAllByText(/Chrysostom/).length).toBeGreaterThan(0);
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        // Councils mode hides category + verse controls.
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.queryByLabelText("Category")).toBeNull();
+        expect(screen.queryByRole("button", { name: /^Passage:/ })).toBeNull();
+    });
+
+    it("Ethics category counts match the frozen 80 (O1-O10 exactly 8 each)", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/ethics");
+        // All-categories order is canonical, so the default passage is
+        // Genesis 2:15.
+        expect(screen.getByRole("heading", { name: "Genesis 2:15" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        for (const category of ["o1", "o2", "o3", "o4", "o5", "o6", "o7", "o8", "o9", "o10"]) {
+            await user.selectOptions(select, category);
+            const trigger = screen.getByRole("button", { name: /^Passage:/ });
+            await user.click(trigger);
+            const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+            expect(options).toHaveLength(8);
+            await user.click(options[0]);
+        }
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {

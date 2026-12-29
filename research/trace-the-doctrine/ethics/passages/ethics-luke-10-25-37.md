@@ -1,0 +1,5 @@
+# Luke 10:25-37
+
+Status: editorially-approved. Integrated from the verified Ethics content packet (2026-12-28). Category O1 · Love God, love neighbour: the summary.
+
+Direct, scoped to one element: A lawyer testing Jesus asks what to do to inherit eternal life; Jesus turns him to the law, the lawyer states love of God wholly and love of neighbour as oneself, Jesus affirms the answer and joins doing it to living in verse 28, recorded as stated and not as an earning transaction, and to the follow-up question about who the neighbour is Jesus tells of a man beaten on the Jerusalem-to-Jericho road, passed by a priest and a Levite, and helped at cost by a Samaritan, then asks who proved neighbour and tells the lawyer to go and do likewise. Does-not-license: it does not license a claim that eternal life is earned by neighbour-love as a transaction, a modern aid programme, a classification of any living group with the priest, Levite, or Samaritan, or a settlement of every boundary case of neighbour.
