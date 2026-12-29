@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { Search } from "lucide-react";
 import LandingHeader from "../components/LandingHeader";
 import Seo from "../components/Seo";
-import { DOCTRINES, searchDoctrines } from "../data/doctrines";
+import { DOCTRINE_DIRECTORY, searchDoctrines } from "../data/doctrineSearch";
 import { doctrineIndexDescription, doctrineIndexTitle, pageUrl } from "../utils/seo";
 import "./LandingPage.css";
 import "./TraceTheDoctrinePage.css";
@@ -11,7 +11,7 @@ import "./TraceTheDoctrinePage.css";
 // Trace the Doctrine homepage. Preview doctrines (Trinity,
 // Salvation, Christology) link to their study workspaces
 // (/trace-the-doctrine/<id>); planned doctrines carry a Coming Soon
-// state and no link. The search covers the twenty-five doctrines listed
+// state and no link. The search covers the twenty-six doctrines listed
 // on this page.
 
 const ERAS = ["Scripture", "Early Church", "Councils", "Reformation", "Today"];
@@ -83,7 +83,7 @@ export default function TraceTheDoctrinePage() {
                                     type="search"
                                     value={query}
                                     onChange={(event) => setQuery(event.target.value)}
-                                    placeholder="Search the twenty-five planned doctrines…"
+                                    placeholder="Search the twenty-six planned doctrines…"
                                     autoComplete="off"
                                 />
                                 {searching && (
@@ -96,7 +96,7 @@ export default function TraceTheDoctrinePage() {
                                 {searching
                                     ? results.length === 0
                                         ? `No planned doctrines match “${query.trim()}”.`
-                                        : `Showing ${results.length} of ${DOCTRINES.length} planned doctrines.`
+                                        : `Showing ${results.length} of ${DOCTRINE_DIRECTORY.length} planned doctrines.`
                                     : "Search covers the planned doctrines below — no studies are published yet."}
                             </p>
                         </form>
@@ -153,7 +153,7 @@ export default function TraceTheDoctrinePage() {
                 <section id="doctrines" className="doctrine-directory" aria-labelledby="doctrine-directory-heading" data-doctrine-reveal>
                     <header className="doctrine-directory-head">
                         <p className="doctrine-eyebrow">Explore Doctrines</p>
-                        <h2 id="doctrine-directory-heading">Twenty-Five Doctrines, One Thread</h2>
+                        <h2 id="doctrine-directory-heading">Twenty-Six Doctrines, One Thread</h2>
                         <p>Planned categories for future studies. Each will trace its doctrine from the biblical text through centuries of Christian thought — none is published yet.</p>
                     </header>
                     {results.length === 0 ? (

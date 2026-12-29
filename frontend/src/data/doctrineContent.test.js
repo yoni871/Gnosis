@@ -600,10 +600,15 @@ describe("doctrine content multi-doctrine pipeline", () => {
         for (const name of ["passages", "interpretations", "milestones", "verification-records"]) {
             writeFileSync(path.join(researchDir, "resurrection", `${name}.json`), "[]");
         }
+        // Twenty-second doctrine tree: empty records (sabbath scaffold shape).
+        mkdirSync(path.join(researchDir, "sabbath"), { recursive: true });
+        for (const name of ["passages", "interpretations", "milestones", "verification-records"]) {
+            writeFileSync(path.join(researchDir, "sabbath", `${name}.json`), "[]");
+        }
         const results = generateAllDoctrineContent({
-            researchDir, outputDir, doctrines: ["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin", "creation", "atonement", "mission", "humanity", "providence", "kingdom", "ethics", "resurrection"],
+            researchDir, outputDir, doctrines: ["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin", "creation", "atonement", "mission", "humanity", "providence", "kingdom", "ethics", "resurrection", "sabbath"],
         });
-        expect(results.map((r) => r.doctrine)).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin", "creation", "atonement", "mission", "humanity", "providence", "kingdom", "ethics", "resurrection"]);
+        expect(results.map((r) => r.doctrine)).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin", "creation", "atonement", "mission", "humanity", "providence", "kingdom", "ethics", "resurrection", "sabbath"]);
         expect(existsSync(path.join(outputDir, "trinity.json"))).toBe(true);
         expect(existsSync(path.join(outputDir, "salvation.json"))).toBe(true);
         expect(existsSync(path.join(outputDir, "christology.json"))).toBe(true);
@@ -687,8 +692,12 @@ describe("doctrine content multi-doctrine pipeline", () => {
         const resurrection = JSON.parse(readFileSync(path.join(outputDir, "resurrection.json"), "utf8"));
         expect(resurrection.doctrine).toBe("resurrection");
         expect(resurrection.published.passages).toEqual([]);
+        expect(existsSync(path.join(outputDir, "sabbath.json"))).toBe(true);
+        const sabbath = JSON.parse(readFileSync(path.join(outputDir, "sabbath.json"), "utf8"));
+        expect(sabbath.doctrine).toBe("sabbath");
+        expect(sabbath.published.passages).toEqual([]);
         const gate = checkAllDoctrineGates({
-            researchDir, generatedDir: outputDir, doctrines: ["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin", "creation", "atonement", "mission", "humanity", "providence", "kingdom", "ethics", "resurrection"],
+            researchDir, generatedDir: outputDir, doctrines: ["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin", "creation", "atonement", "mission", "humanity", "providence", "kingdom", "ethics", "resurrection", "sabbath"],
         });
         expect(gate.failures).toEqual([]);
     });
