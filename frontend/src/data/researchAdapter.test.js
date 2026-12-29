@@ -1005,6 +1005,22 @@ describe("researchAdapter resurrection doctrine enum", () => {
     });
 });
 
+describe("researchAdapter sabbath doctrine enum", () => {
+    it("publishes a sabbath passage with a generic q-category id", () => {
+        const bundle = publishableBundle();
+        bundle.doctrine = "sabbath";
+        bundle.passages = [passageRecord({
+            id: "exod-20-8-11", doctrine: "sabbath", book: "Exodus", chapter: 20,
+            verseStart: 8, verseEnd: 11, canonicalOrder: 2, inventoryOrder: 1,
+            categoryId: "q2",
+        })];
+        bundle.interpretations = [];
+        const result = adaptResearchData(bundle);
+        expect(result.issues.filter((entry) => entry.severity === "error")).toEqual([]);
+        expect(result.published.passages[0]).toMatchObject({ categoryId: "q2" });
+    });
+});
+
 describe("researchAdapter salvation content shapes", () => {
     it("publishes category, reference, and split-range segments in inventory order", () => {
         const bundle = publishableBundle();

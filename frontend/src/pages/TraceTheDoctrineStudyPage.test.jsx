@@ -27,8 +27,8 @@ function renderAt(path) {
 }
 
 describe("doctrine registry", () => {
-    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god + imago-dei + law-covenants + sin + creation + atonement + mission + humanity + providence + kingdom + ethics + resurrection, in registry order", () => {
-        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin", "creation", "atonement", "mission", "humanity", "providence", "kingdom", "ethics", "resurrection"]);
+    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god + imago-dei + law-covenants + sin + creation + atonement + mission + humanity + providence + kingdom + ethics + resurrection + sabbath, in registry order", () => {
+        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin", "creation", "atonement", "mission", "humanity", "providence", "kingdom", "ethics", "resurrection", "sabbath"]);
         expect(DOCTRINES.find((d) => d.id === "salvation").categories).toHaveLength(10);
         const christology = DOCTRINES.find((d) => d.id === "christology");
         expect(christology.numeral).toBe("VII");
@@ -180,6 +180,14 @@ describe("doctrine registry", () => {
         expect(resurrectionStudy.categories[0]).toEqual({ id: "z1", label: "Z1 · Death, Sheol, and hope beyond" });
         expect(resurrectionStudy.categories[9]).toEqual({ id: "z10", label: "Z10 · Death defeated: hope and endurance" });
         expect(searchDoctrines("raised to life").map((d) => d.id)).toEqual(["resurrection"]);
+        const sabbath = DOCTRINES.find((d) => d.id === "sabbath");
+        expect(sabbath.numeral).toBe("XXVI");
+        expect(sabbath.status).toBe("preview");
+        expect(sabbath.categories).toHaveLength(10);
+        expect(sabbath.categories[0]).toEqual({ id: "q1", label: "Q1 · God rests: the seventh day blessed and holy" });
+        expect(sabbath.categories[9]).toEqual({ id: "q10", label: "Q10 · Eternal rest: new creation and the weary at rest" });
+        expect(searchDoctrines("eternal rest").map((d) => d.id)).toEqual(["sabbath"]);
+        expect(searchDoctrines("sabbath").map((d) => d.id)).toEqual(["creation", "sabbath"]);
     });
 });
 
@@ -1098,6 +1106,20 @@ describe("TraceTheDoctrineStudyPage", () => {
             expect(options).toHaveLength(8);
             await user.click(options[0]);
         }
+    });
+
+    it("renders Sabbath honest empty state with Q1-Q10 category dropdown and timeline dropdown", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/sabbath");
+        expect(screen.getByRole("heading", { level: 1, name: "Sabbath: God's Rest and the Seventh Day" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: /Q1 · God rests: the seventh day blessed and holy/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /Q10 · Eternal rest: new creation and the weary at rest/ })).toBeInTheDocument();
+        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(screen.queryByText(/demonstration/i)).toBeNull();
+        await user.selectOptions(select, "q6");
+        expect(select).toHaveValue("q6");
+        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {

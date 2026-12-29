@@ -489,6 +489,27 @@ export const DOCTRINES = [
             { id: "z10", label: "Z10 · Death defeated: hope and endurance" },
         ],
     },
+    {
+        id: "sabbath",
+        numeral: "XXVI",
+        title: "Sabbath: God's Rest and the Seventh Day",
+        description: "The Sabbath and God's rest as Scripture presents them — God resting on the seventh day, blessing it and making it holy, the Sabbath given and commanded to Israel with its differing stated grounds kept unharmonised, rest extended to household, servants, animals, and land with the sabbatical year and jubilee element, the Sabbath as sign of the covenant, holy and sanctifying, a delight, the Sabbath profaned with warning, judgment, and exile beside mercy, Jesus teaching, healing, and claiming lordship in Sabbath controversies, the first day and the Lord's day as narrated and named, apostolic teaching on days, conscience, and shadow, a sabbath rest remaining and God's rest entered by faith, and eternal rest in the new creation, the weary at rest.",
+        keywords: ["sabbath", "god's rest", "seventh day", "lord's day", "sabbath rest remains", "eternal rest"],
+        featured: false,
+        status: "preview",
+        categories: [
+            { id: "q1", label: "Q1 · God rests: the seventh day blessed and holy" },
+            { id: "q2", label: "Q2 · Remember the Sabbath: commanded to Israel" },
+            { id: "q3", label: "Q3 · Rest for household, servants, animals, and land" },
+            { id: "q4", label: "Q4 · Sign of the covenant: holy, sanctifying, delight" },
+            { id: "q5", label: "Q5 · Sabbath profaned: warning, judgment, and exile" },
+            { id: "q6", label: "Q6 · Jesus and the Sabbath: mercy, healing, and lordship" },
+            { id: "q7", label: "Q7 · The first day and the Lord's day" },
+            { id: "q8", label: "Q8 · Days, conscience, and shadow: apostolic teaching" },
+            { id: "q9", label: "Q9 · A sabbath rest remains: entering God's rest" },
+            { id: "q10", label: "Q10 · Eternal rest: new creation and the weary at rest" },
+        ],
+    },
 ];
 
 export function searchDoctrines(query) {
