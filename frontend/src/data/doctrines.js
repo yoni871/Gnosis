@@ -78,7 +78,11 @@ export const DOCTRINES = [
         status: "planned",
     },
     {
-        id: "resurrection",
+        // Planned entry kept separate from the XXV Resurrection study
+        // (id "resurrection"); distinct id follows the Incarnation/
+        // Christology, Holy Spirit/Pneumatology, Church/Ecclesiology
+        // precedent so registry ids stay unique.
+        id: "the-resurrection",
         numeral: "VI",
         title: "The Resurrection",
         description: "Christ's rising from the dead and the hope it gives believers.",
@@ -462,6 +466,27 @@ export const DOCTRINES = [
             { id: "o8", label: "O8 · Work, rest, and stewardship" },
             { id: "o9", label: "O9 · Authority, conscience, and public life" },
             { id: "o10", label: "O10 · Doing good under suffering" },
+        ],
+    },
+    {
+        id: "resurrection",
+        numeral: "XXV",
+        title: "Resurrection: Raised to Life",
+        description: "The raising of the dead as Scripture presents it — death, dust, and Sheol with hope and lament beside them, the promised awakening of those who sleep in the dust, Jesus raising the dead and foretelling his own rising, the burial and empty tomb and its witnesses, the appearances of the risen Jesus, Christ raised and vindicated as firstfruits, new life now in union with the risen Christ, the body sown and raised transformed, the resurrection of righteous and wicked unto judgment, and death defeated with hope that endures suffering.",
+        keywords: ["resurrection", "raised to life", "empty tomb witnesses", "firstfruits", "body raised", "death defeated"],
+        featured: false,
+        status: "preview",
+        categories: [
+            { id: "z1", label: "Z1 · Death, Sheol, and hope beyond" },
+            { id: "z2", label: "Z2 · The promised awakening" },
+            { id: "z3", label: "Z3 · Jesus raises, foretells, and claims authority" },
+            { id: "z4", label: "Z4 · Burial, empty tomb, and first witnesses" },
+            { id: "z5", label: "Z5 · Appearances of the risen Jesus" },
+            { id: "z6", label: "Z6 · Christ raised: vindicated and firstfruits" },
+            { id: "z7", label: "Z7 · Raised with Christ: new life now" },
+            { id: "z8", label: "Z8 · The body raised: sown and transformed" },
+            { id: "z9", label: "Z9 · Righteous and wicked raised to judgment" },
+            { id: "z10", label: "Z10 · Death defeated: hope and endurance" },
         ],
     },
 ];

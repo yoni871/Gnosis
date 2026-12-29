@@ -47,8 +47,8 @@ research/trace-the-doctrine/
 ```
 
 Each doctrine gets its own directory beside `trinity/` (salvation/,
-christology/, ecclesiology/, pneumatology/, eschatology/, scripture/, angels/, prayer-worship/, god/, imago-dei/, law-covenants/, sin/, creation/, atonement/, mission/, humanity/, providence/, kingdom/, and ethics/ exist; Incarnation, Holy Spirit, Church, and
-Resurrection are still planned), following the same layout and the
+christology/, ecclesiology/, pneumatology/, eschatology/, scripture/, angels/, prayer-worship/, god/, imago-dei/, law-covenants/, sin/, creation/, atonement/, mission/, humanity/, providence/, kingdom/, ethics/, and resurrection/ exist; Incarnation, Holy Spirit, Church, and
+the planned Resurrection entry are still planned), following the same layout and the
 same schemas. Nothing doctrine-specific lives in
 `shared/` except the registries.
 

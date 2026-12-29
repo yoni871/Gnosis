@@ -69,7 +69,7 @@
         "salvation",
         "holy-spirit",
         "church",
-        "resurrection",
+        "the-resurrection",
         "christology",
         "ecclesiology",
         "pneumatology",
@@ -87,7 +87,8 @@
         "humanity",
         "providence",
         "kingdom",
-        "ethics"
+        "ethics",
+        "resurrection"
       ],
       "type": "string"
     },

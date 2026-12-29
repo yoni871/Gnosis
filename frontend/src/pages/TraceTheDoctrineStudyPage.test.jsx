@@ -27,8 +27,8 @@ function renderAt(path) {
 }
 
 describe("doctrine registry", () => {
-    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god + imago-dei + law-covenants + sin + creation + atonement + mission + humanity + providence + kingdom + ethics, in registry order", () => {
-        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin", "creation", "atonement", "mission", "humanity", "providence", "kingdom", "ethics"]);
+    it("study ids are trinity + salvation + christology + ecclesiology + pneumatology + eschatology + scripture + angels + prayer-worship + god + imago-dei + law-covenants + sin + creation + atonement + mission + humanity + providence + kingdom + ethics + resurrection, in registry order", () => {
+        expect(STUDY_DOCTRINE_IDS).toEqual(["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin", "creation", "atonement", "mission", "humanity", "providence", "kingdom", "ethics", "resurrection"]);
         expect(DOCTRINES.find((d) => d.id === "salvation").categories).toHaveLength(10);
         const christology = DOCTRINES.find((d) => d.id === "christology");
         expect(christology.numeral).toBe("VII");
@@ -71,7 +71,7 @@ describe("doctrine registry", () => {
         expect(eschatology.categories[0]).toEqual({ id: "l1", label: "L1 · Promise: the day of the LORD and the age to come" });
         expect(eschatology.categories[9].id).toBe("l10");
         // The Resurrection VI remains planned, separate from Eschatology.
-        const resurrection = DOCTRINES.find((d) => d.id === "resurrection");
+        const resurrection = DOCTRINES.find((d) => d.id === "the-resurrection");
         expect(resurrection.numeral).toBe("VI");
         expect(resurrection.status).toBe("planned");
         expect(searchDoctrines("eschatology").map((d) => d.id)).toEqual(["eschatology"]);
@@ -173,6 +173,13 @@ describe("doctrine registry", () => {
         expect(ethics.categories[0]).toEqual({ id: "o1", label: "O1 · Love God, love neighbour: the summary" });
         expect(ethics.categories[9]).toEqual({ id: "o10", label: "O10 · Doing good under suffering" });
         expect(searchDoctrines("love god love neighbour").map((d) => d.id)).toEqual(["ethics"]);
+        const resurrectionStudy = DOCTRINES.find((d) => d.id === "resurrection");
+        expect(resurrectionStudy.numeral).toBe("XXV");
+        expect(resurrectionStudy.status).toBe("preview");
+        expect(resurrectionStudy.categories).toHaveLength(10);
+        expect(resurrectionStudy.categories[0]).toEqual({ id: "z1", label: "Z1 · Death, Sheol, and hope beyond" });
+        expect(resurrectionStudy.categories[9]).toEqual({ id: "z10", label: "Z10 · Death defeated: hope and endurance" });
+        expect(searchDoctrines("raised to life").map((d) => d.id)).toEqual(["resurrection"]);
     });
 });
 
@@ -1052,6 +1059,20 @@ describe("TraceTheDoctrineStudyPage", () => {
             expect(options).toHaveLength(8);
             await user.click(options[0]);
         }
+    });
+
+    it("renders Resurrection honest empty state with Z1-Z10 category dropdown and timeline dropdown", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/resurrection");
+        expect(screen.getByRole("heading", { level: 1, name: "Resurrection: Raised to Life" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        expect(screen.getByRole("option", { name: /Z1 · Death, Sheol, and hope beyond/ })).toBeInTheDocument();
+        expect(screen.getByRole("option", { name: /Z10 · Death defeated: hope and endurance/ })).toBeInTheDocument();
+        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(screen.queryByText(/demonstration/i)).toBeNull();
+        await user.selectOptions(select, "z3");
+        expect(select).toHaveValue("z3");
+        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {
