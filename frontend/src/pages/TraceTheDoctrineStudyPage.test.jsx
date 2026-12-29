@@ -4,7 +4,8 @@ import userEvent from "@testing-library/user-event";
 import { MemoryRouter, Route, Routes } from "react-router-dom";
 import AuthContext from "../context/AuthContext";
 import { ThemeProvider } from "../context/ThemeContext";
-import { DOCTRINES, STUDY_DOCTRINE_IDS, searchDoctrines } from "../data/doctrines";
+import { DOCTRINES, STUDY_DOCTRINE_IDS } from "../data/doctrines";
+import { searchDoctrines } from "../data/doctrineSearch";
 import TraceTheDoctrineStudyPage from "./TraceTheDoctrineStudyPage";
 
 vi.mock("../services/bibleService", () => ({

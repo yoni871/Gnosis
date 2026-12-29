@@ -27,7 +27,7 @@ with `frontend/bundle-budgets.json`.
 | `historyIndexJs`, `historyIndexCss` | What `/biblical-history` additionally needs on top of the initial route: the page chunk and its static imports, mainly `historyService` with the compact History index. |
 | `historyStudyJs` | The same for an event or category study page, before its own record and prose load. |
 | `historySourcesJs` | The source registry, fetched when a Sources tab opens. |
-| `doctrineStudyCode` | The Doctrine study page's own code: its route, minus the Doctrine content it inlines and minus the History chunks that `historyIndexJs` already covers. It includes the doctrine list (`src/data/doctrines.js`), which grows with each doctrine. Raw only. |
+| `doctrineStudyCode` | The Doctrine study page's own code: its route, minus the Doctrine content it inlines and minus the History chunks that `historyIndexJs` already covers. It includes the doctrine list (`src/data/doctrines.js`), which grows with each doctrine; directory/search metadata (descriptions, keywords) lives in `src/data/doctrineSearch.js`, imported only by the directory page, so it is not counted here. Raw only. |
 | `historyCategoryProseMax` | The largest single category prose chunk. |
 | `historyCategoryRecordMax` | The largest single category record (JSON) chunk. |
 | `historyCategoryRecordAvg` | The mean category record chunk. Catches a field leaking into every record, which the maximum would miss. |

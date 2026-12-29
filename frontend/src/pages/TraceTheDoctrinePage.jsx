@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { Search } from "lucide-react";
 import LandingHeader from "../components/LandingHeader";
 import Seo from "../components/Seo";
-import { DOCTRINES, searchDoctrines } from "../data/doctrines";
+import { DOCTRINE_DIRECTORY, searchDoctrines } from "../data/doctrineSearch";
 import { doctrineIndexDescription, doctrineIndexTitle, pageUrl } from "../utils/seo";
 import "./LandingPage.css";
 import "./TraceTheDoctrinePage.css";
@@ -96,7 +96,7 @@ export default function TraceTheDoctrinePage() {
                                 {searching
                                     ? results.length === 0
                                         ? `No planned doctrines match “${query.trim()}”.`
-                                        : `Showing ${results.length} of ${DOCTRINES.length} planned doctrines.`
+                                        : `Showing ${results.length} of ${DOCTRINE_DIRECTORY.length} planned doctrines.`
                                     : "Search covers the planned doctrines below — no studies are published yet."}
                             </p>
                         </form>
