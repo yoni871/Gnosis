@@ -4696,5 +4696,201 @@
     "title": "The Resurrection of the Son of God",
     "translator": null,
     "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "ignatius-of-antioch"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": null,
+      "latest": null,
+      "note": "c. AD 107"
+    },
+    "disputedAuthorship": null,
+    "edition": "Ignatius of Antioch, Epistle to the Magnesians (shorter/middle recension), trans. Alexander Roberts and James Donaldson, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+    "editor": null,
+    "id": "ignatius-of-antioch-epistle-to-the-magnesians",
+    "locator": {
+      "printCitation": "Epistle to the Magnesians, ch. 9",
+      "url": null
+    },
+    "notes": "Stub 2026-12-29 Sabbath fathers. DateWritten/locator as in packet. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "Greek",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Epistle to the Magnesians",
+    "status": "editorially-approved",
+    "title": "Epistle to the Magnesians",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "tertullian"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": null,
+      "latest": null,
+      "note": "c. AD 198-206"
+    },
+    "disputedAuthorship": null,
+    "edition": "Tertullian, An Answer to the Jews, trans. Sydney Thelwall, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+    "editor": null,
+    "id": "tertullian-an-answer-to-the-jews",
+    "locator": {
+      "printCitation": "An Answer to the Jews, chs. 2-4 — quote-null, see notes",
+      "url": null
+    },
+    "notes": "Stub 2026-12-29 Sabbath fathers. DateWritten/locator as in packet. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "An Answer to the Jews",
+    "status": "editorially-approved",
+    "title": "An Answer to the Jews",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "origen"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": null,
+      "latest": null,
+      "note": "c. AD 238-244"
+    },
+    "disputedAuthorship": null,
+    "edition": "Origen, Homilies on Exodus (Greek lost; Rufinus Latin translation), Homily 7.4-8 on the manna and Sabbath (homily headed on Exodus 15:22-27) — no public-domain English edition pinned; summary in own words, quote-null",
+    "editor": null,
+    "id": "origen-homilies-on-exodus",
+    "locator": {
+      "printCitation": "Homilies on Exodus, Homily 7.4-8 (on Exodus 16; homily headed on Exodus 15:22-27) — quote-null, see notes",
+      "url": null
+    },
+    "notes": "Stub 2026-12-29 Sabbath fathers. DateWritten/locator as in packet. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "Greek",
+    "publicDomainStatus": "unknown",
+    "publicationInfo": null,
+    "shortTitle": "Homilies on Exodus",
+    "status": "editorially-approved",
+    "title": "Homilies on Exodus",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "martin-luther"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": null,
+      "latest": null,
+      "note": "AD 1529"
+    },
+    "disputedAuthorship": null,
+    "edition": "Martin Luther, Small Catechism (1529), Ten Commandments, Third Commandment explanation, trans. in Triglot Concordia (St. Louis: Concordia Publishing House, 1921; public domain)",
+    "editor": null,
+    "id": "martin-luther-small-catechism",
+    "locator": {
+      "printCitation": "Small Catechism, Third Commandment explanation",
+      "url": null
+    },
+    "notes": "Stub 2026-12-29 Sabbath fathers. DateWritten/locator as in packet. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "German",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Small Catechism",
+    "status": "editorially-approved",
+    "title": "Small Catechism",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-wesley"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": null,
+      "latest": null,
+      "note": "AD 1765"
+    },
+    "disputedAuthorship": null,
+    "edition": "John Wesley, Explanatory Notes upon the Old Testament (Bristol: William Pine, 1765; public domain), on Exodus 20",
+    "editor": null,
+    "id": "john-wesley-explanatory-notes-old-testament",
+    "locator": {
+      "printCitation": "Explanatory Notes upon the Old Testament, on Exodus 20:8-11 — quote-null, see notes",
+      "url": null
+    },
+    "notes": "Stub 2026-12-29 Sabbath fathers. DateWritten/locator as in packet. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Explanatory Notes upon the Old Testament",
+    "status": "editorially-approved",
+    "title": "Explanatory Notes upon the Old Testament",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "ellen-white"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": null,
+      "latest": null,
+      "note": "AD 1888-1911"
+    },
+    "disputedAuthorship": null,
+    "edition": "Ellen G. White, The Great Controversy between Christ and Satan (1888; revised edition, Mountain View, CA: Pacific Press, 1911; public domain in the United States), ch. 25 for the asserted Exodus links",
+    "editor": null,
+    "id": "ellen-white-the-great-controversy",
+    "locator": {
+      "printCitation": "The Great Controversy, ch. 25 (asserted Exodus links) — quote-null, see notes",
+      "url": null
+    },
+    "notes": "Stub 2026-12-29 Sabbath fathers. DateWritten/locator as in packet. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "The Great Controversy",
+    "status": "editorially-approved",
+    "title": "The Great Controversy",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "abraham-joshua-heschel"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": null,
+      "latest": null,
+      "note": "AD 1951"
+    },
+    "disputedAuthorship": null,
+    "edition": "Abraham Joshua Heschel, The Sabbath: Its Meaning for Modern Man (New York: Farrar, Straus and Young, 1951) — summary-only, in copyright",
+    "editor": null,
+    "id": "abraham-joshua-heschel-the-sabbath",
+    "locator": {
+      "printCitation": "The Sabbath (1951), ch. I (asserted Genesis link); whole work summary-only, quote-null",
+      "url": null
+    },
+    "notes": "Stub 2026-12-29 Sabbath fathers. DateWritten/locator as in packet. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "in-copyright",
+    "publicationInfo": null,
+    "shortTitle": "The Sabbath: Its Meaning for Modern Man",
+    "status": "editorially-approved",
+    "title": "The Sabbath: Its Meaning for Modern Man",
+    "translator": null,
+    "verificationRecordIds": []
   }
 ]

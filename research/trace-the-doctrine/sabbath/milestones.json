@@ -1,1 +1,1086 @@
-[]
+[
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "exod-31-14-15",
+      "neh-13-15-22",
+      "matt-12-1-8"
+    ],
+    "citation": "Jubilees chapters 2 and 50, Qumran Sabbath rules, and 1-2 Maccabees cited by locus only; described in own terms, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": -200,
+      "latest": 70,
+      "note": "Packet date label: c. 200 BC-AD 70 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "second-temple-sabbath-traditions-warfare-c200bc-ad70",
+    "notes": "Background/dissent only per scope fence. sortYear -100 anchors the floruit. Dedupe vs Law/Creation Second Temple nodes; Sabbath element only. Verification-pending. Passage links: 2 asserted (explicit basis only), 3 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: Composite background node; Jewish traditions described from own sources, never as a foil; Upgrade only with one pinned, proofread, version-exact public-domain excerpt named by edition, paired so strict and defensive readings are not displayed alone Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): exod-31-14-15, neh-13-15-22, matt-12-1-8.",
+    "passageIds": [
+      "gen-2-1-3",
+      "exod-20-8-10"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Jubilees chapter 2, distinctive retelling of the creation week and seventh day",
+        "note": "Explicit evidence: Jubilees chapter 2, distinctive retelling of the creation week and seventh day. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Genesis 2:1-3; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "gen-2-1-3"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Jubilees chapter 50, distinctive treatment of Sabbath prohibitions and the seventh-day command",
+        "note": "Explicit evidence: Jubilees chapter 50, distinctive treatment of Sabbath prohibitions and the seventh-day command. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Exodus 20:8-10; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "exod-20-8-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: profaning sanction element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Exodus 31:14-15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "exod-31-14-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: commerce and gates element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Nehemiah 13:15-22; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "neh-13-15-22"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: grainfield controversy element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 12:1-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-12-1-8"
+      }
+    ],
+    "primaryText": {
+      "citation": "Jubilees chapters 2 and 50, Qumran Sabbath rules, and 1-2 Maccabees cited by locus only; described in own terms, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Jubilees, Qumran rules, and 1-2 Maccabees cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Second Temple Sabbath traditions and warfare summarised in own words from Jewish sources in their own terms; composite node, no single primary text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Background and dissent only, never canonical passage records. Jewish Sabbath practice in the Second Temple period was not one position: Jubilees and Qumran rules state detailed seventh-day prohibitions and sanctions in their own terms, while the Maccabean narratives record first a refusal to fight on the Sabbath that cost lives and then a communal decision to fight defensively on the day to preserve life. Strict cessation, preservation of life, and communal survival stand paired in Jewish sources themselves, with no referee and no single Judaism flattened from them. Structural honesty: no ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; Laodicea was local and Constantine's measure was civil, and neither is recorded as more than it was.",
+    "timelineSet": "councils",
+    "title": "Second Temple Sabbath Traditions and Warfare (c. 200 BC-AD 70) - Background and Dissent Only",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-second-temple-sabbath-traditions-warfare-c200bc-ad70-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "acts-20-7",
+      "1-cor-16-1-2",
+      "rev-1-10"
+    ],
+    "citation": "Didache chapter 14, Barnabas chapter 15, Pliny Letters 10.96, and Justin First Apology chapter 67 cited by locus only; paraphrased in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 90,
+      "latest": 160,
+      "note": "Packet date label: c. 90-160 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "early-first-day-practice-c90-160",
+    "notes": "sortYear 112 anchors Pliny's letter; Didache/Barnabas dating ranges flagged circa. Pliny's fixed day is unnamed in his letter; identifying it is inference, labelled as such. Dedupe vs Ecclesiology/Resurrection first-day nodes. Verification-pending. Passage links: 2 asserted (explicit basis only), 3 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: Composite node; Pliny's fixed day unnamed, identification is labelled inference; Upgrade only with pinned, proofread, version-exact public-domain excerpts named by edition, paired with seventh-day observance in its own terms Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): acts-20-7, 1-cor-16-1-2, rev-1-10.",
+    "passageIds": [
+      "gen-2-1-3",
+      "isa-1-13-17"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Barnabas chapter 15, distinctive treatment of the creation week, seventh day, and eighth day",
+        "note": "Explicit evidence: Barnabas chapter 15, distinctive treatment of the creation week, seventh day, and eighth day. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Genesis 2:1-3; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "gen-2-1-3"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Barnabas chapter 15, explicit citation of Isaiah 1:13 in the Sabbath argument",
+        "note": "Explicit evidence: Barnabas chapter 15, explicit citation of Isaiah 1:13 in the Sabbath argument. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Isaiah 1:13-17; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "isa-1-13-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: first-day gathering element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Acts 20:7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-20-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: first-day setting aside element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Corinthians 16:1-2; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-cor-16-1-2"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Lord's day named element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Revelation 1:10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rev-1-10"
+      }
+    ],
+    "primaryText": {
+      "citation": "Didache chapter 14, Barnabas chapter 15, Pliny Letters 10.96, and Justin First Apology chapter 67 cited by locus only; paraphrased in own words, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Didache, Barnabas, Pliny, and Justin cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: early first-day practice summarised in own words across Didache, Barnabas, Pliny, and Justin; composite node, no single primary text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Early sources narrate practice without issuing a day-transfer decree: the Didache speaks of gathering and breaking bread on the Lord's day, Barnabas argues for an eighth day in his own terms, Pliny reports Christians meeting on a fixed day before dawn without naming the day, and Justin describes a Sunday assembly of readings, prayer, and collection with creation and resurrection reasons as he states them. Seventh-day observance by Jewish and some Christian communities continued beside these practices and is recorded in its own terms; first-day gathering narrated is not recorded here as a transferred Sabbath, and the positions stand paired with no referee. Structural honesty: no ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; Laodicea was local and Constantine's measure was civil, and neither is recorded as more than it was.",
+    "timelineSet": "councils",
+    "title": "Early First-Day Practice: Didache, Barnabas, Pliny, and Justin (c. 90-160)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-early-first-day-practice-c90-160-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-2-1-3",
+      "exod-20-8-10",
+      "acts-20-7",
+      "rev-1-10",
+      "rom-14-5-6"
+    ],
+    "citation": "Constantine's 321 edict as preserved in the Codex Justinianus 3.12.2, cited by locus only; paraphrased in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 321,
+      "latest": 321,
+      "note": "Packet date label: 321 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "constantine-civil-rest-edict-321",
+    "notes": "Civil measure recorded as civil. sortYear 321 is the edict year. Dedupe vs Ecclesiology imperial-church nodes; rest element only. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: PARAPHRASE: text null; paraphrase in own words; Civil edict, not church canon; motive readings paired; Upgrade only with a pinned, proofread, version-exact public-domain translation named by edition Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-2-1-3, exod-20-8-10, acts-20-7, rev-1-10, rom-14-5-6.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: seventh day blessed element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Genesis 2:1-3; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-2-1-3"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: seventh-day command element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Exodus 20:8-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "exod-20-8-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: first-day gathering element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Acts 20:7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-20-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Lord's day named element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Revelation 1:10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rev-1-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: esteeming a day element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Romans 14:5-6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-14-5-6"
+      }
+    ],
+    "primaryText": {
+      "citation": "Constantine's 321 edict as preserved in the Codex Justinianus 3.12.2, cited by locus only; paraphrased in own words, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Codex Justinianus 3.12.2 cited by locus only; no edition pinned in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase: the 321 edict directs urban judicial and workshop rest on the named day while excepting agriculture, in own words; no Sabbath doctrine or day-transfer is stated in the measure.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) In 321 Constantine issued a civil measure directing judges, city populations, and workshops to rest on the day he named in solar terms, with agricultural work excepted. It was an imperial edict, not a church canon: it defined no doctrine of the Sabbath, named no transfer from the seventh day, and left Jewish seventh-day observance standing in its own communities. Readings of its motive - Christian, solar, administrative, or mixed - are dated and attributed and stand paired with no referee. Structural honesty: no ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; Laodicea was local and Constantine's measure was civil, and neither is recorded as more than it was.",
+    "timelineSet": "councils",
+    "title": "Constantine's Civil Rest Edict (321)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-constantine-civil-rest-edict-321-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "exod-31-13",
+      "sabbath-isa-56-1-8",
+      "col-2-16-17",
+      "gal-4-9-11",
+      "rom-14-5-6"
+    ],
+    "citation": "Canon 29 of the Synod of Laodicea cited by locus only; paraphrased in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 360,
+      "latest": 370,
+      "note": "Packet date label: c. 364 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "laodicea-local-canon-c364",
+    "notes": "Type council records a local synod only, stated exactly; never upgraded to ecumenical. Date c. 364 circa. The canon's polemical label is attributed, not adopted. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: PARAPHRASE: text null; paraphrase in own words; Local synod, not ecumenical council; polemical label attributed, not adopted; Upgrade only with a pinned, proofread, version-exact public-domain translation named by edition Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): exod-31-13, sabbath-isa-56-1-8, col-2-16-17, gal-4-9-11, rom-14-5-6.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: sign between God and Israel element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Exodus 31:13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "exod-31-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Sabbath kept and foreigner included element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Isaiah 56:1-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "sabbath-isa-56-1-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: shadow stated element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Colossians 2:16-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "col-2-16-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: days observed element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Galatians 4:9-11; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gal-4-9-11"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: esteeming a day element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Romans 14:5-6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-14-5-6"
+      }
+    ],
+    "primaryText": {
+      "citation": "Canon 29 of the Synod of Laodicea cited by locus only; paraphrased in own words, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Laodicea canon 29 cited by locus only; no edition pinned in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase: Laodicea canon 29 directs Christians in its region not to rest on the seventh day as the canon labels it, but to honour the Lord's day, in own words; local scope stated.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Canon 29 of the local synod at Laodicea directed Christians in its region not to rest on the seventh day in the manner the canon polemically labels, but to honour the Lord's day and work on the seventh if able. It was a regional synod, not an ecumenical council; its scope, reception, and later citation varied, and Jewish seventh-day observance, recorded in its own terms, is not described by the canon's label. Local discipline and continuing seventh-day practice stand paired with no referee. Structural honesty: no ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; Laodicea was local and Constantine's measure was civil, and neither is recorded as more than it was.",
+    "timelineSet": "councils",
+    "title": "Laodicea Local Canon on Sabbath and Lord's Day (c. 364)",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-laodicea-local-canon-c364-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "exod-20-8-10",
+      "deut-5-12-15",
+      "neh-13-15-22",
+      "isa-58-13-14",
+      "matt-12-9-14"
+    ],
+    "citation": "Carolingian capitularies and later local canons on Sunday work, markets, and feasts cited by locus only; summarised in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 789,
+      "latest": 1400,
+      "note": "Packet date label: c. 789-1400 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "medieval-sunday-legislation-c789-1400",
+    "notes": "sortYear 789 anchors the Carolingian capitulary material. Composite legislation node; no single canon displayed. Dedupe vs Ethics work/rest nodes. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: Composite node; local variation recorded, no uniform medieval rule asserted; Upgrade only with pinned, proofread, version-exact public-domain excerpts named by edition, paired with Jewish seventh-day observance in its own terms Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): exod-20-8-10, deut-5-12-15, neh-13-15-22, isa-58-13-14, matt-12-9-14.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: seventh-day command element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Exodus 20:8-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "exod-20-8-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: servant rest and exodus ground element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Deuteronomy 5:12-15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "deut-5-12-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: commerce and gates element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Nehemiah 13:15-22; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "neh-13-15-22"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: delight and honour element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Isaiah 58:13-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-58-13-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: doing good on the Sabbath element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 12:9-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-12-9-14"
+      }
+    ],
+    "primaryText": {
+      "citation": "Carolingian capitularies and later local canons on Sunday work, markets, and feasts cited by locus only; summarised in own words, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Capitularies and local canons cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: medieval Sunday legislation summarised in own words across capitularies and local canons; composite node, no single primary text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Medieval Sunday legislation was local and varied: Carolingian capitularies and later canons listed prohibited Sunday works - field labour, markets, hunting, and court business among them, differing by place and century - with necessity and mercy exceptions stated unevenly. Jewish communities kept the seventh day in their own terms under varied legal conditions, recorded from Jewish sources, not from the canons' descriptions. Readings of Sunday rest as transferred Sabbath obligation and readings of it as church-ordered custom stand paired with no referee. Structural honesty: no ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; Laodicea was local and Constantine's measure was civil, and neither is recorded as more than it was.",
+    "timelineSet": "councils",
+    "title": "Medieval Sunday Legislation (c. 789-1400)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-medieval-sunday-legislation-c789-1400-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "deut-5-12-15",
+      "gal-4-9-11",
+      "rom-14-5-6"
+    ],
+    "citation": "Augsburg Confession and Apology on ceremonies and Calvin Institutes 2.8.28-34 on the fourth commandment cited by locus only; paraphrased in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1530,
+      "latest": 1563,
+      "note": "Packet date label: 1530-1563 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "reformation-confessions-sabbath-1530-1563",
+    "notes": "sortYear 1530 anchors Augsburg. Dedupe vs Law/covenants Reformation node; day element only. Verification-pending. Passage links: 2 asserted (explicit basis only), 3 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: PARAPHRASE: text null; paraphrase in own words; Upgrade only with pinned, proofread, version-exact public-domain confessional texts named by edition, paired with Sabbatarian and seventh-day critics Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): deut-5-12-15, gal-4-9-11, rom-14-5-6.",
+    "passageIds": [
+      "exod-20-8-10",
+      "col-2-16-17"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Calvin, Institutes 2.8.28-34, distinctive treatment of the fourth commandment in Exodus 20",
+        "note": "Explicit evidence: Calvin, Institutes 2.8.28-34, distinctive treatment of the fourth commandment in Exodus 20. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Exodus 20:8-10; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "exod-20-8-10"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Calvin, Institutes 2.8.31 (within 2.8.28-34), explicit citation of Colossians 2:16-17 in the Sabbath and ceremonies argument",
+        "note": "Explicit evidence: Calvin, Institutes 2.8.31, explicit citation of Colossians 2:16-17. Asserted on that explicit citation inside the frozen range only; scope is never citation. [packet reference: Colossians 2:16-17; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "col-2-16-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: exodus ground element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Deuteronomy 5:12-15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "deut-5-12-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: days observed element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Galatians 4:9-11; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gal-4-9-11"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: esteeming a day element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Romans 14:5-6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-14-5-6"
+      }
+    ],
+    "primaryText": {
+      "citation": "Augsburg Confession and Apology on ceremonies and Calvin Institutes 2.8.28-34 on the fourth commandment cited by locus only; paraphrased in own words, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Augsburg Confession/Apology and Calvin Institutes cited by locus only; no edition pinned in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase: Reformation confessional teaching on ceremonies, liberty, rest, and assembly paraphrased in own words across Augsburg and Calvin; no single text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Reformation confessions addressed the day inside arguments about ceremonies and liberty: Augsburg and its Apology treat Sunday observance as church order for assembly rather than a divinely imposed Sabbath transfer, while Calvin reads the fourth commandment as teaching spiritual rest, assembly, and ordered cessation with the ceremonial element fulfilled. Stricter Sabbatarian critics and seventh-day voices of the era, distinct from both, state their readings in their own terms; the positions stand paired with no referee. Structural honesty: no ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; Laodicea was local and Constantine's measure was civil, and neither is recorded as more than it was.",
+    "timelineSet": "councils",
+    "title": "Reformation Confessions on Sabbath, Ceremonies, and Liberty (1530-1563)",
+    "type": "confession",
+    "verificationRecordIds": [
+      "ver-reformation-confessions-sabbath-1530-1563-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "exod-20-8-10",
+      "deut-5-12-15",
+      "isa-58-13-14",
+      "sabbath-matt-28-1-10",
+      "col-2-16-17"
+    ],
+    "citation": "Puritan Sabbath treatises and Seventh Day Baptist congregational records, including the Mill Yard congregation, cited by locus only; summarised in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1618,
+      "latest": 1700,
+      "note": "Packet date label: 1618-1700 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "puritan-seventh-day-baptists-1618-1700",
+    "notes": "sortYear 1676 anchors the Mill Yard Seventh Day Baptist congregation, preserving scope order after Westminster; Puritan treatise material begins earlier and overlaps. Composite paired node; asserted links held at zero pending per-author locus pinning. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Paired distinct positions; upgrade only with pinned, proofread, version-exact public-domain excerpts from both sides, never one voice alone Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): exod-20-8-10, deut-5-12-15, isa-58-13-14, sabbath-matt-28-1-10, col-2-16-17.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: seventh-day command element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Exodus 20:8-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "exod-20-8-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: servant rest and exodus ground element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Deuteronomy 5:12-15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "deut-5-12-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: delight and honour element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Isaiah 58:13-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-58-13-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: after the Sabbath, first day element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 28:1-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "sabbath-matt-28-1-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: shadow stated element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Colossians 2:16-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "col-2-16-17"
+      }
+    ],
+    "primaryText": {
+      "citation": "Puritan Sabbath treatises and Seventh Day Baptist congregational records, including the Mill Yard congregation, cited by locus only; summarised in own words, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Puritan treatises and Seventh Day Baptist records cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Puritan strict Sunday observance and Seventh Day Baptist seventh-day observance summarised in own words as paired, distinct positions; no single primary text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Two distinct positions are paired, never conflated: Puritan writers argued strict first-day observance as the Christian Sabbath with detailed rest and worship discipline, while Seventh Day Baptists, in their own congregational records, kept the seventh day as the commanded Sabbath and denied that the day had been changed. Both appealed to the Decalogue and read it differently; Jewish seventh-day observance is a distinct tradition recorded in its own terms, not merged with either. Liberty critics of both stand beside them, with no referee. Structural honesty: no ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; Laodicea was local and Constantine's measure was civil, and neither is recorded as more than it was.",
+    "timelineSet": "councils",
+    "title": "Puritan Sunday Observance and Seventh Day Baptists, Paired and Distinct (1618-1700)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-puritan-seventh-day-baptists-1618-1700-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "sabbath-heb-4-9-11"
+    ],
+    "citation": "Westminster Confession chapter 21.7-8 and the catechisms on the fourth commandment cited by locus only; paraphrased in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1646,
+      "latest": 1647,
+      "note": "Packet date label: 1646-1647 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "westminster-sabbatarianism-1646-1647",
+    "notes": "sortYear 1646 anchors the Confession. Dedupe vs Law/covenants Westminster node; day element only. Asserted links rest on the standards' own proof-text apparatus. Verification-pending. Passage links: 4 asserted (explicit basis only), 1 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: PARAPHRASE: text null; paraphrase in own words; Quote-upgrade candidate once a version-exact public-domain excerpt is pinned and proofread with edition named, paired with seventh-day and liberty counter-readings Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): sabbath-heb-4-9-11.",
+    "passageIds": [
+      "exod-20-8-10",
+      "isa-58-13-14",
+      "acts-20-7",
+      "rev-1-10"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession 21.7-8 proof texts, explicit citation of Exodus 20:8-11",
+        "note": "Explicit evidence: Westminster Confession 21.7-8 proof texts, explicit citation of Exodus 20:8-11. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Exodus 20:8-10; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "exod-20-8-10"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession 21.8 proof texts, explicit citation of Isaiah 58:13",
+        "note": "Explicit evidence: Westminster Confession 21.8 proof texts, explicit citation of Isaiah 58:13. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Isaiah 58:13-14; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "isa-58-13-14"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession 21.7 proof texts, explicit citation of Acts 20:7",
+        "note": "Explicit evidence: Westminster Confession 21.7 proof texts, explicit citation of Acts 20:7. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Acts 20:7; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "acts-20-7"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession 21.7 proof texts, explicit citation of Revelation 1:10",
+        "note": "Explicit evidence: Westminster Confession 21.7 proof texts, explicit citation of Revelation 1:10. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Revelation 1:10; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "rev-1-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: sabbath rest remains element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Hebrews 4:9-11; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "sabbath-heb-4-9-11"
+      }
+    ],
+    "primaryText": {
+      "citation": "Westminster Confession chapter 21.7-8 and the catechisms on the fourth commandment cited by locus only; paraphrased in own words, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Westminster Confession 21.7-8 cited by locus only; no edition pinned in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase: Westminster teaching on one day in seven, the Lord's day, rest, worship, and works of necessity and mercy paraphrased in own words; proof texts recorded as theirs.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) The Westminster standards teach, in their own terms, a positive moral command for one day in seven kept as a Sabbath, changed from the seventh day to the first, the Lord's day, given to rest and worship with works of necessity and mercy excepted; their proof-text apparatus is recorded as theirs. Seventh-day keepers, who deny the change, and liberty or no-day readers, who deny a continuing day command, state their counter-readings in their own terms; all stand paired with no referee. Structural honesty: no ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; Laodicea was local and Constantine's measure was civil, and neither is recorded as more than it was.",
+    "timelineSet": "councils",
+    "title": "Westminster Sabbatarianism (1646-1647)",
+    "type": "confession",
+    "verificationRecordIds": [
+      "ver-westminster-sabbatarianism-1646-1647-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "exod-20-8-10",
+      "exod-23-12",
+      "deut-5-12-15",
+      "isa-58-13-14",
+      "rom-14-5-6"
+    ],
+    "citation": "State Sunday-closing statutes, the 1888 Blair Sunday-rest bill, McGowan v. Maryland (1961), and Sherbert v. Verner (1963) cited by locus only; summarised in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1800,
+      "latest": 1963,
+      "note": "Packet date label: 1800-1963 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "sunday-closing-blue-laws-1800-1963",
+    "notes": "sortYear 1888 anchors the federal Blair Sunday-rest bill debate. Civil law recorded as civil. Dedupe vs Ethics blue-law node; day element only. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Civil action, not canon; upgrade only with pinned public-domain statutory or judicial excerpts, paired with Jewish and seventh-day accommodation testimony Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): exod-20-8-10, exod-23-12, deut-5-12-15, isa-58-13-14, rom-14-5-6.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: seventh-day command element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Exodus 20:8-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "exod-20-8-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: servant and animal rest element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Exodus 23:12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "exod-23-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: servant rest element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Deuteronomy 5:12-15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "deut-5-12-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: delight element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Isaiah 58:13-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-58-13-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: esteeming a day element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Romans 14:5-6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-14-5-6"
+      }
+    ],
+    "primaryText": {
+      "citation": "State Sunday-closing statutes, the 1888 Blair Sunday-rest bill, McGowan v. Maryland (1961), and Sherbert v. Verner (1963) cited by locus only; summarised in own words, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Statutes and court decisions cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Sunday-closing statutes and accommodation cases summarised in own words; composite civil-law node, no single primary text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Sunday-closing laws were civil state action, not church canon: nineteenth- and twentieth-century statutes closed shops and restricted Sunday work with exemptions that varied by jurisdiction, burdening Jewish and seventh-day observers whose own-voice testimony and accommodation claims are recorded in their own terms. Defenders argued a common secular rest day, as the United States Supreme Court later reasoned in McGowan, while Sherbert protected a Seventh-day Adventist claimant's unemployment benefits; religious-establishment critics, labour-rest defenders, and seventh-day claimants stand paired with no referee. Structural honesty: no ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; Laodicea was local and Constantine's measure was civil, and neither is recorded as more than it was.",
+    "timelineSet": "councils",
+    "title": "Sunday-Closing and Blue Laws (1800-1963)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-sunday-closing-blue-laws-1800-1963-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "sabbath-rev-14-12-13",
+      "gen-2-1-3",
+      "isa-58-13-14",
+      "sabbath-heb-4-9-11"
+    ],
+    "citation": "Joseph Bates, The Seventh Day Sabbath (1846), Ellen White's early Sabbath writings, and Sabbath conference records cited by locus only; paraphrased in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1844,
+      "latest": 1863,
+      "note": "Packet date label: 1844-1863 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "adventist-seventh-day-restoration-1844-1863",
+    "notes": "sortYear 1846 anchors Bates's tract. Own-voice seventh-day record; critics paired. Dedupe vs fathers White node. Verification-pending. Passage links: 1 asserted (explicit basis only), 4 candidate-do-not-display; all ids from the frozen inventory. Revelation 14:12-13 demoted at verification: Bates's fuller Revelation 14 argument is in the 1847 second edition, not the cited 1846 tract. Primary-text flags: PARAPHRASE: text null; paraphrase in own words; Own-voice seventh-day record; upgrade only with a pinned, proofread, version-exact public-domain excerpt named by edition, paired with critics Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): sabbath-rev-14-12-13, gen-2-1-3, isa-58-13-14, sabbath-heb-4-9-11.",
+    "passageIds": [
+      "exod-20-8-10"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Bates, The Seventh Day Sabbath (1846), distinctive treatment of the fourth commandment in Exodus 20",
+        "note": "Explicit evidence: Bates, The Seventh Day Sabbath (1846), distinctive treatment of the fourth commandment in Exodus 20. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Exodus 20:8-10; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "exod-20-8-10"
+      },
+      {
+        "asserted": false,
+        "basis": "candidate-do-not-display: thematic",
+        "locator": "Scope element — no pinned locus claimed",
+        "note": "Candidate-do-not-display: Demote Revelation 14:12-13: Bates's fuller Revelation 14 argument belongs to the 1847 second edition of the tract, not the 1846 tract as cited; no 1846 locus was pinned. Scope/thematic correspondence only; no explicit citation, quotation, or distinctive treatment at a pinned locus is claimed, and scope is never upgraded to citation. [packet reference: Revelation 14:12-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "sabbath-rev-14-12-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: seventh day blessed element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Genesis 2:1-3; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-2-1-3"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: delight and honour element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Isaiah 58:13-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-58-13-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: sabbath rest remains element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Hebrews 4:9-11; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "sabbath-heb-4-9-11"
+      }
+    ],
+    "primaryText": {
+      "citation": "Joseph Bates, The Seventh Day Sabbath (1846), Ellen White's early Sabbath writings, and Sabbath conference records cited by locus only; paraphrased in own words, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Bates (1846) and White's early writings cited by locus only; no edition pinned in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase: Bates's and White's seventh-day teaching paraphrased in own words from their early writings; no wording displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) In the 1840s Joseph Bates argued in print for seventh-day observance, Ellen White recorded Sabbath teaching in her own voice, and Sabbath conferences gathered a movement that came to keep Saturday as memorial of creation and, as its teaching developed, a test of loyalty in its own terms. Sunday Sabbatarian, no-day, and other seventh-day traditions - Seventh Day Baptists and Church of God (Seventh Day) among them, distinct from Adventists - state their readings beside it, paired with no referee. Structural honesty: no ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; Laodicea was local and Constantine's measure was civil, and neither is recorded as more than it was.",
+    "timelineSet": "councils",
+    "title": "Adventist Seventh-Day Restoration (1844-1863)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-adventist-seventh-day-restoration-1844-1863-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-2-1-3",
+      "exod-20-8-10",
+      "matt-12-1-8",
+      "col-2-16-17",
+      "sabbath-heb-4-9-11"
+    ],
+    "citation": "The Fundamentals, Sunday-observance campaigns, and modernist writings cited by locus only; summarised in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1900,
+      "latest": 1930,
+      "note": "Packet date label: 1900-1930 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "fundamentalist-modernist-sabbath-1900-1930",
+    "notes": "sortYear 1910 anchors The Fundamentals. Element only; dedupe vs Scripture/Christology Fundamentalist-Modernist nodes. Asserted links held at zero: composite node, no per-author locus pinned. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Element only, not the controversy's centre; upgrade only with pinned, proofread, version-exact public-domain excerpts paired from both camps Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-2-1-3, exod-20-8-10, matt-12-1-8, col-2-16-17, sabbath-heb-4-9-11.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: seventh day blessed element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Genesis 2:1-3; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-2-1-3"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: seventh-day command element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Exodus 20:8-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "exod-20-8-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: lord of the Sabbath element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 12:1-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-12-1-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: shadow stated element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Colossians 2:16-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "col-2-16-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: sabbath rest remains element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Hebrews 4:9-11; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "sabbath-heb-4-9-11"
+      }
+    ],
+    "primaryText": {
+      "citation": "The Fundamentals, Sunday-observance campaigns, and modernist writings cited by locus only; summarised in own words, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Fundamentalist and modernist writings cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Sabbath and Sunday element of the Fundamentalist-Modernist controversy summarised in own words; composite node, no single primary text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Sabbath and Sunday observance figured as one boundary element, not the centre, of the Fundamentalist-Modernist controversy: some fundamentalist campaigns defended strict Sunday observance and opposed Sunday commerce and amusement in their own terms, while modernist writers argued historical development and Christian liberty on days. Jewish and seventh-day observance remained distinct traditions in their own terms, absorbed into neither camp; the positions stand paired with no referee. Structural honesty: no ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; Laodicea was local and Constantine's measure was civil, and neither is recorded as more than it was.",
+    "timelineSet": "councils",
+    "title": "Fundamentalist-Modernist Controversy: Sabbath and Sunday Element (1900-1930)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-fundamentalist-modernist-sabbath-1900-1930-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "exod-20-8-10",
+      "isa-58-13-14",
+      "rom-14-5-6",
+      "col-2-16-17",
+      "sabbath-heb-4-9-11"
+    ],
+    "citation": "Modern Jewish, Seventh-day, Sabbatarian, Lord's Day, no-day, and rest-and-wellness literature cited by locus only; summarised in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1960,
+      "latest": 2026,
+      "note": "Packet date label: 1960-2026 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "modern-contested-classifications-sabbath-1960-2026",
+    "notes": "Combined node; split ruling needed and flagged, held combined. sortYear 2000 is an as-of-writing reception anchor, not an end date. Asserted links held at zero: composite modern node needs per-author locus pinning. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Modern/copyrighted node: summary-only; Combined node; split ruling flagged, held combined; No living person, employer, or state classified Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): exod-20-8-10, isa-58-13-14, rom-14-5-6, col-2-16-17, sabbath-heb-4-9-11.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: seventh-day command element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Exodus 20:8-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "exod-20-8-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: delight element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Isaiah 58:13-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-58-13-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: esteeming a day element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Romans 14:5-6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-14-5-6"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: shadow stated element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Colossians 2:16-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "col-2-16-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: sabbath rest remains element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Hebrews 4:9-11; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "sabbath-heb-4-9-11"
+      }
+    ],
+    "primaryText": {
+      "citation": "Modern Jewish, Seventh-day, Sabbatarian, Lord's Day, no-day, and rest-and-wellness literature cited by locus only; summarised in own words, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Modern literature cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: modern contested Sabbath classifications summarised in own words across living traditions; composite node, no single primary text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Modern classifications remain contested and are held in one combined node pending a split ruling: Jewish Shabbat observance in its own voice, Seventh-day Adventist and Baptist seventh-day keeping, Sunday Sabbatarian and Lord's Day observance, no-day and fulfilled readings, one-in-seven principles, and rest-as-wellness or productivity programmes each state their claims in their own terms, with workplace accommodation and shift-work questions argued beside them. No living person, employer, or state is classified, and the positions stand paired with no referee. Structural honesty: no ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; Laodicea was local and Constantine's measure was civil, and neither is recorded as more than it was.",
+    "timelineSet": "councils",
+    "title": "Modern Contested Classifications: Saturday, Sunday, No-Day, and Wellness Claims (1960-2026)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-modern-contested-classifications-sabbath-1960-2026-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "acts-20-7",
+      "isa-58-13-14"
+    ],
+    "citation": "Sacrosanctum Concilium paragraph 106 and John Paul II, Dies Domini (1998), cited by locus only; paraphrased in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1962,
+      "latest": 1998,
+      "note": "Packet date label: 1962-1998 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "vatican-ii-dies-domini-1962-1998",
+    "notes": "Type council records the Roman Catholic council exactly; Dies Domini is a papal letter, not a council. sortYear 1962 anchors the council opening. Dedupe vs Ecclesiology Vatican II node. Verification-pending. Passage links: 3 asserted (explicit basis only), 2 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: PARAPHRASE: text null; paraphrase in own words; Modern/copyrighted translations: no quote upgrade without a licensed or public-domain basis; Roman Catholic council and papal letter stated exactly, not ecumenical definition Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): acts-20-7, isa-58-13-14.",
+    "passageIds": [
+      "gen-2-1-3",
+      "exod-20-8-10",
+      "rev-1-10"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Dies Domini (1998), §§10-11, distinctive treatment of Genesis 2:1-3 in the creation and rest sections",
+        "note": "Explicit evidence: Dies Domini §§10-11, distinctive treatment of Genesis 2:1-3. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Genesis 2:1-3; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "gen-2-1-3"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Dies Domini (1998), §16, explicit citation of Exodus 20:8 (with v. 11) in the Sabbath command treatment",
+        "note": "Explicit evidence: Dies Domini §16, explicit citation of Exodus 20:8. Asserted on that explicit citation inside the frozen range only; scope is never citation. [packet reference: Exodus 20:8-10; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "exod-20-8-10"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Dies Domini (1998), §21, explicit citation of Revelation 1:10 in the Lord’s day sections",
+        "note": "Explicit evidence: Dies Domini §21, explicit citation of Revelation 1:10. Asserted on that explicit citation inside the frozen range only; scope is never citation. [packet reference: Revelation 1:10; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "rev-1-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: first-day gathering element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Acts 20:7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-20-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: delight element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Isaiah 58:13-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-58-13-14"
+      }
+    ],
+    "primaryText": {
+      "citation": "Sacrosanctum Concilium paragraph 106 and John Paul II, Dies Domini (1998), cited by locus only; paraphrased in own words, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Sacrosanctum Concilium 106 and Dies Domini cited by locus only; no edition pinned in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase: Vatican II and Dies Domini teaching on Sunday assembly, rest, and the Lord's day paraphrased in own words; no wording displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Vatican II, a Roman Catholic council, taught Sunday as the primordial feast of assembly, and Dies Domini later developed Lord's day teaching on worship, rest, and social concern from creation, exodus, and resurrection grounds as that letter states them. Orthodox, Protestant Sabbatarian, and no-day readings differ in their own terms, and Jewish and seventh-day observance stands distinct beside them; all are paired with no referee, and neither document is recorded as an ecumenical definition binding every tradition. Structural honesty: no ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; Laodicea was local and Constantine's measure was civil, and neither is recorded as more than it was.",
+    "timelineSet": "councils",
+    "title": "Vatican II and Dies Domini on the Lord's Day (1962-1998)",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-vatican-ii-dies-domini-1962-1998-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "exod-23-12",
+      "deut-5-12-15",
+      "isa-58-13-14",
+      "matt-11-28-30",
+      "sabbath-heb-4-9-11"
+    ],
+    "citation": "Lausanne Covenant (1974), Manila Manifesto (1989), and Cape Town Commitment (2010) cited by locus only; paraphrased in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1974,
+      "latest": 2010,
+      "note": "Packet date label: 1974-2010 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "lausanne-social-concern-rest-1974-2010",
+    "notes": "sortYear 1974 anchors the Lausanne Covenant. Honesty flag: no Sabbath-day definition in these statements; element only. Dedupe vs Ethics social-concern node. Asserted links held at zero: no explicit Sabbath locus pinned. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen inventory. Primary-text flags: PARAPHRASE: text null; paraphrase in own words; Modern/copyrighted documents: no quote upgrade without a licensed or public-domain basis; Honesty flag: rest/labour/justice element only; the statements define no Sabbath day Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): exod-23-12, deut-5-12-15, isa-58-13-14, matt-11-28-30, sabbath-heb-4-9-11.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: servant and animal rest element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Exodus 23:12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "exod-23-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: servant rest and exodus ground element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Deuteronomy 5:12-15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "deut-5-12-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: delight element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Isaiah 58:13-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-58-13-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: rest given element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 11:28-30; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-11-28-30"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: sabbath rest remains element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Hebrews 4:9-11; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "sabbath-heb-4-9-11"
+      }
+    ],
+    "primaryText": {
+      "citation": "Lausanne Covenant (1974), Manila Manifesto (1989), and Cape Town Commitment (2010) cited by locus only; paraphrased in own words, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Lausanne Covenant and later statements cited by locus only; no edition pinned in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt was pinned as a version-exact public-domain edition and proofread in this batch, so nothing is displayed as quotation.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase: Lausanne social-concern teaching on justice, work, and creation care paraphrased in own words; no Sabbath-day definition is stated in the documents.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Lausanne statements address social responsibility, justice, work, and creation care; they do not define a Sabbath day, and this node records only the rest, labour, and justice element as later readers have drawn on it. Readings that apply Sabbath rest texts to labour and social concern and readings that refuse that application stand paired, dated and attributed, with no referee; Jewish and seventh-day traditions, not represented by these statements, are recorded separately in their own terms. Structural honesty: no ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; Laodicea was local and Constantine's measure was civil, and neither is recorded as more than it was.",
+    "timelineSet": "councils",
+    "title": "Lausanne and Social Concern: Rest, Labour, and Justice Element (1974-2010)",
+    "type": "confession",
+    "verificationRecordIds": [
+      "ver-lausanne-social-concern-rest-1974-2010-001"
+    ]
+  }
+]
