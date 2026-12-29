@@ -1021,6 +1021,22 @@ describe("researchAdapter sabbath doctrine enum", () => {
     });
 });
 
+describe("researchAdapter marriage-family doctrine enum", () => {
+    it("publishes a marriage-family passage with a generic f-category id", () => {
+        const bundle = publishableBundle();
+        bundle.doctrine = "marriage-family";
+        bundle.passages = [passageRecord({
+            id: "gen-2-24", doctrine: "marriage-family", book: "Genesis", chapter: 2,
+            verseStart: 24, verseEnd: 24, canonicalOrder: 1, inventoryOrder: 1,
+            categoryId: "f2",
+        })];
+        bundle.interpretations = [];
+        const result = adaptResearchData(bundle);
+        expect(result.issues.filter((entry) => entry.severity === "error")).toEqual([]);
+        expect(result.published.passages[0]).toMatchObject({ categoryId: "f2" });
+    });
+});
+
 describe("researchAdapter salvation content shapes", () => {
     it("publishes category, reference, and split-range segments in inventory order", () => {
         const bundle = publishableBundle();

@@ -463,6 +463,25 @@ export const DOCTRINES = [
             { id: "q10", label: "Q10 · Eternal rest: new creation and the weary at rest" },
         ],
     },
+    {
+        id: "marriage-family",
+        numeral: "XXVII",
+        title: "Marriage and Family: One Flesh, One Household",
+        featured: false,
+        status: "preview",
+        categories: [
+            { id: "f1", label: "F1 · Created male and female: blessed and fruitful" },
+            { id: "f2", label: "F2 · Leaving, cleaving, one flesh: marriage joined" },
+            { id: "f3", label: "F3 · Husband and wife: love, honour, and household order" },
+            { id: "f4", label: "F4 · Sexual faithfulness: the marriage bed honoured" },
+            { id: "f5", label: "F5 · Children: gift, nurture, and discipline" },
+            { id: "f6", label: "F6 · Parents, generations, and the wider household" },
+            { id: "f7", label: "F7 · Broken marriages: adultery, divorce, and remarriage" },
+            { id: "f8", label: "F8 · Singleness, widowhood, and celibacy honoured" },
+            { id: "f9", label: "F9 · Bridegroom and bride: God, Christ, and his people" },
+            { id: "f10", label: "F10 · Family of God and the household to come" },
+        ],
+    },
 ];
 
 // Doctrines with a study workspace (preview or published), in

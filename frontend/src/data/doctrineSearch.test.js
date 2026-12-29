@@ -17,6 +17,11 @@ describe("doctrine directory/search metadata", () => {
     });
 
     it("keeps registry fields on the merged directory entries", () => {
+        const marriageFamily = DOCTRINE_DIRECTORY.find((d) => d.id === "marriage-family");
+        expect(marriageFamily.numeral).toBe("XXVII");
+        expect(marriageFamily.title).toBe("Marriage and Family: One Flesh, One Household");
+        expect(marriageFamily.status).toBe("preview");
+        expect(marriageFamily.categories).toHaveLength(10);
         const sabbath = DOCTRINE_DIRECTORY.find((d) => d.id === "sabbath");
         expect(sabbath.numeral).toBe("XXVI");
         expect(sabbath.title).toBe("Sabbath: God's Rest and the Seventh Day");
@@ -25,7 +30,11 @@ describe("doctrine directory/search metadata", () => {
     });
 
     it("searches title, description, and keywords as before the split", () => {
+        expect(searchDoctrines("")).toHaveLength(27);
         expect(searchDoctrines("")).toHaveLength(DOCTRINES.length);
+        expect(searchDoctrines("marriage").map((d) => d.id)).toEqual(["marriage-family"]);
+        expect(searchDoctrines("family").map((d) => d.id)).toEqual(["humanity", "marriage-family"]);
+        expect(searchDoctrines("household").map((d) => d.id)).toEqual(["humanity", "ethics", "sabbath", "marriage-family"]);
         expect(searchDoctrines("sabbath").map((d) => d.id)).toEqual(["creation", "sabbath"]);
         expect(searchDoctrines("eternal rest").map((d) => d.id)).toEqual(["sabbath"]);
         expect(searchDoctrines("providence").map((d) => d.id)).toEqual(["creation", "providence"]);
