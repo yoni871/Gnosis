@@ -1,0 +1,7 @@
+# Modern Contested Classifications: Household Order, Divorce, Same-Sex Marriage, Cohabitation, Fertility and Adoption (1960-2026)
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(C/D) Combined node, every position in its own terms, no referee. Complementarian writers teach male headship and distinct roles as created order in their own terms; egalitarian writers teach mutual submission and shared leadership as the texts' intent in their own terms. Permanence, exception-clause, Pauline-privilege, and pastoral-accommodation accounts of divorce and remarriage each state their rule and grounds. Churches and civil jurisdictions that recognise same-sex marriage state their grounds, and churches and jurisdictions that restrict marriage to man and woman state theirs. Cohabitation is defended as prudent preparation and opposed as marriage without covenant, each in its own terms. Pronatalist, family-planning, fertility-treatment, and adoption programmes likewise state their own goods and limits. No position is recorded in another's terms and none is adjudicated here. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition.
+
+Citation: Modern complementarian, egalitarian, Roman Catholic, Orthodox, mainline, Anabaptist, and civil-law literature cited by locus only; summarised in own words, no wording displayed.

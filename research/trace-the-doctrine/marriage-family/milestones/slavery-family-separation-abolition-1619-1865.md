@@ -1,0 +1,7 @@
+# Slavery, Family Separation, and Abolition: Enslaved Marriages Denied and Recognised (1619-1865)
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(C/D) Paired positions in their own terms. Slave law in the American South generally denied enslaved people legal marriage, treated their unions as dissoluble by sale, and separated spouses, parents, and children by sale and forced migration; proslavery writers defended the system, including its household order, in their own stated terms. Enslaved and formerly enslaved writers answer in their own voice: Douglass narrates separation from his mother and grandmother and the denial of family ties as he experienced them, and Jacobs narrates motherhood under slavery and hiding to remain near her children, in their own terms. Abolitionist argument from marriage and family integrity stands beside both, with no referee and no position softened into another's terms. Structural honesty: no ecumenical council defined a complete doctrine of marriage and family, and the creeds do not define marriage; this node records a particular debate, discipline, or formulation within its own tradition(s), not a universal definition.
+
+Citation: Slave codes and court rulings on enslaved marriage, proslavery defences, and abolitionist own-voice records including Frederick Douglass (1845) and Harriet Jacobs (1861), cited by locus only; summarised in own words, no wording displayed, paired excerpts required at build.

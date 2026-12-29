@@ -4892,5 +4892,313 @@
     "title": "The Sabbath: Its Meaning for Modern Man",
     "translator": null,
     "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "tertullian"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": null,
+      "latest": null,
+      "note": "c. AD 200-212"
+    },
+    "disputedAuthorship": null,
+    "edition": "Tertullian, To His Wife, trans. Sydney Thelwall, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+    "editor": null,
+    "id": "tertullian-to-his-wife",
+    "locator": {
+      "printCitation": "To His Wife, Book II, ch. 8",
+      "url": null
+    },
+    "notes": "Stub 2026-12-29 Marriage/Family fathers. DateWritten/locator as in packet. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "To His Wife",
+    "status": "editorially-approved",
+    "title": "To His Wife",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "clement-of-alexandria"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": null,
+      "latest": null,
+      "note": "c. AD 198-203"
+    },
+    "disputedAuthorship": null,
+    "edition": "Clement of Alexandria, The Stromata, or Miscellanies, trans. William Wilson, in Ante-Nicene Fathers, vol. 2, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+    "editor": null,
+    "id": "clement-of-alexandria-the-stromata",
+    "locator": {
+      "printCitation": "Stromata, Book II, ch. 23",
+      "url": null
+    },
+    "notes": "Stub 2026-12-29 Marriage/Family fathers. DateWritten/locator as in packet. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "Greek",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "The Stromata, or Miscellanies",
+    "status": "editorially-approved",
+    "title": "The Stromata, or Miscellanies",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-chrysostom"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": null,
+      "latest": null,
+      "note": "c. AD 400"
+    },
+    "disputedAuthorship": null,
+    "edition": "John Chrysostom, Homilies on Ephesians, trans. Gross Alexander, in Nicene and Post-Nicene Fathers, First Series, vol. 13, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1889; public domain)",
+    "editor": null,
+    "id": "john-chrysostom-homilies-on-ephesians",
+    "locator": {
+      "printCitation": "Homily 20 on Ephesians (on Ephesians 5:22-24)",
+      "url": null
+    },
+    "notes": "Stub 2026-12-29 Marriage/Family fathers. DateWritten/locator as in packet. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "Greek",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Homilies on Ephesians",
+    "status": "editorially-approved",
+    "title": "Homilies on Ephesians",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "jerome"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": null,
+      "latest": null,
+      "note": "AD 393"
+    },
+    "disputedAuthorship": null,
+    "edition": "Jerome, Against Jovinianus, trans. W. H. Fremantle, in Nicene and Post-Nicene Fathers, Second Series, vol. 6, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1893; public domain)",
+    "editor": null,
+    "id": "jerome-against-jovinianus",
+    "locator": {
+      "printCitation": "Against Jovinianus, Book I, ch. 3",
+      "url": null
+    },
+    "notes": "Stub 2026-12-29 Marriage/Family fathers. DateWritten/locator as in packet. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Against Jovinianus",
+    "status": "editorially-approved",
+    "title": "Against Jovinianus",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "augustine"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": null,
+      "latest": null,
+      "note": "c. AD 401"
+    },
+    "disputedAuthorship": null,
+    "edition": "Augustine, On the Good of Marriage, trans. C. L. Cornish, in Nicene and Post-Nicene Fathers, First Series, vol. 3, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)",
+    "editor": null,
+    "id": "augustine-on-the-good-of-marriage",
+    "locator": {
+      "printCitation": "On the Good of Marriage, section 32",
+      "url": null
+    },
+    "notes": "Stub 2026-12-29 Marriage/Family fathers. DateWritten/locator as in packet. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "On the Good of Marriage",
+    "status": "editorially-approved",
+    "title": "On the Good of Marriage",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "thomas-aquinas"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": null,
+      "latest": null,
+      "note": "c. AD 1252-1256 (Supplement compiled posthumously)"
+    },
+    "disputedAuthorship": null,
+    "edition": "Thomas Aquinas, Summa Theologiae, Supplement, questions 41-49, trans. Fathers of the English Dominican Province (London: Burns Oates and Washbourne, 1911-1925; public domain)",
+    "editor": null,
+    "id": "thomas-aquinas-summa-theologiae-supplement",
+    "locator": {
+      "printCitation": "Summa Theologiae, Supplement, q. 41, a. 1",
+      "url": null
+    },
+    "notes": "Stub 2026-12-29 Marriage/Family fathers. DateWritten/locator as in packet. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Summa Theologiae, Supplement",
+    "status": "editorially-approved",
+    "title": "Summa Theologiae, Supplement",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-wesley"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": null,
+      "latest": null,
+      "note": "AD 1785"
+    },
+    "disputedAuthorship": null,
+    "edition": "John Wesley, A Thought upon Marriage (Lisburn, 11 June 1785), in The Works of John Wesley, vol. 11 (London: Wesleyan Conference Office, 1872; public domain)",
+    "editor": null,
+    "id": "john-wesley-a-thought-upon-marriage",
+    "locator": {
+      "printCitation": "A Thought upon Marriage, sections 1-2 — summary-only, quote null, see notes",
+      "url": null
+    },
+    "notes": "Stub 2026-12-29 Marriage/Family fathers. DateWritten/locator as in packet. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "A Thought upon Marriage",
+    "status": "editorially-approved",
+    "title": "A Thought upon Marriage",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "phoebe-palmer"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": null,
+      "latest": null,
+      "note": "c. AD 1848"
+    },
+    "disputedAuthorship": null,
+    "edition": "Phoebe Palmer, Faith and Its Effects; or, Fragments from My Portfolio (New York: Joseph Longking, 1848; public domain)",
+    "editor": null,
+    "id": "phoebe-palmer-faith-and-its-effects",
+    "locator": {
+      "printCitation": "Faith and Its Effects, Letter XVIII, to Mr. K.",
+      "url": null
+    },
+    "notes": "Stub 2026-12-29 Marriage/Family fathers. DateWritten/locator as in packet. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Faith and Its Effects",
+    "status": "editorially-approved",
+    "title": "Faith and Its Effects",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "karl-barth"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": null,
+      "latest": null,
+      "note": "AD 1951"
+    },
+    "disputedAuthorship": null,
+    "edition": "Karl Barth, Church Dogmatics, vol. III, part 4 (1951) — summary-only in this packet; no public-domain English edition pinned, quote-null",
+    "editor": null,
+    "id": "karl-barth-church-dogmatics-iii-4",
+    "locator": {
+      "printCitation": "Church Dogmatics III/4, man and woman and marriage sections — summary-only, quote null, see notes",
+      "url": null
+    },
+    "notes": "Stub 2026-12-29 Marriage/Family fathers. DateWritten/locator as in packet. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "German",
+    "publicDomainStatus": "in-copyright",
+    "publicationInfo": null,
+    "shortTitle": "Church Dogmatics III/4",
+    "status": "editorially-approved",
+    "title": "Church Dogmatics III/4",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "john-paul-ii"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": null,
+      "latest": null,
+      "note": "AD 1981"
+    },
+    "disputedAuthorship": null,
+    "edition": "John Paul II, Familiaris Consortio (1981), with the Theology of the Body audiences (1979-1984) beside it — summary-only in this packet; no public-domain English edition pinned, quote-null",
+    "editor": null,
+    "id": "john-paul-ii-familiaris-consortio",
+    "locator": {
+      "printCitation": "Familiaris Consortio, marriage and family sections — summary-only, quote null, see notes",
+      "url": null
+    },
+    "notes": "Stub 2026-12-29 Marriage/Family fathers. DateWritten/locator as in packet. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "in-copyright",
+    "publicationInfo": null,
+    "shortTitle": "Familiaris Consortio",
+    "status": "editorially-approved",
+    "title": "Familiaris Consortio",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "elisabeth-elliot"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": null,
+      "latest": null,
+      "note": "AD 1976"
+    },
+    "disputedAuthorship": null,
+    "edition": "Elisabeth Elliot, Let Me Be a Woman (1976) — summary-only in this packet; no public-domain edition, quote-null",
+    "editor": null,
+    "id": "elisabeth-elliot-let-me-be-a-woman",
+    "locator": {
+      "printCitation": "Let Me Be a Woman, marriage and womanhood chapters — summary-only, quote null, see notes",
+      "url": null
+    },
+    "notes": "Stub 2026-12-29 Marriage/Family fathers. DateWritten/locator as in packet. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "in-copyright",
+    "publicationInfo": null,
+    "shortTitle": "Let Me Be a Woman",
+    "status": "editorially-approved",
+    "title": "Let Me Be a Woman",
+    "translator": null,
+    "verificationRecordIds": []
   }
 ]
