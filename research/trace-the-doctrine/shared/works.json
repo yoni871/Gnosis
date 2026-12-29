@@ -4584,5 +4584,117 @@
     "title": "Letter from Birmingham Jail",
     "translator": null,
     "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "tertullian"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": null,
+      "latest": null,
+      "note": "c. AD 210"
+    },
+    "disputedAuthorship": null,
+    "edition": "Tertullian, On the Resurrection of the Flesh, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+    "editor": null,
+    "id": "tertullian-on-the-resurrection-of-the-flesh",
+    "locator": {
+      "printCitation": "On the Resurrection of the Flesh, ch. 8 (fragment)",
+      "url": null
+    },
+    "notes": "Stub 2026-12-28 Resurrection fathers. Stub 2026-12-28 Resurrection fathers; dateWritten/locator as in packet. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "Latin",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "On the Resurrection of the Flesh",
+    "status": "editorially-approved",
+    "title": "On the Resurrection of the Flesh",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "gregory-of-nyssa"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": null,
+      "latest": null,
+      "note": "c. AD 380"
+    },
+    "disputedAuthorship": null,
+    "edition": "Gregory of Nyssa, On the Soul and the Resurrection, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Second Series, vol. 5, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1893; public domain) — summary-only in this batch, quote null: no resurrection-locus wording pinned verbatim",
+    "editor": null,
+    "id": "gregory-of-nyssa-on-the-soul-and-the-resurrection",
+    "locator": {
+      "printCitation": "On the Soul and the Resurrection, whole dialogue — quote-null, see notes",
+      "url": null
+    },
+    "notes": "Stub 2026-12-28 Resurrection fathers. Stub 2026-12-28 Resurrection fathers; dateWritten/locator as in packet. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "Greek",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "On the Soul and the Resurrection",
+    "status": "editorially-approved",
+    "title": "On the Soul and the Resurrection",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "martin-luther"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": null,
+      "latest": null,
+      "note": "AD 1534"
+    },
+    "disputedAuthorship": null,
+    "edition": "Martin Luther, Lectures on 1 Corinthians 15 (1532-1534, German/Latin; public domain original) — summary-only in this batch, quote null: no checked public-domain English wording pinned at the resurrection locus",
+    "editor": null,
+    "id": "martin-luther-lectures-on-1-corinthians-15",
+    "locator": {
+      "printCitation": "Lectures on 1 Corinthians 15, whole work — quote-null, see notes",
+      "url": null
+    },
+    "notes": "Stub 2026-12-28 Resurrection fathers. Stub 2026-12-28 Resurrection fathers; dateWritten/locator as in packet. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "Latin and German",
+    "publicDomainStatus": "public-domain",
+    "publicationInfo": null,
+    "shortTitle": "Lectures on 1 Corinthians 15",
+    "status": "editorially-approved",
+    "title": "Lectures on 1 Corinthians 15",
+    "translator": null,
+    "verificationRecordIds": []
+  },
+  {
+    "authorIds": [
+      "n-t-wright"
+    ],
+    "dateWritten": {
+      "certainty": "approximate",
+      "earliest": null,
+      "latest": null,
+      "note": "AD 2003"
+    },
+    "disputedAuthorship": null,
+    "edition": "N. T. Wright, The Resurrection of the Son of God (2003) — summary-only, quote null: work in copyright, citation locus only, no wording reproduced",
+    "editor": null,
+    "id": "n-t-wright-the-resurrection-of-the-son-of-god",
+    "locator": {
+      "printCitation": "The Resurrection of the Son of God, whole work (summary) — quote-null",
+      "url": null
+    },
+    "notes": "Stub 2026-12-28 Resurrection fathers. Stub 2026-12-28 Resurrection fathers; dateWritten/locator as in packet. Editorial-approval inference from approved defaults/through-Preview authorization; confirm before merge.",
+    "originalLanguage": "English",
+    "publicDomainStatus": "in-copyright",
+    "publicationInfo": null,
+    "shortTitle": "The Resurrection of the Son of God",
+    "status": "editorially-approved",
+    "title": "The Resurrection of the Son of God",
+    "translator": null,
+    "verificationRecordIds": []
   }
 ]

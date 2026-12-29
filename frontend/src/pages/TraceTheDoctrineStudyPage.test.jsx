@@ -1061,18 +1061,43 @@ describe("TraceTheDoctrineStudyPage", () => {
         }
     });
 
-    it("renders Resurrection honest empty state with Z1-Z10 category dropdown and timeline dropdown", async () => {
+    it("renders Resurrection content with Z1-Z10 category dropdown and both timeline sets", async () => {
         const user = userEvent.setup();
-        renderAt("/trace-the-doctrine/resurrection");
+        renderAt("/trace-the-doctrine/resurrection?passage=resurrection-1-cor-15-35-44");
         expect(screen.getByRole("heading", { level: 1, name: "Resurrection: Raised to Life" })).toBeInTheDocument();
         const select = screen.getByLabelText("Category");
         expect(screen.getByRole("option", { name: /Z1 · Death, Sheol, and hope beyond/ })).toBeInTheDocument();
         expect(screen.getByRole("option", { name: /Z10 · Death defeated: hope and endurance/ })).toBeInTheDocument();
-        expect(screen.getAllByText(/No historical interpretations have been added/).length).toBeGreaterThan(0);
+        expect(select).toHaveValue("all");
+        expect(screen.getByRole("heading", { name: "1 Corinthians 15:35-44" })).toBeInTheDocument();
+        expect(screen.queryByText(/No published passages in this category yet/)).toBeNull();
         expect(screen.queryByText(/demonstration/i)).toBeNull();
-        await user.selectOptions(select, "z3");
-        expect(select).toHaveValue("z3");
-        expect(screen.getByLabelText("Timeline")).toBeInTheDocument();
+        // Fathers timeline follows the selected passage: Irenaeus is an
+        // asserted father for 1 Corinthians 15:35-44.
+        expect(screen.getAllByText(/Irenaeus/).length).toBeGreaterThan(0);
+        expect(screen.queryByText(/undefined/)).toBeNull();
+        // Councils mode hides category + verse controls.
+        const timeline = screen.getByLabelText("Timeline");
+        await user.selectOptions(timeline, "councils");
+        expect(screen.queryByLabelText("Category")).toBeNull();
+        expect(screen.queryByRole("button", { name: /^Passage:/ })).toBeNull();
+    });
+
+    it("Resurrection category counts match the frozen 80 (Z1-Z10 exactly 8 each)", async () => {
+        const user = userEvent.setup();
+        renderAt("/trace-the-doctrine/resurrection");
+        // All-categories order is canonical, so the default passage is
+        // Genesis 3:17-19.
+        expect(screen.getByRole("heading", { name: "Genesis 3:17-19" })).toBeInTheDocument();
+        const select = screen.getByLabelText("Category");
+        for (const category of ["z1", "z2", "z3", "z4", "z5", "z6", "z7", "z8", "z9", "z10"]) {
+            await user.selectOptions(select, category);
+            const trigger = screen.getByRole("button", { name: /^Passage:/ });
+            await user.click(trigger);
+            const options = within(screen.getByRole("listbox", { name: "Passage" })).getAllByRole("option");
+            expect(options).toHaveLength(8);
+            await user.click(options[0]);
+        }
     });
 
     it("unknown doctrine ids render 404, not a workspace", () => {

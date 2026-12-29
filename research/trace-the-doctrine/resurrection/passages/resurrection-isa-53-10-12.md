@@ -1,0 +1,5 @@
+# Isaiah 53:10-12
+
+Status: editorially-approved. Integrated from the verified Resurrection content packet (2026-12-28). Category Z2 · The promised awakening.
+
+Historically-interpreted, scoped to one element: the servant song states that it pleased the LORD to crush the servant and put him to grief, that when his life is made an offering for guilt he shall see offspring and prolong his days with the LORD's purpose prospering in his hand, that out of anguish he shall see and be satisfied, justify many by bearing their iniquities, and receive a portion with the great and spoil with the strong because he poured out his life to death and bore the sin of many; the passage is recorded for this stated vindication element, with servant identity and later reception labelled, never refereed. Does-not-license: it does not license settling the servant's identity in layer A, transferring prolonging days into a stated resurrection timetable or body description, or settling an atonement model, which is fenced to Atonement.

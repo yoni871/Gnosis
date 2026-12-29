@@ -1,0 +1,5 @@
+# irenaeus-1-cor-15-35-44
+
+Status: editorially-approved. Fathers & Interpretations timeline entry, c. AD 180.
+
+seed sown and raised explicitly treated

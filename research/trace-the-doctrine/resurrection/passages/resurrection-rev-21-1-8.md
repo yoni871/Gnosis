@@ -1,0 +1,5 @@
+# Revelation 21:1-8
+
+Status: editorially-approved. Integrated from the verified Resurrection content packet (2026-12-28). Category Z10 · Death defeated: hope and endurance.
+
+Direct, scoped to one element: a new heaven and new earth are seen, the first heaven and earth passed away and sea no more; the holy city comes down, God's dwelling is with people, he wipes every tear, and death, mourning, crying, and pain are said to be no more, the one on the throne making all things new, giving water of life freely to the thirsty, the conqueror inheriting and God being his God and he God's son, while a list of the cowardly, faithless, detestable, murderers, sexually immoral, sorcerers, idolaters, and liars is assigned a portion in the lake burning with fire and sulfur, called the second death. Does-not-license: it does not harmonise this vision into a dated sequence, describe raised bodies, map an intermediate state, or classify any living or named dead person under either the inheritance or the list.
