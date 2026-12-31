@@ -19,11 +19,9 @@ const HASH_TARGET_TIMEOUT_MS = 2000;
  * retired /biblical-history/books redirect, and the "All books"
  * breadcrumb. The target's scroll-margin-top clears the fixed header.
  *
- * Hash scrolls are always instant, never smooth: a smooth scroll
- * animates while above-the-fold layout is still settling (fonts, the
- * lazy chunk), so the landing undershoots by hundreds of pixels. An
- * instant jump lands exactly, and it is the native anchor behavior.
- * (That also means reduced-motion users get the jump they prefer.)
+ * Hash scrolls are instant by default while lazy routes settle. The
+ * homepage showcase CTA opts into smooth scrolling after navigation;
+ * reduced-motion users still receive an instant jump.
  *
  * When the hash target is not in the DOM yet — a fresh load while the
  * route's lazy chunk is still resolving — the effect retries on
@@ -42,6 +40,7 @@ export default function ScrollManager() {
         previousPathname.current = location.pathname;
 
         if (location.hash) {
+            const smoothHash = location.state?.smoothHash === true;
             let id = location.hash.slice(1);
             try {
                 id = decodeURIComponent(id);
@@ -51,13 +50,21 @@ export default function ScrollManager() {
             }
             if (!id) return;
 
+            let scheduledScroll;
             const scrollToTarget = () => {
                 const target = document.getElementById(id);
                 if (!target?.scrollIntoView) return false;
-                target.scrollIntoView({ behavior: "instant", block: "start" });
+                const scroll = () => {
+                    const smooth = smoothHash && !window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+                    target.scrollIntoView({ behavior: smooth ? "smooth" : "instant", block: "start" });
+                };
+                // The landing hero sets up its ScrollTrigger pin after route
+                // navigation. Let that geometry settle before the CTA scroll.
+                if (smoothHash && !window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) scheduledScroll = setTimeout(scroll, 1000);
+                else scroll();
                 return true;
             };
-            if (scrollToTarget()) return;
+            if (scrollToTarget()) return () => clearTimeout(scheduledScroll);
 
             const deadline = performance.now() + HASH_TARGET_TIMEOUT_MS;
             let frame;
@@ -68,14 +75,17 @@ export default function ScrollManager() {
                 }
             };
             frame = requestAnimationFrame(tick);
-            return () => cancelAnimationFrame(frame);
+            return () => {
+                cancelAnimationFrame(frame);
+                clearTimeout(scheduledScroll);
+            };
         }
 
         if (changedPage && navigationType !== "POP") {
             window.scrollTo({ top: 0, left: 0, behavior: "instant" });
         }
         return undefined;
-    }, [location.pathname, location.hash, navigationType]);
+    }, [location.pathname, location.hash, location.state?.smoothHash, navigationType]);
 
     return null;
 }

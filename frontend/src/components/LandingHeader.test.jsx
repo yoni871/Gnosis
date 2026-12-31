@@ -93,6 +93,14 @@ function mountLoggedOut() {
     </AuthContext.Provider></ThemeProvider></MemoryRouter>);
 }
 
+test('Sign In keeps its destination and has a decorative arrow', () => {
+    mountLoggedOut();
+    const signIn = within(screen.getByRole('navigation', { name: 'Account' })).getByRole('link', { name: 'Sign In' });
+    expect(signIn).toHaveAttribute('href', '/login');
+    expect(signIn).toHaveClass('landing-sign-in');
+    expect(signIn.querySelector('svg')).toHaveAttribute('aria-hidden', 'true');
+});
+
 test('account menu theme row switches the theme without closing the menu', async () => {
     const user = userEvent.setup();
     window.localStorage.setItem('gnosis-theme', 'light');
@@ -130,4 +138,40 @@ test('logged-in mobile menu has no theme row outside the account menu', async ()
     await user.click(screen.getByRole('button', { name: 'Open menu' }));
     const mobile = screen.getByRole('navigation', { name: 'Mobile' });
     expect(within(mobile).queryByRole('button', { name: 'Switch to dark theme' })).toBeNull();
+});
+
+test('onDark marks the transparent header for a dark hero; it is off by default', () => {
+    const { rerender } = render(<MemoryRouter><ThemeProvider><AuthContext.Provider value={{ user: null, isAuthLoading: false, logout: vi.fn() }}>
+        <LandingHeader hero />
+    </AuthContext.Provider></ThemeProvider></MemoryRouter>);
+    expect(document.querySelector('.landing-header')).not.toHaveClass('landing-header-on-dark');
+    rerender(<MemoryRouter><ThemeProvider><AuthContext.Provider value={{ user: null, isAuthLoading: false, logout: vi.fn() }}>
+        <LandingHeader hero onDark />
+    </AuthContext.Provider></ThemeProvider></MemoryRouter>);
+    expect(document.querySelector('.landing-header')).toHaveClass('landing-header-hero', 'landing-header-on-dark');
+});
+
+function mountWith(props) {
+    return render(<MemoryRouter><ThemeProvider><AuthContext.Provider value={{ user: null, isAuthLoading: false, logout: vi.fn() }}>
+        <LandingHeader hero {...props} />
+    </AuthContext.Provider></ThemeProvider></MemoryRouter>);
+}
+
+test('Start Exploring → appears only when the page opts in (the homepage)', async () => {
+    const user = userEvent.setup();
+    const { unmount } = mountWith({});
+    expect(screen.queryByRole('link', { name: /Start Exploring/ })).toBeNull();
+    await user.click(screen.getByRole('button', { name: 'Open menu' }));
+    expect(within(document.getElementById('landing-mobile-menu')).queryByRole('link', { name: /Start Exploring/ })).toBeNull();
+    unmount();
+    mountWith({ showExploreAction: true });
+    expect(within(screen.getByRole('navigation', { name: 'Account' })).getByRole('link', { name: 'Start Exploring →' })).toBeInTheDocument();
+});
+
+test('separated marks the study-page header; it is off by default', () => {
+    const { unmount } = mountWith({ solid: true });
+    expect(screen.getByRole('banner')).not.toHaveClass('landing-header-separated');
+    unmount();
+    mountWith({ solid: true, separated: true });
+    expect(screen.getByRole('banner')).toHaveClass('landing-header-hero', 'landing-header-solid', 'landing-header-separated');
 });

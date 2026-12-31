@@ -651,8 +651,9 @@
 .doctrine-passage-position { flex: none; color: var(--public-muted); font-size: .72rem; }
 
 /* ---------- Desktop: original two columns, timeline below both ----------
-   The site header is static on this page: it sits in normal flow and
-   scrolls away with the page (never sticky or fixed). The Scripture
+   The site header sits in normal flow (the shared header's own
+   position: relative) and scrolls away with the page — never sticky or
+   fixed — so its separating shadow paints above the study bar. The Scripture
    and interpretation columns are each bounded to the remaining
    viewport height and scroll independently of one another. */
 @media (min-width: 1024px) {
@@ -678,7 +679,6 @@
         display: flex;
         background: var(--doctrine-bg);
     }
-    .public-page.doctrine-study .landing-header.landing-header-solid { position: static; }
     .doctrine-study-head { padding-inline: clamp(36px, 4.5vw, 64px); }
     .doctrine-study .doctrine-study-head h1 { font-size: 1.7rem; }
     .doctrine-workspace {
@@ -773,6 +773,7 @@
 @media (max-width: 1023px) {
     .public-page.doctrine-study .landing-header.landing-header-solid {
         position: sticky; top: 0; z-index: 30;
+        --landing-header-bg: var(--doctrine-page);
     }
     .doctrine-study-head {
         position: sticky; top: var(--doctrine-site-header-height, 80px); z-index: 25;
@@ -850,6 +851,8 @@
 [data-doctrine-reveal] { transition: opacity .6s ease, transform .6s ease; }
 .doctrine-reveal-ready [data-doctrine-reveal] { opacity: 0; transform: translateY(18px); }
 .doctrine-reveal-ready [data-doctrine-reveal].is-visible { opacity: 1; transform: translateY(0); }
+/* Keyboard focus never lands on hidden content. */
+.doctrine-reveal-ready [data-doctrine-reveal]:focus-within { opacity: 1; transform: none; transition: none; }
 
 /* A transformed ancestor would re-anchor the fixed mobile dock to the
    workspace instead of the viewport. Keep this one wrapper untransformed. */

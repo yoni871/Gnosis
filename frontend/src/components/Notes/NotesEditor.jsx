@@ -10,7 +10,7 @@ const EMPTY_BOOKS = [];
 
 export default function NotesEditor({
     value, onChange, placeholder, disabled = false, autoFocus = false,
-    ariaLabel, inputRef, className = "", books = EMPTY_BOOKS, onReferenceClick, onFormatState,
+    ariaLabel, inputRef, onReady, className = "", books = EMPTY_BOOKS, onReferenceClick, onFormatState,
 }) {
     const onChangeRef = useRef(onChange);
     const onReferenceClickRef = useRef(onReferenceClick);
@@ -19,6 +19,8 @@ export default function NotesEditor({
     useEffect(() => { onChangeRef.current = onChange; }, [onChange]);
     useEffect(() => { onReferenceClickRef.current = onReferenceClick; }, [onReferenceClick]);
     useEffect(() => { onFormatStateRef.current = onFormatState; }, [onFormatState]);
+    const onReadyRef = useRef(onReady);
+    useEffect(() => { onReadyRef.current = onReady; }, [onReady]);
     const editor = useEditor({
         extensions: [
             StarterKit.configure({ heading: { levels: [1, 2, 3] } }),
@@ -57,6 +59,10 @@ export default function NotesEditor({
             ...readActiveSpacing(current.state),
         }),
     }, [books]);
+
+    useEffect(() => {
+        if (editor && !editor.isDestroyed) onReadyRef.current?.();
+    }, [editor]);
 
     useEffect(() => {
         if (editor && !editor.isDestroyed && editor.isEditable === disabled) editor.setEditable(!disabled, false);

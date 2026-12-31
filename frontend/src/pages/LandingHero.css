@@ -1,42 +1,20 @@
-/* Hero-only typography. Fonts are self-hosted; no new runtime dependency. */
-@font-face {
-    font-family: "Gnosis Hero Cormorant";
-    font-style: normal;
-    font-weight: 600;
-    font-display: swap;
-    src: url("/fonts/hero/cormorant-garamond-latin-600.woff2") format("woff2");
-}
-/* Match fallback word widths so loading the display face does not rewrap
-   the two desktop lines and push the following section. */
-@font-face {
-    font-family: "Gnosis Hero Georgia Fallback";
-    src: local("Georgia Bold"), local("Georgia");
-    font-weight: 600;
-    size-adjust: 76.87%;
-}
+/* Hero-only typography. The shared Gnosis Hero faces (Cormorant, Inter and
+   the Georgia fallback) are declared with the shared header in
+   LandingNavbar.css; only the hero headline's Times fallback lives here. */
 @font-face {
     font-family: "Gnosis Hero Times Fallback";
     src: local("Times New Roman Bold"), local("Times New Roman");
     font-weight: 600;
     size-adjust: 92.49%;
 }
-@font-face {
-    font-family: "Gnosis Hero Inter";
-    font-style: normal;
-    font-weight: 400 600;
-    font-display: swap;
-    src: url("/fonts/hero/inter-latin-variable.woff2") format("woff2");
-}
 .landing-hero-copy { font-family: "Gnosis Hero Inter", var(--public-font-ui); }
 .landing-hero-copy .public-eyebrow {
-    color: var(--hero-eyebrow);
     font-size: .68rem;
     font-weight: 500;
     letter-spacing: .18em;
     line-height: 1.6;
     margin-bottom: 22px;
 }
-[data-theme="dark"] .landing-hero-copy .public-eyebrow { color: var(--hero-gold); }
 .landing-hero-copy h1 {
     font-family: "Gnosis Hero Cormorant", "Gnosis Hero Georgia Fallback", "Gnosis Hero Times Fallback", serif;
     font-size: clamp(3.2rem, 6.2vw, 5rem);
@@ -72,30 +50,16 @@
 .landing-continue-title { font-size: .9rem; font-weight: 600; line-height: 1.4; }
 .landing-continue-subtitle { font-size: .72rem; font-weight: 400; line-height: 1.45; color: var(--hero-subtitle); overflow-wrap: anywhere; }
 .landing-continue-location { display: inline-block; max-width: 100%; vertical-align: top; }
-.landing-hero-ctas .landing-btn-primary { background: var(--hero-green); color: var(--hero-ivory); border-color: var(--hero-button-border); }
-.landing-hero-ctas .landing-btn-primary:hover { background: var(--hero-green-hover); color: var(--hero-ivory); }
-.landing-hero-ctas .landing-btn-secondary { border-color: var(--public-border); }
 .landing-page { position: relative; }
 .landing-hero-media { overflow: hidden; overflow: clip; }
 @media (min-width: 1200px) {
-    .landing-hero-copy { padding-block: 112px 140px; color: var(--hero-ivory); }
+    .landing-hero-copy { padding-block: 112px 140px; }
     .landing-hero-copy h1 { max-width: 580px; font-size: clamp(4.5rem, 5.4vw, 5rem); }
     .landing-hero-copy > p:not(.public-eyebrow) { max-width: 470px; }
-    .landing-hero-copy .public-eyebrow { color: var(--hero-gold); }
-    .landing-hero-ctas .landing-btn-secondary { color: var(--hero-ivory); border-color: color-mix(in srgb, var(--hero-ivory) 60%, transparent); background: color-mix(in srgb, var(--hero-shade) 15%, transparent); }
-    .landing-hero-ctas .landing-btn-secondary:hover { background: color-mix(in srgb, var(--hero-shade) 44%, transparent); }
-    .landing-hero-scrim { background: linear-gradient(90deg, color-mix(in srgb, var(--hero-shade-cool) 81%, transparent), color-mix(in srgb, var(--hero-shade-warm) 63%, transparent) 34%, color-mix(in srgb, var(--hero-shade-warm) 20%, transparent) 56%, transparent 74%); }
 }
-/* The image fills a content-sized stage, including short screens and zoom.
-   At desktop sizes the approved layout above remains unchanged. */
+/* The stage stays content-sized on short screens and zoomed layouts. */
 @media (width < 1200px) {
     .landing-page .landing-hero-media { position: absolute; inset: 0; }
-    .landing-page .landing-hero-img { height: 100%; object-position: 65% bottom; }
-    .landing-page .landing-hero-scrim {
-        display: block; position: absolute; inset: 0; z-index: 1;
-        background: linear-gradient(90deg, color-mix(in srgb, var(--hero-shade-cool) 77%, transparent), color-mix(in srgb, var(--hero-shade-warm) 62%, transparent) 42%, color-mix(in srgb, var(--hero-shade-warm) 30%, transparent) 75%);
-        pointer-events: none;
-    }
     .landing-page .landing-hero {
         position: relative; z-index: 2;
         display: grid; align-items: center;
@@ -104,32 +68,23 @@
     }
     .landing-page .landing-hero-copy {
         padding: clamp(6.5rem, 14svh, 8rem) clamp(1.5rem, 5vw, 3.75rem) clamp(2rem, 7svh, 4rem);
-        color: var(--hero-ivory);
     }
     .landing-page .landing-hero-copy h1 {
         font-size: clamp(2.5rem, 6vw, 4.5rem);
         max-width: 42rem;
         margin-bottom: clamp(1.25rem, 3vw, 1.5rem);
     }
-    .landing-page .landing-hero-copy .public-eyebrow { color: var(--hero-gold); }
     .landing-page .landing-hero-copy > p:not(.public-eyebrow) {
         max-width: 44ch;
         font-size: clamp(.95rem, 1.5vw, 1.08rem);
         margin-bottom: clamp(1.5rem, 3vw, 1.875rem);
     }
-    .landing-page .landing-hero-ctas .landing-btn-secondary {
-        color: var(--hero-ivory); border-color: color-mix(in srgb, var(--hero-ivory) 60%, transparent); background: color-mix(in srgb, var(--hero-shade) 15%, transparent);
-    }
-    .landing-page .landing-hero-ctas .landing-btn-secondary:hover { background: color-mix(in srgb, var(--hero-shade) 44%, transparent); }
 }
 @media (width < 1000px) {
     .landing-page .landing-hero-copy { text-align: center; }
     .landing-page .landing-hero-copy h1,
     .landing-page .landing-hero-copy > p:not(.public-eyebrow) { margin-inline: auto; }
     .landing-page .landing-hero-ctas { justify-content: center; }
-    .landing-page .landing-hero-scrim {
-        background: linear-gradient(180deg, color-mix(in srgb, var(--hero-shade-cool) 25%, transparent), color-mix(in srgb, var(--hero-shade-cool) 60%, transparent) 30%, color-mix(in srgb, var(--hero-shade-cool) 65%, transparent) 70%, color-mix(in srgb, var(--hero-shade-cool) 40%, transparent));
-    }
 }
 @media (width < 768px) {
     .landing-page .landing-hero-copy .public-eyebrow { font-size: .6rem; letter-spacing: .14em; }
@@ -138,4 +93,115 @@
         max-width: 22rem; margin-inline: auto;
     }
     .landing-page .landing-hero-ctas .landing-btn { width: 100%; }
+}
+
+/* Homepage parchment scene. */
+.landing-page .landing-hero-shell {
+    overflow: hidden;
+    background:
+        linear-gradient(to bottom, color-mix(in srgb, var(--hero-paper-mid) 56%, transparent), transparent 150px),
+        radial-gradient(ellipse 48% 62% at 50% 46%, var(--hero-glow) 0%, var(--hero-glow-edge) 68%, transparent 100%),
+        linear-gradient(100deg, var(--hero-paper), var(--hero-paper-mid) 52%, var(--hero-paper-end));
+}
+/* Reserve the desktop pin's 0.6-viewport scroll distance before motion loads.
+   ScrollTrigger uses pinSpacing:false, so it cannot shift later sections. */
+@media (min-width: 1200px) and (min-height: 900px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+    .landing-page .landing-hero-shell { margin-bottom: 60vh; }
+}
+.landing-page .landing-hero-shell::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    z-index: 1;
+    height: 110px;
+    background: linear-gradient(100deg, var(--hero-paper), var(--hero-paper-mid) 52%, var(--hero-paper-end));
+    mask-image: linear-gradient(var(--palette-black) 0 65%, transparent 100%);
+    pointer-events: none;
+}
+.landing-page .landing-hero-media::before,
+.landing-page .landing-hero-media::after {
+    content: "";
+    position: absolute;
+    top: 14%;
+    width: clamp(230px, 27vw, 430px);
+    height: 88%;
+    border: clamp(13px, 1.7vw, 25px) solid var(--hero-arch-line);
+    border-bottom: 0;
+    border-radius: 48% 51% 0 0 / 29% 31% 0 0;
+    background: linear-gradient(105deg, var(--hero-arch-from), var(--hero-arch-mid) 32%, transparent 72%);
+    box-shadow: inset 9px 8px 22px var(--hero-arch-shade), -7px -5px 21px var(--hero-arch-light);
+    pointer-events: none;
+}
+.landing-page .landing-hero-media::before { left: clamp(-235px, -13vw, -110px); transform: rotate(-2deg); }
+.landing-page .landing-hero-media::after { right: clamp(-270px, -15vw, -125px); top: 9%; height: 94%; transform: rotate(2.5deg); }
+.landing-page .landing-hero-copy {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: var(--hero-ink);
+}
+.landing-page .landing-hero-copy h1 {
+    max-width: 940px;
+    margin-inline: auto;
+    color: var(--hero-ink);
+    font-size: clamp(3.25rem, 6.2vw, 6rem);
+    line-height: 1.02;
+}
+.landing-page .landing-hero-copy h1 em { color: var(--color-landing-accent); font-style: italic; font-weight: 600; }
+.landing-page .landing-hero-copy .public-eyebrow { color: var(--hero-eyebrow); }
+.landing-page .landing-hero-copy > p:not(.public-eyebrow) {
+    max-width: 58ch;
+    margin-inline: auto;
+    color: var(--hero-text);
+    line-height: 1.7;
+}
+.landing-page .landing-hero-ctas { justify-content: center; }
+.landing-page .landing-hero-ctas .landing-btn-primary {
+    background: var(--hero-button);
+    border-color: var(--hero-button-border);
+    color: var(--hero-button-text);
+}
+.landing-page .landing-hero-ctas .landing-btn-primary:hover { background: var(--hero-button-hover); color: var(--hero-button-text); }
+.landing-page .landing-hero-invitation {
+    position: absolute;
+    z-index: 2;
+    bottom: clamp(20px, 4vw, 46px);
+    left: 0;
+    width: 100%;
+    margin: 0;
+    color: var(--hero-note);
+    font-family: "Gnosis Hero Inter", var(--public-font-ui);
+    font-size: .66rem;
+    font-weight: 600;
+    letter-spacing: .17em;
+    text-align: center;
+}
+@media (width < 1200px) {
+    .landing-page .landing-hero-copy { padding-bottom: clamp(5rem, 9svh, 7rem); }
+    .landing-page .landing-hero-copy h1 { max-width: 940px; font-size: clamp(2.8rem, 6.4vw, 5rem); }
+}
+@media (width < 768px) {
+    .landing-page .landing-hero-media::before { left: -210px; opacity: .65; }
+    .landing-page .landing-hero-media::after { right: -235px; opacity: .55; }
+    .landing-page .landing-hero-copy { padding-top: clamp(7rem, 14svh, 8.5rem); padding-bottom: 6rem; }
+    .landing-page .landing-hero-copy h1 { font-size: clamp(2.7rem, 11vw, 4.25rem); }
+    .landing-page .landing-hero-copy > p:not(.public-eyebrow) { max-width: 40ch; }
+    .landing-page .landing-hero-ctas { gap: 4px; }
+    .landing-page .landing-hero-invitation { bottom: 24px; font-size: .55rem; letter-spacing: .12em; }
+}
+
+/* Dark mode keeps the warm scene: the colors come from the hero tokens; only
+   the light-mode glow and the arch fill change shape. */
+[data-theme="dark"] .landing-page { background: var(--bg-landing); }
+[data-theme="dark"] .landing-page .landing-hero-shell {
+    background: linear-gradient(100deg, var(--hero-paper), var(--hero-paper-mid) 52%, var(--hero-paper-end));
+}
+[data-theme="dark"] .landing-page .landing-hero-media::before,
+[data-theme="dark"] .landing-page .landing-hero-media::after {
+    background: linear-gradient(105deg, var(--hero-arch-from), transparent 70%);
+    box-shadow: inset 8px 8px 20px var(--hero-arch-shade), -5px -4px 16px var(--hero-arch-light);
+}
+[data-theme="dark"] .landing-page .landing-hero-ctas a:focus-visible {
+    outline-color: var(--palette-rose);
+    box-shadow: 0 0 0 4px var(--bg-landing);
 }

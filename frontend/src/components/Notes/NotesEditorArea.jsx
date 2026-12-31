@@ -1,10 +1,25 @@
-import { useState } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import { formatNoteDate } from "./notesUtils";
-import NotesEditor from "./NotesEditor";
 import NotesToolbar from "./NotesToolbar";
+import NotesEditorErrorBoundary from "./NotesEditorErrorBoundary";
 
-export default function NotesEditorArea({ notesState, books, editorRef, onFormat, onReferenceClick }) {
+const NotesEditor = lazy(() => import("./NotesEditor"));
+
+function EditorLoading() {
+    const [showStatus, setShowStatus] = useState(false);
+    useEffect(() => {
+        const timer = setTimeout(() => setShowStatus(true), 180);
+        return () => clearTimeout(timer);
+    }, []);
+    return <div className="h-full min-h-0 px-5 py-4 text-sm text-[var(--text-muted)]" role="status">
+        {showStatus ? "Opening editor…" : null}
+    </div>;
+}
+
+export default function NotesEditorArea({ notesState, books, editorRef, onEditorReady, onFormat, onReferenceClick,
+    retryEditor = () => window.location.reload() }) {
     const [active, setActive] = useState({});
+    const [editorReadyId, setEditorReadyId] = useState(null);
     const { notes, notesError, editingNoteId, documents, deletingNoteId, handleDeleteNote,
         changeDocument, saveDocument, cancelDocument } = notesState;
     const note = notes.find(item => item.id === editingNoteId);
@@ -32,12 +47,16 @@ export default function NotesEditorArea({ notesState, books, editorRef, onFormat
                     {deletingNoteId === note.id ? "Deleting…" : "Delete"}
                 </button>
             </div>
-            <NotesToolbar onFormat={format} active={active} disabled={locked} />
+            <NotesToolbar onFormat={format} active={active} disabled={locked || editorReadyId !== note.id} />
             <div className="min-h-0 flex-1">
-                <NotesEditor key={note.id} value={doc.content} onChange={content => changeDocument(note.id, { content })}
-                    placeholder="Write what you notice, what you wonder, or what you want to remember..." ariaLabel="Note content"
-                    inputRef={editorRef} className="sm:text-[14px]" books={books} onReferenceClick={onReferenceClick}
-                    onFormatState={setActive} disabled={locked} />
+                <NotesEditorErrorBoundary key={note.id} onRetry={retryEditor}>
+                    <Suspense fallback={<EditorLoading />}>
+                        <NotesEditor value={doc.content} onChange={content => changeDocument(note.id, { content })}
+                        placeholder="Write what you notice, what you wonder, or what you want to remember..." ariaLabel="Note content"
+                        inputRef={editorRef} onReady={() => { setEditorReadyId(note.id); onEditorReady?.(note.id); }} className="sm:text-[14px]" books={books} onReferenceClick={onReferenceClick}
+                        onFormatState={setActive} disabled={locked} />
+                    </Suspense>
+                </NotesEditorErrorBoundary>
             </div>
             <div className="flex shrink-0 items-center justify-between gap-2 border-t border-[var(--border)] px-5 py-3">
                 <p className="text-xs text-[var(--text-muted)]">Drafts stay here when you switch notes.</p>

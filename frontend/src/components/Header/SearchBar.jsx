@@ -39,7 +39,9 @@ export default function SearchBar({ variant = "default", mobile = false, transla
             className={`
                 ${variant === "searchResults"
                 ? "relative ml-auto mr-4"
-                : "relative"
+                : mobile
+                    ? "relative"
+                    : "relative min-w-0 flex-[0_1_310px]"
                 }
             `}
         >
@@ -58,7 +60,7 @@ export default function SearchBar({ variant = "default", mobile = false, transla
                     ? "h-[34px] w-full"
                     : variant === "searchResults"
                         ? "h-[30px] w-[220px] sm:w-[280px] md:w-[320px]"
-                        : "h-[34px] w-[250px] sm:w-[280px] md:w-[310px]"
+                        : "h-[34px] w-full"
                     }
                 `}
             >
@@ -90,16 +92,18 @@ export default function SearchBar({ variant = "default", mobile = false, transla
                     "
                 />
 
+                {/* Tablet widths have no room (or, usually, keyboard) for the hint. */}
                 <div
-                    className="
-                        flex shrink-0 items-center gap-0.5
+                    className={`
+                        ${mobile || variant === "searchResults" ? "flex" : "hidden lg:flex"}
+                        shrink-0 items-center gap-0.5
                         rounded
                         border border-[var(--border)]
                         bg-[var(--bg-selected)]
                         px-1.5 py-0.5
                         text-[9px]
                         text-[var(--text-muted)]
-                    "
+                    `}
                     >
                     <Command size={10} />
                     <span>K</span>

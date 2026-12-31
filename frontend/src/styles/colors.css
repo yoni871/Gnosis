@@ -25,6 +25,8 @@
     --palette-ink: #2B2523;
     --palette-warm-white: #FFFDF8;
     --palette-ivory: #FFF9ED;
+    --palette-cream: #FFF7E9;
+    --palette-rose: #EDB3BF;
     --palette-tan: #855D42;
     --palette-white: #FFFFFF;
     --palette-black: #000000;
@@ -102,39 +104,61 @@
     --shadow-menu: rgba(50, 35, 25, 0.18);
     --shadow-search: rgba(80, 55, 35, 0.08);
 
-    /* Public navigation (over the hero photograph, or on a dark bar) */
+    /* Public navigation and the shared Explore menu */
     --nav-ivory: var(--palette-ivory);
     --nav-gold: var(--palette-gold-light);
     --nav-ink: #382B28;
     --nav-muted: #71625B;
-    --nav-warm: #342725;
     --nav-burgundy: var(--palette-burgundy);
-    --nav-button-hover: #F0E3C9;
     --nav-initials: #EEE1CC;
     --nav-popover-border: #D8C9B9;
+    --nav-panel: #FFFAF1;
+    --nav-panel-border: color-mix(in srgb, var(--nav-gold) 25%, transparent);
+    --nav-item-hover: color-mix(in srgb, var(--nav-gold) 20%, transparent);
+    --nav-stone: #E9DFCE;
+    --nav-stone-hover: #DED2BE;
+    --nav-rule: #DDD2C1;
+    --nav-sign-in-hover: #632A34;
 
-    /* Homepage hero (over the photograph) */
-    --hero-ink: var(--palette-warm-white);
-    --hero-ivory: var(--palette-ivory);
-    --hero-gold: var(--palette-gold-light);
-    --hero-green: var(--palette-forest);
-    --hero-green-hover: var(--palette-forest-deep);
-    --hero-eyebrow: #796039;
-    --hero-eyebrow-light: #EFE7D9;
+    /* Homepage sections */
+    --bg-landing: var(--bg-panel);
+    --bg-landing-alt: #F5F0E7;
+    --text-landing: var(--text-editorial);
+    --text-landing-heading: var(--palette-forest);
+    --text-landing-label: #785B4C;
+    --color-landing-accent: var(--nav-burgundy);
+    --border-landing: #D4C6B8;
+    --architecture-stone: #D3C8B8;
+    --architecture-shade: #B8AB98;
+    --architecture-line: #A99B89;
+
+    /* Homepage hero (parchment scene) */
+    --hero-ink: #302A26;
+    --hero-text: #4C423C;
+    --hero-eyebrow: #81545B;
+    --hero-note: #806E61;
+    --hero-button: var(--palette-burgundy);
+    --hero-button-hover: #632A34;
+    --hero-button-border: var(--palette-burgundy);
+    --hero-button-text: #FFFAF1;
+    --hero-paper: #F5F0E7;
+    --hero-paper-mid: #FFFDF7;
+    --hero-paper-end: #F1ECE3;
+    --hero-glow: #FFFEFA;
+    --hero-glow-edge: #FCF9F3;
+    --hero-arch-line: #D9D0C21C;
+    --hero-arch-from: #C6B9A712;
+    --hero-arch-mid: #E6DCCB09;
+    --hero-arch-shade: #8C806C15;
+    --hero-arch-light: #FFFFFF8A;
     --hero-subtitle: #E0E8DA;
-    --hero-button-border: #8D9A8A;
-    --hero-shade: #201710;
-    --hero-shade-cool: #171A15;
-    --hero-shade-warm: #211C15;
-
-    /* Homepage device mockups */
-    --device-screen: #F8F3E7;
-    --device-camera: #111511;
 
     /* Public footer (dark in both themes) */
-    --footer-bg: #142D24;
-    --footer-text: #EBE3D3;
-    --footer-rule: #A18A58;
+    --footer-bg: #34312F;
+    --footer-text: var(--palette-cream);
+    --footer-muted: #D9CEC1;
+    --footer-accent: #E2B8A7;
+    --footer-border: color-mix(in srgb, var(--palette-cream) 18%, transparent);
 
     /* Scripture page */
     --scripture-paper: #F7F0DF;
@@ -144,15 +168,8 @@
     --history-forest: #2E5339;
     --history-forest-soft: #E4EBDF;
     --history-on-forest: #FBF7EF;
-    /* Biblical History: homepage (dark in both themes) */
-    --history-night: #241A18;
-    --history-night-soft: #342522;
-    --history-shade: #120C0A;
-    --history-shade-base: #140E0C;
-    --history-ivory: var(--palette-ivory);
-    --history-gold: #D6B574;
-    --history-bronze: #9D7542;
-    --history-text: #E8DED1;
+    /* Biblical History: homepage */
+    --history-gold: #9A7440;
     /* Biblical History: book drawers */
     --history-drawer-bg: #EEE5D5;
     --history-drawer-border: #DCCDBB;
@@ -170,17 +187,10 @@
     --doctrine-study-accent: var(--color-brand);
     --doctrine-rule: color-mix(in srgb, var(--palette-tan) 24%, transparent);
     --doctrine-wash-tint: #9D6F48;
+    --doctrine-gold-ink: var(--color-accent-deep);
     --doctrine-translation-menu: #E6D6B5;
     --doctrine-translation-hover: #DBC39B;
     --doctrine-translation-selected: #D2B688;
-    /* Trace the Doctrine: featured panel (dark in both themes) */
-    --doctrine-featured-from: #702E3A;
-    --doctrine-featured-via: #57212C;
-    --doctrine-featured-to: #4A1A23;
-    --doctrine-featured-border: #6B3631;
-    --doctrine-featured-glow: #CC9763;
-    --doctrine-featured-inset: #EBCFA8;
-    --doctrine-featured-eyebrow: #E0C294;
 }
 
 [data-theme="dark"] {
@@ -238,8 +248,44 @@
     /* Functional */
     --verse-highlight: rgba(194, 76, 88, 0.28);
 
-    /* Homepage device mockups */
-    --device-screen: var(--bg-input);
+    /* Public navigation and the shared Explore menu */
+    --nav-ivory: #403A37;
+    --nav-ink: var(--palette-cream);
+    --nav-muted: #D4C5B6;
+    --nav-burgundy: var(--palette-rose);
+    --nav-initials: #5B4C41;
+    --nav-popover-border: #6A5A50;
+    --nav-panel: #403A37;
+    --nav-panel-border: var(--border-landing);
+    --nav-item-hover: color-mix(in srgb, var(--palette-rose) 12%, transparent);
+    --nav-stone: #493E36;
+    --nav-stone-hover: #5B4C41;
+    --nav-rule: #E8D8C624;
+    --nav-sign-in-hover: #914650;
+
+    /* Homepage */
+    --bg-landing: #383431;
+    --bg-landing-alt: #3B3734;
+    --text-landing: #E5D9CB;
+    --text-landing-heading: var(--palette-cream);
+    --text-landing-label: #DEC7B5;
+    --border-landing: #E8D8C633;
+    --hero-ink: var(--palette-cream);
+    --hero-text: var(--text-landing);
+    --hero-eyebrow: #DFB2BB;
+    --hero-note: #D6C6B8;
+    --hero-button: #874452;
+    --hero-button-hover: #713845;
+    --hero-button-border: #AD7480;
+    --hero-button-text: var(--palette-cream);
+    --hero-paper: #34312F;
+    --hero-paper-mid: #3B3734;
+    --hero-paper-end: #34312F;
+    --hero-arch-line: #A99B8912;
+    --hero-arch-from: #B6A99A0A;
+    --hero-arch-shade: #15131124;
+    --hero-arch-light: #F5E8D00A;
+    --footer-muted: var(--text-landing);
 
     /* Scripture page */
     --scripture-paper: var(--bg-panel);
@@ -265,9 +311,9 @@
     --doctrine-study-accent: #D97782;
     --doctrine-rule: color-mix(in srgb, #E1C395 23%, transparent);
     --doctrine-wash-tint: #DCB884;
+    --doctrine-gold-ink: #DCBF8D;
     --doctrine-translation-menu: #30241E;
     --doctrine-translation-hover: #46302A;
     --doctrine-translation-selected: #54323A;
-    --doctrine-featured-to: #301219;
     --doctrine-rose: #E0AEB0;
 }

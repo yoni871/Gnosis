@@ -1,201 +1,145 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import { Search } from "lucide-react";
+import { Search, X } from "lucide-react";
+import LandingFooter from "../components/LandingFooter";
 import LandingHeader from "../components/LandingHeader";
 import Seo from "../components/Seo";
 import { DOCTRINE_DIRECTORY, searchDoctrines } from "../data/doctrineSearch";
+import useDoctrineReveal from "../hooks/useDoctrineReveal";
 import { doctrineIndexDescription, doctrineIndexTitle, pageUrl } from "../utils/seo";
 import "./LandingPage.css";
 import "./TraceTheDoctrinePage.css";
 
-// Trace the Doctrine homepage. Preview doctrines (Trinity,
-// Salvation, Christology) link to their study workspaces
-// (/trace-the-doctrine/<id>); planned doctrines carry a Coming Soon
-// state and no link. The search covers the twenty-seven doctrines listed
-// on this page.
+// Trace the Doctrine homepage: the full registry with a search over it.
+// A doctrine with a study workspace (status "preview") is one whole-card
+// link to /trace-the-doctrine/<id>; a planned doctrine carries a Coming
+// Soon state and no link, so no card implies a study that does not exist.
 
-const ERAS = ["Scripture", "Early Church", "Councils", "Reformation", "Today"];
+const AVAILABLE = DOCTRINE_DIRECTORY.filter((doctrine) => doctrine.status === "preview").length;
 
-function useReveal(rootRef) {
-    useEffect(() => {
-        const root = rootRef.current;
-        if (!root) return undefined;
-        const targets = root.querySelectorAll("[data-doctrine-reveal]");
-        if (!("IntersectionObserver" in window)) {
-            // No observer (old browser, tests): content stays visible.
-            targets.forEach((el) => el.classList.add("is-visible"));
-            return undefined;
-        }
-        root.classList.add("doctrine-reveal-ready");
-        const observer = new IntersectionObserver(
-            (entries) => {
-                for (const entry of entries) {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add("is-visible");
-                        observer.unobserve(entry.target);
-                    }
-                }
-            },
-            { rootMargin: "0px 0px -8% 0px", threshold: 0.1 },
-        );
-        root.querySelectorAll("[data-doctrine-reveal]").forEach((el) => observer.observe(el));
-        return () => { observer.disconnect(); root.classList.remove("doctrine-reveal-ready"); };
-    }, [rootRef]);
-}
+// The hero's "Path of Doctrine": the order every study follows.
+const PATH = [
+    { numeral: "I", title: "Scripture", text: "The biblical text, read in its own context." },
+    { numeral: "II", title: "Interpretation", text: "How Christians have explained what it teaches." },
+    { numeral: "III", title: "History", text: "Councils, controversies, and confessions across the centuries." },
+];
 
 export default function TraceTheDoctrinePage() {
     const pageRef = useRef(null);
+    const searchRef = useRef(null);
     const [query, setQuery] = useState("");
     const results = useMemo(() => searchDoctrines(query), [query]);
     const searching = query.trim().length > 0;
-    useReveal(pageRef);
+    // The button that clears the search disappears with it, so focus
+    // returns to the field instead of being lost.
+    const clearSearch = () => {
+        setQuery("");
+        searchRef.current?.focus();
+    };
+    useDoctrineReveal(pageRef);
 
     return (
         <div className="public-page doctrine-home" ref={pageRef}>
             <Seo title={doctrineIndexTitle()} description={doctrineIndexDescription()} canonical={pageUrl("/trace-the-doctrine")} />
-            {/* The hero header is ivory-on-transparent, designed to sit
-                over a dark hero; this page's hero is light parchment,
-                so the solid warm band (same hero+solid combination as
-                the BH study pages) keeps the navigation readable. */}
             <LandingHeader hero solid />
             <main id="landing-main" tabIndex={-1}>
                 <section className="doctrine-hero" aria-labelledby="doctrine-hero-heading">
                     <div className="doctrine-hero-inner">
-                        <p className="doctrine-eyebrow"><span aria-hidden="true">—</span> Gnosis · Theology Through History <span aria-hidden="true">—</span></p>
-                        <h1 id="doctrine-hero-heading">Trace the <em>Doctrine</em></h1>
-                        <p className="doctrine-hero-sub">From Scripture, through centuries of Christian thought.</p>
-                        <p className="doctrine-hero-lede">Explore how Christian doctrines have been understood, explained, and debated throughout church history — beginning with the biblical text.</p>
-                        <form
-                            className="doctrine-search"
-                            role="search"
-                            onSubmit={(event) => {
-                                event.preventDefault();
-                                document.getElementById("doctrines")?.scrollIntoView({ behavior: window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
-                            }}
-                        >
-                            <label className="doctrine-search-label" htmlFor="doctrine-search-input">
-                                Search planned doctrines
-                            </label>
-                            <div className="doctrine-search-field">
-                                <Search size={18} aria-hidden="true" />
+                        <div className="doctrine-hero-copy">
+                            <h1 id="doctrine-hero-heading">Trace the <em>Doctrine</em></h1>
+                            <p className="doctrine-hero-sub">From Scripture, through centuries of Christian thought.</p>
+                            <p className="doctrine-hero-lede">Explore how Christian doctrines have been understood, explained, and debated throughout church history, with Scripture at the center.</p>
+                        </div>
+                        <aside className="doctrine-path" aria-labelledby="doctrine-path-heading">
+                            <h2 id="doctrine-path-heading" className="doctrine-path-title">The Path of Doctrine</h2>
+                            <ol className="doctrine-path-steps">
+                                {PATH.map((step) => (
+                                    <li key={step.title} className="doctrine-path-step">
+                                        <span className="doctrine-path-numeral" aria-hidden="true">{step.numeral}</span>
+                                        <div>
+                                            <h3>{step.title}</h3>
+                                            <p>{step.text}</p>
+                                        </div>
+                                    </li>
+                                ))}
+                            </ol>
+                        </aside>
+                    </div>
+                </section>
+
+                <section id="doctrines" className="doctrine-directory" aria-labelledby="doctrine-directory-heading">
+                    {/* Only this short block fades in. The list below is many screens
+                        tall on a phone and full of links, so it is never hidden. */}
+                    <div data-doctrine-reveal>
+                        <div className="doctrine-directory-head">
+                            <h2 id="doctrine-directory-heading" className="doctrine-eyebrow doctrine-directory-label">Explore Doctrines</h2>
+                            <form className="doctrine-search" role="search" onSubmit={(event) => event.preventDefault()}>
+                                <Search size={17} aria-hidden="true" />
                                 <input
+                                    ref={searchRef}
                                     id="doctrine-search-input"
                                     type="search"
+                                    aria-label="Search doctrines"
+                                    aria-describedby="doctrine-search-note"
                                     value={query}
                                     onChange={(event) => setQuery(event.target.value)}
-                                    placeholder="Search the twenty-seven planned doctrines…"
+                                    placeholder="Search doctrines…"
                                     autoComplete="off"
                                 />
-                                {searching && (
-                                    <button type="button" className="doctrine-search-clear" onClick={() => setQuery("")} aria-label="Clear search">
-                                        ×
+                                {query && (
+                                    <button type="button" className="doctrine-search-clear" onClick={clearSearch} aria-label="Clear search">
+                                        <X size={16} aria-hidden="true" />
                                     </button>
                                 )}
-                            </div>
-                            <p className="doctrine-search-note" aria-live="polite">
-                                {searching
-                                    ? results.length === 0
-                                        ? `No planned doctrines match “${query.trim()}”.`
-                                        : `Showing ${results.length} of ${DOCTRINE_DIRECTORY.length} planned doctrines.`
-                                    : "Search covers the planned doctrines below — no studies are published yet."}
-                            </p>
-                        </form>
-                        <ol className="doctrine-thread" aria-label="The thread this page will follow, from Scripture to today">
-                            {ERAS.map((era, index) => (
-                                <li key={era}>
-                                    <span className="doctrine-thread-dot" aria-hidden="true" />
-                                    <span className="doctrine-thread-era">{era}</span>
-                                    {index < ERAS.length - 1 && <span className="doctrine-thread-line" aria-hidden="true" />}
-                                </li>
-                            ))}
-                        </ol>
-                    </div>
-                </section>
-
-                <section className="doctrine-featured" aria-labelledby="doctrine-featured-heading" data-doctrine-reveal>
-                    <div className="doctrine-featured-inner">
-                        <div className="doctrine-featured-copy">
-                            <p className="doctrine-eyebrow doctrine-eyebrow--light">Featured Doctrine</p>
-                            <h2 id="doctrine-featured-heading">The Trinity</h2>
-                            <p className="doctrine-featured-desc">Trace biblical passages and their interpretation from the early Church through major theological controversies and councils.</p>
-                            <p className="doctrine-featured-soon"><span className="doctrine-pill doctrine-pill--light">Preview</span> The Trinity study workspace is available as a preview — its historical entries are demonstration data pending research.</p>
-                            <Link className="doctrine-featured-action" to="/trace-the-doctrine/trinity">Begin Exploring <span aria-hidden="true">→</span></Link>
+                            </form>
                         </div>
-                        <div className="doctrine-featured-traced">
-                            <p className="doctrine-featured-traced-kicker">Traced through</p>
-                            <ul>
-                                <li>
-                                    <span className="doctrine-traced-numeral" aria-hidden="true">i</span>
-                                    <div>
-                                        <Link to="/bible/Genesis/1">Genesis 1:26</Link>
-                                        <p>“Let us make man in our image.”</p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <span className="doctrine-traced-numeral" aria-hidden="true">ii</span>
-                                    <div>
-                                        <Link to="/bible/Matthew/28">Matthew 28:19</Link>
-                                        <p>Baptizing in the name of the Father, the Son, and the Holy Spirit.</p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <span className="doctrine-traced-numeral" aria-hidden="true">iii</span>
-                                    <div>
-                                        <strong>Historical Timeline</strong>
-                                        <p>From the early Church through the councils — available in the Trinity preview workspace.</p>
-                                    </div>
-                                </li>
-                            </ul>
-                        </div>
+                        <p id="doctrine-search-note" className="doctrine-search-note" aria-live="polite">
+                            {searching
+                                ? results.length === 0
+                                    ? `No doctrines match “${query.trim()}”.`
+                                    : `Showing ${results.length} of ${DOCTRINE_DIRECTORY.length} doctrines.`
+                                : `${DOCTRINE_DIRECTORY.length} doctrines, ${AVAILABLE} with a study to explore now.`}
+                        </p>
                     </div>
-                </section>
-
-                <section id="doctrines" className="doctrine-directory" aria-labelledby="doctrine-directory-heading" data-doctrine-reveal>
-                    <header className="doctrine-directory-head">
-                        <p className="doctrine-eyebrow">Explore Doctrines</p>
-                        <h2 id="doctrine-directory-heading">Twenty-Seven Doctrines, One Thread</h2>
-                        <p>Planned categories for future studies. Each will trace its doctrine from the biblical text through centuries of Christian thought — none is published yet.</p>
-                    </header>
                     {results.length === 0 ? (
-                        <div className="doctrine-empty" role="status">
-                            <p>No planned doctrines match your search.</p>
-                            <button type="button" className="doctrine-empty-clear" onClick={() => setQuery("")}>Show all planned doctrines</button>
+                        <div className="doctrine-empty">
+                            <p>Try a different word, or browse the full list.</p>
+                            <button type="button" onClick={clearSearch}>Show all doctrines</button>
                         </div>
                     ) : (
                         <ul className="doctrine-grid">
-                            {results.map((doctrine) => (
-                                <li key={doctrine.id}>
-                                    <article className="doctrine-card">
+                            {results.map((doctrine) => {
+                                const preview = doctrine.status === "preview";
+                                const body = (
+                                    <>
                                         <div className="doctrine-card-top">
                                             <span className="doctrine-card-numeral" aria-hidden="true">{doctrine.numeral}</span>
-                                            {doctrine.status === "preview" ? (
-                                                <span className="doctrine-pill">Preview</span>
-                                            ) : (
-                                                <span className="doctrine-pill">Coming Soon</span>
-                                            )}
+                                            {!preview && <span className="doctrine-pill">Coming Soon</span>}
                                         </div>
                                         <h3>{doctrine.title}</h3>
                                         <p>{doctrine.description}</p>
-                                        {doctrine.featured && <p className="doctrine-card-featured">Featured above</p>}
-                                        {doctrine.status === "preview" && !doctrine.featured && (
-                                            <p><Link to={`/trace-the-doctrine/${doctrine.id}`}>Begin Exploring <span aria-hidden="true">→</span></Link></p>
+                                        {preview && (
+                                            <p className="doctrine-card-cta">Begin Exploring <span aria-hidden="true">→</span></p>
                                         )}
-                                    </article>
-                                </li>
-                            ))}
+                                    </>
+                                );
+                                return (
+                                    <li key={doctrine.id}>
+                                        {preview ? (
+                                            <Link className="doctrine-card doctrine-card--link" to={`/trace-the-doctrine/${doctrine.id}`}>
+                                                {body}
+                                            </Link>
+                                        ) : (
+                                            <article className="doctrine-card">{body}</article>
+                                        )}
+                                    </li>
+                                );
+                            })}
                         </ul>
                     )}
                 </section>
-
-                <section className="doctrine-note" aria-labelledby="doctrine-note-heading" data-doctrine-reveal>
-                    <h2 id="doctrine-note-heading">What You Can Explore Today</h2>
-                    <p>While the doctrine studies are being prepared, Scripture and its history are already open: read the Bible alongside trusted commentary, or explore the ancient world behind the biblical story.</p>
-                    <p className="doctrine-note-links">
-                        <Link to="/bible/Genesis/1">Bible &amp; Commentary <span aria-hidden="true">→</span></Link>
-                        <Link to="/biblical-history">Biblical History <span aria-hidden="true">→</span></Link>
-                    </p>
-                </section>
             </main>
+            <LandingFooter />
         </div>
     );
 }

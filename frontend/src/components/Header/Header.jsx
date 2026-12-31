@@ -26,13 +26,14 @@ function Header({
                 border-b 
                 border-[var(--border)] 
                 bg-[var(--bg-header)] 
-                px-9
+                px-5
+                lg:px-9
             "
         >
 
             <Link
                 to="/"
-                className="flex items-center 
+                className="flex shrink-0 items-center
                             gap-2.5 
                             text-[var(--color-brand)]
                             cursor-pointer
@@ -70,6 +71,7 @@ function Header({
                         text-[7px]
                         font-semibold
                         tracking-[2.7px]
+                        whitespace-nowrap
                         text-[var(--text-muted)]
                     ">
                         BIBLE COMMENTARY

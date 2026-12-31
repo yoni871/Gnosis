@@ -37,6 +37,8 @@ export default function NotesPanel({
     const [libraryOpen, setLibraryOpen] = useState(false);
     const [previewReference, setPreviewReference] = useState(null);
     const editorRef = useRef(null);
+    const activeEditorIdRef = useRef(null);
+    const focusNoteIdRef = useRef(null);
     const libraryButtonRef = useRef(null);
 
     const {
@@ -132,13 +134,28 @@ export default function NotesPanel({
         libraryButtonRef.current?.focus();
     };
 
+    const requestEditorFocus = (noteId) => {
+        focusNoteIdRef.current = noteId;
+        requestAnimationFrame(() => {
+            if (activeEditorIdRef.current !== noteId || !editorRef.current) return;
+            focusNoteIdRef.current = null;
+            editorRef.current.focus();
+        });
+    };
+
+    const handleEditorReady = (noteId) => {
+        activeEditorIdRef.current = noteId;
+        if (focusNoteIdRef.current !== noteId || !editorRef.current) return;
+        focusNoteIdRef.current = null;
+        editorRef.current.focus();
+    };
+
     // Load a note from the library into the editor, then close the drawer
     // and put focus in the editor.
     const handleSelectNote = (note) => {
+        requestEditorFocus(note.id);
         handleStartEdit(note);
         setLibraryOpen(false);
-        // The editor stays mounted; focus it after the edit state applies.
-        requestAnimationFrame(() => editorRef.current?.focus());
     };
 
     // Start a fresh note: leave any note being edited, close the library,
@@ -148,9 +165,9 @@ export default function NotesPanel({
             bookId: target.bookId, startChapter: target.startChapter, startVerse: target.startVerse,
             endChapter: target.endChapter, endVerse: target.endVerse,
         } : null;
-        await notesState.handleCreateDocument(passage);
+        const note = await notesState.handleCreateDocument(passage);
         setLibraryOpen(false);
-        requestAnimationFrame(() => editorRef.current?.focus());
+        if (note) requestEditorFocus(note.id);
     };
 
     const openReference = (reference) => {
@@ -188,6 +205,7 @@ export default function NotesPanel({
                     books={books}
                     passageLabel={passageLabel}
                     editorRef={editorRef}
+                    onEditorReady={handleEditorReady}
                     onFormat={onFormat}
                     onReferenceClick={openReference}
                 />

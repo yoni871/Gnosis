@@ -5,24 +5,28 @@ let fixture;
 test.beforeAll(async () => { fixture = await startFixture(); });
 test.afterAll(async () => { await fixture?.close({ endPool: false }); });
 
-test('History navigation aligns with its content at desktop and mobile widths', async ({ page }) => {
+// The shared header uses one gutter on every public route, so navigation never
+// shifts between pages. On phones the History home content shares that gutter.
+test('Public navigation keeps one gutter on every route at desktop and mobile widths', async ({ page }) => {
     for (const width of [320, 390, 1440]) {
         await page.setViewportSize({ width, height: 800 });
-        for (const slug of ['', '/creation']) {
-            await page.goto(`${fixture.origin}/biblical-history${slug}`);
-            await expect(page.getByRole('link', { name: 'Gnosis home' })).toBeVisible();
+        const gutter = Math.min(56, Math.max(24, width * 0.032));
+        for (const route of ['/biblical-history', '/biblical-history/creation', '/', '/about', '/trace-the-doctrine', '/trace-the-doctrine/salvation']) {
+            await page.goto(fixture.origin + route);
+            await expect(page.locator('.landing-header').getByRole('link', { name: 'Gnosis home' })).toBeVisible();
             const layout = await page.evaluate(() => {
-                const logo = document.querySelector('.landing-logo').getBoundingClientRect();
-                const target = document.querySelector('.history-study-header') && window.innerWidth <= 768
-                    ? document.querySelector('.history-study-header')
-                    : document.querySelector('.history-event-page') ?? document.querySelector('.history-hero-inner');
-                const rect = target.getBoundingClientRect();
-                const padding = parseFloat(getComputedStyle(target).paddingLeft);
-                const action = document.querySelector('.landing-nav-actions');
-                return { logoLeft: logo.left, contentLeft: rect.left + padding, actionRight: action?.getBoundingClientRect().right, contentRight: rect.right - padding };
+                const edge = selector => document.querySelector(selector).getBoundingClientRect();
+                const hero = document.querySelector('.history-hero-inner');
+                return {
+                    logoLeft: edge('.landing-logo').left,
+                    actionRight: edge(window.innerWidth >= 1100 ? '.landing-nav-actions' : '.landing-menu-button').right,
+                    contentLeft: hero && hero.getBoundingClientRect().left + parseFloat(getComputedStyle(hero).paddingLeft),
+                };
             });
-            expect(Math.abs(layout.logoLeft - layout.contentLeft)).toBeLessThanOrEqual(1);
-            if (width >= 1100) expect(Math.abs(layout.actionRight - layout.contentRight)).toBeLessThanOrEqual(1);
+            const at = `${route} at ${width}px`;
+            expect(Math.abs(layout.logoLeft - gutter), at).toBeLessThanOrEqual(1);
+            expect(Math.abs(layout.actionRight - (width - gutter)), at).toBeLessThanOrEqual(1);
+            if (route === '/biblical-history' && width < 768) expect(Math.abs(layout.logoLeft - layout.contentLeft), at).toBeLessThanOrEqual(1);
         }
     }
 });
@@ -278,7 +282,7 @@ test('History pages omit the header action across books, layouts, and themes', a
                 await page.goto(`${fixture.origin}/biblical-history${slug}`);
                 await expect(page.getByRole('heading', { level: 1, name: new RegExp(title) })).toBeVisible();
                 await expect(page.locator('.landing-header').getByRole('link', { name: /Start Exploring/ })).toHaveCount(0);
-                await expect(page.getByRole('link', { name: 'Gnosis home' })).toBeVisible();
+                await expect(page.locator('.landing-header').getByRole('link', { name: 'Gnosis home' })).toBeVisible();
             }
         }
     }
