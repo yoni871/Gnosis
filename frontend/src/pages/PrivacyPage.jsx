@@ -64,9 +64,9 @@ export default function PrivacyPage() {
                 </section>
                 <p>
                     Contact: <a href="mailto:studygnosis.general@gmail.com">studygnosis.general@gmail.com</a>.
-                    See also the 
-                    <Link to="/terms">Terms of Service</Link>
-                     and <Link to="/settings">Settings</Link>.
+                    {" "}See also the{" "}
+                    <Link to="/terms">Terms of Service</Link>{" "}
+                    and{" "}<Link to="/settings">Settings</Link>.
                 </p>
             </main>
             <LandingFooter />
