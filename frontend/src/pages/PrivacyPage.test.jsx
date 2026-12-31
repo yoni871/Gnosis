@@ -36,6 +36,7 @@ test("approved launch-v1 privacy states Phase 1 collection, retention, and delet
     expect(screen.getByText(/California registered users under 18 may remove posted/)).toBeInTheDocument();
     expect(screen.getByText(/does not track users across/)).toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Settings" })).toHaveAttribute("href", "/settings");
+    expect(screen.getByRole("main").textContent).toContain("See also the Terms of Service and Settings.");
     const main = screen.getByRole("main");
     expect(within(main).getByRole("link", { name: "studygnosis.general@gmail.com" }))
         .toHaveAttribute("href", "mailto:studygnosis.general@gmail.com");

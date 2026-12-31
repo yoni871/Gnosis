@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { Moon, Sun } from "lucide-react";
 
 import ThemeContext from "../context/ThemeContext";
+import AuthContext from "../context/AuthContext";
 import "./LandingFooter.css";
 
 const GROUPS = [
@@ -12,6 +13,7 @@ const GROUPS = [
 
 export default function LandingFooter() {
     const { theme, setTheme } = useContext(ThemeContext);
+    const { user, isAuthLoading } = useContext(AuthContext);
     return (
         <footer className="landing-closing-footer">
             <div className="landing-closing-footer-inner">
@@ -30,7 +32,8 @@ export default function LandingFooter() {
                         {GROUPS.map(({ title, links }) => (
                             <div className="landing-closing-footer-group" key={title}>
                                 <h2>{title}</h2>
-                                {links.map(({ label, to }) => <Link key={to} to={to}>{label}</Link>)}
+                                {links.filter(({ to }) => !["/login", "/register"].includes(to) || (!user && !isAuthLoading))
+                                    .map(({ label, to }) => <Link key={to} to={to}>{label}</Link>)}
                             </div>
                         ))}
                     </nav>

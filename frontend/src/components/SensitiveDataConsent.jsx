@@ -1,5 +1,6 @@
 import { useContext, useEffect, useState } from "react";
 import AuthContext from "../context/AuthContext";
+import "./SensitiveDataConsent.css";
 import {
     getSensitiveConsent, grantSensitiveConsent, withdrawSensitiveConsent,
 } from "../services/sensitiveConsentService";
@@ -76,12 +77,12 @@ export default function SensitiveDataConsent({ compact = false }) {
                     {state.status === "withdrawn" && (
                         <p role="status">Consent withdrawn. New private notes cannot be saved.</p>
                     )}
-                    <label>
+                    <label className="sensitive-consent-checkbox-label">
                         <input type="checkbox" checked={checked}
                             onChange={(event) => setChecked(event.target.checked)} />
-                        I explicitly consent to Gnosis storing my private study
-                        notes, which may reveal my religious beliefs. I can
-                        withdraw this consent at any time in Settings.
+                        <span>I explicitly consent to Gnosis storing my private study
+                            notes, which may reveal my religious beliefs. I can
+                            withdraw this consent at any time in Settings.</span>
                     </label>
                     <button type="button" disabled={!checked || busy}
                         onClick={() => run(() => grantSensitiveConsent(token))}>

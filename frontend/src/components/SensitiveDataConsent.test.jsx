@@ -24,6 +24,7 @@ describe('sensitive-data consent', () => {
             required: true, status: 'granted', notesAllowed: true });
         renderConsent();
         const checkbox = await screen.findByRole('checkbox', { name: /explicitly consent/i });
+        expect(checkbox.closest('label')).toHaveClass('sensitive-consent-checkbox-label');
         expect(checkbox).not.toBeChecked();
         expect(screen.getByRole('button', { name: 'Give consent' })).toBeDisabled();
         fireEvent.click(checkbox);
