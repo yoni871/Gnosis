@@ -57,8 +57,10 @@ describe('font preload', () => {
         for (const path of ['/bible/Genesis/1', '/search', '/login', '/register', '/sessions']) expect(preloads(path), path).toHaveLength(0);
     });
     it('keeps index.html free of executable inline scripts, which the security policy blocks', () => {
-        const html = fs.readFileSync('index.html', 'utf8').replace(/<!--[\s\S]*?-->/g, '');
-        const inline = [...html.matchAll(/<script\b([^>]*)>/g)].filter(([, attributes]) => !/\bsrc=|application\/ld\+json/.test(attributes));
+        const html = fs.readFileSync('index.html', 'utf8');
+        const parsed = new DOMParser().parseFromString(html, 'text/html');
+        const inline = [...parsed.querySelectorAll('script')]
+            .filter((script) => !script.hasAttribute('src') && script.type !== 'application/ld+json');
         expect(inline).toEqual([]);
     });
 });

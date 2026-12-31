@@ -75,6 +75,96 @@ function assertPrivateNoStore(result) {
     assert.equal(result.response.headers.get("cache-control"), "private, no-store");
 }
 
+// Structural script inventory for frontend/index.html. Walks the markup
+// tag by tag -- skipping comments, respecting quoted attribute values,
+// and treating script content as raw text up to its close tag -- instead
+// of pattern-matching tags, so a ">" inside an attribute value or a
+// script-looking string inside a comment cannot skew the result.
+// Returns one { attributes, body, openingTag } per script element, with
+// attribute names lowercased (first occurrence wins, as in HTML parsing).
+function parseScriptElements(html) {
+    const isSpace = (ch) => ch === " " || ch === "\t" || ch === "\n" || ch === "\r" || ch === "\f";
+    const isNameChar = (ch) =>
+        (ch >= "a" && ch <= "z") || (ch >= "A" && ch <= "Z") ||
+        (ch >= "0" && ch <= "9") || ch === "-";
+    const scripts = [];
+    let i = 0;
+    while (i < html.length) {
+        const lt = html.indexOf("<", i);
+        if (lt === -1) break;
+        if (html.startsWith("<!--", lt)) {
+            const commentEnd = html.indexOf("-->", lt + 4);
+            if (commentEnd === -1) break;
+            i = commentEnd + 3;
+            continue;
+        }
+        const first = html[lt + 1] || "";
+        const isLetter = (first >= "a" && first <= "z") || (first >= "A" && first <= "Z");
+        if (!isLetter) {
+            // Closing tag, doctype, or a stray "<" in text.
+            i = lt + 1;
+            continue;
+        }
+        let nameEnd = lt + 1;
+        while (nameEnd < html.length && isNameChar(html[nameEnd])) nameEnd++;
+        const tagName = html.slice(lt + 1, nameEnd).toLowerCase();
+
+        const attributes = new Map();
+        let j = nameEnd;
+        while (j < html.length && html[j] !== ">") {
+            while (j < html.length && (isSpace(html[j]) || html[j] === "/")) j++;
+            if (j >= html.length || html[j] === ">") break;
+            const attrStart = j;
+            while (j < html.length && !isSpace(html[j]) &&
+                html[j] !== "=" && html[j] !== ">" && html[j] !== "/") j++;
+            const attrName = html.slice(attrStart, j).toLowerCase();
+            while (j < html.length && isSpace(html[j])) j++;
+            let attrValue = "";
+            if (html[j] === "=") {
+                j++;
+                while (j < html.length && isSpace(html[j])) j++;
+                const quote = html[j];
+                if (quote === '"' || quote === "'") {
+                    const valueEnd = html.indexOf(quote, j + 1);
+                    attrValue = html.slice(j + 1, valueEnd === -1 ? html.length : valueEnd);
+                    j = valueEnd === -1 ? html.length : valueEnd + 1;
+                } else {
+                    const valueStart = j;
+                    while (j < html.length && !isSpace(html[j]) && html[j] !== ">") j++;
+                    attrValue = html.slice(valueStart, j);
+                }
+            }
+            if (attrName && !attributes.has(attrName)) attributes.set(attrName, attrValue);
+        }
+        if (tagName !== "script") {
+            i = j + 1;
+            continue;
+        }
+        const bodyStart = j + 1;
+        let closeStart = -1;
+        for (let search = bodyStart; ;) {
+            const candidate = html.indexOf("</", search);
+            if (candidate === -1) break;
+            const after = html[candidate + 8] || "";
+            if (html.slice(candidate + 2, candidate + 8).toLowerCase() === "script" &&
+                (after === ">" || after === "/" || isSpace(after))) {
+                closeStart = candidate;
+                break;
+            }
+            search = candidate + 2;
+        }
+        scripts.push({
+            attributes,
+            body: closeStart === -1 ? html.slice(bodyStart) : html.slice(bodyStart, closeStart),
+            openingTag: html.slice(lt, Math.min(j + 1, html.length)),
+        });
+        if (closeStart === -1) break;
+        const closeEnd = html.indexOf(">", closeStart);
+        i = closeEnd === -1 ? html.length : closeEnd + 1;
+    }
+    return scripts;
+}
+
 test("health endpoint carries the full security header set and no X-Powered-By", async () => {
     const result = await request("/");
     assert.equal(result.response.status, 200);
@@ -122,13 +212,14 @@ test("every executable inline script in frontend/index.html is allowed by the CS
         path.resolve(__dirname, "../../../frontend/index.html"),
         "utf8"
     );
-    const scripts = [...html.replace(/<!--[\s\S]*?-->/g, "").matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)];
+    const scripts = parseScriptElements(html);
     assert.ok(scripts.length > 0, "expected scripts in frontend/index.html");
     // External scripts are covered by 'self'; JSON-LD is data and never runs.
-    for (const [tag, attributes, body] of scripts) {
-        if (/\bsrc=/.test(attributes) || /type="application\/ld\+json"/.test(attributes)) continue;
+    for (const { attributes, body, openingTag } of scripts) {
+        const type = (attributes.get("type") || "").trim().toLowerCase();
+        if (attributes.has("src") || type === "application/ld+json") continue;
         const hash = crypto.createHash("sha256").update(body, "utf8").digest("base64");
-        assert.equal(hash, INLINE_SCRIPT_SHA256, `CSP blocks this inline script: ${tag.slice(0, 120)}`);
+        assert.equal(hash, INLINE_SCRIPT_SHA256, `CSP blocks this inline script: ${openingTag.slice(0, 120)}`);
     }
     assert.ok(CONTENT_SECURITY_POLICY.includes(`'sha256-${INLINE_SCRIPT_SHA256}'`));
 });
