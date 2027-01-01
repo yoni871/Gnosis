@@ -43,7 +43,7 @@ export const DOCTRINES = [
         id: "salvation",
         numeral: "III",
         title: "Salvation",
-        featured: false,
+        featured: true,
         status: "preview",
         categories: [
             { id: "s1", label: "S1 · The need: sin, death, and wrath" },
